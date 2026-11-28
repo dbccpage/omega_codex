@@ -152735,7 +152735,13 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one/RESULTS.md",
-          "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean"
+          "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean",
+          "dag/derivations/integration/agent3_grade_one/der_24263_shared_window_capacity.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Window_Capacity.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/window_capacity.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/WindowCapacity.lean"
         ]
       }
     },

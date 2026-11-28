@@ -223,6 +223,10 @@
     "response_prices_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/response_prices.json",
       "sha256_lf": "53743ce3603225443f5dc0a7aeb70241e9160029f67b5ee25e230759436a6cf4"
+    },
+    "window_capacity_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/window_capacity.json",
+      "sha256_lf": "9277d490355d54f648e154c64d5694158de2d0560f39b89dfa6500c502008542"
     }
   },
   "sealed_source_inventory": {
@@ -616,6 +620,25 @@
       ],
       "finite_checks": [
         "response_prices"
+      ]
+    },
+    {
+      "id": "s4_3",
+      "title": "When do all local readers miss the same distinction?",
+      "lesson": "Window_Capacity.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.WindowCapacity.window_agreement",
+        "OmegaCodexEschaton.WindowCapacity.restrict_local",
+        "OmegaCodexEschaton.WindowCapacity.shared_blind_pair",
+        "OmegaCodexEschaton.WindowCapacity.below_threshold",
+        "OmegaCodexEschaton.WindowCapacity.postprocess_seed",
+        "OmegaCodexEschaton.WindowCapacity.bounded_samples",
+        "OmegaCodexEschaton.WindowCapacity.iso_preserves_reports",
+        "OmegaCodexEschaton.WindowCapacity.transport_controls",
+        "OmegaCodexEschaton.WindowCapacity.inventory_choices"
+      ],
+      "finite_checks": [
+        "window_capacity"
       ]
     }
   ]

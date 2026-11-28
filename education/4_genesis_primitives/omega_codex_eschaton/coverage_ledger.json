@@ -6467,6 +6467,1068 @@
       "dag": [
         "DER-16534"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "git_blob": "d5b0064dcca095e91f792aa611277c27075077fb",
+      "sha256_lf": "f6f029f73f9ab6ad9d2c51aaf07339dae9e433c0a7cc25ba431dabae5ede6af9",
+      "imports": [
+        "LocalStrategyCapacity",
+        "Derivation.Quot",
+        "Derivation.Counting",
+        "Derivation.TransitionTransport",
+        "Derivation.CapacityBound",
+        "Derivation.ObserverInventory",
+        "Derivation.IsoCollapse"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.WindowCapacity.window_agreement": {
+          "line": 14,
+          "source_signature": "theorem window_agreement (colour : Nat → Nat) (i d : Nat) :\n    CapacityBound.colourBall colour i d = colourBall colour i d"
+        },
+        "OmegaCodexEschaton.WindowCapacity.restrict_local": {
+          "line": 19,
+          "source_signature": "theorem restrict_local {v colour : Nat → Nat} {d : Nat}\n    (h : CapacityBound.ViewLocal v colour d) (n : Nat) : ViewLocal v colour d n"
+        },
+        "OmegaCodexEschaton.WindowCapacity.shared_blind_pair": {
+          "line": 26,
+          "source_signature": "theorem shared_blind_pair {A : Type} {Report : A → Type}\n    (colour : Nat → Nat) (view : (a : A) → Nat → Report a) (k d n : Nat)\n    (hc : ∀ x, x ≤ n → colour x < k) (hl : ∀ a, ViewLocal (view a) colour d n)\n    (hn : k ^ (2*d+1) + 2*d + 2 ≤ n) :\n    ∃ i j, i < j ∧ d < i ∧ j + d < n ∧\n      colourBall colour i d = colourBall colour j d ∧ ∀ a, view a i = view a j"
+        },
+        "OmegaCodexEschaton.WindowCapacity.below_threshold": {
+          "line": 36,
+          "source_signature": "theorem below_threshold :\n    CapacityBound.ViewLocal (fun x : Nat => x % 2) (fun x => x % 2) 0 ∧\n    (1 : Nat) % 2 ≠ 2 % 2"
+        },
+        "OmegaCodexEschaton.WindowCapacity.postprocess_seed": {
+          "line": 44,
+          "source_signature": "theorem postprocess_seed {β : Sort u} (f : Quot (collapseRel R2L) → β) :\n    f (Quot.mk _ 0) = f (Quot.mk _ 1)"
+        },
+        "OmegaCodexEschaton.WindowCapacity.bounded_samples": {
+          "line": 49,
+          "source_signature": "theorem bounded_samples (f : Nat → Nat) (L B : Nat)\n    (hs : ∀ i, i + 1 < L → f i < f (i+1)) (hb : ∀ i, i < L → f i ≤ B) :\n    L ≤ B + 1"
+        },
+        "OmegaCodexEschaton.WindowCapacity.iso_preserves_reports": {
+          "line": 54,
+          "source_signature": "theorem iso_preserves_reports {r s : Regime} (h : Iso r s) {x y : Nat}\n    (hx : x < r.data) (hy : y < r.data) :\n    collapsed s (h.dmap x) (h.dmap y) ↔ collapsed r x y"
+        },
+        "OmegaCodexEschaton.WindowCapacity.transport_controls": {
+          "line": 60,
+          "source_signature": "theorem transport_controls :\n    (collapsed (renameRegime (fun _ => 0) cmRegime) 0 0 ∧ ¬ collapsed cmRegime 0 1) ∧\n    (collapsed regRegime 0 1 ∧ collapsed (renameRegimeR regSwap.f regRegime) 0 1 ∧\n      mapReq regSwap.f (0, 1) ≠ (0, 1))"
+        },
+        "OmegaCodexEschaton.WindowCapacity.inventory_choices": {
+          "line": 67,
+          "source_signature": "theorem inventory_choices :\n    ObserverInventory.slotList.length = 9 ∧ ObserverInventory.zeroW ≠ ObserverInventory.oneW"
+        }
+      },
+      "holds_on": [
+        "finite shared colour alphabet and deep radius window",
+        "each report factors through that window"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "model_specialization",
+      "decision": "Exhibits one distinct pair of deep positions blind to all readers of that window.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ],
+      "evidence": "verification/window_capacity.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "lean4/LocalStrategyCapacity.lean",
+      "git_blob": "163d40a4efc97e965133098e1553170b43603b51",
+      "sha256_lf": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
+      "imports": [
+        "ProfilePreorderAndGenerator"
+      ],
+      "declarations": {
+        "OmegaCodex.LocalStrategyCapacity.colourBall": {
+          "line": 350,
+          "source_signature": "def colourBall (colour : Nat → Nat) (i d : Nat) : List Nat"
+        },
+        "OmegaCodex.LocalStrategyCapacity.ViewLocal": {
+          "line": 372,
+          "source_signature": "def ViewLocal {β : Type} (v : Nat → β) (colour : Nat → Nat) (d n : Nat) : Prop"
+        },
+        "OmegaCodex.LocalStrategyCapacity.colour_window_collision": {
+          "line": 390,
+          "source_signature": "theorem colour_window_collision (colour : Nat → Nat) (k d n : Nat)\n    (hk : ∀ x, x ≤ n → colour x < k)\n    (hn : k ^ (2 * d + 1) + 2 * d + 2 ≤ n) :\n    ∃ i j, i < j ∧ d < i ∧ j + d < n ∧\n      colourBall colour i d = colourBall colour j d"
+        },
+        "OmegaCodex.LocalStrategyCapacity.local_view_blind": {
+          "line": 377,
+          "source_signature": "theorem local_view_blind {β : Type} {v : Nat → β} {colour : Nat → Nat} {d n i j : Nat}\n    (hloc : ViewLocal v colour d n)\n    (hi0 : d < i) (hi1 : i + d < n) (hj0 : d < j) (hj1 : j + d < n)\n    (hball : colourBall colour i d = colourBall colour j d) : v i = v j"
+        }
+      },
+      "holds_on": [
+        "finite carrier bound and deep-window factorization"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "Reuses the maintained reader-independent pair of equal windows and the deep-interior locality criterion.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Quot.lean",
+      "git_blob": "a6b92ca85178a3753c0c0fb014d7ad95c46af8db",
+      "sha256_lf": "0d1df5e6ef985f48a1689ecadfe76c3c6c54d64ee7e07950fb1abc08a4956203",
+      "imports": [
+        "Derivation.Basic",
+        "Derivation.Inertia"
+      ],
+      "declarations": {
+        "Derivation.quotient_barrier": {
+          "line": 17,
+          "source_signature": "theorem quotient_barrier {α : Sort u} {β : Sort v} (s : Setoid α)\n    (f : Quotient s → β) {a b : α} (h : a ≈ b) :\n    f (Quotient.mk s a) = f (Quotient.mk s b)"
+        },
+        "Derivation.quot_barrier": {
+          "line": 23,
+          "source_signature": "theorem quot_barrier {α : Sort u} {β : Sort v} (rel : α → α → Prop)\n    (f : Quot rel → β) {a b : α} (h : rel a b) :\n    f (Quot.mk rel a) = f (Quot.mk rel b)"
+        },
+        "Derivation.barrier_R2L": {
+          "line": 33,
+          "source_signature": "theorem barrier_R2L {β : Sort v} (f : Quot (collapseRel R2L) → β) :\n    f (Quot.mk _ 0) = f (Quot.mk _ 1)"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "Functions on identified inputs agree.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Quot.lean",
+      "git_blob": "a6b92ca85178a3753c0c0fb014d7ad95c46af8db",
+      "sha256_lf": "0d1df5e6ef985f48a1689ecadfe76c3c6c54d64ee7e07950fb1abc08a4956203",
+      "imports": [
+        "Derivation.Basic",
+        "Derivation.Inertia"
+      ],
+      "declarations": {
+        "Derivation.quotient_barrier": {
+          "line": 17,
+          "source_signature": "theorem quotient_barrier {α : Sort u} {β : Sort v} (s : Setoid α)\n    (f : Quotient s → β) {a b : α} (h : a ≈ b) :\n    f (Quotient.mk s a) = f (Quotient.mk s b)"
+        },
+        "Derivation.quot_barrier": {
+          "line": 23,
+          "source_signature": "theorem quot_barrier {α : Sort u} {β : Sort v} (rel : α → α → Prop)\n    (f : Quot rel → β) {a b : α} (h : rel a b) :\n    f (Quot.mk rel a) = f (Quot.mk rel b)"
+        },
+        "Derivation.barrier_R2L": {
+          "line": 33,
+          "source_signature": "theorem barrier_R2L {β : Sort v} (f : Quot (collapseRel R2L) → β) :\n    f (Quot.mk _ 0) = f (Quot.mk _ 1)"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "Functions on identified inputs agree.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Counting.lean",
+      "git_blob": "0dec0f1e3a7bf0f6320b681c7f52ca720abd2998",
+      "sha256_lf": "6db7f0d5a8528eadae7678c447fb7d27083ce1ce9ca910ab83cd4524d1ddd5aa",
+      "imports": [
+        "Derivation.Basic"
+      ],
+      "declarations": {
+        "Derivation.strict_bounded_length": {
+          "line": 30,
+          "source_signature": "theorem strict_bounded_length (f : Nat → Nat) (L B : Nat)\n    (hstrict : ∀ i, i + 1 < L → f i < f (i + 1))\n    (hbound : ∀ i, i < L → f i ≤ B) : L ≤ B + 1"
+        },
+        "Derivation.allPairs_length": {
+          "line": 69,
+          "source_signature": "theorem allPairs_length (n : Nat) :\n    2 * (allPairs n).length = n * (n - 1)"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "Bounds a strictly increasing bounded list of readings and counts unordered pairs.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Counting.lean",
+      "git_blob": "0dec0f1e3a7bf0f6320b681c7f52ca720abd2998",
+      "sha256_lf": "6db7f0d5a8528eadae7678c447fb7d27083ce1ce9ca910ab83cd4524d1ddd5aa",
+      "imports": [
+        "Derivation.Basic"
+      ],
+      "declarations": {
+        "Derivation.strict_bounded_length": {
+          "line": 30,
+          "source_signature": "theorem strict_bounded_length (f : Nat → Nat) (L B : Nat)\n    (hstrict : ∀ i, i + 1 < L → f i < f (i + 1))\n    (hbound : ∀ i, i < L → f i ≤ B) : L ≤ B + 1"
+        },
+        "Derivation.allPairs_length": {
+          "line": 69,
+          "source_signature": "theorem allPairs_length (n : Nat) :\n    2 * (allPairs n).length = n * (n - 1)"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "Bounds a strictly increasing bounded list of readings and counts unordered pairs.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/CountTransport.lean",
+      "git_blob": "af258d82a9a5fed1efcff93f7c9b8deb55ea8f54",
+      "sha256_lf": "42834f932042070c8ddcce677ada42a032297243f376227b50063bec6a11d2c1",
+      "imports": [
+        "Derivation.Basic"
+      ],
+      "declarations": {
+        "Derivation.collapsedCount_rename": {
+          "line": 239,
+          "source_signature": "theorem collapsedCount_rename {n : Nat} (σ : DRen n) (r : Regime)\n    (hn : r.data = n) (p q : Nat × Nat → Bool)\n    (hp : ∀ x : Nat × Nat, p x = true ↔ collapsed r x.1 x.2)\n    (hq : ∀ x : Nat × Nat, q x = true ↔ collapsed (renameRegime σ.f r) x.1 x.2)\n    (L : List (Nat × Nat)) :\n    (L.map (fun x => (σ.f x.1, σ.f x.2))).countP q = L.countP p"
+        },
+        "Derivation.non_injective_does_not_transport": {
+          "line": 300,
+          "source_signature": "theorem non_injective_does_not_transport :\n    collapsed (renameRegime (fun _ => 0) cmRegime)\n        ((fun _ => 0) 0) ((fun _ => 0) 1)\n      ∧ ¬ collapsed cmRegime 0 1"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "A bijection transports supplied decidable counts; the constant renaming loses a distinction.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/CountTransport.lean",
+      "git_blob": "af258d82a9a5fed1efcff93f7c9b8deb55ea8f54",
+      "sha256_lf": "42834f932042070c8ddcce677ada42a032297243f376227b50063bec6a11d2c1",
+      "imports": [
+        "Derivation.Basic"
+      ],
+      "declarations": {
+        "Derivation.collapsedCount_rename": {
+          "line": 239,
+          "source_signature": "theorem collapsedCount_rename {n : Nat} (σ : DRen n) (r : Regime)\n    (hn : r.data = n) (p q : Nat × Nat → Bool)\n    (hp : ∀ x : Nat × Nat, p x = true ↔ collapsed r x.1 x.2)\n    (hq : ∀ x : Nat × Nat, q x = true ↔ collapsed (renameRegime σ.f r) x.1 x.2)\n    (L : List (Nat × Nat)) :\n    (L.map (fun x => (σ.f x.1, σ.f x.2))).countP q = L.countP p"
+        },
+        "Derivation.non_injective_does_not_transport": {
+          "line": 300,
+          "source_signature": "theorem non_injective_does_not_transport :\n    collapsed (renameRegime (fun _ => 0) cmRegime)\n        ((fun _ => 0) 0) ((fun _ => 0) 1)\n      ∧ ¬ collapsed cmRegime 0 1"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "A bijection transports supplied decidable counts; the constant renaming loses a distinction.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/TransitionTransport.lean",
+      "git_blob": "2b523e8d1e1b1a9a05cc38481654a7d4171a0914",
+      "sha256_lf": "5ac8d7c851033bbe43b7f2aa990aaccf6f676a903afd6f9f16e0481f97d3da29",
+      "imports": [
+        "Derivation.CountTransport"
+      ],
+      "declarations": {
+        "Derivation.validCount_rename": {
+          "line": 937,
+          "source_signature": "theorem validCount_rename {n : Nat} (σ : DRen n) (r : Regime)\n    (hn : r.data = n)\n    (hinst : ∀ p ∈ r.insts, ∀ a ∈ p.2, a < r.data)\n    (hreq : ∀ q ∈ r.reqs, q.1 < q.2 ∧ q.2 < r.data)\n    {i j : Nat} (hi : i < r.data) (hj : j < r.data)\n    (p q : List Item → Bool)\n    (hp : ∀ δ, p δ = true ↔ validResponse r i j δ)\n    (hq : ∀ δ, q δ = true ↔\n      validResponse (renameRegimeR σ.f r) (σ.f i) (σ.f j) δ)\n    (L : List (List Item)) :\n    (L.map (fun δ => δ.map (mapItem (padF n σ.f)))).countP q\n      = L.countP p"
+        },
+        "Derivation.least_pair_selection_not_congruent": {
+          "line": 1064,
+          "source_signature": "theorem least_pair_selection_not_congruent :\n    collapsed regRegime 0 1 ∧\n    collapsed (renameRegimeR regSwap.f regRegime) 0 1 ∧\n    mapReq regSwap.f (0, 1) ≠ (0, 1)"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "Counts on matched candidate lists transport. The least labelled eligible pair can change.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/TransitionTransport.lean",
+      "git_blob": "2b523e8d1e1b1a9a05cc38481654a7d4171a0914",
+      "sha256_lf": "5ac8d7c851033bbe43b7f2aa990aaccf6f676a903afd6f9f16e0481f97d3da29",
+      "imports": [
+        "Derivation.CountTransport"
+      ],
+      "declarations": {
+        "Derivation.validCount_rename": {
+          "line": 937,
+          "source_signature": "theorem validCount_rename {n : Nat} (σ : DRen n) (r : Regime)\n    (hn : r.data = n)\n    (hinst : ∀ p ∈ r.insts, ∀ a ∈ p.2, a < r.data)\n    (hreq : ∀ q ∈ r.reqs, q.1 < q.2 ∧ q.2 < r.data)\n    {i j : Nat} (hi : i < r.data) (hj : j < r.data)\n    (p q : List Item → Bool)\n    (hp : ∀ δ, p δ = true ↔ validResponse r i j δ)\n    (hq : ∀ δ, q δ = true ↔\n      validResponse (renameRegimeR σ.f r) (σ.f i) (σ.f j) δ)\n    (L : List (List Item)) :\n    (L.map (fun δ => δ.map (mapItem (padF n σ.f)))).countP q\n      = L.countP p"
+        },
+        "Derivation.least_pair_selection_not_congruent": {
+          "line": 1064,
+          "source_signature": "theorem least_pair_selection_not_congruent :\n    collapsed regRegime 0 1 ∧\n    collapsed (renameRegimeR regSwap.f regRegime) 0 1 ∧\n    mapReq regSwap.f (0, 1) ≠ (0, 1)"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "Counts on matched candidate lists transport. The least labelled eligible pair can change.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Pigeonhole.lean",
+      "git_blob": "3037514f17ff3c6f7140921f7beba2ebb033654a",
+      "sha256_lf": "61edcde0b75aa7bf44395124eef78d8bf43accffefcb12334e01997765d86108",
+      "imports": [],
+      "declarations": {
+        "Pigeonhole.nodup_length_le": {
+          "line": 141,
+          "source_signature": "theorem nodup_length_le :\n    ∀ (B : Nat) (l : List Nat), List.Nodup l → (∀ x ∈ l, x < B) →\n      l.length ≤ B\n  | 0, l, _, hb => by\n      cases l with\n      | nil => exact Nat.le_refl 0\n      | cons x t =>\n          exact absurd (hb x (List.mem_cons_self ..)) (Nat.not_lt_zero x)\n  | B + 1, l, hnd, hb => by\n      have hsplit"
+        },
+        "Pigeonhole.pigeonhole": {
+          "line": 215,
+          "source_signature": "theorem pigeonhole (B : Nat) (f : Nat → Nat)\n    (hf : ∀ p, p < B + 1 → f p < B) :\n    ∃ p, p < B + 1 ∧ ∃ q, q < B + 1 ∧ p ≠ q ∧ f p = f q"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "B+1 bounded indices in B codes have a collision.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Pigeonhole.lean",
+      "git_blob": "3037514f17ff3c6f7140921f7beba2ebb033654a",
+      "sha256_lf": "61edcde0b75aa7bf44395124eef78d8bf43accffefcb12334e01997765d86108",
+      "imports": [],
+      "declarations": {
+        "Pigeonhole.nodup_length_le": {
+          "line": 141,
+          "source_signature": "theorem nodup_length_le :\n    ∀ (B : Nat) (l : List Nat), List.Nodup l → (∀ x ∈ l, x < B) →\n      l.length ≤ B\n  | 0, l, _, hb => by\n      cases l with\n      | nil => exact Nat.le_refl 0\n      | cons x t =>\n          exact absurd (hb x (List.mem_cons_self ..)) (Nat.not_lt_zero x)\n  | B + 1, l, hnd, hb => by\n      have hsplit"
+        },
+        "Pigeonhole.pigeonhole": {
+          "line": 215,
+          "source_signature": "theorem pigeonhole (B : Nat) (f : Nat → Nat)\n    (hf : ∀ p, p < B + 1 → f p < B) :\n    ∃ p, p < B + 1 ∧ ∃ q, q < B + 1 ∧ p ≠ q ∧ f p = f q"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "B+1 bounded indices in B codes have a collision.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/CapacityBound.lean",
+      "git_blob": "ffd9ba36c68ef906c9870fea7aa83d636a133193",
+      "sha256_lf": "77c09cd79990c67a6eb279a315d0270cb7af16b31d01279a8f77c59c905cbb71",
+      "imports": [
+        "Derivation.SeparationCapacity",
+        "Derivation.Pigeonhole"
+      ],
+      "declarations": {
+        "CapacityBound.ViewLocal": {
+          "line": 151,
+          "source_signature": "def ViewLocal (v : Nat → Nat) (colour : Nat → Nat) (d : Nat) : Prop"
+        },
+        "CapacityBound.capacity_bound": {
+          "line": 178,
+          "source_signature": "theorem capacity_bound (colour v : Nat → Nat) (k d n : Nat)\n    (hk : ∀ x, colour x < k)\n    (hloc : ViewLocal v colour d)\n    (hn : k ^ (2 * d + 1) + 2 * d + 2 ≤ n) :\n    ∃ i j, i ≠ j ∧ d < i ∧ i + d < n ∧ d < j ∧ j + d < n ∧ v i = v j"
+        },
+        "CapacityBound.local_view_can_separate": {
+          "line": 227,
+          "source_signature": "theorem local_view_can_separate :\n    ∃ (colour v : Nat → Nat),\n      (∀ x, colour x < 2) ∧\n      ViewLocal v colour 0 ∧\n      0 < 1 ∧ 1 + 0 < 3 ∧ 0 < 2 ∧ 2 + 0 < 3 ∧\n      3 < 2 ^ (2 * 0 + 1) + 2 * 0 + 2 ∧\n      v 1 ≠ v 2 ∧\n      (∀ i j, 0 < i → i + 0 < 3 → 0 < j → j + 0 < 3 →\n        i ≠ j → v i ≠ v j)"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "Global Nat-valued local readers collide beyond the colour-window threshold.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/CapacityBound.lean",
+      "git_blob": "ffd9ba36c68ef906c9870fea7aa83d636a133193",
+      "sha256_lf": "77c09cd79990c67a6eb279a315d0270cb7af16b31d01279a8f77c59c905cbb71",
+      "imports": [
+        "Derivation.SeparationCapacity",
+        "Derivation.Pigeonhole"
+      ],
+      "declarations": {
+        "CapacityBound.ViewLocal": {
+          "line": 151,
+          "source_signature": "def ViewLocal (v : Nat → Nat) (colour : Nat → Nat) (d : Nat) : Prop"
+        },
+        "CapacityBound.capacity_bound": {
+          "line": 178,
+          "source_signature": "theorem capacity_bound (colour v : Nat → Nat) (k d n : Nat)\n    (hk : ∀ x, colour x < k)\n    (hloc : ViewLocal v colour d)\n    (hn : k ^ (2 * d + 1) + 2 * d + 2 ≤ n) :\n    ∃ i j, i ≠ j ∧ d < i ∧ i + d < n ∧ d < j ∧ j + d < n ∧ v i = v j"
+        },
+        "CapacityBound.local_view_can_separate": {
+          "line": 227,
+          "source_signature": "theorem local_view_can_separate :\n    ∃ (colour v : Nat → Nat),\n      (∀ x, colour x < 2) ∧\n      ViewLocal v colour 0 ∧\n      0 < 1 ∧ 1 + 0 < 3 ∧ 0 < 2 ∧ 2 + 0 < 3 ∧\n      3 < 2 ^ (2 * 0 + 1) + 2 * 0 + 2 ∧\n      v 1 ≠ v 2 ∧\n      (∀ i j, 0 < i → i + 0 < 3 → 0 < j → j + 0 < 3 →\n        i ≠ j → v i ≠ v j)"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "Global Nat-valued local readers collide beyond the colour-window threshold.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/ObserverInventory.lean",
+      "git_blob": "e8b0a5ccf3f64b814dfd4438e1be1ee8bf01062d",
+      "sha256_lf": "4f21d10defb38a3fcbd292cbda9938bbe54cc539c2cdc4f6e779cec660ec4c89",
+      "imports": [
+        "Derivation.PrimDiff"
+      ],
+      "declarations": {
+        "ObserverInventory.slot_count": {
+          "line": 52,
+          "source_signature": "theorem slot_count : slotList.length = 9"
+        },
+        "ObserverInventory.witnesses_are_data": {
+          "line": 124,
+          "source_signature": "theorem witnesses_are_data :\n    zeroW ≠ oneW ∧\n      oneW false true = 1 ∧\n      oneW true false = 0 ∧\n      (∀ x y, ¬ (0 < zeroW x y)) ∧\n      (∀ x y, (0 < oneW x y) ↔ D2 x y)"
+        },
+        "ObserverInventory.transpose_ne_pushNot": {
+          "line": 185,
+          "source_signature": "theorem transpose_ne_pushNot :\n    ∃ r : Bool → Bool → Prop, Transpose r ≠ pushNot r"
+        },
+        "ObserverInventory.residuals_not_unique": {
+          "line": 212,
+          "source_signature": "theorem residuals_not_unique :\n    edgeCount D2 = 1 ∧ edgeCount S2 = 2 ∧\n      isSymBit D2 = 0 ∧ isSymBit S2 = 1 ∧\n      edgeCount D2 ≠ isSymBit D2"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "Supplied slots permit distinct witnesses, residuals and reversal operations.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/ObserverInventory.lean",
+      "git_blob": "e8b0a5ccf3f64b814dfd4438e1be1ee8bf01062d",
+      "sha256_lf": "4f21d10defb38a3fcbd292cbda9938bbe54cc539c2cdc4f6e779cec660ec4c89",
+      "imports": [
+        "Derivation.PrimDiff"
+      ],
+      "declarations": {
+        "ObserverInventory.slot_count": {
+          "line": 52,
+          "source_signature": "theorem slot_count : slotList.length = 9"
+        },
+        "ObserverInventory.witnesses_are_data": {
+          "line": 124,
+          "source_signature": "theorem witnesses_are_data :\n    zeroW ≠ oneW ∧\n      oneW false true = 1 ∧\n      oneW true false = 0 ∧\n      (∀ x y, ¬ (0 < zeroW x y)) ∧\n      (∀ x y, (0 < oneW x y) ↔ D2 x y)"
+        },
+        "ObserverInventory.transpose_ne_pushNot": {
+          "line": 185,
+          "source_signature": "theorem transpose_ne_pushNot :\n    ∃ r : Bool → Bool → Prop, Transpose r ≠ pushNot r"
+        },
+        "ObserverInventory.residuals_not_unique": {
+          "line": 212,
+          "source_signature": "theorem residuals_not_unique :\n    edgeCount D2 = 1 ∧ edgeCount S2 = 2 ∧\n      isSymBit D2 = 0 ∧ isSymBit S2 = 1 ∧\n      edgeCount D2 ≠ isSymBit D2"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "Supplied slots permit distinct witnesses, residuals and reversal operations.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Composing.lean",
+      "git_blob": "dff13c32f32411ebb784ee61c707e191bb3a7fb9",
+      "sha256_lf": "4cfd6fe526456e38bafec8f844b1680f65d133430918858636e5cc87d2fa1525",
+      "imports": [],
+      "declarations": {
+        "Composing.composition_may_fail": {
+          "line": 99,
+          "source_signature": "theorem composition_may_fail :\n    ¬ Composable noneCompose () () () true true"
+        },
+        "Composing.composite_may_be_nonunique": {
+          "line": 126,
+          "source_signature": "theorem composite_may_be_nonunique :\n    ∃ h h' : allCompose.Arr () (),\n      h ≠ h' ∧\n      allCompose.Composes () () () true true h ∧\n      allCompose.Composes () () () true true h'"
+        },
+        "Composing.skew_not_relAssoc": {
+          "line": 198,
+          "source_signature": "theorem skew_not_relAssoc : ¬ RelAssoc skewCompose"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "scope_comparison",
+      "decision": "`skew_not_relAssoc` supplies a relation where the two bracketings disagree. `noneCompose` lacks composites and `allCompose` can have several. Endpoint types and the composition relation are supplied.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Composing.lean",
+      "git_blob": "dff13c32f32411ebb784ee61c707e191bb3a7fb9",
+      "sha256_lf": "4cfd6fe526456e38bafec8f844b1680f65d133430918858636e5cc87d2fa1525",
+      "imports": [],
+      "declarations": {
+        "Composing.composition_may_fail": {
+          "line": 99,
+          "source_signature": "theorem composition_may_fail :\n    ¬ Composable noneCompose () () () true true"
+        },
+        "Composing.composite_may_be_nonunique": {
+          "line": 126,
+          "source_signature": "theorem composite_may_be_nonunique :\n    ∃ h h' : allCompose.Arr () (),\n      h ≠ h' ∧\n      allCompose.Composes () () () true true h ∧\n      allCompose.Composes () () () true true h'"
+        },
+        "Composing.skew_not_relAssoc": {
+          "line": 198,
+          "source_signature": "theorem skew_not_relAssoc : ¬ RelAssoc skewCompose"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "scope_comparison",
+      "decision": "`skew_not_relAssoc` supplies a relation where the two bracketings disagree. `noneCompose` lacks composites and `allCompose` can have several. Endpoint types and the composition relation are supplied.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/DiffAnchor.lean",
+      "git_blob": "a2765818dfbf4c1a374ca1e148eb718f48b20f52",
+      "sha256_lf": "3241f3e98da284037c3d3f21bc7509a22b3b8b7261433e9e304e57caec162b3f",
+      "imports": [
+        "Derivation.ContactBridge",
+        "Derivation.ObsDescent"
+      ],
+      "declarations": {
+        "DiffAnchor.colObs": {
+          "line": 44,
+          "source_signature": "def colObs (cols : List (List Nat)) : DiffObs Nat (List Bool × List Bool)"
+        },
+        "DiffAnchor.colObs_quotient_eq_iff_zeroP": {
+          "line": 56,
+          "source_signature": "theorem colObs_quotient_eq_iff_zeroP (cols : List (List Nat)) (i j : Nat) :\n    ObsQuotient.mk (colObs cols) i = ObsQuotient.mk (colObs cols) j\n      ↔ PrimitivePassage.zeroP cols i j = true"
+        },
+        "DiffAnchor.colObs_deltaConstant": {
+          "line": 64,
+          "source_signature": "theorem colObs_deltaConstant (cols : List (List Nat)) :\n    DeltaConstant (colObs cols)"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "scope_comparison",
+      "decision": "`colObs` reuses the declared column reader in `ContactBridge`. Its zero relation identifies exactly the quotient classes and its difference descends on those classes.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/DiffAnchor.lean",
+      "git_blob": "a2765818dfbf4c1a374ca1e148eb718f48b20f52",
+      "sha256_lf": "3241f3e98da284037c3d3f21bc7509a22b3b8b7261433e9e304e57caec162b3f",
+      "imports": [
+        "Derivation.ContactBridge",
+        "Derivation.ObsDescent"
+      ],
+      "declarations": {
+        "DiffAnchor.colObs": {
+          "line": 44,
+          "source_signature": "def colObs (cols : List (List Nat)) : DiffObs Nat (List Bool × List Bool)"
+        },
+        "DiffAnchor.colObs_quotient_eq_iff_zeroP": {
+          "line": 56,
+          "source_signature": "theorem colObs_quotient_eq_iff_zeroP (cols : List (List Nat)) (i j : Nat) :\n    ObsQuotient.mk (colObs cols) i = ObsQuotient.mk (colObs cols) j\n      ↔ PrimitivePassage.zeroP cols i j = true"
+        },
+        "DiffAnchor.colObs_deltaConstant": {
+          "line": 64,
+          "source_signature": "theorem colObs_deltaConstant (cols : List (List Nat)) :\n    DeltaConstant (colObs cols)"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "scope_comparison",
+      "decision": "`colObs` reuses the declared column reader in `ContactBridge`. Its zero relation identifies exactly the quotient classes and its difference descends on those classes.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/FormRenaming.lean",
+      "git_blob": "3687520c0f3f1fd33f76afff78712ef5edc1f24e",
+      "sha256_lf": "f53fbbd356cb970f96425f556e065885a6f6656f67fd700f75d433c12d919ce9",
+      "imports": [
+        "Derivation.Basic",
+        "Derivation.CountTransport"
+      ],
+      "declarations": {
+        "Derivation.renameForms_arity": {
+          "line": 90,
+          "source_signature": "theorem renameForms_arity (φ g : Nat → Nat) (r : Regime) {i : Nat}\n    (hbound : φ i < r.forms.length) (hgf : g (φ i) = i) :\n    (renameForms φ g r).forms.getD (φ i) 0 = r.forms.getD i 0"
+        },
+        "Derivation.renameForms_gf": {
+          "line": 120,
+          "source_signature": "theorem renameForms_gf (r : Regime) (σ : DRen r.forms.length) :\n    renameForms σ.g σ.f (renameForms σ.f σ.g r) = r"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "scope_comparison",
+      "decision": "`renameForms_gf` inverts a bounded form-index bijection. `renameForms_arity` transports the arity entry at the renamed index.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/FormRenaming.lean",
+      "git_blob": "3687520c0f3f1fd33f76afff78712ef5edc1f24e",
+      "sha256_lf": "f53fbbd356cb970f96425f556e065885a6f6656f67fd700f75d433c12d919ce9",
+      "imports": [
+        "Derivation.Basic",
+        "Derivation.CountTransport"
+      ],
+      "declarations": {
+        "Derivation.renameForms_arity": {
+          "line": 90,
+          "source_signature": "theorem renameForms_arity (φ g : Nat → Nat) (r : Regime) {i : Nat}\n    (hbound : φ i < r.forms.length) (hgf : g (φ i) = i) :\n    (renameForms φ g r).forms.getD (φ i) 0 = r.forms.getD i 0"
+        },
+        "Derivation.renameForms_gf": {
+          "line": 120,
+          "source_signature": "theorem renameForms_gf (r : Regime) (σ : DRen r.forms.length) :\n    renameForms σ.g σ.f (renameForms σ.f σ.g r) = r"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "scope_comparison",
+      "decision": "`renameForms_gf` inverts a bounded form-index bijection. `renameForms_arity` transports the arity entry at the renamed index.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/FormTransport.lean",
+      "git_blob": "5a0dcf47e95fdaa88ba4aaf567f152de9ef17194",
+      "sha256_lf": "9085b267f98ed5d51257719fe3c9a0bc95ebd035edb1321e6422f0048642b331",
+      "imports": [
+        "Derivation.FormRenaming"
+      ],
+      "declarations": {
+        "Derivation.collapsed_renameDataForm": {
+          "line": 189,
+          "source_signature": "theorem collapsed_renameDataForm {n : Nat} (σ : DRen n) (r : Regime)\n    (hn : r.data = n) (τ : DRen r.forms.length) (d d' : Nat) :\n    collapsed (renameForms τ.f τ.g (renameRegime σ.f r)) (σ.f d) (σ.f d')\n      ↔ collapsed r d d'"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "scope_comparison",
+      "decision": "`collapsed_renameDataForm` transports a contextual collapse judgment under explicit data and form actions.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/FormTransport.lean",
+      "git_blob": "5a0dcf47e95fdaa88ba4aaf567f152de9ef17194",
+      "sha256_lf": "9085b267f98ed5d51257719fe3c9a0bc95ebd035edb1321e6422f0048642b331",
+      "imports": [
+        "Derivation.FormRenaming"
+      ],
+      "declarations": {
+        "Derivation.collapsed_renameDataForm": {
+          "line": 189,
+          "source_signature": "theorem collapsed_renameDataForm {n : Nat} (σ : DRen n) (r : Regime)\n    (hn : r.data = n) (τ : DRen r.forms.length) (d d' : Nat) :\n    collapsed (renameForms τ.f τ.g (renameRegime σ.f r)) (σ.f d) (σ.f d')\n      ↔ collapsed r d d'"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "scope_comparison",
+      "decision": "`collapsed_renameDataForm` transports a contextual collapse judgment under explicit data and form actions.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/IsoBridge.lean",
+      "git_blob": "9438c29854aea293ed9f0fa705ad8e9e4f07d317",
+      "sha256_lf": "e667f5e55a1be36289db6b662a5cf6538c4f0854ae979ce6df1fc216db0f5b35",
+      "imports": [
+        "Derivation.IsoCanon"
+      ],
+      "declarations": {
+        "Derivation.Iso.of_components": {
+          "line": 37,
+          "source_signature": "def of_components (A B : Regime)\n    (hdata : A.data = B.data) (hforms : A.forms = B.forms)\n    (hInst : ∀ i, i ∈ A.insts ↔ i ∈ B.insts)\n    (hRule : ∀ f, f ∈ A.rules ↔ f ∈ B.rules)\n    (hReq : ∀ q, q ∈ A.reqs ↔ q ∈ B.reqs)\n    (hAord : ∀ q ∈ A.reqs, q.1 ≤ q.2)\n    (hBord : ∀ q ∈ B.reqs, q.1 ≤ q.2) : Iso A B"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "scope_comparison",
+      "decision": "`Iso.of_components` constructs the identity-map isomorphism from equal data and form fields, equal store memberships and ordered requirements. The proof is a Type-valued definition.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/IsoBridge.lean",
+      "git_blob": "9438c29854aea293ed9f0fa705ad8e9e4f07d317",
+      "sha256_lf": "e667f5e55a1be36289db6b662a5cf6538c4f0854ae979ce6df1fc216db0f5b35",
+      "imports": [
+        "Derivation.IsoCanon"
+      ],
+      "declarations": {
+        "Derivation.Iso.of_components": {
+          "line": 37,
+          "source_signature": "def of_components (A B : Regime)\n    (hdata : A.data = B.data) (hforms : A.forms = B.forms)\n    (hInst : ∀ i, i ∈ A.insts ↔ i ∈ B.insts)\n    (hRule : ∀ f, f ∈ A.rules ↔ f ∈ B.rules)\n    (hReq : ∀ q, q ∈ A.reqs ↔ q ∈ B.reqs)\n    (hAord : ∀ q ∈ A.reqs, q.1 ≤ q.2)\n    (hBord : ∀ q ∈ B.reqs, q.1 ≤ q.2) : Iso A B"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "scope_comparison",
+      "decision": "`Iso.of_components` constructs the identity-map isomorphism from equal data and form fields, equal store memberships and ordered requirements. The proof is a Type-valued definition.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/IsoCanon.lean",
+      "git_blob": "276a7ef582812d31123f705bbfb79a1d29263a76",
+      "sha256_lf": "b1c85ba330b70ade10d8fadf4448dd5bd90f2659a63077a80ac5d71754aceba1",
+      "imports": [
+        "Derivation.IsoCollapse",
+        "Derivation.TransitionTransport",
+        "Derivation.FormRenaming"
+      ],
+      "declarations": {
+        "Derivation.relabel_iso": {
+          "line": 158,
+          "source_signature": "def relabel_iso (r : Regime) (π : DRen r.data) (φ : DRen r.forms.length)\n    (hord : ∀ q ∈ r.reqs, q.1 ≤ q.2) : Iso r (relabel r π φ)"
+        },
+        "Derivation.iso_of_relabel_eq": {
+          "line": 225,
+          "source_signature": "def iso_of_relabel_eq {r s : Regime}\n    (πr : DRen r.data) (φr : DRen r.forms.length)\n    (πs : DRen s.data) (φs : DRen s.forms.length)\n    (hr : ∀ q ∈ r.reqs, q.1 ≤ q.2) (hs : ∀ q ∈ s.reqs, q.1 ≤ q.2)\n    (heq : relabel r πr φr = relabel s πs φs) : Iso r s"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "scope_comparison",
+      "decision": "`relabel_iso` realizes relabeling by bijections. `iso_of_relabel_eq` builds an isomorphism from exact equality after such relabelings and ordered requirements. A serialized key still needs its own bridge to those terms.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/IsoCanon.lean",
+      "git_blob": "276a7ef582812d31123f705bbfb79a1d29263a76",
+      "sha256_lf": "b1c85ba330b70ade10d8fadf4448dd5bd90f2659a63077a80ac5d71754aceba1",
+      "imports": [
+        "Derivation.IsoCollapse",
+        "Derivation.TransitionTransport",
+        "Derivation.FormRenaming"
+      ],
+      "declarations": {
+        "Derivation.relabel_iso": {
+          "line": 158,
+          "source_signature": "def relabel_iso (r : Regime) (π : DRen r.data) (φ : DRen r.forms.length)\n    (hord : ∀ q ∈ r.reqs, q.1 ≤ q.2) : Iso r (relabel r π φ)"
+        },
+        "Derivation.iso_of_relabel_eq": {
+          "line": 225,
+          "source_signature": "def iso_of_relabel_eq {r s : Regime}\n    (πr : DRen r.data) (φr : DRen r.forms.length)\n    (πs : DRen s.data) (φs : DRen s.forms.length)\n    (hr : ∀ q ∈ r.reqs, q.1 ≤ q.2) (hs : ∀ q ∈ s.reqs, q.1 ≤ q.2)\n    (heq : relabel r πr φr = relabel s πs φs) : Iso r s"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "scope_comparison",
+      "decision": "`relabel_iso` realizes relabeling by bijections. `iso_of_relabel_eq` builds an isomorphism from exact equality after such relabelings and ordered requirements. A serialized key still needs its own bridge to those terms.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/IsoCollapse.lean",
+      "git_blob": "ff6a5a5f35644bffd0593fb40cf3a6783dce2f3d",
+      "sha256_lf": "0c4b5edca0f0f28105acf76c757bbbdbc617c555d168d68deb37e590e016e6e6",
+      "imports": [
+        "Derivation.Minimality"
+      ],
+      "declarations": {
+        "Derivation.Iso.collapsed_transport": {
+          "line": 164,
+          "source_signature": "theorem collapsed_transport (h : Iso r s) {d d' : Nat}\n    (hd : d < r.data) (hd' : d' < r.data) :\n    collapsed s (h.dmap d) (h.dmap d') ↔ collapsed r d d'"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "`Iso.collapsed_transport` carries contextual collapse in both directions on bounded data. The S4.3 target imports and checks this theorem.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "cb2c927b12a15b38207d2492848c0ca8473aef1c",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/IsoCollapse.lean",
+      "git_blob": "ff6a5a5f35644bffd0593fb40cf3a6783dce2f3d",
+      "sha256_lf": "0c4b5edca0f0f28105acf76c757bbbdbc617c555d168d68deb37e590e016e6e6",
+      "imports": [
+        "Derivation.Minimality"
+      ],
+      "declarations": {
+        "Derivation.Iso.collapsed_transport": {
+          "line": 164,
+          "source_signature": "theorem collapsed_transport (h : Iso r s) {d d' : Nat}\n    (hd : d < r.data) (hd' : d' < r.data) :\n    collapsed s (h.dmap d) (h.dmap d') ↔ collapsed r d d'"
+        }
+      },
+      "holds_on": [
+        "see the supplied indices, maps, decoder or witness in the cited declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "correspondence": "specialization",
+      "decision": "`Iso.collapsed_transport` carries contextual collapse in both directions on bounded data. The S4.3 target imports and checks this theorem.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Window_Capacity.md",
+      "story": "S4.3",
+      "dag": [
+        "DER-24263"
+      ]
     }
   ],
   "later_queue": {
@@ -6526,6 +7588,92 @@
       "git_blob": "1fa8becce211eb621fb72be34863bb234b5bb158",
       "story": "S4.1",
       "decision": "Prints the dependencies of five named theorems and lists them in its executable output."
+    }
+  ],
+  "parked_audit_review": [
+    {
+      "module": "Composing",
+      "git_blob": "dff13c32f32411ebb784ee61c707e191bb3a7fb9",
+      "sha256_lf": "4cfd6fe526456e38bafec8f844b1680f65d133430918858636e5cc87d2fa1525",
+      "disposition": "counterexample",
+      "decision": "`skew_not_relAssoc` supplies a relation where the two bracketings disagree. `noneCompose` lacks composites and `allCompose` can have several. Endpoint types and the composition relation are supplied."
+    },
+    {
+      "module": "DiffAnchor",
+      "git_blob": "a2765818dfbf4c1a374ca1e148eb718f48b20f52",
+      "sha256_lf": "3241f3e98da284037c3d3f21bc7509a22b3b8b7261433e9e304e57caec162b3f",
+      "disposition": "reuse",
+      "decision": "`colObs` reuses the declared column reader in `ContactBridge`. Its zero relation identifies exactly the quotient classes and its difference descends on those classes."
+    },
+    {
+      "module": "DiffAnchorCompat",
+      "git_blob": "c354822560b764cef50c910f0ba80d9b0e4931a2",
+      "sha256_lf": "dfcf9a6583a374454ea2b17e9c2b923b6ea7362dcbc4e6d40bc1647e42440e72",
+      "disposition": "historical_probe",
+      "decision": "Imports the full `Derivation` root with `DiffAnchor` to detect declaration-name collisions."
+    },
+    {
+      "module": "FormRenaming",
+      "git_blob": "3687520c0f3f1fd33f76afff78712ef5edc1f24e",
+      "sha256_lf": "f53fbbd356cb970f96425f556e065885a6f6656f67fd700f75d433c12d919ce9",
+      "disposition": "reuse",
+      "decision": "`renameForms_gf` inverts a bounded form-index bijection. `renameForms_arity` transports the arity entry at the renamed index."
+    },
+    {
+      "module": "FormTransport",
+      "git_blob": "5a0dcf47e95fdaa88ba4aaf567f152de9ef17194",
+      "sha256_lf": "9085b267f98ed5d51257719fe3c9a0bc95ebd035edb1321e6422f0048642b331",
+      "disposition": "reuse",
+      "decision": "`collapsed_renameDataForm` transports a contextual collapse judgment under explicit data and form actions."
+    },
+    {
+      "module": "FormTransportCompat",
+      "git_blob": "53da0cb7c36dad3019c382c72d2b2c77b3523c3e",
+      "sha256_lf": "e73539b0cddd03f04e1fcc8d566e2c8b9fd1090cd50d899f9e5f539831f2501c",
+      "disposition": "historical_probe",
+      "decision": "Imports `Derivation` with `FormTransport`, also covering its `FormRenaming` dependency. The archived probe records the earlier `Iso` name collision."
+    },
+    {
+      "module": "IsoBridge",
+      "git_blob": "9438c29854aea293ed9f0fa705ad8e9e4f07d317",
+      "sha256_lf": "e667f5e55a1be36289db6b662a5cf6538c4f0854ae979ce6df1fc216db0f5b35",
+      "disposition": "reuse",
+      "decision": "`Iso.of_components` constructs the identity-map isomorphism from equal data and form fields, equal store memberships and ordered requirements. The proof is a Type-valued definition."
+    },
+    {
+      "module": "IsoBridgeCompat",
+      "git_blob": "9b8c481622005ae56cb8eeaa68a16fad70d48b65",
+      "sha256_lf": "cae8d46ae81b982e5e56cf50854dc862dab7d640982d27832d6fbd78814699d8",
+      "disposition": "historical_probe",
+      "decision": "Imports `Derivation` with `IsoBridge` to check that the component constructor coexists with the full root."
+    },
+    {
+      "module": "IsoCanon",
+      "git_blob": "276a7ef582812d31123f705bbfb79a1d29263a76",
+      "sha256_lf": "b1c85ba330b70ade10d8fadf4448dd5bd90f2659a63077a80ac5d71754aceba1",
+      "disposition": "reuse",
+      "decision": "`relabel_iso` realizes relabeling by bijections. `iso_of_relabel_eq` builds an isomorphism from exact equality after such relabelings and ordered requirements. A serialized key still needs its own bridge to those terms."
+    },
+    {
+      "module": "IsoCanonCompat",
+      "git_blob": "656a16016ccf27ff1c878edbd5ce039107c8d923",
+      "sha256_lf": "ee5646d468cb3da541a32990061f37542862e4fa32c92be929af5e361344d1e3",
+      "disposition": "historical_probe",
+      "decision": "Imports `Derivation` with `IsoCanon` and catches collisions in their joint import closure."
+    },
+    {
+      "module": "IsoCollapse",
+      "git_blob": "ff6a5a5f35644bffd0593fb40cf3a6783dce2f3d",
+      "sha256_lf": "0c4b5edca0f0f28105acf76c757bbbdbc617c555d168d68deb37e590e016e6e6",
+      "disposition": "reuse",
+      "decision": "`Iso.collapsed_transport` carries contextual collapse in both directions on bounded data. The S4.3 target imports and checks this theorem."
+    },
+    {
+      "module": "IsoCollapseCompat",
+      "git_blob": "4953cb30b450853f248f2a720c7b9a69e05fc7c8",
+      "sha256_lf": "49062bf53fffa9684dccc08bcec06d73b73c94c371888161a8c7cbeb50606cb3",
+      "disposition": "historical_probe",
+      "decision": "Imports `Derivation` with `IsoCollapse` to check joint elaboration."
     }
   ]
 }

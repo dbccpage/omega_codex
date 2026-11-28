@@ -634,6 +634,30 @@ def check_response_prices() -> dict[str, object]:
             "L_valid": 6, "L_classes": 3, "F_valid": 10, "F_classes": 5}
 
 
+def check_window_capacity() -> dict[str, object]:
+    counts = []
+    for radius, chain in [(0, 4), (1, 12)]:
+        positions = list(range(radius + 1, chain - radius))
+        cases = 0
+        # The union of all deep windows is 1 through chain - 1.
+        for interior in product((0, 1), repeat=chain - 1):
+            colours = (0, *interior)
+            windows = [colours[i - radius:i + radius + 1] for i in positions]
+            collision = next((i, j) for i in range(len(windows))
+                             for j in range(i + 1, len(windows)) if windows[i] == windows[j])
+            a, b = (windows[i] for i in collision)
+            assert all(reader(a) == reader(b) for reader in (sum, tuple, lambda w: w[0]))
+            assert positions[collision[0]] != positions[collision[1]]
+            cases += 1
+        counts.append(cases)
+    # Two deep positions at n=3, d=0 can have different local windows.
+    assert len({(i % 2,) for i in range(1, 3)}) == 2
+    assert counts == [8, 2048]
+    return {"check": "window_capacity", "status": "PASS",
+            "two_colour_radius_zero_chains": counts[0],
+            "two_colour_radius_one_chains": counts[1]}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -697,6 +721,7 @@ def run_all_checks() -> dict[str, object]:
         check_network_fidelity(),
         check_supply_and_demand(),
         check_response_prices(),
+        check_window_capacity(),
         check_source_and_receipt_hashes(),
     ]
     return {

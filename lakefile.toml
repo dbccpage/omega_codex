@@ -1575,3 +1575,28 @@ roots = ["Derivation.MinimalityF"]
 name = "EschatonResponsePrices"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.ResponsePrices"]
+
+[[lean_lib]]
+name = "EschatonFrozenQuot"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.Quot"]
+
+[[lean_lib]]
+name = "EschatonFrozenPigeonhole"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.Pigeonhole"]
+
+[[lean_lib]]
+name = "EschatonFrozenCapacityBound"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.CapacityBound"]
+
+[[lean_lib]]
+name = "EschatonFrozenObserverInventory"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.ObserverInventory"]
+
+[[lean_lib]]
+name = "EschatonWindowCapacity"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.WindowCapacity"]
