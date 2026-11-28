@@ -1,13 +1,13 @@
 # What would calibrate a clock?
 
-Put three clocks at A, B and C. At each meeting you record how far to shift the next clock. Start with any reading at A and carry the adjustments around the loop.
+Put three clocks at A, B and C. At each meeting you record how far to shift the next clock's origin relative to yours. Choose an origin correction at A and carry the adjustments around the loop. What correction do you get when you return to A?
 
 | A → B | B → C | C → A | Change on returning to A |
 |---:|---:|---:|---:|
 | +1/2 | +1/3 | +1/4 | +13/12 |
 | +1/2 | +1/3 | −5/6 | 0 |
 
-The first row can be satisfied at each pair separately, but one clock at A would have to show two different readings. In the second row choose A=0, B=1/2 and C=5/6. Add 10 to all three and every difference still agrees.
+Start A at a correction of zero. The first row brings you back to A with a correction of 13/12. Each pair can be satisfied separately, but a single origin correction at A cannot take both values. In the second row, the origin corrections A=0, B=1/2 and C=5/6 satisfy all three pairs. Add 10 to all three and every difference still agrees.
 
 **What Lean proved.** On a supplied finite connected graph with rational offsets that reverse sign on reversed edges, a consistent choice of clock offsets exists exactly when every closed walk sums to zero. Any two solutions differ by a common constant. A match between two observers’ readings totals an edge offset only under the stated event-matching rule. All four clock results used here depend on `propext` and `Quot.sound`. [Clock proof](../../../lean4/WitnessedDifference/ClockComparison.lean) · [Compiler receipt](../../../dag/derivations/06_wdp/clock_comparison/evidence/lean_receipts/clock_comparison.json)
 

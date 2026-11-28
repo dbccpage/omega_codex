@@ -254,7 +254,8 @@
       "status": "PASS",
       "integer_plane_points": 49,
       "boost_quartic_value": "41/9",
-      "inconsistent_loop": "13/12"
+      "inconsistent_loop": "13/12",
+      "verified_lean_declarations": 8
     },
     {
       "check": "source_and_receipt_hash_audit",

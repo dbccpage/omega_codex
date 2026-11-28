@@ -72,7 +72,7 @@
       "kind": "local_disk",
       "role": "document_reference",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/Clock_and_Cone.md",
-      "content_sha256": "9d460028f2656955517f1c295b39a3a2e67e76583c01c780fdc35fdaff16faee"
+      "content_sha256": "fb0a34df1694fa5e1829253a2a81837eb2e6e1f087c6307a396b6cbb76a31972"
     }
   ],
   "bucket": "DERIVED",
