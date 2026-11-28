@@ -176342,7 +176342,9 @@
           "code/rust/src/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs"
         ],
         "doc_refs": [
-          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md"
+          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Campaign_Audit.md",
+          "dag/derivations/08_spine/der_16579_eschaton_readout.md"
         ]
       }
     }

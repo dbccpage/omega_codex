@@ -10492,12 +10492,100 @@
       "dag": [
         "DER-14700"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e1a27969dc91f1003fc0d07b05cd98801bf21e01",
+      "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "git_blob": "6900db871ce21515a46cb18b1f81acce7e1c679f",
+      "sha256_lf": "34bd3beb02101abbe0882885fcd55e55273fecb71b99169f17c1d80d5f089ebe",
+      "imports": [],
+      "declarations": {
+        "WitnessedDifference.JointLorentzianCausalSpinor.traverseSpin_order4": {
+          "line": 927,
+          "source_signature": "theorem traverseSpin_order4 (x : Spin2LiftState) :\n    traverseSpin (traverseSpin (traverseSpin (traverseSpin x))) = x"
+        },
+        "WitnessedDifference.JointLorentzianCausalSpinor.spin_traversal_readouts": {
+          "line": 942,
+          "source_signature": "theorem spin_traversal_readouts :\n    let x0 : Spin2LiftState"
+        },
+        "WitnessedDifference.JointLorentzianCausalSpinor.collision_blocks_descent": {
+          "line": 966,
+          "source_signature": "theorem collision_blocks_descent {X C R : Type} {q : X → C} {p : X → R}\n    (hc : TranslationCollision q p) (hd : Descends q p) : False"
+        },
+        "WitnessedDifference.JointLorentzianCausalSpinor.qBaseVec_collision": {
+          "line": 972,
+          "source_signature": "theorem qBaseVec_collision :\n    TranslationCollision qBaseVec spinReadoutNum4"
+        },
+        "WitnessedDifference.JointLorentzianCausalSpinor.one_bit_lower_bound": {
+          "line": 982,
+          "source_signature": "theorem one_bit_lower_bound {n : Nat} (tag : Spin2LiftState → Fin n → Bool)\n    (hd : Descends (addTag qBaseVec tag) spinReadoutNum4) : 1 ≤ n"
+        },
+        "WitnessedDifference.JointLorentzianCausalSpinor.one_bit_upper_bound": {
+          "line": 996,
+          "source_signature": "theorem one_bit_upper_bound :\n    Descends (addTag qBaseVec sheetTag) spinReadoutNum4"
+        }
+      },
+      "holds_on": [
+        "star and projected base vector",
+        "fixed-width Boolean tags",
+        "supplied calibrated squared-amplitude reading"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "Coarse-report collision and matching one-bit upper and lower bounds on the finite spin lift.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Campaign_Audit.md",
+      "story": "S7.4",
+      "dag": [
+        "DER-16579"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/WordRecovery.lean",
+      "git_blob": "a3b32c55933ff493de590128179e9aa046c87855",
+      "sha256_lf": "115e34f18cf9097ebca3160c3cac5f7d2ed770bbf40db84c5c021380f2dcf37f",
+      "imports": [
+        "Paper"
+      ],
+      "declarations": {
+        "PreMssn.WordRecovery.recover_word_refuses_iff": {
+          "line": 190,
+          "source_signature": "theorem recover_word_refuses_iff {B : Type u} (old : B → Prop) [DecidablePred old]\n    (word : List B) :\n    recoverWord old word = .inr () ↔ ¬∃ source, embed old source = word"
+        },
+        "PreMssn.WordRecovery.erasure_homomorphism": {
+          "line": 208,
+          "source_signature": "theorem erasure_homomorphism {B : Type u} (old : B → Prop) [DecidablePred old]\n    (x y : List B) : eraseWord old (x++y) = eraseWord old x ++ eraseWord old y"
+        },
+        "PreMssn.WordRecovery.erasure_recovers_old": {
+          "line": 212,
+          "source_signature": "theorem erasure_recovers_old {B : Type u} (old : B → Prop) [DecidablePred old]\n    (word : List {b // old b}) : eraseWord old (embed old word) = word"
+        },
+        "PreMssn.WordRecovery.erasure_loses_new": {
+          "line": 220,
+          "source_signature": "theorem erasure_loses_new {B : Type u} (old : B → Prop) [DecidablePred old]\n    (b : B) (new : ¬old b) : eraseWord old [b] = []"
+        }
+      },
+      "holds_on": [
+        "decidable old-letter predicate",
+        "word embedding and total erasure"
+      ],
+      "omega_owner": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/WordRecovery.lean",
+      "correspondence": "correspondence_verified",
+      "decision": "Historical source reading plus finite classroom correspondence for refusal and erasure.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Universe-polymorphic alphabet and decidable old-letter predicate.",
+      "lesson": "Campaign_Audit.md",
+      "story": "S7.4",
+      "dag": []
     }
   ],
   "later_queue": {
-    "S2-S5": "All other sealed declaration families, including ParkedAudit, according to the charter.",
-    "S6-S7": "All research leaves including the six files at the research root, computation, physical bridges and remaining maintained corpora.",
-    "WordRecovery": "Archived WordRecovery.lean remains in the inventory for the later encoding and recovery lesson."
+    "offline_archives": "See offline_archives. Awaiting the provider, provenance and a finite inventory.",
+    "other_declarations": "Inventory-only entries retain that disposition. Declaration-level reviews are enumerated by file and name."
   },
   "offline_archives": [
     {
@@ -10774,5 +10862,16 @@
       ]
     }
   ],
-  "research_support_review": "research_readings/s6_4_support.json"
+  "research_support_review": "research_readings/s6_4_support.json",
+  "source_index_reconciliation": {
+    "omega_index_revision": "bf95a156dba2ba3562804493cdadbfbf789a7317",
+    "additions": [
+      {
+        "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+        "git_blob": "6900db871ce21515a46cb18b1f81acce7e1c679f",
+        "dag": "DER-16579",
+        "story": "S7.4"
+      }
+    ]
+  }
 }

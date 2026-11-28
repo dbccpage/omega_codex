@@ -166,6 +166,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S7.3 lesson](Crossover_Questions.md) compare finite prefixes with global realization and state three typed questions for a cosmological crossover.
 
+[The S7.4 lesson](Campaign_Audit.md) reconciles both source inventories and tests the cost of recovering one finite readout.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit

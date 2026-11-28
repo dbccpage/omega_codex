@@ -992,6 +992,31 @@ def check_prefix_and_scale() -> dict[str, object]:
             "integers_with_explicit_failing_modulus": 101}
 
 
+def check_sheet_and_recovery() -> dict[str, object]:
+    marks = ((1, 0), (0, 1), (-1, 0), (0, -1))
+    readouts = []
+    reports = {}
+    for star in ("equilateral", "flat"):
+        for index, (real, imag) in enumerate(marks):
+            square = (real * real - imag * imag, 2 * real * imag)
+            coarse = (star, square)
+            reading = (1 + real) ** 2 + imag ** 2
+            reports.setdefault(coarse, set()).add(reading)
+            sheet = index >= 2
+            decoded = 2 if square == (-1, 0) else (0 if sheet else 4)
+            assert decoded == reading
+            if star == "equilateral":
+                readouts.append(reading)
+    assert reports["equilateral", (1, 0)] == {0, 4}
+    assert readouts + readouts[:1] == [4, 2, 0, 2, 4]
+    words = ("a", "ab")
+    erased = ["".join(letter for letter in word if letter == "a") for word in words]
+    recovered = [word if all(letter == "a" for letter in word) else None for word in words]
+    assert erased == ["a", "a"] and recovered == ["a", None]
+    return {"check": "sheet_and_recovery", "status": "PASS", "readouts": readouts + readouts[:1],
+            "enriched_states_checked": 8, "erased_words": erased, "recovered_words": recovered}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -1067,6 +1092,7 @@ def run_all_checks() -> dict[str, object]:
         check_clock_calibration(),
         check_finite_quantum_tables(),
         check_prefix_and_scale(),
+        check_sheet_and_recovery(),
         check_source_and_receipt_hashes(),
     ]
     return {
