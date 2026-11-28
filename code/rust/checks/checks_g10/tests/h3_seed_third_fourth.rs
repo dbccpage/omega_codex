@@ -6,6 +6,7 @@
 //! Rounds `0..=100` are the counted two-term census. No round-100 state enumeration.
 
 use std::collections::{BTreeSet, VecDeque};
+use num_traits::ToPrimitive;
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 struct St {
@@ -135,18 +136,6 @@ fn bfs_check(start: St, reached: &mut [bool]) {
     }
 }
 
-fn binom(n: u128, k: u128) -> u128 {
-    if k > n {
-        return 0;
-    }
-    let k = k.min(n - k);
-    let mut acc = 1u128;
-    for i in 0..k {
-        acc = acc * (n - i) / (i + 1);
-    }
-    acc
-}
-
 fn canon(a: u128, b: u128) -> (u128, u128) {
     if a <= b { (a, b) } else { (b, a) }
 }
@@ -256,16 +245,21 @@ fn h3_seed_fourth_closed_form_and_bra_once() {
             counts[mask.count_ones() as usize] += 1;
         }
         let mut total = 0u128;
-        for k in 0..=n as u128 {
-            assert_eq!(counts[k as usize], binom(n as u128, k));
+        for k in 0..=u64::from(n) {
+            let coefficient = engine_combinatorics::enumeration::binomial(u64::from(n), k)
+                .expect("n <= 16 stays within the canonical choice bound")
+                .to_u128().expect("C(n,k) fits u128 for n <= 16");
+            assert_eq!(counts[k as usize], coefficient);
             total += counts[k as usize];
         }
         assert_eq!(total, 1u128 << n);
     }
 
     let mut row = 0u128;
-    for k in 0..=100u128 {
-        row += binom(100, k);
+    for k in 0..=100u64 {
+        row += engine_combinatorics::enumeration::binomial(100, k)
+            .expect("n=100 stays within the canonical choice bound")
+            .to_u128().expect("C(100,k) fits u128");
     }
     assert_eq!(row, 1u128 << 100);
 

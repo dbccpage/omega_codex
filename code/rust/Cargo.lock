@@ -417,6 +417,7 @@ name = "checks_g10"
 version = "0.1.0"
 dependencies = [
  "codex_check_common",
+ "engine_combinatorics",
  "num-bigint",
  "num-rational",
  "num-traits",
@@ -2174,6 +2175,7 @@ dependencies = [
 name = "omega_chemistry"
 version = "0.1.0"
 dependencies = [
+ "engine_combinatorics",
  "engine_homology",
  "nalgebra",
 ]
