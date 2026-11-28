@@ -1,5 +1,6 @@
 {
   "audit_verification": {
+    "all_five_artifacts_match_staged_git_bytes": true,
     "census_check": "PASS",
     "census_generation": "PASS",
     "changed_review_rows": 1,
@@ -36,6 +37,14 @@
       "bytes": 1710,
       "sha256": "65062612e839dade815967c3daafd5057b5b566b040f138c1b9129c93cd9da43"
     },
+    "governance/rust/math_ownership/cargo_references.jsonl": {
+      "bytes": 750527,
+      "sha256": "3732bceceaa0198158d3c9412db6e371089130e6d65ae06aeaced19e683c087a"
+    },
+    "governance/rust/math_ownership/cargo_targets.jsonl": {
+      "bytes": 300884,
+      "sha256": "4bec337f2e6943a6ca15de254fe7d5c60c0feb7613435d7e440607222c5c3555"
+    },
     "governance/rust/math_ownership/census.py": {
       "bytes": 26542,
       "sha256": "989b60840c101610e3fa9388097e13210dfa96c23481f32f11c98760d193bc62"
@@ -52,6 +61,10 @@
       "bytes": 3613046,
       "sha256": "fe0c921ffd18efc245c75bacfc0fdcd030fdfe1405df1300da6b62b176e5bb62"
     },
+    "governance/rust/math_ownership/git_census.jsonl": {
+      "bytes": 428939,
+      "sha256": "14cfc8dca8075c92add6935d5bbf134043073c48df571ecdc21d6bfa4f507938"
+    },
     "governance/rust/math_ownership/inspection.py": {
       "bytes": 12372,
       "sha256": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
@@ -59,6 +72,10 @@
     "governance/rust/math_ownership/inspection_tests/test_inspection.py": {
       "bytes": 14656,
       "sha256": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf"
+    },
+    "governance/rust/math_ownership/membership_issues.jsonl": {
+      "bytes": 17183,
+      "sha256": "d3c0893c8a1729069335200272a5a93529fe42cb8293a364b52bc024da90a7b2"
     },
     "governance/rust/math_ownership/ownership.jsonl": {
       "bytes": 6322311,
@@ -150,6 +167,13 @@
     "ignored": null,
     "local_builds": "No local native build resumed after the disk stop.",
     "result": "pending_hosted_ci"
+  },
+  "publication_repair": {
+    "cause": "The two module declarations after the retired private GCD shifted source lines. Their regenerated reference artifact was verified in the worktree but omitted from the first explicit staging set.",
+    "changed_reference_edges": 2,
+    "omitted_artifact": "governance/rust/math_ownership/cargo_references.jsonl",
+    "prior_head": "22b8a40504db199841d83b04c724f6c065086494",
+    "repair": "Publish that existing verified artifact and bind all five manifest-listed artifacts explicitly. Source, dependencies, CI commands and ownership decisions are unchanged."
   },
   "routines": "governance/rust/math_ownership/slice3_functional_sum_routine.jsonl",
   "schema": "omega.rust-math-ownership.remediation/v1",
