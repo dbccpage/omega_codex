@@ -38,7 +38,49 @@ def genesis_objects(tree_file, root_id):
     return objects
 
 
-def audit(tree_file, emit):
+def audit_content_reviews(ledger, genesis, source_dir):
+    results = []
+    seen = set()
+    dag = json.loads((ROOT / "dag/derivation_dag.json").read_text(encoding="utf-8"))
+    nodes = {node["id"] for node in dag["nodes"]}
+    for scope in ledger["research_content_reviews"]:
+        review = json.loads((HERE / scope["file"]).read_text(encoding="utf-8"))
+        require(review["source_revision"] == ledger["repositories"]["19L57G1"], "Research revision drift")
+        require(review["story"] == scope["story"], "Research story mismatch")
+        projects = review["projects"]
+        require([project["directory"] for project in projects] == scope["directories"], "Research project coverage")
+        count = 0
+        for project in projects:
+            directory = project["directory"]
+            require(directory.startswith("research/") and directory not in seen, directory)
+            seen.add(directory)
+            require(project["finding"].strip() and project["scope"].strip(), directory)
+            require(project["dag"] and set(project["dag"]) <= nodes, f"Missing DAG node for {directory}")
+            expected = sorted(path for path, obj in genesis.items() if obj["type"] == "blob"
+                              and path.startswith(directory + "/") and path.endswith(".lean"))
+            files = project["files"]
+            require(expected and sorted(row["path"] for row in files) == expected, directory)
+            for row in files:
+                path = row["path"]
+                require(row["git_blob"] == genesis[path]["sha"], path)
+                require(row["role"] in {"proof", "definitions", "audit", "build", "imports"}, path)
+                require(row["line"] >= 1 and row["anchor"].strip(), path)
+                for owner in row.get("byte_identical_paths", []):
+                    require(git("rev-parse", review["owner_revision"] + ":" + owner).decode().strip()
+                            == row["git_blob"], f"Local copy differs: {owner}")
+                if source_dir is not None:
+                    data = (source_dir / path).read_bytes()
+                    digest = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+                    require(digest == row["git_blob"], f"Source mismatch: {path}")
+                    lines = data.decode("utf-8").splitlines()
+                    require(row["line"] <= len(lines) and row["anchor"] in lines[row["line"] - 1],
+                            f"Source anchor mismatch: {path}")
+            count += len(files)
+        results.append((scope["story"], len(projects), count))
+    return results
+
+
+def audit(tree_file, emit, research_root=None):
     ledger = json.loads((HERE / "coverage_ledger.json").read_text(encoding="utf-8"))
     genesis = genesis_objects(tree_file, ledger["genesis_root_tree"])
     revisions = ledger["repositories"]
@@ -66,7 +108,36 @@ def audit(tree_file, emit):
     indexed_lean = {p for repo, p in inventory if repo == "19L57G1" and p.endswith(".lean")}
     require(indexed_lean == set(source_index), "Frozen Lean coverage drift")
     require(all(genesis[p]["sha"] == r["git_blob"] for p, r in source_index.items()), "Index blob drift")
+    reviews = audit_content_reviews(ledger, genesis, research_root)
+    # A research module can keep its upstream import name and original bytes.
+    research_root = ROOT / ledger["research_source_root"]
+    research_paths = set()
+    for row in ledger["reviewed_research_sources"]:
+        path = row["path"]
+        require(path.startswith("research/") and path not in research_paths, path)
+        data = (research_root / path).read_bytes()
+        blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+        require(blob == row["git_blob"] == genesis[path]["sha"], f"Research source drift: {path}")
+        require(row["revision"] == revisions["19L57G1"] and row["decision"].strip(), path)
+        research_paths.add(path)
+
     recovered = ROOT / ledger["recovered_root"]
+    parked = ledger["parked_audit_review"]
+    root_blob = genesis["lean4/ParkedAudit.lean"]["sha"]
+    root_text = git("cat-file", "blob", root_blob).decode("utf-8")
+    required = [line.split(".")[1] for line in root_text.splitlines()
+                if line.startswith("import Derivation.")]
+    require([row["module"] for row in parked] == required, "Parked module census drift")
+    for row in parked:
+        module = row["module"]
+        path = f"lean4/Derivation/{module}.lean"
+        require(row["git_blob"] == genesis[path]["sha"], path)
+        require(row["disposition"] in {"reuse", "counterexample", "historical_probe"}, module)
+        require(row["decision"].strip(), module)
+        text = (recovered / "Derivation" / (module + ".lean")).read_text(encoding="utf-8")
+        historical = git("cat-file", "blob", row["git_blob"]).replace(b"\r\n", b"\n")
+        require(historical == text.encode() and hashlib.sha256(historical).hexdigest() == row["sha256_lf"],
+                path)
     for family in ledger["reviewed_declaration_families"]:
         require(family["disposition"] in ledger["dispositions"], "Unknown family disposition")
         for decl in family["declarations"].values():
@@ -80,7 +151,11 @@ def audit(tree_file, emit):
             require(set(family["declarations"]) <= evidence["axioms"].keys(), "Missing declaration audit")
         if family["repository"] == "19L57G1":
             obj = genesis[path]["sha"]
-            data = (recovered / path.removeprefix("lean4/")).read_bytes()
+            if path.startswith("research/"):
+                require(path in research_paths, f"Unregistered research source: {path}")
+                data = (research_root / path).read_bytes()
+            else:
+                data = (recovered / path.removeprefix("lean4/")).read_bytes()
         else:
             revpath = family["revision"] + ":" + path
             obj = git("rev-parse", revpath).decode().strip()
@@ -95,6 +170,8 @@ def audit(tree_file, emit):
         for (repo, path), blob in sorted(inventory.items()):
             print(repo, path, blob, sep="\t")
     else:
+        for story, projects, count in reviews:
+            print(f"{story}: {count} content-reviewed Lean files across {projects} projects")
         print(f"{len(inventory)} pinned baseline files, {len(sealed)} frozen Lean files, "
               f"{len(ledger['reviewed_declaration_families'])} reviewed declaration families")
 
@@ -103,5 +180,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("genesis_tree", type=Path, help="pinned recursive GitHub tree JSON")
     parser.add_argument("--list", action="store_true", help="emit the resolved baseline file inventory as TSV")
+    parser.add_argument("--research-root", type=Path, help="also check raw bytes and source anchors in the pinned 19L57G1 checkout")
     args = parser.parse_args()
-    audit(args.genesis_tree, args.list)
+    audit(args.genesis_tree, args.list, args.research_root)

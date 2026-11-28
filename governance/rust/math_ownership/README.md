@@ -56,16 +56,75 @@ routines; per-file unit-only line coverage remains unmeasured.
 
 The [post-Weyl GCD integration](GCD_POST_WEYL.md) joins the two verified
 parents, preserves all 29 resolutions and refreshes the combined source audit.
-Its [receipt](gcd_post_weyl_integration.json) distinguishes unchanged provider
-and test bodies from the pending complete combined-head native checks. The
-earlier batch receipts remain frozen at their original tested snapshots.
+Its [publication receipt](gcd_post_weyl_integration.json) is the frozen pre-CI
+snapshot. The separate [completed verification](gcd_post_weyl_verification.json)
+records all four green checks and 127 passing selected tests at reviewed head
+`8f3cfe594`, followed by verified merge `eda9fbe6d`. Earlier batch receipts
+remain frozen at their original tested snapshots.
 
-The [PO Gaussian retirement](SLICE_3_PO_GAUSSIAN.md) removes a duplicate
-public scalar and migrates its sole syntactic consumer directly to number
-theory. All three PO core findings have [concrete routines](slice3_po_core_routines.jsonl);
-only Gaussian retirement is implemented here. The matrix and L1 routines stay
-proposed/open, and no compatibility carrier or forwarding facade is introduced.
-Its [receipt](slice3_po_gaussian_receipt.json) records pending focused execution.
+The [exact inner-product batch](SLICE_3_INNER_PRODUCTS.md) replaces two private
+rational dot kernels with seven direct canonical calls, preserving caller
+shape checks and refusal order. Its [receipt](slice3_inner_product_receipt.json)
+records 39 passing selected methods: 12 unit and 27 integration tests. Both
+selected dot findings have verified remediation and are resolved. A
+separate generic max-form LP ownership finding remains open in the certifier,
+which stays dirty after dot remediation.
+
+The [canonical-word root batch](SLICE_3_CANONICAL_WORD_ROOT.md) retires a
+private u128 root search and uses the actual checked number-theory API directly.
+It preserves all inverse checks and the upper-shell overflow refusal. Two new
+caller units join a seven-unit selection. Its original
+[receipt](slice3_canonical_word_root_receipt.json) preserves the publication
+state; the [local verification](canonical_word_root_local_verification.json)
+records all seven units passing and closes the finding.
+
+The [empty-RREF prerequisite](SLICE_3_EMPTY_RREF.md) has 30 passing local unit
+methods, including extreme zero-area shapes. It leaves PO matrix remediation
+open and uses the existing sealed rational reduction implementation.
+
+The [probability-moment power batch](SLICE_3_PROBABILITY_POWER.md) retires the
+simplex module's private scalar exponentiation and uses the canonical Rational
+constructor and actual unsigned power trait. It preserves the full u32 exponent
+range and reduces accepted raw fractions before powering. Three new unit methods
+join the 22-method simplex group. Its original
+[receipt](slice3_probability_power_receipt.json) preserves the publication state;
+the [local verification](probability_power_local_verification.json) records all
+22 units passing and closes the finding.
+
+The [Farkas solver](SLICE_3_FARKAS_DOT.md) uses the canonical rational dot
+product for both feasibility and certificate bounds. One provider unit and nine
+solver units passed on the reviewed branch and again on the integrated source.
+The solver finding is resolved. The [pre-CI receipt](slice3_farkas_dot_receipt.json),
+[hosted results](slice3_farkas_dot_hosted_verification.json) and
+[integration results](slice3_farkas_dot_integration_verification.json)
+identify the source and checks for each stage.
+
+The [diagonal-state probability batch](SLICE_3_DIAGONAL_PROBABILITY.md) replaces
+GS-003's private simplex validation and half-L1 distance with the existing exact
+finite-probability APIs. Five new caller unit methods, three existing provider
+unit methods and five port integration methods passed locally. The original
+[receipt](slice3_diagonal_probability_receipt.json) preserves publication state;
+the [local verification](diagonal_probability_local_verification.json) closes
+the finding. Physical interpretation remains in quantum physics.
+
+The [science unsigned-GCD batch](SLICE_3_SCIENCE_GCD.md) replaces 14 private
+Euclidean kernels with 15 native-u64 number-theory calls. Its source-bound
+[routines](slice3_science_gcd_routines.jsonl) precede edits. The
+[receipt](slice3_science_gcd_receipt.json) records 43 passing selected unit
+methods, including both provider units and all 14 new domain regressions. All
+14 findings have verified remediation and are resolved.
+
+The [post-inner-product science integration](SCIENCE_POST_INNER_PRODUCTS.md)
+joins verified parents without changing their mathematical source bodies. Its
+[integration receipt](science_post_inner_products_integration.json) gives the
+bindings used before the combined run. Its [execution record](science_post_inner_products_verification.json) gives the subsequent results. The [final dot-publication verification](inner_product_publication_verification.json)
+records PR #641's repeated 39-test pass and observed merge.
+
+The [science reconciliation](science_gcd_reconciliation_verification.json) records 80 local unit passes at its original combined source: 43 science, seven canonical-root and 30 empty-RREF methods. The [current integration record](science_gcd_current_integration_local_verification.json)
+separately proves the unchanged dependency closures and reuses the 43 science
+unit passes.
+
+The [PO Gaussian batch](SLICE_3_PO_GAUSSIAN.md) retires the public PO scalar copy and uses the actual number-theory Gaussian rational type in its sole syntactic consumer. Typed scalar division retains zero refusal. Original publication and hosted verification remain separate; focused local execution on the combined source is pending. The matrix and LP findings remain open.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
@@ -214,11 +273,11 @@ Cargo manifests, lockfiles, and historical inventories retain their bytes.
 Workspace compilation, theorem replay, and the 85 percent unit-coverage floor
 are not outcomes of this slice.
 
-Hosted source verification at `bb72b7a40` passed all five Gaussian methods:
-three provider unit methods and two port-fixture methods, with zero failures or
-ignores. All 127 retained selected methods also passed and all four checks were
-green. The Gaussian finding is now resolved; `core_types.rs` remains dirty for
-the open matrix and L1 findings. The [verified receipt](slice3_po_gaussian_receipt.json)
-records the exact log hashes and executed names. Original routines and the
-pre-edit consumer inventory remain frozen. A later integration publication must
-preserve this tested snapshot and record its combined checks separately.
+The [empty-row RREF prerequisite](SLICE_3_EMPTY_RREF.md) selects the existing
+sealed rational API over canonical matrix storage for later PO comparison.
+Its [receipt](slice3_empty_rref_receipt.json) records a moved completion guard
+and a bounded extreme-empty-shape regression; native execution remains unrun.
+The [CI resource record](ci_credit_blockage_20261128.json) confirms all six
+failed jobs on the latest science/functional publications had no start time
+and the explicit free-plan-no-credits-available reason. Billing and runner
+choices remain with the user. No PO finding or coverage requirement closes.

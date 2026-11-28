@@ -164,6 +164,14 @@ pub fn gcd_usize(a: usize, b: usize) -> usize {
     a.gcd(&b)
 }
 
+/// Greatest common divisor over the full native `u64` range.
+///
+/// `gcd_u64(0, 0) = 0`; a single zero returns the other operand. No value is
+/// narrowed to the platform's pointer width or converted to a signed integer.
+pub fn gcd_u64(a: u64, b: u64) -> u64 {
+    a.gcd(&b)
+}
+
 /// Refusals when a positive GCD must fit in the signed input representation.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, thiserror::Error)]
 pub enum PositiveGcdError {
@@ -716,6 +724,40 @@ mod checked_gcd_tests {
                     expected,
                     "left={left}, right={right}"
                 );
+            }
+        }
+    }
+}
+
+#[cfg(test)]
+mod unsigned_gcd_u64_tests {
+    use super::gcd_u64;
+
+    #[test]
+    fn native_width_boundaries_and_zero_convention() {
+        for (left, right, expected) in [
+            (0, 0, 0),
+            (0, u64::MAX, u64::MAX),
+            (u64::MAX, 0, u64::MAX),
+            (u64::MAX, u64::MAX, u64::MAX),
+            (u64::MAX, u64::MAX - 1, 1),
+            (1u64 << 63, 0, 1u64 << 63),
+            (1u64 << 63, u64::MAX - 1, 2),
+            (91, 77, 7),
+        ] {
+            assert_eq!(gcd_u64(left, right), expected);
+        }
+    }
+
+    #[test]
+    fn bounded_values_match_independent_divisor_search() {
+        for left in 0u64..=128 {
+            for right in 0u64..=128 {
+                let expected = (1..=left.max(right))
+                    .rev()
+                    .find(|divisor| left % divisor == 0 && right % divisor == 0)
+                    .unwrap_or(0);
+                assert_eq!(gcd_u64(left, right), expected, "left={left}, right={right}");
             }
         }
     }

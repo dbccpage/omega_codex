@@ -80,14 +80,7 @@ impl std::fmt::Display for VarianceScheduleError {
 
 impl std::error::Error for VarianceScheduleError {}
 
-fn gcd_u64(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        let next = a % b;
-        a = b;
-        b = next;
-    }
-    if a == 0 { 1 } else { a }
-}
+
 
 impl VarianceScheduleWitness {
     pub fn try_for_model(model: &DiffusionModel, step: u64) -> Result<Self, VarianceScheduleError> {
@@ -99,7 +92,7 @@ impl VarianceScheduleWitness {
     }
 
     pub fn beta(&self) -> Result<(u64, u64), VarianceScheduleError> {
-        let divisor = gcd_u64(self.step, self.horizon);
+        let divisor = engine_number_theory::rational::gcd_u64(self.step, self.horizon).max(1);
         Ok((
             self.step.checked_div(divisor).ok_or(VarianceScheduleError::Overflow)?,
             self.horizon.checked_div(divisor).ok_or(VarianceScheduleError::Overflow)?,
@@ -109,10 +102,24 @@ impl VarianceScheduleWitness {
     /// Remaining mass `(T - t) / T`.
     pub fn retained(&self) -> Result<(u64, u64), VarianceScheduleError> {
         let slack = self.horizon.checked_sub(self.step).ok_or(VarianceScheduleError::Overflow)?;
-        let divisor = gcd_u64(slack, self.horizon);
+        let divisor = engine_number_theory::rational::gcd_u64(slack, self.horizon).max(1);
         Ok((
             slack.checked_div(divisor).ok_or(VarianceScheduleError::Overflow)?,
             self.horizon.checked_div(divisor).ok_or(VarianceScheduleError::Overflow)?,
         ))
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_unsigned_gcd {
+    use super::*;
+
+    #[test]
+    fn canonical_gcd_preserves_reduction_and_domain_guards() {
+        let model = DiffusionModel::new(10, "schedule");
+        let witness = VarianceScheduleWitness::try_for_model(&model, 4).unwrap();
+        assert_eq!(witness.beta(), Ok((2, 5)));
+        assert_eq!(witness.retained(), Ok((3, 5)));
+        assert!(matches!(VarianceScheduleWitness::try_for_model(&model, 0), Err(VarianceScheduleError::StepOutOfRange { step: 0, horizon: 10 })));
     }
 }

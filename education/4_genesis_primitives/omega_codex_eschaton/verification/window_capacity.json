@@ -1,0 +1,90 @@
+{
+  "target": "EschatonWindowCapacity",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "commands": [
+    [
+      "lake",
+      "build",
+      "EschatonWindowCapacity"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "lean4/OmegaCodexEschaton/WindowCapacity.lean"
+    ]
+  ],
+  "exit_codes": [
+    0,
+    0
+  ],
+  "sources_sha256_lf": {
+    "lean4/OmegaCodexEschaton/WindowCapacity.lean": "f6f029f73f9ab6ad9d2c51aaf07339dae9e433c0a7cc25ba431dabae5ede6af9",
+    "lean4/LocalStrategyCapacity.lean": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
+    "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+    "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Quot.lean": "0d1df5e6ef985f48a1689ecadfe76c3c6c54d64ee7e07950fb1abc08a4956203",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Inertia.lean": "c62615cb3757474d20348f6507b8dea4e2de3e3a02268909194a2d0736bbe5ce",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Counting.lean": "6db7f0d5a8528eadae7678c447fb7d27083ce1ce9ca910ab83cd4524d1ddd5aa",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/TransitionTransport.lean": "5ac8d7c851033bbe43b7f2aa990aaccf6f676a903afd6f9f16e0481f97d3da29",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/CountTransport.lean": "42834f932042070c8ddcce677ada42a032297243f376227b50063bec6a11d2c1",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/CapacityBound.lean": "77c09cd79990c67a6eb279a315d0270cb7af16b31d01279a8f77c59c905cbb71",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/SeparationCapacity.lean": "f4d2ff5b0948f2c77aba17c0b8f36c9cbfb1caec8b688812a3ba5cbf8163791b",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Generator.lean": "6834f5b4c487030b735dc76ef092c984954b98a6c4df6df94325438aef4112ff",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/RefusalFrontier.lean": "f3bfd62198a86dd8c5986c9275f0f7104b510615c69f9d6584e592617d789eba",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Refusal.lean": "89552213ee8bf60195477a500adf6c97d9a1c66af0878ea41eb86f8b5588fbfa",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean": "f46c3bc439b7361bf19586e322bf95452b7e316844ae05815f27fcf42552dbea",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Bridge.lean": "5dc42aed7ee99c2a2c66219bc875a1db109fbca8ca58d8dd552e72519ddcc3ce",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Erasure.lean": "a52cdd98aed2dfafbc4ed8eba2a904f813b582071f0c233098fdeb1fea516d30",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Pigeonhole.lean": "61edcde0b75aa7bf44395124eef78d8bf43accffefcb12334e01997765d86108",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObserverInventory.lean": "4f21d10defb38a3fcbd292cbda9938bbe54cc539c2cdc4f6e779cec660ec4c89",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/IsoCollapse.lean": "0c4b5edca0f0f28105acf76c757bbbdbc617c555d168d68deb37e590e016e6e6",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Minimality.lean": "647e56fee0f00f27e60fbe70bc8296083f075c48b40009979064c443744bc778"
+  },
+  "lakefile_sha256_lf": "eba777b6a39abe1e146e65d72fdc83fb40f3bc5389132b4eb2994094c106cdba",
+  "compiler_output": [
+    "'OmegaCodexEschaton.WindowCapacity.window_agreement' does not depend on any axioms",
+    "'OmegaCodexEschaton.WindowCapacity.restrict_local' does not depend on any axioms",
+    "'OmegaCodexEschaton.WindowCapacity.shared_blind_pair' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.WindowCapacity.below_threshold' depends on axioms: [propext]",
+    "'OmegaCodexEschaton.WindowCapacity.postprocess_seed' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.WindowCapacity.bounded_samples' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.WindowCapacity.iso_preserves_reports' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.WindowCapacity.transport_controls' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.WindowCapacity.inventory_choices' depends on axioms: [propext]"
+  ],
+  "axioms": {
+    "OmegaCodexEschaton.WindowCapacity.window_agreement": [],
+    "OmegaCodexEschaton.WindowCapacity.restrict_local": [],
+    "OmegaCodexEschaton.WindowCapacity.shared_blind_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.WindowCapacity.below_threshold": [
+      "propext"
+    ],
+    "OmegaCodexEschaton.WindowCapacity.postprocess_seed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.WindowCapacity.bounded_samples": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.WindowCapacity.iso_preserves_reports": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.WindowCapacity.transport_controls": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.WindowCapacity.inventory_choices": [
+      "propext"
+    ]
+  }
+}

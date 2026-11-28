@@ -1,0 +1,590 @@
+{
+  "audit_verification": {
+    "census_check": "PASS",
+    "census_generation": "PASS",
+    "ownership_check": "PASS after actual test execution",
+    "ownership_generation": "PASS after actual test execution",
+    "raw_git_inputs": 4842,
+    "unique_blob_objects": 4819
+  },
+  "base_revision": "eda9fbe6d5ca4aaed4358dee33cc122c6bcb2d32",
+  "batch": "slice3-science-unsigned-gcd",
+  "bindings": {
+    ".circleci/config.yml": {
+      "bytes": 6895,
+      "sha256": "940a62e39d41b357ac09db62ca894b64fbb23ec5e99bb5f5b74f2cd4f6845d58"
+    },
+    "code/rust/Cargo.lock": {
+      "bytes": 86745,
+      "sha256": "da916afeb5f27c6498c3c6ebd79fe0c012aa5ab77d3e7538c4d918a923f3308a"
+    },
+    "code/rust/number_theory/rational.rs": {
+      "bytes": 25367,
+      "sha256": "c9caf470a4d84ed8531a9a5a14f62e62c4dff9df6c6e1df0a96a3189cec2f8ec"
+    },
+    "code/rust/sciences/biology/Cargo.toml": {
+      "bytes": 437,
+      "sha256": "a86d881a1f2962395d720bd76dd8c0511c082bc2c46df9f332e05c8549c21dc8"
+    },
+    "code/rust/sciences/biology/biodiversity.rs": {
+      "bytes": 5511,
+      "sha256": "b1d51e48724db4bf104ff288f5ad6d2e05c992d2d60d1ec3368fc1f7444fcaf1"
+    },
+    "code/rust/sciences/biology/gene_expression.rs": {
+      "bytes": 4901,
+      "sha256": "90809c4849f068dfcdba7da45e22ed08bee12c84837872f243f8d723841b4803"
+    },
+    "code/rust/sciences/biology/metabolic_pathway.rs": {
+      "bytes": 4713,
+      "sha256": "a1b1f8359eacb97cf671e193af9388f988024fc695b498599cc74b31d1b162ff"
+    },
+    "code/rust/sciences/biology/niche.rs": {
+      "bytes": 4816,
+      "sha256": "3854646f570038b65752a33b8bc37540616feb24e0020dd701aecec0fc239d96"
+    },
+    "code/rust/sciences/chemistry/Cargo.toml": {
+      "bytes": 461,
+      "sha256": "2429ef1ee06e0319bb49b1c356ac680101d500497e08d24b5651f978fc2e1124"
+    },
+    "code/rust/sciences/chemistry/bond.rs": {
+      "bytes": 5546,
+      "sha256": "1c561f19111148722fe613431e78312e03226bd18ab45e55aafafe0264e82584"
+    },
+    "code/rust/sciences/chemistry/catalysis.rs": {
+      "bytes": 4396,
+      "sha256": "d6cff36cb49b279ed7c6406d0f29cccbc74beae301805d698f289cf47695ed3a"
+    },
+    "code/rust/sciences/chemistry/force_field.rs": {
+      "bytes": 4577,
+      "sha256": "9972b68177b07048909a3ef01d622b904c0c0daac241a99d9c1775fd5f2ceab0"
+    },
+    "code/rust/sciences/chemistry/mass_spectrometry.rs": {
+      "bytes": 4072,
+      "sha256": "03ab2bb234343709c7e55e8932702cf2e5fab2a232e70329167349c6066ea7f2"
+    },
+    "code/rust/sciences/chemistry/surface_science.rs": {
+      "bytes": 8405,
+      "sha256": "56296f014ef79a35247cd4164b3daf14411a75fcec3beb01728b9215377c9ec2"
+    },
+    "code/rust/sciences/economics/Cargo.toml": {
+      "bytes": 397,
+      "sha256": "b84f6809480de15342a3897bc409da24abd424e491cba3dc8fcb6b45ccd2f5d2"
+    },
+    "code/rust/sciences/economics/development_economics.rs": {
+      "bytes": 5348,
+      "sha256": "e743a035f8d49281d7708e1ed68de1f29c0547d9eb1a7ed2a502051da22655a5"
+    },
+    "code/rust/sciences/economics/gravity_model.rs": {
+      "bytes": 4088,
+      "sha256": "ec624a8cfe7b134cabce758ef476abd6c223d9771ffb188308baf0dfd44f7e6f"
+    },
+    "code/rust/sciences/economics/poverty_measure.rs": {
+      "bytes": 3849,
+      "sha256": "a42bda281c7878e00204f2d3717c3b2aeda6ad871697fa0f3c45bccd5a3cac9e"
+    },
+    "code/rust/sciences/economics/utility_function.rs": {
+      "bytes": 4622,
+      "sha256": "1cd00757a092322e8ef55ecfbc1e6e8ef8ebcd2d537b10ebb09a1b885f83efc4"
+    },
+    "code/rust/sciences/machine_learning/Cargo.toml": {
+      "bytes": 411,
+      "sha256": "13f8a2682d38d7b9a50571a7ff26cdaa7e2424574f263703b0cd7da108cffff4"
+    },
+    "code/rust/sciences/machine_learning/diffusion_model.rs": {
+      "bytes": 4518,
+      "sha256": "6dc7cb4816963fe7fff2cca262428890381d9d2ad0d9266ec9646053a683a856"
+    },
+    "governance/rust/math_ownership/README.md": {
+      "bytes": 12695,
+      "sha256": "19ca233450a5c531a9a98a63e49a0a924c366ed9c6b64d63ac1922966cd1c5e8"
+    },
+    "governance/rust/math_ownership/SLICE_3_SCIENCE_GCD.md": {
+      "bytes": 2679,
+      "sha256": "d31ace146546cbc41dd60374aac96e190aa1aa25f3fe5b9dba17978efbdca6c4"
+    },
+    "governance/rust/math_ownership/census_manifest.json": {
+      "bytes": 919070,
+      "sha256": "2fe33bdfe919939acc4c2f9595f1954bf773e8e749ba9b2ae25042b45073d3e0"
+    },
+    "governance/rust/math_ownership/files.jsonl": {
+      "bytes": 3613046,
+      "sha256": "cf575ca8774ea90307dd78882b7d18bc393a4728fbdd298f689fcc3937b5477f"
+    },
+    "governance/rust/math_ownership/inspection.py": {
+      "bytes": 12372,
+      "sha256": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
+    },
+    "governance/rust/math_ownership/inspection_tests/test_inspection.py": {
+      "bytes": 14656,
+      "sha256": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf"
+    },
+    "governance/rust/math_ownership/ownership.jsonl": {
+      "bytes": 6335642,
+      "sha256": "ba392c65fc6d5dfaa63c5b574acefabe91ede85c7f40764ba1dfa04478285f87"
+    },
+    "governance/rust/math_ownership/providers.jsonl": {
+      "bytes": 33251,
+      "sha256": "7d1f7b3d29a07695f1a5b361acf5fecab086cd923cfe535b193aff947b702caf"
+    },
+    "governance/rust/math_ownership/review_progress.json": {
+      "bytes": 1069,
+      "sha256": "eebcd98dcdef51fd99deccedf0f860be846830d0300fc5888791130d1de4b43c"
+    },
+    "governance/rust/math_ownership/reviews.jsonl": {
+      "bytes": 4480392,
+      "sha256": "71fff91c034ad23d3c50ad62eeeacd98643ae2fd4a279623283a8a063940af9b"
+    },
+    "governance/rust/math_ownership/slice3_science_gcd_routines.jsonl": {
+      "bytes": 19823,
+      "sha256": "0dfd6bb66adf0280036e9bfc0c53f23405f4d3639876d1de910244b4582ac7fd"
+    }
+  },
+  "counts": {
+    "catalog_entries": 27,
+    "dirty": 1529,
+    "non_math": 3045,
+    "open_findings": 1538,
+    "pending": 0,
+    "pure_math": 1673,
+    "reviewed": 4718,
+    "total_files": 4718
+  },
+  "independent_from_pr": 641,
+  "limits": [
+    "This independent branch starts from merged main eda9fbe6d. The 14 pre-edit source hashes are identical to the original planning base; the dot refactor is absent.",
+    "All 14 selected findings have verified remediation and an existing_verified canonical provider after actual focused execution.",
+    "Earlier verified receipts and pre-edit plans remain unchanged.",
+    "Focused test execution is not a theorem, a full-workspace result or the outstanding per-file 85 percent unit-only coverage measurement.",
+    "This verification publication changes only audit/documentation data. Rust/Cargo inputs and CI commands are byte-identical to the tested head; final publication checks still must pass before merge."
+  ],
+  "native_verification": {
+    "all_four_checks": "success at tested head",
+    "commands": [
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib unsigned_gcd_u64_tests",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_biology --lib biodiversity::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_biology --lib gene_expression::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_biology --lib metabolic_pathway::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_biology --lib niche::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib bond::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib catalysis::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib force_field::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib mass_spectrometry::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib surface_science::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_economics --lib development_economics::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_economics --lib gravity_model::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_economics --lib poverty_measure::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_economics --lib utility_function::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_machine_learning --lib diffusion_model::"
+    ],
+    "consumer_unit_methods": 41,
+    "expected_selected_methods": 43,
+    "failures": 0,
+    "ignored": 0,
+    "job": "0ecdcf4d-7fae-4f95-9847-ddda87ff5889",
+    "local_builds": "No local native build resumed after the disk stop.",
+    "log_hash_method": "SHA-256 of exact CircleCI CLI job output get --strip-ansi stdout bytes before decoding.",
+    "merge_condition": "All 15 focused commands actually pass, all current-head checks are green, and final review has no actionable findings.",
+    "new_domain_unit_methods": 14,
+    "provider_unit_methods": 2,
+    "result": "PASS",
+    "selected_methods": 43,
+    "source_test_attributes": {
+      "code/rust/sciences/biology/biodiversity.rs": 4,
+      "code/rust/sciences/biology/gene_expression.rs": 4,
+      "code/rust/sciences/biology/metabolic_pathway.rs": 4,
+      "code/rust/sciences/biology/niche.rs": 2,
+      "code/rust/sciences/chemistry/bond.rs": 4,
+      "code/rust/sciences/chemistry/catalysis.rs": 2,
+      "code/rust/sciences/chemistry/force_field.rs": 2,
+      "code/rust/sciences/chemistry/mass_spectrometry.rs": 3,
+      "code/rust/sciences/chemistry/surface_science.rs": 5,
+      "code/rust/sciences/economics/development_economics.rs": 2,
+      "code/rust/sciences/economics/gravity_model.rs": 2,
+      "code/rust/sciences/economics/poverty_measure.rs": 3,
+      "code/rust/sciences/economics/utility_function.rs": 2,
+      "code/rust/sciences/machine_learning/diffusion_model.rs": 2
+    },
+    "steps": [
+      {
+        "bytes": 339152,
+        "results": [
+          {
+            "failed": 0,
+            "filtered": 9,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 1
+          }
+        ],
+        "sha256": "2ff05a8dc1e39c9b2f1f84176f95404acc3f96ecd4549c8a08336ffff3dda36b",
+        "step": 106,
+        "test_names": [
+          "compiled_source_bindings_match_current_workspace"
+        ]
+      },
+      {
+        "bytes": 352843,
+        "results": [
+          {
+            "failed": 0,
+            "filtered": 271,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 3
+          },
+          {
+            "failed": 0,
+            "filtered": 0,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 114
+          }
+        ],
+        "sha256": "06b716da51bc70cc961b027a666fe6eaeb7c4d9589be4af5e63c742fd9049e3e",
+        "step": 107,
+        "test_names": [
+          "rational::checked_gcd_tests::positive_gcd_preserves_signs_zeros_and_signed_range",
+          "rational::checked_gcd_tests::positive_gcd_refuses_unrepresentable_magnitudes_and_both_zero",
+          "rational::checked_gcd_tests::positive_gcd_matches_bounded_independent_divisor_search",
+          "born_normalization_lift::canonical_gcd_refusals_preserve_claim_payloads",
+          "born_normalization_lift::negative_refusals",
+          "born_normalization_lift::e2e_discharge",
+          "born_normalization_lift::integration_library",
+          "born_normalization_lift::unit_certificate",
+          "buildability_criterion_hosts::e2e_discharge",
+          "buildability_criterion_hosts::integration_library",
+          "buildability_criterion_hosts::negative_refusals",
+          "buildability_criterion_hosts::unit_certificate",
+          "causal_order_tests::negative_refusals",
+          "causal_order_tests::unit_certificate",
+          "causal_price_list_tests::canonical_gcd_refusals_preserve_claim_payloads",
+          "causal_price_list_tests::e2e_discharge",
+          "causal_price_list_tests::integration_library",
+          "causal_order_tests::integration_library",
+          "causal_order_tests::e2e_discharge",
+          "causal_price_list_tests::negative_refusals",
+          "causal_price_list_tests::unit_certificate",
+          "certified_authority_fence::e2e_discharge",
+          "certified_authority_fence::integration_library",
+          "certified_authority_fence::negative_refusals",
+          "certified_authority_fence::unit_certificate",
+          "cochain_repair_capacity::e2e_discharge",
+          "cochain_repair_capacity::integration_library",
+          "cochain_repair_capacity::negative_refusals",
+          "cochain_repair_capacity::unit_certificate",
+          "commuting_observables_tests::integration_library",
+          "commuting_observables_tests::e2e_discharge",
+          "commuting_observables_tests::negative_refusals",
+          "commuting_observables_tests::unit_certificate",
+          "contextuality_obstruction_tests::integration_library",
+          "contextuality_obstruction_tests::negative_refusals",
+          "contextuality_obstruction_tests::e2e_discharge",
+          "contextuality_obstruction_tests::unit_certificate",
+          "diagonal_residual_density::e2e_discharge",
+          "diagonal_residual_density::integration_library",
+          "diagonal_residual_density::negative_refusals",
+          "diagonal_residual_density::unit_certificate",
+          "engine_bridge_tests::canonical_gcd_refusals_preserve_claim_payloads",
+          "engine_bridge_tests::e2e_discharge",
+          "engine_bridge_tests::integration_library",
+          "engine_bridge_tests::negative_refusals",
+          "engine_bridge_tests::unit_certificate",
+          "finite_descent_interface::e2e_discharge",
+          "finite_descent_interface::integration_library",
+          "finite_descent_interface::negative_refusals",
+          "finite_descent_interface::unit_certificate",
+          "finite_hilbert_boundary_hosts::negative_refusals",
+          "finite_hilbert_boundary_hosts::e2e_discharge",
+          "finite_hilbert_boundary_hosts::unit_certificate",
+          "finite_hilbert_boundary_hosts::integration_library",
+          "finite_m2_packet::canonical_gcd_refusals_preserve_claim_payloads",
+          "finite_m2_packet::negative_refusals",
+          "finite_m2_packet::unit_certificate",
+          "finite_qm_integration_tests::e2e_discharge",
+          "finite_qm_integration_tests::integration_library",
+          "finite_qm_integration_tests::negative_refusals",
+          "finite_qm_integration_tests::unit_certificate",
+          "finite_m2_packet::e2e_discharge",
+          "finite_m2_packet::integration_library",
+          "group_parameter_tests::integration_library",
+          "import_independence::e2e_discharge",
+          "import_independence::integration_library",
+          "import_independence::negative_refusals",
+          "import_independence::unit_certificate",
+          "ingredient_ladder::e2e_discharge",
+          "ingredient_ladder::integration_library",
+          "ingredient_ladder::negative_refusals",
+          "ingredient_ladder::unit_certificate",
+          "measurement_conditioning::canonical_gcd_refusals_preserve_claim_payloads",
+          "measurement_conditioning::e2e_discharge",
+          "group_parameter_tests::negative_refusals",
+          "group_parameter_tests::unit_certificate",
+          "measurement_conditioning::negative_refusals",
+          "measurement_conditioning::unit_certificate",
+          "measurement_conditioning::integration_library",
+          "no_signalling_rivals::negative_refusals",
+          "no_signalling_rivals::unit_certificate",
+          "obstruction_management_firewall::e2e_discharge",
+          "obstruction_management_firewall::integration_library",
+          "obstruction_management_firewall::negative_refusals",
+          "obstruction_management_firewall::unit_certificate",
+          "physics_route_parity::e2e_discharge",
+          "physics_route_parity::integration_library",
+          "physics_route_parity::negative_refusals",
+          "physics_route_parity::unit_certificate",
+          "quantum_correlation_tests::canonical_gcd_refusals_preserve_claim_payloads",
+          "group_parameter_tests::e2e_discharge",
+          "quantum_correlation_tests::integration_library",
+          "quantum_correlation_tests::e2e_discharge",
+          "quantum_correlation_tests::negative_refusals",
+          "quantum_correlation_tests::unit_certificate",
+          "residual_density_boundary::e2e_discharge",
+          "residual_density_boundary::integration_library",
+          "residual_density_boundary::negative_refusals",
+          "residual_density_boundary::unit_certificate",
+          "show_the_packet_protocol::e2e_discharge",
+          "show_the_packet_protocol::integration_library",
+          "show_the_packet_protocol::negative_refusals",
+          "show_the_packet_protocol::unit_certificate",
+          "suite_report::e2e_discharge",
+          "suite_report::integration_library",
+          "suite_report::negative_refusals",
+          "suite_report::unit_certificate",
+          "toric_regression::e2e_discharge",
+          "toric_regression::integration_library",
+          "toric_regression::negative_refusals",
+          "toric_regression::unit_certificate",
+          "tower_walk_registry::e2e_discharge",
+          "tower_walk_registry::integration_library",
+          "tower_walk_registry::negative_refusals",
+          "tower_walk_registry::unit_certificate",
+          "no_signalling_rivals::e2e_discharge",
+          "no_signalling_rivals::integration_library"
+        ]
+      },
+      {
+        "bytes": 517360,
+        "results": [
+          {
+            "failed": 0,
+            "filtered": 273,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 1
+          },
+          {
+            "failed": 0,
+            "filtered": 1206,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 4
+          },
+          {
+            "failed": 0,
+            "filtered": 0,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 4
+          }
+        ],
+        "sha256": "088b7aa50582172c0eecb991008e85a7b1f5536bb31a9881c22e438a35dd725f",
+        "step": 108,
+        "test_names": [
+          "rational::tests::gcd_usize_boundary_contract",
+          "mub::odd_prime_weyl::tests::canonical_gcd_keeps_work_budget_refusal",
+          "mub::odd_prime_weyl::tests::odd_prime_schemas_verify_for_sample_primes",
+          "mub::odd_prime_weyl::tests::canonical_gcd_keeps_literal_weyl_counts",
+          "mub::odd_prime_weyl::tests::odd_prime_schema_rejects_non_odd_primes",
+          "negative_refusals",
+          "unit_certificate",
+          "integration_library",
+          "e2e_discharge"
+        ]
+      },
+      {
+        "bytes": 468977,
+        "results": [
+          {
+            "failed": 0,
+            "filtered": 272,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 2
+          },
+          {
+            "failed": 0,
+            "filtered": 116,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 4
+          },
+          {
+            "failed": 0,
+            "filtered": 116,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 4
+          },
+          {
+            "failed": 0,
+            "filtered": 116,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 4
+          },
+          {
+            "failed": 0,
+            "filtered": 118,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 2
+          },
+          {
+            "failed": 0,
+            "filtered": 182,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 4
+          },
+          {
+            "failed": 0,
+            "filtered": 184,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 2
+          },
+          {
+            "failed": 0,
+            "filtered": 184,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 2
+          },
+          {
+            "failed": 0,
+            "filtered": 183,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 3
+          },
+          {
+            "failed": 0,
+            "filtered": 181,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 5
+          },
+          {
+            "failed": 0,
+            "filtered": 168,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 2
+          },
+          {
+            "failed": 0,
+            "filtered": 168,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 2
+          },
+          {
+            "failed": 0,
+            "filtered": 167,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 3
+          },
+          {
+            "failed": 0,
+            "filtered": 168,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 2
+          },
+          {
+            "failed": 0,
+            "filtered": 101,
+            "ignored": 0,
+            "measured": 0,
+            "passed": 2
+          }
+        ],
+        "sha256": "8e5b2f298aa173f1213e56b28a64129547b2a3d34f2dae897514176489ec6745",
+        "step": 109,
+        "test_names": [
+          "rational::unsigned_gcd_u64_tests::native_width_boundaries_and_zero_convention",
+          "rational::unsigned_gcd_u64_tests::bounded_values_match_independent_divisor_search",
+          "biodiversity::biodiversity_census_checks::singleton_census_is_refused",
+          "biodiversity::biodiversity_census_checks::two_and_two_reduces_to_two_thirds",
+          "biodiversity::tests::new_and_fence",
+          "biodiversity::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards",
+          "gene_expression::expression_steady_checks::rates_two_three_four_six_reduce_to_one_half",
+          "gene_expression::expression_steady_checks::zero_degradation_is_refused",
+          "gene_expression::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards",
+          "gene_expression::tests::new_and_fence",
+          "metabolic_pathway::mass_balance_checks::two_diatomics_balance_one_tetratomic",
+          "metabolic_pathway::mass_balance_checks::unbalanced_atom_count_is_refused",
+          "metabolic_pathway::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards",
+          "metabolic_pathway::tests::new_and_fence",
+          "niche::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards",
+          "niche::tests::new_and_fence",
+          "bond::bond_order_tests::double_bond_fits_both_valences",
+          "bond::bond_order_tests::order_above_valence_is_refused",
+          "bond::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards",
+          "bond::tests::new_and_fence",
+          "catalysis::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards",
+          "catalysis::tests::new_and_fence",
+          "force_field::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards",
+          "force_field::tests::new_and_fence",
+          "mass_spectrometry::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards",
+          "mass_spectrometry::nominal_peak_witness::doubly_charged_mass_twelve_reduces_to_six_over_one",
+          "mass_spectrometry::tests::new_and_fence",
+          "surface_science::l4_boundary_tests_fb6357ca::admits_within_capacity_and_refuses_overflow",
+          "surface_science::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards",
+          "surface_science::occupancy_checks::overfilling_is_refused",
+          "surface_science::occupancy_checks::two_of_four_sites_reduce_to_one_half",
+          "surface_science::tests::new_and_fence",
+          "development_economics::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards",
+          "development_economics::tests::new_and_fence",
+          "gravity_model::tests::new_and_fence",
+          "gravity_model::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards",
+          "poverty_measure::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards",
+          "poverty_measure::headcount_witness::four_of_six_reduces_to_two_of_three",
+          "poverty_measure::tests::new_and_fence",
+          "utility_function::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards",
+          "utility_function::tests::new_and_fence",
+          "diffusion_model::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards",
+          "diffusion_model::tests::new_and_fence"
+        ]
+      }
+    ],
+    "tested_head": "32e221db0f9423be6ac1cf130386f99ade4340e1",
+    "url": "https://app.circleci.com/workflow/75656ce1-d461-45d8-80dd-4d46a3627d1f/job/0ecdcf4d-7fae-4f95-9847-ddda87ff5889",
+    "workflow": "75656ce1-d461-45d8-80dd-4d46a3627d1f"
+  },
+  "routines": "governance/rust/math_ownership/slice3_science_gcd_routines.jsonl",
+  "routines_base_revision": "8d83ecacfe32503ebaf21246972c751abedadddc",
+  "schema": "omega.rust-math-ownership.remediation/v1",
+  "scope": "14 private native-u64 Euclidean bodies removed and 15 calls replaced with the canonical number-theory API. All 43 selected unit methods passed; all 14 selected findings are resolved.",
+  "source_review": {
+    "callers_only_direct_substitutions": 15,
+    "dependency_direction": "Four science crates depend inward on engine_number_theory; existing number-theory dependencies unchanged.",
+    "earlier_resolutions_preserved": true,
+    "existing_max_one_callers_preserved": 2,
+    "existing_number_theory_function_bodies_byte_identical": 51,
+    "former_sentinel_one_helpers": 7,
+    "independent_dot_refactor_absent": true,
+    "locked_full_offline_metadata": "PASS: 369 resolved packages; 92 workspace members; no native compilation",
+    "new_unit_methods": 16,
+    "only_selected_review_rows_changed": 15,
+    "other_science_function_bodies_byte_identical": 106,
+    "removed_private_kernels": 14,
+    "rustfmt_parse": "PASS for all 15 changed Rust files",
+    "surface_unreachable_checked_remainder_result_removed": true,
+    "zero_zero_sentinel_one_callers_preserved": 8
+  },
+  "source_revision": "128c7c8fdb23c3387b6271fb5e9943b04c7af244",
+  "status": "verified",
+  "tested_head": "32e221db0f9423be6ac1cf130386f99ade4340e1"
+}

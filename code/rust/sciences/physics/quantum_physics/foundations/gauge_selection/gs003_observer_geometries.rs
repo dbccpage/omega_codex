@@ -17,10 +17,11 @@
 //! AuthorityEffect: None.
 
 use num_rational::BigRational;
-use num_traits::{One, Signed};
+use num_traits::One;
+use engine_finite_probability::{error::ClassicalShadowError, simplex::ProbabilitySimplex};
 
 use super::gs002_so_k::so_k_cycle_obstruction_norm;
-use crate::po::core_types::{q, qr, qv, Outcome, RationalMatrix, Refused};
+use crate::po::core_types::{qr, qv, Outcome, RationalMatrix, Refused};
 use crate::po::dual_certifier::solve_projection_obstruction;
 
 /// `(1/2) sum_i |p_i - r_i|` for two diagonals of equal length `>= 2` with
@@ -36,18 +37,25 @@ pub fn helstrom_trace_distance(rho0: &[BigRational], rho1: &[BigRational]) -> Ou
     if rho0.len() < 2 {
         return Err(Refused::invalid("Density matrices must have dimension >= 2"));
     }
-    if rho0.iter().chain(rho1).any(Signed::is_negative) {
+    let states = [
+        ProbabilitySimplex::try_new(rho0.to_vec()),
+        ProbabilitySimplex::try_new(rho1.to_vec()),
+    ];
+    if states.iter().any(|state| matches!(state, Err(ClassicalShadowError::NegativeEntry { .. }))) {
         return Err(Refused::invalid(
             "Density matrix diagonal entries must be non-negative",
         ));
     }
-    let s0: BigRational = rho0.iter().sum();
-    let s1: BigRational = rho1.iter().sum();
-    if !s0.is_one() || !s1.is_one() {
-        return Err(Refused::invalid("Density matrices must have unit trace"));
-    }
-    let diff: BigRational = rho0.iter().zip(rho1).map(|(a, b)| (a - b).abs()).sum();
-    Ok(diff / q(2))
+    let invalid_state = |error| match error {
+        ClassicalShadowError::NotNormalized { .. } => {
+            Refused::invalid("Density matrices must have unit trace")
+        }
+        other => Refused::invalid(format!("Invalid density matrix diagonal: {other}")),
+    };
+    let [left, right] = states;
+    let left = left.map_err(&invalid_state)?;
+    let right = right.map_err(invalid_state)?;
+    left.total_variation(&right).map_err(|error| Refused::invalid(error.to_string()))
 }
 
 /// Qubit case: both diagonals of length 2.
@@ -93,4 +101,90 @@ pub fn compute_triangle_observer_benchmark() -> Outcome<TriangleObserverBenchmar
         helstrom_trace_distance: d,
         equal_prior_success_probability: p,
     })
+}
+
+
+#[cfg(test)]
+mod ownership_tests {
+    use super::*;
+    use crate::po::core_types::{q, RefusalCode};
+    use num_bigint::BigInt;
+
+    #[test]
+    fn exact_diagonal_distances_use_the_probability_contract() {
+        let mixed = vec![qr(1, 2), qr(1, 2)];
+        assert_eq!(helstrom_trace_distance(&mixed, &mixed).unwrap(), q(0));
+        assert_eq!(helstrom_trace_distance(&qv(&[1, 0, 0]), &qv(&[0, 0, 1])).unwrap(), q(1));
+        assert_eq!(
+            helstrom_trace_distance_qubit(&[qr(3, 4), qr(1, 4)], &[qr(1, 4), qr(3, 4)]).unwrap(),
+            qr(1, 2)
+        );
+        assert_eq!(
+            helstrom_trace_distance(&[qr(1, 2), qr(1, 3), qr(1, 6)], &[qr(1, 3), qr(1, 3), qr(1, 3)]).unwrap(),
+            qr(1, 6)
+        );
+    }
+
+    #[test]
+    fn exact_distance_keeps_denominators_beyond_fixed_width() {
+        let denominator = BigInt::one() << 200usize;
+        let left = vec![
+            BigRational::new(1.into(), denominator.clone()),
+            BigRational::new(&denominator - 1, denominator.clone()),
+        ];
+        let right = vec![
+            BigRational::new(2.into(), denominator.clone()),
+            BigRational::new(&denominator - 2, denominator.clone()),
+        ];
+        assert_eq!(
+            helstrom_trace_distance(&left, &right).unwrap(),
+            BigRational::new(1.into(), denominator)
+        );
+    }
+
+    fn invalid_message(left: &[BigRational], right: &[BigRational]) -> String {
+        let error = helstrom_trace_distance(left, right).unwrap_err();
+        assert_eq!(error.code, RefusalCode::InvalidInput);
+        error.message
+    }
+
+    #[test]
+    fn domain_refusal_order_and_nonunit_mass_refusal_are_preserved() {
+        assert_eq!(
+            invalid_message(&qv(&[2, -1]), &qv(&[1])),
+            "Density matrices dimension mismatch: 2 != 1"
+        );
+        for state in [Vec::new(), qv(&[1])] {
+            assert_eq!(invalid_message(&state, &state), "Density matrices must have dimension >= 2");
+        }
+        for (left, right) in [(qv(&[2, 0]), qv(&[2, -1])), (qv(&[2, -1]), qv(&[2, 0]))] {
+            assert_eq!(invalid_message(&left, &right), "Density matrix diagonal entries must be non-negative");
+        }
+        for (left, right) in [(qv(&[2, 0]), qv(&[1, 0])), (qv(&[1, 0]), qv(&[2, 0]))] {
+            assert_eq!(invalid_message(&left, &right), "Density matrices must have unit trace");
+        }
+        let error = helstrom_trace_distance_qubit(&qv(&[2, -1, 0]), &qv(&[1])).unwrap_err();
+        assert_eq!(error.code, RefusalCode::InvalidInput);
+        assert_eq!(error.message, "Qubit states must have 2 diagonal entries");
+    }
+
+    #[test]
+    fn malformed_raw_diagonals_are_refused_before_distance_arithmetic() {
+        for denominator in [0, -2] {
+            let invalid = vec![BigRational::new_raw(1.into(), denominator.into()), qr(1, 2)];
+            let valid = vec![qr(1, 2), qr(1, 2)];
+            for (left, right) in [(&invalid, &valid), (&valid, &invalid)] {
+                assert!(invalid_message(left, right).contains("nonpositive rational denominator"));
+            }
+        }
+    }
+
+    #[test]
+    fn triangle_keeps_its_equal_prior_physical_interpretation() {
+        let benchmark = compute_triangle_observer_benchmark().unwrap();
+        assert_eq!(benchmark.helstrom_trace_distance, q(1));
+        assert_eq!(benchmark.equal_prior_success_probability, q(1));
+        assert_eq!(benchmark.phi_1_1, q(2));
+        assert_eq!(benchmark.phi_2_1_sq, q(2));
+    }
 }

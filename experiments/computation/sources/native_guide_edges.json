@@ -1,0 +1,1836 @@
+{
+  "guide_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+  "revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+  "authority_effect": "None",
+  "roots": [
+    {
+      "module": "Computation.AuthorizationBoundary",
+      "path": "lean4/Computation/AuthorizationBoundary.lean",
+      "cards": [
+        {
+          "claim": "DER-189",
+          "imports": [
+            {
+              "line": 1,
+              "module": "ZeroEquivalence",
+              "status": "linked",
+              "source_cards": [
+                "DER-05"
+              ],
+              "linked_cards": [
+                "DER-05"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.AuthorizationMachines",
+      "path": "lean4/Computation/AuthorizationMachines.lean",
+      "cards": [
+        {
+          "claim": "DER-190",
+          "imports": [],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.BinaryCoding",
+      "path": "lean4/Computation/BinaryCoding.lean",
+      "cards": [
+        {
+          "claim": "DER-184",
+          "imports": [
+            {
+              "line": 1,
+              "module": "ProfilePreorderAndGenerator",
+              "status": "linked",
+              "source_cards": [
+                "DER-21",
+                "DER-22",
+                "DER-23",
+                "DER-25",
+                "DER-26"
+              ],
+              "linked_cards": [
+                "DER-26"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.BinaryStackTape",
+      "path": "lean4/Computation/BinaryStackTape.lean",
+      "cards": [
+        {
+          "claim": "DER-16230",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.CleanProjection",
+              "status": "linked",
+              "source_cards": [
+                "DER-16229"
+              ],
+              "linked_cards": [
+                "DER-16229"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.BinaryTMClock",
+      "path": "lean4/Computation/BinaryTMClock.lean",
+      "cards": [
+        {
+          "claim": "DER-16212",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.TuringRewriting",
+              "status": "linked",
+              "source_cards": [
+                "DER-187"
+              ],
+              "linked_cards": [
+                "DER-187"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.BooleFromDifference",
+      "path": "lean4/Computation/BooleFromDifference.lean",
+      "cards": [
+        {
+          "claim": "DER-183",
+          "imports": [
+            {
+              "line": 1,
+              "module": "PrimitiveDifference",
+              "status": "linked",
+              "source_cards": [
+                "DER-01"
+              ],
+              "linked_cards": [
+                "DER-01"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.BoundaryProjectionBridge",
+      "path": "lean4/Computation/BoundaryProjectionBridge.lean",
+      "cards": [
+        {
+          "claim": "DER-44992",
+          "imports": [
+            {
+              "line": 1,
+              "module": "ZeroEquivalence",
+              "status": "no_direct_derives_edge",
+              "source_cards": [
+                "DER-05"
+              ],
+              "linked_cards": []
+            },
+            {
+              "line": 2,
+              "module": "BookedPhase.Kernel",
+              "status": "linked",
+              "source_cards": [
+                "DER-9800"
+              ],
+              "linked_cards": [
+                "DER-9800"
+              ]
+            },
+            {
+              "line": 3,
+              "module": "Computation.FanoRetractionAndMatchgates",
+              "status": "linked",
+              "source_cards": [
+                "DER-44983"
+              ],
+              "linked_cards": [
+                "DER-44983"
+              ]
+            },
+            {
+              "line": 4,
+              "module": "Computation.CountDerivLowerBounds",
+              "status": "linked",
+              "source_cards": [
+                "DER-44988"
+              ],
+              "linked_cards": [
+                "DER-44988"
+              ]
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-04",
+              "relationship": "outside_registered_imports",
+              "note": "imports ZeroEquivalence Kernel to relate schedule sums to causal quotient class multiplicities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.CanonicalStartWord",
+      "path": "lean4/Computation/CanonicalStartWord.lean",
+      "cards": [
+        {
+          "claim": "DER-16228",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.KleeneArithmetic",
+              "status": "linked",
+              "source_cards": [
+                "DER-16227"
+              ],
+              "linked_cards": [
+                "DER-16227"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "Computation.TuringRewriting",
+              "status": "linked",
+              "source_cards": [
+                "DER-187"
+              ],
+              "linked_cards": [
+                "DER-187"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.CertificateVerifier",
+      "path": "lean4/Computation/CertificateVerifier.lean",
+      "cards": [
+        {
+          "claim": "DER-12902",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.CheckSearchCost",
+              "status": "no_direct_derives_edge",
+              "source_cards": [
+                "DER-12900"
+              ],
+              "linked_cards": []
+            },
+            {
+              "line": 2,
+              "module": "Computation.PolyTimeClasses",
+              "status": "linked",
+              "source_cards": [
+                "DER-191"
+              ],
+              "linked_cards": [
+                "DER-191"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.CheckSearchCost",
+      "path": "lean4/Computation/CheckSearchCost.lean",
+      "cards": [
+        {
+          "claim": "DER-12900",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.ReachCertificate",
+              "status": "no_direct_derives_edge",
+              "source_cards": [
+                "DER-702",
+                "DER-703"
+              ],
+              "linked_cards": []
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.CircuitCounting",
+      "path": "lean4/Computation/CircuitCounting.lean",
+      "cards": [
+        {
+          "claim": "DER-185",
+          "imports": [],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.CleanProjection",
+      "path": "lean4/Computation/CleanProjection.lean",
+      "cards": [
+        {
+          "claim": "DER-16229",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.TMClassCorrespondence",
+              "status": "linked",
+              "source_cards": [
+                "DER-16224"
+              ],
+              "linked_cards": [
+                "DER-16224"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.CostModelIndependence",
+      "path": "lean4/Computation/CostModelIndependence.lean",
+      "cards": [
+        {
+          "claim": "DER-44981",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.PolyTimeClasses",
+              "status": "linked",
+              "source_cards": [
+                "DER-191"
+              ],
+              "linked_cards": [
+                "DER-191"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "Computation.ErasureCountingAndBarriers",
+              "status": "linked",
+              "source_cards": [
+                "DER-44980"
+              ],
+              "linked_cards": [
+                "DER-44980"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.CountDerivLowerBounds",
+      "path": "lean4/Computation/CountDerivLowerBounds.lean",
+      "cards": [
+        {
+          "claim": "DER-44988",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.ReplacementCostAndReversalBarrier",
+              "status": "linked",
+              "source_cards": [
+                "DER-44984"
+              ],
+              "linked_cards": [
+                "DER-44984"
+              ]
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-44979",
+              "relationship": "transitive_import",
+              "note": "imports ag23TenPatch from DER-44979 to verify exhaustive interior connectivity and chain upper bounds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.DiagonalHalting",
+      "path": "lean4/Computation/DiagonalHalting.lean",
+      "cards": [
+        {
+          "claim": "DER-188",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.Rewriting",
+              "status": "linked",
+              "source_cards": [
+                "DER-182"
+              ],
+              "linked_cards": [
+                "DER-182"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "WitnessedDifference.DiagonalFlip",
+              "status": "linked",
+              "source_cards": [
+                "DER-108"
+              ],
+              "linked_cards": [
+                "DER-108"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.DifferencePatchAlgebra",
+      "path": "lean4/Computation/DifferencePatchAlgebra.lean",
+      "cards": [
+        {
+          "claim": "DER-44978",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.WitnessedDifferenceErasure",
+              "status": "linked",
+              "source_cards": [
+                "DER-44977"
+              ],
+              "linked_cards": [
+                "DER-44977"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.ErasingReach",
+      "path": "lean4/Computation/ErasingReach.lean",
+      "cards": [
+        {
+          "claim": "DER-16202",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.CertificateVerifier",
+              "status": "linked",
+              "source_cards": [
+                "DER-12902"
+              ],
+              "linked_cards": [
+                "DER-12902"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.ErasureCountingAndBarriers",
+      "path": "lean4/Computation/ErasureCountingAndBarriers.lean",
+      "cards": [
+        {
+          "claim": "DER-44980",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.LocalReplacementObstructions",
+              "status": "linked",
+              "source_cards": [
+                "DER-44979"
+              ],
+              "linked_cards": [
+                "DER-44979"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "Computation.SignCancellation",
+              "status": "linked",
+              "source_cards": [
+                "DER-12901"
+              ],
+              "linked_cards": [
+                "DER-12901"
+              ]
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-44977",
+              "relationship": "transitive_import",
+              "note": "counts satisfying assignments of fanoPatch and fanoComplete under global pole-flip involution."
+            },
+            {
+              "source": "DER-44978",
+              "relationship": "transitive_import",
+              "note": "uses eq2NonLinear from DER-44978 as a mod-2 half-count blindness countermodel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.ExplicitExpanderFamily",
+      "path": "lean4/Computation/ExplicitExpanderFamily.lean",
+      "cards": [
+        {
+          "claim": "DER-44989",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.CountDerivLowerBounds",
+              "status": "linked",
+              "source_cards": [
+                "DER-44988"
+              ],
+              "linked_cards": [
+                "DER-44988"
+              ]
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-44984",
+              "relationship": "transitive_import",
+              "note": "instantiates graph_expander_reversal_barrier from DER-44984 on the explicit infinite constant-degree expander family."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.FanoRetractionAndMatchgates",
+      "path": "lean4/Computation/FanoRetractionAndMatchgates.lean",
+      "cards": [
+        {
+          "claim": "DER-44983",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.WitnessedDifferenceErasure",
+              "status": "linked",
+              "source_cards": [
+                "DER-44977"
+              ],
+              "linked_cards": [
+                "DER-44977"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "Computation.PolyTimeClasses",
+              "status": "linked",
+              "source_cards": [
+                "DER-191"
+              ],
+              "linked_cards": [
+                "DER-191"
+              ]
+            },
+            {
+              "line": 3,
+              "module": "LGGR.PrimitiveDifference",
+              "status": "no_registered_source_card",
+              "source_cards": [],
+              "linked_cards": []
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-16038",
+              "relationship": "outside_registered_imports",
+              "note": "imports LGGR.PrimitiveDifference to exhibit a legal section coexisting with failed DeltaCongruent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.FaultToleranceRecurrences",
+      "path": "lean4/Computation/FaultToleranceRecurrences.lean",
+      "cards": [
+        {
+          "claim": "DER-194",
+          "imports": [],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.FiniteRelabelingCongruence",
+      "path": "lean4/Computation/FiniteRelabelingCongruence.lean",
+      "cards": [],
+      "imports_without_target_card": [
+        {
+          "line": 1,
+          "module": "Computation.FiniteRelabelingWords",
+          "source_cards": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.FiniteRelabelingWords",
+      "path": "lean4/Computation/FiniteRelabelingWords.lean",
+      "cards": [],
+      "imports_without_target_card": [
+        {
+          "line": 1,
+          "module": "WitnessedDifference.PresentationIdentity",
+          "source_cards": [
+            "DER-700",
+            "DER-701"
+          ]
+        },
+        {
+          "line": 2,
+          "module": "Computation.ReachCertificate",
+          "source_cards": [
+            "DER-702",
+            "DER-703"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.KleeneArithmetic",
+      "path": "lean4/Computation/KleeneArithmetic.lean",
+      "cards": [
+        {
+          "claim": "DER-16227",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.KleeneDeciders",
+              "status": "linked",
+              "source_cards": [
+                "DER-16226"
+              ],
+              "linked_cards": [
+                "DER-16226"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.KleeneDeciders",
+      "path": "lean4/Computation/KleeneDeciders.lean",
+      "cards": [
+        {
+          "claim": "DER-16226",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.DiagonalHalting",
+              "status": "linked",
+              "source_cards": [
+                "DER-188"
+              ],
+              "linked_cards": [
+                "DER-188"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.LinearMachineCompiler",
+      "path": "lean4/Computation/LinearMachineCompiler.lean",
+      "cards": [
+        {
+          "claim": "DER-44986",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.ParsimoniousPatchAlgebra",
+              "status": "linked",
+              "source_cards": [
+                "DER-44982"
+              ],
+              "linked_cards": [
+                "DER-44982"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "Computation.SATGraphGadgets",
+              "status": "no_direct_derives_edge",
+              "source_cards": [
+                "DER-16210"
+              ],
+              "linked_cards": []
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-16200",
+              "relationship": "transitive_import",
+              "note": "imports LocalTableau.Machine and gate specs from DER-16200 for finite-carrier tableau compilation."
+            },
+            {
+              "source": "DER-44977",
+              "relationship": "transitive_import",
+              "note": "imports AllMixed and Report from DER-44977 as the monotone witnessed-difference target."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.LocalReplacementObstructions",
+      "path": "lean4/Computation/LocalReplacementObstructions.lean",
+      "cards": [
+        {
+          "claim": "DER-44979",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.DifferencePatchAlgebra",
+              "status": "linked",
+              "source_cards": [
+                "DER-44978"
+              ],
+              "linked_cards": [
+                "DER-44978"
+              ]
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-44977",
+              "relationship": "transitive_import",
+              "note": "uses AllMixed, mergePort, and countModels from DER-44977 to establish Fano-free obstructions, parsimonious AG(2,3) compression, and hyperforest transparency."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.LocalTableau",
+      "path": "lean4/Computation/LocalTableau.lean",
+      "cards": [
+        {
+          "claim": "DER-16200",
+          "imports": [],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.ModularDigons",
+      "path": "lean4/Computation/ModularDigons.lean",
+      "cards": [
+        {
+          "claim": "DER-16208",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.PhiOneDichotomyFixtures",
+              "status": "linked",
+              "source_cards": [
+                "DER-12910"
+              ],
+              "linked_cards": [
+                "DER-12910"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "Computation.TagColouring",
+              "status": "linked",
+              "source_cards": [
+                "DER-192"
+              ],
+              "linked_cards": [
+                "DER-192"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.OracleTapeBGS",
+      "path": "lean4/Computation/OracleTapeBGS.lean",
+      "cards": [
+        {
+          "claim": "DER-44987",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.StandardTapeClasses",
+              "status": "linked",
+              "source_cards": [
+                "DER-16233"
+              ],
+              "linked_cards": [
+                "DER-16233"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "Computation.CostModelIndependence",
+              "status": "linked",
+              "source_cards": [
+                "DER-44981"
+              ],
+              "linked_cards": [
+                "DER-44981"
+              ]
+            },
+            {
+              "line": 3,
+              "module": "Computation.UnaryWitnessBudget",
+              "status": "no_direct_derives_edge",
+              "source_cards": [
+                "DER-16238"
+              ],
+              "linked_cards": []
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-16220",
+              "relationship": "outside_registered_imports",
+              "note": "imports UnaryWitnessBudget.prepare to construct polynomial-time padded collapsing-oracle queries."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.ParsimoniousPatchAlgebra",
+      "path": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+      "cards": [
+        {
+          "claim": "DER-44982",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.DifferencePatchAlgebra",
+              "status": "linked",
+              "source_cards": [
+                "DER-44978"
+              ],
+              "linked_cards": [
+                "DER-44978"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "Computation.LocalReplacementObstructions",
+              "status": "linked",
+              "source_cards": [
+                "DER-44979"
+              ],
+              "linked_cards": [
+                "DER-44979"
+              ]
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-44977",
+              "relationship": "transitive_import",
+              "note": "uses AllMixed and mixedBit_iff from DER-44977."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.PeelCandidateBounds",
+      "path": "lean4/Computation/PeelCandidateBounds.lean",
+      "cards": [
+        {
+          "claim": "DER-16214",
+          "imports": [
+            {
+              "line": 1,
+              "module": "LocalStrategyCapacity",
+              "status": "linked",
+              "source_cards": [
+                "DER-100"
+              ],
+              "linked_cards": [
+                "DER-100"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "Computation.PeelOneForm",
+              "status": "linked",
+              "source_cards": [
+                "DER-11000"
+              ],
+              "linked_cards": [
+                "DER-11000"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.PeelOneForm",
+      "path": "lean4/Computation/PeelOneForm.lean",
+      "cards": [
+        {
+          "claim": "DER-11000",
+          "imports": [],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.PhiOneDichotomyFixtures",
+      "path": "lean4/Computation/PhiOneDichotomyFixtures.lean",
+      "cards": [
+        {
+          "claim": "DER-12910",
+          "imports": [
+            {
+              "line": 1,
+              "module": "WitnessedDifference.FiniteHermitianization",
+              "status": "no_direct_derives_edge",
+              "source_cards": [
+                "TFQ-0617"
+              ],
+              "linked_cards": []
+            },
+            {
+              "line": 2,
+              "module": "Computation.PeelOneForm",
+              "status": "no_direct_derives_edge",
+              "source_cards": [
+                "DER-11000"
+              ],
+              "linked_cards": []
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.PolyTimeClasses",
+      "path": "lean4/Computation/PolyTimeClasses.lean",
+      "cards": [
+        {
+          "claim": "DER-191",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.Rewriting",
+              "status": "linked",
+              "source_cards": [
+                "DER-182"
+              ],
+              "linked_cards": [
+                "DER-182"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.PresentationTransportBoundary",
+      "path": "lean4/Computation/PresentationTransportBoundary.lean",
+      "cards": [],
+      "imports_without_target_card": [
+        {
+          "line": 1,
+          "module": "Computation.ReachCertificate",
+          "source_cards": [
+            "DER-702",
+            "DER-703"
+          ]
+        },
+        {
+          "line": 2,
+          "module": "WitnessedDifference.WitnessedUnivalencePrice",
+          "source_cards": [
+            "DER-14302"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.R7DisjointInterchange",
+      "path": "lean4/Computation/R7DisjointInterchange.lean",
+      "cards": [],
+      "imports_without_target_card": [
+        {
+          "line": 1,
+          "module": "Computation.R7NativeBoundary",
+          "source_cards": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.R7NativeBoundary",
+      "path": "lean4/Computation/R7NativeBoundary.lean",
+      "cards": [],
+      "imports_without_target_card": [
+        {
+          "line": 1,
+          "module": "Computation.FiniteRelabelingCongruence",
+          "source_cards": []
+        },
+        {
+          "line": 2,
+          "module": "Computation.PresentationTransportBoundary",
+          "source_cards": []
+        },
+        {
+          "line": 3,
+          "module": "WitnessedDifference.ReachCheckerAsReach",
+          "source_cards": [
+            "DER-14901"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.RationalCircuitError",
+      "path": "lean4/Computation/RationalCircuitError.lean",
+      "cards": [
+        {
+          "claim": "DER-16211",
+          "imports": [
+            {
+              "line": 1,
+              "module": "PhaseKernels.QiMatrixCayley",
+              "status": "linked",
+              "source_cards": [
+                "DER-11513"
+              ],
+              "linked_cards": [
+                "DER-11513"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "WitnessedDifference.F2.DyadicSchedules",
+              "status": "linked",
+              "source_cards": [
+                "DER-9703"
+              ],
+              "linked_cards": [
+                "DER-9703"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.ReachCertificate",
+      "path": "lean4/Computation/ReachCertificate.lean",
+      "cards": [
+        {
+          "claim": "DER-702",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.Rewriting",
+              "status": "no_direct_derives_edge",
+              "source_cards": [
+                "DER-182"
+              ],
+              "linked_cards": []
+            }
+          ],
+          "other_derives": []
+        },
+        {
+          "claim": "DER-703",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.Rewriting",
+              "status": "no_direct_derives_edge",
+              "source_cards": [
+                "DER-182"
+              ],
+              "linked_cards": []
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-702",
+              "relationship": "same_file",
+              "note": "check_sound and check_complete carry over to the one-word checker on encoded inputs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.ReplacementCostAndReversalBarrier",
+      "path": "lean4/Computation/ReplacementCostAndReversalBarrier.lean",
+      "cards": [
+        {
+          "claim": "DER-44984",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.LocalReplacementObstructions",
+              "status": "linked",
+              "source_cards": [
+                "DER-44979"
+              ],
+              "linked_cards": [
+                "DER-44979"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.Rewriting",
+      "path": "lean4/Computation/Rewriting.lean",
+      "cards": [
+        {
+          "claim": "DER-182",
+          "imports": [],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.SATGraphGadgets",
+      "path": "lean4/Computation/SATGraphGadgets.lean",
+      "cards": [
+        {
+          "claim": "DER-16210",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.LocalTableau",
+              "status": "linked",
+              "source_cards": [
+                "DER-16200"
+              ],
+              "linked_cards": [
+                "DER-16200"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.SeparatedWordsStateBound",
+      "path": "lean4/Computation/SeparatedWordsStateBound.lean",
+      "cards": [
+        {
+          "claim": "DER-210",
+          "imports": [
+            {
+              "line": 1,
+              "module": "WitnessedDifference.BehavioralQuotient",
+              "status": "linked",
+              "source_cards": [
+                "DER-39",
+                "TFQ-0541"
+              ],
+              "linked_cards": [
+                "DER-39"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "WitnessedDifference.ObserverResolution",
+              "status": "linked",
+              "source_cards": [
+                "TFQ-0553"
+              ],
+              "linked_cards": [
+                "TFQ-0553"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.ShortcutsAndQuantitativeErasure",
+      "path": "lean4/Computation/ShortcutsAndQuantitativeErasure.lean",
+      "cards": [
+        {
+          "claim": "DER-44990",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.ExplicitExpanderFamily",
+              "status": "linked",
+              "source_cards": [
+                "DER-44989"
+              ],
+              "linked_cards": [
+                "DER-44989"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "Computation.ParsimoniousPatchAlgebra",
+              "status": "linked",
+              "source_cards": [
+                "DER-44982"
+              ],
+              "linked_cards": [
+                "DER-44982"
+              ]
+            },
+            {
+              "line": 3,
+              "module": "Computation.TagColouring",
+              "status": "linked",
+              "source_cards": [
+                "DER-192"
+              ],
+              "linked_cards": [
+                "DER-192"
+              ]
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-44988",
+              "relationship": "transitive_import",
+              "note": "pairs CountDeriv lower bounds with connected-component and factored O(k) shortcuts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.SignCancellation",
+      "path": "lean4/Computation/SignCancellation.lean",
+      "cards": [
+        {
+          "claim": "DER-12901",
+          "imports": [],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.SignedSumCount",
+      "path": "lean4/Computation/SignedSumCount.lean",
+      "cards": [
+        {
+          "claim": "DER-193",
+          "imports": [],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.SortingNetworkObstructions",
+      "path": "lean4/Computation/SortingNetworkObstructions.lean",
+      "cards": [
+        {
+          "claim": "DER-211",
+          "imports": [],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.SourceCoding",
+      "path": "lean4/Computation/SourceCoding.lean",
+      "cards": [
+        {
+          "claim": "DER-501",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.BinaryCoding",
+              "status": "linked",
+              "source_cards": [
+                "DER-184"
+              ],
+              "linked_cards": [
+                "DER-184"
+              ]
+            }
+          ],
+          "other_derives": []
+        },
+        {
+          "claim": "DER-502",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.BinaryCoding",
+              "status": "no_direct_derives_edge",
+              "source_cards": [
+                "DER-184"
+              ],
+              "linked_cards": []
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-501",
+              "relationship": "same_file",
+              "note": "source_coding_bound uses kraft; shannon_code_exists uses kraft_converse; same module."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.SparseCountingCompiler",
+      "path": "lean4/Computation/SparseCountingCompiler.lean",
+      "cards": [
+        {
+          "claim": "DER-44991",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.LinearMachineCompiler",
+              "status": "linked",
+              "source_cards": [
+                "DER-44986"
+              ],
+              "linked_cards": [
+                "DER-44986"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "Computation.ErasureCountingAndBarriers",
+              "status": "linked",
+              "source_cards": [
+                "DER-44980"
+              ],
+              "linked_cards": [
+                "DER-44980"
+              ]
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-16200",
+              "relationship": "transitive_import",
+              "note": "compiles LocalTableau.Machine branch-witness counts via sparse occurrence chains."
+            },
+            {
+              "source": "DER-44982",
+              "relationship": "transitive_import",
+              "note": "uses deterministic relOr3 gate and ag23TenPatch exact x1 blocks for U = 0 sparse compilation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.StackCounting",
+      "path": "lean4/Computation/StackCounting.lean",
+      "cards": [
+        {
+          "claim": "DER-16237",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.StackTransfers",
+              "status": "linked",
+              "source_cards": [
+                "DER-16234"
+              ],
+              "linked_cards": [
+                "DER-16234"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.StackMachineSimulation",
+      "path": "lean4/Computation/StackMachineSimulation.lean",
+      "cards": [
+        {
+          "claim": "DER-16232",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.StackRoutines",
+              "status": "linked",
+              "source_cards": [
+                "DER-16231"
+              ],
+              "linked_cards": [
+                "DER-16231"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.StackRoutines",
+      "path": "lean4/Computation/StackRoutines.lean",
+      "cards": [
+        {
+          "claim": "DER-16231",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.BinaryStackTape",
+              "status": "linked",
+              "source_cards": [
+                "DER-16230"
+              ],
+              "linked_cards": [
+                "DER-16230"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.StackSubroutine",
+      "path": "lean4/Computation/StackSubroutine.lean",
+      "cards": [
+        {
+          "claim": "DER-16235",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.StackTransfers",
+              "status": "linked",
+              "source_cards": [
+                "DER-16234"
+              ],
+              "linked_cards": [
+                "DER-16234"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.StackTransfers",
+      "path": "lean4/Computation/StackTransfers.lean",
+      "cards": [
+        {
+          "claim": "DER-16234",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.StackMachineSimulation",
+              "status": "linked",
+              "source_cards": [
+                "DER-16232"
+              ],
+              "linked_cards": [
+                "DER-16232"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.StandardTapeClasses",
+      "path": "lean4/Computation/StandardTapeClasses.lean",
+      "cards": [
+        {
+          "claim": "DER-16233",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.StackMachineSimulation",
+              "status": "linked",
+              "source_cards": [
+                "DER-16232"
+              ],
+              "linked_cards": [
+                "DER-16232"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.TMClassCorrespondence",
+      "path": "lean4/Computation/TMClassCorrespondence.lean",
+      "cards": [
+        {
+          "claim": "DER-16224",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.TMSequencing",
+              "status": "linked",
+              "source_cards": [
+                "DER-16223"
+              ],
+              "linked_cards": [
+                "DER-16223"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.TMProjection",
+      "path": "lean4/Computation/TMProjection.lean",
+      "cards": [
+        {
+          "claim": "DER-16222",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.BinaryTMClock",
+              "status": "linked",
+              "source_cards": [
+                "DER-16212"
+              ],
+              "linked_cards": [
+                "DER-16212"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "Computation.PolyTimeClasses",
+              "status": "linked",
+              "source_cards": [
+                "DER-191"
+              ],
+              "linked_cards": [
+                "DER-191"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.TMSequencing",
+      "path": "lean4/Computation/TMSequencing.lean",
+      "cards": [
+        {
+          "claim": "DER-16223",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.TMProjection",
+              "status": "linked",
+              "source_cards": [
+                "DER-16222"
+              ],
+              "linked_cards": [
+                "DER-16222"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.TagColouring",
+      "path": "lean4/Computation/TagColouring.lean",
+      "cards": [
+        {
+          "claim": "DER-192",
+          "imports": [
+            {
+              "line": 1,
+              "module": "WitnessedDifference.SignedGraphBalance",
+              "status": "linked",
+              "source_cards": [
+                "DER-155",
+                "DER-166"
+              ],
+              "linked_cards": [
+                "DER-155"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.TapePairMap",
+      "path": "lean4/Computation/TapePairMap.lean",
+      "cards": [
+        {
+          "claim": "DER-16236",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.StackSubroutine",
+              "status": "linked",
+              "source_cards": [
+                "DER-16235"
+              ],
+              "linked_cards": [
+                "DER-16235"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.TapeWitnessGuard",
+      "path": "lean4/Computation/TapeWitnessGuard.lean",
+      "cards": [
+        {
+          "claim": "DER-16239",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.UnaryWitnessBudget",
+              "status": "linked",
+              "source_cards": [
+                "DER-16238"
+              ],
+              "linked_cards": [
+                "DER-16238"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.TerminalTrack",
+      "path": "lean4/Computation/TerminalTrack.lean",
+      "cards": [
+        {
+          "claim": "DER-16219",
+          "imports": [],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.TuringRewriting",
+      "path": "lean4/Computation/TuringRewriting.lean",
+      "cards": [
+        {
+          "claim": "DER-187",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.Rewriting",
+              "status": "linked",
+              "source_cards": [
+                "DER-182"
+              ],
+              "linked_cards": [
+                "DER-182"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.UnaryWitnessBudget",
+      "path": "lean4/Computation/UnaryWitnessBudget.lean",
+      "cards": [
+        {
+          "claim": "DER-16238",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.StackCounting",
+              "status": "linked",
+              "source_cards": [
+                "DER-16237"
+              ],
+              "linked_cards": [
+                "DER-16237"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "Computation.TapePairMap",
+              "status": "linked",
+              "source_cards": [
+                "DER-16236"
+              ],
+              "linked_cards": [
+                "DER-16236"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    },
+    {
+      "module": "Computation.WitnessedDifferenceErasure",
+      "path": "lean4/Computation/WitnessedDifferenceErasure.lean",
+      "cards": [
+        {
+          "claim": "DER-44977",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.TagColouring",
+              "status": "linked",
+              "source_cards": [
+                "DER-192"
+              ],
+              "linked_cards": [
+                "DER-192"
+              ]
+            },
+            {
+              "line": 2,
+              "module": "Computation.SATGraphGadgets",
+              "status": "linked",
+              "source_cards": [
+                "DER-16210"
+              ],
+              "linked_cards": [
+                "DER-16210"
+              ]
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-155",
+              "relationship": "transitive_import",
+              "note": "imports SignedGraphBalance to connect retained 1-bit witness marks to negative edges and even closed walks."
+            },
+            {
+              "source": "DER-16200",
+              "relationship": "transitive_import",
+              "note": "imports LocalTableau to lift clocked local Boolean machine acceptance into monotone AllMixed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.WitnessedOccurrenceCost",
+      "path": "lean4/Computation/WitnessedOccurrenceCost.lean",
+      "cards": [
+        {
+          "claim": "DER-44985",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.CostModelIndependence",
+              "status": "linked",
+              "source_cards": [
+                "DER-44981"
+              ],
+              "linked_cards": [
+                "DER-44981"
+              ]
+            }
+          ],
+          "other_derives": [
+            {
+              "source": "DER-191",
+              "relationship": "transitive_import",
+              "note": "Unfolds InP, NP, and PEqualsNP for the 0-axiom second-end erasure equivalence and qualifies fnModel by Nonempty (DecidablePred L)."
+            },
+            {
+              "source": "DER-44977",
+              "relationship": "transitive_import",
+              "note": "Instantiates shared-first-end two-target symmetry on Marked difference witnesses and punctured-Fano six_realizes_agreement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Computation.WordRewriting",
+      "path": "lean4/Computation/WordRewriting.lean",
+      "cards": [
+        {
+          "claim": "DER-186",
+          "imports": [
+            {
+              "line": 1,
+              "module": "Computation.Rewriting",
+              "status": "linked",
+              "source_cards": [
+                "DER-182"
+              ],
+              "linked_cards": [
+                "DER-182"
+              ]
+            }
+          ],
+          "other_derives": []
+        }
+      ]
+    }
+  ]
+}

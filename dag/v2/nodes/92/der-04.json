@@ -33,6 +33,18 @@
       ]
     },
     {
+      "content_sha256": "29a1f8f48f6c6cc25d2d09b2dc871d5f6b85164533057d68fb85d94e281624b3",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/ReportCollision.lean",
+      "role": "secondary_lean_source"
+    },
+    {
+      "content_sha256": "49876e4125fde1d49bed84e694e9a5e9a46d26f85ea4a19143b1b3a133b9cd57",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "role": "secondary_lean_source"
+    },
+    {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
       "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -67,9 +79,27 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6dccbe9f44acbaca4defe687f77c52e9fbd63bfaa89fda8219f0563a81a15cd1",
+      "content_sha256": "a71d366bf3e42b748c8ce60eaf5147fe079a64bfc2f2c77ad5348cf0b56b62c3",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "656cebeca3b3411b470d2d5e8968bc2b7f94777fc3f480b744b9209edce22f2e",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Report_Collision.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "37e034759baf9e330c54ad8c81b418e1fd8b4e950b1c72d122e14c4829f963d8",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "956477be4b69cc34850066e6b7357af0e0ed23d994ebbedf2f3187be738e468c",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision_compat.json",
       "role": "document_reference"
     },
     {
