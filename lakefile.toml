@@ -1500,3 +1500,13 @@ roots = ["Derivation.SeparationCapacity"]
 name = "EschatonReportCollisionCompat"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.ReportCollisionCompat"]
+
+[[lean_lib]]
+name = "EschatonStageRefinement"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.StageRefinement"]
+
+[[lean_lib]]
+name = "EschatonStageRefinementCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.StageRefinementCompat"]
