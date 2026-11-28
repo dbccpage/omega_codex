@@ -1592,10 +1592,10 @@ fn eval_net_rec(
 
 /// Evaluates the full contraction `sum_{assign} prod_f f(assign)` of `net`.
 pub fn eval_tensor_net(net: &TensorNet) -> Result<i128, SignedTensorCrossingError> {
+    let _validated = TensorNet::try_new(net.wire_dims.clone(), net.factors.clone())?;
     if net.wire_dims.contains(&0) {
         return Ok(0);
     }
-    let _validated = TensorNet::try_new(net.wire_dims.clone(), net.factors.clone())?;
     let mut assign = Vec::with_capacity(net.wire_dims.len());
     eval_net_rec(net, 0, &mut assign)
 }
@@ -1955,6 +1955,23 @@ pub struct WEdge {
     pub dim: u128,
 }
 
+fn validate_contraction_edges(num_nodes: usize, edges: &[WEdge]) -> Result<(), SignedTensorCrossingError> {
+    for e in edges {
+        if e.u >= num_nodes || e.v >= num_nodes {
+            return Err(SignedTensorCrossingError::IndexOutOfBounds {
+                index: e.u.max(e.v),
+                bound: num_nodes,
+            });
+        }
+        if e.dim == 0 {
+            return Err(SignedTensorCrossingError::InvalidContractionTree(
+                "zero edge dimension",
+            ));
+        }
+    }
+    Ok(())
+}
+
 /// Pairwise binary contraction tree (`SignedTensorCrossing.ContractionTree`).
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum ContractionTree {
@@ -2069,6 +2086,7 @@ pub fn tree_ops(
     edges: &[WEdge],
     tree: &ContractionTree,
 ) -> Result<u128, SignedTensorCrossingError> {
+    validate_contraction_edges(num_nodes, edges)?;
     if !valid_contraction_tree(num_nodes, tree) {
         return Err(SignedTensorCrossingError::InvalidContractionTree("incomplete tree"));
     }
@@ -2081,6 +2099,7 @@ pub fn tree_peak(
     edges: &[WEdge],
     tree: &ContractionTree,
 ) -> Result<u128, SignedTensorCrossingError> {
+    validate_contraction_edges(num_nodes, edges)?;
     if !valid_contraction_tree(num_nodes, tree) {
         return Err(SignedTensorCrossingError::InvalidContractionTree("incomplete tree"));
     }
@@ -2115,6 +2134,19 @@ impl DecompCostLedger {
             peak_memory_entries,
             reconstruction_ops,
         }
+    }
+
+    fn validate_signed_branch_costs(&self) -> Result<(), SignedTensorCrossingError> {
+        if self.branch_count == 0 || self.max_coeff_abs == 0
+            || self.coeff_bits != u64::BITS - self.max_coeff_abs.leading_zeros()
+        {
+            return Err(SignedTensorCrossingError::InvalidCertificate("invalid signed branch count or coefficient width"));
+        }
+        // The declared signed reconstruction charges one operation per branch.
+        if self.reconstruction_ops != u128::from(self.branch_count) {
+            return Err(SignedTensorCrossingError::InvalidCertificate("invalid signed reconstruction charge"));
+        }
+        Ok(())
     }
 
     pub fn total_arith_ops(&self) -> Result<u128, SignedTensorCrossingError> {
@@ -2362,6 +2394,7 @@ pub fn check_ops_trie(
     edges: &[WEdge],
     trie: &MaskTrie,
 ) -> Result<bool, SignedTensorCrossingError> {
+    validate_contraction_edges(num_nodes, edges)?;
     if !valid_trie_bounds(trie, num_nodes) || !check_singletons_zero(num_nodes, trie) {
         return Ok(false);
     }
@@ -2447,6 +2480,7 @@ pub fn check_peak_trie(
     edges: &[WEdge],
     trie: &MaskTrie,
 ) -> Result<bool, SignedTensorCrossingError> {
+    validate_contraction_edges(num_nodes, edges)?;
     if !valid_trie_bounds(trie, num_nodes) || !check_singletons_zero(num_nodes, trie) {
         return Ok(false);
     }
@@ -2470,19 +2504,7 @@ fn precompute_subset_ext_and_internal(
     num_nodes: usize,
     edges: &[WEdge],
 ) -> Result<(Vec<u128>, Vec<u128>), SignedTensorCrossingError> {
-    for e in edges {
-        if e.u >= num_nodes || e.v >= num_nodes {
-            return Err(SignedTensorCrossingError::IndexOutOfBounds {
-                index: e.u.max(e.v),
-                bound: num_nodes,
-            });
-        }
-        if e.dim == 0 {
-            return Err(SignedTensorCrossingError::InvalidContractionTree(
-                "zero edge dimension",
-            ));
-        }
-    }
+    validate_contraction_edges(num_nodes, edges)?;
     let total_masks = 1usize << num_nodes;
     let mut ext = vec![1u128; total_masks];
     let mut internal = vec![1u128; total_masks];
@@ -2563,12 +2585,12 @@ pub fn subset_dp_min_contraction_cost(
                     .checked_add(dp_ops[m2])
                     .and_then(|s| s.checked_add(step))
                     .ok_or(SignedTensorCrossingError::IntegerOverflow("subset cand ops"))?;
-                if cand_ops < best_ops {
+                if best_ops_sub == 0 || cand_ops < best_ops {
                     best_ops = cand_ops;
                     best_ops_sub = m1;
                 }
                 let cand_peak = dp_peak[m1].max(dp_peak[m2]).max(ext[mask]);
-                if cand_peak < best_peak {
+                if best_peak_sub == 0 || cand_peak < best_peak {
                     best_peak = cand_peak;
                     best_peak_sub = m1;
                 }
@@ -3101,7 +3123,8 @@ pub fn verify_upper_resource_cert(cert: &UpperResourceCert) -> Result<(), Signed
     if cert.branch_specs.is_empty() {
         return Err(SignedTensorCrossingError::InvalidCertificate("empty branch_specs"));
     }
-    if cert.ledger.branch_count as usize != cert.branch_specs.len() {
+    cert.ledger.validate_signed_branch_costs()?;
+    if usize::try_from(cert.ledger.branch_count).ok() != Some(cert.branch_specs.len()) {
         return Err(SignedTensorCrossingError::InvalidCertificate("branch_count mismatch"));
     }
     let mut sum_ops = 0u128;
@@ -3187,7 +3210,17 @@ pub fn verify_resource_cert(cert: &ResourceCert) -> Result<(), SignedTensorCross
 /// Verifies `DualReframingCert` fail-closed (`SignedTensorCrossing.verifyDualReframingCert`).
 pub fn verify_dual_reframing_cert(cert: &DualReframingCert) -> Result<(), SignedTensorCrossingError> {
     verify_semantic_cert(&cert.semantic)?;
-    verify_resource_cert(&cert.resource)
+    verify_resource_cert(&cert.resource)?;
+    if let ResourceCert::Upper(upper) | ResourceCert::Paired(upper, _) = &cert.resource {
+        let branches = &cert.semantic.branches;
+        let max_coeff = branches.iter().map(|(coeff, _, _)| coeff.unsigned_abs()).max();
+        if branches.len() != upper.branch_specs.len() || max_coeff != Some(upper.ledger.max_coeff_abs) {
+            return Err(SignedTensorCrossingError::InvalidCertificate(
+                "semantic branches and coefficients disagree with the resource ledger",
+            ));
+        }
+    }
+    Ok(())
 }
 
 /// Concrete verified `ObstructionResourceCert` on `FramedCrossing8(64, 2, 4)`.
@@ -3367,8 +3400,11 @@ pub struct Receipt {
     pub resource: ReceiptResourceSummary,
 }
 
-/// Verifies a `Receipt` against supplied `Terms` (`SignedTensorReframing.verifyReceipt`, `L1851`).
-pub fn verify_receipt(supplied: &Terms, receipt: &Receipt) -> bool {
+/// Checks arithmetic and terms in the monograph's reported summary
+/// (`SignedTensorReframing.verifyReceipt`). Baseline minima and identity flags
+/// are inputs. Replay the trees and lower-bound certificate with
+/// [`verify_reframing_receipt`] and [`verify_obstruction_cert`] for independent evidence.
+pub fn receipt_summary_is_consistent(supplied: &Terms, receipt: &Receipt) -> bool {
     if !supplies_terms(supplied, &receipt.holds_on) {
         return false;
     }
@@ -3381,7 +3417,7 @@ pub fn verify_receipt(supplied: &Terms, receipt: &Receipt) -> bool {
     }
     match &receipt.resource {
         ReceiptResourceSummary::Upper(u) => {
-            if u.ledger.branch_count == 0 {
+            if u.ledger.validate_signed_branch_costs().is_err() {
                 return false;
             }
             let Ok(total_ops) = u.ledger.total_arith_ops() else {
@@ -3480,7 +3516,7 @@ pub fn nonneg_obstruction_receipt() -> Receipt {
 }
 
 /// `dynamicsSeparateReceipt` (`SignedTensorReframing.lean:L1986`): requires `"shared_matter_geometry_dynamics"`,
-/// so `verify_receipt(&host_terms(), &dynamics_separate_receipt()) == false`!
+/// so `receipt_summary_is_consistent(&host_terms(), &dynamics_separate_receipt()) == false`!
 pub fn dynamics_separate_receipt() -> Receipt {
     let mut r = framed64_receipt();
     r.holds_on = vec![
@@ -3999,6 +4035,10 @@ pub fn compile_width4_to_3_cnf(
     mut next_var: usize,
     cnf4: &[Clause],
 ) -> Result<(usize, Cnf), SignedTensorCrossingError> {
+    // Check against the original bound before any clause can allocate an auxiliary.
+    if cnf4.iter().flatten().any(|&(var, _)| var >= next_var) {
+        return Err(SignedTensorCrossingError::InvalidCnf("variable outside input range"));
+    }
     let mut out = Vec::new();
     for c in cnf4 {
         let (nv, mut sub) = compile_clause_4_to_3(next_var, c)?;
@@ -4114,6 +4154,22 @@ pub struct GuardedWidth3Result {
     pub branch: GuardedWidth3Branch,
 }
 
+fn signed_sum_from_solver_count(
+    count: u64,
+    occurring_assignments: i128,
+    unused_scale: i128,
+) -> Result<i128, SignedTensorCrossingError> {
+    let count = i128::from(count);
+    if count > occurring_assignments {
+        return Err(SignedTensorCrossingError::InvalidCertificate(
+            "model count exceeds the normalized polynomial assignment range",
+        ));
+    }
+    unused_scale
+        .checked_mul(2 * count - occurring_assignments)
+        .ok_or(SignedTensorCrossingError::IntegerOverflow("scaled signed sum"))
+}
+
 /// 3-branch guarded `#3-SAT` transfer (`SignedTensorCrossing.guardedSignedSumWith3`, `L7585`):
 /// normalizes `p` via `dedup_poly` + `compact_poly`, handles `p_norm == []` (Branch 1) and
 /// `num_v3 < 4` (Branch 2, `2^num_v3 + 2 <= 10` steps) directly, and invokes `solver3` ONLY
@@ -4179,10 +4235,7 @@ where
 
     let bits = encode_cnf_bits(3, num_v3, &phi3);
     let (cnt, solver_steps) = solver3(num_v3, &phi3, &bits)?;
-    let inner = 2 * i128::from(cnt) - occ_total;
-    let signed_sum = scale
-        .checked_mul(inner)
-        .ok_or(SignedTensorCrossingError::IntegerOverflow("branch 3 signed_sum"))?;
+    let signed_sum = signed_sum_from_solver_count(cnt, occ_total, scale)?;
     let steps = solver_steps
         .checked_add(2)
         .ok_or(SignedTensorCrossingError::IntegerOverflow("branch 3 steps"))?;
@@ -4236,7 +4289,7 @@ where
     }
     let (cnt, st) = solver4(num_v4, &phi4)?;
     Ok((
-        scale * (2 * i128::from(cnt) - occ_total),
+        signed_sum_from_solver_count(cnt, occ_total, scale)?,
         st.checked_add(2)
             .ok_or(SignedTensorCrossingError::IntegerOverflow("steps + 2"))?,
     ))
@@ -4573,10 +4626,10 @@ mod tests {
             Err(SignedTensorCrossingError::UnsuppliedTerms { .. })
         ));
 
-        assert!(verify_receipt(&ht, &framed64_receipt()));
-        assert!(verify_receipt(&ht, &ladder_k4_receipt()));
-        assert!(verify_receipt(&ht, &nonneg_obstruction_receipt()));
-        assert!(!verify_receipt(&ht, &dynamics_separate_receipt()));
+        assert!(receipt_summary_is_consistent(&ht, &framed64_receipt()));
+        assert!(receipt_summary_is_consistent(&ht, &ladder_k4_receipt()));
+        assert!(receipt_summary_is_consistent(&ht, &nonneg_obstruction_receipt()));
+        assert!(!receipt_summary_is_consistent(&ht, &dynamics_separate_receipt()));
 
         let pm = row_crossing_pseudometric().expect("row pseudometric");
         assert_eq!(pm.dist(0, 1).expect("d01"), ExactRat::zero());

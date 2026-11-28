@@ -406,6 +406,24 @@ fn test_fi11_certificates_tamper_refusals_and_party_pseudometrics() {
     verify_dual_reframing_cert(&dual).unwrap();
 
     // Tamper negative controls: every single corrupted field must fail closed.
+    // One variable appears twice: only its two diagonal entries can contribute.
+    let repeated = TensorFactor::try_new(vec![0, 0], vec![2, 2], vec![1, 99, -7, 4]).unwrap();
+    let repeated_net = TensorNet::try_new(vec![2], vec![repeated.clone()]).unwrap();
+    let repeated_plan = PlanExpr::SumWire(Box::new(PlanExpr::Leaf(0)), 0);
+    assert_eq!(eval_tensor_net(&repeated_net).unwrap(), 5);
+    assert_eq!(eval_plan(&repeated_net, &repeated_plan).unwrap(), 5);
+    let malformed_empty = TensorNet { wire_dims: vec![0], factors: vec![repeated] };
+    assert!(eval_tensor_net(&malformed_empty).is_err());
+
+    let mut drifting = dual.clone();
+    if let ResourceCert::Paired(upper, _) = &mut drifting.resource {
+        upper.ledger.max_coeff_abs = 2;
+        upper.ledger.coeff_bits = 2;
+    } else {
+        panic!("the fixture must include a paired resource witness");
+    }
+    assert!(verify_dual_reframing_cert(&drifting).is_err());
+
     let mut bad_sem = sem.clone();
     bad_sem.denom_scale = 1;
     assert!(verify_semantic_cert(&bad_sem).is_err());
@@ -413,6 +431,32 @@ fn test_fi11_certificates_tamper_refusals_and_party_pseudometrics() {
     let mut bad_up = up_l1.clone();
     bad_up.outcome = CostOutcome::NetSaving;
     assert!(verify_upper_resource_cert(&bad_up).is_err());
+
+    let mut unpaid = up64.clone();
+    unpaid.ledger.reconstruction_ops = 0;
+    assert!(verify_upper_resource_cert(&unpaid).is_err());
+    let mut invalid_width = up64.clone();
+    invalid_width.ledger.coeff_bits = 0;
+    assert!(verify_upper_resource_cert(&invalid_width).is_err());
+    invalid_width.ledger.max_coeff_abs = 0;
+    assert!(verify_upper_resource_cert(&invalid_width).is_err());
+
+    let pair = ContractionTree::Merge(Box::new(ContractionTree::Leaf(0)), Box::new(ContractionTree::Leaf(1)));
+    for edge in [WEdge { u: 0, v: 1, dim: 0 }, WEdge { u: 0, v: 2, dim: 5 }] {
+        let edges = [edge];
+        assert!(tree_ops(2, &edges, &pair).is_err());
+        assert!(tree_peak(2, &edges, &pair).is_err());
+        assert!(check_ops_trie(2, &edges, &MaskTrie::Const(0)).is_err());
+        assert!(check_peak_trie(2, &edges, &MaskTrie::Const(0)).is_err());
+        assert!(subset_dp_min_contraction_cost(2, &edges).is_err());
+    }
+
+    // The exact optimum can be the largest representable cost.
+    let maximal_edge = [WEdge { u: 0, v: 1, dim: u128::MAX }];
+    let maximal = subset_dp_min_contraction_cost(2, &maximal_edge).unwrap();
+    assert_eq!(maximal.min_ops, u128::MAX);
+    assert_eq!(tree_ops(2, &maximal_edge, &maximal.min_ops_tree).unwrap(), maximal.min_ops);
+    assert_eq!(maximal.min_peak, 1);
 
     let mut bad_obs = obs.clone();
     bad_obs.claimed_min_op += 1;
@@ -427,10 +471,10 @@ fn test_fi11_certificates_tamper_refusals_and_party_pseudometrics() {
 
     // Terms & Receipt firewall.
     let ht = host_terms();
-    assert!(verify_receipt(&ht, &framed64_receipt()));
-    assert!(verify_receipt(&ht, &ladder_k4_receipt()));
-    assert!(verify_receipt(&ht, &nonneg_obstruction_receipt()));
-    assert!(!verify_receipt(&ht, &dynamics_separate_receipt()));
+    assert!(receipt_summary_is_consistent(&ht, &framed64_receipt()));
+    assert!(receipt_summary_is_consistent(&ht, &ladder_k4_receipt()));
+    assert!(receipt_summary_is_consistent(&ht, &nonneg_obstruction_receipt()));
+    assert!(!receipt_summary_is_consistent(&ht, &dynamics_separate_receipt()));
     assert!(verify_reframing_receipt(
         &ht,
         vec![
@@ -653,6 +697,29 @@ fn test_fi13_hostile_promise_solver_fuzz_malformed_bits_and_overflow_refusal() {
     }
     assert!(branch_counts[0] > 0 && branch_counts[1] > 0 && branch_counts[2] > 0);
 
+    // Two occurring variables allow four assignments, even with three unused variables
+    // and fresh CNF auxiliaries. A reported count of five cannot come from the compiler.
+    let polynomial = [vec![0, 1], vec![0, 1]];
+    let good3 = guarded_signed_sum_with_3(5, &polynomial, |_, _, _| Ok((4, 1))).unwrap();
+    assert_eq!(good3.signed_sum, 32);
+    assert_eq!(guarded_signed_sum_with_4(5, &polynomial, |_, _| Ok((4, 1))).unwrap(), (32, 3));
+    assert!(matches!(
+        guarded_signed_sum_with_3(5, &polynomial, |_, _, _| Ok((5, 1))),
+        Err(SignedTensorCrossingError::InvalidCertificate(_))
+    ));
+    assert!(matches!(
+        guarded_signed_sum_with_4(5, &polynomial, |_, _| Ok((5, 1))),
+        Err(SignedTensorCrossingError::InvalidCertificate(_))
+    ));
+    assert!(guarded_signed_sum_with_4(100, &[vec![0, 1]], |_, _| Ok((u64::MAX, 0))).is_err());
+
+    // A later input clause cannot claim the fresh bit allocated by an earlier split.
+    let captures_aux = [vec![(0, true); 4], vec![(1, false)]];
+    assert!(matches!(
+        compile_width4_to_3_cnf(1, &captures_aux),
+        Err(SignedTensorCrossingError::InvalidCnf(_))
+    ));
+
     // Malformed bit-decoder fuzzing (including unary widths w >= 70).
     assert_eq!(decode_cnf_bits(&[]), None);
     assert_eq!(decode_cnf_bits(&[true, true, true]), None);
@@ -704,8 +771,11 @@ mod lean_gate_parity {
     use std::sync::atomic::{AtomicU64, Ordering};
     use std::time::{SystemTime, UNIX_EPOCH};
 
-    const FALLBACK_LEAN_BIN: &str = "/home/antigravity/.local/lean-4.33.0/bin";
-    const SCRATCH_ROOT: &str = "/home/antigravity/.gemini/jetski/scratch/teamwork_tmp";
+    fn scratch_root() -> PathBuf {
+        std::env::var_os("OMEGA_REFRAMING_SCRATCH")
+            .map(|path| repo_root().join(path))
+            .unwrap_or_else(|| repo_root().join(".lake/reframing-scratch"))
+    }
     const PINNED_SIGNED_SUM_COUNT_SHA256: &str =
         "46375fa26924783ac462d82e6df647130bf484239116d4d24ab5d4a0a7bb6c75";
 
@@ -717,13 +787,14 @@ mod lean_gate_parity {
 
     impl ScratchCensusDir {
         pub fn create() -> Self {
-            std::fs::create_dir_all(SCRATCH_ROOT).expect("create scratch root");
+            let root = scratch_root();
+            std::fs::create_dir_all(&root).expect("create scratch root");
             let seq = SCRATCH_SEQ.fetch_add(1, Ordering::SeqCst);
             let nanos = SystemTime::now()
                 .duration_since(UNIX_EPOCH)
                 .map(|d| d.as_nanos())
                 .unwrap_or(0);
-            let dir = Path::new(SCRATCH_ROOT).join(format!(
+            let dir = root.join(format!(
                 "omega_g07_census_{}_{}_{}",
                 std::process::id(),
                 seq,
@@ -1307,21 +1378,19 @@ open Lean Elab Command
         Ok(())
     }
 
+    fn executable(dir: &Path, name: &str) -> PathBuf {
+        dir.join(format!("{name}{}", std::env::consts::EXE_SUFFIX))
+    }
+
     fn resolve_lean_bin_dir() -> PathBuf {
-        if let Some(path_os) = std::env::var_os("PATH") {
-            for dir in std::env::split_paths(&path_os) {
-                if dir.join("lake").is_file() && dir.join("lean").is_file() {
-                    return dir;
-                }
-            }
+        let has_tools = |dir: &Path| executable(dir, "lake").is_file() && executable(dir, "lean").is_file();
+        if let Some(dir) = std::env::var_os("OMEGA_LEAN_BIN").map(PathBuf::from) {
+            assert!(has_tools(&dir), "OMEGA_LEAN_BIN must contain lake and lean: {}", dir.display());
+            return dir;
         }
-        let fallback = PathBuf::from(FALLBACK_LEAN_BIN);
-        assert!(
-            fallback.join("lake").is_file() && fallback.join("lean").is_file(),
-            "Lean 4.33.0 binaries missing in PATH and {}",
-            fallback.display()
-        );
-        fallback
+        let path = std::env::var_os("PATH").expect("PATH is required to locate Lean");
+        std::env::split_paths(&path).find(|dir| has_tools(dir))
+            .expect("set OMEGA_LEAN_BIN to the pinned toolchain or install lake and lean on PATH")
     }
 
     fn prepended_path_env(lean_bin: &Path) -> std::ffi::OsString {
@@ -1332,25 +1401,9 @@ open Lean Elab Command
         std::env::join_paths(paths).expect("join PATH")
     }
 
-    fn ensure_olean_cached(
-        lean_bin: &Path,
-        workspace_dir: &Path,
-        source_file: &Path,
-        olean_rel: &str,
-        module_name: &str,
-    ) {
-        let olean_path = workspace_dir.join(".lake/build/lib/lean").join(olean_rel);
-        let fresh = olean_path.is_file()
-            && olean_path
-                .metadata()
-                .and_then(|m| m.modified())
-                .ok()
-                .zip(source_file.metadata().and_then(|m| m.modified()).ok())
-                .is_some_and(|(o_t, s_t)| o_t >= s_t);
-        if fresh {
-            return;
-        }
-        let status = Command::new(lean_bin.join("lake"))
+    fn ensure_module_built(lean_bin: &Path, workspace_dir: &Path, module_name: &str) {
+        // Lake tracks imported sources as well as the target's own content.
+        let status = Command::new(executable(lean_bin.as_ref(), "lake"))
             .args(["build", module_name])
             .current_dir(workspace_dir)
             .env("PATH", prepended_path_env(lean_bin))
@@ -1402,8 +1455,9 @@ open Lean Elab Command
         assert_eq!(parsed_set.len(), expected_theorems);
 
         let lean_bin = resolve_lean_bin_dir();
-        let ver_out = Command::new(lean_bin.join("lean"))
+        let ver_out = Command::new(executable(&lean_bin, "lean"))
             .arg("--version")
+            .current_dir(workspace_dir)
             .output()
             .expect("lean --version");
         assert!(ver_out.status.success());
@@ -1412,18 +1466,19 @@ open Lean Elab Command
         let toolchain = std::fs::read_to_string(workspace_dir.join("lean-toolchain")).expect("lean-toolchain");
         assert_eq!(toolchain.trim(), "leanprover/lean4:v4.33.0");
 
-        ensure_olean_cached(&lean_bin, workspace_dir, &source_path, olean_rel, module_name);
+        ensure_module_built(&lean_bin, workspace_dir, module_name);
+        assert!(workspace_dir.join(".lake/build/lib/lean").join(olean_rel).is_file());
 
         let scratch = ScratchCensusDir::create();
         let scratch_path_copy = scratch.path.clone();
-        assert!(scratch_path_copy.starts_with(SCRATCH_ROOT));
+        assert!(scratch_path_copy.starts_with(scratch_root()));
 
         let nonce = census_nonce();
         let driver_path = scratch.path.join("CensusDriver.lean");
         std::fs::write(&driver_path, census_program_with_all(module_name, &nonce))
             .expect("write census driver");
 
-        let out = Command::new(lean_bin.join("lake"))
+        let out = Command::new(executable(lean_bin.as_ref(), "lake"))
             .args(["env", "lean"])
             .arg(&driver_path)
             .current_dir(workspace_dir)

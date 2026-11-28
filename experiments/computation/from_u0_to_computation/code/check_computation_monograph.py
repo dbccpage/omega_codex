@@ -43,7 +43,6 @@ PINNED_ADDENDUM_MANIFEST = "dfa9f5f05f99b24d351012a0156dc35cf8270e49e4162f48b9ef
 PINNED_SIGNED_SUM_COUNT_LEAN = "46375fa26924783ac462d82e6df647130bf484239116d4d24ab5d4a0a7bb6c75"
 PINNED_WDE_REVIEW_RECEIPT = "0f8a2ac06958cdde8e5ad6a0e2496159da7057e121214d908dbdba3ef127f438"
 
-_JETSKI_SCRATCH_BASE = Path("/home/antigravity/.gemini/jetski/scratch/teamwork_tmp")
 _SCRATCH_SEQ = 0
 _REPLAY_BYTES_CACHE: dict[str, bytes] = {}
 
@@ -290,12 +289,10 @@ def managed_scratch_dir(
 ) -> Iterator[Path]:
     global _SCRATCH_SEQ
     _SCRATCH_SEQ += 1
-    if base_override is not None:
-        base = base_override
-    elif _JETSKI_SCRATCH_BASE.parent.exists():
-        base = _JETSKI_SCRATCH_BASE
-    else:
-        base = Path.home().joinpath(".gemini", "jetski", "scratch", "teamwork_tmp")
+    base = base_override
+    if base is None:
+        override = os.environ.get("TMPDIR") or os.environ.get("TEMP") or os.environ.get("TMP")
+        base = Path(override) if override else Path.home().joinpath(".cache", "omega_codex")
     run_dir = base.joinpath(f"{prefix}_{os.getpid()}_{time.time_ns()}_{_SCRATCH_SEQ}")
     run_dir.mkdir(parents=True, exist_ok=False)
     try:
@@ -563,7 +560,7 @@ def mask_inline_code_spans(line: str) -> str:
 
 
 def check_manifests_and_pinned_artifacts(
-    repo_root: Path, violations: list[CheckViolation], counts: dict[str, int]
+    repo_root: Path, violations: list[CheckViolation], counts: dict[str, int], *, fixture: bool = False
 ) -> None:
     repo_resolved = repo_root.resolve()
     pkg_dir = repo_resolved.joinpath("experiments", "computation", "from_u0_to_computation")
@@ -610,8 +607,11 @@ def check_manifests_and_pinned_artifacts(
             violations.append(CheckViolation("json_no_float", mrel, 1, str(exc)))
             continue
 
+        if not isinstance(manifest, dict):
+            violations.append(CheckViolation("manifest_sha256", mrel, 1, "Expected manifest object"))
+            continue
         m_schema = manifest.get("schema")
-        enforce_pinned = is_real_monograph_checkout or (m_schema != "self_test_minimal_manifest_v1")
+        enforce_pinned = not fixture or is_real_monograph_checkout or m_schema != "self_test_minimal_manifest_v1"
         if enforce_pinned and (
             m_schema != prod_schema or sha256_hex(raw_m) != pinned_digest
         ):
@@ -632,7 +632,10 @@ def check_manifests_and_pinned_artifacts(
             continue
 
         for entry in files_list:
-            rel_entry = entry.get("relative_path", "")
+            if not isinstance(entry, dict) or not isinstance(entry.get("relative_path"), str):
+                violations.append(CheckViolation("manifest_sha256", mrel, 1, "Invalid manifest file entry"))
+                continue
+            rel_entry = entry["relative_path"]
             ok_conf, resolved_f, norm_rel = check_confined_path(repo_resolved, rel_entry, repo_resolved)
             if not ok_conf or resolved_f is None or not resolved_f.is_file():
                 violations.append(
@@ -673,7 +676,11 @@ def check_manifests_and_pinned_artifacts(
                     CheckViolation("manifest_sha256", norm_rel, 1, "Missing trailing LF in source")
                 )
 
-        for ve in manifest.get("verbatim_essays", []):
+        records = manifest.get("verbatim_essays", [])
+        if not isinstance(records, list) or any(not isinstance(row, dict) for row in records):
+            violations.append(CheckViolation("manifest_sha256", mrel, 1, "Invalid verbatim_essays list"))
+            records = []
+        for ve in records:
             f_rel = ve.get("folded_rel")
             f_meta = ve.get("folded")
             if isinstance(f_rel, str) and isinstance(f_meta, dict):
@@ -694,7 +701,11 @@ def check_manifests_and_pinned_artifacts(
                             )
                         )
 
-        for auth in manifest.get("authored_sources", []):
+        records = manifest.get("authored_sources", [])
+        if not isinstance(records, list) or any(not isinstance(row, dict) for row in records):
+            violations.append(CheckViolation("manifest_sha256", mrel, 1, "Invalid authored_sources list"))
+            records = []
+        for auth in records:
             a_rel = auth.get("rel")
             if isinstance(a_rel, str):
                 ok_c, res_a, n_rel = check_confined_path(repo_resolved, a_rel, repo_resolved)
@@ -799,7 +810,7 @@ def _compute_expected_replay_bytes(worker_path: Path) -> bytes:
     module = importlib.util.module_from_spec(spec)
     sys.modules[mod_name] = module
     try:
-        spec.loader.exec_module(module)
+        exec(compile(w_raw, str(worker_path), "exec"), module.__dict__)
         rendered = module.render_json(module.build_receipt())
         out_bytes = rendered.encode("utf-8")
     finally:
@@ -847,11 +858,10 @@ def check_live_receipt_parity(
             CheckViolation("receipt_parity", rrel, 1, "CR byte or missing trailing LF in receipt")
         )
 
-    parsed_r: dict[str, Any] | None = None
     try:
-        obj = parse_json_strict_no_floats(raw_r)
-        if isinstance(obj, dict):
-            parsed_r = obj
+        parsed_r = parse_json_strict_no_floats(raw_r)
+        if not isinstance(parsed_r, dict):
+            raise ValueError("Expected a receipt object")
     except (UnicodeDecodeError, ValueError) as exc:
         violations.append(CheckViolation("receipt_parity", rrel, 1, f"Malformed receipt JSON: {exc}"))
         return
@@ -874,48 +884,37 @@ def check_live_receipt_parity(
             )
         )
 
-    if parsed_r is not None:
-        lb_dicts: list[tuple[str, Any]] = [
-            ("nonneg_rank_obstruction", parsed_r.get("nonneg_rank_obstruction")),
-            (
-                "nonneg_rank_obstruction.scope",
-                (parsed_r.get("nonneg_rank_obstruction") or {}).get("scope"),
-            ),
-            (
-                "party_pseudometric_witnesses.hub_wire_lower_bound",
-                (parsed_r.get("party_pseudometric_witnesses") or {}).get("hub_wire_lower_bound"),
-            ),
-            (
-                "certificates.obstruction_cert",
-                (parsed_r.get("certificates") or {}).get("obstruction_cert"),
-            ),
-            (
-                "certificates.single_tree_obstruction_cert",
-                (parsed_r.get("certificates") or {}).get("single_tree_obstruction_cert"),
-            ),
-        ]
-        for label, d_obj in lb_dicts:
-            if not isinstance(d_obj, dict):
+    for label in (
+        "nonneg_rank_obstruction",
+        "nonneg_rank_obstruction.scope",
+        "party_pseudometric_witnesses.hub_wire_lower_bound",
+        "certificates.obstruction_cert",
+        "certificates.single_tree_obstruction_cert",
+    ):
+        d_obj: Any = parsed_r
+        for key in label.split("."):
+            d_obj = d_obj.get(key) if isinstance(d_obj, dict) else None
+        if not isinstance(d_obj, dict):
+            violations.append(
+                CheckViolation(
+                    "lower_bound_triple",
+                    rrel,
+                    1,
+                    f"Missing lower-bound block {label} in receipt",
+                )
+            )
+            continue
+        for req_k in ("task", "comparison_class", "cost_measure"):
+            val = d_obj.get(req_k)
+            if not isinstance(val, str) or not val.strip():
                 violations.append(
                     CheckViolation(
                         "lower_bound_triple",
                         rrel,
                         1,
-                        f"Missing lower-bound block {label} in receipt",
+                        f"Missing non-empty {req_k!r} in receipt block {label}",
                     )
                 )
-                continue
-            for req_k in ("task", "comparison_class", "cost_measure"):
-                val = d_obj.get(req_k)
-                if not isinstance(val, str) or not val.strip():
-                    violations.append(
-                        CheckViolation(
-                            "lower_bound_triple",
-                            rrel,
-                            1,
-                            f"Missing non-empty {req_k!r} in receipt block {label}",
-                        )
-                    )
 
 
 # ---------------------------------------------------------------------------
@@ -975,7 +974,7 @@ def split_md_table_row(line: str) -> list[str]:
 
 
 def check_claim_bijection(
-    repo_root: Path, violations: list[CheckViolation], counts: dict[str, int]
+    repo_root: Path, violations: list[CheckViolation], counts: dict[str, int], *, fixture: bool = False
 ) -> None:
     repo_resolved = repo_root.resolve()
     pkg_dir = repo_resolved.joinpath("experiments", "computation", "from_u0_to_computation")
@@ -998,10 +997,17 @@ def check_claim_bijection(
     paper_nf_text = "\n".join(paper_nf)
 
     paper_sections: set[str] = set()
+    section = ""
+    reframing_in_section = False
     for pline in paper_nf:
         m = _SEC_HEADING_NUM_RE.match(pline)
         if m:
-            paper_sections.add(m.group(1))
+            section = m.group(1)
+            paper_sections.add(section)
+        if (section == "4.9" or section.startswith("4.9.")) and "U0C-41" in _U0C_ANY_ID_RE.findall(pline):
+            reframing_in_section = True
+    if not fixture and not reframing_in_section:
+        violations.append(CheckViolation("claim_bijection", prel, 1, "Missing U0C-41 in section 4.9"))
 
     ledger_lines = ledger_path.read_text(encoding="utf-8").splitlines()
     ledger_nf = blank_fenced_code_keep_lines(ledger_lines)
@@ -1082,7 +1088,7 @@ def check_claim_bijection(
                 )
 
         status_cell = cells[3]
-        if not any(tok in status_cell for tok in ALLOWED_LEDGER_STATUS_TOKENS):
+        if not any(re.search(rf"(?<![\w-]){re.escape(tok)}(?![\w-])", status_cell) for tok in ALLOWED_LEDGER_STATUS_TOKENS):
             violations.append(
                 CheckViolation(
                     "claim_bijection",
@@ -1112,6 +1118,11 @@ def check_claim_bijection(
                         f"Claim {cid} references §{sref} absent from paper.md headings",
                     )
                 )
+
+    if not fixture:
+        row = row_by_id.get("U0C-41")
+        if row is None or "4.9" not in _SEC_REF_RE.findall(row[1][1]):
+            violations.append(CheckViolation("claim_bijection", lrel, 1, "Missing U0C-41 ledger row for section 4.9"))
 
     expected_seq = [f"U0C-{idx:02d}" for idx in range(1, len(ledger_ids) + 1)]
     if ledger_ids != expected_seq:
@@ -1748,24 +1759,28 @@ def _validate_card_section_fields(
 
 
 def check_five_field_cards(
-    repo_root: Path, violations: list[CheckViolation], counts: dict[str, int]
+    repo_root: Path, violations: list[CheckViolation], counts: dict[str, int], *, fixture: bool = False
 ) -> None:
     repo_resolved = repo_root.resolve()
-    dag_nodes_set: set[str] | None = None
+    dag_nodes_set: set[str] = set()
     dag_json = repo_resolved.joinpath("dag", "derivation_dag.json")
-    if dag_json.is_file():
-        try:
-            dag_obj = json.loads(dag_json.read_text(encoding="utf-8"))
-            if isinstance(dag_obj, dict) and isinstance(dag_obj.get("nodes"), list):
-                dag_nodes_set = {
-                    str(n.get("id", "")).upper()
-                    for n in dag_obj["nodes"]
-                    if isinstance(n, dict) and "id" in n
-                }
-        except Exception:
-            dag_nodes_set = None
+    try:
+        dag_obj = parse_json_strict_no_floats(dag_json.read_bytes())
+        if not isinstance(dag_obj, dict) or not isinstance(dag_obj.get("nodes"), list):
+            raise ValueError("Expected a nodes list")
+        for node in dag_obj["nodes"]:
+            if not isinstance(node, dict) or not isinstance(node.get("id"), str) or not node["id"]:
+                raise ValueError("Invalid node identifier")
+            dag_nodes_set.add(node["id"].upper())
+    except (OSError, ValueError) as exc:
+        violations.append(CheckViolation("five_field_card", "dag/derivation_dag.json", 1, str(exc)))
 
     der29_dir = repo_resolved.joinpath("dag", "derivations", "29_computation")
+    tensor_card = der29_dir.joinpath("der_signed_tensor_crossing_note.md")
+    if not fixture and not tensor_card.is_file():
+        violations.append(CheckViolation(
+            "five_field_card", rel_posix_of(tensor_card, repo_resolved), 1, "Missing DER-193 signed tensor companion card"
+        ))
     if der29_dir.is_dir():
         for card_path in sorted(der29_dir.glob("der_*.md")):
             if card_path.name in LEGACY_DER29_FILES:
@@ -1785,7 +1800,9 @@ def check_five_field_cards(
                     if len(m_ch.group(2)) < 2
                     else f"{m_ch.group(1).upper()}-{m_ch.group(2)}"
                 )
-                if dag_nodes_set is not None and norm_id not in dag_nodes_set:
+                if card_path == tensor_card and norm_id != "DER-193":
+                    violations.append(CheckViolation("five_field_card", crel, h_lno, "Expected DER-193 companion heading"))
+                if norm_id not in dag_nodes_set:
                     violations.append(
                         CheckViolation(
                             "five_field_card",
@@ -2444,7 +2461,7 @@ def scan_python_file_ast(
 # ---------------------------------------------------------------------------
 
 
-def check_monograph_tree(repo_root: Path) -> dict[str, Any]:
+def check_monograph_tree(repo_root: Path, *, fixture: bool = False) -> dict[str, Any]:
     repo_resolved = repo_root.resolve()
     violations: list[CheckViolation] = []
     counts: dict[str, int] = {
@@ -2478,13 +2495,13 @@ def check_monograph_tree(repo_root: Path) -> dict[str, Any]:
         }
 
     # (a) Manifests, pinned files, zero-float JSONs
-    check_manifests_and_pinned_artifacts(repo_resolved, violations, counts)
+    check_manifests_and_pinned_artifacts(repo_resolved, violations, counts, fixture=fixture)
 
     # (b) Unconditional live receipt parity
     check_live_receipt_parity(repo_resolved, violations, counts)
 
     # (c) U0C-* claim ID bijection & verification pointers
-    check_claim_bijection(repo_resolved, violations, counts)
+    check_claim_bijection(repo_resolved, violations, counts, fixture=fixture)
 
     # Discover Tier A, Tier B, Companion, Tier C, and External Radar Markdown files
     anchor_cache: dict[Path, tuple[set[str], list[tuple[int, str]]]] = {}
@@ -2588,7 +2605,7 @@ def check_monograph_tree(repo_root: Path) -> dict[str, Any]:
         )
 
     # (e) Five-field claim cards
-    check_five_field_cards(repo_resolved, violations, counts)
+    check_five_field_cards(repo_resolved, violations, counts, fixture=fixture)
 
     # (f) Python AST + raw hygiene/terms scan
     code_dir = pkg_dir.joinpath("code")
@@ -2624,7 +2641,7 @@ def check_monograph_tree(repo_root: Path) -> dict[str, Any]:
 
 
 # ---------------------------------------------------------------------------
-# Hermetic 19-Case Fail-Closed Self-Test Suite (--self-test)
+# Hermetic Fail-Closed Self-Test Suite (--self-test)
 # ---------------------------------------------------------------------------
 
 
@@ -2635,6 +2652,7 @@ def _write_lf(path: Path, content: str) -> None:
 
 def build_minimal_valid_stage(stage_root: Path) -> None:
     pkg = stage_root.joinpath("experiments", "computation", "from_u0_to_computation")
+    _write_lf(stage_root.joinpath("dag", "derivation_dag.json"), '{"nodes":[{"id":"DER-193"}]}\n')
     src_dir = pkg.joinpath("sources")
     ev_dir = pkg.joinpath("evidence")
     code_dir = pkg.joinpath("code")
@@ -2747,7 +2765,7 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
     with managed_scratch_dir(base_override=scratch_dir) as root_scratch:
         base_stage = root_scratch.joinpath("baseline")
         build_minimal_valid_stage(base_stage)
-        base_res = check_monograph_tree(base_stage)
+        base_res = check_monograph_tree(base_stage, fixture=True)
         if not base_res["ok"]:
             raise ValueError(f"Baseline stage failed unexpectedly: {base_res['violations']}")
 
@@ -2757,7 +2775,7 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             case_stage = root_scratch.joinpath(case_id)
             shutil.copytree(base_stage, case_stage)
             mutator(case_stage)
-            res = check_monograph_tree(case_stage)
+            res = check_monograph_tree(case_stage, fixture=True)
             got_cats = {v["category"] for v in res["violations"]}
             if res["ok"] or not expected_categories.issubset(got_cats):
                 raise ValueError(
@@ -3066,6 +3084,27 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             _mut_pr611_fenced_and_ast,
         )
 
+        for label, contents in (("list", "[]"), ("bad_row", '{"files":[7]}')):
+            run_tamper_case(
+                "tamper_manifest_shape_" + label,
+                {"manifest_sha256"},
+                lambda st, body=contents: _write_lf(st.joinpath(pkg_rel, "sources", "SHA256_MANIFEST.json"), body + "\n"),
+            )
+        for label, contents in (("empty", "{}"), ("corrupt", "{"), ("unregistered", '{"nodes":[]}')):
+            run_tamper_case(
+                "tamper_claim_registry_" + label,
+                {"five_field_card"},
+                lambda st, body=contents: _write_lf(st.joinpath("dag", "derivation_dag.json"), body + "\n"),
+            )
+        run_tamper_case(
+            "tamper_receipt_nested_shape",
+            {"receipt_parity", "lower_bound_triple"},
+            lambda st: _write_lf(
+                st.joinpath(pkg_rel, "evidence", "signed_tensor_reframing_receipt.json"),
+                '{"certificates":"bad"}\n',
+            ),
+        )
+
     return {
         "all_passed": True,
         "baseline_ok": True,
@@ -3106,7 +3145,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--self-test",
         action="store_true",
-        help="Run hermetic positive + 19 negative-control tamper tests in scratch space.",
+        help="Run hermetic positive and negative-control tamper tests in scratch space.",
     )
     parser.add_argument(
         "--scratch-dir",

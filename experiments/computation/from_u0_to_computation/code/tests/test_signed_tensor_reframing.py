@@ -6,16 +6,14 @@ and Claim Hygiene / terms rules enforced by test_computation_road.py.
 
 from __future__ import annotations
 
-from contextlib import contextmanager
 from fractions import Fraction
 import importlib.util
 import os
+import py_compile
 from pathlib import Path
-import shutil
 import subprocess
 import sys
-import time
-from typing import Any, Iterator
+from typing import Any
 import unittest
 
 sys.dont_write_bytecode = True
@@ -24,10 +22,6 @@ TESTS_DIR = Path(__file__).resolve().parent
 CODE_DIR = TESTS_DIR.parent
 PACKAGE_DIR = CODE_DIR.parent
 REPO_ROOT = Path(__file__).resolve().parents[5]
-
-_JETSKI_SCRATCH_BASE = Path("/home/antigravity/.gemini/jetski/scratch/teamwork_tmp")
-_SCRATCH_SEQ = 0
-
 
 def load_code_module(module_name: str) -> Any:
     if module_name in sys.modules:
@@ -44,24 +38,6 @@ def load_code_module(module_name: str) -> Any:
         sys.modules.pop(module_name, None)
         raise
     return module
-
-
-@contextmanager
-def managed_scratch_dir(prefix: str = "m4_str_test") -> Iterator[Path]:
-    global _SCRATCH_SEQ
-    _SCRATCH_SEQ += 1
-    base = (
-        _JETSKI_SCRATCH_BASE
-        if _JETSKI_SCRATCH_BASE.parent.exists()
-        else Path.home().joinpath(".gemini", "jetski", "scratch", "teamwork_tmp")
-    )
-    run_dir = base.joinpath(f"{prefix}_{os.getpid()}_{time.time_ns()}_{_SCRATCH_SEQ}")
-    run_dir.mkdir(parents=True, exist_ok=False)
-    try:
-        yield run_dir
-    finally:
-        if run_dir.exists():
-            shutil.rmtree(run_dir)
 
 
 def run_py_cli(
@@ -476,7 +452,7 @@ class TestCLIReceiptDeterminismAndMonographGate(unittest.TestCase):
         )
 
         captured_dir: Path | None = None
-        with managed_scratch_dir("m4_cli_tamper") as sdir:
+        with _MONO_MOD.managed_scratch_dir("m4_cli_tamper") as sdir:
             captured_dir = sdir
             out_rec = sdir.joinpath("receipt.json")
             missing_rec = sdir.joinpath("missing.json")
@@ -511,7 +487,7 @@ class TestCLIReceiptDeterminismAndMonographGate(unittest.TestCase):
         live_res = _MONO_MOD.check_monograph_tree(REPO_ROOT)
         self.assertTrue(live_res["ok"], f"Live monograph violations: {live_res['violations']}")
 
-        with managed_scratch_dir("m4_mono_selftest") as sdir:
+        with _MONO_MOD.managed_scratch_dir("m4_mono_selftest") as sdir:
             st_res = _MONO_MOD.run_self_test(scratch_dir=sdir)
             self.assertTrue(st_res["all_passed"])
             self.assertGreaterEqual(st_res["tamper_cases_checked"], 19)
@@ -535,7 +511,7 @@ class TestCLIReceiptDeterminismAndMonographGate(unittest.TestCase):
                 encoding="utf-8",
                 newline="\n",
             )
-            m5_res = _MONO_MOD.check_monograph_tree(m5_stage)
+            m5_res = _MONO_MOD.check_monograph_tree(m5_stage, fixture=True)
             self.assertTrue(m5_res["ok"], f"Post-M5 stage failed: {m5_res['violations']}")
 
         mono_script = CODE_DIR.joinpath("check_computation_monograph.py")
@@ -925,7 +901,7 @@ class TestChallengerHardeningContracts(unittest.TestCase):
         )
 
         # C2-2 Pseudometric / Lorentzian / spectral cost-oracle probes
-        with managed_scratch_dir("m4_c2_pm_ast") as sdir:
+        with _MONO_MOD.managed_scratch_dir("m4_c2_pm_ast") as sdir:
             pm_md = sdir.joinpath("pm_probe.md")
             for bad_line in (
                 "Because `d(u, v) = 0` implies `u = v`, the parties merge.\n",
@@ -954,6 +930,113 @@ class TestChallengerHardeningContracts(unittest.TestCase):
                 ast_v: list[Any] = []
                 g.scan_python_file_ast(py_f, sdir, ast_v)
                 self.assertGreaterEqual(len(ast_v), 1, f"Missed AST bypass: {bad_src!r}")
+
+
+class TestIndependentReviewControls(unittest.TestCase):
+    def test_shared_wire_diagonal_contraction(self) -> None:
+        m = _REPLAY_MOD
+        factor = m.TensorFactor((0, 0), {(0, 0): 2, (1, 1): 3, (0, 1): 99})
+        net = m.TensorNet((2,), (factor,))
+        plan = m.PlanSumWire(m.PlanLeaf(0), 0)
+        self.assertTrue(m.check_complete_contraction_plan(net, plan))
+        self.assertEqual(m.eval_plan(net, plan), 5)
+        self.assertEqual(m.eval_plan(net, plan), m.eval_tensor_net(net))
+        self.assertTrue(m.verify_semantic_cert(m.SemanticCert(net, 1, ((1, net, plan),))))
+
+    def test_invalid_plan_indices_do_not_alias_integers(self) -> None:
+        m = _REPLAY_MOD
+        net = m.TensorNet((1,), (m.TensorFactor((0,), {(0,): 1}),))
+        for plan in (
+            m.PlanSumWire(m.PlanLeaf(False), 0), m.PlanSumWire(m.PlanLeaf("0"), 0),
+            m.PlanSumWire(m.PlanLeaf(0), False), m.PlanSumWire(m.PlanLeaf(0), "0"),
+        ):
+            with self.subTest(plan=plan):
+                self.assertFalse(m.check_complete_contraction_plan(net, plan))
+                self.assertFalse(m.verify_semantic_cert(m.SemanticCert(net, 1, ((1, net, plan),))))
+
+    def test_suboptimal_baseline_cannot_claim_global_minima(self) -> None:
+        m = _REPLAY_MOD
+        edges = ((0, 1, 5), (1, 2, 7))
+        tree = ((0, 2), 1)
+        _, _, ops, peak = m.eval_tree_ops_and_peak(3, edges, tree)
+        self.assertGreater(ops, m.subset_dp_min_ops_peak(3, edges)["min_ops_any_tree"])
+        self.assertGreater(peak, m.subset_dp_min_ops_peak(3, edges)["min_peak_any_tree"])
+        cost = dict(family_name="chain", n_base_nodes=3, base_edges=edges, base_tree=tree,
+                    branch_specs=((1, (), 0),), ledger=m.make_cost_ledger(1, 1, 0, 0, 1),
+                    outcome="netSaving")
+        self.assertTrue(m.verify_upper_resource_cert(cost))
+        self.assertFalse(m.verify_upper_resource_cert(dict(cost, baseline_min_ops=ops)))
+        self.assertFalse(m.verify_upper_resource_cert(dict(cost, baseline_min_peak=peak)))
+
+    def test_dual_cost_and_receipt_bind_semantic_coefficients(self) -> None:
+        m = _REPLAY_MOD
+        scalar = m.TensorNet((), (m.TensorFactor((), {(): 3}),))
+        sem = m.SemanticCert(scalar, 2, ((2, scalar, m.PlanLeaf(0)),))
+        cost = dict(family_name="scalar", n_base_nodes=1, base_tree=0, base_edges=(),
+                    branch_specs=((1, (), 0),), ledger=m.make_cost_ledger(1, 2, 0, 0, 1),
+                    outcome="overheadDominates")
+        terms = m.Terms(("scalar",))
+        receipt = {"holds_on": ["scalar"], "semantic": sem, "resource": cost}
+        self.assertTrue(m.verify_receipt(terms, receipt))
+        self.assertTrue(m.verify_receipt(terms, dict(receipt, resource={"semantic": sem, "upper": cost})))
+        false_obstruction = dict(task="rank", comparison_class="rational matrices",
+                                 cost_measure="rank", lower_bound=17, target_matrix=((0,),))
+        self.assertFalse(m.verify_obstruction_resource_cert(false_obstruction))
+        self.assertFalse(m.verify_receipt(terms, dict(receipt, resource=dict(cost, **false_obstruction))))
+        self.assertFalse(m.verify_receipt(terms, dict(receipt, resource=dict(cost, semantic=sem, upper=cost))))
+        for other_cost in (
+            dict(cost, ledger=m.make_cost_ledger(1, 1, 0, 0, 1)),
+            dict(cost, branch_specs=cost["branch_specs"] * 2, ledger=m.make_cost_ledger(2, 2, 0, 0, 2)),
+        ):
+            self.assertTrue(m.verify_upper_resource_cert(other_cost))
+            self.assertFalse(m.verify_dual_reframing_cert({"semantic": sem, "upper": other_cost}))
+            self.assertFalse(m.verify_receipt(terms, dict(receipt, resource=other_cost)))
+
+    def test_obstruction_keeps_graph_and_matrix_witnesses_distinct(self) -> None:
+        m = _REPLAY_MOD
+        fields = dict(task="finite contraction", comparison_class="trees", cost_measure="ops", lower_bound=1)
+        graph = dict(fields, n_nodes=2, edges=((0, 1, 3),))
+        matrix = dict(fields, target_matrix=((1,),))
+        for make in (dict, m.ObstructionResourceCert):
+            self.assertTrue(m.verify_obstruction_resource_cert(make(**graph)))
+            self.assertTrue(m.verify_obstruction_resource_cert(make(**matrix)))
+            self.assertFalse(m.verify_obstruction_resource_cert(make(**dict(graph, target_matrix=((0,),)))))
+            self.assertFalse(m.verify_obstruction_resource_cert(make(**dict(matrix, n_nodes=-99))))
+
+    def test_solver_result_uses_exact_counts_and_steps(self) -> None:
+        m = _REPLAY_MOD
+        for response in ((True, 1), (-1, 1), (9, 1), (0, False), (0, -1)):
+            with self.subTest(response=response), self.assertRaises(ValueError):
+                m.guarded_signed_sum_with_3(lambda *_: response, 3, [[0, 1, 2]])
+
+    def test_manifest_fixture_cannot_replace_production(self) -> None:
+        with _MONO_MOD.managed_scratch_dir() as stage:
+            _MONO_MOD.build_minimal_valid_stage(stage)
+            result = _MONO_MOD.check_monograph_tree(stage)
+            self.assertFalse(result["ok"])
+            self.assertIn("manifest_sha256", {v["category"] for v in result["violations"]})
+
+    def test_reframing_milestone_deletion_fails_production_check(self) -> None:
+        with _MONO_MOD.managed_scratch_dir() as stage:
+            _MONO_MOD.build_minimal_valid_stage(stage)
+            card = stage.joinpath("dag", "derivations", "29_computation", "der_signed_tensor_crossing_note.md")
+            card.unlink()
+            result = _MONO_MOD.check_monograph_tree(stage)
+            messages = {v["detail"] for v in result["violations"]}
+            self.assertIn("Missing U0C-41 in section 4.9", messages)
+            self.assertIn("Missing U0C-41 ledger row for section 4.9", messages)
+            self.assertIn("Missing DER-193 signed tensor companion card", messages)
+
+    def test_replay_hash_uses_exact_source_bytes_with_stale_bytecode(self) -> None:
+        with _MONO_MOD.managed_scratch_dir() as stage:
+            worker = stage.joinpath("worker.py")
+            source = 'def build_receipt(): return 1\ndef render_json(value): return str(value)\n'
+            worker.write_bytes(source.encode("utf-8"))
+            modified = worker.stat().st_mtime_ns
+            py_compile.compile(str(worker), doraise=True, invalidation_mode=py_compile.PycInvalidationMode.TIMESTAMP)
+            worker.write_bytes(source.replace("return 1", "return 2").encode("utf-8"))
+            os.utime(worker, ns=(modified, modified))
+            self.assertEqual(_MONO_MOD._compute_expected_replay_bytes(worker), b"2")
 
 
 if __name__ == "__main__":

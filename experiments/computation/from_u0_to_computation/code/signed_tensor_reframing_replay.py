@@ -990,7 +990,7 @@ def _collect_plan_stats(
 ) -> tuple[bool, list[int], list[int], set[int]]:
     if isinstance(plan, PlanLeaf):
         idx = plan.factor_idx
-        if idx < 0 or idx >= len(net.factors):
+        if not _is_strict_int(idx) or idx < 0 or idx >= len(net.factors):
             return False, [], [], set()
         fw = set(net.factors[idx].wires)
         return True, [idx], [], fw
@@ -1005,13 +1005,15 @@ def _collect_plan_stats(
     if isinstance(plan, PlanSumWire):
         ok_s, fs, ss, ws = _collect_plan_stats(net, plan.sub)
         w = plan.wire
-        if not ok_s or w < 0 or w >= len(net.wire_dims) or w in ss:
+        if not ok_s or not _is_strict_int(w) or w < 0 or w >= len(net.wire_dims) or w in ss:
             return False, [], [], set()
         return True, fs, ss + [w], ws - {w}
     return False, [], [], set()
 
 
 def check_complete_contraction_plan(net: TensorNet, plan: PlanNode) -> bool:
+    if not _is_valid_tensor_net(net):
+        return False
     ok, used_factors, summed_wires, open_wires = _collect_plan_stats(net, plan)
     if not ok or open_wires:
         return False
@@ -1025,7 +1027,18 @@ def _eval_plan_tensor(
 ) -> tuple[tuple[int, ...], dict[tuple[int, ...], int]]:
     if isinstance(plan, PlanLeaf):
         fac = net.factors[plan.factor_idx]
-        return fac.wires, dict(fac.table)
+        wires = tuple(dict.fromkeys(fac.wires))
+        if wires == fac.wires:
+            return wires, dict(fac.table)
+        # Multiple ports on one wire read the same coordinate.
+        first = tuple(fac.wires.index(w) for w in wires)
+        positions = tuple(wires.index(w) for w in fac.wires)
+        diagonal: dict[tuple[int, ...], int] = {}
+        for key, value in fac.table.items():
+            projected = tuple(key[pos] for pos in first)
+            if all(key[i] == projected[pos] for i, pos in enumerate(positions)):
+                diagonal[projected] = value
+        return wires, diagonal
     if isinstance(plan, PlanMul):
         wl, tl = _eval_plan_tensor(net, plan.left)
         wr, tr = _eval_plan_tensor(net, plan.right)
@@ -1944,11 +1957,15 @@ def verify_upper_resource_cert(cert: UpperResourceCert | dict[str, Any]) -> bool
             return False
         baseline_peak = min(base_pk, alt_pk)
 
-    if claimed_base_ops is not None:
-        if not _is_strict_int(claimed_base_ops) or claimed_base_ops != base_ops:
+    if claimed_base_ops is not None or claimed_base_peak is not None:
+        minima = subset_dp_min_ops_peak(n_base, base_edges)
+        if claimed_base_ops is not None and not (
+            _is_strict_int(claimed_base_ops) and claimed_base_ops == base_ops == minima["min_ops_any_tree"]
+        ):
             return False
-    if claimed_base_peak is not None:
-        if not _is_strict_int(claimed_base_peak) or claimed_base_peak != baseline_peak:
+        if claimed_base_peak is not None and not (
+            _is_strict_int(claimed_base_peak) and claimed_base_peak == baseline_peak == minima["min_peak_any_tree"]
+        ):
             return False
 
     if not isinstance(branch_specs, (list, tuple)) or len(branch_specs) < 1:
@@ -2070,7 +2087,7 @@ def verify_obstruction_resource_cert(cert: ObstructionResourceCert | dict[str, A
         return False
 
     if edges is not None:
-        if n_nodes is None or not isinstance(edges, (list, tuple)):
+        if target_mat is not None or n_nodes is None or not isinstance(edges, (list, tuple)):
             return False
         try:
             dp = subset_dp_min_ops_peak(n_nodes, [tuple(e) for e in edges])
@@ -2079,7 +2096,7 @@ def verify_obstruction_resource_cert(cert: ObstructionResourceCert | dict[str, A
         if lb_val > dp["min_ops_any_tree"] or min_pk_lb > dp["min_peak_any_tree"]:
             return False
     elif target_mat is not None:
-        if not isinstance(target_mat, (list, tuple)) or len(target_mat) < 1:
+        if n_nodes is not None or not isinstance(target_mat, (list, tuple)) or len(target_mat) < 1:
             return False
         try:
             mat_rows = [list(r) for r in target_mat]
@@ -2124,8 +2141,16 @@ def verify_dual_reframing_cert(cert: DualReframingCert | dict[str, Any]) -> bool
         return False
     if up is None and obs is None:
         return False
-    if up is not None and not verify_upper_resource_cert(up):
-        return False
+    if up is not None:
+        if not verify_upper_resource_cert(up):
+            return False
+        branches = sem.branches if isinstance(sem, SemanticCert) else sem["branches"]
+        raw_ledger = up.ledger if isinstance(up, UpperResourceCert) else up["ledger"]
+        ledger = _extract_ledger_fields(raw_ledger)
+        if ledger is None or ledger["branch_count"] != len(branches):
+            return False
+        if ledger["max_coeff_abs"] != max(abs(coeff) for coeff, _, _ in branches):
+            return False
     if obs is not None and not verify_obstruction_resource_cert(obs):
         return False
 
@@ -2167,20 +2192,22 @@ def verify_receipt(
 
     if not supplies_terms(supplied_terms, holds_on):
         return False
-    if not verify_semantic_cert(sem):
-        return False
-    if isinstance(res, UpperResourceCert):
-        return verify_upper_resource_cert(res)
-    if isinstance(res, ObstructionResourceCert):
-        return verify_obstruction_resource_cert(res)
     if isinstance(res, DualReframingCert):
         return bool(res.semantic == sem and verify_dual_reframing_cert(res))
-    if isinstance(res, dict):
-        if "branch_specs" in res or "n_base_nodes" in res:
-            return verify_upper_resource_cert(res)
-        if "lower_bound" in res or "claimed_min_ops" in res:
-            return verify_obstruction_resource_cert(res)
-    return False
+    if isinstance(res, UpperResourceCert):
+        return verify_dual_reframing_cert({"semantic": sem, "upper": res})
+    if isinstance(res, ObstructionResourceCert):
+        return verify_dual_reframing_cert({"semantic": sem, "obstruction": res})
+    if not isinstance(res, dict):
+        return False
+    dual = "semantic" in res or "semantic_cert" in res
+    upper = "branch_specs" in res or "n_base_nodes" in res
+    obstruction = "lower_bound" in res or "claimed_min_ops" in res
+    if sum((dual, upper, obstruction)) != 1:
+        return False
+    if dual:
+        return bool(res.get("semantic", res.get("semantic_cert")) == sem and verify_dual_reframing_cert(res))
+    return verify_dual_reframing_cert({"semantic": sem, "upper" if upper else "obstruction": res})
 
 
 def replay_families_and_certificates(
@@ -3356,6 +3383,10 @@ def guarded_signed_sum_with_3(
         return val, (1 << num_v3) + 2, False
     bits = encode_cnf_bits(3, num_v3, phi3)
     cnt, steps = solver3(num_v3, phi3, bits)
+    if not _is_strict_int(cnt) or not 0 <= cnt <= 1 << n_occ:
+        raise ValueError("Solver count exceeds the normalized polynomial assignment range")
+    if not _is_strict_int(steps) or steps < 0:
+        raise ValueError("Solver step count must be a nonnegative integer")
     val = (1 << unused) * (2 * cnt - (1 << n_occ))
     return val, steps + 2, True
 

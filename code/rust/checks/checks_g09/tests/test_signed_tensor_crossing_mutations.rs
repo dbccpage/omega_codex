@@ -7,14 +7,14 @@
 //!   `experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean`.
 //!
 //! All temporary files are staged inside
-//! `/home/antigravity/.gemini/jetski/scratch/teamwork_tmp/omega_g09_mut_<pid>_<idx>_<nanos>/`
+//! a unique child of OMEGA_REFRAMING_SCRATCH or the local .lake/reframing-scratch
 //! and removed via RAII `Drop`. When `OMEGA_TEST_LEAN_MUTATIONS=1` is set, an in-memory
 //! `lean --server` LSP session elaborates each 100% unmodified, untruncated source (`version 1`
 //! positive control) and then checks all `20 / 20` mutants in decreasing byte-offset order so
 //! unchanged prefixes remain cached in RAM with zero proof elision (`1..cut_line` 100% unmodified
 //! apart from `original.replacen(old, new, 1)`).
 
-use checks_g09::lean_mutation::{declaration_at, gate_on, Compiled, Harness, Mutation};
+use checks_g09::lean_mutation::{gate_on, Compiled, Harness, Mutation};
 use checks_g09::textscan::located_errors;
 use codex_check_common::{repo_root, sha256_file};
 use serde_json::{json, Value};
@@ -26,20 +26,20 @@ use std::sync::atomic::{AtomicUsize, Ordering};
 use std::sync::OnceLock;
 use std::time::{SystemTime, UNIX_EPOCH};
 
-const FALLBACK_LEAN_BIN: &str = "/home/antigravity/.local/lean-4.33.0/bin";
-const SCRATCH_ROOT: &str = "/home/antigravity/.gemini/jetski/scratch/teamwork_tmp";
+fn scratch_root() -> PathBuf {
+    std::env::var_os("OMEGA_REFRAMING_SCRATCH").map(PathBuf::from)
+        .unwrap_or_else(|| repo_root().join(".lake/reframing-scratch"))
+}
 
 const CROSSING_SOURCE: &str = "lean4/Computation/SignedTensorCrossing.lean";
 const CROSSING_MUTANT_FILE: &str = "SignedTensorCrossingMutant.lean";
 const CROSSING_NAMESPACE: &str = "OmegaCodex.Computation.SignedTensorCrossing";
-const CROSSING_OLEAN_REL: &str = "Computation/SignedTensorCrossing.olean";
 const CROSSING_TARGET: &str = "Computation.SignedTensorCrossing";
 
 const REFRAMING_SOURCE: &str =
     "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean";
 const REFRAMING_MUTANT_FILE: &str = "SignedTensorReframingMutant.lean";
 const REFRAMING_NAMESPACE: &str = "FromU0ToComputation.SignedTensorReframing";
-const REFRAMING_OLEAN_REL: &str = "FromU0ToComputation/SignedTensorReframing.olean";
 const REFRAMING_TARGET: &str = "FromU0ToComputation.SignedTensorReframing";
 
 const CROSSING_HARNESS: Harness = Harness::new(CROSSING_SOURCE, CROSSING_MUTANT_FILE);
@@ -53,13 +53,14 @@ struct ScratchMutantDir {
 
 impl ScratchMutantDir {
     fn create() -> Self {
-        std::fs::create_dir_all(SCRATCH_ROOT).expect("create scratch root");
+        let root = scratch_root();
+        std::fs::create_dir_all(&root).expect("create scratch root");
         let idx = MUTANT_COUNTER.fetch_add(1, Ordering::SeqCst);
         let nanos = SystemTime::now()
             .duration_since(UNIX_EPOCH)
             .map(|d| d.as_nanos())
             .unwrap_or(0);
-        let dir = Path::new(SCRATCH_ROOT).join(format!(
+        let dir = root.join(format!(
             "omega_g09_mut_{}_{}_{}",
             std::process::id(),
             idx,
@@ -77,20 +78,15 @@ impl Drop for ScratchMutantDir {
 }
 
 fn resolve_lean_bin_dir() -> PathBuf {
-    if let Some(path_os) = std::env::var_os("PATH") {
-        for dir in std::env::split_paths(&path_os) {
-            if dir.join("lake").is_file() && dir.join("lean").is_file() {
-                return dir;
-            }
-        }
+    let has_tools = |dir: &Path| ["lean", "lake"].iter().all(|name|
+        dir.join(format!("{name}{}", std::env::consts::EXE_SUFFIX)).is_file());
+    if let Some(dir) = std::env::var_os("OMEGA_LEAN_BIN").map(PathBuf::from) {
+        assert!(has_tools(&dir), "missing Lean or Lake in {}", dir.display());
+        return dir;
     }
-    let fallback = PathBuf::from(FALLBACK_LEAN_BIN);
-    assert!(
-        fallback.join("lake").is_file() && fallback.join("lean").is_file(),
-        "Lean 4.33.0 binaries missing in PATH and {}",
-        fallback.display()
-    );
-    fallback
+    std::env::split_paths(&std::env::var_os("PATH").unwrap_or_default())
+        .find(|dir| has_tools(dir))
+        .expect("pinned Lean and Lake required on PATH or in OMEGA_LEAN_BIN")
 }
 
 fn prepended_path_env(lean_bin: &Path) -> std::ffi::OsString {
@@ -104,21 +100,8 @@ fn prepended_path_env(lean_bin: &Path) -> std::ffi::OsString {
 fn ensure_prebuilt_olean(
     lean_bin: &Path,
     workspace_dir: &Path,
-    source_path: &Path,
-    olean_rel: &str,
     lake_target: &str,
 ) {
-    let olean_path = workspace_dir.join(".lake/build/lib/lean").join(olean_rel);
-    let fresh = olean_path.is_file()
-        && olean_path
-            .metadata()
-            .and_then(|m| m.modified())
-            .ok()
-            .zip(source_path.metadata().and_then(|m| m.modified()).ok())
-            .is_some_and(|(o_t, s_t)| o_t >= s_t);
-    if fresh {
-        return;
-    }
     let status = Command::new(lean_bin.join("lake"))
         .args(["build", lake_target])
         .current_dir(workspace_dir)
@@ -126,6 +109,22 @@ fn ensure_prebuilt_olean(
         .status()
         .expect("invoke lake build fallback");
     assert!(status.success(), "lake build {lake_target} failed");
+}
+
+fn file_uri(path: &Path) -> String {
+    let raw = path.to_str().expect("LSP requires a Unicode path");
+    let normalized = if cfg!(windows) { raw.replace('\\', "/") } else { raw.to_owned() };
+    let mut uri = if normalized.starts_with("//") { String::from("file:") }
+        else if normalized.starts_with('/') { String::from("file://") }
+        else { String::from("file:///") };
+    for byte in normalized.bytes() {
+        if byte.is_ascii_alphanumeric() || b"/:-._~".contains(&byte) {
+            uri.push(char::from(byte));
+        } else {
+            uri.push_str(&format!("%{byte:02X}"));
+        }
+    }
+    uri
 }
 
 struct LeanServerSession {
@@ -156,7 +155,7 @@ impl LeanServerSession {
             next_req_id: 100,
         };
         let init_id = session.alloc_id();
-        let root_uri = format!("file://{}", workspace_dir.display());
+        let root_uri = file_uri(workspace_dir);
         session.send_json(&json!({
             "jsonrpc": "2.0",
             "id": init_id,
@@ -234,7 +233,7 @@ impl LeanServerSession {
                 "version": version
             }
         }));
-        let mut latest_diags: Vec<Value> = Vec::new();
+        let mut latest_diags = None;
         loop {
             let msg = self.recv_json();
             if msg.get("method").is_some() && msg.get("id").is_some() {
@@ -248,9 +247,9 @@ impl LeanServerSession {
             }
             if msg.get("method").and_then(Value::as_str) == Some("textDocument/publishDiagnostics") {
                 if let Some(params) = msg.get("params") {
-                    if params.get("version").and_then(Value::as_i64) == Some(version) {
+                    if params.get("uri").and_then(Value::as_str) == Some(uri) && params.get("version").and_then(Value::as_i64) == Some(version) {
                         if let Some(arr) = params.get("diagnostics").and_then(Value::as_array) {
-                            latest_diags.clone_from(arr);
+                            latest_diags = Some(arr.clone());
                         }
                     }
                 }
@@ -263,7 +262,7 @@ impl LeanServerSession {
                 break;
             }
         }
-        format_diagnostics_as_compiled(mutant_file, &latest_diags)
+        format_diagnostics_as_compiled(mutant_file, &latest_diags.expect("missing diagnostics for URI and version"))
     }
 
     fn open_and_check(&mut self, uri: &str, mutant_file: &str, text: &str) -> Compiled {
@@ -536,21 +535,19 @@ static VERIFIED_SUITE_OUTCOME: OnceLock<VerifiedSuiteOutcome> = OnceLock::new();
 fn execute_module_session(
     lean_bin: &Path,
     workspace_dir: &Path,
-    source_path: &Path,
-    olean_rel: &str,
     lake_target: &str,
     harness: &Harness,
     outer_namespace: &str,
     mutations: &[Mutation],
 ) -> (Compiled, Vec<String>) {
-    ensure_prebuilt_olean(lean_bin, workspace_dir, source_path, olean_rel, lake_target);
+    ensure_prebuilt_olean(lean_bin, workspace_dir, lake_target);
     let original = harness.original();
 
     let session_dir = ScratchMutantDir::create();
     let session_dir_copy = session_dir.path.clone();
     let session_file = session_dir.path.join(harness.mutant_file);
     std::fs::write(&session_file, &original).expect("write full original to scratch");
-    let uri = format!("file://{}", session_file.display());
+    let uri = file_uri(&session_file);
 
     let mut server = LeanServerSession::start(lean_bin, workspace_dir);
     let orig_compiled = server.open_and_check(&uri, harness.mutant_file, &original);
@@ -606,14 +603,18 @@ fn execute_module_session(
             ));
             continue;
         };
-        if first_err_line >= cut_line {
-            faults.push(format!(
-                "{label}: first error line {first_err_line} >= cut_line {cut_line}:\n{}",
-                res.out
-            ));
+        let anchor = original.find(old).expect("checked unique anchor");
+        let expected_pos = if let Some(consumer) = consumer_header_for_def_mutation(label) {
+            mutant_src.find(consumer).expect("consumer in elaborated prefix")
+        } else if old.starts_with("theorem ") { anchor } else {
+            mutant_src[..anchor].rfind("\ntheorem ").expect("enclosing theorem") + 1
+        };
+        let first_line = mutant_src[..expected_pos].lines().count() + 1;
+        if !(first_line..cut_line).contains(&first_err_line) {
+            faults.push(format!("{label}: diagnostic outside intended declaration ({first_line}..{cut_line}):\n{}", res.out));
             continue;
         }
-        let decl = declaration_at(&mutant_src, first_err_line).unwrap_or_else(|| "<top>".into());
+        let decl = mutant_src[expected_pos..].lines().next().unwrap_or_default();
         eprintln!(
             "killed {label} at {}:{first_err_line} (cut_line={cut_line}, decl={decl})",
             harness.mutant_file
@@ -642,8 +643,6 @@ fn get_or_run_verified_suite() -> &'static VerifiedSuiteOutcome {
         let (orig_c, mut faults) = execute_module_session(
             &lean_bin,
             &root,
-            &root.join(CROSSING_SOURCE),
-            CROSSING_OLEAN_REL,
             CROSSING_TARGET,
             &CROSSING_HARNESS,
             CROSSING_NAMESPACE,
@@ -652,8 +651,6 @@ fn get_or_run_verified_suite() -> &'static VerifiedSuiteOutcome {
         let (orig_r, faults_r) = execute_module_session(
             &lean_bin,
             &mono_ws,
-            &root.join(REFRAMING_SOURCE),
-            REFRAMING_OLEAN_REL,
             REFRAMING_TARGET,
             &REFRAMING_HARNESS,
             REFRAMING_NAMESPACE,
@@ -681,7 +678,7 @@ fn scratch_dir_avoids_tmp_and_cleans_up_on_drop() {
     let dir = ScratchMutantDir::create();
     let captured_path = dir.path.clone();
     assert!(captured_path.is_dir());
-    assert!(captured_path.starts_with(SCRATCH_ROOT));
+    assert!(captured_path.starts_with(scratch_root()));
     let file_name = captured_path
         .file_name()
         .and_then(|s| s.to_str())
@@ -724,7 +721,7 @@ fn mutation_anchors_occur_exactly_once() {
 }
 
 fn mutation_gate_enabled(test: &str) -> bool {
-    std::env::var("OMEGA_TEST_LEAN_MUTATIONS").as_deref() == Ok("1") && gate_on(test)
+    gate_on(test)
 }
 
 #[test]
