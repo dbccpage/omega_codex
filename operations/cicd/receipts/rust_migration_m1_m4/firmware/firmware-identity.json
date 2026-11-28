@@ -1,1 +1,1 @@
-{"schema":"omega.atpu.c5.firmware-identity.v1","fingerprint":"944022e9c2e24b0c5048be1b6080532351423129ee9e8b771c516e5469b86753","wiring_revision":1,"target":"thumbv8m.main-none-eabihf","meaning":"source/build fingerprint, not image attestation"}
+{"schema":"omega.atpu.c5.firmware-identity.v1","fingerprint":"ef5b9387c5da94716fe774d83de12914bf259fb9f7c4b576de857c43e61b072f","wiring_revision":1,"target":"thumbv8m.main-none-eabihf","meaning":"source/build fingerprint, not image attestation"}

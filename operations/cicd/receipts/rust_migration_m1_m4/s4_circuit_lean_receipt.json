@@ -29,7 +29,7 @@
   "physical_measurements": 0,
   "schema": "omega.atpu.c5.lean.v1",
   "source_hashes_lf_sha256": {
-    "code/rust/Cargo.lock": "ab90e5be6f534b5bfc5dd952fd1de56ef0a9aa364c4bcad5bfd269434e555a67",
+    "code/rust/Cargo.lock": "f3e3717def471d4fd20038fc37ffd65966a95aaff911d360c32a043a8693e53b",
     "code/rust/Cargo.toml": "2997b883d7544270f0cc048015e1f4f729955faacf3a0f542c918552cf3334e8",
     "code/rust/atpu/atpu_c5/Cargo.toml": "29169c9853d1e78fcd75c12c8d1fee4154298786301d1fb17da4c4ca40508fdf",
     "code/rust/atpu/atpu_c5/circuit.rs": "b085811c3b0f08ee15b87e13e32d7ce543f524de434ec6bc145e3e8f1b05e4bb",
