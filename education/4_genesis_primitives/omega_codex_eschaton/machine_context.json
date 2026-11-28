@@ -30,6 +30,11 @@
       "repo_path": "_ow/oc_eschaton/ThreePointMapInvalidation.lean",
       "sha256_lf": "f196e25309e2640001ed245fad79bfaa9558c89dffcec1ea4395206bd01b9687",
       "origin": "seed_extension_opt_in_reproducible"
+    },
+    "ObsDescentBridge.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "sha256_lf": "c731fa63aa6da50d5aac8484afd19d7f04a110b6d0aaa2f3eb71d68d95ae41af",
+      "origin": "maintained_omega_codex"
     }
   },
   "verification_artifacts": {
@@ -55,11 +60,15 @@
     },
     "handout_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/handout_receipt.json",
-      "sha256_lf": "9b9c90010c845efe4dd892bfc75897e53415155e1f6d33bf46a089e7d1ba3002"
+      "sha256_lf": "d557841ff6b25243e95d8ec4752c56f615e7057653c36057b4e3d798f3da9764"
     },
     "lean_replay_execution_evidence": {
       "repo_path": "_ow/oc_eschaton/verification/lean_replay_execution_evidence.json",
       "sha256_lf": "baf2f8c5a1237fb5f1c4fa75e4db5145a236a5faeb6e5a7a7c73256aa1fd4183"
+    },
+    "obs_descent_bridge_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/obs_descent_bridge.json",
+      "sha256_lf": "a80992804073280ba21b89a06b4f1c11a7ac348977d73caaf5a8cdb1bc7aebf4"
     }
   },
   "sealed_source_inventory": {
@@ -209,6 +218,12 @@
         "lesson_001_delta_constant_vs_cross_observer",
         "lesson_001_compression_quantifier_gap",
         "handout_005_positive_rational_scale_quotient"
+      ],
+      "maintained_bridge": [
+        "OmegaCodexEschaton.ObsDescentBridge.toKernel",
+        "OmegaCodexEschaton.ObsDescentBridge.classConstant_iff",
+        "OmegaCodexEschaton.ObsDescentBridge.descends_iff",
+        "OmegaCodexEschaton.ObsDescentBridge.factor_unique"
       ]
     },
     {
