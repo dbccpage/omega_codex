@@ -82,6 +82,11 @@ jobs:
           name: Test canonical rational powers in exact probability moments
           command: |
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_finite_probability --lib simplex::
+      - run:
+          name: Test canonical Farkas pairings
+          command: |
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p linear_algebra --lib dot_is_the_bilinear_sum_and_checks_lengths
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_solvers --lib solver_convex_farkas_feasibility::tests
       - store_test_results:
           path: test-results/rust
 
