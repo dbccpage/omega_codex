@@ -73,8 +73,10 @@ foreach ($c in @("WitnessedSecondEndErasure","ManyShadowsUnifiedCarrier","Qualia
 }
 lean experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean
 
-# 5. Regenerate unified receipts after an authorized edit
+# 5. Regenerate unified and capstone receipts after an authorized edit, then verify offline
 py -3.12 experiments/chalmers/code/python/check_unified_package.py --write-lean-receipt --write-receipt --verify-history
+py -3.12 experiments/chalmers/code/python/verify_capstone_recertification.py --write-receipt
+py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history
 ```
 
 ---

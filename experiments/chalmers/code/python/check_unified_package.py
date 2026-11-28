@@ -1998,7 +1998,7 @@ def run_all_python_suites(
         "many_shadows_unified_carrier.py": 10,
         "qualia_three_way_verdict_audit.py": 10,
         "test_review_524_preflight.py": 5,
-        "verify_capstone_recertification.py": 6,
+        "verify_capstone_recertification.py": 7,
     }
     for label, argv in commands:
         res = run_checked_command(label, argv, REPO_ROOT)

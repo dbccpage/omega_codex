@@ -23,6 +23,7 @@ import argparse
 import copy
 from datetime import datetime, timezone
 import hashlib
+import importlib.util
 import json
 from pathlib import Path
 import re
@@ -676,23 +677,28 @@ def run_all_checks() -> dict[str, object]:
     }
 
 
-def compute_digests() -> tuple[dict[str, str], dict[str, str]]:
+def compute_digests(repo_root: Path = REPO_ROOT) -> tuple[dict[str, str], dict[str, str]]:
     tracked: dict[str, str] = {}
     for rel in TRACKED_RECERTIFICATION_FILES:
-        p = REPO_ROOT / rel
+        p = repo_root / rel
         if not p.is_file():
             raise RecertificationError(f"Missing tracked recertification file: {rel}")
         tracked[rel] = sha256_file(p)
     receipts: dict[str, str] = {}
     for rel in BOUND_EVIDENCE_RECEIPTS:
-        p = REPO_ROOT / rel
+        p = repo_root / rel
         if not p.is_file():
             raise RecertificationError(f"Missing bound evidence receipt: {rel}")
         receipts[rel] = sha256_file(p)
     return tracked, receipts
 
 
-def verify_receipt_file(receipt_path: Path) -> None:
+def verify_receipt_payload_file(
+    receipt_path: Path,
+    expected_summary: dict[str, object],
+    expected_tracked: dict[str, str],
+    expected_receipts: dict[str, str],
+) -> None:
     if not receipt_path.is_file():
         raise RecertificationError(f"Missing capstone recertification receipt: {receipt_path}")
     raw = receipt_path.read_bytes()
@@ -705,14 +711,20 @@ def verify_receipt_file(receipt_path: Path) -> None:
         or payload.get("status") != "PASS"
     ):
         raise RecertificationError("Invalid header/status in capstone_recertification_receipt.json")
+    if payload.get("tracked_file_count") != len(expected_tracked):
+        raise RecertificationError("tracked_file_count mismatch in capstone_recertification_receipt.json")
+    if payload.get("tracked_sha256") != expected_tracked:
+        raise RecertificationError("tracked_sha256 mismatch in capstone_recertification_receipt.json")
+    if payload.get("bound_receipts_sha256") != expected_receipts:
+        raise RecertificationError("bound_receipts_sha256 mismatch in capstone_recertification_receipt.json")
+    if payload.get("verification_summary") != json.loads(json.dumps(expected_summary)):
+        raise RecertificationError("verification_summary mismatch in capstone_recertification_receipt.json")
+
+
+def verify_receipt_file(receipt_path: Path) -> None:
     summary = run_all_checks()
     tracked, receipts = compute_digests()
-    if payload.get("tracked_sha256") != tracked:
-        raise RecertificationError("tracked_sha256 mismatch in capstone_recertification_receipt.json")
-    if payload.get("bound_receipts_sha256") != receipts:
-        raise RecertificationError("bound_receipts_sha256 mismatch in capstone_recertification_receipt.json")
-    if payload.get("verification_summary") != json.loads(json.dumps(summary)):
-        raise RecertificationError("verification_summary mismatch in capstone_recertification_receipt.json")
+    verify_receipt_payload_file(receipt_path, summary, tracked, receipts)
 
 
 def write_receipt_atomic(receipt_path: Path) -> None:
@@ -856,8 +868,15 @@ class CapstoneRecertificationTests(unittest.TestCase):
             check_manifest_integrity(m_node, ledger)
 
     def test_06_receipt_tamper_mutants_rejected(self) -> None:
-        summary = run_all_checks()
-        tracked, receipts = compute_digests()
+        summary = {"synthetic_check": True, "gate_count": 8}
+        synthetic_tracked = {
+            rel: hashlib.sha256(f"tracked:{rel}".encode("utf-8")).hexdigest()
+            for rel in TRACKED_RECERTIFICATION_FILES
+        }
+        synthetic_receipts = {
+            rel: hashlib.sha256(f"receipt:{rel}".encode("utf-8")).hexdigest()
+            for rel in BOUND_EVIDENCE_RECEIPTS
+        }
         base_payload = {
             "AuthorityEffect": "None",
             "schema": "omega_codex.chalmers.capstone_recertification_receipt.v1",
@@ -865,23 +884,23 @@ class CapstoneRecertificationTests(unittest.TestCase):
             "generated_at_utc": "2026-11-27T00:00:00Z",
             "command_line": "py -3.12 experiments/chalmers/code/python/verify_capstone_recertification.py --write-receipt",
             "pinned_git_revision": "e62b834471eaa85453fb23fa0e4a9fc5ec48e070",
-            "tracked_file_count": len(tracked),
-            "tracked_sha256": tracked,
-            "bound_receipts_sha256": receipts,
+            "tracked_file_count": len(synthetic_tracked),
+            "tracked_sha256": synthetic_tracked,
+            "bound_receipts_sha256": synthetic_receipts,
             "verification_summary": summary,
         }
         with tempfile.TemporaryDirectory() as tmpdir:
             tmp_root = Path(tmpdir)
             good_p = tmp_root / "good_receipt.json"
             good_p.write_text(json.dumps(base_payload, indent=2) + "\n", encoding="utf-8", newline="\n")
-            verify_receipt_file(good_p)
+            verify_receipt_payload_file(good_p, summary, synthetic_tracked, synthetic_receipts)
 
             bad_status = copy.deepcopy(base_payload)
             bad_status["status"] = "FAIL"
             bad_status_p = tmp_root / "bad_status.json"
             bad_status_p.write_text(json.dumps(bad_status, indent=2) + "\n", encoding="utf-8", newline="\n")
             with self.assertRaises(RecertificationError):
-                verify_receipt_file(bad_status_p)
+                verify_receipt_payload_file(bad_status_p, summary, synthetic_tracked, synthetic_receipts)
 
             bad_hash = copy.deepcopy(base_payload)
             orig = bad_hash["tracked_sha256"]["lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean"]
@@ -890,7 +909,69 @@ class CapstoneRecertificationTests(unittest.TestCase):
             bad_hash_p = tmp_root / "bad_hash.json"
             bad_hash_p.write_text(json.dumps(bad_hash, indent=2) + "\n", encoding="utf-8", newline="\n")
             with self.assertRaises(RecertificationError):
-                verify_receipt_file(bad_hash_p)
+                verify_receipt_payload_file(bad_hash_p, summary, synthetic_tracked, synthetic_receipts)
+
+            bad_bound = copy.deepcopy(base_payload)
+            orig_b = bad_bound["bound_receipts_sha256"]["experiments/chalmers/evidence/unified_package_receipt.json"]
+            flipped_b = ("1" if orig_b[0] != "1" else "2") + orig_b[1:]
+            bad_bound["bound_receipts_sha256"]["experiments/chalmers/evidence/unified_package_receipt.json"] = flipped_b
+            bad_bound_p = tmp_root / "bad_bound.json"
+            bad_bound_p.write_text(json.dumps(bad_bound, indent=2) + "\n", encoding="utf-8", newline="\n")
+            with self.assertRaises(RecertificationError):
+                verify_receipt_payload_file(bad_bound_p, summary, synthetic_tracked, synthetic_receipts)
+
+            crlf_p = tmp_root / "crlf_receipt.json"
+            crlf_p.write_bytes((json.dumps(base_payload, indent=2) + "\n").replace("\n", "\r\n").encode("utf-8"))
+            with self.assertRaises(RecertificationError):
+                verify_receipt_payload_file(crlf_p, summary, synthetic_tracked, synthetic_receipts)
+
+    def test_07_initialization_regression_without_outer_package_receipt(self) -> None:
+        self.assertNotIn("experiments/chalmers/evidence/unified_package_receipt.json", TRACKED_RECERTIFICATION_FILES)
+        self.assertNotIn("experiments/chalmers/evidence/unified_package_receipt.json", HYGIENE_SCANNED_FILES)
+        summary = run_all_checks()
+        self.assertEqual(summary["manifest_integrity"]["gate_count"], 8)
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_root = Path(tmpdir)
+            for rel in TRACKED_RECERTIFICATION_FILES:
+                p = tmp_root / rel
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_text("stub\n", encoding="utf-8", newline="\n")
+            for rel in BOUND_EVIDENCE_RECEIPTS:
+                if rel == "experiments/chalmers/evidence/unified_package_receipt.json":
+                    continue
+                p = tmp_root / rel
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_text("{}\n", encoding="utf-8", newline="\n")
+            with self.assertRaises(RecertificationError):
+                compute_digests(repo_root=tmp_root)
+
+            cup_path = SCRIPT_PATH.parent / "check_unified_package.py"
+            spec = importlib.util.spec_from_file_location("_cup_init_test", cup_path)
+            assert spec is not None and spec.loader is not None
+            cup_mod = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(cup_mod)
+
+            out_receipt = tmp_root / "fresh_dir" / "unified_package_receipt.json"
+            self.assertFalse(out_receipt.exists())
+            sample_tracked = {"experiments/chalmers/paper.md": hashlib.sha256(b"paper").hexdigest()}
+            sample_summary = {"python_suites_count": 20}
+            sample_payload = {
+                "AuthorityEffect": "None",
+                "schema": "omega_codex.chalmers.unified_package_receipt.v1",
+                "status": "PASS",
+                "generated_at_utc": "2026-11-27T00:00:00Z",
+                "command_line": "py -3.12 experiments/chalmers/code/python/check_unified_package.py --write-receipt",
+                "git_commit": "e62b834471eaa85453fb23fa0e4a9fc5ec48e070",
+                "python_version": "3.12.0",
+                "verify_history_checked": False,
+                "tracked_file_count": len(sample_tracked),
+                "tracked_sha256": sample_tracked,
+                "verification_summary": sample_summary,
+            }
+            cup_mod.write_package_receipt_atomic(out_receipt, sample_payload, sample_tracked, sample_summary)
+            self.assertTrue(out_receipt.is_file())
+            cup_mod.verify_package_receipt_file(out_receipt, sample_tracked, sample_summary)
 
 
 def main(argv: list[str] | None = None) -> int:
