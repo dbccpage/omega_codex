@@ -1470,3 +1470,18 @@ roots = ["OmegaCodexEschaton.PrimitiveWitness"]
 name = "EschatonPrimitiveWitnessCompat"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.PrimitiveWitnessCompat"]
+
+[[lean_lib]]
+name = "EschatonLocalPorts"
+srcDir = "lean4"
+roots = ["WitnessedDifference.EdgeWithoutNodes"]
+
+[[lean_lib]]
+name = "EschatonPointedOccurrence"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.PointedOccurrence"]
+
+[[lean_lib]]
+name = "EschatonPointedOccurrenceCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.PointedOccurrenceCompat"]
