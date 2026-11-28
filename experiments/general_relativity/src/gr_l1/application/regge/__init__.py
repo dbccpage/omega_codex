@@ -1,4 +1,4 @@
-"""Application-layer Regge calculus and discrete WDW constraints package.
+"""Application-layer Regge calculus, discrete WDW constraints, and Rust parity.
 
 AuthorityEffect: None.
 """
@@ -24,6 +24,21 @@ from gr_l1.application.regge.l1_regge import (
     solve_rational_affine_l1_ball_step,
     solve_regge_l1_step,
 )
+from gr_l1.application.regge.rust_parity import (
+    CartanReggeParityReport,
+    ExactLpQuotientAdapter,
+    LorentzBoostParityReport,
+    Regge4DParityReport,
+    ReggeHolonomyParityReport,
+    SpinStructureParityReport,
+    verify_cartan_regge_dfm_parity,
+    verify_default_spin_structure_parity_witnesses,
+    verify_exact_quotient_port_parity,
+    verify_lorentz_boost_and_gram_excess_parity,
+    verify_regge_4d_domain_parity,
+    verify_regge_deficit_holonomy_and_simplicial_parity,
+    verify_spin_structure_obstruction_parity,
+)
 from gr_l1.application.regge.wdw_constraint import (
     CauchySlice3D,
     CoupledWDWSystemResult,
@@ -44,18 +59,24 @@ from gr_l1.application.regge.wdw_constraint import (
 )
 
 __all__ = [
+    "CartanReggeParityReport",
     "CauchySlice3D",
     "CoupledWDWSystemResult",
     "DeWittSupermetricResult",
     "DiscreteWDWConstraintSystem",
+    "ExactLpQuotientAdapter",
     "ExternalBarberoImmirzi",
     "Fixed3DValencyEvaluation",
     "Fixed4DValencyEvaluation",
+    "LorentzBoostParityReport",
     "RationalBallStepResult",
+    "Regge4DParityReport",
     "ReggeEquationEvaluation",
     "ReggeGeometryEvaluation",
+    "ReggeHolonomyParityReport",
     "ReggeL1StepResult",
     "SineAnsatzDiagnostic",
+    "SpinStructureParityReport",
     "build_hamiltonian_scalar_constraint",
     "build_joint_constraint_system",
     "build_momentum_vector_constraint",
@@ -77,4 +98,11 @@ __all__ = [
     "solve_joint_wdw_constraints",
     "solve_rational_affine_l1_ball_step",
     "solve_regge_l1_step",
+    "verify_cartan_regge_dfm_parity",
+    "verify_default_spin_structure_parity_witnesses",
+    "verify_exact_quotient_port_parity",
+    "verify_lorentz_boost_and_gram_excess_parity",
+    "verify_regge_4d_domain_parity",
+    "verify_regge_deficit_holonomy_and_simplicial_parity",
+    "verify_spin_structure_obstruction_parity",
 ]

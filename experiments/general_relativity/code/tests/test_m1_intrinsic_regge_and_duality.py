@@ -660,7 +660,7 @@ def test_four_sector_irrational_boost_flat_star_is_flat_certified_honest() -> No
     assert rep.is_flat_certified is False
 
 
-def _assert_all_public_edge_helpers_refuse(bad_edge_squares: object) -> None:
+def _all_public_edge_helpers_refuse(bad_edge_squares: object) -> bool:
     """Assert every Result-returning edge-square helper refuses malformed input via Err."""
     simplex = (0, 1, 2, 3, 4)
     hinge = (0, 1, 2)
@@ -672,8 +672,7 @@ def _assert_all_public_edge_helpers_refuse(bad_edge_squares: object) -> None:
         classify_hinge_causal_character(bad_edge_squares, hinge),  # type: ignore[arg-type]
         compute_dihedral_invariant(bad_edge_squares, simplex, hinge),  # type: ignore[arg-type]
     ]
-    for res in results:
-        assert isinstance(res, Err) and res.refusal
+    return all(isinstance(res, Err) and res.refusal for res in results)
 
 
 def test_public_edge_square_helpers_refuse_malformed_asymmetric_and_nonzero_diag() -> None:
@@ -693,7 +692,7 @@ def test_public_edge_square_helpers_refuse_malformed_asymmetric_and_nonzero_diag
         1 + 2j,
     ]
     for bad in non_mappings:
-        _assert_all_public_edge_helpers_refuse(bad)
+        assert _all_public_edge_helpers_refuse(bad)
 
     bad_scalars: list[object] = [
         np.float64(1.0),
@@ -709,15 +708,15 @@ def test_public_edge_square_helpers_refuse_malformed_asymmetric_and_nonzero_diag
     for scalar in bad_scalars:
         mutated: dict[tuple[int, int], object] = dict(base)
         mutated[(0, 1)] = scalar
-        _assert_all_public_edge_helpers_refuse(mutated)
+        assert _all_public_edge_helpers_refuse(mutated)
 
     asym = dict(base)
     asym[(1, 0)] = Fraction(-99)
-    _assert_all_public_edge_helpers_refuse(asym)
+    assert _all_public_edge_helpers_refuse(asym)
 
     nonzero_diag = dict(base)
     nonzero_diag[(0, 0)] = Fraction(5)
-    _assert_all_public_edge_helpers_refuse(nonzero_diag)
+    assert _all_public_edge_helpers_refuse(nonzero_diag)
 
 
 def test_cauchy_foliation_rejects_non_int_and_unknown_vertex_keys() -> None:
