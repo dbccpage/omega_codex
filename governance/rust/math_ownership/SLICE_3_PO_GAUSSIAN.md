@@ -1,0 +1,31 @@
+# Slice 3: retire the unused PO Gaussian carrier
+
+The [routines](slice3_po_core_routines.jsonl) bind all three PO core findings
+before editing the dirty file. Only `PO-CORE-001` is ready for implementation;
+the matrix and L1 routines are concrete proposed follow-ups and remain open.
+The [consumer inventory](po_gaussian_consumers.json) inspects syntactic imports,
+alias/glob routes and qualified names across all 4,718 census paths. Its only
+PO Gaussian import is the existing port-unit test. Compilation remains required;
+this inventory is not a proof about arbitrary macro expansion or external users.
+
+Retire the public PO `GaussianRational` struct and its arithmetic methods.
+Migrate the test directly to `engine_number_theory::cyclotomic::GaussianRat`
+and `engine_number_theory::scalar::divide`. The canonical fields are `re/im`.
+Use the checked scalar API for division: the inherent Gaussian `inv` method
+panics on zero. The ported test now observes canonical `ScalarError::ZeroInverse`
+instead of the removed PO API's `Refused`. This intentionally removes a public
+duplicate; no compatibility carrier, alias or forwarding facade is added.
+
+Add an exact fractional regression with independently calculated product,
+quotient and norm values. Retain the old integer arithmetic expectations.
+Use only a kernel dev dependency for this test migration. Run the two existing
+cyclotomic Gaussian tests, the scalar field-law test and the two selected port
+Gaussian tests in hosted CI. All other original function bodies must remain
+byte-identical. Matrix, L1, domain refusal and authority code stays intact.
+
+Re-review both changed Rust files, refresh discovery/ownership and provider
+bindings, and verify every census input against raw Git bytes. Keep the selected
+finding open until actual focused execution passes; the core file remains dirty
+for its matrix and L1 findings afterwards. Historical receipts remain frozen.
+No local native build resumes after the disk stop; no theorem or per-file
+85 percent unit-only coverage result is inferred.
