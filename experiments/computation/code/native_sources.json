@@ -47,6 +47,10 @@
       "path": "lean4/Computation/CostModelIndependence.lean",
       "sha256": "ad74e7d71fcfef5a54151bce2e4a0f70a1037b8ab5ea52e7285ece9c654576f2"
     },
+    "Computation.CountDerivLowerBounds": {
+      "path": "lean4/Computation/CountDerivLowerBounds.lean",
+      "sha256": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26"
+    },
     "Computation.DiagonalHalting": {
       "path": "lean4/Computation/DiagonalHalting.lean",
       "sha256": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab"
@@ -102,6 +106,10 @@
     "Computation.ReachCertificate": {
       "path": "lean4/Computation/ReachCertificate.lean",
       "sha256": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f"
+    },
+    "Computation.ReplacementCostAndReversalBarrier": {
+      "path": "lean4/Computation/ReplacementCostAndReversalBarrier.lean",
+      "sha256": "8e027e800dd43a4791501cf31d15a8d7ced0f9ba62ea3c22b1a638b1ed8f3d28"
     },
     "Computation.Rewriting": {
       "path": "lean4/Computation/Rewriting.lean",
