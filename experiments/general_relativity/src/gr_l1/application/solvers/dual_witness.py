@@ -5,25 +5,18 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
-import math
 from dataclasses import dataclass
 from typing import Any
 
 import numpy as np
 from numpy.typing import NDArray
-from scipy.optimize import linprog
 
-from gr_l1.domain.cochain.l1_seminorm import canonical_float_array_hash_key
-
-
-def _freeze_f64(arr: NDArray[np.float64]) -> NDArray[np.float64]:
-    frozen = np.array(arr, dtype=np.float64, copy=True)
-    frozen.setflags(write=False)
-    return frozen
-
-
-def _arr_key(arr: NDArray[np.float64]) -> tuple[object, ...] | None:
-    return canonical_float_array_hash_key(arr)
+from gr_l1.application.solvers._dual_witness_core import (
+    arr_key,
+    freeze_f64,
+    solve_certified_l1_core,
+    verify_primal_dual_witness_core,
+)
 
 
 @dataclass(frozen=True)
@@ -43,9 +36,9 @@ class L1QuotientResult:
     authority_effect: str = "None"
 
     def __post_init__(self) -> None:
-        object.__setattr__(self, "primal_alpha", _freeze_f64(self.primal_alpha))
-        object.__setattr__(self, "primal_residual", _freeze_f64(self.primal_residual))
-        object.__setattr__(self, "dual_witness", _freeze_f64(self.dual_witness))
+        object.__setattr__(self, "primal_alpha", freeze_f64(self.primal_alpha))
+        object.__setattr__(self, "primal_residual", freeze_f64(self.primal_residual))
+        object.__setattr__(self, "dual_witness", freeze_f64(self.dual_witness))
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(other, L1QuotientResult):
@@ -72,9 +65,9 @@ class L1QuotientResult:
                 self.duality_gap,
                 self.is_closed,
                 self.is_certified,
-                _arr_key(self.primal_alpha),
-                _arr_key(self.primal_residual),
-                _arr_key(self.dual_witness),
+                arr_key(self.primal_alpha),
+                arr_key(self.primal_residual),
+                arr_key(self.dual_witness),
                 self.dual_divergence_norm,
                 self.solver_status,
                 self.authority_effect,
@@ -105,122 +98,60 @@ class DualCertifiedL1Solver:
     def __init__(self, tol: float = 1e-10) -> None:
         self.tol = tol
 
-    def solve(self, omega: np.ndarray, d0: np.ndarray) -> L1QuotientResult:
-        m, n = d0.shape
-        omega_vec = np.asarray(omega, dtype=float).flatten()
-        if len(omega_vec) != m:
-            raise ValueError(f"Length of omega ({len(omega_vec)}) must match rows of d0 ({m})")
-
-        if np.all(omega_vec == 0.0):
-            return L1QuotientResult(
-                primal_obj=0.0,
-                dual_obj=0.0,
-                duality_gap=0.0,
-                is_closed=True,
-                is_certified=True,
-                primal_alpha=np.zeros(n, dtype=float),
-                primal_residual=np.zeros(m, dtype=float),
-                dual_witness=np.zeros(m, dtype=float),
-                dual_divergence_norm=0.0,
-                solver_status="OPTIMAL_ZERO",
-            )
-
-        solver_opts = {
-            "primal_feasibility_tolerance": max(1e-10, float(self.tol)),
-            "dual_feasibility_tolerance": max(1e-10, float(self.tol)),
-        }
-        c_primal = np.concatenate([np.zeros(n), np.ones(m)])
-        a_ub = np.vstack([np.hstack([-d0, -np.eye(m)]), np.hstack([d0, -np.eye(m)])])
-        b_ub = np.concatenate([-omega_vec, omega_vec])
-        bounds = [(None, None)] * n + [(0.0, None)] * m
-
-        res_primal = linprog(
-            c_primal, A_ub=a_ub, b_ub=b_ub, bounds=bounds, method="highs", options=solver_opts
+    def solve(
+        self,
+        omega: NDArray[np.float64],
+        d0: NDArray[np.float64],
+        weights: NDArray[np.float64] | None = None,
+    ) -> L1QuotientResult:
+        payload = solve_certified_l1_core(
+            omega=omega,
+            d_mat=d0,
+            tol=self.tol,
+            weights=weights,
+            solver_label="L1",
         )
-        if not res_primal.success:
-            raise RuntimeError(f"Primal L1 solver failed: {res_primal.message}")
-
-        alpha_opt = res_primal.x[:n]
-        residual = omega_vec - d0 @ alpha_opt
-        primal_obj = float(np.sum(np.abs(residual)))
-
-        res_dual = linprog(
-            -omega_vec,
-            A_eq=d0.T,
-            b_eq=np.zeros(n),
-            bounds=[(-1.0, 1.0)] * m,
-            method="highs",
-            options=solver_opts,
-        )
-        if not res_dual.success:
-            raise RuntimeError(f"Dual L1 solver failed: {res_dual.message}")
-
-        w_opt = res_dual.x
-        dual_obj = float(np.dot(w_opt, omega_vec))
-        div_w = d0.T @ w_opt
-        dual_div_norm = float(np.linalg.norm(div_w, ord=np.inf))
-        duality_gap = abs(primal_obj - dual_obj)
-        is_closed = bool(primal_obj <= self.tol)
-
-        is_certified = bool(
-            res_primal.success
-            and res_dual.success
-            and verify_primal_dual_witness(omega_vec, d0, alpha_opt, w_opt, tol=self.tol)
-        )
-
         return L1QuotientResult(
-            primal_obj=primal_obj,
-            dual_obj=dual_obj,
-            duality_gap=duality_gap,
-            is_closed=is_closed,
-            is_certified=is_certified,
-            primal_alpha=alpha_opt,
-            primal_residual=residual,
-            dual_witness=w_opt,
-            dual_divergence_norm=dual_div_norm,
-            solver_status="OPTIMAL" if is_certified else "UNCERTIFIED",
+            primal_obj=payload.primal_obj,
+            dual_obj=payload.dual_obj,
+            duality_gap=payload.duality_gap,
+            is_closed=payload.is_closed,
+            is_certified=payload.is_certified,
+            primal_alpha=payload.primal_vars,
+            primal_residual=payload.primal_residual,
+            dual_witness=payload.dual_witness,
+            dual_divergence_norm=payload.dual_divergence_norm,
+            solver_status=payload.solver_status,
         )
 
 
 def verify_primal_dual_witness(
-    omega: np.ndarray,
-    d0: np.ndarray,
-    alpha: np.ndarray,
-    w: np.ndarray,
+    omega: NDArray[np.float64],
+    d0: NDArray[np.float64],
+    alpha: NDArray[np.float64],
+    w: NDArray[np.float64],
     tol: float = 1e-10,
+    weights: NDArray[np.float64] | None = None,
 ) -> bool:
     """Verify primal/dual KKT feasibility and duality gap strictly against tol."""
-    if not math.isfinite(tol) or tol <= 0.0:
-        return False
-    omega_vec = np.asarray(omega, dtype=float).flatten()
-    alpha_vec = np.asarray(alpha, dtype=float).flatten()
-    w_vec = np.asarray(w, dtype=float).flatten()
-    d0_mat = np.asarray(d0, dtype=float)
-    if d0_mat.ndim != 2 or omega_vec.shape[0] != d0_mat.shape[0]:
-        return False
-    if alpha_vec.shape[0] != d0_mat.shape[1] or w_vec.shape[0] != d0_mat.shape[0]:
-        return False
-    residual = omega_vec - d0_mat @ alpha_vec
-    primal_obj = float(np.sum(np.abs(residual)))
-    dual_obj = float(np.dot(w_vec, omega_vec))
-    dual_div_norm = (
-        float(np.linalg.norm(d0_mat.T @ w_vec, ord=np.inf)) if d0_mat.shape[1] > 0 else 0.0
-    )
-    return bool(
-        dual_div_norm <= tol
-        and bool(np.all(np.abs(w_vec) <= 1.0 + tol))
-        and dual_obj <= primal_obj + tol
-        and abs(primal_obj - dual_obj) <= tol
+    return verify_primal_dual_witness_core(
+        omega=omega,
+        d_mat=d0,
+        primal_vars=alpha,
+        w=w,
+        tol=tol,
+        weights=weights,
     )
 
 
 def compute_l1_quotient_with_dual_witness(
-    omega: np.ndarray,
-    d0: np.ndarray,
+    omega: NDArray[np.float64],
+    d0: NDArray[np.float64],
     tol: float = 1e-10,
+    weights: NDArray[np.float64] | None = None,
 ) -> L1QuotientResult:
     """Compute certified L1 quotient distance and dual witness."""
-    return DualCertifiedL1Solver(tol=tol).solve(omega, d0)
+    return DualCertifiedL1Solver(tol=tol).solve(omega, d0, weights=weights)
 
 
 DualWitnessL1Solver = DualCertifiedL1Solver

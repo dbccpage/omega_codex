@@ -8,6 +8,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Any, Optional
 
+from gr_l1.domain.result import DomainError, Err, Result
 from gr_l1.domain.solvers.evidence import SolverResult
 from gr_l1.domain.solvers.q_obstruction import (
     QObstructionInputDegree1,
@@ -45,8 +46,8 @@ class Topology:
 
     @staticmethod
     def independent(num_edges: int) -> Topology:
-        if num_edges < 0:
-            raise ValueError("num_edges must be non-negative")
+        if isinstance(num_edges, bool) or not isinstance(num_edges, int) or num_edges < 0:
+            raise ValueError("num_edges must be a non-negative integer (not bool)")
         return Topology(num_edges_independent=num_edges)
 
     def num_edges(self) -> int:
@@ -142,48 +143,64 @@ class L1HodgeCoreOutput:
         )
 
 
-def quotient_decomposition(topology: Any, delta: Any) -> QuotientDecomposition:
+def _deprecated_heuristic_refusal() -> Err[DomainError]:
+    return Err(DomainError("DEPRECATED_HEURISTIC_SOLVER", _ARCHIVED), refusal=True)
+
+
+def quotient_decomposition(
+    topology: Any, delta: Any
+) -> Result[QuotientDecomposition, DomainError]:
     del topology, delta
-    raise NotImplementedError(_ARCHIVED)
+    return _deprecated_heuristic_refusal()
 
 
-def irreducible_representative(topology: Any, delta: Any) -> list[float]:
+def irreducible_representative(
+    topology: Any, delta: Any
+) -> Result[list[float], DomainError]:
     del topology, delta
-    raise NotImplementedError(_ARCHIVED)
+    return _deprecated_heuristic_refusal()
 
 
-def irreducible_l1_obstruction(graph: Any, tau: Any, config: Any) -> QuotientDecomposition:
+def irreducible_l1_obstruction(
+    graph: Any, tau: Any, config: Any
+) -> Result[QuotientDecomposition, DomainError]:
     del graph, tau, config
-    raise NotImplementedError(_ARCHIVED)
+    return _deprecated_heuristic_refusal()
 
 
-def compute_l2_hodge_graph(graph: Any, tau: Any) -> QuotientDecomposition:
+def compute_l2_hodge_graph(
+    graph: Any, tau: Any
+) -> Result[QuotientDecomposition, DomainError]:
     del graph, tau
-    raise NotImplementedError(_ARCHIVED)
+    return _deprecated_heuristic_refusal()
 
 
-def compute_l2_hodge_independent(topology: Any, tau: Any) -> QuotientDecomposition:
+def compute_l2_hodge_independent(
+    topology: Any, tau: Any
+) -> Result[QuotientDecomposition, DomainError]:
     del topology, tau
-    raise NotImplementedError(_ARCHIVED)
+    return _deprecated_heuristic_refusal()
 
 
 def chambolle_pock_l1_hodge(
     topology: Any, tau: Any, max_iter: int, tol: float
-) -> L1HodgeCoreOutput:
+) -> Result[L1HodgeCoreOutput, DomainError]:
     del topology, tau, max_iter, tol
-    raise NotImplementedError(_ARCHIVED)
+    return _deprecated_heuristic_refusal()
 
 
 def solve_l1_hodge_primal_dual(
     topology: Any, tau: Any, max_iter: int, tol: float
-) -> L1HodgeCoreOutput:
+) -> Result[L1HodgeCoreOutput, DomainError]:
     del topology, tau, max_iter, tol
-    raise NotImplementedError(_ARCHIVED)
+    return _deprecated_heuristic_refusal()
 
 
-def solve_l1_hodge(topology: Any, tau: Any) -> QuotientDecomposition:
+def solve_l1_hodge(
+    topology: Any, tau: Any
+) -> Result[QuotientDecomposition, DomainError]:
     del topology, tau
-    raise NotImplementedError(_ARCHIVED)
+    return _deprecated_heuristic_refusal()
 
 
 SpectralHodgeInput = QObstructionInputDegree1

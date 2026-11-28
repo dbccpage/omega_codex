@@ -16,9 +16,9 @@ import code as stdlib_code
 import typing
 from pathlib import Path
 
-from gr_l1.domain.result import DomainError, Err, Ok, Result
 from gr_l1.domain.cochain.network import Network
 from gr_l1.domain.regge.monte_carlo import analytical_boltzmann_distribution
+from gr_l1.domain.result import DomainError, Err, Ok, Result
 
 FORBIDDEN_DOMAIN_ROOTS = frozenset(
     {

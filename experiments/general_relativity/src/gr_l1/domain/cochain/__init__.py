@@ -9,6 +9,7 @@ from gr_l1.domain.cochain.dual_certificate import (
     DivergenceFreeDual,
     PhiCertificate,
     verify_exact_dual_witness,
+    verify_exact_primal_dual_certificate,
 )
 from gr_l1.domain.cochain.holonomy import (
     GaugeInvarianceReceipt,
@@ -64,5 +65,6 @@ __all__ = [
     "six_simplex_boundary_sum",
     "tetrahedral_boundary_sum",
     "verify_exact_dual_witness",
+    "verify_exact_primal_dual_certificate",
     "verify_u3_gauge_d_invariance",
 ]

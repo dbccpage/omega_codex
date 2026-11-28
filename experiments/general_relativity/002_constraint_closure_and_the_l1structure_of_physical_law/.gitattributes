@@ -1,5 +1,0 @@
-# Keep the relocated atlas sources byte-exact on checkout.
-atlas_version/** -text -whitespace
-code/solvers/constraint_closure_l1_structure.py -text -whitespace
-code/solvers/l1_functor.py -text -whitespace
-code/solvers/l1_regge.py -text -whitespace

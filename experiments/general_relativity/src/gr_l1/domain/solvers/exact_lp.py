@@ -26,6 +26,7 @@ class ExactL1Result:
     primal_residual: tuple[Fraction, ...]
     dual_witness: tuple[Fraction, ...]
     authority_effect: str = "None"
+    weights: tuple[Fraction, ...] | None = None
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(other, ExactL1Result):
@@ -40,6 +41,7 @@ class ExactL1Result:
             self.primal_residual,
             self.dual_witness,
             self.authority_effect,
+            self.weights,
         ) == (
             other.primal_obj,
             other.dual_obj,
@@ -50,6 +52,23 @@ class ExactL1Result:
             other.primal_residual,
             other.dual_witness,
             other.authority_effect,
+            other.weights,
+        )
+
+    def __hash__(self) -> int:
+        return hash(
+            (
+                self.primal_obj,
+                self.dual_obj,
+                self.duality_gap,
+                self.is_closed,
+                self.is_certified,
+                self.primal_alpha,
+                self.primal_residual,
+                self.dual_witness,
+                self.authority_effect,
+                self.weights,
+            )
         )
 
     def to_dict(self) -> dict[str, object]:
@@ -63,6 +82,7 @@ class ExactL1Result:
             "primal_residual": [str(x) for x in self.primal_residual],
             "dual_witness": [str(x) for x in self.dual_witness],
             "authority_effect": self.authority_effect,
+            "weights": None if self.weights is None else [str(w) for w in self.weights],
         }
 
 
@@ -78,10 +98,35 @@ def _to_fraction(value: object, label: str) -> Fraction:
     raise ValueError(f"{label} contains unsupported scalar type {type(value).__name__}")
 
 
+def _validate_weights(
+    weights: Sequence[object] | None,
+    m: int,
+) -> Result[list[Fraction] | None, DomainError]:
+    if weights is None:
+        return Ok(None)
+    if len(weights) != m:
+        return Err(
+            DomainError("SHAPE_MISMATCH", f"weights len {len(weights)} != d0 rows {m}"),
+            refusal=True,
+        )
+    try:
+        weights_q = [_to_fraction(val, f"weights[{i}]") for i, val in enumerate(weights)]
+    except (ValueError, ZeroDivisionError, OverflowError) as exc:
+        return Err(DomainError("INVALID_SCALAR", str(exc)), refusal=True)
+    for i, val in enumerate(weights_q):
+        if val <= 0:
+            return Err(
+                DomainError("NON_POSITIVE_WEIGHTS", f"weights[{i}] must be > 0, got {val}"),
+                refusal=True,
+            )
+    return Ok(weights_q)
+
+
 def _validate_inputs(
     omega: Sequence[object],
     d0: Sequence[Sequence[object]],
-) -> Result[tuple[list[Fraction], list[list[Fraction]]], DomainError]:
+    weights: Sequence[object] | None = None,
+) -> Result[tuple[list[Fraction], list[list[Fraction]], list[Fraction] | None], DomainError]:
     m = len(d0)
     if len(omega) != m:
         return Err(
@@ -93,8 +138,13 @@ def _validate_inputs(
     except (ValueError, ZeroDivisionError, OverflowError) as exc:
         return Err(DomainError("INVALID_SCALAR", str(exc)), refusal=True)
 
+    w_res = _validate_weights(weights, m)
+    if isinstance(w_res, Err):
+        return w_res
+    weights_q = w_res.value
+
     if m == 0:
-        return Ok((omega_q, []))
+        return Ok((omega_q, [], weights_q))
 
     n = len(d0[0])
     d0_q: list[list[Fraction]] = []
@@ -108,7 +158,7 @@ def _validate_inputs(
             d0_q.append([_to_fraction(val, f"d0[{i}][{j}]") for j, val in enumerate(row)])
         except (ValueError, ZeroDivisionError, OverflowError) as exc:
             return Err(DomainError("INVALID_SCALAR", str(exc)), refusal=True)
-    return Ok((omega_q, d0_q))
+    return Ok((omega_q, d0_q, weights_q))
 
 
 def _eliminate_pivot_row(
@@ -178,7 +228,11 @@ class _SimplexTableau:
         self.m = m
 
 
-def _build_initial_tableau(d0_q: list[list[Fraction]], omega_q: list[Fraction]) -> _SimplexTableau:
+def _build_initial_tableau(
+    d0_q: list[list[Fraction]],
+    omega_q: list[Fraction],
+    weights_q: list[Fraction],
+) -> _SimplexTableau:
     m = len(d0_q)
     n = len(d0_q[0]) if m > 0 else 0
     total_vars = 2 * n + 2 * m
@@ -206,10 +260,11 @@ def _build_initial_tableau(d0_q: list[list[Fraction]], omega_q: list[Fraction]) 
         basis.append(init_col)
         init_basis_cols.append(init_col)
 
-    rc = [Fraction(0)] * (2 * n) + [Fraction(1)] * (2 * m)
-    for r_vec in rows:
+    rc = [Fraction(0)] * (2 * n) + list(weights_q) + list(weights_q)
+    for i, r_vec in enumerate(rows):
+        w_i = weights_q[i]
         for col in range(total_vars):
-            rc[col] -= r_vec[col]
+            rc[col] -= w_i * r_vec[col]
     return _SimplexTableau(
         rows=rows,
         rhs=rhs,
@@ -269,16 +324,20 @@ def _pivot_tableau(tab: _SimplexTableau, leave_row: int, enter_col: int) -> None
 def _exact_l1_simplex_q(
     omega_q: list[Fraction],
     d0_q: list[list[Fraction]],
+    weights_q: list[Fraction],
     max_iterations: int = 10_000,
 ) -> Result[tuple[list[Fraction], list[Fraction]], DomainError]:
-    """Solve min ||omega - d0 alpha||_1 and its exact dual witness over Fraction."""
+    """Solve min sum w_i |(omega - d0 alpha)_i| and exact dual witness over Fraction."""
     m = len(d0_q)
     n = len(d0_q[0]) if m > 0 else 0
     if n == 0:
-        w_q = [Fraction(1) if v > 0 else (Fraction(-1) if v < 0 else Fraction(0)) for v in omega_q]
+        w_q = [
+            weights_q[i] if v > 0 else (-weights_q[i] if v < 0 else Fraction(0))
+            for i, v in enumerate(omega_q)
+        ]
         return Ok(([], w_q))
 
-    tab = _build_initial_tableau(d0_q, omega_q)
+    tab = _build_initial_tableau(d0_q, omega_q, weights_q)
     iterations = 0
     while True:
         enter_col = _select_entering_bland(tab.rc)
@@ -306,7 +365,7 @@ def _exact_l1_simplex_q(
         x_sol[var_idx] = tab.rhs[row_idx]
     alpha_q = [x_sol[j] - x_sol[n + j] for j in range(n)]
     dual_q = [
-        tab.row_signs[i] * (Fraction(1) - tab.rc[tab.init_basis_cols[i]])
+        tab.row_signs[i] * (weights_q[i] - tab.rc[tab.init_basis_cols[i]])
         for i in range(m)
     ]
     return Ok((alpha_q, dual_q))
@@ -317,6 +376,8 @@ def _build_certified_result(
     d0_q: list[list[Fraction]],
     alpha_q: list[Fraction],
     dual_q: list[Fraction],
+    weights_q: list[Fraction],
+    result_weights: tuple[Fraction, ...] | None,
 ) -> ExactL1Result:
     m = len(d0_q)
     n = len(d0_q[0]) if m > 0 else 0
@@ -324,7 +385,9 @@ def _build_certified_result(
         omega_q[i] - sum((d0_q[i][j] * alpha_q[j] for j in range(n)), Fraction(0))
         for i in range(m)
     ]
-    exact_primal = sum((abs(r) for r in residual_q), Fraction(0))
+    exact_primal = sum(
+        (weights_q[i] * abs(r) for i, r in enumerate(residual_q)), Fraction(0)
+    )
     exact_dual = sum((dual_q[i] * omega_q[i] for i in range(m)), Fraction(0))
     exact_gap = abs(exact_primal - exact_dual)
 
@@ -332,7 +395,9 @@ def _build_certified_result(
         sum((d0_q[i][j] * dual_q[i] for i in range(m)), Fraction(0)) == 0
         for j in range(n)
     )
-    dual_bounds_ok = all(abs(w) <= 1 for w in dual_q)
+    dual_bounds_ok = all(
+        abs(w) <= w_bound for w, w_bound in zip(dual_q, weights_q, strict=True)
+    )
     is_certified = bool(dual_div_zero and dual_bounds_ok and exact_gap == 0)
     is_closed = bool(is_certified and exact_primal == 0)
     return ExactL1Result(
@@ -344,6 +409,7 @@ def _build_certified_result(
         primal_alpha=tuple(alpha_q),
         primal_residual=tuple(residual_q),
         dual_witness=tuple(dual_q),
+        weights=result_weights,
     )
 
 
@@ -351,6 +417,7 @@ def solve_exact_l1_quotient_checked(
     omega: Sequence[object],
     d0: Sequence[Sequence[object]],
     max_iterations: int = 10_000,
+    weights: Sequence[object] | None = None,
 ) -> Result[ExactL1Result, DomainError]:
     """Compute and verify exact rational L1 quotient and dual witness via ROP Result."""
     if (
@@ -365,12 +432,15 @@ def solve_exact_l1_quotient_checked(
             ),
             refusal=True,
         )
-    validated = _validate_inputs(omega, d0)
+    validated = _validate_inputs(omega, d0, weights=weights)
     if isinstance(validated, Err):
         return validated
-    omega_q, d0_q = validated.value
+    omega_q, d0_q, raw_weights_q = validated.value
     m = len(d0_q)
     n = len(d0_q[0]) if m > 0 else 0
+    result_weights: tuple[Fraction, ...] | None = (
+        None if raw_weights_q is None else tuple(raw_weights_q)
+    )
     if m == 0:
         return Ok(
             ExactL1Result(
@@ -382,9 +452,11 @@ def solve_exact_l1_quotient_checked(
                 primal_alpha=tuple([Fraction(0)] * n),
                 primal_residual=(),
                 dual_witness=(),
+                weights=result_weights,
             )
         )
 
+    active_weights_q = [Fraction(1)] * m if raw_weights_q is None else raw_weights_q
     exact_closure_alpha = _exact_solve_q(d0_q, omega_q)
     if exact_closure_alpha is not None:
         return Ok(
@@ -393,22 +465,39 @@ def solve_exact_l1_quotient_checked(
                 d0_q=d0_q,
                 alpha_q=exact_closure_alpha,
                 dual_q=[Fraction(0)] * m,
+                weights_q=active_weights_q,
+                result_weights=result_weights,
             )
         )
 
-    simplex_res = _exact_l1_simplex_q(omega_q, d0_q, max_iterations=max_iterations)
+    simplex_res = _exact_l1_simplex_q(
+        omega_q,
+        d0_q,
+        weights_q=active_weights_q,
+        max_iterations=max_iterations,
+    )
     if isinstance(simplex_res, Err):
         return simplex_res
     alpha_q, dual_q = simplex_res.value
-    return Ok(_build_certified_result(omega_q=omega_q, d0_q=d0_q, alpha_q=alpha_q, dual_q=dual_q))
+    return Ok(
+        _build_certified_result(
+            omega_q=omega_q,
+            d0_q=d0_q,
+            alpha_q=alpha_q,
+            dual_q=dual_q,
+            weights_q=active_weights_q,
+            result_weights=result_weights,
+        )
+    )
 
 
 def exact_rational_l1_quotient(
     omega: Sequence[object],
     d0: Sequence[Sequence[object]],
+    weights: Sequence[object] | None = None,
 ) -> ExactL1Result:
     """Compute exact rational L1 quotient and dual witness over Fraction."""
-    res = solve_exact_l1_quotient_checked(omega, d0)
+    res = solve_exact_l1_quotient_checked(omega, d0, weights=weights)
     if isinstance(res, Err):
         raise ValueError(res.error.message)
     return res.value

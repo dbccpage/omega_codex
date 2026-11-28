@@ -1,7 +1,7 @@
 {
   "schema": "reader-design-conformance/v1",
   "source_md": "5_dissection.md",
-  "source_sha256": "f8c2a3900d26b6ffb9a2a5b67244cd0e88226652e4efd0465eae9700f58d1e8c",
+  "source_sha256": "401e7fbcc02624b58e79c90f888d5aad1915b4e39d8dcd152e39abe14e013c4b",
   "sections": [
     "## 1. Sections 5.3\u20136.2 and Appendix E, sentence by sentence",
     "## 2. The Conclusion, sentence by sentence",
