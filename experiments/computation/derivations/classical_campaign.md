@@ -40,7 +40,7 @@ The [offline review](classical_campaign_evidence.json) ties each attempt to the 
 
 ## What the campaign actually checked
 
-The archive contains 57 attempts in 16 task families, with 287 run files. The [checker](../code/review_classical_campaign.py) reads every run file, verifies prompt/reply hashes and canonical host-receipt hashes, matches every attempt with its budget entry, and cross-checks all four wave summaries. Twenty historical attempts were accepted. For the 37 attempts on eight finite math tasks, we computed the requested answer fields from the task data independently. Fourteen matched and 23 failed to match, including empty replies. These field comparisons agree with the corresponding historical verdicts. Broader written syntheses still need their own source and reasoning review.
+The archive contains 57 attempts in 16 task families, with 287 run files. The [checker](../code/claims/classical_campaign.py) reads every run file, verifies prompt/reply hashes and canonical host-receipt hashes, matches every attempt with its budget entry, and cross-checks all four wave summaries. Twenty historical attempts were accepted. For the 37 attempts on eight finite math tasks, we computed the requested answer fields from the task data independently. Fourteen matched and 23 failed to match, including empty replies. These field comparisons agree with the corresponding historical verdicts. Broader written syntheses still need their own source and reasoning review.
 
 | Record | Independent finding |
 |---|---|
