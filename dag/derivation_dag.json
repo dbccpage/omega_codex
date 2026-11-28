@@ -11093,7 +11093,10 @@
           "education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md",
           "education/4_genesis_primitives/omega_codex_eschaton/coverage_ledger.json",
           "education/4_genesis_primitives/omega_codex_eschaton/verification/observation.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/observation_compat.json"
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/observation_compat.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/Stage_Refinement.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/stage_refinement.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/stage_refinement_compat.json"
         ],
         "lean_module": "ZeroEquivalence",
         "rust_modules": [
@@ -11102,7 +11105,9 @@
         "lean_files": [
           "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
           "lean4/OmegaCodexEschaton/Observation.lean",
-          "lean4/OmegaCodexEschaton/ObservationCompat.lean"
+          "lean4/OmegaCodexEschaton/ObservationCompat.lean",
+          "lean4/OmegaCodexEschaton/StageRefinement.lean",
+          "lean4/OmegaCodexEschaton/StageRefinementCompat.lean"
         ]
       },
       "holds_on": [

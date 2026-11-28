@@ -25,6 +25,8 @@ TARGETS = {
     "occurrence-compat": ("EschatonPointedOccurrenceCompat", "PointedOccurrenceCompat", "pointed_occurrence_compat.json"),
     "collision": ("EschatonReportCollision", "ReportCollision", "report_collision.json"),
     "collision-compat": ("EschatonReportCollisionCompat", "ReportCollisionCompat", "report_collision_compat.json"),
+    "stage": ("EschatonStageRefinement", "StageRefinement", "stage_refinement.json"),
+    "stage-compat": ("EschatonStageRefinementCompat", "StageRefinementCompat", "stage_refinement_compat.json"),
 }
 NATIVE_SOURCES = {
     "lean4/OmegaCodexEschaton/Observation.lean",
@@ -72,16 +74,18 @@ def collect(mode):
     visit(proof)
     if mode == "native" and set(sources) != NATIVE_SOURCES:
         raise ValueError(f"Unexpected native source closure: {sorted(sources)}")
-    if mode in ("factors", "pairs", "compression", "witness", "occurrence", "collision") and any("/Derivation/" in path or "/DerivationSources/" in path for path in sources):
+    if mode in ("factors", "pairs", "compression", "witness", "occurrence", "collision", "stage") and any("/Derivation/" in path or "/DerivationSources/" in path for path in sources):
         raise ValueError("The maintained target imports recovered sources")
     source = (ROOT / proof).read_text(encoding="utf-8")
     names = re.findall(r"^(?:abbrev|def|structure|theorem) (\w+)", source, re.M)
     if mode == "native":
         names.extend("Observer." + field for field in
                      ("mk", "delta", "Zero", "zero_refl", "zero_symm", "zero_trans"))
+    if mode == "stage":
+        names.extend("Stage." + field for field in ("mk", "live", "retained", "guarded", "obs"))
     if set(audit) != {namespace + name for name in names} or not names:
         raise ValueError("Incomplete compiler dependency report")
-    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "collision", "collision-compat", "compression-compat") else {"Quot.sound"}
+    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "collision", "collision-compat", "compression-compat", "stage", "stage-compat") else {"Quot.sound"}
     for name, deps in audit.items():
         permitted = allowed
         if mode == "factors" and name == namespace + "image_factor_iff":

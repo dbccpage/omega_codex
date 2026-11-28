@@ -132,6 +132,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 | **S3.2** | **Promote `ThreePointMapInvalidation` & `ClosureStep.PreservesMaps`:** Promote the reviewed seed extension into `lean4/OmegaCodexEschaton/` alongside `ClosureSymmetry`, `QuotientRetention`, and `ResidualClosure`, establishing exact relationships with existing sealed closure theorems, registering its narrow CI/Lake check, and recording DAG/derivation updates. | **Codex** (with Gemini/Jeremy seed handoff) | **Grok** (adversarial check on carrier-preserving vs. carrier-extending repairs) | ChatGPT + Jeremy |
 | **S3.3** | **No-Outside Support Projection, Round-Trip Fidelity & Loop Holonomy:** Reconstruct/bridge `NoOutside`, `NoOutsideFidelity`, `PresentationNaturality`, `PresentationRelativity`, `PresentationDescent`, `FidelityClosure`, and `EndogenousFidelityGenerator` with Omega's `NaturalSectionHolonomy` and `ProjectionFactor` (local edge coherence coexisting with nontrivial loop holonomy obstruction). | **Codex** | **Gemini + Jeremy** (holonomy countermodels & visual diagrams) | ChatGPT |
 
+[The S3.1 lesson](Stage_Refinement.md) asks when a coarser report can recover a fine class and which stage pairs count as obstructed.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit
