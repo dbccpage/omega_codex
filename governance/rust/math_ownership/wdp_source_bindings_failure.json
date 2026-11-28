@@ -1,0 +1,14 @@
+{
+  "base_revision": "e94313204b24a3a921ab9ec07739a51c44d6b7e9",
+  "consumer_test_result": "Not executed; compilation failed first.",
+  "diagnostic": "couldn't read wdp_engine/Cargo.lock at question_preserving_encoding.rs:49, include_bytes!(\"Cargo.lock\")",
+  "failed_gcd_head": "085f6f3bf0f266d18ff4854b2e2c8ce38682edee",
+  "intended_repair": "Bind the actual shared ../Cargo.lock, report all five relocated source files by their current repository-relative paths, retain historical receipts, and test every emitted binding against current file bytes.",
+  "job_id": "099ddd48-7276-4cfe-96bc-ab05cfa6d284",
+  "provider_test_result": "3 passed; 0 failed; 0 ignored; 268 filtered out",
+  "raw_step_log_bytes": 420576,
+  "raw_step_log_sha256": "ff493bd35ce24719e56e646805173e6a442c0c3333aaa3d6556d28843f99174b",
+  "scope": "WDP compilation/source-binding prerequisite; no math ownership finding is resolved.",
+  "step_exit_code": 101,
+  "step_num": 106
+}
