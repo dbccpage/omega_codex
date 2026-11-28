@@ -66,6 +66,12 @@
       ]
     },
     {
+      "kind": "local_disk",
+      "role": "secondary_lean_source",
+      "path": "lean4/OmegaCodexEschaton/SuccessionDuration.lean",
+      "content_sha256": "5ec455bdefe1fd0d6b587b1848ea90eae7671ab8425daffc1a5e16118f662978"
+    },
+    {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
       "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -102,10 +108,28 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "bd03cdb52dd33838f17fd734bf33f857add12680e3d47c5e1242a226b835ca17",
+      "content_sha256": "95ff17f5fe2c40d0b0c40e50b504b62211f3d2cbe298f6c1d81c5c0549884c76",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md",
       "role": "document_reference"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Succession_and_Duration.md",
+      "content_sha256": "3b8276ad752dd36d691220347341cb74f0f08f19e92b5f43b89e3dc4bda10574"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_2.json",
+      "content_sha256": "9d1a66c670e57390c094dc5e4de04064c56e0428f0997df39f659be1bfeb6c52"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/succession_duration.json",
+      "content_sha256": "44a3e17707c67371a01d1e8e1eab2aca44ef7f5c379957afd185ed51ad01984e"
     }
   ],
   "bucket": "DERIVED",

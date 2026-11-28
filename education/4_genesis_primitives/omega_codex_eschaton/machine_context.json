@@ -243,6 +243,10 @@
     "reading_f_classes_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json",
       "sha256_lf": "f56a689b814c73eb7e19a22c09d523a3b2006180fc3d5a1ddf73704679b5ad2c"
+    },
+    "succession_duration_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/succession_duration.json",
+      "sha256_lf": "44a3e17707c67371a01d1e8e1eab2aca44ef7f5c379957afd185ed51ad01984e"
     }
   },
   "sealed_source_inventory": {
@@ -730,6 +734,19 @@
       ],
       "finite_checks": [
         "reading_f_classes"
+      ]
+    },
+    {
+      "id": "s6_2",
+      "title": "What can the last page of a history tell you?",
+      "lesson": "Succession_and_Duration.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.SuccessionDuration.segment_counts",
+        "OmegaCodexEschaton.SuccessionDuration.endpoint_totals",
+        "OmegaCodexEschaton.SuccessionDuration.no_duration_decoder"
+      ],
+      "finite_checks": [
+        "succession_duration"
       ]
     }
   ]
