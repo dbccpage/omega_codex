@@ -137,7 +137,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6f17d8630c7da1fe6eaf4a5ffd863e4f60cd781225d5ee9b6a5ebe194ef4e922",
+      "content_sha256": "c8eb5bb201bfde0d94f9392ddffb4db43dd49a13fefcf8cdbfea0342b02534d5",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md",
       "role": "document_reference"
