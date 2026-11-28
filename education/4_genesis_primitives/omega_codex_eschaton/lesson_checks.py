@@ -606,6 +606,34 @@ def check_supply_and_demand() -> dict[str, object]:
     return {"check": "supply_and_demand", "status": "PASS", "status_budget_fuel_cases": count}
 
 
+def check_response_prices() -> dict[str, object]:
+    from itertools import permutations
+
+    results = []
+    for size, pair in [(2, (0, 1)), (3, (1, 2))]:
+        renamings = [p for p in permutations(range(size))
+                     if {p[x] for x in pair} == set(pair)]
+        accepted = []
+        classes = set()
+        for arity in (1, 2):
+            contexts = [c for c in product([None, *range(size)], repeat=arity) if None in c]
+            for args in product(range(size), repeat=arity):
+                def report(datum):
+                    return tuple(tuple(datum if x is None else x for x in c) == args
+                                 for c in contexts)
+                if report(pair[0]) != report(pair[1]):
+                    accepted.append(args)
+                    classes.add(min(tuple(p[x] for x in args) for p in renamings))
+        unary = {args for args in accepted if len(args) == 1}
+        assert unary == {(pair[0],), (pair[1],)}
+        assert (pair[1], pair[1]) in accepted
+        assert len({args for args in classes if len(args) == 1}) == 1
+        results.append((len(accepted), len(classes)))
+    assert results == [(6, 3), (10, 5)]
+    return {"check": "response_prices", "status": "PASS",
+            "L_valid": 6, "L_classes": 3, "F_valid": 10, "F_classes": 5}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -668,6 +696,7 @@ def run_all_checks() -> dict[str, object]:
         check_closure_continuation(),
         check_network_fidelity(),
         check_supply_and_demand(),
+        check_response_prices(),
         check_source_and_receipt_hashes(),
     ]
     return {

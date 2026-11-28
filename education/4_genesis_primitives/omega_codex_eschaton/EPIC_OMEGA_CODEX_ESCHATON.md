@@ -140,6 +140,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S4.1 lesson](Supply_and_Demand.md) compares two histories on one empty sheet, then follows the returned demand through a two-step budget.
 
+[The S4.2 lesson](Response_Prices.md) compares item-only and arity prices on the two supplied separation tasks.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit

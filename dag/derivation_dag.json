@@ -151185,7 +151185,13 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean"
+          "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/der_16534_response_prices.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Response_Prices.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/response_prices.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/ResponsePrices.lean"
         ]
       }
     },
