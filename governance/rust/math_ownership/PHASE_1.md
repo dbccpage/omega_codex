@@ -261,6 +261,17 @@ Acceptance:
 
 ## Execution discipline and completion
 
+Jeremy's instruction on 2026-11-28 makes local Rust verification the execution
+gate for this work. CircleCI free-plan credit exhaustion does not block the
+authorized review and merge sequence. Record those unstarted hosted jobs as
+unrun; do not change billing or move runners to obtain a green status.
+
+Keep disposable Rust output pruned. Reuse one shared target directory, disable
+incremental output and debug information for focused ordinary checks, and
+check active builds and free disk space before building or pruning. Preserve
+source, dependency downloads, logs and audit evidence. The first resumed local
+checks used an 8 GiB starting reserve and a 6 GiB stop threshold.
+
 Run scoped checks against the pinned Rust workspace, one heavy build at a time,
 with one build job and the shared target cache. Check active builds and matching
 recorded results first. Coverage instrumentation may require distinct artifacts;
