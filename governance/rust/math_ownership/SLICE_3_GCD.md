@@ -52,3 +52,18 @@ and the inspection integrity suite before publication.
 The integration harness is not counted as unit-only coverage. The 85 percent
 per-file coverage floor remains outstanding. This batch resolves only the 27
 selected GCD findings; other arithmetic and physical claims retain their scope.
+
+## Verification progress
+
+The provider's three unit tests passed, including all 16,641 bounded input pairs.
+The first consumer build exposed the pre-existing quantum module-route failure;
+that prerequisite was repaired and merged as PR #624. A second local consumer
+build used zero debug information for the quantum and runtime packages while
+retaining test assertions and overflow checks. It was stopped before disk
+exhaustion; it supplies no passing consumer result. No local native build is
+continued after that stop.
+
+The hosted Rust job now runs both focused commands. Its consumer command uses
+the same two package debug-information reductions. Source-reviewed findings
+stay open with routines in progress until the actual consumer run passes.
+No historical score or coverage result is promoted to cover changed source.
