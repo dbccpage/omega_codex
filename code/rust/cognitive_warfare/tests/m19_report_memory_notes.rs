@@ -77,9 +77,9 @@ const ROWS: [Row; 26] = [
 ];
 
 const PREFIX: [&str; 3] = [
-    "../../lean4",
-    ".",
-    "tests",
+    "../../../lean4/",
+    "../../../code/rust/src/",
+    "../../../code/rust/tests/",
 ];
 
 fn crate_dir() -> &'static Path {
