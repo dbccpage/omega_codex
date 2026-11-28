@@ -505,7 +505,7 @@ def _cf_24(ctx: E2EContext) -> dict[str, Any]:
     paper_txt = ctx.repo_root.joinpath(
         "experiments", "computation", "from_u0_to_computation", "paper.md"
     ).read_text(encoding="utf-8")
-    for m_id in ("U0C-01", "U0C-29", "U0C-40"):
+    for m_id in ("U0C-01", "U0C-29", "U0C-40", "U0C-41"):
         require(m_id in ledger_txt and m_id in paper_txt, f"Claim {m_id} tied between ledger and paper")
     return {"card_id": card_out["result_id"]}
 

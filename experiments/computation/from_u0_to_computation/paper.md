@@ -26,6 +26,8 @@ To test coverage gaps surfaced by the survey and unify the projection interface 
 
 ### 1.1 From `<>` (`U0`) to Separated Alphabets and `OmegaOne`
 
+**Ledger claim** `U0C-01`.
+
 The Omega Codex derivation DAG starts at `U0` (`<>`) with `DER-01` (`N03-N09-PRIMITIVE-DIFFERENCE`, `lean4/PrimitiveDifference.lean`, `26` public theorems, `[propext, Quot.sound]`, `S0_lean_core_host` and `S1_off_diagonal_pair_witness`). A pair of bare marks without forms or terms of distinction cannot be told apart; introducing $n - 1$ unary separating forms on $n$ data separates every pair deterministically (`Computation.BooleFromDifference` / `COMP-C1-CANONICAL-SEPARATED-ALPHABET`).
 
 Before arithmetic or Turing machines appear, `OmegaOne` (`apps/codex_omega_one/OmegaOne.agda` under `--safe --without-K`; `lean4/WitnessedDifference/{OmegaOneHandoff,OmegaOnePaths,OmegaOneSubstitution}.lean`) isolates three presentation invariants on finite graphs and paths:
@@ -327,6 +329,8 @@ Following the initial `Q14` search, direct browser inspection of [pequalnp.com](
 - **Methodological contrast and blueprint intake:** Direct source reading confirmed that `PEqualNP/Defs/Oracle.lean` uses `open Classical in noncomputable def OracleTM2.step` over Mathlib `Turing.FinTM2` and `Helpers/QueryEvasion.lean` (`2b6fa22c8415`) relies on `classical` + `Module.finrank`. By contrast, Omega Codex keeps its core spine (`S0_lean_core_host`) zero-Mathlib and choice-free (`[propext, Quot.sound]`)—both in two-sided `OracleTapeBGS` (`DER-44987`) and in the constructive reconstruction of Aaronson–Wigderson Lemma 4.3 (`FromU0ToComputation.AlgebrizationQueryEvasion`, §4.6). The wider external Lean 4 radar (`pequalnp-proofs`, `cslib-community/cslib-frontier`, `leanprover/cslib`, `leanprover-community/physlib`, `google-deepmind/formal-quantum-computation`, `inQWIRE/LeanQuantum`, `anthropics/formal-math`) plus Rust verification crates (`egglog`, `ordeal`, `dashu`, `rustsat`, `batsat`, `lophat`, `tensor4all-rs`, `good_lp` with `--no-default-features --features microlp` for pure-Rust) is maintained in [`atlas/external_lean_sources.md`](../../../atlas/external_lean_sources.md).
 
 ### 7.3 Oct–Nov 2026 OpenAI / Anthropic ETH Preprints (`REPORTED / UNCHECKED`)
+
+**Ledger claim** `U0C-29`.
 
 As initially documented in [`sources/p_vs_np_and_eth_from_genesis.md`](sources/p_vs_np_and_eth_from_genesis.md) (§5.2–5.4) and updated by `Q15` in `sources/perplexity_p_np_2026_11_23_receipt.md`:
 

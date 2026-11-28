@@ -15,9 +15,8 @@ from __future__ import annotations
 import argparse
 import importlib
 import importlib.util
-import os
 from pathlib import Path
-import shutil
+import tempfile
 import sys
 import time
 from typing import Any
@@ -348,9 +347,6 @@ def main(argv: list[str] | None = None) -> int:
 
     parent_for_live = scratch_parent if scratch_parent is not None else cm.DEFAULT_SCRATCH_PARENT
     parent_for_live.mkdir(parents=True, exist_ok=True)
-    live_scratch = parent_for_live.joinpath(f"e2e_run_{os.getpid()}_{time.monotonic_ns()}")
-    live_scratch.mkdir(parents=True, exist_ok=False)
-
     lean_bin_resolved = Path(args.lean_bin_dir).expanduser().resolve()
     cargo_bin_resolved = Path(args.cargo_bin_dir).expanduser().resolve()
     if args.codex_tools_root is not None:
@@ -366,26 +362,24 @@ def main(argv: list[str] | None = None) -> int:
     else:
         resolved_tools_root = None
 
-    ctx = cm.E2EContext(
-        repo_root=repo_root,
-        scratch_root=live_scratch,
-        lean_bin_dir=lean_bin_resolved,
-        cargo_bin_dir=cargo_bin_resolved,
-        expected_branch=args.expected_branch,
-        base_commit=args.base_commit,
-        lock_timeout_sec=args.lock_timeout_sec,
-        real_codex_root=resolved_tools_root,
-        skip_build_lock=False,
-        enforce_build_lock=bool(args.enforce_build_lock),
-    )
+    with tempfile.TemporaryDirectory(prefix="e2e_run_", dir=parent_for_live) as child:
+        ctx = cm.E2EContext(
+            repo_root=repo_root,
+            scratch_root=Path(child),
+            lean_bin_dir=lean_bin_resolved,
+            cargo_bin_dir=cargo_bin_resolved,
+            expected_branch=args.expected_branch,
+            base_commit=args.base_commit,
+            lock_timeout_sec=args.lock_timeout_sec,
+            real_codex_root=resolved_tools_root,
+            skip_build_lock=False,
+            enforce_build_lock=bool(args.enforce_build_lock),
+        )
 
-    t0_live = time.monotonic_ns()
-    results: list[Any] = []
-    try:
+        t0_live = time.monotonic_ns()
+        results: list[Any] = []
         for spec in selected_specs:
             results.append(_execute_one_spec(cm, spec, ctx))
-    finally:
-        shutil.rmtree(live_scratch, ignore_errors=True)
 
     total_ms = (time.monotonic_ns() - t0_live) // 1_000_000
     passed_cnt = sum(1 for r in results if r.status == "PASS")
