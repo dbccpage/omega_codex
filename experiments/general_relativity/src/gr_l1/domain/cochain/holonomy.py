@@ -12,6 +12,17 @@ from dataclasses import dataclass
 import numpy as np
 from numpy.typing import NDArray
 
+from gr_l1.domain.regge.freudenthal_bianchi import (
+    evaluate_dual_cell_bianchi_word,
+    evaluate_spin2_lift_and_memory,
+    ordered_dual_cell_bianchi_word,
+    spin_lift_order,
+    spin_lift_test,
+    verify_dual_cell_bianchi_word,
+    verify_spin2_element,
+    verify_spin2_lift,
+)
+
 
 @dataclass(frozen=True, slots=True)
 class TriangleHolonomyResult:
@@ -212,6 +223,14 @@ def verify_u3_gauge_d_invariance(
 __all__ = [
     "GaugeInvarianceReceipt",
     "TriangleHolonomyResult",
+    "evaluate_dual_cell_bianchi_word",
+    "evaluate_spin2_lift_and_memory",
     "evaluate_su2_triangle_holonomy",
+    "ordered_dual_cell_bianchi_word",
+    "spin_lift_order",
+    "spin_lift_test",
+    "verify_dual_cell_bianchi_word",
+    "verify_spin2_element",
+    "verify_spin2_lift",
     "verify_u3_gauge_d_invariance",
 ]

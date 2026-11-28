@@ -10,6 +10,26 @@ from typing import Any, Dict, List, Optional, Sequence, Tuple
 import numpy as np
 
 from gr_l1.domain.geometry.complex import SimplicialComplex
+from gr_l1.domain.regge.freudenthal_bianchi import (
+    check_freudenthal_spd_interval,
+    compare_metric_return_reversal,
+    evaluate_dual_cell_bianchi_word,
+    evaluate_rational_metric_return,
+    exact_metric_returns,
+    four_torus_linearized_scalar_bianchi,
+    four_torus_spd_admissible,
+    freudenthal_linearized_scalar_bianchi_counterexample,
+    ordered_dual_cell_bianchi_word,
+    rational_metric_return_check,
+    reverse_metric_return,
+    verify_dual_cell_bianchi_word,
+    verify_freudenthal_scalar_bianchi_failure,
+    verify_freudenthal_spd_at_t,
+)
+from gr_l1.domain.regge.lorentz_norm import (
+    evaluate_so3_frame_l1_dependence,
+    frame_dependence_of_entrywise_l1,
+)
 
 
 def contracted_bianchi_vertex_flux_3d(
@@ -124,8 +144,24 @@ def verify_closed_bianchi_flux(
 
 
 __all__ = [
+    "check_freudenthal_spd_interval",
+    "compare_metric_return_reversal",
     "contracted_bianchi_vertex_flux_3d",
+    "evaluate_dual_cell_bianchi_word",
+    "evaluate_rational_metric_return",
+    "evaluate_so3_frame_l1_dependence",
+    "exact_metric_returns",
+    "four_torus_linearized_scalar_bianchi",
+    "four_torus_spd_admissible",
+    "frame_dependence_of_entrywise_l1",
+    "freudenthal_linearized_scalar_bianchi_counterexample",
+    "ordered_dual_cell_bianchi_word",
+    "rational_metric_return_check",
+    "reverse_metric_return",
     "simplicial_bianchi_boundary_flux",
     "verify_closed_bianchi_flux",
     "verify_contracted_bianchi_3d",
+    "verify_dual_cell_bianchi_word",
+    "verify_freudenthal_scalar_bianchi_failure",
+    "verify_freudenthal_spd_at_t",
 ]

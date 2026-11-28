@@ -461,7 +461,16 @@ def require_module_any(
 
 def load_regge_4d_fixture(repo_root: Path) -> dict[str, Any]:
     """Load the Rust 4D Regge receipt fixture JSON."""
-    fixture = (
+    candidates = (
+        repo_root
+        / "code"
+        / "rust"
+        / "sciences"
+        / "physics"
+        / "relativity"
+        / "general_relativity"
+        / "fixtures"
+        / "regge_4d_receipt.json",
         repo_root
         / "code"
         / "rust"
@@ -471,12 +480,13 @@ def load_regge_4d_fixture(repo_root: Path) -> dict[str, Any]:
         / "relativity"
         / "general_relativity"
         / "fixtures"
-        / "regge_4d_receipt.json"
+        / "regge_4d_receipt.json",
     )
-    if not fixture.is_file():
-        raise AssertionError(f"Missing regge_4d_receipt.json fixture: {fixture}")
-    data: dict[str, Any] = json.loads(fixture.read_text(encoding="utf-8"))
-    return data
+    for fixture in candidates:
+        if fixture.is_file():
+            data: dict[str, Any] = json.loads(fixture.read_text(encoding="utf-8"))
+            return data
+    raise AssertionError(f"Missing regge_4d_receipt.json fixture in {candidates}")
 
 
 def singular_gram_example_payload() -> dict[str, Any]:

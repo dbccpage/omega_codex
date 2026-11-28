@@ -307,10 +307,61 @@ def verify_quadratic_1d_fixture() -> dict[str, object]:
     }
 
 
+def five_triangle_fan_descent() -> dict[str, object]:
+    """Evaluate exact 5-triangle fan curl mass under uncoupled 1/3 vs fixture-damped 1/7 step."""
+    faces = tuple((0, 1, k) for k in range(2, 7))
+    edges = sorted({(a, b) for f in faces for a, b in ((f[0], f[1]), (f[0], f[2]), (f[1], f[2]))})
+    d1: list[list[Fraction]] = [[Fraction(0) for _ in edges] for _ in faces]
+    for r_idx, face in enumerate(faces):
+        d1[r_idx][edges.index((face[1], face[2]))] = Fraction(1)
+        d1[r_idx][edges.index((face[0], face[2]))] = Fraction(-1)
+        d1[r_idx][edges.index((face[0], face[1]))] = Fraction(1)
+
+    omega = [Fraction(int(e == (0, 1))) for e in edges]
+    curl_before = [
+        sum((d1[r_idx][c_idx] * omega[c_idx] for c_idx in range(len(edges))), Fraction(0))
+        for r_idx in range(len(faces))
+    ]
+    grad_curl = [
+        sum((d1[r_idx][c_idx] * curl_before[r_idx] for r_idx in range(len(faces))), Fraction(0))
+        for c_idx in range(len(edges))
+    ]
+    omega_unit = [omega[i] - Fraction(1, 3) * grad_curl[i] for i in range(len(edges))]
+    omega_damped = [omega[i] - Fraction(1, 7) * grad_curl[i] for i in range(len(edges))]
+
+    curl_unit = [
+        sum((d1[r_idx][c_idx] * omega_unit[c_idx] for c_idx in range(len(edges))), Fraction(0))
+        for r_idx in range(len(faces))
+    ]
+    curl_damped = [
+        sum((d1[r_idx][c_idx] * omega_damped[c_idx] for c_idx in range(len(edges))), Fraction(0))
+        for r_idx in range(len(faces))
+    ]
+    before_l1 = sum((abs(x) for x in curl_before), Fraction(0))
+    unit_after_l1 = sum((abs(x) for x in curl_unit), Fraction(0))
+    damped_after_l1 = sum((abs(x) for x in curl_damped), Fraction(0))
+
+    return {
+        "before": str(before_l1),
+        "unit_step_after": str(unit_after_l1),
+        "fixture_specific_damped_after": str(damped_after_l1),
+        "uncoupled_step_increases_mass": unit_after_l1 > before_l1,
+        "universal_descent_proved": False,
+        "authority_effect": "None",
+    }
+
+
+fan_descent_fixture = five_triangle_fan_descent
+check_fan_descent = five_triangle_fan_descent
+
+
 __all__ = [
     "AnalyticPremiseStatus",
     "NonlinearLowerBoundCertificate",
+    "check_fan_descent",
     "conditional_lower_bound",
     "evaluate_conditional_lower_bound",
+    "fan_descent_fixture",
+    "five_triangle_fan_descent",
     "verify_quadratic_1d_fixture",
 ]

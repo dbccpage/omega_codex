@@ -108,9 +108,12 @@ def execute_notebook(
     return Ok(target)
 
 
-def main(notebook_path: Path | None = None) -> int:
+def main(notebook_path: Path | None = None, argv: list[str] | None = None) -> int:
     """CLI wrapper returning 0 on Ok and 1 on typed Err."""
-    res = execute_notebook(notebook_path=notebook_path)
+    resolved_path = notebook_path
+    if resolved_path is None and argv is not None and len(argv) > 0:
+        resolved_path = Path(argv[0])
+    res = execute_notebook(notebook_path=resolved_path)
     if isinstance(res, Err):
         print(f"ERROR [{res.error.code}]: {res.error.message}")
         return 1
@@ -118,6 +121,6 @@ def main(notebook_path: Path | None = None) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(argv=sys.argv[1:]))
 
 __all__ = ["default_notebook_path", "execute_notebook", "main"]

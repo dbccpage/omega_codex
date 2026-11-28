@@ -51,8 +51,11 @@ from gr_l1.domain.solvers.hodge_primal_dual import (
 from gr_l1.domain.solvers.nonlinear_certificate import (
     AnalyticPremiseStatus,
     NonlinearLowerBoundCertificate,
+    check_fan_descent,
     conditional_lower_bound,
     evaluate_conditional_lower_bound,
+    fan_descent_fixture,
+    five_triangle_fan_descent,
     verify_quadratic_1d_fixture,
 )
 from gr_l1.domain.solvers.q_obstruction import (
@@ -102,6 +105,7 @@ __all__ = [
     "WeightedCarrier",
     "analyze_finite_cochain",
     "chambolle_pock_l1_hodge",
+    "check_fan_descent",
     "compute_l2_hodge_graph",
     "compute_l2_hodge_independent",
     "conditional_lower_bound",
@@ -109,6 +113,8 @@ __all__ = [
     "evaluate_conditional_lower_bound",
     "evaluate_gram_residual",
     "exact_rational_l1_quotient",
+    "fan_descent_fixture",
+    "five_triangle_fan_descent",
     "gauge_transform_input",
     "gram_residual",
     "imaginary_time_evolve",

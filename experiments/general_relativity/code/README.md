@@ -44,7 +44,7 @@ Both are regenerated deterministically apart from trace timestamps.
 
 ## Notebook note
 
-The shipped reviewer notebook resides at `jupyter_notebooks/reviewer_constraint_closure_l1.ipynb`. Running `py -3.12 -m gr_l1.entrypoints.run_notebook` (or `code/run_notebook.ps1`) targets `jupyter_notebooks/reviewer_constraint_closure_l1.ipynb` by default and exits `1` with `ERROR [MISSING_NOTEBOOK]` if absent (the module entrypoint does not currently accept a CLI path argument).
+The shipped reviewer notebook resides at `jupyter_notebooks/reviewer_constraint_closure_l1.ipynb`. Running `py -3.12 -m gr_l1.entrypoints.run_notebook` (or `code/run_notebook.ps1`) targets `jupyter_notebooks/reviewer_constraint_closure_l1.ipynb` by default (an optional notebook path argument may be passed directly to `py -3.12 -m gr_l1.entrypoints.run_notebook <path>`) and exits `1` with `ERROR [MISSING_NOTEBOOK]` if absent.
 
 ## Quarantine
 

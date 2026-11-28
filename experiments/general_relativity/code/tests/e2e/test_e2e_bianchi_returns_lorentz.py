@@ -341,8 +341,15 @@ def test_f5_t2_bianchi_word_detects_missing_transport_or_wrong_order(e2e: Any) -
 
     no_transport = _unwrap_result(fn([ident, ident], rotations, signs))
     bad_sign = _unwrap_result(fn(transports, rotations, [1, 1]))
-    swapped = _unwrap_result(fn(list(reversed(transports)), list(reversed(rotations)), [-1, 1]))
-    for bad in (no_transport, bad_sign, swapped):
+    swapped = _unwrap_result(fn(transports, list(reversed(rotations)), signs))
+    t0, r = transports[0], rotations[0]
+    f0 = rotations[1]
+    r_inv = [[r[c][r_idx] for c in range(3)] for r_idx in range(3)]
+    f0_inv = [[f0[c][r_idx] for c in range(3)] for r_idx in range(3)]
+    u2_inv = _mat_mul(r_inv, f0_inv)
+    assert (_unwrap_result(fn([t0, ident, ident], [r, r, u2_inv], [1, 1, 1]))["is_identity"])
+    reversed_three = _unwrap_result(fn([ident, ident, t0], [u2_inv, r, r], [1, 1, 1]))
+    for bad in (no_transport, bad_sign, swapped, reversed_three):
         is_id = bad.get("is_identity") if isinstance(bad, dict) else bad.is_identity
         assert is_id is False, f"Corrupted dual-cell Bianchi word falsely returned identity: {bad}"
 

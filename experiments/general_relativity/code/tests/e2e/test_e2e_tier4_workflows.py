@@ -426,7 +426,10 @@ def test_t4_w7_entrypoints_cli_quarantine_and_alpha_wall_workflow(
         f"run_notebook valid.ipynb failed:\n{p_nb_ok.stdout}\n{p_nb_ok.stderr}"
     )
     p_nb_miss = e2e.invoke_entrypoint_subprocess(
-        "run_notebook", [], exp_root=exp_root, temp_dir=tmp_path
+        "run_notebook",
+        [str(tmp_path / "missing_notebook.ipynb")],
+        exp_root=exp_root,
+        temp_dir=tmp_path,
     )
     assert p_nb_miss.returncode == 1 and "MISSING_NOTEBOOK" in p_nb_miss.stdout
 
