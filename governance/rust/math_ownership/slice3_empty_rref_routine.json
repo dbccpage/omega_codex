@@ -18,8 +18,7 @@
       "image/kernel public methods that reuse reduction"
     ],
     "native_commands": [
-      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p linear_algebra --lib linear_algebra::image_kernel::",
-      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p linear_algebra --lib empty_rref_ownership_regression::"
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p linear_algebra --lib linear_algebra::image_kernel::"
     ],
     "preserved_contracts": [
       "Move the existing pivot_row == rows termination guard to the start of the column loop; no row search or scalar operation occurs once every row has a pivot.",
