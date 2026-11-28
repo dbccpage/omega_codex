@@ -7,6 +7,8 @@ from __future__ import annotations
 
 import ast
 import json
+import os
+from collections.abc import Sequence
 from dataclasses import replace
 from fractions import Fraction
 from pathlib import Path
@@ -29,6 +31,8 @@ from gr_l1.domain.ports import (
     Regge4DExecutionPort,
     RustSuiteExecutionPort,
 )
+from gr_l1.domain.result import DomainError, Err, Ok, Result
+from gr_l1.domain.solvers.exact_lp import ExactL1Result, solve_exact_l1_quotient_checked
 from gr_l1.infrastructure.rust_bridge import (
     RustPhysicsCratesBridge,
     RustRegge4DBridge,
@@ -81,6 +85,71 @@ def test_exact_quotient_port_protocol_and_adapter_parity() -> None:
     assert bad_res.is_err() and bad_res.is_refusal()
 
 
+def test_exact_quotient_port_rejects_a_valid_certificate_for_another_request() -> None:
+    omega = (Fraction(1), Fraction(0), Fraction(0))
+    d0 = (
+        (Fraction(-1), Fraction(1)),
+        (Fraction(0), Fraction(-1)),
+        (Fraction(1), Fraction(0)),
+    )
+
+    class CachedPort:
+        def solve_exact_l1_quotient(
+            self, requested_omega: Sequence[Fraction], requested_d0: Sequence[Sequence[Fraction]],
+        ) -> Result[ExactL1Result, DomainError]:
+            return solve_exact_l1_quotient_checked((Fraction(0),) * 3, requested_d0)
+
+    cached = CachedPort().solve_exact_l1_quotient(omega, d0)
+    assert isinstance(cached, Ok) and cached.value.is_closed
+    refused = verify_exact_quotient_port_parity(CachedPort(), omega, d0)
+    assert isinstance(refused, Err) and refused.is_refusal()
+
+
+def test_exact_quotient_port_cross_checks_objectives_residual_and_closure() -> None:
+    omega = (Fraction(1),)
+    d0 = ((Fraction(0),),)
+    honest = solve_exact_l1_quotient_checked(omega, d0)
+    assert isinstance(honest, Ok)
+
+    class Port:
+        def __init__(self, result: ExactL1Result) -> None:
+            self.result = result
+
+        def solve_exact_l1_quotient(
+            self, requested_omega: Sequence[Fraction], requested_d0: Sequence[Sequence[Fraction]],
+        ) -> Result[ExactL1Result, DomainError]:
+            return Ok(self.result)
+
+    for tampered in (
+        replace(honest.value, primal_residual=(Fraction(0),)),
+        replace(honest.value, primal_obj=Fraction(0)),
+        replace(honest.value, dual_obj=Fraction(0)),
+        replace(honest.value, is_closed=True),
+        replace(honest.value, weights=(Fraction(2),)),
+    ):
+        result = verify_exact_quotient_port_parity(Port(tampered), omega, d0)
+        assert isinstance(result, Err)
+        assert result.error.code == "EXACT_QUOTIENT_CERTIFICATE_MISMATCH"
+
+
+def test_prebuilt_resolution_is_checkout_local(tmp_path: Path) -> None:
+    main, worktree = tmp_path / "main", tmp_path / "worktree"
+    worktree.mkdir()
+    gitdir = main / ".git" / "worktrees" / "worktree"
+    gitdir.mkdir(parents=True)
+    (worktree / ".git").write_text(f"gitdir: {gitdir}\n", encoding="utf-8")
+    name = "regge_4d.exe" if os.name == "nt" else "regge_4d"
+    rel = Path("code/rust/target/debug") / name
+    shared = main / rel
+    shared.parent.mkdir(parents=True)
+    shared.touch()
+    assert resolve_rust_binary("regge_4d", worktree) is None
+    local = worktree / rel
+    local.parent.mkdir(parents=True)
+    local.touch()
+    assert resolve_rust_binary("regge_4d", worktree) == local
+
+
 def test_regge_4d_fixture_and_live_execution_parity() -> None:
     """Fixture and live omega_general_relativity::regge_4d satisfy full Python parity."""
     fixture_res = load_and_verify_regge_4d_receipt()
@@ -99,7 +168,7 @@ def test_regge_4d_fixture_and_live_execution_parity() -> None:
     assert report.pythagorean_holonomy_identity is True
 
     bridge: Regge4DExecutionPort = RustRegge4DBridge()
-    live_res = bridge.execute_regge_4d(prefer_prebuilt=False, allow_cargo_run=True)
+    live_res = bridge.execute_regge_4d()
     assert live_res.is_ok()
     assert live_res.value.source_mode == "cargo_run"
     live_parity = verify_regge_4d_domain_parity(live_res.value)
@@ -143,7 +212,7 @@ def test_ravera_dfm_pillar9_fixture_live_and_tfq1137_fence() -> None:
     assert dossier_res.value.substantial_hinge_holonomy_trace == Fraction(16, 3)
 
     bridge: RaveraDfmExecutionPort = RustPhysicsCratesBridge()
-    live_res = bridge.execute_ravera_dfm(prefer_prebuilt=False, allow_cargo_run=True)
+    live_res = bridge.execute_ravera_dfm()
     assert live_res.is_ok()
     assert live_res.value.source_mode == "cargo_run"
 
@@ -237,10 +306,28 @@ def test_finite_cli_qm122_fail_closed_and_prebuilt_simplicial_parity() -> None:
     bad_parse = parse_and_verify_finite_cli_qm122_json(json.dumps(bad_payload))
     assert bad_parse.is_err() and bad_parse.error.code == "SIMPLICIAL_GRAV_CHECK_FAILED"
 
+    gravity = bad_payload["gravity"]
+    gravity["checks"]["global_force_zero"] = True
+    bianchi = gravity["bianchi"]
+    zero_row = ["0", "0", "0"]
+    for torque in ([[]], [["0"]], [zero_row, zero_row], [zero_row, [], zero_row]):
+        bianchi["torque"] = torque
+        bad_shape = parse_and_verify_finite_cli_qm122_json(json.dumps(bad_payload))
+        assert isinstance(bad_shape, Err) and bad_shape.error.code == "MALFORMED_RECEIPT"
+
+    bianchi["torque"] = [zero_row, zero_row, ["0", "1/2", "0"]]
+    nonzero = parse_and_verify_finite_cli_qm122_json(json.dumps(bad_payload))
+    assert isinstance(nonzero, Err) and nonzero.error.code == "BIANCHI_TORQUE_NONZERO"
+    bianchi["torque"] = [zero_row] * 3
+    parsed = parse_and_verify_finite_cli_qm122_json(json.dumps(bad_payload))
+    assert isinstance(parsed, Ok)
+    parity = verify_regge_deficit_holonomy_and_simplicial_parity(simplicial_receipt=parsed.value)
+    assert isinstance(parity, Ok) and parity.value.qm122_gravity_verified is True
+
     prebuilt = resolve_rust_binary("finite_cli")
     if prebuilt is not None:
         bridge: PhysicsCratesBridgePort = RustPhysicsCratesBridge()
-        qm122_res = bridge.run_finite_cli_qm122(allow_cargo_build=False)
+        qm122_res = bridge.run_finite_cli_qm122(prefer_prebuilt=True, allow_cargo_build=False)
         assert qm122_res.is_ok()
         assert qm122_res.value.claim_count >= 66
         parity_res = verify_regge_deficit_holonomy_and_simplicial_parity(

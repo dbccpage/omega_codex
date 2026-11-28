@@ -74,27 +74,13 @@ def default_cargo_manifest_path(repo_root: Path | None = None) -> Path | None:
 
 
 def resolve_rust_binary(binary_name: str, repo_root: Path | None = None) -> Path | None:
-    """Resolve prebuilt debug binary in worktree or shared main-checkout gitdir."""
+    """Locate a checkout-local opt-in binary without attesting its build provenance."""
     root = find_repo_root() if repo_root is None else repo_root
     if root is None:
         return None
     exe_name = f"{binary_name}.exe" if os.name == "nt" else binary_name
-    rel = Path("code") / "rust" / "target" / "debug" / exe_name
-    direct = root / rel
-    if direct.is_file():
-        return direct
-    git_marker = root / ".git"
-    if git_marker.is_file():
-        raw = git_marker.read_text(encoding="utf-8", errors="ignore").strip()
-        if raw.lower().startswith("gitdir:"):
-            gitdir = Path(raw.split(":", 1)[1].strip())
-            if not gitdir.is_absolute():
-                gitdir = (root / gitdir).resolve()
-            if gitdir.parent.name == "worktrees" and gitdir.parents[1].name == ".git":
-                shared = gitdir.parents[2] / rel
-                if shared.is_file():
-                    return shared
-    return None
+    direct = (root / "code" / "rust" / "target" / "debug" / exe_name).resolve()
+    return direct if direct.is_relative_to(root.resolve()) and direct.is_file() else None
 
 
 def resolve_isolated_temp_dir(
@@ -425,7 +411,7 @@ def run_live_regge_4d_receipt(
     cargo_manifest: Path | None = None,
     temp_dir: Path | None = None,
     *,
-    prefer_prebuilt: bool = True,
+    prefer_prebuilt: bool = False,
     allow_cargo_run: bool = True,
     timeout: float = 180.0,
 ) -> Result[Regge4DReceipt, DomainError]:
@@ -481,7 +467,7 @@ class RustRegge4DBridge:
     def execute_regge_4d(
         self,
         *,
-        prefer_prebuilt: bool = True,
+        prefer_prebuilt: bool = False,
         allow_cargo_run: bool = True,
     ) -> Result[Regge4DReceipt, DomainError]:
         return run_live_regge_4d_receipt(

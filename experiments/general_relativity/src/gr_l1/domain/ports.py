@@ -431,7 +431,7 @@ class Regge4DExecutionPort(Protocol):
     def execute_regge_4d(
         self,
         *,
-        prefer_prebuilt: bool = True,
+        prefer_prebuilt: bool = False,
         allow_cargo_run: bool = True,
     ) -> Result[Regge4DReceipt, DomainError]: ...
 
@@ -442,7 +442,7 @@ class RaveraDfmExecutionPort(Protocol):
     def execute_ravera_dfm(
         self,
         *,
-        prefer_prebuilt: bool = True,
+        prefer_prebuilt: bool = False,
         allow_cargo_run: bool = True,
     ) -> Result[RaveraDfmPillar9Receipt, DomainError]: ...
 
@@ -457,6 +457,7 @@ class RustSuiteExecutionPort(Protocol):
     def run_finite_cli_qm122(
         self,
         *,
+        prefer_prebuilt: bool = False,
         allow_cargo_build: bool = False,
     ) -> Result[SimplicialDynamicsReceipt, DomainError]: ...
 

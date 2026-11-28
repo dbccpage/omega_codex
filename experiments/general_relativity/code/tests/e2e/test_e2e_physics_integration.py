@@ -18,6 +18,7 @@ from typing import Any
 
 import pytest
 
+from gr_l1.application.pipelines import PresheafOverlapMap, extract_simplicial_d0_and_overlap
 from gr_l1.application.regge.rust_parity import (
     verify_cartan_regge_dfm_parity,
     verify_default_spin_structure_parity_witnesses,
@@ -336,7 +337,14 @@ def _call_presheaf_coupler(
         "gr_l1.domain.geometry.complex", ["build_4simplex_boundary_3sphere"]
     )
     coupler = _resolve_presheaf_coupler(e2e)
-    return coupler(s3_builder(), presheaf, tolerance=tolerance)
+    complex_obj = s3_builder()
+    _, link = _unwrap_ok(extract_simplicial_d0_and_overlap(complex_obj))
+    mapping = PresheafOverlapMap(
+        simplices=(link.simplex_a, link.simplex_b),
+        vertex_events=((0, 0), (1, 1)),
+        patch_events=(2, 3),
+    )
+    return coupler(complex_obj, presheaf, comparison_map=mapping, tolerance=tolerance)
 
 
 # ---------------------------------------------------------------------------
@@ -490,7 +498,8 @@ def test_p_f2_t1_03_horizon_report_fibre_module_and_core_theorems(
     code = e2e.strip_lean_comments(text)
     for sym in (
         "readBack_after_step_iff",
-        "hadamard_no_integer_inverse",
+        "hadamard_no_integer_linear_left_inverse",
+        "hadamard_reads_back",
         "mass_keeping_not_injective",
     ):
         assert sym in code, f"HorizonReportFibre.lean missing {sym!r}"
@@ -848,17 +857,14 @@ def test_p_f5_t1_04_observer_refinement_fin_n_sq_budget(e2e: Any) -> None:
 @pytest.mark.tier1
 @pytest.mark.f4
 @pytest.mark.f6
-def test_p_f5_t1_05_presheaf_lp_coupling_consistent_overlap_zero_gap(e2e: Any) -> None:
-    """Consistent causal-diamond ``QuantumPresheaf`` coupled to ``exact_lp`` gives zero gap."""
+def test_p_f5_t1_05_presheaf_lp_coupling_consistent_overlap_zero_mismatch(e2e: Any) -> None:
+    """A consistent causal diamond has zero Hasse and shared-past mismatch."""
     qp = _make_diamond_presheaf(e2e, compatible=True)
     report = _unwrap_ok(_call_presheaf_coupler(e2e, qp))
-    assert report.overlap_receipt.is_compatible is True
-    assert report.hasse_lp_result.primal_obj == 0
-    assert report.overlap_lp_result.primal_obj == 0
-    assert report.overlap_lp_result.duality_gap == 0
-    assert report.overlap_lp_result.is_certified is True
-    assert report.lggr_regime == "GaugeTrivial"
-    assert report.dual_certificates_verified is True
+    assert report.mismatch.overlap_receipt.is_compatible is True
+    assert report.mismatch.cech_report.zero_coboundary_norm == 0
+    assert report.mismatch.overlap_mismatch_sum == 0
+    assert report.mismatch.compatibility_regime == "Compatible"
 
 
 # ---------------------------------------------------------------------------
@@ -1328,19 +1334,16 @@ def test_p_f5_t2_03_observer_refinement_budget_invalid_bound_refusal(e2e: Any) -
 @pytest.mark.tier2
 @pytest.mark.f4
 @pytest.mark.f6
-def test_p_f5_t2_04_presheaf_lp_coupling_inconsistent_overlap_positive_certified_obj(
+def test_p_f5_t2_04_presheaf_lp_coupling_inconsistent_overlap_positive_mismatch(
     e2e: Any,
 ) -> None:
-    """Incompatible shared-past ``QuantumPresheaf`` coupled to ``exact_lp`` gives primal > 0."""
+    """The incompatible diamond has zero Hasse defects and positive overlap mismatch."""
     qp = _make_diamond_presheaf(e2e, compatible=False)
     report = _unwrap_ok(_call_presheaf_coupler(e2e, qp))
-    assert report.overlap_receipt.is_compatible is False
-    assert report.hasse_lp_result.primal_obj == 0
-    assert report.overlap_lp_result.primal_obj == Fraction(2, 1)
-    assert report.overlap_lp_result.duality_gap == 0
-    assert report.overlap_lp_result.is_certified is True
-    assert report.lggr_regime == "HasseGreenOverlapRed"
-    assert report.dual_certificates_verified is True
+    assert report.mismatch.overlap_receipt.is_compatible is False
+    assert report.mismatch.cech_report.zero_coboundary_norm == 0
+    assert report.mismatch.overlap_mismatch_sum == Fraction(2, 1)
+    assert report.mismatch.compatibility_regime == "HasseGreenOverlapRed"
 
 
 @pytest.mark.tier2
@@ -1422,7 +1425,7 @@ def test_p_t3_02_f4_f5_nonabelian_dfm_local_green_global_red_to_lggr_witness(e2e
 @pytest.mark.f4
 @pytest.mark.f6
 def test_p_t3_03_f5_horizon_report_fibre_coupled_to_presheaf_lp_coupling(e2e: Any) -> None:
-    """F5: Horizon report-fibre loss pairs with ``presheaf_lp_coupling`` dual certificate."""
+    """F5: Compare the report-fibre check with the independent overlap mismatch."""
     hr_fn = e2e.require_public_api(
         "gr_l1.domain.presheaf.horizon_report_fibre",
         ["check_reversible_readback_invariance"],
@@ -1434,10 +1437,8 @@ def test_p_t3_03_f5_horizon_report_fibre_coupled_to_presheaf_lp_coupling(e2e: An
 
     ok_rep = _unwrap_ok(_call_presheaf_coupler(e2e, _make_diamond_presheaf(e2e, True)))
     bad_rep = _unwrap_ok(_call_presheaf_coupler(e2e, _make_diamond_presheaf(e2e, False)))
-    assert ok_rep.overlap_lp_result.primal_obj == 0
-    assert bad_rep.overlap_lp_result.primal_obj == Fraction(2, 1)
-    assert bad_rep.overlap_lp_result.duality_gap == 0
-    assert bad_rep.dual_certificates_verified is True
+    assert ok_rep.mismatch.overlap_mismatch_sum == 0
+    assert bad_rep.mismatch.overlap_mismatch_sum == Fraction(2, 1)
 
 
 @pytest.mark.tier3
@@ -1624,9 +1625,8 @@ def test_p_t3_10_f1_f5_triage_horizon_lggr_scope_and_presheaf_lp(
     assert budget.scope_fence.authority_effect == "None"
 
     rep = _unwrap_ok(run_3d(compatible=False))
-    assert rep.lggr_regime == "HasseGreenOverlapRed"
-    assert rep.overlap_receipt.is_compatible is False
-    assert rep.dual_certificates_verified is True
+    assert rep.mismatch.compatibility_regime == "HasseGreenOverlapRed"
+    assert rep.mismatch.overlap_receipt.is_compatible is False
 
 
 # ---------------------------------------------------------------------------
@@ -1745,11 +1745,9 @@ def test_p_t4_03_horizon_report_fibre_quantum_presheaf_and_presheaf_lp_coupling(
 
     qp = _make_diamond_presheaf(e2e, compatible=False)
     rep_bad = _unwrap_ok(_call_presheaf_coupler(e2e, qp))
-    assert rep_bad.overlap_receipt.is_compatible is False
-    assert rep_bad.hasse_lp_result.primal_obj == 0
-    assert rep_bad.overlap_lp_result.primal_obj == Fraction(2, 1)
-    assert rep_bad.overlap_lp_result.duality_gap == 0
-    assert rep_bad.dual_certificates_verified is True
+    assert rep_bad.mismatch.overlap_receipt.is_compatible is False
+    assert rep_bad.mismatch.cech_report.zero_coboundary_norm == 0
+    assert rep_bad.mismatch.overlap_mismatch_sum == Fraction(2, 1)
     _compile_gr002_lean(e2e, gr_lean4_dir)
 
 

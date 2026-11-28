@@ -13,6 +13,7 @@ from collections.abc import Sequence
 from dataclasses import dataclass
 from fractions import Fraction
 
+from gr_l1.domain.cochain.dual_certificate import verify_exact_primal_dual_certificate
 from gr_l1.domain.geometry.higher_simplex_assembly import (
     SimplexComplex,
     boundary_operators,
@@ -123,16 +124,33 @@ def verify_exact_quotient_port_parity(
     omega: Sequence[Fraction],
     d0: Sequence[Sequence[Fraction]],
 ) -> Result[ExactL1Result, DomainError]:
-    """Execute ExactQuotientPort and verify zero duality gap on closed terms."""
-    res = port.solve_exact_l1_quotient(omega, d0)
+    """Replay the unweighted port certificate on the caller's exact problem."""
+    requested_omega = tuple(omega)
+    requested_d0 = tuple(tuple(row) for row in d0)
+    res = port.solve_exact_l1_quotient(requested_omega, requested_d0)
     if isinstance(res, Err):
         return res
     out = res.value
-    if out.duality_gap != 0 or not out.is_certified:
+    cert = verify_exact_primal_dual_certificate(
+        requested_d0, requested_omega, out.primal_alpha, out.dual_witness,
+    )
+    if isinstance(cert, Err):
+        return cert
+    residual = tuple(
+        value - sum((a * x for a, x in zip(row, out.primal_alpha, strict=True)), Fraction(0))
+        for value, row in zip(requested_omega, requested_d0, strict=True)
+    )
+    reported = (
+        out.primal_obj, out.dual_obj, out.duality_gap, out.primal_residual, out.authority_effect,
+    )
+    expected = (cert.value, cert.value, Fraction(0), residual, "None")
+    if (reported != expected or out.is_certified is not True
+            or out.is_closed is not (cert.value == 0)
+            or out.weights not in (None, (Fraction(1),) * len(requested_omega))):
         return Err(
             DomainError(
-                "EXACT_QUOTIENT_UNCLOSED",
-                f"Expected zero duality gap and certified witness, got gap={out.duality_gap}",
+                "EXACT_QUOTIENT_CERTIFICATE_MISMATCH",
+                "Port result fields disagree with replay of the requested unweighted problem",
             ),
             refusal=True,
         )

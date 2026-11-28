@@ -1,21 +1,13 @@
-"""Exact rational coupling between simplicial complexes, causal presheaves, DFM, and exact LP.
+"""Exact mismatch reports and checked simplicial projections for finite presheaves.
 
-Connects:
-- ``gr_l1.domain.geometry.complex`` (3D S^3 = dDelta^4, 4D S^4 = dDelta^5)
-- ``gr_l1.domain.presheaf`` (QuantumPresheaf, CechCohomology, try_overlap_compatibility)
-- ``gr_l1.domain.presheaf.horizon_report_fibre`` (find_lggr_witness)
-- ``gr_l1.domain.cochain.nonabelian_dfm`` (B2Matrix, spanning_tree_gauge_fix)
-- ``gr_l1.domain.solvers.exact_lp`` (solve_exact_l1_quotient_checked)
-- ``gr_l1.domain.cochain.dual_certificate`` (verify_exact_primal_dual_certificate)
-
-Zero floats, zero numpy/scipy, zero outer-layer or speculative imports.
-AuthorityEffect: None.
+Optional DFM uses the supplied complex's edge order and spanning-tree gauge.
+Its scalar LP is a separate auxiliary fit on those terms. AuthorityEffect: None.
 """
 
 from __future__ import annotations
 
 from collections.abc import Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from fractions import Fraction
 from typing import Literal
 
@@ -39,7 +31,6 @@ from gr_l1.domain.presheaf import (
     OverlapCompatibilityReceipt,
     QuantumPresheaf,
     coerce_exact_fraction,
-    find_lggr_witness,
     try_entrywise_l1_distance,
     try_hilbert_schmidt_distance_sq,
     try_partial_trace_qubits,
@@ -51,13 +42,22 @@ from gr_l1.domain.solvers.exact_lp import (
     solve_exact_l1_quotient_checked,
 )
 
-LggrRegime = Literal["GaugeTrivial", "HasseGreenOverlapRed", "HasseRed"]
+CompatibilityRegime = Literal["Compatible", "HasseGreenOverlapRed", "HasseRed"]
 _ALLOWED_METRICS = frozenset({"entrywise_l1", "hilbert_schmidt_sq", "schatten1"})
 
 
 @dataclass(frozen=True, slots=True)
+class PresheafOverlapMap:
+    """Pair each simplex with its patch event and each selected vertex with a root."""
+
+    simplices: tuple[tuple[int, ...], tuple[int, ...]]
+    vertex_events: tuple[tuple[int, int], tuple[int, int]]
+    patch_events: tuple[int, int]
+
+
+@dataclass(frozen=True, slots=True)
 class PresheafComplexLink:
-    """Overlap witness linking two top-dimensional simplices to shared causal-past vertices."""
+    """Simplex overlap metadata and its checked causal projection, when supplied."""
 
     simplex_dim: int
     num_vertices: int
@@ -67,75 +67,31 @@ class PresheafComplexLink:
     simplex_a: tuple[int, ...]
     simplex_b: tuple[int, ...]
     authority_effect: str = "None"
+    comparison_map: PresheafOverlapMap | None = None
 
-    def __eq__(self, other: object) -> bool:
-        if type(self) is not type(other) or not isinstance(other, PresheafComplexLink):
-            return False
-        return (
-            self.simplex_dim,
-            self.num_vertices,
-            self.num_edges,
-            self.num_top_simplices,
-            self.shared_overlap_vertices,
-            self.simplex_a,
-            self.simplex_b,
-            self.authority_effect,
-        ) == (
-            other.simplex_dim,
-            other.num_vertices,
-            other.num_edges,
-            other.num_top_simplices,
-            other.shared_overlap_vertices,
-            other.simplex_a,
-            other.simplex_b,
-            other.authority_effect,
-        )
+
+@dataclass(frozen=True, slots=True)
+class PresheafMismatchReport:
+    """Independent Hasse and incomparable-patch distances on one metric and tolerance."""
+
+    cech_report: CechDefectReport
+    overlap_receipt: OverlapCompatibilityReceipt
+    tolerance: Fraction
+    overlap_mismatch_sum: Fraction
+    overlap_mismatch_max: Fraction
+    compatibility_regime: CompatibilityRegime
+    diagonal_marginal_gap_l1: Fraction
 
 
 @dataclass(frozen=True, slots=True)
 class PresheafLpCouplingReport:
-    """End-to-end exact rational presheaf, LGGR, DFM, and LP quotient certification report."""
+    """Checked fixture projection with separate presheaf and optional DFM diagnostics."""
 
     complex_link: PresheafComplexLink
-    cech_report: CechDefectReport
-    overlap_receipt: OverlapCompatibilityReceipt
-    hasse_lp_result: ExactL1Result
-    overlap_lp_result: ExactL1Result
-    lggr_regime: LggrRegime
+    mismatch: PresheafMismatchReport
     dfm_classification: str | None
     dfm_lp_result: ExactL1Result | None
-    diagonal_marginal_gap_l1: Fraction
-    dual_certificates_verified: bool
     authority_effect: str = "None"
-
-    def __eq__(self, other: object) -> bool:
-        if type(self) is not type(other) or not isinstance(other, PresheafLpCouplingReport):
-            return False
-        return (
-            self.complex_link,
-            self.cech_report,
-            self.overlap_receipt,
-            self.hasse_lp_result,
-            self.overlap_lp_result,
-            self.lggr_regime,
-            self.dfm_classification,
-            self.dfm_lp_result,
-            self.diagonal_marginal_gap_l1,
-            self.dual_certificates_verified,
-            self.authority_effect,
-        ) == (
-            other.complex_link,
-            other.cech_report,
-            other.overlap_receipt,
-            other.hasse_lp_result,
-            other.overlap_lp_result,
-            other.lggr_regime,
-            other.dfm_classification,
-            other.dfm_lp_result,
-            other.diagonal_marginal_gap_l1,
-            other.dual_certificates_verified,
-            other.authority_effect,
-        )
 
 
 def _validate_complex_inputs(
@@ -154,11 +110,11 @@ def _validate_complex_inputs(
             DomainError("INVALID_DIMENSION", f"min_dim must be 3 or 4, got {min_dim!r}"),
             refusal=True,
         )
-    if complex_obj.max_dim < min_dim:
+    if complex_obj.max_dim != min_dim:
         return Err(
             DomainError(
                 "INVALID_DIMENSION",
-                f"Complex max_dim {complex_obj.max_dim} < required min_dim {min_dim}",
+                f"Expected top dimension {min_dim}, got {complex_obj.max_dim}",
             ),
             refusal=True,
         )
@@ -177,7 +133,10 @@ def _validate_complex_inputs(
 
 
 def extract_simplicial_d0_and_overlap(
-    complex_obj: SimplicialComplex, min_dim: int = 3
+    complex_obj: SimplicialComplex,
+    min_dim: int = 3,
+    *,
+    simplex_pair: tuple[tuple[int, ...], tuple[int, ...]] | None = None,
 ) -> Result[tuple[tuple[tuple[Fraction, ...], ...], PresheafComplexLink], DomainError]:
     """Extract exact Fraction d0 incidence matrix and a shared-overlap top-simplex pair."""
     val_res = _validate_complex_inputs(complex_obj, min_dim)
@@ -190,7 +149,10 @@ def extract_simplicial_d0_and_overlap(
     one = Fraction(1, 1)
     neg_one = Fraction(-1, 1)
     rows: list[tuple[Fraction, ...]] = []
-    for u, v in edges:
+    for edge in edges:
+        if len(edge) != 2:
+            return Err(DomainError("INVALID_COMPLEX", f"Invalid edge {edge!r}"), refusal=True)
+        u, v = edge
         if u not in vert_idx or v not in vert_idx:
             return Err(
                 DomainError("INVALID_COMPLEX", f"Edge ({u}, {v}) references unknown vertex"),
@@ -201,8 +163,16 @@ def extract_simplicial_d0_and_overlap(
         row[vert_idx[v]] = one
         rows.append(tuple(row))
 
-    overlap_pair = _find_shared_overlap_pair(tops)
-    if overlap_pair is None:
+    if simplex_pair is None:
+        overlap_pair = _find_shared_overlap_pair(tops)
+    else:
+        if len(simplex_pair) != 2 or any(cell not in tops for cell in simplex_pair):
+            return Err(DomainError("INVALID_SIMPLEX_PAIR", "Expected two top simplices"), True)
+        a, b = simplex_pair
+        if a == b:
+            return Err(DomainError("INVALID_SIMPLEX_PAIR", "Expected distinct top simplices"), True)
+        overlap_pair = (a, b, tuple(sorted(set(a).intersection(b))))
+    if overlap_pair is None or len(overlap_pair[2]) < 2:
         return Err(
             DomainError(
                 "NO_SHARED_OVERLAP",
@@ -304,7 +274,12 @@ def build_simplicial_overlap_presheaf(
         if isinstance(step, Err):
             return step
         qp = step.value
-    return Ok((qp, link))
+    comparison_map = PresheafOverlapMap(
+        simplices=(link.simplex_a, link.simplex_b),
+        vertex_events=((v0, v0), (v1, v1)),
+        patch_events=(a_lbl, b_lbl),
+    )
+    return Ok((qp, replace(link, comparison_map=comparison_map)))
 
 
 def _validate_presheaf_for_coupling(
@@ -323,7 +298,7 @@ def _validate_presheaf_for_coupling(
             ),
             refusal=True,
         )
-    if metric not in _ALLOWED_METRICS:
+    if not isinstance(metric, str) or metric not in _ALLOWED_METRICS:
         return Err(
             DomainError("INVALID_METRIC", f"Unsupported metric {metric!r}"),
             refusal=True,
@@ -370,9 +345,9 @@ def _diagonal_l1_gap(a: DensityMatrix, b: DensityMatrix) -> Fraction:
     )
 
 
-def _compute_overlap_edges_and_gap(
+def _compute_overlap_distances_and_gap(
     presheaf: QuantumPresheaf, metric: str
-) -> Result[tuple[list[tuple[int, int, Fraction]], Fraction], DomainError]:
+) -> Result[tuple[list[Fraction], Fraction], DomainError]:
     assigned: list[tuple[CausalEvent, tuple[int, ...], DensityMatrix]] = []
     for ev in presheaf.causal_set.events:
         raw = presheaf.get_state(ev)
@@ -383,7 +358,7 @@ def _compute_overlap_edges_and_gap(
             )
         assigned.append((ev, presheaf.causal_set.causal_past_labels(ev), raw))
 
-    overlap_edges: list[tuple[int, int, Fraction]] = []
+    distances: list[Fraction] = []
     total_diag_gap = Fraction(0, 1)
     for i, (ex, px, rx) in enumerate(assigned):
         px_set = set(px)
@@ -402,28 +377,9 @@ def _compute_overlap_edges_and_gap(
             dist_res = _density_metric_distance(mx.value, my.value, metric)
             if isinstance(dist_res, Err):
                 return dist_res
-            overlap_edges.append((ex.label, ey.label, dist_res.value))
+            distances.append(dist_res.value)
             total_diag_gap += _diagonal_l1_gap(mx.value, my.value)
-    return Ok((overlap_edges, total_diag_gap))
-
-
-def _build_d0_and_omega(
-    vertex_labels: Sequence[int],
-    edge_defects: Sequence[tuple[int, int, Fraction]],
-) -> tuple[list[list[Fraction]], list[Fraction]]:
-    v_idx = {lbl: idx for idx, lbl in enumerate(vertex_labels)}
-    zero = Fraction(0, 1)
-    one = Fraction(1, 1)
-    neg_one = Fraction(-1, 1)
-    d0: list[list[Fraction]] = []
-    omega: list[Fraction] = []
-    for u, v, val in edge_defects:
-        row = [zero] * len(vertex_labels)
-        row[v_idx[u]] = neg_one
-        row[v_idx[v]] = one
-        d0.append(row)
-        omega.append(val)
-    return d0, omega
+    return Ok((distances, total_diag_gap))
 
 
 def _solve_and_verify_lp(
@@ -449,40 +405,15 @@ def _solve_and_verify_lp(
     return Ok(lp_val)
 
 
-def _classify_lggr_regime(
-    hasse_obj: Fraction, overlap_obj: Fraction, overlap_compatible: bool
-) -> Result[LggrRegime, DomainError]:
-    is_hasse_green = hasse_obj == 0
-    wit_res = find_lggr_witness(
-        (0, 1),
-        lambda x, y: True if is_hasse_green else (x == y),
-        lambda _x: hasse_obj,
-        lambda x: Fraction(0, 1) if x == 0 else overlap_obj,
-    )
-    if isinstance(wit_res, Err):
-        return wit_res
-    if not is_hasse_green:
-        return Ok("HasseRed")
-    if wit_res.value is not None or not overlap_compatible:
-        return Ok("HasseGreenOverlapRed")
-    return Ok("GaugeTrivial")
-
-
 def _evaluate_dfm_coupling(
     complex_obj: SimplicialComplex,
     d0_complex: Sequence[Sequence[Fraction]],
     edge_b2_mats: Sequence[B2Matrix],
 ) -> Result[tuple[str, ExactL1Result], DomainError]:
-    raw_edges = complex_obj.cells[1]
-    edges: list[tuple[int, int]] = []
-    for edge in raw_edges:
-        if len(edge) != 2:
-            return Err(
-                DomainError("INVALID_COMPLEX", f"Expected 2-vertex edge, got {edge!r}"),
-                refusal=True,
-            )
-        edges.append((edge[0], edge[1]))
-    gauge_res = spanning_tree_gauge_fix(complex_obj.num_vertices, edges, edge_b2_mats)
+    edges = [(u, v) for u, v in complex_obj.cells[1]]
+    vertex_index = {label: i for i, (label,) in enumerate(complex_obj.cells[0])}
+    indexed_edges = [(vertex_index[u], vertex_index[v]) for u, v in edges]
+    gauge_res = spanning_tree_gauge_fix(len(vertex_index), indexed_edges, edge_b2_mats)
     if isinstance(gauge_res, Err):
         return gauge_res
     gauge = gauge_res.value
@@ -531,92 +462,118 @@ def _as_mat2(mat: Mat2Q | B2Matrix) -> Mat2Q:
     return mat.to_mat2() if isinstance(mat, B2Matrix) else mat
 
 
-def _solve_hasse_and_overlap(
+def _mismatch_report(
+    presheaf: QuantumPresheaf, metric: str, tolerance: Fraction
+) -> Result[PresheafMismatchReport, DomainError]:
+    cech = CechCohomology(presheaf, metric=metric).try_defect_report()
+    if isinstance(cech, Err):
+        return cech
+    overlap = presheaf.try_overlap_compatibility(tolerance=tolerance)
+    if isinstance(overlap, Err):
+        return overlap
+    distances = _compute_overlap_distances_and_gap(presheaf, metric)
+    if isinstance(distances, Err):
+        return distances
+    gaps, diagonal_gap = distances.value
+    overlap_max = max(gaps, default=Fraction(0))
+    regime: CompatibilityRegime = "Compatible"
+    if any(gap > tolerance for _, _, gap in cech.value.edge_defects):
+        regime = "HasseRed"
+    elif overlap_max > tolerance:
+        regime = "HasseGreenOverlapRed"
+    return Ok(PresheafMismatchReport(
+        cech_report=cech.value,
+        overlap_receipt=overlap.value,
+        tolerance=tolerance,
+        overlap_mismatch_sum=sum(gaps, Fraction(0)),
+        overlap_mismatch_max=overlap_max,
+        compatibility_regime=regime,
+        diagonal_marginal_gap_l1=diagonal_gap,
+    ))
+
+
+def evaluate_presheaf_mismatch(
     presheaf: QuantumPresheaf,
-    cech_report: CechDefectReport,
-    overlap_compatible: bool,
-    metric: str,
-) -> Result[tuple[ExactL1Result, ExactL1Result, Fraction, LggrRegime], DomainError]:
-    ov_edges_res = _compute_overlap_edges_and_gap(presheaf, metric)
-    if isinstance(ov_edges_res, Err):
-        return ov_edges_res
-    ov_edges, diag_gap = ov_edges_res.value
+    *,
+    metric: str = "entrywise_l1",
+    tolerance: int | Fraction = Fraction(0),
+) -> Result[PresheafMismatchReport, DomainError]:
+    """Measure actual restrictions and shared pasts with no repair variables.
 
-    verts = [ev.label for ev in presheaf.causal_set.events]
-    d0_hasse, omega_hasse = _build_d0_and_omega(verts, cech_report.edge_defects)
-    hasse_lp_res = _solve_and_verify_lp(omega_hasse, d0_hasse)
-    if isinstance(hasse_lp_res, Err):
-        return hasse_lp_res
+    Each unordered incomparable pair contributes one symmetric distance. Relabeling
+    permutes the pairs and conjugates the marginals by a common basis permutation.
+    The sums and maxima are invariant. The separate overlap receipt checks all
+    overlapping pairs using squared Hilbert–Schmidt distance.
+    """
+    tol = _validate_presheaf_for_coupling(presheaf, metric, tolerance)
+    if isinstance(tol, Err):
+        return tol
+    return _mismatch_report(presheaf, metric, tol.value)
 
-    d0_aug, omega_aug = _build_d0_and_omega(verts, list(cech_report.edge_defects) + ov_edges)
-    overlap_lp_res = _solve_and_verify_lp(omega_aug, d0_aug)
-    if isinstance(overlap_lp_res, Err):
-        return overlap_lp_res
 
-    regime_res = _classify_lggr_regime(
-        hasse_lp_res.value.primal_obj,
-        overlap_lp_res.value.primal_obj,
-        overlap_compatible,
-    )
-    if isinstance(regime_res, Err):
-        return regime_res
-    return Ok((hasse_lp_res.value, overlap_lp_res.value, diag_gap, regime_res.value))
+def _check_causal_projection(
+    presheaf: QuantumPresheaf, link: PresheafComplexLink, mapping: PresheafOverlapMap
+) -> Result[None, DomainError]:
+    if (len(mapping.vertex_events) != 2 or len(mapping.patch_events) != 2
+            or any(len(pair) != 2 for pair in mapping.vertex_events)):
+        return Err(DomainError("INVALID_PRESHEAF_MAP", "Expected two roots and two patches"), True)
+    vertices, roots = zip(*mapping.vertex_events, strict=True)
+    labels = (*roots, *mapping.patch_events)
+    if (any(type(label) is not int for label in (*vertices, *labels))
+            or len(set(vertices)) != 2 or not set(vertices) <= set(link.shared_overlap_vertices)
+            or len(set(labels)) != 4):
+        return Err(DomainError("INVALID_PRESHEAF_MAP", "Invalid shared vertices or labels"), True)
+    causal_set = presheaf.causal_set
+    expected_edges = {(root, patch) for root in roots for patch in mapping.patch_events}
+    if len(causal_set.events) != 4 or {e.label for e in causal_set.events} != set(labels):
+        return Err(DomainError("PRESHEAF_MAP_MISMATCH", "Expected the mapped four events"), True)
+    if set(causal_set.relations) != expected_edges:
+        return Err(DomainError("PRESHEAF_MAP_MISMATCH", "Expected the mapped causal diamond"), True)
+    return Ok(None)
 
 
 def evaluate_presheaf_lp_coupling(
     complex_obj: SimplicialComplex,
     presheaf: QuantumPresheaf,
     *,
+    comparison_map: PresheafOverlapMap | None = None,
     min_dim: int = 3,
     metric: str = "entrywise_l1",
-    tolerance: int | Fraction = Fraction(0, 1),
+    tolerance: int | Fraction = Fraction(0),
     edge_b2_mats: Sequence[B2Matrix] | None = None,
 ) -> Result[PresheafLpCouplingReport, DomainError]:
-    """Couple simplicial complex, causal presheaf overlap, LGGR, DFM, and exact LP."""
-    tol_res = _validate_presheaf_for_coupling(presheaf, metric, tolerance)
-    if isinstance(tol_res, Err):
-        return tol_res
-    ext_res = extract_simplicial_d0_and_overlap(complex_obj, min_dim=min_dim)
-    if isinstance(ext_res, Err):
-        return ext_res
-    d0_complex, link = ext_res.value
-
-    cech_res = CechCohomology(presheaf, metric=metric).try_defect_report()
-    if isinstance(cech_res, Err):
-        return cech_res
-    overlap_res = presheaf.try_overlap_compatibility(tolerance=tol_res.value)
-    if isinstance(overlap_res, Err):
-        return overlap_res
-
-    lp_res = _solve_hasse_and_overlap(
-        presheaf, cech_res.value, overlap_res.value.is_compatible, metric
+    """Check a supplied two-vertex causal projection of a simplicial overlap."""
+    tol = _validate_presheaf_for_coupling(presheaf, metric, tolerance)
+    if isinstance(tol, Err):
+        return tol
+    if not isinstance(comparison_map, PresheafOverlapMap):
+        return Err(DomainError("PRESHEAF_MAP_REQUIRED", "Supply the overlap projection"), True)
+    ext = extract_simplicial_d0_and_overlap(
+        complex_obj, min_dim=min_dim, simplex_pair=comparison_map.simplices
     )
-    if isinstance(lp_res, Err):
-        return lp_res
-    hasse_lp, overlap_lp, diag_gap, lggr_regime = lp_res.value
-
+    if isinstance(ext, Err):
+        return ext
+    d0, link = ext.value
+    checked = _check_causal_projection(presheaf, link, comparison_map)
+    if isinstance(checked, Err):
+        return checked
+    mismatch = _mismatch_report(presheaf, metric, tol.value)
+    if isinstance(mismatch, Err):
+        return mismatch
     dfm_cls: str | None = None
     dfm_lp: ExactL1Result | None = None
     if edge_b2_mats is not None:
-        dfm_res = _evaluate_dfm_coupling(complex_obj, d0_complex, edge_b2_mats)
-        if isinstance(dfm_res, Err):
-            return dfm_res
-        dfm_cls, dfm_lp = dfm_res.value
+        dfm = _evaluate_dfm_coupling(complex_obj, d0, edge_b2_mats)
+        if isinstance(dfm, Err):
+            return dfm
+        dfm_cls, dfm_lp = dfm.value
 
-    return Ok(
-        PresheafLpCouplingReport(
-            complex_link=link,
-            cech_report=cech_res.value,
-            overlap_receipt=overlap_res.value,
-            hasse_lp_result=hasse_lp,
-            overlap_lp_result=overlap_lp,
-            lggr_regime=lggr_regime,
-            dfm_classification=dfm_cls,
-            dfm_lp_result=dfm_lp,
-            diagonal_marginal_gap_l1=diag_gap,
-            dual_certificates_verified=True,
-        )
-    )
+    return Ok(PresheafLpCouplingReport(
+        complex_link=replace(link, comparison_map=comparison_map),
+        mismatch=mismatch.value,
+        dfm_classification=dfm_cls,
+        dfm_lp_result=dfm_lp,
+    ))
 
 
 def run_3d_s3_presheaf_lp_coupling(
@@ -629,8 +586,10 @@ def run_3d_s3_presheaf_lp_coupling(
     built = build_simplicial_overlap_presheaf(s3, compatible=compatible, min_dim=3)
     if isinstance(built, Err):
         return built
-    qp, _ = built.value
-    return evaluate_presheaf_lp_coupling(s3, qp, min_dim=3, edge_b2_mats=edge_b2_mats)
+    qp, link = built.value
+    return evaluate_presheaf_lp_coupling(
+        s3, qp, comparison_map=link.comparison_map, min_dim=3, edge_b2_mats=edge_b2_mats
+    )
 
 
 def run_4d_s4_presheaf_lp_coupling(
@@ -643,16 +602,21 @@ def run_4d_s4_presheaf_lp_coupling(
     built = build_simplicial_overlap_presheaf(s4, compatible=compatible, min_dim=4)
     if isinstance(built, Err):
         return built
-    qp, _ = built.value
-    return evaluate_presheaf_lp_coupling(s4, qp, min_dim=4, edge_b2_mats=edge_b2_mats)
+    qp, link = built.value
+    return evaluate_presheaf_lp_coupling(
+        s4, qp, comparison_map=link.comparison_map, min_dim=4, edge_b2_mats=edge_b2_mats
+    )
 
 
 __all__ = [
-    "LggrRegime",
+    "CompatibilityRegime",
     "PresheafComplexLink",
     "PresheafLpCouplingReport",
+    "PresheafMismatchReport",
+    "PresheafOverlapMap",
     "build_simplicial_overlap_presheaf",
     "evaluate_presheaf_lp_coupling",
+    "evaluate_presheaf_mismatch",
     "extract_simplicial_d0_and_overlap",
     "run_3d_s3_presheaf_lp_coupling",
     "run_4d_s4_presheaf_lp_coupling",

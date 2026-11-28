@@ -25,7 +25,7 @@ Terms and 2026-10-21 Errata Enforced:
    term `1 - beta * beta ≠ 0`.
 4. `cartan_regge_hinge_holonomy_witness` (`TFQ-1136` lowered,
    `ERRATUM DFM-BIANCHI-GRIBOV-LEAN`) exhibits `h1 = lorentzBoost2 (1 / 2)`
-   (`Tr(h1) = 10 / 3 ≠ 2`) and the 2×2 boost-plane commutator cancellation
+   (`Tr(h1) = 10 / 3 ≠ 2`) and the 2×2 boost-plane inverse-word cancellation
    `h1 * h2 * h2_inv * h1_inv = id`. This is a 2×2 boost witness, **NOT** a 4D
    simplicial 3-cell Bianchi identity (`TFQ-1137` remains `OPEN`).
 5. Excluded by scope and 2026-10-21 errata: electroweak/CKM/anomaly claims
@@ -326,33 +326,33 @@ theorem cartan_regge_tetrad_dressed_metric_invariance (e : Mat2Rat) (beta : Q)
           rw [mat2_mul_assoc]
 
 /-- 2×2 boost-plane hinge holonomy witness (`TFQ-1136` lowered).
-Note: `boost_commutator = h1 * h2 * h2_inv * h1_inv = id` is a 2×2 boost
-group commutator cancellation witness, **NOT** a 4D simplicial 3-cell Bianchi
-identity (`TFQ-1137` remains `OPEN`). -/
+Note: `boost_inverse_word = h1 * h2 * h2_inv * h1_inv = id` is a 2×2 boost
+inverse-word cancellation. The 4D simplicial 3-cell Bianchi obligation
+(`TFQ-1137`) remains `OPEN`. -/
 theorem cartan_regge_hinge_holonomy_witness :
     let h1 := lorentzBoost2 (1 / 2)
     let h1_inv := lorentzBoost2 (-1 / 2)
     let h2 := lorentzBoost2 (1 / 3)
     let h2_inv := lorentzBoost2 (-1 / 3)
-    let boost_commutator := Mat2Rat.mul (Mat2Rat.mul h1 h2) (Mat2Rat.mul h2_inv h1_inv)
+    let boost_inverse_word := Mat2Rat.mul (Mat2Rat.mul h1 h2) (Mat2Rat.mul h2_inv h1_inv)
     h1.a00 = 5 / 3 ∧
     h1.a01 = 4 / 3 ∧
     Mat2Rat.tr h1 = 10 / 3 ∧
     Mat2Rat.tr h1 ≠ 2 ∧
     Mat2Rat.det h1 = 1 ∧
-    boost_commutator = Mat2Rat.id ∧
-    Mat2Rat.tr boost_commutator = 2 := by
+    boost_inverse_word = Mat2Rat.id ∧
+    Mat2Rat.tr boost_inverse_word = 2 := by
   let h1 := lorentzBoost2 (1 / 2)
   let h1_inv := lorentzBoost2 (-1 / 2)
   let h2 := lorentzBoost2 (1 / 3)
   let h2_inv := lorentzBoost2 (-1 / 3)
-  let boost_commutator := Mat2Rat.mul (Mat2Rat.mul h1 h2) (Mat2Rat.mul h2_inv h1_inv)
+  let boost_inverse_word := Mat2Rat.mul (Mat2Rat.mul h1 h2) (Mat2Rat.mul h2_inv h1_inv)
   have hd1 : 1 - (1 / 2 : Q) * (1 / 2) ≠ 0 := by decide
   have hd2 : 1 - (1 / 3 : Q) * (1 / 3) ≠ 0 := by decide
   have hp1 := lorentz_boost_preserves_minkowski_and_det_one (1 / 2) hd1
   have hp2 := lorentz_boost_preserves_minkowski_and_det_one (1 / 3) hd2
-  have hcomm : boost_commutator = Mat2Rat.id := by
-    calc boost_commutator
+  have hCancel : boost_inverse_word = Mat2Rat.id := by
+    calc boost_inverse_word
       _ = Mat2Rat.mul (Mat2Rat.mul h1 h2) (Mat2Rat.mul h2_inv h1_inv) := rfl
       _ = Mat2Rat.mul h1 (Mat2Rat.mul (Mat2Rat.mul h2 h2_inv) h1_inv) := by
           simp only [mat2_mul_assoc]
@@ -367,9 +367,9 @@ theorem cartan_regge_hinge_holonomy_witness :
             dsimp [h1_inv]
             rw [Q.neg_div]
           rw [h1inv, hp1.2.1]
-  refine ⟨by decide, by decide, by decide, by decide, hp1.1, hcomm, ?_⟩
-  change Mat2Rat.tr boost_commutator = 2
-  rw [hcomm]
+  refine ⟨by decide, by decide, by decide, by decide, hp1.1, hCancel, ?_⟩
+  change Mat2Rat.tr boost_inverse_word = 2
+  rw [hCancel]
   decide
 
 inductive AuthorityEffect where
@@ -380,7 +380,7 @@ structure ScopeFence where
   mat2TriangleFactorizationMechanized : Bool
   boostPlaneMinkowskiInvarianceMechanized : Bool
   boostPlaneDressedMetricInvarianceMechanized : Bool
-  boostPlaneCommutatorWitnessMechanized : Bool
+  boostPlaneInverseWordWitnessMechanized : Bool
   fullBorelB2HierarchyClaimed : Bool
   su3LandauGribovClaimed : Bool
   fourDSimplicialBianchiClaimed : Bool
@@ -393,7 +393,7 @@ def scopeFence : ScopeFence where
   mat2TriangleFactorizationMechanized := true
   boostPlaneMinkowskiInvarianceMechanized := true
   boostPlaneDressedMetricInvarianceMechanized := true
-  boostPlaneCommutatorWitnessMechanized := true
+  boostPlaneInverseWordWitnessMechanized := true
   fullBorelB2HierarchyClaimed := false
   su3LandauGribovClaimed := false
   fourDSimplicialBianchiClaimed := false
@@ -406,7 +406,7 @@ theorem scopeFence_tfq1137_open :
       { mat2TriangleFactorizationMechanized := true
         boostPlaneMinkowskiInvarianceMechanized := true
         boostPlaneDressedMetricInvarianceMechanized := true
-        boostPlaneCommutatorWitnessMechanized := true
+        boostPlaneInverseWordWitnessMechanized := true
         fullBorelB2HierarchyClaimed := false
         su3LandauGribovClaimed := false
         fourDSimplicialBianchiClaimed := false

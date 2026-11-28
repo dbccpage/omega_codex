@@ -2,7 +2,7 @@
 
 Implements exact finite integer/Fraction models of:
 1. DER-12800 / DER-12802 reversible-step report-fibre invariance and
-   the 2x2 Hadamard integer-inverse 1/2-extension obstruction.
+   the 2x2 Hadamard integer-linear inverse 1/2-extension obstruction.
 2. Local-Green / Global-Red (LGGR) non-factorization witness dichotomy
    (``WorldLGGRWitness.lean``).
 3. Observer-directed strict refinement reverse-factorization, n^2 pair budget,
@@ -123,7 +123,7 @@ class ReversibleReadbackReport:
 
 @dataclass(frozen=True, slots=True)
 class HadamardObstructionReport:
-    """DER-12800 integer Hadamard inverse obstruction report."""
+    """DER-12800 integer-linear Hadamard inverse obstruction report."""
 
     matrix: tuple[tuple[int, int], tuple[int, int]]
     determinant: int
@@ -478,7 +478,7 @@ def check_reversible_readback_invariance(
 def hadamard_integer_inverse_obstruction(
     matrix: Sequence[Sequence[int]] = ((1, 1), (1, -1)),
 ) -> Result[HadamardObstructionReport, DomainError]:
-    """Check the DER-12800 2x2 integer Hadamard inverse obstruction (needs 1/2 extension)."""
+    """Check the DER-12800 2x2 integer-linear Hadamard inverse obstruction (needs 1/2 extension)."""
     if len(matrix) != 2 or len(matrix[0]) != 2 or len(matrix[1]) != 2:
         return Err(
             DomainError("SHAPE_MISMATCH", "Hadamard matrix check requires a 2x2 integer matrix"),

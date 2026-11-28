@@ -22,8 +22,8 @@ Terms:
 - A report `r : α → β` (what the outside keeps) and read-back `g : β → α` with
   `g (r x) = x` for every `x`. A *horizon* in this module means only a report
   with no read-back (some report value whose fibre holds two distinct states).
-- For `hadamard`, an inverse requires extending coefficients by `1/2`, a term
-  not supplied on `Int × Int`.
+- An inverse of `hadamard` as an integer matrix would require extending
+  coefficients by `1/2`. Integer division gives a read-back on its image.
 
 Scope boundary: finite constructive carrier models only; makes no claim about
 astrophysical black holes, Hawking radiation, real-valued entropy, or Page curves.
@@ -131,13 +131,22 @@ theorem hadamard_injective : Injective hadamard := by
 def lin (w00 w01 w10 w11 : Int) (v : Int × Int) : Int × Int :=
   (w00 * v.1 + w01 * v.2, w10 * v.1 + w11 * v.2)
 
-theorem hadamard_no_integer_inverse :
+theorem hadamard_no_integer_linear_left_inverse :
     ¬ ∃ w00 w01 w10 w11 : Int, ∀ v, lin w00 w01 w10 w11 (hadamard v) = v := by
   intro ⟨w00, w01, w10, w11, h⟩
   have h1 := h (1, 0)
   have h2 := h (0, 1)
   simp only [lin, hadamard, Prod.mk.injEq] at h1 h2
   omega
+
+/-- Both numerators are even on reports in the image of the Hadamard map. -/
+def hadamardReadBack (v : Int × Int) : Int × Int :=
+  ((v.1 + v.2) / 2, (v.1 - v.2) / 2)
+
+theorem hadamard_reads_back : ReadsBack hadamard hadamardReadBack := by
+  intro ⟨a, b⟩
+  simp only [hadamard, hadamardReadBack, Prod.mk.injEq]
+  constructor <;> omega
 
 /-! ## Fixture: inside bit, outside bit -/
 

@@ -5,8 +5,8 @@ Covers:
    QM-207..211 residual import ledger).
 2. ``gr_l1.domain.presheaf.horizon_report_fibre`` (DER-12800/12802 read-back invariance,
    Hadamard 1/2 obstruction, LGGR dichotomy, n^2 observer-refinement budget).
-3. ``gr_l1.application.pipelines.presheaf_lp_coupling`` (3D S^3 and 4D S^4 presheaf overlap
-   coupled to exact_lp, LGGR, and nonabelian_dfm).
+3. ``gr_l1.application.pipelines.presheaf_lp_coupling`` (checked S^3 and S^4 projections,
+   presheaf mismatch, and a separate optional DFM LP).
 
 AuthorityEffect: None.
 """
@@ -14,6 +14,7 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 import ast
+from dataclasses import replace
 from fractions import Fraction
 from pathlib import Path
 
@@ -21,6 +22,7 @@ from gr_l1.application.pipelines import (
     PresheafComplexLink,
     build_simplicial_overlap_presheaf,
     evaluate_presheaf_lp_coupling,
+    evaluate_presheaf_mismatch,
     extract_simplicial_d0_and_overlap,
     run_3d_s3_presheaf_lp_coupling,
     run_4d_s4_presheaf_lp_coupling,
@@ -38,7 +40,11 @@ from gr_l1.domain.cochain import (
     spanning_tree_gauge_fix,
     two_stage_borel_dress,
 )
-from gr_l1.domain.geometry.complex import build_4simplex_boundary_3sphere
+from gr_l1.domain.geometry.complex import (
+    SimplicialComplex,
+    build_4simplex_boundary_3sphere,
+    build_5simplex_boundary_4sphere,
+)
 from gr_l1.domain.presheaf import (
     CausalEvent,
     CausalSet,
@@ -341,8 +347,8 @@ def test_horizon_report_fibre_refusals() -> None:
     assert isinstance(not_strict, Err) and not_strict.error.code == "NOT_STRICT_REFINEMENT"
 
 
-def test_presheaf_lp_coupling_3d_s3_and_4d_s4_compatible_and_overlap_red() -> None:
-    """Verify Hasse-Green/Overlap-Red LGGR and GaugeTrivial coupling on 3D S^3 and 4D S^4."""
+def test_presheaf_projection_3d_s3_and_4d_s4_compatible_and_overlap_red() -> None:
+    """Measure compatible and incompatible patches in the two verified projections."""
     for runner, exp_dim in (
         (run_3d_s3_presheaf_lp_coupling, 3),
         (run_4d_s4_presheaf_lp_coupling, 4),
@@ -351,27 +357,21 @@ def test_presheaf_lp_coupling_3d_s3_and_4d_s4_compatible_and_overlap_red() -> No
         assert isinstance(comp, Ok)
         cv = comp.value
         assert cv.complex_link.simplex_dim == exp_dim
-        assert cv.cech_report.zero_coboundary_norm == 0
-        assert cv.overlap_receipt.is_compatible is True
-        assert cv.hasse_lp_result.primal_obj == 0
-        assert cv.overlap_lp_result.primal_obj == 0
-        assert cv.lggr_regime == "GaugeTrivial"
-        assert cv.diagonal_marginal_gap_l1 == 0
-        assert cv.dual_certificates_verified is True
+        assert cv.mismatch.cech_report.zero_coboundary_norm == 0
+        assert cv.mismatch.overlap_receipt.is_compatible is True
+        assert cv.mismatch.overlap_mismatch_sum == 0
+        assert cv.mismatch.compatibility_regime == "Compatible"
+        assert cv.mismatch.diagonal_marginal_gap_l1 == 0
 
         incomp = runner(compatible=False)
         assert isinstance(incomp, Ok)
         iv = incomp.value
         assert iv.complex_link.simplex_dim == exp_dim
-        assert iv.cech_report.zero_coboundary_norm == 0
-        assert iv.hasse_lp_result.primal_obj == 0
-        assert iv.overlap_receipt.is_compatible is False
-        assert iv.overlap_lp_result.primal_obj == Fraction(2, 1)
-        assert iv.overlap_lp_result.duality_gap == 0
-        assert iv.overlap_lp_result.is_certified is True
-        assert iv.diagonal_marginal_gap_l1 == Fraction(1, 1)
-        assert iv.lggr_regime == "HasseGreenOverlapRed"
-        assert iv.dual_certificates_verified is True
+        assert iv.mismatch.cech_report.zero_coboundary_norm == 0
+        assert iv.mismatch.overlap_receipt.is_compatible is False
+        assert iv.mismatch.overlap_mismatch_sum == Fraction(2, 1)
+        assert iv.mismatch.diagonal_marginal_gap_l1 == Fraction(1, 1)
+        assert iv.mismatch.compatibility_regime == "HasseGreenOverlapRed"
 
 
 def test_presheaf_lp_coupling_with_b2_dfm_edges() -> None:
@@ -410,7 +410,7 @@ def test_presheaf_lp_coupling_refusals() -> None:
 
     built = build_simplicial_overlap_presheaf(s3, compatible=False, min_dim=3)
     assert isinstance(built, Ok)
-    qp, _ = built.value
+    qp, link = built.value
 
     flt_err = evaluate_presheaf_lp_coupling(s3, qp, tolerance=0.5)  # type: ignore[arg-type]
     assert isinstance(flt_err, Err) and flt_err.error.code == "FLOAT_FORBIDDEN"
@@ -433,5 +433,117 @@ def test_presheaf_lp_coupling_refusals() -> None:
     inc_err = evaluate_presheaf_lp_coupling(s3, incomplete.value)
     assert isinstance(inc_err, Err) and inc_err.error.code == "INCOMPLETE_STATE_ASSIGNMENT"
 
-    bad_b2 = evaluate_presheaf_lp_coupling(s3, qp, edge_b2_mats=[B2Matrix.identity()])
+    bad_b2 = evaluate_presheaf_lp_coupling(
+        s3, qp, comparison_map=link.comparison_map, edge_b2_mats=[B2Matrix.identity()]
+    )
     assert isinstance(bad_b2, Err) and bad_b2.error.code == "SHAPE_MISMATCH"
+
+
+def _patch_presheaf(
+    root: DensityMatrix, patch_states: tuple[tuple[int, DensityMatrix], ...]
+) -> QuantumPresheaf:
+    assignments = ((0, root), (1, root), *patch_states)
+    cs = CausalSet.from_relations(
+        [CausalEvent(label) for label, _ in assignments],
+        [(r, label) for r in (0, 1) for label, _ in patch_states],
+    )
+    qp = QuantumPresheaf(causal_set=cs, event_indexed_qubits=True)
+    for label, state in assignments:
+        assigned = qp.try_assign_state(CausalEvent(label), state)
+        assert isinstance(assigned, Ok)
+        qp = assigned.value
+    return qp
+
+
+def test_mismatch_is_invariant_under_patch_relabeling_and_uses_actual_hasse_defects() -> None:
+    root = DensityMatrix.from_raw(2, [1, 0, 0, 0])
+    diagonal = [0] * 64
+    diagonal[0] = 1
+    a = DensityMatrix.from_raw(8, diagonal)
+    diagonal = [0] * 64
+    diagonal[54] = 1  # |110><110| with sorted labels (0, 1, patch).
+    b = DensityMatrix.from_raw(8, diagonal)
+
+    for patches in (((5, a), (6, b)), ((6, a), (5, b))):
+        outcome = evaluate_presheaf_mismatch(_patch_presheaf(root, patches))
+        assert isinstance(outcome, Ok)
+        report = outcome.value
+        assert report.cech_report.zero_coboundary_norm == 4
+        assert report.overlap_mismatch_sum == report.overlap_mismatch_max == 2
+        assert report.compatibility_regime == "HasseRed"
+
+
+def test_six_event_hasse_green_mismatch_is_invariant_under_patch_relabeling() -> None:
+    s3 = build_4simplex_boundary_3sphere()
+    built = build_simplicial_overlap_presheaf(s3)
+    assert isinstance(built, Ok)
+    base, _ = built.value
+    a = base.get_state(CausalEvent(5))
+    b = base.get_state(CausalEvent(6))
+    assert isinstance(a, DensityMatrix) and isinstance(b, DensityMatrix)
+    root = DensityMatrix.maximally_mixed(2)
+    for labels in ((2, 3, 4, 5), (5, 2, 4, 3)):
+        patches = tuple(zip(labels, (a, b, a, b), strict=True))
+        outcome = evaluate_presheaf_mismatch(_patch_presheaf(root, patches))
+        assert isinstance(outcome, Ok)
+        report = outcome.value
+        assert report.cech_report.zero_coboundary_norm == 0
+        assert report.overlap_mismatch_sum == 8 and report.overlap_mismatch_max == 2
+        assert report.compatibility_regime == "HasseGreenOverlapRed"
+
+
+def test_comparison_map_is_required_and_bound_to_the_complex_and_causal_diamond() -> None:
+    s3 = build_4simplex_boundary_3sphere()
+    built = build_simplicial_overlap_presheaf(s3)
+    assert isinstance(built, Ok)
+    qp, link = built.value
+    mapping = link.comparison_map
+    assert mapping is not None
+    absent = evaluate_presheaf_lp_coupling(s3, qp)
+    assert isinstance(absent, Err) and absent.error.code == "PRESHEAF_MAP_REQUIRED"
+
+    unrelated = _relabel_complex(build_5simplex_boundary_4sphere(), 100)
+    wrong_complex = evaluate_presheaf_lp_coupling(
+        unrelated, qp, min_dim=4, comparison_map=mapping
+    )
+    assert isinstance(wrong_complex, Err) and wrong_complex.error.code == "INVALID_SIMPLEX_PAIR"
+
+    wrong_past = replace(mapping, vertex_events=((0, 0), (1, 5)), patch_events=(1, 6))
+    mismatch = evaluate_presheaf_lp_coupling(s3, qp, comparison_map=wrong_past)
+    assert isinstance(mismatch, Err) and mismatch.error.code == "PRESHEAF_MAP_MISMATCH"
+
+    good = evaluate_presheaf_lp_coupling(s3, qp, comparison_map=mapping)
+    assert isinstance(good, Ok) and good.value.complex_link.comparison_map == mapping
+    assert good.value.complex_link.shared_overlap_vertices == (0, 1, 2)
+    assert mapping.vertex_events == ((0, 0), (1, 1))
+
+
+def _relabel_complex(complex_obj: SimplicialComplex, offset: int) -> SimplicialComplex:
+    return SimplicialComplex(
+        max_dim=complex_obj.max_dim,
+        cells={
+            dim: [tuple(vertex + offset for vertex in cell) for cell in cells]
+            for dim, cells in complex_obj.cells.items()
+        },
+    )
+
+
+def test_dfm_uses_compact_indices_for_noncontiguous_vertex_labels() -> None:
+    s3 = build_4simplex_boundary_3sphere()
+    ordinary = run_3d_s3_presheaf_lp_coupling(
+        edge_b2_mats=[B2Matrix.identity()] * s3.num_edges
+    )
+    assert isinstance(ordinary, Ok)
+    shifted = _relabel_complex(s3, 10)
+    built = build_simplicial_overlap_presheaf(shifted)
+    assert isinstance(built, Ok)
+    qp, link = built.value
+    translated = evaluate_presheaf_lp_coupling(
+        shifted, qp, comparison_map=link.comparison_map,
+        edge_b2_mats=[B2Matrix.identity()] * shifted.num_edges,
+    )
+    assert isinstance(translated, Ok)
+    assert translated.value.dfm_classification == ordinary.value.dfm_classification
+    assert translated.value.dfm_classification == "GaugeTrivial"
+    assert translated.value.dfm_lp_result == ordinary.value.dfm_lp_result
+    assert translated.value.complex_link.shared_overlap_vertices == (10, 11, 12)

@@ -626,7 +626,8 @@ from the `GR002.*` modules against the standard Core Lean 4 axioms
 #print axioms GR002.HorizonReportFibre.mass_keeping_not_injective
 #print axioms GR002.HorizonReportFibre.hadamard_twice
 #print axioms GR002.HorizonReportFibre.hadamard_injective
-#print axioms GR002.HorizonReportFibre.hadamard_no_integer_inverse
+#print axioms GR002.HorizonReportFibre.hadamard_no_integer_linear_left_inverse
+#print axioms GR002.HorizonReportFibre.hadamard_reads_back
 #print axioms GR002.HorizonReportFibre.tangle_tangle
 #print axioms GR002.HorizonReportFibre.outside_after_tangle_merges
 #print axioms GR002.HorizonReportFibre.outside_after_tangle_no_readBack

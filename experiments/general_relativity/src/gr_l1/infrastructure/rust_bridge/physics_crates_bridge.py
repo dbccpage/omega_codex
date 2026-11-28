@@ -266,7 +266,7 @@ def run_live_ravera_dfm_pillar9(
     cargo_manifest: Path | None = None,
     temp_dir: Path | None = None,
     *,
-    prefer_prebuilt: bool = True,
+    prefer_prebuilt: bool = False,
     allow_cargo_run: bool = True,
     timeout: float = 180.0,
 ) -> Result[RaveraDfmPillar9Receipt, DomainError]:
@@ -389,16 +389,19 @@ def _verify_bianchi_vectors(bianchi: dict[str, Any]) -> Result[None, DomainError
     torque = bianchi["torque"]
     if not isinstance(force, list) or len(force) != 3:
         return Err(DomainError("MALFORMED_RECEIPT", "bianchi.total_force must have length 3"), True)
+    if (
+        not isinstance(torque, list)
+        or len(torque) != 3
+        or any(not isinstance(row, list) or len(row) != 3 for row in torque)
+    ):
+        return Err(DomainError("MALFORMED_RECEIPT", "bianchi.torque must be a 3×3 matrix"), True)
     if any(_parse_rational(val, "bianchi.total_force") != 0 for val in force):
         return Err(DomainError("BIANCHI_FORCE_NONZERO", "bianchi.total_force must be zero"), True)
-    if not isinstance(torque, list) or not torque:
-        return Err(DomainError("MALFORMED_RECEIPT", "bianchi.torque must be non-empty"), True)
-    for row in torque:
-        if not isinstance(row, list) or any(_parse_rational(v, "bianchi.torque") != 0 for v in row):
-            return Err(
-                DomainError("BIANCHI_TORQUE_NONZERO", "bianchi.torque must be identically zero"),
-                refusal=True,
-            )
+    if any(_parse_rational(v, "bianchi.torque") != 0 for row in torque for v in row):
+        return Err(
+            DomainError("BIANCHI_TORQUE_NONZERO", "bianchi.torque must be identically zero"),
+            refusal=True,
+        )
     return Ok(None)
 
 
@@ -476,7 +479,7 @@ def run_live_finite_cli_qm122(
     cargo_manifest: Path | None = None,
     temp_dir: Path | None = None,
     *,
-    prefer_prebuilt: bool = True,
+    prefer_prebuilt: bool = False,
     allow_cargo_build: bool = False,
     timeout: float = 180.0,
 ) -> Result[SimplicialDynamicsReceipt, DomainError]:
@@ -527,7 +530,7 @@ class RustPhysicsCratesBridge:
     def execute_regge_4d(
         self,
         *,
-        prefer_prebuilt: bool = True,
+        prefer_prebuilt: bool = False,
         allow_cargo_run: bool = True,
     ) -> Result[Regge4DReceipt, DomainError]:
         return run_live_regge_4d_receipt(
@@ -541,7 +544,7 @@ class RustPhysicsCratesBridge:
     def execute_ravera_dfm(
         self,
         *,
-        prefer_prebuilt: bool = True,
+        prefer_prebuilt: bool = False,
         allow_cargo_run: bool = True,
     ) -> Result[RaveraDfmPillar9Receipt, DomainError]:
         return run_live_ravera_dfm_pillar9(
@@ -572,12 +575,13 @@ class RustPhysicsCratesBridge:
     def run_finite_cli_qm122(
         self,
         *,
+        prefer_prebuilt: bool = False,
         allow_cargo_build: bool = False,
     ) -> Result[SimplicialDynamicsReceipt, DomainError]:
         return run_live_finite_cli_qm122(
             cargo_manifest=self._cargo_manifest,
             temp_dir=self._temp_dir,
-            prefer_prebuilt=True,
+            prefer_prebuilt=prefer_prebuilt,
             allow_cargo_build=allow_cargo_build,
             timeout=self._timeout,
         )
