@@ -23,6 +23,14 @@ served in their native formats. Git source links use the repository's
 existing access controls. Host the generated directory only where readers
 are authorized to see its contents.
 
+### Protected Vercel preview
+
+The Git-connected Omega Codex project builds from the repository root.
+`vercel.json` builds the checked-out commit with Python 3.12 and serves
+`dist/derivation-atlas` at the preview root. The rendered edition badge
+and source links identify that commit. Access to all generated files is
+through the project's Vercel Authentication.
+
 ## Configured Supabase Project
 
 - **Project ref:** `kywihvntpgkxmrinanxh`

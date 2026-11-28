@@ -23,13 +23,13 @@ def _git(repo: Path, *args: str) -> bytes:
     return subprocess.check_output(["git", "-C", str(repo), *args])
 
 
-def build_reader_site(repo: Path, revision: str, out: Path) -> Path:
-    """Build a new immutable directory with the map, pilot exports and atlas originals."""
+def build_reader_site(repo: Path, revision: str, out: Path, *, site_root: bool = False) -> Path:
+    """Build a new directory with the map, pilot exports and Atlas originals."""
     commit = _git(repo, "rev-parse", "--verify", "--end-of-options", f"{revision}^{{commit}}").decode().strip()
-    target = out / commit
+    target = out if site_root else out / commit
     if target.exists():
         raise FileExistsError(f"Edition already exists: {target}")
-    out.mkdir(parents=True, exist_ok=True)
+    target.parent.mkdir(parents=True, exist_ok=True)
 
     atlas_entries = _git(repo, "ls-tree", "-z", f"{commit}:atlas").decode().split("\0")
     atlas_files = []
@@ -45,7 +45,7 @@ def build_reader_site(repo: Path, revision: str, out: Path) -> Path:
             if _git(repo, "ls-tree", commit, "--", path).startswith(b"100"):
                 paths.add(path)
 
-    with TemporaryDirectory(prefix=".reader-", dir=out) as scratch:
+    with TemporaryDirectory(prefix=".reader-", dir=target.parent) as scratch:
         staging = Path(scratch)
         snapshot = staging / "snapshot"
         snapshot.mkdir()
@@ -90,9 +90,12 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--revision", default="HEAD", help="Git commit, branch or tag")
     parser.add_argument("--out", required=True, type=Path, help="Directory for immutable site editions")
+    parser.add_argument(
+        "--site-root", action="store_true", help="Write the site's index and assets directly under --out"
+    )
     args = parser.parse_args()
     repo = Path(__file__).resolve().parents[3]
-    print(build_reader_site(repo, args.revision, args.out.resolve()))
+    print(build_reader_site(repo, args.revision, args.out.resolve(), site_root=args.site_root))
     return 0
 
 
