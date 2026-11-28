@@ -469,6 +469,42 @@ def check_report_collision() -> dict[str, object]:
             "silent_history_lengths": [len(once), len(twice)]}
 
 
+def check_stage_refinement() -> dict[str, object]:
+    # Each labeling represents one partition of A, B and C.
+    partitions = ((0, 0, 0), (0, 0, 1), (0, 1, 0), (0, 1, 1), (0, 1, 2))
+    points = range(3)
+
+    def refines(fine, coarse):
+        return all(fine[a] != fine[b] or coarse[a] == coarse[b]
+                   for a, b in product(points, repeat=2))
+
+    comparable = 0
+    invertible = 0
+    for fine, coarse in product(partitions, repeat=2):
+        if not refines(fine, coarse):
+            continue
+        comparable += 1
+        forward = dict(zip(fine, coarse))
+        coarse_classes = sorted(set(coarse))
+        fine_classes = sorted(set(fine))
+        assert set(forward.values()) == set(coarse_classes)
+        sections = []
+        for answers in product(fine_classes, repeat=len(coarse_classes)):
+            section = dict(zip(coarse_classes, answers))
+            if all(forward[section[q]] == q for q in coarse_classes):
+                sections.append(section)
+        assert sections
+        two_sided = any(all(section[forward[p]] == p for p in fine_classes)
+                        for section in sections)
+        assert two_sided == refines(coarse, fine)
+        invertible += two_sided
+
+    assert (comparable, invertible) == (12, 5)
+    return {"check": "stage_refinement", "status": "PASS", "partitions": len(partitions),
+            "observer_pairs": len(partitions) ** 2, "refinements": comparable,
+            "two_sided": invertible}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -527,6 +563,7 @@ def run_all_checks() -> dict[str, object]:
         check_primitive_witness(),
         check_pointed_occurrence(),
         check_report_collision(),
+        check_stage_refinement(),
         check_source_and_receipt_hashes(),
     ]
     return {
