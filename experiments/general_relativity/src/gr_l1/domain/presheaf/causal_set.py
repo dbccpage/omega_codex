@@ -51,8 +51,21 @@ class CausalSet:
 
     def __post_init__(self) -> None:
         sorted_events = tuple(sorted(self.events, key=lambda ev: ev.label))
+        clean_rels: set[tuple[int, int]] = set()
+        for pair in self.relations:
+            if len(pair) != 2:
+                raise ValueError(f"Causal relation must be a 2-tuple, got {pair!r}")
+            src, dst = pair[0], pair[1]
+            if (
+                isinstance(src, bool)
+                or isinstance(dst, bool)
+                or not isinstance(src, int)
+                or not isinstance(dst, int)
+            ):
+                raise TypeError("Causal relation labels must be exact int")
+            clean_rels.add((src, dst))
         object.__setattr__(self, "events", sorted_events)
-        object.__setattr__(self, "relations", tuple(sorted(set(self.relations))))
+        object.__setattr__(self, "relations", tuple(sorted(clean_rels)))
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(other, CausalSet):

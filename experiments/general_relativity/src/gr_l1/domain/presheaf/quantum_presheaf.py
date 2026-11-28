@@ -67,6 +67,9 @@ class OverlapCompatibilityReceipt:
     disagreements: tuple[str, ...]
     authority_effect: str = "None"
 
+    def __post_init__(self) -> None:
+        object.__setattr__(self, "disagreements", tuple(self.disagreements))
+
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(
             other, OverlapCompatibilityReceipt
@@ -82,6 +85,17 @@ class OverlapCompatibilityReceipt:
             other.checked_pairs,
             other.disagreements,
             other.authority_effect,
+        )
+
+    def __hash__(self) -> int:
+        return hash(
+            (
+                OverlapCompatibilityReceipt,
+                self.is_compatible,
+                self.checked_pairs,
+                self.disagreements,
+                self.authority_effect,
+            )
         )
 
 
@@ -129,6 +143,45 @@ def try_observer_pairing(
     return Ok(ObserverEffectPairing(expectation=tr_res.value, dim=rho.dim))
 
 
+def _freeze_dimensions(
+    raw_dims: object,
+) -> tuple[tuple[int, int], ...]:
+    if not isinstance(raw_dims, (tuple, list)):
+        raise TypeError("QuantumPresheaf dimensions must be a tuple or list of (int, int)")
+    out: list[tuple[int, int]] = []
+    for item in raw_dims:
+        if not isinstance(item, (tuple, list)) or len(item) != 2:
+            raise TypeError("Each dimension entry must be a (label, dim) pair")
+        lbl, dim = item[0], item[1]
+        if (
+            isinstance(lbl, bool)
+            or isinstance(dim, bool)
+            or not isinstance(lbl, int)
+            or not isinstance(dim, int)
+        ):
+            raise TypeError("Dimension labels and sizes must be exact int")
+        out.append((lbl, dim))
+    return tuple(out)
+
+
+def _freeze_states(
+    raw_states: object,
+) -> tuple[tuple[int, StateCarrier], ...]:
+    if not isinstance(raw_states, (tuple, list)):
+        raise TypeError("QuantumPresheaf states must be a tuple or list of (int, state)")
+    out: list[tuple[int, StateCarrier]] = []
+    for item in raw_states:
+        if not isinstance(item, (tuple, list)) or len(item) != 2:
+            raise TypeError("Each state entry must be a (label, state) pair")
+        lbl, state = item[0], item[1]
+        if isinstance(lbl, bool) or not isinstance(lbl, int):
+            raise TypeError("State event label must be exact int")
+        if not isinstance(state, (DensityMatrix, DensityMatrixCandidate)):
+            raise TypeError("State value must be DensityMatrix or DensityMatrixCandidate")
+        out.append((lbl, state))
+    return tuple(out)
+
+
 @dataclass(frozen=True, slots=True)
 class QuantumPresheaf:
     """Immutable tuple-backed presheaf Q: Caus(C)^op -> Hilb over exact Q(i) states."""
@@ -137,6 +190,10 @@ class QuantumPresheaf:
     dimensions: tuple[tuple[int, int], ...] = ()
     states: tuple[tuple[int, StateCarrier], ...] = ()
     event_indexed_qubits: bool = False
+
+    def __post_init__(self) -> None:
+        object.__setattr__(self, "dimensions", _freeze_dimensions(self.dimensions))
+        object.__setattr__(self, "states", _freeze_states(self.states))
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(other, QuantumPresheaf):
@@ -418,6 +475,10 @@ class CechDefectReport:
     h1_betti_number: int
     metric: str
     authority_effect: str = "None"
+
+    def __post_init__(self) -> None:
+        frozen_defects = tuple((int(a), int(b), d) for a, b, d in self.edge_defects)
+        object.__setattr__(self, "edge_defects", frozen_defects)
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(other, CechDefectReport):
