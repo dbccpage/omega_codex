@@ -21,6 +21,16 @@ The two generic elimination families remain separately dirty and unmodified.
 Their zero-area costing issue is not repaired or silently accepted by this
 prerequisite. PO-CORE-002 remains open and the PO carrier is not changed here.
 
-Hosted native verification is pending because CircleCI reports exhausted
-free-plan credits. No local build resumes. Source parsing or metadata checks
-do not establish a native pass, theorem or per-file unit-only coverage result.
+On 2026-11-28, all 30 selected canonical rational reduction unit methods passed
+locally, including the six-case empty-shape regression, with zero failed or
+ignored. The [local verification](empty_rref_local_verification.json) records
+the exact tested head, command, raw output hash, current-main integration and
+limits. The original publication receipt and pre-edit routine remain frozen.
+
+Jeremy selected local Rust verification as the execution gate and directed us
+to ignore exhausted CircleCI free-plan builds. The check reused the existing
+shared cache with one job, offline locked Cargo, debug information disabled
+and incremental output disabled. The roughly twelve-second command completed
+with about 17.6 GiB free. The tested linear-algebra sources and dependency inputs
+are unchanged by the current-main integration; the passing result is reused.
+No theorem, full workspace build or per-file unit-only coverage is claimed.
