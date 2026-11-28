@@ -6,6 +6,7 @@ AuthorityEffect: None. Stdlib only (math).
 from __future__ import annotations
 
 import math
+from fractions import Fraction
 from typing import Any
 
 PI = math.pi
@@ -174,6 +175,102 @@ def l1_unity(n_max: int = 10_000) -> dict[str, Any]:
     }
 
 
+def _rhombus_vertex_triangle_counts(n: int) -> dict[tuple[int, int], int]:
+    counts: dict[tuple[int, int], int] = {
+        (i, j): 0 for i in range(n + 1) for j in range(n + 1)
+    }
+    for i in range(n):
+        for j in range(n):
+            for tri in (
+                ((i, j), (i + 1, j), (i + 1, j + 1)),
+                ((i, j), (i + 1, j + 1), (i, j + 1)),
+            ):
+                for v in tri:
+                    counts[v] += 1
+    return counts
+
+
+def rhombus_wall(n: int) -> dict[str, Any]:
+    """Evaluate interior deficit vs boundary turning on an n×n equilateral rhombus mesh."""
+    if isinstance(n, bool) or not isinstance(n, int) or n < 1:
+        raise ValueError("Mesh parameter n must be an integer >= 1 (not bool)")
+    counts = _rhombus_vertex_triangle_counts(n)
+    n_vertices = (n + 1) * (n + 1)
+    n_edges = 3 * n * n + 2 * n
+    n_faces = 2 * n * n
+    euler_char = n_vertices - n_edges + n_faces
+
+    interior_over_pi = Fraction(0)
+    boundary_turning_over_pi = Fraction(0)
+    naive_total_over_pi = Fraction(0)
+    for (i, j), k_v in counts.items():
+        naive_total_over_pi += Fraction(6 - k_v, 3)
+        if 0 < i < n and 0 < j < n:
+            interior_over_pi += Fraction(6 - k_v, 3)
+        else:
+            boundary_turning_over_pi += Fraction(3 - k_v, 3)
+
+    correct_total_over_pi = interior_over_pi + boundary_turning_over_pi
+    return {
+        "n": n,
+        "vertices": n_vertices,
+        "edges": n_edges,
+        "triangles": n_faces,
+        "euler_characteristic": euler_char,
+        "intrinsic_deficit_over_pi": str(interior_over_pi),
+        "boundary_turning_over_pi": str(boundary_turning_over_pi),
+        "correct_total_with_boundary_over_pi": str(correct_total_over_pi),
+        "naive_2pi_at_every_vertex_total_over_pi": str(naive_total_over_pi),
+        "authority_effect": "None",
+    }
+
+
+rhombus_wall_turning_report = rhombus_wall
+
+
+def phase_closure_counterexample() -> dict[str, Any]:
+    """Fixed-angle counterexample: charges (1, 1, 1) at θ = 2π/3 close without Σ qᵢ = 0."""
+    charges = (1, 1, 1)
+    theta_turns = Fraction(1, 3)
+    sum_q = sum(charges)
+    total_turns = sum((q * theta_turns for q in charges), Fraction(0))
+    return {
+        "charges": list(charges),
+        "theta_over_2pi": str(theta_turns),
+        "sum_charges": sum_q,
+        "product_phase_turns": str(total_turns),
+        "phase_product_is_one": total_turns.denominator == 1,
+        "implies_zero_charge_sum_at_single_angle": False,
+        "valid_repair": (
+            "Require closure exp(i * theta * sum(q_i)) = 1 for all theta in a non-empty open"
+            " interval"
+        ),
+        "authority_effect": "None",
+    }
+
+
+def refinement_diagnostic() -> dict[str, Any]:
+    """Compare area-weighted invariance vs unweighted doubling on split hinge [1/4, 3/4]."""
+    deficit_over_pi = Fraction(1, 3)
+    area_before = Fraction(1)
+    sub_areas = (Fraction(1, 4), Fraction(3, 4))
+    weighted_before = area_before * deficit_over_pi
+    weighted_after = sum((a * deficit_over_pi for a in sub_areas), Fraction(0))
+    unweighted_before = deficit_over_pi
+    unweighted_after = deficit_over_pi * len(sub_areas)
+    return {
+        "deficit_over_pi": str(deficit_over_pi),
+        "sub_areas": [str(a) for a in sub_areas],
+        "area_weighted_before_after_over_pi": [str(weighted_before), str(weighted_after)],
+        "unweighted_before_after_over_pi": [str(unweighted_before), str(unweighted_after)],
+        "area_weighted_invariant": weighted_before == weighted_after,
+        "authority_effect": "None",
+    }
+
+
+hinge_area_partition_diagnostic = refinement_diagnostic
+
+
 __all__ = [
     "PI",
     "QED_ALPHA_INV",
@@ -187,8 +284,13 @@ __all__ = [
     "hex_wall_deficit_radians",
     "hex_wall_deficit_units",
     "hex_wall_report",
+    "hinge_area_partition_diagnostic",
     "l1_unity",
     "observer_series_D_over_n_nplus1",
+    "phase_closure_counterexample",
+    "refinement_diagnostic",
+    "rhombus_wall",
+    "rhombus_wall_turning_report",
     "three_cycle_D",
     "transform_248_to_137",
     "triangles_at",
