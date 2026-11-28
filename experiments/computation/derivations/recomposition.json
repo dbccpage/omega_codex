@@ -1,0 +1,318 @@
+{
+  "inputs": {
+    "authority_effect": "None",
+    "source_sha256": {
+      "experiments/computation/computation_without_containers_review_2026-11-26.md": "a380c518f230a2ce44e828d60ed6344f9e71596eace64a1ed4c0613c5f172d3e",
+      "experiments/computation/computation_without_containers_todo_and_plan.md": "318135c25502e09023fb665c5b13acb4eca5a83c4dc71bc0226f67ad497ebe60"
+    },
+    "uploads": {
+      "S01": {
+        "upload_name": "paper(2).md",
+        "sha256": "d0f4eda54d82e6db3826fbf049cfe4081cfd6ee00a315667cee34eff68851055",
+        "source_id": "SRC-bed17f6d00d7dd86",
+        "path": "experiments/computation/from_u0_to_computation/paper.md"
+      },
+      "S02": {
+        "upload_name": "paper_claim_ledger(2).md",
+        "sha256": "fb3a5f2e315f7322a746f48f05a1a84461c06f8aed5477b7c485915ee38afc98",
+        "source_id": "SRC-b96926fefaf1f333",
+        "path": "experiments/computation/from_u0_to_computation/paper_claim_ledger.md"
+      },
+      "S03": {
+        "upload_name": "paper_change_log(2).md",
+        "sha256": "ad1c221badb3a0fc3f68b162c9ddb37ba26736efc2904dd281b648636c83dfa5",
+        "source_id": "SRC-e0e03bb52419c22a",
+        "path": "experiments/computation/from_u0_to_computation/paper_change_log.md"
+      },
+      "S04": {
+        "upload_name": "README(4).md",
+        "sha256": "53ee26df98e91f22654136433d609fe06cbf5b876c45c49f9758fec2923aee1d",
+        "source_id": "SRC-45bdeae6017bca62",
+        "path": "experiments/computation/from_u0_to_computation/README.md"
+      },
+      "S05": {
+        "upload_name": "paper(3).md",
+        "sha256": "370bcdfe4c5cf22ccfd2d33361b60c568c2cf15001f20353267f46e40b952e0b",
+        "source_id": "SRC-974678990c5e3792",
+        "path": "experiments/computation/witnessed_difference_erasure/paper.md"
+      },
+      "S06": {
+        "upload_name": "paper_claim_ledger(3).md",
+        "sha256": "2b5893749d1d12c3d60bfa7d381e64f0302a49eae7be4093349b2c3e5c6dc93f",
+        "source_id": "SRC-7f5b0af290019931",
+        "path": "experiments/computation/witnessed_difference_erasure/paper_claim_ledger.md"
+      },
+      "S07": {
+        "upload_name": "paper_change_log(3).md",
+        "sha256": "9312140cacb3c0780c16c92f4be3f105c9072f5f869c797173be7a42d343c0fd",
+        "source_id": "SRC-3212b66f155ebb02",
+        "path": "experiments/computation/witnessed_difference_erasure/paper_change_log.md"
+      },
+      "S08": {
+        "upload_name": "README(5).md",
+        "sha256": "26743d3ad6627ff8a073be6e58c436decafd32a7e3cefee639996a6607cbb4c1",
+        "source_id": "SRC-c19bd72ce3d78298",
+        "path": "experiments/computation/witnessed_difference_erasure/README.md"
+      },
+      "S09": {
+        "upload_name": "what_is_a_classical_computation(1).md",
+        "sha256": "2cc316d305e1c4ac84ee4ba34a53753fd4cbe534d1ae6255f361d91c7741a518",
+        "source_id": "SRC-2a166940cfdf6948",
+        "path": "experiments/z_jhc/what_is_a_classical_computation.md"
+      },
+      "S10": {
+        "upload_name": "what_is_classical_computation(3).md",
+        "sha256": "5e481a9471be856841b549dec5380f4274c5887beed29f0cd1f3abee3c33d499",
+        "source_id": "SRC-d0afbde14a3043f6",
+        "path": "experiments/z_jhc/what_is_classical_computation.md"
+      },
+      "S11": {
+        "upload_name": "u0_to_a_bit(1).md",
+        "sha256": "12c08cb522c1ed75fac1a99c956c2311e8324127f95206a025672269dffa41a7",
+        "source_id": "SRC-7ecefff52c765f62",
+        "path": "experiments/z_jhc/u0_to_a_bit.md"
+      },
+      "S12": {
+        "upload_name": "reader_A.md",
+        "sha256": "b25c5d97688bcfc6fd90cec5d781193d3d3cfb527f1d7f2a2919acf627ca9325",
+        "source_id": "SRC-f9ac76b5709bb265",
+        "path": "experiments/z_jhc/_encyclopedia_intake/reader_A.md"
+      },
+      "S13": {
+        "upload_name": "reader_B.md",
+        "sha256": "007beb48118b89a0e26cdd5eb691b81ab12f6fe99b51a81e20d8b2a5563202d2",
+        "source_id": "SRC-d296eb1ef2629a31",
+        "path": "experiments/z_jhc/_encyclopedia_intake/reader_B.md"
+      },
+      "S14": {
+        "upload_name": "reader_C.md",
+        "sha256": "e49dcd18148cbf0d46d44409e2e97794ecb33fd7804f7b6f7c4d1aa9424e3c02",
+        "source_id": "SRC-7e7f485559a014f8",
+        "path": "experiments/z_jhc/_encyclopedia_intake/reader_C.md"
+      },
+      "S15": {
+        "upload_name": "reader_D.md",
+        "sha256": "1f8ea187ff6ba80a97ef3fa2b82c89f1acda2e043e5c46c760a22e0ed8a047ea",
+        "source_id": "SRC-4b3ad22d20448eec",
+        "path": "experiments/z_jhc/_encyclopedia_intake/reader_D.md"
+      },
+      "S16": {
+        "upload_name": "reader_E.md",
+        "sha256": "ef24918bfb264d91b6e567bb387af7b814f7dff98c7c41d06dcc73a7f1abba9f",
+        "source_id": "SRC-09e9be20479276f8",
+        "path": "experiments/z_jhc/_encyclopedia_intake/reader_E.md"
+      },
+      "S17": {
+        "upload_name": "editor_collation.md",
+        "sha256": "8092984d16840497e49955f90ab548620cac1945951261fcfab4fbbee360e957",
+        "source_id": "SRC-81969faec651c758",
+        "path": "experiments/z_jhc/_encyclopedia_intake/editor_collation.md"
+      },
+      "S18": {
+        "upload_name": "editor_verdict.md",
+        "sha256": "99fcb9dece4598c0ef283a775ca6c957cbc219bd9a3c69a49d0e4aa8cd62b1aa",
+        "source_id": "SRC-4f0bb259817b62f7",
+        "path": "experiments/z_jhc/_encyclopedia_intake/editor_verdict.md"
+      }
+    },
+    "claims": {
+      "C01": "The inscription alone does not determine a carrier interpretation",
+      "C02": "No canonical endpoint is invariant under the free swap",
+      "C03": "Relative-reference gates implement finite Boolean circuits equivariantly",
+      "C04": "Binary equivariant gates on one two-point carrier are four unary projections/complements",
+      "C05": "Filling, coloring, partner descent, orbit coverage, and orientation are different targets",
+      "C06": "A deterministic operation descends iff its report kernel is a transition congruence",
+      "C07": "Individually valid projected steps can fail to lift to one execution",
+      "C08": "Continuation equivalence is the coarsest compatible partition for the declared language",
+      "C09": "Universal support preservation is equivalent to zero-sum-freedom",
+      "C10": "Cancellation can move between aggregation and readout",
+      "C11": "Coherent/separate readout differs by total cross terms",
+      "C12": "Task-relative auxiliary alphabet minimum is K(q,a)",
+      "C13": "Exact charge descends iff all generating history equations preserve it",
+      "C14": "Positive reach persists under step preservation; negatives require reach reflection",
+      "C15": "Equal sealed boundary weights imply equality in admitted contexts",
+      "C16": "Equivariant sections are controlled by boundary stabilizers",
+      "C17": "Explicit restricted exponential costs coexist with a component shortcut",
+      "C18": "These constructions supply computation without a presumed universal carrier/clock/orientation",
+      "C19": "All of computation, resource supply, or physical quantum theory follows from the literal inscription",
+      "C20": "The complete underlying Lean/Rust corpus has been independently checked in this review"
+    },
+    "routes": {
+      "CMP-007": {
+        "authority_effect": "None",
+        "review_note": "derivations/recomposition.md",
+        "receipt": "derivations/recomposition.json",
+        "source_refs": [
+          "SRC-ed5ea1bb9962ca7d",
+          "SRC-1d334921a1cbaa11"
+        ],
+        "scope": "A path in an extended graph gives a double negation of old reach under negative preservation. Old reach stability suffices to obtain reach reflection."
+      },
+      "CMP-008": {
+        "authority_effect": "None",
+        "review_note": "derivations/recomposition.md",
+        "receipt": "derivations/recomposition.json",
+        "source_refs": [
+          "SRC-ed5ea1bb9962ca7d",
+          "SRC-1d334921a1cbaa11"
+        ],
+        "scope": "Two starting states agree on success for every word of length at most one, and disagree at length two. Ordinary suffix closure alone cannot certify transition congruence."
+      },
+      "CMP-009": {
+        "authority_effect": "None",
+        "review_note": "derivations/recomposition.md",
+        "receipt": "derivations/recomposition.json",
+        "source_refs": [
+          "SRC-ed5ea1bb9962ca7d",
+          "SRC-1d334921a1cbaa11"
+        ],
+        "scope": "A free two-point identity task needs a tag that can change under the exchange. The plan specifies a trivial tag action in its detailed obstruction."
+      },
+      "CMP-027": {
+        "authority_effect": "None",
+        "review_note": "derivations/recomposition.md",
+        "receipt": "derivations/recomposition.json",
+        "source_refs": [
+          "SRC-ed5ea1bb9962ca7d",
+          "SRC-1d334921a1cbaa11"
+        ],
+        "scope": "The two-rule proposal must specify which future tests can be prefixed by each next action and how the engine obtains the completed record."
+      }
+    },
+    "reader_a": {
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "source_id": "SRC-f9ac76b5709bb265",
+      "entries": 39,
+      "source_comparisons": {
+        "TFQ-1026": {
+          "entry": 36,
+          "reader_lines": [
+            283,
+            289
+          ],
+          "card": "dag/derivations/06_wdp/tfq_1026_fq_impl_wdp_amplitude_bridge.md",
+          "git_blob": "718ff68bd4627f8fe12421f09d1bb8328b3c7def",
+          "signatures": {
+            "gintPow34_mod5": {
+              "lines": [
+                206,
+                207
+              ],
+              "type": "theorem gintPow34_mod5 (n : Nat) :\n    (gintPow34 (n + 1)).1 % 5 = 3 ∧ (gintPow34 (n + 1)).2 % 5 = 4",
+              "axioms_in_source_receipt": [
+                "propext",
+                "Quot.sound"
+              ]
+            },
+            "gintPow34_im_ne_zero": {
+              "lines": [
+                217,
+                218
+              ],
+              "type": "theorem gintPow34_im_ne_zero (n : Nat) :\n    (gintPow34 (n + 1)).2 ≠ 0",
+              "axioms_in_source_receipt": [
+                "propext",
+                "Quot.sound"
+              ]
+            }
+          },
+          "receipt": {
+            "path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch4_verification.json",
+            "sha256": "96a92c0b235060f2c54c86f4d9ca52b921fb5a18ae3994777f148bc6b8d6de6d",
+            "source": "lean4/WitnessedDifference/WdpBatch4.lean",
+            "source_sha256": "0ea0236176019259069f1031856180801992c014f04671c668f2c8f8519a0380",
+            "import_closure": {
+              "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+            },
+            "declarations_checked": 33,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        },
+        "TFQ-1027": {
+          "entry": 37,
+          "reader_lines": [
+            291,
+            297
+          ],
+          "card": "dag/derivations/06_wdp/tfq_1027_fq_impl_realification_adapter.md",
+          "git_blob": "3eb8a9ea434128a2d3faa0402d27638796b49b17",
+          "signatures": {
+            "realify2x2_mul_and_transpose_hom": {
+              "lines": [
+                194,
+                196
+              ],
+              "type": "theorem realify2x2_mul_and_transpose_hom (z w : GCoord) :\n    mat2Mul (realify2x2 z) (realify2x2 w) = realify2x2 (gcoordMul z w) ∧\n    mat2Transpose (realify2x2 z) = realify2x2 (gcoordConj z)",
+              "axioms_in_source_receipt": [
+                "propext",
+                "Quot.sound"
+              ]
+            },
+            "realify2x2_trace_and_hermitian_balance": {
+              "lines": [
+                215,
+                217
+              ],
+              "type": "theorem realify2x2_trace_and_hermitian_balance (z : GCoord) :\n    mat2Trace (realify2x2 z) = 2 * z.1 ∧\n    mat2Transpose (realify2x2 (z.1, 0)) = realify2x2 (z.1, 0)",
+              "axioms_in_source_receipt": [
+                "propext",
+                "Quot.sound"
+              ]
+            }
+          },
+          "receipt": {
+            "path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch8_verification.json",
+            "sha256": "a1e300f8a1c4e54323f30eda495ab7bdc32cd81ea547a6314c958a3e19f554df",
+            "source": "lean4/WitnessedDifference/WdpBatch8.lean",
+            "source_sha256": "89ad84fa8533034199c972967603c6f1e9c96f52162dd7abf1d74e5147aa8fa0",
+            "import_closure": {
+              "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+            },
+            "declarations_checked": 11,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        }
+      }
+    },
+    "local_sha256": {
+      "code/ReviewTerms.lean": "d83603f066b05bbeef2fb43be40836170cf15f9baf49f5b84e8ab4acea186feb",
+      "code/review_terms.rs": "d4e4aa7039b23f8f8d47737ddffbaa2d5d2e1a23253472c431adba39e4ba9257",
+      "derivations/recomposition.md": "97f8abb3645f1f9824a0a82b3469d2a1e2e2380dbb58f114fa53c79f3ef333d7",
+      "derivations/reader_a_realification.md": "d060647c966dd8733917242e8d98323b2c6f366a071c4e939f1aac89ce10bc04",
+      "code/check_recomposition.py": "9f523fdee62a0b098ec019f275b04cb6838acfcd3180cc5201a3ed04d51a3817"
+    },
+    "appendix_sha256_lf": {
+      "manuscript_replay.py": "47300cf9ae809bedd597facadb5d2a85fce87aed08e7ff6ba428d292a5c7ee32",
+      "manuscript_replay.json": "7bb4b0b8f9e557c721327917e312073f9032eb686ade462651bae9be1c161a57",
+      "bridge_replay.py": "884ae37217b4a68bcac7976d666d140560ed03ea84882e9af5ffd22be5bc25fa",
+      "bridge_replay.json": "5f45d698211580ff9ea8bb3c36f09ac8c0f01ee7af7056d9d18c87ffb95570b1"
+    }
+  },
+  "native": {
+    "axioms": {
+      "ComputationReview.ReviewTerms.negative_preservation_iff": [],
+      "ComputationReview.ReviewTerms.reflection_of_stable": [],
+      "ComputationReview.ReviewTerms.universal_converse_implies_double_negation_elimination": [],
+      "ComputationReview.ReviewTerms.depth_one_projection": [],
+      "ComputationReview.ReviewTerms.two_blocks_recover": [],
+      "ComputationReview.ReviewTerms.real_block_future_collision": []
+    },
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "rust_tests": [
+      "bounded_observers_can_agree_before_a_distinguishing_action",
+      "projection_of_a_path_can_pass_through_a_new_vertex",
+      "real_block_loses_the_sign_needed_after_a_quarter_turn"
+    ],
+    "appendix_outputs_replayed": [
+      "manuscript_replay",
+      "bridge_replay"
+    ]
+  }
+}

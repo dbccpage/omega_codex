@@ -1,6 +1,6 @@
 # Phase 1: canonical ownership of Rust mathematics
 
-Status: Slice 1 implemented; Slices 2-4 not started. Updated 2026-11-27.
+Status: Slice 1 merged; Slice 2 in progress; Slices 3-4 not started.
 
 The objective is one canonical home for each mathematical object and operation
 in omega_codex. Existing math crates are the default providers. Application,
@@ -116,6 +116,10 @@ Acceptance:
 - Existing source implementations and historical manifests are unchanged.
 
 ## Slice 2 / PR 2: inspect every file and mark ownership violations
+
+Started from census merge d158bc5b1b43e1e82a5d959fa6387a44b9440a84.
+See the [inspection ledger and progress](INSPECTION.md). The initial body-review
+batch is not completion of this slice.
 
 First establish a provider catalog for mathematical capabilities and objects:
 scalar/field arithmetic, matrices and operators, normalized positive operators,
@@ -256,6 +260,17 @@ Acceptance:
   ownership regressions and coverage regressions.
 
 ## Execution discipline and completion
+
+Jeremy's instruction on 2026-11-28 makes local Rust verification the execution
+gate for this work. CircleCI free-plan credit exhaustion does not block the
+authorized review and merge sequence. Record those unstarted hosted jobs as
+unrun; do not change billing or move runners to obtain a green status.
+
+Keep disposable Rust output pruned. Reuse one shared target directory, disable
+incremental output and debug information for focused ordinary checks, and
+check active builds and free disk space before building or pruning. Preserve
+source, dependency downloads, logs and audit evidence. The first resumed local
+checks used an 8 GiB starting reserve and a 6 GiB stop threshold.
 
 Run scoped checks against the pinned Rust workspace, one heavy build at a time,
 with one build job and the shared target cache. Check active builds and matching

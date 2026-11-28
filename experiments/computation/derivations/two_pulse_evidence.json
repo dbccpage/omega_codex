@@ -1,0 +1,30 @@
+{
+  "authority_effect": "None",
+  "author": "Jeremy H. Carroll",
+  "source_id": "SRC-2f5f7cf7e6f67eaf",
+  "source_sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68",
+  "source_lines": [
+    [
+      128,
+      141
+    ],
+    [
+      2244,
+      2252
+    ]
+  ],
+  "rust_tests": [
+    "identical_local_states_give_different_next_readouts"
+  ],
+  "local_sha256": {
+    "code/TwoPulseProjection.lean": "3061438239e92d5159709fce186cd11f9a2a0b3fd144152c62b72fd742041f97",
+    "code/two_pulse_projection.rs": "39fe7680f139698af92b5526b1af2b96c9f58c849928e9ccb3c8dad274b04443"
+  },
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorem_axioms": {
+    "TwoPulseProjection.same_marginals_after_one": [],
+    "TwoPulseProjection.exact_second_pulse": [],
+    "TwoPulseProjection.next_marginals_differ": []
+  },
+  "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)"
+}

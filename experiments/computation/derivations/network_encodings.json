@@ -1,0 +1,1361 @@
+{
+  "authority_effect": "None",
+  "upstream": "https://github.com/anthropics/formal-math",
+  "upstream_revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+  "credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+  "imports_sha256": "253a84bf6a3d8ba77b95eda6a408635edf6bca5796b32e233b26c6c6906097d0",
+  "guide_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+  "modules": {
+    "Coding/Defs": {
+      "id": "SRC-df2a2df7f9db00fe",
+      "upstream_path": "eth/proof/networks/Coding/Defs.lean",
+      "git_blob": "66f312b330cce4ae6ae789f808482fd8137a7846",
+      "sha256": "8587d63c7e12972278f47493d138e46ed9fdc2e6434c3a98966e93d69c650911",
+      "full_range": [
+        1,
+        214
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Eight.ViaGrouping.SatPsiDefs",
+          "target": "SRC-a6d1e90c658ac3c0"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "Eight.SecProof_NetworkDefs",
+          "target": "SRC-a2d393ae411f5650"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "ThmEveryDeltaStatement",
+          "target": "SRC-089b980b38615be5"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Defines the padding map with seven obligations, the occurrence network, the empty-position guard, consecutive occurrence tests and a duplicate-free list spelling of a set formula. The count is over occurring variables. StTests, grid-independent size bounds, and transfer to set-form decision are statements here."
+    },
+    "Coding/Grid": {
+      "id": "SRC-def4b875ec155ae0",
+      "upstream_path": "eth/proof/networks/Coding/Grid.lean",
+      "git_blob": "752cf2187b3f429373753541595f707fb931060b",
+      "sha256": "8b58252f45ea5af3038270f4dac05eaf5dab3b86200582dfb9b6e0ca303b86ed",
+      "full_range": [
+        1,
+        198
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Coding.GridDefs",
+          "target": "SRC-ceb66756a60b911f"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "Coding.OccLists",
+          "target": "SRC-89e56fbae34223d1"
+        },
+        {
+          "line": 10,
+          "qualifier": "all",
+          "module": "StepMachines.Math.CodeMore",
+          "target": "SRC-92c2238a315c2eb9"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "PaddedDescent.F.Table",
+          "target": "SRC-9c081e26acc577cb"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "Eight.SecLevel_GridWords",
+          "target": "SRC-42587707977791b7"
+        },
+        {
+          "line": 13,
+          "qualifier": "",
+          "module": "Mathlib.Tactic.Ring",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Recovers all off-diagonal blocks, proves injectivity at the stated lengths, and reconstructs a preimage from the zero self-blocks. A nonzero self-block kills the local weight. These prove grid padding on both orientations, including zero bit width. Uses a private block extensionality lemma."
+    },
+    "Coding/GridDefs": {
+      "id": "SRC-ceb66756a60b911f",
+      "upstream_path": "eth/proof/networks/Coding/GridDefs.lean",
+      "git_blob": "9c7688332bc8d309780c0337f4366bb5173f5ce1",
+      "sha256": "083f8209b585134f9483034ab37f1d1f1fcd96d80de5cd71390e5503301895d3",
+      "full_range": [
+        1,
+        65
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Coding.Defs",
+          "target": "SRC-df2a2df7f9db00fe"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "Eight.ViaGrouping.LevelDefs",
+          "target": "SRC-359e9e0dcafb53f3"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Defines readThrough by evaluating W, the interaction and its factors at padded settings. padRow inserts a zero word in each point’s own slot, in the position appropriate to its row or column. StGridPadding concerns the word encoding of that already supplied network."
+    },
+    "Coding/Occ": {
+      "id": "SRC-f9dfff55d46d9296",
+      "upstream_path": "eth/proof/networks/Coding/Occ.lean",
+      "git_blob": "cb94afa9fb1df32e7a0b0cf99a6a62f7fbbf63c1",
+      "sha256": "d51470ae21b785031bd3ae64b5d46074dfe3a38f7101ea8adb4348c3a4ac497a",
+      "full_range": [
+        1,
+        243
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Coding.OccLinks",
+          "target": "SRC-7496ff6781b658b1"
+        },
+        {
+          "line": 9,
+          "qualifier": "all",
+          "module": "StepMachines.Prog.CountNet",
+          "target": "SRC-5014534fe5088461"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "Eight.ViaGrouping.SatPsi",
+          "target": "SRC-de4074771d332d24"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "Mathlib.Tactic.Ring",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Builds the full seven-field padding witness for the SAT network. Valid-length padded words with zero in every vacant slot have a preimage. On the image, every clause test, within-group equality, crossing restriction, interaction and factor agrees. Non-image words have zero node weight."
+    },
+    "Coding/OccLinks": {
+      "id": "SRC-7496ff6781b658b1",
+      "upstream_path": "eth/proof/networks/Coding/OccLinks.lean",
+      "git_blob": "48033a11e13758bad4d2868da00a66c7c91f4bdb",
+      "sha256": "ee1ab8e312a5916f872d16176b87124684a8d47e7c4b8f12f7cf706449bab55c",
+      "full_range": [
+        1,
+        160
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Coding.OccLists",
+          "target": "SRC-89e56fbae34223d1"
+        },
+        {
+          "line": 9,
+          "qualifier": "all",
+          "module": "StepMachines.Prog.CountNet",
+          "target": "SRC-5014534fe5088461"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "Mathlib.Tactic.Ring",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "For a positive group count, the cluster of an occurrence is its quotient block of padded places. The ordered lists of tests and links agree by membership and lexicographic order, and restrictions read the same coordinate sequence. Their lengths give equal capacities in either orientation."
+    },
+    "Coding/OccLists": {
+      "id": "SRC-89e56fbae34223d1",
+      "upstream_path": "eth/proof/networks/Coding/OccLists.lean",
+      "git_blob": "5ab21eaaa3c70a235b944d347300d93191a4bbeb",
+      "sha256": "e932eae270006765935aca64122fdcc117b6a31b4160cbef12ed626e64fc49d7",
+      "full_range": [
+        1,
+        223
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Coding.Defs",
+          "target": "SRC-df2a2df7f9db00fe"
+        },
+        {
+          "line": 9,
+          "qualifier": "all",
+          "module": "StepMachines.Prog.CountNet",
+          "target": "SRC-5014534fe5088461"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "Mathlib.Data.List.ProdSigma",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Under width at most three, position (e,j) maps to 3e+j in increasing reading order, exactly covering slots containing a literal. The next occurrence of one variable is identified by excluding an intervening slot carrying the same variable. The private slot enumeration is imported explicitly."
+    },
+    "Coding/OccMore": {
+      "id": "SRC-46aac3b753bfd94d",
+      "upstream_path": "eth/proof/networks/Coding/OccMore.lean",
+      "git_blob": "1e7cb233c34efcd8d2316e6fa7222d4ba73c2719",
+      "sha256": "6fb7c87ffa73991293f6be80c4ca692609fd6dea27ea2c56bd64eea30d9061b2",
+      "full_range": [
+        1,
+        125
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Coding.Occ",
+          "target": "SRC-f9dfff55d46d9296"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "Coding.Padding",
+          "target": "SRC-6d3744f843cf5a79"
+        },
+        {
+          "line": 10,
+          "qualifier": "all",
+          "module": "StepMachines.Prog.CountNet",
+          "target": "SRC-5014534fe5088461"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "Eight.ViaGrouping.SatPsi",
+          "target": "SRC-de4074771d332d24"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "Eight.SecProof_Network",
+          "target": "SRC-7bf5f13874e0bbc1"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Transfers the padded count to the occurrence network on width-three inputs. Counts on occurring variables detect SAT by positivity. For nonempty formulas and positive group count the non-timing size predicate holds with P=6 ceil(m/g) and B=1. A three-clause example attains the incident bound at its middle group."
+    },
+    "Coding/OccTests": {
+      "id": "SRC-f4d9753b9f2c41c2",
+      "upstream_path": "eth/proof/networks/Coding/OccTests.lean",
+      "git_blob": "8d8841aa8ddad29c1fec6c2c68bc9e40136ca9ed",
+      "sha256": "44cb8f230e82497def91db28dfde8f94c7db96cb42c14e4067501983ffd8658f",
+      "full_range": [
+        1,
+        156
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Coding.OccMore",
+          "target": "SRC-46aac3b753bfd94d"
+        },
+        {
+          "line": 9,
+          "qualifier": "all",
+          "module": "StepMachines.Prog.CountNet",
+          "target": "SRC-5014534fe5088461"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "Eight.SecProof_Network",
+          "target": "SRC-7bf5f13874e0bbc1"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Puts all clauses in one cluster to transfer slot-pair counting by an injection. The occurrence test list is duplicate free. For nonempty width-three formulas with nonempty clauses each occurrence lies in at most two tests, and test count plus the number of occurring variables equals the number of occurrences."
+    },
+    "Coding/Padding": {
+      "id": "SRC-6d3744f843cf5a79",
+      "upstream_path": "eth/proof/networks/Coding/Padding.lean",
+      "git_blob": "6be3bbfda2595ff0043631e4ef6c050556c079c0",
+      "sha256": "cf3c4eb3962302a313f095eff2a59ecadddbd5c66f9da6bc0354256b7178c4f6",
+      "full_range": [
+        1,
+        57
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Coding.Defs",
+          "target": "SRC-df2a2df7f9db00fe"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "The image of the product of the node setting maps is in the padded product and the map is injective there. A configuration outside this image has a node with zero weight, by classical choice of preimages in the proof. Equality of off-diagonal capacities separately gives equality of total capacity."
+    },
+    "Coding/SetForm": {
+      "id": "SRC-0456ac615770bad4",
+      "upstream_path": "eth/proof/networks/Coding/SetForm.lean",
+      "git_blob": "e61bfe4864065f5326bb05db6f7a584c3f7c0a84",
+      "sha256": "746060246c41e5d26c60ba33bb772c157f0a4d1a036c0b98c8d2e29a307b264c",
+      "full_range": [
+        1,
+        31
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Coding.Sets",
+          "target": "SRC-0801757034566c1c"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "Exits.End",
+          "target": "SRC-c687375459f56647"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Discharges the set-form decision statement by applying stSetFormOf to the writes theorem and the imported Exits.threeSat_by_algorithm. Quantifier order is one machine and constant for each positive delta, then all valid list spellings. This file contains no counting-machine construction."
+    },
+    "Coding/Sets": {
+      "id": "SRC-0801757034566c1c",
+      "upstream_path": "eth/proof/networks/Coding/Sets.lean",
+      "git_blob": "49e2055a90a09cc13f41d0a1b7f3e1de87ac22d2",
+      "sha256": "7ddcb5ee20c942e80359e37174927c360ef9f4fdb71638957bde8e1ee1b9bd9b",
+      "full_range": [
+        1,
+        106
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Coding.Defs",
+          "target": "SRC-df2a2df7f9db00fe"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "Mathlib.Data.Nat.Choose.Bounds",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "Mathlib.Data.Finset.Powerset",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "Mathlib.Tactic.Ring",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Every set formula has a list spelling without duplicate clauses or duplicate literals. All such spellings preserve satisfiability and clause count. Uses nonempty clause subsets of sizes one through three in the 2n literals to bound the number of clauses by 14n³. Transfers a supplied list-machine result."
+    },
+    "Paper/SecCrossing_Crossing": {
+      "id": "SRC-b196095ad9c79499",
+      "upstream_path": "eth/proof/networks/Paper/SecCrossing_Crossing.lean",
+      "git_blob": "65174767c3b5ce7799497ff6ad53f7c7369edfb9",
+      "sha256": "c25e1baeb96ffde0f1b5d87d5fa0fbd4e74152f0748f5dd2cab6b9c1e76f0547",
+      "full_range": [
+        1,
+        51
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Paper.SecNetworks_DefFactor",
+          "target": "SRC-e8518303bb417f9e"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "NetworkStatements",
+          "target": "SRC-27e4b14dd57d2dbd"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "Groundwork.Cross.Cuts",
+          "target": "SRC-1a09812e71c582f9"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "StepMachines.Math.CutWord",
+          "target": "SRC-3f1c6b1e7a42dc8d"
+        },
+        {
+          "line": 13,
+          "qualifier": "public",
+          "module": "StepMachines.Math.GridArith",
+          "target": "SRC-497fa77b56223769"
+        },
+        {
+          "line": 14,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.CutProg",
+          "target": "SRC-76f0a7c31115e4c1"
+        },
+        {
+          "line": 15,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.Polynomial.BigOperators",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 16,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.Polynomial.Eval.Coeff",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Provides local polynomial and bit-string notation for the one-bit variant. The comments distinguish its logarithmic parameter from the 11/12 of the printed three-bit construction. The file proves no crossing identity."
+    },
+    "Paper/SecLevel_Grid": {
+      "id": "SRC-3147db94dbbcbb17",
+      "upstream_path": "eth/proof/networks/Paper/SecLevel_Grid.lean",
+      "git_blob": "ef36fa56993308886790387d14a17eed2ddb02eb",
+      "sha256": "2a4d3785a709b24101aa2c904154c5f1834c48bbc433ae7c9031bac1999ac5de",
+      "full_range": [
+        1,
+        81
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Paper.SecNetworks_DefFactor",
+          "target": "SRC-e8518303bb417f9e"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "Paper.SecCrossing_Crossing",
+          "target": "SRC-b196095ad9c79499"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "Groundwork.Grid.Size",
+          "target": "SRC-2ab0bf882ff2be02"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "StepMachines.Math.SideNet",
+          "target": "SRC-07120a3f7ff440c1"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.GridDefs",
+          "target": "SRC-f0a729b47d401cfc"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Encodes a rectangle by two increasing row indices and two increasing column indices. Its cardinality is choose(g,2)² and at most g⁴/4, including nonadjacent rows and columns. Grid-point half-edge settings and row settings are supplied function types."
+    },
+    "Paper/SecLevel_Recursion": {
+      "id": "SRC-f2b428f3559543fe",
+      "upstream_path": "eth/proof/networks/Paper/SecLevel_Recursion.lean",
+      "git_blob": "4e21dfd11b2d34877add2c0656a5c076c68458f9",
+      "sha256": "33677a5eaa22574a94f54040120f12712093d872e3630868f168f5e1307bf539",
+      "full_range": [
+        1,
+        41
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Paper.SecNetworks_Networks",
+          "target": "SRC-75bd7b84bc0d8385"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "Paper.SecLevel_Grid",
+          "target": "SRC-3147db94dbbcbb17"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.GridLoop",
+          "target": "SRC-4887ac11dddf9e96"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.SidePresents",
+          "target": "SRC-3855415aedcb0cf3"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.GridSide",
+          "target": "SRC-7764f03ed44c7ca8"
+        },
+        {
+          "line": 13,
+          "qualifier": "public",
+          "module": "NetworkStatements",
+          "target": "SRC-27e4b14dd57d2dbd"
+        },
+        {
+          "line": 14,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Takes the infimum over nonnegative exponents achievable at arbitrarily large K. The brute-force half exponent proves nonemptiness. Monotonicity transfers a smaller attainable exponent to any e strictly above the infimum; attainment at the infimum is a different statement."
+    },
+    "Paper/SecNetworks_DefFactor": {
+      "id": "SRC-e8518303bb417f9e",
+      "upstream_path": "eth/proof/networks/Paper/SecNetworks_DefFactor.lean",
+      "git_blob": "27cda15bd3b531516c8487d1487e0d47f17af384",
+      "sha256": "a1f2fd3420540382b8875f0c7955887cb9c6c0b100cc190c30d37de48ceec530",
+      "full_range": [
+        1,
+        44
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.BigOperators.Fin",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.BigOperators.Ring.Finset",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "Mathlib.Data.Fintype.BigOperators",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "Mathlib.Data.Fintype.EquivFin",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "Mathlib.LinearAlgebra.Matrix.Rank",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 13,
+          "qualifier": "public",
+          "module": "Mathlib.Logic.Equiv.Fin.Basic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Defines factoring through c bits as a sum over 2^c shared integer product terms, allowing infinite input carriers. The source says the main proof constructs each interaction from the factors directly and does not need this predicate."
+    },
+    "Paper/SecNetworks_Model": {
+      "id": "SRC-6d385e0d2337a07f",
+      "upstream_path": "eth/proof/networks/Paper/SecNetworks_Model.lean",
+      "git_blob": "609bcf2e164326944865bb36537c39c8055f4383",
+      "sha256": "f36bacdfa2488434ba6e5ebe3c872c19d4b60bb64d2940800f4ea8f39ba3d933",
+      "full_range": [
+        1,
+        76
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ThmEveryDeltaStatement",
+          "target": "SRC-089b980b38615be5"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "StepMachineStatements",
+          "target": "SRC-ef86ec40e083537e"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "ToTuring.PolyT",
+          "target": "SRC-397d4b3fcc332c56"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "ToTuring.Machine.EndTM",
+          "target": "SRC-5d93502d980cb7e5"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Separates abstract step count and state sizes from the polynomial-time implementation of initialization, step and result on Mathlib multistack machines. steps_to_time spends the margin between delta/2 and delta to absorb the simulation cost for positive delta."
+    },
+    "Paper/SecNetworks_Networks": {
+      "id": "SRC-75bd7b84bc0d8385",
+      "upstream_path": "eth/proof/networks/Paper/SecNetworks_Networks.lean",
+      "git_blob": "0c8548fd0990c0f1a5d80b37926f51e3205afc1a",
+      "sha256": "e30295fecb5efaf860c7d3b4d6a5c650768ae3917546b72809ad4e83e80f7df5",
+      "full_range": [
+        1,
+        188
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Paper.SecNetworks_Model",
+          "target": "SRC-6d385e0d2337a07f"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.BruteE",
+          "target": "SRC-946ec4e46fdb4c7b"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.NetProg",
+          "target": "SRC-ab6f0d89df2a7d60"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.NetRun",
+          "target": "SRC-d973cd4396fb0034"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.NetVal",
+          "target": "SRC-365e93aab382a617"
+        },
+        {
+          "line": 13,
+          "qualifier": "public",
+          "module": "StepMachines.Math.RebalanceArith",
+          "target": "SRC-fa41439742cd7d06"
+        },
+        {
+          "line": 14,
+          "qualifier": "all",
+          "module": "StepMachines.Prog.NetVal",
+          "target": "SRC-365e93aab382a617"
+        },
+        {
+          "line": 15,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Spec",
+          "target": "SRC-09b1ea2ea92458f9"
+        },
+        {
+          "line": 16,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Brute",
+          "target": "SRC-f7747dbe2b7231c0"
+        },
+        {
+          "line": 17,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.NetFun",
+          "target": "SRC-c5748c77e81c1d50"
+        },
+        {
+          "line": 18,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Basic",
+          "target": "SRC-e67cc02543e99306"
+        },
+        {
+          "line": 19,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Range",
+          "target": "SRC-c08c8d5f1fd909a8"
+        },
+        {
+          "line": 20,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Comb",
+          "target": "SRC-8ccc8d1a80d5c951"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "The network is presented via node and factor queries, widths and capacities. The clique has one word per unordered edge, neutral diagonal and integer sum. Achievable retains query cost, state-size bound and unary width convention; exponent one half follows by brute force. Grouped value equality requires sufficient bandwidth."
+    },
+    "Paper/SecProof_Proof": {
+      "id": "SRC-a6a53e99de6f1ba8",
+      "upstream_path": "eth/proof/networks/Paper/SecProof_Proof.lean",
+      "git_blob": "956f2dd70a065fd415c9bb27b8d08e585fa95bb6",
+      "sha256": "f7fe0fdf8b029980c664f040cfad420da458340b6a5f7a032eb1932450c4e01d",
+      "full_range": [
+        1,
+        74
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Paper.SecLevel_Recursion",
+          "target": "SRC-f2b428f3559543fe"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.Sat",
+          "target": "SRC-3c2cb4befaed056f"
+        },
+        {
+          "line": 10,
+          "qualifier": "all",
+          "module": "StepMachines.Prog.Count",
+          "target": "SRC-12f62ed038ad8493"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "StepMachines.Math.SparsifyCount",
+          "target": "SRC-4cf2627294e56a00"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "StepMachines.Math.SatArith",
+          "target": "SRC-6ff8edb3e7121505"
+        },
+        {
+          "line": 13,
+          "qualifier": "public",
+          "module": "StepMachineStatements",
+          "target": "SRC-ef86ec40e083537e"
+        },
+        {
+          "line": 14,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.BruteE",
+          "target": "SRC-946ec4e46fdb4c7b"
+        },
+        {
+          "line": 15,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.NetProg",
+          "target": "SRC-ab6f0d89df2a7d60"
+        },
+        {
+          "line": 16,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.NetRun",
+          "target": "SRC-d973cd4396fb0034"
+        },
+        {
+          "line": 17,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.NetVal",
+          "target": "SRC-365e93aab382a617"
+        },
+        {
+          "line": 18,
+          "qualifier": "public",
+          "module": "StepMachines.Math.RebalanceArith",
+          "target": "SRC-fa41439742cd7d06"
+        },
+        {
+          "line": 19,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.GridLoop",
+          "target": "SRC-4887ac11dddf9e96"
+        },
+        {
+          "line": 20,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.SidePresents",
+          "target": "SRC-3855415aedcb0cf3"
+        },
+        {
+          "line": 21,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.Order.Archimedean.Basic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 22,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.Order.Floor.Semiring",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 23,
+          "qualifier": "public",
+          "module": "Mathlib.Analysis.SpecificLimits.Basic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 24,
+          "qualifier": "public",
+          "module": "Mathlib.Tactic.Linarith",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 25,
+          "qualifier": "public",
+          "module": "Mathlib.Tactic.Positivity",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 26,
+          "qualifier": "public",
+          "module": "NetworkStatements",
+          "target": "SRC-27e4b14dd57d2dbd"
+        },
+        {
+          "line": 27,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 28,
+          "qualifier": "public",
+          "module": "StepMachines.Math.SparsifyList",
+          "target": "SRC-befbf7c38b82562f"
+        },
+        {
+          "line": 29,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Count",
+          "target": "SRC-53361ab0ac9bb74d"
+        },
+        {
+          "line": 30,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Sat",
+          "target": "SRC-7801a224cdd27ff9"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Represents formulas by lists and gives each clause three positions in a cluster, with vacant positions forced zero. Defines the grouped formula network and proves U ≤ 6m from the underlying count machinery. This weak bound includes the empty formula."
+    },
+    "Paper/SecPseudocode_Algorithm": {
+      "id": "SRC-016506b08ee1f3d0",
+      "upstream_path": "eth/proof/networks/Paper/SecPseudocode_Algorithm.lean",
+      "git_blob": "7e4fedceb95f43b3f4fdd137d6ea7e1dae687859",
+      "sha256": "6eda7fa59eafff8326ae767fd7bf2178eb1f717e3b50b8b3445e8be6853fe33e",
+      "full_range": [
+        1,
+        82
+      ],
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Paper.SecProof_Proof",
+          "target": "SRC-a6a53e99de6f1ba8"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.BruteE",
+          "target": "SRC-946ec4e46fdb4c7b"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.NetProg",
+          "target": "SRC-ab6f0d89df2a7d60"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.NetRun",
+          "target": "SRC-d973cd4396fb0034"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.NetVal",
+          "target": "SRC-365e93aab382a617"
+        },
+        {
+          "line": 13,
+          "qualifier": "public",
+          "module": "StepMachines.Math.RebalanceArith",
+          "target": "SRC-fa41439742cd7d06"
+        },
+        {
+          "line": 14,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.GridLoop",
+          "target": "SRC-4887ac11dddf9e96"
+        },
+        {
+          "line": 15,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.SidePresents",
+          "target": "SRC-3855415aedcb0cf3"
+        },
+        {
+          "line": 16,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.Sat",
+          "target": "SRC-3c2cb4befaed056f"
+        },
+        {
+          "line": 17,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.Order.Archimedean.Basic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 18,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.Order.Floor.Semiring",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 19,
+          "qualifier": "public",
+          "module": "Mathlib.Analysis.SpecificLimits.Basic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 20,
+          "qualifier": "public",
+          "module": "Mathlib.Tactic.Linarith",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 21,
+          "qualifier": "public",
+          "module": "Mathlib.Tactic.Positivity",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 22,
+          "qualifier": "public",
+          "module": "StepMachines.Math.SparsifyCount",
+          "target": "SRC-4cf2627294e56a00"
+        },
+        {
+          "line": 23,
+          "qualifier": "public",
+          "module": "NetworkStatements",
+          "target": "SRC-27e4b14dd57d2dbd"
+        },
+        {
+          "line": 24,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 25,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Spec",
+          "target": "SRC-09b1ea2ea92458f9"
+        },
+        {
+          "line": 26,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Brute",
+          "target": "SRC-f7747dbe2b7231c0"
+        },
+        {
+          "line": 27,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.NetFun",
+          "target": "SRC-c5748c77e81c1d50"
+        },
+        {
+          "line": 28,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Basic",
+          "target": "SRC-e67cc02543e99306"
+        },
+        {
+          "line": 29,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Range",
+          "target": "SRC-c08c8d5f1fd909a8"
+        },
+        {
+          "line": 30,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Comb",
+          "target": "SRC-8ccc8d1a80d5c951"
+        },
+        {
+          "line": 31,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.GridSide",
+          "target": "SRC-7764f03ed44c7ca8"
+        },
+        {
+          "line": 32,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Count",
+          "target": "SRC-53361ab0ac9bb74d"
+        },
+        {
+          "line": 33,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Sat",
+          "target": "SRC-7801a224cdd27ff9"
+        }
+      ],
+      "implicit_init": true,
+      "reading": "Sets K₀=64, K_next=9 K^16 and g=3 K^8. Shows the squared level identity, strict growth and the index bound. The definitions contain the level schedule, with no evaluator in this file."
+    }
+  },
+  "routes": {
+    "CMP-009": {
+      "scope": "Injective padding and zero off-image weight preserve the integer sum. Deleting unguarded slack changes multiplicities.",
+      "authority_effect": "None",
+      "receipt": "derivations/network_encodings.json",
+      "review_note": "derivations/network_encodings.md",
+      "source_refs": [
+        "SRC-6d3744f843cf5a79",
+        "SRC-ceb66756a60b911f",
+        "SRC-def4b875ec155ae0",
+        "SRC-df2a2df7f9db00fe",
+        "SRC-f9dfff55d46d9296"
+      ]
+    },
+    "CMP-010": {
+      "scope": "An encoded set formula has many legal spellings. The source supplies a multi-stack machine model and separate bounds on implementing each abstract step.",
+      "authority_effect": "None",
+      "receipt": "derivations/network_encodings.json",
+      "review_note": "derivations/network_encodings.md",
+      "source_refs": [
+        "SRC-0456ac615770bad4",
+        "SRC-0801757034566c1c",
+        "SRC-6d385e0d2337a07f"
+      ]
+    },
+    "CMP-013": {
+      "scope": "A spelling can change the incident load on a named cluster. Level growth, per-query cost, state size and asymptotic quantifiers are separate inputs to the running-time argument.",
+      "authority_effect": "None",
+      "receipt": "derivations/network_encodings.json",
+      "review_note": "derivations/network_encodings.md",
+      "source_refs": [
+        "SRC-016506b08ee1f3d0",
+        "SRC-3147db94dbbcbb17",
+        "SRC-46aac3b753bfd94d",
+        "SRC-6d385e0d2337a07f",
+        "SRC-75bd7b84bc0d8385",
+        "SRC-f2b428f3559543fe"
+      ]
+    },
+    "CMP-015": {
+      "scope": "A valid spelling preserves SAT, while a supplied assignment gives a separate witness. Counting occurring variables requires declaring the domain.",
+      "authority_effect": "None",
+      "receipt": "derivations/network_encodings.json",
+      "review_note": "derivations/network_encodings.md",
+      "source_refs": [
+        "SRC-0456ac615770bad4",
+        "SRC-0801757034566c1c",
+        "SRC-46aac3b753bfd94d",
+        "SRC-a6a53e99de6f1ba8"
+      ]
+    },
+    "CMP-016": {
+      "scope": "Consecutive occurrences and ordered positions transport the original consistency tests into the padded network.",
+      "authority_effect": "None",
+      "receipt": "derivations/network_encodings.json",
+      "review_note": "derivations/network_encodings.md",
+      "source_refs": [
+        "SRC-7496ff6781b658b1",
+        "SRC-89e56fbae34223d1",
+        "SRC-a6a53e99de6f1ba8",
+        "SRC-f4d9753b9f2c41c2",
+        "SRC-f9dfff55d46d9296"
+      ]
+    },
+    "CMP-018": {
+      "scope": "Integer sums require zero off-image weights; occurrence counts plus distinct-variable counts determine how many equality tests are introduced.",
+      "authority_effect": "None",
+      "receipt": "derivations/network_encodings.json",
+      "review_note": "derivations/network_encodings.md",
+      "source_refs": [
+        "SRC-46aac3b753bfd94d",
+        "SRC-6d3744f843cf5a79",
+        "SRC-75bd7b84bc0d8385",
+        "SRC-f4d9753b9f2c41c2",
+        "SRC-f9dfff55d46d9296"
+      ]
+    },
+    "CMP-022": {
+      "scope": "An integer factorization is a sum of shared products. One-bit and three-bit crossing parameters refer to different constructions.",
+      "authority_effect": "None",
+      "receipt": "derivations/network_encodings.json",
+      "review_note": "derivations/network_encodings.md",
+      "source_refs": [
+        "SRC-b196095ad9c79499",
+        "SRC-ceb66756a60b911f",
+        "SRC-def4b875ec155ae0",
+        "SRC-e8518303bb417f9e"
+      ]
+    },
+    "CMP-029": {
+      "scope": "Tracks the paper-facing network, machine and level definitions and the equivalence between occurrence, padded and set presentations. The end theorem is imported on its own machine and input representation.",
+      "authority_effect": "None",
+      "receipt": "derivations/network_encodings.json",
+      "review_note": "derivations/network_encodings.md",
+      "source_refs": [
+        "SRC-016506b08ee1f3d0",
+        "SRC-0456ac615770bad4",
+        "SRC-0801757034566c1c",
+        "SRC-3147db94dbbcbb17",
+        "SRC-46aac3b753bfd94d",
+        "SRC-6d3744f843cf5a79",
+        "SRC-6d385e0d2337a07f",
+        "SRC-7496ff6781b658b1",
+        "SRC-75bd7b84bc0d8385",
+        "SRC-89e56fbae34223d1",
+        "SRC-a6a53e99de6f1ba8",
+        "SRC-b196095ad9c79499",
+        "SRC-ceb66756a60b911f",
+        "SRC-def4b875ec155ae0",
+        "SRC-df2a2df7f9db00fe",
+        "SRC-e8518303bb417f9e",
+        "SRC-f2b428f3559543fe",
+        "SRC-f4d9753b9f2c41c2",
+        "SRC-f9dfff55d46d9296"
+      ]
+    }
+  },
+  "examples": {
+    "spellings": {
+      "ABC": {
+        "incident": [
+          1,
+          2,
+          1
+        ],
+        "links": 2,
+        "semantic": 1,
+        "zero_padded": 1,
+        "free": 32
+      },
+      "ABC reversed B": {
+        "incident": [
+          1,
+          2,
+          1
+        ],
+        "links": 2,
+        "semantic": 1,
+        "zero_padded": 1,
+        "free": 32
+      },
+      "ACB": {
+        "incident": [
+          1,
+          1,
+          2
+        ],
+        "links": 2,
+        "semantic": 1,
+        "zero_padded": 1,
+        "free": 32
+      },
+      "ACB reversed B": {
+        "incident": [
+          1,
+          1,
+          2
+        ],
+        "links": 2,
+        "semantic": 1,
+        "zero_padded": 1,
+        "free": 32
+      },
+      "BAC": {
+        "incident": [
+          2,
+          1,
+          1
+        ],
+        "links": 2,
+        "semantic": 1,
+        "zero_padded": 1,
+        "free": 32
+      },
+      "BAC reversed B": {
+        "incident": [
+          2,
+          1,
+          1
+        ],
+        "links": 2,
+        "semantic": 1,
+        "zero_padded": 1,
+        "free": 32
+      },
+      "BCA": {
+        "incident": [
+          2,
+          1,
+          1
+        ],
+        "links": 2,
+        "semantic": 1,
+        "zero_padded": 1,
+        "free": 32
+      },
+      "BCA reversed B": {
+        "incident": [
+          2,
+          1,
+          1
+        ],
+        "links": 2,
+        "semantic": 1,
+        "zero_padded": 1,
+        "free": 32
+      },
+      "CAB": {
+        "incident": [
+          1,
+          1,
+          2
+        ],
+        "links": 2,
+        "semantic": 1,
+        "zero_padded": 1,
+        "free": 32
+      },
+      "CAB reversed B": {
+        "incident": [
+          1,
+          1,
+          2
+        ],
+        "links": 2,
+        "semantic": 1,
+        "zero_padded": 1,
+        "free": 32
+      },
+      "CBA": {
+        "incident": [
+          1,
+          2,
+          1
+        ],
+        "links": 2,
+        "semantic": 1,
+        "zero_padded": 1,
+        "free": 32
+      },
+      "CBA reversed B": {
+        "incident": [
+          1,
+          2,
+          1
+        ],
+        "links": 2,
+        "semantic": 1,
+        "zero_padded": 1,
+        "free": 32
+      }
+    },
+    "source_three_clause_example": {
+      "incident": [
+        3,
+        6,
+        3
+      ],
+      "links": 6,
+      "semantic": 5,
+      "zero_padded": 5,
+      "free": 5
+    },
+    "grid_2x2_width_one": [
+      {
+        "column": false,
+        "axis": 0,
+        "self_slots": [
+          0,
+          5
+        ],
+        "image_size": 64
+      },
+      {
+        "column": false,
+        "axis": 1,
+        "self_slots": [
+          2,
+          7
+        ],
+        "image_size": 64
+      },
+      {
+        "column": true,
+        "axis": 0,
+        "self_slots": [
+          0,
+          6
+        ],
+        "image_size": 64
+      },
+      {
+        "column": true,
+        "axis": 1,
+        "self_slots": [
+          1,
+          7
+        ],
+        "image_size": 64
+      }
+    ]
+  },
+  "local_sha256": {
+    "derivations/network_encodings.md": "5b8ab4bdb1025d8ba28abbe37a68388052e2aa671237ad601435102a3c701faa",
+    "code/check_network_encodings.py": "58daa8d9405a805d026737fb302acee21cdd79ed1bdb21331284c7c4f6b42099",
+    "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d",
+    "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+    "code/EdgeReports.lean": "df39374f2839391e04b01067268a37146d149a523c9bb4da34c309a74c61c663",
+    "code/edge_reports.rs": "0bd1ca0471a5db4382a91b27e20026fcb8546060185d3b83ffdea5af371bc168",
+    "derivations/edge_reports.json": "06d5057958505d9b205d95d7b912bc19ab5695bbcf39fd7ce479f13ee7ae2af9"
+  }
+}

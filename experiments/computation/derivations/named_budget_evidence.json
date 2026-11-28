@@ -1,0 +1,474 @@
+{
+  "authority_effect": "None",
+  "external_revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+  "node_refs": [
+    "CMP-005",
+    "CMP-008",
+    "CMP-011",
+    "CMP-013",
+    "CMP-016",
+    "CMP-017",
+    "CMP-018",
+    "CMP-019",
+    "CMP-028"
+  ],
+  "readings": {
+    "dag/derivations/29_computation/der_11000_peel_one_form.md": {
+      "source": "SRC-c42c9b5443264857",
+      "sha256": "ec0919d25ae55ff2d273bbd727e3f757a4f5e07cb40d6a0226a41623a756712a",
+      "lines": [
+        1,
+        115
+      ]
+    },
+    "dag/derivations/29_computation/der_44984_replacement_cost_and_reversal_barrier.md": {
+      "source": "SRC-e829d991ff602dba",
+      "sha256": "6fe53952037905f6d37a9f8085bee379d8cafb11dc59a5a8d0f35aa58c92105a",
+      "lines": [
+        1,
+        90
+      ]
+    },
+    "dag/derivations/29_computation/der_44987_oracle_tape_bgs.md": {
+      "source": "SRC-f2bc741d115b86a6",
+      "sha256": "11c450ce869c8b06296c18eb6511f05a194e20e93a08b52de47f30f6b53a4540",
+      "lines": [
+        1,
+        134
+      ]
+    },
+    "dag/derivations/29_computation/der_44989_explicit_expander_family.md": {
+      "source": "SRC-c0dcd5fdcf729fe8",
+      "sha256": "c43941376bb6aad3e6b7bd34881f3b7043751836ae9d4406741a87e105effb0d",
+      "lines": [
+        1,
+        129
+      ]
+    },
+    "experiments/anthropic_math_ideas/vp-vnp/NS1/Budget.lean": {
+      "source": "SRC-46e7483c4e0beedb",
+      "sha256": "b95b37a7ad24247cf293f11049b536bab4a150f341bb03249391953f151a36fb",
+      "lines": [
+        1,
+        175
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "qualifier": "",
+          "module": "NS1.Machine",
+          "target": "SRC-93ecf011d02298cc"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    "experiments/anthropic_math_ideas/vp-vnp/NS1/Eval.lean": {
+      "source": "SRC-4fd1e0606835a3d0",
+      "sha256": "e772b706a1e4dd8b41542ad64e80ae8dbb40bac880031b69fc83051df2690ac0",
+      "lines": [
+        1,
+        245
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "qualifier": "",
+          "module": "NS1.Interp",
+          "target": "SRC-fe1ec0d507a34b20"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    "experiments/anthropic_math_ideas/vp-vnp/NS1/EvalThm.lean": {
+      "source": "SRC-85fbb346d9cf36b9",
+      "sha256": "b13e41017f5d9c05ac66e20e8363c264207266e973ad450e5a80bc993864c415",
+      "lines": [
+        1,
+        355
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "qualifier": "",
+          "module": "NS1.Eval",
+          "target": "SRC-4fd1e0606835a3d0"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    "experiments/anthropic_math_ideas/vp-vnp/NS1/Finite.lean": {
+      "source": "SRC-e86fcbc967ea8aae",
+      "sha256": "06abe1eaa139f930a9d4965eeac82b3388c0d91890226f4c63772b564b36d796",
+      "lines": [
+        1,
+        50
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "qualifier": "",
+          "module": "Mathlib",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    "experiments/anthropic_math_ideas/vp-vnp/NS1/Interp.lean": {
+      "source": "SRC-fe1ec0d507a34b20",
+      "sha256": "00a09238fdb0084c1a67082e5b94495eeef5432d2d27eff4f9a8055e916802d2",
+      "lines": [
+        1,
+        277
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "qualifier": "",
+          "module": "NS1.Budget",
+          "target": "SRC-46e7483c4e0beedb"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    "experiments/anthropic_math_ideas/vp-vnp/NS1/Machine.lean": {
+      "source": "SRC-93ecf011d02298cc",
+      "sha256": "9bf64e34c9571cdd995921c2e8f1c81c71605fd739b4de9df721cda0c997802d",
+      "lines": [
+        1,
+        379
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "qualifier": "",
+          "module": "Mathlib",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    "experiments/anthropic_math_ideas/vp-vnp/NS1/Postpone.lean": {
+      "source": "SRC-e4f73be2f5e72faf",
+      "sha256": "4d820e7738ad4c81ae91c6de8d69c0baec8b71377ee2abf07cda3959aba81cc9",
+      "lines": [
+        1,
+        438
+      ],
+      "imports": [
+        {
+          "line": 6,
+          "qualifier": "",
+          "module": "NS1.EvalThm",
+          "target": "SRC-85fbb346d9cf36b9"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    "experiments/computation/from_u0_to_computation/evidence/dag_computation_census.json": {
+      "source": "SRC-fb5699158a268702",
+      "sha256": "ae103ef0bd3aad37bdef773e2cb327450b50006c87f122ce4e318db221c6ab5e",
+      "lines": [
+        1,
+        5412
+      ]
+    },
+    "experiments/computation/witnessed_difference_erasure/README.md": {
+      "source": "SRC-c19bd72ce3d78298",
+      "sha256": "26743d3ad6627ff8a073be6e58c436decafd32a7e3cefee639996a6607cbb4c1",
+      "lines": [
+        1,
+        75
+      ]
+    },
+    "experiments/computation/witnessed_difference_erasure/evidence/lean_axiom_audit.json": {
+      "source": "SRC-3e5b4a2cf7863af2",
+      "sha256": "fd49bbe5e611c9ead9d034080bb85c8a68d97c6d39bad5bb6597c5cfaf1790b8",
+      "lines": [
+        1,
+        1843
+      ]
+    },
+    "experiments/computation/witnessed_difference_erasure/paper_change_log.md": {
+      "source": "SRC-3212b66f155ebb02",
+      "sha256": "9312140cacb3c0780c16c92f4be3f105c9072f5f869c797173be7a42d343c0fd",
+      "lines": [
+        1,
+        79
+      ]
+    },
+    "experiments/computation/witnessed_difference_erasure/paper_claim_ledger.md": {
+      "source": "SRC-7f5b0af290019931",
+      "sha256": "2b5893749d1d12c3d60bfa7d381e64f0302a49eae7be4093349b2c3e5c6dc93f",
+      "lines": [
+        1,
+        48
+      ]
+    }
+  },
+  "host_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+  "source_declarations": {
+    "inductive Bt where": {
+      "source": "SRC-46e7483c4e0beedb",
+      "line": 17,
+      "declaration_sha256": "12113f13c33cda9654a77dfc56ab8bb22d78ff61df4f40e8ef05f7368cdda30f"
+    },
+    "def decw :": {
+      "source": "SRC-46e7483c4e0beedb",
+      "line": 26,
+      "declaration_sha256": "7bc66540810d91ce3ba61614721b8b3d87783a1537e306c43c649a9f5bbea071"
+    },
+    "def dec :": {
+      "source": "SRC-46e7483c4e0beedb",
+      "line": 48,
+      "declaration_sha256": "e18af0f07ec4133303b7783c6dbee991f2bdf2e8af513a7f17d833b61b810f07"
+    },
+    "def decAll :": {
+      "source": "SRC-46e7483c4e0beedb",
+      "line": 57,
+      "declaration_sha256": "c08165e73a902c889076de1be5dc30f264a8f0c84e652db6787ceae859fbd4bf"
+    },
+    "def zero :": {
+      "source": "SRC-46e7483c4e0beedb",
+      "line": 62,
+      "declaration_sha256": "08217fc135bc7ee481e65c58667f2d3f82e88a5a696ef5a5d332d5b309164ef5"
+    },
+    "def val : List Bool": {
+      "source": "SRC-e4f73be2f5e72faf",
+      "line": 62,
+      "declaration_sha256": "a5317844432f197b63e590bba4e9c889256f3f3503f35783323f7174a9429281"
+    },
+    "def ok (t : Bt)": {
+      "source": "SRC-e4f73be2f5e72faf",
+      "line": 75,
+      "declaration_sha256": "bdfafd2aed1de664d75377010f0c613366ca572a580cbad1e5618467f5f9aaa6"
+    }
+  },
+  "license": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "NOTICE": "42b2fe65085baead3d52c97df1d951f82b3d6d7e14e2ac42692b37f31b236fd2"
+  },
+  "archived_evidence": {
+    "modules": {
+      "Computation.WitnessedDifferenceErasure": {
+        "receipt_sha256": "39eed2cde9995b6c430c6e0bcaef88e028079771fb21e82d73e4af6a5d58480f",
+        "public": 27,
+        "all": 43,
+        "public_zero": 10,
+        "all_zero": 16
+      },
+      "Computation.DifferencePatchAlgebra": {
+        "receipt_sha256": "5bd5757eb7e690f70c3c8ee5d3fde5e06fb1d34789fd09f23d235e97c47e91b5",
+        "public": 15,
+        "all": 27,
+        "public_zero": 4,
+        "all_zero": 7
+      },
+      "Computation.LocalReplacementObstructions": {
+        "receipt_sha256": "a05ea399f78c2abd8fb7175d010901bd4b05543a88637e82530a1f402cd7e77f",
+        "public": 17,
+        "all": 31,
+        "public_zero": 7,
+        "all_zero": 9
+      },
+      "Computation.ErasureCountingAndBarriers": {
+        "receipt_sha256": "95439476df2ecba0ccbec661433b6b9ab6baccf1a6cdbdf9269ffe87108fbcbd",
+        "public": 17,
+        "all": 21,
+        "public_zero": 1,
+        "all_zero": 2
+      },
+      "Computation.CostModelIndependence": {
+        "receipt_sha256": "ae067a47faa1652ce3d5c71d359cc7ef8b4ac9822cded3d2a855e054003fc68f",
+        "public": 23,
+        "all": 32,
+        "public_zero": 0,
+        "all_zero": 1
+      },
+      "Computation.ParsimoniousPatchAlgebra": {
+        "receipt_sha256": "4122f59ea2e412195cd0b2a662c25c2d97909070932e7988d0c2255ae101d043",
+        "public": 27,
+        "all": 43,
+        "public_zero": 4,
+        "all_zero": 7
+      },
+      "Computation.FanoRetractionAndMatchgates": {
+        "receipt_sha256": "d556b0ce13c3c2a9e2fd07da5bd446762f23b784d7eb9bc7736eca67da3bfea4",
+        "public": 34,
+        "all": 39,
+        "public_zero": 13,
+        "all_zero": 15
+      },
+      "Computation.ReplacementCostAndReversalBarrier": {
+        "receipt_sha256": "2de258b3c727d71685b173b7282eb96b8a76e4f20afd80e0fdacb5e1faa32fb4",
+        "public": 26,
+        "all": 51,
+        "public_zero": 3,
+        "all_zero": 3
+      },
+      "Computation.WitnessedOccurrenceCost": {
+        "receipt_sha256": "5b0da0e36f42a8c20bde2336cb313f494be8a99a0887823a8d2251514a06221b",
+        "public": 22,
+        "all": 22,
+        "public_zero": 11,
+        "all_zero": 11
+      },
+      "Computation.LinearMachineCompiler": {
+        "receipt_sha256": "ef41d8e316fec95d1fc701eb686c1f5dc74421074bf8545630673cd2da1fbaa8",
+        "public": 20,
+        "all": 27,
+        "public_zero": 0,
+        "all_zero": 3
+      },
+      "Computation.OracleTapeBGS": {
+        "receipt_sha256": "1927de7bd24382002cbfefc0501b3e9989a9758a8111741249a0c88ac3ea63b9",
+        "public": 37,
+        "all": 93,
+        "public_zero": 0,
+        "all_zero": 24
+      },
+      "Computation.CountDerivLowerBounds": {
+        "receipt_sha256": "a9c97bc8926e2648f74eee703875b818a0c498f43780a1312cefe18973bc642c",
+        "public": 54,
+        "all": 97,
+        "public_zero": 4,
+        "all_zero": 14
+      },
+      "Computation.ExplicitExpanderFamily": {
+        "receipt_sha256": "d453f5f91fe67356b40bd6ce91eff6addc43f7f51ddfd79a81bad3ae4174cbd0",
+        "public": 61,
+        "all": 89,
+        "public_zero": 16,
+        "all_zero": 24
+      },
+      "Computation.ShortcutsAndQuantitativeErasure": {
+        "receipt_sha256": "c3007f06ed8da39a5bd41eaab6b19d6792b56c5cf9de9a1ad630cb2a9e5306b3",
+        "public": 36,
+        "all": 49,
+        "public_zero": 3,
+        "all_zero": 6
+      },
+      "Computation.SparseCountingCompiler": {
+        "receipt_sha256": "551f3e4465ab90624b60af19b8f9ba7c50596da2834744f18097340910b7a0be",
+        "public": 41,
+        "all": 63,
+        "public_zero": 0,
+        "all_zero": 6
+      },
+      "Computation.BoundaryProjectionBridge": {
+        "receipt_sha256": "e8ade039e1829962d0aa7faf095908e79edfd6ea5928c71044dfcdf866a9f416",
+        "public": 13,
+        "all": 17,
+        "public_zero": 2,
+        "all_zero": 3
+      }
+    },
+    "historical_guide_census_sha256": "ae103ef0bd3aad37bdef773e2cb327450b50006c87f122ce4e318db221c6ab5e",
+    "census_producer_sha256": "c1117a953b6a8716fef275a710e1c48f025b6896f350b0cf1f033fbac99003bc",
+    "ledger_status": {
+      "WDE-01": "`DERIVED`",
+      "WDE-02": "`DERIVED`",
+      "WDE-03": "`DERIVED`",
+      "WDE-04": "`DERIVED`",
+      "WDE-05": "`DERIVED`",
+      "WDE-06": "`DERIVED`",
+      "WDE-07": "`DERIVED` (finite census)",
+      "WDE-08": "`COUNTERMODEL` (`DERIVED`)",
+      "WDE-09": "`DERIVED`",
+      "WDE-10": "`DERIVED`",
+      "WDE-11": "`IMPORTED`",
+      "WDE-12": "`DERIVED`",
+      "WDE-13": "`COUNTERMODEL` (`DERIVED`)",
+      "WDE-14": "`DERIVED`",
+      "WDE-15": "`DERIVED`",
+      "WDE-16": "`DERIVED` (custody audit, Rust test, Lean 4.35.0 replay)",
+      "WDE-17": "`READING`",
+      "WDE-18": "`OPEN` (`OWE-51`) / `DERIVED` (`OWE-54`, `OWE-62`)",
+      "WDE-19": "`DERIVED`",
+      "WDE-20": "`DERIVED`",
+      "WDE-21": "`DERIVED` / `COUNTERMODEL`",
+      "WDE-22": "`DERIVED`",
+      "WDE-23": "`DERIVED`",
+      "WDE-24": "`DERIVED` / `COUNTERMODEL`",
+      "WDE-25": "`DERIVED`",
+      "WDE-26": "`DERIVED`",
+      "WDE-27": "`IMPORTED` / `OPEN`",
+      "WDE-28": "`DERIVED`",
+      "WDE-29": "`COUNTERMODEL` (`DERIVED`)",
+      "WDE-30": "`DERIVED` / `COUNTERMODEL`",
+      "WDE-31": "`DERIVED`",
+      "WDE-32": "`DERIVED` / `COUNTERMODEL`",
+      "WDE-33": "`DERIVED`",
+      "WDE-34": "`DERIVED`",
+      "WDE-35": "`DERIVED`",
+      "WDE-36": "`DERIVED` / `COUNTERMODEL`",
+      "WDE-37": "`COUNTERMODEL` (`DERIVED`)",
+      "WDE-38": "`DERIVED` / `COUNTERMODEL`",
+      "WDE-39": "`DERIVED` / `COUNTERMODEL`",
+      "WDE-40": "`DERIVED`",
+      "WDE-41": "`DERIVED`",
+      "WDE-42": "`DERIVED` / `COUNTERMODEL`"
+    }
+  },
+  "local_sha256": {
+    "code/NamedBudget.lean": "ea6d8234a1aad8b4f40b5ddd8d8e5c32e0ee8102db16adc2873c701aae6286ca",
+    "code/named_budget.rs": "2c3c6d599c3142112e56877b5224d4c596fdfbee68d5acf770bb72124e4bb924",
+    "code/check_named_budget.py": "eca88b6cdf282ade34835b04a30d56b3eb94b4b907aa113b6f0f6eedf98ff20e",
+    "derivations/named_budget.md": "480ece95695654f9ce023405b67038895db82916af939b8cbe840bdbc00dff9b"
+  },
+  "native": {
+    "axioms_by_declaration": {
+      "ComputationReview.NamedBudget.debit": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.NamedBudget.zero_iff": [
+        "propext"
+      ],
+      "ComputationReview.NamedBudget.exact_use_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.NamedBudget.prefix_excluded": [
+        "propext"
+      ],
+      "ComputationReview.NamedBudget.incompatible_names": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.NamedBudget.two_one_bit_leaves": [],
+      "ComputationReview.NamedBudget.frame_length": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.NamedBudget.unframe_frame": [
+        "propext"
+      ],
+      "ComputationReview.NamedBudget.build_balance": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.NamedBudget.framed_budget": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.NamedBudget.build_leaf_count": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.NamedBudget.tests_determine_counts": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "rust_tests": [
+      "tests::exact_use_matches_multiplicity",
+      "tests::failed_debit_preserves_digits_and_topology",
+      "tests::framed_names_recover_overlapping_raw_names"
+    ],
+    "cases": 5456,
+    "accepted": 29,
+    "ordered_output_sha256": "3a669c012f060b858e1de0cd56e29f867ed3bed96ed68e8b6b2535e65169010a",
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  }
+}

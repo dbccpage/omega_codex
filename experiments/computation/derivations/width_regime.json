@@ -1,0 +1,1151 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "reviewed_modules": {
+      "ClauseBound.Alg.End": {
+        "id": "SRC-607d59676b94f5fd",
+        "lines": [
+          1,
+          237
+        ],
+        "sha256": "74c3c8db71072bd921eb23f0c0453ebe5f8ef78a889570041ce58304224bf82e",
+        "git_blob": "a826973a71b0096bbe3a65c85d2cde790ed2c0f4",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/ClauseBound/Alg/End.lean#L85",
+        "declaration": "length_enc",
+        "reading": "The header readers return k, n and the decoded formula. The exact padded word length depends on k, n and the clause count m. The quadratic length bound additionally uses n <= km, supplied if every variable occurs. The capped padding exponent is bounded by both n and the selected solver cost. The logarithm estimates absorb the padding and input overhead under the specified rate lower bound.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ClauseBound.Alg.Top",
+            "target": "SRC-21b78c9a2f692631"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "CountKSat.InOut",
+            "target": "SRC-b4a18a2f88857810"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Analysis.Complex.ExponentialBounds",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "FixedWidthSteps.RouteDefs": {
+        "id": "SRC-58aa02b821363663",
+        "lines": [
+          1,
+          133
+        ],
+        "sha256": "bbc8055f8df60dd93e776f3c68c347cfc725922557bf41791e64a266898617e4",
+        "git_blob": "9644f0487ff56644ef936ddfe491fa2ffd99d663",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/FixedWidthSteps/RouteDefs.lean#L108",
+        "declaration": "EveryChoiceCounts",
+        "reading": "The input declares k. The chooser reads the largest decoded clause length with a floor of three. In the fixed-width conclusion the machine precedes k and the time constant follows k.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "VariablesFixedWidthStatement",
+            "target": "SRC-af6412ae23947127"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "GeneralPieces.Tied.BoundDefs",
+            "target": "SRC-4b5b7a6984f359f3"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "PairsToBound.Defs",
+            "target": "SRC-032432e8bc917618"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "RecursionToBound.Defs",
+            "target": "SRC-6d5b11859f996b54"
+          }
+        ]
+      },
+      "FixedWidthSteps.Numbers": {
+        "id": "SRC-ad6aa5b3c991498e",
+        "lines": [
+          1,
+          95
+        ],
+        "sha256": "09f9579e9e70f7757d89c0e2310c9410d0f6092cfccf946da6df4c12e3450b75",
+        "git_blob": "13a363a1180d1806f763dfa04c8e738ef4a16b03",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/FixedWidthSteps/Numbers.lean#L38",
+        "declaration": "rateOfThePairs",
+        "reading": "Lower and upper estimates for e at level l supply the exponent with alpha = log base 2 of 1/rho. The rational 11/12 and inverse-square-root-of-two branches implement polynomial-time numerator and denominator routines on unary parameters.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FixedWidthSteps.RouteDefs",
+            "target": "SRC-58aa02b821363663"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "GeneralPieces.Num.PartAUse",
+            "target": "SRC-93144288cd394dc1"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "GeneralPieces.Num.Between",
+            "target": "SRC-acdc8d3f8b88fcf4"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "GeneralPieces.Num.Remarks",
+            "target": "SRC-a9832b10e7604596"
+          }
+        ]
+      },
+      "FixedWidthSteps.Hypothesis": {
+        "id": "SRC-3e3fc9bfb9c7f44c",
+        "lines": [
+          1,
+          32
+        ],
+        "sha256": "75b2b82cfa701b2e25264af12a3581119d2b48e8973b561a32a4ed830ea5e6e3",
+        "git_blob": "4900487fa65f22e8cf9e3a0d4ce9be34e09251d8",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/FixedWidthSteps/Hypothesis.lean#L23",
+        "declaration": "hypothesisHoldsFrom",
+        "reading": "Given the witnessed solver sequence and bracket computation, the interval from 0.85 rho^l to rho^l implies a value between e_l and twice e_l. The common constant depends on the supplied time exponent.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FixedWidthSteps.RouteDefs",
+            "target": "SRC-58aa02b821363663"
+          }
+        ]
+      },
+      "FixedWidthSteps.Small": {
+        "id": "SRC-e78b78d9be74d33d",
+        "lines": [
+          1,
+          68
+        ],
+        "sha256": "71183e9367f1268ff85b33d420c93739f3d8bd7f822cc580e78b4c7a4e187535",
+        "git_blob": "2a387394c19f2570c276dfa563f096d40a0e0e77",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/FixedWidthSteps/Small.lean#L54",
+        "declaration": "smallCasesAreWithinTheBound",
+        "reading": "For n at least four the target exponent is positive. Taking a maximum over the finitely many exhaustive cases for a fixed width supplies a constant that may depend on that width and the cutoff.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FixedWidthSteps.RouteDefs",
+            "target": "SRC-58aa02b821363663"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Wrap.ArithRate",
+            "target": "SRC-e160af88e2ff4808"
+          }
+        ]
+      },
+      "FixedWidthSteps.Absorb": {
+        "id": "SRC-00485b622403e4e1",
+        "lines": [
+          1,
+          112
+        ],
+        "sha256": "a6e3331469d3e5e18f4ef26bc00a97d8b8c256ef426515c0e87927c63a758c47",
+        "git_blob": "7259c071ac16c66bb7895326f6dbec6400b987b3",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/FixedWidthSteps/Absorb.lean#L69",
+        "declaration": "absorb",
+        "reading": "When log n is bounded by a constant times the target exponent, the polynomial simulation and input-reading factors can be absorbed by increasing the time constant.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FixedWidthSteps.Small",
+            "target": "SRC-e78b78d9be74d33d"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "VariableBound.Printed.ThmVariablesA",
+            "target": "SRC-e539ea1713894834"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "VariableBound.Paper.Arith",
+            "target": "SRC-c3bf0fd6c20cf16d"
+          }
+        ]
+      },
+      "FixedWidthSteps.Choice": {
+        "id": "SRC-e1e6639e006e86fa",
+        "lines": [
+          1,
+          69
+        ],
+        "sha256": "321ee6da040d8261f665a0b50c97a24785baca599552a0c72cd60e684bee493e",
+        "git_blob": "99460ba70895ca761b0d3f215cea9a3a813ce544",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/FixedWidthSteps/Choice.lean#L38",
+        "declaration": "everyChoiceCountsFrom",
+        "reading": "The main branch rewrites the input at its decoded width and uses D(a). The fallback counts the original instance exhaustively. For fixed k the input length plus one is at most (n+2)^(5k).",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FixedWidthSteps.Absorb",
+            "target": "SRC-00485b622403e4e1"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "UniformInK.Top.Time",
+            "target": "SRC-a9394835eb299d6f"
+          }
+        ]
+      },
+      "FixedWidthSteps.Sentence": {
+        "id": "SRC-e06e067c64407302",
+        "lines": [
+          1,
+          42
+        ],
+        "sha256": "1ce96267aeace32368f242066ab973e809b3405c8277e9cf609279c8e53e6f5f",
+        "git_blob": "b7d08135cf4e28c7dfbce178c4b5ab25f5e09a1d",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/FixedWidthSteps/Sentence.lean#L26",
+        "declaration": "sentenceFromTheSteps",
+        "reading": "A main machine, exhaustive machine, and finite-alphabet chooser can be chosen before the declared width. The conclusion needs the numerical proviso and the named solver components.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FixedWidthSteps.RouteDefs",
+            "target": "SRC-58aa02b821363663"
+          }
+        ]
+      },
+      "FixedWidthSteps.Main": {
+        "id": "SRC-0d1f3ee713e420a9",
+        "lines": [
+          1,
+          66
+        ],
+        "sha256": "0f7368cb3d2180d5c0da6e7effc9d5a5c7d5ed7c189c1c515b1507baf0771a9e",
+        "git_blob": "849bfcf9d3cec9a575e034ba1029fc8eb83bdb61",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/FixedWidthSteps/Main.lean#L52",
+        "declaration": "countsFromPieces",
+        "reading": "Combines the fixed-width counting steps under the solver and numerical hypotheses. A second wrapper packages the component running times. This module is a separate entry point in the pinned Lean import graph.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FixedWidthSteps.Numbers",
+            "target": "SRC-ad6aa5b3c991498e"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "FixedWidthSteps.Small",
+            "target": "SRC-e78b78d9be74d33d"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "FixedWidthSteps.Hypothesis",
+            "target": "SRC-3e3fc9bfb9c7f44c"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "FixedWidthSteps.Choice",
+            "target": "SRC-e1e6639e006e86fa"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "FixedWidthSteps.Sentence",
+            "target": "SRC-e06e067c64407302"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "PairsToBound.Pairs",
+            "target": "SRC-3fcfe095d2821f37"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "PairsToBound.Width",
+            "target": "SRC-c0b4bf5661b9fc32"
+          },
+          {
+            "line": 15,
+            "qualifier": "public",
+            "module": "PairsToBound.FrontEnd",
+            "target": "SRC-fff4d5fc31a4a753"
+          },
+          {
+            "line": 16,
+            "qualifier": "public",
+            "module": "PairsToBound.Exhaust",
+            "target": "SRC-cb773a969200b720"
+          },
+          {
+            "line": 17,
+            "qualifier": "public",
+            "module": "TwoMachines.Main",
+            "target": "SRC-2ee23598aa748b90"
+          },
+          {
+            "line": 18,
+            "qualifier": "public",
+            "module": "RecursionToBound.Main",
+            "target": "SRC-0cd2626838d38ff2"
+          },
+          {
+            "line": 19,
+            "qualifier": "public",
+            "module": "OccurM.Main",
+            "target": "SRC-4f1c7f407d62bf41"
+          },
+          {
+            "line": 20,
+            "qualifier": "public",
+            "module": "GeneralPieces.ThmRunningTime",
+            "target": "SRC-11e79480727f5d5c"
+          }
+        ]
+      },
+      "PairsToBound.Defs": {
+        "id": "SRC-032432e8bc917618",
+        "lines": [
+          1,
+          262
+        ],
+        "sha256": "848c7149e6b15fca7bcf87ec43fe43cdb678e8157a3d17c55436c9a35330ee43",
+        "git_blob": "96f1c3120a4fa32255d919739e57e6a0887a2d76",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/PairsToBound/Defs.lean#L234",
+        "declaration": "EveryChoiceMeetsThmVariablesB",
+        "reading": "The uniform conclusion puts C before k and charges k squared in the exponent. It records formula rewriting, the regime test and output computation. The dyadic precision condition and the interval for the printed fraction have different strengths.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "MainTheoremFormsStatement",
+            "target": "SRC-dc7f994f505ca98c"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "AppRunningTimeStatement",
+            "target": "SRC-a330fda48e0d5933"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "VariableBound.Printed.ThmVariablesADefs",
+            "target": "SRC-b09095fecce7d7e1"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "RecursionWithPieces.Defs",
+            "target": "SRC-9f22211357506483"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "TwoMachines.Defs",
+            "target": "SRC-58c1df8cac6b853a"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "UniformInK.Top.Defs",
+            "target": "SRC-47908d5a04018c0d"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "GeneralPieces.Num.Between",
+            "target": "SRC-acdc8d3f8b88fcf4"
+          }
+        ]
+      },
+      "PairsToBound.Width": {
+        "id": "SRC-c0b4bf5661b9fc32",
+        "lines": [
+          1,
+          94
+        ],
+        "sha256": "38a572f029f0d36a121a8573f35ef04af4cfe29e28f1ba56b02bdc08c563e514",
+        "git_blob": "65519b5bdee542fa589d350277ac1e9f8855032c",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/PairsToBound/Width.lean#L80",
+        "declaration": "widthOr3Stmt",
+        "reading": "The longest decoded clause with floor three lies between three and max(k,3). For positive k its square is at most nine times k squared. Duplicate-free k-CNF clauses and the ambient variable count supply encoding bounds.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "PairsToBound.Defs",
+            "target": "SRC-032432e8bc917618"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SparsificationLemma.StepSparsify",
+            "target": "SRC-4154a24e82905cc6"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "PairsToBound.FrontEnd": {
+        "id": "SRC-fff4d5fc31a4a753",
+        "lines": [
+          1,
+          159
+        ],
+        "sha256": "bdd128c771112ac6a7c3fb60ee8674a93f01e21f8e43f986feda74b010c92a16",
+        "git_blob": "13af9221c91d19407465340baa03af740ded9697",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/PairsToBound/FrontEnd.lean#L104",
+        "declaration": "inMainRegime_tests",
+        "reading": "The chooser tests K0^17 <= n and 2^(w^4) <= n with w read from the formula. Rewriting keeps the variable domain and clause list. The binary representation of the threshold needs w^4+1 digits.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "PairsToBound.Width",
+            "target": "SRC-c0b4bf5661b9fc32"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "VariableBound.Paper.Rename.Defs",
+            "target": "SRC-f3213d2f77d7b444"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "VariableBound.Paper.Rename.Code",
+            "target": "SRC-b137026d3a824af2"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "VariableBound.Paper.Rename.Cert",
+            "target": "SRC-abf4282cfde530a9"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "ClauseBound.Alg.Decode",
+            "target": "SRC-1ef49af0880ccc06"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "ToTuring.Poly.NetFun",
+            "target": "SRC-c5748c77e81c1d50"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "ToTuring.Closure.Basic",
+            "target": "SRC-4d317c6a48d22812"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "ToTuring.Lib.Bool",
+            "target": "SRC-16d754a01225fe52"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "ToTuring.Lib.List1b",
+            "target": "SRC-9f6cb00655adcac0"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "ToTuring.Lib.Unary",
+            "target": "SRC-cf9f24eb4f56a4e9"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "Mathlib.Analysis.SpecialFunctions.Log.Base",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 20,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.NormNum",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 21,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 22,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "PairsToBound.Exhaust": {
+        "id": "SRC-cb773a969200b720",
+        "lines": [
+          1,
+          182
+        ],
+        "sha256": "8f34538113f395e0bc55169a37af112adeb791eafa212938ef36c36eb93ee30f",
+        "git_blob": "81099002c55352aead8123a291e33a3e073a23b0",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/PairsToBound/Exhaust.lean#L151",
+        "declaration": "triesAllWithin_of_computes",
+        "reading": "Padding of length 2^n enumerates assignments on the full declared domain, including unused variables. The count is encoded in n+1 low-bit-first digits. The polynomial host overhead is charged to the time bound.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "PairsToBound.Width",
+            "target": "SRC-c0b4bf5661b9fc32"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "VariableBound.Paper.Forms",
+            "target": "SRC-b67a80522ec2c750"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "ClauseBound.Alg.Decode",
+            "target": "SRC-1ef49af0880ccc06"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ClauseBound.Alg.End",
+            "target": "SRC-607d59676b94f5fd"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "CountKSat.InOut",
+            "target": "SRC-b4a18a2f88857810"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "CountKSat.Poly",
+            "target": "SRC-6fe965a1745911dd"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "CountKSatRate.Brute",
+            "target": "SRC-de5c6fcfb9e12529"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "CountKSatRate.Cert",
+            "target": "SRC-8bcdbc25f7f50807"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "CountKSatRate.Pad",
+            "target": "SRC-eb5b4dd58c139bd3"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "Wrap.Sim",
+            "target": "SRC-ff995c6d566f8ba8"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "ToTuring.Closure.Basic",
+            "target": "SRC-4d317c6a48d22812"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "ToTuring.Lib.List1b",
+            "target": "SRC-9f6cb00655adcac0"
+          },
+          {
+            "line": 20,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 21,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.NormNum",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 22,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "PairsToBound.Pairs": {
+        "id": "SRC-3fcfe095d2821f37",
+        "lines": [
+          1,
+          206
+        ],
+        "sha256": "665ff9e134932456971c707321e426069e3c0cf8835b8dddb3d9338e0d4e9c69",
+        "git_blob": "d10825ada66cb9c3bdc44edbfcc85d8085399d7e",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/PairsToBound/Pairs.lean#L142",
+        "declaration": "thePairsSatisfyTheHypothesis",
+        "reading": "The dyadic precision parameter at l+1 and the numerical bracket for the separate supplied fraction discharge different hypotheses. For rho equal to inverse square root of two, e_l scales as the inverse square root of log K_l.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "PairsToBound.Defs",
+            "target": "SRC-032432e8bc917618"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "GeneralPieces.Rec.Seq",
+            "target": "SRC-e885367049d63146"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "GeneralPieces.ThmRunningTime",
+            "target": "SRC-11e79480727f5d5c"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "GeneralPieces.Rec.Chain",
+            "target": "SRC-7698f02552fd2268"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "GeneralPieces.Rec.Rate",
+            "target": "SRC-9b9d9633f3571248"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "GeneralPieces.Rec.PartB",
+            "target": "SRC-1bf9f8fbf88825b1"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "GeneralPieces.Num.PartA",
+            "target": "SRC-b51bd7adafc7976c"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "GeneralPieces.Num.PartAUse",
+            "target": "SRC-93144288cd394dc1"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "GeneralPieces.Num.Asymptotic",
+            "target": "SRC-bcf6ba3cf5a19635"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "ClauseBound.Alg.Need",
+            "target": "SRC-f956e38dfea35db4"
+          }
+        ]
+      },
+      "PairsToBound.Arith": {
+        "id": "SRC-18e6d86976fa6a0b",
+        "lines": [
+          1,
+          268
+        ],
+        "sha256": "812f5cc1ad546915ac5ecd00e43171c72df68ed1fdfd816fcd56ac80a54e65b5",
+        "git_blob": "de2eec0da5dc5f7479334a387929a6fb4e810c2e",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/PairsToBound/Arith.lean#L151",
+        "declaration": "fallBackIsWithinTheBound",
+        "reading": "Handles both branches of the failed threshold. The wide and small-domain regimes absorb exhaustive time, encoding length and the simulation overhead into the common k-squared exponent.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "PairsToBound.Defs",
+            "target": "SRC-032432e8bc917618"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "VariableBound.Paper.Arith",
+            "target": "SRC-c3bf0fd6c20cf16d"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "VariableBound.Printed.VariablesA.StepSparsify",
+            "target": "SRC-c96c8db70350febb"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Analysis.SpecialFunctions.Log.Base",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Mathlib.Analysis.SpecialFunctions.Sqrt",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Mathlib.Analysis.SpecialFunctions.Exponential",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "Mathlib.Analysis.Complex.ExponentialBounds",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 20,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.NormNum",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "PairsToBound.Main": {
+        "id": "SRC-4e1e1d3e36805ce8",
+        "lines": [
+          1,
+          120
+        ],
+        "sha256": "766bae49393a11b0bb8776f954d2fc91a14d0417f4845084a08680a0628938ba",
+        "git_blob": "1efc3958ef0908a24776e88310c6884cc56e3af5",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/PairsToBound/Main.lean#L101",
+        "declaration": "thmVariablesAImpliesThmVariablesB",
+        "reading": "Given D(a) and the required solver pieces at the half exponent, the conclusion supplies a constant independent of k, n and the formula. The chooser can use either proven counting algorithm.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "PairsToBound.Defs",
+            "target": "SRC-032432e8bc917618"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "PairsToBound.Pairs",
+            "target": "SRC-3fcfe095d2821f37"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "PairsToBound.Arith",
+            "target": "SRC-18e6d86976fa6a0b"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "PairsToBound.Width",
+            "target": "SRC-c0b4bf5661b9fc32"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "PairsToBound.FrontEnd",
+            "target": "SRC-fff4d5fc31a4a753"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "PairsToBound.Exhaust",
+            "target": "SRC-cb773a969200b720"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "TwoMachines.Main",
+            "target": "SRC-2ee23598aa748b90"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "VariableBound.Paper.Arith",
+            "target": "SRC-c3bf0fd6c20cf16d"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "UniformInK.Top.Time",
+            "target": "SRC-a9394835eb299d6f"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "GeneralPieces.ThmRunningTime",
+            "target": "SRC-11e79480727f5d5c"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "Wrap.Sim",
+            "target": "SRC-ff995c6d566f8ba8"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "ToTuring.Closure.Basic",
+            "target": "SRC-4d317c6a48d22812"
+          }
+        ]
+      }
+    },
+    "entry_point_paths": {
+      "Solution": {
+        "ClauseBound.Alg.End": [
+          "Solution",
+          "NamesInOrder.Main",
+          "NamesInOrder.Arith",
+          "ClauseBound.Alg.End"
+        ],
+        "PairsToBound.Defs": [
+          "Solution",
+          "NamesInOrder.Main",
+          "PairsToBound.Main",
+          "PairsToBound.Defs"
+        ],
+        "PairsToBound.Width": [
+          "Solution",
+          "NamesInOrder.Main",
+          "PairsToBound.Main",
+          "PairsToBound.Width"
+        ],
+        "PairsToBound.FrontEnd": [
+          "Solution",
+          "NamesInOrder.Main",
+          "PairsToBound.Main",
+          "PairsToBound.FrontEnd"
+        ],
+        "PairsToBound.Exhaust": [
+          "Solution",
+          "NamesInOrder.Main",
+          "PairsToBound.Main",
+          "PairsToBound.Exhaust"
+        ],
+        "PairsToBound.Pairs": [
+          "Solution",
+          "NamesInOrder.Main",
+          "PairsToBound.Main",
+          "PairsToBound.Pairs"
+        ],
+        "PairsToBound.Arith": [
+          "Solution",
+          "NamesInOrder.Main",
+          "NamesInOrder.Arith",
+          "PairsToBound.Arith"
+        ],
+        "PairsToBound.Main": [
+          "Solution",
+          "NamesInOrder.Main",
+          "PairsToBound.Main"
+        ]
+      },
+      "FixedWidthSteps.Main": {
+        "ClauseBound.Alg.End": [
+          "FixedWidthSteps.Main",
+          "PairsToBound.Exhaust",
+          "ClauseBound.Alg.End"
+        ],
+        "FixedWidthSteps.RouteDefs": [
+          "FixedWidthSteps.Main",
+          "FixedWidthSteps.Numbers",
+          "FixedWidthSteps.RouteDefs"
+        ],
+        "FixedWidthSteps.Numbers": [
+          "FixedWidthSteps.Main",
+          "FixedWidthSteps.Numbers"
+        ],
+        "FixedWidthSteps.Hypothesis": [
+          "FixedWidthSteps.Main",
+          "FixedWidthSteps.Hypothesis"
+        ],
+        "FixedWidthSteps.Small": [
+          "FixedWidthSteps.Main",
+          "FixedWidthSteps.Small"
+        ],
+        "FixedWidthSteps.Absorb": [
+          "FixedWidthSteps.Main",
+          "FixedWidthSteps.Choice",
+          "FixedWidthSteps.Absorb"
+        ],
+        "FixedWidthSteps.Choice": [
+          "FixedWidthSteps.Main",
+          "FixedWidthSteps.Choice"
+        ],
+        "FixedWidthSteps.Sentence": [
+          "FixedWidthSteps.Main",
+          "FixedWidthSteps.Sentence"
+        ],
+        "FixedWidthSteps.Main": [
+          "FixedWidthSteps.Main"
+        ],
+        "PairsToBound.Defs": [
+          "FixedWidthSteps.Main",
+          "PairsToBound.Pairs",
+          "PairsToBound.Defs"
+        ],
+        "PairsToBound.Width": [
+          "FixedWidthSteps.Main",
+          "PairsToBound.Width"
+        ],
+        "PairsToBound.FrontEnd": [
+          "FixedWidthSteps.Main",
+          "PairsToBound.FrontEnd"
+        ],
+        "PairsToBound.Exhaust": [
+          "FixedWidthSteps.Main",
+          "PairsToBound.Exhaust"
+        ],
+        "PairsToBound.Pairs": [
+          "FixedWidthSteps.Main",
+          "PairsToBound.Pairs"
+        ],
+        "PairsToBound.Arith": [
+          "FixedWidthSteps.Main",
+          "RecursionToBound.Main",
+          "RecursionToBound.Numbers",
+          "PairsToBound.Arith"
+        ]
+      },
+      "PairsToBound.Main": {
+        "ClauseBound.Alg.End": [
+          "PairsToBound.Main",
+          "PairsToBound.Exhaust",
+          "ClauseBound.Alg.End"
+        ],
+        "PairsToBound.Defs": [
+          "PairsToBound.Main",
+          "PairsToBound.Defs"
+        ],
+        "PairsToBound.Width": [
+          "PairsToBound.Main",
+          "PairsToBound.Width"
+        ],
+        "PairsToBound.FrontEnd": [
+          "PairsToBound.Main",
+          "PairsToBound.FrontEnd"
+        ],
+        "PairsToBound.Exhaust": [
+          "PairsToBound.Main",
+          "PairsToBound.Exhaust"
+        ],
+        "PairsToBound.Pairs": [
+          "PairsToBound.Main",
+          "PairsToBound.Pairs"
+        ],
+        "PairsToBound.Arith": [
+          "PairsToBound.Main",
+          "PairsToBound.Arith"
+        ],
+        "PairsToBound.Main": [
+          "PairsToBound.Main"
+        ]
+      },
+      "FromPrinted.Circuits": {
+        "ClauseBound.Alg.End": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "Printed.End",
+          "Exits.End",
+          "Enumerate.Named",
+          "SparsificationLemma.Mach.Len",
+          "ClauseBound.Alg.End"
+        ]
+      }
+    },
+    "routes": {
+      "CMP-009": {
+        "scope": "Two formulas can have the same truth function, header and domain while the specified solver chooses different branches. Retaining actual clause width suffices for this choice once the level and domain size are given.",
+        "authority_effect": "None",
+        "receipt": "derivations/width_regime.json",
+        "review_note": "derivations/width_regime.md",
+        "source_refs": [
+          "SRC-032432e8bc917618",
+          "SRC-607d59676b94f5fd",
+          "SRC-c0b4bf5661b9fc32",
+          "SRC-fff4d5fc31a4a753"
+        ]
+      },
+      "CMP-013": {
+        "scope": "The fixed-width time constant can depend on k. The uniform bound quantifies its constant before k and charges k squared explicitly.",
+        "authority_effect": "None",
+        "receipt": "derivations/width_regime.json",
+        "review_note": "derivations/width_regime.md",
+        "source_refs": [
+          "SRC-18e6d86976fa6a0b",
+          "SRC-607d59676b94f5fd",
+          "SRC-c0b4bf5661b9fc32",
+          "SRC-e1e6639e006e86fa",
+          "SRC-e78b78d9be74d33d"
+        ]
+      },
+      "CMP-018": {
+        "scope": "Rewriting preserves the decoded formula and its ambient variable count. Exhaustive counting includes assignments to unused variables.",
+        "authority_effect": "None",
+        "receipt": "derivations/width_regime.json",
+        "review_note": "derivations/width_regime.md",
+        "source_refs": [
+          "SRC-cb773a969200b720",
+          "SRC-e1e6639e006e86fa",
+          "SRC-fff4d5fc31a4a753"
+        ]
+      },
+      "CMP-029": {
+        "scope": "The counting chooser takes its width from the decoded clauses. A larger legal header can choose the wrong time regime if used in its place.",
+        "authority_effect": "None",
+        "receipt": "derivations/width_regime.json",
+        "review_note": "derivations/width_regime.md",
+        "source_refs": [
+          "SRC-00485b622403e4e1",
+          "SRC-032432e8bc917618",
+          "SRC-0d1f3ee713e420a9",
+          "SRC-18e6d86976fa6a0b",
+          "SRC-3e3fc9bfb9c7f44c",
+          "SRC-3fcfe095d2821f37",
+          "SRC-4e1e1d3e36805ce8",
+          "SRC-58aa02b821363663",
+          "SRC-607d59676b94f5fd",
+          "SRC-ad6aa5b3c991498e",
+          "SRC-c0b4bf5661b9fc32",
+          "SRC-cb773a969200b720",
+          "SRC-e06e067c64407302",
+          "SRC-e1e6639e006e86fa",
+          "SRC-e78b78d9be74d33d",
+          "SRC-fff4d5fc31a4a753"
+        ]
+      }
+    },
+    "imports_sha256": "253a84bf6a3d8ba77b95eda6a408635edf6bca5796b32e233b26c6c6906097d0",
+    "local_sha256": {
+      "derivations/width_regime.md": "18f4dbe4e1c10507bef79ab31225dffea9ffb16a5d7891d7e6a50287e95b80d3",
+      "code/WidthRegime.lean": "c83e1142f85b4e53e15b306e8a1936ee5cb041ee4d2aafc1904fc9b05b8e0593",
+      "code/width_regime.rs": "6dd2a91713d1151e0e5fc5e9c991500f33afc32ca403efa143659a8e33d8425e",
+      "code/check_width_regime.py": "d4f334e64a230f44e3cf6a9c9879314428faccba837abbf13247bce6c2491b5f",
+      "code/check_circuit_lengths.py": "24706d59f590c42df2ebcffcd7376420803b92aaf031af23d9ac995c9451c183",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "native": {
+    "axioms": {
+      "ComputationReview.WidthRegime.actual_width_bounds": [
+        "propext"
+      ],
+      "ComputationReview.WidthRegime.threshold_from_length": [
+        "propext"
+      ],
+      "ComputationReview.WidthRegime.distinct_branches": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WidthRegime.one_below_threshold": [],
+      "ComputationReview.WidthRegime.same_truth_different_branch": [
+        "propext"
+      ],
+      "ComputationReview.WidthRegime.same_encoded_length": [],
+      "ComputationReview.WidthRegime.no_semantic_branch_decoder": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "rust_tests": [
+      "bit_length_agrees_with_integer_powers",
+      "input_header_can_choose_the_wrong_machine",
+      "truth_table_does_not_determine_the_branch",
+      "width_and_level_thresholds_include_equality"
+    ],
+    "lean_sha256": "c83e1142f85b4e53e15b306e8a1936ee5cb041ee4d2aafc1904fc9b05b8e0593",
+    "rust_sha256": "6dd2a91713d1151e0e5fc5e9c991500f33afc32ca403efa143659a8e33d8425e",
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  }
+}

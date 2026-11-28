@@ -1,0 +1,763 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "credit": "Omega Codex, pinned project sources and their verification records",
+    "modules": {
+      "lean4/MirrorNonIdentification.lean": {
+        "source_id": "SRC-663a2f1211d87604",
+        "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+        "lines": [
+          1,
+          178
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+        "declarations": [
+          "mirror_non_identification",
+          "decodes_iff_fiber_constant",
+          "extra_observation_completion"
+        ],
+        "scope": "The accessible four observations coincide for one and two referents. A target-value bit separates the models with decidable equality. This example leaves open the operation of acquiring that bit.",
+        "declaration_lines": {
+          "mirror_non_identification": 73,
+          "decodes_iff_fiber_constant": 131,
+          "extra_observation_completion": 153
+        },
+        "archive": "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json",
+        "archive_sha256": "f9f400db8164b479d1e0974837d341c7287c98e381f81a8874ffb55109500b23",
+        "direct_imports": {
+          "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+        },
+        "import_closure": {
+          "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+        },
+        "dependencies": {
+          "one_referent_assignment": [],
+          "two_referent_assignment": [],
+          "identity_answer_correct": [],
+          "same_accessible_relation": [],
+          "accessible_swap_invariant": [],
+          "identical_observations": [],
+          "different_identity_answers": [],
+          "observation_only_outputs_agree": [],
+          "mirror_non_identification": [],
+          "presentation_difference_does_not_descend": [],
+          "decoding_requires_fiber_constancy": [],
+          "fiber_constant_iff_separates": [],
+          "decoder_correct_of_separates": [
+            "propext"
+          ],
+          "decodes_iff_fiber_constant": [
+            "propext"
+          ],
+          "enhancement_separates_iff": [],
+          "extra_observation_completion": [
+            "propext"
+          ],
+          "constant_extra_fails": [
+            "propext"
+          ],
+          "target_bit_extra_suffices": [
+            "propext"
+          ],
+          "target_answer_has_no_preferred_presentation": []
+        },
+        "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+      },
+      "lean4/TorsorAndOperations.lean": {
+        "source_id": "SRC-b273085e674b5758",
+        "sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+        "lines": [
+          1,
+          556
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+        "declarations": [
+          "offdiag_nonempty_iff",
+          "D2_automorphism_trivial",
+          "S2_automorphism_iff",
+          "c2Displacement_swap_invariant",
+          "irred_empty_iff_ne",
+          "cotrans_not_forced_by_irrefl_symm",
+          "no_swap_fixed_offdiag_pair",
+          "pairToFin3_kernel_iff"
+        ],
+        "scope": "The directed and symmetric two-position relations have different automorphisms. A chosen ordered pair, index, or list supplies distinguishable positions. C2 acts freely and transitively. Displacement survives relabeling. Local closures, cotransitivity, interchangeable offers, and two three-class pair quotients impose further distinct terms.",
+        "declaration_lines": {
+          "offdiag_nonempty_iff": 42,
+          "D2_automorphism_trivial": 106,
+          "S2_automorphism_iff": 115,
+          "c2Displacement_swap_invariant": 223,
+          "irred_empty_iff_ne": 239,
+          "cotrans_not_forced_by_irrefl_symm": 313,
+          "no_swap_fixed_offdiag_pair": 410,
+          "pairToFin3_kernel_iff": 524
+        },
+        "archive": "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json",
+        "archive_sha256": "68efb97370c29b4b4bac01e0e3e229253c4fb3aacfe34e3e966ccb869df90a85",
+        "direct_imports": {
+          "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+          "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5"
+        },
+        "import_closure": {
+          "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+          "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+        },
+        "dependencies": {
+          "offdiag_nonempty_iff": [
+            "propext"
+          ],
+          "D2_initial_pointed": [
+            "propext"
+          ],
+          "D2_preserve_iff_id": [
+            "propext"
+          ],
+          "D2_automorphism_trivial": [
+            "propext"
+          ],
+          "S2_automorphism_iff": [
+            "propext"
+          ],
+          "c2Mul_assoc": [],
+          "c2Mul_id_left": [],
+          "c2Mul_id_right": [],
+          "c2Mul_self_inv": [],
+          "singleton_action_trivial": [],
+          "c2_collapse_homomorphism": [],
+          "c2_faithful_injective": [],
+          "c2Act_id": [],
+          "c2Act_mul": [],
+          "c2Act_faithful": [],
+          "c2Act_free": [],
+          "c2Act_transitive": [],
+          "c2Displacement_spec": [],
+          "c2Displacement_unique": [],
+          "c2Displacement_swap_invariant": [],
+          "c2Displacement_nonid_iff_S2": [],
+          "irred_empty_iff_ne": [],
+          "irred_antitone": [],
+          "merger_erases": [],
+          "indist_equivalence": [],
+          "s2_isApart": [],
+          "cotrans_not_forced_by_irrefl_symm": [],
+          "subsingleton_image_no_irrefl_witness": [],
+          "indexed_admission_requires_index_ne": [],
+          "list_expansion_requires_length_two": [],
+          "second_token_required": [],
+          "equivariant_witness_is_S2Bool": [
+            "propext"
+          ],
+          "no_swap_fixed_offdiag_pair": [],
+          "equivariant_fixed_point_preserved": [],
+          "equivariant_family_invariant": [],
+          "swap3_deterministic_vs_multi_offer": [
+            "propext"
+          ],
+          "diagSwap_involutive_and_free": [],
+          "transposePair_fixed_iff_diagonal": [],
+          "pairToFin3_surjective": [],
+          "pairToFin3_kernel_iff": [],
+          "pairToFin3_intertwines_swap3_and_offer12": [],
+          "pairToFin3Dual_intertwines_swap3": []
+        },
+        "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+      },
+      "lean4/ZeroEquivalence.lean": {
+        "source_id": "SRC-980787bca54f811d",
+        "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+        "lines": [
+          1,
+          586
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+        "declarations": [
+          "binary_descends_iff",
+          "zero_status_descends_iff_refines",
+          "nonconstantAllZero_not_exact_descends",
+          "same_zeroRel_different_descent",
+          "isolatedEdge_not_equivalence_complement",
+          "relabel_exact_descends_iff",
+          "static_kernel_does_not_determine_terminal"
+        ],
+        "scope": "Quotient descent for fixed outputs asks for independent replacement of representatives. Zero labels may descend while exact values vary. Finite and empty carriers, reconstruction from a setoid, and split-surjective relabeling delimit the result. Two dynamics sharing a static kernel can disagree about termination.",
+        "declaration_lines": {
+          "binary_descends_iff": 139,
+          "zero_status_descends_iff_refines": 171,
+          "nonconstantAllZero_not_exact_descends": 318,
+          "same_zeroRel_different_descent": 385,
+          "isolatedEdge_not_equivalence_complement": 424,
+          "relabel_exact_descends_iff": 524,
+          "static_kernel_does_not_determine_terminal": 581
+        },
+        "archive": "dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json",
+        "archive_sha256": "7b0dc668f6eac1a01669598344d7e8befe723ffccbd462bb431c77c37e527cdb",
+        "direct_imports": {
+          "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+        },
+        "import_closure": {
+          "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+        },
+        "dependencies": {
+          "zeroRel_equivalence": [],
+          "nonzero_irrefl": [],
+          "nonzero_symm": [],
+          "nonzero_implies_ne": [],
+          "classOf_eq_iff_zeroRel": [
+            "propext",
+            "Quot.sound"
+          ],
+          "nonzero_iff_classes_ne": [
+            "propext",
+            "Quot.sound"
+          ],
+          "exists_nonzero_iff_distinct_classes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "quotient_subsingleton_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "unaryFactor_mk": [],
+          "unary_descends_iff": [
+            "Quot.sound"
+          ],
+          "unaryFactor_unique": [
+            "Quot.sound"
+          ],
+          "unary_no_factor_of_witness": [
+            "Quot.sound"
+          ],
+          "binaryFactor_mk": [],
+          "binary_descends_iff": [
+            "Quot.sound"
+          ],
+          "binaryFactor_unique": [
+            "Quot.sound"
+          ],
+          "binary_no_factor_of_witness": [
+            "Quot.sound"
+          ],
+          "zero_status_descends_iff_refines": [
+            "propext",
+            "Quot.sound"
+          ],
+          "zero_status_descends_own": [
+            "propext",
+            "Quot.sound"
+          ],
+          "deltaFactor_exists_iff_deltaCongruent": [
+            "Quot.sound"
+          ],
+          "pair_descends_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "localGreenGlobalRed_pair_obstruction": [
+            "propext",
+            "Quot.sound"
+          ],
+          "fromSetoid_zeroRel": [],
+          "forget_reconstruct_zeroRel": [],
+          "fromSetoid_exact_descends": [
+            "propext",
+            "Quot.sound"
+          ],
+          "exact_descends_implies_zero_status": [
+            "Quot.sound"
+          ],
+          "four_fixtures_zero_status_descends": [
+            "propext",
+            "Quot.sound"
+          ],
+          "constantAllZero_one_class": [
+            "propext",
+            "Quot.sound"
+          ],
+          "constantAllZero_exact_descends": [
+            "Quot.sound"
+          ],
+          "nonconstantAllZero_one_class": [
+            "propext",
+            "Quot.sound"
+          ],
+          "nonconstantAllZero_failure_witness": [],
+          "nonconstantAllZero_not_exact_descends": [
+            "Quot.sound"
+          ],
+          "binary_zeroRel_iff_eq": [
+            "propext"
+          ],
+          "binary_nonzero_iff_S2": [
+            "propext"
+          ],
+          "binary_two_classes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "binary_exact_descends": [
+            "propext",
+            "Quot.sound"
+          ],
+          "rich_zeroRel_classes": [
+            "propext"
+          ],
+          "rich_two_classes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "rich_failure_witness": [
+            "propext"
+          ],
+          "rich_not_exact_descends": [
+            "propext",
+            "Quot.sound"
+          ],
+          "presentation_inequality_without_class_inequality": [
+            "propext",
+            "Quot.sound"
+          ],
+          "same_zeroRel_different_values": [],
+          "same_zeroRel_different_descent": [
+            "Quot.sound"
+          ],
+          "finite_localGreenGlobalRed": [
+            "propext",
+            "Quot.sound"
+          ],
+          "isolatedEdge_irrefl": [
+            "propext"
+          ],
+          "isolatedEdge_symm": [
+            "propext"
+          ],
+          "isolatedEdge_witness": [],
+          "isolatedEdge_not_zero_complement": [
+            "propext"
+          ],
+          "isolatedEdge_not_equivalence_complement": [
+            "propext"
+          ],
+          "empty_quotient": [
+            "propext",
+            "Quot.sound"
+          ],
+          "singleton_quotient": [
+            "propext",
+            "Quot.sound"
+          ],
+          "empty_exact_descends": [
+            "Quot.sound"
+          ],
+          "singleton_exact_descends": [
+            "Quot.sound"
+          ],
+          "empty_and_singleton_zero_status": [
+            "propext",
+            "Quot.sound"
+          ],
+          "relabel_zeroRel": [],
+          "relabel_nonzero": [],
+          "relabel_quotient_left_inverse": [
+            "Quot.sound"
+          ],
+          "relabel_quotient_right_inverse": [
+            "Quot.sound"
+          ],
+          "relabel_exact_descends_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "relabel_unary_descends_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "zero_status_refuses_nonzero_identification": [
+            "propext",
+            "Quot.sound"
+          ],
+          "nonzero_collision_violates_irrefl": [],
+          "static_kernel_does_not_determine_terminal": []
+        },
+        "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+      },
+      "lean4/Computation/LocalReplacementObstructions.lean": {
+        "source_id": "SRC-02e30738de0450a6",
+        "sha256": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
+        "lines": [
+          1,
+          645
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+        "declarations": [
+          "ag23_no_7v_6e_subpatch",
+          "ten_extension_count",
+          "countModels_ten_parsimonious",
+          "hyperforest_three_boundary_transparent"
+        ],
+        "scope": "The ten-line affine-plane patch contributes one interior realization per allowed boundary. An inductively constructed hyperforest allows any assignment on up to three distinct ports containing no whole triple. The double deletion is concrete; moving it to arbitrary deletions needs its own incidence argument.",
+        "declaration_lines": {
+          "ag23_no_7v_6e_subpatch": 129,
+          "ten_extension_count": 181,
+          "countModels_ten_parsimonious": 300,
+          "hyperforest_three_boundary_transparent": 490
+        },
+        "archive": "dag/derivations/29_computation/evidence/lean_receipts/computation_local_replacement_obstructions_verification.json",
+        "archive_sha256": "a05ea399f78c2abd8fb7175d010901bd4b05543a88637e82530a1f402cd7e77f",
+        "direct_imports": {
+          "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96"
+        },
+        "import_closure": {
+          "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+          "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
+          "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+          "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+          "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+          "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+        },
+        "dependencies": {
+          "k5Check_false": [],
+          "k5_unsat": [
+            "propext"
+          ],
+          "ag23_uniform_and_linear": [
+            "propext"
+          ],
+          "ag23_no_7v_6e_subpatch": [
+            "propext"
+          ],
+          "ten_forces_agreement": [],
+          "ten_realizes_agreement": [],
+          "ten_boundary_iff": [],
+          "ten_interior_unique": [],
+          "ten_extension_count": [],
+          "ag23_eleven_impossible": [],
+          "ag23_unsat": [
+            "propext"
+          ],
+          "flatMap_filter_len": [
+            "propext"
+          ],
+          "allBits_add_six": [
+            "propext",
+            "Quot.sound"
+          ],
+          "allBits_len": [
+            "propext",
+            "Quot.sound"
+          ],
+          "getD_left": [
+            "propext"
+          ],
+          "getD_six": [
+            "propext",
+            "Quot.sound"
+          ],
+          "checkAllMixed_ext_lt": [
+            "propext"
+          ],
+          "ten_block_count_eq": [],
+          "sum_if_one": [
+            "propext"
+          ],
+          "filter_len_of_map_eq": [
+            "propext"
+          ],
+          "countModels_ten_parsimonious": [
+            "propext",
+            "Quot.sound"
+          ],
+          "hyperforest_distinct_ports": [
+            "propext"
+          ],
+          "nodup_filter_keep": [
+            "propext"
+          ],
+          "filter_drop_one": [
+            "propext",
+            "Quot.sound"
+          ],
+          "nodup_filter_drop_two": [
+            "propext",
+            "Quot.sound"
+          ],
+          "distinct_not_subset_len_le_two": [
+            "propext"
+          ],
+          "allMixed_congr_fresh": [],
+          "hyperforest_three_boundary_transparent": [
+            "propext",
+            "Quot.sound"
+          ],
+          "hyperforest_sat": [
+            "propext",
+            "Quot.sound"
+          ],
+          "hyperforest_forces_no_binary_relation": [
+            "propext",
+            "Quot.sound"
+          ],
+          "hyperforest_forces_no_nonedge_ternary_relation": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+      },
+      "lean4/Computation/ParsimoniousPatchAlgebra.lean": {
+        "source_id": "SRC-1504e8878295a56b",
+        "sha256": "41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9",
+        "lines": [
+          1,
+          1808
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+        "declarations": [
+          "ternaryPatch27_exact_one",
+          "detGate_iff",
+          "compileLinear_allMixed_iff",
+          "antipodalSplitClauses_iff",
+          "arbitrary_arity_linear_parsimonious_fin"
+        ],
+        "scope": "Nine-port copies and signed clauses give a 27-port realization for ternary masks. Variable chains enforce strict linearity and unique lifts. Antipodal exclusions give arbitrary arity; arities zero, one and two are constructed separately. Relabeling places the boundary first in Fin (k+m). The anchored OR specializes to relative NAND on two negated argument ports.",
+        "declaration_lines": {
+          "ternaryPatch27_exact_one": 323,
+          "detGate_iff": 445,
+          "compileLinear_allMixed_iff": 802,
+          "antipodalSplitClauses_iff": 1047,
+          "arbitrary_arity_linear_parsimonious_fin": 1802
+        },
+        "archive": "dag/derivations/29_computation/evidence/lean_receipts/computation_parsimonious_patch_algebra_verification.json",
+        "archive_sha256": "4122f59ea2e412195cd0b2a662c25c2d97909070932e7988d0c2255ae101d043",
+        "direct_imports": {
+          "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+          "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d"
+        },
+        "import_closure": {
+          "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+          "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
+          "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
+          "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+          "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+          "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+          "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+        },
+        "dependencies": {
+          "shareAtMostOne_of_subset_singleton": [
+            "propext",
+            "Quot.sound"
+          ],
+          "shareAtMostOne_of_disjoint": [
+            "propext"
+          ],
+          "strictlyLinear_of_bool": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ag23TenFin_strictlyLinear": [
+            "propext",
+            "Quot.sound"
+          ],
+          "uniform3_mapReport": [],
+          "mem_reportPorts_map": [
+            "propext"
+          ],
+          "shareAtMostOne_mapReport": [
+            "propext"
+          ],
+          "strictlyLinear_map": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ag23TenFin_allMixed_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ternaryPatch27_strictlyLinear_all16": [
+            "propext",
+            "Quot.sound"
+          ],
+          "extraRowCheck_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ternaryPatch27_exact_one": [
+            "propext",
+            "Quot.sound"
+          ],
+          "relOr3_flip": [],
+          "relOr3_eq_anchor_iff": [],
+          "detGate_iff": [],
+          "chainPortMap_injective": [
+            "propext",
+            "Quot.sound"
+          ],
+          "liftChainVal_chainPortMap": [
+            "propext",
+            "Quot.sound"
+          ],
+          "liftChainVal_clauseLitPort": [
+            "propext",
+            "Quot.sound"
+          ],
+          "mem_chainBlockReports_portVar": [
+            "propext",
+            "Quot.sound"
+          ],
+          "compileLinear_strictlyLinear": [
+            "propext",
+            "Quot.sound"
+          ],
+          "compileLinear_allMixed_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "mem_allSplitVars": [
+            "propext",
+            "Quot.sound"
+          ],
+          "auxTarget_eq_u0_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "evalSignedLit_repPol": [],
+          "antipodalSplitClauses_distinct": [
+            "propext",
+            "Quot.sound"
+          ],
+          "evalSignedLit_not": [],
+          "antipodalSplitClauses_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "mem_allVecs": [
+            "propext",
+            "Quot.sound"
+          ],
+          "nodup_map_inj": [
+            "propext",
+            "Quot.sound"
+          ],
+          "nodup_flatMap_disj": [
+            "propext",
+            "Quot.sound"
+          ],
+          "allSumPorts_nodup": [
+            "propext",
+            "Quot.sound"
+          ],
+          "mem_allSumPorts": [
+            "propext",
+            "Quot.sound"
+          ],
+          "allSplitVars_nodup": [
+            "propext",
+            "Quot.sound"
+          ],
+          "allChainPorts_nodup": [
+            "propext",
+            "Quot.sound"
+          ],
+          "mem_allChainPorts": [
+            "propext",
+            "Quot.sound"
+          ],
+          "arbitrary_arity_linear_parsimonious": [
+            "propext",
+            "Quot.sound"
+          ],
+          "nodup_filter_local": [
+            "propext"
+          ],
+          "get_indexInList": [
+            "propext",
+            "Quot.sound"
+          ],
+          "indexInList_get_of_nodup": [
+            "propext",
+            "Quot.sound"
+          ],
+          "get_append_left_local": [],
+          "get_finRange_local": [
+            "propext"
+          ],
+          "linearParsimoniousRealized_iff_fin": [
+            "propext",
+            "Quot.sound"
+          ],
+          "arbitrary_arity_linear_parsimonious_fin": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+      },
+      "lean4/Computation/DifferencePatchAlgebra.lean": {
+        "source_id": "SRC-b00080854e7f24f1",
+        "sha256": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+        "section": [
+          870,
+          899
+        ],
+        "archive": "dag/derivations/29_computation/evidence/lean_receipts/computation_difference_patch_algebra_verification.json",
+        "archive_sha256": "5bd5757eb7e690f70c3c8ee5d3fde5e06fb1d34789fd09f23d235e97c47e91b5",
+        "declaration_dependencies": {
+          "twoEdgeTree_boundary_iff": [
+            "propext"
+          ],
+          "twoEdgeTree_count_histogram": []
+        }
+      }
+    },
+    "local_sha256": {
+      "derivations/symmetric_gates.md": "244888ca0739bd500aec8b1068f45a21c9597215ad8ff40d13c9811531462c3e",
+      "code/SymmetricGates.lean": "6c99eca993ec89ec06a21bcacbb658c44de8cf9b1860e704ebd32265fbbe2c1d",
+      "code/symmetric_gates.rs": "2274dfca7d590d5531940495c856d389b0f2d23453fe34a836c957b93b9f63ab",
+      "code/check_symmetric_gates.py": "606717c219164d386d93f77a8f9ff30f48e895b69b7853b69658105970a12ce3",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_query_and_sat.py": "152be5cd31a636cac557e09ce74320686a10f70dbe1aa8bea09101e8b7e2dd16",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "local_replay": {
+    "axioms_by_declaration": {
+      "ComputationReview.SymmetricGates.binary_classification": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.SymmetricGates.signed_signed": [],
+      "ComputationReview.SymmetricGates.term_reads_one": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.SymmetricGates.lift_spec": [
+        "propext"
+      ],
+      "ComputationReview.SymmetricGates.lift_commutes": [
+        "propext"
+      ],
+      "ComputationReview.SymmetricGates.lift_unique": [],
+      "ComputationReview.SymmetricGates.nand_fails_exchange": [],
+      "ComputationReview.SymmetricGates.relative_nand_reads_three": [],
+      "ComputationReview.SymmetricGates.no_three_port_checks": []
+    },
+    "source_comparison": {
+      "path": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+      "lines": [
+        432,
+        433
+      ],
+      "theorem": "SourceComparison.relative_nand_source",
+      "axioms": []
+    },
+    "rust_tests": [
+      "complete_binary_and_ternary_censuses",
+      "every_three_port_projection_matches_the_unconstrained_relation",
+      "three_signed_constraints_force_relative_nand"
+    ],
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  }
+}

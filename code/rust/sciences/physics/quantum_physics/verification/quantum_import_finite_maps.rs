@@ -3650,12 +3650,19 @@ pub fn evaluate_qm215_dirac_ward_takahashi() -> Qm215DiracWardTakahashiReport {
     }
 }
 
+#[path = "quantum_import_finite_maps/algebraic_bound_state_spectra.rs"]
 pub mod algebraic_bound_state_spectra;
+#[path = "quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs"]
 pub mod electroweak_dfm_weinberg_control;
+#[path = "quantum_import_finite_maps/finite_qm_expressibility_and_measurement.rs"]
 pub mod finite_qm_expressibility_and_measurement;
+#[path = "quantum_import_finite_maps/foundational_derivation_closure.rs"]
 pub mod foundational_derivation_closure;
+#[path = "quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs"]
 pub mod page_wootters_tsirelson_wigner;
+#[path = "quantum_import_finite_maps/qcd_beta0_wilson_confinement_control.rs"]
 pub mod qcd_beta0_wilson_confinement_control;
+#[path = "quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs"]
 pub mod ravera_dfm_finite_to_continuum;
 
 pub use algebraic_bound_state_spectra::*;

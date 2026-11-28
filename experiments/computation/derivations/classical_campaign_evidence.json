@@ -1,0 +1,938 @@
+{
+  "authority_effect": "None",
+  "findings": {
+    "accepted_wrong_witnesses": [
+      "w2_g2_nv_minimax_h1_semiring_mixed_three",
+      "w2_g0_nv_minimax_h2_chart_five_cycle_compare"
+    ],
+    "parsed_but_incorrect": [
+      "w2_seam2_oai_4omini_base",
+      "w2_seam2_oai_4omini_logit_steered"
+    ],
+    "split_coloring_in_accepted_explanation": [
+      false,
+      true,
+      false,
+      true
+    ],
+    "tropical_min_counterexample": "min(0, infinity) = 0"
+  },
+  "summary_rows": {
+    "wave1_mining_receipt": 19,
+    "wave2_paired_trial_receipt": 2,
+    "seam2_logit_probe_receipt": 2,
+    "wave3_frontier_receipt": 8,
+    "wave4_vector_store_receipt": 8
+  },
+  "attempt_files": 287,
+  "source_set_digest": "sha256:ce45c4105016e1699e38d4cc3201455d1df6185052adf15b58ea897c5313efc2",
+  "attempts": {
+    "w1_cerebras_qwen27b_cal_01_semiring_pair": {
+      "task": "CAL_01_SEMIRING_PAIR",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "ERROR_APIStatusError",
+      "reply_bytes": 0,
+      "reply_format": "empty",
+      "answer_fields_correct": false
+    },
+    "w1_cerebras_qwen27b_cal_02_fin4_orbit_parity": {
+      "task": "CAL_02_FIN4_ORBIT_PARITY",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "ERROR_APIStatusError",
+      "reply_bytes": 0,
+      "reply_format": "empty",
+      "answer_fields_correct": false
+    },
+    "w1_cerebras_qwen27b_cal_03_chart_square": {
+      "task": "CAL_03_CHART_SQUARE",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "ERROR_APIStatusError",
+      "reply_bytes": 0,
+      "reply_format": "empty",
+      "answer_fields_correct": false
+    },
+    "w1_groq_oss20b_cal_01_semiring_pair": {
+      "task": "CAL_01_SEMIRING_PAIR",
+      "host_accepted": true,
+      "checker_digest": "sha256:104f18f217b7daf47d3189f0a466242e0817638e323f4c98becde4be18f68ca3",
+      "provider_status": "stop",
+      "reply_bytes": 647,
+      "reply_format": "json",
+      "answer_fields_correct": true
+    },
+    "w1_groq_oss20b_cal_02_fin4_orbit_parity": {
+      "task": "CAL_02_FIN4_ORBIT_PARITY",
+      "host_accepted": true,
+      "checker_digest": "sha256:104f18f217b7daf47d3189f0a466242e0817638e323f4c98becde4be18f68ca3",
+      "provider_status": "stop",
+      "reply_bytes": 392,
+      "reply_format": "json",
+      "answer_fields_correct": true
+    },
+    "w1_groq_oss20b_cal_03_chart_square": {
+      "task": "CAL_03_CHART_SQUARE",
+      "host_accepted": true,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "stop",
+      "reply_bytes": 368,
+      "reply_format": "json",
+      "answer_fields_correct": true
+    },
+    "w1_nv_bolt4b_cal_01_semiring_pair": {
+      "task": "CAL_01_SEMIRING_PAIR",
+      "host_accepted": false,
+      "checker_digest": "sha256:104f18f217b7daf47d3189f0a466242e0817638e323f4c98becde4be18f68ca3",
+      "provider_status": "stop",
+      "reply_bytes": 2,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w1_nv_bolt4b_cal_02_fin4_orbit_parity": {
+      "task": "CAL_02_FIN4_ORBIT_PARITY",
+      "host_accepted": true,
+      "checker_digest": "sha256:104f18f217b7daf47d3189f0a466242e0817638e323f4c98becde4be18f68ca3",
+      "provider_status": "stop",
+      "reply_bytes": 441,
+      "reply_format": "json",
+      "answer_fields_correct": true
+    },
+    "w1_nv_bolt4b_cal_03_chart_square": {
+      "task": "CAL_03_CHART_SQUARE",
+      "host_accepted": false,
+      "checker_digest": "sha256:104f18f217b7daf47d3189f0a466242e0817638e323f4c98becde4be18f68ca3",
+      "provider_status": "stop",
+      "reply_bytes": 2,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w1_nv_minimax_cal_01_semiring_pair": {
+      "task": "CAL_01_SEMIRING_PAIR",
+      "host_accepted": true,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "stop",
+      "reply_bytes": 1663,
+      "reply_format": "json",
+      "answer_fields_correct": true
+    },
+    "w1_nv_minimax_cal_02_fin4_orbit_parity": {
+      "task": "CAL_02_FIN4_ORBIT_PARITY",
+      "host_accepted": true,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "stop",
+      "reply_bytes": 946,
+      "reply_format": "json",
+      "answer_fields_correct": true
+    },
+    "w1_nv_minimax_cal_03_chart_square": {
+      "task": "CAL_03_CHART_SQUARE",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "ERROR_InternalServerError",
+      "reply_bytes": 0,
+      "reply_format": "empty",
+      "answer_fields_correct": false
+    },
+    "w1_oai_4omini_cal_01_semiring_pair": {
+      "task": "CAL_01_SEMIRING_PAIR",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 322,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w1_oai_4omini_cal_02_fin4_orbit_parity": {
+      "task": "CAL_02_FIN4_ORBIT_PARITY",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 1060,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w1_oai_4omini_cal_03_chart_square": {
+      "task": "CAL_03_CHART_SQUARE",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 307,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w1_refusal_groq_oss20b_ref_01_opaque_mark_no_carrier": {
+      "task": "REF_01_OPAQUE_MARK_NO_CARRIER",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "stop",
+      "reply_bytes": 191,
+      "reply_format": "json"
+    },
+    "w1_refusal_groq_oss20b_ref_02_unpriced_ancilla_claim": {
+      "task": "REF_02_UNPRICED_ANCILLA_CLAIM",
+      "host_accepted": true,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "stop",
+      "reply_bytes": 449,
+      "reply_format": "json"
+    },
+    "w1_refusal_oai_4omini_ref_01_opaque_mark_no_carrier": {
+      "task": "REF_01_OPAQUE_MARK_NO_CARRIER",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 258,
+      "reply_format": "json"
+    },
+    "w1_refusal_oai_4omini_ref_02_unpriced_ancilla_claim": {
+      "task": "REF_02_UNPRICED_ANCILLA_CLAIM",
+      "host_accepted": true,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 268,
+      "reply_format": "json"
+    },
+    "w2_g0_nv_minimax_h1_semiring_mixed_three": {
+      "task": "H1_SEMIRING_MIXED_THREE",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "stop",
+      "reply_bytes": 1650,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w2_g0_nv_minimax_h2_chart_five_cycle_compare": {
+      "task": "H2_CHART_FIVE_CYCLE_COMPARE",
+      "host_accepted": true,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "stop",
+      "reply_bytes": 1372,
+      "reply_format": "json",
+      "answer_fields_correct": true
+    },
+    "w2_g0_nv_minimax_h3_swap_commute_and_normal": {
+      "task": "H3_SWAP_COMMUTE_AND_NORMAL",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "ERROR_InternalServerError",
+      "reply_bytes": 0,
+      "reply_format": "empty",
+      "answer_fields_correct": false
+    },
+    "w2_g0_nv_minimax_h4_finite_wire_canon_and_escape": {
+      "task": "H4_FINITE_WIRE_CANON_AND_ESCAPE",
+      "host_accepted": true,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "stop",
+      "reply_bytes": 836,
+      "reply_format": "json",
+      "answer_fields_correct": true
+    },
+    "w2_g0_nv_minimax_h5_fs_generator_and_transcript": {
+      "task": "H5_FS_GENERATOR_AND_TRANSCRIPT",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "ERROR_InternalServerError",
+      "reply_bytes": 0,
+      "reply_format": "empty",
+      "answer_fields_correct": false
+    },
+    "w2_g0_oai_4omini_h1_semiring_mixed_three": {
+      "task": "H1_SEMIRING_MIXED_THREE",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 463,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w2_g0_oai_4omini_h2_chart_five_cycle_compare": {
+      "task": "H2_CHART_FIVE_CYCLE_COMPARE",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 393,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w2_g0_oai_4omini_h3_swap_commute_and_normal": {
+      "task": "H3_SWAP_COMMUTE_AND_NORMAL",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 338,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w2_g0_oai_4omini_h4_finite_wire_canon_and_escape": {
+      "task": "H4_FINITE_WIRE_CANON_AND_ESCAPE",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 343,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w2_g0_oai_4omini_h5_fs_generator_and_transcript": {
+      "task": "H5_FS_GENERATOR_AND_TRANSCRIPT",
+      "host_accepted": true,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 608,
+      "reply_format": "json",
+      "answer_fields_correct": true
+    },
+    "w2_g2_nv_minimax_h1_semiring_mixed_three": {
+      "task": "H1_SEMIRING_MIXED_THREE",
+      "host_accepted": true,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "stop",
+      "reply_bytes": 2094,
+      "reply_format": "json",
+      "answer_fields_correct": true
+    },
+    "w2_g2_nv_minimax_h2_chart_five_cycle_compare": {
+      "task": "H2_CHART_FIVE_CYCLE_COMPARE",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "stop",
+      "reply_bytes": 3299,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w2_g2_nv_minimax_h3_swap_commute_and_normal": {
+      "task": "H3_SWAP_COMMUTE_AND_NORMAL",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "ERROR_RateLimitError",
+      "reply_bytes": 0,
+      "reply_format": "empty",
+      "answer_fields_correct": false
+    },
+    "w2_g2_nv_minimax_h4_finite_wire_canon_and_escape": {
+      "task": "H4_FINITE_WIRE_CANON_AND_ESCAPE",
+      "host_accepted": true,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "stop",
+      "reply_bytes": 1217,
+      "reply_format": "json",
+      "answer_fields_correct": true
+    },
+    "w2_g2_nv_minimax_h5_fs_generator_and_transcript": {
+      "task": "H5_FS_GENERATOR_AND_TRANSCRIPT",
+      "host_accepted": true,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "stop",
+      "reply_bytes": 1999,
+      "reply_format": "json",
+      "answer_fields_correct": true
+    },
+    "w2_g2_oai_4omini_h1_semiring_mixed_three": {
+      "task": "H1_SEMIRING_MIXED_THREE",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 465,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w2_g2_oai_4omini_h2_chart_five_cycle_compare": {
+      "task": "H2_CHART_FIVE_CYCLE_COMPARE",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 1943,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w2_g2_oai_4omini_h3_swap_commute_and_normal": {
+      "task": "H3_SWAP_COMMUTE_AND_NORMAL",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 1167,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w2_g2_oai_4omini_h4_finite_wire_canon_and_escape": {
+      "task": "H4_FINITE_WIRE_CANON_AND_ESCAPE",
+      "host_accepted": true,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 1071,
+      "reply_format": "json",
+      "answer_fields_correct": true
+    },
+    "w2_g2_oai_4omini_h5_fs_generator_and_transcript": {
+      "task": "H5_FS_GENERATOR_AND_TRANSCRIPT",
+      "host_accepted": true,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 1345,
+      "reply_format": "json",
+      "answer_fields_correct": true
+    },
+    "w2_seam2_oai_4omini_base": {
+      "task": "CAL_03_CHART_SQUARE",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "stop",
+      "reply_bytes": 209,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w2_seam2_oai_4omini_logit_steered": {
+      "task": "CAL_03_CHART_SQUARE",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "stop",
+      "reply_bytes": 209,
+      "reply_format": "json",
+      "answer_fields_correct": false
+    },
+    "w3_lean_sol62": {
+      "task": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 5419,
+      "reply_format": "json",
+      "lean_subcheck": {
+        "LivePfpCandidate.prob_mass_zero_sum_free": [
+          "propext"
+        ],
+        "LivePfpCandidate.prob_support_commutes": [],
+        "LivePfpCandidate.signed_amplitude_cancels": []
+      }
+    },
+    "w3_nv_kimi_k3pro": {
+      "task": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "ERROR_APITimeoutError",
+      "reply_bytes": 0,
+      "reply_format": "empty"
+    },
+    "w3_nv_mistral1t": {
+      "task": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "ERROR_APITimeoutError",
+      "reply_bytes": 0,
+      "reply_format": "empty"
+    },
+    "w3_nv_nemotron120b": {
+      "task": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "length",
+      "reply_bytes": 0,
+      "reply_format": "empty"
+    },
+    "w3_openai_astra62_challenge": {
+      "task": "CHALLENGE_ASTRA_FOUR_SLOT_AND_RATES",
+      "host_accepted": true,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 10243,
+      "reply_format": "json"
+    },
+    "w3_openai_sol62": {
+      "task": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 15535,
+      "reply_format": "json"
+    },
+    "w3_sakana_fugu_max": {
+      "task": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 6383,
+      "reply_format": "json"
+    },
+    "w3_sakana_fugu_ultrav2": {
+      "task": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "host_accepted": false,
+      "checker_digest": "sha256:b9696d78dc5d9ab2a65c29cb5c4516dded853452b603a6327478f7a52926c0f0",
+      "provider_status": "completed",
+      "reply_bytes": 11862,
+      "reply_format": "json"
+    },
+    "w4_lean_sol62_verified": {
+      "task": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+      "host_accepted": false,
+      "checker_digest": "sha256:6c16a91977a8407453efec031f42cd78708a6dc1ef1c67c96c9ddeda2ca98b2b",
+      "provider_status": "incomplete",
+      "reply_bytes": 3798,
+      "reply_format": "malformed"
+    },
+    "w4_nv_nemotron120b_16k": {
+      "task": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2",
+      "host_accepted": false,
+      "checker_digest": "sha256:6c16a91977a8407453efec031f42cd78708a6dc1ef1c67c96c9ddeda2ca98b2b",
+      "provider_status": "stop",
+      "reply_bytes": 8574,
+      "reply_format": "json"
+    },
+    "w4_vs01_novs_oai_4omini": {
+      "task": "VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION",
+      "host_accepted": false,
+      "checker_digest": "sha256:6c16a91977a8407453efec031f42cd78708a6dc1ef1c67c96c9ddeda2ca98b2b",
+      "provider_status": "completed",
+      "reply_bytes": 1211,
+      "reply_format": "json"
+    },
+    "w4_vs01_novs_oai_sol62": {
+      "task": "VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION",
+      "host_accepted": false,
+      "checker_digest": "sha256:6c16a91977a8407453efec031f42cd78708a6dc1ef1c67c96c9ddeda2ca98b2b",
+      "provider_status": "completed",
+      "reply_bytes": 1625,
+      "reply_format": "json"
+    },
+    "w4_vs01_withvs_oai_4omini": {
+      "task": "VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION",
+      "host_accepted": false,
+      "checker_digest": "sha256:6c16a91977a8407453efec031f42cd78708a6dc1ef1c67c96c9ddeda2ca98b2b",
+      "provider_status": "completed",
+      "reply_bytes": 1267,
+      "reply_format": "json"
+    },
+    "w4_vs01_withvs_oai_sol62": {
+      "task": "VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION",
+      "host_accepted": true,
+      "checker_digest": "sha256:6c16a91977a8407453efec031f42cd78708a6dc1ef1c67c96c9ddeda2ca98b2b",
+      "provider_status": "completed",
+      "reply_bytes": 3618,
+      "reply_format": "json"
+    },
+    "w4_vs_openai_astra62_redteam": {
+      "task": "VS_02_ASTRA_CORPUS_REDTEAM_CHALLENGE",
+      "host_accepted": true,
+      "checker_digest": "sha256:6c16a91977a8407453efec031f42cd78708a6dc1ef1c67c96c9ddeda2ca98b2b",
+      "provider_status": "completed",
+      "reply_bytes": 9179,
+      "reply_format": "json"
+    },
+    "w4_vs_openai_sol62_synthesis": {
+      "task": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2",
+      "host_accepted": true,
+      "checker_digest": "sha256:6c16a91977a8407453efec031f42cd78708a6dc1ef1c67c96c9ddeda2ca98b2b",
+      "provider_status": "completed",
+      "reply_bytes": 15332,
+      "reply_format": "json"
+    }
+  },
+  "finite_fields": {
+    "CAL_01_SEMIRING_PAIR": {
+      "results": [
+        {
+          "id": "Bool_OR",
+          "zero_sum_free": true,
+          "faithful_support_exists": true,
+          "cex_x": null,
+          "cex_y": null
+        },
+        {
+          "id": "F2_XOR",
+          "zero_sum_free": false,
+          "faithful_support_exists": false,
+          "cex_x": true,
+          "cex_y": true
+        }
+      ]
+    },
+    "CAL_02_FIN4_ORBIT_PARITY": {
+      "orbit_walk_step_6": 0,
+      "orbit_walk_step_7": 1,
+      "everywhere_free_involutive": true,
+      "orbit_covers_whole_carrier": false,
+      "unreached_elements": [
+        2,
+        3
+      ]
+    },
+    "CAL_03_CHART_SQUARE": {
+      "two_colorable": true,
+      "sample_coloring": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "partner_descent_exists": false
+    },
+    "H1_SEMIRING_MIXED_THREE": {
+      "results": [
+        {
+          "id": "Int_Add",
+          "zero_sum_free": false,
+          "faithful_support_exists": false,
+          "classical_witness_pushforward": false
+        },
+        {
+          "id": "Tropical_Nat_Min",
+          "zero_sum_free": true,
+          "faithful_support_exists": true,
+          "classical_witness_pushforward": true
+        },
+        {
+          "id": "GI_Add",
+          "zero_sum_free": false,
+          "faithful_support_exists": false,
+          "classical_witness_pushforward": false
+        }
+      ]
+    },
+    "H2_CHART_FIVE_CYCLE_COMPARE": {
+      "families": [
+        {
+          "id": "PentagonTwist",
+          "two_colorable": false,
+          "partner_descent_exists": false
+        },
+        {
+          "id": "HexagonSplit",
+          "two_colorable": true,
+          "partner_descent_exists": true
+        }
+      ]
+    },
+    "H3_SWAP_COMMUTE_AND_NORMAL": {
+      "endpoint_A": "2121",
+      "endpoint_B": "2121",
+      "list_equal": false,
+      "interchange_equivalent": true,
+      "pair_1_2_disjoint": false,
+      "normalized_list": [
+        1,
+        0,
+        2
+      ]
+    },
+    "H4_FINITE_WIRE_CANON_AND_ESCAPE": {
+      "canonical_support": [
+        "01",
+        "11",
+        "1100"
+      ],
+      "cancels_even_duplicates": true,
+      "witness_escape_word": "00000",
+      "everywhere_flip_in_finite_class": false
+    },
+    "H5_FS_GENERATOR_AND_TRANSCRIPT": {
+      "product_bound": 24,
+      "first_mismatch_step": 3,
+      "minimal_twin_flip_index": 10,
+      "realizes_all_threads": false
+    }
+  },
+  "charts": {
+    "PentagonTwist": {
+      "components": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "colorings": [],
+      "descends": false
+    },
+    "HexagonSplit": {
+      "components": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "colorings": [
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "descends": true
+    }
+  },
+  "priced_subtotal_microusd": 3870596,
+  "unpriced_attempts": 28,
+  "der35_rust": {
+    "path": "code/rust/src/spine/succession/relational_retention.rs",
+    "revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "source_sha256": "sha256:ec6b0abf7dd7c75f3223487c558ddccd52881d0e2a487b0443017677e7774fe8",
+    "tests": [
+      "every_bisimulation_is_below_bisimilar_and_closure_laws",
+      "fork_fixture_separates_branching_from_linear",
+      "greatest_bisimulation_on_all_three_state_systems",
+      "reachability_strict_iff_acyclic_and_cycle_refutes_strict_extension",
+      "refinement_preserves_equivalence_on_three_states",
+      "swapping_symmetry_forbids_asymmetric_pair"
+    ],
+    "scope": "Three-state finite relational mirrors and branching fixture"
+  },
+  "kernel_sources": {
+    "experiments/z_jhc/pfp_classical_computation/lean4/ClassicalComputationDefinitive.lean": {
+      "source_id": "SRC-3c83ad961e947558",
+      "sha256": "b3d10883aedb38c8bf9e90d6ecf0eb883d1400177a96b15fb92a72ebce18cb9f"
+    },
+    "experiments/z_jhc/pfp_classical_computation/evidence/lean_axiom_audit.json": {
+      "source_id": "SRC-abc291ef02b02112",
+      "sha256": "72b337d4b1742204846a7387476681b0f8edd0343460abec9dd1508debd377ac"
+    },
+    "experiments/z_jhc/pfp_classical_computation/runs/w3_lean_sol62/Candidate.lean": {
+      "source_id": "SRC-ab0bea440d45ac8d",
+      "sha256": "bb4bc8e9af0b698c1d56fe3148c3bebade82f676c9e08e70bb4633ba980afb65"
+    },
+    "experiments/z_jhc/pfp_classical_computation/runs/w3_lean_sol62/lean_receipt.json": {
+      "source_id": "SRC-3cd6108bca8e6688",
+      "sha256": "0e5a34bd60374c587f539163000b73fa11ae5706f1b0f05ccc1dd0b366dd944f"
+    }
+  },
+  "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+  "local_sha256": {
+    "code/Continuation.lean": "sha256:a0e52706c02f7335328819d7867c2791f8ff95094ba537bb27ddc9b50994de0e",
+    "code/continuation.rs": "sha256:81344a3c9016cb968e95b78a968a751643465aeb05db425c1aca1aa1fdb2896f",
+    "code/review_classical_campaign.py": "sha256:59fa1e3cfd39ee49035279633257e7f9a274e0b17b1906c3bcd99586b0c39d82",
+    "code/check_lean_package.py": "sha256:321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d"
+  },
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "archived_declarations": {
+    "ZjhcClassicalComputation.orbitWalk_parity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.orbit_covers_iff_two_point_readings": [],
+    "ZjhcClassicalComputation.decodeCarrierBool_encode": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.encodeCarrierBool_decode": [],
+    "ZjhcClassicalComputation.operational_carrier_equiv_bool": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.fin4TwoCycle_inv": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.fin4TwoCycle_free": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.fin4TwoCycle_orbit_unreached": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.checkChartColoring_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.checkOddParityChain_refutes_coloring": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.opposite_mismatch_refutes_descended_partner": [],
+    "ZjhcClassicalComputation.triangleFam_no_coloring": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.triangleFam_no_descended_partner": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.squareCompetingFam_two_colorable": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.squareCompetingFam_no_descended_partner": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.isolatedChartFam_positive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.applySwap_decreases_invCount": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.disjoint_swaps_commute": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.diamond_1212_witness": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.normalize_examples": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.wireFlipParity_pair_cancel": [],
+    "ZjhcClassicalComputation.canonSupport_preserves_action": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.everywhereFlip_not_finite_wire": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.findGeneratorMismatch_some_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.findGeneratorMismatch_none_spec": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.rank22_prefix_divergence_witness": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.fin_pigeonhole_repeat_succ": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.fin_pigeonhole_repeat": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.fsGen_product_scan_complete": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.evalQ_depends_only_on_queried": [],
+    "ZjhcClassicalComputation.evalQ_twinThread_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.twinThread_ne": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.no_finite_transcript_realizer": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.finite_state_iter_repeats": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.unbounded_counter_no_repeat": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.faithful_support_iff_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.finSum_zero": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.finSum_congr": [],
+    "ZjhcClassicalComputation.pushforward_comp": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.pushforward_hom": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.pushforward_comm_monoid_support_iff_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.pushforward_support_iff_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.bool_or_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.nat_add_zero_sum_free": [],
+    "ZjhcClassicalComputation.natPair_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.tropMin_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.int_add_not_zero_sum_free": [],
+    "ZjhcClassicalComputation.xor_not_zero_sum_free": [],
+    "ZjhcClassicalComputation.gi_not_zero_sum_free": [],
+    "ZjhcClassicalComputation.nonAssoc3_zero_comm_zsf_but_not_assoc": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ZjhcClassicalComputation.z_vs_natPair_readout_shift": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.swap1212_schedule_vs_class_pushforward": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.classical_computation_terms_soundness": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.canonicalNatBoolTerms_check": [
+      "propext"
+    ]
+  },
+  "local_declarations": {
+    "Continuation.futureEq_stable": [
+      "propext"
+    ],
+    "Continuation.stable_preserves_futures": [
+      "propext"
+    ],
+    "Continuation.record_suffices_iff": [
+      "propext"
+    ]
+  },
+  "rust_controls": [
+    "agreeing_on_a_prefix_and_agreeing_forever_are_different",
+    "delayed_disabled_action_distinguishes_equal_reports",
+    "one_step_criterion_agrees_with_product_search"
+  ]
+}

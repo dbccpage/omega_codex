@@ -1,0 +1,1159 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "guide_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+    "upstream": "https://github.com/anthropics/formal-math",
+    "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "external_imports_sha256": "253a84bf6a3d8ba77b95eda6a408635edf6bca5796b32e233b26c6c6906097d0",
+    "modules": {
+      "Nc/Cross/Count": {
+        "id": "SRC-22792d9a014ddfcb",
+        "sha256": "69ea9b4dd8411be71905d4b73e983a4f7d760ccdd20838dc469f6f4c523cd687",
+        "lines": [
+          1,
+          153
+        ],
+        "reading": "Gluing by disjoint residues preserves cardinalities and is injective. Using reversed residues on the right makes total energy multiply by k for equal-sized pairs in each residue. Counts are monotone, positive, and bounded by the square of the single-set count.",
+        "upstream_path": "vp-vnp/Nc/Cross/Count.lean",
+        "git_blob": "ca53cbd3faef04f84d2b89303b38a6613a92e0ea",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cross.Near",
+            "target": "SRC-7dfafab9ce39b5c5"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Cross/Data": {
+        "id": "SRC-1297e053c9669e0d",
+        "sha256": "23f19e45aa1ce64b710d5935e7f2b77d9e3898334634fc96351922fbba24fe75",
+        "lines": [
+          1,
+          89
+        ],
+        "reading": "An eventual logarithmic penalty is absorbed into a positive multiple of sqrt(n). A supplied lower bound for log state count transfers to energy floor(p²n) with a two-log class loss. Handles p=0 separately and positive p with floor and threshold estimates.",
+        "upstream_path": "vp-vnp/Nc/Cross/Data.lean",
+        "git_blob": "e470f6e068d31d111bbaac48b4bbcbb80a1ee127",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cross.Ident",
+            "target": "SRC-aa3b0881df017d15"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Cross/Ident": {
+        "id": "SRC-aa3b0881df017d15",
+        "sha256": "17b7789247fbd9e9a61d374a760b05cbc40a7dd7d82a467b49fd24826a1b5989",
+        "lines": [
+          1,
+          63
+        ],
+        "reading": "At fixed size and exact energy, increasing enumeration of each set gives an injective pair of words. Their odd-weight sums recover the class energy, which swapping the words preserves.",
+        "upstream_path": "vp-vnp/Nc/Cross/Ident.lean",
+        "git_blob": "2e529eaf8ca42fb068a82b1a06af00ec1e3e56ab",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cross.Inv",
+            "target": "SRC-0c9b7cb164097f23"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Cross.One",
+            "target": "SRC-2e5253c53449df5e"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Nc.Cross.Count",
+            "target": "SRC-22792d9a014ddfcb"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Cross/Inv": {
+        "id": "SRC-0c9b7cb164097f23",
+        "sha256": "7a468e30c84ad8c45a7c2259430addafa53c6e9e43d55f9a8dd4d026442212ff",
+        "lines": [
+          1,
+          68
+        ],
+        "reading": "Defines a site-exchange permutation, row and column multipliers and the word energy. The two scalar-product identities isolate the powers of x, x²−1 and 1−x² needed for the reflection proof.",
+        "upstream_path": "vp-vnp/Nc/Cross/Inv.lean",
+        "git_blob": "3fc8b148c5ae8a2dab9be2bb92c9e63150d52f2d",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cross.Psi",
+            "target": "SRC-173d32dfc7df1d1e"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Cross/Meix": {
+        "id": "SRC-6a6a52a0e71422a6",
+        "sha256": "b69f069880916b79d9efa7b96b6c7e6dd24145833b15f23bf041e36d356da42b",
+        "lines": [
+          1,
+          72
+        ],
+        "reading": "Two well-founded coefficient recurrences over a commutative ring transport along ring homomorphisms. Their power-series characterizations and reciprocal and orthogonality statements are proved in Paper.Identity.",
+        "upstream_path": "vp-vnp/Nc/Cross/Meix.lean",
+        "git_blob": "3835840715ee520875b297d913ac4ec93b30805d",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Mathlib",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Cross/Near": {
+        "id": "SRC-7dfafab9ce39b5c5",
+        "sha256": "f183f827cca7c419304307ed32230f11ff39d5c62979b8428a7eb1a485aa9479",
+        "lines": [
+          1,
+          145
+        ],
+        "reading": "Defines finite states under an energy cutoff and proves that the range bound follows from the odd weights. Writes determinant-expansion terms as two glued blocks and computes their row/column counts; eligible subsets have matching cardinalities and energy at most the coefficient index.",
+        "upstream_path": "vp-vnp/Nc/Cross/Near.lean",
+        "git_blob": "d80458a06d860e3e07aae7b95f4f1278c809ed95",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cross.Split",
+            "target": "SRC-f049652e9eebd058"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Cross/One": {
+        "id": "SRC-2e5253c53449df5e",
+        "sha256": "28d3afb1c8c3274497eab441e6f8a485db1a5e760515e289a29ba15b4d0e1396",
+        "lines": [
+          1,
+          48
+        ],
+        "reading": "For two strictly increasing equal-length tuples the coincidence matrix has determinant one when the tuples agree. Otherwise some value is absent from the other range and there is a zero row. Reordering a tuple can change the determinant sign.",
+        "upstream_path": "vp-vnp/Nc/Cross/One.lean",
+        "git_blob": "aa5b793eeffb5fc92112aff40a4f46bd19df5846",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cross.Psi",
+            "target": "SRC-173d32dfc7df1d1e"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Cross/Psi": {
+        "id": "SRC-173d32dfc7df1d1e",
+        "sha256": "052b46e64842e66ea31f32d2f1b59d3301c61db012e98b5d95d45f5833143ba2",
+        "lines": [
+          1,
+          91
+        ],
+        "reading": "Defines the four-site determinant with block order a,d,c,b; its lower-left block uses the transposed, negated matrix of swapped words. Its value commutes with ring homomorphisms, and entrywise congruence implies determinant congruence by passing to a quotient.",
+        "upstream_path": "vp-vnp/Nc/Cross/Psi.lean",
+        "git_blob": "6c81f4dbe780d3dbdefa3bfe92bf26da2b6bab2e",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cross.Meix",
+            "target": "SRC-6a6a52a0e71422a6"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Cross.Near",
+            "target": "SRC-7dfafab9ce39b5c5"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Cross/Split": {
+        "id": "SRC-f049652e9eebd058",
+        "sha256": "39bd1677a40b591058b7643093d4563a1bd9715c3ba53a375ca74eb0c7cf448a",
+        "lines": [
+          1,
+          126
+        ],
+        "reading": "Unequal row and column group sizes force a zero determinant by a permutation counting argument. Balanced glued blocks factor after row permutation with its sign absorbed in one factor. Multilinearity expands marked rows into a sum over subsets.",
+        "upstream_path": "vp-vnp/Nc/Cross/Split.lean",
+        "git_blob": "e2587652673db70a753b56375879426a41203062",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Mathlib",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Plus/Interface": {
+        "id": "SRC-23ac52b9520131d9",
+        "sha256": "b10aa14c9ef661c79e877f58ff40fe81105c35a0bfcba69f5106e8c60dc91fac",
+        "lines": [
+          1,
+          21
+        ],
+        "reading": "OneIn is the decidable exclusive-or of the two holders belonging to a specified group; endpoints with equal group membership do not cross that cut.",
+        "upstream_path": "vp-vnp/Nc/Plus/Interface.lean",
+        "git_blob": "86eba3b22036b398289294ddb1910928bafcae20",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Mathlib",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Plus/UnitBits": {
+        "id": "SRC-5d0d803028a923eb",
+        "sha256": "42179cdce67927269655532b018eb7326467e45f344642177b6d83171ea59363",
+        "lines": [
+          1,
+          20
+        ],
+        "reading": "The optional unit word is flattened to an empty list for none and to its full fixed-width bit list for some. If width is zero, a present empty word and an absent word flatten identically.",
+        "upstream_path": "vp-vnp/Nc/Plus/UnitBits.lean",
+        "git_blob": "79db877dea6c3239cd176136c681598f3bd22098",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cut.Units",
+            "target": "SRC-b2971139c73c4426"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Tape.Refine",
+            "target": "SRC-66394ea4aaf52d7c"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Price/Basic": {
+        "id": "SRC-10048fbd04015b00",
+        "sha256": "4bc47dea2b477d57317e5d2d377d1aad5ec5fe83bca71edc307fd44f7e38686d",
+        "lines": [
+          1,
+          135
+        ],
+        "reading": "Finite prices are the pointwise closure of nonnegative scalar multiples of spectral wire pseudometrics. General prices require all finite pullbacks. The proof gives arbitrarily close finite approximations and includes zero as a price.",
+        "upstream_path": "vp-vnp/Nc/Price/Basic.lean",
+        "git_blob": "8a40a08888ffad0836d6a51accaead1c03b31461",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Ov.Core.Wire",
+            "target": "SRC-9bfce2c662d03a3f"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Price/BorderFew": {
+        "id": "SRC-34699fcf0458b3c8",
+        "sha256": "2f93ed677178bf3e940544d14fe9c3b1998dcfd6e644b26be9c5de289a5525fb",
+        "lines": [
+          1,
+          237
+        ],
+        "reading": "Groups words by multiplicity, reorders positions within a type, and removes polynomial overhead using bounds for all powers. A nonempty summand family of spectral value at most M then costs at most its cardinality to the holder-set exponent times M. Outside that holder set the output legs must be subsingletons.",
+        "upstream_path": "vp-vnp/Nc/Price/BorderFew.lean",
+        "git_blob": "5e8d31ceef32d7b2730a4e9845d3ec5d4c6c8be3",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Price.BorderSum",
+            "target": "SRC-048509b94846dfd6"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Price/BorderSum": {
+        "id": "SRC-048509b94846dfd6",
+        "sha256": "69e97bed3198494f514a2e1ae4ba08c7c0c9896977aa666b47e84c58bb5adec9",
+        "lines": [
+          1,
+          113
+        ],
+        "reading": "Coefficient extraction from a polynomial local map represents degree D by at most (D+1) to the number of parties restrictions, assigning the total-degree test to an inhabited party. Raising the approximate sum to power N shifts the first required coefficient to ND.",
+        "upstream_path": "vp-vnp/Nc/Price/BorderSum.lean",
+        "git_blob": "da97ae503f01b0330cb3abefc595e86c61961689",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Rate.Defs",
+            "target": "SRC-cd0b24755cef986e"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Ov.Core.Wire",
+            "target": "SRC-9bfce2c662d03a3f"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Price/Cover": {
+        "id": "SRC-c33d83171dc91049",
+        "sha256": "5eaa46c1193f7a2a5064a72c89a554fa55dc30733cc7cfe54eb15f9414efeeea",
+        "lines": [
+          1,
+          140
+        ],
+        "reading": "A level-k certificate covers t C^k by terms with total exponent k and a bound on the sum of η to the number of exchanged factors. Products add levels, raising a level keeps its weight, and covers at a common level sum the weights.",
+        "upstream_path": "vp-vnp/Nc/Price/Cover.lean",
+        "git_blob": "c223756071dc378bd3f2d8d0d5cd96a9701453d5",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Ov.Duality.Cert",
+            "target": "SRC-431477dd2fd5d28c"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Ov.Duality.Minimal",
+            "target": "SRC-f974a51401b9a3b6"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Ov.Core.Spec",
+            "target": "SRC-7e67df7b5399e1c2"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Price/Cross": {
+        "id": "SRC-e0f1aa015414d3e1",
+        "sha256": "d263be96e3f3105fabc83d32ba55a8f50e0aec51f0888e1a5afbf4912d35018e",
+        "lines": [
+          1,
+          127
+        ],
+        "reading": "SplitAB and SplitAD fix different bipartitions of one four-index array. The placed crossing has spectral value at least the product of the two wire prices. A compact quarter disk lets inequalities valid with arbitrary positive slack pass to exact inequalities.",
+        "upstream_path": "vp-vnp/Nc/Price/Cross.lean",
+        "git_blob": "7b4b046d6989625572bef9d4e37768a28cabf299",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Paper.Prices",
+            "target": "SRC-50fe3b978e4a6a3f"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Price/Hyper": {
+        "id": "SRC-70e28210a354de1b",
+        "sha256": "c41320b832409ded4d1103b58fbbc703f116f34a2a7f9feec788a0c054d74018",
+        "lines": [
+          1,
+          103
+        ],
+        "reading": "The unit exponent depends on the set of holders, specializes to pairwise wire distance, and changes by at most the sum of the move distances. The declarations in this file give the elementary comparisons; the header also mentions midpoint convexity.",
+        "upstream_path": "vp-vnp/Nc/Price/Hyper.lean",
+        "git_blob": "1d583c1407a66bb4e210a4f9f30b2800ea16a217",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Rate.Defs",
+            "target": "SRC-cd0b24755cef986e"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Paper.Curvature",
+            "target": "SRC-9e18b458cd1b5308"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Price/Law": {
+        "id": "SRC-9568ea0ec3725ca3",
+        "sha256": "81aa08362c68e41d4e61b95bb90f422f0a5468a90c3bceb6419a85e8a3972678",
+        "lines": [
+          1,
+          128
+        ],
+        "reading": "A sum of restrictions of powers-of-two wires yields a local table identity over all copied endpoint bits. One shared internal bit word per new wire is summed over. Wire powers and products aggregate lengths in the quotient, and the spectral value exponent is a weighted sum of bit lengths.",
+        "upstream_path": "vp-vnp/Nc/Price/Law.lean",
+        "git_blob": "ba6609604a1352abfcdeaddbe6c0562dfce6dc07",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Price.Basic",
+            "target": "SRC-10048fbd04015b00"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Price.Cover",
+            "target": "SRC-c33d83171dc91049"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Nc.Price.Network",
+            "target": "SRC-c1cff8ce181f2e88"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Price/LawF": {
+        "id": "SRC-33c5be7735155cbc",
+        "sha256": "a0667367f73f4b710758181823c36afcd5d843bd1ce5decd3f46f0eceb0149b0",
+        "lines": [
+          1,
+          43
+        ],
+        "reading": "Converts a word-wire identity into a one-bit-slot identity by indexing slots by a wire and position. Each party table receives the slots incident to that party; full-function equality is checked one coordinate at a time.",
+        "upstream_path": "vp-vnp/Nc/Price/LawF.lean",
+        "git_blob": "832fc10fe57ac45899de0d7f68bddad6cafcee29",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Price.Law",
+            "target": "SRC-9568ea0ec3725ca3"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Price/Network": {
+        "id": "SRC-c1cff8ce181f2e88",
+        "sha256": "04b80ed3d9f0b76d70212eea42bf067733e4d89455d41580860df3f4dc17fd72",
+        "lines": [
+          1,
+          33
+        ],
+        "reading": "Evaluates the product of positive-sized wires as the product of their dimensions raised to the endpoint exponents of the selected spectral point.",
+        "upstream_path": "vp-vnp/Nc/Price/Network.lean",
+        "git_blob": "569a02192eca25c19d7e1d897cad606f6fff1945",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Paper.Prices",
+            "target": "SRC-50fe3b978e4a6a3f"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Price/Norm": {
+        "id": "SRC-a4f85801ebb3a1c0",
+        "sha256": "de15aee61d62a0e2d47fff1b2ae13180b05cf3cd62cec61de28dd2c532738f0a",
+        "lines": [
+          1,
+          159
+        ],
+        "reading": "With strictly positive weights the load norm is a weighted Euclidean norm. Cauchy–Schwarz and componentwise ceiling construct a replacement natural load for one given price if the rounding budget covers the norm of the all-ones vector; the zero weighted-price case is separate.",
+        "upstream_path": "vp-vnp/Nc/Price/Norm.lean",
+        "git_blob": "fe7ebac46bad6c17f83d96ac0b7a93352239b3e9",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Price.LawF",
+            "target": "SRC-33c5be7735155cbc"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Rate/Defs": {
+        "id": "SRC-cd0b24755cef986e",
+        "sha256": "fc75e02af3fdc602affaf2ef55c9052b3aff800fce76b992ee5e1b6cb3f4b032",
+        "lines": [
+          1,
+          68
+        ],
+        "reading": "Defines coefficientwise Laurent approximation at all degrees at most zero, affine grid completeness, base-two unit exponent, and the polynomial coefficient condition for a sum of restrictions of denominator order D.",
+        "upstream_path": "vp-vnp/Nc/Rate/Defs.lean",
+        "git_blob": "c37fcff36e274180dc52f0c3d3fd20d33a0bf878",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.PermValiant",
+            "target": "SRC-13e24d9f270d5aed"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Ov.Core.Tensor",
+            "target": "SRC-bd149990ac8aee93"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Ov/Core/Basic": {
+        "id": "SRC-2a4c4ffdedcee675",
+        "sha256": "fd2ecd07720ee48ab976d965bf1cb8c35b332cd53d1f30336a35ea7783c89f82",
+        "lines": [
+          1,
+          311
+        ],
+        "reading": "Composes finite matrices on each leg and distributes through products and sums. Grouping indices preserves every sum coordinate via pushEquiv. Restr.one_le selects a party to invert a nonzero entry, hence requires an inhabited party type.",
+        "upstream_path": "vp-vnp/Ov/Core/Basic.lean",
+        "git_blob": "0b03eab50216d873d32f7df81549e4733c587ed5",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Ov.Core.Tensor",
+            "target": "SRC-bd149990ac8aee93"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Ov/Core/Equi": {
+        "id": "SRC-17531540242f68ec",
+        "sha256": "204997a8e1016bfbbde394ba194b088bc3115063e712898ff752e1c00b202965",
+        "lines": [
+          1,
+          174
+        ],
+        "reading": "Mutual restrictions form an equivalence. Product order, unit, association and repeated or composed leg assignments agree up to this equivalence, using explicit bijections of tuple-index sets.",
+        "upstream_path": "vp-vnp/Ov/Core/Equi.lean",
+        "git_blob": "63c78204c1d07b9d73a1d008c5598ab54dbc0ba5",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Ov.Core.Basic",
+            "target": "SRC-2a4c4ffdedcee675"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Ov/Core/Network": {
+        "id": "SRC-39aff07c8c0afbd1",
+        "sha256": "e6ca4355f5d3394d90fc0145dd1cf2e0e6ddf7e7b3ebfcfc0be9a6da3fca2804",
+        "lines": [
+          1,
+          238
+        ],
+        "reading": "Extracts a restriction from the contraction formula when each vertex table depends only on external indices at its party and incident internal labels. Treats empty index products separately. The product of diagonal wires removes inconsistent doubled edge labels.",
+        "upstream_path": "vp-vnp/Ov/Core/Network.lean",
+        "git_blob": "eedf880d5a70086ec03725ab4810517c862af341",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Ov.Core.Equi",
+            "target": "SRC-17531540242f68ec"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Ov/Core/Spec": {
+        "id": "SRC-7e67df7b5399e1c2",
+        "sha256": "5e4dfb72550e2698ed84ceff3bd706237260fa570f5a1aeb78ad999ffed444ea",
+        "lines": [
+          1,
+          148
+        ],
+        "reading": "For inhabited parties rank at most r is equivalent to a sum of r products of local vectors. Isolating each entry bounds rank by entry count. A spectral point is constant on mutual restrictions, lies between one and a rank bound on nonzero tensors, and pulls back along holder maps.",
+        "upstream_path": "vp-vnp/Ov/Core/Spec.lean",
+        "git_blob": "4414b88b2138eaba871f6b3466aa0120383a0637",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Ov.Core.Equi",
+            "target": "SRC-17531540242f68ec"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Ov/Core/Tensor": {
+        "id": "SRC-bd149990ac8aee93",
+        "sha256": "82361b4ace7bf2776a8177e96b56e54b2d323e44bf4851b52dc17d597e6261a8",
+        "lines": [
+          1,
+          117
+        ],
+        "reading": "Defines arrays over finite decidable leg indices, partywise linear restriction and finite sums of restrictions, products, grouping legs by their holder, rank by restriction of a diagonal unit, and multiplicative real spectral points over a supplied field.",
+        "upstream_path": "vp-vnp/Ov/Core/Tensor.lean",
+        "git_blob": "c4f9278ffb8dac80fbd6931b62e3ec38ec1f63e1",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Mathlib",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Ov/Core/Unit": {
+        "id": "SRC-2ec62d47f1982521",
+        "sha256": "f4404f308e72a7777e80cd56899f8cd4090539ac3f7c3312bcd2b459434edf1e",
+        "lines": [
+          1,
+          356
+        ],
+        "reading": "The monotone multiplicative positive-integer wire value is a real power by squeezing large powers between consecutive powers of two. Reassigning all legs to one holder gives a restriction of the unit. Gives explicit wire composition, parallel product, and transport by wires of the original leg dimensions.",
+        "upstream_path": "vp-vnp/Ov/Core/Unit.lean",
+        "git_blob": "212f3f899688401bfd345b67e1984e533f30b365",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Ov.Core.Spec",
+            "target": "SRC-7e67df7b5399e1c2"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Ov.Core.Network",
+            "target": "SRC-39aff07c8c0afbd1"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Ov/Core/Wire": {
+        "id": "SRC-9bfce2c662d03a3f",
+        "sha256": "0b3546c46869176c8a87e654054c5144673148ecc21d003cf28c8215880e1331",
+        "lines": [
+          1,
+          85
+        ],
+        "reading": "Imports the paper-level exponent proof. Positive wire sizes give exact powers; size zero only has the stated upper bound. Moving a leg pays a product of dimension powers under a supplied spectral point. Its pullback transports wire exponents.",
+        "upstream_path": "vp-vnp/Ov/Core/Wire.lean",
+        "git_blob": "2b1ef8907eee7869c2101a3ab84fa3e4e852d9c4",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Paper.Tensors",
+            "target": "SRC-10e551b69429b0d9"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Ov/Duality/Abstract": {
+        "id": "SRC-470e221652b95ca6",
+        "sha256": "2a6b150473038fdbe1091be41e87637edd6236d6ba017471a9d8e72c50f1acea",
+        "lines": [
+          1,
+          172
+        ],
+        "reading": "Defines a finite cover on a commutative monoid, a normalized submultiplicative function subadditive on covers, and context inequalities. Downward directed infima use a common approximant on a finite set. Positive exponential growth envelopes bound powers with a constant at least one.",
+        "upstream_path": "vp-vnp/Ov/Duality/Abstract.lean",
+        "git_blob": "b516c1e90a36117c81d7440ea6b0e28a2a34fbd0",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Mathlib",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Ov/Duality/Cert": {
+        "id": "SRC-431477dd2fd5d28c",
+        "sha256": "fa025a58095062c763121b3c9fea376711d9d88724dddf5b4cc3c7d283fc3929",
+        "lines": [
+          1,
+          88
+        ],
+        "reading": "Infima of nonempty nonnegative certificate weights form a gauge with the two unit checks, product closure, and a finite-cover gluing bound. The proof uses positive-error approximations. Rescaling a certificate for every context gives the associated context inequality.",
+        "upstream_path": "vp-vnp/Ov/Duality/Cert.lean",
+        "git_blob": "63df519c1a472b29e6bdcaa829e64366ecc83b6d",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Ov.Duality.Abstract",
+            "target": "SRC-470e221652b95ca6"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Ov/Duality/Minimal": {
+        "id": "SRC-f974a51401b9a3b6",
+        "sha256": "f3443cf9d3082e68999ee963b5d2ded0f3f8795e53615281164b93447b344e98",
+        "lines": [
+          1,
+          125
+        ],
+        "reading": "Quotients tensors by mutual restriction, chooses representatives noncomputably, and transports products, powers, covers and context inequalities. A gauge descends because it is monotone both ways; the quotient is not an algorithm for converting two given tensors.",
+        "upstream_path": "vp-vnp/Ov/Duality/Minimal.lean",
+        "git_blob": "c1a34074e57d876063e6f951b3767b96b7d334c9",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Ov.Core.Equi",
+            "target": "SRC-17531540242f68ec"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Ov.Duality.PreSpec",
+            "target": "SRC-0b9f078d4cc8fafb"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Ov.Duality.Abstract",
+            "target": "SRC-470e221652b95ca6"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Ov/Duality/PreSpec": {
+        "id": "SRC-0b9f078d4cc8fafb",
+        "sha256": "2de4951d87da423398aeaf3d81ed09046aa76ccd8452d149bca0b0146ff95ae2",
+        "lines": [
+          1,
+          41
+        ],
+        "reading": "Defines a tensor gauge using nonnegativity, unit normalization, submultiplicativity and finite-cover subadditivity. A one-term cover yields monotonicity under a single restriction.",
+        "upstream_path": "vp-vnp/Ov/Duality/PreSpec.lean",
+        "git_blob": "217829ab041ed51baa8e6febb1e3b1c586c10446",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Ov.Core.Tensor",
+            "target": "SRC-bd149990ac8aee93"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Paper/Crossing": {
+        "id": "SRC-3ae02b7f88f0ccf1",
+        "sha256": "a0d52a885f08d02580695278d68dfcb7952dcdffd6ed1d5442559dd017a65b2a",
+        "lines": [
+          1,
+          472
+        ],
+        "reading": "The integral coefficient tensors are transported to the chosen field. A fixed size/energy class is selected by a pigeonhole bound, and two tensor splits give simultaneous hub bounds for one term. Taking limits for finite price approximants yields r,l≥0 with r²+l²≤2(p²+q²) and the two routing inequalities.",
+        "upstream_path": "vp-vnp/Paper/Crossing.lean",
+        "git_blob": "b0ffeb1cc9d67c6e81ce550ac3e029c330107513",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Paper.Identity",
+            "target": "SRC-24a55433491739e3"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Cross.Data",
+            "target": "SRC-1297e053c9669e0d"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Nc.Price.Cross",
+            "target": "SRC-e0f1aa015414d3e1"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Paper/Extension": {
+        "id": "SRC-2b99cb9d425b56a5",
+        "sha256": "57727544abd9cf4e81d646247744c224723d8e885e0c6e0c5bf923c23eb77966",
+        "lines": [
+          1,
+          186
+        ],
+        "reading": "A family of retractions onto the original parties and nonnegative weights summing to one bound an extended point by a weighted product of pushed prices. The intermediate gauge agrees for all embedded tensors. The final spectral point guarantees equality for the chosen tensor C.",
+        "upstream_path": "vp-vnp/Paper/Extension.lean",
+        "git_blob": "16ae47633c6ebf204e025cb94385108ddc133454",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Paper.Gauges",
+            "target": "SRC-2a14cbe631209ee0"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Paper/Gauges": {
+        "id": "SRC-2a14cbe631209ee0",
+        "sha256": "2d9dd75dbbac400786fc99b729f5ef49ee87792cb35653908103c881f359fabf",
+        "lines": [
+          1,
+          615
+        ],
+        "reading": "Zorn minimality, the infimum of normalized powers and localization turn a gauge into a smaller multiplicative spectral point preserving its nonnegative context inequalities. Comparing a nonzero C with a finite family at every spectral point yields subexponentially many degree-N cover terms for all sufficiently large N, assuming some family member is nonzero.",
+        "upstream_path": "vp-vnp/Paper/Gauges.lean",
+        "git_blob": "4c4a278db99394611b9620f23883259ff5a67a12",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Paper.Tensors",
+            "target": "SRC-10e551b69429b0d9"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Price.Cover",
+            "target": "SRC-c33d83171dc91049"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Paper/Identity": {
+        "id": "SRC-24a55433491739e3",
+        "sha256": "694be3bb200050e339590c083f71cf5d3279a9a4e77c8b6c38590b1961ad96fa",
+        "lines": [
+          1,
+          741
+        ],
+        "reading": "Formal series recurrences and a telescoping orthogonality congruence bound each determinant coefficient by an AD|BC product expansion. Reflection in the fraction field of the integer polynomial ring switches the split and N with Θ−N. At x=1 a size-dependent sign and the two swapped words give an integral decomposition of the crossing.",
+        "upstream_path": "vp-vnp/Paper/Identity.lean",
+        "git_blob": "f0e39bcf5f62aa045abf9870608cef363f4eb8c9",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Paper.States",
+            "target": "SRC-56d2c06d5b347d90"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Cross.Ident",
+            "target": "SRC-aa3b0881df017d15"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Paper/Prices": {
+        "id": "SRC-50fe3b978e4a6a3f",
+        "sha256": "e137c48f814f79a378fbdef67a82da516973c09eaf4d59a0d01380cfb4518312",
+        "lines": [
+          1,
+          522
+        ],
+        "reading": "Extends spectral edge exponents to limits of nonnegative rescalings. With specified finite-valued measurable random placements, a price extends to the new parties below the expected old distances; bounded price compactness and an ultrafilter pass to general sets. Its two-hub lemma realizes split products with a central wire of dimension r.",
+        "upstream_path": "vp-vnp/Paper/Prices.lean",
+        "git_blob": "ac986aa8cc62dff164181ce29c58501af73fce0c",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Paper.Extension",
+            "target": "SRC-2b99cb9d425b56a5"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Price.Basic",
+            "target": "SRC-10048fbd04015b00"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Paper/States": {
+        "id": "SRC-56d2c06d5b347d90",
+        "sha256": "a99a5c13c2bf32d1ed3cc8cb9ad92f0c9681ac869f8b3acca99ea0ad6dc385e7",
+        "lines": [
+          1,
+          194
+        ],
+        "reading": "Interleaving gives P(E)^k ≤ P(k²E). The generating-product bound gives log P(E) ≤ 10 sqrt(E) at E≥1. The supremum of the normalized log counts yields a positive growth constant with matching eventual lower bounds; it supplies no numerical value of that constant.",
+        "upstream_path": "vp-vnp/Paper/States.lean",
+        "git_blob": "58ad9b89b412c6519c7e4e4c0986decb6a7580d2",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cross.Count",
+            "target": "SRC-22792d9a014ddfcb"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Paper/Tensors": {
+        "id": "SRC-10e551b69429b0d9",
+        "sha256": "8f1175002e097a2448272f867a277d2c915e12e97bff0856c857eb3c07fc7c6b",
+        "lines": [
+          1,
+          296
+        ],
+        "reading": "Constructs the indicator-of-nonzero spectral point and powers with exponent in (0,1]. Contraction gives the triangle inequality and a tree bound for the unit exponent. Spectral wire distances may vanish at distinct parties.",
+        "upstream_path": "vp-vnp/Paper/Tensors.lean",
+        "git_blob": "ba0e5b1234a43492c40888b87254dc6baee58e65",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Ov.Core.Unit",
+            "target": "SRC-2ec62d47f1982521"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Rate.Defs",
+            "target": "SRC-cd0b24755cef986e"
+          }
+        ],
+        "implicit_init": true
+      }
+    },
+    "routes": {
+      "CMP-005": {
+        "scope": "The partition of the ports determines which factors a party can supply. Reordering ports also requires transporting the allowed maps.",
+        "authority_effect": "None",
+        "receipt": "derivations/tensor_placement.json",
+        "review_note": "derivations/tensor_placement.md",
+        "source_refs": [
+          "SRC-10e551b69429b0d9",
+          "SRC-17531540242f68ec",
+          "SRC-23ac52b9520131d9",
+          "SRC-2a4c4ffdedcee675",
+          "SRC-2ec62d47f1982521",
+          "SRC-33c5be7735155cbc",
+          "SRC-39aff07c8c0afbd1",
+          "SRC-9568ea0ec3725ca3",
+          "SRC-9bfce2c662d03a3f",
+          "SRC-bd149990ac8aee93"
+        ]
+      },
+      "CMP-009": {
+        "scope": "At width zero, forgetting occupancy identifies an absent word with a present empty word. Retaining occupancy and retaining the entries of a regrouped tensor answer different questions.",
+        "authority_effect": "None",
+        "receipt": "derivations/tensor_placement.json",
+        "review_note": "derivations/tensor_placement.md",
+        "source_refs": [
+          "SRC-10e551b69429b0d9",
+          "SRC-23ac52b9520131d9",
+          "SRC-5d0d803028a923eb",
+          "SRC-f974a51401b9a3b6"
+        ]
+      },
+      "CMP-013": {
+        "scope": "Asymptotic conversion prices and separation use a specified preorder and closure. A representative, spectral price or product expansion supplies no uniform machine cost without a construction and encoding.",
+        "authority_effect": "None",
+        "receipt": "derivations/tensor_placement.json",
+        "review_note": "derivations/tensor_placement.md",
+        "source_refs": [
+          "SRC-0b9f078d4cc8fafb",
+          "SRC-10048fbd04015b00",
+          "SRC-2a14cbe631209ee0",
+          "SRC-2b99cb9d425b56a5",
+          "SRC-431477dd2fd5d28c",
+          "SRC-470e221652b95ca6",
+          "SRC-50fe3b978e4a6a3f",
+          "SRC-70e28210a354de1b",
+          "SRC-7e67df7b5399e1c2",
+          "SRC-a4f85801ebb3a1c0",
+          "SRC-c1cff8ce181f2e88",
+          "SRC-c33d83171dc91049",
+          "SRC-cd0b24755cef986e"
+        ]
+      },
+      "CMP-018": {
+        "scope": "Adding the signed determinant coefficients recovers two equality wires. Specializing one coefficient to a field can kill entries or minors.",
+        "authority_effect": "None",
+        "receipt": "derivations/tensor_placement.json",
+        "review_note": "derivations/tensor_placement.md",
+        "source_refs": [
+          "SRC-0c9b7cb164097f23",
+          "SRC-1297e053c9669e0d",
+          "SRC-173d32dfc7df1d1e",
+          "SRC-22792d9a014ddfcb",
+          "SRC-24a55433491739e3",
+          "SRC-2e5253c53449df5e",
+          "SRC-3ae02b7f88f0ccf1",
+          "SRC-56d2c06d5b347d90",
+          "SRC-6a6a52a0e71422a6",
+          "SRC-7dfafab9ce39b5c5",
+          "SRC-aa3b0881df017d15",
+          "SRC-f049652e9eebd058"
+        ]
+      },
+      "CMP-022": {
+        "scope": "A split specifies the product functions available in a linear expansion. The degree-eight coefficient gives an explicit characteristic-dependent rank.",
+        "authority_effect": "None",
+        "receipt": "derivations/tensor_placement.json",
+        "review_note": "derivations/tensor_placement.md",
+        "source_refs": [
+          "SRC-048509b94846dfd6",
+          "SRC-10e551b69429b0d9",
+          "SRC-24a55433491739e3",
+          "SRC-34699fcf0458b3c8",
+          "SRC-3ae02b7f88f0ccf1",
+          "SRC-bd149990ac8aee93",
+          "SRC-e0f1aa015414d3e1"
+        ]
+      },
+      "CMP-028": {
+        "scope": "Follow the proof from finite state counts and integral split expansions through source-defined prices and asymptotic closure. The local finite calculation tests one instance.",
+        "authority_effect": "None",
+        "receipt": "derivations/tensor_placement.json",
+        "review_note": "derivations/tensor_placement.md",
+        "source_refs": [
+          "SRC-048509b94846dfd6",
+          "SRC-0b9f078d4cc8fafb",
+          "SRC-0c9b7cb164097f23",
+          "SRC-10048fbd04015b00",
+          "SRC-10e551b69429b0d9",
+          "SRC-1297e053c9669e0d",
+          "SRC-173d32dfc7df1d1e",
+          "SRC-17531540242f68ec",
+          "SRC-22792d9a014ddfcb",
+          "SRC-23ac52b9520131d9",
+          "SRC-24a55433491739e3",
+          "SRC-2a14cbe631209ee0",
+          "SRC-2a4c4ffdedcee675",
+          "SRC-2b99cb9d425b56a5",
+          "SRC-2e5253c53449df5e",
+          "SRC-2ec62d47f1982521",
+          "SRC-33c5be7735155cbc",
+          "SRC-34699fcf0458b3c8",
+          "SRC-39aff07c8c0afbd1",
+          "SRC-3ae02b7f88f0ccf1",
+          "SRC-431477dd2fd5d28c",
+          "SRC-470e221652b95ca6",
+          "SRC-50fe3b978e4a6a3f",
+          "SRC-56d2c06d5b347d90",
+          "SRC-5d0d803028a923eb",
+          "SRC-6a6a52a0e71422a6",
+          "SRC-70e28210a354de1b",
+          "SRC-7dfafab9ce39b5c5",
+          "SRC-7e67df7b5399e1c2",
+          "SRC-9568ea0ec3725ca3",
+          "SRC-9bfce2c662d03a3f",
+          "SRC-a4f85801ebb3a1c0",
+          "SRC-aa3b0881df017d15",
+          "SRC-bd149990ac8aee93",
+          "SRC-c1cff8ce181f2e88",
+          "SRC-c33d83171dc91049",
+          "SRC-cd0b24755cef986e",
+          "SRC-e0f1aa015414d3e1",
+          "SRC-f049652e9eebd058",
+          "SRC-f974a51401b9a3b6"
+        ]
+      }
+    },
+    "local_imports": {
+      "lean": [
+        "Init",
+        "Std"
+      ],
+      "rust": [
+        "std"
+      ]
+    },
+    "local_sha256": {
+      "derivations/tensor_placement.md": "6df17879703c6a9d9c6abc07a9292f69305b57254b8487585232634829a0d31f",
+      "code/TensorPlacement.lean": "d2d873c41099fafb2e38a3bb28318ec1b00a46cca9eaa732824d91d429361e7b",
+      "code/tensor_placement.rs": "7129613977a6a3b74d0cab9d4c747da33627add0f0c75ae4eefada8a961a2fea",
+      "code/check_tensor_placement.py": "7aeeed7aace7ec25f87dae3d61ff7e2b4a86004d90b5a95cd5e8d43f6a4bbda8",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "native": {
+    "axioms_by_declaration": {
+      "ComputationReview.TensorPlacement.span_spec": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.TensorPlacement.crossing_rows": [
+        "propext"
+      ],
+      "ComputationReview.TensorPlacement.along_wires": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.TensorPlacement.four_factors": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.TensorPlacement.three_factors_fail": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.TensorPlacement.span_pad": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.TensorPlacement.one_wire_separate": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.TensorPlacement.one_wire_together": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.TensorPlacement.empty_unit_readout": [
+        "propext"
+      ],
+      "ComputationReview.TensorPlacement.energy_sum": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.TensorPlacement.paired_energy": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.TensorPlacement.odd_cutoff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.TensorPlacement.residue_control": [],
+      "ComputationReview.TensorPlacement.degree_eight": [
+        "propext"
+      ],
+      "ComputationReview.TensorPlacement.middle_minors": [
+        "propext"
+      ],
+      "ComputationReview.TensorPlacement.sum_coefficients": [
+        "propext"
+      ]
+    },
+    "rust_tests": [
+      "empty_present_word_requires_an_occupancy_bit",
+      "integral_coefficients_and_field_ranks",
+      "interleaving_is_injective_and_misses_states",
+      "regrouping_the_same_entries_changes_the_factor_count"
+    ],
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "lean_sha256": "d2d873c41099fafb2e38a3bb28318ec1b00a46cca9eaa732824d91d429361e7b",
+    "rust_sha256": "7129613977a6a3b74d0cab9d4c747da33627add0f0c75ae4eefada8a961a2fea"
+  }
+}

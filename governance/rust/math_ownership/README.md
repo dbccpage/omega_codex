@@ -4,12 +4,81 @@ Slice 1 records every authored Rust file under code/rust. It does not classify
 mathematics, mark ownership violations, remove implementations, or measure
 coverage. Those are the later slices in [the Phase 1 plan](PHASE_1.md).
 
-The initial census contains **4,711 Rust files** and **1,308 Cargo targets**
-across **92 workspace packages**. All 4,711 Rust paths are tracked; there were no
+The current census contains **4,718 Rust files** and **1,310 Cargo targets**
+across **92 workspace packages**. All 4,718 Rust paths are tracked; there were no
 ignored or untracked Rust paths in this checkout. No cache roots or links were
-encountered. The graph records target routes for 4,591 files, with 120 files
-without a discovered route and 163 explicit membership issues. These counts
-describe this source snapshot, not every checkout.
+encountered. The graph records target routes for 4,633 files, with 85 files
+without a discovered route and 130 explicit membership issues. These counts
+describe source revision `679b26095`, not every checkout. The earlier merged-main
+census had 4,715 files; the [refresh delta](census_refresh_delta.json) records the
+subsequent source changes without discarding historical decisions.
+
+Slice 2 has completed its [file-level source inspection](INSPECTION.md).
+Its classifications and dirty flags are in [ownership.jsonl](ownership.jsonl);
+reviews stay separate
+from discovery so unreviewed files cannot become implicitly clean.
+
+Slice 3 has begun with [one rational dot-product routine](SLICE_3_DOT.md).
+The [batch receipt](slice3_dot_receipt.json) records the original source and
+finding, the replacement caller, checks and artifact hashes. Resolved findings
+retain their IDs and current source evidence in the ownership ledger. Proposed
+routines leave findings open and files dirty; a resolved finding requires a
+verified routine. Provider reuse also requires a current catalog entry, a
+contract comparison and a verified provider matching the routine destination.
+These publication checks validate records; recorded commands and labels alone
+do not establish mathematical correctness or coverage.
+
+The [quantum module-route prerequisite](QM_MODULE_ROUTES.md) repairs 34
+flattening-related paths and adds an explicit quantum-library check to CI.
+Its [receipt](quantum_module_routes_receipt.json) records native compilation,
+source and graph changes; all four affected math findings remain open.
+
+The [checked-GCD batch](SLICE_3_GCD.md) defines 27 source-bound remediation
+routines and adds a combined consumer test target. Three provider unit tests
+and all 114 consumer tests passed, including all 27 source modules and six
+refusal regressions. Its [receipt](slice3_gcd_receipt.json) records the exact
+hosted result; all 27 selected findings now have verified remediation and are
+resolved. The integration result is separate from unit-only line coverage.
+
+The [WDP source-binding prerequisite](WDP_SOURCE_BINDINGS.md) repairs the
+workspace lockfile include and names current files in its digest map. The
+[publication receipt](wdp_source_bindings_receipt.json) is its frozen pre-CI
+snapshot. The [hosted verification](wdp_source_bindings_verification.json)
+records the passing runtime compilation and filesystem-backed binding test
+at PR #628's exact reviewed head. No math finding is closed by that prerequisite.
+
+The [physics GCD batch](SLICE_3_WEYL.md) replaces the Weyl determinant check
+with the existing number-theory API and retires an unused CLI-test copy.
+Its [receipt](slice3_weyl_receipt.json) records three source re-reviews and
+nine passing focused tests: one provider unit test, four Weyl unit tests and
+four CLI integration tests. Both selected findings are resolved through verified
+routines; per-file unit-only line coverage remains unmeasured.
+
+The [post-Weyl GCD integration](GCD_POST_WEYL.md) joins the two verified
+parents, preserves all 29 resolutions and refreshes the combined source audit.
+Its [publication receipt](gcd_post_weyl_integration.json) is the frozen pre-CI
+snapshot. The separate [completed verification](gcd_post_weyl_verification.json)
+records all four green checks and 127 passing selected tests at reviewed head
+`8f3cfe594`, followed by verified merge `eda9fbe6d`. Earlier batch receipts
+remain frozen at their original tested snapshots.
+
+The [exact inner-product batch](SLICE_3_INNER_PRODUCTS.md) replaces two private
+rational dot kernels with seven direct canonical calls, preserving caller
+shape checks and refusal order. Its [receipt](slice3_inner_product_receipt.json)
+records 39 passing selected methods: 12 unit and 27 integration tests. Both
+selected dot findings have verified remediation and are resolved. A
+separate generic max-form LP ownership finding remains open in the certifier,
+which stays dirty after dot remediation.
+
+The [canonical-word root batch](SLICE_3_CANONICAL_WORD_ROOT.md) retires a
+private u128 root search and uses the actual checked number-theory API directly.
+It preserves all inverse checks and the upper-shell overflow refusal. Two new
+caller units join a seven-unit selection, all unrun at publication. Its
+[receipt](slice3_canonical_word_root_receipt.json) keeps the finding open and
+records the new normal dependency and unchanged provider source.
+
+The Slice 2 checkpoint and repair receipts remain historical snapshots.
+[review_progress.json](review_progress.json) gives current aggregate counts.
 
 ## Files
 
@@ -154,3 +223,12 @@ Only this governance directory changes in Slice 1. Existing Rust implementations
 Cargo manifests, lockfiles, and historical inventories retain their bytes.
 Workspace compilation, theorem replay, and the 85 percent unit-coverage floor
 are not outcomes of this slice.
+
+The [empty-row RREF prerequisite](SLICE_3_EMPTY_RREF.md) selects the existing
+sealed rational API over canonical matrix storage for later PO comparison.
+Its [receipt](slice3_empty_rref_receipt.json) records a moved completion guard
+and a bounded extreme-empty-shape regression; native execution remains unrun.
+The [CI resource record](ci_credit_blockage_20261128.json) confirms all six
+failed jobs on the latest science/functional publications had no start time
+and the explicit free-plan-no-credits-available reason. Billing and runner
+choices remain with the user. No PO finding or coverage requirement closes.

@@ -1,0 +1,771 @@
+{
+  "authority_effect": "None",
+  "node_refs": [
+    "CMP-007",
+    "CMP-010",
+    "CMP-011",
+    "CMP-012",
+    "CMP-013",
+    "CMP-014",
+    "CMP-029"
+  ],
+  "readings": [
+    {
+      "source_id": "SRC-2f5f7cf7e6f67eaf",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+      "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68",
+      "line": 1774,
+      "anchor": "### 5.16",
+      "finding": "The model-specific persistence argument uses a recurrence on a finite lifted carrier. For the present cutoff reader two programs with the same report disagree on eventual return. This local application and its proof are distinct from the manuscript.",
+      "credit": "Jeremy H. Carroll, Projection Obstruction for Factorized States, v6.9.26, CC-BY-4.0."
+    },
+    {
+      "source_id": "SRC-bffeecd1e2aa8f54",
+      "path": "dag/derivations/29_computation/der_186_word_rewriting.md",
+      "sha256": "65230fdb9e6a45b8ed19331020c6228d6d47d41b1ccd8b430e435f08556cca84",
+      "line": 31,
+      "anchor": "## §2. Lean Correspondence",
+      "finding": "Renaming preserves a forward rewrite; pulling it back uses injectivity. A negative bounded-reach verdict requires covering the allowed alphabet and search. The finite letter, context and fresh-supply terms remain explicit.",
+      "credit": "Omega Codex, DER-186 historical derivation and its listed source declarations."
+    },
+    {
+      "source_id": "SRC-4d317c6a48d22812",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Closure/Basic.lean",
+      "sha256": "e132167c8f131619e491f918e12182df5d268ce53c2dbe649dc8297928e7ad0a",
+      "line": 69,
+      "anchor": "prodMk",
+      "finding": "A paired output copies the original encoded input for two computations. Composition propagates output-size and time polynomials on actual words.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Closure.Basic",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.PolyT",
+          "target": "SRC-397d4b3fcc332c56"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.EncLemmas",
+          "target": "SRC-2696b6d8cc5588ee"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-369f79a29282a704",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Closure/Cases.lean",
+      "sha256": "ab50ad6a5c0f27ae7b505f62bbfad7b264983d8d6f8b1188b057879a4e364e15",
+      "line": 28,
+      "anchor": "within_branch",
+      "finding": "A tagged sum dispatches on a symbol. The branch certificate charges the extra transition on well-formed inputs and preserves the branch output.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Closure.Cases",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Closure.Basic",
+          "target": "SRC-4d317c6a48d22812"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-f832dc1ca2fff819",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Closure/Fold.lean",
+      "sha256": "bc6c8af01f8cc16dbf7c7c9274288b55e91f471cbfb7c67e21cafa898ec0580a",
+      "line": 105,
+      "anchor": "foldl_ctx",
+      "finding": "The bound on an accumulator must hold at every prefix. The round charges traversal of the current block and the step machine; additive growth is a sufficient specialization.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Closure.Fold",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Closure.Cases",
+          "target": "SRC-369f79a29282a704"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.EncLemmas",
+          "target": "SRC-2696b6d8cc5588ee"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-9298d15929dd5980",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/EndLemmas.lean",
+      "sha256": "93a8b07e996d8bd59b6588a9193dcbfef9531986e8343ea7e08e4c0f7ae08c33",
+      "line": 12,
+      "anchor": "not_ETH_TM_iff",
+      "finding": "Upward closure in the exponent yields a separately witnessed machine for each positive exponent when the stated ETH predicate fails. The quantifier order permits different machines.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.EndLemmas",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ThreeSatStatement",
+          "target": "SRC-5be2479c3bd67cef"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-e67cc02543e99306",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/Basic.lean",
+      "sha256": "8fbd72e306b26e0d06b985ee432b02fc8af8d8e4432d3e539761d343c92fe278",
+      "line": 62,
+      "anchor": "bind_init",
+      "finding": "Composition with an input or output map and dependent bind retain polynomial transition cost on encoded configurations. Bind retains the original argument across phases.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.Basic",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.IsPoly",
+          "target": "SRC-413c1b3e43fe20ca"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-f7747dbe2b7231c0",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/Brute.lean",
+      "sha256": "a31dda83e33f7ad6559a8dcbe548d044d56c142bf997e647a75a02c51b291a43",
+      "line": 49,
+      "anchor": "IsPolyT.brute",
+      "finding": "The enumeration endpoint may be exponential in a label length at fixed K. Computing its binary representation and performing each update are separate costs from visiting all values.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.Brute",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Words",
+          "target": "SRC-edd69c1a792f89b3"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Basic",
+          "target": "SRC-e67cc02543e99306"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Range",
+          "target": "SRC-c08c8d5f1fd909a8"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Spec",
+          "target": "SRC-09b1ea2ea92458f9"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.BruteE",
+          "target": "SRC-946ec4e46fdb4c7b"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-8ccc8d1a80d5c951",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/Comb.lean",
+      "sha256": "03f031677e20ec5dd58fbb58559844ff236e4c7ee2a62f6d27e43788db7dd132",
+      "line": 109,
+      "anchor": "both_step",
+      "finding": "Branch, option-bind and the two-result combinator specify encoded initialization, transition and output. Their certificates preserve the cost of each call.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.Comb",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Basic",
+          "target": "SRC-e67cc02543e99306"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.Comb",
+          "target": "SRC-999c055fae2d11d0"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-53361ab0ac9bb74d",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/Count.lean",
+      "sha256": "da24f14126e104b90c9dce1c41847c5cd2d5f23ee179a2ee31356840b4232f07",
+      "line": 18,
+      "anchor": "capF_unary",
+      "finding": "At fixed grid parameters the cap on label length can be certified in unary from the explicit list of variable links. The formula constructor transports this and the local factor certificates.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.Count",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Spec",
+          "target": "SRC-09b1ea2ea92458f9"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.IsPoly",
+          "target": "SRC-413c1b3e43fe20ca"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "ToTuring.Lib.List3",
+          "target": "SRC-d8947d30459a6275"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.Count",
+          "target": "SRC-12f62ed038ad8493"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-d42aae9a0bbf7702",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/Cut.lean",
+      "sha256": "3487a7b156190b325f7890e841f07976017752fbdfd2f9ef1f7fdce7ea48662a",
+      "line": 91,
+      "anchor": "IsPolyT.cutP",
+      "finding": "The cut uses finite symbol lookup, encoded words, and a stepped sum with an exponential range. The conclusion prices individual transitions.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.Cut",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Comb",
+          "target": "SRC-8ccc8d1a80d5c951"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Range",
+          "target": "SRC-c08c8d5f1fd909a8"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "ToTuring.Lib.Table",
+          "target": "SRC-fb1438ba9d712bc0"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.CutProg",
+          "target": "SRC-76f0a7c31115e4c1"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-b6771dd8c21215ab",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/Decode.lean",
+      "sha256": "0705e26315ae8d1b3505d2af22e04e9e0758bef6b303dda88b212b8f61a69606",
+      "line": 43,
+      "anchor": "dec_polyT",
+      "finding": "The decoder reads a unary prefix and extracts complete fixed-size three-slot clause blocks. Polynomial computation of the decoded formula alone does not identify a round-trip on arbitrary strings.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.Decode",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Words",
+          "target": "SRC-edd69c1a792f89b3"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.Lib.List3",
+          "target": "SRC-d8947d30459a6275"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.Decode",
+          "target": "SRC-d713ab5b6bce02dc"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-e0651d067a5e4bd1",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/Digits.lean",
+      "sha256": "5eed92dc9e3ae94921d0da2d8dd15e388fbf71148cb087a4ee5cc30192379914",
+      "line": 47,
+      "anchor": "capW_polyT",
+      "finding": "Digit position and cap certificates use explicit domination or unary length inputs when constructing a long output word.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.Digits",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Lib.Unary",
+          "target": "SRC-cf9f24eb4f56a4e9"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.GridDefs",
+          "target": "SRC-f0a729b47d401cfc"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-ca803f34ab3c6e2c",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/Grid.lean",
+      "sha256": "45e44628db1a7f5ff3d4b0bbc6e7feaf3132cd67c8359a6fcea0ce5839aa23c5",
+      "line": 14,
+      "anchor": "NetFormer.Keeps",
+      "finding": "This defines the preservation property for a family forming the next grid and asks that a supplied evaluator preserve polynomial step cost.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.Grid",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Digits",
+          "target": "SRC-e0651d067a5e4bd1"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Range",
+          "target": "SRC-c08c8d5f1fd909a8"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Comb",
+          "target": "SRC-8ccc8d1a80d5c951"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Spec",
+          "target": "SRC-09b1ea2ea92458f9"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.GridLoop",
+          "target": "SRC-4887ac11dddf9e96"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-7764f03ed44c7ca8",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/GridSide.lean",
+      "sha256": "f8b68dd2f2cb83af1e5db41563a2725949444bd5aa044a1168c705ea035828e0",
+      "line": 64,
+      "anchor": "drop_sum_eq",
+      "finding": "Each rectangle chunk is nonempty, so dropping chunks can be computed by summing only as many earlier positions as the available word has bits. Unary length supports extraction and the rectangle step certificate.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.GridSide",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Cut",
+          "target": "SRC-d42aae9a0bbf7702"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Grid",
+          "target": "SRC-ca803f34ab3c6e2c"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Words",
+          "target": "SRC-edd69c1a792f89b3"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Digits",
+          "target": "SRC-e0651d067a5e4bd1"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.SidePresents",
+          "target": "SRC-3855415aedcb0cf3"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-413c1b3e43fe20ca",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/IsPoly.lean",
+      "sha256": "0f12d69111ab5a403a2294f9e5ea7b80e3ef3735083760de76107f9282d4467c",
+      "line": 65,
+      "anchor": "foldWhile_step",
+      "finding": "A guarded fold has polynomial-time initialization, step and output on encoded states when its components meet their local conditions. The number of rounds remains separate.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.IsPoly",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Lib.Unary",
+          "target": "SRC-cf9f24eb4f56a4e9"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.Lib.Int",
+          "target": "SRC-bb03aa19931f7357"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.Range",
+          "target": "SRC-89769becffddfd6a"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-c5748c77e81c1d50",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/NetFun.lean",
+      "sha256": "7d247188fbd610093af3ec87c0454fda49a4ec1be95381d1069ebec92afdb9a9",
+      "line": 124,
+      "anchor": "nStates_polyT",
+      "finding": "Unary bounds on the lengths of grouped states allow construction of a binary power of two. Its word is short even when the represented number of states is large.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.NetFun",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Spec",
+          "target": "SRC-09b1ea2ea92458f9"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.Lib.Int",
+          "target": "SRC-bb03aa19931f7357"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.NetProg",
+          "target": "SRC-ab6f0d89df2a7d60"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-c08c8d5f1fd909a8",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/Range.lean",
+      "sha256": "c5cd13be13b9f85ef160606ccb6da30fa468c135b613a76977a6fb39aca87f45",
+      "line": 36,
+      "anchor": "foldRange",
+      "finding": "A binary endpoint controls iteration. The local initialization and successor satisfy their certificates even for ranges with exponentially many indices.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.Range",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.IsPoly",
+          "target": "SRC-413c1b3e43fe20ca"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-7801a224cdd27ff9",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/Sat.lean",
+      "sha256": "fb1ac595e2590ee465579f874dcbdb94841369c31c8b9bf81f9a677ea07b8ce7",
+      "line": 34,
+      "anchor": "IsPolyT.satM",
+      "finding": "A nil clause rejects. The leaf reads positivity of the integer count. Its conclusion assumes the supplied leaf counter has polynomial-cost individual transitions.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.Sat",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Basic",
+          "target": "SRC-e67cc02543e99306"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Comb",
+          "target": "SRC-8ccc8d1a80d5c951"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Walk",
+          "target": "SRC-dda803184d1a5d4c"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Decode",
+          "target": "SRC-b6771dd8c21215ab"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Sparsify",
+          "target": "SRC-900d402710d89b5c"
+        },
+        {
+          "line": 13,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.Sat",
+          "target": "SRC-3c2cb4befaed056f"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-900d402710d89b5c",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/Sparsify.lean",
+      "sha256": "2bacdb1809dddefbd07f86124c1122126e4af5723f1dae0c790bf8b8890956ae",
+      "line": 96,
+      "anchor": "polyT_stepP",
+      "finding": "For fixed sparsification parameters the canonicalization, greedy selection and the local update are polynomial-time functions. Total tree size requires a separate bound.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.Sparsify",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "StepMachines.Math.SparsifyProg",
+          "target": "SRC-5a503443bcee3b1c"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.Lib.List3",
+          "target": "SRC-d8947d30459a6275"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-09b1ea2ea92458f9",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/Spec.lean",
+      "sha256": "0be6fcac4479db882c94dfb1e6c904ec9995f8d8e650ad5cd0a9f0c43331aed9",
+      "line": 24,
+      "anchor": "Evaluator.Keeps",
+      "finding": "Evaluator and network preservation ask for per-step certificates, with unary node and label lengths and encoded procedures for weights and factors.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.Spec",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Lib.Unary",
+          "target": "SRC-cf9f24eb4f56a4e9"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.EncLemmas",
+          "target": "SRC-2696b6d8cc5588ee"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.Spec",
+          "target": "SRC-2a281a0e99ab09df"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-dda803184d1a5d4c",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/Walk.lean",
+      "sha256": "f5a79bf1e4d60689a842ac2d1620f3fa939d8c48aa86f1a91fac71b68fd390c8",
+      "line": 53,
+      "anchor": "walkNext_polyT",
+      "finding": "A guarded fold drives a depth-first worklist; pricing one stack update and branch does not count the number of pending or visited tasks.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.Walk",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.IsPoly",
+          "target": "SRC-413c1b3e43fe20ca"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.Walk",
+          "target": "SRC-8c14cd7db116b265"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-edd69c1a792f89b3",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Poly/Words.lean",
+      "sha256": "522e78fb58f62db207eee56d64c1f6c93c6b824dff28f6ad27b4008a5f638446",
+      "line": 27,
+      "anchor": "query0_polyT",
+      "finding": "Block extraction and construction of a query at fixed K are polynomial in the encoded inputs. Those encodings and their lengths supply the terms.",
+      "credit": "Anthropic, PBC (Apache-2.0), ETH proof package accompanying the paper by Claude (Anthropic).",
+      "module": "ToTuring.Poly.Words",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "ToTuring.Lib.Unary",
+          "target": "SRC-cf9f24eb4f56a4e9"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.Brute",
+          "target": "SRC-eb5dcfb4fd234c99"
+        }
+      ],
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-39fe50589ff80022",
+      "path": "experiments/computation/computation_proofs.md",
+      "sha256": "e3b93a35d221a650efcc82d42dd4b15738bb05ca907cbfff165323d513c6e449",
+      "line": 207,
+      "anchor": "### 1.7",
+      "finding": "Sections 1.0–1.12 specify alphabets, contexts, bounded search, blank supply, simulation and cost. The n−1 separator count prices one construction. The compiler transfers the TM2 stack value and the TM0 halting domain. Binary block coding owes alignment. Sections 2–3 require specific repair and noise laws and a predicate class for authorization. The two inventoried copies have identical bytes.",
+      "credit": "Jeremy H. Carroll, Computation in the Finite Models (2026-10-26), CC-BY-4.0."
+    },
+    {
+      "source_id": "SRC-cb0066fe85241627",
+      "path": "experiments/computation/from_u0_to_computation/sources/computation_proofs.md",
+      "sha256": "e3b93a35d221a650efcc82d42dd4b15738bb05ca907cbfff165323d513c6e449",
+      "line": 207,
+      "anchor": "### 1.7",
+      "finding": "Sections 1.0–1.12 specify alphabets, contexts, bounded search, blank supply, simulation and cost. The n−1 separator count prices one construction. The compiler transfers the TM2 stack value and the TM0 halting domain. Binary block coding owes alignment. Sections 2–3 require specific repair and noise laws and a predicate class for authorization. The two inventoried copies have identical bytes.",
+      "credit": "Jeremy H. Carroll, Computation in the Finite Models (2026-10-26), CC-BY-4.0."
+    }
+  ],
+  "host_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+  "external_revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+  "local_sha256": {
+    "code/KleeneInterpreter.lean": "cf48cf2700dca1947553185c54979446ce18282ff4910e68646b77c574c5a2c0",
+    "code/kleene_interpreter.rs": "75a290d95efe506eeb76683f1e3f64401d94dcc53cdc0799f177d3f2ee3b02bf",
+    "code/check_kleene_interpreter.py": "1e4852657357fa94b020af9224f93a9bc93f3dcafc18f5feac8fe0409a458ba0"
+  },
+  "native": {
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "host_module_sha256": {
+      "Computation.Rewriting": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+      "WitnessedDifference.DiagonalFlip": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
+      "Computation.DiagonalHalting": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab",
+      "Computation.KleeneDeciders": "39e0d6c7a698134b56aa419284421ba6219e7dc11341f3702e608d8f449a17f3",
+      "Computation.KleeneArithmetic": "31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592"
+    },
+    "theorem_axioms": {
+      "ComputationReview.KleeneInterpreter.run_sound": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.KleeneInterpreter.eventually_returns": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.KleeneInterpreter.returns_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.KleeneInterpreter.value_unique": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.KleeneInterpreter.decode_encode": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.KleeneInterpreter.encode_decode": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.KleeneInterpreter.interpret_value_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.KleeneInterpreter.duplicated_zero_height": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.KleeneInterpreter.cutoff_can_later_return": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.KleeneInterpreter.search_successor_times_out": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.KleeneInterpreter.cutoff_report_insufficient": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "rust_tests": [
+      "constructors_and_nonzero_search_start",
+      "depth_and_total_calls_price_different_resources",
+      "numerical_pairs_cover_square_boundaries"
+    ],
+    "paired_input_grid": {
+      "program_inclusive": [
+        0,
+        95
+      ],
+      "argument_inclusive": [
+        0,
+        8
+      ],
+      "height_inclusive": [
+        0,
+        4
+      ],
+      "rust_max_calls": 31,
+      "observations": 4320,
+      "returned": 1809,
+      "height_cutoffs": 2511,
+      "sha256_csv_lf": "8e0c52dc4b1228bb435e3dff073f3b03d6f566516a1b035e12c30b0578ae799d"
+    }
+  }
+}

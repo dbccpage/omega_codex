@@ -1,0 +1,674 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "reviewed_modules": {
+      "Nc.Final.CClasses": {
+        "id": "SRC-5807842242c232ab",
+        "lines": [
+          1,
+          234
+        ],
+        "sha256": "23bc513841bbc63efa341ddbe25599b579d8c0c0566a280e1b4f25cb2db12b91",
+        "git_blob": "cf0a0f572d70d2bd677a63c80a6b639b35a1252c",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Nc/Final/CClasses.lean#L48",
+        "declaration": "VNP",
+        "reading": "The Boolean witness variables are evaluated while the edge variables stay indeterminate. VP bounds arity, total degree and circuit size by n^C+C. Padding, renaming, gate composition and coefficient maps have separate size arguments.",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.LowDegree",
+            "target": "SRC-7f3e2a8532bc5304"
+          }
+        ]
+      },
+      "Nc.Hc.Segments": {
+        "id": "SRC-98556a9bc50b4c97",
+        "lines": [
+          1,
+          485
+        ],
+        "sha256": "a2c81c6dbe28cdda63ff34c72baeb9ee5bd90e55b3b8bda4d6dc7d4467011ff0",
+        "git_blob": "4f5b52cad1a8f78b053aeac7d7ec8a4408c9c51c",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Nc/Hc/Segments.lean#L440",
+        "declaration": "hcSum_weight",
+        "reading": "A cyclic list of segment heads and three vertices per gadget encode a choice of one option per head. Each port pair must be used exactly once. NoParallel separates first destinations of alternatives. Their weights are summed if their first edges coincide.",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Rate.Defs",
+            "target": "SRC-cd0b24755cef986e"
+          }
+        ]
+      },
+      "Nc.Hc.Grid": {
+        "id": "SRC-b5636298fbbec5ec",
+        "lines": [
+          1,
+          235
+        ],
+        "sha256": "9f7cfc50e6bc4c9611d7cd0d8b6bf7fe5cc444fbc6ee6c0156e8f9381ead60e0",
+        "git_blob": "16ac53d48fbc45a25f1ddf5b820143aaad6debb9",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Nc/Hc/Grid.lean#L182",
+        "declaration": "hcSum_grid",
+        "reading": "Seven incidence segments and ten three-vertex gadgets add 37 vertices per incidence, besides variable, row and padding heads. The ten exclusive port pairs force the edge choice from the two shared endpoint bits. Coverage of both endpoint families gives NoParallel.",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Hc.Segments",
+            "target": "SRC-98556a9bc50b4c97"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.WidePerm",
+            "target": "SRC-5cb990d1975de13d"
+          }
+        ]
+      },
+      "Nc.Hc.Vnp": {
+        "id": "SRC-158c4cfe8b74dd32",
+        "lines": [
+          1,
+          257
+        ],
+        "sha256": "ce4e7d6a9063599dbea8fc924327f4c5e6eb49ec015e57d1fa1918e09a13e432",
+        "git_blob": "b89b081fad173df01ce60fa55d0900c218dc2b76",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Nc/Hc/Vnp.lean#L189",
+        "declaration": "genHC_eq_sum_wit",
+        "reading": "A nonempty directed tour has a unique order starting at vertex zero. Boolean position-table collisions, nonempty rows and a first-position anchor select this order. The edge variables survive. Size zero uses constant one. Both degree and circuit size are bounded by 40(n+1)^4.",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Hc.Grid",
+            "target": "SRC-b5636298fbbec5ec"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Final.CClasses",
+            "target": "SRC-5807842242c232ab"
+          }
+        ]
+      },
+      "Nc.CaseI.Multi": {
+        "id": "SRC-430247cc9104ca73",
+        "lines": [
+          1,
+          273
+        ],
+        "sha256": "943a11e4f323217f11654e5178d34b1194d898114c9a6571d8a7b702003f0946",
+        "git_blob": "40b77c7574739426403bbde91a931b3c6c357286",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Nc/CaseI/Multi.lean#L228",
+        "declaration": "dec_gate",
+        "reading": "For a squarefree multidegree, the product coefficient is a sum over splits of its label set. Descending to earlier circuit gates decomposes each sufficiently large block through balanced subsets with k ≤ 3|A| ≤ 2k.",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.LowDegree",
+            "target": "SRC-7f3e2a8532bc5304"
+          }
+        ]
+      },
+      "Nc.CaseI.Fkl": {
+        "id": "SRC-092866a10aa39bc6",
+        "lines": [
+          1,
+          114
+        ],
+        "sha256": "c5fea7da3974f826c3ec522ca3efa5f2f50b55191b11022e128331b210e87a11",
+        "git_blob": "0b3a956eec431fd13189bc51219ebaffebf21e90",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Nc/CaseI/Fkl.lean#L82",
+        "declaration": "cf_fkl",
+        "reading": "The table index assembled from two endpoint strings uses both ordered endpoints, with diagonal slots fixed. The unit coefficient occurs exactly when the endpoint labels agree across each pair. Injectivity recovers the original assignment.",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.CaseI.Multi",
+            "target": "SRC-430247cc9104ca73"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Final.CClasses",
+            "target": "SRC-5807842242c232ab"
+          }
+        ]
+      },
+      "Nc.CaseI.Geo": {
+        "id": "SRC-c26a5770e5623d53",
+        "lines": [
+          1,
+          120
+        ],
+        "sha256": "afb38d09b34bd68e898921584ac6c9f4b18cf3e17b3ce75964d023ccdd14ec71",
+        "git_blob": "1075fbc83795b8b22b4dce16c87cdbb9eee1c48e",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Nc/CaseI/Geo.lean#L79",
+        "declaration": "norm_vvec",
+        "reading": "Differences of basis vectors give swapped endpoints at distance one. The centered vector for a balanced subset has squared norm |A|(k−|A|)k. Inner-product and sign sums here feed a geometric estimate.",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Mathlib",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "Nc.CaseI.Cube": {
+        "id": "SRC-73fe460dac1a78af",
+        "lines": [
+          1,
+          38
+        ],
+        "sha256": "13f6e5838b9c77d242af5366bec4a738903c32d1070b9e40c8df835b0c71e760",
+        "git_blob": "8948afea188b96620560352b9c66265103e05b6d",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Nc/CaseI/Cube.lean#L28",
+        "declaration": "dist_half_neg",
+        "reading": "Each vertex has signed coordinates ±1/2. Subtracting its opposite gives a vector of unit coordinate magnitudes and Euclidean length √k.",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Price.Hyper",
+            "target": "SRC-70e28210a354de1b"
+          }
+        ]
+      },
+      "Nc.CaseI.Hub": {
+        "id": "SRC-513e3ee65e281077",
+        "lines": [
+          1,
+          84
+        ],
+        "sha256": "12861c179a3d52f15c1b61b75abb7ab3baf5a0fdb6c97da7e78ecb66a5cea307",
+        "git_blob": "6a57a9cc1b0ba127360480e3ae1369fce6ce8987",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Nc/CaseI/Hub.lean#L75",
+        "declaration": "inner_hubDir",
+        "reading": "The two ends of a pair a<b sit at opposite half-vectors on the same axis a. A cut counts |A|(k−|A|) separated pairs. An explicit inner-product identity supplies the geometry used by Paper.Rate.",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.CaseI.Lower",
+            "target": "SRC-b2452752ff649fcb"
+          }
+        ]
+      },
+      "Nc.CaseI.Lower": {
+        "id": "SRC-b2452752ff649fcb",
+        "lines": [
+          1,
+          136
+        ],
+        "sha256": "32f452319cc148991993d124383d723240fbfae4aa3452ace2cdd105dd2870e8",
+        "git_blob": "102b3cc53774c3adff371e1bf5b63fc5f779f28f",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Nc/CaseI/Lower.lean#L68",
+        "declaration": "lower_numbers",
+        "reading": "Pair sums run once over a<b and combine two endpoint contributions. A conditional arithmetic estimate uses δ=1/(150k), ℓ≥100c and the three supplied budgets to obtain ℓk√k/6 ≤ lg.",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.CaseI.Fkl",
+            "target": "SRC-092866a10aa39bc6"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.CaseI.Geo",
+            "target": "SRC-c26a5770e5623d53"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Nc.Price.Network",
+            "target": "SRC-c1cff8ce181f2e88"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Nc.Price.Basic",
+            "target": "SRC-10048fbd04015b00"
+          }
+        ]
+      },
+      "Paper.Rate": {
+        "id": "SRC-32f978e9fdd6215e",
+        "lines": [
+          1,
+          550
+        ],
+        "sha256": "458fe08109d6e4696e6af0d07d83494ec3f0bf6837fd03a7de02677940437e04",
+        "git_blob": "9d9645fafdf44d8acff253887b3d52dcd9da6348",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Paper/Rate.lean#L337",
+        "declaration": "rate_of_projection",
+        "reading": "The flat-field proof uses the common hub construction and its own arithmetic estimate. To transfer the bound, select r with 200r³≤floor(log₂ m), use k=r² and ℓ=100r, and charge a factor of five for circuit size. The real permanent and empty-witness VP inclusion are separate conclusions.",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Paper.Scales",
+            "target": "SRC-54a682ebaa696e2c"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Paper.Flat",
+            "target": "SRC-d3a261498805f638"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Paper.Convex",
+            "target": "SRC-2f1dfbd279d47dac"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Paper.Ryser",
+            "target": "SRC-e7cbb9a7d491db99"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Nc.CaseI.Hub",
+            "target": "SRC-513e3ee65e281077"
+          }
+        ]
+      },
+      "Paper.Scales": {
+        "id": "SRC-54a682ebaa696e2c",
+        "lines": [
+          1,
+          165
+        ],
+        "sha256": "4d56466912f60283f2c81ae945d9a4c7c0ef1ce7bdd86cf69a65a18e522190e4",
+        "git_blob": "1898fc52ca39bd0ff4b65fbb9f483b4cda7b8802",
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Paper/Scales.lean#L141",
+        "declaration": "contracting_complete",
+        "reading": "A named-constant accelerator bounds its program, trie, exponents and accepting costs. Under the contracting-field hypothesis, grid completeness at compatible scales turns a small circuit into a forbidden accelerator. The permanent application also requires 2≠0 in the coefficient field.",
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Paper.NoAcc",
+            "target": "SRC-b4fece097f1fc96b"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Paper.Circuit",
+            "target": "SRC-e0df0b22165d3498"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Paper.Cuts",
+            "target": "SRC-19fa08533fb4184b"
+          }
+        ]
+      }
+    },
+    "entry_point_paths": {
+      "Solution": {
+        "Nc.Final.CClasses": [
+          "Solution",
+          "Paper.Approximate",
+          "Nc.Rate.Circuit",
+          "Nc.Final.CClasses"
+        ],
+        "Nc.Hc.Segments": [
+          "Solution",
+          "Paper.Approximate",
+          "Paper.Fields",
+          "Nc.Hc.Vnp",
+          "Nc.Hc.Grid",
+          "Nc.Hc.Segments"
+        ],
+        "Nc.Hc.Grid": [
+          "Solution",
+          "Paper.Approximate",
+          "Paper.Fields",
+          "Nc.Hc.Vnp",
+          "Nc.Hc.Grid"
+        ],
+        "Nc.Hc.Vnp": [
+          "Solution",
+          "Paper.Approximate",
+          "Paper.Fields",
+          "Nc.Hc.Vnp"
+        ],
+        "Nc.CaseI.Multi": [
+          "Solution",
+          "Paper.Approximate",
+          "Paper.Fields",
+          "Paper.Rate",
+          "Paper.Flat",
+          "Nc.CaseI.Lower",
+          "Nc.CaseI.Fkl",
+          "Nc.CaseI.Multi"
+        ],
+        "Nc.CaseI.Fkl": [
+          "Solution",
+          "Paper.Approximate",
+          "Paper.Fields",
+          "Paper.Rate",
+          "Paper.Flat",
+          "Nc.CaseI.Lower",
+          "Nc.CaseI.Fkl"
+        ],
+        "Nc.CaseI.Geo": [
+          "Solution",
+          "Paper.Approximate",
+          "Paper.Fields",
+          "Paper.Rate",
+          "Paper.Flat",
+          "Nc.CaseI.Lower",
+          "Nc.CaseI.Geo"
+        ],
+        "Nc.CaseI.Cube": [
+          "Solution",
+          "Paper.Approximate",
+          "Paper.Fields",
+          "Paper.Rate",
+          "Paper.Convex",
+          "Nc.CaseI.Cube"
+        ],
+        "Nc.CaseI.Hub": [
+          "Solution",
+          "Paper.Approximate",
+          "Paper.Fields",
+          "Paper.Rate",
+          "Nc.CaseI.Hub"
+        ],
+        "Nc.CaseI.Lower": [
+          "Solution",
+          "Paper.Approximate",
+          "Paper.Fields",
+          "Paper.Rate",
+          "Paper.Flat",
+          "Nc.CaseI.Lower"
+        ],
+        "Paper.Rate": [
+          "Solution",
+          "Paper.Approximate",
+          "Paper.Fields",
+          "Paper.Rate"
+        ],
+        "Paper.Scales": [
+          "Solution",
+          "Paper.Approximate",
+          "Paper.ApproxScales",
+          "Paper.Scales"
+        ]
+      },
+      "Paper.Fields": {
+        "Nc.Final.CClasses": [
+          "Paper.Fields",
+          "Nc.Hc.Vnp",
+          "Nc.Final.CClasses"
+        ],
+        "Nc.Hc.Segments": [
+          "Paper.Fields",
+          "Nc.Hc.Vnp",
+          "Nc.Hc.Grid",
+          "Nc.Hc.Segments"
+        ],
+        "Nc.Hc.Grid": [
+          "Paper.Fields",
+          "Nc.Hc.Vnp",
+          "Nc.Hc.Grid"
+        ],
+        "Nc.Hc.Vnp": [
+          "Paper.Fields",
+          "Nc.Hc.Vnp"
+        ],
+        "Nc.CaseI.Multi": [
+          "Paper.Fields",
+          "Paper.Rate",
+          "Paper.Flat",
+          "Nc.CaseI.Lower",
+          "Nc.CaseI.Fkl",
+          "Nc.CaseI.Multi"
+        ],
+        "Nc.CaseI.Fkl": [
+          "Paper.Fields",
+          "Paper.Rate",
+          "Paper.Flat",
+          "Nc.CaseI.Lower",
+          "Nc.CaseI.Fkl"
+        ],
+        "Nc.CaseI.Geo": [
+          "Paper.Fields",
+          "Paper.Rate",
+          "Paper.Flat",
+          "Nc.CaseI.Lower",
+          "Nc.CaseI.Geo"
+        ],
+        "Nc.CaseI.Cube": [
+          "Paper.Fields",
+          "Paper.Rate",
+          "Paper.Convex",
+          "Nc.CaseI.Cube"
+        ],
+        "Nc.CaseI.Hub": [
+          "Paper.Fields",
+          "Paper.Rate",
+          "Nc.CaseI.Hub"
+        ],
+        "Nc.CaseI.Lower": [
+          "Paper.Fields",
+          "Paper.Rate",
+          "Paper.Flat",
+          "Nc.CaseI.Lower"
+        ],
+        "Paper.Rate": [
+          "Paper.Fields",
+          "Paper.Rate"
+        ],
+        "Paper.Scales": [
+          "Paper.Fields",
+          "Paper.Rate",
+          "Paper.Scales"
+        ]
+      },
+      "Paper.Rate": {
+        "Nc.Final.CClasses": [
+          "Paper.Rate",
+          "Paper.Ryser",
+          "Nc.Final.CClasses"
+        ],
+        "Nc.Hc.Segments": [
+          "Paper.Rate",
+          "Paper.Flat",
+          "Paper.Grids",
+          "Nc.Hc.Grid",
+          "Nc.Hc.Segments"
+        ],
+        "Nc.Hc.Grid": [
+          "Paper.Rate",
+          "Paper.Flat",
+          "Paper.Grids",
+          "Nc.Hc.Grid"
+        ],
+        "Nc.Hc.Vnp": [
+          "Paper.Rate",
+          "Paper.Ryser",
+          "Nc.Hc.Vnp"
+        ],
+        "Nc.CaseI.Multi": [
+          "Paper.Rate",
+          "Paper.Flat",
+          "Nc.CaseI.Lower",
+          "Nc.CaseI.Fkl",
+          "Nc.CaseI.Multi"
+        ],
+        "Nc.CaseI.Fkl": [
+          "Paper.Rate",
+          "Paper.Flat",
+          "Nc.CaseI.Lower",
+          "Nc.CaseI.Fkl"
+        ],
+        "Nc.CaseI.Geo": [
+          "Paper.Rate",
+          "Paper.Flat",
+          "Nc.CaseI.Lower",
+          "Nc.CaseI.Geo"
+        ],
+        "Nc.CaseI.Cube": [
+          "Paper.Rate",
+          "Paper.Convex",
+          "Nc.CaseI.Cube"
+        ],
+        "Nc.CaseI.Hub": [
+          "Paper.Rate",
+          "Nc.CaseI.Hub"
+        ],
+        "Nc.CaseI.Lower": [
+          "Paper.Rate",
+          "Paper.Flat",
+          "Nc.CaseI.Lower"
+        ],
+        "Paper.Rate": [
+          "Paper.Rate"
+        ],
+        "Paper.Scales": [
+          "Paper.Rate",
+          "Paper.Scales"
+        ]
+      },
+      "Nc.Hc.Vnp": {
+        "Nc.Final.CClasses": [
+          "Nc.Hc.Vnp",
+          "Nc.Final.CClasses"
+        ],
+        "Nc.Hc.Segments": [
+          "Nc.Hc.Vnp",
+          "Nc.Hc.Grid",
+          "Nc.Hc.Segments"
+        ],
+        "Nc.Hc.Grid": [
+          "Nc.Hc.Vnp",
+          "Nc.Hc.Grid"
+        ],
+        "Nc.Hc.Vnp": [
+          "Nc.Hc.Vnp"
+        ]
+      },
+      "Paper.HcGrid": {
+        "Nc.Hc.Segments": [
+          "Paper.HcGrid",
+          "Paper.Grids",
+          "Nc.Hc.Grid",
+          "Nc.Hc.Segments"
+        ],
+        "Nc.Hc.Grid": [
+          "Paper.HcGrid",
+          "Paper.Grids",
+          "Nc.Hc.Grid"
+        ]
+      }
+    },
+    "routes": {
+      "CMP-009": {
+        "scope": "Erasing a tour’s start preserves its directed edges. Counting all start positions changes each coefficient.",
+        "authority_effect": "None",
+        "receipt": "derivations/rooted_tours.json",
+        "review_note": "derivations/rooted_tours.md",
+        "source_refs": [
+          "SRC-158c4cfe8b74dd32"
+        ]
+      },
+      "CMP-013": {
+        "scope": "The external source bounds witness arity, degree and gates separately and charges circuit overhead for substitution.",
+        "authority_effect": "None",
+        "receipt": "derivations/rooted_tours.json",
+        "review_note": "derivations/rooted_tours.md",
+        "source_refs": [
+          "SRC-158c4cfe8b74dd32",
+          "SRC-32f978e9fdd6215e",
+          "SRC-54a682ebaa696e2c",
+          "SRC-5807842242c232ab"
+        ]
+      },
+      "CMP-018": {
+        "scope": "Summing position-table witnesses counts each nonempty directed cycle once only after a start is fixed. Each unobserved free bit doubles the corresponding natural-number coefficient.",
+        "authority_effect": "None",
+        "receipt": "derivations/rooted_tours.json",
+        "review_note": "derivations/rooted_tours.md",
+        "source_refs": [
+          "SRC-158c4cfe8b74dd32",
+          "SRC-98556a9bc50b4c97",
+          "SRC-b5636298fbbec5ec"
+        ]
+      },
+      "CMP-028": {
+        "scope": "The Hamiltonian cycle witness, grid substitution and flat and contracting field arguments have separate terms. The local replay covers rooted multiplicities and one incidence.",
+        "authority_effect": "None",
+        "receipt": "derivations/rooted_tours.json",
+        "review_note": "derivations/rooted_tours.md",
+        "source_refs": [
+          "SRC-092866a10aa39bc6",
+          "SRC-158c4cfe8b74dd32",
+          "SRC-32f978e9fdd6215e",
+          "SRC-430247cc9104ca73",
+          "SRC-513e3ee65e281077",
+          "SRC-54a682ebaa696e2c",
+          "SRC-5807842242c232ab",
+          "SRC-73fe460dac1a78af",
+          "SRC-98556a9bc50b4c97",
+          "SRC-b2452752ff649fcb",
+          "SRC-b5636298fbbec5ec",
+          "SRC-c26a5770e5623d53"
+        ]
+      }
+    },
+    "imports_sha256": "253a84bf6a3d8ba77b95eda6a408635edf6bca5796b32e233b26c6c6906097d0",
+    "local_sha256": {
+      "derivations/rooted_tours.md": "8562a775f9087c57280c5cf5ade6ace4040f0ef2db17ce1fcc24b233f49e2454",
+      "code/RootedTours.lean": "68a3a23a9192227a514a5de07732fd190e8e1f23b61561a911c9c4de1405543a",
+      "code/rooted_tours.rs": "1630ab5f59ea3effee982fa126c4a38e1ad9086934f1a2c6f354a5ef7325f9e0",
+      "code/check_rooted_tours.py": "3f76251a932fd14f8173afc50b9412912155b77465ce772473212cfd665ae87a",
+      "code/check_circuit_lengths.py": "24706d59f590c42df2ebcffcd7376420803b92aaf031af23d9ac995c9451c183",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "native": {
+    "axioms": {
+      "ComputationReview.RootedTours.erase_start": [],
+      "ComputationReview.RootedTours.recover_cut": [
+        "propext"
+      ],
+      "ComputationReview.RootedTours.recover_presentation": [
+        "propext"
+      ],
+      "ComputationReview.RootedTours.start_bijection": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.RootedTours.unused_bits": [
+        "propext"
+      ]
+    },
+    "rust_tests": [
+      "cancellation_depends_on_the_coefficient_field",
+      "directed_cycles_match_anchored_tables",
+      "ten_port_pairs_determine_each_incident_weight"
+    ],
+    "lean_sha256": "68a3a23a9192227a514a5de07732fd190e8e1f23b61561a911c9c4de1405543a",
+    "rust_sha256": "1630ab5f59ea3effee982fa126c4a38e1ad9086934f1a2c6f354a5ef7325f9e0",
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  }
+}
