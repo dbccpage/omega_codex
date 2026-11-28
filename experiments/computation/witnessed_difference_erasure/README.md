@@ -61,10 +61,10 @@ Run from the repository root:
 lake build Computation.WitnessedDifferenceErasure Computation.DifferencePatchAlgebra Computation.LocalReplacementObstructions Computation.ErasureCountingAndBarriers Computation.CostModelIndependence Computation.ParsimoniousPatchAlgebra Computation.FanoRetractionAndMatchgates Computation.ReplacementCostAndReversalBarrier Computation.WitnessedOccurrenceCost Computation.LinearMachineCompiler Computation.OracleTapeBGS Computation.CountDerivLowerBounds Computation.ExplicitExpanderFamily Computation.ShortcutsAndQuantitativeErasure Computation.SparseCountingCompiler Computation.BoundaryProjectionBridge Computation.StandardTapeClasses
 
 # 2. Run the exact integer Python replays (stdlib only, zero floats)
-python3 experiments/computation/witnessed_difference_erasure/code/erasure_census.py
-python3 experiments/computation/witnessed_difference_erasure/code/review_bridges_check.py --check
-python3 experiments/computation/witnessed_difference_erasure/sources/review_526_witnesses/check_526.py
-python3 experiments/computation/witnessed_difference_erasure/sources/fano_retraction_gambit/check_gambit.py
+python3 experiments/computation/code/erasure_census.py
+python3 experiments/computation/code/review_bridges_check.py --check
+python3 experiments/computation/code/check_526.py
+python3 experiments/computation/code/check_gambit.py
 
 # 3. Verify the repaired authorization-incompleteness Rust replay packet and explicit Lean 4.35.0 formal replay
 cargo test --offline --manifest-path code/rust/Cargo.toml -p tfqm_auth_incompleteness
