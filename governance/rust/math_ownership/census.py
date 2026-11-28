@@ -187,7 +187,7 @@ class References:
             self.issue(path, tree.root_node, "syntax_error_or_parser_gap")
         found = []
 
-        def reference(node, candidates, kind, directory):
+        def reference(node, candidates, kind, explicit_path=False):
             existing = []
             for candidate in candidates:
                 try:
@@ -202,13 +202,17 @@ class References:
             for name in existing:
                 self.edges.add((path, node.start_point.row + 1, kind, name))
                 child = self.root / name
-                next_dir = directory if kind == "include" else (
-                    child.parent if child.name == "mod.rs" else child.with_suffix(""))
+                # #[path] files and include! own their physical parent directory.
+                # Only ordinary foo.rs modules imply a foo/ child directory.
+                next_dir = (child.parent if kind == "include" or explicit_path
+                            or child.name == "mod.rs" else child.with_suffix(""))
                 found.append((name, str(next_dir)))
 
         def visit(parent, directory, inline=False):
             attrs = []
             for node in parent.named_children:
+                if node.type in ("line_comment", "block_comment"):
+                    continue
                 if node.type == "attribute_item":
                     attrs.append(node)
                     continue
@@ -237,7 +241,9 @@ class References:
                             self.issue(path, attr, "cfg_attr_requires_review")
                     body = node.child_by_field_name("body")
                     if body is not None:
-                        next_dir = directory / (path_values[0] if len(path_values) == 1 else name)
+                        base = directory if inline else (self.root / path).parent
+                        next_dir = (base / path_values[0] if len(path_values) == 1
+                                    else directory / name)
                         visit(body, next_dir, True)
                     else:
                         if len(path_values) > 1:
@@ -245,7 +251,7 @@ class References:
                         base = directory if inline else (self.root / path).parent
                         candidates = ([base / p for p in path_values] if path_values else
                                       [directory / f"{name}.rs", directory / name / "mod.rs"])
-                        reference(node, candidates, "module", directory)
+                        reference(node, candidates, "module", explicit_path=bool(path_values))
                 elif node.type == "macro_invocation":
                     macro = node.child_by_field_name("macro")
                     if macro is not None and text(macro, data).split("::")[-1] == "include":
@@ -255,7 +261,7 @@ class References:
                         if value is None:
                             self.issue(path, node, "include_expression_unresolved")
                         else:
-                            reference(node, [(self.root / path).parent / value], "include", directory)
+                            reference(node, [(self.root / path).parent / value], "include")
                 elif node.type == "macro_definition":
                     self.issue(path, node, "macro_expansion_not_evaluated")
                 else:
@@ -269,20 +275,24 @@ class References:
     def memberships(self, targets):
         memberships = defaultdict(list)
         for target in targets:
-            queue = deque([(target["path"], str(Path(target["path"]).parent), True)])
+            queue = deque([(target["path"], str(Path(target["path"]).parent), True, frozenset())])
             seen = set()
             while queue:
-                path, directory, is_root = queue.popleft()
-                # A circular include/mod route must not grow directory contexts forever.
-                if path in seen:
+                path, directory, is_root, ancestors = queue.popleft()
+                # A different directory context is a different Rust source route.
+                # Ancestry separately bounds recursive routes whose directories grow.
+                if path in ancestors:
+                    self.issues.add((path, 1, "recursive_source_reference"))
                     continue
-                seen.add(path)
+                if (path, directory) in seen:
+                    continue
+                seen.add((path, directory))
                 member = {k: target[k] for k in ("package", "manifest", "target")}
                 member["status"] = "resolved" if is_root else "unresolved"
                 if member not in memberships[path]:
                     memberships[path].append(member)
                 for name, next_dir in self.scan(path, directory):
-                    queue.append((name, relative(self.root, next_dir), False))
+                    queue.append((name, relative(self.root, next_dir), False, ancestors | {path}))
         for path in sorted(p for p in self.inputs if p.endswith(".rs")):
             p = Path(path)
             if not any(key[0] == path for key in self.cache):
@@ -321,14 +331,26 @@ def role_for(path, targets, memberships):
 
 def make_records(inputs, targets, memberships, previous):
     records = []
+    # Retained IDs are reserved before any newly encountered path is allocated.
+    used = set(previous.values())
     for path, data in sorted(inputs.items()):
         if not path.endswith(".rs"):
             continue
         members = memberships.get(path) or [{"package": None, "manifest": None,
                                             "target": None, "status": "unresolved"}]
+        file_id = previous.get(path)
+        if file_id is None:
+            generation = 0
+            while True:
+                seed = path if generation == 0 else f"{path}\0{generation}"
+                file_id = "rust:" + str(uuid.uuid5(NAMESPACE, seed))
+                if file_id not in used:
+                    used.add(file_id)
+                    break
+                generation += 1
         records.append({
             "schema": "omega.rust-math-ownership.file/v1",
-            "file_id": previous.get(path, "rust:" + str(uuid.uuid5(NAMESPACE, path))),
+            "file_id": file_id,
             "path": path, "name": Path(path).name, "sha256": digest(data), "bytes": len(data),
             "role": role_for(path, targets, memberships.get(path)),
             "cargo_memberships": sorted(members, key=encode),
@@ -366,9 +388,17 @@ def validate_records(records, schema):
         raise CensusError("Records must be sorted by path")
 
 
+def read_ledger(out):
+    try:
+        return (out / "files.jsonl").read_bytes()
+    except FileNotFoundError:
+        return None
+
+
 def collect(root, out, revision, prerequisite):
+    previous_ledger = read_ledger(out)
     tool_paths = (HERE / "census.py", HERE / "requirements.txt",
-                  HERE / "tests/test_census.py", out / "file_record.schema.json")
+                  *sorted((HERE / "tests").glob("test*.py")), out / "file_record.schema.json")
     tool_inputs = {p: p.read_bytes() for p in tool_paths}
     policy_bytes = (out / "exclusions.json").read_bytes()
     policy = json.loads(policy_bytes)
@@ -378,8 +408,7 @@ def collect(root, out, revision, prerequisite):
     targets = cargo_targets(root, inputs)
     refs = References(root, inputs)
     memberships = refs.memberships(targets)
-    old_file = out / "files.jsonl"
-    old_records = [json.loads(line) for line in old_file.read_text(encoding="utf-8").splitlines()] if old_file.exists() else []
+    old_records = [json.loads(line) for line in previous_ledger.splitlines()] if previous_ledger is not None else []
     if len({r["file_id"] for r in old_records}) != len(old_records):
         raise CensusError("Previous ledger has duplicate IDs")
     if any(r["review"]["status"] != "not_reviewed" or r["classification"] is not None
@@ -401,6 +430,8 @@ def collect(root, out, revision, prerequisite):
     if any(p.read_bytes() != data for p, data in tool_inputs.items()) or (
             out / "exclusions.json").read_bytes() != policy_bytes:
         raise CensusError("Census tooling changed during scan")
+    if read_ledger(out) != previous_ledger:
+        raise CensusError("Input ledger changed during census")
     manifest = {
         "schema": "omega.rust-math-ownership.census/v1", "status": "complete",
         "source_revision": revision, "layout_prerequisite_merge": prerequisite,
@@ -437,12 +468,28 @@ def collect(root, out, revision, prerequisite):
     return artifacts
 
 
+def publish(out, artifacts, previous_ledger):
+    # Manifest last: a failed replacement cannot pass --check.
+    for name, data in artifacts.items():
+        with tempfile.NamedTemporaryFile(dir=out, delete=False) as handle:
+            temp = Path(handle.name)
+            handle.write(data)
+        try:
+            if name == "files.jsonl" and read_ledger(out) != previous_ledger:
+                raise CensusError("Input ledger changed before publication")
+            os.replace(temp, out / name)
+        finally:
+            temp.unlink(missing_ok=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=HERE.parents[2])
     parser.add_argument("--check", action="store_true", help="recompute and compare without writing")
     args = parser.parse_args()
     root = args.root.resolve()
+    if root != HERE.parents[2].resolve():
+        raise CensusError("Run census.py located in the requested checkout; --root must match that checkout")
     out = root / "governance/rust/math_ownership"
     head = run(root, "git", "rev-parse", "HEAD").decode().strip()
     prerequisite = "2f2bb82e997771d43c2a5b5ce8299faad25ca2bf"
@@ -452,21 +499,14 @@ def main():
         recorded = json.loads((out / "census_manifest.json").read_bytes())
         revision = recorded["source_revision"]
         run(root, "git", "merge-base", "--is-ancestor", revision, head)
+    previous_ledger = read_ledger(out)
     artifacts = collect(root, out, revision, prerequisite)
     if args.check:
         for name, data in artifacts.items():
             if (out / name).read_bytes() != data:
                 raise CensusError(f"Stale or altered census artifact: {name}")
     else:
-        # Manifest last: a failed replacement cannot pass --check.
-        for name, data in artifacts.items():
-            with tempfile.NamedTemporaryFile(dir=out, delete=False) as handle:
-                temp = Path(handle.name)
-                handle.write(data)
-            try:
-                os.replace(temp, out / name)
-            finally:
-                temp.unlink(missing_ok=True)
+        publish(out, artifacts, previous_ledger)
     manifest = json.loads(artifacts["census_manifest.json"])
     print(json.dumps({"status": "verified" if args.check else "written",
                       "files": manifest["file_count"], "targets": manifest["target_count"],

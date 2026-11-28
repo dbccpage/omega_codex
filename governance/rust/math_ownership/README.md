@@ -7,8 +7,8 @@ coverage. Those are the later slices in [the Phase 1 plan](PHASE_1.md).
 The initial census contains **4,711 Rust files** and **1,308 Cargo targets**
 across **92 workspace packages**. All 4,711 Rust paths are tracked; there were no
 ignored or untracked Rust paths in this checkout. No cache roots or links were
-encountered. The graph records target routes for 4,625 files, with 86 files
-without a discovered route and 130 explicit membership issues. These counts
+encountered. The graph records target routes for 4,591 files, with 120 files
+without a discovered route and 163 explicit membership issues. These counts
 describe this source snapshot, not every checkout.
 
 ## Files
@@ -47,7 +47,9 @@ From the repository root:
 
 ~~~powershell
 py -3.12 -m pip install -r governance/rust/math_ownership/requirements.txt
-py -3.12 -m unittest governance.rust.math_ownership.tests.test_census -v
+$env:RUSTC_FOR_REVIEW = (Get-Command rustc).Source
+$censusTests = 'governance/rust/math_ownership/tests'
+py -3.12 -m unittest discover -s $censusTests -p 'test*.py' -v
 py -3.12 governance/rust/math_ownership/census.py
 py -3.12 governance/rust/math_ownership/census.py --check
 ~~~
@@ -56,6 +58,13 @@ Installation is only needed when the pinned dependencies are absent.
 Generation calls offline, locked Cargo metadata with no dependencies; it does
 not compile any Rust or Lean code. The isolated tests create a small Cargo
 workspace with no dependencies and generate its lockfile without compiling.
+With RUSTC_FOR_REVIEW set, the graph regressions also compile seven tiny
+standalone Rust fixtures, including decoy files that must never be loaded.
+See [the review repairs](REVIEW_REPAIRS.md) for their provenance and results.
+
+Run the scanner located in the checkout being scanned. The optional root
+argument may name that same checkout; selecting a different checkout is
+explicitly rejected before enumeration.
 
 The check command recomputes the census and compares every artifact byte for
 byte, including the manifest. It accepts a descendant of the recorded source
@@ -70,6 +79,9 @@ and commit the ledger and manifest together. IDs initially use UUIDv5 over
 repository-relative paths; existing IDs are carried forward by path when bytes
 change. Identical copies have different IDs. When a file moves in a later
 slice, carry its existing ID explicitly to the destination before refreshing.
+Keep retargeted ledger rows sorted by path. Retained IDs are reserved before
+new IDs are allocated; a reused former path gets a deterministic unused
+identity when its original path-derived identity is still carried elsewhere.
 The Slice 1 generator refuses to overwrite reviewed records; later slices need
 a refresh routine that preserves review history and marks changed reviews stale.
 
@@ -96,7 +108,9 @@ Two snapshots cannot detect a transient edit restored between reads.
 Outputs use sorted forward-slash paths, sorted object keys, UTF-8, and LF.
 Temporary writes replace artifacts only after successful collection; the
 manifest is replaced last. An interrupted multi-file replacement cannot pass
-the check command.
+the check command. A concurrent edit to the input ledger during collection
+or before its replacement aborts publication. This detects the reviewed race;
+it is not a cross-process mutual-exclusion protocol.
 
 ## Reading Cargo membership and roles
 

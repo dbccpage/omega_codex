@@ -1,24 +1,24 @@
 {
   "artifacts": {
     "cargo_references.jsonl": {
-      "bytes": 743460,
-      "sha256": "8125134f1223abbec91e9a49eacd0e602bc602abd99a368223807b7a8031e373"
+      "bytes": 734275,
+      "sha256": "eb93c75bd4f5d020ff60354d04f0ab5c6617af511869efec0cd1060ad7b436be"
     },
     "cargo_targets.jsonl": {
       "bytes": 300417,
       "sha256": "a2844d5df8f84e923869aff4da68cf62b9c80a5216578d84d05acadb70ac48a3"
     },
     "files.jsonl": {
-      "bytes": 3603869,
-      "sha256": "a367db18bf9f7597878ddb1fff60bf83f0f2ee38305fbc5985e292e6471a9f03"
+      "bytes": 3600401,
+      "sha256": "bff6fef0f3c39246ed13f5827f8edee7df88170514a8ab118e981879739ad45d"
     },
     "git_census.jsonl": {
       "bytes": 428287,
       "sha256": "04808a3536a8984761d335b47ae4803bf21813e2f7c978498b1a4da838ca7639"
     },
     "membership_issues.jsonl": {
-      "bytes": 17183,
-      "sha256": "d3c0893c8a1729069335200272a5a93529fe42cb8293a364b52bc024da90a7b2"
+      "bytes": 21788,
+      "sha256": "48f0642d5cf8ccd0e98d002fbe28931aed5d727972500150620c7fc99677f552"
     }
   },
   "commands": [
@@ -24234,30 +24234,30 @@
   "links": [],
   "membership": {
     "declared_roots": 1308,
-    "issues": 130,
-    "reference_edges": 3553,
-    "referenced_files": 4625,
-    "without_target_reference": 86
+    "issues": 163,
+    "reference_edges": 3520,
+    "referenced_files": 4591,
+    "without_target_reference": 120
   },
   "package_count": 92,
   "roles": {
     "benchmark": 1,
     "build_hook": 21,
     "example": 67,
-    "implementation": 3397,
+    "implementation": 3363,
     "integration_test": 959,
-    "unknown": 266
+    "unknown": 300
   },
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "e62b834471eaa85453fb23fa0e4a9fc5ec48e070",
+  "source_revision": "efb2a7c2280e9a456fc439a364cd943d66844bd6",
   "status": "complete",
   "target_count": 1308,
   "tool_inputs": [
     {
       "path": "governance/rust/math_ownership/census.py",
-      "sha256": "e2ac246c8fbaaeefdcd2ce2de7d7ef9fe9ac2c3d132662d2caddbb26702a4607"
+      "sha256": "72060f59848849b31afebfff042550affa984b074d3dadc055b165ac1b0691d8"
     },
     {
       "path": "governance/rust/math_ownership/requirements.txt",
@@ -24266,6 +24266,18 @@
     {
       "path": "governance/rust/math_ownership/tests/test_census.py",
       "sha256": "9a12537137c67b457f10fafc8bc89bd55770354f06ceaa6c324d683c3458db26"
+    },
+    {
+      "path": "governance/rust/math_ownership/tests/test_graph_regressions.py",
+      "sha256": "49186008c6106597b6b2e19bd57362de5bcad5205a4bb481dd282c5c0d1808ef"
+    },
+    {
+      "path": "governance/rust/math_ownership/tests/test_identity_regressions.py",
+      "sha256": "aa96dc7db052baf0be06aeb8ba3560a1941237f22bce2c56bddb2a508a4210f2"
+    },
+    {
+      "path": "governance/rust/math_ownership/tests/test_refresh_regressions.py",
+      "sha256": "781df6f7afed8285c283af3e633aee33a9a1cfd9b556e93dcf7c28c574e7588a"
     },
     {
       "path": "governance/rust/math_ownership/file_record.schema.json",
