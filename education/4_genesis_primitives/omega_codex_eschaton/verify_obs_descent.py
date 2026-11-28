@@ -33,6 +33,7 @@ TARGETS = {
     "supply": ("EschatonSupplyAndDemand", "SupplyAndDemand", "supply_and_demand.json"),
     "prices": ("EschatonResponsePrices", "ResponsePrices", "response_prices.json"),
     "capacity": ("EschatonWindowCapacity", "WindowCapacity", "window_capacity.json"),
+    "passage": ("EschatonPassageAttachment", "PassageAttachment", "passage_attachment.json"),
 }
 WINDOW_MODULES = ("Quot", "Pigeonhole", "CapacityBound", "ObserverInventory")
 SUPPLY_DEPENDENCIES = {
@@ -96,6 +97,8 @@ def collect(mode):
     if mode == "native":
         names.extend("Observer." + field for field in
                      ("mk", "delta", "Zero", "zero_refl", "zero_symm", "zero_trans"))
+    if mode == "passage":
+        names.extend(("PassageTrace", "PassageTrace.idle", "PassageTrace.respond", "PassageTrace.attach"))
     if mode == "stage":
         names.extend("Stage." + field for field in ("mk", "live", "retained", "guarded", "obs"))
     expected = {namespace + name for name in names}
@@ -107,7 +110,7 @@ def collect(mode):
             expected.update("DiffInterface." + group + "." + name for name in public)
     if set(audit) != expected or not expected:
         raise ValueError("Incomplete compiler dependency report")
-    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "collision", "collision-compat", "compression-compat", "stage", "stage-compat", "three-point", "continuation", "fidelity", "supply", "prices", "capacity") else {"Quot.sound"}
+    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "collision", "collision-compat", "compression-compat", "stage", "stage-compat", "three-point", "continuation", "fidelity", "supply", "prices", "capacity", "passage") else {"Quot.sound"}
     for name, deps in audit.items():
         permitted = allowed
         if mode == "factors" and name == namespace + "image_factor_iff":
@@ -159,6 +162,8 @@ if __name__ == "__main__":
                     registrations.append(("EschatonFrozenMinimalityF", "Derivation.MinimalityF"))
                 if name == "EschatonWindowCapacity":
                     registrations.extend(("EschatonFrozen" + m, "Derivation." + m) for m in WINDOW_MODULES)
+                if name == "EschatonPassageAttachment":
+                    registrations.append(("EschatonFrozenHorizon", "Derivation.Horizon"))
                 registrations.append((name, "OmegaCodexEschaton." + leaf))
             for i, (name, _) in enumerate(registrations):
                 before, marker, rest = lakefile.partition(f'\n[[lean_lib]]\nname = "{name}"')
@@ -169,7 +174,7 @@ if __name__ == "__main__":
                         source_dir = "lean4"
                         if lib in tuple("EschatonFrozen" + m for m in WINDOW_MODULES) + (
                                    "EschatonFrozenSeparationCapacity", "EschatonFrozenNoOutsideFidelity",
-                                   "EschatonFrozenFidelityGenerator", "EschatonFrozenMinimalityF"):
+                                   "EschatonFrozenFidelityGenerator", "EschatonFrozenMinimalityF", "EschatonFrozenHorizon"):
                             source_dir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
                         if lib in SUPPLY_DEPENDENCIES:
                             source_dir = SUPPLY_DEPENDENCIES[lib][1]
