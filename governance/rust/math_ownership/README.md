@@ -70,6 +70,13 @@ selected dot findings have verified remediation and are resolved. A
 separate generic max-form LP ownership finding remains open in the certifier,
 which stays dirty after dot remediation.
 
+The [canonical-word root batch](SLICE_3_CANONICAL_WORD_ROOT.md) retires a
+private u128 root search and uses the actual checked number-theory API directly.
+It preserves all inverse checks and the upper-shell overflow refusal. Two new
+caller units join a seven-unit selection, all unrun at publication. Its
+[receipt](slice3_canonical_word_root_receipt.json) keeps the finding open and
+records the new normal dependency and unchanged provider source.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 
