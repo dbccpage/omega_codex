@@ -47,4 +47,4 @@ Local verification at e6823acca9c814869fe644fd06305fe334e84fa4: 3 unit and 2 int
 
 The [local integration record](po_gaussian_local_verification.json) binds the current ownership artifacts and verifies the original receipt at its own historical revision. Original plans and published evidence remain frozen. The user authorizes local Rust tests and review as the merge gate, ignoring CircleCI credit failures and app goal status.
 
-Current main already supplies the normal number-theory dependency. This integration removes the redundant dev entry from the original plan. PO matrix and LP findings remain open.
+Current main already supplies the normal number-theory dependency. This integration removes the redundant dev entry from the original plan. PO matrix and L1-norm findings remain open.

@@ -2,7 +2,7 @@
   "bindings": {
     "census_manifest": "5617b4ec028fa2a5a52b71258361dad7a6f1becfb7cfa21a511eb9ff0294aee0",
     "providers": "b3a81f8e9717e440b96d0521fbd482615d9261439f808a7f4b853c760ee96208",
-    "reviews": "f914033f657823df5d297546a5239e5edc849c2d638d3c16c368fd292750305b",
+    "reviews": "dd73158fe0df4083e14816198a6280dece369b171079682b8473b51c99326a5b",
     "tests": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf",
     "tool": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
   },
@@ -12,7 +12,7 @@
   "layout_prerequisite_merge": "2f2bb82e997771d43c2a5b5ce8299faad25ca2bf",
   "non_math": 3045,
   "open_findings": 1528,
-  "ownership_sha256": "b1ffce86e6e54e6558345034fee7d8950d17ad174f9c1b3790596f544258b850",
+  "ownership_sha256": "999a87aef729a23ba38facb1181fa5a017024247f800d13ab42ba49e97d43ce4",
   "pending": 0,
   "pending_by_directory": {},
   "provider_catalog": "partial_capability_inspection",

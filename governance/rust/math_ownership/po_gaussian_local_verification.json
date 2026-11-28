@@ -48,7 +48,7 @@
     "code/rust/tests/port/po/unit.rs": "05ae6b14ba529a9f618ed2fd4551d807a736c7334c43e2431d6d5ce8ea3a38ab",
     "governance/rust/math_ownership/PHASE_1.md": "837fea41e54f9740818b8295fca89a1d5c89a50e00c9fd5321f2dd945a692447",
     "governance/rust/math_ownership/README.md": "0e101756fcb8fd732f6333e5f54c06796513a4913c2927109653cf688ffa9b0e",
-    "governance/rust/math_ownership/SLICE_3_PO_GAUSSIAN.md": "64be18735bbe82a4bc32023929cedf40d46b49d6448b7ead241e5680dad56871",
+    "governance/rust/math_ownership/SLICE_3_PO_GAUSSIAN.md": "53f45fd5f798ea6662c6ff752e90b2327cdbcb9002d9d6a7b7899e90b82e701d",
     "governance/rust/math_ownership/cargo_references.jsonl": "3732bceceaa0198158d3c9412db6e371089130e6d65ae06aeaced19e683c087a",
     "governance/rust/math_ownership/cargo_targets.jsonl": "4bec337f2e6943a6ca15de254fe7d5c60c0feb7613435d7e440607222c5c3555",
     "governance/rust/math_ownership/census_manifest.json": "5617b4ec028fa2a5a52b71258361dad7a6f1becfb7cfa21a511eb9ff0294aee0",
@@ -57,15 +57,15 @@
     "governance/rust/math_ownership/inspection.py": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6",
     "governance/rust/math_ownership/inspection_tests/test_inspection.py": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf",
     "governance/rust/math_ownership/membership_issues.jsonl": "d3c0893c8a1729069335200272a5a93529fe42cb8293a364b52bc024da90a7b2",
-    "governance/rust/math_ownership/ownership.jsonl": "b1ffce86e6e54e6558345034fee7d8950d17ad174f9c1b3790596f544258b850",
+    "governance/rust/math_ownership/ownership.jsonl": "999a87aef729a23ba38facb1181fa5a017024247f800d13ab42ba49e97d43ce4",
     "governance/rust/math_ownership/po_gaussian_consumers.json": "c43f2a1e27f71e1e901b9cc661bff883316ab42cfdd1ae520f78b495d883cc06",
     "governance/rust/math_ownership/po_gaussian_hosted_verification.json": "60f62ae8ac5566234c024c72b0fb484145634d3b05ee6941e33404bfa2ec9369",
     "governance/rust/math_ownership/po_gaussian_local_log_1.json": "d3341df638deab1450eb2f92a498f68b380d87e12464ea4f6aa336a0f67b8d9d",
     "governance/rust/math_ownership/po_gaussian_local_log_2.json": "1ace263248c106273a92509de596f79b4051ec9f62e577c504381bac8369721a",
     "governance/rust/math_ownership/po_gaussian_local_log_3.json": "e08fef6a0a00dfd1ff496cebfcf5b957997b15dd354b9cc2634ddefb952a4592",
     "governance/rust/math_ownership/providers.jsonl": "b3a81f8e9717e440b96d0521fbd482615d9261439f808a7f4b853c760ee96208",
-    "governance/rust/math_ownership/review_progress.json": "0369ace9103424f6d1efc8bbc9e1a067d4db87d6675a37a52af447ca392495f4",
-    "governance/rust/math_ownership/reviews.jsonl": "f914033f657823df5d297546a5239e5edc849c2d638d3c16c368fd292750305b",
+    "governance/rust/math_ownership/review_progress.json": "3fdfc18747a705a1fe5dd7245f027f70693da315291c05fecd8f353bb1b5b3c1",
+    "governance/rust/math_ownership/reviews.jsonl": "dd73158fe0df4083e14816198a6280dece369b171079682b8473b51c99326a5b",
     "governance/rust/math_ownership/slice3_po_core_routines.jsonl": "f88e07ab87fe841f1d512cabe77b8312c3e694e1472e3f325e80cfd0b4dd2cfe",
     "governance/rust/math_ownership/slice3_po_gaussian_receipt.json": "56dbc630da60023ca09e18718ad3014e0d85794c46c5d662dc1fdbf772d95518"
   },
@@ -233,6 +233,11 @@
   },
   "pr": 646,
   "pre_integration_head": "bb72b7a406f2d3cc7c49300733fe7d5e7af3f1d1",
+  "publication_label_correction": {
+    "correction": "The still-open PO-CORE-003 capability is unweighted rational L1 norm; replace erroneous LP wording in current documentation and review text.",
+    "prior_head": "8c5bd48f729cfcce348aad3f875aafdf213093b1",
+    "rust_and_native_results_unchanged": true
+  },
   "published_logs": [
     {
       "bytes": 766,
