@@ -79,6 +79,10 @@ The S4b detector transport is a Lorentzian normal-plane rotation and stays outsi
 
 Parent revision `c61c0ecac22947e1feecb4d562ad19eec405d29c`. Executable check from `experiments/general_relativity`: `py -3.12 -m pytest code/tests/test_dual_cell_word.py` (2 passed). Source inspection: `ordered_dual_cell_bianchi_word` multiplies the supplied orthogonal factors as `∏_h T_h U_h^{σ_h} T_h^{-1}`. [Word](src/gr_l1/domain/regge/dual_cell_word.py) · [Test](code/tests/test_dual_cell_word.py)
 
+### One checked nonlinear edge step
+
+The independent checker reads bound intervals for one interior-edge step and recomputes `g + B s`, the signed hinge action, and the absolute curvature mass. Acceptance requires both residual enclosures to keep a strict sign and the whole after enclosure to lie strictly closer to zero, on a branch certificate for the declared interval. The exact primal–dual result covers the weighted one-row model `F0 + J z` only. On inlet `349/10`, the measured step from `1/8` to `1/10` is accepted, and the step from `1/10` to `1/5` is refused with `NOT_IMPROVING`. A float endpoint, the wrong sheet, a step outside the declared interval, and the degenerate window `[5/2, 7/2]` are refused. The residual derivative stays unenclosed. AuthorityEffect: None. [Checker](src/gr_l1/domain/regge/regge_update_checker.py) · [Test](code/tests/test_regge_update_checker.py)
+
 ## Sources and replay
 
 - Source integration provenance: read-only source revision `27f89173efe4a2d98ce0ec48a618f0800595de30` / integration base `origin/main` `a32f21cbe0aaa85cac3c776878ae75093d5aef25`, documented in [SOURCE_TRIAGE_2026-11-28.md](SOURCE_TRIAGE_2026-11-28.md).

@@ -375,6 +375,25 @@ def evaluate(offset, edges=None, *, flip_first_lift=False):
     }
 
 
+def coupled_hinge_terms(offset):
+    """Return gravity, stress, and active hinge areas at one offset.
+
+    The caller supplies the offset. This does not choose an inlet or a root.
+    """
+    row = evaluate(offset)
+    complex_ = unwrap(IntrinsicLorentzian4Complex.from_edge_squares(edge_table(offset), cells()))
+    hinges = []
+    for item in row["active_hinges"]:
+        area, _derivative = area_and_derivative(complex_, tuple(item["hinge"]))
+        hinges.append({"area": area.serial(), "deficit": item["deficit"]})
+    return {
+        "gravity": row["gravity"].serial(),
+        "stress": row["stress_per_intensity"].serial(),
+        "hinges": hinges,
+        "boundary_edges": row["boundary_edges"],
+    }
+
+
 def equation_residual(row, inlet):
     """Residual g + B s for a declared inlet. B is not defined as -g/s."""
     if not isinstance(inlet, Q):
