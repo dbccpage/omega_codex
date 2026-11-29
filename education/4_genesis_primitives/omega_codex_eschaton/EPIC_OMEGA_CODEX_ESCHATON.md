@@ -104,7 +104,7 @@ The [native observer](../../../lean4/OmegaCodexEschaton/Observation.lean) comple
 
 For archival recovery, pull the declarations the lesson uses, pin their source and test the maintained statements. The [PreMssn profile lesson](Genesis_Reconstruction.md#what-the-archive-already-proved) captures the first such overlap. The historical project also contains image, word-recovery and pointed graph results. The ledger tracks their separate scope. Consider a path-scoped CI receipt replay for changes to the Eschaton modules and their inputs.
 
-Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-52 Rust path. For DER-9704, locate an actual owner check or record the missing binding as open. Regenerate the affected registries, compare the before/after failure lists, and run all three estate gates before reporting a repair.
+The [S7.4 DAG maintenance record](verification/s74_dag_maintenance.json) compares all three repository checks before and after repairing the four WDP receipt paths and the DER-52 Rust locators. DER-9704 has a Lean receipt and an open Rust binding. All three checks still exit 1. The builder stops at the legacy Python-to-Rust path mapping, the validator at DER-53, and the migration check at DER-9706.
 
 ### Saga 2 — Primitive Difference, First Distinction & Authorization Boundaries
 *Goal: Reconstruct and cross-link the foundational distinction, involution/categorical initiality, and report-collision families while protecting open authorization boundaries.* (~25–30 PRs)

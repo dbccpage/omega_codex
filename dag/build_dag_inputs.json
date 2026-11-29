@@ -635,7 +635,7 @@
     ],
     [
       "WitnessedDifference.LocalToGlobalConfluence",
-      "dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json"
     ],
     [
       "WitnessedDifference.ApartnessSchemaPrices",
@@ -751,7 +751,7 @@
     ],
     [
       "WitnessedDifference.UniversalImageDescent",
-      "dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_universal_image_descent_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_universal_image_descent_verification.json"
     ],
     [
       "WitnessedDifference.RepresentativeCalibration",
@@ -915,7 +915,7 @@
     ],
     [
       "WitnessedDifference.KernelJoin",
-      "dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_kernel_join_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_kernel_join_verification.json"
     ],
     [
       "WitnessedDifference.AnnulusRepairMinimum",
@@ -935,7 +935,7 @@
     ],
     [
       "WitnessedDifference.CompletionRelativeObstruction",
-      "dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json"
     ],
     [
       "WitnessedDifference.CfNegativeMassFixtures",
