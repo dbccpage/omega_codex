@@ -114,8 +114,9 @@
   ],
   "bucket": "DERIVED",
   "claim_alignment": {
-    "note": "Earlier statement: separation retention across composed histories. history_keeps_separation assumes separation at the final state; restated to endpoint readout, with the recollapse counterexample named. A guarded persistence theorem is not stated in Lean.",
-    "reviewed": "2026-11-17",
+    "note": "Earlier statement: separation retention across composed histories. history_keeps_separation assumes separation at the final state; restated to endpoint readout, with the recollapse counterexample named. A guarded persistence theorem is not stated in Lean. Current source correspondence reviewed by Codex in dag/v2/receipts/claim_alignment_source_review_2026_11_29.json. This review binds the narrowed registered statement and retains its stated exclusions.",
+    "reviewed": "2026-11-29",
+    "reviewed_statement_sha256": "d57fce21cf096232edbb4f239a8470faf068dc364648ce08a511ff8a63a9ea52",
     "status": "MATCHED"
   },
   "claim_role": "theorem",
@@ -160,10 +161,10 @@
     "OQ-05",
     "RT-09"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "In lean4/AdmissionReplay.lean, bridges OmegaCodex.MinimalSeparation (Regime4, Item4, applyItem4, applyDelta4, collapsed4Bool) with WitnessedDifference.GenerativeHistoryCompression and WitnessedDifference.GenesisConstruction: establishes exact equivalence between TransitionSystem.replay and applyDelta4 (replay_eq_applyDelta, accepted_iff_history, history_endpoint, refusal_iff_no_history), additive occurrence pricing and endpoint readouts of composed histories (composed_events, composed_cost, endpoint_question, history_keeps_separation; the last takes separation at the final regime as a premise and returns it at the replayed endpoint, so it carries no separation from the initial regime forward, and an accepted event can collapse a separated pair: newInst 0 [2] takes R3_round1, where 0 and 2 are separable, to R3_round2_recollapse, where they are collapsed, rt09_unrequested_pair_recollapse_witness in MinimalSeparation), literal genesis move compilation and supply-vs-admission distinction (move_step_commutes, presented_moves_replay, literal_prefix_replay, rooted_accepted_history, rooted_refusal, supply_empty, datum_changes_empty, data_prefix_replay, reading_initializations), concrete unary separation, order/well-formedness refusal, and fresh-response continuation witnesses (unary_endpoints, unary_separations, unary_prices, invalid_order_refuses, malformed_refuses, same_endpoint_different_occurrences, accepted_idle_not_refusal, fresh_response_has_history), 4-Pool Multi-Ledger world transition semantics (step_multi_ledger_wdp_world, replay_multi_ledger_wdp_world) under positive event cost (multi_ledger_scaled_budget_arithmetic, step_multi_ledger_wdp_world_admit_commutes_of_funded, step_multi_ledger_wdp_world_require_commutes_of_funded, step_multi_ledger_wdp_world_non_aux_events_commute, multi_ledger_resolves_interleaved_embezzlement_trace, multi_ledger_prevents_intra_auxiliary_cross_subsidization, multi_ledger_residual_boundaries_cEv_zero_and_underfunded), and multi-locus view refinement and auxiliary pool replenishment protocols (multi_locus_co_membership_collapses_pair, sepB_multi_locus_false_of_all_singletons_false, sepB_multi_locus_implies_exists_singleton_sepB, increaseB_false_of_constituent_singletons_present, multi_locus_mark_refinement_protocol_and_obstruction, proj_replenish_aux_pools_invariant, step_replenished_multi_ledger_commutes_all_events, replay_replenished_multi_ledger_commutes, unreplenished_aux_pools_monotone_and_exhaustion_boundary), paired with 365 bounded corpus cases and 6 Lean kernel negative mutation controls in code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs.",
-  "statement_sha256": "70543a28ac4c8b168efdfedb4538152c877e8d68dffe651f37172ec69592de1e",
+  "statement": "In lean4/AdmissionReplay.lean, bridges OmegaCodex.MinimalSeparation (Regime4, Item4, applyItem4, applyDelta4, collapsed4Bool) with WitnessedDifference.GenerativeHistoryCompression and WitnessedDifference.GenesisConstruction: establishes exact equivalence between TransitionSystem.replay and applyDelta4 (replay_eq_applyDelta, accepted_iff_history, history_endpoint, refusal_iff_no_history), additive occurrence pricing and endpoint readouts of composed histories (composed_events, composed_cost, endpoint_question, history_keeps_separation; the last takes separation at the final regime as a premise and returns it at the replayed endpoint, so it carries no separation from the initial regime forward, and an accepted event can collapse a separated pair: newInst 0 [2] takes R3_round1, where 0 and 2 are separable, to R3_round2_recollapse, where they are collapsed, rt09_unrequested_pair_recollapse_witness in MinimalSeparation), literal genesis move compilation and supply-vs-admission distinction (move_step_commutes, presented_moves_replay, literal_prefix_replay, rooted_accepted_history, rooted_refusal, supply_empty, datum_changes_empty, data_prefix_replay, reading_initializations), concrete unary separation, order/well-formedness refusal, and fresh-response continuation witnesses (unary_endpoints, unary_separations, unary_prices, invalid_order_refuses, malformed_refuses, same_endpoint_different_occurrences, accepted_idle_not_refusal, fresh_response_has_history), 4-Pool Multi-Ledger world transition semantics (step_multi_ledger_wdp_world, replay_multi_ledger_wdp_world) under positive event cost (multi_ledger_scaled_budget_arithmetic, step_multi_ledger_wdp_world_admit_commutes_of_funded, step_multi_ledger_wdp_world_require_commutes_of_funded, step_multi_ledger_wdp_world_non_aux_events_commute, multi_ledger_resolves_interleaved_embezzlement_trace, multi_ledger_prevents_intra_auxiliary_cross_subsidization, multi_ledger_residual_boundaries_cEv_zero_and_underfunded), and multi-locus view refinement and auxiliary pool replenishment protocols (multi_locus_co_membership_collapses_pair, sepB_multi_locus_false_of_all_singletons_false, sepB_multi_locus_implies_exists_singleton_sepB, increaseB_false_of_constituent_singletons_present, multi_locus_mark_refinement_protocol_and_obstruction, proj_replenish_aux_pools_invariant, step_replenished_multi_ledger_commutes_all_events, replay_replenished_multi_ledger_commutes, unreplenished_aux_pools_monotone_and_exhaustion_boundary), paired with 365 bounded corpus cases and 6 Lean kernel negative mutation controls in code/rust/checks/checks_g07/bin/check_admission_replay.rs.",
+  "statement_sha256": "d57fce21cf096232edbb4f239a8470faf068dc364648ce08a511ff8a63a9ea52",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {
@@ -172,7 +173,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "finite-regime-replay-and-priced-histories",
       "role": "primary",
-      "statement_sha256": "70543a28ac4c8b168efdfedb4538152c877e8d68dffe651f37172ec69592de1e",
+      "statement_sha256": "d57fce21cf096232edbb4f239a8470faf068dc364648ce08a511ff8a63a9ea52",
       "system": "MSC2020"
     },
     {
@@ -181,7 +182,7 @@
       "label": "Formal languages and automata",
       "review_slug": "finite-regime-replay-and-priced-histories",
       "role": "secondary",
-      "statement_sha256": "70543a28ac4c8b168efdfedb4538152c877e8d68dffe651f37172ec69592de1e",
+      "statement_sha256": "d57fce21cf096232edbb4f239a8470faf068dc364648ce08a511ff8a63a9ea52",
       "system": "MSC2020"
     },
     {
@@ -190,13 +191,13 @@
       "label": "Category theory; homological algebra",
       "review_slug": "finite-regime-replay-and-priced-histories",
       "role": "secondary",
-      "statement_sha256": "70543a28ac4c8b168efdfedb4538152c877e8d68dffe651f37172ec69592de1e",
+      "statement_sha256": "d57fce21cf096232edbb4f239a8470faf068dc364648ce08a511ff8a63a9ea52",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The adapter identifies accepted delta execution with typed replay and transports its endpoints, refusals and occurrence counts.",
-    "reviewed_statement_sha256": "70543a28ac4c8b168efdfedb4538152c877e8d68dffe651f37172ec69592de1e",
+    "reviewed_statement_sha256": "d57fce21cf096232edbb4f239a8470faf068dc364648ce08a511ff8a63a9ea52",
     "slug": "finite-regime-replay-and-priced-histories",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

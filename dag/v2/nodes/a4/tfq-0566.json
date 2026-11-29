@@ -73,8 +73,9 @@
   ],
   "bucket": "DERIVED",
   "claim_alignment": {
-    "note": "Earlier statement: a cost floor of 2 for irreflexive cuts and external supply for inert seeds. No recorded theorem has a cost in it; restated to the carrier-cut and inert-seed theorems, with the cost floor named as not established.",
-    "reviewed": "2026-11-17",
+    "note": "Earlier statement: a cost floor of 2 for irreflexive cuts and external supply for inert seeds. No recorded theorem has a cost in it; restated to the carrier-cut and inert-seed theorems, with the cost floor named as not established. Current source correspondence reviewed by Codex in dag/v2/receipts/claim_alignment_source_review_2026_11_29.json. This review binds the narrowed registered statement and retains its stated exclusions.",
+    "reviewed": "2026-11-29",
+    "reviewed_statement_sha256": "13058f276a79961061c81c35701b5bde501fe34ad21ca83c34f13b779c6cfb76",
     "status": "MATCHED"
   },
   "claim_role": "characterization",
@@ -109,7 +110,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "For a carrier V with observers obs : I -> V -> B, an irreflexive SeedCut whose related pairs are all separated by some observer exists iff some observer separates two points (carrier_cut_challenge_floor_iff), so an inert observer family admits no such cut (inert_seed_cannot_generate_irreflexive_cut); round 1 of the unary seed tells 0 from 1 and 1 from 2 while 0 and 2 keep one profile (seed_round1_cut_and_residual_collapse). The other theorems recorded with this node are separate WdpBatch6 results (thickened affine cells, meron and toric syndrome adapters, the guarded 3-cube, punctured 2-face holonomy, one asymmetric step cost, receipt verification). Not established here: any energetic or informational cost of a cut, or a cost floor of 2 for irreflexive cuts.",
   "statement_sha256": "13058f276a79961061c81c35701b5bde501fe34ad21ca83c34f13b779c6cfb76",

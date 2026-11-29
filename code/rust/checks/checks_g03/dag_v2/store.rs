@@ -474,13 +474,7 @@ pub fn load_store(reader: &dyn StoreReader, opts: &VerifyOptions) -> Result<Load
         }
     }
 
-    let reloc_rel = "dag/derivations/lean_receipt_relocations.json";
-    let relocations = if reader.repo_file_exists(reloc_rel) {
-        let bytes = reader.read_repo_bytes(reloc_rel)?;
-        parse_json_bytes(&bytes, reloc_rel)?
-    } else {
-        BTreeMap::new()
-    };
+    let relocations = load_receipt_relocations(reader)?;
 
     Ok(LoadedStore {
         manifest,
@@ -493,6 +487,62 @@ pub fn load_store(reader: &dyn StoreReader, opts: &VerifyOptions) -> Result<Load
         relocations,
         load_errors,
     })
+}
+
+fn load_receipt_relocations(reader: &dyn StoreReader) -> Result<BTreeMap<String, String>, GateError> {
+    let legacy = "dag/derivations/lean_receipt_relocations.json";
+    let mut moves: BTreeMap<String, String> = if reader.repo_file_exists(legacy) {
+        parse_json_bytes(&reader.read_repo_bytes(legacy)?, legacy)?
+    } else {
+        BTreeMap::new()
+    };
+    for (path, source_key, target_key) in [
+        ("code/rust/physics_inventory/relocation_map.jsonl", "from", "to"),
+        ("code/rust/physics_inventory/flattening_map.jsonl", "source", "target"),
+    ] {
+        if !reader.repo_file_exists(path) {
+            continue;
+        }
+        let bytes = reader.read_repo_bytes(path)?;
+        for line in bytes.split(|byte| *byte == b'\n').filter(|line| !line.is_empty()) {
+            let row: serde_json::Value = parse_json_bytes(line, path)?;
+            let source = row.get(source_key).and_then(serde_json::Value::as_str);
+            let target = row.get(target_key).and_then(serde_json::Value::as_str);
+            let (Some(source), Some(target)) = (source, target) else {
+                return Err(GateError::JsonParse {
+                    origin: path.to_string(),
+                    detail: "Relocation row needs source and target paths".to_string(),
+                });
+            };
+            validate_safe_rel_path(source)?;
+            validate_safe_rel_path(target)?;
+            if source != target {
+                moves.insert(source.to_string(), target.to_string());
+            }
+        }
+    }
+    let mut resolved = BTreeMap::new();
+    for source in moves.keys() {
+        let mut current = source.as_str();
+        let mut visited = BTreeSet::new();
+        while let Some(target) = moves.get(current) {
+            if target == current {
+                break;
+            }
+            if !visited.insert(current) {
+                return Err(GateError::JsonParse {
+                    origin: "receipt relocations".to_string(),
+                    detail: format!("Relocation cycle at {current}"),
+                });
+            }
+            current = target;
+        }
+        validate_safe_rel_path(current)?;
+        resolved.insert(source.clone(), current.to_string());
+        // Final paths must stay final when a receipt already uses the current spelling.
+        resolved.insert(current.to_string(), current.to_string());
+    }
+    Ok(resolved)
 }
 
 fn taxonomy_rel(opts: &VerifyOptions, manifest_ref: &str, default_name: &str) -> String {

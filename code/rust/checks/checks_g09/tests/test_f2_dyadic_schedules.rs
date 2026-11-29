@@ -1,5 +1,5 @@
 //! Cofinal dyadic schedules, Archimedean Q selector, and independent rational checks.
-#[path = "support/lggr_custody.rs"]
+#[path = "support/current_custody.rs"]
 mod lggr_custody;
 use checks_g09::lean_mutation::{gate_on, run_captured, Compiled, Harness, Mutation, TempDir};
 use codex_check_common::{recorded_path, repo_root};
@@ -161,7 +161,7 @@ fn source_custody_and_anchors() {
     if std::env::var("OMEGA_F2_DYADIC_RECORD").as_deref() == Ok("1") {
         return;
     }
-    let m: serde_json::Value = serde_json::from_str(&std::fs::read_to_string(repo_root().join("operations/cicd/receipts/hypothesis_h_review/lggr_relocation/f2_dyadic_schedules_sources.json")).unwrap()).unwrap();
+    let m: serde_json::Value = serde_json::from_str(&std::fs::read_to_string(repo_root().join("dag/v2/receipts/f2_replay_sources/f2_dyadic_schedules.json")).unwrap()).unwrap();
     assert_eq!(
         m["lggr_i_source_revision"],
         "5a132051a6ca5f44eed0d3e72c964d524b04208f"
@@ -177,7 +177,7 @@ fn source_custody_and_anchors() {
     }
     assert_eq!(m["cofinal_rat_schedule_constructed"], true);
     let mut expected: std::collections::BTreeSet<String> = [
-        "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "code/rust/checks/checks_g09/lean_mutation.rs",
         "code/rust/checks/checks_g09/textscan.rs",
         "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
@@ -186,6 +186,9 @@ fn source_custody_and_anchors() {
         "dag/derivations/09_information/f2_fundamental_calculus/sources.json",
         "lean4/WitnessedDifference/F2/IntervalDomain.lean",
         "lean-toolchain",
+        "dag/derivation_layout.tsv",
+        "lean4/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean",
+        "code/rust/checks/checks_g09/tests/support/current_custody.rs",
     ]
     .into_iter()
     .map(str::to_owned)
@@ -203,7 +206,6 @@ fn source_custody_and_anchors() {
         expected.insert(format!("lean4/WitnessedDifference/{name}.lean"));
     }
     for name in [
-        "OracleSuffix.lean",
         "axioms.txt",
         "theorem_types.txt",
         "comparison.tsv",
@@ -215,9 +217,7 @@ fn source_custody_and_anchors() {
     let actual: std::collections::BTreeSet<_> = inputs
         .iter()
         .map(|i| {
-            let p = i["path"].as_str().unwrap();
-            p.strip_prefix("code/rust/checks/")
-                .map_or_else(|| p.to_owned(), |s| format!("code/rust/src/checks/{s}"))
+            i["path"].as_str().unwrap().to_owned()
         })
         .collect();
     assert_eq!(actual, expected, "complete declared source closure");

@@ -80,8 +80,9 @@
   ],
   "bucket": "DERIVED",
   "claim_alignment": {
-    "note": "Earlier statement: a graph-state local/global visibility gap at optimal cluster time. The recorded theorems are deterministic CHSH and PR-box facts; restated to them.",
-    "reviewed": "2026-11-17",
+    "note": "Earlier statement: a graph-state local/global visibility gap at optimal cluster time. The recorded theorems are deterministic CHSH and PR-box facts; restated to them. Current source correspondence reviewed by Codex in dag/v2/receipts/claim_alignment_source_review_2026_11_29.json. This review binds the narrowed registered statement and retains its stated exclusions.",
+    "reviewed": "2026-11-29",
+    "reviewed_statement_sha256": "21843c2800a3b0168f34d8541d8ef660e477042851e19925fde9afcce9705bdf",
     "status": "MATCHED"
   },
   "claim_role": "impossibility",
@@ -112,7 +113,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Integer CHSH facts: the two marginal sums of a four-entry table agree (presheaf_marginalization_commutes); every deterministic +-1 assignment has -2 <= S <= 2 (bell_chsh_deterministic_bound); the PR-box correlator table has S = 4 (pr_box_chsh_parameter), so no deterministic +-1 assignment reproduces it (pr_box_violates_classical_bound, pr_box_non_lhv). Not established here: any graph state, cluster time, two-site reduced state, entanglement or obstruction distance r_2.",
   "statement_sha256": "21843c2800a3b0168f34d8541d8ef660e477042851e19925fde9afcce9705bdf",

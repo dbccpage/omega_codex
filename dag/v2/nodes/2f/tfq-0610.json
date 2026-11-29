@@ -55,8 +55,9 @@
   ],
   "bucket": "DERIVED",
   "claim_alignment": {
-    "note": "Earlier statement: observable error under TDVP projection with a Pythagorean rate law. The recorded theorems bound an explicitly defined sum of pairings; restated to that bound.",
-    "reviewed": "2026-11-17",
+    "note": "Earlier statement: observable error under TDVP projection with a Pythagorean rate law. The recorded theorems bound an explicitly defined sum of pairings; restated to that bound. Current source correspondence reviewed by Codex in dag/v2/receipts/claim_alignment_source_review_2026_11_29.json. This review binds the narrowed registered statement and retains its stated exclusions.",
+    "reviewed": "2026-11-29",
+    "reviewed_statement_sha256": "83b278400810bf491958a0dc3ea838abf0e0b90463e7efe39a40a79d7b5fafac",
     "status": "MATCHED"
   },
   "claim_role": "bound",
@@ -89,7 +90,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "For a DiscreteTrajectory over an abstract OperatorSpace whose pairing satisfies the Holder property and whose adjoint propagators are contractive, |stepPairing K| <= op_norm(O) * sum_k trace_norm(R_k) (duhamel_observable_bound, from abs_stepPairing_le_sumAbs, single_step_holder_bound and sumAbsPairing_le_bound), where stepPairing is the defined sum of Tr(T_adj(O) R_k). Not established here: the Pythagorean rate law nu_global^2 = sum nu_e^2, any decomposition across cuts, or the identification of stepPairing with a TDVP projection error.",
   "statement_sha256": "83b278400810bf491958a0dc3ea838abf0e0b90463e7efe39a40a79d7b5fafac",

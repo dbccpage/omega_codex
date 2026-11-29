@@ -11340,9 +11340,10 @@
       ],
       "defines_terms": [],
       "claim_alignment": {
+        "note": "Earlier statement: 1024 = 2^10 truth tables for (x', m') = F(x, m, e). The Lean census is of 16 x 4 x 16 packets; restated to name that class. Current source correspondence reviewed by Codex in dag/v2/receipts/claim_alignment_source_review_2026_11_29.json. This review binds the narrowed registered statement and retains its stated exclusions.",
+        "reviewed": "2026-11-29",
         "status": "MATCHED",
-        "reviewed": "2026-11-17",
-        "note": "Earlier statement: 1024 = 2^10 truth tables for (x', m') = F(x, m, e). The Lean census is of 16 x 4 x 16 packets; restated to name that class."
+        "reviewed_statement_sha256": "f70166bd1a20ee46073df4e7e0fcb1fb09e841ba15af6e5e94d59ef19f896c1a"
       }
     },
     {
@@ -12484,7 +12485,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
       "title": "Omega Regime4-to-WitnessedDifference Admission Replay Adapter, Occurrence Pricing, and 365-Case Bounded Corpus",
-      "statement": "In lean4/AdmissionReplay.lean, bridges OmegaCodex.MinimalSeparation (Regime4, Item4, applyItem4, applyDelta4, collapsed4Bool) with WitnessedDifference.GenerativeHistoryCompression and WitnessedDifference.GenesisConstruction: establishes exact equivalence between TransitionSystem.replay and applyDelta4 (replay_eq_applyDelta, accepted_iff_history, history_endpoint, refusal_iff_no_history), additive occurrence pricing and endpoint readouts of composed histories (composed_events, composed_cost, endpoint_question, history_keeps_separation; the last takes separation at the final regime as a premise and returns it at the replayed endpoint, so it carries no separation from the initial regime forward, and an accepted event can collapse a separated pair: newInst 0 [2] takes R3_round1, where 0 and 2 are separable, to R3_round2_recollapse, where they are collapsed, rt09_unrequested_pair_recollapse_witness in MinimalSeparation), literal genesis move compilation and supply-vs-admission distinction (move_step_commutes, presented_moves_replay, literal_prefix_replay, rooted_accepted_history, rooted_refusal, supply_empty, datum_changes_empty, data_prefix_replay, reading_initializations), concrete unary separation, order/well-formedness refusal, and fresh-response continuation witnesses (unary_endpoints, unary_separations, unary_prices, invalid_order_refuses, malformed_refuses, same_endpoint_different_occurrences, accepted_idle_not_refusal, fresh_response_has_history), 4-Pool Multi-Ledger world transition semantics (step_multi_ledger_wdp_world, replay_multi_ledger_wdp_world) under positive event cost (multi_ledger_scaled_budget_arithmetic, step_multi_ledger_wdp_world_admit_commutes_of_funded, step_multi_ledger_wdp_world_require_commutes_of_funded, step_multi_ledger_wdp_world_non_aux_events_commute, multi_ledger_resolves_interleaved_embezzlement_trace, multi_ledger_prevents_intra_auxiliary_cross_subsidization, multi_ledger_residual_boundaries_cEv_zero_and_underfunded), and multi-locus view refinement and auxiliary pool replenishment protocols (multi_locus_co_membership_collapses_pair, sepB_multi_locus_false_of_all_singletons_false, sepB_multi_locus_implies_exists_singleton_sepB, increaseB_false_of_constituent_singletons_present, multi_locus_mark_refinement_protocol_and_obstruction, proj_replenish_aux_pools_invariant, step_replenished_multi_ledger_commutes_all_events, replay_replenished_multi_ledger_commutes, unreplenished_aux_pools_monotone_and_exhaustion_boundary), paired with 365 bounded corpus cases and 6 Lean kernel negative mutation controls in code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs.",
+      "statement": "In lean4/AdmissionReplay.lean, bridges OmegaCodex.MinimalSeparation (Regime4, Item4, applyItem4, applyDelta4, collapsed4Bool) with WitnessedDifference.GenerativeHistoryCompression and WitnessedDifference.GenesisConstruction: establishes exact equivalence between TransitionSystem.replay and applyDelta4 (replay_eq_applyDelta, accepted_iff_history, history_endpoint, refusal_iff_no_history), additive occurrence pricing and endpoint readouts of composed histories (composed_events, composed_cost, endpoint_question, history_keeps_separation; the last takes separation at the final regime as a premise and returns it at the replayed endpoint, so it carries no separation from the initial regime forward, and an accepted event can collapse a separated pair: newInst 0 [2] takes R3_round1, where 0 and 2 are separable, to R3_round2_recollapse, where they are collapsed, rt09_unrequested_pair_recollapse_witness in MinimalSeparation), literal genesis move compilation and supply-vs-admission distinction (move_step_commutes, presented_moves_replay, literal_prefix_replay, rooted_accepted_history, rooted_refusal, supply_empty, datum_changes_empty, data_prefix_replay, reading_initializations), concrete unary separation, order/well-formedness refusal, and fresh-response continuation witnesses (unary_endpoints, unary_separations, unary_prices, invalid_order_refuses, malformed_refuses, same_endpoint_different_occurrences, accepted_idle_not_refusal, fresh_response_has_history), 4-Pool Multi-Ledger world transition semantics (step_multi_ledger_wdp_world, replay_multi_ledger_wdp_world) under positive event cost (multi_ledger_scaled_budget_arithmetic, step_multi_ledger_wdp_world_admit_commutes_of_funded, step_multi_ledger_wdp_world_require_commutes_of_funded, step_multi_ledger_wdp_world_non_aux_events_commute, multi_ledger_resolves_interleaved_embezzlement_trace, multi_ledger_prevents_intra_auxiliary_cross_subsidization, multi_ledger_residual_boundaries_cEv_zero_and_underfunded), and multi-locus view refinement and auxiliary pool replenishment protocols (multi_locus_co_membership_collapses_pair, sepB_multi_locus_false_of_all_singletons_false, sepB_multi_locus_implies_exists_singleton_sepB, increaseB_false_of_constituent_singletons_present, multi_locus_mark_refinement_protocol_and_obstruction, proj_replenish_aux_pools_invariant, step_replenished_multi_ledger_commutes_all_events, replay_replenished_multi_ledger_commutes, unreplenished_aux_pools_monotone_and_exhaustion_boundary), paired with 365 bounded corpus cases and 6 Lean kernel negative mutation controls in code/rust/checks/checks_g07/bin/check_admission_replay.rs.",
       "research_map_refs": [
         "N16",
         "N18",
@@ -12560,9 +12561,10 @@
       },
       "defines_terms": [],
       "claim_alignment": {
+        "note": "Earlier statement: separation retention across composed histories. history_keeps_separation assumes separation at the final state; restated to endpoint readout, with the recollapse counterexample named. A guarded persistence theorem is not stated in Lean. Current source correspondence reviewed by Codex in dag/v2/receipts/claim_alignment_source_review_2026_11_29.json. This review binds the narrowed registered statement and retains its stated exclusions.",
+        "reviewed": "2026-11-29",
         "status": "MATCHED",
-        "reviewed": "2026-11-17",
-        "note": "Earlier statement: separation retention across composed histories. history_keeps_separation assumes separation at the final state; restated to endpoint readout, with the recollapse counterexample named. A guarded persistence theorem is not stated in Lean."
+        "reviewed_statement_sha256": "d57fce21cf096232edbb4f239a8470faf068dc364648ce08a511ff8a63a9ea52"
       }
     },
     {
@@ -14869,9 +14871,10 @@
       },
       "defines_terms": [],
       "claim_alignment": {
+        "note": "Earlier statement: extension fibres 2k and 2k+1. restriction_fiber gives the fibre a, a + N; restated to that fibre. Current source correspondence reviewed by Codex in dag/v2/receipts/claim_alignment_source_review_2026_11_29.json. This review binds the narrowed registered statement and retains its stated exclusions.",
+        "reviewed": "2026-11-29",
         "status": "MATCHED",
-        "reviewed": "2026-11-17",
-        "note": "Earlier statement: extension fibres 2k and 2k+1. restriction_fiber gives the fibre a, a + N; restated to that fibre."
+        "reviewed_statement_sha256": "25baea04a0c6b48011c580ed4413ee62aac0d1403df9e18f31faab68fbebc9b2"
       }
     },
     {
@@ -20344,9 +20347,10 @@
         ]
       },
       "claim_alignment": {
+        "note": "Earlier statement: a cost floor of 2 for irreflexive cuts and external supply for inert seeds. No recorded theorem has a cost in it; restated to the carrier-cut and inert-seed theorems, with the cost floor named as not established. Current source correspondence reviewed by Codex in dag/v2/receipts/claim_alignment_source_review_2026_11_29.json. This review binds the narrowed registered statement and retains its stated exclusions.",
+        "reviewed": "2026-11-29",
         "status": "MATCHED",
-        "reviewed": "2026-11-17",
-        "note": "Earlier statement: a cost floor of 2 for irreflexive cuts and external supply for inert seeds. No recorded theorem has a cost in it; restated to the carrier-cut and inert-seed theorems, with the cost floor named as not established."
+        "reviewed_statement_sha256": "13058f276a79961061c81c35701b5bde501fe34ad21ca83c34f13b779c6cfb76"
       }
     },
     {
@@ -22246,9 +22250,10 @@
         ]
       },
       "claim_alignment": {
+        "note": "Earlier statement: a Holder bound on cumulative observable error. The two recorded theorems are the components of a supplied zero-norm conjunction; restated to them, with the error bound named as not established here. Current source correspondence reviewed by Codex in dag/v2/receipts/claim_alignment_source_review_2026_11_29.json. This review binds the narrowed registered statement and retains its stated exclusions.",
+        "reviewed": "2026-11-29",
         "status": "MATCHED",
-        "reviewed": "2026-11-17",
-        "note": "Earlier statement: a Holder bound on cumulative observable error. The two recorded theorems are the components of a supplied zero-norm conjunction; restated to them, with the error bound named as not established here."
+        "reviewed_statement_sha256": "4d15c745a2af7ecce6b24aec6ca5569b0b851ddb3d61fbe03d7e2c835c86fd82"
       }
     },
     {
@@ -22610,9 +22615,10 @@
         ]
       },
       "claim_alignment": {
+        "note": "Earlier statement: observable error under TDVP projection with a Pythagorean rate law. The recorded theorems bound an explicitly defined sum of pairings; restated to that bound. Current source correspondence reviewed by Codex in dag/v2/receipts/claim_alignment_source_review_2026_11_29.json. This review binds the narrowed registered statement and retains its stated exclusions.",
+        "reviewed": "2026-11-29",
         "status": "MATCHED",
-        "reviewed": "2026-11-17",
-        "note": "Earlier statement: observable error under TDVP projection with a Pythagorean rate law. The recorded theorems bound an explicitly defined sum of pairings; restated to that bound."
+        "reviewed_statement_sha256": "83b278400810bf491958a0dc3ea838abf0e0b90463e7efe39a40a79d7b5fafac"
       }
     },
     {
@@ -22672,9 +22678,10 @@
         ]
       },
       "claim_alignment": {
+        "note": "Earlier statement: a graph-state local/global visibility gap at optimal cluster time. The recorded theorems are deterministic CHSH and PR-box facts; restated to them. Current source correspondence reviewed by Codex in dag/v2/receipts/claim_alignment_source_review_2026_11_29.json. This review binds the narrowed registered statement and retains its stated exclusions.",
+        "reviewed": "2026-11-29",
         "status": "MATCHED",
-        "reviewed": "2026-11-17",
-        "note": "Earlier statement: a graph-state local/global visibility gap at optimal cluster time. The recorded theorems are deterministic CHSH and PR-box facts; restated to them."
+        "reviewed_statement_sha256": "21843c2800a3b0168f34d8541d8ef660e477042851e19925fde9afcce9705bdf"
       }
     },
     {
@@ -22736,9 +22743,10 @@
         ]
       },
       "claim_alignment": {
+        "note": "Earlier statement: A_1 (trace-one Hermitian operators) carries the Jordan product and Lie bracket. That is false as written (A = B = I/2 gives trace 1/2 and 0), and the recorded theorems concern a Boolean retraction model; restated to them and the derivation corrected. Current source correspondence reviewed by Codex in dag/v2/receipts/claim_alignment_source_review_2026_11_29.json. This review binds the narrowed registered statement and retains its stated exclusions.",
+        "reviewed": "2026-11-29",
         "status": "MATCHED",
-        "reviewed": "2026-11-17",
-        "note": "Earlier statement: A_1 (trace-one Hermitian operators) carries the Jordan product and Lie bracket. That is false as written (A = B = I/2 gives trace 1/2 and 0), and the recorded theorems concern a Boolean retraction model; restated to them and the derivation corrected."
+        "reviewed_statement_sha256": "500a71f55d4c8e2826d5e00cfbc55939e894b4ee2c7875e26db2c365aee92b9b"
       }
     },
     {

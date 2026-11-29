@@ -1,6 +1,6 @@
 //! Conditional FTC proofs and independent finite rational comparisons.
 //! Real Lean checks require --include-ignored; none report a skipped run as evidence.
-#[path = "support/lggr_custody.rs"]
+#[path = "support/current_custody.rs"]
 mod lggr_custody;
 use checks_g09::lean_mutation::{run_captured, Compiled, Harness, Mutation, TempDir};
 use codex_check_common::{recorded_path, repo_root};
@@ -126,10 +126,13 @@ fn compile(text: &str) -> Compiled {
 #[test]
 fn source_custody_and_anchors() {
     H.assert_table_well_formed(MUTANTS);
-    let m: serde_json::Value = serde_json::from_str(&std::fs::read_to_string(repo_root().join("operations/cicd/receipts/hypothesis_h_review/lggr_relocation/f2_fundamental_calculus_sources.json")).unwrap()).unwrap();
+    let m: serde_json::Value = serde_json::from_str(&std::fs::read_to_string(repo_root().join("dag/v2/receipts/f2_replay_sources/f2_fundamental_calculus.json")).unwrap()).unwrap();
     let mut expected: std::collections::BTreeSet<String> = [
         "lean-toolchain",
-        "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "dag/derivation_layout.tsv",
+        "lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean",
+        "code/rust/checks/checks_g09/tests/support/current_custody.rs",
+        "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "code/rust/checks/checks_g09/lean_mutation.rs",
         "code/rust/checks/common/lib.rs",
         "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
@@ -151,7 +154,6 @@ fn source_custody_and_anchors() {
     }
     expected.insert("lean4/WitnessedDifference/F2/FundamentalCalculus.lean".to_owned());
     for name in [
-        "OracleSuffix.lean",
         "axioms.txt",
         "theorem_types.txt",
         "comparison.tsv",
@@ -163,9 +165,7 @@ fn source_custody_and_anchors() {
         .unwrap()
         .iter()
         .map(|i| {
-            let p = i["path"].as_str().unwrap();
-            p.strip_prefix("code/rust/checks/")
-                .map_or_else(|| p.to_owned(), |s| format!("code/rust/src/checks/{s}"))
+            i["path"].as_str().unwrap().to_owned()
         })
         .collect();
     assert_eq!(actual, expected, "complete declared source closure");
