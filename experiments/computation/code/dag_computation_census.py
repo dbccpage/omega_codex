@@ -82,7 +82,10 @@ def tally_core_receipt(path: Path, repo_root: Path) -> dict[str, Any]:
 
 
 def summarize_core_group(paths: list[Path], repo_root: Path) -> dict[str, Any]:
-    entries = [tally_core_receipt(p, repo_root) for p in sorted(paths)]
+    # Match the case-insensitive path order used in the sealed census.
+    names = [(rel_posix(path, repo_root), path) for path in paths]
+    names.sort(key=lambda entry: (entry[0].casefold(), entry[0]))
+    entries = [tally_core_receipt(path, repo_root) for _, path in names]
     axiom_totals: dict[str, int] = {}
     disallowed_all: set[str] = set()
     total_theorems = 0
