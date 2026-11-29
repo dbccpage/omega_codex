@@ -1,0 +1,396 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "sha256": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:OmegaCodexEschaton:RelativeCompression",
+    "purpose": "Construct the coarsest adequate representation of a finite data list for a supplied list of queries.",
+    "symbols": [
+      "OmegaCodexEschaton.RelativeCompression.SigEq",
+      "OmegaCodexEschaton.RelativeCompression.Adequate",
+      "OmegaCodexEschaton.RelativeCompression.FiberConstant",
+      "OmegaCodexEschaton.RelativeCompression.FactorsOn",
+      "OmegaCodexEschaton.RelativeCompression.factors_iff_fiberConstant",
+      "OmegaCodexEschaton.RelativeCompression.pQ",
+      "OmegaCodexEschaton.RelativeCompression.pQ_exact",
+      "OmegaCodexEschaton.RelativeCompression.pQ_adequate",
+      "OmegaCodexEschaton.RelativeCompression.pQ_coarsest",
+      "OmegaCodexEschaton.RelativeCompression.sigEq_decompose",
+      "OmegaCodexEschaton.RelativeCompression.exists_separator_of_not_sigEq",
+      "OmegaCodexEschaton.RelativeCompression.descent_witness",
+      "OmegaCodexEschaton.RelativeCompression.enlarge_refines",
+      "OmegaCodexEschaton.RelativeCompression.SplitsAt",
+      "OmegaCodexEschaton.RelativeCompression.absolute_adequacy_iff_injective",
+      "OmegaCodexEschaton.RelativeCompression.dup_no_refine",
+      "OmegaCodexEschaton.RelativeCompression.postcompose_no_refine",
+      "OmegaCodexEschaton.RelativeCompression.ind",
+      "OmegaCodexEschaton.RelativeCompression.refinement_not_unique",
+      "OmegaCodexEschaton.RelativeCompression.refinement_tie",
+      "OmegaCodexEschaton.RelativeCompression.length_dedupL_le",
+      "OmegaCodexEschaton.RelativeCompression.dedupL_ne_nil",
+      "OmegaCodexEschaton.RelativeCompression.memG_of_memF",
+      "OmegaCodexEschaton.RelativeCompression.count_le_of_determines",
+      "OmegaCodexEschaton.RelativeCompression.count_lt_of_split",
+      "OmegaCodexEschaton.RelativeCompression.refine_bounded",
+      "OmegaCodexEschaton.RelativeCompression.classCount_pos",
+      "OmegaCodexEschaton.RelativeCompression.strict_split_increases",
+      "OmegaCodexEschaton.RelativeCompression.StrictRefine",
+      "OmegaCodexEschaton.RelativeCompression.StrictChain",
+      "OmegaCodexEschaton.RelativeCompression.chain_count",
+      "OmegaCodexEschaton.RelativeCompression.chain_bounded",
+      "OmegaCodexEschaton.RelativeCompression.classConstant_iff_fiberConstant_all",
+      "OmegaCodexEschaton.RelativeCompression.descend_iff_factorsOn_all",
+      "OmegaCodexEschaton.RelativeCompression.fiberConstant_fixed_D_not_classConstant"
+    ],
+    "owned_invariants": [
+      "The representative identifies exactly equal query signatures. On a fixed data list, enlarging the query family and splitting an existing signature class strictly increases the class count. Tied refinements can differ, and unrestricted adequacy on a fixed list requires injectivity there."
+    ],
+    "boundaries": [
+      "The data and queries are lists over natural numbers. Strict chains are bounded using their fixed domain. Relating finite descent to the global quotient quantifies over every data list."
+    ],
+    "verification": {
+      "lake_target": "EschatonRelativeCompression",
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "receipt": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
+      "reported_declarations": 35,
+      "axioms_in_report": [
+        "Quot.sound",
+        "propext"
+      ],
+      "recorded_lakefile_revision": "2e862ae1363f3c3aef0e2e8a25e2ce5688ec66a1"
+    },
+    "evidence": [
+      {
+        "path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+        "sha256": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b"
+      },
+      {
+        "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
+        "sha256": "ba257993b4c4458c1638b827e09485637c019055a341fabf908888173a0b1a39"
+      }
+    ],
+    "invariant_symbols": [
+      "OmegaCodexEschaton.RelativeCompression.pQ_coarsest",
+      "OmegaCodexEschaton.RelativeCompression.strict_split_increases",
+      "OmegaCodexEschaton.RelativeCompression.refinement_tie",
+      "OmegaCodexEschaton.RelativeCompression.absolute_adequacy_iff_injective"
+    ]
+  },
+  "current_contract": "5dcf107d6c904b206e90b235a36f4cc996a742f7755059ee10a5083455498761",
+  "current_scoring": "f56d490baa8c809a797e30dc737c9c8978f31ef54b5ea12e324a5612d9750238",
+  "contract_history": [
+    {
+      "sha256": "4070b7128aa4d5bbad1051618e625796736070a9e76bec888997b2fbcf57d3b4",
+      "bytes": 4218,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+          "sha256": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:OmegaCodexEschaton:RelativeCompression",
+        "purpose": "Construct the coarsest adequate representation of a finite data list for a supplied list of queries.",
+        "symbols": [
+          "OmegaCodexEschaton.RelativeCompression.SigEq",
+          "OmegaCodexEschaton.RelativeCompression.Adequate",
+          "OmegaCodexEschaton.RelativeCompression.FiberConstant",
+          "OmegaCodexEschaton.RelativeCompression.FactorsOn",
+          "OmegaCodexEschaton.RelativeCompression.factors_iff_fiberConstant",
+          "OmegaCodexEschaton.RelativeCompression.pQ",
+          "OmegaCodexEschaton.RelativeCompression.pQ_exact",
+          "OmegaCodexEschaton.RelativeCompression.pQ_adequate",
+          "OmegaCodexEschaton.RelativeCompression.pQ_coarsest",
+          "OmegaCodexEschaton.RelativeCompression.sigEq_decompose",
+          "OmegaCodexEschaton.RelativeCompression.exists_separator_of_not_sigEq",
+          "OmegaCodexEschaton.RelativeCompression.descent_witness",
+          "OmegaCodexEschaton.RelativeCompression.enlarge_refines",
+          "OmegaCodexEschaton.RelativeCompression.SplitsAt",
+          "OmegaCodexEschaton.RelativeCompression.absolute_adequacy_iff_injective",
+          "OmegaCodexEschaton.RelativeCompression.dup_no_refine",
+          "OmegaCodexEschaton.RelativeCompression.postcompose_no_refine",
+          "OmegaCodexEschaton.RelativeCompression.ind",
+          "OmegaCodexEschaton.RelativeCompression.refinement_not_unique",
+          "OmegaCodexEschaton.RelativeCompression.refinement_tie",
+          "OmegaCodexEschaton.RelativeCompression.length_dedupL_le",
+          "OmegaCodexEschaton.RelativeCompression.dedupL_ne_nil",
+          "OmegaCodexEschaton.RelativeCompression.memG_of_memF",
+          "OmegaCodexEschaton.RelativeCompression.count_le_of_determines",
+          "OmegaCodexEschaton.RelativeCompression.count_lt_of_split",
+          "OmegaCodexEschaton.RelativeCompression.refine_bounded",
+          "OmegaCodexEschaton.RelativeCompression.classCount_pos",
+          "OmegaCodexEschaton.RelativeCompression.strict_split_increases",
+          "OmegaCodexEschaton.RelativeCompression.StrictRefine",
+          "OmegaCodexEschaton.RelativeCompression.StrictChain",
+          "OmegaCodexEschaton.RelativeCompression.chain_count",
+          "OmegaCodexEschaton.RelativeCompression.chain_bounded",
+          "OmegaCodexEschaton.RelativeCompression.classConstant_iff_fiberConstant_all",
+          "OmegaCodexEschaton.RelativeCompression.descend_iff_factorsOn_all",
+          "OmegaCodexEschaton.RelativeCompression.fiberConstant_fixed_D_not_classConstant"
+        ],
+        "owned_invariants": [
+          "The representative identifies exactly equal query signatures. A strict split increases the class count. Tied refinements can differ, and unrestricted adequacy on a fixed list requires injectivity there."
+        ],
+        "boundaries": [
+          "The data and queries are lists over natural numbers. Strict chains are bounded using their fixed domain. Relating finite descent to the global quotient quantifies over every data list."
+        ],
+        "verification": {
+          "lake_target": "EschatonRelativeCompression",
+          "toolchain": "leanprover/lean4:v4.33.0",
+          "receipt": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
+          "reported_declarations": 35,
+          "axioms_in_report": [
+            "Quot.sound",
+            "propext"
+          ],
+          "recorded_lakefile_revision": "2e862ae1363f3c3aef0e2e8a25e2ce5688ec66a1"
+        },
+        "evidence": [
+          {
+            "path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+            "sha256": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b"
+          },
+          {
+            "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
+            "sha256": "ba257993b4c4458c1638b827e09485637c019055a341fabf908888173a0b1a39"
+          }
+        ],
+        "invariant_symbols": [
+          "OmegaCodexEschaton.RelativeCompression.pQ_coarsest",
+          "OmegaCodexEschaton.RelativeCompression.strict_split_increases",
+          "OmegaCodexEschaton.RelativeCompression.refinement_tie",
+          "OmegaCodexEschaton.RelativeCompression.absolute_adequacy_iff_injective"
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/OmegaCodexEschaton/RelativeCompression.lean\",\n    \"sha256\": \"78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:OmegaCodexEschaton:RelativeCompression\",\n  \"purpose\": \"Construct the coarsest adequate representation of a finite data list for a supplied list of queries.\",\n  \"symbols\": [\n    \"OmegaCodexEschaton.RelativeCompression.SigEq\",\n    \"OmegaCodexEschaton.RelativeCompression.Adequate\",\n    \"OmegaCodexEschaton.RelativeCompression.FiberConstant\",\n    \"OmegaCodexEschaton.RelativeCompression.FactorsOn\",\n    \"OmegaCodexEschaton.RelativeCompression.factors_iff_fiberConstant\",\n    \"OmegaCodexEschaton.RelativeCompression.pQ\",\n    \"OmegaCodexEschaton.RelativeCompression.pQ_exact\",\n    \"OmegaCodexEschaton.RelativeCompression.pQ_adequate\",\n    \"OmegaCodexEschaton.RelativeCompression.pQ_coarsest\",\n    \"OmegaCodexEschaton.RelativeCompression.sigEq_decompose\",\n    \"OmegaCodexEschaton.RelativeCompression.exists_separator_of_not_sigEq\",\n    \"OmegaCodexEschaton.RelativeCompression.descent_witness\",\n    \"OmegaCodexEschaton.RelativeCompression.enlarge_refines\",\n    \"OmegaCodexEschaton.RelativeCompression.SplitsAt\",\n    \"OmegaCodexEschaton.RelativeCompression.absolute_adequacy_iff_injective\",\n    \"OmegaCodexEschaton.RelativeCompression.dup_no_refine\",\n    \"OmegaCodexEschaton.RelativeCompression.postcompose_no_refine\",\n    \"OmegaCodexEschaton.RelativeCompression.ind\",\n    \"OmegaCodexEschaton.RelativeCompression.refinement_not_unique\",\n    \"OmegaCodexEschaton.RelativeCompression.refinement_tie\",\n    \"OmegaCodexEschaton.RelativeCompression.length_dedupL_le\",\n    \"OmegaCodexEschaton.RelativeCompression.dedupL_ne_nil\",\n    \"OmegaCodexEschaton.RelativeCompression.memG_of_memF\",\n    \"OmegaCodexEschaton.RelativeCompression.count_le_of_determines\",\n    \"OmegaCodexEschaton.RelativeCompression.count_lt_of_split\",\n    \"OmegaCodexEschaton.RelativeCompression.refine_bounded\",\n    \"OmegaCodexEschaton.RelativeCompression.classCount_pos\",\n    \"OmegaCodexEschaton.RelativeCompression.strict_split_increases\",\n    \"OmegaCodexEschaton.RelativeCompression.StrictRefine\",\n    \"OmegaCodexEschaton.RelativeCompression.StrictChain\",\n    \"OmegaCodexEschaton.RelativeCompression.chain_count\",\n    \"OmegaCodexEschaton.RelativeCompression.chain_bounded\",\n    \"OmegaCodexEschaton.RelativeCompression.classConstant_iff_fiberConstant_all\",\n    \"OmegaCodexEschaton.RelativeCompression.descend_iff_factorsOn_all\",\n    \"OmegaCodexEschaton.RelativeCompression.fiberConstant_fixed_D_not_classConstant\"\n  ],\n  \"owned_invariants\": [\n    \"The representative identifies exactly equal query signatures. A strict split increases the class count. Tied refinements can differ, and unrestricted adequacy on a fixed list requires injectivity there.\"\n  ],\n  \"boundaries\": [\n    \"The data and queries are lists over natural numbers. Strict chains are bounded using their fixed domain. Relating finite descent to the global quotient quantifies over every data list.\"\n  ],\n  \"verification\": {\n    \"lake_target\": \"EschatonRelativeCompression\",\n    \"toolchain\": \"leanprover/lean4:v4.33.0\",\n    \"receipt\": \"education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json\",\n    \"reported_declarations\": 35,\n    \"axioms_in_report\": [\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"recorded_lakefile_revision\": \"2e862ae1363f3c3aef0e2e8a25e2ce5688ec66a1\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/OmegaCodexEschaton/RelativeCompression.lean\",\n      \"sha256\": \"78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b\"\n    },\n    {\n      \"path\": \"education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json\",\n      \"sha256\": \"ba257993b4c4458c1638b827e09485637c019055a341fabf908888173a0b1a39\"\n    }\n  ],\n  \"invariant_symbols\": [\n    \"OmegaCodexEschaton.RelativeCompression.pQ_coarsest\",\n    \"OmegaCodexEschaton.RelativeCompression.strict_split_increases\",\n    \"OmegaCodexEschaton.RelativeCompression.refinement_tie\",\n    \"OmegaCodexEschaton.RelativeCompression.absolute_adequacy_iff_injective\"\n  ]\n}\n",
+      "original_paths": [
+        "governance/lean4/OmegaCodexEschaton/RelativeCompression.contract.score.yaml#contract"
+      ]
+    },
+    {
+      "sha256": "5dcf107d6c904b206e90b235a36f4cc996a742f7755059ee10a5083455498761",
+      "bytes": 4303,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+          "sha256": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:OmegaCodexEschaton:RelativeCompression",
+        "purpose": "Construct the coarsest adequate representation of a finite data list for a supplied list of queries.",
+        "symbols": [
+          "OmegaCodexEschaton.RelativeCompression.SigEq",
+          "OmegaCodexEschaton.RelativeCompression.Adequate",
+          "OmegaCodexEschaton.RelativeCompression.FiberConstant",
+          "OmegaCodexEschaton.RelativeCompression.FactorsOn",
+          "OmegaCodexEschaton.RelativeCompression.factors_iff_fiberConstant",
+          "OmegaCodexEschaton.RelativeCompression.pQ",
+          "OmegaCodexEschaton.RelativeCompression.pQ_exact",
+          "OmegaCodexEschaton.RelativeCompression.pQ_adequate",
+          "OmegaCodexEschaton.RelativeCompression.pQ_coarsest",
+          "OmegaCodexEschaton.RelativeCompression.sigEq_decompose",
+          "OmegaCodexEschaton.RelativeCompression.exists_separator_of_not_sigEq",
+          "OmegaCodexEschaton.RelativeCompression.descent_witness",
+          "OmegaCodexEschaton.RelativeCompression.enlarge_refines",
+          "OmegaCodexEschaton.RelativeCompression.SplitsAt",
+          "OmegaCodexEschaton.RelativeCompression.absolute_adequacy_iff_injective",
+          "OmegaCodexEschaton.RelativeCompression.dup_no_refine",
+          "OmegaCodexEschaton.RelativeCompression.postcompose_no_refine",
+          "OmegaCodexEschaton.RelativeCompression.ind",
+          "OmegaCodexEschaton.RelativeCompression.refinement_not_unique",
+          "OmegaCodexEschaton.RelativeCompression.refinement_tie",
+          "OmegaCodexEschaton.RelativeCompression.length_dedupL_le",
+          "OmegaCodexEschaton.RelativeCompression.dedupL_ne_nil",
+          "OmegaCodexEschaton.RelativeCompression.memG_of_memF",
+          "OmegaCodexEschaton.RelativeCompression.count_le_of_determines",
+          "OmegaCodexEschaton.RelativeCompression.count_lt_of_split",
+          "OmegaCodexEschaton.RelativeCompression.refine_bounded",
+          "OmegaCodexEschaton.RelativeCompression.classCount_pos",
+          "OmegaCodexEschaton.RelativeCompression.strict_split_increases",
+          "OmegaCodexEschaton.RelativeCompression.StrictRefine",
+          "OmegaCodexEschaton.RelativeCompression.StrictChain",
+          "OmegaCodexEschaton.RelativeCompression.chain_count",
+          "OmegaCodexEschaton.RelativeCompression.chain_bounded",
+          "OmegaCodexEschaton.RelativeCompression.classConstant_iff_fiberConstant_all",
+          "OmegaCodexEschaton.RelativeCompression.descend_iff_factorsOn_all",
+          "OmegaCodexEschaton.RelativeCompression.fiberConstant_fixed_D_not_classConstant"
+        ],
+        "owned_invariants": [
+          "The representative identifies exactly equal query signatures. On a fixed data list, enlarging the query family and splitting an existing signature class strictly increases the class count. Tied refinements can differ, and unrestricted adequacy on a fixed list requires injectivity there."
+        ],
+        "boundaries": [
+          "The data and queries are lists over natural numbers. Strict chains are bounded using their fixed domain. Relating finite descent to the global quotient quantifies over every data list."
+        ],
+        "verification": {
+          "lake_target": "EschatonRelativeCompression",
+          "toolchain": "leanprover/lean4:v4.33.0",
+          "receipt": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
+          "reported_declarations": 35,
+          "axioms_in_report": [
+            "Quot.sound",
+            "propext"
+          ],
+          "recorded_lakefile_revision": "2e862ae1363f3c3aef0e2e8a25e2ce5688ec66a1"
+        },
+        "evidence": [
+          {
+            "path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+            "sha256": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b"
+          },
+          {
+            "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
+            "sha256": "ba257993b4c4458c1638b827e09485637c019055a341fabf908888173a0b1a39"
+          }
+        ],
+        "invariant_symbols": [
+          "OmegaCodexEschaton.RelativeCompression.pQ_coarsest",
+          "OmegaCodexEschaton.RelativeCompression.strict_split_increases",
+          "OmegaCodexEschaton.RelativeCompression.refinement_tie",
+          "OmegaCodexEschaton.RelativeCompression.absolute_adequacy_iff_injective"
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/OmegaCodexEschaton/RelativeCompression.lean\",\n    \"sha256\": \"78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:OmegaCodexEschaton:RelativeCompression\",\n  \"purpose\": \"Construct the coarsest adequate representation of a finite data list for a supplied list of queries.\",\n  \"symbols\": [\n    \"OmegaCodexEschaton.RelativeCompression.SigEq\",\n    \"OmegaCodexEschaton.RelativeCompression.Adequate\",\n    \"OmegaCodexEschaton.RelativeCompression.FiberConstant\",\n    \"OmegaCodexEschaton.RelativeCompression.FactorsOn\",\n    \"OmegaCodexEschaton.RelativeCompression.factors_iff_fiberConstant\",\n    \"OmegaCodexEschaton.RelativeCompression.pQ\",\n    \"OmegaCodexEschaton.RelativeCompression.pQ_exact\",\n    \"OmegaCodexEschaton.RelativeCompression.pQ_adequate\",\n    \"OmegaCodexEschaton.RelativeCompression.pQ_coarsest\",\n    \"OmegaCodexEschaton.RelativeCompression.sigEq_decompose\",\n    \"OmegaCodexEschaton.RelativeCompression.exists_separator_of_not_sigEq\",\n    \"OmegaCodexEschaton.RelativeCompression.descent_witness\",\n    \"OmegaCodexEschaton.RelativeCompression.enlarge_refines\",\n    \"OmegaCodexEschaton.RelativeCompression.SplitsAt\",\n    \"OmegaCodexEschaton.RelativeCompression.absolute_adequacy_iff_injective\",\n    \"OmegaCodexEschaton.RelativeCompression.dup_no_refine\",\n    \"OmegaCodexEschaton.RelativeCompression.postcompose_no_refine\",\n    \"OmegaCodexEschaton.RelativeCompression.ind\",\n    \"OmegaCodexEschaton.RelativeCompression.refinement_not_unique\",\n    \"OmegaCodexEschaton.RelativeCompression.refinement_tie\",\n    \"OmegaCodexEschaton.RelativeCompression.length_dedupL_le\",\n    \"OmegaCodexEschaton.RelativeCompression.dedupL_ne_nil\",\n    \"OmegaCodexEschaton.RelativeCompression.memG_of_memF\",\n    \"OmegaCodexEschaton.RelativeCompression.count_le_of_determines\",\n    \"OmegaCodexEschaton.RelativeCompression.count_lt_of_split\",\n    \"OmegaCodexEschaton.RelativeCompression.refine_bounded\",\n    \"OmegaCodexEschaton.RelativeCompression.classCount_pos\",\n    \"OmegaCodexEschaton.RelativeCompression.strict_split_increases\",\n    \"OmegaCodexEschaton.RelativeCompression.StrictRefine\",\n    \"OmegaCodexEschaton.RelativeCompression.StrictChain\",\n    \"OmegaCodexEschaton.RelativeCompression.chain_count\",\n    \"OmegaCodexEschaton.RelativeCompression.chain_bounded\",\n    \"OmegaCodexEschaton.RelativeCompression.classConstant_iff_fiberConstant_all\",\n    \"OmegaCodexEschaton.RelativeCompression.descend_iff_factorsOn_all\",\n    \"OmegaCodexEschaton.RelativeCompression.fiberConstant_fixed_D_not_classConstant\"\n  ],\n  \"owned_invariants\": [\n    \"The representative identifies exactly equal query signatures. On a fixed data list, enlarging the query family and splitting an existing signature class strictly increases the class count. Tied refinements can differ, and unrestricted adequacy on a fixed list requires injectivity there.\"\n  ],\n  \"boundaries\": [\n    \"The data and queries are lists over natural numbers. Strict chains are bounded using their fixed domain. Relating finite descent to the global quotient quantifies over every data list.\"\n  ],\n  \"verification\": {\n    \"lake_target\": \"EschatonRelativeCompression\",\n    \"toolchain\": \"leanprover/lean4:v4.33.0\",\n    \"receipt\": \"education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json\",\n    \"reported_declarations\": 35,\n    \"axioms_in_report\": [\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"recorded_lakefile_revision\": \"2e862ae1363f3c3aef0e2e8a25e2ce5688ec66a1\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/OmegaCodexEschaton/RelativeCompression.lean\",\n      \"sha256\": \"78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b\"\n    },\n    {\n      \"path\": \"education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json\",\n      \"sha256\": \"ba257993b4c4458c1638b827e09485637c019055a341fabf908888173a0b1a39\"\n    }\n  ],\n  \"invariant_symbols\": [\n    \"OmegaCodexEschaton.RelativeCompression.pQ_coarsest\",\n    \"OmegaCodexEschaton.RelativeCompression.strict_split_increases\",\n    \"OmegaCodexEschaton.RelativeCompression.refinement_tie\",\n    \"OmegaCodexEschaton.RelativeCompression.absolute_adequacy_iff_injective\"\n  ]\n}\n",
+      "original_paths": [
+        "governance/lean4/OmegaCodexEschaton/RelativeCompression.contract.score.yaml#contract"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "5fd1507f21d2dd7878189b7a3fb9c38e5db2814a33f5b19018bd10874b749e7a",
+      "bytes": 2308,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+          "sha256": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "C"
+        },
+        "composite_grade": "C",
+        "score_token": "L4C",
+        "is_complete": true,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-29T01:35:11+00:00",
+        "rubric": {
+          "repository": "dbccpage/anomalon",
+          "revision": "4532a8de494b0dacfd39342045ce8ad9b0998682",
+          "path": "SCORING.md",
+          "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+        },
+        "assessment_basis": {
+          "level": "The representative, adequacy, separation and chain-bound APIs compose for arbitrary supplied query and data lists.",
+          "G1": "The contract names the source, reported declarations, scope and compiler receipt.",
+          "G2": "The representative identifies exactly equal query signatures. A strict split increases the class count. Tied refinements can differ, and unrestricted adequacy on a fixed list requires injectivity there.",
+          "G3": "The recorded kernel dependency reports stay within the project trust set.",
+          "G4": "The recorded build and compiler query succeeded for these source digests. The stored output contains the dependency reports for the listed declarations.",
+          "G5": "The module has 2 direct imports and 35 reported declarations. Review covered the proof and adapter structure at this module boundary."
+        },
+        "evidence": [
+          {
+            "path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+            "sha256": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b"
+          },
+          {
+            "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
+            "sha256": "ba257993b4c4458c1638b827e09485637c019055a341fabf908888173a0b1a39"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "1843aef46803a3670f82fc2e924005045b40ace2dd69ee429d5047af38b736e0"
+          },
+          {
+            "path": "code/rust/governance/score.rs",
+            "sha256": "58316cc028da1b08fa3c84e9bd894481c2b5866725ba5e9e3e01187e4928d8a6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/OmegaCodexEschaton/RelativeCompression.lean\",\n    \"sha256\": \"78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"C\",\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": \"C\",\n  \"score_token\": \"L4C\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-29T01:35:11+00:00\",\n  \"rubric\": {\n    \"repository\": \"dbccpage/anomalon\",\n    \"revision\": \"4532a8de494b0dacfd39342045ce8ad9b0998682\",\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n  },\n  \"assessment_basis\": {\n    \"level\": \"The representative, adequacy, separation and chain-bound APIs compose for arbitrary supplied query and data lists.\",\n    \"G1\": \"The contract names the source, reported declarations, scope and compiler receipt.\",\n    \"G2\": \"The representative identifies exactly equal query signatures. A strict split increases the class count. Tied refinements can differ, and unrestricted adequacy on a fixed list requires injectivity there.\",\n    \"G3\": \"The recorded kernel dependency reports stay within the project trust set.\",\n    \"G4\": \"The recorded build and compiler query succeeded for these source digests. The stored output contains the dependency reports for the listed declarations.\",\n    \"G5\": \"The module has 2 direct imports and 35 reported declarations. Review covered the proof and adapter structure at this module boundary.\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/OmegaCodexEschaton/RelativeCompression.lean\",\n      \"sha256\": \"78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b\"\n    },\n    {\n      \"path\": \"education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json\",\n      \"sha256\": \"ba257993b4c4458c1638b827e09485637c019055a341fabf908888173a0b1a39\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"1843aef46803a3670f82fc2e924005045b40ace2dd69ee429d5047af38b736e0\"\n    },\n    {\n      \"path\": \"code/rust/governance/score.rs\",\n      \"sha256\": \"58316cc028da1b08fa3c84e9bd894481c2b5866725ba5e9e3e01187e4928d8a6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "governance/lean4/OmegaCodexEschaton/RelativeCompression.contract.score.yaml#scoring"
+      ]
+    },
+    {
+      "sha256": "f56d490baa8c809a797e30dc737c9c8978f31ef54b5ea12e324a5612d9750238",
+      "bytes": 2393,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+          "sha256": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "C"
+        },
+        "composite_grade": "C",
+        "score_token": "L4C",
+        "is_complete": true,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-29T01:35:11+00:00",
+        "rubric": {
+          "repository": "dbccpage/anomalon",
+          "revision": "4532a8de494b0dacfd39342045ce8ad9b0998682",
+          "path": "SCORING.md",
+          "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+        },
+        "assessment_basis": {
+          "level": "The representative, adequacy, separation and chain-bound APIs compose for arbitrary supplied query and data lists.",
+          "G1": "The contract names the source, reported declarations, scope and compiler receipt.",
+          "G2": "The representative identifies exactly equal query signatures. On a fixed data list, enlarging the query family and splitting an existing signature class strictly increases the class count. Tied refinements can differ, and unrestricted adequacy on a fixed list requires injectivity there.",
+          "G3": "The recorded kernel dependency reports stay within the project trust set.",
+          "G4": "The recorded build and compiler query succeeded for these source digests. The stored output contains the dependency reports for the listed declarations.",
+          "G5": "The module has 2 direct imports and 35 reported declarations. Review covered the proof and adapter structure at this module boundary."
+        },
+        "evidence": [
+          {
+            "path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+            "sha256": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b"
+          },
+          {
+            "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
+            "sha256": "ba257993b4c4458c1638b827e09485637c019055a341fabf908888173a0b1a39"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "1843aef46803a3670f82fc2e924005045b40ace2dd69ee429d5047af38b736e0"
+          },
+          {
+            "path": "code/rust/governance/score.rs",
+            "sha256": "58316cc028da1b08fa3c84e9bd894481c2b5866725ba5e9e3e01187e4928d8a6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/OmegaCodexEschaton/RelativeCompression.lean\",\n    \"sha256\": \"78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"C\",\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": \"C\",\n  \"score_token\": \"L4C\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-29T01:35:11+00:00\",\n  \"rubric\": {\n    \"repository\": \"dbccpage/anomalon\",\n    \"revision\": \"4532a8de494b0dacfd39342045ce8ad9b0998682\",\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n  },\n  \"assessment_basis\": {\n    \"level\": \"The representative, adequacy, separation and chain-bound APIs compose for arbitrary supplied query and data lists.\",\n    \"G1\": \"The contract names the source, reported declarations, scope and compiler receipt.\",\n    \"G2\": \"The representative identifies exactly equal query signatures. On a fixed data list, enlarging the query family and splitting an existing signature class strictly increases the class count. Tied refinements can differ, and unrestricted adequacy on a fixed list requires injectivity there.\",\n    \"G3\": \"The recorded kernel dependency reports stay within the project trust set.\",\n    \"G4\": \"The recorded build and compiler query succeeded for these source digests. The stored output contains the dependency reports for the listed declarations.\",\n    \"G5\": \"The module has 2 direct imports and 35 reported declarations. Review covered the proof and adapter structure at this module boundary.\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/OmegaCodexEschaton/RelativeCompression.lean\",\n      \"sha256\": \"78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b\"\n    },\n    {\n      \"path\": \"education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json\",\n      \"sha256\": \"ba257993b4c4458c1638b827e09485637c019055a341fabf908888173a0b1a39\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"1843aef46803a3670f82fc2e924005045b40ace2dd69ee429d5047af38b736e0\"\n    },\n    {\n      \"path\": \"code/rust/governance/score.rs\",\n      \"sha256\": \"58316cc028da1b08fa3c84e9bd894481c2b5866725ba5e9e3e01187e4928d8a6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "governance/lean4/OmegaCodexEschaton/RelativeCompression.contract.score.yaml#scoring"
+      ]
+    }
+  ]
+}
