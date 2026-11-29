@@ -1,0 +1,44 @@
+{
+  "source_revision": "dafdeb139e3c2ed6105dfd2f837313de04048457",
+  "source_path": "code/rust/wdp_engine/mutation_suite.rs",
+  "source_sha256": "48e9684d983e16d1b7ffab885778fd7016676fbd1176751ffdc15120d41cd257",
+  "unchanged_since": "8dbd2e93bf44ac86598055aa08ef3f2c85c4060b",
+  "node_bindings": {
+    "MAX_KILLED": {
+      "sha256": "4dd2109ae2a4550ef09310da0e219b9d8955e1fbd5fbb308c5e875a3128c9180",
+      "start_line": 17,
+      "end_line": 17
+    },
+    "refuse": {
+      "sha256": "0963195e98a7dbca37f00786d6e6a899288e6e611103d05fd74aea9dfdc86ee4",
+      "start_line": 29,
+      "end_line": 31
+    },
+    "min_cover": {
+      "sha256": "8ba93f7cfa4201982a4fda97d91b83af3803f831724bc61d4f20a5cd139d79de",
+      "start_line": 79,
+      "end_line": 141
+    }
+  },
+  "fixture_sha256": "b28c854825164f803b5daf3a07f5f871e244d7918661600c48ec181ff4bc9606",
+  "compiler": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "compile_command": [
+    "rustc",
+    "--edition=2021",
+    "--test",
+    "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-weighted-cover-preexisting-counterexample.rs",
+    "-C",
+    "overflow-checks=yes",
+    "-C",
+    "debuginfo=0",
+    "-o",
+    "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-weighted-cover-preexisting-counterexample.exe"
+  ],
+  "compile_exit": 0,
+  "fixture_exit": 0,
+  "raw_log_sha256": "021f9c3783dbef31845268bee2e35dd362b6f3d31291c3c1efd87f36cabd5ccf",
+  "raw_log_bytes": 469,
+  "stdout": "\nrunning 2 tests\ntest ordinary_price_control ... ok\ntest extracted_large_price_panics_on_overflow ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nthread 'extracted_large_price_panics_on_overflow' (496) panicked at C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-weighted-cover-preexisting-counterexample.rs:51:24:\nattempt to add with overflow\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n",
+  "result": "REPRODUCED_PREEXISTING_OVERFLOW",
+  "limits": "Two source-extraction fixture methods, not Cargo package tests, remediation coverage, or full optimizer certification. Repository release profile has overflow-checks=true."
+}
