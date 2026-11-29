@@ -65,6 +65,9 @@ def render_sums(root: Path, manifest: Path) -> str:
 
 def main(argv: list[str]) -> int:
     root = package_root()
+    if (root.parent / "000_eschaton/paper.md").is_file() and not (root / "paper.md").is_file():
+        print("This package was consolidated. Its README links to the historical release tree.")
+        return 1
     manifest = root / MANIFEST_NAME
     sums = root / SUMS_NAME
     fresh = render(root)

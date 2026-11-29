@@ -43,11 +43,13 @@ def test_portable_key_renaming_and_historical_mismatch():
 
 
 def test_all_vendored_source_bytes_are_pinned():
+    from verify_sources import source_bytes
+
     for name in ["mechanization_sources.json", "rust_sources.json"]:
         manifest = json.loads((ROOT / "manifests" / name).read_text(encoding="utf-8"))
         for item in manifest["files"]:
-            path = ROOT / item["path"]
-            assert hashlib.sha256(path.read_bytes()).hexdigest() == item["sha256"], item["path"]
+            data = source_bytes(ROOT, item["path"])
+            assert hashlib.sha256(data).hexdigest() == item["sha256"], item["path"]
 
 
 def test_empty_regime_wire_vector():

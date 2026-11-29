@@ -97,5 +97,5 @@ parser, pinned boundary grammar or receipt digest definition changes in this
 refactor. Broader atlas semantics and old teaching-helper findings remain outside
 these syntax contracts. The dated quiz review was removed with `5_quizzes_and_puzzles`. Recover it from git history. Plan acceptance `P07` requires each removed artifact to become its own pilot.
 
-The [MSS-N research paper](../../../../atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md)
+The [MSS-N research paper](../../../../atlas/archive/000_eschaton/paper.md)
 explains how to choose and interpret these formats.

@@ -8,6 +8,8 @@
 
 ## 1. Abstract & Formal Statement
 
+[Eschaton claim WDP-P001-005](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#wdp-p001-005).
+
 WDP-P001-005 records that typed old-image recovery implies injectivity of the lift, and that off-image rejection is not this row. WDP-P001-006 is the negative boundary: term recovery alone implies neither off-image rejection, observation preservation, nor obstruction repair. The DAG node PG-OLD-IMAGE-INJECTIVE carries the same split, including the negative symbols for off-image, observation, and repair. PG-SN-OFF-IMAGE-REFUSAL is a separate node for the domain-restriction half of WDP-P001-019. This slice does not promote either row. AuthorityEffect is None.
 
 ### Governing Obligation
@@ -34,10 +36,10 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean#L1257)
-- [`atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/Paper.lean::old_image_injective`](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean)
-- [`atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
-- [`atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean::off_image_not_implied`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
-- [`atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean::old_image_injective`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
+- [`atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean::old_image_injective`](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean)
+- [`atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
+- [`atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean::off_image_not_implied`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
+- [`atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean::old_image_injective`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
 - [`education/2_symmetric_group_presentations/lean4/SnOffImage.lean::SnOffImage.accepted_only_from_section`](../../../education/2_symmetric_group_presentations/lean4/SnOffImage.lean)
 - [`education/2_symmetric_group_presentations/lean4/SnOffImage.lean::SnOffImage.nonDescent_iff_off_image`](../../../education/2_symmetric_group_presentations/lean4/SnOffImage.lean)
 - [`education/2_symmetric_group_presentations/lean4/SnOffImage.lean::SnOffImage.old_image_base'`](../../../education/2_symmetric_group_presentations/lean4/SnOffImage.lean)

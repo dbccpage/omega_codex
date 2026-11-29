@@ -32,10 +32,10 @@ In accordance with strict constructive principles:
 ### Lean 4 Theorems
 - [`declaration obligation: unequal_finite_alphabets_not_iso for unequal finite alphabet sizes`](../../code/lean4/)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition`](../../code/lean4/)
-- [`atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/Paper.lean`](../../code/lean4/)
-- [`atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/Paper.lean::unequal_finite_alphabets_not_iso`](../../code/lean4/)
-- [`atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean::no_discrete_equivalence`](../../code/lean4/)
-- [`atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean::no_free_monoid_iso`](../../code/lean4/)
+- [`atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean`](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean)
+- [`atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean::unequal_finite_alphabets_not_iso`](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean)
+- [`atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean::no_discrete_equivalence`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
+- [`atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean::no_free_monoid_iso`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`missing obligation: finite-alphabet non-isomorphism in crate pre_mssn_preservation`](../../code/rust/src/)

@@ -188,7 +188,7 @@ mod tests {
                 "env",
                 "lean",
                 "--run",
-                &format!("{EVIDENCE}/FiveTraceOracle.lean"),
+                "lean4/DerivationSources/N09Information/Der364/Evidence/FiveTraceOracle.lean",
             ])
             .current_dir(root())
             .output()

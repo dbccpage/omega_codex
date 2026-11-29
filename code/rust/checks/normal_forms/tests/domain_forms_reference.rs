@@ -52,7 +52,7 @@ fn zfnf() -> Value {
             objective: Some(sv(&[1, 1])),
             ..o()
         };
-        zj(&verify_zfnf(&si(p), &si(d), &opts).unwrap())
+        zres(verify_zfnf(&si(p), &si(d), &opts))
     };
     let mf = ZfnfOptions {
         primal_sol: Some(sv(&[1, 2])),
@@ -63,20 +63,20 @@ fn zfnf() -> Value {
         ..o()
     };
     json!({
-        "eq": zj(&verify_zfnf(&q(5, 2).into(), &q(5, 2).into(), &o()).unwrap()),
-        "gap": zj(&verify_zfnf(&si(1), &si(2), &o()).unwrap()),
-        "neg": zj(&verify_zfnf(&si(2), &si(1), &o()).unwrap()),
-        "pf_false": zj(&verify_zfnf(&si(1), &si(1), &ZfnfOptions { primal_feasible: Some(false), ..o() }).unwrap()),
-        "df_false": zj(&verify_zfnf(&si(1), &si(1), &ZfnfOptions { dual_feasible: Some(false), ..o() }).unwrap()),
+        "eq": zres(verify_zfnf(&q(5, 2).into(), &q(5, 2).into(), &o())),
+        "gap": zres(verify_zfnf(&si(1), &si(2), &o())),
+        "neg": zres(verify_zfnf(&si(2), &si(1), &o())),
+        "pf_false": zres(verify_zfnf(&si(1), &si(1), &ZfnfOptions { primal_feasible: Some(false), ..o() })),
+        "df_false": zres(verify_zfnf(&si(1), &si(1), &ZfnfOptions { dual_feasible: Some(false), ..o() })),
         "float": zres(verify_zfnf(&Scalar::Float(1.0), &si(1), &o())),
         "float_sol": zres(verify_zfnf(&si(1), &si(1), &ZfnfOptions { primal_sol: Some(vec![Scalar::Float(0.5)]), ..o() })),
-        "sol_neg": zj(&verify_zfnf(&si(1), &si(1), &ZfnfOptions { primal_sol: Some(sv(&[-1, 2])), ..o() }).unwrap()),
+        "sol_neg": zres(verify_zfnf(&si(1), &si(1), &ZfnfOptions { primal_sol: Some(sv(&[-1, 2])), ..o() })),
         "sol_ok": lp(3, 3, &[1, 2], sv(&[1]), 3),
         "sol_bad_b": lp(3, 3, &[1, 2], sv(&[1]), 4),
         "dual_bad": lp(3, 3, &[1, 2], vec![q(1, 2).into()], 3),
-        "matrix_float": zj(&verify_zfnf(&si(3), &si(3), &mf).unwrap()),
+        "matrix_float": zres(verify_zfnf(&si(3), &si(3), &mf)),
         "index": zres(verify_zfnf(&si(3), &si(3), &ZfnfOptions { primal_sol: Some(sv(&[1])), matrix: Some(vec![sv(&[1, 1])]), bounds: Some(sv(&[3])), ..o() })),
-        "no_matrix": zj(&verify_zfnf(&si(3), &si(3), &ZfnfOptions { primal_sol: Some(sv(&[1])), dual_sol: Some(sv(&[1])), ..o() }).unwrap()),
+        "no_matrix": zres(verify_zfnf(&si(3), &si(3), &ZfnfOptions { primal_sol: Some(sv(&[1])), dual_sol: Some(sv(&[1])), ..o() })),
     })
 }
 
@@ -394,6 +394,336 @@ fn build() -> Value {
 }
 
 #[test]
+fn dhnf_reports_supplied_split_and_zero_harmonic() {
+    let c: ArrowCochain = [((0, 1), q(1, 1))].into_iter().collect();
+    let zero = ArrowCochain::new();
+    let expected = DhnfResult {
+        terminal: "SuppliedSplitConsistent".to_string(),
+        exact_reconstructed: true,
+        orthogonal: true,
+        harmonic_zero: true,
+    };
+
+    let supplied_gradient = verify_dhnf(&c, &c, &zero, &zero, false);
+    let supplied_coexact = verify_dhnf(&c, &zero, &zero, &c, false);
+    assert_eq!(
+        (supplied_gradient, supplied_coexact),
+        (expected.clone(), expected),
+        "W1: supplied vectors establish split consistency and both have zero harmonic part",
+    );
+}
+
+#[test]
+fn dhnf_harmonic_policy_preserves_split_evidence() {
+    let gradient: ArrowCochain = [((0, 1), q(1, 2))].into_iter().collect();
+    let h: ArrowCochain = [((1, 2), q(1, 3))].into_iter().collect();
+    let c: ArrowCochain = [((0, 1), q(1, 2)), ((1, 2), q(1, 3))].into_iter().collect();
+    let zero = ArrowCochain::new();
+
+    let allowed = verify_dhnf(&c, &gradient, &h, &zero, true);
+    assert_eq!(allowed, DhnfResult {
+        terminal: "SuppliedSplitConsistent".to_string(),
+        exact_reconstructed: true,
+        orthogonal: true,
+        harmonic_zero: false,
+    });
+    let refused = verify_dhnf(&c, &gradient, &h, &zero, false);
+    assert_eq!(refused, DhnfResult {
+        terminal: "HarmonicPolicyRefusal".to_string(),
+        ..allowed
+    });
+}
+
+#[test]
+fn dhnf_reports_harmonic_zero_when_split_checks_fail() {
+    let vector = |value| -> ArrowCochain { [((0, 1), q(value, 1))].into_iter().collect() };
+    let zero = ArrowCochain::new();
+    let c = vector(2);
+    for (gradient, h, coexact, terminal, reconstructed, harmonic_zero) in [
+        (vector(1), vector(0), zero.clone(), "SplitReconstructionRefusal", false, true),
+        (zero.clone(), vector(1), zero.clone(), "SplitReconstructionRefusal", false, false),
+        (vector(1), zero.clone(), vector(1), "SplitOrthogonalityRefusal", true, true),
+        (vector(1), vector(1), zero, "SplitOrthogonalityRefusal", true, false),
+    ] {
+        assert_eq!(verify_dhnf(&c, &gradient, &h, &coexact, true), DhnfResult {
+            terminal: terminal.to_string(),
+            exact_reconstructed: reconstructed,
+            orthogonal: false,
+            harmonic_zero,
+        });
+    }
+}
+
+#[test]
+fn dhnf_checks_exact_coordinate_dot_products() {
+    let gradient: ArrowCochain = [((0, 1), q(1, 2)), ((1, 2), q(1, 2))].into_iter().collect();
+    let coexact: ArrowCochain = [((0, 1), q(1, 3)), ((1, 2), q(-1, 3))].into_iter().collect();
+    let h: ArrowCochain = [((2, 3), q(0, 1))].into_iter().collect();
+    let c: ArrowCochain = [((0, 1), q(5, 6)), ((1, 2), q(1, 6))].into_iter().collect();
+    assert_eq!(verify_dhnf(&c, &gradient, &h, &coexact, false), DhnfResult {
+        terminal: "SuppliedSplitConsistent".to_string(),
+        exact_reconstructed: true,
+        orthogonal: true,
+        harmonic_zero: true,
+    });
+}
+
+
+#[test]
+fn asrf_only_reports_cycles_with_declared_edges() {
+    let one_way = CallGraph::Pairs(vec![("target".to_string(), "caller".to_string())]);
+    let acyclic = verify_asrf("caller", "target", &one_way);
+    assert!(acyclic.admitted, "W2: the single target -> caller edge does not close a cycle");
+    assert!(!acyclic.cycle_detected);
+    assert!(acyclic.detected_cycle.is_none());
+
+    for edges in [
+        vec![("caller", "middle"), ("middle", "target"), ("target", "caller")],
+        vec![("caller", "caller")],
+    ] {
+        let graph = CallGraph::Pairs(
+            edges.iter().map(|(source, target)| (source.to_string(), target.to_string())).collect(),
+        );
+        let refused = verify_asrf("caller", "target", &graph);
+        assert!(!refused.admitted);
+        assert!(refused.cycle_detected);
+        let cycle = refused.detected_cycle.unwrap();
+        assert!(cycle.len() >= 2);
+        assert_eq!(cycle.first(), cycle.last());
+        for edge in cycle.windows(2) {
+            assert!(edges.contains(&(edge[0].as_str(), edge[1].as_str())), "invented edge {edge:?}");
+        }
+    }
+}
+
+#[test]
+fn asrf_matches_reachability_on_all_three_vertex_graphs() {
+    let vertices = ["c", "t", "x"];
+    for mask in 0..1u32 << 9 {
+        let mut reachable = [[false; 3]; 3];
+        let mut edges = Vec::new();
+        for source in 0..3 {
+            for target in 0..3 {
+                if mask & (1 << (source * 3 + target)) != 0 {
+                    reachable[source][target] = true;
+                    edges.push((vertices[source].to_string(), vertices[target].to_string()));
+                }
+            }
+        }
+        for middle in 0..3 {
+            for source in 0..3 {
+                for target in 0..3 {
+                    reachable[source][target] |= reachable[source][middle] && reachable[middle][target];
+                }
+            }
+        }
+        let cyclic = (0..3).any(|vertex| reachable[vertex][vertex]);
+        let result = verify_asrf("c", "t", &CallGraph::Pairs(edges.clone()));
+        assert_eq!(result.admitted, !cyclic, "graph mask {mask}");
+        assert_eq!(result.cycle_detected, cyclic, "graph mask {mask}");
+        if let Some(cycle) = result.detected_cycle {
+            assert!(cycle.len() >= 2);
+            assert_eq!(cycle.first(), cycle.last(), "graph mask {mask}");
+            for edge in cycle.windows(2) {
+                assert!(edges.contains(&(edge[0].clone(), edge[1].clone())), "graph mask {mask}: {edge:?}");
+            }
+            assert_eq!(result.status, "SelfReferenceRefusal_CallGraphCycle");
+        } else {
+            assert!(!cyclic, "graph mask {mask}");
+            assert_eq!(result.status, "Accept");
+        }
+    }
+}
+
+#[test]
+fn asrf_distinguishes_hash_refusal_and_normalized_graph_cycles() {
+    let same = verify_asrf(" h ", "h", &CallGraph::Absent);
+    assert!(!same.admitted);
+    assert_eq!(same.status, "SelfReferenceRefusal_IdenticalHashes");
+    assert!(!same.cycle_detected);
+    assert!(same.detected_cycle.is_none());
+
+    let mapping = CallGraph::Mapping(vec![
+        (" c ".to_string(), vec![" t".to_string()]),
+        ("t ".to_string(), vec![" c ".to_string()]),
+    ]);
+    let pairs = CallGraph::Pairs(vec![
+        ("c".to_string(), "t".to_string()),
+        ("t".to_string(), "c".to_string()),
+    ]);
+    assert_eq!(verify_asrf(" c ", " t ", &mapping), verify_asrf("c", "t", &pairs));
+}
+
+
+#[test]
+fn zfnf_requires_witnesses_and_accepts_feasible_slack() {
+    assert!(
+        verify_zfnf(&si(1), &si(1), &ZfnfOptions::default()).is_err(),
+        "W3: equal objective declarations without LP witnesses cannot certify optimality",
+    );
+
+    let options = ZfnfOptions {
+        matrix: Some(vec![sv(&[1]), sv(&[1])]),
+        bounds: Some(sv(&[1, 0])),
+        objective: Some(sv(&[1])),
+        primal_sol: Some(sv(&[1])),
+        dual_sol: Some(sv(&[1, 0])),
+        ..ZfnfOptions::default()
+    };
+    let result = verify_zfnf(&si(1), &si(1), &options).unwrap();
+    assert_eq!(result.terminal, "CertifiedOptimalZeroGap");
+    assert_eq!(result.primal_obj, q(1, 1));
+    assert_eq!(result.dual_obj, q(1, 1));
+    assert_eq!(result.duality_gap, q(0, 1));
+    assert!(result.primal_feasible && result.dual_feasible);
+}
+
+#[test]
+fn zfnf_refuses_incomplete_and_contradictory_evidence() {
+    let base = ZfnfOptions {
+        matrix: Some(vec![sv(&[1]), sv(&[1])]),
+        bounds: Some(sv(&[1, 0])),
+        objective: Some(sv(&[1])),
+        primal_sol: Some(sv(&[1])),
+        dual_sol: Some(sv(&[1, 0])),
+        ..ZfnfOptions::default()
+    };
+    for missing in [
+        ZfnfOptions { matrix: None, ..base.clone() },
+        ZfnfOptions { bounds: None, ..base.clone() },
+        ZfnfOptions { objective: None, ..base.clone() },
+        ZfnfOptions { primal_sol: None, ..base.clone() },
+        ZfnfOptions { dual_sol: None, ..base.clone() },
+    ] {
+        assert!(verify_zfnf(&si(1), &si(1), &missing).unwrap_err().message.contains("MissingFeasibilityWitnessRefusal"));
+    }
+    for (p, d) in [(2, 1), (1, 2), (7, 7)] {
+        assert!(verify_zfnf(&si(p), &si(d), &base).unwrap_err().message.contains("ObjectiveMismatchRefusal"));
+    }
+    for declarations in [
+        ZfnfOptions { primal_feasible: Some(false), ..base.clone() },
+        ZfnfOptions { dual_feasible: Some(false), ..base.clone() },
+        ZfnfOptions { primal_sol: Some(sv(&[0])), primal_feasible: Some(true), ..base.clone() },
+        ZfnfOptions { dual_sol: Some(sv(&[-1, 0])), dual_feasible: Some(true), ..base.clone() },
+    ] {
+        assert!(verify_zfnf(&si(1), &si(1), &declarations).unwrap_err().message.contains("FeasibilityDeclarationMismatchRefusal"));
+    }
+    let declared = ZfnfOptions { primal_feasible: Some(true), dual_feasible: Some(true), ..base };
+    assert_eq!(verify_zfnf(&si(1), &si(1), &declared).unwrap().terminal, "CertifiedOptimalZeroGap");
+}
+
+#[test]
+fn zfnf_checks_dimensions_and_exact_scalar_inputs() {
+    let base = ZfnfOptions {
+        matrix: Some(vec![sv(&[1]), sv(&[1])]),
+        bounds: Some(sv(&[1, 0])),
+        objective: Some(sv(&[1])),
+        primal_sol: Some(sv(&[1])),
+        dual_sol: Some(sv(&[1, 0])),
+        ..ZfnfOptions::default()
+    };
+    for malformed in [
+        ZfnfOptions { matrix: Some(vec![sv(&[1])]), ..base.clone() },
+        ZfnfOptions { matrix: Some(vec![sv(&[1, 2]), sv(&[1])]), ..base.clone() },
+        ZfnfOptions { bounds: Some(sv(&[1])), ..base.clone() },
+        ZfnfOptions { objective: Some(sv(&[1, 2])), ..base.clone() },
+        ZfnfOptions { primal_sol: Some(sv(&[1, 2])), ..base.clone() },
+        ZfnfOptions { dual_sol: Some(sv(&[1])), ..base.clone() },
+    ] {
+        assert!(verify_zfnf(&si(1), &si(1), &malformed).unwrap_err().message.contains("DimensionMismatchRefusal"));
+    }
+    for number in [1.0, f64::NAN, f64::INFINITY] {
+        let matrix_float = ZfnfOptions {
+            matrix: Some(vec![vec![Scalar::Float(number)], sv(&[1])]),
+            ..base.clone()
+        };
+        assert!(verify_zfnf(&si(1), &si(1), &matrix_float).unwrap_err().message.contains("FloatContaminationRefusal"));
+    }
+    for float_input in [
+        ZfnfOptions { bounds: Some(vec![Scalar::Float(1.0), si(0)]), ..base.clone() },
+        ZfnfOptions { objective: Some(vec![Scalar::Float(1.0)]), ..base.clone() },
+        ZfnfOptions { primal_sol: Some(vec![Scalar::Float(1.0)]), ..base.clone() },
+        ZfnfOptions { dual_sol: Some(vec![Scalar::Float(1.0), si(0)]), ..base.clone() },
+    ] {
+        assert!(verify_zfnf(&si(1), &si(1), &float_input).unwrap_err().message.contains("FloatContaminationRefusal"));
+    }
+    assert!(verify_zfnf(&Scalar::Float(1.0), &si(1), &base).is_err());
+    assert!(verify_zfnf(&si(1), &Scalar::Float(1.0), &base).is_err());
+    for (numerator, denominator) in [(2, 2), (1, -1), (1, 0)] {
+        let raw = Scalar::Rational(BigRational::new_raw(BigInt::from(numerator), BigInt::from(denominator)));
+        assert!(verify_zfnf(&raw, &si(1), &base).unwrap_err().message.contains("InvalidRationalRefusal"));
+        let raw_matrix = ZfnfOptions { matrix: Some(vec![vec![raw], sv(&[1])]), ..base.clone() };
+        assert!(verify_zfnf(&si(1), &si(1), &raw_matrix).unwrap_err().message.contains("InvalidRationalRefusal"));
+    }
+}
+
+#[test]
+fn zfnf_matches_integer_feasibility_on_small_lps() {
+    for a in -2..=2 {
+        for b in -2..=2 {
+            for cost in -2..=2 {
+                for x in -1..=2 {
+                    for y in -1..=2 {
+                        let options = ZfnfOptions {
+                            matrix: Some(vec![sv(&[a])]),
+                            bounds: Some(sv(&[b])),
+                            objective: Some(sv(&[cost])),
+                            primal_sol: Some(sv(&[x])),
+                            dual_sol: Some(sv(&[y])),
+                            ..ZfnfOptions::default()
+                        };
+                        let p = cost * x;
+                        let d = b * y;
+                        let primal_ok = x >= 0 && a * x >= b;
+                        let dual_ok = y >= 0 && a * y <= cost;
+                        let result = verify_zfnf(&si(p), &si(d), &options).unwrap();
+                        assert_eq!(result.primal_feasible, primal_ok);
+                        assert_eq!(result.dual_feasible, dual_ok);
+                        assert_eq!(result.primal_obj, q(p, 1));
+                        assert_eq!(result.dual_obj, q(d, 1));
+                        assert_eq!(result.duality_gap, q(p - d, 1));
+                        let terminal = if !primal_ok {
+                            "InfeasiblePrimalViolationRefusal"
+                        } else if !dual_ok {
+                            "InfeasibleDualViolationRefusal"
+                        } else if p == d {
+                            "CertifiedOptimalZeroGap"
+                        } else {
+                            assert!(p > d);
+                            "SuboptimalPositiveGap"
+                        };
+                        assert_eq!(result.terminal, terminal, "A={a}, b={b}, c={cost}, x={x}, y={y}");
+                    }
+                }
+            }
+        }
+    }
+}
+
+#[test]
+fn zfnf_accepts_explicit_zero_dimensions() {
+    for (matrix, bounds, objective, primal, dual, p, d) in [
+        (vec![], vec![], vec![], vec![], vec![], 0, 0),
+        (vec![], vec![], sv(&[1]), sv(&[2]), vec![], 2, 0),
+        (vec![vec![]], sv(&[-1]), vec![], vec![], sv(&[1]), 0, -1),
+    ] {
+        let options = ZfnfOptions {
+            matrix: Some(matrix),
+            bounds: Some(bounds),
+            objective: Some(objective),
+            primal_sol: Some(primal),
+            dual_sol: Some(dual),
+            ..ZfnfOptions::default()
+        };
+        let result = verify_zfnf(&si(p), &si(d), &options).unwrap();
+        assert!(result.primal_feasible && result.dual_feasible);
+        assert_eq!(result.duality_gap, q(p - d, 1));
+        assert_eq!(result.terminal, if p == d { "CertifiedOptimalZeroGap" } else { "SuboptimalPositiveGap" });
+    }
+}
+
+
+#[test]
 fn forms_outputs_match_python() {
     let want: Value = serde_json::from_str(PINNED).unwrap();
     let got = build();
@@ -404,7 +734,93 @@ fn forms_outputs_match_python() {
             (Some(wm), Some(gm)) => {
                 assert_eq!(wm.keys().collect::<Vec<_>>(), gm.keys().collect::<Vec<_>>(), "{k}");
                 for (k2, wv2) in wm {
-                    assert_eq!(&gm[k2], wv2, "{k}.{k2}");
+                    if k == "dhnf" {
+                        // Keep the Python receipt and check the revised supplied-split results.
+                        let (historical, current) = match k2.as_str() {
+                            "exact" => (
+                                json!(["HodgeDecomposedExact", true, true, true]),
+                                json!(["SuppliedSplitConsistent", true, true, true]),
+                            ),
+                            "coexact" => (
+                                json!(["HodgeDecomposedExact", true, true, false]),
+                                json!(["SuppliedSplitConsistent", true, true, true]),
+                            ),
+                            "drift" => (
+                                json!(["RoundingDriftRefusal", false, false, false]),
+                                json!(["SplitReconstructionRefusal", false, false, true]),
+                            ),
+                            "nonorth" => (
+                                json!(["RoundingDriftRefusal", true, false, false]),
+                                json!(["SplitOrthogonalityRefusal", true, false, false]),
+                            ),
+                            "harm" => (
+                                json!(["HarmonicObstructionDetected", true, true, false]),
+                                json!(["HarmonicPolicyRefusal", true, true, false]),
+                            ),
+                            "harm_ok" => (
+                                json!(["HodgeDecomposedWithHarmonic", true, true, false]),
+                                json!(["SuppliedSplitConsistent", true, true, false]),
+                            ),
+                            other => panic!("unrecognized DHNF reference case: {other}"),
+                        };
+                        assert_eq!(wv2, &historical, "{k}.{k2} historical receipt");
+                        assert_eq!(&gm[k2], &current, "{k}.{k2} current supplied split");
+                    } else if k == "zfnf" {
+                        let current = match k2.as_str() {
+                            "eq" | "gap" | "neg" | "pf_false" | "df_false" | "sol_neg" | "index" | "no_matrix" => {
+                                json!({"err": "ValueError", "msg": "MissingFeasibilityWitnessRefusal: A, b, c, x and y must all be supplied"})
+                            }
+                            "float" | "float_sol" | "matrix_float" => {
+                                json!({"err": "ValueError", "msg": "FloatContaminationRefusal: floating-point type in Zero-Float pipeline"})
+                            }
+                            "sol_ok" => json!({"ok": ["CertifiedOptimalZeroGap", "3", "3", "0", true, true]}),
+                            "sol_bad_b" => {
+                                json!({"err": "ValueError", "msg": "ObjectiveMismatchRefusal: declared (3, 3), recomputed (3, 4)"})
+                            }
+                            "dual_bad" => {
+                                json!({"err": "ValueError", "msg": "ObjectiveMismatchRefusal: declared (3, 3), recomputed (3, 3/2)"})
+                            }
+                            other => panic!("unrecognized ZFNF reference case: {other}"),
+                        };
+                        assert_eq!(&gm[k2], &current, "{k}.{k2} current LP certificate");
+                    } else if k == "asrf" {
+                        let mut current = wv2.clone();
+                        let fields = current.as_array_mut().unwrap();
+                        match k2.as_str() {
+                            "accept" | "none" | "pairs_cycle" | "bfs" => {
+                                let historical_cycle = match k2.as_str() {
+                                    "pairs_cycle" => json!(["c", "t", "c"]),
+                                    "bfs" => json!(["c", "t", "b", "c"]),
+                                    _ => Value::Null,
+                                };
+                                assert_eq!(wv2[6], historical_cycle);
+                                fields[0] = json!("Accept");
+                                fields[1] = json!("Preserve");
+                                fields[2] = json!(true);
+                                fields[3] = json!("Accept");
+                                fields[4] = json!("Caller hash differs from target hash and the declared call graph is acyclic.");
+                                fields[5] = json!(false);
+                                fields[6] = Value::Null;
+                            }
+                            "same" => {
+                                assert_eq!(wv2[5], json!(true));
+                                assert_eq!(wv2[6], json!(["h", "h"]));
+                                fields[4] = json!("Caller hash equals target hash: identical declarations refused.");
+                                fields[5] = json!(false);
+                                fields[6] = Value::Null;
+                            }
+                            "cycle" | "self" | "selfloop" | "strip" => {
+                                let cycle = fields[6].as_array().unwrap();
+                                let path: Vec<&str> = cycle.iter().map(|node| node.as_str().unwrap()).collect();
+                                fields[4] = json!(format!("Directed cycle detected in declared call graph: {}", path.join(" -> ")));
+                            }
+                            "blank" => {}
+                            other => panic!("unrecognized ASRF reference case: {other}"),
+                        }
+                        assert_eq!(&gm[k2], &current, "{k}.{k2} current graph screen");
+                    } else {
+                        assert_eq!(&gm[k2], wv2, "{k}.{k2}");
+                    }
                 }
             }
             _ => assert_eq!(&g[k], wv, "{k}"),

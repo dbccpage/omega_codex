@@ -1,5 +1,7 @@
 # Omega Codex Derivation DAG (`dag/derivation_dag.json`)
 
+For the Genesis reconstruction, open the [Eschaton paper and little DAG](../atlas/archive/000_eschaton/paper.md) and the [claim ledger](../atlas/archive/000_eschaton/paper_claim_ledger.md). The paper uses the existing derivation records and names the open step to a primitive cosmos.
+
 The [DAG subject taxonomy](taxonomy/README.md) links canonical IDs with standard subject labels and the registered derivation, Lean, and Rust files.
 
 Find a derivation, its evidence, or an earlier filename in the [DAG file index](../atlas/derivation_files.html). The [relocation table](derivation_layout.tsv) records the original Git blob for each moved file. The [layout notes](evidence_relocation.md) explain how to replay a historical package.

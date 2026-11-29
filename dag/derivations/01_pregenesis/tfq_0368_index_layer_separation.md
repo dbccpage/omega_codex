@@ -8,7 +8,9 @@
 
 ## 1. Abstract & Formal Statement
 
-Pre-Genesis paper.md section 6, which was opened, separates S(n), alphabet size k, grammar profile p, atlas target MSS-m, homology degree H_j, and coverage length. Ledger row WDP-P001-001 in 001_sn_mssn/paper_claim_ledger.md says native stages, alphabet indices, profiles, atlas rows, and homological degrees differ, and that the crosswalk does not derive every row. The finite statement still required is that a shared numeral, such as 2 in S(2) and MSS-2, does not identify those objects.
+[Eschaton claim E-05](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#e-05).
+
+Pre-Genesis paper.md section 6, which was opened, separates S(n), alphabet size k, grammar profile p, atlas target MSS-m, homology degree H_j, and coverage length. Ledger row [WDP-P001-001](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#wdp-p001-001) says native stages, alphabet indices, profiles, atlas rows, and homological degrees differ, and that the crosswalk does not derive every row. The finite statement still required is that a shared numeral, such as 2 in S(2) and MSS-2, does not identify those objects.
 
 ### Governing Obligation
 S(n), alphabet size, grammar profile, MSS target, and homology degree remain different quantities even when their numerals coincide.
@@ -26,7 +28,7 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`absent: missing declaration obligation: separate types for stage index and homology degree in 000_pre_genesis_to_mssn/lean4/Paper.lean`](../../lean4/)
+- [`absent: missing declaration obligation: separate types for stage index and homology degree in atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`absent: missing obligation: distinct index newtypes in crate pre_mssn_preservation for stage, alphabet size, profile, and homological degree`](../../code/rust/src/)

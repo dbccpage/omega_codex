@@ -771,51 +771,159 @@ fn keys_repr(keys: &[AttrSet]) -> String {
     format!("[{}]", parts.join(", "))
 }
 
-/// 5NF (PJNF): 4NF, and every non-trivial join dependency is implied by the candidate keys.
+/// Result of checking the supplied join dependencies for 5NF key implication.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum FiveNfDecision {
+    /// 4NF passed and every supplied non-trivial JD follows from the candidate keys.
+    DeclaredJdsImplied,
+    /// The 4NF prerequisite failed.
+    Requires4nf(String),
+    /// A supplied JD does not follow from the candidate keys.
+    JoinDependencyViolation { dependency: JoinDependency, chase: ChaseResult },
+    /// The chase exhausted its budget before deciding the supplied JD.
+    BudgetUnknown { dependency: JoinDependency, chase: ChaseResult },
+}
+
+/// Check key implication for a supplied JD cover with a per-JD chase budget.
+///
+/// A positive result covers the supplied JDs. Schema membership additionally
+/// requires that these declarations cover the schema's dependency theory.
+pub fn check_5nf_with_budget(
+    schema: &RelationalSchema,
+    join_dependencies: &[JoinDependency],
+    mvds: &[MultivaluedDependency],
+    max_iterations: i64,
+) -> DomainResult<FiveNfDecision> {
+    let (ok, err) = check_4nf(schema, mvds);
+    if !ok {
+        return Ok(FiveNfDecision::Requires4nf(err.unwrap_or_else(|| "None".to_string())));
+    }
+    let options = ChaseOptions {
+        max_iterations,
+        ..ChaseOptions::with_keys(schema.candidate_keys())
+    };
+    for jd in join_dependencies {
+        if jd.is_trivial(None) {
+            continue;
+        }
+        let chase = chase_join_dependency(&schema.attributes, &[], &jd.components, &options)?;
+        match chase.is_implied {
+            Some(true) => {}
+            Some(false) => {
+                return Ok(FiveNfDecision::JoinDependencyViolation { dependency: jd.clone(), chase });
+            }
+            None => {
+                return Ok(FiveNfDecision::BudgetUnknown { dependency: jd.clone(), chase });
+            }
+        }
+    }
+    Ok(FiveNfDecision::DeclaredJdsImplied)
+}
+
+/// Compatibility verdict for 4NF and key implication of the supplied JDs.
 pub fn check_5nf(
     schema: &RelationalSchema,
     join_dependencies: &[JoinDependency],
     mvds: &[MultivaluedDependency],
 ) -> DomainResult<Verdict> {
-    let (ok, err) = check_4nf(schema, mvds);
-    if !ok {
-        return Ok(fail(format!("5NF requires 4NF: {}", err.unwrap_or_else(|| "None".to_string()))));
-    }
-    let keys = schema.candidate_keys();
-    for jd in join_dependencies {
-        if jd.is_trivial(None) {
-            continue;
-        }
-        let implied = is_5nf_implied_by_keys(&schema.attributes, &keys, &jd.components)?;
-        if implied != Some(true) {
-            let comps: Vec<String> = jd.components.iter().map(|c| format!("[{}]", csv(c))).collect();
-            return Ok(fail(format!(
+    let decision = check_5nf_with_budget(
+        schema, join_dependencies, mvds, ChaseOptions::default().max_iterations,
+    )?;
+    match decision {
+        FiveNfDecision::DeclaredJdsImplied => Ok((true, None)),
+        FiveNfDecision::Requires4nf(reason) => Ok(fail(format!("5NF requires 4NF: {reason}"))),
+        FiveNfDecision::JoinDependencyViolation { dependency, .. } => {
+            let comps: Vec<String> = dependency.components.iter().map(|c| format!("[{}]", csv(c))).collect();
+            Ok(fail(format!(
                 "5NF Join Dependency Violation: JD ⋈({}) is not logically implied by candidate keys {}",
                 comps.join(", "),
-                keys_repr(&keys)
-            )));
+                keys_repr(&schema.candidate_keys())
+            )))
+        }
+        FiveNfDecision::BudgetUnknown { dependency, .. } => {
+            Ok(fail(format!("5NF BudgetUnknown: key-implication chase exhausted its budget for {dependency}")))
         }
     }
-    Ok((true, None))
 }
 
-/// SKNF: every component of every non-trivial join dependency contains a candidate key.
-pub fn check_sknf(schema: &RelationalSchema, join_dependencies: &[JoinDependency]) -> Verdict {
-    let keys = schema.candidate_keys();
-    for jd in join_dependencies {
-        if jd.is_trivial(None) {
-            continue;
+
+/// Coverage of the dependency declarations supplied to the SKNF check.
+#[derive(Debug, Clone, Copy)]
+pub enum SknfTheory<'a> {
+    /// The schema's functional dependencies are the complete declared theory.
+    FunctionalDependenciesOnly,
+    /// Asserted join dependencies whose consequence closure and irreducibility are unchecked.
+    PartialJoinDependencies(&'a [JoinDependency]),
+}
+
+/// SKNF result on the supported dependency theories.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum SknfDecision {
+    /// The complete FD-only theory satisfies the BCNF prerequisite and SKNF.
+    Holds,
+    /// The schema fails the BCNF prerequisite, with its diagnostic.
+    RequiresBcnf(String),
+    /// The mixed dependency theory needs consequence closure and irreducibility checks.
+    IncompleteTheory,
+}
+
+/// Check SKNF for a complete FD-only theory, or screen a partial mixed theory.
+///
+/// In a BCNF FD-only theory, each non-trivial FD follows from a key. In the
+/// FD chase, a row containing no superkey cannot match a non-trivial FD with
+/// another row, so it cannot participate in any substitution. Such a row is
+/// redundant in an implied JD and cannot be a component of an irreducible JD.
+/// Mixed theories remain incomplete until their closure and irreducibility
+/// evidence can be checked. See `normal_forms/nf.classical.sknf.yaml`.
+pub fn check_sknf_with_theory(
+    schema: &RelationalSchema,
+    theory: SknfTheory<'_>,
+) -> DomainResult<SknfDecision> {
+    let heading = &schema.attributes;
+    if heading.is_empty() {
+        return Err(DomainError::value("SKNF requires a nonempty heading"));
+    }
+    for fd in &schema.dependencies {
+        if fd.determinant.is_empty()
+            || fd.dependent.is_empty()
+            || !fd.determinant.is_subset(heading)
+            || !fd.dependent.is_subset(heading)
+        {
+            return Err(DomainError::value(format!("Invalid SKNF functional dependency: {fd}")));
         }
-        for comp in &jd.components {
-            if !keys.iter().any(|k| k.is_subset(comp)) {
-                return fail(format!(
-                    "SKNF Violation: Component [{}] does not contain any candidate key",
-                    csv(comp)
-                ));
+    }
+    if let SknfTheory::PartialJoinDependencies(declared) = theory {
+        for jd in declared {
+            if &jd.heading != heading
+                || jd.components.len() < 2
+                || union_all(&jd.components) != *heading
+            {
+                return Err(DomainError::value(format!("Invalid SKNF join dependency: {jd}")));
             }
         }
     }
-    (true, None)
+
+    let (bcnf, reason) = check_bcnf(schema);
+    if !bcnf {
+        return Ok(SknfDecision::RequiresBcnf(reason.unwrap_or_default()));
+    }
+    match theory {
+        SknfTheory::FunctionalDependenciesOnly => Ok(SknfDecision::Holds),
+        SknfTheory::PartialJoinDependencies(_) => Ok(SknfDecision::IncompleteTheory),
+    }
+}
+
+/// Screen a legacy JD list with unchecked completeness and irreducibility.
+pub fn check_sknf(schema: &RelationalSchema, join_dependencies: &[JoinDependency]) -> Verdict {
+    match check_sknf_with_theory(schema, SknfTheory::PartialJoinDependencies(join_dependencies)) {
+        Ok(SknfDecision::Holds) => (true, None),
+        Ok(SknfDecision::RequiresBcnf(reason)) => fail(format!("SKNF requires BCNF: {reason}")),
+        Ok(SknfDecision::IncompleteTheory) => fail(
+            "SKNF_SCREEN_NOT_DECISION: join dependencies require consequence closure and irreducibility checks"
+                .to_string(),
+        ),
+        Err(err) => fail(err.message),
+    }
 }
 
 /// ETNF: BCNF, and every non-trivial join dependency has a superkey component.
@@ -866,9 +974,105 @@ pub fn check_rfnf(schema: &RelationalSchema, join_dependencies: Option<&[JoinDep
     (true, None)
 }
 
-/// 6NF from a declared trivial join cover; `None` and an empty cover stay a screen.
+/// Coverage of the dependency declarations supplied to the 6NF check.
+#[derive(Debug, Clone, Copy)]
+pub enum SixNfTheory<'a> {
+    /// The schema's functional dependencies are the complete declared theory.
+    FunctionalDependenciesOnly,
+    /// Asserted join dependencies with no completeness claim.
+    PartialJoinDependencies(&'a [JoinDependency]),
+}
+
+/// 6NF verdict for the declared dependency theory.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum SixNfDecision {
+    /// The complete FD-only theory implies no non-trivial join dependency.
+    Holds,
+    /// A non-trivial join dependency that was declared or derived.
+    Violated(JoinDependency),
+    /// The available declarations do not exhaust the theory.
+    IncompleteTheory,
+    /// The FD chase did not reach a decision within its budget.
+    BudgetUnknown,
+}
+
+/// Check 6NF on a nonempty heading with well-formed dependencies.
+/// A positive result requires an explicitly complete FD-only theory.
+pub fn check_6nf_with_theory(
+    schema: &RelationalSchema,
+    theory: SixNfTheory<'_>,
+    max_iterations: i64,
+) -> DomainResult<SixNfDecision> {
+    let heading = &schema.attributes;
+    if heading.is_empty() {
+        return Err(DomainError::value("6NF requires a nonempty heading"));
+    }
+    for fd in &schema.dependencies {
+        if fd.determinant.is_empty()
+            || fd.dependent.is_empty()
+            || !fd.determinant.is_subset(heading)
+            || !fd.dependent.is_subset(heading)
+        {
+            return Err(DomainError::value(format!("Invalid 6NF functional dependency: {fd}")));
+        }
+    }
+
+    let no_fd_violation = match theory {
+        SixNfTheory::FunctionalDependenciesOnly => SixNfDecision::Holds,
+        SixNfTheory::PartialJoinDependencies(declared) => {
+            for jd in declared {
+                if &jd.heading != heading
+                    || jd.components.len() < 2
+                    || union_all(&jd.components) != *heading
+                {
+                    return Err(DomainError::value(format!("Invalid 6NF join dependency: {jd}")));
+                }
+            }
+            if let Some(jd) = declared.iter().find(|jd| !jd.is_trivial(Some(heading))) {
+                return Ok(SixNfDecision::Violated(jd.clone()));
+            }
+            SixNfDecision::IncompleteTheory
+        }
+    };
+
+    if heading.len() == 1 {
+        return Ok(no_fd_violation);
+    }
+    // Every proper component is contained in a maximal proper component.
+    // Joining all maximal proper projections yields a subset of the join for
+    // any non-trivial JD. Therefore any implied non-trivial JD entails this one.
+    let components: Vec<AttrSet> = heading
+        .iter()
+        .map(|attr| heading.iter().filter(|other| *other != attr).cloned().collect())
+        .collect();
+    let options = ChaseOptions { max_iterations, ..ChaseOptions::default() };
+    let chase = chase_join_dependency(heading, &schema.dependency_list(), &components, &options)?;
+
+    match chase.is_implied {
+        Some(true) => {
+            // The first chase step matches two original rows on its determinant.
+            // Its dependent attribute and determinant lie in a proper projection,
+            // so Heath gives a smaller, binary witness.
+            let witness = match chase.steps.first() {
+                Some(step) => {
+                    let mut projected = step.fd_applied.determinant.clone();
+                    projected.insert(step.attribute_equated.clone());
+                    let mut remaining = heading.clone();
+                    remaining.remove(&step.attribute_equated);
+                    vec![projected, remaining]
+                }
+                None => components,
+            };
+            Ok(SixNfDecision::Violated(JoinDependency::new(heading.clone(), witness)?))
+        }
+        Some(false) => Ok(no_fd_violation),
+        None => Ok(SixNfDecision::BudgetUnknown),
+    }
+}
+
+/// Screen a legacy JD list, with no completeness claim.
 pub fn check_6nf(schema: &RelationalSchema, join_dependencies: Option<&[JoinDependency]>) -> Verdict {
-    if schema.candidate_keys().is_empty() {
+    if schema.attributes.is_empty() {
         return fail("No candidate keys found".to_string());
     }
     let screen = "6NF_SCREEN_NOT_DECISION: absence of a join-dependency theory is not a 6NF decision";
@@ -876,12 +1080,19 @@ pub fn check_6nf(schema: &RelationalSchema, join_dependencies: Option<&[JoinDepe
         None | Some([]) => return fail(screen.to_string()),
         Some(d) => d,
     };
-    for jd in declared {
-        if !jd.is_trivial(None) {
-            return fail(format!("6NF Violation: non-trivial join dependency {jd}"));
+    match check_6nf_with_theory(
+        schema,
+        SixNfTheory::PartialJoinDependencies(declared),
+        ChaseOptions::default().max_iterations,
+    ) {
+        Ok(SixNfDecision::Holds) => (true, None),
+        Ok(SixNfDecision::Violated(jd)) => fail(format!("6NF Violation: non-trivial join dependency {jd}")),
+        Ok(SixNfDecision::IncompleteTheory) => {
+            fail("6NF_SCREEN_NOT_DECISION: supplied join dependencies do not establish a complete theory".to_string())
         }
+        Ok(SixNfDecision::BudgetUnknown) => fail("6NF BudgetUnknown: FD chase budget exhausted".to_string()),
+        Err(err) => fail(err.message),
     }
-    (true, None)
 }
 
 /// Screen declared constraints; never a DKNF decision (the pass path still answers false).

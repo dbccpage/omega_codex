@@ -224,13 +224,21 @@ Across **GR, SR, QM, and Qualia**, `Chalmers.Core.EnactedCarrierPi` + `PiShadowT
 
 Wave-3A (`8641c0fac`, `f16e496d2`) hardened five soundness boundaries across this architecture: (1) **`SurvivesNTBijection` non-null symmetry** (`∀ v, ¬ c.nullSet v → c.s (σ v) = c.s v`), rejecting `deceptiveRedGreenCandidate` (`deceptive_red_green_candidate_rejected_by_survives_nt`); (2) **`projectGR` `bareShadowTerms` zero-leak**, gating `GRShadowView.erasedLoop : Option ErasedConnectionLoopRecord` on `terms.srCausalTerms && terms.qmPhaseTerms` (`core_bare_shadow_terms_zero_leak`, `bare_shadow_terms_full_trace_zero_leak`); (3) **`ValidTimelikePi` scope** (`valid_timelike_sr_factors`), isolating `srWitnessB.holdLeg.validTimelike = false` from physical timelike trajectories; (4) **tabletop & Regge denominator/schedule guards**, adding `0 < r1Den, r2Den, n1Den, n2Den` to `SchwarzschildStaticHoldSpec.lapsesCertified` (`schwarzschild_zero_denominator_rejected`) and binding `sd04bScheduleRowsComplete`, `forecastTick`, and `postShiftSign` in `deriveSd04bShiftPlan` (`regression_la03_sd04b_forecast_tick_and_post_shift_sign_rejected`); and (5) **Fork A/B/C & AST/parity hygiene** (`fiber_preserving_fixed_point_free_admits_inverted_twin`, `15` zero-float AST scripts, `81` namespace-qualified Core parity declarations, `68` antibodies). Metaphysical bridges ([`CH-11`][ch11], [`UM-07`][um07], [`SD-08A`][sd08a], [`SD-08C`][sd08c], [`SD-08D`][sd08d]) stay `OPEN_BRIDGE`, and prospective protocols ([`CH-01`][ch01], [`QP-03`][qp03], [`SD-04B`][sd04b], [`GR-08`][gr08]) stay `EMPIRICAL_HYPOTHESIS` (`0` live trials). Five concrete downstream mainline unification and graduation routes targeting `SD-08D`, `ValidTimelikePi` worldline junctions, Čech-to-holonomy cohomology, dyadic `DER-16571` handover, and `M6` / `OWE-10706` renormalization are specified in [`five_omega_codex_unification_paths.md`][doc-paths].
 
+### 6.6 Conformal crossover and metric-derived readout
+
+The conformal crossover comparison applies the report-descent test from §6.5 to a finite model of matching across a boundary. A positive rescaling preserves the local scale-free reports. The identity and track swap then give the same reports and deliver a record to different ports. An independently matched calibration port determines the delivery on the stated two-track terms. This isolates the extra matching term in the finite comparison. Penrose’s proposed physical crossover remains an open question. [Crossover claim](docs/conformal_crossover_claim.md) · [Penrose source comparison and replay](docs/conformal_crossover.md)
+
+The S4b pilot derives a readout from the geometry. Its two stationary solutions share the same boundary intervals on the 24-pentachoron complex. Changing the matter inlet makes the first interior edge value nonstationary, and the two solutions have distinct calibrated `Spin(2)` readouts. The result holds on the declared spin sheet and regular Lorentzian branch. The finite detector comparison leaves the participant-record and encounter-law terms open. [S4b claim](docs/s4b_coupled_capstone_claim.md) · [Action, detector, and replay](docs/s4b_coupled_capstone.md)
+
+Together these results give the capstone a finite example of when a report needs a matching term and a finite example of matter–geometry variation reaching a detector. The remaining typed adapters and the acceptance terms for `REALIZED ON T` are in the [capstone contract](docs/capstone_contract.md).
+
 ---
 
 <a id="source-and-verification-note"></a>
 
 ## 7. Data, Code, and Formal Verification Availability
 
-All checks run offline with Python `3.12` and standalone Lean `4.33.0` (zero `lake build`, zero `runs/`):
+The unified package gate runs offline with Python `3.12` and standalone Lean `4.33.0` (zero `lake build`, zero `runs/`):
 
 ```powershell
 py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history
@@ -246,7 +254,7 @@ py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-hist
 1. **What this manuscript supports:** On declared terms, checked across `20` Python suites (`16` AST zero-float verifiers, `81` Core parity decls) and `308` standalone Lean `4.33.0` theorems (`13` modules, `{propext, Quot.sound}`), `M-ORB-PAD`, companion arms (`C-CHAIN-GHZ`, `C-CHAIN-CUT`, `C-LOOP-RING`, `C-REUNION`, `C-RIM-FRESH`), `SD-01..08B`, `CS-01`, `M1b`, `M2`, `M5-Harness`, `EnactedCarrierPi` (`UM-06A`), `QualiaThreeWayVerdict` (`CH-12`, `UM-09`, `UM-06`), and the 5-row `N2` anti-collapse matrix isolate where coarse projections collide, what minimal state/query/probe terms restore separation, and how `N2` blocks reductive collapse.
 2. **What this manuscript does not support:** Reports `0` live human or spaceflight trials (`CH-01`, `QP-03`, `SD-04B`, `GR-08`), derives neither quantum/Lorentzian terms, bare units (`OWE-10704`), continuum 3+1D GR/QFT (`SD-08C`), two-arm geometry transport (`SD-08D`), shared-complex coupled backreaction (`OWE-10711` / `OWE-10710`), nor `StandardP` vs `StandardNP` (`OWE-51`) from bare discrete relations, leaves Fork A/B/C selection and constitutive presence (`CH-11`, `UM-07`, `SD-08A`, `OWE-11005`) open, and records end-to-end finite capstone integration as `UNRESOLVED` pending checked adapters (`docs/capstone_contract.md`).
 3. **The narrowest defensible claim:** Whenever a subsystem, observer, or record retains coarse projection $q$ on agreed terms, exact fiber collisions, backward closures, and continuation defects identify what $q$ loses, what minimal structure restores recovery under a declared `(task, class, cost/score)` triple, and which domain or experiential bridges stay externally supplied.
-4. **The next test needed:** Replay `check_unified_package.py --verify-history` and `verify_capstone_recertification.py --self-test --verify-receipt`, then execute redesigned Slice 4 (`S4b` in `docs/capstone_contract.md`) testing whether the promoted shared 1+3 Lorentzian complex (`DER-16579` / `OWE-10710` / `OWE-10711`) supports a coupled matter-geometry variation whose transport alters the quantum detector readout.
+4. **The next test needed:** Replay the [crossover](docs/conformal_crossover.md#replay) and [S4b](docs/s4b_coupled_capstone.md#replay) checks, then test the typed adapters that connect the S4b detector to the capstone’s shared carrier and retained records.
 
 ---
 

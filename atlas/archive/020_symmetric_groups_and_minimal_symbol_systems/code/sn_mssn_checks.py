@@ -23,8 +23,9 @@ _canonical_ebnf = (
     / "mssn.ebnf"
 )
 EBNF_PATH = _local_ebnf if _local_ebnf.is_file() else _canonical_ebnf
-PAPER_PATH = PAPER_DIR / "paper.md"
-LEDGER_PATH = PAPER_DIR / "paper_claim_ledger.md"
+EDITION = PAPER_DIR.parent / "000_eschaton"
+PAPER_PATH = EDITION / "paper.md"
+LEDGER_PATH = EDITION / "paper_claim_ledger.md"
 
 STATUSES = ("definition", "proved", "negative boundary", "withdrawn")
 PROVED_IDS = (
@@ -470,12 +471,11 @@ def _flat(text: str) -> str:
 def manuscript_boundaries(paper_text: str | None = None) -> dict[str, bool]:
     source = _flat(PAPER_PATH.read_text(encoding="utf-8") if paper_text is None else paper_text)
     return {
-        "survivor_not_theorem": "not a universal native survivor sequence" in source
-        and "(0,1,1,1,0,1,1)" in source,
-        "physics_withdrawn": "withdrawn claims must not re-enter" in source
-        and "chiral-superconductor" in source
-        and "does not claim a fresh rerun" in source,
-        "archive_historical": "source archive" in source and "not competing" in source,
+        "survivor_not_theorem": "(0,1,1,1,0,1,1)" in source and "one chosen ledger" in source,
+        "physics_withdrawn": "chiral-superconductor" in source
+        and "universal physics bisimulation" in source and "are withdrawn" in source,
+        "archive_historical": "predecessor manuscripts serve as historical sources" in source
+        and "original claim grades and withdrawals" in source,
     }
 
 
