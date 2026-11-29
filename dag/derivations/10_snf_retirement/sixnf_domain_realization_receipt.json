@@ -1,0 +1,88 @@
+{
+  "schema_version": "omega.scoped-lean-proof.v1",
+  "AuthorityEffect": "None",
+  "obligation": "6nf.trivial_jd_characterization",
+  "node": "OWE-7005",
+  "scope": "Conditional finite-countermodel transport into fixed column domains and singleton-domain boundary; no chase or Rust correctness claim.",
+  "obligation_status": "open_partial_domain_realization_slice",
+  "other_obligations": "unchanged",
+  "base_revision": "7829ec78d4c2143846bb35abf4b0f302ae9f5496",
+  "command": "lake build +SnfRetirement.SixNfDomains",
+  "environment": {
+    "LEAN_NUM_THREADS": "1"
+  },
+  "exit_code": 0,
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "elaboration_mode": {
+    "SnfRetirement.SixNfDomains": "Built",
+    "SnfRetirement.SixNf": "Replayed"
+  },
+  "model_class": "finiteFDModels fds: finite set-valued relation bodies over fixed column types satisfying every supplied FD",
+  "domain_terms": "For each column a, encode a is injective on the supplied finite alphabet Fin (size a).",
+  "remaining_bridge": [
+    "The completed non-implication chase supplies a finite FD model and a reconstructed missing distinguished row.",
+    "Rust attribute and symbol representations refine the typed heading, FD list and finite alphabets.",
+    "The relevant finite alphabet bounds and target-domain encodings hold.",
+    "Positive implication, theory completeness, budget, partial-theory and small-heading branches remain unproved."
+  ],
+  "source_hash_encoding": "utf8-lf",
+  "sources": {
+    "lean4/SnfRetirement/SixNfDomains.lean": "886ae1c48e61a586b2f5176b4dda8aff5761c610c7582a153e2e7842e8b5861a",
+    "lean4/SnfRetirement/SixNf.lean": "228227797b62dc519e637bfe78e160761c90e1584343d56f447abf4a439d6431",
+    "lakefile.toml": "3b1d80bd4d72378a15ebe27cc37cb415ee379953d9aab85c12577fe27afb0685",
+    "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+  },
+  "declarations": {
+    "SnfRetirement.SixNfDomains.body_models_empty_fds": [
+      "propext"
+    ],
+    "SnfRetirement.SixNfDomains.encodeRow_injective": [
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNfDomains.modelsFD_image_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNfDomains.reconstruct_image": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNfDomains.not_mem_image": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNfDomains.image_finite_models": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNfDomains.sixNF_of_faithful_finite_countermodel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNfDomains.maximal_holds_of_subsingleton": [
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNfDomains.not_sixNF_of_subsingleton": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNfDomains.unit_empty_theory_not_sixNF": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNfDomains.unit_finite_empty_fds_not_sixNF": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNfDomains.no_faithful_binary_unit": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "build_log": {
+    "sha256": "e4111a24e8e3b77d327158d0aaf9ffb97b25e011b26c873e6e9684d9474c1d18",
+    "bytes": 3126,
+    "encoding": "base64",
+    "original_bytes": "4oS5IFsyLzNdIFJlcGxheWVkIFNuZlJldGlyZW1lbnQuU2l4TmYNCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNjY6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYucm93X3JlY29uc3RydWN0cycgZG9lcyBub3QgZGVwZW5kIG9uIGFueSBheGlvbXMNCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNjc6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYuaG9sZHNfaWZmX2xvc3NsZXNzJyBkb2VzIG5vdCBkZXBlbmQgb24gYW55IGF4aW9tcw0KaW5mbzogbGVhbjQvU25mUmV0aXJlbWVudC9TaXhOZi5sZWFuOjE2ODowOiAnU25mUmV0aXJlbWVudC5TaXhOZi5zaW5nbGV0b25fbWF4aW1hbF9ub3RfY292ZXInIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgUXVvdC5zb3VuZF0NCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNjk6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYudHJpdmlhbF9ob2xkcycgZGVwZW5kcyBvbiBheGlvbXM6IFtRdW90LnNvdW5kXQ0KaW5mbzogbGVhbjQvU25mUmV0aXJlbWVudC9TaXhOZi5sZWFuOjE3MDowOiAnU25mUmV0aXJlbWVudC5TaXhOZi50cml2aWFsX2pkX2NoYXJhY3Rlcml6YXRpb24nIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgQ2xhc3NpY2FsLmNob2ljZSwgUXVvdC5zb3VuZF0NCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNzE6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYubWF4aW1hbFByb3Blcl9wcm9wZXInIGRvZXMgbm90IGRlcGVuZCBvbiBhbnkgYXhpb21zDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mLmxlYW46MTcyOjA6ICdTbmZSZXRpcmVtZW50LlNpeE5mLm1heGltYWxQcm9wZXJfY292ZXJzJyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIFF1b3Quc291bmRdDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mLmxlYW46MTczOjA6ICdTbmZSZXRpcmVtZW50LlNpeE5mLm1heGltYWxfcmVjb25zdHJ1Y3Rpb25fcmVmaW5lcycgZG9lcyBub3QgZGVwZW5kIG9uIGFueSBheGlvbXMNCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNzQ6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYubWF4aW1hbF9ob2xkc19vZl9wcm9wZXJfaG9sZHMnIGRvZXMgbm90IGRlcGVuZCBvbiBhbnkgYXhpb21zDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mLmxlYW46MTc1OjA6ICdTbmZSZXRpcmVtZW50LlNpeE5mLnNpeE5GX2lmZl9ub3RfbWF4aW1hbF9ob2xkcycgZGVwZW5kcyBvbiBheGlvbXM6IFtwcm9wZXh0LCBRdW90LnNvdW5kXQ0K4oS5IFszLzNdIEJ1aWx0IFNuZlJldGlyZW1lbnQuU2l4TmZEb21haW5zICgyNXMpDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mRG9tYWlucy5sZWFuOjE2NTowOiAnU25mUmV0aXJlbWVudC5TaXhOZkRvbWFpbnMuYm9keV9tb2RlbHNfZW1wdHlfZmRzJyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHRdDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mRG9tYWlucy5sZWFuOjE2NjowOiAnU25mUmV0aXJlbWVudC5TaXhOZkRvbWFpbnMuZW5jb2RlUm93X2luamVjdGl2ZScgZGVwZW5kcyBvbiBheGlvbXM6IFtRdW90LnNvdW5kXQ0KaW5mbzogbGVhbjQvU25mUmV0aXJlbWVudC9TaXhOZkRvbWFpbnMubGVhbjoxNjc6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmZEb21haW5zLm1vZGVsc0ZEX2ltYWdlX2lmZicgZGVwZW5kcyBvbiBheGlvbXM6IFtwcm9wZXh0LCBRdW90LnNvdW5kXQ0KaW5mbzogbGVhbjQvU25mUmV0aXJlbWVudC9TaXhOZkRvbWFpbnMubGVhbjoxNjg6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmZEb21haW5zLnJlY29uc3RydWN0X2ltYWdlJyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIFF1b3Quc291bmRdDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mRG9tYWlucy5sZWFuOjE2OTowOiAnU25mUmV0aXJlbWVudC5TaXhOZkRvbWFpbnMubm90X21lbV9pbWFnZScgZGVwZW5kcyBvbiBheGlvbXM6IFtwcm9wZXh0LCBRdW90LnNvdW5kXQ0KaW5mbzogbGVhbjQvU25mUmV0aXJlbWVudC9TaXhOZkRvbWFpbnMubGVhbjoxNzA6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmZEb21haW5zLmltYWdlX2Zpbml0ZV9tb2RlbHMnIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgUXVvdC5zb3VuZF0NCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmZEb21haW5zLmxlYW46MTcxOjA6ICdTbmZSZXRpcmVtZW50LlNpeE5mRG9tYWlucy5zaXhORl9vZl9mYWl0aGZ1bF9maW5pdGVfY291bnRlcm1vZGVsJyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIFF1b3Quc291bmRdDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mRG9tYWlucy5sZWFuOjE3MjowOiAnU25mUmV0aXJlbWVudC5TaXhOZkRvbWFpbnMubWF4aW1hbF9ob2xkc19vZl9zdWJzaW5nbGV0b24nIGRlcGVuZHMgb24gYXhpb21zOiBbUXVvdC5zb3VuZF0NCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmZEb21haW5zLmxlYW46MTczOjA6ICdTbmZSZXRpcmVtZW50LlNpeE5mRG9tYWlucy5ub3Rfc2l4TkZfb2Zfc3Vic2luZ2xldG9uJyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIFF1b3Quc291bmRdDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mRG9tYWlucy5sZWFuOjE3NDowOiAnU25mUmV0aXJlbWVudC5TaXhOZkRvbWFpbnMudW5pdF9lbXB0eV90aGVvcnlfbm90X3NpeE5GJyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIFF1b3Quc291bmRdDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mRG9tYWlucy5sZWFuOjE3NTowOiAnU25mUmV0aXJlbWVudC5TaXhOZkRvbWFpbnMudW5pdF9maW5pdGVfZW1wdHlfZmRzX25vdF9zaXhORicgZGVwZW5kcyBvbiBheGlvbXM6IFtwcm9wZXh0LCBRdW90LnNvdW5kXQ0KaW5mbzogbGVhbjQvU25mUmV0aXJlbWVudC9TaXhOZkRvbWFpbnMubGVhbjoxNzY6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmZEb21haW5zLm5vX2ZhaXRoZnVsX2JpbmFyeV91bml0JyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIFF1b3Quc291bmRdDQpCdWlsZCBjb21wbGV0ZWQgc3VjY2Vzc2Z1bGx5ICgzIGpvYnMpLg0K"
+  }
+}
