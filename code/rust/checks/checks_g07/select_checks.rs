@@ -495,7 +495,9 @@ impl Repo {
             }
             let file_name = rel.rsplit('/').next().unwrap_or("");
             let stem = file_name.trim_end_matches(".rs");
-            let in_lib = rel.starts_with(&format!("{src}/")) && !rel.starts_with(&format!("{src}/bin/"));
+            let in_lib = rel.starts_with(&format!("{src}/"))
+                && !rel.starts_with(&format!("{src}/bin/"))
+                && !rel.starts_with(&format!("{}/tests/", info.dir));
             let is_root = in_lib && here == src && (file_name == "lib.rs" || file_name == "main.rs");
             // the directory holding this module's children, and the one holding its siblings
             let children = if file_name == "mod.rs" || is_root { here.clone() } else { join(&here, stem) };
