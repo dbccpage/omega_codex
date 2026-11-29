@@ -35,3 +35,14 @@ merged source updates to Cargo registration/dispatch and error handling. The
 existing Kahn traversal finding remains open; its source prefix is byte-identical.
 No new math capability was added. This update is integrated before the first
 totient native run; the scoped units do not execute those checker dispatchers.
+
+Direct-source test refinement
+
+The [stopped attempt](qm_totient_monolithic_stopped.json) preserves the one
+passing provider unit and the author-stopped monolithic QM code-generation
+command. No caller method ran in that attempt. The
+[pre-manifest refinement](slice3_qm_totient_test_refinement.json) registers the
+actual pure-math source as a number-theory test target, with no copy or move.
+The new evidence ceiling is one provider unit and two source integration
+methods. A complete QM crate test build is not claimed; unit-only coverage
+remains unmeasured.

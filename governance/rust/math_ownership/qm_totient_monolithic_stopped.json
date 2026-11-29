@@ -1,0 +1,205 @@
+{
+  "actual_completed_counts": {
+    "integration": 0,
+    "unit": 1
+  },
+  "caller_methods_executed": 0,
+  "captured_at_utc": "2026-11-29T03:31:23.441901+00:00",
+  "compiler_pause": {
+    "cargo_pid": 29896,
+    "compiler_creation": "/Date(1795921627117)/",
+    "compiler_pid": 30516,
+    "paused_at_utc": "2026-11-29T03:22:40.053917+00:00",
+    "reason": "Separate active Lean build appeared after this native run started; serialize heavy computation without discarding compiler work.",
+    "resumed_at_utc": "2026-11-29T03:23:44.719877+00:00",
+    "scope": "Only the owned QM compiler; parent Cargo stays waiting. Other jobs are untouched.",
+    "status": "RESUMED",
+    "tested_head": "20a67a10f4e698c6b6f4ec7057ae6e1b1b7f0ecc"
+  },
+  "head": "20a67a10f4e698c6b6f4ec7057ae6e1b1b7f0ecc",
+  "limits": [
+    "The one provider method passed. The monolithic QM target was deliberately terminated during code generation; no caller pass or full QM build is claimed.",
+    "This failed/stopped attempt is preserved and is not promoted or summed with later execution."
+  ],
+  "logs": [
+    {
+      "path": "governance/rust/math_ownership/qm_totient_monolithic_stopped_log_1.json",
+      "sha256": "d79eefbde9b75ba7b6faca186475e5a8e5a32a62e6ade3fd56a13d33867667ff"
+    },
+    {
+      "path": "governance/rust/math_ownership/qm_totient_monolithic_stopped_log_2.json",
+      "sha256": "056ec8eafd9d3d3f20c1e06a46d1618edc83157fb0280d0e479f8771efa728d0"
+    }
+  ],
+  "native_attempt": {
+    "cache_preflight": {
+      "captured_at_utc": "2026-11-29T02:54:54.061185+00:00",
+      "changed_campaign_test_cache": {
+        "current_mtime_ns": 1795919347360343800,
+        "missing_unit_marker_variants": 0,
+        "newer_cached_variants": [],
+        "old_mtime_ns": 1795919347360343800,
+        "sha256": "7b6c55909e44cb8a4cfbe6aead04795cb6d57267df74bf824376ea4e4ddb546c",
+        "source": "code/rust/sciences/physics/quantum_physics/verification/campaigns/advanced_targets.rs",
+        "source_bytes_unchanged": true,
+        "timestamp_refreshed": false
+      },
+      "entries": [
+        {
+          "current_mtime_ns": 1795920893830324400,
+          "missing_api_variants": 2,
+          "newer_cached_variants": [
+            {
+              "bytes": 20183906,
+              "new_api_marker_present": false,
+              "path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\libengine_number_theory-5044076b296dee92.rlib",
+              "sha256": "ff7e665900425e37c0cf3eecb4d77e24cc2ee5663ac823aeb7acae498114aca6"
+            },
+            {
+              "bytes": 20252892,
+              "new_api_marker_present": true,
+              "path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\libengine_number_theory-c99c4407044f02ef.rlib",
+              "sha256": "230d35385a2aebcf90f9f9ec881e46845bb60a78df812647ba9fe6767630f577"
+            },
+            {
+              "bytes": 20238660,
+              "new_api_marker_present": false,
+              "path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\libengine_number_theory-f3632e5e514e14a7.rlib",
+              "sha256": "0285fa9501159bc543f1da1bd8b6d85df7cef0b1c187801a488807da498a0b16"
+            }
+          ],
+          "old_mtime_ns": 1795918414855611200,
+          "sha256": "44c7e682e4116c94d0b06b8bd0cf399a93d341a3fed70d51c06fa6c6e0786ec4",
+          "source_bytes_unchanged": true,
+          "source_path": "code/rust/number_theory/lib.rs",
+          "timestamp_refreshed": true
+        },
+        {
+          "current_mtime_ns": 1795920894060185000,
+          "missing_api_variants": 1,
+          "newer_cached_variants": [
+            {
+              "bytes": 30379124,
+              "new_api_marker_present": false,
+              "path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\libengine_solvers-588f0051dd46cac0.rlib",
+              "sha256": "4cc1ebb268a955c876e10e42dcc97f0ef79fb82f1775a9c8fb454d591a3475cd"
+            },
+            {
+              "bytes": 31220470,
+              "new_api_marker_present": true,
+              "path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\libengine_solvers-e0dd798ed793224a.rlib",
+              "sha256": "5d25a245a1cde924e2852e7237396a54d713359126b1b5b106221fe864652f4f"
+            }
+          ],
+          "old_mtime_ns": 1795917821856806600,
+          "sha256": "d619d36a0078a66798cf2f0457d7d173936ef3b8c2c63d0421e8bb93a443831d",
+          "source_bytes_unchanged": true,
+          "source_path": "code/rust/solvers/lib.rs",
+          "timestamp_refreshed": true
+        }
+      ],
+      "policy": "Host build lock and no active native jobs. Refresh unchanged crate-root timestamp only for a newer cached library missing this batch's required API. No library deletion or source/manifest byte change."
+    },
+    "commands": [
+      {
+        "command": [
+          "cargo",
+          "test",
+          "--offline",
+          "--locked",
+          "--manifest-path",
+          "code/rust/Cargo.toml",
+          "--target-dir",
+          "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+          "-j",
+          "1",
+          "--config",
+          "profile.test.debug=0",
+          "--config",
+          "profile.dev.debug=0",
+          "-p",
+          "engine_number_theory",
+          "--lib",
+          "polynomial::tests::euler_phi_matches_the_definition_and_the_divisor_sum"
+        ],
+        "disk_stopped": false,
+        "elapsed_seconds": 81.516,
+        "exit_code": 0,
+        "free_bytes": 8230539264,
+        "log": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-qm-totient-local-rust-current-1.log",
+        "log_bytes": 537,
+        "log_sha256": "0eb4d43e406962516626575ade8a08fcfc880a2d7ffc79da0eabbe5702b81463",
+        "result_lines": [
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 282 filtered out; finished in 0.04s"
+        ],
+        "target_kind": "unit"
+      },
+      {
+        "command": [
+          "cargo",
+          "test",
+          "--offline",
+          "--locked",
+          "--manifest-path",
+          "code/rust/Cargo.toml",
+          "--target-dir",
+          "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+          "-j",
+          "1",
+          "--config",
+          "profile.test.debug=0",
+          "--config",
+          "profile.dev.debug=0",
+          "-p",
+          "engine_quantum_physics",
+          "--lib",
+          "campaigns::advanced_targets::math_ownership::"
+        ],
+        "disk_stopped": false,
+        "elapsed_seconds": 1969.5,
+        "exit_code": 1,
+        "free_bytes": 3663429632,
+        "log": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-qm-totient-local-rust-current-2.log",
+        "log_bytes": 261467,
+        "log_sha256": "30266f8b8e244f47dfdaa88b035f076b26ac79e182c86fa18b376134398cd68d",
+        "result_lines": [],
+        "target_kind": "unit"
+      }
+    ],
+    "environment": {
+      "CARGO_INCREMENTAL": "0"
+    },
+    "execution_resource_policy": {
+      "logical_processors": 1,
+      "processor_affinity_mask": 1,
+      "scope": "Only this verification harness and inherited children; no global process, toolchain or OS configuration changes."
+    },
+    "head": "20a67a10f4e698c6b6f4ec7057ae6e1b1b7f0ecc",
+    "host_build_lock": {
+      "held_across_complete_run": true,
+      "path": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-ci.lock"
+    },
+    "initial_free_bytes": 8071548928,
+    "reserve_scope": "Selected offline checks with existing dependency cache; no downloads, incremental output or debug information.",
+    "result": "FAIL",
+    "schema": "omega.local-rust-selected-verification/v1",
+    "start_reserve_bytes": 4294967296,
+    "started_at_utc": "2026-11-29T02:54:56.881127+00:00",
+    "stop_reserve_bytes": 3221225472,
+    "target_directory": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+    "toolchain": {
+      "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)",
+      "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+      "rustc_verbose": "rustc 1.99.0 (b940084d7 2026-09-28)\nbinary: rustc\ncommit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4\ncommit-date: 2026-09-28\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.0\nLLVM version: 23.1.1"
+    }
+  },
+  "schema": "omega.rust-math-ownership.stopped-local-attempt/v1",
+  "status": "STOPPED_BY_AUTHOR_RESOURCE_REFINEMENT",
+  "stop": {
+    "captured_at_utc": "2026-11-29T03:29:14.2439790Z",
+    "cargo_pid": 29896,
+    "compiler_pid": 30516,
+    "reason": "Stop monolithic QM unit code generation after over30min; use direct actual-source NT test target with honest unit/integration counts",
+    "tested_head": "20a67a10f4e698c6b6f4ec7057ae6e1b1b7f0ecc"
+  }
+}
