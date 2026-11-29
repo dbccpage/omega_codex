@@ -1,0 +1,63 @@
+{
+  "base": "a3769526dffab809ca881e7915d749dd000e0fe1",
+  "caller": {
+    "after_sha256": "91839312df0ae2f93a336ff11919625d395620864d6a83bd34a185ea3f800ac3",
+    "before_sha256": "7a90a6a9e4094f698d4e88caf69cd495a18495eb8608d3b87c48eef3030effeb",
+    "changed_original_functions": [
+      "impl(ExchangeError):std::fmt::Display::fmt",
+      "impl(ExchangePotential)::certify"
+    ],
+    "moved_test_only_helpers_token_identical": [
+      "frac",
+      "mul_rate"
+    ],
+    "new_units": 2,
+    "original_unit_bodies_byte_identical": [
+      "tests::new_and_fence",
+      "exact_arbitrage_tests::consistent_triangle_has_potential_four",
+      "exact_arbitrage_tests::crossed_quote_is_arbitrage",
+      "rational_math_ownership::canonical_carrier_keeps_wide_normalization_and_public_values",
+      "rational_math_ownership::raw_product_and_domain_refusals_keep_their_boundaries"
+    ],
+    "path": "code/rust/sciences/economics/arbitrage.rs",
+    "public_change": "Computation(GraphPotentialError) retains backend failure details and Error::source. Deterministic structural-validation-before-solving priority is documented.",
+    "retired_graph_functions": [
+      "apply_predicted_potential",
+      "propagate_from_start",
+      "relax_node_edges",
+      "validate_exchange_edge",
+      "verify_all_edges"
+    ],
+    "unchanged_original_functions": 9
+  },
+  "dependency": {
+    "new_lock_packages": 0,
+    "new_normal_edge": "omega_economics -> engine_solvers",
+    "other_resolved_lock_entries_unchanged": true
+  },
+  "limits": [
+    "All five old caller unit bodies retained; six new solver and two new caller methods await native execution.",
+    "Canonical component potentials, when consistent, are unique after fixing the minimum node to one; every previously accepted witness uses that normalization and is preserved. Not a formal proof.",
+    "Native narrowing/component-product refusal does not establish infeasibility under alternative scaling. Backend resource limits do not meter every BigInt byte. Unit-only coverage is unmeasured."
+  ],
+  "math": {
+    "implementation": "Thin scalar adapter; all forest transport, inverses and cycle decisions call existing holonomy APIs. No copied graph walker/matrix or rational arithmetic backend.",
+    "new_units": 6,
+    "path": "code/rust/solvers/solver_graph_potentials.rs",
+    "sha256": "9d60ae3591a81f8019375f70d2ae134b85287bcbe3e422f2c07e55f74342dccd"
+  },
+  "schema": "omega.rust-math-ownership.graph-source-review/v1",
+  "source_revision": "275f4d265af107603169862a92c543ef5dd517f9",
+  "status": "PASS_SOURCE_REVIEW_NATIVE_UNRUN",
+  "unchanged_sources": {
+    "code/rust/Cargo.toml": "2997b883d7544270f0cc048015e1f4f729955faacf3a0f542c918552cf3334e8",
+    "code/rust/core/kernel/resource_limits.rs": "d2ac4288542063141e32a3fb557e39e9e7c64854ec13f3ff1dfa6668efadffd5",
+    "code/rust/holonomy/gauge_fixing.rs": "b774b9914dd6c963d16398842cdd3ef271df586fad0b7abab52b2150d8022ead",
+    "code/rust/holonomy/graph.rs": "c7c5fd5716106c783f14dc5686622f347b82708b9f2986f2152cabd2427f3d80",
+    "code/rust/holonomy/matrix.rs": "3a732859fbb0df2764bd45143dfc64c2700ed284e6e81f07f246906179cd5cdc",
+    "code/rust/number_theory/checked_rational_i128.rs": "93f0549f2bc76633dd9efd67b338e53319af8960f6f979290dddb088229d2fc1",
+    "code/rust/number_theory/lib.rs": "44c7e682e4116c94d0b06b8bd0cf399a93d341a3fed70d51c06fa6c6e0786ec4",
+    "code/rust/number_theory/rational.rs": "4b5d33865abdeffafa0522164ca84eff6c3338ec729007edc4fcf50dca476069",
+    "code/rust/solvers/Cargo.toml": "0321c972088ae8d4ebf17426447162205488907db3051b017efb2f841ccc35f6"
+  }
+}

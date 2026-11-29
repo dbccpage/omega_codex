@@ -4,17 +4,12 @@ Slice 1 records every authored Rust file under code/rust. It does not classify
 mathematics, mark ownership violations, remove implementations, or measure
 coverage. Those are the later slices in [the Phase 1 plan](PHASE_1.md).
 
-The current census contains **4,724 Rust files** and **1,312 Cargo targets**
-across **92 workspace packages**. All 4,724 Rust paths are tracked; there were
-no
-ignored or untracked Rust paths in this checkout. No cache roots or links were
-encountered. The graph records target routes for 4,639 files, with 85 files
-without a discovered route and 130 explicit membership issues. These counts
-describe source revision `b8fed5c0b`, not every checkout. The earlier
-merged-main
-census had 4,715 files; the [refresh delta](census_refresh_delta.json) records
-the
-subsequent source changes without discarding historical decisions.
+The current census contains **4,727 Rust files** and **1,314 Cargo targets**
+across **92 workspace packages**. All 4,727 Rust paths are tracked; there are no
+ignored or untracked authored Rust paths in this snapshot. The graph routes
+4,642 files, with 85 without a discovered route and 130 explicit membership
+issues. These counts describe source revision `275f4d265`. Historical refresh
+decisions and published receipts remain unchanged.
 
 Slice 2 has completed its [file-level source inspection](INSPECTION.md).
 Its classifications and dirty flags are in [ownership.jsonl](ownership.jsonl);

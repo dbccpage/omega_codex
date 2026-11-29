@@ -4021,6 +4021,7 @@
 {"git_status":"tracked","path":"code/rust/solvers/solver_flow_network_simplex.rs"}
 {"git_status":"tracked","path":"code/rust/solvers/solver_gauge_yang_mills.rs"}
 {"git_status":"tracked","path":"code/rust/solvers/solver_graph_phi1_distance.rs"}
+{"git_status":"tracked","path":"code/rust/solvers/solver_graph_potentials.rs"}
 {"git_status":"tracked","path":"code/rust/solvers/solver_graph_reconciliation.rs"}
 {"git_status":"tracked","path":"code/rust/solvers/solver_hodge_rational_decomp.rs"}
 {"git_status":"tracked","path":"code/rust/solvers/solver_lp_bounded_candidate.rs"}
