@@ -166,6 +166,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S7.3 lesson](Crossover_Questions.md) compare finite prefixes with global realization and state three typed questions for a cosmological crossover.
 
+[The S7.4 lesson](Campaign_Audit.md) reconciles both source inventories and tests the cost of recovering one finite readout.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit
@@ -220,4 +222,4 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 1. **What this Epic supports:** A concrete division of labor across Jeremy, ChatGPT, Codex, Gemini, and Grok; explicit git/worktree/build fences preventing repository collisions; and a complete Saga/Story map covering all 75 `19L57G1` `Derivation/` files, all 127 `research/` folders (2,915 files), maintained `omega_codex` modules/DAG areas, `_ow/penrose/`, and pending offline archives.
 2. **What it does not support:** It does not claim that unreviewed source files are already verified, that the 14-day / ~250-PR schedule overrides proof or review quality, or that any open physical/L1/authorization gap has been closed.
 3. **Current formal scope.** The seed, unary observer correspondence, and maintained observer reconstruction have distinct receipts. The ledger records their coverage by declaration.
-4. **Next review.** Inspect the native import closure and the round-trip and factor proofs before advancing to S1.2.
+4. **Review the reconstruction.** The [campaign audit](Campaign_Audit.md#review-the-slices-in-order) links each story to its PR. The [source comparison](Campaign_Audit.md#which-archived-sources-does-lake-actually-use) identifies the files covered by the historical archive and by the registered Lake target.

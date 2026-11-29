@@ -129,6 +129,18 @@
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
       "role": "document_reference"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Campaign_Audit.md",
+      "content_sha256": "fd5c1ef47888bde2258c2fde0fe19d74442c7a4ee76857067c938a5b1299575f"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "dag/derivations/08_spine/der_16579_eschaton_readout.md",
+      "content_sha256": "d60e4073933f941409c4b692b5539c624d38c637037b227b4477e674ad3122e8"
     }
   ],
   "bucket": "DERIVED",

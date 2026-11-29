@@ -5,6 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+import tomllib
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
@@ -114,6 +115,70 @@ def audit_content_reviews(ledger, genesis, source_dir):
     return results
 
 
+def audit_recovery_target(ledger, genesis, inventory):
+    """Reconcile the archive, the recovered sources and Lake's registered roots at one pin."""
+    revision = ledger["repositories"]["omega_codex"]
+    source_dir = ledger["recovered_root"]
+    archived_tree = git("rev-parse", revision + ":atlas/archive/030_genesis/lean4/Derivation").decode().strip()
+    require(archived_tree == genesis["lean4/Derivation"]["sha"], "Archived Derivation tree differs")
+    targets = tomllib.loads(git("show", revision + ":lakefile.toml").decode())["lean_lib"]
+    target, = [entry for entry in targets if entry["name"] == "RecoveryRegime"]
+    require(target["srcDir"] == source_dir, "RecoveryRegime source directory differs")
+
+    prefix = source_dir + "/"
+    recovered = {path.removeprefix(prefix): oid for (repo, path), oid in inventory.items()
+                 if repo == "omega_codex" and path.startswith(prefix + "Derivation/")}
+    original = {path.removeprefix("lean4/"): obj["sha"] for path, obj in genesis.items()
+                if obj["type"] == "blob" and path.startswith("lean4/Derivation/")}
+    require(recovered.keys() == original.keys(), "Recovered Derivation population differs")
+    roots = set(target["roots"])
+    imports = {}
+    for path, oid in recovered.items():
+        data = git("cat-file", "blob", oid).replace(b"\r\n", b"\n")
+        lf_blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+        require(lf_blob == original[path], "Recovered source text differs: " + path)
+        name = path.removesuffix(".lean").replace("/", ".")
+        imports[name] = {module for line in data.decode().splitlines() if line.startswith("import ")
+                         for module in line.split()[1:] if module.split(".")[0] == "Derivation"}
+    require(len(roots) == len(target["roots"]) and roots <= imports.keys(), "Invalid RecoveryRegime roots")
+    # If every root imports only other roots, the local transitive import closure is exactly the root set.
+    for name in roots:
+        require(imports[name] <= roots, "Unregistered local import from " + name)
+    return len(recovered), len(roots)
+
+
+def audit_omega_source_index(ledger, rows, inventory):
+    """Check both revisions of the Omega population named in the original packet."""
+    scope = ledger["source_index_reconciliation"]
+    old_revision = scope["omega_index_revision"]
+    new_revision = ledger["repositories"]["omega_codex"]
+    roots = ["lean4/WitnessedDifference", "lean4/ProjectionObstruction"]
+    roots += [row["path"] for row in ledger["inventory"] if row["path"].startswith("lean4/Computation/")]
+    old = {}
+    for line in git("ls-tree", "-rz", old_revision, "--", *roots).split(b"\0"):
+        if line:
+            metadata, path = line.split(b"\t", 1)
+            if path.endswith(b".lean"):
+                old[path.decode()] = metadata.split()[2].decode()
+    index = {row["path"]: row["git_blob"] for row in rows}
+    require(len(index) == len(rows) and all(row["revision"] == old_revision for row in rows),
+            "Duplicate Omega path or wrong source-index revision")
+    require(index == old, "Frozen Omega source-index files or blobs differ")
+    new = {path: blob for (repo, path), blob in inventory.items() if repo == "omega_codex"
+           and path.endswith(".lean") and any(path == root or path.startswith(root + "/") for root in roots)}
+    require(all(new.get(path) == blob for path, blob in old.items()), "Earlier Omega source changed or disappeared")
+    additions = {path: blob for path, blob in new.items() if path not in old}
+    reviews = scope["additions"]
+    require(len(reviews) == len(additions)
+            and {r["path"]: r["git_blob"] for r in reviews} == additions, "Omega source additions differ")
+    for row in reviews:
+        require(any(f["path"] == row["path"] and f["repository"] == "omega_codex"
+                    and f["git_blob"] == row["git_blob"] and f["story"] == row["story"]
+                    and row["dag"] in f["dag"] and f["declarations"]
+                    for f in ledger["reviewed_declaration_families"]), "Missing review for " + row["path"])
+    return len(old), len(new)
+
+
 def audit(tree_file, emit, research_root=None):
     ledger = json.loads((HERE / "coverage_ledger.json").read_text(encoding="utf-8"))
     genesis = genesis_objects(tree_file, ledger["genesis_root_tree"])
@@ -137,11 +202,16 @@ def audit(tree_file, emit, research_root=None):
         inventory.update({(repo, p): blob for p, blob in leaves.items()})
 
     with (HERE.parent / "cosmology/source-index.tsv").open(encoding="utf-8") as fh:
-        sealed = [r for r in csv.DictReader(fh, delimiter="\t") if r["repository"] == "19L57G1"]
+        index_rows = list(csv.DictReader(fh, delimiter="\t"))
+    sealed = [r for r in index_rows if r["repository"] == "19L57G1"]
+    require(len(sealed) == len({r["path"] for r in sealed}) and all(
+        r["revision"] == revisions["19L57G1"] for r in sealed), "Duplicate path or wrong Genesis index revision")
+    omega_counts = audit_omega_source_index(ledger, [r for r in index_rows if r["repository"] == "omega_codex"], inventory)
     source_index = {r["path"]: r for r in sealed}
     indexed_lean = {p for repo, p in inventory if repo == "19L57G1" and p.endswith(".lean")}
     require(indexed_lean == set(source_index), "Frozen Lean coverage drift")
     require(all(genesis[p]["sha"] == r["git_blob"] for p, r in source_index.items()), "Index blob drift")
+    recovery_files, lake_roots = audit_recovery_target(ledger, genesis, inventory)
     reviews = audit_content_reviews(ledger, genesis, research_root)
     # A research module can keep its upstream import name and original bytes.
     research_root = ROOT / ledger["research_source_root"]
@@ -172,6 +242,11 @@ def audit(tree_file, emit, research_root=None):
         historical = git("cat-file", "blob", row["git_blob"]).replace(b"\r\n", b"\n")
         require(historical == text.encode() and hashlib.sha256(historical).hexdigest() == row["sha256_lf"],
                 path)
+    sealed_modules = {path for path in indexed_lean if path.startswith("lean4/Derivation/")}
+    named_modules = {row["path"] for row in ledger["reviewed_declaration_families"]
+                     if row["repository"] == "19L57G1" and row["path"] in sealed_modules}
+    parked_modules = {f"lean4/Derivation/{entry['module']}.lean" for entry in parked}
+    require(sealed_modules <= named_modules | parked_modules, "Sealed module without a review disposition")
     for family in ledger["reviewed_declaration_families"]:
         require(family["disposition"] in ledger["dispositions"], "Unknown family disposition")
         for decl in family["declarations"].values():
@@ -204,6 +279,9 @@ def audit(tree_file, emit, research_root=None):
         for (repo, path), blob in sorted(inventory.items()):
             print(repo, path, blob, sep="\t")
     else:
+        print(f"RecoveryRegime: {recovery_files} matching archived sources, {lake_roots} roots, "
+              f"{recovery_files - lake_roots} outside the local import closure")
+        print(f"Requested Omega Lean: {omega_counts[0]} prior and {omega_counts[1]} campaign files")
         for story, projects, count in reviews:
             print(f"{story}: {count} content-reviewed Lean files across {projects} projects")
         print(f"{len(inventory)} pinned baseline files, {len(sealed)} frozen Lean files, "

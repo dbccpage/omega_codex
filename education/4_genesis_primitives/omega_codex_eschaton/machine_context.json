@@ -291,6 +291,10 @@
     "ftc_dyadic_dual_threads_verification_binding": {
       "repo_path": "dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json",
       "sha256_lf": "5e95dbe91829942e9cbe148526c52aef213ec2bd0b92146118c3c65d841d251e"
+    },
+    "wdp_joint_lorentzian_causal_spinor_verification_binding": {
+      "repo_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json",
+      "sha256_lf": "19c1ee31f98fe4a4907e5e771239c106cf9d9a791af9d4f860faf328f611a866"
     }
   },
   "sealed_source_inventory": {
@@ -894,6 +898,22 @@
       ],
       "finite_checks": [
         "prefix_and_scale"
+      ]
+    },
+    {
+      "id": "s7_4",
+      "title": "What could two parties recover from the same report?",
+      "lesson": "Campaign_Audit.md",
+      "lean_declarations": [
+        "WitnessedDifference.JointLorentzianCausalSpinor.traverseSpin_order4",
+        "WitnessedDifference.JointLorentzianCausalSpinor.spin_traversal_readouts",
+        "WitnessedDifference.JointLorentzianCausalSpinor.collision_blocks_descent",
+        "WitnessedDifference.JointLorentzianCausalSpinor.qBaseVec_collision",
+        "WitnessedDifference.JointLorentzianCausalSpinor.one_bit_lower_bound",
+        "WitnessedDifference.JointLorentzianCausalSpinor.one_bit_upper_bound"
+      ],
+      "finite_checks": [
+        "sheet_and_recovery"
       ]
     }
   ]
