@@ -237,13 +237,16 @@ verification](scalar_gcd_consumers_local_verification.json) preserves
 source-bound routines and the original publication. Per-file unit-only coverage
 remains unmeasured.
 
-The [wide signed GCD batch](SLICE_3_WIDE_GCD_CONSUMERS.md) extends the actual
-canonical API to i128 without narrowing, then retires two domain kernels in
-biology selection and information economics. The entire old number-theory byte
-prefix and twenty-two other caller functions are unchanged; Cargo files stay
-fixed. Three provider and four caller units are added, with eighteen selected
-package methods prepared. Native execution is pending and both findings stay
-open.
+The [wide signed GCD batch](SLICE_3_WIDE_GCD_CONSUMERS.md) adds the actual
+checked i128 API without narrowing and retires two domain kernels in biology
+selection and information economics. Eighteen selected local units passed, zero
+failed or ignored, including seven new wide/sign/zero/refusal and independent
+divisor-search methods. All fifty-four old provider and twenty-two other caller
+functions, the entire old math source prefix and Cargo files remain unchanged.
+Five catalog rows are rebound by the prefix proof. Its [local
+verification](wide_gcd_consumers_local_verification.json) preserves the source
+publication and original routines. Per-file unit-only coverage remains
+unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.

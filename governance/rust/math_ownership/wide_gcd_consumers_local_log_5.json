@@ -1,0 +1,6 @@
+{
+  "encoding": "utf-8",
+  "raw_stdout_bytes": 1056,
+  "raw_stdout_sha256": "b17bff4d7f68ec45735d0fa6171de65ff2589ca14ecd8a522333eb8a3bd4398e",
+  "stdout": "   Compiling engine_number_theory v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\number_theory)\n   Compiling omega_economics v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\sciences\\economics)\n    Finished `test` profile [unoptimized] target(s) in 7.53s\n     Running unittests lib.rs (C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\omega_economics-56fae9ab1ee8dd1e.exe)\n\nrunning 5 tests\ntest information_economics::exact_information_tests::symmetric_matching_pennies_payoff_has_value_one ... ok\ntest information_economics::gcd_math_ownership::shape_prior_negative_and_overflow_refusals_keep_order ... ok\ntest information_economics::exact_information_tests::a_null_action_has_zero_value ... ok\ntest information_economics::gcd_math_ownership::wide_public_value_and_divisor_keep_exact_fraction_parts ... ok\ntest information_economics::tests::new_and_fence ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 169 filtered out; finished in 0.00s\n\n"
+}

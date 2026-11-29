@@ -1,0 +1,66 @@
+{
+  "after_completed_retry": {
+    "failed": 0,
+    "head": "91c3cbe6993d9983e5e6d1a1b9286be0ebebc54b",
+    "ignored": 0,
+    "no_cache_lock_wait_in_all_five_logs": true,
+    "partial_first_attempt_not_added_to_retry_count": true,
+    "previously_stale_variant": {
+      "bytes": 20238276,
+      "new_api_symbol_bytes_present": true,
+      "path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\libengine_number_theory-d023ce77b89891d1.rlib",
+      "sha256": "f9841a637b0fe7415c7e704d457db7fb91a98457fc9f848290039004e5521773"
+    },
+    "source_bytes_unchanged": true,
+    "status": "PASS",
+    "unit_methods": 18
+  },
+  "captured_at_utc": "2026-11-29T00:53:15.696218+00:00",
+  "diagnosis": "Production module routing and library-root API are correct. The exact regular-library variant used by failing economics lacks the new API symbol; the biology variant contains it. A stale shared-cache variant is confirmed; attribution to a particular other job is not established. Cargo fingerprint checksum=false and newer artifact mtime permit stale acceptance across worktrees (inference).",
+  "failure": "Final economics target waited for shared build lock and could not resolve the new i128 API. Thirteen earlier selected methods passed; final five did not run.",
+  "head": "91c3cbe6993d9983e5e6d1a1b9286be0ebebc54b",
+  "limits": [
+    "Symbol-byte checks supplement the actual compiler missing-API error; they are not standalone correctness certification.",
+    "The failed attempt and all raw logs are preserved; thirteen partial passes are not added to the completed retry count."
+  ],
+  "observed_cache_artifacts": [
+    {
+      "bytes": 20202162,
+      "cargo_dep_info_checksums": [
+        {
+          "CheckDepInfo": {
+            "checksum": false,
+            "dep_info": "debug\\.fingerprint\\engine_number_theory-d023ce77b89891d1\\dep-lib-engine_number_theory"
+          }
+        }
+      ],
+      "fingerprint_sha256": "deb0853e2d7ec98425f9fa3609c224ffac62ae01557b08e6a251f0e9af330bae",
+      "mtime_utc": "2026-11-29T00:48:26.379735+00:00",
+      "new_api_symbol_bytes_present": false,
+      "old_signed_api_symbol_bytes_present": true,
+      "path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\libengine_number_theory-d023ce77b89891d1.rlib",
+      "sha256": "fb2e2376109e88c7e9eefe6c9762520707f467a0f9ee57a4ecec36dbf38ef46d"
+    },
+    {
+      "bytes": 20234688,
+      "cargo_dep_info_checksums": [
+        {
+          "CheckDepInfo": {
+            "checksum": false,
+            "dep_info": "debug\\.fingerprint\\engine_number_theory-d65a7e8e225bdce3\\dep-lib-engine_number_theory"
+          }
+        }
+      ],
+      "fingerprint_sha256": "95804b52905c94c0b934fa19dff461c43951949db52bbe99281aea3baebb9d54",
+      "mtime_utc": "2026-11-29T00:47:38.547818+00:00",
+      "new_api_symbol_bytes_present": true,
+      "old_signed_api_symbol_bytes_present": true,
+      "path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\libengine_number_theory-d65a7e8e225bdce3.rlib",
+      "sha256": "b84428975aa68dbbb3429d8c15723c5176fc1fa6d485fecdd9112dbeb15f9696"
+    }
+  ],
+  "old_source_mtime_ns": 1795912887005211400,
+  "recovery": "Source timestamp refreshed only, with byte identity verified. Hold existing TEMP/omega-ci.lock host lock across the complete selected retry and shorten between-command idle gaps. Reuse target/dependencies; no source/manifest edit, cache deletion, profile or backend change.",
+  "refreshed_source_mtime_ns": 1795913595696218000,
+  "source_sha256_unchanged": "4b5d33865abdeffafa0522164ca84eff6c3338ec729007edc4fcf50dca476069"
+}

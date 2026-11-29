@@ -20,3 +20,25 @@ results and domain refusal order. Retain five existing provider and six caller
 units: eighteen selected methods. Keep both findings open until native execution
 passes. Per-file unit-only coverage remains unmeasured; no workspace-wide or
 Lean build, general theorem or physical claim.
+
+ Current focused local verification
+
+Local verification at 91c3cbe6993d9983e5e6d1a1b9286be0ebebc54b: 18 unit and 0
+integration methods passed, zero failed or ignored. The actual --lib/--test
+commands and reversible raw logs are recorded in
+wide_gcd_consumers_local_verification.json. Per-file unit-only coverage remains
+unmeasured.
+
+The [local integration record](wide_gcd_consumers_local_verification.json) binds
+the current ownership artifacts and verifies the original receipt at its own
+historical revision. Original plans and published evidence remain frozen. The
+user authorizes local Rust tests and review as the merge gate, ignoring CircleCI
+credit failures and app goal status.
+
+The first attempt passed thirteen selected units, then economics failed to
+compile against a stale shared-cache library variant after a build-lock wait.
+Its [attempt](wide_gcd_cache_interference_attempt.json) and all five raw logs
+are preserved. [Recovery](wide_gcd_cache_recovery.json) refreshed only source
+timestamps with byte identity checked, held the existing host build lock and
+reran all eighteen units. The retry passed without a cache-lock wait; the first
+thirteen partial passes are not added to the completed retry count.
