@@ -676,9 +676,11 @@
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_car_jordan_wigner_mutations.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_cayley_menger_schlafli.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_cayley_step.rs"}
+{"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_chalmers_conformal_crossover.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs"}
+{"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_chalmers_s4b_coupled_capstone.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_cheap_phases.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_check_cayley_menger_volume.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_check_certificate_refusal.rs"}

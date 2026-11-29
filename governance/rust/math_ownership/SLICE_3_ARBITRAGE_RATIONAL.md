@@ -41,3 +41,13 @@ the current ownership artifacts and verifies the original receipt at its own
 historical revision. Original plans and published evidence remain frozen. The
 user authorizes local Rust tests and review as the merge gate, ignoring CircleCI
 credit failures and app goal status.
+
+Upstream fixture integration
+
+The later main integration adds two checks_g07 fixture files. Both are
+non-math; the S4b interval-pair complex product receives a separate open
+math-ownership finding. The scalar package dependency sources and lock entries
+remain identical to the fourteen-method passing snapshot, so that exact result
+is reused. The original verification is frozen; the
+[new integration record](arbitrage_rational_upstream_integration_local_verification.json)
+binds the expanded census and explicit reuse proof. No new Rust run is claimed.
