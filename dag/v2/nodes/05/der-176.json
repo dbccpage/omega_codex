@@ -44,7 +44,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -52,7 +52,7 @@
     {
       "bound_sha256": "8becea44f9e5b48fc71a0cf591fe4a12aa04b26b0704d6352941059a2f9c87d1",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_ftc_lean_mutations.json",
       "role": "rust_check",
@@ -61,7 +61,7 @@
     {
       "content_sha256": "cf15dcf8edccb205d3279b0a10f0bcaffff234ad583c358bebb39997b1d28fb5",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/completions/characters.rs",
+      "path": "code/rust/presentation/completions/characters.rs",
       "role": "rust_implementation"
     },
     {
@@ -102,7 +102,7 @@
     "N23",
     "OQ-05"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/FiniteToContinuum/DyadicCharacterStabilization.lean (port, with new statements, of the finite part of atlas/archive/030_finite_to_continuum/lean4/circle_haar.lean and of sections 1 and 2 of atlas/finite_to_continuum/code/continuous_haar_limit.py, whose discrete_sum_at_level returns the indicator by definition and evaluates no character). Given Scalars without zero divisors and zeta with zeta^N = 1 and zeta^j different from 1 for 0 < j < N (structure PrimitiveRoot), the character of an integer frequency k is x -> zeta^(e x) with e = k mod N (pow, one_mul, pow_add, one_pow, pow_mul, pow_mod, expo_lt, expo_zero_iff); it is trivial exactly when N divides k (freq_trivial_iff, the legacy circleCharacter_trivial_iff); its sum over Z/N is zero when N does not divide k and N copies of 1 when it does (freq_sum_nonmultiple, freq_sum_multiple); for |k| < N the sum is N ones at k = 0 and zero otherwise (alias_free), and normalized by an inverse of N ones it is [k = 0], a value that does not depend on N (normalized_alias_free, the finite form of the legacy finiteCircleAverage_eq). With a primitive 2^n-th root at each level (structure DyadicRoots, one root per level, no compatibility between levels assumed) and an inverse of 2^n ones, the normalized level-n sum is [k = 0] at every level with 2^n > |k|, so it is constant from the first such level on (dyadic_normalized_stabilization); unnormalized, the sum is zero for k different from 0 and 2^n ones for k = 0 (level_bound, dyadic_stabilization, dyadic_stabilization_from_abs). Every finite Laurent polynomial with coefficients in the scalars sums at such a level to its constant coefficient times 2^n ones, and normalized to its constant coefficient (add_four, sum_add, sum_zero, poly_sum, dyadic_polynomial_stabilization, dyadic_polynomial_normalized, the legacy polynomial_haar_limit in finite form). A primitive 2^(m+2)-th root gives a primitive fourth root (fourth_root_of_dyadic); over the integers -1 is a primitive square root and no level n >= 2 has a primitive 2^n-th root (neg_one_primitive, no_integer_fourth_root, no_integer_dyadic_root, int_level_one_sums), so no scalar ring of the repository instantiates DyadicRoots. Admissions: S0_lean_core_host; the primitive roots and inverses are hypotheses. OPEN/OWED, not carried: one scalar ring with a compatible primitive 2^n-th root for every n (OWED OWE-49); the identification of the normalized value with the Haar integral on the circle (OWED OWE-48).",
   "statement_sha256": "d42d9e60817592aafc2344450887f953847c2125ea8d67b0fcfc78bba23abd6e",

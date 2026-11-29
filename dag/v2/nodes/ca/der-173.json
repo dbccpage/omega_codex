@@ -29,7 +29,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -37,7 +37,7 @@
     {
       "bound_sha256": "49eeea51cbb02a25747ce87ea00ec82bbd8d8e289290812d5eba63b167480c7b",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/src/bin/check_relative_phase_witness.rs",
+      "file": "code/rust/checks/checks_g05/bin/check_relative_phase_witness.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_relative_phase_witness"
@@ -45,7 +45,7 @@
     {
       "bound_sha256": "8c0a5c984e50575cfca0fc6d40457cb53fb7a2622e2b1dc113b2fef230f5471e",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_check_relative_phase_witness.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_check_relative_phase_witness.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_check_relative_phase_witness"
@@ -53,7 +53,7 @@
     {
       "bound_sha256": "05f88f9e18e8c6259c5be365d11e396495b65d831a75780e1ce465acd2b1fdff",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_relative_phase_witness_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_relative_phase_witness_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_relative_phase_witness_mutations"
@@ -104,7 +104,7 @@
     "N30",
     "N31"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/RelativePhaseWitness.lean (new statements for slice P1 of the study 'Three action principles, one witness?' of 2026-11-11; nothing copied from a legacy repository; prior statements cited and not imported: theory_of_finite_quantum_mechanics@fdf9bbd:lean4/DerivationDagQMClosure.lean, ds_qm063_holonomy_coherent_intensity_and_gauge_invariance and ds_qm060_061_phase_fiber_and_interference_non_descent; the two-alternative statements are formal distinctions and the three-edge bounds are a structural obstruction; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a continuum equation or an experiment). Two alternatives with Gaussian-integer amplitudes z1, z2 and integer readouts weights = (|z1|^2, |z2|^2) and mix = |z1+z2|^2 (both existing in PhaseMultiplicity) and quad = |z1 + i z2|^2 (new). States that no decoder exists from weights to mix (weights_do_not_determine_mix, data: the existing sign_pair) or from (weights, mix) to quad (weights_and_mix_do_not_determine_quad, data: (3+4i, 5) and (3-4i, 5) with weights (25, 25), mix 80, quad 90 and 10); that mix = w1 + w2 + 2 relCos and quad = w1 + w2 - 2 relSin for every pair, with relCos and relSin the two components of conj(z1) z2 (interference_law, quadrature_law); and that a decoder from (weights, mix, quad) to (2 relCos, 2 relSin) exists (three_readouts_decode_relative_phase). One cycle: two parallel edges with claims x1, x2, read as the 2-cycle with claims x1, -x2, have holonomy x1 - x2 (two_cycle_hol) and unit-weight repair cost minimum |x1 - x2| (two_edge_minimum, the k = 2 instance of CycleL1Minimum.cycle_unit_minimum). Two independent cycles: task: minimise the sum of the absolute residuals of three parallel edges over the admitted repairs and lifts (the residuals all reach zero only when the three phases are equal modulo 6); comparison class: every Int potential difference a and every lift of each phase by a multiple of 6, phases in sixths of a turn; cost measure: the unweighted sum of absolute residuals. For the triples (0, 0, 2) and (0, 1, 2) every repair of every lift costs at least 2 and 2 is attained (three_edge_phi_A, three_edge_phi_B); the intensities |u1+u2+u3|^2 over sixth roots of unity in the Eisenstein basis are 3 and 4 (three_path_intensities; the table is checked by sixthRoot_table: period 6, powers of its entry 1, entry 3 equal to -1, all norms 1); so the two triples have equal minimum cost 2, the minimum taken over all whole-turn lifts and all repairs together, and different intensity (equal_cost_different_intensity); this is not a lift-by-lift comparison: with the first phase lifted by one turn the labels are (6, 0, 2) and (6, 1, 2) and the minima over the repair alone are 6 and 5 (finite check). Finite computation with exact integers in code/rust/src/checks/checks_g05/src/bin/check_relative_phase_witness.rs: both laws on the 2401 pairs of the Gaussian box -3..3, fibre counts of the three report maps (575 fibres of the three readouts, relative data constant on each), the counts 1, 7, 7, 7, 12, 12 of distinct values over twelve relative phases for two paths, and for three paths at orders 6 and 12 the searched cost against the closed form N minus the largest cyclic gap (9 cost values and 16 intensities at order 12), and two reading controls: the fixed-lift minima 6 and 5, and equal readouts on (5, 5) and (3+4i, 3+4i), which are not related by a Gaussian unit. Admissions: S0_lean_core_host, S5_additive_cost_target; chosen carriers (Gaussian-integer pairs, Eisenstein integers as Int pairs), chosen readouts and supplied data as listed in the module docstring; imported reading, not derived: amplitudes of alternatives add and a readout is a squared modulus. OPEN/OWED, not carried: angles outside the finite grids; that rational or real potentials do no better than Int potentials; that the cost with one orientation bit determines the class on one cycle; graphs other than two or three parallel edges; any statement about a relational variety functional; a map between the amplitude carrier and the integer claims, and a common relative-holonomy space through which readouts and cost both factor (the study's reading of cycle holonomy as the common datum is not a statement of this module); the closed form N minus the largest cyclic gap as a Lean statement; a decoder to (relCos, relSin) without the factor 2; what the three readouts leave open about the pair.",
   "statement_sha256": "a04ab7bf61667f56150dd5db7d61ee4397fe04fc8ec767443d181b79f4d8aa04",

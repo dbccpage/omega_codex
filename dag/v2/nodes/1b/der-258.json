@@ -69,7 +69,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -77,7 +77,7 @@
     {
       "bound_sha256": "5020e83f7d96bf5e0f818c7be59eebef214599ffe3051b9ecbb7eee290961cfe",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_no_cloning_storage_mutations.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_no_cloning_storage_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_no_cloning_storage_mutations"
@@ -85,7 +85,7 @@
     {
       "bound_sha256": "19c11b1e149ccd4ceea256307880be0dbd454dc1adc1de2084f7a197f0d8739e",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/src/bin/check_no_cloning_storage.rs",
+      "file": "code/rust/checks/checks_g05/bin/check_no_cloning_storage.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_no_cloning_storage"
@@ -93,7 +93,7 @@
     {
       "bound_sha256": "a1fa206be86f6594d11cbc1e3c4098af6e86aecc2b425b121397feb8c76903ea",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_no_cloning_storage.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_no_cloning_storage.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_no_cloning_storage"
@@ -141,7 +141,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/NoCloningStorage.lean (core-only reconstruction of PFP@8050c66:code/rust/core_quantum_physics/src/no_cloning.rs and classical_storage.rs with their tests code/rust/tests/core_quantum_physics/classical_storage.rs and states_channels_exact_tests.rs, and of TFQM@127b151:dag/derivations/13_finite_qm_information/tfq_2612_qi_no_cloning_pair.md (CONDITIONAL sketch), code/python/src/majorana/test_no_cloning.py, dag/derivations/30_constructor_theory/tfq_2009_ct_qubit_no_cloning_finite_target.md and the classical-storage obstruction of dag/derivations/10_finite_qm_core/finite_quantum_mechanics.md; layer structural obstruction, no physical reading): over Z[i] (GaussianInt of GaussianIntQuantumReadout), z z = z m forces z = 0 or z = m (gram_cases; normalised form idempotent_cases, z = z^2 forces z in {0, 1}), using that Z[i] has no zero divisors (gmul_eq_zero via gnorm_gmul). For vectors as lists over Z[i] with the Hermitian inner product ip and the Kronecker product tensor, inner products of Kronecker products factor (ip_tensor). If a map U preserves the inner product of the inputs psi (x) e, phi (x) e and sends them to psi (x) psi, phi (x) phi, then z z = z <e, e> for z = <psi, phi> (no_cloning_gram); if U preserves the Gram matrix of the two inputs and clones both, psi and phi are orthogonal or equal (no_cloning_pair; no linearity or unitarity of U and no normalisation assumed, equal norms are forced); if U preserves the whole Gram matrix of the two inputs, the blank is nonzero and the outputs are alpha (psi (x) psi), beta (phi (x) phi) for any scalars (in particular phases), the squared overlap t is 0 or <psi, psi> <phi, phi>, the cleared form of t (1 - t) = 0 for the transition probability (no_cloning_up_to_scalar). Cleared instance psi = (5, 0), phi = (3, 4): overlap 15, norms 25, 15 * 25 != 15^2, no cloner, and none up to output scalars since t = 225 != 625 (pair_50_34_values, pair_50_34_not_clonable, pair_50_34_not_clonable_up_to_scalar); the CNOT permutation clones the orthogonal pair |0>, |1> (cnot_clones_basis). Linearity: every additive map on Z^4 copying |0>, |1> into the blank |0> sends |+>|0> to |00> + |11>, never a multiple of |+>|+> (additive_copy_forced), with CNOT as instance (cnot_instance) and the legacy toy map shown non-injective (basisCloner_not_injective); the linear classical copy broadcasts (both marginals w) but is not the product clone w (x) w on a mixed weight, and the product clone is quadratic (copy_broadcasts_not_clones). Six Pauli eigenstates: |0><0| + |1><1| = |+><+| + |-><-| and the clone sums differ by -1/2 at (00, 11) and (11, 00) (xz_completeness_and_clone_defect), so no additive map clones |0>, |1>, |+>, |-> (no_additive_xz_cloner, stated for an Int-valued additive Psi = 2 Phi on integer real 2 x 2 matrices with Psi(2 rho) = (2 rho) (x) (2 rho)), while an additive map clones |0>, |1>, |+> (three_states_clonable); Z measure-and-prepare clones the Z basis and preserves trace (cloneZ_facts); squared overlaps are 1, 0, 1/2 (six_state_overlaps); exactly 10 of the 64 subsets are pairwise equal-or-orthogonal, the maximal ones the three antipodal pairs (six_state_census); x <= x^2 on [0, 1] forces x in {0, 1} (le_square_endpoint). Classical storage: for a finite list of letters (effect F_l, preparation s_l, rational entries cleared by common denominators D and E; the cleared effect trace sum T fixes D = T / 2, so the effects are scaled to total trace 2) with positive semidefinite effects and positive semidefinite preparations of common cleared trace E, the average survival S of Phi(rho) = sum_l tr(F_l rho) s_l over Z+, Z-, X+, X- (total = 8 E T S) satisfies 6 E T - total = 2 sum_l D E d_l, that is 3/4 - S = (1/8) sum_l d_l with d_l = w_l - f_X s_X - f_Z s_Z (storage_gap_identity), d_l >= 0 by a square-root-free Cauchy-Schwarz step (slack_nonneg), hence S <= 3/4 (storage_bound), and S = 1 (the identity channel) is out of reach (identity_storage_not_classical). Bound: task, transfer of an unknown qubit through a finite classical alphabet scored on four equiprobable probes; comparison class, all such letter lists (every measure-and-prepare qubit channel with rational data); cost measure, the average survival S (a score); value, max S = 3/4, attained by Z storage (z_storage_attains, survivals 1, 1, 1/2, 1/2) and by rotated projective storage along (3/5) X + (4/5) Z (rotated_storage_attains) and refined letters (refined_storage_attains); Y storage has S = 1/2 (y_storage_margin). Negative fixtures: a nonpositive effect reaches S = 1, a nonpositive preparation exceeds 3/4, and preparations of traces 2 and 1 have no common E and exceed the bound at E = 1 (storage_refusals, mixedTrace_no_common_E); the effect scale is not a refusal, since T fixes D. Differences from the source: the PFP doc states non-clonability by any linear unitary, here only Gram preservation of the two inputs is assumed and vector and ray cloning are separated; source normalisation is dropped; the legacy linearity harness checks one non-injective map, here every additive map; broadcasting is separated from product cloning; the six-state record's note says 13 subsets, the census gives 10; the storage bound needs only the trace of sum_l F_l = I; the six-state no-cloner covers Int-valued Psi on integer real matrices, not Q(i)-valued maps. Rust: code/rust/src/checks/checks_g05/src/bin/check_no_cloning_storage.rs replays t(1 - t) = 1/4, 0, 0, the cleared pair, the Gram witness, a noncommuting broadcasting pair (theorem cited), the cited fidelity formula value 5/6, the census and defect, and the storage certificates on explicit channels with refusals. Admissions: Lean core host, the Kronecker list as composite (composite_tensor_pairing_terms), additivity of cloning maps as a hypothesis (frame_additivity_terms), chosen carriers, 2 x 2 positivity as nonnegative diagonal and determinant, the measure-and-prepare form of classical storage taken from the source. OPEN/OWED: the converse for orthogonal families beyond CNOT, the broadcasting theorem, the 5/6 cloning fidelity, complete positivity of the X and Y measure-and-prepare maps, fidelity monotonicity, the operational derivation of the measure-and-prepare form, real or continuum versions.",
   "statement_sha256": "21944bd66c12f34bf41b0a20bfd75c587cf51cd62cb7f57ce0880469faefe839",

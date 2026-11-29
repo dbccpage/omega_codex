@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On Booleans, the witness x3 may copy x2 in the alternating prefix and x5 may copy x4. Choosing x3 before x2 is supplied makes the same predicate unsatisfiable.",
   "statement_sha256": "c0cd5f51fd90d8cdc22e50dc43051d90f7bc788bef7bfaaac7edc47ab4bc19ab",

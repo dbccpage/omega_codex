@@ -32,7 +32,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -40,7 +40,7 @@
     {
       "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_admission_replay"
@@ -48,7 +48,7 @@
     {
       "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_wdp_layer6_suites"
@@ -56,7 +56,7 @@
     {
       "bound_sha256": "d17fc6ee005007e46054d0e025197c1555d52acfd00cb5de236c4153f038dee9",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_cayley_menger_volume.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_cayley_menger_volume.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_cayley_menger_volume"
@@ -64,7 +64,7 @@
     {
       "bound_sha256": "4351306a2fd27c3c48365589cd2d2c1231453a883a3473f11e5c55f54b8d1867",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/src/bin/check_regge_rational_turn.rs",
+      "file": "code/rust/checks/checks_g06/bin/check_regge_rational_turn.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_regge_rational_turn"
@@ -76,7 +76,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -136,7 +136,7 @@
     "N30",
     "OQ-02"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/DiscreteGaussBonnet.lean, constructs the Classical.choice-free Lean-core port of CochainCurvatureReggeDeficit and discrete Gauss-Bonnet combinatorial identities: verifies tetrahedral cochain curvature d1(d0 phi) = 0, gauge invariance, linear scaling, and the oriented Bianchi identity bianchiCycleSum(d1 omega) = 0 (cochain2_ext, cochain_curvature_of_coboundary_zero, cochain_curvature_gauge_invariant, cochain_curvature_linear_scaling, tetrahedral_bianchi_identity), establishes the OBL-R03 split between scale-linear cochain curvature and scale-invariant Regge vertex deficit (obl_r03_scaling_dichotomy_cochain_vs_regge, obl_r03_flat_hinge_with_arbitrary_cochain_curvature, obl_r03_zero_cochain_curvature_with_positive_regge_deficit, obl_r03_gauss_bonnet_vs_bianchi_sum_contrast), derives the combinatorial discrete Gauss-Bonnet theorem 6*V - sumK = 6*(V - E + F) for closed triangulated surfaces and Platonic solids (discrete_gauss_bonnet_triangulated_surface, platonic_triangulated_gauss_bonnet), and formalizes OBL-R01 lattice light-cone spacing calibration and Manhattan vs. Euclidean anisotropy (obl_r01_any_light_cone_slope_by_spacing_calibration, obl_r01_spacing_calibration_injective, obl_r01_causal_character_depends_on_uncalibrated_spacing, obl_r01_manhattan_vs_euclidean_light_cone_anisotropy).",
   "statement_sha256": "8bf116488d7fe222bfb4c99a80cbd32344cd3a041b578a57da0eaf7754a20395",

@@ -16,9 +16,9 @@
       ]
     },
     {
-      "bound_sha256": "183e029bbc1c1e7702a58a2b0080850de6c12ce7c7d30275a63f5cd110c5cc08",
+      "bound_sha256": "8c3474dba4d96738b9f662aff49ab691be45ffc324ba8afa367ab14c1d46c8fa",
       "crate": "checks_g04",
-      "file": "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs",
+      "file": "code/rust/checks/checks_g04/tests/grade_two_agent_5.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:grade_two_agent_5"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For each of four named edge costs, a pure Target 7 square has left-path sum minus right-path sum equal to one. Each of the four cochains therefore has nonzero coboundary. The depth-three input has 262 vertices, 638 edges and 146 pure squares.",
   "statement_sha256": "6823d84099357172084f068141b772e32e2cfbd98eb706d79b9b1f839751a555",

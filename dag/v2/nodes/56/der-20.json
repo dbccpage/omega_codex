@@ -3,7 +3,7 @@
     {
       "bound_sha256": "531889a4b5d55b09d08ff585cbaf639a62fead69956c98d1279667891122b24c",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/src/bin/verify_genesis_record.rs",
+      "file": "code/rust/checks/checks_g08/bin/verify_genesis_record.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:verify_genesis_record"
@@ -11,7 +11,7 @@
     {
       "bound_sha256": "3fe54152a85cc552d1faf3ddff2f504888009974d178520fcdfa02d9b7859894",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_verify_genesis_record.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_verify_genesis_record.json",
       "role": "rust_check",
@@ -111,7 +111,7 @@
     "N12",
     "N24"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The 76-file Genesis seed audit in dag/derivations/01_pregenesis/der_20_seed_audit matches the first published Omega Codex record at 1864f8671706b0aa82db2dff8feeec29d440c2fc. The Rust verifier checks the publication inventory, exact archive file set and hashes, and both archived SHA-256 manifests. It also checks 25 recorded prompt and answer associations, nine separate conversation histories, and audit and source-chat coverage. This is a historical custody claim with Rust evidence.",
   "statement_sha256": "9b433041d2fdf351fce08235b84f5b4ba8c601ac83b2e07237b5fd65c9ae20aa",

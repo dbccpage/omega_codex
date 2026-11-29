@@ -97,7 +97,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -105,7 +105,7 @@
     {
       "bound_sha256": "fbcc9eb6f910921e626840aaa1ec0e64e3ebef1d81f9f8921bc7e2c03fa22559",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_chalmers_path1_path2_mainline"
@@ -113,13 +113,13 @@
     {
       "content_sha256": "af70139cd3a01d4abfb2975a87233075754ddfe00f35f86bb9e931682bb2737a",
       "kind": "local_disk",
-      "path": "code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs",
+      "path": "code/rust/sciences/physics/relativity/general_relativity/metric_hinge_transport.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "0a9aecf9b95253ef45e3833495cee267f9945c2bc629baa2f126cc93014c3786",
       "kind": "local_disk",
-      "path": "code/rust/src/omega_general_relativity/src/certified_dihedral.rs",
+      "path": "code/rust/sciences/physics/relativity/general_relativity/certified_dihedral.rs",
       "role": "rust_implementation"
     },
     {
@@ -167,7 +167,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Derives So4Q star-loop holonomy directly from exact Cayley-Menger normal determinants and Schur-complement inner products on Pythagorean plane rotations, enforcing cyclic shared-face metric compatibility (sectorsMetricCompatibleB) on MetricHingeStar, separating flatMetricLoop (4*p_+ = 4) from curvedMetricLoop (m_22 = 277729/390625, 4*p_+ = 1336708/390625) with four hostile term-drop and ungluable-5-sector mimics on S0_lean_core_host; OWE-10705 remains OWED.",
   "statement_sha256": "fc0c39d95ba4246e54c87fc157dae5f6b7403e4b9428fc074da9ead541d688c7",

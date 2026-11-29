@@ -39,7 +39,7 @@
     {
       "bound_sha256": "c46c9ef04c731103f265fc885ca8b20910929c2024ae65604533d36a7587a462",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_constructive_ordered_field.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_constructive_ordered_field.json",
       "role": "rust_check",
@@ -48,7 +48,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -96,7 +96,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Under a supplied Lean core linearly ordered field with explicit decidable comparison, 22 theorems establish constructive order conversions, signs of products and inverses, multiplication monotonicity, subtraction identities and exact product-difference quotient decompositions. Six named instances derive equality and strict-order decisions plus associative and commutative operations from those same assumptions. All 28 declarations exclude Classical.choice and sorryAx; actual logical axioms are at most propext and Quot.sound. Independent exact Rust checks cover 49 pairs, 343 triples, 2401 quadruples and 16807 quotient cases over seven rational inputs, including zero and negative boundary controls. Twenty-two altered theorem statements are checked for Lean rejection with a compiling original. This is generic host support motivated by LGGR Volume I F2, not yet a derivative, an interior-optimum theorem, an inhabited rational field adapter, or a construction of the real numbers. The field and its order laws are quantified supplied data, not derived from the initial mark. Quotient identities include zero denominators under the field inverse-zero convention and do not cancel division by zero. F2 remains incomplete; no LGGR deletion is enabled.",
   "statement_sha256": "8866fcff94b20b57058f1de1630448747e5ee4a60eb067034de034736021ea1a",

@@ -52,7 +52,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -60,13 +60,13 @@
     {
       "bound_sha256": "579120f27128b04a1e0b095b8b730314d95acf7a1cf69c7486b1b6eebd1ff3f9",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_path_dependent_cost_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_path_dependent_cost_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_path_dependent_cost_mutations"
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -76,7 +76,7 @@
     {
       "content_sha256": "d5138b439957e72f0d7b8ed1b9afbd11b3025ec90402d09237efcdc12d3b1a8d",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/action_and_path_cost.rs",
+      "path": "code/rust/spine/information/action_and_path_cost.rs",
       "role": "rust_implementation"
     },
     {
@@ -122,7 +122,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/PathDependentCost.lean (core-only reconstruction of 19L57G1@217130a:research/path_dependent_cost/lean/PathDependentCost/Cochain.lean, textbook/path_lab/11_local_agreement_and_global_values.md, textbook/path_lab/costs_lean.py, research/reach_additivity/lean/ReachAdditivity/Additive.lean; layer formal distinction): over a step function applied left to right, a cost additive along list append is zero on the empty route (additive_empty_zero), equals the edge sum of its single-move restriction (additive_eq_edgeSum), and every edge sum is additive (edgeSum_additive); an exact cost (difference of a state functional) agrees on equal-endpoint routes (exact_agrees_on_routes), so two such routes with different totals refute exactness for every functional (not_exact_of_routes); with a transitive, antisymmetric order and non-decreasing moves (reflexivity is not used) a directed closed walk is stationary (closed_walk_stationary, instance closed_walk_instance). On Nat x Bool with grow and commit, the span cost gives commit-early n and commit-late n+1 on a commuting square (span_square_commutes, span_early, span_late, span_prices_order): additive, reads the state, not exact (span_additive, span_reads_state, span_not_exact), while the unit count gives equal totals (unit_count_blind). A minimal local passage machine (setBudget, setLicense) has a state-change count closed on every commuting square (writes_closed), not exact because the budget loop returns to its start at cost 2 (writes_loop_cost, loop_returns, writes_not_exact), and the loop (cost 2) is not joined by adjacent commuting swaps to any history of cost 0, the empty one included (cell_cost, cannot_erase_loop; cell_instance shows swaps exist); the general length fact that no nonempty history reaches the empty one is carried separately (cell_length, nonempty_not_erased). The Nat truncated difference is not additive (natDiff_not_additive) and is additive under two local monotonicity inequalities (natDiff_additive_of_diff) and under global monotonicity (natDiff_additive_of_mono); the Int difference of the same functional is additive by the cited telescoping. Negative fixtures: closed_walk_needs_anti, closed_walk_needs_mono, closed_walk_needs_trans, writes_swap_needs_commute, natDiff_additive_needs_mono. Minima: none stated. Admissions without a catalog key, named in the module: the order laws as hypotheses, chosen carrier Nat x Bool and weighting span, the chosen passage machine, Cell as adjacent commuting swaps, Closed as agreement on commuting squares, supplied Nat functional. Differences from the source: the legacy sealed trace algebra is replaced by a smallest local machine; exact_closed and budgetDelta_exact, the item-count non-difference and diff telescoping are cited to SemiringTransport, not restated. The S5 additive cost target is owed by OWE-03, which this module sits beside. OPEN/OWED: non-self cycle classification, exhaustion of additive weightings, link to the sealed trace algebra.",
   "statement_sha256": "9de3a3abf3e9d3285a5172f2070931ba7ee3c9e2a40d1baa6096afb14a7208a4",

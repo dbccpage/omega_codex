@@ -19,9 +19,9 @@
       ]
     },
     {
-      "bound_sha256": "bbb4df23e3049288b8aa67dfa14a7e21af2bb00ee46a699aa6a834ba8b069b6b",
+      "bound_sha256": "69bbe1993ca63aa9405b459d09de93430f8ff5a0a3326e3de74090a7a493c7ba",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_maps_test.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_maps_test.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_maps_test"
@@ -29,7 +29,7 @@
     {
       "bound_sha256": "24f3c1432e070db5839a174dca3288d3aa23e4383ece8ed07fdbd7d19465d7fd",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_readout_descent_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_readout_descent_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_readout_descent_mutations.json",
       "role": "rust_check",
@@ -38,13 +38,13 @@
     {
       "content_sha256": "cdfb4274f0d10e5345ffad694726898ecd084edf21d0795d284d76f66fcef32b",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/maps_test.rs",
+      "path": "code/rust/presentation/maps_test.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "accd5a7cf1ba7d949c083b45d94423b5784cb3cd650a0ad5e23d61ca2599f152",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g07/src/run_maps_test.rs",
+      "path": "code/rust/checks/checks_g07/run_maps_test.rs",
       "role": "rust_implementation"
     },
     {
@@ -85,7 +85,7 @@
     "N15",
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/OmegaCodex/ReadoutDescent.lean, with no divisibility terms: for 0 < N and 0 < m, some compression of (Z/N, step, mod d) onto (Z/m, step, mod d) exists iff m | N and (d | m or m = N). dvd_of_compression: N steps return every point of Z/N to itself, so a compression onto Z/m forces m | N. compression_exists_iff_general is that biconditional. fixture_six_four_none: Z/6 onto Z/4 has no compression for any readout, since 4 does not divide 6. fixture_four_four_three: Z/4 onto Z/4 with readout mod 3 has the identity compression, although 3 does not divide 4. The Rust checker code/rust/src/presentation/maps_test.rs ran the existence search with no divisibility terms as run 004 (zmod_run_004.json), n <= 24 and all 1 <= m, d <= n: 4900 claims, 0 disagreements; 216 compressions where m = n and d does not divide m, each the identity; 3704 refuted where m does not divide n; 777 refuted where m divides n, m < n and d does not divide m; 203 where m | n and d | m. Three tests in test_maps_test.rs re-check the packet against a fresh run. Thirteen statement mutations of the Lean module fail to compile, four of them on these four statements. This discharges OWE-10201. Not claimed: other number families (OWE-10200), or any verdict on the working hypothesis that the world is nothing but maps. Finite runs are evidence for the cases run only.",
   "statement_sha256": "e897cc74123ac01855f01dd1ac0908ba56f9b8dbafb7d08d840f3097ffd4b13b",

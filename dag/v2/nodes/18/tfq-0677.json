@@ -30,7 +30,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -38,7 +38,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -46,7 +46,7 @@
     {
       "content_sha256": "63ba0bd43a68fef00be7d3b0aaf5f457d0636cb2b3ce2e4405848ff1dae663b7",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/observers/reflection.rs",
+      "path": "code/rust/presentation/observers/reflection.rs",
       "role": "rust_implementation"
     },
     {
@@ -94,7 +94,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc30 context reflection coarsening completion formalizes exact relations verified by Lean theorems identity_left, identity_right over declared finite carriers.",
   "statement_sha256": "92ff08c749df2d2c5882bb4502e871451ca114fa2a1bbd7f4eb8677a18fa02ab",

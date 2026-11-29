@@ -29,7 +29,7 @@
       ]
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -39,7 +39,7 @@
     {
       "content_sha256": "43031090c22eba20f427002ba21bd5e3615eaf04fd8caf23cc58820baa4f509e",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/peel_candidate_bounds.rs",
+      "path": "code/rust/spine/succession/peel_candidate_bounds.rs",
       "role": "rust_implementation"
     },
     {
@@ -82,7 +82,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In binary coordinates adapted to a null subspace of codimension k, a (k+1)-window avoiding the radical supplies a nonradical null-subspace point. Every contraction there factors through two k-bit row coordinates. A nonzero symmetric bilinear form vanishing on K x K has a nonzero row annihilating K. The product bounds include 9, 945, 893025 and 7059362625. The Rust census checks each bit width from 0 through 4 (31 vectors and 341 pairs) for the zero laws and the encode-unpack inverse, checks branch indices 1 through 4 against 9, 945, 893025 and 7059362625, checks all 7 linear windows and all 5 trilinear forms among 514 Boolean cubes on the coordinate pairs (0, 0), (0, 1) and (1, 0), checks all 1023 admissible count lists at j = 0, and at j = 1 checks only the 111 lists of length 0 through 2; the census does not claim every codimension or every list.",
   "statement_sha256": "fa20907ec513effb6f7586ef4aeb38c15e96e8c361ebbe4dfb470681962d0680",

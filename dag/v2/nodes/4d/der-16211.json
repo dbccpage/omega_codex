@@ -23,7 +23,7 @@
     {
       "bound_sha256": "694cf3e753a89625c55ba305fdcbed7554f93c903e3c1fe1c133bdc4319db886",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_obligation_derivations.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_obligation_derivations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_obligation_derivations"
@@ -31,7 +31,7 @@
     {
       "content_sha256": "8e453aa2ea51e2a703b1859153e386809d482b0e5bdde49d94741b52c5f5717d",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/rational_circuit.rs",
+      "path": "code/rust/spine/information/rational_circuit.rs",
       "role": "rust_implementation"
     },
     {
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For actual rational-complex matrices, two-sided unitaries preserve the rational unit ball. Dual-pairing error bounds add under composition and telescope for every finite circuit. The companion Rust model checks exact finite gates, basis probabilities and Frobenius certificates.",
   "statement_sha256": "859b3c80e6980da02d88d4a4be4d720884bc67af80cc447ecc39cabd6c54b544",

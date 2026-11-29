@@ -3,7 +3,7 @@
     {
       "bound_sha256": "6f3ecb4fc73f80b1c9b02c03c3a3106fcc40507f75b2ca9a6a163ffcb3d71fa4",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
+      "file": "code/rust/checks/checks_g06/bin/profile_preorder_and_generator_models.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:profile_preorder_and_generator_models"
@@ -59,7 +59,7 @@
     "N19",
     "N20"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Open after DER-16040. The sheet and trivial lifts have identical visible traces for every initial state and horizon, so no trace predicate classifies hidden two-step irreflexivity. Three overlapping three-slot probes and a separate anchor fit in six slots. Independent Boolean writes to the nine probe positions and anchor are equivalent to slot injectivity and require at least ten slots. Endogenous terms forcing the hidden distinction and independent allocation remain open.",
   "statement_sha256": "31e1958ee3c50d1a87298053f5e62bfcb6ecaa41e71f7c31a6ac4dce5adbf970",

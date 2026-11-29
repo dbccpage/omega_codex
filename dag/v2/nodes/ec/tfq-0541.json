@@ -34,7 +34,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -42,7 +42,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -56,7 +56,7 @@
       "target": "test:presentation_observers"
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -66,13 +66,13 @@
     {
       "content_sha256": "7a7c1de16f9be812f49205fbb11ca2950ca08ff006a0c35a0b24871728e29ac9",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/observers/behavioral.rs",
+      "path": "code/rust/presentation/observers/behavioral.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "6102cc56aeb35ec67cabf46d7b126465b049ec366c55e7a52344c82df9939750",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/finite_distinction.rs",
+      "path": "code/rust/spine/succession/finite_distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -90,7 +90,7 @@
     {
       "content_sha256": "4779c5880dd46a888e08cfd332e69dd27592cc8cb49bfb94194d921c1815a487",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch03_symmetry_retention.rs",
+      "path": "code/rust/wdp/chapters/ch03_symmetry_retention.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -127,7 +127,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "This retention packet traces the greatest-relation clause of WDP-CH03-O01. With supplied total labelled updates and an exact readout, agreement after every finite word is the greatest readout-respecting update-invariant relation, by WitnessedDifference.BehavioralQuotient.greatest_invariant_relation. DER-39 records the associated minimal quotient and comparison theorems.",
   "statement_sha256": "a1f0138a20d0a80858aeacbc28364e6e2b36ee480ed984cb42f5f5b70bbc821f",

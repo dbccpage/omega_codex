@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "If rational a ≤ Cg² for every positive rational g with C fixed, then a ≤ 0. For a>0, g=1 forces C≥a and g=a/(2C) contradicts the bound.",
   "statement_sha256": "1506f3758de7f1cd966b02bd7aaa950b24164565bd24d736428cf153e66f5e0a",

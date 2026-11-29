@@ -31,7 +31,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -39,7 +39,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -89,7 +89,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc23 complex tensor balancing integer coefficient laws formalizes exact relations verified by Lean theorems balance_section, twice_project_square over declared finite carriers.",
   "statement_sha256": "f166441f80f453041353fc832f890a8401aa66264253a1b86d41478dcf02e84e",

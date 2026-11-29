@@ -22,7 +22,7 @@
     {
       "bound_sha256": "77f7b42c50c520bf6d96a68c22dada8726f7559fde94e350335e8214f5656b4d",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_cycle_repair_weight_blocks.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_cycle_repair_weight_blocks.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_cycle_repair_weight_blocks"
@@ -68,7 +68,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For a supplied finite family of cycles sharing only vertex zero, with natural edge prices and a supplied lightest edge in each cycle, one common integer potential attains all sector minima m_i = w_min,i * |h_i| and minimizes the sum of weighted absolute residual costs. Each m_i is invariant under gauge shift. If their total N is positive, DER-9136 realizes square masses m_i/N on N*N rational coordinates with unit square mass. A pair of two-edge cycles sharing both vertices can have separate minimum sum 1 and common minimum 2. Cycle incidence, price selection (OWE-09), phase, and the inner-product bridge remain open.",
   "statement_sha256": "9a3119e5807f7c7389a3131b171d6087f62780b4a58e4236d78eab9a8b57b109",

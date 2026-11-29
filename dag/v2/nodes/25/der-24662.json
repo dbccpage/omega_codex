@@ -3,7 +3,7 @@
     {
       "bound_sha256": "f7d33c6f49b21c27fab5ca9ee3750f1052557a8a93fab88dac761ca413e2d7f5",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_original_hosts.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_grade_one_original_hosts.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_grade_one_original_hosts"
@@ -52,7 +52,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Tearing classified after descent.",
   "statement_sha256": "226f97b2942165ceb3b474b9ccddeb081d9c702f43dbf76f18f7f51a21afc044",

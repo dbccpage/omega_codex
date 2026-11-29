@@ -26,11 +26,46 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "OWED (split from discharged polynomial Schlafli obligation OWE-10701): Requires selecting the oriented nondegenerate geometric square-root branch, enforcing 4D Lorentzian simplex signature across active cells, and reconciling boundary variation terms beyond box cells.",
   "statement_sha256": "a0751f7f41e71d9ac387e3660c1a95e6915c4d1e7399f7954ef1a31ff2523c7c",
   "status_detail": "OPEN_PROOF_OBLIGATION",
-  "subjects": [],
+  "subjects": [
+    {
+      "code": "53",
+      "key": "differential-geometry",
+      "label": "Differential geometry",
+      "review_slug": "lorentzian-simplex-branch-and-boundary-variation",
+      "role": "primary",
+      "statement_sha256": "a0751f7f41e71d9ac387e3660c1a95e6915c4d1e7399f7954ef1a31ff2523c7c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "83",
+      "key": "relativity",
+      "label": "Relativity and gravitational theory",
+      "review_slug": "lorentzian-simplex-branch-and-boundary-variation",
+      "role": "secondary",
+      "statement_sha256": "a0751f7f41e71d9ac387e3660c1a95e6915c4d1e7399f7954ef1a31ff2523c7c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "lorentzian-simplex-branch-and-boundary-variation",
+      "role": "secondary",
+      "statement_sha256": "a0751f7f41e71d9ac387e3660c1a95e6915c4d1e7399f7954ef1a31ff2523c7c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The remaining problem selects a nondegenerate square-root branch, Lorentzian signature and boundary variations beyond the finite box construction.",
+    "reviewed_statement_sha256": "a0751f7f41e71d9ac387e3660c1a95e6915c4d1e7399f7954ef1a31ff2523c7c",
+    "slug": "lorentzian-simplex-branch-and-boundary-variation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
   "title": "Oriented nondegenerate geometric square-root branch and active Lorentzian cell signature for OWE-10701"
 }

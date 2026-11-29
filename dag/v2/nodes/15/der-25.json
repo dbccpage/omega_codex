@@ -29,7 +29,7 @@
     {
       "bound_sha256": "6f3ecb4fc73f80b1c9b02c03c3a3106fcc40507f75b2ca9a6a163ffcb3d71fa4",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
+      "file": "code/rust/checks/checks_g06/bin/profile_preorder_and_generator_models.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:profile_preorder_and_generator_models"
@@ -37,7 +37,7 @@
     {
       "bound_sha256": "5f8dfb4247e6dc2bab46a8d7be12ec7e2b1882b136c076be7f01d042b7e1d679",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
+      "file": "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_profile_preorder_and_generator"
@@ -49,7 +49,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -90,7 +90,7 @@
     "N19",
     "N20"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For any base-intertwining lift step : Bool x Bool -> Bool x Bool satisfying IntertwinesCounterpart step ((step s).1 = counterpart s.1), two steps restore the visible base coordinate (two_step_base_returns_of_intertwines), odd steps have no fixed points (odd_steps_not_fixed_of_intertwines), and the 2-step map at every state s either fixes s or flips the hidden sheet to (s.1, counterpart s.2) (two_step_fiber_holonomy_dichotomy). Consequently, step has period 2 everywhere iff its 2-step sheet holonomy is trivial everywhere (period_two_iff_trivial_sheet_holonomy), and step has exact period 4 everywhere iff it has no 2-step fixed points (period_four_iff_no_two_step_fixed_point) iff its 2-step fiber holonomy flips the hidden sheet everywhere (period_four_iff_sheet_flip_holonomy, no_two_step_fixed_iff_sheet_flip_holonomy). The canonical sheet-coupled lift step4Sheet satisfies sheet-flip holonomy and period 4 (step4Sheet_has_sheet_flip_holonomy_and_period_four) and is equivariantly isomorphic to (Fin 4, step4, proj2) via fin4ToSheet and sheetToFin4 (fin4_sheet_equivariant_bijection). For n-slot binary stick reflection (N19), n = 1 has reflResidual1 = hamming1 with no mirror collapse (n1_reflResidual_eq_hamming), n = 2 exhibits 1-stick mirror collapse (hamming2 = 2, reflResidual2 = 0) but zero reflection residual on all 1-stick pairs (n2_single_sticks_mirror_collapse_but_zero_residual), and n = 3 (Stick3) is the minimal carrier threshold where 1-stick configurations simultaneously exhibit mirror collapse (reflResidual3 stick3Left stick3Right = 0 at hamming3 = 2) and positive reflection residual (reflResidual3 stick3Left stick3Mid = 2 at hamming3 = 2, n3_minimal_single_stick_reflection_witness).",
   "statement_sha256": "8987b14c27fe76d0bafeb25520912bc0bb3e629e343a10e837bda14b6d85e55a",

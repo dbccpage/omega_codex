@@ -50,7 +50,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -58,7 +58,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -78,7 +78,7 @@
     {
       "content_sha256": "7492f168d7b156ae412a0d05ef659ec71b99dd470896c03bb5062811c577136e",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch04_cochains_quotients.rs",
+      "path": "code/rust/wdp/chapters/ch04_cochains_quotients.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -116,7 +116,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The filled triangle K3 admits an exact two-phase LP dual circulation certificate with zero duality gap.",
   "statement_sha256": "907af50e473e967fe256f8efab224936c44873a7380e054f72c006c85272cb6d",

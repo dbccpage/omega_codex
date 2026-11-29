@@ -36,7 +36,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -44,7 +44,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -64,7 +64,7 @@
     {
       "content_sha256": "bac82e01e5697c0e23f168e1e3287e4540780be3e452609461998112b19a4e70",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/discrete_gauge_and_topology.rs",
+      "path": "code/rust/wdp/discrete_gauge_and_topology.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -105,7 +105,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The Local-Green/Global-Red (LGGR) quotient adapter provides a certified handoff from WDP obstruction signatures to downstream L1 theory. LGGR accepts iff $\\Phi_1 = 0 \\wedge \\Gamma_2 = 0$; boundary leakage fails to detect non-trivial harmonic cycles.",
   "statement_sha256": "1a8d80d991f2f9ce2f0e24556b9eca615a5b175c6ca181b4e72a2ae42153117c",

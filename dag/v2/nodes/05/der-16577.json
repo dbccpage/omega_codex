@@ -25,7 +25,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -33,13 +33,13 @@
     {
       "bound_sha256": "86a58a9255ad426927e77d8e3dc11134869906b8190e783a6ca9d0b20aded5a9",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_chalmers_paths3_to_5_mainline"
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -49,7 +49,7 @@
     {
       "content_sha256": "21d406e04adf6901899dfa3e66647be51a5f5d68dfb0644794f8bcb251181c74",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/dyadic_encounter_handover.rs",
+      "path": "code/rust/spine/information/dyadic_encounter_handover.rs",
       "role": "rust_implementation"
     },
     {
@@ -89,7 +89,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Separates intersubjective O_coord from public packets (0/16), establishes 16/16 descent on sealed testimony with a k >= 4 (2-bit) extra-symbol lower bound on deterministic q_pub x Fin k decoders, preserves dark-copy non-factoring across 64 Prop. 2 states, and isolates 5 hostile mimics on S0_lean_core_host.",
   "statement_sha256": "6f70b5a02118e9d89873d8ebdfd1b1bda416486bc5dcd0a910a1b1243745d227",

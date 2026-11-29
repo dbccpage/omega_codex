@@ -24,7 +24,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -32,7 +32,7 @@
     {
       "bound_sha256": "29bb227247f2cc949f9102613329a64c5a0b1124f03e2149c1b38538c4e3ded0",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_reasoning_m10_gates.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_reasoning_m10_gates.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_reasoning_m10_gates"
@@ -40,7 +40,7 @@
     {
       "content_sha256": "38eba321e9192fe8757dd9a610399af1c201c7046ee3bbac3a888a0bfe75edf8",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/contextual_inconsistency.rs",
+      "path": "code/rust/spine/information/contextual_inconsistency.rs",
       "role": "rust_implementation"
     },
     {
@@ -71,7 +71,7 @@
     "N17",
     "N32"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/Reasoning/ContextualInconsistency.lean, formalizes finite multi-context claim books, shows global consistency implies pairwise and local consistency, and constructs the three-variable odd-XOR cycle book that is locally and pairwise satisfiable yet globally inconsistent across all eight assignments, requiring explicit obstruction refusal rather than silent overwrite.",
   "statement_sha256": "3f4f87083ddab305ac8ddf8dfb979562398b8774884b17a28340f3b82aa28d26",

@@ -3,15 +3,15 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "bound_sha256": "e6e7c7a46952c6ddc96f7b4aec638b608965eb73f777f68f2f795e54ffcb954e",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_wdp_earlier_layers_suites"
@@ -2280,7 +2280,7 @@
     "N01",
     "N02"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The dependent type theory of Lean 4.33.0 (types, functions, inductive types, equality, quotients, propext, and Quot.sound) is supplied by the formal host environment and is not derived from the initial mark '<>' or empty nothingness alone.",
   "statement_sha256": "65688765f505e20e3c9d89034ee389d36f7b62c32e583e45dded7f30f4f54987",

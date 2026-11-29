@@ -41,7 +41,7 @@
     {
       "bound_sha256": "8da5775c4a8f9552dd1ceb207dcaf17220d4c1eb83358e61b637b05d9108d629",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_f2_interval_domain.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_interval_domain.json",
       "role": "rust_check",
@@ -50,7 +50,7 @@
     {
       "bound_sha256": "db0b0bb88ae58d09b1655c6ec95d3f821ea1fa1f0160fa9160cba36876cd3649",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_f2_registration.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_f2_registration.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_registration.json",
       "role": "rust_check",
@@ -87,7 +87,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Over a supplied decidably linearly ordered field, curves on the subtype [0,1] have a punctured domain derivative. At 0 < a < 1 this derivative is equivalent to the two-sided derivative of every agreeing total extension. For domain-differentiable C and D, S=C*(1-D) has derivative c*(1-D(a))-C(a)*d at interior a; a relative local maximum implies c*(1-D(a))=C(a)*d. The 24 named theorems include explicit extension and relative-maximum transport, rational peak, stationary minimum, cusp and endpoint controls. At zero, x and absolute value agree on the interval but disagree in two-sided differentiability. This registers the reviewed scoped proof without changing it. A constructed real carrier and native derivative/topology compatibility remain open; complete_f2_import and LGGR deletion eligibility remain false.",
   "statement_sha256": "904e014fc7f28c3429843a7adcb1a745c533ae11a3dd8674ca070b17b563c656",

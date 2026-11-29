@@ -50,7 +50,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -58,7 +58,7 @@
     {
       "bound_sha256": "e1e751ad34bcac75a3eb7f4bb162703ec4316450fae17d3621e1505492dbc523",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_identification_undo_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_identification_undo_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_identification_undo_mutations"
@@ -114,7 +114,7 @@
     "N27",
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/IdentificationUndo.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Tenth/{Step,State}.lean, paper/tenth D8, lean4/Twelfth/Step.lean; layer formal distinction, on the PairExcessCost carrier of atom lists): states that for terms u and v of a state, identifying them is undone by one later change, up to renaming of the terms and order of the assertions, exactly when u or v occurs in no assertion of either relation (undone_identify_iff_bare, with undone_of_bare, bare_of_undone, exact_undo_gives_bare for exact restoration), that under the chosen reading C-L1 an addition leaves nothing, a removal of an asserted atom of a well-formed state is cleared by re-adding it, and an identification is clearable exactly when a term is bare and uncleared otherwise (addition_nothing_left, removal_clearable, identify_clearable_iff, identify_uncleared_iff), with the empty two-term state restored exactly by adding a term and the two-term state with the single assertion 0 r 1 not undone, exactly or up to renaming (twoEmpty_identify_restored, twoBetween_not_undone). Negative fixtures: a removal from a state with an atom between absent terms is not cleared, and non-bare identification is not undone (removal_needs_wf, twoBetween_not_undone), and the criterion fails for u equal to v (identify_same_needs_distinct); two general exclusivity pairs are stated, nothing left against clearable and clearable against uncleared (outcomes_exclusive_nl_cl, outcomes_exclusive_cl_un); nothing left against uncleared is stated only after an addition and after a removal from a well-formed state (addition_nothing_left, removal_only_clearable), and the general argument for that pair is unformalised. Admissions without a catalog key, named in the module: reading C-L1 (cleared means one later change), renaming by a bijection of the terms with supplied inverse. Differences from the source: lists instead of multiplicity functions, the classification as a relation, the criterion without well-formedness, the reverse direction by a count of distinct terms instead of the bare-count invariant. Discharges the tenth seed obligation O1. OPEN/OWED: totality of the classification (needs excluded middle), legacy item O2, restoration by two or more changes; IMG-09 only in text.",
   "statement_sha256": "e4f0cab9ca33064f14685ff5883778a5619c844b2f26ba61f3360947a867e6c1",

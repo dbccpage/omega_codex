@@ -32,9 +32,9 @@
       ]
     },
     {
-      "bound_sha256": "37853b36669c77f6ead1d508cba30cbd2ee0ec7adee0571bc0f862af4bc948db",
+      "bound_sha256": "99f4472cad7f5e4f9730beb648b8d1ee48ad738d8daf925a573ff71cba997e1b",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs",
+      "file": "code/rust/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:m22_gluing_cycle_repair_notes"
@@ -42,103 +42,103 @@
     {
       "content_sha256": "ffa15eb9f6ac7c9babb27e9535b9628bc773ab8c2b1209b8f76bd85953b6d1bd",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/archived_born_support.rs",
+      "path": "code/rust/cognitive_warfare/archived_born_support.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "179fc367229e1c96fc40f342223af35bd8519fd322ce9a840bd0b13d613f0aaa",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/binary_cycle_feasibility.rs",
+      "path": "code/rust/cognitive_warfare/binary_cycle_feasibility.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "43829a5fd705493dd28443d8f42667fc652d789b2b6c8f335e0fb53709dca00f",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/cochain_exactness.rs",
+      "path": "code/rust/cognitive_warfare/cochain_exactness.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "e31815a28f50aae7ba296da80b75c1396660966c78f524dd677a88279c1c6503",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/constraint_triangle.rs",
+      "path": "code/rust/cognitive_warfare/constraint_triangle.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "8bda78c83b6d48d529895505a2157c05b3de6f0fd7269647bfbb5d3367d92751",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/context_graph_boundary.rs",
+      "path": "code/rust/cognitive_warfare/context_graph_boundary.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "aae0d26aa95bb99197823f823a783ea4c7dde81ff752523cb6b4bd9149c29e22",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/probabilistic_gluing.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp/probabilistic_gluing.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "9c5e77061926016daf3dd63b3c3d04bdfd591d18280d660394359f259bb04dfe",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/biased_cycle.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp/probabilistic_gluing/biased_cycle.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "d0ede56b27b4bdd15c206c3333fae16a07a5ab5078d479090c99b76b48e8138c",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/common_separator.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp/probabilistic_gluing/common_separator.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "10664748b1a11c8ac4549a60cfe231887a0021b4bb27a011bbb05dcb888be226",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/componentwise.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp/probabilistic_gluing/componentwise.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "b1377c796e971af9102f9f48fabdbeab6bd64a3062ccc25facb9de98fd63571d",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/elimination.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp/probabilistic_gluing/elimination.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "d010f1b527258757a81c2f39935eb5c00be5fcf08c688a2ef85abbc7854c4d2b",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/forest_repair.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp/probabilistic_gluing/forest_repair.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "8d1fd2929cacd4af55d5e628d5e7e119b2f1e115f7ca64e355b16f64d484ebd0",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/running_intersection.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp/probabilistic_gluing/running_intersection.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "1dd8d346a38dd1eb9773a1a6652804e0196751f49d4f1e327db4e1b5c6094eaf",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/separator_packing.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp/probabilistic_gluing/separator_packing.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "d068445b82327a81d1defca1116aa332ec4a6b9c5c21fce3ed8400af0d6c72a2",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/finite_support_gluing.rs",
+      "path": "code/rust/cognitive_warfare/finite_support_gluing.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "c6a4b268eeadd3b7861b3c3f39bbe42f791d386aacac92dca30ff3ee72d500cb",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/odd_cycle_repair.rs",
+      "path": "code/rust/cognitive_warfare/odd_cycle_repair.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "434f60b42bd6597bc086e6d8d73b96a0219c0fd6a20f94f66f18f1c88e4be5af",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/one_click_gluing.rs",
+      "path": "code/rust/cognitive_warfare/one_click_gluing.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "899585bb16e677c0992c132ac689121745d07b8ac42616aa80a980b603932786",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/rational_chsh_gluing.rs",
+      "path": "code/rust/cognitive_warfare/rational_chsh_gluing.rs",
       "role": "rust_implementation"
     },
     {
@@ -160,7 +160,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -184,7 +184,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "code/rust/src/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs reads all 28 copied M22 README files under dag/derivations/cw_migration/source/ and checks byte lengths, SHA-256 digests, nonempty headings, exact archived destination links across nine Lean names (PairwiseGlobalObstruction at DER-10577, ContextGraphBoundary at DER-10578, CapBoundedElimination at DER-10587, and FiniteSupportGluing at DER-10593 ported across 5 notes, plus 5 core-Rat names absent from lean4/CognitiveWarfare/Source/ and owed at OWE-8032 across 23 notes), 17 Rust source files, and 11 Rust test files, alongside ledger case counts and independent corruption, truncation, heading, and link controls. CognitiveWarfare.Source.GluingCycleRepairNotes checks the manifest partition, note-reading separation, triangle and odd-cycle Boolean obstructions, integer coboundary path telescoping and closed-cycle sums, junction-tree running-intersection gluing, and two-support gluing decomposition across 17 theorems. The crate tests code/rust/src/cognitive_warfare/tests/archived_born_support.rs (3 tests), code/rust/src/cognitive_warfare/tests/biased_cycle.rs (4 tests), code/rust/src/cognitive_warfare/tests/binary_cycle_feasibility.rs (8 tests), code/rust/src/cognitive_warfare/tests/cochain_exactness.rs (9 tests), code/rust/src/cognitive_warfare/tests/constraint_triangle.rs (2 tests), code/rust/src/cognitive_warfare/tests/context_graph_boundary.rs (5 tests), code/rust/src/cognitive_warfare/tests/finite_support_gluing.rs (9 tests), code/rust/src/cognitive_warfare/tests/odd_cycle_repair.rs (5 tests), code/rust/src/cognitive_warfare/tests/one_click_gluing.rs (7 tests), code/rust/src/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests), and code/rust/src/cognitive_warfare/tests/rational_chsh_gluing.rs (4 tests) passed on 2026-11-17. Those 88 historical cases did not read the notes. Existing Lean modules stay at DER-10577, DER-10578, DER-10587, and DER-10593, and missing core-Rat ports stay at OWE-8032.",
   "statement_sha256": "da84e3cf86479cfb0fd2d64ee8cc541230f85580fc238dc2fc8fb5a6348cf9b6",

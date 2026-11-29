@@ -21,7 +21,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     }
   ],
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "DER-26148. The v1 policy lists propext and Quot.sound and records RR-AXIOM on the Classical.choice injection. The research registrar delegates to a sealed-evidence set check whose policy adds Classical.choice. Recovered claim (low value): tower_research outward/qlevels.py admits sealed citations whose axioms lie in {propext, Quot.sound, Classical.choice}; the v1 copy admitted only {propext, Quot.sound}. Legacy source: pfp/infrastructure/tower_research/level_engine/outward/qlevels.py:registrations. Listed in the legacy claim map legacy_2026-11-10/PFP-37.map.json as PFP-37/qlevels-classical-choice-allowed; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "480425e2a3d9c5c5484f59d2ca9d7c2d5688f2be6308236883d4c31df383e6fa",

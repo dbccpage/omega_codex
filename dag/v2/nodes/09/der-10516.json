@@ -38,7 +38,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "A Nat mandate gate accepts action 7, executor 1, time 10, identifier 1, expiry 20, and a true verification flag. It refuses a missing mandate, a false flag, action 8, executor 2, and time 20. Acceptance of action 7 does not accept action 8. On the path 0 to 1 to 2, fuel 4 reaches 2. Deleting the edge from 0 leaves the edge from 1 to 2 and drops that reach. The path 0 to 3 to 2 reaches 2 again. The archive token 2 is still the successor of 1 after the cut. This is a token gate and a finite path, not an authorization and not an institutional collapse.",
   "statement_sha256": "643a1e19006260af215eaefc0c92772b2e7d11644e493ed63c51099452267690",

@@ -22,7 +22,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -103,7 +103,7 @@
     "N12",
     "N24"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On duplicate inputs, silent refusal and external meta-markers leave data state unchanged; fact-bit recording mutates state without growing the item carrier; untagged and tagged reification grow the carrier by 1 while the tag bit separates their outputs.",
   "statement_sha256": "3049bf4a54745b1d1a719587123fdf342ae8dce3c3933a7f8d640c94dfffdd03",

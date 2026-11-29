@@ -24,7 +24,7 @@
       ]
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -34,7 +34,7 @@
     {
       "bound_sha256": "b1dd41460b90b16899993b2b9210a5bfed4d2e098db7f51c6dd2806b32e3fdb3",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_ngd_exposure.json",
       "role": "rust_check",
@@ -43,7 +43,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -51,7 +51,7 @@
     {
       "content_sha256": "24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+      "path": "code/rust/spine/information/lggr_ngd_exposure.rs",
       "role": "rust_implementation"
     },
     {
@@ -94,7 +94,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Complete E11 local exposure decomposition and NGD bound for arbitrary finite occurrence lists. The source definitions, four matching leaf proof terms and full root delegation are retained unchanged after LF normalization. The one original count induction and entire leaf remain preserved and replayed historically; its unchanged active statement has an explicit constructive induction. The bound is also transported from the current Omega theorem through exact E1/E2 adapters, and exact LGG predicate/count maps are retained. Nine active declarations are checked: three axiom-free and six using only propext and Quot.sound. Rust directly counts local, locally-and-globally-green and NGD occurrences, checks the additive split and overflow, and retains an undefined conditional NGD rate when local-pass count is zero. Positive denominators use exact rational values, cross-checked with E1. Actual Lean source/Omega execution reuses the paired E6/E2 occurrence tables on all 37449 ordered lists through length five, including empty inputs, repeated occurrences and positive/zero exposure implications. Arithmetic admission alone does not identify actual traces. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim.",
   "statement_sha256": "1294f93895b0681b444affcbab3a8a96b9166aef28bb2ada1266d9d33cf244bf",

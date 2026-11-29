@@ -27,7 +27,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -35,7 +35,7 @@
     {
       "bound_sha256": "29bb227247f2cc949f9102613329a64c5a0b1124f03e2149c1b38538c4e3ded0",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_reasoning_m10_gates.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_reasoning_m10_gates.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_reasoning_m10_gates"
@@ -43,7 +43,7 @@
     {
       "content_sha256": "58b91b1733d50f451432ce5d5ef8480741daacf3df9b052720eb35ccfdcbeaad",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/joint_error_lineage.rs",
+      "path": "code/rust/spine/information/joint_error_lineage.rs",
       "role": "rust_implementation"
     },
     {
@@ -75,7 +75,7 @@
     "N31",
     "N32"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/Reasoning/JointErrorLineage.lean, discharges OWE-11001: characterizes statistical error independence on rational 2 x 2 joint error tables by p00 p11 = p01 p10, computes exact positive error covariance s(1 - s)(1 - a)(1 - b) > 0 under a shared upstream failure rate s (collapsing effective pair witness count from 2 to 1), and checks reported lineages against an append-only custody event log to reject source-dropping relays.",
   "statement_sha256": "09d062dad2fe8fbac495e8c6f7bf0044b5450b1ea0b78ee77ff4418621cbf11a",

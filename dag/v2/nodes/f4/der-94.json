@@ -32,7 +32,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -40,7 +40,7 @@
     {
       "bound_sha256": "11650ea7e6c14a8d3c8b76c80d346880be561732f17f2f4f51feab68e9b91145",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/test_cabello_parity_mutations.rs",
+      "file": "code/rust/checks/checks_g10/tests/test_cabello_parity_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_cabello_parity_mutations"
@@ -48,15 +48,15 @@
     {
       "bound_sha256": "2026d95bfb24963a78d54827b3373c66074e2143d26dc4ed4c28b4a535ce1db6",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/src/bin/check_cf_negative_mass.rs",
+      "file": "code/rust/checks/checks_g03/bin/check_cf_negative_mass.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_cf_negative_mass"
     },
     {
-      "bound_sha256": "75dbcd447936a4e0c808f1b629e8a5a368c5062a5a530522e00e78361fb41785",
+      "bound_sha256": "6c1b3ab0f836b87f66e864bd3a2eef521b9b3e69c79c47d0606c00b6d2c401f9",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_cf_negative_mass.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_cf_negative_mass.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_cf_negative_mass"
@@ -68,16 +68,16 @@
       "role": "document_reference"
     },
     {
+      "content_sha256": "21ac7bf654da4dc83ae97b8d65d54cdc0a118f2277a73c2c9677c1923965e3b8",
       "kind": "local_disk",
-      "role": "document_reference",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
-      "content_sha256": "21ac7bf654da4dc83ae97b8d65d54cdc0a118f2277a73c2c9677c1923965e3b8"
+      "role": "document_reference"
     },
     {
+      "content_sha256": "9090cafb216bed1b86b5795a4275165c9cc74b3518fb34d720a43624e9f85e20",
       "kind": "local_disk",
-      "role": "document_reference",
       "path": "dag/derivations/03_finite_obstruction/der_94_eschaton_shared_table.md",
-      "content_sha256": "9090cafb216bed1b86b5795a4275165c9cc74b3518fb34d720a43624e9f85e20"
+      "role": "document_reference"
     }
   ],
   "bucket": "DERIVED",
@@ -127,7 +127,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/CabelloParity.lean (core-only reconstruction of 19L57G1@217130a:research/p208b_contextuality_nonlocality/lean/ContextualityNonlocality.lean; structural obstruction over the class of Nat valuations, finite combinatorics only, not a Born-rule or Gleason result): on one supplied table of 18 rays in {-1,0,1}^4 and 9 contexts, every context is four distinct pairwise orthogonal rays under the integer dot product and every ray lies in exactly two contexts (contexts_distinct, all_contexts_orthogonal, all_rays_degree_two, decided); a double-counting identity for any context table (double_count) with degree two gives total context sum = 2 * ray sum (total_eq_twice_ray_sum), so no v : Fin 18 -> Nat gives every context the sum 1 (cabello_valuation_obstruction). The parity step reads the same table the orthogonality and degree checks read, which the source did not. Negative fixtures, decided: deleting context 8 leaves ray 6 at degree 1 (dropped_context_breaks_degree) and admits an explicit valuation with all eight remaining context sums 1 (dropped_context_valuation). Ray indices are reconciled with atlas WDP quantum.py:H020 by the coordinate map (x,y,z,w) -> (w,y,x,z) up to sign (h020_reconciliation, h020Index_injective).",
   "statement_sha256": "86c1f477d1250939cd2f43a16c658481bbf7b7dd708d1804bbf25e7962230bfb",

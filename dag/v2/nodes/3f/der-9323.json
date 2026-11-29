@@ -23,9 +23,9 @@
       ]
     },
     {
-      "bound_sha256": "4600764c089249057675ac1438339052c6799167f93d04a1225879fb087c73e2",
+      "bound_sha256": "b2238b824df8140a2fd79a83ecf4d28fa3e662f6b1dcd1ff930b33f12a721306",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_twentysecond.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_twentysecond.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_twentysecond"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On a finite excess list chosen for the twenty-second gap, not the pin's merge, undo, or record, the cost is the term count plus the sum of absolute excesses. On the example slots (2, 0) and (0, 1) at n = 2 the cost is 5, and the seventh count of positive slots is 4. Task: compute that cost on a finite excess list. Comparison class: the example and the merge of two parts that returns under undo. Cost: n plus the sum of absolute excesses.",
   "statement_sha256": "535beae2061d906b5acd6320dc922f0d9631b08db86adb570877d137f7de5edd",

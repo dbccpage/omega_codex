@@ -38,7 +38,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -46,21 +46,21 @@
     {
       "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_admission_replay"
     },
     {
-      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "bound_sha256": "e6e7c7a46952c6ddc96f7b4aec638b608965eb73f777f68f2f795e54ffcb954e",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_wdp_earlier_layers_suites"
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -70,7 +70,7 @@
     {
       "content_sha256": "1e776f382c9fd206fa6bfeab2e2e840106cf0a450cce2d881931fe9ad215f476",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/history_compression.rs",
+      "path": "code/rust/spine/succession/history_compression.rs",
       "role": "rust_implementation"
     },
     {
@@ -86,7 +86,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -129,7 +129,7 @@
     "N16",
     "N18"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/GenerativeHistoryCompression.lean, establishes the free path category Path over a TransitionSystem (Path.nil_comp, Path.comp_nil, Path.comp_assoc, replay_transitionEvents, transitionEvents_comp), unique functorial catamorphism folding into any CategoryTarget (Path.fold_comp, Path.fold_unique), question-preserving contextual equivalence ContextEq as the greatest congruence preserving Question.ask (contextEq_refl, contextEq_symm, contextEq_trans, contextEq_preserves_question, contextEq_prefix, contextEq_suffix, greatest_question_preserving_congruence), the compressed history quotient CompressedHistory with induced composition and question factorization (compressed_left_identity, compressed_right_identity, compressed_associative, contextEq_iff_equal_compressed_classes, compressedAsk_mk), and vertex-boundary telescoping across composable paths and parallel 2-cells (Path.vertexBoundary_telescopes, parallel_comparison_boundary_zero).",
   "statement_sha256": "2978fab69e7ffbf40f78d795e67c3bd365f77762e0b866770ea8f8cbb28b97b8",

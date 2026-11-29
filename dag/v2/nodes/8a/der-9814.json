@@ -52,7 +52,7 @@
     {
       "bound_sha256": "c971f7223ec37681a667e52f7cc3218eeb0078ea3c9fd114676777332a1b6554",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_booked_phase.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_booked_phase.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_booked_phase"
@@ -60,7 +60,7 @@
     {
       "bound_sha256": "5bc667068126e4466b6d1f4b4354da2cdf089217d5c94cdd9720f6b4118a0b04",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_booked_phase_mutations.json",
       "role": "rust_check",
@@ -102,7 +102,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/BookedPhase/ProjEquiv.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/ProjEquiv.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Choi (DER-9813).) The equality case of Cauchy-Schwarz over Z[i] (cs_equality) gives a decision procedure projEquiv for whether two Clifford circuits agree as maps up to a nonzero scalar (projEquiv_correct). Equivalence up to phase via the Choi state is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
   "statement_sha256": "e14c7b7d2f0a92389b2fb3a13435bfce91fa6b23f752a7c0d42a83280cf1b9c2",

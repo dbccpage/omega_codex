@@ -168,7 +168,7 @@
     {
       "bound_sha256": "09fe8db7ff333ba29ae2934d53b79e70e5d0f506d9b67ffa708d6c25cc91d620",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/bounded_loss.rs",
+      "file": "code/rust/cognitive_warfare/tests/bounded_loss.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:bounded_loss"
@@ -176,7 +176,7 @@
     {
       "bound_sha256": "e0bbc2cd62d4eb16b60f2185a38791a68e7b7aee9079928889e8286b99c29c5a",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/deficiency.rs",
+      "file": "code/rust/cognitive_warfare/tests/deficiency.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:deficiency"
@@ -184,7 +184,7 @@
     {
       "bound_sha256": "d8f96e28a3060af282a93332746535cafab4dfd3cd408d27a22f0f20e5610548",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/deficiency_composition.rs",
+      "file": "code/rust/cognitive_warfare/tests/deficiency_composition.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:deficiency_composition"
@@ -192,7 +192,7 @@
     {
       "bound_sha256": "74700b7f687f7563a5f216b2b11a8d2a66676356e77f197eeec0cb32f1100e01",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/deficiency_decision.rs",
+      "file": "code/rust/cognitive_warfare/tests/deficiency_decision.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:deficiency_decision"
@@ -200,7 +200,7 @@
     {
       "bound_sha256": "6d5acdde510aca2bb20a9ca6217f6d9374bd19afe3f204654378d8266e6b7a30",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/deficiency_lp.rs",
+      "file": "code/rust/cognitive_warfare/tests/deficiency_lp.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:deficiency_lp"
@@ -208,7 +208,7 @@
     {
       "bound_sha256": "3510f1eace7678b69f73088dd70089d501503950fd23e9d7c16e4ac2f78380c3",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/deficiency_simplex.rs",
+      "file": "code/rust/cognitive_warfare/tests/deficiency_simplex.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:deficiency_simplex"
@@ -216,7 +216,7 @@
     {
       "bound_sha256": "357b3b5db2397c794dbf595f7c321f664a37f3deddd735df59bc8e7642887850",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/least_favorable.rs",
+      "file": "code/rust/cognitive_warfare/tests/least_favorable.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:least_favorable"
@@ -224,7 +224,7 @@
     {
       "bound_sha256": "3ea5af26d6131e87357b3e172df2a84168ad53e14b26b6636ce1f839a460caaa",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/primal_slacks.rs",
+      "file": "code/rust/cognitive_warfare/tests/primal_slacks.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:primal_slacks"
@@ -232,7 +232,7 @@
     {
       "bound_sha256": "2ac6d44aa3c7dc94beb768885af8b25afd000bbbf6993ad3682c6aa902e3cc5f",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/prior_deficiency.rs",
+      "file": "code/rust/cognitive_warfare/tests/prior_deficiency.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:prior_deficiency"
@@ -240,7 +240,7 @@
     {
       "bound_sha256": "38da4a75776798f26545604d2752be106ff9ed7cacba0215b44cde7505bed950",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/task_compression.rs",
+      "file": "code/rust/cognitive_warfare/tests/task_compression.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:task_compression"
@@ -248,43 +248,43 @@
     {
       "content_sha256": "298fa878b49f796d7b9ba420f1a9be9cb66202e9de148c5e2ec03ec8eafe676b",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/bounded_loss.rs",
+      "path": "code/rust/cognitive_warfare/bounded_loss.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "c732600a12a48954d7b5d6c47469f2cb431e2c01176786926aa3d3f9361d4660",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "2608e441d6e77c4035217a8d485fad652a01fee747f76011a5be9f60cd2a0b36",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/compression.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp/compression.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "1224a6a1ee8f25944e91710ef6236e7c8eb4cf2744d487d716dd81fd921e86c1",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/decision.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp/decision.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "49816b3d66039c48f6c1e2db83fb6da71eb4f04cadb43490f47d5ccaff3e1f6b",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/least_favorable.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp/least_favorable.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "5db140a2225ea3d1026691ac3fa1e442f7d5f922512cfec25f16eee62c4e29c1",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/simplex.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp/simplex.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "1a744f0dbdd6a2b0094b7f4457476aa92b48b86eff02c3b8f9d508b16dd2e247",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/support_erasure.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp/support_erasure.rs",
       "role": "rust_implementation"
     },
     {
@@ -294,7 +294,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -320,7 +320,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.BoundedLoss, 135 theorems check the following. For a balanced integer difference, twice its positive mass equals its absolute mass, and for any loss with values from 0 through scale the paired sum of difference and loss lies within plus or minus the positive mass times the scale, attained by a threshold loss. Integer simulation kernels keep nonnegativity and row mass, compose, and transfer risk. Scaled weak duality and a zero gap certify replayed linear-program candidates. The module also checks deficiency event, binary erasure, prior-weighted, and least-favourable bounds, report recovery and compression bounds, erasure overlap and refill bounds, priced recovery columns, and recovery segment and perturbation bounds, under the names in the receipt. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/bounded_loss.rs, code/rust/src/cognitive_warfare/src/deficiency_lp.rs, code/rust/src/cognitive_warfare/src/deficiency_lp/compression.rs, code/rust/src/cognitive_warfare/src/deficiency_lp/decision.rs, code/rust/src/cognitive_warfare/src/deficiency_lp/least_favorable.rs, code/rust/src/cognitive_warfare/src/deficiency_lp/simplex.rs, and code/rust/src/cognitive_warfare/src/deficiency_lp/support_erasure.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/bounded_loss.rs (7 tests), code/rust/src/cognitive_warfare/tests/deficiency.rs (3 tests), code/rust/src/cognitive_warfare/tests/deficiency_composition.rs (3 tests), code/rust/src/cognitive_warfare/tests/primal_slacks.rs (3 tests), code/rust/src/cognitive_warfare/tests/deficiency_decision.rs (3 tests), code/rust/src/cognitive_warfare/tests/deficiency_lp.rs (3 tests), code/rust/src/cognitive_warfare/tests/deficiency_simplex.rs (4 tests), code/rust/src/cognitive_warfare/tests/least_favorable.rs (3 tests), code/rust/src/cognitive_warfare/tests/prior_deficiency.rs (3 tests), and code/rust/src/cognitive_warfare/tests/task_compression.rs (39 tests) passed on 2026-11-17. These crate tests are this node's Rust checks. The weighted profile defect Lean of the same milestone is OWE-8032.",
   "statement_sha256": "402e6ea436f26d6357e53bbe8a96ac26abae154b64304941de9fcecd651dc635",

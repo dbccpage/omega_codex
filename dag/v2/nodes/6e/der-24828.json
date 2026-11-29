@@ -30,7 +30,7 @@
     {
       "content_sha256": "d83b54559e2a335ecad843f29dc49276ebb9854b6092a2d1a837e9acd453ef15",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/derivation_dag_witnesses.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/verification/derivation_dag_witnesses.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Odd 3-cycle satisfies at most 2 of its 3 parity constraints.",
   "statement_sha256": "7edbdfe81ff74a3414235c91abcb83da268aece8f1e5c202bb80f539a4cc1b34",

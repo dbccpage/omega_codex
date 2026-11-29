@@ -50,7 +50,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -58,7 +58,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -66,7 +66,7 @@
     {
       "bound_sha256": "35088cc1d8ad6eb9cc133a0e2f5b8f9191192cc055b8f2d5aa622deab86820a0",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/src/bin/check_l1_cochain_classifier.rs",
+      "file": "code/rust/checks/checks_g05/bin/check_l1_cochain_classifier.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_l1_cochain_classifier"
@@ -74,7 +74,7 @@
     {
       "bound_sha256": "05bc32d89d8034719c0686e6a75e42b986ff3fb04f67c57058cf02d27353b0b3",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_l1_cochain_classifier.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_l1_cochain_classifier.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_l1_cochain_classifier"
@@ -94,7 +94,7 @@
     {
       "content_sha256": "1869587e72dab834b868c7889eaba6fd0810657908dff8c7786d52ac32853907",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/obstruction.rs",
+      "path": "code/rust/wdp/obstruction.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -135,7 +135,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The quotient repair seminorm Phi1 is well-defined on equivalence classes and certified through exact linear programming duality. The quotient L1 seminorm is well-defined on equivalence classes and equals the optimal circulation dual value.",
   "statement_sha256": "0aa05425ce30062c94cea8b6567b2162086aca15fa39bb8bef082c90e021a425",

@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For N attempts and h guard hits the bare cost Nv minus C0 + Ng + (N−h)v equals hv−Ng−C0. The guard saves work exactly when this difference is positive.",
   "statement_sha256": "998257ec7c0dd7d587d5b1d32b69477c450c3a45b0a359d8c7f0794c8dfa983d",

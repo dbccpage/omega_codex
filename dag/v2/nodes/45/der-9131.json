@@ -1,9 +1,9 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "fc10460900b5288219f0ded51143af55b4a8f992e8b20fae7f11c03e77c131df",
+      "bound_sha256": "e617bf7b548b3921e5aa52ddd1abead9386211a8c07bd5a7dbe5d87152e8587a",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_epk.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lggr_epk.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_lggr_epk"
@@ -11,25 +11,25 @@
     {
       "content_sha256": "eaee7ca01fb914266a59b83b74c4d27e543da380fda5785151bd935e67a59e66",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g09/src/lggr_epk/mod.rs",
+      "path": "code/rust/checks/checks_g09/lggr_epk/mod.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "93ecce31223a9725f23f3a35a72565f359462ebe15182416eb4a76da96253cf6",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g09/src/lggr_epk/data.rs",
+      "path": "code/rust/checks/checks_g09/lggr_epk/data.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "353452889e4cf556a68d09004a365228611da213dcab315a4b8ab17b438b0dc8",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g09/src/lggr_epk/kernel.rs",
+      "path": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "c50661789474b0115318306598a0b7c5c1810ee6900c80989ef50f30c0ed0d92",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs",
+      "path": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
       "role": "rust_implementation"
     },
     {
@@ -126,7 +126,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "IMPLEMENTATION_FACT for the LGGR I reference engine at source commit 5a132051a6ca5f44eed0d3e72c964d524b04208f. The typed Rust port maps all 139 declared API items, fields, constants and aliases, and classifies all 130 source test functions without changing the published source. Twelve scoped tests cover states, composition, metadata identity and hashes, forward/reverse G1 validation, strict verdict dispatch, exact counts and report integrity, three weight modes, residuals, expert facades and observed warnings. Original-source differential evidence comprises 4680 ordered Boolean samples, 1377 boundary cases, 657 detector cases, 480 kernel/residual pairs and 754 report-feasibility cases. Twenty-one unchanged Lean declarations from thirteen modules are reused; their full types and axioms are recorded, and actual Lean agrees with Rust on 4680 ordered count rows. Independent two-boundary composition checks cover 48 cases. The capture and 45-file source closure have rejected tamper controls. No new general Lean theorem about the complete Rust program, floating exp/pow, arbitrary Python objects or ndarray interfaces is asserted. Host bounds, explicit Rust defaults and error/warning representations are recorded; source limitations including unvalidated tolerance and sample-only adequacy warnings remain explicit. Existing F3/F4/F5 code is reused unchanged, with pending stack dependencies distinguished from current remote main. This does not close empirical P1, analytic obligations, full Volume I import, main integration or LGGR deletion eligibility.",
   "statement_sha256": "cacf5b431dfde9032818fd98fa47dc7ba0c94653ca7cd293ee1a13cd8f3ab715",

@@ -28,7 +28,7 @@
       ]
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -38,7 +38,7 @@
     {
       "bound_sha256": "8ec4076d56a0837fceef14059c37c0c338756ad0e003d418779fac66318c4a72",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_zero_gate.json",
       "role": "rust_check",
@@ -47,7 +47,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -55,7 +55,7 @@
     {
       "content_sha256": "0f599fa53846665459c9e68d273a89f50352fd8f93c4c64aabd4a254aaf50e30",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/lggr_zero_gate.rs",
+      "path": "code/rust/spine/information/lggr_zero_gate.rs",
       "role": "rust_implementation"
     },
     {
@@ -101,7 +101,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For every finite list of supplied Boolean evaluation triples, the exact source EGD count is zero iff every member is ZDR, including empty lists and repeated occurrences. Source definitions, four matching leaf proofs and the complete root statement/delegation are retained unchanged after LF normalization. The original source induction elaborates with Classical.choice; its original archived bytes and proof text remain preserved, while the active proof of the unchanged statement explicitly reuses current Omega egd_zero_iff_all_zdr through count and quantified-membership adapters. Thirteen Lean declarations are checked: seven axiom-free and six using only propext and Quot.sound. An executable all check is related to the quantified source condition. The cancelling source list has signed sum zero, positive EGD count and fails all-ZDR. Rust independently computes nonzero occurrence counts from exact signed defects and the quantified Boolean condition; actual Lean source/Omega calculations agree on all 37449 ordered lists of lengths zero through five. Eleven corrupted tables and twelve false Lean variants are rejected. The finite numerical census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input, weighted-kernel or complete publication-migration claim is made.",
   "statement_sha256": "9f916bfc55bd646359776f3c12c2b0da3c0f6bd021c676bd878aec1065b3dcf3",

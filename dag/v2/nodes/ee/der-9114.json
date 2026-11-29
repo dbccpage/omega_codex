@@ -24,7 +24,7 @@
       ]
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -34,7 +34,7 @@
     {
       "bound_sha256": "8deaedfa78274227eebfd566937898f33cc6bdf64533f889d26ae01074f0f7e5",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_defect_moments.json",
       "role": "rust_check",
@@ -43,7 +43,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -51,7 +51,7 @@
     {
       "content_sha256": "1a2cbeebfcbd8d9e71d84fa06d854363c9120c92353053b72b5f6c81dd09771e",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/lggr_defect_moments.rs",
+      "path": "code/rust/spine/information/lggr_defect_moments.rs",
       "role": "rust_implementation"
     },
     {
@@ -96,7 +96,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Complete E10 moment reconstruction for arbitrary finite occurrence lists: EGD plus signed sum equals twice PGD, and EGD minus signed sum equals twice NGD. The four original leaf proof terms and complete root delegation are reused unchanged after LF normalization with constructive E7/E8 dependencies; original proofs with their historical dependencies are preserved and replayed separately. A second bridge reuses both current Omega moment identities through exact E1/E2/E6 adapters. Half recovery, source bounds/parity and guarded partition reconstruction are explicit. All nine active declarations use only propext and Quot.sound. Rust rejects length, signed-range and parity violations, handles signed and machine-boundary values, and independently checks 822 integer packets against partition enumeration. Actual Lean source/Omega replay reuses the exact E6 occurrence table on all 37449 lists through length five, preserving multiplicity and both uniqueness conclusions. The bounded census and machine implementation remain separate from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim.",
   "statement_sha256": "0e164a6a1b92b34093c0d3e6c80f98e138beca8ad95d811574acf8295d9936fd",

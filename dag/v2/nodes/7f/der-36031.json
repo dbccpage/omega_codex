@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "An odd self-loop cannot be a Boolean coboundary. The labels (0,1,0) realize triangle bits (1,1,0), while no Boolean labelling realizes (1,1,1).",
   "statement_sha256": "b29654caf0585ef36238686b1cb11278915ef851049b99082ddca9684ef3c83b",

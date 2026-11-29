@@ -29,7 +29,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -37,7 +37,7 @@
     {
       "bound_sha256": "78e01f7e9d21bb9ebcfda622179ded2c7dea1e875e3418b9cb2b1896eadc7344",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/test_universal_image_descent_mutations.rs",
+      "file": "code/rust/checks/checks_g10/tests/test_universal_image_descent_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_universal_image_descent_mutations.json",
       "role": "rust_check",
@@ -46,7 +46,7 @@
     {
       "content_sha256": "47b8495522f84b18f01269b39dc70085fa35750100b3e3fa99cd3abfc8c982b3",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/observers/kernels.rs",
+      "path": "code/rust/presentation/observers/kernels.rs",
       "role": "rust_implementation"
     },
     {
@@ -91,7 +91,7 @@
     "N15",
     "N21"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/UniversalImageDescent.lean (core-only reconstruction of LGGR@0b026fa:papers/100_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean, mirrored byte for byte in PFP@8050c66; layer: formal distinction, an order-theoretic statement about predicates along a given report map q, with no authority or institutional reading): the all-along image allAlong q A y := forall x, q x = y -> A x is right adjoint to pullback along q (allAlong_adjunction), is sound (allAlong_sound), and is the greatest sound predicate on Y (allAlong_maximal, allAlong_greatest_sound); exact descent allAlong q A (q x) <-> A x holds for all x exactly when A is PropFiberConstant (allAlong_exact_iff), which for Bool-valued reports agrees with Descent.FiberConstant (propFiberConstant_iff_descent); allAlong along r o q equals allAlong along r of allAlong along q (allAlong_comp) and distributes over conjunction (allAlong_and). All Iff forms are axiom-free. Negative fixtures: off the image of q the predicate holds vacuously even when A holds nowhere, so it says nothing about reports no state produces (allAlong_off_image, offImage_vacuous); a mixed fibre defeats exact descent (mixed_fiber_exact_fails; the general mixed-fibre obstruction is cited from ZeroEquivalence.unary_no_factor_of_witness, not restated); the disjunction analogue of allAlong_and is false (disjunction_not_distributed). Differences from the source: renamed definitions, universe-polymorphic types, own proofs, composition stated in the opposite direction; function-equality forms left out because they need funext and propext. Admissions: Prop-valued predicates with no decidability, the report map q is given, Lean core as host. OPEN/OWED: equality forms of the composition law; the existential left adjoint.",
   "statement_sha256": "27ad22d0d2edbe6303319014463b22a4256f803fd853f61a37196aec57c557ac",

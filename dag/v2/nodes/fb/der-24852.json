@@ -28,9 +28,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "0c872b94afe092543ec14006d718713a1490c8d901df86c39fefc3774b838f24",
+      "content_sha256": "4b5d33865abdeffafa0522164ca84eff6c3338ec729007edc4fcf50dca476069",
       "kind": "local_disk",
-      "path": "code/rust/src/number_theory/src/rational.rs",
+      "path": "code/rust/number_theory/rational.rs",
       "role": "document_reference"
     }
   ],
@@ -38,7 +38,7 @@
   "claim_role": "countermodel",
   "code": "INTAKE-RESULT-4852",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -51,7 +51,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "After trial division, the implementation accepts a perfect square cofactor regardless of size. At limit 10 the remaining factor 37² exceeds 1000; the output is (1,37). The nonsquare 11²·13 is refused. The owner tests n = f·s² and squarefreeness over the signed range −3000 through 3000, with the explicit zero convention.",
   "statement_sha256": "bf79d96954bac319b687011499333e751038a582ae9f0c8d10954ba26648c500",

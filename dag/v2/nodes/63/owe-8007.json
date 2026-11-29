@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Paper 002 citation files, deposit tooling, render receipts, census scripts, and package logs are host observations or unchecked history. They are not finite theorems in CognitiveWarfare.Paper002Institutions.",
   "statement_sha256": "414551b71822bc76e236fe1dba51b8266dc50bbcc86e4b6a3db535008c76c8e8",

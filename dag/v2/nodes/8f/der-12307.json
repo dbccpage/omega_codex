@@ -58,7 +58,7 @@
     {
       "bound_sha256": "4d0164c67f746fba185ca5452acd777004d3226e9cf643821190876039826aff",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_inner_bookkeeping.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_inner_bookkeeping.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_inner_bookkeeping"
@@ -66,7 +66,7 @@
     {
       "bound_sha256": "4ec633d860b777987ae9ced7a29fafc36169a39b03e37ec23065ceb374ae8cbe",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_inner_bookkeeping_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_inner_bookkeeping_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_inner_bookkeeping_mutations.json",
       "role": "rust_check",
@@ -75,7 +75,7 @@
     {
       "content_sha256": "30e53427e3fa870393f215bdcba30a018d313c0a9a53963106dc87152952aae5",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/inner_bookkeeping.rs",
+      "path": "code/rust/spine/information/inner_bookkeeping.rs",
       "role": "rust_implementation"
     },
     {
@@ -111,7 +111,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/InnerBookkeeping.lean (new core-only derivation; axioms within propext and Quot.sound; imports WitnessedDifference.GaussianReadout and WitnessedDifference.GaussianIntQuantumReadout; Milestone 3, sub-derivation 3.6 follow-up to DER-12306; formal distinction on Z[i] and Z[i]^2 readouts over constructive rationals, no reading of any physical system). Part 1 (M vs M' and rational boundary): on q_{A, B, C}(m, n) = A m^2 + 2 B m n + C n^2, M(m, n) = (m + n, m - n) covariance holds iff C = A - 2 B (single_M_classification), leaving nonsquare positive-definite q_*(m, n) = 3 m^2 + 2 m n + n^2 with M'-defect -8 at (1, 1) (qStar_nonsquare_certificate); t^2 = 2 b^2 has only the zero rational solution (rat_sq_ne_two_sq), so every nonzero rational member of Q = t I + b M with t >= 0 and 2 b^2 <= t^2 is strictly positive definite (rational_boundary_pos_def); M'(m, n) = (m - n, m + n) covariance, joint (M, M') covariance, and quarter-turn J(m, n) = (-n, m) invariance all match Isotropic A B C (A = C and B = 0) (single_Mprime_classification, quarter_turn_on_qForm, mprime_iff_both_iff_quarter_turn). Part 2 (Operator walk): M' = K M = M D, M^2 = 2 I, M'^2 = 2 J, M M' = 2 D, M' M = 2 K (operator_identities), and applying M' twice followed by two parity-checked halvings I_in executes J z on integer pairs (integral_quarter_turn_walk). Part 3 (Intrinsic split and finite certificate): without prior quadraticity, IntrinsicSplit q plus q(M z) = c q(z) (c > 0, q >= 0) holds iff q = 0 or c = 2 with q(m, n) = w(m^2 + n^2) (intrinsic_split_eigen_classification); within qForm A B C, q(1, 1) = 2 q(1, 0) and q(1, 1) = q(1, 0) + q(0, 1) select A = C and B = 0 (finite_bookkeeping_certificate); fixed-readout label equality q(M z) = q(M' z) gives A = C (output_label_classification); four-slot middle exchange selects A = C and B = 0 (middle_exchange_iff_common_scalar, four_slot_exchange_classification); for separating isotropic triples from anisotropic strictly positive-definite triples within single homogeneous linear constraints l_A A + l_B B + l_C C = 0 satisfied by (1, 0, 1) (cost measure: number of linear constraints), one constraint does not suffice (one_linear_probe_is_insufficient). Part 4 (Depth-k trees, mod-3 witness, and G^2 selectors): q_* lifts across PairTree k at every depth k (depth_k_nonsquare_survives), qMod3 satisfies M, M', J, and the 3-value certificate while failing Par (mod3_nonquadratic_counterexample), QuarterTurnG2 under OK + Mix + Swap + Par and InnerSplitAxisG2 + InnerMixAxisG2 under OK + Mix + AddAxes each select R = 0 or c = 2 with alpha(|a|^2 + |b|^2) (quarter_turn_selects_isotropic_on_G2, inner_split_and_inner_mix_selects_isotropic_on_G2), while outer Mix + InnerSplitAxisG2 alone allows axisSum 1 0 2 (outer_mix_and_inner_split_allows_anisotropy). Eight statement mutations fail to compile.",
   "statement_sha256": "84a004fd1272b6a06248f737ccde5105a1b6880b2eb544274d19e24791d68bef",

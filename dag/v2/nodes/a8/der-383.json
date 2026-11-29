@@ -19,7 +19,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -27,7 +27,7 @@
     {
       "bound_sha256": "95a788006befa050605f184d16cae27837145f1b70967ccca699ca4ded2ea195",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_effect_ack_crash.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_effect_ack_crash.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_effect_ack_crash"
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For a single non-idempotent effect with one serial recovery decision, if a crash before execution and a crash after execution but before any durable outcome give the same recovery observation, no deterministic hold-or-retry policy based on that observation yields exactly one execution in both cases. Retrying after the effect has occurred gives two executions. Correct per-effect readback of which cut occurred supplies a policy that yields exactly one.",
   "statement_sha256": "c391b5cb085de0b6a9ff20554abffb0260b54f2cf83bd8dd0c1b23eb8b945c01",

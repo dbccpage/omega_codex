@@ -34,7 +34,7 @@
     {
       "bound_sha256": "5bc016f72850bc3e10f0a95beeddea351207871d1241e78645b3afa6120ac387",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_paired_partner_return.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_paired_partner_return.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_paired_partner_return"
@@ -72,7 +72,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For two supplied fixed-point-free involutions on one carrier, the composite is invertible, is the identity exactly when the partners agree, and squares to the identity exactly when they commute. An exact four-step orbit injects eight labels into the carrier. This gives a sharp bound among indexed finite carriers, attained on eight positions, and specializes the two-even-arrival criterion of DER-9147. Rust checks 11,261 ordered matching pairs through size eight, including 5,040 with exact four-step seeds.",
   "statement_sha256": "9f9dfb82cf2f665f8f279a5ada65e08e65c67f9d5fa437b87e3e18e3a76df87b",

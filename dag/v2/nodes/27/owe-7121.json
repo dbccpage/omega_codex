@@ -1,9 +1,9 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98",
+      "bound_sha256": "5419af63878a35450b6c9854ae96763cb3c80405df17472d7193d7daff283fcf",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_snf_retirement_m3"
@@ -38,7 +38,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.measures_are_declared_not_derived, status declared_upstream, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
   "statement_sha256": "017e645698e34da13f2ea7a188e923a706a526a532f7e427ae22e2dfc07022b3",

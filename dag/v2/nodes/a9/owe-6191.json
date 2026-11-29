@@ -1,10 +1,10 @@
 {
   "artifacts": [
     {
-      "role": "secondary_lean_source",
+      "content_sha256": "5c47d30f3c47b96fb4bb30d9535013bbcd76e9ef82a4abbefc2c9c80a45aba0d",
       "kind": "local_disk",
       "path": "lean4/OmegaCodexEschaton/ReadingFClasses.lean",
-      "content_sha256": "5c47d30f3c47b96fb4bb30d9535013bbcd76e9ef82a4abbefc2c9c80a45aba0d"
+      "role": "secondary_lean_source"
     },
     {
       "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
@@ -13,28 +13,28 @@
       "role": "document_reference"
     },
     {
-      "role": "document_reference",
+      "content_sha256": "af3a4b34c9cf37c35ca34da8f3fc4c5b39d2c579ef4e3926abd51317e87eb0c3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/owe_6191_reading_f_catalog.md",
-      "content_sha256": "af3a4b34c9cf37c35ca34da8f3fc4c5b39d2c579ef4e3926abd51317e87eb0c3"
+      "role": "document_reference"
     },
     {
-      "role": "document_reference",
+      "content_sha256": "66e489644798f558359e01e9c323f7b8b3d1c5531681585cd6bd8a942169b5f2",
       "kind": "local_disk",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/Reading_F_Classes.md",
-      "content_sha256": "66e489644798f558359e01e9c323f7b8b3d1c5531681585cd6bd8a942169b5f2"
+      "role": "document_reference"
     },
     {
-      "role": "document_reference",
+      "content_sha256": "f56a689b814c73eb7e19a22c09d523a3b2006180fc3d5a1ddf73704679b5ad2c",
       "kind": "local_disk",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json",
-      "content_sha256": "f56a689b814c73eb7e19a22c09d523a3b2006180fc3d5a1ddf73704679b5ad2c"
+      "role": "document_reference"
     },
     {
-      "role": "document_reference",
+      "content_sha256": "cded8f1e4590acbb689c69eb463e2bcd1f5ed82afa20e54a4acf5c5f65f7725d",
       "kind": "local_disk",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_1.json",
-      "content_sha256": "cded8f1e4590acbb689c69eb463e2bcd1f5ed82afa20e54a4acf5c5f65f7725d"
+      "role": "document_reference"
     }
   ],
   "bucket": "OWED",
@@ -55,7 +55,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The archived unrestricted two-item question on R2F has a counterexample. The valid two-item ternary response has a single form of arity 3, which excludes isomorphism with each of the five named unary or binary outputs (ReadingFClasses.catalog_not_exhaustive). The remaining Lean question is whether every valid length-two response whose new forms have arity at most two yields an output isomorphic to one of MarkF, DiagF, LinkF, OutF and InF. The original intake is recorded in research/f_class_distinctness/CLAIMS.md at CL-FCD-CATALOG.",
   "statement_sha256": "681ef244abdf3acb3f9f77b16c2f043525c9ee2361e9049808059dbca28eb750",
@@ -65,7 +65,7 @@
       "code": "08A02",
       "key": "relational-structures",
       "label": "Relational systems, laws of composition",
-      "review_slug": "completeness-of-two-item-reading-f-response-catalogue",
+      "review_slug": "reading-f-two-item-arity-three-counterexample-and-binary-remainder",
       "role": "primary",
       "statement_sha256": "681ef244abdf3acb3f9f77b16c2f043525c9ee2361e9049808059dbca28eb750",
       "system": "MSC2020"
@@ -74,16 +74,16 @@
       "code": "90C27",
       "key": "discrete-optimization",
       "label": "Combinatorial optimization",
-      "review_slug": "completeness-of-two-item-reading-f-response-catalogue",
+      "review_slug": "reading-f-two-item-arity-three-counterexample-and-binary-remainder",
       "role": "secondary",
       "statement_sha256": "681ef244abdf3acb3f9f77b16c2f043525c9ee2361e9049808059dbca28eb750",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
-    "rationale": "Classifying valid two-item Reading F outputs up to regime isomorphism under a new-form arity cap.",
+    "rationale": "The registered arity-three response defeats the unrestricted five-output catalog. Completeness for length-two responses restricted to unary and binary new forms remains open on reading F.",
     "reviewed_statement_sha256": "681ef244abdf3acb3f9f77b16c2f043525c9ee2361e9049808059dbca28eb750",
-    "slug": "completeness-of-two-item-reading-f-response-catalogue",
+    "slug": "reading-f-two-item-arity-three-counterexample-and-binary-remainder",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"
   },

@@ -32,7 +32,7 @@
     {
       "bound_sha256": "bf0d2a89da97dd5f41add79abc2e11ffb8c88408e3a265a783d1be5540079951",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_harmonic_residual_l1.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_harmonic_residual_l1.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_harmonic_residual_l1"
@@ -40,7 +40,7 @@
     {
       "bound_sha256": "ee5626bd550d08190feff2de5234248c98f2dd4b6c36611a4fe82868ecb2fa24",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_harmonic_residual_l1_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_harmonic_residual_l1_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_harmonic_residual_l1_mutations.json",
       "role": "rust_check",
@@ -49,7 +49,7 @@
     {
       "content_sha256": "77ad785c272921e3ecaaa7e42d14bb71eb43258ba19eb75ea49ccb0032819f1b",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/harmonic_residual_l1.rs",
+      "path": "code/rust/spine/information/harmonic_residual_l1.rs",
       "role": "rust_implementation"
     },
     {
@@ -85,7 +85,7 @@
     "N26",
     "N27"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/HarmonicResidualL1.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the claim is the row phi1_d_sel.rs of dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md, registered as OWE-3464, and no legacy code is copied; layer structural obstruction on two declared graphs, a finite-sum inequality only, no reading of any physical system). An integer claim on the edges of a directed graph is repaired by a vertex potential; the residual on an edge a to b is the claim minus (u b - u a); a residual is balanced when at every vertex the residual in equals the residual out; the cost is the sum of absolute residuals with unit weights. For every integer c: on the 3-cycle with claim (3c, 0, 0) the potential (0, 2c, c) leaves the balanced residual (c, c, c) (tri_harmonic_residual, tri_harmonic_balanced), every balanced residual of that claim equals it (tri_balanced_unique), every potential costs at least 3|c| (tri_lower_bound) and the balanced residual costs exactly 3|c| (tri_harmonic_cost, tri_harmonic_is_l1_minimal). On two triangles that share the edge 0 to 1, with claim 4c on that edge, the potential (0, 2c, c, c) leaves the balanced residual (2c, c, c, c, c) (two_harmonic_residual, two_harmonic_balanced), every balanced residual of that claim equals it (two_balanced_unique) and it costs 6|c| (two_harmonic_cost), while every potential costs at least 4|c| (two_lower_bound) and the zero potential costs exactly 4|c| (two_attained); so for c nonzero the balanced residual costs strictly more than the least cost (two_harmonic_not_l1_minimal) and no balanced residual reaches the least cost (two_no_balanced_minimiser). The legacy numbers are 3 on the 3-cycle and 6 against 4 on the two triangles (legacy_fixture_values). Minimum: task, repair the claim by a vertex potential; comparison class, every Int potential; cost measure, the sum of absolute residuals with unit weights; the values are 3|c| and 4|c| on these two fixtures and nothing is stated for other graphs, claims or weights. That the balanced residual is the least-squares one is the energy identity of DER-199 and is not restated. The legacy network-simplex solver and the legacy load formulas are not carried.",
   "statement_sha256": "a7411843193ab73adefda31f0942622acb3a1fcd772055764b532a27cb6475e4",

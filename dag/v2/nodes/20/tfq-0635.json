@@ -35,7 +35,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -43,7 +43,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -51,7 +51,7 @@
     {
       "content_sha256": "a7e3982944859c2f903f752c05054cb7b3c633d19d2ffc849e5d47d16dc958ef",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/observers/genesis.rs",
+      "path": "code/rust/presentation/observers/genesis.rs",
       "role": "rust_implementation"
     },
     {
@@ -69,7 +69,7 @@
     {
       "content_sha256": "63fbe6dd10f94ee45fe76678ffc6155eb334a3470c1f4d8d561febab4e5d3d88",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_genesis_bridges/original_observer.rs",
+      "path": "code/rust/wdp_genesis_bridges/original_observer.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -106,7 +106,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb10 original genesis observer faithful history update formalizes exact relations verified by Lean theorems history_update_empty, history_update_append over declared finite carriers.",
   "statement_sha256": "1be43f3c6dd5a72aef2b262fdaa21771f6207ddbac6fc22b32b4435cc8778f6b",

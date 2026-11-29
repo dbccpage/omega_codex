@@ -26,7 +26,7 @@
     {
       "bound_sha256": "7fa42735409cc36a0a5d8712b41dcc1594e71c861999b6f58eabec4fe10b72e4",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/src/bin/check_glyph_renamings.rs",
+      "file": "code/rust/checks/checks_g05/bin/check_glyph_renamings.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_glyph_renamings"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For the four-renaming action a prescribed pair extends exactly when the stabilizer of the source is contained in that of the target. On the eight-inscription carrier 128 of 16,777,216 endofunctions commute with the action. Among invariant offers at a fully held source on the 175-inscription carrier, the least cardinality moving some member under a specified nonidentity renaming is two. The least cardinality moving a member under each of the three is four.",
   "statement_sha256": "6037b6356a6ca8f83d03a80e9d8e032d24202b010c45f56a6a03cb5b3850d8c6",

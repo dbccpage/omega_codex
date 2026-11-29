@@ -22,7 +22,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -30,7 +30,7 @@
     {
       "bound_sha256": "793913420da4d7dcc96affb40d5acd26170654bb190f3b73b937c8c0cff59b5e",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/src/bin/check_ftc_discretization_defect.rs",
+      "file": "code/rust/checks/checks_g03/bin/check_ftc_discretization_defect.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_ftc_discretization_defect"
@@ -38,7 +38,7 @@
     {
       "bound_sha256": "a90586f67fcecd8d97951fc3250e01d4dd1647a5254cbd1659689c4fc5713274",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_check_ftc_python_slices.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_check_ftc_python_slices.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_check_ftc_python_slices"
@@ -46,7 +46,7 @@
     {
       "bound_sha256": "8becea44f9e5b48fc71a0cf591fe4a12aa04b26b0704d6352941059a2f9c87d1",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_ftc_lean_mutations.json",
       "role": "rust_check",
@@ -88,7 +88,7 @@
     "N23",
     "N24"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Finite computation with exact rationals in code/rust/src/checks/checks_g03/src/bin/check_ftc_discretization_defect.rs (port of the carrier and mesh refinement of atlas/finite_to_continuum/code/discretization_defect.py), anchored by Lean statements over Int in lean4/FiniteToContinuum/EnclosureAlgebra.lean: a value within B of v lies in [v - B, v + B], and a value in two enclosures lies in their intersection (carrier_encloses, refinement_encloses); the trapezoid sum on [0, 1] with N panels, defined and scaled by 2 N^3 (trapScaled), is N^2 + 2 (0^2 + ... + (N-1)^2) for x^2 (trapScaled_square), its error against 1/3 is exactly 1/(6 N^2) = (M2/12) h^2 with M2 = 2 for every N (trapezoid_square_error, by induction), and with the understated constant M2 = 1 the enclosure misses 1/3 at every N >= 1 (understated_constant_misses). The check: for x^2, x^3, x^4 with M2 = 2, 6, 12 the enclosure contains the exact integral for N = 1..64; for x^2 it is tight and for x^3 the error is h^2/4; refinement along N = 1, 2, 4, .., 64 returns exactly the finer enclosure, whose lower end is 1/3, and the defect bound shrinks by 4 per halving; the understated constant misses at all 64 levels and its refinement is refused; sixteen malformed claims raise, among them two carriers of different declared observables: each carrier names the one exact value it is about, and refinement refuses carriers whose observables differ, since carriers about 0 with enclosure [-1, 1] and about 2 with enclosure [1, 3] are each valid and meet in {1}, which contains neither value (refinement_encloses assumes the same value in both enclosures; equal names are a declaration of that premise, not a check of it). A trapezoid carrier has no name: its observable is a PolynomialIntegral, an immutable specification of the integrand by exact coefficients, which the rule evaluates, so x^2 at N = 1 and x^3 at N = 2, each valid and meeting in [1/3, 7/16] (which misses 1/4), are two observables and their refinement is refused; an anonymous integrand, M2 = 0.1, n = True, n = 4.0 and n = 0 are refused before any arithmetic. Admissions: S0_lean_core_host. OPEN/OWED, not carried: that a declared constant is a true bound for any other observable (OWED OWE-50); the harmonic solver of the source, whose remainder formula has no derivation there; any continuum limit.",
   "statement_sha256": "11ed37cc7504325f8e53e0a2573ff0861232af6c4e20d9794f2da734a4340246",

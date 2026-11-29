@@ -23,7 +23,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -31,7 +31,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -51,7 +51,7 @@
     {
       "content_sha256": "52ade5ee9adcc98db6aba7aa3e06f871b6001b7a0d552da53cc7ecfff07e3921",
       "kind": "local_disk",
-      "path": "code/rust/src/po/higher_cell.rs",
+      "path": "code/rust/po/higher_cell.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -88,7 +88,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The oblique tangent projector P_sigma preserves all single-site marginals exactly, is idempotent P_sigma(P_sigma(Z)) = P_sigma(Z), and annihilates 1-local variations Q_sigma(iota_v u) = 0.",
   "statement_sha256": "be1757b130c4a3af2bba6ba746992b0d0b5e4ff637da27abe6a841c02b48ae74",

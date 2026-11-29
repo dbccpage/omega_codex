@@ -36,7 +36,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -44,7 +44,7 @@
     {
       "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_admission_replay"
@@ -52,7 +52,7 @@
     {
       "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_wdp_layer6_suites"
@@ -60,7 +60,7 @@
     {
       "bound_sha256": "29e67c40004987c13fdae80659efa4f03122d175f266d9098c6676935513792b",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/src/bin/check_tree_dominant_chord.rs",
+      "file": "code/rust/checks/checks_g06/bin/check_tree_dominant_chord.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_tree_dominant_chord"
@@ -72,7 +72,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -128,7 +128,7 @@
     "N26",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.MarkedGaugeTransport (19 theorems, zero sorry, zero Classical.choice): combines RootGaugeNormalization and Source25PairTransport to establish that marked gauge transformations annihilate tree-edge potentials while preserving fundamental cycle holonomies and identifying marked balance records.",
   "statement_sha256": "186cbd8bcdddad585a4c6d18b92d437c63f943e3cb65ef4c5cd7604ba7f42385",

@@ -3,7 +3,7 @@
     {
       "bound_sha256": "6040c318a01a7c832bffe2cc668d1b74b33a523db0a0d764cdc5fd161e29fed3",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/contracts_catalog.rs",
+      "file": "code/rust/checks/normal_forms/tests/contracts_catalog.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:contracts_catalog"
@@ -11,7 +11,7 @@
     {
       "bound_sha256": "4a4b027c2590cc7f88323ecf0d6574af18348040f96af75ca6dc8fc0196c1fb8",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/contracts_evaluator.rs",
+      "file": "code/rust/checks/normal_forms/tests/contracts_evaluator.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:contracts_evaluator"
@@ -19,7 +19,7 @@
     {
       "bound_sha256": "0431691d4f8126709ff94e7080dc485cb44762f6306a63d57b33f52dc908f2c9",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/contracts_model.rs",
+      "file": "code/rust/checks/normal_forms/tests/contracts_model.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:contracts_model"
@@ -27,7 +27,7 @@
     {
       "bound_sha256": "7077b521f3b0bafda8f2b977824a8e1e6d2bee7a0142460289701ae5437791bb",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/contracts_mutations.rs",
+      "file": "code/rust/checks/normal_forms/tests/contracts_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:contracts_mutations"
@@ -35,111 +35,111 @@
     {
       "bound_sha256": "2d148b2279f1eca0aec410dfa03ea527ef1918f3fa5610e644b99c1c68825e0c",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/contracts_totality.rs",
+      "file": "code/rust/checks/normal_forms/tests/contracts_totality.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:contracts_totality"
     },
     {
-      "content_sha256": "c91d0d2fcf07d005feffd77570e48a1c79e337e710af747bcca8e928287b9b55",
+      "content_sha256": "4e3c91f3079771b41b264b3aa0fccec2a5035a8fb75a989a0fc97467121adf31",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/lib.rs",
+      "path": "code/rust/checks/normal_forms/lib.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "f2ff65c4bb9a7c3263e286dd9ce16b723b1316f491924f1cb7e46bf40c21539c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/catalog.rs",
+      "path": "code/rust/checks/normal_forms/contracts/catalog.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "795d33ce3d0dfac6a0b23c218e2d15fe68dac82ac150a496ef21f69e12f37c22",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/evaluator.rs",
+      "path": "code/rust/checks/normal_forms/contracts/evaluator.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "a46e2aefd744147a9fd8d848e9322b0a9e0ac85d50dffdcc5e014f39e59f4dcc",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/golden/contract_schema.rs",
+      "path": "code/rust/checks/normal_forms/contracts/golden/contract_schema.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "e5edd3b91bb28083d725d34199f636edc335183c3c6b165a095fd8722799b09b",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/golden/definitions.rs",
+      "path": "code/rust/checks/normal_forms/contracts/golden/definitions.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "460db8ea5c674a8bb65b6fd71092a69ecf28ff017a70aa019facc79df6f88365",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/golden/lax.rs",
+      "path": "code/rust/checks/normal_forms/contracts/golden/lax.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "58c83f215a21b7f1078ed5c0e55ddb9eefbfebaea18f881d090bbba723938fb6",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/golden/mod.rs",
+      "path": "code/rust/checks/normal_forms/contracts/golden/mod.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "272edc2d6b17a507227ad846de8014a5473872f0f09a3b6d52303659e04debf7",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/golden/standard_schema.rs",
+      "path": "code/rust/checks/normal_forms/contracts/golden/standard_schema.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "1f1b9eace1103d29f9ebf808a1925bdd288af42eca47a2dde2405724263e4239",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/json.rs",
+      "path": "code/rust/checks/normal_forms/contracts/json.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "3be99e11c64e9854aeab816812acb877da705a2c2e7976b86580f3eb1e470b3a",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/mod.rs",
+      "path": "code/rust/checks/normal_forms/contracts/mod.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "6b898330353d6d9560af8a8751e5c43bc37f818175e3325624922c06d05d4a81",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/model.rs",
+      "path": "code/rust/checks/normal_forms/contracts/model.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "a056cd1f298f25ab0abcf085203826c6db1a73f3ef8a42609d93a91272e5e644",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/parser.rs",
+      "path": "code/rust/checks/normal_forms/contracts/parser.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "1036e52593d34a6a7fe6c7afbef93ebc96fcb3e99cb99d0b44ba3291053c7f16",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/paths.rs",
+      "path": "code/rust/checks/normal_forms/contracts/paths.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "516afedf0e50e48b64633770c55e83d0467aa5d5ce9622b197ef46cfa4138adf",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/pyvalue.rs",
+      "path": "code/rust/checks/normal_forms/contracts/pyvalue.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "4be2c8141bf6ad01b5297edb4fc2e22afba4238ebc6b110ebaa7afa3fb8e6819",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/schema_totality.rs",
+      "path": "code/rust/checks/normal_forms/contracts/schema_totality.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "1a30db055b23313b308e8b9d10bd8a178b467559df6063f7af4eff6f6a2371e5",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/validate_v0.rs",
+      "path": "code/rust/checks/normal_forms/contracts/validate_v0.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "ac26feb7aa651b994ec5e64951688540b8c535f59f4d79dca2200f3ad90980dc",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/contracts/validate_v1.rs",
+      "path": "code/rust/checks/normal_forms/contracts/validate_v1.rs",
       "role": "rust_implementation"
     },
     {
@@ -172,7 +172,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The Rust module code/rust/src/checks/normal_forms/src/contracts ports the contract model and parser, the golden schemas, the v0 and v1 contract validators, the schema totality fences, the relational and incremental evaluator of nf_evaluator.py, and the contract catalog from the simplex-normal-forms Python package at source commit 17a9adf. It reads the 121 contracts from the JSON copies in dag/derivations/10_snf_retirement/contracts_json, whose MANIFEST.json records the SHA-256 of each source YAML file and of its JSON copy. Its 34 tests in 5 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.",
   "statement_sha256": "7f66aed90d0c64f2b221a985e2443ee9eb17bda7d209cccc189238bb69828a99",

@@ -34,7 +34,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -42,7 +42,7 @@
     {
       "bound_sha256": "9973895dc57256462351bd91a8958c133381f5a3a5aed3f359ada78dd7979c28",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/test_finite_commutator_trace_mutations.rs",
+      "file": "code/rust/checks/checks_g10/tests/test_finite_commutator_trace_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_finite_commutator_trace_mutations"
@@ -54,10 +54,10 @@
       "role": "document_reference"
     },
     {
+      "content_sha256": "21ac7bf654da4dc83ae97b8d65d54cdc0a118f2277a73c2c9677c1923965e3b8",
       "kind": "local_disk",
-      "role": "document_reference",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
-      "content_sha256": "21ac7bf654da4dc83ae97b8d65d54cdc0a118f2277a73c2c9677c1923965e3b8"
+      "role": "document_reference"
     }
   ],
   "bucket": "DERIVED",
@@ -87,7 +87,7 @@
     "N29",
     "N31"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/FiniteCommutatorTrace.lean (core-only reconstruction of 19L57G1@217130a:research/p208c_commutator_tomography/lean/CommutatorTomography.lean; structural obstruction over the class of n x n Int matrices, a trace identity only, not a statement about quantum mechanics): for every n and all Int matrices, Tr(AB) = Tr(BA) (trace_mul_comm), Tr(AB - BA) = 0 (trace_commutator) and Tr(c I_n) = n * c (trace_scalar), from list-sum lemmas over List.finRange (lsum_congr, lsum_add, lsum_sub, lsum_const, lsum_swap); hence for n >= 1 and c != 0 there are no Q, P with QP - PQ = c I_n (no_ccr). Generalizes the 2 x 2 atlas instance heisenberg_trace_obstruction in atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/MssnFiniteAlgebra.lean. Negative fixtures: at n = 0 the equation holds with c = 1 (ccr_dim_zero) and at c = 0 every matrix commutes with itself (ccr_c_zero, commuting_pair_two); the commutator is nonzero in general (commutator_nonzero_two); decided 2 x 2 checks that mul and trace are the usual product and trace (product_two with a non-symmetric second factor, trace_product_two, trace_swap_two, scalarId_two pinning the off-diagonal entries of c I_n). Differences from the source: scalarId defines c I_n directly; the obstruction is entrywise, so no decidable equality on matrices. Admissions: Int entries only (no field), sums over List.finRange through the module's own lsum. OPEN/OWED: infinite-dimensional carriers; the source file's microcausality and MUB content are other slices.",
   "statement_sha256": "ce9a068ca1aaa6a3a7dd9297e55c557c7e94d3712207465848cc012ba116b7b9",

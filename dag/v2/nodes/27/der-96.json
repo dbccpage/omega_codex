@@ -45,7 +45,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -53,7 +53,7 @@
     {
       "bound_sha256": "88d7bd14b69130ff1206d937baf900158ccfaff4746b5421fb536beb39395abb",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_obstruction_protocol_witnesses_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_obstruction_protocol_witnesses_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_obstruction_protocol_witnesses_mutations"
@@ -97,7 +97,7 @@
     "N04",
     "N12"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/ObstructionProtocolWitnesses.lean (core-only reconstruction of H3V7N5QF@e38945d:meta/next_ten/05-refusal-memory/derivation/Derivation.lean and meta/next_ten/02-relation-cross-guard/derivation/Derivation.lean on carriers Omega already has; operational specification of two protocols with countermodels, not a performed witnessing). Refusal memory, on the carrier of the module WitnessedDifference.ObstructionReadings: an attempt performs a written change that is not M1-obstructed, refuses and remembers an obstructed change that is not on the list, and performs any change that is on the list (StepRM, ReachRM; written_spec ties written changes to Step17). From a loop-free state a loop is entered only by performing a remembered change (StepRM.loop_only_by_override), so not in one attempt with an empty list (one_attempt_no_loop); an obstructed change that is not on the list is performed by attempting it twice, with the route stated: the refused step that puts it on the list, then the performed step (second_attempt_performs), and the refused step is there exactly when the change is obstructed and not on the list (refusal_step_iff); every state reached by n changes when obstructed changes are performed is reached under refusal memory in at most 2 n attempts (performed_within_double). Minimum (two_attempt_difference): task reach, from givenA with an empty list, a result that asserts some x r x; comparison class all finite sequences of attempts (ReachRM) over every written change; cost measure number of attempts; value 2; on the same task the refuse reading Reach17 has no sequence of any length and the perform reading ReachAll has one of length 1. Cross-relation guard, on the carrier of DER-88: StepG is DER-88's Step with x q y added only if x q' y is not asserted for the other relation, and guarded sequences are DER-88 sequences of the same length (StepG.toStep, ReachG.toReach); guarded additions and removals keep DisjointSupport (add_keeps_disjoint, StepGEdit.disjoint, ReachGEdit.disjoint), so from empty no guarded sequence without identification reaches an overlapping state (overlapping_unreachable_without_identification); a guarded change from a state with disjoint supports lands disjoint unless it is an identification (StepG.disjoint_or_identify); one identification from sPre (two terms, 0 s 0 and 1 r 1, disjoint supports) is a guarded change whose result is DER-88's pairState, with 0 r 0 and 0 s 0 together (identification_bypasses_guard); sPre is reached from empty by four guarded additions (sPre_reached), so pairState is reached from empty by five guarded changes and by no guarded sequence without identification (overlap_reached_from_empty; 5 is the length of one witness sequence, no minimum is claimed for the guard). Negative fixtures: one_attempt_fixtures (the empty list and loop-freeness are both needed), attempts_exceed_changes (performed_within_double has no converse on listings), idle_attempt (an attempt that changes nothing exists, so a number of attempts alone does not fix the route), guard_blocks_addition (the unguarded addition from a disjoint state to pairState is a Step and no StepG joins the two states). Differences from the source: StepRM is a Prop; identification keeps one copy of each pair; general statements replace the instances at givenA; the two-attempt statement has a lower bound over sequences of every length; the guard is stated on DER-88's carrier and Step in place of the source's own Step9 and multiplicity function; the class kept disjoint also contains removals; blocked_pair_cannot_add (False from a hypothesis and its negation) and the two field read-backs refusal_preserves_state and refusal_accumulates_record are not restated; the reachability of sPre from empty, left to prose in the source, is carried. Admissions outside the catalog: chosen reading M1 for Obstructed, chosen reading that every performed change empties the refusal list, chosen written form of a change, guard as a side-condition of the addition. OPEN: whether refusal memory and the perform reading reach the same states up to repeats in the listings.",
   "statement_sha256": "5c98eb4a6511ca67757c91f16266158b6ad444f342e22bd9b41b2488b45e983d",

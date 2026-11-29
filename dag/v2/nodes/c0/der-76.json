@@ -29,7 +29,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -37,7 +37,7 @@
     {
       "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+      "file": "code/rust/checks/checks_g08/bin/check_one_way_of_seeing.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_one_way_of_seeing"
@@ -49,7 +49,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -92,7 +92,7 @@
     "OQ-07",
     "RT-11"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingCost (Slice S1, 12 theorems, zero placeholders, zero Classical.choice): bare counting with disjoint additivity forces an l1 cost on a declared window with declared weights (iabs_nonneg, iabs_of_nonneg, iabs_neg, cost_nonneg, counting_cost_forced, counting_cost_forced_weighted).",
   "statement_sha256": "bfbbb9d40dfc1b261fc0f280e6d8fcc361893243e7ab06bc8a7aa6ac66136f9f",

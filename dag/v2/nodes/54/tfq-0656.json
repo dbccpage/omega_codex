@@ -43,7 +43,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -51,7 +51,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -59,7 +59,7 @@
     {
       "content_sha256": "f62f8dac4a99268b47df300d47adf202d6affb590892157cc92f8f0a17dfde96",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/completions/constraints.rs",
+      "path": "code/rust/presentation/completions/constraints.rs",
       "role": "rust_implementation"
     },
     {
@@ -107,7 +107,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc09 finite constraint representation gluing formalizes exact relations verified by Lean theorems restrict_compatible, glue_restrict over declared finite carriers.",
   "statement_sha256": "5aef6b391a7c4b3fc78a8c35b2189e84d60ff6383860b04a66614d9ef7db37f2",

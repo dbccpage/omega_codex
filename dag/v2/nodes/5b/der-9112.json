@@ -28,7 +28,7 @@
       ]
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -38,7 +38,7 @@
     {
       "bound_sha256": "853387c0f5937c8a511c518ad3977042a454ae7caca40e5568b4fd96f9661647",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_signed_balance.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_signed_balance.json",
       "role": "rust_check",
@@ -47,7 +47,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -55,7 +55,7 @@
     {
       "content_sha256": "08b3a92d07e66f57d331c60a8b8a8b33b6893c0f0dd901a1f60b10440fa996bb",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+      "path": "code/rust/spine/information/lggr_signed_balance.rs",
       "role": "rust_implementation"
     },
     {
@@ -97,7 +97,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For every finite list of supplied Boolean evaluation triples, the exact source signed defect sum equals PGD count minus NGD count as an integer, including empty lists, repeated occurrences and cancellation. The complete source leaf has ten proofs: eight proof terms and the complete root delegation are retained after LF normalization. Two original inductions use Classical.choice; the full archived leaf and historical replay remain preserved while the two active proof terms reuse current Omega signed balance and the checked E2 pass-gap theorem without changing their statements. Existing Omega zero-balance iff is also transported. Thirteen active Lean declarations are checked: five axiom-free and eight using only propext and Quot.sound. The pass-count gap equals the signed sum; zero signed sum and equal pass counts are each equivalent to equal NGD and PGD counts, without requiring either count to be zero. Rust counts classes from Boolean verdict patterns independently of the summed pointwise integer defects. Fresh E2/E6 fixture generation is checked against this independent E8 kernel and actual Lean source/Omega replay for all 37449 ordered lists of lengths zero through five. Fourteen corrupted paired tables and thirteen false Lean variants are rejected. Signed subtraction retains negative defects; balanced count equations alone do not identify the actual traces. The bounded census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim is made.",
   "statement_sha256": "97477cfdb02e4700952e37cf147329bbcfc05ff1fcc83c0b51d8830aa8d2049a",

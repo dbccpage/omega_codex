@@ -31,7 +31,7 @@
     {
       "bound_sha256": "bdfb092d0028bcf48be794d3ffc19d609f9b4ba8c8cd87ad7bdd71c0a1dd54a3",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_conditional_coordinate_lift.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_conditional_coordinate_lift"
@@ -84,7 +84,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For a supplied scalar field, nonzero total, roots of the normalized weights, and unit-mass pairs, finite coordinate squared masses recover the normalized profile. The conjugate coordinate pairing is preserved by supplied permutations. For a supplied shared-root weighted cycle family with positive total, the same potential attains the charge magnitudes and the single-coordinate representation over the rationals agrees sector by sector with the refinement when the required roots and unit pairs are supplied. On encoded signed return charges, a closed-return shift acts by the coordinate quarter turn. Exact Rust checks and a pinned finite source comparison record the field, phase, and update inputs. IMG-03 remains open.",
   "statement_sha256": "b11c1f3ed680380c52dd474812e4c71ba490b6fd5a73a4388c236a8af783265e",

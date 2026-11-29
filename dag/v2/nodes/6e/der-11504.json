@@ -26,7 +26,7 @@
     {
       "bound_sha256": "f7710d51e7e9e154bfd8e5c0374f2cc3e00f2b5af5343d746ca886236c050ec5",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_hbar_turn_quantum.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_hbar_turn_quantum.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_hbar_turn_quantum"
@@ -34,7 +34,7 @@
     {
       "bound_sha256": "b1c7f8905c85effc6d7ff0d143698d215b7fe7abba6099646cae2859370d9bf6",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_hbar_turn_quantum_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_hbar_turn_quantum_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_hbar_turn_quantum_mutations.json",
       "role": "rust_check",
@@ -43,13 +43,13 @@
     {
       "content_sha256": "0a5b94cc2134b42e5547b7578a2109c1235a6ef70a3fe88ff506edc02fa151ac",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/phase_kernels/hbar_turn_quantum.rs",
+      "path": "code/rust/spine/information/phase_kernels/hbar_turn_quantum.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "aa18e3962d20f94ac8d2aa0c76259d7fbc49aeed09c6aa02c9b7e7e9e7fef68d",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/phase_kernels/ring.rs",
+      "path": "code/rust/spine/information/phase_kernels/ring.rs",
       "role": "rust_implementation"
     },
     {
@@ -87,7 +87,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/PhaseKernels/HbarTurnQuantum.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext and Quot.sound). For the cost A d^2 on Z/N with phases of order M: if the cost is a function of d mod N (WD: M divides 2 A N and A N^2) and the arithmetic orthogonality test holds (Orth: M does not divide 2 A u for 0 < u < N), then the reduced denominator M / gcd(A, M) is D(N), which is N for odd N and 2N for even N (core_force, forced_denominator); D(N) divides M (least_units) and is reached at A = 1 (attained). Relabelling (M, A) to (k M, k A) keeps both tests and every readout (relabel_WD, relabel_Orth, relabel_readout, units_not_forced), so M depends on the cost-unit convention; at N = M = 5 both A = 1 and A = 2 pass, with readouts 1/5 and 2/5 of a turn at displacement 1 (coefficient_phase_not_forced). The denominator is forced on these terms, the numerator is not, and no physical value of hbar is claimed. At N = 4 four units per turn fail (the z = i kernel of DER-345) and eight are needed. Rust: exact mass keeping in Z[zeta_M] (reduction modulo Phi_M) agrees with Orth for every well-defined (N, M, A) with N up to 8 and M up to 24; every keeper has reduced denominator D(N), and the least M is D(N) = 1, 4, 3, 8, 5, 12, 7, 16. In Lean the step from Orth to K K* = N I is a term; Rust checks both directions on the stated range only. Four statement mutations fail to compile.",
   "statement_sha256": "d2b8005943cee03efca7c58cbc6bb13b713f265917271526741501090cfa0fa2",

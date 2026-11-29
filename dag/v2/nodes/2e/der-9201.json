@@ -25,7 +25,7 @@
     {
       "bound_sha256": "a5ce8b8f3076630a26ad137ffd7cad8fdacecb8cc5b56abe7f9eedb44ff1e337",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_relative_phase_pairing.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_relative_phase_pairing.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_relative_phase_pairing"
@@ -58,7 +58,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For supplied Hermitian two-coordinate forms over Gaussian rationals, the separate axis readouts and common quarter turn admit every off-diagonal coefficient c. The two antipodal joint comparisons with second coordinates ±1 and ±i detect the real and imaginary parts of c separately; both equalities hold exactly when c is zero. Invariance under turning just the second coordinate by i is equivalent to c = 0. A sum-of-squares rival with nonzero c agrees on the axes and disagrees on a joint state. On aligned DER-9200 blocks the diagonal and coupled joint readouts are 1 and 13/9, with the latter becoming 10/9 under a turn of the second block alone. The Hermitian class and phase operation are supplied.",
   "statement_sha256": "641e418fd8a751d85b8a23cf1c9fcafb3b9517a7cf1cdfb43b02fe8471a84511",

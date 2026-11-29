@@ -28,7 +28,7 @@
       ]
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -38,7 +38,7 @@
     {
       "bound_sha256": "b1cf344f71cbd81fc204370ec7c275a289899e417da985d323fbd9ec5d156dba",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_kernel_composition.json",
       "role": "rust_check",
@@ -47,15 +47,15 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "1f8d5f595b569a91673a7ecea129b3e85a45fe67a1d50206484fdc29336f2051",
+      "bound_sha256": "86ea2cdeb3cbd7233a5f0867b06466ba6ab5d70af167270803b2f0a21e677df6",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_lggr_proposal_recovery"
@@ -63,7 +63,7 @@
     {
       "content_sha256": "7cbe0a9572d41eaec8ef6c6a9ca077afa0e0681d869cbc9dc898d39faf3796ca",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/lggr_kernel_composition.rs",
+      "path": "code/rust/spine/information/lggr_kernel_composition.rs",
       "role": "rust_implementation"
     },
     {
@@ -133,7 +133,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For an admitted AmpCarrier, a supplied boundary-slice split/concatenation equivalence G1, and independently supplied complete duplicate-free lists of full paths, boundaries and each dependent segment type, the global evaluated path sum equals the sum over boundaries of right and left evaluated segment-sum products, assuming G2 weight multiplication and G3 Boolean evaluator conjunction separately. The independent global list is shown to be a permutation of the generated Cartesian path list; equality of sums follows using existing PathSum sum_map, sum_flatMap, sum_mul and mul_sum proofs. G1 definitions and its equivalence proof are reused from LGGR 5a132051a6ca, with namespace relocation and explicit equivalence notation. The theorem is algebraic over the supplied carrier, not only an integer fixture; its concrete non-vacuity instance has two boundaries with different segment types and six independently ordered global paths. Rust checks G1 set equality with multiplicity and IDs before G2/G3, computes direct and factored exact rational sums independently, and refuses invalid weights and arithmetic overflow. All 256 integer/rational evaluator cases are compared with executable Lean. Admissions: S0_lean_core_host, path_amplitude_carrier, declared finite path types and exhaustive corpora, decidable equality on full paths, supplied weights/evaluators and the G1/G2/G3 laws. Real-exponential realization, operational corpus completeness and whole Volume I migration are not asserted. No LGGR deletion is certified.",
   "statement_sha256": "6849b560d123ecee7e8bd5c59c544ca80be33bf9510811d0bf4ea985128d762f",

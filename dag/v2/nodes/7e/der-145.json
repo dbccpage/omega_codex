@@ -48,7 +48,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -56,7 +56,7 @@
     {
       "bound_sha256": "cf9327707d57860040c90dca8a6540c5ab2412bbc841afd7dadcb18feb85a674",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_feedback_record_reach_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_feedback_record_reach_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_feedback_record_reach_mutations"
@@ -101,7 +101,7 @@
     "N27",
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/FeedbackRecordReach.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Sixteenth/Reach.lean and State.lean; layer operational specification) on the state RSt of FeedbackRecordCost: the mass never falls along a run (cited from FeedbackRecordCost, aggregate analogue AdmissionCount.every_run_mass_monotone) and is used for one-way reachability: oneTerm16 reaches ara16 in one change and ara16 never reaches oneTerm16, while on the ninth state ara reaches the one-term state, so the has-a-term criterion fails (one_way16, has_term_criterion_fails16, no_run_ara16_to_oneTerm16). Every state with a term reaches itself in two changes (cycle2_term, by the assertion, record-only or add-term route; the add-term route cycle2_term_route needs well-formedness); a state with an assertion reaches itself in two changes by removing its head assertion and admitting the leftover (cycle2_assert, cycle2_of_assertion); so runs of length 2k + j exist for every k (cycles16, unbounded_term, unbounded_assert, ara16_cycles); add-then-remove is not a cycle (add_remove_ne16). The empty state has no cycle and is never returned to (no_cycle_at_empty16, no_return_to_empty16). The ninth's results are exactly the empty-record results (results_ninth_iff16), and any two lists of pairs on the same terms with any record on those terms make a result (results_pair16); that a state is a result iff well formed is result16_iff of FeedbackRecordCost. Negative fixtures: term_cycle_route_needs_wf (route only), no_cycle_at_empty16, add_remove_ne16. No minimum is stated. Admissions without a catalog key, named in the module: record as a list of pairs (reading C-R1), admission as a fourth kind of assertion addition, sum reading of identification on the record, relations as Rel, list order as data. Differences from the source: list carrier instead of Finset multiplicity maps; cycle2_assert stated for the head assertion with exact return, covering every state with an assertion; results_pair16 over pair lists; empty-state facts added. OPEN/OWED: reach16_admit_all, the exchange reachability results, the map to AdmissionCount totals.",
   "statement_sha256": "bbc794c4e3f82c8ff7453b0892e7f288a85281d8b6ababb2c96b20eafc0d4c94",

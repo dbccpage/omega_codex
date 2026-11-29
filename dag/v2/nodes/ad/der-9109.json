@@ -25,7 +25,7 @@
       ]
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -35,7 +35,7 @@
     {
       "bound_sha256": "9666c97613e73a3afa6b07c12548065041282672a0c4cc4e444699d2aeeea0f4",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_normal_forms.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_normal_forms.json",
       "role": "rust_check",
@@ -44,7 +44,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -52,7 +52,7 @@
     {
       "content_sha256": "4450f5bbf23cf82e72e00496d655b34118bc0768ace0c6f324f7ddf58cc6f50b",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/lggr_normal_forms.rs",
+      "path": "code/rust/spine/information/lggr_normal_forms.rs",
       "role": "rust_implementation"
     },
     {
@@ -90,7 +90,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For supplied Boolean local and global verdicts, the complete source E5 statement identifies NGD with localProduct=1 and global bit=0, PGD with localProduct=0 and global bit=1, and ZDR with equality of the global bit and local product. All three iff statements, all five source leaf proofs and the complete root declaration are retained unchanged after LF normalization. A second derivation transports current Omega Boolean normal forms through the existing E1 predicate adapters and an explicit arithmetic-embedding adapter. Existing Omega exactly_one_defect_class and delta_eq_zero_iff_zdr supply the three signed-class equivalences, transported through E2 signed-defect correspondence. Eleven Lean declarations are checked: seven axiom-free and four using only propext. Rust independently calculates the integer product/defect classes and Boolean semantic forms, and actual source/Omega Lean execution agrees with fresh Rust on every one of the eight Boolean triples. All three classes, both sides of every equivalence, input identity and coverage are retained. Eight corrupted comparison tables and eight false Lean variants are rejected. The checks distinguish NGD from all global failures, allow PGD on mixed local verdicts, and include both all-green and local-red/global-red zero-defect cases. This is the finite Boolean classification; it does not establish empirical evaluator adequacy, nonbinary evaluator behavior, weighted kernels or complete publication migration.",
   "statement_sha256": "bac5a997220e4c26a791d7ff41fb05bed74f3360f23061f47c5774569dfac04e",

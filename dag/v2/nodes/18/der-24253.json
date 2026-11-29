@@ -20,9 +20,9 @@
       ]
     },
     {
-      "bound_sha256": "b3a70ab41a115603fa881f74d1ffec748b457b5e75bfd3687a143c1f443dacff",
+      "bound_sha256": "162fae5653115c260a741f074e85ef22d453f0672c78adb419511e7140f21a87",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/src/bin/check_finite_product_fixtures.rs",
+      "file": "code/rust/checks/checks_g03/bin/check_finite_product_fixtures.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_finite_product_fixtures"
@@ -54,7 +54,7 @@
     {
       "content_sha256": "e53d08bb31c00c7ad63b90d0f506617152bd593d559ad2b044d4f832481ff6d5",
       "kind": "local_disk",
-      "path": "code/rust/src/atpu/atpu_c5/tests/protocol.rs",
+      "path": "code/rust/atpu/atpu_c5/tests/protocol.rs",
       "role": "document_reference"
     }
   ],
@@ -77,7 +77,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For the encoded 128-byte BENCH command in the protocol fixture, decoding rejects each of the 1,024 single-bit changes. The byte receiver emits exactly the original command once for each input chunk width from 1 to 127.",
   "statement_sha256": "978c22c80c767c4684f3485942a8f1f86d79cc114922ec3e630e9dcbca4914eb",

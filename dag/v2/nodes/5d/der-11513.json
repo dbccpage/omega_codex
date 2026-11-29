@@ -73,7 +73,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -81,7 +81,7 @@
     {
       "bound_sha256": "63693cc1067414a1a42625aa2def8140d9ac61af5610a6ad2751c94a3eb76fa9",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_phase_kernels_m5_extensions"
@@ -89,7 +89,7 @@
     {
       "content_sha256": "989bf1b9f6e3951fa4822c19f8183bdc3ded23c664b1de75b25c20582ce58e4c",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/phase_kernels/qi_matrix_cayley.rs",
+      "path": "code/rust/spine/information/phase_kernels/qi_matrix_cayley.rs",
       "role": "rust_implementation"
     },
     {
@@ -121,7 +121,7 @@
     "N20",
     "N23"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/PhaseKernels/QiMatrixCayley.lean, discharges OWE-9504 in Lean 4.33 core: constructs n x n matrices over Q(i) with conjugate transpose meeting the StarAlg terms of DER-11507, establishes trivial kernel of I + i s H for every self-adjoint H and rational half-step s via v* v + i s v* H v = 0, builds a constructive Gauss-Jordan two-sided inverse over Q(i), and checks unitary Cayley evolution U = (I - i s H)(I + i s H)^(-1) against first-order Euler norm growth.",
   "statement_sha256": "fc246faabc38259be78340ef9dd9e713c27b5e1f8b2555ba8877dd31f6700750",

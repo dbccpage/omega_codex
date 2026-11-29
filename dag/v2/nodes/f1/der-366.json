@@ -26,7 +26,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -34,7 +34,7 @@
     {
       "bound_sha256": "d563eec1dabb04377c2836b1ddc1b8b9ea592f01cb13b0c5e60e47806dd4bafe",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_observer_readout.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_observer_readout.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_observer_readout"
@@ -70,7 +70,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Lean checks the declared two-value, three-message table. Error, lie and honest delivery are pairwise disjoint on each claim row. The constant choice of m2 can agree with witness 0 when the sender retained 1. In the request table, pay executes exactly when it is proposed and the external grant matches. For any report and proposal map into {keep, pay}, the intact gate returns keep when the external grant is absent or mismatched. The three finite statements use no axioms. The general conditional gate uses propext through TFQ-0626. The Rust comparison checks all 288 claim rows and 12 request rows with the Lean toolchain enabled. The grant is supplied separately and its validity is an input.",
   "statement_sha256": "8f616026403f73d3aa1870c6c75c1769a64187750ee7787a36eb9e5b3057849f",

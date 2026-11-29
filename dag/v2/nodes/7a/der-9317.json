@@ -31,7 +31,7 @@
     {
       "bound_sha256": "7b85c03ca944d33f2e0724ff17a2ede285ec6848280964e412367b7e493c273c",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_fifteenth.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_fifteenth.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_fifteenth"
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the fifteenth pin carrier, two acts reach the admitted one-term result and one act does not, and the admitted minimum is 2. Task: reach the admitted one-term tag from the empty unadmitted tag. Comparison class: the four changes, each of which lands unadmitted, and the separate record act. Cost: the number of acts, which is 1 for the unadmitted one-term tag and 2 for the admitted one-term tag. This admission bit is not the sixteenth aggregate.",
   "statement_sha256": "f9bd658cfca697824de88a9278c7def5532e355054bde6a2f2007fb86143b11d",

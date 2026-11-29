@@ -18,7 +18,7 @@
       ]
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -28,7 +28,7 @@
     {
       "content_sha256": "075360276979622030d12645d1f4669c9a3bd1db140f7ef36ea0b322636adc00",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/box_subdivision.rs",
+      "path": "code/rust/spine/succession/box_subdivision.rs",
       "role": "rust_implementation"
     },
     {
@@ -71,7 +71,7 @@
     "N28",
     "N30"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Each level-(n+1) cell has a unique parent and octant, and the summed geometric volume of the eight children equals the parent volume. The Rust census checks every parent cell at levels 0 through 3 and every octant (4680 pairs) and every cell at levels 1 through 4 (4680 cells): each pair satisfies locate(child(parent, octant)) = (parent, octant) and each cell equals child(locate(cell)), and for exponents 0 through 12 it checks 8 * 8^n = 8^(n+1); that census does not claim every level.",
   "statement_sha256": "25233ec0462f2140e0540ede6efce81890fbe63e5800023a1ce90139f24321dd",

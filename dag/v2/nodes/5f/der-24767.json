@@ -19,7 +19,7 @@
     {
       "bound_sha256": "3eb96b89d91e630d46f6a5d328560978bef4780fee52ff981e6d209d31a3b4e7",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+      "file": "code/rust/checks/checks_g02/tests/grade_two_fixtures.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:grade_two_fixtures"
@@ -37,9 +37,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "909afc1c70a3d16a1c3b530bbeee2cc7ef93107c9be8ed8a5a301c7a3f2b541b",
+      "content_sha256": "9b4899ef3745d23a071ecd6629e5b41e939410629e6c0f8923bf35ba89ba000e",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/campaigns/channel_census.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/verification/campaigns/channel_census.rs",
       "role": "document_reference"
     }
   ],
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Four-square splitting preserves each Choi outer product. Exact ranks for the eight rational channel fixtures are 1,2,2,2,4,4,2,2.",
   "statement_sha256": "27cec7846bb498a5d022cbc3453d6b99b0d0e5ab4806300ce7ce43121193ac18",

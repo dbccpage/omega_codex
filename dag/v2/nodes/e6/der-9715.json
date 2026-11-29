@@ -32,7 +32,7 @@
     {
       "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
       "role": "rust_check",
@@ -74,7 +74,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/Histories.lean (imports PrefixEndpointAdmissibility (DER-208)). Adapters citing DER-208: two- and three-step telescopes (two_step_telescope, three_step_telescope), local steps do not bound the endpoint and every prefix condition is strictly stronger than the endpoint condition (local_steps_do_not_imply_endpoint_bound, every_prefix_strictly_stronger_than_endpoint, prefix_strictly_stronger_than_endpoint), unsigned reports collide (unsigned_report_collision_archive), with absInt_eq_qabs. Six LGGR VIII history fixtures at their source types: streaming_chain_telescoping, prefix_violation_monotonicity, cross_branch_audit_splice_budget_breach (the witness 2, 2, 3), multi_stage_gluing_associativity_and_defect_bound (with the associativity conjuncts for addition and Boolean and), coarsened_macro_stage_masks_internal_prefix_breach, deferred_obligation_and_scope_migration_separation, sliding_window_green_vs_horizon_drift_breach, arrival_order_endpoint_invariance_vs_prefix_divergence. A supplied peeling order is not graph acyclicity implying a peeling order; that obligation is not in this module.",
   "statement_sha256": "00f3ebdb6b572de90fb25f0bc1eae8b6d1a0183e4ddf7c835a8017064827b466",

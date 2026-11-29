@@ -19,7 +19,7 @@
     {
       "bound_sha256": "bab53d97158c470b98bf0842034692c65ae7a86387d19b3cd11d7709f2bd8bd6",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/src/bin/check_exchange_sign_index.rs",
+      "file": "code/rust/checks/checks_g06/bin/check_exchange_sign_index.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_exchange_sign_index"
@@ -27,7 +27,7 @@
     {
       "bound_sha256": "b0b9f041576ac0a0abf428959569ee06680a3cbe502f725ce4d6db584a8a1189",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/tests/test_check_exchange_sign_index.rs",
+      "file": "code/rust/checks/checks_g06/tests/test_check_exchange_sign_index.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_check_exchange_sign_index"
@@ -43,7 +43,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/distinction.rs",
+      "path": "code/rust/spine/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -84,7 +84,7 @@
     "OQ-02",
     "RT-04"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "FINITE_COMPUTATION. Enumerated every labelled simple graph on 2, 3, 4 and 5 sites (2+8+64+1024 = 1098, edgeless included, no isomorphism quotient); for each, built the configuration graph on sorted two-occupant configurations (hop along a graph edge, ordered-occupancy sign; label true when the amplitude is +1) and searched for a diagonal +1/-1 rephasing. Each verdict carries a certificate re-verified by an independent function: a rephasing (edge by edge) or a closed configuration walk with odd label xor (step by step). Cost measure: graphs examined, 1098. Counts: 249 bipartite and rephasable, 177 bipartite and obstructed, 672 nonbipartite and obstructed, 0 nonbipartite and rephasable. Observed on these 1,098 graphs: the search verdict equals the condition that every site component is a path or isolated site (249 such graphs, 0 disagreements between two independent code paths); an exhaustive assignment search agrees on the 74 graphs with at most 4 sites. The condition bipartite alone disagrees with the search on 177 graphs; the smallest is the 4-site star with edges (0,1),(0,2),(0,3). The odd certificates instantiate odd_closed_walk_no_gauge of DER-155, and the 330 fundamental closed walks of the rephasable graphs are instances of even_of_gauge; the certificate here is any nonempty closed walk with odd xor, whereas the legacy one is a simple cycle of length at least 4; the configuration-graph construction is not in that module. A pass does not show any statement for 6 or more sites, a general rephasability criterion, other occupant numbers, other basis changes or other coefficient conventions. Source: research/exchange_coefficients/ (bipartite_index.py, EXCHANGE_SIGN_INDEX.md) at 19L57G1@217130a.",
   "statement_sha256": "fe93b60413888e6f3c967f71bc7cfe37610b9e09dc164375a151a762e5aeaa6c",

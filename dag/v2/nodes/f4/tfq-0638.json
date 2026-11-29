@@ -44,7 +44,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -52,7 +52,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -60,7 +60,7 @@
     {
       "content_sha256": "3b0424e9a409c885db10a3487c5a7a5710c47462704ca69dd40ca4cd5acad2f1",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/observers/adapters.rs",
+      "path": "code/rust/presentation/observers/adapters.rs",
       "role": "rust_implementation"
     },
     {
@@ -78,7 +78,7 @@
     {
       "content_sha256": "3e013a105c7e8fba4321f4db0b413bb30536b31e7af8fcd845b40cc4428f24f1",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_genesis_bridges/adapter_completeness.rs",
+      "path": "code/rust/wdp_genesis_bridges/adapter_completeness.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -115,7 +115,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb13 observer adapter completeness unique factorization formalizes exact relations verified by Lean theorems unique_factorization_iff, tuple_map_onto over declared finite carriers.",
   "statement_sha256": "0c38b3c7920007e35822c5dbaa11d17c67a13aa6dec678d51a72aa29a7dc346b",

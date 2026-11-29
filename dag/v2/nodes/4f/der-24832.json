@@ -24,7 +24,7 @@
     {
       "content_sha256": "463dfa2c40bfea14bac4ff8fcd92046181a52ea943df555ac74470faff0d6c23",
       "kind": "local_disk",
-      "path": "code/rust/src/mub/examples/grade_one_remaining.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/mub/examples/grade_one_remaining.rs",
       "role": "document_reference"
     },
     {
@@ -36,7 +36,7 @@
     {
       "content_sha256": "af2a15ff478b8ef6397e339a9aafa42c6e63118400f459aa24ce9105e8c2eb09",
       "kind": "local_disk",
-      "path": "code/rust/src/category_theory/src/adjunction/galois_connection.rs",
+      "path": "code/rust/category_theory/adjunction/galois_connection.rs",
       "role": "document_reference"
     }
   ],
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The table check is equivalent to joint monotonicity and the adjunction biconditional for every pair in Fin n. Adjacent monotonicity implies all-pairs monotonicity by transitivity. Identity maps pass for chain sizes 1–8 and the zero upper map fails for 2–8.",
   "statement_sha256": "d2358864b65ca5113414bbd63fc68b1199b28f5b0cdac5b8cbf02c14b270f627",

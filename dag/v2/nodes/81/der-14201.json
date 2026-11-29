@@ -63,7 +63,7 @@
     {
       "bound_sha256": "d2a7c17a6adebf817b8fc1ac873271ab1e3850b0c9c8bfffac7541de196803d7",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_code_universe_stage2.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_code_universe_stage2.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_code_universe_stage2"
@@ -71,7 +71,7 @@
     {
       "bound_sha256": "0f5f5c79fc777c34c97d6d705732dc1ebcc8b96b16fc0e3e16dea18266db7f0f",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_code_universe_stage2_mutations"
@@ -79,7 +79,7 @@
     {
       "content_sha256": "3cfb639669e977f2cbdc652d3d07622c658e7ab82d3b00fc19e263b562b09372",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/code_universe_stage2.rs",
+      "path": "code/rust/spine/information/code_universe_stage2.rs",
       "role": "rust_implementation"
     },
     {
@@ -116,7 +116,7 @@
     "N12",
     "N14"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/WCodeSuccession.lean (formal distinction and structural obstruction; imports CodeUniverse and SuccessionNaturals; dependencies within Quot.sound): constructs SuccCode := U.wType U.floor succArity, NCode := El SuccCode, zeroC, succC, SuccCodeU0 over any decidable Ends floor, and coded occurrence histories OccHistCode / OccHist / appendH / countH in Sections 1 through 5 with zero mention of host Nat or host List, discharging OWE-250 over S0_lean_core_host while ungenerated step supply remains tracked in OWE-07. Defines computable Type-valued step recursion stepRec and iterRec on NCode (satisfying stepRec_zero, stepRec_succ, stepRec_unique, iterRec_initial, and ncodePointed_hasTypeStepElim), computable predC and eqbC (DecidableEq NCode), and functional addition addC satisfying commutative cancellative monoid laws (addC_zero_right, addC_succ_right, addC_zero_left, addC_succ_left, addC_assoc, addC_comm, addC_cancel_right, addC_cancel_left, addC_eq_zeroC) and countH_append / countH_unique, while z2_swap_injective_and_minimal, z2_swap_no_stepRec, z2_swap_no_hom_to_ncode, and boolRho_no_hom_to_ncode establish that Prop-valued Minimal plus StepInjective does not yield Type-valued step elimination without OriginFresh, addressing OWE-251 on concrete NCode while OWE-251's abstract (S, StepInjective, OriginFresh, Minimal) relation-to-function recursion obligation stays open. Separated Section 6 checks ncodePointed_isSuccession, CodeEquiv NCode Nat (ncodeToNat_left_inv, ncodeToNat_right_inv, ncodeToNat_addC), and addC_iff_plus.",
   "statement_sha256": "64a287056b5a212e51cea965d24737ba7a2257d7e172a7a4c25912bad8d75789",

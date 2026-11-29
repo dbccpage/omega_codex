@@ -50,7 +50,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -58,13 +58,13 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -74,7 +74,7 @@
     {
       "content_sha256": "13d710a216aac6a1dbb9af254d2438242e284a8df056a5bb67e74871c2f542b1",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/rejection_reuse.rs",
+      "path": "code/rust/spine/succession/rejection_reuse.rs",
       "role": "rust_implementation"
     },
     {
@@ -92,7 +92,7 @@
     {
       "content_sha256": "41f64ba22e50e2883404d45b62ae2f68032bc42bc425d16f4ead1734e0291bdc",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/rejection_and_compression.rs",
+      "path": "code/rust/wdp/rejection_and_compression.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -129,7 +129,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Rejection rules learned under one computational task can be reused only when representation transport preserves acceptance boundaries. Filter reuse is sound if and only if transport image is covered by target acceptance filter.",
   "statement_sha256": "814cdf2013fb700edc85cdc83d23851605aa8755dab8deb1c16fd4620aff2621",

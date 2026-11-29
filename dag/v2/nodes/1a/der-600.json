@@ -83,7 +83,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -99,19 +99,19 @@
     {
       "content_sha256": "e2da49d14fb2742ce499b67a61dbac56cda0d22089a7c4f5ea6a301747656eb3",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/sameness.rs",
+      "path": "code/rust/presentation/sameness.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "7a7c1de16f9be812f49205fbb11ca2950ca08ff006a0c35a0b24871728e29ac9",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/observers/behavioral.rs",
+      "path": "code/rust/presentation/observers/behavioral.rs",
       "role": "rust_adapter"
     },
     {
       "content_sha256": "c54b3cd3b525d5477491172aaef08b9f18fb10c85eb38395e73993b1d009a778",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/observers/rewriting.rs",
+      "path": "code/rust/presentation/observers/rewriting.rs",
       "role": "rust_adapter"
     },
     {
@@ -155,7 +155,7 @@
     "N15",
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/OmegaCodex/Presentation.lean, gives rung 5 one shared vocabulary: a Presentation over declared contexts and readouts is a carrier with an action and an observer; emission emit P x sends a finite context word to the readout after running it; two pointed presentations are Same when their emissions are equal (same_iff), which on one carrier is DER-39's behavioural equivalence (same_iff_behavioralEq). A Compression is a surjective carrier map commuting with action and observer; it preserves emission and sameness (Compression.emit_eq, Compression.preserves_same), compressions compose, and DER-39's behavioural quotient is a compression whose points are Same only when equal (quotient_same_iff_eq). Given a section of a compression's map as data, the compression factors the quotient map uniquely (quotient_coarsest_of_section, Compression.factor_unique); kernelComparison_unique is the kernel form. The current construction assumes the section; an attempted sectionless proof used Classical.choice and is not in the module, and no theorem states that a section or choice is necessary. A terminating, locally confluent rewrite system with a supplied normaliser presents its equivalence classes: two terms are Same iff their normal forms agree iff they are equivalent (rewrite_same_iff_nf_eq, rewrite_same_iff_eqv, via DER-89). Exit test, for presentations on Fin n and Fin m, a finite context list cs and decidable readout equality: Moore refinement on the n*m product table decides SameOn cs (decideSame_correct), and decides Same when cs lists every context (decideSame_iff_same). Three kinds of result are kept apart. On the refinement relation: it is stable after n*m - 1 rounds (price_rounds, rounds_lt), so any difference shows on a word over cs of length < n*m (distinguishing_word_lt, not_sameOn_iff_short_word). On the tables: the round-0 table has n*m entries, one readout comparison each (readoutComparisons_eq). On a supplied accounting model: lookupBudget is a stated expression and price_total is an inequality about it; it is not an instrumented count of an execution and not a runtime or optimality result. The comparison class is this one procedure; no lower bound is stated. Parity on 2 and 4 states is decided Same; parity against is-three on 4 states is decided not Same with the one-letter word exhibited.",
   "statement_sha256": "38849982543fbd070b5150a22aeb26acf7e6d4adfd89e922d95e12237fcd2151",

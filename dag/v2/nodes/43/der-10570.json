@@ -35,9 +35,9 @@
       ]
     },
     {
-      "bound_sha256": "56a7d52aff1d25402e82a7823dcc89bb07d2eec46eb189fa2cb988c0df07160f",
+      "bound_sha256": "3b81b58fbc74b4a2afb0bc2215b746060d9300e2f683985fad92e7bbd47de0bc",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/m19_report_memory_notes.rs",
+      "file": "code/rust/cognitive_warfare/tests/m19_report_memory_notes.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:m19_report_memory_notes"
@@ -45,67 +45,67 @@
     {
       "content_sha256": "4cb4fcd6d8dd454761e6b20b8485dcf44066400118314ae7b8a02792f7ce8555",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/adaptive_queries.rs",
+      "path": "code/rust/cognitive_warfare/adaptive_queries.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "ee59403320f515adf8f42eed5b182b8ac68a31fce8f6aa86cc4d08aa90926f94",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/checked_archive.rs",
+      "path": "code/rust/cognitive_warfare/checked_archive.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "2608e441d6e77c4035217a8d485fad652a01fee747f76011a5be9f60cd2a0b36",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/deficiency_lp/compression.rs",
+      "path": "code/rust/cognitive_warfare/deficiency_lp/compression.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "a351c6275dba2a8fd00a3ec4c881be4946a272a2fe01ad173a24a976f14b81ed",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/intervention_planning.rs",
+      "path": "code/rust/cognitive_warfare/intervention_planning.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "ce682d1bee5280ea85804f0ee431dad7a8cd15b4899e17862512d029683a9918",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/joint_report_stopping.rs",
+      "path": "code/rust/cognitive_warfare/joint_report_stopping.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "1be2b103d505fa0f38a5fc591da037c33d9412fe298a03ac67a55ef8c6ac743c",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/latency_endpoints.rs",
+      "path": "code/rust/cognitive_warfare/latency_endpoints.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "61d0ab5eeb313434649d64a1fd0c530be7a185c660087fe65e357a13f666826a",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/memory_updates.rs",
+      "path": "code/rust/cognitive_warfare/memory_updates.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "60f8db6ce0f1c4466cd2dd6ebd1a42ce8b1a955c5b68bc46cd19760ee8a6df46",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/minimum_rsi.rs",
+      "path": "code/rust/cognitive_warfare/minimum_rsi.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "39445e30635dbbfbc1c179cdc13ca614f1f134d269c6e558c2e8b00af0f8b18c",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/report_fibers.rs",
+      "path": "code/rust/cognitive_warfare/report_fibers.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "a6913a77c36e8897a2c750234cdb5c94591736d4a8ecbc44b933cfe42bac9f92",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/report_grounded_ranking.rs",
+      "path": "code/rust/cognitive_warfare/report_grounded_ranking.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "62cdb9bf8e2227217d44acb846ecb1e11478fe009459564364b460d79d782ff8",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/shared_report_ranking.rs",
+      "path": "code/rust/cognitive_warfare/shared_report_ranking.rs",
       "role": "rust_implementation"
     },
     {
@@ -127,7 +127,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -151,7 +151,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "code/rust/src/cognitive_warfare/tests/m19_report_memory_notes.rs reads all 26 copied M19 READMEs under dag/derivations/cw_migration/source/ and checks their byte lengths, SHA-256 digests, nonempty headings, exact Lean/Rust/test link bindings (10 distinct Lean modules, 11 Rust source files, and 14 cited Rust test targets), and ported target paths. CognitiveWarfare.Source.ReportMemoryHorizonNotes checks the three row partitions, the strict grounded comparison bound with failure at a source tick k<N for N+1 covered observations, both A,B,A order fixtures, binary closed-walk parity for two and three edges, and the distinction between citing a test and reading a note. The 14 historical targets passed their finite cases on 2026-11-17 without reading the notes. Existing module registrations remain at DER-10575, DER-10576, DER-10579, DER-10589, DER-10591, DER-10592, DER-10594, DER-10595, DER-10596, and DER-10597. Report-only acceptance stays at DER-153.",
   "statement_sha256": "97f0a3ffebc54235c3847b9049e8de51654218007cebd75651be6a124e1bfa92",

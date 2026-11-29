@@ -75,7 +75,7 @@
     {
       "bound_sha256": "b61229d677b176eabef055deff548799d97fdfed50914d58c7f8524729ed478a",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_fifth.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_fifth.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_fifth"
@@ -109,7 +109,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the fifth pin carrier, the cleared state is reached in two changes and is not reached in one, and that gap equals the cost difference. On one identification with both off-diagonal multiplicities equal to 1, the sum reading and the larger-of-the-two reading assign different costs. Without that second multiplicity the two readings agree. Task: compare the two readings on this one state. Comparison class: one bra-given identification and the same state with the second multiplicity absent. Cost: one remaining term plus the loop multiplicity. This comparison does not assign row D19 to another seed. The fifth potential is recorded here and is not the sixth one-change bound.",
   "statement_sha256": "82ebcab19e5dd71abaab942ce180e6eb9a9c5c7e17742cf48c1e7e36204973fb",

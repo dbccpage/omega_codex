@@ -78,7 +78,7 @@
     {
       "bound_sha256": "95214ff681bd6ee2d0c2e591006aa48db6a1cc27b8a2bdbae8c54219e4e1294d",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_prime_gauss_sign_law.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_prime_gauss_sign_law.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_prime_gauss_sign_law"
@@ -86,7 +86,7 @@
     {
       "bound_sha256": "6e22d9cdfb501ac04051a1f78a3fa09834e81500a9d9e1b6b3e36d58e85a5989",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_prime_gauss_sign_law_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_prime_gauss_sign_law_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_prime_gauss_sign_law_mutations"
@@ -94,13 +94,13 @@
     {
       "content_sha256": "9da04cca4c0aba16c3c8bb04500c4797b45e5b2e72d6824e9469f6d5aa7b4025",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/phase_kernels/gauss_norm.rs",
+      "path": "code/rust/spine/information/phase_kernels/gauss_norm.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "aa18e3962d20f94ac8d2aa0c76259d7fbc49aeed09c6aa02c9b7e7e9e7fef68d",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/phase_kernels/ring.rs",
+      "path": "code/rust/spine/information/phase_kernels/ring.rs",
       "role": "rust_implementation"
     },
     {
@@ -133,7 +133,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/PhaseKernels/PrimeGaussSignLaw.lean (core Lean 4.33.0 only, axioms within propext and Quot.sound; imports PhaseKernels.FiniteFieldGaussNorm, DER-11515; reconstructs Mathlib gaussSum_sq and GRH GaussRoot.exists_gauss at 40e56bab on DER-11501 ring terms without Mathlib, Field, or CharZero). Over any commutative domain (Scalars R, NoZeroDivisors S) with a root z of exact odd-prime order p (ExactOrder S p z, euclid, not p | 2), derives Fermat little theorem (fermat_little), Wilson theorem (wilson_units), -1 is a square mod p for p = 1 mod 4 (neg_one_is_square_of_mod4_eq_one) and a non-square for p = 3 mod 4 (neg_one_not_square_of_mod4_eq_three), and the multiplicative-shift dichotomy G(a) = g_p for quadratic residues (gaussSumScaled_of_isSquare) and G(a) = -g_p for non-residues via choice-free 2-to-1 fiber counting (perm_of_countEq, gaussSumScaled_of_not_isSquare). Setting a = -1 and combining with DER-11501 gauss_norm gives g_p^- = g_p for p = 1 mod 4, g_p^- = -g_p for p = 3 mod 4, and the sign law g_p^2 = (-1)^((p-1)/2) * p (prime_gauss_sum_sq, prime_gauss_sum_sq_mod4_eq_one, prime_gauss_sum_sq_mod4_eq_three). Under the explicit term 2*p != 0 in R, g_p^- = g_p iff p = 1 mod 4 (prime_gauss_sum_real_iff), with characteristic-2 GF(4) countermodel (char2_gf4_real_iff_countermodel) showing g_3^- = g_3 despite 3 = 3 mod 4 when 2 = 0. Also establishes the ring-endomorphism Galois shift law (prime_gauss_sum_hom_isSquare, prime_gauss_sum_hom_not_isSquare) and inhabited fixtures in Eisenstein Z[omega] (p = 3) and Z/11 (p = 5). Together with DER-11515, discharges OWE-3123 natively. Exact Rust checks verify p <= 61, all nonzero residues for p <= 31, and controls (GF(4), n = 2, 6, and n = 9 at a = 3). Five real-Lean statement mutations fail to compile.",
   "statement_sha256": "8989a1c5bf842a7741556865fcab0f00606c84ca0546208b54bc08a543336784",

@@ -35,7 +35,7 @@
     {
       "bound_sha256": "6a6141248b8e805cff3f97bd11f6d538f8867d49db071334595304a7f0fa4c47",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_observation_identity.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_observation_identity.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_observation_identity"
@@ -43,7 +43,7 @@
     {
       "bound_sha256": "fc405905d1da2a8842d8e37f54b0e5e1def3dfd7c3e771f4cb2b9d285f88903b",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_observation_identity_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_observation_identity_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_observation_identity_mutations.json",
       "role": "rust_check",
@@ -52,7 +52,7 @@
     {
       "content_sha256": "5b9deb523113aca33d6020f6263eee445e6e2f79deac3e89d85ee22c78f2a1a7",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/observation_identity.rs",
+      "path": "code/rust/spine/information/observation_identity.rs",
       "role": "rust_implementation"
     },
     {
@@ -84,7 +84,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/Reasoning/ObservationIdentity.lean (new core-only derivation, Milestone 10.2; axioms within propext and Quot.sound; no imports; formal distinction with an operational specification of a count). A report carries a tag (a name, digest or model session), a subject, a predicate, an evidence span and a lineage of relays with the origin last; it is bound when its span has start below end and its lineage is not empty. witnessCount s p counts the distinct origins of the bound reports about s and p. The independence counted is evidential (distinct origins for one statement), not logical and not statistical. Renaming tags does not change the count (tag_invariant); a report already present adds nothing (duplicate_invariant, with mem_dd, dd_cons_mem); relaying a report with a non-empty lineage keeps its origin and the count (origin_relay, contributes_relay, relay_invariant); the count is at most the number of bound reports (count_le_bound, dd_length_le, contributes_retag). A report with an empty lineage counts 0 and, relayed once, would count 1 with the relay as origin (relay_unbound_counterexample), so lineage binding is checked before relaying. Fixtures by decide: six tags from one origin count once and six times as bound reports (six_names_one_witness, six_names_six_bound); two origins count twice (two_origins_two_witnesses); another predicate, a missing span, an empty span and an empty lineage are not counted (other_predicate_not_counted, unbound_not_counted); two disjoint spans of one origin count once (distinct_spans_one_origin); relayed reports keep the count (relayed_report_same_count). The Rust kernel code/rust/src/spine/information/observation_identity.rs gives typed reasons for unbound reports; its tests run every list of up to three reports from 48 shapes (112,945 lists) against an oracle written in the test and check the four laws on each, and 2,176 lists meet a two-witness contract, as inclusion-exclusion gives. Seven statement mutations fail to compile. Choices: one record is one observer, so disjoint spans of one origin count once; the lineage is taken as reported. Statistical independence of distinct origins is OWE-11001. The who-heard-whom origin count of the witness-independence slice in draft PR #296 is a related count on a graph, not a dependency.",
   "statement_sha256": "6716ebbc83fe5d82befc6a815611677d68bf993c2567aadf66674669c53d9f24",

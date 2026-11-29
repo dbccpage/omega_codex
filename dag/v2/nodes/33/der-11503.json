@@ -24,7 +24,7 @@
     {
       "bound_sha256": "68a6883fc62d114ae0c5c48d0b72640957f04f09ed08b2bd66b06ed730402a24",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_root_order_forced.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_root_order_forced.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_root_order_forced"
@@ -32,7 +32,7 @@
     {
       "bound_sha256": "b03f1198562e5f852bdf9cc00ba0b2ef8f05bc02f9e362fb788f2c6f61f2fa77",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_root_order_forced_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_root_order_forced_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_root_order_forced_mutations.json",
       "role": "rust_check",
@@ -41,13 +41,13 @@
     {
       "content_sha256": "d3d1f8140d0dee17b17bffaebe2269d204d96aba160348fb0bd5f4598184d9de",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/phase_kernels/root_order_forced.rs",
+      "path": "code/rust/spine/information/phase_kernels/root_order_forced.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "aa18e3962d20f94ac8d2aa0c76259d7fbc49aeed09c6aa02c9b7e7e9e7fef68d",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/phase_kernels/ring.rs",
+      "path": "code/rust/spine/information/phase_kernels/ring.rs",
       "role": "rust_implementation"
     },
     {
@@ -87,7 +87,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/PhaseKernels/RootOrderForced.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext; the censuses are decided by decide +kernel). Shift-invariant kernels K(x, y) = z^(c(y - x)) on Z/N with c(0) = 0 and z of exact order M; mass keeping is decided as divisibility of every row-pairing count polynomial by Phi_M (characteristic-zero terms). Decided: Phi_12, Phi_8 and Phi_6 (phi_checks); N = 2, M up to 16: keepers exist exactly when 4 divides M, two of them, inside the order-4 subgroup, none self-composing; N = 3, M up to 12: exactly when 3 divides M, six of them, all self-composing, all inside order 3; N = 5, M up to 6: only M = 5, twenty, all self-composing, inside order 5; five sixth roots can sum to zero; N = 4, M up to 8: keepers at every even M, none self-composing, with the rival circ(1, 1, 1, -1). Rust replays the larger ranges, N = 2 to M = 24, N = 3 to 30, N = 5 to 20 and N = 7 to 14 (Rust only); the p = 5 keepers are exactly a d^2 + b d; N = 4, 6, 8 keep mass without self-composing, and their phases leave the small subgroups as M grows (N = 8, M = 8: 32 of 64 use order 8). These are bounded censuses: no reduction from an arbitrary M to the tested bounds is given, and that stays owed as OWE-9501. Four statement mutations fail to compile.",
   "statement_sha256": "d5fafbedec768347d52b763d9ec84738b4bbc7c7d65d5dece03ee26ff64b44b3",

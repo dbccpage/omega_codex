@@ -20,7 +20,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -28,13 +28,13 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -44,7 +44,7 @@
     {
       "content_sha256": "086612704084b27f70ae4d2835ba7605ae87a00c0c10897f3eb5293e46a155f4",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/semiring_lumpability.rs",
+      "path": "code/rust/spine/succession/semiring_lumpability.rs",
       "role": "rust_implementation"
     },
     {
@@ -62,7 +62,7 @@
     {
       "content_sha256": "194d7993f724fafce7f64463c85f845ab570400d88fb03b299027a6ffd0cf3af",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch17_weighted_histories.rs",
+      "path": "code/rust/wdp/chapters/ch17_weighted_histories.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -103,7 +103,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Transition matrix powers intertwine with quotient projections for all step counts if and only if they intertwine at step one.",
   "statement_sha256": "11f78ca48be50d07ef731af7b1642c8113dec225850b6a3a697a6a03078bcd07",

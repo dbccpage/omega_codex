@@ -27,7 +27,7 @@
     {
       "bound_sha256": "e7dcc9dbfa43ecdf2e1d0e723144585e1d9271312e01155ec522693d221ce180",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_signed_cycle_weight_blocks.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_signed_cycle_weight_blocks.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_signed_cycle_weight_blocks"
@@ -64,7 +64,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For supplied oriented weighted cycles, multiplying circulation by the lightest edge price gives an integer charge c whose magnitude is the separately attained cycle cost of DER-9137. The weighted charges survive common gauge shifts. For positive sum N of charge magnitudes, negating DER-9136 coordinates on negative charges gives block sum c, block square mass |c|/N, and total square mass one on N*N coordinates. Equality of full lift records is equality of ordered charge lists. For the given (1,1) and (1,-1) cycle charges, identical squared input weights produce the distinct outputs (49/50,1/50) and (1/50,49/50) under one specified rational mixer. Orientation, prices, alignment, and mixer are supplied; coherent phase and the general inner-product bridge remain open.",
   "statement_sha256": "58fe07fadebdb1657479e5552a42eaa77f67f03cf6f241d4f4c1d8709ea52521",

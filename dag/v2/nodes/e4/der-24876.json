@@ -20,7 +20,7 @@
     {
       "bound_sha256": "647c36f050ad09a1d3798478eb2e70988f3ddeda49657fcaf869db2fef70ee7b",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/grade_two_ladder.rs",
+      "file": "code/rust/checks/checks_g02/tests/grade_two_ladder.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:grade_two_ladder"
@@ -57,7 +57,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the 5×5 grid with five coefficients and three variation directions the census is 9,375 derivative checks, 400 anisotropic failures, 3,125 stationary histories, and 1,528 moving charges among 2,197 unrestricted triples.",
   "statement_sha256": "d62ba506506b2b262ab9912b8f514eaa5778e561bb3746b12ab60c070f611e1e",

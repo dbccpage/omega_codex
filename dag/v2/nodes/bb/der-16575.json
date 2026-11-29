@@ -25,7 +25,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -33,7 +33,7 @@
     {
       "bound_sha256": "86a58a9255ad426927e77d8e3dc11134869906b8190e783a6ca9d0b20aded5a9",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_chalmers_paths3_to_5_mainline"
@@ -74,7 +74,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Mainlines S3 group laws, mRefl (9x12 = 108 transitions), PiShadowTerms regauging commutation, bare-shadow zero-leak separation, PubliclyGrounded null-lift invariance, and Gate 0 EnactedCarrierPi x Bool dark-copy collision witness on S0_lean_core_host.",
   "statement_sha256": "8f95e4f1e524c39ffdddeb0be897d4e5f5a392f43533bd4d47c49b58772158bc",

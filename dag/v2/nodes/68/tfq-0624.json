@@ -32,7 +32,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -40,7 +40,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -60,7 +60,7 @@
     {
       "content_sha256": "75b48b3b5fdbed5f3d4ca2bc9fae6bce2cf5f7061371869078ad022bf6cc4007",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_quantum_supplements/small_checks.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/small_checks.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -97,7 +97,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp qs10 trotter observable filtering entanglement witness formalizes exact relations verified by Lean theorems paired_bound, pair_normalization over declared finite carriers.",
   "statement_sha256": "b6620b6a614b20b69fcfbd4328534ae7be9f03073aaac884178f3fe4e5cb2c09",

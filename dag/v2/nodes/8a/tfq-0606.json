@@ -19,7 +19,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -27,7 +27,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -47,7 +47,7 @@
     {
       "content_sha256": "86f0385808ad59e0185e1ad78e44280cc9fce58027b5d748a24c0bbbb3760d89",
       "kind": "local_disk",
-      "path": "code/rust/src/po/caqd.rs",
+      "path": "code/rust/po/caqd.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -85,7 +85,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In an abstract OperatorSpace (natural-number scaled norms, integer trace pairing), the NormZero conjunction gives op_norm 0 = 0 and trace_norm 0 = 0 (op_norm_zero_of_normZero, trace_norm_zero_of_normZero). Not established here: the cumulative observable error bound B_O(K) = ||O||_infinity * sum ||R_k||_1. Its nearest Lean form is duhamel_observable_bound in ProjectionObstruction.CAQD.Duhamel (TFQ-0610), which bounds the defined sum stepPairing; identifying that sum with the error of an actual trajectory is not stated in Lean.",
   "statement_sha256": "4d15c745a2af7ecce6b24aec6ca5569b0b851ddb3d61fbe03d7e2c835c86fd82",

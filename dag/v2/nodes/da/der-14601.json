@@ -30,7 +30,7 @@
     {
       "bound_sha256": "05d05a166c41e809484b50b2b52c284e494dd0fff770570fa7612e01f96be8a3",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_quantum_stage6.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_quantum_stage6"
@@ -38,7 +38,7 @@
     {
       "bound_sha256": "e9b4cf2854d97ca22655f166197f12c2e9d51fdfd8e9496eb27d913c02b875e8",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_quantum_stage6_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_quantum_stage6_mutations.json",
       "role": "rust_check",
@@ -47,7 +47,7 @@
     {
       "content_sha256": "749c1ede311af7ebabf5b99c9679540b66b56275aa21d6f560fb371c8c9611f5",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/quantum_stage6.rs",
+      "path": "code/rust/spine/information/quantum_stage6.rs",
       "role": "rust_implementation"
     },
     {
@@ -91,7 +91,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Born readout = the dephasing-descended (DER-12400), unit-calibrated (DER-12305), inner-separable (DER-12304) mixing readout on terms S0_lean_core_host (OWE-01), inner_separability_terms (OWE-10304), mixing_weight_keeping_terms (OWE-10300), and coprime_counting_terms (OWE-10306). In lean4/WitnessedDifference/BornReadoutCharacterization.lean (formal algebraic characterization over Gaussian-integer vectors and matrices; imports BornObserver.DiagonalRetraction, WitnessedDifference.InnerSeparability, WitnessedDifference.UnitCalibration, WitnessedDifference.InnerSeparabilityCountermodel, and Reasoning.ReportDescent; dependencies within propext and Quot.sound): defines pureDensity psi on Fin n -> GaussInt with diagonal dephase_pureDensity, pureDensity_hermitian, and cexp_pureDensity_hermitian_pos; equates factorization of F : Mat n -> Int through dephase with cexp invariance (matrixReadout_descends_dephase_iff_cexp_invariant, matrixReadout_finite_report_descends, bornTrace_descends_dephase); establishes born_slot_characterization_iff and born_readout_characterization_iff showing q : P -> Int satisfies q(0,0) = 0, nonnegativity, Split q (OWE-10304), MixLaw q 2 1 (OWE-10300), and CoprimeCount q (OWE-10306) iff q = UnitCalibration.E and iff its n-slot pure-state sum equals bornTrace (pureDensity psi); and exhibits three-pillar independence countermodels quadRe_allOnes_not_dephase_descend (dropping dephase descent), inner_separability_pillar_needed (qCoupled dropping Split), and coprime_counting_pillar_needed (qw 2 = 2 * E dropping CoprimeCount, retiring coprime_counting_terms on OWE-10306 as NEEDED DER-14601). Integer-only Rust replay checks 4^n * cexp(rho) diagonal phase-conjugation sums on Mat 2 and Mat 3 and the 5-candidate readout non-redundancy table.",
   "statement_sha256": "bf3683932896b48dcdadd9e89b7cb89e2fbc95499c2dfb44890e477fe8063af1",

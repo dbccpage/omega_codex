@@ -25,7 +25,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -33,7 +33,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -41,7 +41,7 @@
     {
       "bound_sha256": "72a26d056cf478119ee881258f767c0d2eb61f4d3f1e30ee3319a98ba79bb771",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_projection_factor_boolean.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_projection_factor_boolean"
@@ -115,7 +115,7 @@
     {
       "content_sha256": "72a26d056cf478119ee881258f767c0d2eb61f4d3f1e30ee3319a98ba79bb771",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g09/tests/test_projection_factor_boolean.rs",
+      "path": "code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -167,7 +167,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For the supplied Boolean two-field state, retraction clears the leftover and is idempotent. From a state without leftover, the supplied ambient step creates a leftover while its retraction returns the original state. This finite model does not establish a product-state derivative or normal velocity.",
   "statement_sha256": "c9d34c4727871b5c0b99ea4709205eb5160932f366ac51a45e90a004cdc2514e",

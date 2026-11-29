@@ -50,9 +50,9 @@
       ]
     },
     {
-      "bound_sha256": "500aac3a8158743b25049bf059b00473a51e4cfa757a9b26f6e8dad91c54db98",
+      "bound_sha256": "2a2d24dd7ce21c453fc209281b5012650e19e7925c60213070dfcf0ada81202e",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_learning_swarm_stage9"
@@ -60,7 +60,7 @@
     {
       "bound_sha256": "a77c36b73d561c10958cbc2e284e6217419379557c3ab0183c1078600930add8",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_learning_swarm_stage9_mutations.json",
       "role": "rust_check",
@@ -69,7 +69,7 @@
     {
       "content_sha256": "6d0c95f8cd571770e7bc52ac7d69fbfa261e7573447deef6c0cce12c204434a8",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/learning_swarm_stage9.rs",
+      "path": "code/rust/spine/information/learning_swarm_stage9.rs",
       "role": "rust_implementation"
     },
     {
@@ -112,7 +112,7 @@
     "N29",
     "N30"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/RungDemandAndClassCount.lean (formal distinction and operational specification on WdpBatch9.RungRegime and RungIso; imports WitnessedDifference.RungIso, WitnessedDifference.UnaryCheckConverse, and WitnessedDifference.TwoNessFloor; dependencies within propext and Quot.sound): constructs explicit finite context enumeration allWfContexts (mem_allWfContexts_iff) across arbitrary arities and choice-free Boolean deciders separableGeneralBool_iff_separable, collapsedGeneralBool_iff_collapsed, honourGeneralBool_iff_honour, demandAtPairGeneralBool_iff_demand, hasDemandGeneralBool_iff_hasDemand, and firstDemandIndexGeneralOpt_eq_some_iff_isFirstDemandIndex (discharging OWE-21 demand_decidability_terms on R7 as DISCHARGED_BY DER-14851), plus constructive representative projection mapToRep and mutual injections reps_length_le establishing class_rep_list_length_eq, nodup_complete_reps_length_eq, reps_length_eq_classCount, classCount_iso, and holdsTwo_iff_two_le_classCount (discharging OWE-27 class_count_representative_length_terms on R7 as DISCHARGED_BY DER-14851), alongside binaryForm separation controls, repPairRegime ([0, 1] vs [0, 2]), 512 data = 3 binary regimes, and 256 data = 2 mixed-arity [1, 2] regimes replayed in code/rust/src/spine/information/learning_swarm_stage9.rs.",
   "statement_sha256": "5ad422aafd08d8b5ecdaa683036b44d462d624c73504abcb8c205dee9a0dc171",

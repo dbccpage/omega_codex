@@ -26,7 +26,7 @@
     {
       "bound_sha256": "2ed4c9e21dbd603415d18eef39d2a3c4191423334d49a0c9f678f6c1553ec200",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_noisy_triangle_marginals.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_noisy_triangle_marginals.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_noisy_triangle_marginals"
@@ -75,7 +75,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For three supplied binary edge tables with uniform single marginals and disagreement probabilities p/d, q/d and r/d, with d positive, one nonnegative joint exists exactly when the three triangle inequalities hold and p+q+r is at most 2d. The common scale is 4d. The full-support report p=q=r=3 and d=4 is infeasible. Rust compares the criterion with direct complementary-assignment enumeration on 783 bounded triples.",
   "statement_sha256": "ec220ccd754a92d8b012fe3fd12b0976f28380140699d8b9906bf84cf782f719",

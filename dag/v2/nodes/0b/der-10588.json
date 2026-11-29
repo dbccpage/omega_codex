@@ -22,7 +22,7 @@
     {
       "bound_sha256": "29326b40cc93fab12d31716848f89bc139e20a7a7454311bbc91a8ff962ed153",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/certified_guarded_transition_planner.rs",
+      "file": "code/rust/cognitive_warfare/tests/certified_guarded_transition_planner.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:certified_guarded_transition_planner"
@@ -30,7 +30,7 @@
     {
       "content_sha256": "859aaf5cae54b687c17fb660059c904affff4e9ae2f1ce778303bc2894c6bd50",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/certified_guarded_transition_planner.rs",
+      "path": "code/rust/cognitive_warfare/certified_guarded_transition_planner.rs",
       "role": "rust_implementation"
     },
     {
@@ -40,7 +40,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -64,7 +64,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner, 5 theorems check the following. A guarded run from a safe state stays safe. A budgeted word spends at most its budget. An accepted certificate records the initial state, a safe final state, the goal, and the budget. A refusal returns the initial state. Bellman rows with strictly positive charges reach the goal under guarded execution. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/certified_guarded_transition_planner.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/certified_guarded_transition_planner.rs (5 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "de378ad30d2021488701f5d12ae00552f62a2b56a4982ca7bc636a9364be028e",

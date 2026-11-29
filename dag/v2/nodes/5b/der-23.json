@@ -52,7 +52,7 @@
     {
       "bound_sha256": "6f3ecb4fc73f80b1c9b02c03c3a3106fcc40507f75b2ca9a6a163ffcb3d71fa4",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
+      "file": "code/rust/checks/checks_g06/bin/profile_preorder_and_generator_models.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:profile_preorder_and_generator_models"
@@ -60,13 +60,13 @@
     {
       "bound_sha256": "5f8dfb4247e6dc2bab46a8d7be12ec7e2b1882b136c076be7f01d042b7e1d679",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
+      "file": "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_profile_preorder_and_generator"
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -76,7 +76,7 @@
     {
       "content_sha256": "e37219a756d315d8906530371826f9c2392b3cc56b0c62092d267ef29299ae48",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/generator_trace.rs",
+      "path": "code/rust/spine/succession/generator_trace.rs",
       "role": "rust_implementation"
     },
     {
@@ -86,7 +86,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -130,7 +130,7 @@
     "N22",
     "N25"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "DERIVED_CONDITIONALLY: Under the externally supplied two-constructor item type MItem (tok vs. receipt in MState), supplied transition rules stepM and stepRefl on PState, and external Nat-indexed iteration reflState, shows in Lean: (1) a 2-step closure witness min_witnessed_route_closes paired with the lower-bound theorem stepM_lower_bound_two_steps over all stepM traces from empty state ⟨[], []⟩ measured by step count; and (2) linear growth of reflState n (n + 1 elements List.range (n + 1), n successor edges (k, k + 1), and n tags at round n in reflective_chain_growth, reflective_chain_is_initial_segment, reflective_chain_successor_relation), depth-1 and radius-d profile collisions for interior vertices when 1 + d <= i < j <= n - 1 - d (depth1_obstructions_are_exactly_middle_pairs, depth_d_obstruction, profileD_deep), and outrunning of any finite valued mark set (finite_marks_outrun, depth_d_outrun). Together with the exact radius-d separation threshold (n <= 2 * d + 2), endogenous tag-count adaptive horizon (adaptiveRadius), and 2^k binary memory capacity lower bound in DER-26, endogenous acquisition/invocation of the witnessing rule remains open in OWE-07 and endogenous non-supplied rule acquisition/repair without external PState structure remains open in OWE-13.",
   "statement_sha256": "2c41b32087b11bae89e06c78de71a096e773bfb738497d07775edd2b95ceb2c7",

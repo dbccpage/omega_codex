@@ -38,7 +38,7 @@
     {
       "bound_sha256": "4588a35afbd1ab013a5537a261221f3c3d426e9834a6200f2d5fe59f09c02055",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_editable_chord_square.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_editable_chord_square"
@@ -84,7 +84,7 @@
     "N28",
     "N30"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For a fixed visible record and mask in DER-338, assume both hidden chord completions have a finite minimum edit. A deterministic finite adaptive tree may read the chord or either full face parity at independently supplied natural-number prices. The reads leave the state fixed and leaf edits must be minimum for every completion that reaches them. The least worst-case summed read price is the minimum of the three prices, attained by one cheapest read followed by a minimum edit. Each path of any correct tree pays at least that price, including trees with repeated reads. PricedObservation.adaptiveOpt yields the same value by a correctness equivalence. If both minimum edit costs are one and a flip costs one in the read-price unit, the minimum worst-case total increases by one. Rust direct vertex-label search supplies the minimum edit sets, and independent adaptive policy search agrees with the price formula and tied cheapest first reads on 10584 cases: 392 feasible pairs times 27 positive price triples. The other 120 pairs fail the two-feasible policy boundary. A live Lean check also compares the generic optimum with Rust for 27 triples on the equal-cost fixture.",
   "statement_sha256": "7eb91a3957e09fa45b3d04e75c4244e8add8e183f8a976f362a5d1e4d267cf3b",

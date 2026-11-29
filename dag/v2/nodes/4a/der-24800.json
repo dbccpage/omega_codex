@@ -20,7 +20,7 @@
     {
       "bound_sha256": "3eb96b89d91e630d46f6a5d328560978bef4780fee52ff981e6d209d31a3b4e7",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+      "file": "code/rust/checks/checks_g02/tests/grade_two_fixtures.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:grade_two_fixtures"
@@ -38,15 +38,15 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "04945ba72bf1e5b3db2769835ee13374da1a157dd8c86634671789cdf43a9fc2",
+      "content_sha256": "0847f812f82c4281b564ac534ae5ae93116f15da343d57f068f74fe047fc926a",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/busch_effects.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/foundations/born_rule/busch_effects.rs",
       "role": "document_reference"
     },
     {
       "content_sha256": "0d99f3ca60035417972dae8c5ba32fc110005401e576566e73bf62ff6b4903f6",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/campaigns/busch_effects.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/verification/campaigns/busch_effects.rs",
       "role": "document_reference"
     }
   ],
@@ -69,7 +69,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Normalized positive additive effect valuations with their supplied linear extension determine the Hermitian state by trace-dual basis reconstruction; the exact recovery checks enforce trace one and positivity.",
   "statement_sha256": "89af21a286a9a44b590ed29c5a6eeb69f7a9d0beade0c8996a2159e1b9f3facd",

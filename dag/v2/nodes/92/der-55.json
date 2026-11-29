@@ -38,7 +38,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -46,7 +46,7 @@
     {
       "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_admission_replay"
@@ -54,7 +54,7 @@
     {
       "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_wdp_layer6_suites"
@@ -66,7 +66,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -128,7 +128,7 @@
     "N31",
     "OQ-02"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/HigherSimplicialCohomology.lean, extends the constructive simplicial cochain calculus to degree-2 and degree-3 cochains on the hollow tetrahedron boundary dDelta^3 ~= S^2, octahedron, and 4-simplex pentachoron Delta^4: checks tetrahedron, octahedron, and pentachoron Euler characteristics and chain boundary nilpotence d2 o d3 = 0 (tetrahedron_euler_characteristic, tet_chain2_ext, tet_chain1_zero_ext, tet_d2_comp_d3_nilpotent, tet_d2_boundary_cancellation, octahedron_euler_characteristic, oct_d2_boundary_cancellation, pentachoron_euler_characteristic), establishes H^2(dDelta^3; Z) ~= Z exactness iff bianchiCharge F = 0 via rooted primitive primHollowTet2, non-exact unit monopole witness, and weak/strong primal-dual L1 minimum defect min_{omega in C^1} ||F - d1 omega||_1 = |bianchiCharge F| (hollow_tet_exact_2cochain_iff_bianchi_zero, hollow_tet_monopole_nonexact_witness, hollow_tet_l1_weak_duality, hollow_tet_l1_strong_duality), derives d3 o d2 = 0 and 3-cocycle exactness ker d3 = im d2 on the 4-simplex pentachoron Delta^4 via cone primitive primPentachoron3 (pent_cochain3_ext, pentachoron_d3_comp_d2_zero, pentachoron_3cocycle_exact_iff), and verifies discrete Cayley transform norm and column-orthogonality identities (cayley_isometry_w0, cayley_isometry_w1, cayley_isometry_w2, cayley_isometry_w_neg1, cayley_isometry_w_neg2, cayley_orthogonality_general).",
   "statement_sha256": "c935f1777765840e898d85c2eb709b1d4869f115182e8e606086215342880fc8",

@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "With claims (1,1,1) and weights (1,2,3), every rational fit costs at least 3. The potential (0,−2,−1) attains it and fits the different claims (−2,1,1) exactly.",
   "statement_sha256": "11894e3ae5e6e78be26bb7f63c92e949ccba2ff0830a7987e9aef5795db9e328",

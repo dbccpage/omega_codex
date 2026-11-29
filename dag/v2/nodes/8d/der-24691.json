@@ -21,7 +21,7 @@
     {
       "bound_sha256": "3eb96b89d91e630d46f6a5d328560978bef4780fee52ff981e6d209d31a3b4e7",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+      "file": "code/rust/checks/checks_g02/tests/grade_two_fixtures.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:grade_two_fixtures"
@@ -39,9 +39,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "1b40cc706ad6aa3c69187957d8a80ca0afe42dec379c0c4fd3614a5bdce8356b",
+      "content_sha256": "03a022b44f4e88b71fbb1da0bc4f39b098ea729382f010ce0f005bc249d7fa85",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/examples/grade_two_readouts.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/examples/grade_two_readouts.rs",
       "role": "document_reference"
     }
   ],
@@ -64,7 +64,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Cabello has 18 rays, 63 orthogonal pairs, nine frames and zero colourings; Peres has 33,72,16; each of 120 E8 rays occurs in 135 of 2025 frames.",
   "statement_sha256": "4254399bdcd55de49e81e385e20d2fa493411c0ea81eda3d71e111c73f462b07",

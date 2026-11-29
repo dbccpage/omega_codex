@@ -21,7 +21,7 @@
       ]
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -31,7 +31,7 @@
     {
       "content_sha256": "82bf5c60f91f645d9c4e05c70c09511c4194534255e67ecd5129dfd8645f85c9",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/binary_tm_clock.rs",
+      "path": "code/rust/spine/succession/binary_tm_clock.rs",
       "role": "rust_implementation"
     },
     {
@@ -75,7 +75,7 @@
     "N01",
     "N24"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "A successful evaluation on the blank/zero/one tape returns a halted configuration within budget, and the binary readout length grows by at most the actual transition count. The separate composition result is DER-16223. The Rust census, on one state, checks every program on the three cells none, some false, and some true, each cell either halting or writing false or writing true or moving left or right (125 programs), on each input word of length 0 through 2 (7 words) and each budget t from 0 through 3 (3500 rows): the initial output equals the word, and on each of the 1058 rows where the clock returns a configuration and a count k, k is at most t, that configuration has no step, and the output length is at most the input length plus k, while 2442 rows time out; that census does not claim every machine and does not close DER-16223.",
   "statement_sha256": "3ca32df6d1e05093ca232d65c9d1a9c2a3c7329ea022b92c5e83c32a82547c0e",

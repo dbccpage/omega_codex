@@ -42,7 +42,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -50,7 +50,7 @@
     {
       "bound_sha256": "fbcc9eb6f910921e626840aaa1ec0e64e3ebef1d81f9f8921bc7e2c03fa22559",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_chalmers_path1_path2_mainline"
@@ -88,7 +88,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Couples Reasoning.EncounterClocks timelike (u, v) legs with 4-leg interferometer arm pairings and S3 plaquette connections, separating unordered leg-bag quotients (-16 vs 0) and obstructing SRShadowView against tidal holonomy (e vs c021) across 1,296 vertex regaugings on S0_lean_core_host.",
   "statement_sha256": "4c26cc15dbcbf1d89daed3985e87e46a301f96f763fc11433bb2b102e8cd2b18",

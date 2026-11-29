@@ -31,7 +31,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -39,7 +39,7 @@
     {
       "bound_sha256": "7bc6e1ccafd7d697f163b2392cedae56df927ca6c2bc508db88a1f86343b1106",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_pointing_extraction_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_pointing_extraction_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_pointing_extraction_mutations.json",
       "role": "rust_check",
@@ -56,7 +56,7 @@
     {
       "content_sha256": "21eff05124ff03f1e9f14a9ca5986ac00bfec859e675d52339f73e58271f1ac8",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/supply.rs",
+      "path": "code/rust/spine/supply.rs",
       "role": "rust_implementation"
     },
     {
@@ -97,7 +97,7 @@
     "N03",
     "N05"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/PointingExtraction.lean (formal distinction only): a relation is single-edge when it relates exactly one ordered pair of distinct points (SingleEdge, a proposition); such a relation is irreflexive and its pair is unique (singleEdge_irrefl, singleEdge_pair_unique). PointingExtraction (on every carrier, a function from single-edge relations to a related ordered pair) is equivalent to UniqueChoice (a total single-valued relation between two types is the graph of a function) (pointingExtraction_iff_uniqueChoice), and UniqueChoice gives UniqueChoiceBool (uniqueChoice_bool). Nothing is paid when the relation comes from a quiver with one occurrence, whose relation relates exactly the pair of its two end values (one_occurrence_pointing, one_occurrence_singleEdge_iff), or from a Boolean table on a carrier with a supplied enumeration, where a search returns the pair (firstEdge_finds, firstEdge_is_pointing). PRICED; the pointing is not produced as data from a proposition-valued single-edge relation; no statement that unique choice lacks a derivation in the host.",
   "statement_sha256": "7998248a989ac84a801c097bc3522f9808e6a1ba6765ddeb100dc29708c4e701",

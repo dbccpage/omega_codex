@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For transports (2,3,5) and section (1,2,4) the composite coefficient is 6, the direct one is 5, the deltas are (0,−2,−1) and D₁D₀s=−1. Identity transport gives (1,2,3) and adding −s repairs it exactly.",
   "statement_sha256": "0d0008ab408cdd8b7ee1648166ac93012a64d54a81bc2102a08e50bbc6a69fbd",

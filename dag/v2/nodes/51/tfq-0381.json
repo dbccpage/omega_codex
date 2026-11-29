@@ -28,7 +28,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -36,13 +36,13 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -52,7 +52,7 @@
     {
       "content_sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/local_observation.rs",
+      "path": "code/rust/spine/information/local_observation.rs",
       "role": "rust_implementation"
     },
     {
@@ -70,7 +70,7 @@
     {
       "content_sha256": "a873603f0b0c3ee749ac94020c59476f3d2e6e0aca6e429a65c55d938a50e16d",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/genesis_and_sn.rs",
+      "path": "code/rust/wdp/genesis_and_sn.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -107,7 +107,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "First separation of distinct presentations from the collapsed base exhibits an exact cost-two floor and combinatorial degeneracies. First separation requires cost 2, with exactly 6 $\\mu_1$ ties and 2 $\\mu_2$ unary minima.",
   "statement_sha256": "1f481c451a650b954d27982369fcf92760f3e6821f4c8b737d9fd676ecf99a48",

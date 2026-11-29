@@ -61,7 +61,7 @@
     {
       "bound_sha256": "8f8bb8b1131dce78ae07cdbab93450e72554b5737930f46be636a6d825af4637",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_f2_calculus.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_f2_calculus"
@@ -69,7 +69,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -106,7 +106,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Over a supplied decidably linearly ordered field, punctured epsilon-delta limits obey constant, identity, sum, negation, product and uniqueness laws. Actual difference-quotient derivatives obey the product rule and are unique. A differentiable local maximum has derivative zero; this applies to a maximum relative to [0,1] only when 0<a<1. No completeness, Archimedean law, constructed real host or arbitrary extremum existence is asserted.",
   "statement_sha256": "79ec6845f63d68f4aa484f632e3e7df622e5690bc9785e7afabd863a6a8cce29",

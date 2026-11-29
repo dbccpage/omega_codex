@@ -109,7 +109,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -125,7 +125,7 @@
     {
       "bound_sha256": "6674c6709885edb32fb6c34048b5306da714322fb046bae3335a7bf1969a2516",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_lggr_carrier_recovery"
@@ -133,7 +133,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/distinction.rs",
+      "path": "code/rust/spine/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -338,7 +338,7 @@
     "N32",
     "N33"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For K : Kernel α β, the supplied zero laws make ZeroRel K an equivalence. Two inputs project to the same class exactly when they are zero-related. The quotient is subsingleton exactly when all pairs are zero-related. A unary question factors uniquely exactly when it is constant on classes. At any supplied class, halted and identity step relations give different successor behavior.",
   "statement_sha256": "29a6e22be03620db6d72fa4a3cc15ed21b0e4506dd4b071ca27f5425ff3fcace",

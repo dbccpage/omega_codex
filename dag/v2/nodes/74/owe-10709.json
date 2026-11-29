@@ -32,11 +32,46 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "OWED: Supplies the four explicit finite terms recorded in MetricInducedReggeHolonomy (DER-16574): metric_simplex_edge_table_terms (distinct from continuum IMG-08 simplicial_metric_edge_terms), pythagorean_normal_rotation_terms, hinge_orientation_gluing_terms, and clock_phase_calibration_terms.",
   "statement_sha256": "5bd3777d6ab8b8b9533facf89dcead3574954c8a74f23ce305129cbacd92b263",
   "status_detail": "SUPPLIED_HOST_TERMS",
-  "subjects": [],
+  "subjects": [
+    {
+      "code": "6287ac05-d956-4c3c-9882-8ea7a798f964",
+      "key": "general-relativity",
+      "label": "General relativity",
+      "review_slug": "finite-metric-table-hinge-gluing-and-clock-terms",
+      "role": "primary",
+      "statement_sha256": "5bd3777d6ab8b8b9533facf89dcead3574954c8a74f23ce305129cbacd92b263",
+      "system": "PhySH"
+    },
+    {
+      "code": "52",
+      "key": "combinatorial-geometry",
+      "label": "Convex and discrete geometry",
+      "review_slug": "finite-metric-table-hinge-gluing-and-clock-terms",
+      "role": "secondary",
+      "statement_sha256": "5bd3777d6ab8b8b9533facf89dcead3574954c8a74f23ce305129cbacd92b263",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "finite-metric-table-hinge-gluing-and-clock-terms",
+      "role": "secondary",
+      "statement_sha256": "5bd3777d6ab8b8b9533facf89dcead3574954c8a74f23ce305129cbacd92b263",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Names the metric edge table, Pythagorean rotation, hinge gluing and clock calibration supplied to the finite holonomy construction. These terms specify the model.",
+    "reviewed_statement_sha256": "5bd3777d6ab8b8b9533facf89dcead3574954c8a74f23ce305129cbacd92b263",
+    "slug": "finite-metric-table-hinge-gluing-and-clock-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
   "title": "Supplied finite simplicial metric edge-table, Pythagorean normal rotation, hinge orientation gluing, and clock phase calibration terms"
 }

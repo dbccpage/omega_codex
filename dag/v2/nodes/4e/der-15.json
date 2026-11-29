@@ -24,7 +24,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -94,7 +94,7 @@
     "RT-07",
     "RT-08"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "A natural section sec : Unit -> alpha x alpha of AdmissiblePair obs under endomorphism sigma exists iff sigma fixes both components of an admissible pair; on Bool with obs = id and sigma = counterpart, raw admissible selection (false, true) exists while naturality is obstructed, and on Fin 3 a single fixed carrier point 0 under swap3 is insufficient (N17 / RT-07); on a 3-locus Bool triangle, untwisted transports glue uniquely while twisted transports are pairwise solvable with no global section (N18 / RT-08); faithful network descent forces trivial loop holonomy (RT-06).",
   "statement_sha256": "4059c26b1d6479e908d5b8a46ea8f2291616e42b323513cc5194d4032ea1e2d9",

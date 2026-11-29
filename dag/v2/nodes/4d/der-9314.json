@@ -31,7 +31,7 @@
     {
       "bound_sha256": "b2105f49ae7b8d83f81aee22bc563c90da7baac29c17bf9a3049f44cc6adfffb",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_twelfth.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_twelfth.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_twelfth"
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the twelfth pin carrier, each of two tagged fixtures stays tagged under every finite sequence of the four changes, and the two fixtures differ. A non-identify change keeps the tag and an identification sets it. Task: return from each tagged fixture to the untagged state with the same term count and the same marks. Comparison class: finite sequences of the four changes. Cost: the number of changes. No sequence in this class returns the untagged state. Reading C-M2 is the record on the ninth state: the most recent identification, kept through later non-identify changes.",
   "statement_sha256": "c02e3f189008a568f5e58818b9b6b52f57d2d5f232048369897b8fb44bdee8e4",

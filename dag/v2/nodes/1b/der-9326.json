@@ -33,7 +33,7 @@
     {
       "bound_sha256": "51c7efdb3753cf72219c9aa3f989c6e8d62b077673fb3d401e53982933f99349",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_twentyfifth.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_twentyfifth.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_twentyfifth"
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the twenty-fifth pin carrier, a rename sends one table entry to the renamed entry, the record of a triple is that triple, and a rename keeps the blind bit. For n from 2 through 6 the shipped pair count is n times (n - 1) divided by 2 and the cone rank equals the pair count of n - 1. On this table nothing is filled, and the pinned cost, 3 plus the minimum over integer gauges of the shifted absolute sum of all nine entries, is 5: the gauge (0, 0, 1) attains 5, gauge zero gives 7, and two gauge-invariant pair sums give the lower bound 5. The value 6 is 3 plus the absolute record triple, a statistic of the record. A term count reaches another exactly when the other count is positive or both are zero. Task: the fewest changes to this table's result with nothing filled. Comparison class: every integer gauge on the three terms, and those six values of n. Cost: 3 plus the shifted absolute sum over all nine entries, and the cone rank on those n. The zero-loop rank stays DER-9302. Equality with Phi_1 is OWE-37, discharged by DER-11300 for antisymmetric tables only; this table is not antisymmetric, so only the identity at each gauge and the lower bound of DER-11300 apply.",
   "statement_sha256": "d8b23e73ebd6e50daffa2b65dc85c88a52bc0cf8b3e7957f84ffb8a5fb7f2d2f",

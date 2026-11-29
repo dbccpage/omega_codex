@@ -76,7 +76,7 @@
     {
       "bound_sha256": "b3abd74ae1f046c2c365bab9185c9183ff07aa572c46437be90c5523707009cc",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_cohomology_stage5.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_cohomology_stage5"
@@ -84,7 +84,7 @@
     {
       "bound_sha256": "d0b44d3508751bf87bd52f5a2aebb97d1378ed6eae23875352b02ef68737d4d2",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cohomology_stage5_mutations.json",
       "role": "rust_check",
@@ -93,7 +93,7 @@
     {
       "content_sha256": "0ec14e7aa9ab96a92f0a6ca251df5b3246d76614541dfa800d71aa5f1538ea2f",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/cohomology_stage5.rs",
+      "path": "code/rust/spine/information/cohomology_stage5.rs",
       "role": "rust_implementation"
     },
     {
@@ -133,7 +133,7 @@
     "N30",
     "OQ-02"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean (formal distinction and structural obstruction; imports WitnessedDifference.GraphTallyCohomology, WitnessedDifference.CechContextCohomology, WitnessedDifference.HigherSimplicialCohomology, and WitnessedDifference.Z2Associator; dependencies within propext and Quot.sound): delivers the first derived slice motivating IMG-01 by defining slot deletion deleteSlot i sigma with commuting face law deleteSlot_comm (j.val <= i.val), alternating integer cochains SCochain V k := (Fin (k + 1) -> V) -> Int, and coboundary sCoboundary k satisfying sCoboundary_comp_zero (sCoboundary (k + 1) (sCoboundary k c) sigma = 0 for all k : Nat and V : Type) alongside mod-2 sCoboundaryMod2_comp_zero. Constructs rooted cone antiderivative coneAntiderivative r satisfying sCoboundary_cone_homotopy, yielding full_simplex_cocycle_exact_iff for all k : Nat and degree5_cochain_slice_exact_iff on Fin 7. Establishes explicit chain adapters sCoboundary0_matches_graph_d0 to DER-13003 / DER-14500, sCoboundary1_matches_tet_d1, sCoboundary2_tet_eq_neg_bianchiCharge, and hollow_tet_monopole_not_sCoboundary1 to DER-55 hollow tetrahedron dDelta^3, sCoboundary2_matches_pent_d2 and sCoboundary3_matches_pent_d3 to DER-55 pentachoron Delta^4, and barCoboundary2_matches_z2_cob, barCoboundary3_zero_iff_z2_coherent, and xyz_bar3_cocycle_not_equivariant_coboundary to DER-206 Z2Associator.xyz. Integer-only i128 Bareiss and Smith Normal Form replay in code/rust/src/spine/information/cohomology_stage5.rs checks d_{k+1} o d_k = 0, cone homotopies, exact ranks, Betti vectors, and torsion across dDelta^2 ([1,1]), Delta^2 ([1,0,0]), dDelta^3 ([1,0,1]), Delta^3 ([1,0,0,0]), dDelta^4 ([1,0,0,1]), Delta^4 ([1,0,0,0,0]), dDelta^5 ([1,0,0,0,1]), Delta^5 ([1,0,0,0,0,0]), dDelta^6 ([1,0,0,0,0,1]), Delta^6 (127 simplices, [1,0,0,0,0,0,0]), and 6-vertex 10-triangle RP^2 ([1,0,0] with [2] torsion in H^2).",
   "statement_sha256": "64e6cbab47de27ed641147a8d3f114de431d0b7f290f3873449ba185ad44c86e",

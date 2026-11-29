@@ -1,29 +1,29 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "cc8199cbac8e835cac85a2bd4087ab2d66edd13a26334fa0781725020bacdcfc",
+      "bound_sha256": "0bf2e36a219aa287fa6780c20c02c1f6024357c593d549014cb9bc7d3a9d8752",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/blind_source_strong_control.rs",
+      "file": "code/rust/cognitive_warfare/tests/blind_source_strong_control.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:blind_source_strong_control"
     },
     {
-      "content_sha256": "c2398ecc59c565731ccaaf9b650da2e1bc8e36779768e0c686bea455d962905c",
+      "content_sha256": "818e2ef8740b82f4971fcdf8e545fc66e265652843f3b5690ce06f45bd7e2e97",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/blind_source.rs",
+      "path": "code/rust/cognitive_warfare/blind_source.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "1b787e2ee987b9b4c3e1481d6a8d6554a55d1fb5ea159159800acb0c993d8d91",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/blind_source/strong_control.rs",
+      "path": "code/rust/cognitive_warfare/blind_source/strong_control.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "54a4c2e4b997e2cc959d7f4900b0b30ab59b281673e76b8a3108326b475ae062",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/bin/replay_ast06.rs",
+      "path": "code/rust/cognitive_warfare/bin/replay_ast06.rs",
       "role": "rust_implementation"
     },
     {
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the 27 synthetic submissions generated at seed 20261115, the warrant audit and the independently implemented source-checking verdict rule use the same trusted receipt registry and the same metered probe schedule per case. The warrant audit selects the schedule and the control reissues it. Both produce 3 supported, 12 refuted, 11 unresolved, and 1 scope or inconsistency refusal with 0 wrong decisions at 19 probe units each. Decision coverage matches in both the calibration and held-out splits. The fixture labels grade the decisions. The result applies to verdicts on these observations. Independently chosen schedules, probe acquisition outside the model, and attribution fall outside the comparison.",
   "statement_sha256": "edf86aec22137d047461da67d6ca11cc5f16ca90e7b9a3cdfa17295f58a415d0",

@@ -32,7 +32,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -40,7 +40,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -60,7 +60,7 @@
     {
       "content_sha256": "837862c66d74716dae21d897f77a817a86de451392b3272293682759e47d7541",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch11_intersubjective_descent.rs",
+      "path": "code/rust/wdp/chapters/ch11_intersubjective_descent.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -98,7 +98,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Intersubjective presentation descent on a 3-window cover exhibits a frustrated parity obstruction when overlap cycles sum to odd parity.",
   "statement_sha256": "d60cc7079362592cb43f29cbe232f50574f8de1b9f9ff3c73010940ffa50f90a",

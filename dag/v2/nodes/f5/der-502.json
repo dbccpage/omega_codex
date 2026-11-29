@@ -55,7 +55,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -63,7 +63,7 @@
     {
       "bound_sha256": "ca560547819bc37d004d66f454ed672b9a64eb46212a105706b682594f5e4039",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_source_coding.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_source_coding.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_source_coding"
@@ -71,13 +71,13 @@
     {
       "bound_sha256": "c004c11b5d5c8b72f5b97fb7a768e947f497b5e944fcf523f7d1861117f1d9e1",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_check_source_coding.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_check_source_coding"
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -87,7 +87,7 @@
     {
       "content_sha256": "7156db211197dec69a7aec810fa9758abaca5c6ae62f83d0da908e0b57717bbd",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/source_coding.rs",
+      "path": "code/rust/spine/information/source_coding.rs",
       "role": "rust_implementation"
     },
     {
@@ -127,7 +127,7 @@
   "research_map_refs": [
     "N09"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/SourceCoding.lean (core-only new derivation of the single-shot form of Shannon 1948 Theorem 9; no legacy Lean or Rust is reconstructed; layer structural obstruction and operational specification, no physical reading): a source is a list of positive natural counts n_i with total n, a code gives lengths l_i, and cost is sum n_i l_i. With H = sum (n_i/n) log2(n/n_i), the real inequality H <= sum (n_i/n) l_i is, after multiplying by n and exponentiating, the natural-number inequality n^n <= 2^cost * prod n_i^n_i, and sum (n_i/n) l_i < H + 1 is 2^cost * prod n_i^n_i < 2^n * n^n; only the integer forms are Lean statements. Floor, with task single-shot lossless prefix coding of the declared source with the symbol counts known to the decoder (arbitrary-length stream parsing through prefix_decode_unique needs nonempty codewords; a one-letter source has Shannon length 0, code [[]], Kraft sum 1 = 2^0 and equality in the floor), comparison class every prefix-free Bool code (source_coding_bound, through kraft of DER-501) and more widely every length vector with Kraft sum at most 2^L (shannon_bound), cost measure total length in bits, the codebook, the counts and encoder or decoder running cost excluded: n^n <= 2^cost * prod n_i^n_i. Route: integer AM-GM n^n prod y <= (sum y)^n (amgm, from the homogeneous Bernoulli inequality bernoulli via two_mul_le_sq and amgm_step), the two-point and n-ary integer Gibbs inequality n^n prod q_i^n_i <= (sum q_i)^n prod n_i^n_i (gibbs_two, gibbs), then q_i = 2^(L - l_i) (total_weights, selfProd_weights, wsum_weights, wprod_cost); no division or subtraction is used. Attainment: shLen N m is the least l with N <= m 2^l (shAux_spec, shLen_spec, shLen_upper); Shannon lengths satisfy Kraft (kraft_of_dominated, shannon_lengths_kraft) and give 2^cost * prod n_i^n_i < 2^n * n^n strictly (cost_upper_le, cost_upper_lt, shannon_lengths_cost); with kraft_converse of DER-501 a prefix-free code with those lengths exists and satisfies both inequalities (shannon_code_exists; the statement does not say the codewords are nonempty, and for a one-letter source the code is [[]]). Decided fixtures: counts (2,1,1) with lengths (1,2,2) give equality 4^4 = 2^6 * 4 and are the Shannon lengths with canonical code 0, 10, 11 (fixture_dyadic_equality, fixture_dyadic_shannon); counts (3,1) give Shannon cost 5 with 256 <= 864 < 4096 while the code 0, 1 costs 4, so Shannon lengths are not the minimum (fixture_three_one); lengths (1,1,2) fail Kraft and the conclusion fails, 256 > 128 (fixture_kraft_needed); eight unit counts give 8^8 = 2^24, the fixed-width case of DER-184 (fixture_uniform_eight); a zero count has no Shannon length (fixture_zero_count). Not recovered: no limit theorem, no typical-set or block-coding asymptotics, no real-valued entropy, no irrational probabilities, no exact minimum (Huffman), no floor for uniquely decodable non-prefix codes (McMillan), no channel coding; these stay with OWE-59.",
   "statement_sha256": "867e4229129a67f820f0b9485dc574f0137ff0c820ca678459d3cbb33fe8168d",

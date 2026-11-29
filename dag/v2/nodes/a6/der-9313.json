@@ -27,7 +27,7 @@
     {
       "bound_sha256": "82ec4d78b9cd0dbd3dd890077073fbbcbc4b4420ae70a6b19ecb40f454233a8f",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_eleventh.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_eleventh.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_eleventh"
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the eleventh pin carrier, the collision writing does not determine r and determines s, and the two writings of the pair canonicalize to one writing. Task: separate the r collision from s. Comparison class: the two writings of one pair and their canonical images. Cost: the size, which the relation swap and the name swap both preserve.",
   "statement_sha256": "7de1cd94e514a679441aa02ca3d8ca88b94e6e49a2bacda12a97d8d97dec980d",

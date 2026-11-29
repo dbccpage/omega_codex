@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "10c26acda4245b6eaa63279e7c272daf4b2d539e7dde5b7e6406ff27ae47195e",
+      "bound_sha256": "0e97ef2151008f46748b3936910899201d4cb9b9f20d93a9dea402e34c4c495b",
       "crate": "tfqm_engine_integration_tests",
       "file": "code/rust/tests/ready_intake.rs",
       "kind": "rust_check",
@@ -11,7 +11,7 @@
     {
       "content_sha256": "1938298df79d659e2082a0f9eb86eaa1a23ec05211afc4d06dcee2b1bca596fe",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_all_m_inertia.rs",
+      "path": "code/rust/wdp_engine/tests/derivation_controls/wdp_appw_all_m_inertia.rs",
       "role": "rust_implementation"
     },
     {
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Exact inertia of the four-site CAR ring response at each M=1,2,3,4 has (positive, negative, zero)=(4M,1,4M−1) on 8M labels.",
   "statement_sha256": "9be7e5f4eb772722105c4608b49efe346cf45e8389db0ce19ab1336a3fbfaaf4",

@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The pinned tracker accepts energies 0,1,1,2 on R,E,M,Lambda. It checks positive changes in Φ on E and M, allows equality, and does not enforce the docstring's Φ+Γ bound or its Lambda restriction.",
   "statement_sha256": "0a28224bbb8f9225ac221c2027f329465e51e5162549058d519d853038b03064",

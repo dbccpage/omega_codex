@@ -21,7 +21,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     }
   ],
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "DER-26152. The rim consists of edges with one incident face and their endpoints. In the split square the four outer edges each occur once and the diagonal occurs twice, so a rim declaration containing the diagonal fails. Recovered claim (low value): The rim is exactly the edges with one incident face plus their endpoints; a split-square diagonal declared rim is refused. Legacy source: pfp/infrastructure/tower_research/level_engine/payload/rim_cochains/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-35.map.json as PFP-35/rim-exact; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "02d1a19bd071ea06c444a16b3a192324994f5e9af4c44831d5269825ad2392a1",

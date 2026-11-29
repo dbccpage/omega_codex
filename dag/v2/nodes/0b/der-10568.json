@@ -31,9 +31,9 @@
       ]
     },
     {
-      "bound_sha256": "dd421b7086270e8f7e5c6d4b88b4b5633d82dede1a08a2ab5f490955014dc7ab",
+      "bound_sha256": "b3e2f2434de8fb225d4e8c39b74c6e5bd99d57b76862a440fc1a53d8a87e8042",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/unit_catalogue.rs",
+      "file": "code/rust/cognitive_warfare/tests/unit_catalogue.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:unit_catalogue"
@@ -57,7 +57,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -81,7 +81,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "code/rust/src/cognitive_warfare/tests/unit_catalogue.rs reads the pinned dag/derivations/cw_migration/source/derivation_unit_catalogue.json and checks its bytes, header marginals, 8526 nonempty groups, 27073 distinct member IDs, prefix counts, standalone ID rule, 259 one-member source groups, and zero graph_links on every row. CognitiveWarfare.Source.UnitCatalogue checks the corresponding numeral identities and conditional row-partition statements; a triage label supplies neither proof nor endorsement. The member count is 36 below the 27109 review numeral in the DER-10535 atlas-spine series (ledger arithmetic at DER-10538). This is a count comparison, not an ID match, and no spine numeral changes.",
   "statement_sha256": "4e04f1c9c7112f2c06c4c3b02aaa56e278ed507d4f9ac67df0978bdf31b8fc90",

@@ -27,7 +27,7 @@
     {
       "bound_sha256": "87cc2e324c63bcbb3c798b71f6c3602f066fd2d84c6391735d96bba288dabb16",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_cheap_phases.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_cheap_phases"
@@ -35,7 +35,7 @@
     {
       "bound_sha256": "1c367459f93b16b67ae5d85e666f27718a53f2132c366e35e844c18c966a9f28",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cheap_phases_mutations.json",
       "role": "rust_check",
@@ -69,7 +69,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/CheapPhases/QutritWigner.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Over the Eisenstein integers (DER-347) the Fourier step and the phase step diag(1, 1, w) generate exactly 12 states from |0> up to Q(w) scalars. With the phase-point operators A(a, b)|j> = w^(b (j - a)) |2a - j>, every Wigner numerator is a real Eisenstein integer, and each of the 12 tables is nonnegative, sums to 1 and is uniform on 3 of the 9 points. The state (0, 1, -1) has W(0, 0) = -1/3; the sign step diag(1, 1, -1), which is not cheap (R X R^H is proportional to no X^a Z^b), sends |+> to a table with two entries -1/9; total negative masses 1/3 and 2/9. Fixtures of Gross's theorem for odd N, not the theorem; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
   "statement_sha256": "3746c1d37ecae27747ee56cf4fd84cc20f74626db5a48e85cd73ddcbfa618aef",

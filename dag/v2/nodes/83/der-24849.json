@@ -3,7 +3,7 @@
     {
       "bound_sha256": "3eb96b89d91e630d46f6a5d328560978bef4780fee52ff981e6d209d31a3b4e7",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+      "file": "code/rust/checks/checks_g02/tests/grade_two_fixtures.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:grade_two_fixtures"
@@ -11,7 +11,7 @@
     {
       "bound_sha256": "ab57a81647df7acd1dce5ca232368639705b5ac2135e58625866b9d385959f09",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_grade_two_entropy.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_grade_two_entropy.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_grade_two_entropy"
@@ -31,7 +31,7 @@
     {
       "content_sha256": "f40ef198cc3dcd5812a01c63a84035ad9d446a8dbac4409dcaacf6ce54882b09",
       "kind": "local_disk",
-      "path": "code/rust/src/finite_probability/entropy_exact.rs",
+      "path": "code/rust/finite_probability/entropy_exact.rs",
       "role": "document_reference"
     },
     {
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Original-host Lean bounds every later rational truncation of the atanh series. Rust replays the rational entropy endpoints and zero-mass case. The written integral argument gives 2/3<ln 2≤25/36, and a native real-logarithm correspondence remains open.",
   "statement_sha256": "3012ec4294c6824d44621b83a0edebe6f2bc9371c688c4dab0de63d9d4aa302a",

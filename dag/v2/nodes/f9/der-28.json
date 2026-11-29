@@ -23,15 +23,15 @@
     {
       "bound_sha256": "094948846a9808f299f32995f2b6f4e17246e355ac7bfa60206933479a3f64ed",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_orbit_decomposed_l1_weights"
     },
     {
-      "bound_sha256": "233f3b3d3c5d932c3c06ec1c1b8a4ad6a3111c1dff063d01d3e714eb774426eb",
+      "bound_sha256": "1bde4a5a08d9298f25e455e9c4af044945fdf6ee06694b6d7effe41fef17d05a",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_owe12_cost_replay.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_owe12_cost_replay"
@@ -55,7 +55,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -101,7 +101,7 @@
     "OQ-08",
     "RT-12"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Establishes multi-step trace commutation between FullWDPWorld and pinned legacy Represented.World replay at zero admission/retention cost (oq08_full_guard_trace_commutes_at_zero_adm_ret_cost), constructs the singleton-view embedding embedHWorld : HWorld -> Bool -> World and event map embedHEv : HEv -> Event (singleton_view_bounded_eq, singleton_view_mem_map_iff), shows unconditional commutation on admitTok, require, and setBudget events (embedHWorld_commutes_admit_require_budget), and characterizes exact addView step agreement iff v notin hw.views, increaseB (embedHWorld hw licensed) [v] = true, and licensed = true (embedHWorld_addView_commutes_of_novel_separating_licensed, embedHWorld_addView_accepted_iff), narrowing OWE-12 to non-singleton multi-locus views and prose-level cost-accounting reconciliation.",
   "statement_sha256": "67ea51489f18cbfd9646556b70be95c52c73e1e5ce2ea718d9e16c240279ca13",

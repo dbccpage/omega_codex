@@ -24,9 +24,9 @@
       ]
     },
     {
-      "bound_sha256": "dd834e6946b5d182ac6d0442a7aca531f5d63855af4c4a4f8771f4514bc4b4dc",
+      "bound_sha256": "1da8d555c54a647e0d8abeba227e8517570a6d9ecf6a9ed2c2c27e5e5f122982",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_observer_census.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_observer_census.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_observer_census"
@@ -34,7 +34,7 @@
     {
       "bound_sha256": "11526a534ec31ce49770de1473604c5a214952dc2ed35efa954da767b775332e",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_observer_census_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_observer_census_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_observer_census_mutations.json",
       "role": "rust_check",
@@ -43,7 +43,7 @@
     {
       "content_sha256": "47b8495522f84b18f01269b39dc70085fa35750100b3e3fa99cd3abfc8c982b3",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/observers/kernels.rs",
+      "path": "code/rust/presentation/observers/kernels.rs",
       "role": "rust_implementation"
     },
     {
@@ -88,7 +88,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/ObserverCensus.lean (new core-only finite census; axioms within propext and Quot.sound; no imports; every theorem is closed by decide; layer formal distinction on listed finite tables, no reading of any other system) and in code/rust/src/checks/checks_g07/tests/test_observer_census.rs. The statement for every carrier is DER-158 (nonconstant_common_iff_join_not_total); this node is a census on carriers of size 2, 3 and 4 and a comparison with two recorded legacy outputs, obs_factor_output.json and architectures_output.json under dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/ (legacy scripts obs_factor.py and architectures.py of CW at eb1089653539, Python, not carried). Lean, over the set partitions of the carrier listed as restricted growth strings: the fifteen listed partitions of four points have fifteen different kernels (parts4_distinct_kernels); for sizes 2, 3, 4 the numbers (partitions; ordered pairs with both members non-constant; of those with a total join; with neither member determining the other; of the last with the pair read together injective) are (2, 1, 0, 0, 0), (5, 16, 6, 6, 6) and (15, 196, 90, 120, 84) (census2, census3, census4); on every listed pair a non-constant common invariant is listed exactly when the join is not total (iff2, iff3, iff4); the recorded example on three points, classes {0,1}|{2} and {0,2}|{1}, has a total join, no non-constant common invariant, and is injective when read together (example_no_common, example_joint_injective). Rust recomputes every field of both recorded outputs with the kernel-join functions of code/rust/src/presentation/observers/kernels.rs and every field agrees; beyond the Lean numbers this covers kernel inclusion against the existence of a map between images, and the least number of extra two-valued readouts that, read with the first member, determine the second: on size 3, zero for 7 pairs and one for 9; on size 4, zero for 45, one for 135 and two for 16 (task, determine the second observer; comparison class, every family of two-valued readouts on the carrier; cost measure, the number of readouts; values found by search in Rust only, no lower bound beyond these sizes). Rust only, supplied observers on the 8 graphs on three labelled nodes: edge count (4 blocks) and the unlabelled graph (4 blocks) have the same kernel and each determines the coarse class (2 blocks) and the edge parity (2 blocks); the labelled-edge readout (2 blocks) is determined by none of the other four, determines none of them and shares only constant invariants with each; the coarse class and the parity share only constant invariants; all 20 ordered pairs match the recorded kernel order and join class counts. The supplied change observer, the number of edges on which two different graphs differ, takes 3 values on the 56 changes, determines the parity of the change in edge count and does not determine its sign. The observers are supplied tables; the legacy word for them is not carried as a claim.",
   "statement_sha256": "6b1b2a647e6982068b406e1faf997597e47afc17416033067183342a55532dbc",

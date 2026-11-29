@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Variance identities, named capacity lists, belonging and mediation stories, a proposed council protocol, and imported background readings in the paper 002 archive are not finite theorems. They stay owed because they are statistical, empirical, or institutional hypotheses rather than statements about a finite carrier in CognitiveWarfare.Paper002Institutions. The checked Nat and Bool fixtures are DER-10513, DER-10514, DER-10515, and DER-10516.",
   "statement_sha256": "060e44d4c5f81dbd1f98f2e9cb52cac047136bd9c5bddafbe243cb473bfd3107",

@@ -42,7 +42,7 @@
     {
       "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
       "role": "rust_check",
@@ -83,7 +83,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean (no imports; each theorem keeps the source type, and a concrete arithmetic fixture does not discharge a stronger general theorem). Dual witnesses and repair: l1_dual_witness_subgradient_weight_sensitivity, cycle_bottleneck_weight_pivot_threshold, realizable_defect_soundness_kernel_intersection, product_retraction_residual_vs_local_extension, skew_repair_norm_attainment_divergence_and_obstruction. Collisions and channels: single_colliding_pair_error_lower_bound, disjoint_colliding_pairs_additive_error_lower_bound (two colliding pairs; the disjointness hypothesis is unused), side_information_channel_capacity_and_fiber_error_floor, product_of_experts_disjoint_support_collapse_vs_mixture (positive expert sums give a mixture sum at least 2, with the concrete (1,0) versus (0,1) collapse). Cochain and complex fixtures: simplicial_cup_product_and_leibniz_cocycle_identity, mayer_vietoris_local_exactness_gluing_obstruction, discrete_hodge_harmonic_orthogonality_and_decomposition (the vector h = (3,0,0), not the general decomposition), hodge_laplacian_energy_sum_of_squares_kernel, discrete_regge_hinge_deficit_and_gauss_bonnet, fibered_pullback_compatibility_and_mediator_uniqueness, dfa_concatenation_state_mismatch_obstruction. Aggregation, dynamics and monitoring: two_player_shapley_efficiency_and_symmetry, quorum_threshold_vs_product_defect_separation, kraus_trace_preservation_and_blindspot_residual, catalyst_residual_accumulation_and_cycle_ceiling, optional_stopping_expectation_conservation_vs_skew, closed_loop_receipt_feedback_repair_convergence_vs_uninformed_retry, coupled_multi_monitor_joint_repair_whack_a_mole_vs_pareto_convergence, infeasible_coupled_multi_monitor_empty_intersection_oscillation_vs_escalation, linearized_pipeline_jacobian_soundness_vs_stealth_blindspot. The historical names are kept where the statement is fixed arithmetic; DiscreteHodgeSplit and ProductOfExperts stay open.",
   "statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad",

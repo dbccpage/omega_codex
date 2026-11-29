@@ -3,7 +3,7 @@
     {
       "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+      "file": "code/rust/checks/checks_g08/bin/check_one_way_of_seeing.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_one_way_of_seeing"
@@ -62,7 +62,7 @@
     "N20",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The bare comparison permits a forward probe relation whose reverse fails. Reciprocity is an additional term on this base. Historical obligation: OWED: Priced as NEEDED by DER-14600 on base TwoMoves.Comparison without CapacityConservation (once CapacityConservation is supplied, DER-80 through DER-85 derive Reciprocity). Under bare counting cost on two sectors (DER-76), probe independence is not symmetric (DER-78: independent_of_probe vs. independence_not_symmetric), and DER-14600 (WitnessedDifference.InnerSeparabilityCountermodel) instantiates l1PairComparison : TwoMoves.Comparison on Int x Int satisfying all 18 base Comparison fields while refuting Reciprocity on u = (1, 0), v = (1, -1) (l1Pair_probeIndep_forward, not_l1Pair_probeIndep_reverse, not_l1Pair_reciprocity; 0/136 forward failures vs 48/136 reverse failures on 1 <= q <= 8, |p| <= 8), retiring reciprocity_terms as NEEDED DER-14600. Supplying presentation-observation reciprocity (Reciprocity in WitnessedDifference.TwoMoves) prices the symmetry of mutual probe independence across presentation and observation roles.",
   "statement_sha256": "3711fc446d4b373c0fde2de1cfad3ca1b83ec233d3c7d18d6a59356ba55cd5ec",

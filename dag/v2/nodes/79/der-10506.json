@@ -34,7 +34,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Readout (0, 0, 1, 1) with the action (0, 1, 2, 3) has two future classes and one fixed-length bit. The action (0, 2, 1, 3), read as a position list rather than cycle notation, has four future classes and two bits, and separates states 0 and 1 in one step.",
   "statement_sha256": "7cb0c54a7300e960905dc21c89e6f7d5e29d6976d473f49897cbf67f66a3718d",

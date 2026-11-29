@@ -45,8 +45,8 @@
     },
     {
       "bound_sha256": "ccc2570c2ced04d6f68a2783d9ddeb52590045e882be989ca5242cad544c90ec",
-      "crate": "omega_codex_kernels",
-      "file": "code/rust/src/reconstruction_certificate.rs",
+      "crate": "workspace",
+      "file": "code/rust/reconstruction_certificate.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "file:reconstruction_certificate"
@@ -102,7 +102,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "An accepted finite rational certificate supplies a symmetric nondegenerate bilinear form and a linear isometric spanning orbit reproducing every supplied receipt. Shift invariance follows inside the supplied window. Symmetry is independently checked; the nonsymmetric counterexample is rejected for every witness. Positive and indefinite examples are accepted. Certificate discovery, rank-stabilization completeness, uniqueness, positivity and physical continuation are not established. Rational carriers and comparison semantics remain supplied; OWE-05 and IMG-03 remain open.",
   "statement_sha256": "288b6de35249dad19d4b0f8a165ab4c976668f23ac4a7cb26fd922f5a205ee63",

@@ -47,9 +47,9 @@
       ]
     },
     {
-      "bound_sha256": "459b0ac6e3282d7115a529d107c11da65d955ee9b7df4bfddac8ca01168f1b34",
+      "bound_sha256": "1f5fabe47db03fd1959ecb4e945a1dadff17da45210ca5c535eda4e018bec637",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_left_tail_stage1.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_left_tail_stage1"
@@ -57,7 +57,7 @@
     {
       "bound_sha256": "cf718755a00103766c6b0d17947ffe5b2bf3ad643e45e71a49856baac4c0b266",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_left_tail_stage1_mutations"
@@ -65,7 +65,7 @@
     {
       "content_sha256": "4b106bbfdf4aa8d508fc85eb4cdae9dde2f6e86d955c18e6205a638f64dc6926",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/left_tail_stage1.rs",
+      "path": "code/rust/spine/information/left_tail_stage1.rs",
       "role": "rust_implementation"
     },
     {
@@ -103,7 +103,7 @@
     "N05",
     "N14"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/ChoicePrinciplePrices.lean (formal distinction and structural obstruction only; imports OrientationPrice; dependencies within propext and Quot.sound): BinarySelection implies UniqueChoice and UniqueChoiceBool (binarySelection_implies_uniqueChoiceBool), and U0FamilySection directly implies UniqueChoice by padding {y : Y // R i y} with a Bool flip coordinate (u0FamilySection_implies_uniqueChoice), collapsing BinarySelection <-> UniqueChoice and U0FamilySection to BinarySelection <-> U0FamilySection (binarySelection_iff_u0FamilySection) and matching pointed FamilyOrientation (familyOrientation_iff_binarySelection). UniqueChoiceBool matches PartialTests (partialTests_iff_uniqueChoiceBool) and supplies a uniform Bool equality test across any family of two-element fibres without EM or WLEM (uniqueChoiceBool_uniform_twoFibre_eqb). Pointed initiality Initial (orient p a) matches Nonempty (DecidableEq p.H) (pointed_initial_iff_decidableEq) alongside u0_decidableEq_schema_iff_uniqueChoiceBool and carrier_decidableEq_schema_iff_boolComp (scoped separately from OWE-45, discharged by DER-403); observer cotransitivity matches WLEM (observer_cotransitivity_iff_wlem), observer zero-stability matches DNE (observer_stability_iff_dne), and unrestricted RelUndone totality across arbitrary transition systems matches EM (undone_totality_schema_iff_em), while enumerated finite reachability is decidable via relUndone_decidable_of_enumerated and OWE-36's concrete PairExcessCost four-change decision procedure remains open. For Z/2-actions, equivariant single-valued graphs force equivariant unique selectors on Fin n unconditionally (z2_graph_equivariant_unique, z2_finiteSource_uniqueChoice) whereas arbitrary triv X sources into finite target Bool cost UniqueChoiceBool (z2_finiteTarget_choice_iff_uniqueChoiceBool); global equivariant selectors and Z2U0Bundle sections fail on triv Unit -> flip Bool and Quot SameFlip -> flip Bool (z2_flip_no_global_selector, z2_bundle_global_section_refuted, z2_quotient_modulo_flip_obstruction) while Kripke-Joyal cover lifting holds (z2_cover_lift_holds). External host non-derivability transfer remains open in OWE-200.",
   "statement_sha256": "a3051a82a2b2eeb729425bcb2645ec85e44f8cf9790e339d32becc14940fb342",

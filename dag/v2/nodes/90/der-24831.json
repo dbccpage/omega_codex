@@ -27,7 +27,7 @@
     {
       "bound_sha256": "3eb96b89d91e630d46f6a5d328560978bef4780fee52ff981e6d209d31a3b4e7",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+      "file": "code/rust/checks/checks_g02/tests/grade_two_fixtures.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:grade_two_fixtures"
@@ -47,13 +47,13 @@
     {
       "content_sha256": "18779cb056be3cb3d144d03b9b64ff983d83d379213f026db8f46cd8e8f6e31a",
       "kind": "local_disk",
-      "path": "code/rust/src/runtime/symbol_host_runtime/src/stabilizer/solver.rs",
+      "path": "code/rust/runtime/symbol_host_runtime/stabilizer/solver.rs",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e66167e190bebb208e962e52256238375562cee7f621c6c9475210f6b3170213",
+      "content_sha256": "9f06945b91644f7a235c5cf3615bb124f43af3a5fad75bb13fd3501c3158840e",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/examples/grade_two_pauli.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/examples/grade_two_pauli.rs",
       "role": "document_reference"
     }
   ],
@@ -76,7 +76,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For commuting Hermitian Pauli penalties each generator-sign sector has dimension 2^(n−k); minimization and multiplicity follow. The output carrier can refuse a mathematically valid exact energy.",
   "statement_sha256": "766d3e37dc2d31fd88a11e284d0ee1f8f8d238547497440baed0b23e0ec5de49",

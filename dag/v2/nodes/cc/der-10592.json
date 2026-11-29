@@ -22,7 +22,7 @@
     {
       "bound_sha256": "1c33d6474523a67b914ba49e34b966c64020860aec69f11451354712896a6c84",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/minimum_rsi.rs",
+      "file": "code/rust/cognitive_warfare/tests/minimum_rsi.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:minimum_rsi"
@@ -30,7 +30,7 @@
     {
       "content_sha256": "60f8db6ce0f1c4466cd2dd6ebd1a42ce8b1a955c5b68bc46cd19760ee8a6df46",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/minimum_rsi.rs",
+      "path": "code/rust/cognitive_warfare/minimum_rsi.rs",
       "role": "rust_implementation"
     },
     {
@@ -40,7 +40,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -64,7 +64,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.MinimumRSI, 5 theorems check the following. A card is a list of tap and delete instructions, and program n is n taps followed by delete. Program n on any input returns the input with its first tap removed, at cost n + 1, so all programs give the same output. One step turns program n + 1 into program n at strictly lower cost, and program 0 is fixed by the step. The only axiom used is propext. The Rust port code/rust/src/cognitive_warfare/src/minimum_rsi.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/minimum_rsi.rs (1 test) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "f83b415784e0e5c50321b8923644444120772067b7c9cb45805aee0ddf119748",

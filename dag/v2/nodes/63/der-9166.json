@@ -26,7 +26,7 @@
     {
       "bound_sha256": "f044194929f3294013a8e41998fa0470f63cbffc9cd70a24daf37bbabb921181",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_triangle_negative_mass.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_triangle_negative_mass.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_triangle_negative_mass"
@@ -60,7 +60,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For three supplied binary edge tables with uniform singles and disagreement numerators p, q, r over d, the minimum negative mass of a normalized signed joint is max(0, p+q+r-2d, p-q-r, q-p-r, r-p-q)/(2d). The lower bound uses only the total and the three disagreement counts; splitting each antipodal class mass equally attains it. The report p=q=r=3, d=4 costs 1/8. Rust independently minimizes over the whole one-parameter solution line on 4,355 instances.",
   "statement_sha256": "009422aa2d03ab814c930faaaf6223d06015cbbd44c2f85a52582e4e8bcb3f0c",

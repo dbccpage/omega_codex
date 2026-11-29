@@ -21,7 +21,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     }
   ],
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "DER-26146. All 108 adapters have a v1 counterpart. After removal of the research header 107 bodies agree byte for byte. T023 differs only by its spec import. Recovered claim (low value): All 108 adapters exist in tower_evidence/level_engine/v1/bindings/adapters; 107 are identical after stripping the 2-line 'Research-grade adapter' header; T023 differs only in its spec import path. Legacy source: pfp/infrastructure/tower_research/level_engine/adapters/*.py (diff vs pfp/infrastructure/tower_evidence/level_engine/v1/bindings/adapters). Listed in the legacy claim map legacy_2026-11-10/PFP-37.map.json as PFP-37/adapters-relocated-v1-copy; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "212910a60b55a40aca3bf731e2a34e28a6d85e6f549ed3de9991bd7e30cdcdfa",

@@ -40,7 +40,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -48,7 +48,7 @@
     {
       "bound_sha256": "2cd6ca79d6cd6f51ecbbb373f21c737cea046abfb82b18846d887bce1d8848a5",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_gaussian_born_and_ladder"
@@ -56,7 +56,7 @@
     {
       "content_sha256": "19a36bb9e7e518c8b39fe1e9ea8a11a5e1270291c88a767ed5109d8901ac5b5c",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/gaussian_quadratic_selector.rs",
+      "path": "code/rust/spine/information/gaussian_quadratic_selector.rs",
       "role": "rust_implementation"
     },
     {
@@ -85,7 +85,7 @@
     "N20",
     "N21"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/GaussianQuadraticSelector.lean, decomposes every nonzero pair in Z[i] x Z[i] uniquely into H_2^depth(seed) with seed outside Im(H_2) (orbitDecomp_spec, general_h2_uniqueness), constructs anchored nonnegative H_2 weight-keepers realizing every rational multiplier c >= 0 (every_nonneg_multiplier_realized), characterizes separability by R(a, b) = R(a, 0) + R(0, b) (separable_iff_axis_sum), and gives both a positive quadratic non-separable witness 3 x^2 + 2 x y + y^2 at c = 2 (positive_quadratic_nonseparable_witness) and a swap-and-sign-symmetric non-separable witness at c = 2 (symmetric_nonseparable_witness).",
   "statement_sha256": "bdb5a31adefca7f93a942ec95933aeb03b49e2848d8354024190c0ce820d1c48",

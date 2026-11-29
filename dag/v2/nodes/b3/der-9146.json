@@ -29,7 +29,7 @@
     {
       "bound_sha256": "38007150b4bc34b4e33c2fcc72861828f4435f233253c20fb1762eabe915621b",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_binary_return_lift.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_binary_return_lift.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_binary_return_lift"
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On a supplied visible C2 coordinate and C2 kernel, associativity, visible projection and central kernel translation determine exactly two products by the square of a lifted step. The split product has all squares equal to identity. In the cyclic product either visible step lift squares to the nonidentity kernel element. These lifts act by opposite quarter turns on the four-position row, with reversal exchanging them and preserving the visible operation. The half turn can change the row's opposite-position readout while projecting to identity. An action of the original C2 always sends two steps to identity, and an action on Unit still hides the lifted half turn. The central lift and selection of its product remain supplied.",
   "statement_sha256": "7576f049c91ad3d84b3e7a96a564d5b879ef8cb55253b0429a759dce18a362da",

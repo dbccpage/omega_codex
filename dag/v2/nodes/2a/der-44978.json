@@ -48,7 +48,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "370bcdfe4c5cf22ccfd2d33361b60c568c2cf15001f20353267f46e40b952e0b",
+      "content_sha256": "43015bc0954f180096d4219ed5564aca1354d9023cffcb5d93795bb735d07ca5",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
@@ -58,7 +58,7 @@
   "claim_role": "characterization",
   "code": "COMP-DIFFERENCE-PATCH-ALGEBRA",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -78,7 +78,7 @@
     "N01",
     "N21"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/DifferencePatchAlgebra.lean (core-only Lean 4.33.0, 15 public theorems, 4 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): a decidable k-ary Boolean relation R is boundary-realizable by a finite monotone 3-occurrence witnessed-difference patch (BoundaryRealized, permitting repeated ports) iff R is invariant under global pole flip b -> !b (mixed_flip, allMixed_flip, boundaryRealized_poleFlip_invariant, splitNae_spec, chainSplits_spec, poleFlip_invariant_boundaryRealized, boundary_relation_classification). Concrete multiplicity contrasts show a 5-vertex non-linear patch forcing binary equality EQ_2 with interior multiplicity 4 (eq2NonLinear_boundary_iff, eq2NonLinear_count) and a 2-edge tree on 4 boundary ports forbidding (0,0,1,1) and (1,1,0,0) with non-uniform multiplicity histogram 0:2, 1:10, 2:4 (twoEdgeTree_boundary_iff, twoEdgeTree_count_histogram). The baseline Fano-gadget ternary census classifies 9 constructions as linear and 7 as non-linear (upgraded to all 16 strictly linear x1 and arbitrary arity k in DER-44982). Scope: characterizes realizable relations without claiming patch-size minimality; OWE-51 stays open.",
   "statement_sha256": "89f7259bd1827da1a12c5ac4e9dac229c43dd7f15dec515aa02c3f6c98af1dee",

@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Every rational one-edge report t is fitted by potentials 0,t. Its residual and empty-face curvature vanish under full unit coverage, even for reports larger than any specified raw bound.",
   "statement_sha256": "f1d335eff1b0208112bf76bd49c69327b0f47116b9265be9a61ad7c78d6f66b5",

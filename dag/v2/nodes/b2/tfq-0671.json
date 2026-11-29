@@ -31,7 +31,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -39,7 +39,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -59,7 +59,7 @@
     {
       "content_sha256": "c69d71ce633ad2c0b035de0a64997e9882abd0af9f38a546a922e90d29944738",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+      "path": "code/rust/wdp_standalone_calculi/calculi.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -97,7 +97,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc24 complex growth subdivision residual invariance formalizes exact relations verified by Lean theorems sumOver_append, sumOver_nonneg over declared finite carriers.",
   "statement_sha256": "9ef3f3c6ef659c9e8bdc263a3114719a727f6b9159b0a7b0b7d065a0c6fee292",

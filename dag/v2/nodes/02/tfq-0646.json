@@ -29,7 +29,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -37,13 +37,13 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -53,7 +53,7 @@
     {
       "content_sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/local_observation.rs",
+      "path": "code/rust/spine/information/local_observation.rs",
       "role": "rust_implementation"
     },
     {
@@ -71,7 +71,7 @@
     {
       "content_sha256": "1a3c126df543508a6bbb030f211805abc5cdb4191e6bf4ab1e79d3be1e030cc3",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_genesis_bridges/local_observation.rs",
+      "path": "code/rust/wdp_genesis_bridges/local_observation.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -108,7 +108,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb21 local observation completion blind collision formalizes exact relations verified by Lean theorems decoder_iff, blind_observer_collision over declared finite carriers.",
   "statement_sha256": "ac9d3751bb66b1611e57615520c35d6b358c39f08675461d4a30b679ea2f7025",

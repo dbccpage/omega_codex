@@ -25,8 +25,8 @@
     },
     {
       "bound_sha256": "dfe2a4ea1ff7acea53db1ec4fe8a52461056e34e45ee71d84d39c0375709fadd",
-      "crate": "omega_codex_kernels",
-      "file": "code/rust/src/checks/checks_g02/src/six_j.rs",
+      "crate": "workspace",
+      "file": "code/rust/checks/checks_g02/six_j.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "file:six_j"
@@ -34,7 +34,7 @@
     {
       "bound_sha256": "df1561b6742c2d6b2a3cefd1ab1bcdfabce113f7cc8c4fc7928cdd30948ffe9c",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_area_spectrum_six_j.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_area_spectrum_six_j"
@@ -42,7 +42,7 @@
     {
       "bound_sha256": "2322a68c1bf158539cb1c7fe02fa71d2583554f7866d72435bc926b2a829da94",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_area_spectrum_ladder_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_area_spectrum_ladder_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_area_spectrum_ladder_mutations.json",
       "role": "rust_check",
@@ -51,7 +51,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -92,7 +92,7 @@
     "N28",
     "N30"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/AreaSpectrumLadder.lean (new core-only derivation; no imports; axioms within propext and Quot.sound; integers only, spins doubled, n = 2j and k = 2m; a formal identity on integer tables kept as a finite fixture of the loop-quantum-gravity area spectrum, not a theory of gravity). Terms: the spin-j ladder with weights m = -j..j and squared raising coefficient (j - m)(j + m + 1), four times which is ladder n k = (n - k)(n + k + 2) (su2_ladder_terms, OWE-10702); the reading of the Casimir as an area and the factor 8 pi gamma l_P^2 are imported and not claimed. (1) On every weight the Casimir is the same: ladder n k + k^2 + 2k = n(n + 2), four times j(j + 1), for all integers n and k (casimir_on_ladder). (2) Consecutive coefficients differ by the weight: ladder n (k - 2) - ladder n k = 4k, the doubled form of [J+, J-] = 2 J_z (ladder_commutator). (3) The coefficient vanishes at the top weight and below the bottom one and is positive strictly inside, so the ladder has n + 1 weights (ladder_ends, ladder_positive_inside). (4) The squared levels n(n + 2) are 0, 3, 8, 15; the smallest nonzero is 3 at spin one half; they strictly increase with gap 2n + 3 (area2_values, area2_smallest, area2_gap, area2_strict_mono). (5) For n at least 1, n(n + 2) is never a perfect square, since n^2 < n(n + 2) < (n + 1)^2 (area2_not_square): no nonzero level is a rational multiple of the unit. Rust (code/rust/src/checks/checks_g02/src/six_j.rs) checks the ladder identities on every weight for n up to 40 and the non-square property and gap for n up to 10,000. Seven statement mutations fail to compile. Not claimed: that the Casimir is an area, the value of gamma or l_P (OWE-10704), the area of several punctures (a sum of square roots, not compared here), or any theory of gravity.",
   "statement_sha256": "a2c3d24e87c2df6a0edc36f3ad49a4ed79cce9d4cdfcbab7f9f81b64e3c4fc17",

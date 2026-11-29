@@ -3,7 +3,7 @@
     {
       "bound_sha256": "84ca7ed285fa089a35c0cdab869712c4da3b293dbe0b1b0847d38f8192a62c56",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_grade_two_receiver.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_grade_two_receiver.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_grade_two_receiver"
@@ -52,7 +52,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the supplied QOne quotient, group laws, layer coverage and a nonzero half of order two replay independently of the priced acquisition step.",
   "statement_sha256": "13158199abc5b34bf2177a17942b2356fa07302ea3e8cd8985d4e57d9fca8ff8",

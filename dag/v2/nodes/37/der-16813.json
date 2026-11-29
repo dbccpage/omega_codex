@@ -26,9 +26,9 @@
       ]
     },
     {
-      "bound_sha256": "51dd8d46e2b58bf9bb3fa6890070b6db23916ac940dc1813688d827ea7c12fb3",
+      "bound_sha256": "b9a059537e19449e83739861de80867593f61d229edcfad238f238fa5a08cb4d",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/finite_chain_clock.rs",
+      "file": "code/rust/checks/checks_g03/tests/finite_chain_clock.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:finite_chain_clock"
@@ -36,7 +36,7 @@
     {
       "content_sha256": "16a91babdf7d018154cf69c5d97d3b6c2ab4dcec81d4afc906f7c210a7cd8271",
       "kind": "local_disk",
-      "path": "code/rust/src/core/measurement/src/finite_chain_clock.rs",
+      "path": "code/rust/core/measurement/finite_chain_clock.rs",
       "role": "rust_implementation"
     },
     {
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For any ordered pair of indices on one supplied finite trace, its signed calibrated reading discrepancy lies between the negative and positive sums of the intervening edge allowances. Strict endpoint partitions with summed durations give valid coarse traces. At every pair of retained indices, matching readings and block durations give identical signed discrepancies, and blockwise budget domination gives fine budget at most coarse budget. The registered Lean result uses explicit ordered arithmetic laws; the Rust check exercises the exact rational implementation. The native Lean Rat edition has a separate dependency census.",
   "statement_sha256": "e35549a67e57d76e9a66784d05ffbb2321302251e09ae88002177a1251d7e955",

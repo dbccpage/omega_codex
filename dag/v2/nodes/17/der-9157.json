@@ -19,7 +19,7 @@
     {
       "bound_sha256": "739483807b7880c2a1b2e4d19f998d2c0e8b934c2adfdda2cd0fd7c4cdb07711",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_attained_carrier_coordinate_lift.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_attained_carrier_coordinate_lift.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_attained_carrier_coordinate_lift"
@@ -55,7 +55,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For a supplied finite split-cycle carrier sharing only the root and overlap, pairwise joint attainment supplies one rooted potential attaining every independent chart minimum. Over the declared rational field, if the sum of the minima is nonzero and square roots of the normalized minima and unit-mass pairs are supplied for every chart, the squared coordinate masses equal the actual attained repair costs divided by their total, and sum to one. The readout equality holds for every attaining potential. OWE-05 and IMG-03 remain open.",
   "statement_sha256": "7ec6270c6986b11355d7957ebce2fc1cf3a9672a4554def45cc91c99fb42a5d2",

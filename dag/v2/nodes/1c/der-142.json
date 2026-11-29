@@ -30,7 +30,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -38,7 +38,7 @@
     {
       "bound_sha256": "e38ae66534852326302e18664f2b9db4b9179a450c065dad69540d6bb7a8288c",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/test_lawful_diagonal_mutations.rs",
+      "file": "code/rust/checks/checks_g10/tests/test_lawful_diagonal_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_lawful_diagonal_mutations"
@@ -74,7 +74,7 @@
     "N12",
     "N24"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LawfulDiagonal.lean (core-only reconstruction of 19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean; layer structural obstruction): the diagonal event of tower_persists agrees in supp with step at (genesis, note 0), a statement about step only (diagEvent_supp_agrees_with_step); for every code list there is a world function, opDiag, differing in supp from every coded evaluator (opDiag_escapes, tower_persists_operational), unlike the notes-only witness of tower_persists; opDiag is not Lawful for any code list (opDiag_not_lawful); a support-lawful function escapes a catalogue iff no code in it agrees with step in supp (lawful_escape_iff), and one lawful code closes escape (lawful_no_escape). Negative fixtures: lawful_escape_needs_unlawful_catalogue, unlawful_code_can_be_escaped, opDiag_escapes_step_catalogue. Admissions without a catalog key, named in the module: chosen readout supp in Lawful, chosen carrier indexWorld, supplied evaluators, chosen datum 0. Differences from the source: opDiag_not_lawful holds for every code list; the duplicate self-interpreter results are cited, not carried. OPEN/OWED: the open denotational bridge; IMG-10 only in text.",
   "statement_sha256": "a0cff511ae86efd7abe69601b66f111f4840b93491f3c123ad3d90a3c409744c",

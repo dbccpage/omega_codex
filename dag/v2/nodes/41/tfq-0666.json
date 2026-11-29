@@ -29,7 +29,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -37,7 +37,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -45,7 +45,7 @@
     {
       "content_sha256": "5b081e72a0bf8e99ae94406afd7fd0c4b027151f96852c74e4897dcb02ac2054",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/completions/component.rs",
+      "path": "code/rust/presentation/completions/component.rs",
       "role": "rust_implementation"
     },
     {
@@ -94,7 +94,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Concrete integer encoding of the distinct-image examples on Int^3 with coordinate observers (both_rows_leave_only_zero, quotient_row_kernel_lies_in_repair): z = 0 and x = y = 0 force the zero vector, and z = y = 0 puts v on the e1 line; the counts are closed numerals for one example. The general dimension theorem is the written proof, not a Lean theorem.",
   "statement_sha256": "3fc519ecd855c5841a112fe8ac431582fdac650eaf1b10c006bd8dc2b07fa0d0",

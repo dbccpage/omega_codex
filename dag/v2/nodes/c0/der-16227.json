@@ -36,7 +36,7 @@
       ]
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -46,7 +46,7 @@
     {
       "content_sha256": "82ffa823e0b9e76234383f80100c6178dff9b0eeae38c7eaeeda0893ed74b2a9",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/kleene_arithmetic.rs",
+      "path": "code/rust/spine/succession/kleene_arithmetic.rs",
       "role": "rust_implementation"
     },
     {
@@ -90,7 +90,7 @@
     "N16",
     "N21"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Composition, primitive recursion, pairing and projections realize total numeric programs, including addition, multiplication, zero branching, parity, and halving. The Rust census checks that for a and b from 0 through 8, unpair of pair a b equals (a, b) and pair of next a b equals pair a b plus 1, that for n from 0 through 80, pair of unpair n equals n and the left and right of that unpair recombine to n, that for a and k from 0 through 12 the addition recursion equals a+k, that for a and k from 0 through 8 the multiplication recursion equals a*k, that for a and b from 0 through 4 and test in {0, 1, 2} the branch recursion equals a when test is 0 and b otherwise, that for n from 0 through 32 iterating halfStep from 0 for n steps unpairs to (n/2, n%2), and that a constant built by k successors of zero equals k for k from 0 through 8 on one input, while an argument above these bounds is not a row and the census does not build the Kleene codes or claim Recursive at every input.",
   "statement_sha256": "2008c9dedd9bb9b0dca093be1e2053e43bf3fdb85e03147a794995cded54f975",

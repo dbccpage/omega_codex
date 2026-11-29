@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -40,7 +40,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "OWED (milestone 5.3): classify the place-dependent kernels K(x, y) = z^(W(x, y)) on Z/p that keep mass and self-compose (K K is a nonzero scalar times a phase kernel), beyond the complete p = 5 census of DER-11505, with the equivalence stated: diagonal gauge, global phase and simultaneous site relabelling, with onsite phases kept apart. State the larger class that contains the iterates: at p = 7, W = x y + 2 y^2 self-composes once while its factor K' squares to 7 J, outside the all-entry-phase class. The p = 5 census is checked in Rust only; a Lean statement of it is also owed. The swarm3 problem experiments/swarm3/problems/phase_kernels_place_cost.md poses the question. Reconstruction: See the derivation for the general argument, its host, and the scope of the checked declarations. Reconstruction: DER-16217 checks the following result. Kernel reduction counts the full 144 dephased mass tables and 625 profiles per table. Exactly 480 accepted profiles occur on 24 tables. The constructive prime-field orbit parameterization and its equivalence proof give unique representatives at every prime. The Rust implementation enumerates 6 and 12 inequivalent kernels at three and five sites.",
   "statement_sha256": "5d0e8768b22f66f8c00d078a8388d50e6797f367ec3f898b9eeb140b4576bbff",

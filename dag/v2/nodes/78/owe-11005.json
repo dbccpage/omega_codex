@@ -25,11 +25,37 @@
   "research_map_refs": [
     "N33"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "OWED (split from finite testimony refinement OWE-11004 and dyadic handover capacity DER-16577): Either supply an explicit non-circular constitutive presence bridge or preserve the explicit encounter terms boundary across dark-copy projections.",
   "statement_sha256": "a843c2d019642ca44cb86d5eb9f23602fc1ee0a0a7060e961d3a9cb3a10185af",
   "status_detail": "OPEN_PROOF_OBLIGATION",
-  "subjects": [],
+  "subjects": [
+    {
+      "code": "philosophy-of-consciousness",
+      "key": "philosophy-of-mind",
+      "label": "Philosophy of Consciousness",
+      "review_slug": "constitutive-presence-bridge-and-dark-copy-boundary",
+      "role": "primary",
+      "statement_sha256": "a843c2d019642ca44cb86d5eb9f23602fc1ee0a0a7060e961d3a9cb3a10185af",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "constitutive-presence-bridge-and-dark-copy-boundary",
+      "role": "secondary",
+      "statement_sha256": "a843c2d019642ca44cb86d5eb9f23602fc1ee0a0a7060e961d3a9cb3a10185af",
+      "system": "PhilPapers"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Asks for explicit encounter terms supporting a constitutive presence bridge, retaining the dark-copy projection obstruction.",
+    "reviewed_statement_sha256": "a843c2d019642ca44cb86d5eb9f23602fc1ee0a0a7060e961d3a9cb3a10185af",
+    "slug": "constitutive-presence-bridge-and-dark-copy-boundary",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
   "title": "Constitutive presence bridge and Fork C independence obligation split from OWE-11004"
 }

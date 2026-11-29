@@ -30,7 +30,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     },
     {
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Removing the positive and repair fixtures triggers RR-NO-POSITIVE and RR-NO-FLIP together. The archive marks three injections as cascading, refuting the demand for exactly one code on every registered injection.",
   "statement_sha256": "397c147d77e0be645e52763feedbe1098edc3cf5c8507b89295aa5ae437d0a95",

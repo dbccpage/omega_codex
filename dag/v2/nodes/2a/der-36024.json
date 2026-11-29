@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "At Φ=1/4000, Γ=1/2000 and ε=1/1000 the policy ratio is zero and passes a ceiling of 1. The exact ratio equals 2 and exceeds that ceiling.",
   "statement_sha256": "983f43325d06be07e69a3005f6156e234f69ddd2e381e0455d01fbeaff79d2a5",

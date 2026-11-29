@@ -22,7 +22,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -30,7 +30,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -72,9 +72,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4",
+      "content_sha256": "ae6047d776c432ed6ef6817f6384dd3be83b1c0f698f7aaa9f50935fd0770e7d",
       "kind": "local_disk",
-      "path": "code/rust/src/po/core_types.rs",
+      "path": "code/rust/po/core_types.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -112,7 +112,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Integer CHSH facts: the two marginal sums of a four-entry table agree (presheaf_marginalization_commutes); every deterministic +-1 assignment has -2 <= S <= 2 (bell_chsh_deterministic_bound); the PR-box correlator table has S = 4 (pr_box_chsh_parameter), so no deterministic +-1 assignment reproduces it (pr_box_violates_classical_bound, pr_box_non_lhv). Not established here: any graph state, cluster time, two-site reduced state, entanglement or obstruction distance r_2.",
   "statement_sha256": "21843c2800a3b0168f34d8541d8ef660e477042851e19925fde9afcce9705bdf",

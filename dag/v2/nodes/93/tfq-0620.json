@@ -19,7 +19,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -27,7 +27,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -47,14 +47,14 @@
     {
       "content_sha256": "75b48b3b5fdbed5f3d4ca2bc9fae6bce2cf5f7061371869078ad022bf6cc4007",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_quantum_supplements/small_checks.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/small_checks.rs",
       "role": "tfq_primary_rust_module"
     },
     {
+      "content_sha256": "21ac7bf654da4dc83ae97b8d65d54cdc0a118f2277a73c2c9677c1923965e3b8",
       "kind": "local_disk",
-      "role": "document_reference",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
-      "content_sha256": "21ac7bf654da4dc83ae97b8d65d54cdc0a118f2277a73c2c9677c1923965e3b8"
+      "role": "document_reference"
     }
   ],
   "bucket": "DERIVED",
@@ -92,7 +92,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp qs06 higher order interference born rule difference formalizes exact relations verified by Lean theorems sorkin_I2_cross, sorkin_I3_biadditive over declared finite carriers.",
   "statement_sha256": "45601c7f12c8771b8dda8819712e1d79210f7dbf992decba7dbf0267a0a2e5d4",

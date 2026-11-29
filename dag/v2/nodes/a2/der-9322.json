@@ -35,7 +35,7 @@
     {
       "bound_sha256": "56303de5e5c77b49ce9c3b12fa73e8c3e226e2d268308df8649e01d57f6342e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_twentyfirst.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_twentyfirst.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_twentyfirst"
@@ -75,7 +75,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the twenty-first pin carrier, the image of an identification is not reached from the given state on this carrier, and the shipped exploration at bound 2 reports two reached states with that image absent. A separate carrier with a loop mark also keeps its image outside its own closure. The discharge reach is not that separate carrier. Task: keep the image out of each closure. Comparison class: the discharge state and the separate two-field state. Cost: whether a step enters the image. Historical helper declarations are not restated one by one.",
   "statement_sha256": "0417e630dc8710e557d059f126b5b1a60c42d1b2fd653f04d286c283a3bc0dcf",

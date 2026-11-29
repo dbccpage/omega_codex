@@ -81,7 +81,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -89,7 +89,7 @@
     {
       "bound_sha256": "e21999099a03aaf92a374e8d7ada7214741de2a04967db248b3356d5c4092451",
       "crate": "checks_g04",
-      "file": "code/rust/src/checks/checks_g04/src/bin/check_f2_degree_tower.rs",
+      "file": "code/rust/checks/checks_g04/bin/check_f2_degree_tower.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_f2_degree_tower"
@@ -97,7 +97,7 @@
     {
       "bound_sha256": "68b1bd0853045a3f6883d43467809950e72c367a11173404ce4a40e3346e159d",
       "crate": "checks_g04",
-      "file": "code/rust/src/checks/checks_g04/tests/test_f2_degree_tower.rs",
+      "file": "code/rust/checks/checks_g04/tests/test_f2_degree_tower.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_f2_degree_tower"
@@ -105,7 +105,7 @@
     {
       "bound_sha256": "102584fa316afeabe5854bb7351e03c29f5c96a4ad2a8f2f783a71bd4365482e",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_f2_witness_trichotomy_mutations.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_f2_witness_trichotomy_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_f2_witness_trichotomy_mutations"
@@ -153,7 +153,7 @@
     "N29",
     "OQ-02"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/F2WitnessTrichotomy.lean (core-only reconstruction of PFP@8050c66:code/rust/pfp_runtime/src/f2.rs GaugeBoard::classify, PFP@8050c66:code/rust/tests/core_wdp/test_prime_majorana_detector_adequacy.rs with core_majorana/src/complexes.rs, and TFQM@127b151:code/rust/src/wdp/ddc/degree_tower.rs; layer structural obstruction plus a formal distinction, no physical reading): over F2 (Bool with xor) the adjoint identity <A x, z> = <x, A^T z> holds for every shape (dot_apply); a separator z with A^T z = 0 and <a, z> = 1 excludes a from im A (separator_sound), and a column recursion returns for every target a preimage or a separator, so im A = (ker A^T)^perp (solveOrSeparate, image_iff_no_separator). On a gauge board (D0: vertices to edges, D1: edges to faces) with the chain law D1 D0 = 0 checked entry by entry, D1 D0 l = 0 (chain_apply), the syndrome is gauge-invariant (syndrome_gauge_invariant), a coboundary is closed and a nonzero syndrome excludes every gauge (exact_flat, curvature_not_exact), and a separator excludes every gauge without the chain law (separator_not_exact). The classifier classify checks the chain law first, then the syndrome, then gauge or separator, and every verdict carries its witness and proof (BoardInvalid with a nonzero entry (f, v) of D1 D0, LocalCurvature with a face of nonzero syndrome, GaugeExact with lambda, GlobalH1 with z; verdict_facts reads each certificate from the witness); its readout is characterised (kind_boardInvalid_iff, kind_localCurvature_iff, kind_gaugeExact_iff, kind_globalH1_iff), the three sectors cover every board (witness_trichotomy), on a valid board a nonzero syndrome excludes a gauge and a gauge excludes a separator (sectors_exclusive), and the readout is a gauge invariant (kind_gauge_invariant). The DER-54 Window of a valid board on supported vectors matches Exact and Closed with GaugeExact and Flat (window_exact_iff, window_closed_iff), and sector_trichotomy holds with a separator attached to the closed-residual sector (window_witnessed_trichotomy, window_closedResidual_iff). Minimal repair in Lean, weight one only (TASK: flip bits u so that a + u is a coboundary, i.e. phi a; COMPARISON CLASS: every u; COST: Hamming weight): a weight-one residual that is not a coboundary has minimal repair cost 1, attained by u = a (unit_repair_min, close to definitional: weight zero leaves a unchanged); on a valid board this holds for every weight-one residual with nonzero syndrome, with the repaired cochain closed and exact (unit_packet); gamma is not stated in Lean. Fixtures: the filled triangle gives LocalCurvature for e0 and GaugeExact for D0 (1,0,0); the loop gives GlobalH1 for (1,1,1) with separator (1,1,1); a board breaking the chain law is BoardInvalid and there the coboundary (1,0,1) has nonzero syndrome (badBoard_sectors_overlap); on the 2x2 torus logical X (e1 + e3) and logical Z (e4 + e5) both read GlobalH1, their sum is not a coboundary and the class readout (pairings with e0 + e1 and e4 + e6) gives (1,0) and (0,1) and is gauge-invariant (torus_terminal_inadequate, torus_class_gauge_invariant); simplex-boundary segments of degree 1 to 4 have dimensions (3,3), (6,4), (10,5), (15,6) and minimal repair cost 1 for e0 by unit_packet, with only the chain law and the nonzero syndrome of e0 decided (simplex_dims, simplex_packets). The rest is the Rust check code/rust/src/checks/checks_g04/src/bin/check_f2_degree_tower.rs, not Lean: the TFQM degree tower exactly over F2 (phi and gamma, exhaustive phi up to domain dimension 20, the weight-one branch above, k = 1..4 and k = 62 with domain 2016 and residual 64, phi = gamma = 1 before and Exact after), the PFP classifier with kernel-basis separators and independent verdict replay (forged gauge, separator, syndrome and BoardInvalid refused), and the TFQM per-operation checker with a negative fixture for every refusal code. Differences from the source: the separator comes from the column recursion, not a kernel basis; BoardInvalid carries one nonzero entry of D1 D0 instead of the whole product, LocalCurvature one face instead of the whole syndrome; SeparatorMissing cannot occur; the H1 class labels h1:10 and h1:01 are replaced by pairings with two fixed separators; the trichotomy needs no chain law, only exclusivity does. Admissions: Lean core host, chosen carrier (Nat -> Bool vectors, Nat -> Nat -> Bool matrices read inside the declared shape, supported subtype for the window), F2 as Bool, DecidableEq on Nat, funext for the window carriers. OPEN/OWED: exhaustive phi above weight one and degree 62 in Lean, refusal-reason codes of the operation alphabet, the H1 class basis of the source.",
   "statement_sha256": "1c37f59e094b070e3c4a4fe6919039d5b15a794a1819b94dfd79582de0453d84",

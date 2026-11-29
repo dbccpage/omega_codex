@@ -30,7 +30,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     },
     {
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Local complementation preserves the incident neighbourhood and toggles each edge internal to it. Repeating it restores every entry. A sequence checks equivalence by replay to the exact labelled endpoint.",
   "statement_sha256": "06e9ffefb3cdc212ad864898c265822020134fb8a7336e71ea9fdbf11f3e2cf7",

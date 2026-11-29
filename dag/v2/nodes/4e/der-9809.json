@@ -30,7 +30,7 @@
     {
       "bound_sha256": "c971f7223ec37681a667e52f7cc3218eeb0078ea3c9fd114676777332a1b6554",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_booked_phase.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_booked_phase.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_booked_phase"
@@ -38,7 +38,7 @@
     {
       "bound_sha256": "5bc667068126e4466b6d1f4b4354da2cdf089217d5c94cdd9720f6b4118a0b04",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_booked_phase_mutations.json",
       "role": "rust_check",
@@ -80,7 +80,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/BookedPhase/MinTwoCCZ.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/MinTwoCCZ.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.LowerBound (DER-9808).) The phase of two disjoint CCZ terms on six variables has a presentation with two booked forms and none with one or fewer (twoCCZ_min), by a finite witness table. Task: represent the phase mod 4 as a booked cubic presentation; comparison class: all booked cubic presentations; cost: the number of booked forms. It is not a minimum CCZ count over all circuits for the same operator. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
   "statement_sha256": "b73f0ba98818041faba014feca28d111ad10211996bb22f1d485b455bb813a8e",

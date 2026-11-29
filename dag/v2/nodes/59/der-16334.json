@@ -3,7 +3,7 @@
     {
       "bound_sha256": "8667f484857e4394a5e1bceff2afc9bb9cb3adaf8f253a00d7e0935c8fc0767c",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_ready_intake_receipts.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_ready_intake_receipts"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The original Lean host records the following theorem. The overlapping cup is associative by splitting the same list at the same two shared endpoints. The Rust check binds the declaration and its recorded dependencies to the archived source and successful elaboration.",
   "statement_sha256": "688f08f7e134ab9b10ea5340bd8a9a3d6a14aace604f01886bf57a1319b70ea0",

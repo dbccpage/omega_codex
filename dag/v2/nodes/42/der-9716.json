@@ -29,7 +29,7 @@
     {
       "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
       "role": "rust_check",
@@ -68,7 +68,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean (LGGR-P003-C4 to LGGR-P003-C6 at integer type; no imports). A coboundary sums to zero around a closed walk (sumInt_replicate_zero, sum_coboundary, closed_walk_coboundary_zero); strictly positive tolerances admit a nonzero integer field within them (zip_zero_pad, positive_tolerances_admit_nonzero_field); the absolute value of a sum is at most the sum of tolerances and equals it for a nonnegative list (absInt_of_nonneg, absInt_nonneg, abs_add, abs_sum_le, tolerance_sum_bound, sumInt_nonneg, tolerance_bound_sharp). No denominator is cleared and no rational value is constructed, so the rational rows and LGGR-P003-C2, C3, C9, C11 and C12 stay open.",
   "statement_sha256": "b8c7b413c1ce1d5037d7325b55a5ef999009ca80ca5211aec1912c500c9b887b",

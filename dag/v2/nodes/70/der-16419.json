@@ -20,9 +20,9 @@
       ]
     },
     {
-      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "bound_sha256": "3fb7b26410bb82fb57c44a8a878931865c7c94b05b594fdedfbf13442755c57b",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_grade_one_pairs.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_grade_one_pairs"
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "From well-formed ordered duplicate-free initial requirements, closed runs keep the carrier unchanged and grow the requirement list by the number of rounds, preserving distinctness and order within each pair. Thus twice the sum of initial requirements and rounds is at most n(n−1).",
   "statement_sha256": "a426896bed2695cfef6ad43411deaf34d51ad5776ec6ac5ae99dfb60a4332dff",

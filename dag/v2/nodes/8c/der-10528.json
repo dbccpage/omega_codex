@@ -43,7 +43,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -69,7 +69,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "One extra copy of a report matches the next copy exactly when the underlying reports match. Duplicated copies of a split fibre still have no list decoder. Three copies of the flipped bit agree with each other and differ from the original bit. On four states, the parity stage agrees at 0 and 2 while the global bit differs, and the joint of the parity stage with the high bit recovers the global bit. Four meets a cutoff of three and misses a cutoff of five. Dropping a challenge hides 2, and keeping it shows 2. Voices 0 through 4 are listed and 5 is not. A logged block is recoverable and exposes payload 3. A dropped block is not recoverable. Missing write access, an unblocked writer, and an outsider are not suppression. Changing payload or the content bit leaves the class of the logged block fixed. These are finite checks in CognitiveWarfare.Papers009to014. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349 and OWE-121.",
   "statement_sha256": "88ab9a31bd243dbe28152610c64ccc6b9d1620d7ad4eb8920684113a769d420a",

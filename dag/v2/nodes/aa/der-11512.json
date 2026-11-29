@@ -42,7 +42,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -50,7 +50,7 @@
     {
       "bound_sha256": "63693cc1067414a1a42625aa2def8140d9ac61af5610a6ad2751c94a3eb76fa9",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_phase_kernels_m5_extensions"
@@ -58,7 +58,7 @@
     {
       "content_sha256": "2a7d146cd9f8efe4b05b4c1d16d73522c5383123b921839a203f968076bf9466",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/phase_kernels/destination_cost.rs",
+      "path": "code/rust/spine/information/phase_kernels/destination_cost.rs",
       "role": "rust_implementation"
     },
     {
@@ -89,7 +89,7 @@
     "N20",
     "N23"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/PhaseKernels/DestinationCost.lean, discharges OWE-9503 at every odd prime p: for K(y, x) = z^(alpha(x)(x - y)^2) with z of exact order p, character projection over d < p and finite pigeonhole establish that distinct rows pair to zero iff alpha(x) == alpha(0) mod p for all x < p and p does not divide alpha(0) (dest_mass_keeping_iff, dest_uniform_coefficient, dest_nonzero_coefficient).",
   "statement_sha256": "b3068478b4d89c414659816d07408c9805ab146a813c1d4c3b6639771524c59d",

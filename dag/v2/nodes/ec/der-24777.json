@@ -30,7 +30,7 @@
     {
       "content_sha256": "4c9ab8b9811e9c841b4c5672b1db4a70e77f6665adc99933aea3b577b1ba2660",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/observer_functor.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/verification/observer_functor.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "observer_functor: tag_reveal is not a group action (counterexample).",
   "statement_sha256": "d72cc004ca702e4e5dec40b31cac433248c5a07f9bc62855716154ca549a793b",

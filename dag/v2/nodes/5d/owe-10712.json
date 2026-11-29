@@ -25,11 +25,46 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "OWED (split from OWE-10706 and finite dyadic regulator DER-16578): Requires a shape-regular Lorentzian refinement family with comparison maps across mesh depths and continuum PDE error control beyond fixed-size box regulators.",
   "statement_sha256": "c3a9e33e76af23fd60ddacee6d4ce4ce24957340f181b42a4ad2d21532e5147a",
   "status_detail": "OPEN_PROOF_OBLIGATION",
-  "subjects": [],
+  "subjects": [
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "shape-regular-lorentzian-refinement-and-pde-control",
+      "role": "primary",
+      "statement_sha256": "c3a9e33e76af23fd60ddacee6d4ce4ce24957340f181b42a4ad2d21532e5147a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "6287ac05-d956-4c3c-9882-8ea7a798f964",
+      "key": "general-relativity",
+      "label": "General relativity",
+      "review_slug": "shape-regular-lorentzian-refinement-and-pde-control",
+      "role": "secondary",
+      "statement_sha256": "c3a9e33e76af23fd60ddacee6d4ce4ce24957340f181b42a4ad2d21532e5147a",
+      "system": "PhySH"
+    },
+    {
+      "code": "53",
+      "key": "differential-geometry",
+      "label": "Differential geometry",
+      "review_slug": "shape-regular-lorentzian-refinement-and-pde-control",
+      "role": "secondary",
+      "statement_sha256": "c3a9e33e76af23fd60ddacee6d4ce4ce24957340f181b42a4ad2d21532e5147a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Asks for refinement comparison maps and continuum error control. Finite dyadic box scaling supplies only its recorded discrete model.",
+    "reviewed_statement_sha256": "c3a9e33e76af23fd60ddacee6d4ce4ce24957340f181b42a4ad2d21532e5147a",
+    "slug": "shape-regular-lorentzian-refinement-and-pde-control",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
   "title": "Shape-regular Lorentzian refinement family and continuum convergence obligation split from OWE-10706"
 }

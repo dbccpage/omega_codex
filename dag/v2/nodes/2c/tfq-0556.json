@@ -50,7 +50,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -58,7 +58,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -66,7 +66,7 @@
     {
       "content_sha256": "47b8495522f84b18f01269b39dc70085fa35750100b3e3fa99cd3abfc8c982b3",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/observers/kernels.rs",
+      "path": "code/rust/presentation/observers/kernels.rs",
       "role": "rust_implementation"
     },
     {
@@ -84,7 +84,7 @@
     {
       "content_sha256": "15aba8624a7c5fd037f577ff074e5c093df00806f3ed33e3efd46cdd1f009a37",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/observer_completion.rs",
+      "path": "code/rust/wdp/observer_completion.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -121,7 +121,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Observation decoders descend to quotient report spaces if and only if they are constant on repair equivalence fibers. Decoders descend to quotient reports iff constant on fibers; multisets and final states exhibit mutual information loss.",
   "statement_sha256": "b838974c718884233c6269ea272de587f0bbb500c5058e065ecf77f871e5e172",

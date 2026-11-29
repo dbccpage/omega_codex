@@ -41,7 +41,7 @@
     {
       "bound_sha256": "b959c3791577703de4154f47e292d21d57163941f95d5af08d9297a1e4633226",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_expert_aggregation.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_expert_aggregation.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_expert_aggregation"
@@ -49,7 +49,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -57,7 +57,7 @@
     {
       "content_sha256": "50de9c2e320bd1bac73a7e7dc4d6acca8c871c01f323101edba0163e88cf277e",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g09/src/expert_aggregation.rs",
+      "path": "code/rust/checks/checks_g09/expert_aggregation.rs",
       "role": "rust_implementation"
     },
     {
@@ -107,7 +107,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The published F5 statement remains engineering positioning. For the actual binary decision helpers, arbitrary finite reports with nonnegative weights and positive total over a supplied decidably ordered field have score in [0,1]; all-hard-accept implies weighted-vote accept for threshold at most one. Consequently hard conjunction has no more false accepts and no fewer false rejects than the vote on any finite labeled sample with those premises. Positive common weight scaling preserves exact score. The same asymmetric source reports with opposite truth labels give strict opposite total-error preferences, excluding uniform accuracy dominance. Twenty-four Lean declarations reuse finite sum/scaling lemmas and Lean core countP monotonicity. Rust preserves exact verdict types, validation order, empty/zero-total distinctions and inclusive threshold; its bounded census agrees with actual Lean on 7770 cases. This is neither an empirical superiority claim nor a comparison theorem for normalized PoE distribution ranking. No LGGR deletion is authorized.",
   "statement_sha256": "d3d0e374268cb8e02be7e57cbdcc96dcd3cd6d360914ad473fb887583ffaf3dd",

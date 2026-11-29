@@ -3,7 +3,7 @@
     {
       "bound_sha256": "df1561b6742c2d6b2a3cefd1ab1bcdfabce113f7cc8c4fc7928cdd30948ffe9c",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_area_spectrum_six_j.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_area_spectrum_six_j.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_area_spectrum_six_j"
@@ -11,7 +11,7 @@
     {
       "content_sha256": "dfe2a4ea1ff7acea53db1ec4fe8a52461056e34e45ee71d84d39c0375709fadd",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/six_j.rs",
+      "path": "code/rust/checks/checks_g02/six_j.rs",
       "role": "rust_implementation"
     },
     {
@@ -50,7 +50,7 @@
     "N28",
     "N30"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "FINITE_COMPUTATION, Rust only, no Lean. In code/rust/src/checks/checks_g02/src/six_j.rs (new), SU(2) 6j symbols are computed exactly, with spins doubled, by the Racah formula (su2_racah_terms, OWE-10703: the formula is supplied, not derived here from the recoupling of ladder representations): each symbol is kept as a rational Racah sum S times the square root of a rational D, the product of four squared triangle coefficients, so its square and sign are exact; no floats. code/rust/src/checks/checks_g02/tests/test_area_spectrum_six_j.rs checks: the closed form {a b c; 0 c b} = (-1)^(a+b+c)/sqrt((2b+1)(2c+1)) for all admissible a, b, c up to spin 3; the values {1 1 1; 1 1 1} = 1/6 and {1/2 1/2 1; 1/2 1/2 0} = 1/2; all 24 tetrahedral symmetries, exactly, on every admissible symbol with spins up to 3; orthogonality, sum over x of (2x+1)(2p+1){a b x; c d p}{a b x; c d q} = delta_pq, exactly, for all a, b, c, d up to spin 2 (for p different from q the rational factor multiplying the common root is shown to be zero); and that inadmissible triads are refused. Kept as fixtures for TFQM's loop-quantum-gravity targets. Not claimed: a spin-foam amplitude, the Ponzano-Regge asymptotics (which relate 6j symbols to the Regge action of a tetrahedron and need a real host), or any theory of gravity.",
   "statement_sha256": "c4d7994f245c661970e4f99ce0070f9c93a032a3f34e663585ca13d44946d5a4",

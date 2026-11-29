@@ -55,7 +55,7 @@
     {
       "bound_sha256": "b4ffa3888795c5acad9dc2a8ef55537a8c673881e5df8d22c72e514d423f1df7",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_repair_mass_bridge.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_repair_mass_bridge.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_repair_mass_bridge"
@@ -96,7 +96,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For two supplied weighted integer cycle charts sharing the root and one other vertex, separately minimal repair costs are attainable together exactly when the intervals of admissible relative values intersect, including ties and zero prices. The checked chart transport preserves circulation and declared costs, disjoint aggregation commutes with normalization, and unit-price shared-root cycles realize every supplied finite nonnegative rational profile with a positive common denominator and positive total. Rust checks 8,748 chart cases and 252 profiles. Chart and price selection remain supplied.",
   "statement_sha256": "76bb33b46e22a29d233faff2c1fb6f88a51e7d1a50f28260337d954ad36c9ae9",

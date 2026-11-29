@@ -16,9 +16,9 @@
       ]
     },
     {
-      "bound_sha256": "0400d81eb423f42c0f8a8e6c32a0ee2cdbbdc61ba99727abaff222fc536ab10e",
+      "bound_sha256": "46da8691f729c60a207656b88ff483052e420afdbe94b6a5556c5894ea168911",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_grade2_agent3.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_grade2_agent3.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_grade2_agent3"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The 20-merged-ray limit applies to non-parity refutations. All 32 reference answers pass the exact checker. Six dimension-three Peres refutations (three base-labelled, three controls) return IndependentVerificationUnavailable at 33 or 60 merged rays. In dimension three an odd number of triple contexts has odd incidence count and cannot give all even degrees. A 32-ray colouring and a 59-ray parity refutation both pass the independent checker. The required perfect gate fails on the actual reference replay. A blanket rejection over 20 rays is false.",
   "statement_sha256": "7a8f6cc438838e4766f29a83a3a17834ad47d6c7001ecc6481286f663c3fff25",

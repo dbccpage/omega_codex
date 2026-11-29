@@ -30,7 +30,7 @@
     {
       "content_sha256": "7e5dab5da4852e0903d79ab10e15717a85651fdc2525c2162306a833310e4946",
       "kind": "local_disk",
-      "path": "code/rust/src/solvers/src/solver_sat_dpll.rs",
+      "path": "code/rust/solvers/solver_sat_dpll.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Exactly-one/not-both DPLL: the odd cycle of three exactly-one pairs is UNSAT with all three in the deletion-minimal core and each two-subset SAT.",
   "statement_sha256": "bb92694a4b5e4aa23d38d844e2101c791390f2b08af9f195112a0b2acc69c529",

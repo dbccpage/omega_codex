@@ -3,39 +3,39 @@
     {
       "bound_sha256": "9e4170ec1f67d8811b158ea4ce5bb8ef9269f59ffa5a835c6fd389eeb9e47cfd",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/domain_contracts.rs",
+      "file": "code/rust/checks/normal_forms/tests/domain_contracts.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:domain_contracts"
     },
     {
-      "bound_sha256": "810e99309240a05b81120b1570e0a5a51de98cb9731daf856919d5b3691fd740",
+      "bound_sha256": "839fb6caf57f6398d55db400b5e37aea57220397abbf2db46b0a702855d5b2e9",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/domain_forms_reference.rs",
+      "file": "code/rust/checks/normal_forms/tests/domain_forms_reference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:domain_forms_reference"
     },
     {
-      "bound_sha256": "e945f32fc5457fd7e6145e3ffd269602dcd51c522c22f8068f6fa2b044819fea",
+      "bound_sha256": "f245afd7ac1557a3b5830b7b3a1bc1e622b885754798d40be86d6265bbace20a",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/domain_relational_properties.rs",
+      "file": "code/rust/checks/normal_forms/tests/domain_relational_properties.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:domain_relational_properties"
     },
     {
-      "bound_sha256": "aa0f500f6f1fd6d3e9dadd3c35dcaa77910adbcdd694112a871d367a7a9511fb",
+      "bound_sha256": "dc094892ec35094456d5ba5826587329c17abbc7e5f3b493dbd637d22141c8c7",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/domain_relational_reference.rs",
+      "file": "code/rust/checks/normal_forms/tests/domain_relational_reference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:domain_relational_reference"
     },
     {
-      "bound_sha256": "65b5afa8d47fbcc0c21d5a0ff3400805604edcf0fcbaedc2b0357178bedf1d6d",
+      "bound_sha256": "53321b9695fa108b02e3933e43cda20faec665032de50edd757c89f485c1a046",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/domain_research_forum.rs",
+      "file": "code/rust/checks/normal_forms/tests/domain_research_forum.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:domain_research_forum"
@@ -43,129 +43,129 @@
     {
       "bound_sha256": "8c90a22c9a460e06011510574377f4596975440294b8c3f6471d20d1bc1d990f",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/domain_tower_golden.rs",
+      "file": "code/rust/checks/normal_forms/tests/domain_tower_golden.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:domain_tower_golden"
     },
     {
-      "content_sha256": "f37e224c1da03883b2b00d791d99f61d05cd7c36e02dc6b417850a6c0674bec3",
+      "content_sha256": "a4c12ee0f4677da23880d82851ef2ddd9540a92cf3b2bb83de80213860cc818d",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/asrf.rs",
+      "path": "code/rust/checks/normal_forms/domain/asrf.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "2874b03ae5bd0828997708255ff7c74bbefada74927cbddbf10db5e559a39f92",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/contract_validation.rs",
+      "path": "code/rust/checks/normal_forms/domain/contract_validation.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "9cd91b10ede71e29db69fcc3bf9a6eea9a8d57e54f1c7a56bf89e45a9eefd1d8",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/contracts.rs",
+      "path": "code/rust/checks/normal_forms/domain/contracts.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "a4758050eb4abbffa44fb973e8379306a4f5e750e9f886c58ce2f27a0c94df29",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/error.rs",
+      "path": "code/rust/checks/normal_forms/domain/error.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "d25e9a22318f97db0450e9d00ba219464035f10d0d0b119477489f9df3d1db02",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/examples.rs",
+      "path": "code/rust/checks/normal_forms/domain/examples.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "0292b49137ed6b9b363cab3cfb205f6ab764b922ed9ed8319f727708813c59c4",
+      "content_sha256": "3b1168d3317b78160a1b12f396fe2cffb44f9465a61cf05a893887110cff0a0c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/mod.rs",
+      "path": "code/rust/checks/normal_forms/domain/mod.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "1ea5133d523183e163b480a281eb5385c3c320991f50adda329f8c6cdf4f3b06",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/nf_domain_index.rs",
+      "path": "code/rust/checks/normal_forms/domain/nf_domain_index.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "d756eec14fd76df6a72cb1a095a86050aff2aa03a9188bdc19085e036890c783",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/pyfmt.rs",
+      "path": "code/rust/checks/normal_forms/domain/pyfmt.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "f2edd2854991c3eaae98361d47a67c1acaaf0f9b058e267bb9e6304ac896e0d3",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/quantum_forms.rs",
+      "path": "code/rust/checks/normal_forms/domain/quantum_forms.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "748e51a619fa13185bea37cee7177b5e078b68b6a60e533dd3fc67c5cc2bbb92",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/reconciliation.rs",
+      "path": "code/rust/checks/normal_forms/domain/reconciliation.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "9f3fcbfcbaf9b0dfff70dc09b089e6d6cd65eb922c800a08402c0deeba3b05e1",
+      "content_sha256": "037a8a958ce1a173c3b746283e872f4f14f69da8133dfe92f2b4090950014c28",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/relational.rs",
+      "path": "code/rust/checks/normal_forms/domain/relational.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "b9d39c9ed9dfa5a78bb7b2a31beba782f3f4784aea379c219b4cc90a69955945",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/relational_advanced.rs",
+      "path": "code/rust/checks/normal_forms/domain/relational_advanced.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "2f88be44d724e9478b9f9118bdf554df8bb1ef79535818fb754ad6b59cee9466",
+      "content_sha256": "b6350aaca8e25daf1c997aae8724cafa77682db2465dbd23b2fda6f128c2fa1b",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/relational_extensions.rs",
+      "path": "code/rust/checks/normal_forms/domain/relational_extensions.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "9997b19b1375160bb8cee4b001efabb4c7ecfcd8d6e1d4c8bb081f843105e3ac",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/scalar.rs",
+      "path": "code/rust/checks/normal_forms/domain/scalar.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "56597efc0f6f3bdabf3018360119495322d51e793dee390a8123a3142b50ba0f",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/topology.rs",
+      "path": "code/rust/checks/normal_forms/domain/topology.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "8d2bdc9a8294fef8b933df0b42cefabf5d456089126bb639324428519078edc3",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs",
+      "path": "code/rust/checks/normal_forms/domain/tower/golden_corpus.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "9cc629b1e07e9ab29837e95dcf07cc0f6d8fafe9ca51b36b473942ce95eb72d7",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/tower/grammar.rs",
+      "path": "code/rust/checks/normal_forms/domain/tower/grammar.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "6a063bd5a2751a8b3e6f4cda3d45972a12dd6a663d99bd6c5084c3561e91a0cb",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/tower/mod.rs",
+      "path": "code/rust/checks/normal_forms/domain/tower/mod.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "261483d1404d01feb486c59bd05d39d5181a030c70c1d66cea340d1099555a6e",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/tower/parser.rs",
+      "path": "code/rust/checks/normal_forms/domain/tower/parser.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e196668955a4b1b9db2205028b177a41c2eb0c4d6072c832838dd2cfd7ddc3fc",
+      "content_sha256": "c6fd11be65fa101b3f43ad20b855e95ccd071c062df4bd4328801de565eb8b51",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/domain/tower_forms.rs",
+      "path": "code/rust/checks/normal_forms/domain/tower_forms.rs",
       "role": "rust_implementation"
     },
     {
@@ -200,7 +200,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The Rust module code/rust/src/checks/normal_forms/src/domain ports the tower grammar and parser, the relational forms (attribute closure, candidate keys, minimal cover, chase and decomposition), the topology and quantum forms, reconciliation, ASRF, contract validation and the domain index from the simplex-normal-forms Python package at source commit 17a9adf. Its 25 tests in 6 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.",
   "statement_sha256": "4810e007c9395bb674e609bf070706d4e999a37d05fbaa5e3204b6fdc1797b1a",

@@ -33,7 +33,7 @@
     {
       "bound_sha256": "87cc2e324c63bcbb3c798b71f6c3602f066fd2d84c6391735d96bba288dabb16",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_cheap_phases.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_cheap_phases.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_cheap_phases"
@@ -41,7 +41,7 @@
     {
       "bound_sha256": "1c367459f93b16b67ae5d85e666f27718a53f2132c366e35e844c18c966a9f28",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cheap_phases_mutations.json",
       "role": "rust_check",
@@ -77,7 +77,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/CheapPhases/CliffordFromBookedPhases.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Over the Gaussian integers at scale 2, the half swap V of DER-262 and the quarter turn P = diag(1, i) satisfy P V P = zeta8 H with no square root of 2 (pvp_eq_zeta8_hadamard). The classes they generate from I up to the units number exactly 24 (clifford_card), closed under both generators with a recorded word for each, unitary, and pairwise not proportional over Q(i); 96 = 24 x 4 without the quotient. The 24 permute the six pointing rays (1,0), (0,1), (1,+-1), (1,+-i) faithfully, and the orbit of (1,0) is all six. Replacing P by the half turn Z, or V by the swap, leaves 8 classes. This is the textbook single-qubit Clifford group, recovered from two booked half steps; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
   "statement_sha256": "4f91edd5426c8fb1e71cb1112a287168d8ee3f46228092c44393afdcdc85c2a8",

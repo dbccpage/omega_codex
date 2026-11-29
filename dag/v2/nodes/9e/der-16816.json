@@ -24,9 +24,9 @@
       ]
     },
     {
-      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "bound_sha256": "3fb7b26410bb82fb57c44a8a878931865c7c94b05b594fdedfbf13442755c57b",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_grade_one_pairs.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_grade_one_pairs"
@@ -57,7 +57,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Nonnegative squared weights equal to the sector weights normalize pointwise to the same unit-sum report on a positive total. Support, ranking, ties and idempotence are preserved. On nonzero totals equality of reports characterizes a common nonzero scalar multiple.",
   "statement_sha256": "7c9d33e43f5e0b85d3394caee83431362363a6197513adbd7ec9e8e662aa0782",

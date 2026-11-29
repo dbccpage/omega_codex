@@ -30,7 +30,7 @@
     {
       "content_sha256": "4818f1946678fe0c7eea74edc4180ea8d8a7758c1e09994ce09b81aa7f00bc03",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/campaigns/gleason.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/verification/campaigns/gleason.rs",
       "role": "document_reference"
     }
   ],
@@ -54,7 +54,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The diagonal (1,1,1,-1)/2 has expectation -1/2 on normalized Cabello ray 17. The comparison matrix passes all 18 listed ray checks and has a negative value on a further vector.",
   "statement_sha256": "5ba86c393874db66d7a592eff77ac8d005580af357fae0805cb7afcd8bc511b2",

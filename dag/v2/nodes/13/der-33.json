@@ -58,7 +58,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -66,7 +66,7 @@
     {
       "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_admission_replay"
@@ -74,15 +74,15 @@
     {
       "bound_sha256": "2522ec2fd9db7261e09272fefe891053f29ca614f4b116b1be0d61397ae05035",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_admission_replay.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_admission_replay.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_admission_replay"
     },
     {
-      "bound_sha256": "233f3b3d3c5d932c3c06ec1c1b8a4ad6a3111c1dff063d01d3e714eb774426eb",
+      "bound_sha256": "1bde4a5a08d9298f25e455e9c4af044945fdf6ee06694b6d7effe41fef17d05a",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_owe12_cost_replay.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_owe12_cost_replay"
@@ -100,7 +100,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -160,7 +160,7 @@
     "OQ-05",
     "RT-09"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/AdmissionReplay.lean, bridges OmegaCodex.MinimalSeparation (Regime4, Item4, applyItem4, applyDelta4, collapsed4Bool) with WitnessedDifference.GenerativeHistoryCompression and WitnessedDifference.GenesisConstruction: establishes exact equivalence between TransitionSystem.replay and applyDelta4 (replay_eq_applyDelta, accepted_iff_history, history_endpoint, refusal_iff_no_history), additive occurrence pricing and endpoint readouts of composed histories (composed_events, composed_cost, endpoint_question, history_keeps_separation; the last takes separation at the final regime as a premise and returns it at the replayed endpoint, so it carries no separation from the initial regime forward, and an accepted event can collapse a separated pair: newInst 0 [2] takes R3_round1, where 0 and 2 are separable, to R3_round2_recollapse, where they are collapsed, rt09_unrequested_pair_recollapse_witness in MinimalSeparation), literal genesis move compilation and supply-vs-admission distinction (move_step_commutes, presented_moves_replay, literal_prefix_replay, rooted_accepted_history, rooted_refusal, supply_empty, datum_changes_empty, data_prefix_replay, reading_initializations), concrete unary separation, order/well-formedness refusal, and fresh-response continuation witnesses (unary_endpoints, unary_separations, unary_prices, invalid_order_refuses, malformed_refuses, same_endpoint_different_occurrences, accepted_idle_not_refusal, fresh_response_has_history), 4-Pool Multi-Ledger world transition semantics (step_multi_ledger_wdp_world, replay_multi_ledger_wdp_world) under positive event cost (multi_ledger_scaled_budget_arithmetic, step_multi_ledger_wdp_world_admit_commutes_of_funded, step_multi_ledger_wdp_world_require_commutes_of_funded, step_multi_ledger_wdp_world_non_aux_events_commute, multi_ledger_resolves_interleaved_embezzlement_trace, multi_ledger_prevents_intra_auxiliary_cross_subsidization, multi_ledger_residual_boundaries_cEv_zero_and_underfunded), and multi-locus view refinement and auxiliary pool replenishment protocols (multi_locus_co_membership_collapses_pair, sepB_multi_locus_false_of_all_singletons_false, sepB_multi_locus_implies_exists_singleton_sepB, increaseB_false_of_constituent_singletons_present, multi_locus_mark_refinement_protocol_and_obstruction, proj_replenish_aux_pools_invariant, step_replenished_multi_ledger_commutes_all_events, replay_replenished_multi_ledger_commutes, unreplenished_aux_pools_monotone_and_exhaustion_boundary), paired with 365 bounded corpus cases and 6 Lean kernel negative mutation controls in code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs.",
   "statement_sha256": "70543a28ac4c8b168efdfedb4538152c877e8d68dffe651f37172ec69592de1e",

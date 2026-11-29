@@ -3,7 +3,7 @@
     {
       "bound_sha256": "fdf034f3b3012ca0e81aabe59dae56c6cff7b2c4259f315aaad6927569e43839",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/cochain_bqnf_fsign.rs",
+      "file": "code/rust/checks/normal_forms/tests/cochain_bqnf_fsign.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:cochain_bqnf_fsign"
@@ -11,7 +11,7 @@
     {
       "bound_sha256": "715998119c583d0b07c628c42d56dbcb3cd6824b11342c935fce991eb0042796",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/cochain_bqnf_validator.rs",
+      "file": "code/rust/checks/normal_forms/tests/cochain_bqnf_validator.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:cochain_bqnf_validator"
@@ -19,7 +19,7 @@
     {
       "bound_sha256": "60cea81d7dbf2b70186ba8e3682d6889ded70030f3db1e7874cca08c1108b86f",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/cochain_fixtures.rs",
+      "file": "code/rust/checks/normal_forms/tests/cochain_fixtures.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:cochain_fixtures"
@@ -27,7 +27,7 @@
     {
       "bound_sha256": "be25eb3494c3282af60709e6714f8a84d17a62e2c3b73d95daabbda81f0c5a23",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/cochain_normal_forms.rs",
+      "file": "code/rust/checks/normal_forms/tests/cochain_normal_forms.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:cochain_normal_forms"
@@ -35,7 +35,7 @@
     {
       "bound_sha256": "d7049e1755c8108b5fce12d9f44c8c6f45e3db77619fe93c3c2b807b994db486",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/cochain_pyval.rs",
+      "file": "code/rust/checks/normal_forms/tests/cochain_pyval.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:cochain_pyval"
@@ -43,7 +43,7 @@
     {
       "bound_sha256": "3d7a03ebfdcd9b394b0917c330a1a9002af65f1fb81ef0228af3c71206bbafa9",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/cochain_quantile_boundaries.rs",
+      "file": "code/rust/checks/normal_forms/tests/cochain_quantile_boundaries.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:cochain_quantile_boundaries"
@@ -51,7 +51,7 @@
     {
       "bound_sha256": "f8a2c96377de8ba1b3c17bd88a1b3c1e6555d408996179c3e9e904f48da6aabb",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/cochain_rop.rs",
+      "file": "code/rust/checks/normal_forms/tests/cochain_rop.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:cochain_rop"
@@ -59,7 +59,7 @@
     {
       "bound_sha256": "aba6e0f3c004fbdfd20a8ec7401f4f2e46600e6cf5f0953503e42e6884f47662",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/cochain_sn_forms.rs",
+      "file": "code/rust/checks/normal_forms/tests/cochain_sn_forms.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:cochain_sn_forms"
@@ -67,7 +67,7 @@
     {
       "bound_sha256": "4041e7fc9794a87f263c6834d5ec80e737e12332231cf41c4c5bbba13b5cf7fc",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/cochain_store.rs",
+      "file": "code/rust/checks/normal_forms/tests/cochain_store.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:cochain_store"
@@ -75,7 +75,7 @@
     {
       "bound_sha256": "1b27cbc850c16f0edca8bb2b327ca5d24ef369301e968616324e419335b9d573",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/cochain_streams.rs",
+      "file": "code/rust/checks/normal_forms/tests/cochain_streams.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:cochain_streams"
@@ -83,85 +83,85 @@
     {
       "content_sha256": "96820fe65cb4b367160a83b43133603335ae8d98d21799c318f857031945ff62",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/cochain/bqnf_extrema.rs",
+      "path": "code/rust/checks/normal_forms/cochain/bqnf_extrema.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "24777abf4534b10baf9072767936390ef5c73bf794079e2ddab6dc9fd6ea6050",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/cochain/bqnf_fsign.rs",
+      "path": "code/rust/checks/normal_forms/cochain/bqnf_fsign.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "25c89fadd40cbabb3f8ce0beef1662ae6f774d02afe82d793ab7ec8ed3f6fa94",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/cochain/bqnf_repair.rs",
+      "path": "code/rust/checks/normal_forms/cochain/bqnf_repair.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "cc603e7d5af8f99eba059dd02738f788294dba30424d30001a00baa3e74d8be1",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/cochain/bqnf_validator.rs",
+      "path": "code/rust/checks/normal_forms/cochain/bqnf_validator.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "dac41b70898849dfb091b2ff388a66d35ad0af3421510ebc525969b7f053b364",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/cochain/evaluator.rs",
+      "path": "code/rust/checks/normal_forms/cochain/evaluator.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "631844dc9f43452b4897b0c80daa360594f95e0070b7fbc8aaf3561a0b758500",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/cochain/fixture_ports.rs",
+      "path": "code/rust/checks/normal_forms/cochain/fixture_ports.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "231e169e196df84cbb12719489d1adf7abf1960a7b4815b6d9cd3626acefa8cc",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/cochain/mod.rs",
+      "path": "code/rust/checks/normal_forms/cochain/mod.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "c70c083203cb2ac6eaf02bad3be3b8a1b2f593bd29e06070601a5f5eef116b19",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/cochain/pyval.rs",
+      "path": "code/rust/checks/normal_forms/cochain/pyval.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "dc15fc956b111f60533554dc1f811fce29051ea41e03ff11bc3ad871d928fee2",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/cochain/relational_eval.rs",
+      "path": "code/rust/checks/normal_forms/cochain/relational_eval.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "705bc3b7c312d43fa6bbd360cae566d7323286318edeb382eb396e981a2cf439",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/cochain/rop.rs",
+      "path": "code/rust/checks/normal_forms/cochain/rop.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "03834833d0b6a28501462cfd0f25c74fcf94cfd536056acb516b5676aeea099e",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/cochain/sales_cochain.rs",
+      "path": "code/rust/checks/normal_forms/cochain/sales_cochain.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "0ca4cd9c57b0039b854ebd3e2894b07b937d224f175c41f7a5c202d8922618fd",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/cochain/sn_dispatch.rs",
+      "path": "code/rust/checks/normal_forms/cochain/sn_dispatch.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "baf410c1b82d729710457e36274c44ae95abc3ef868657ebd093296d8c881e53",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/cochain/sn_forms.rs",
+      "path": "code/rust/checks/normal_forms/cochain/sn_forms.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "8698dd97c4bfc1b27bfad54901fc79e24db13c415f14e79491ba126b60883fc7",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/cochain/store.rs",
+      "path": "code/rust/checks/normal_forms/cochain/store.rs",
       "role": "rust_implementation"
     },
     {
@@ -197,7 +197,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The Rust module code/rust/src/checks/normal_forms/src/cochain ports the ROP layer, the sales cochain, BQNF repair, extrema, validation and f-sign checks, the SN forms and their dispatch, and the evaluator, whose SQLite tables are replaced by an in-memory store from the simplex-normal-forms Python package at source commit 17a9adf. Its 44 tests in 10 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.",
   "statement_sha256": "2a3713b7cdf463891fc58b30d3e1cc905a534a30b79282b1542b264bc939d90b",

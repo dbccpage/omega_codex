@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The recovered JSON names REC_GENESIS_SUITE_1790618314 and the findings note cites REC_GENESIS_SUITE_1790611114. The IDs differ and the historical intake assigns them in reverse.",
   "statement_sha256": "7822c9bd95ac190a4c026c79be870c3bfb75aec993b39e441d8c2008f93eafdb",

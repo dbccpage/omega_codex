@@ -39,7 +39,7 @@
     {
       "bound_sha256": "a8d8f3a6d7470c152737e135bfb35bf4d0643a5e98c618dff04acd6b44ed46a6",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_seed_twentythird.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_seed_twentythird.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_seed_twentythird"
@@ -73,7 +73,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Task: compare the ordered-window shift sum on the forward triangle with the cycle holonomy, and record the map-back costs of the two-term images. Comparison class: the triangle claims (1, -1, 0), the images arb-twice, bra, raised, and once, and the gauge g(0) = 0, g(1) = 1 on the raised pair. Cost measure: n + the least ordered shift sum. Equality with Phi_1 is not stated. Lean module WitnessedDifference.H3SeedTwentythird at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentythird seed (DER-9324; row partial). It does not change any seed row.",
   "statement_sha256": "2a4191f4557054b887d86d5a56e3c521a975825a9ea8a42ed9045d7014d8df3b",

@@ -20,7 +20,7 @@
     {
       "bound_sha256": "cd33071c7da88fe5f66cc0698ebe68aebc714d3f0963e1ad16a21556330da65c",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/whole_fiber.rs",
+      "file": "code/rust/cognitive_warfare/tests/whole_fiber.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:whole_fiber"
@@ -28,7 +28,7 @@
     {
       "content_sha256": "f3662509679b129836c0d95e23688617dafc5f6246a140b3e5b2f790482af431",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/whole_fiber.rs",
+      "path": "code/rust/cognitive_warfare/whole_fiber.rs",
       "role": "rust_implementation"
     },
     {
@@ -38,7 +38,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.WholeFiberAcceptance, 3 theorems check the following. Accepting a report when every state with that report is correct is sound, every sound report-only acceptor accepts only such reports, and a report that no state has is accepted. No theorem uses an axiom. The Rust port code/rust/src/cognitive_warfare/src/whole_fiber.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/whole_fiber.rs (2 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "02600bf14eda9555888af545243968ae7db23585e62be6e6b7676d60e1091cc5",

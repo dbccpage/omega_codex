@@ -20,9 +20,9 @@
       ]
     },
     {
-      "bound_sha256": "3c764db9c8d3844c8d0cfb81b9feda64dd172547ad710b9e911c19aa7c990fa0",
+      "bound_sha256": "3125fc85e7be6a7dcaa28cfe6dc992d1c208a8b89309838666d8db4b5d493258",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/proof_obligations.rs",
+      "file": "code/rust/cognitive_warfare/tests/proof_obligations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:proof_obligations"
@@ -30,7 +30,7 @@
     {
       "content_sha256": "a4a69edf6fdba056be845a131865e20d1917ce3839a8351813b64c750e88d273",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/proof_obligations.rs",
+      "path": "code/rust/cognitive_warfare/proof_obligations.rs",
       "role": "rust_implementation"
     },
     {
@@ -40,7 +40,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -64,7 +64,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.ProofKnowledgeObligations, 5 theorems check the following. A reserve a from 0 through 120 is compatible with observations of b when each observed b equals 100 - a, and the target asks 0 at most a and 0 at most 100 - a. An empty compatible set is never supported, the observation 20 supports the target, the observation -20 leaves compatible values that all miss the target, the observations 20 and -20 together leave none, and release without a mandate is refused. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/proof_obligations.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/proof_obligations.rs (2 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "4745ba5f6d0ea5925bd50e36262c1de0a90b22b1420108d3ba12f2523e049c6a",

@@ -21,7 +21,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -29,7 +29,7 @@
     {
       "bound_sha256": "2cd6ca79d6cd6f51ecbbb373f21c737cea046abfb82b18846d887bce1d8848a5",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_gaussian_born_and_ladder"
@@ -37,7 +37,7 @@
     {
       "content_sha256": "19a36bb9e7e518c8b39fe1e9ea8a11a5e1270291c88a767ed5109d8901ac5b5c",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/gaussian_quadratic_selector.rs",
+      "path": "code/rust/spine/information/gaussian_quadratic_selector.rs",
       "role": "rust_implementation"
     },
     {
@@ -66,7 +66,7 @@
     "N20",
     "N21"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/GaussianQuadraticSelector.lean, establishes that under the four-sector cyclic discrete Fourier mixer c4Mix on Z[i]^4, separable anchored nonnegative nontrivial weight-keeping holds iff c = 4 and all four sector readouts equal A (m^2 + n^2) with A > 0 (cyclic_c4_forces_isotropic), because c4Mix embeds the quarter turn i inside its odd frequency rows.",
   "statement_sha256": "70072b2a62976b0f362e439cecf1b0d53d4f01f1814b3398894d8fc7635a2f6e",

@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "If the constant-false reader is among the supplied controls, no renaming changes its value. The upstream OPEN_AT_CONTROLS_REFUTED label therefore records workflow state.",
   "statement_sha256": "2ffefa734f39f182a217c5c6e1e544aa7af457061e16bc52bfd21f14206d6fe1",

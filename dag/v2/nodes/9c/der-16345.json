@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "10c26acda4245b6eaa63279e7c272daf4b2d539e7dde5b7e6406ff27ae47195e",
+      "bound_sha256": "0e97ef2151008f46748b3936910899201d4cb9b9f20d93a9dea402e34c4c495b",
       "crate": "tfqm_engine_integration_tests",
       "file": "code/rust/tests/ready_intake.rs",
       "kind": "rust_check",
@@ -11,7 +11,7 @@
     {
       "content_sha256": "b19e31245a6dd170ec0b7ff0f69b568491751776ffb38d0f340ec24b12250147",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/born_effect_valuation.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/foundations/born_rule/born_effect_valuation.rs",
       "role": "rust_implementation"
     },
     {
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On all rational unit-ray representatives generated at box bound 5, third-coordinate parity sums to one on every enumerated orthogonal triple. Six rays give an inconsistent system for any symmetric quadratic realization.",
   "statement_sha256": "153a6cca8dc0df738ef19f11f1eaa5651bcb99b6e008ba3b90271003788fc6d1",

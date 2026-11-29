@@ -258,7 +258,7 @@
     {
       "bound_sha256": "2139a97bbf1079be80b8fb073ff2654406a7ecdc3e8c3f8c5f004762770dbba2",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_discrete_schrodinger_refinement"
@@ -266,7 +266,7 @@
     {
       "bound_sha256": "e30e1310568cd294ce12af18cb62adb784b1cc8aa1b21d805583db46aa89cc2b",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_discrete_schrodinger_refinement_mutations.json",
       "role": "rust_check",
@@ -275,7 +275,7 @@
     {
       "content_sha256": "74d6bcec9737bb80302db757985f07382406e54966ff0310650289205a794a91",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/discrete_schrodinger_refinement.rs",
+      "path": "code/rust/spine/information/discrete_schrodinger_refinement.rs",
       "role": "rust_implementation"
     },
     {
@@ -313,7 +313,7 @@
     "OQ-05",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean (Wave 1 Test 1a, claim_version v1; imports WitnessedDifference.ConstructiveRationalHost and WitnessedDifference.ConstructiveOrderedField; dependencies within propext and Quot.sound): constructs the periodic discrete Schrodinger Cayley resolvent (I + i tau H_N / 2)^(-1) explicitly via Gauss-Jordan elimination over Q x Q (never supplied as an unconstructed host assumption); certifies resolvent contraction (der15000_resolvent_contraction), exact mean-squared-norm keeping E_N(U psi) = E_N(psi) (der15000_cayley_norm_preserving), fixed-chord midpoint stationarity (der15000_fixed_chord_midpoint_variation, der15000_fixed_chord_midpoint_stationarity), and one-step Taylor remainder <= tau^6 E_N(H_N^3 psi)/16 (der15000_one_step_taylor_remainder); establishes dyadic time-doubling bound E_N(U_{N,M}^M psi - U_{N,2M}^{2M} psi) <= T^6 B_3 / (256 M^4) under M-independent regularity budget B_3 (der15000_time_doubling_bound), even-site restriction bound E_N(R f) <= 2 E_{2N}(f) (der15000_restriction_norm_bound), exact algebraic stencil identity H_N R - R H_{2N} = -((L/N)^2 / 8) R H_{2N}^2 (der15000_spatial_stencil_identity), dyadic spatial-doubling bound E_N(U_{N,M}^M R f - R U_{2N,M}^M f) <= T^2 L^4 B_2 / (32 N^4) under N-independent budget B_2 (der15000_spatial_doubling_bound), and 1-mode rational substep and Taylor enclosures (der15000_one_mode_cayley_substep, der15000_one_mode_taylor_enclosure). OWE-120 remains explicitly open (finite dyadic consistency only, not continuum real-line wavepacket identification). Exact BigRational Rust replay verifies resolvent inversion, norm keeping, time/space doubling, and restriction-factor mutation.",
   "statement_sha256": "c3d1eb38e6cca81f7424d72a06176a93c273b3910b5e0adbc54436a3ca09f701",

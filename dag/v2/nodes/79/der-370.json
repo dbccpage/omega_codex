@@ -23,7 +23,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -31,7 +31,7 @@
     {
       "bound_sha256": "f5ee1a8d89292fb3344cb69594669e1b88dffa2043b2f33afc3345555c7401c2",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_woland_newest_recheck.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_woland_newest_recheck.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_woland_newest_recheck"
@@ -75,7 +75,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In a finite chronological Woland history with admitted continuation markers, replay at index i sees precisely the earlier observations and the markers effective at or before i. A pair is eligible when its observation carries a check or is blocked and the replayed action is a recheck with the same action ID. The selector returns the newest eligible pair, or none if every pair is ineligible. Later continuation markers leave earlier replay unchanged. A blocked eligible pair outranks any older completed check. The result concerns replay-pair selection; receipt binding and verdict evaluation follow selection.",
   "statement_sha256": "89a6e667ed61b149b29c115c5b5deef75105d6afb4eb76a8aa76c7bbcd434a1c",

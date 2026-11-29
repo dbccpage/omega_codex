@@ -22,7 +22,7 @@
     {
       "bound_sha256": "cc13580cb78faf8d776b5b05584da49c0b9f3568f1d71666d238a3a6595abc95",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/src/bin/check_standing_commitment.rs",
+      "file": "code/rust/checks/checks_g05/bin/check_standing_commitment.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_standing_commitment"
@@ -58,7 +58,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Each round adds a label and the commitment generates a demand for each qualifying earlier label. Compare constant nonnegative integer service budgets by their size, requiring an empty final queue. On horizons 8,12,16,24,32,40,48 the four frozen thresholds equal the peak. The bounded rule peaks at three and clears at budget one on every listed horizon. Budget-one checkpoint totals are recorded in the checker.",
   "statement_sha256": "44bdf78a195e83fe8572a83b0f2d203114216b99732a9700f8eba6791b6c50f8",

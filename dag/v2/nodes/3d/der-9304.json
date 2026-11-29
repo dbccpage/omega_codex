@@ -26,7 +26,7 @@
     {
       "bound_sha256": "84bad194c1f2590ea6b3bd0a8ce6c5d2102fc5d42efbe11b18af377384311168",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_second.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_second.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_second"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the second pin carrier, one rename does not return the start and two renames do, and the size is unchanged under the swap. On the concrete step, terms plus assertions minus the size of what is given equals 1, destroyed is 0, and the class count does not fall. The swap keeps that difference. Task: compare that one step with the size of what is given. Comparison class: the concrete state and its one added assertion. Cost: the size difference. Historical helper declarations are not restated one by one.",
   "statement_sha256": "82b80beb48e89fabf38d7f65b4ba6cb9247b52c0f33943c815d5a6fe242bfd77",

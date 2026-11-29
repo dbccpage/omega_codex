@@ -30,7 +30,7 @@
     {
       "content_sha256": "073ed4b3368902944734a3a757229ba6c6adfedc68d37a36a3b5a1f538af4945",
       "kind": "local_disk",
-      "path": "code/rust/src/algebraic_fields/src/second_jet.rs",
+      "path": "code/rust/algebraic_fields/second_jet.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Leibniz rule for matrix 2-jets: (AB)'' = A''B + 2A'B' + AB''.",
   "statement_sha256": "e2b0e3d780126f3621cdd3dca1b6322c51bbe649fbae5c2ad7aaaf838c144076",

@@ -114,7 +114,7 @@
     {
       "bound_sha256": "8db7a7aed7ce3e90d0df673e8482af6260a6e69dd293141768f92caf911d2566",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_tally_ladder.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_tally_ladder.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_tally_ladder"
@@ -122,7 +122,7 @@
     {
       "bound_sha256": "e578766655b6d8935a6dc646d84661803cc7188d13417ff325ad5d039bbe65c9",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_tally_ladder_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_tally_ladder_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_tally_ladder_mutations.json",
       "role": "rust_check",
@@ -160,7 +160,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For the isotropic report c,c,c,-c with c=p/d (0<=p, 0<d), a reader who keeps only the tallies of N independent runs asks for one nonnegative joint of the four tallies whose pair tables are exactly the N-fold convolutions of the single-run table. At N=2 the tallies glue iff p^2+4pd<=3d^2 (c<=sqrt7-2): necessity is the integer certificate 2*#{contexts with (a,b) != (0,0)} - S >= 0 on all 81 assignments, sufficiency two explicit symmetric joint families. At N=3 the tallies glue iff p^3+3pd^2<=2d^3 (c^3+3c<=2): necessity is CHSH on majority votes, sufficiency two explicit symmetric joints at eight times the table scale, nonnegative for 2p<=d and for d<=2p under the cap. At every N>=1 (tables built from all 4^N run lists, any integer p) gluing forces 2p^2<d^2: pairing (dA0-p(B0+B1))^2+(dA1-p(B0-B1))^2 with the tables gives 2R(d^2-2p^2) with R>0 the second moment of a tally, and d^2=2p^2 has no integer solution with d != 0, so every gluing rational c is below 1/sqrt2; N>=1 is needed, since at zero runs every report glues. The N-run tables vanish on wrong-parity cells, so a nonnegative joint on {-N..N}^4 lives on the right-parity grid, and with the hypothesis of that cap read at (4d,4p) for N=2 and at (2d,2p) for N=3 the tallies glue iff p^2+4pd<=3d^2, respectively iff p^3+3pd^2<=2d^3. So 3/5 glues at two runs and is refused at three, and 13/20 is refused at two although 2*13^2<20^2. Receipts: independent repetition inside each context, one positive joint, integer scaling; no Gaussian, limit, reals or inner product. Not claimed: that the supremum of gluing c at a given N>=4 is strictly below 1/sqrt2, the exact ladder value for N>=4, attainment of the maximum over real c, or the limit of the ladder as N grows (open).",
   "statement_sha256": "b66d1def33e9359c20f5ba5ef1f540b2197fc87ff2c3c41abcc66897f5fc8d8a",

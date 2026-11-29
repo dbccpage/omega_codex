@@ -18,7 +18,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -26,7 +26,7 @@
     {
       "bound_sha256": "be1ef8fc0e05da717cb54f66e494ae6290f4786519a8ba936a49111274d30dad",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_engine_evidence.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_engine_evidence.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_engine_evidence"
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "After validation of the guard, scope and profile, the projected activation decision is positive exactly when external admission is present, suspension is absent, host health is positive and both observations match the requested subject.",
   "statement_sha256": "f0d5d616acd0559a0a037f3025ca6fe9882d2b49cbd83906750fa07526ed95c8",

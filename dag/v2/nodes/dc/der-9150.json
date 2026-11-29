@@ -29,7 +29,7 @@
     {
       "bound_sha256": "f805f690491f5b616d12f4065f2b3d3b2dd9ec5e52231e2030469dacab984265",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_receipt_partner_incidence.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_receipt_partner_incidence.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_receipt_partner_incidence"
@@ -82,7 +82,7 @@
     "N00",
     "N03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "With a supplied endpoint function for both report values, a licensed receipt determines one partner on its supplied carrier. Complementing the report and endpoint labels preserves the partner and the unordered occurrence. For a supplied family of sites and declared links, locally distinct completion on tagged endpoints is equivalent to no local collapse on transported poles. Rust and Lean compare 48 endpoint checks and 64 gluing cases. The source of the sites and their links remains supplied, and OWE-05 remains open.",
   "statement_sha256": "e8b3df7699408dfe76c2eb2807ff4249365d8d0e8d9983b4d596a06bcb5b91d0",

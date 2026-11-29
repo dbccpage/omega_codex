@@ -35,7 +35,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -43,7 +43,7 @@
     {
       "bound_sha256": "cd5838d20e2dfc49dd32dee2c5516c0e2e054b3a97f9cf4706737bf46040e2b6",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/test_po_curvature_cochain_mutations.rs",
+      "file": "code/rust/checks/checks_g10/tests/test_po_curvature_cochain_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_po_curvature_cochain_mutations"
@@ -116,7 +116,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean (core-only reconstruction of PFP@8050c66:papers/non_pfp/004_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvatureCochain.lean and CurvedDerivation.lean; formal distinction, an algebraic identity on an Int-valued restriction system, no geometric or physical reading): for restriction maps with rBA (x - y) = rBA x - rBA y, d1 (d0 s) = K s on a triple (triple_d1_d0_eq_curvature) and d1 d0 vanishes everywhere iff K does (triple_d1_d0_vanishes_iff_flat); delta2 K = 0 on a QuadRestrictionOpCore Int (quad_delta2_curvature_eq_zero), derived from regge_bianchi_identity_unconditional, with the general lower point form curvatureCBA (rDC sd) - curvatureCBA sc (quad_delta2_curvature_general); delta2_delta1 t sd = commutatorKT t sd from additivity of rBA and tBA with no cancellation hypothesis (delta2_delta1_eq_commutator_of_additive), the h_cancel of the existing core theorem derived from it (cancel_hypothesis_of_additive) and the core theorem applied to it (delta2_delta1_eq_commutator_core_of_additive); delta2_delta1 t sd = 0 when the two commutator curvatures vanish (delta2_delta1_flat). Negative fixtures: non_additive_triple_countermodel, non_additive_rBA_countermodel, non_additive_tBA_countermodel, quad_general_nonzero_fixture, and the PO001-C12 scalar fixture with delta2_delta1 = 6 (legacy_fixture_delta2_delta1_value, legacy_fixture_not_flat_not_zero), so the image of delta1 is not contained in the kernel of delta2 without flatness. Differences from the source: fibre Int instead of an abelian group; the existing core theorem takes h_cancel equal to its unfolded goal and so assumes its conclusion, while the new theorem derives it; node TFQ-0608 conflates the Regge metric deficit with this additive cochain identity, which is the only content carried here. Admissions: Lean core host, fibre fixed to Int, additivity as a named hypothesis shown necessary by countermodels. OPEN/OWED: no degree-2 quotient, general abelian groups, larger posets.",
   "statement_sha256": "496fb726d37d61fbcffa7609f8cf633f44eb00c66a874226b38f83c6f34b8440",

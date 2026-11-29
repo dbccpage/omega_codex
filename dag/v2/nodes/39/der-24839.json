@@ -31,7 +31,7 @@
     {
       "content_sha256": "d62022e48af4cd36885a763eaf05ef2488a50cade89384269bc6eb2d9be0d649",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/campaigns/contextuality_f2.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/verification/campaigns/contextuality_f2.rs",
       "role": "document_reference"
     }
   ],
@@ -54,7 +54,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Independence number of the 5-cycle is 2 (brute force over 32 masks); fractional 5/2 is a literal.",
   "statement_sha256": "35a7aefa03702f1105ff35f2ecc57a2b58558902512f382d5b2d067b17b0af39",

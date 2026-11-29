@@ -37,8 +37,8 @@
     },
     {
       "bound_sha256": "b7ab3f57267305bfc3637d031ea7779f9ae49a35c9df1ff803f6f7445eb7349b",
-      "crate": "omega_codex_kernels",
-      "file": "code/rust/src/checks/checks_g02/src/shift_sum_phi_one.rs",
+      "crate": "workspace",
+      "file": "code/rust/checks/checks_g02/shift_sum_phi_one.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "file:shift_sum_phi_one"
@@ -46,7 +46,7 @@
     {
       "bound_sha256": "bc9ba7805c5f3f27c4a04d78e6bfe86b3f055de19ed9d2d5fff59e62595d3add",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_shift_sum_phi_one.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_shift_sum_phi_one.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_shift_sum_phi_one"
@@ -54,7 +54,7 @@
     {
       "bound_sha256": "d8eeae31b7deea654f0a2837c7d4a81025c42d8540df2f94d2ea9aad92395de9",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_shift_sum_phi_one_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_shift_sum_phi_one_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_shift_sum_phi_one_mutations.json",
       "role": "rust_check",
@@ -63,7 +63,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -109,7 +109,7 @@
     "N24",
     "RT-11"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/ShiftSumPhiOne.lean (new core-only derivation on WitnessedDifference.GaugeCostDistance of DER-97; axioms within propext and Quot.sound; operational specification). The shift sum of DER-97 sums |e(x,y) + g x - g y| with unit weight over all n^2 ordered pairs of present terms, loops included. (1) For every table, the shift sum at g equals the loop sum plus the unit-weight objective phi1 on the complete graph K_n with links x -> y (x < y) counted twice, once with the 1-cochain e(x,y) and once with -e(y,x), both against the potential g (shiftSum_doubled): each ordered pair is one row of the linear system with (M gamma)(x,y) = gamma y - gamma x. The identity holds at each g and does not pass to least values: for the table e(0,1) = e(1,0) = 1 on two terms the least shift sum is 2, while the loop sum is 0 and the least phi1 with e(x,y) and with -e(y,x) are both 0 (swapState_least_gap). (2) For a table antisymmetric on the present terms, the loops vanish (loopSum_antisymmetric) and the shift sum at g is exactly 2 * phi1 n e g (shiftSum_antisymmetric); the change cost of a well-formed such state is n + 2 * min_T phi1 n e T (cost3_antisymmetric_iff; a cost exists by cost3_exists of DER-97), and the two objectives have the same minimisers (minimisers_agree). (3) For every table and every shift, the shift sum is at least the loop sum plus the two-way sum over x < y of |e(x,y) + e(y,x)| (shiftSum_ge_twoWay): the loop sum is an exact constant no shift moves, the two-way sum a lower bound attained pair by pair (pair_floor_attained) but in general not by one potential for all pairs; neither has a 1-cochain counterpart. (4) The translation is to K_n and differs from Phi_1 on the path 0 - 1 - 2 already on three terms: the antisymmetric table with e(0,1) = 1 is repaired at zero on the path, while phi1 on K_3 is at least 1 for every potential and equals 1 at T = 0 (phi1_K3_least, path_vs_complete); the state with one r(0,1) and one s(1,0) has this table and change cost 3 + 2 * 1 (tri_cost). Task, class and cost of the minima are those of Cost3 in DER-97 (change sequences, counted) and, for phi1, all potentials T : Nat -> Int with the unit-weight sum over the declared oriented pairs. Receipts: S0_lean_core_host and the receipts of DER-97 (additive cost target, carrier multiplicity, step histories). The presentation of ordered pairs as oriented links of K_n, with the reverse pair read with the cochain negated, is a definition here (phi1, shiftSum_doubled): it is the presentation OWE-37 asked to have stated. Not claimed: an identity with Phi_1 on a declared complex sparser than K_n beyond the three-term fixture, a closed form of the least shift sum for tables that are not antisymmetric, or a weighted Phi_1 whose weights are not those of K_n. Eight statement mutations fail to compile. This node discharges OWE-37 for antisymmetric tables; for other tables it carries the identity (1) at each potential and the lower bound (3), and the relation between least values stays open as OWE-9301.",
   "statement_sha256": "efe1ae03e8e677a9df2cef892db334718fafe5d2a61d1ef57b8e1d4f93c131b6",
