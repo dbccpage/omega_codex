@@ -6,7 +6,7 @@ Jeremy's Genesis-to-Cosmos reconstruction · Research draft · 28 November 2026
 
 Write `01` on one slip and `10` on another. Hand a partner just the number of ones on each slip. Ask which slip began with a one. Their two records both say **1**. Now hand over the first position as well. The question has an answer on the new records, and your partner can still read the old count by covering the extra column.
 
-The three research programs in this paper ask what happens between those two handovers. Pre-Genesis asks what you supplied before you could call either slip a record. Genesis gives rules for changes that make two items distinguishable and lets us count what a repair costs. The symmetric-group presentations and minimal symbol systems ask what an enlargement preserves. A question that can be answered on both sides of a handover supplies a precise starting point for the Witnessed Difference Programme. Whether the parties and their first difference can themselves be derived remains open. [Claim ledger](paper_claim_ledger.md) · [Executable examples](docs/replay.md) · [Source concordance](docs/sources.md)
+The three research programs in this paper ask what happens between those two handovers. Pre-Genesis asks what you supplied before you could call either slip a record. Genesis gives rules for changes that make two items distinguishable and lets us count what a repair costs. The symmetric-group presentations and minimal symbol systems ask what an enlargement preserves. A question that can be answered on both sides of a handover supplies a precise starting point for the Witnessed Difference Programme. Whether the parties and their first difference can themselves be derived remains open. The predecessor manuscripts serve as historical sources. Their original claim grades and withdrawals are recorded in the ledger. [Claim ledger](paper_claim_ledger.md) · [Executable examples](docs/replay.md) · [Source concordance](docs/sources.md)
 
 ```mermaid
 flowchart TD
@@ -15,7 +15,7 @@ flowchart TD
     F --> D["Unique answer on realized reports"]
     R --> C["Two equal reports with different answers"]
     C --> B["No decoder through this report"]
-    B --> T["Supply a separating tag or a richer context"]
+    B -. "seek a repair" .-> T["Supply a separating tag or a richer context"]
     T --> V["Check separation and recovery"]
     G["Supply a finite regime, target and cost"] --> M["Prove a minimum in that regime"]
     G --> L["Choose a fixed-carrier closure policy"]
@@ -35,7 +35,7 @@ The Pre-Genesis trials give this distinction a history. A fenced prompt and raw 
 
 Six verbs protect the experiment. You can **mention** a mark in an account, **supply** it to a procedure, **designate** something already available, **accept** a change under stated rules, **retain** a record and **operate** on the resulting data. A repeated supply can change a history while leaving its present state fixed. Naming an operation in a sentence gives neither party an implementation. The code that handles historical `AdmitDatum` events explicitly decides what repeated labels do. The event name identifies that model's transition.
 
-Suppose the parties supply a relation $R$, the law that $R(x,x)$ never holds, and a witness of $R$a,b$$. If the endpoints were equal, substitution would produce the forbidden loop. Hence $a\ne b$. There is also a unique map from the oriented two-point edge that takes its two designated endpoints to $a,b$ and preserves that edge. Trying the two-element relation with only the forward edge shows exactly what is left open. The theorem supplies neither a reverse edge nor the act of one party witnessing the other. “I witness you, and you witness me” would require the two directions and their terms to be given or constructed. [Primitive difference in Genesis](../030_genesis/lean4/Derivation/PrimDiff.lean)
+Suppose the parties supply a relation $R$, the law that $R(x,x)$ never holds, and a witness of $R(a,b)$. If the endpoints were equal, substitution would produce the forbidden loop. Hence $a\ne b$. There is also a unique map from the oriented two-point edge that takes its two designated endpoints to $a,b$ and preserves that edge. Trying the two-element relation with only the forward edge shows exactly what is left open. The theorem supplies neither a reverse edge nor the act of one party witnessing the other. “I witness you, and you witness me” would require the two directions and their terms to be given or constructed. [Primitive difference in Genesis](../030_genesis/lean4/Derivation/PrimDiff.lean)
 
 <a id="history-report"></a>
 
