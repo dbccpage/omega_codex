@@ -49,5 +49,5 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/genesis/paper.md:442-449`
-  - `atlas/finite_obstruction_calculus/genesis/paper.md:523-525`
+  - [Source-edition lines 442–449](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L442-L449)
+  - [Source-edition lines 523–525](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L523-L525)

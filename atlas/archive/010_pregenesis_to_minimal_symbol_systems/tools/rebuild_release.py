@@ -330,6 +330,9 @@ def main() -> int:
     )
     args = parser.parse_args()
     package = Path(args.package_path).resolve()
+    if (package.parent / "000_eschaton/paper.md").is_file() and not (package / "paper.md").is_file():
+        print("This package was consolidated. Its README links to the historical release tree.")
+        return 1
     if not package.is_dir():
         print(f"FAIL: invalid directory: {package}")
         return 1

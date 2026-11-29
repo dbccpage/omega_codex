@@ -35,8 +35,8 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Paper.lean::contextWords_nodup`](../../../lean4/Imported/GenesisDerivation/Paper.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/finite_obstruction_calculus/genesis/code/rust/src/context.rs::a_binary_form_over_two_data_has_five_contexts`](../../../atlas/finite_obstruction_calculus/genesis/code/rust/src/context.rs)
-- [`atlas/finite_obstruction_calculus/genesis/code/rust/src/context.rs::contexts`](../../../atlas/finite_obstruction_calculus/genesis/code/rust/src/context.rs)
+- [`atlas/archive/030_genesis/code/rust/src/context.rs::a_binary_form_over_two_data_has_five_contexts`](../../../atlas/archive/030_genesis/code/rust/src/context.rs)
+- [`atlas/archive/030_genesis/code/rust/src/context.rs::contexts`](../../../atlas/archive/030_genesis/code/rust/src/context.rs)
 
 ---
 
@@ -49,6 +49,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/genesis/paper.md:258-261`
-  - `atlas/finite_obstruction_calculus/genesis/code/fixtures/historical_claim_ledger.md:26`
-  - `atlas/finite_obstruction_calculus/genesis/paper.md:603-604`
+  - [Source-edition lines 258–261](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L258-L261)
+  - `atlas/archive/030_genesis/code/fixtures/historical_claim_ledger.md:26`
+  - [Source-edition lines 603–604](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L603-L604)

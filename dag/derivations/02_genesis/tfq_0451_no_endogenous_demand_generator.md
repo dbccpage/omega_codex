@@ -43,7 +43,7 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Derivation/Rounds.lean::closedRun_round_bound_from_empty`](../../../lean4/Imported/GenesisDerivation/Derivation/Rounds.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/finite_obstruction_calculus/genesis/code/rust/src/closure.rs::closure_round_bound`](../../../atlas/finite_obstruction_calculus/genesis/code/rust/src/closure.rs)
+- [`atlas/archive/030_genesis/code/rust/src/closure.rs::closure_round_bound`](../../../atlas/archive/030_genesis/code/rust/src/closure.rs)
 
 ---
 
@@ -58,6 +58,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/genesis_source.txt:524-537`
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/genesis_source.txt:563-569`
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/genesis_source.txt:571-572`
+  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:524-537`
+  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:563-569`
+  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:571-572`

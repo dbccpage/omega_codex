@@ -54,7 +54,7 @@ first_separation_replay is a decide on a closed term (replayE of the five-event 
 - *none*
 
 ### Cited by the source, not in this checkout
-- `external:atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Basic.lean (sealed events; staged copy in dag/derivations/evidence/results/PG-GEN-SUPPLY-ERASURE)`
+- `external:atlas/archive/030_genesis/lean4/Derivation/Basic.lean (sealed events; staged copy in dag/derivations/evidence/results/PG-GEN-SUPPLY-ERASURE)`
 
 ---
 

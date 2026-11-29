@@ -8,7 +8,9 @@
 
 ## 1. Abstract & Formal Statement
 
-Package 001_sn_mssn is the active manuscript from admitted distinctions to S(n) and MSS-N. Its README says it combines former education 000_sn, 000_mssn, and corrected 001_pregenesis_through_mssn, and that it separates declared architecture from implementation evidence. Ledger row WDP-P001-001 is a definition: native stages, alphabet indices, profiles, atlas rows, and homological degrees differ, and the crosswalk does not derive every row. WDP-P001-002 records finite demand cardinality s_next = s - d + b, with a discharged subset and disjoint births required.
+[Eschaton claim WDP-P001-002](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#wdp-p001-002).
+
+The historical 001_sn_mssn package was the manuscript from admitted distinctions to S(n) and MSS-N. Its README says it combines former education 000_sn, 000_mssn, and corrected 001_pregenesis_through_mssn, and that it separates declared architecture from implementation evidence. Ledger row WDP-P001-001 is a definition: native stages, alphabet indices, profiles, atlas rows, and homological degrees differ, and the crosswalk does not derive every row. WDP-P001-002 records finite demand cardinality s_next = s - d + b, with a discharged subset and disjoint births required.
 
 ### Governing Obligation
 Account finite demand by s_next = s - d + b only when the discharged subset and disjoint-birth hypotheses are supplied.
