@@ -4,12 +4,11 @@ Slice 1 records every authored Rust file under code/rust. It does not classify
 mathematics, mark ownership violations, remove implementations, or measure
 coverage. Those are the later slices in [the Phase 1 plan](PHASE_1.md).
 
-The current census contains **4,727 Rust files** and **1,315 Cargo targets**
-across **92 workspace packages**. All 4,727 Rust paths are tracked; there are no
-ignored or untracked authored Rust paths in this snapshot. The graph routes
-4,642 files, with 85 without a discovered route and 130 explicit membership
-issues. These counts describe source revision `01be24b86`. Historical refresh
-decisions and published receipts remain unchanged.
+The current census contains **4,728 Rust files** and **1,316 Cargo targets**
+across **92 workspace packages**. The generated membership records
+report 4,643 routed files, 85 without a discovered route and
+132 explicit membership issues. These counts describe source revision
+`7476249951e35f05f5bc57f286dc2e1bf52335ae`. Historical refresh decisions and receipts remain unchanged.
 
 Slice 2 has completed its [file-level source inspection](INSPECTION.md).
 Its classifications and dirty flags are in [ownership.jsonl](ownership.jsonl);
@@ -275,8 +274,11 @@ remains a bounded refusal; coverage is unmeasured.
 The [QM totient batch](SLICE_3_QM_TOTIENT.md) retires duplicate campaign number
 theory in favor of the actual canonical usize API. The stopped monolithic QM
 attempt is preserved. A direct actual-source NT test target now supplies the
-focused check, with1 provider unit and2 integration methods pending; no source
-is copied or moved.
+focused check: one provider unit and two integration methods passed in the
+preserved native handoff. Their exact matching source/manifests/lockfile were
+checked for the [completed ownership review](qm_totient_review_completion.json).
+The selected finding is resolved. No source is copied or moved, and no complete
+QM crate build is claimed.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.

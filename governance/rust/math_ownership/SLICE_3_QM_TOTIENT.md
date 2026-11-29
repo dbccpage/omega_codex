@@ -1,5 +1,7 @@
 # Slice 3: QM campaign totient ownership
 
+## Historical implementation plan
+
 The [pre-edit routine](slice3_qm_totient_routines.jsonl) pins the actual campaign
 and canonical provider sources. Despite its physics location, this file's
 behavior is pure number theory: count totients twice and check a fixed identity.
@@ -46,3 +48,18 @@ actual pure-math source as a number-theory test target, with no copy or move.
 The new evidence ceiling is one provider unit and two source integration
 methods. A complete QM crate test build is not claimed; unit-only coverage
 remains unmeasured.
+
+## Completed native execution and ownership review
+
+The [pause handoff](qm_totient_pause_handoff.json) preserves the completed run
+at e8246999982f88a96174cdcd8f67e832b68311ef, including reversible raw receipt and
+logs. It reports one provider unit and two direct-source integration methods,
+zero failed or ignored. The exact provider tree, caller, workspace manifest
+and lockfile still match after current-main integration, so this review reuses
+that run. It does not add the stopped attempt's counts.
+
+The [completion record](qm_totient_review_completion.json) binds that evidence,
+resolves only the selected totient finding, and retains the previous review
+rows. Integrated source reviews are refreshed, including the repaired normal
+form checkers and coordinate guards; unrelated findings and every mathematical
+proof obligation keep their states. Unit-only coverage remains unmeasured.
