@@ -4033,6 +4033,7 @@
 {"git_status":"tracked","path":"code/rust/solvers/solver_sat_unsat_core.rs"}
 {"git_status":"tracked","path":"code/rust/solvers/solver_spectrum_laplacian.rs"}
 {"git_status":"tracked","path":"code/rust/solvers/solver_spectrum_periodic.rs"}
+{"git_status":"tracked","path":"code/rust/solvers/solver_weighted_set_cover.rs"}
 {"git_status":"tracked","path":"code/rust/spine/certificate_verifier.rs"}
 {"git_status":"tracked","path":"code/rust/spine/check_search_cost.rs"}
 {"git_status":"tracked","path":"code/rust/spine/distinction.rs"}
