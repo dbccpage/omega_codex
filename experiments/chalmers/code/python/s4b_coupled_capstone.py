@@ -11,6 +11,7 @@ from math import isqrt
 from pathlib import Path
 
 from gr_l1.domain.regge.lorentzian_regge import IntrinsicLorentzian4Complex
+from gr_l1.domain.regge.s4b_branch_certificate import certify_s4b_branch
 from gr_l1.domain.result import Err
 
 FIXTURE = Path(__file__).resolve().parents[2] / "evidence" / "s4b_fixture.json"
@@ -371,6 +372,98 @@ def evaluate(offset, edges=None, *, flip_first_lift=False):
         "cells": len(cells()), "boundary_faces": boundary, "boundary_edges": boundary_edges,
         "inlet_face": list(port), "active_hinges": active,
         "rational_sectors": rational_sectors, "spin_sectors": factors,
+    }
+
+
+def equation_residual(row, inlet):
+    """Residual g + B s for a declared inlet. B is not defined as -g/s."""
+    if not isinstance(inlet, Q):
+        raise ValueError("DECLARED_INLET")
+    return row["gravity"] + Interval.point(inlet) * row["stress_per_intensity"]
+
+
+def readout_enclosure(lo, hi):
+    """Outward spin readout 2 + 2 Re(z) from the projected cosine formula."""
+    x = Interval(Q(lo), Q(hi))
+    x2 = x * x
+    sixteen = Interval.point(16)
+    one = Interval.point(1)
+    projection = x2 / (sixteen + x2)
+    value = (one, Interval.point(0))
+    for sector in range(6):
+        c0 = (Q(3, 5), Q(4, 5), Q(0))[sector % 3]
+        cosine = (Interval.point(c0) + projection) / (one + projection)
+        step = (
+            root((one + cosine) / TWO),
+            -root((one - cosine) / TWO),
+        )
+        value = multiply(value, step)
+    return TWO + TWO * value[0]
+
+
+def solve_edge_for_inlet(inlet, lo, hi, *, flip_first_lift=False, width=Q(1, 1000000)):
+    """Find a stationary offset bracket for a declared inlet.
+
+    Existence holds when the residual enclosures at the bracket ends have
+    opposite strict signs and the bracket sits inside a certified branch.
+    Local uniqueness stays unresolved: this function does not enclose the
+    residual derivative.
+    """
+    if not isinstance(inlet, Q) or not isinstance(lo, Q) or not isinstance(hi, Q):
+        raise ValueError("DECLARED_INLET")
+    if lo >= hi or width <= 0:
+        raise ValueError("INVALID_OFFSET_INTERVAL")
+    certified = certify_s4b_branch(lo, hi)
+    if isinstance(certified, Err):
+        raise ValueError(certified.error.code)
+    left_row = evaluate(lo, flip_first_lift=flip_first_lift)
+    right_row = evaluate(hi, flip_first_lift=flip_first_lift)
+    left_residual = equation_residual(left_row, inlet)
+    right_residual = equation_residual(right_row, inlet)
+    left_sign = left_residual.sign()
+    right_sign = right_residual.sign()
+    if left_sign == 0 or right_sign == 0 or left_sign == right_sign:
+        raise ValueError("RESIDUAL_SIGN")
+    while hi - lo > width:
+        mid = (lo + hi) / 2
+        mid_row = evaluate(mid, flip_first_lift=flip_first_lift)
+        mid_residual = equation_residual(mid_row, inlet)
+        mid_sign = mid_residual.sign()
+        if mid_sign == 0:
+            break
+        if mid_sign == left_sign:
+            lo, left_row, left_residual, left_sign = mid, mid_row, mid_residual, mid_sign
+        else:
+            hi, right_row, right_residual, right_sign = mid, mid_row, mid_residual, mid_sign
+    readout = readout_enclosure(lo, hi)
+    return {
+        "authority_effect": "None",
+        "scope_obligation": "OWE-10711",
+        "discharges_obligation": False,
+        "capstone": "UNRESOLVED",
+        "existence": True,
+        "local_uniqueness": "unresolved",
+        "uniqueness_gap": "residual derivative is not enclosed",
+        "declared_inlet": str(inlet),
+        "sheet": "flipped_bond" if flip_first_lift else "sector_wise_short_arc",
+        "bracket": [str(lo), str(hi)],
+        "residual_signs": [left_sign, right_sign],
+        "endpoint_residuals": [left_residual.serial(), right_residual.serial()],
+        "endpoint_gravity": [left_row["gravity"].serial(), right_row["gravity"].serial()],
+        "endpoint_stress": [
+            left_row["stress_per_intensity"].serial(),
+            right_row["stress_per_intensity"].serial(),
+        ],
+        "endpoint_readout": [
+            left_row["phase_readout"].serial(),
+            right_row["phase_readout"].serial(),
+        ],
+        "readout_enclosure": readout.serial(),
+        "branch_interval": certified.value["interval"],
+        "comparison_class": (
+            "One declared inlet on the 24-cell family, one interior edge, "
+            "branch-certified offset bracket"
+        ),
     }
 
 
