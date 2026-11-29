@@ -3,7 +3,7 @@ use num_traits::Signed;
 use serde_json::{json, Value};
 
 const FIXTURE: &str = include_str!(
-    "../../../../../experiments/chalmers_gr_sr_qm_qualia_review/evidence/conformal_crossover_fixture.json"
+    "../../../../../experiments/chalmers/evidence/conformal_crossover_fixture.json"
 );
 
 fn port(value: &Value) -> usize {

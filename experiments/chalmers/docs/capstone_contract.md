@@ -3,7 +3,7 @@
 **AuthorityEffect:** None.  
 **Pinned Baseline Snapshot:** `e62b834471eaa85453fb23fa0e4a9fc5ec48e070` (`origin/main` through PR #598 / #599)  
 **Active Manifest:** [`capstone_manifest.json`](../capstone_manifest.json) · **Claim Ledger:** [`paper_claim_ledger.md`](../paper_claim_ledger.md)  
-**Dated Triage & Derivation Record:** [`Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md`](../../chalmers_gr_sr_qm_qualia_review/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md)
+**Dated Triage & Derivation Record:** [`Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md`](../reviews/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md)
 
 ---
 
@@ -49,9 +49,10 @@ Continuum 4D GR/QFT convergence (`OWE-10712`), all-degree DGA completion (`OWE-3
 
 ## 3. Repository Consolidation, Missing Adapters, and Baseline Packet Summary
 
-Both `experiments/chalmers/` and `experiments/chalmers_gr_sr_qm_qualia_review/` remain intact with all historical sources, receipts, and swarm tarballs unchanged:
+The Chalmers package houses the capstone, its dated review, and the finite GR replays:
 - **Active capstone owner:** [`experiments/chalmers/`](../README.md) (`docs/capstone_contract.md`, `capstone_manifest.json`, recertified [`paper.md`](../paper.md) and [`paper_claim_ledger.md`](../paper_claim_ledger.md)).
-- **Dated derivation & triage record:** [`Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md`](../../chalmers_gr_sr_qm_qualia_review/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md) (archived triage and Slice 1–6 provenance; priorities defer to this contract).
+- **Dated derivation & triage record:** [`Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md`](../reviews/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md) (archived triage and Slice 1–6 provenance; priorities defer to this contract).
+- **Finite GR evidence:** [Conformal crossover](conformal_crossover_claim.md) records the report collision and calibration decoder for `G6`. The [S4b pilot](s4b_coupled_capstone_claim.md) records a coupled stationary pair and calibrated detector result for the shared Lorentzian complex.
 - **Promoted mainline owners:** `lean4/WitnessedDifference/`, `lean4/Reasoning/`, `code/rust/checks/`, and `dag/` (`DER-16570`, `DER-16571`, `DER-16573`–`DER-16579`).
 
 ### 3.1 Baseline Local Atlas Packet (`e62b834471eaa85453fb23fa0e4a9fc5ec48e070`)
@@ -76,9 +77,10 @@ Inspected from `omega_memory.sqlite3` at revision `e62b834471eaa85453fb23fa0e4a9
 ## 4. Revised Slice Roadmap (Superseding Automatic Slices 4–6)
 
 1. **Current Slice — `chalmers-capstone-contract-and-recertification`:** Establishes this capstone contract, `capstone_manifest.json`, surgical `F02`/`F03` and active-index recertification, `OWE-117`/`OWE-11005` disambiguation, and `verify_capstone_recertification.py` (`UNRESOLVED`, zero new physical/consciousness claims).
-2. **Next Substantive Research Slice — Redesigned Slice 4 (`S4b`, with optional `S4a`):**
+2. **Redesigned Slice 4 (`S4b`, with optional `S4a`):**
    - **Primary question (`S4b`):** *Can the currently promoted shared Lorentzian complex (`DER-16579` / `JointLorentzianCausalSpinor`) support a nontrivial, branch-valid Regge-plus-matter variation whose resulting transport changes the quantum readout?*
    - **Required discipline:** First fix allowed edge variations, interior vs. boundary variables, root/angle/orientation representation under `OWE-10710`, transport construction (`Spin(2)` vs. `S_3`), and the exact claim class; then deliver an inhabited witness or a scoped obstruction theorem.
+   - **Finite pilot result:** The [S4b replay](s4b_coupled_capstone.md) gives a fixed-boundary pair with distinct inlet intensities and detector readouts on the declared spin sheet. The full capstone remains `UNRESOLVED`.
    - **Split promotion rule (`S4a`):** Promote `JointConstraintResidual.lean`'s `C^1 ⊕ C^0` residual algebra narrowly **only if consumed** by `S4b`; `S4a` alone does not discharge `OWE-10711`.
 3. **Conditional Slice 5 (`CausalPresheafReadout.lean`):** Promote only the algebraic identities/walk functor actually consumed by the capstone; `OWE-3042` and `OWE-3054` remain conditional extensions, not automatic prerequisites for a fixed finite model.
 4. **Scoped Slice 6 (`ForkCNonCircularIndependence.lean`):** Promote narrowly against **`OWE-11005`** (keeping **`OWE-117`** intact on `external_witness_selD` / `DER-337`) after explicit comparison with existing `Prop2DarkCopyResolution.lean` and `QualiaThreeWayVerdict.lean` results.
@@ -89,5 +91,5 @@ Inspected from `omega_memory.sqlite3` at revision `e62b834471eaa85453fb23fa0e4a9
 
 1. **What this contract supports:** Defines the exact eight-gate (`G1`–`G8`) acceptance boundary, three-state reporting discipline (`REALIZED ON T` / `OBSTRUCTED ON T` / `UNRESOLVED`), explicit missing adapters, recertified `F02`/`F03` claim scopes, and `OWE-117` vs. `OWE-11005` separation at pinned revision `e62b834471`.
 2. **What this contract does not support:** Resolves zero open physics, transport, backreaction (`OWE-10711`), root-branch (`OWE-10710`), or constitutive-presence (`OWE-11005`) obligations; records current end-to-end capstone status strictly as `UNRESOLVED`; and adds zero new physical, computational, or live empirical claims.
-3. **The narrowest defensible claim:** Combining `experiments/chalmers/` and `experiments/chalmers_gr_sr_qm_qualia_review/` through one manifest and eight-gate contract exposes the exact adapters needed before further mainline module promotions can claim joint finite unification.
-4. **The next test needed:** After merging `chalmers-capstone-contract-and-recertification`, investigate redesigned Slice 4 (`S4b`) on the `DER-16579` 24-pentachoron complex to deliver either a nontrivial coupled variation changing the quantum detector readout or a scoped negative theorem on explicit `OWE-10710`/`metric_simplex_edge_table_terms` `Terms`.
+3. **The narrowest defensible claim:** The manifest and eight-gate contract identify which adapters need checked terms before further mainline promotion can support a joint finite claim.
+4. **The next test needed:** Use the checked S4b pair to test the adapter from its metric-derived detector to the capstone’s shared matter carrier and retained records on explicit terms.

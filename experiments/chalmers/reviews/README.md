@@ -39,6 +39,10 @@ Live Symbol-Game dispatches on [`chalmers_stalk_adversary.yaml`](../packets/chal
 
 ---
 
+## GR/SR/QM/Qualia Synthesis
+
+The [dated survival and salvage review](Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md) records the source triage and promotion history. The manuscript connects that review to the finite crossover and S4b results. [Manuscript synthesis](../paper.md#66-conformal-crossover-and-metric-derived-readout) · [Finite capstone contract](../docs/capstone_contract.md)
+
 ## 4. Verification Receipts and Four-Point Claim Hygiene Summary
 
 Tracked receipts in [`../evidence/`](../evidence/unified_package_receipt.json): `unified_ghz_bell_probe_receipt.json`, `self_awareness_revision_audit_receipt.json`, `sustained_difference_calculus_receipt.json`, `prop2_dark_copy_audit_receipt.json` (+ swarm), `continuing_correction_audit_receipt.json` (+ `m1b` swarm), `closed_interferometer_regge_receipt.json` (+ `m2` swarm), `preregistered_tabletop_harness_receipt.json` (+ `m5` swarm), `witnessed_second_end_audit_receipt.json`, `many_shadows_unified_carrier_receipt.json` (+ `m3` swarm), `qualia_three_way_verdict_receipt.json` (+ `m4` swarm), `unified_lean4_receipt.json` (`308` theorems / `13` modules), `unified_package_receipt.json`, and [`capstone_recertification_receipt.json`](../evidence/capstone_recertification_receipt.json).

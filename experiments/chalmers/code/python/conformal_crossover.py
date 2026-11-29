@@ -8,7 +8,7 @@ from pathlib import Path
 from gr_l1.domain.regge.conformal_descent import ConformalEdgeTable
 from gr_l1.domain.result import Ok
 
-FIXTURE = Path(__file__).parent / "evidence" / "conformal_crossover_fixture.json"
+FIXTURE = Path(__file__).resolve().parents[2] / "evidence" / "conformal_crossover_fixture.json"
 
 
 def transport_table(edges, matching):
