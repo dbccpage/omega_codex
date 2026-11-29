@@ -272,6 +272,10 @@ refusal is repaired. Nineteen selected local package units passed, including
 independent witness search over 4,096 three-node graphs. Native product overflow
 remains a bounded refusal; coverage is unmeasured.
 
+The [QM totient batch](SLICE_3_QM_TOTIENT.md) retires duplicate campaign
+number theory in favor of the actual canonical usize totient. Its source-bound
+routine precedes code; three focused package methods remain unrun.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 

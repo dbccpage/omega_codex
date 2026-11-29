@@ -1,0 +1,29 @@
+# Slice 3: QM campaign totient ownership
+
+The [pre-edit routine](slice3_qm_totient_routines.jsonl) pins the actual campaign
+and canonical provider sources. Despite its physics location, this file's
+behavior is pure number theory: count totients twice and check a fixed identity.
+Its classification remains pure_math; relocation belongs to a later round.
+
+Retire its private Euclidean gcd and both local totient algorithms. Keep the
+private conductor-zero refusal, then call the actual canonical
+`engine_number_theory::polynomial::euler_phi(usize)`. That provider returns zero
+at zero, which is intentionally not the campaign's policy. No narrowing,
+backend, Cargo edge or source move is needed. The public verify body and its
+checked product, result four and error strings remain byte-identical.
+
+The local readings-disagree self-check is retired with its duplicated
+algorithms. The canonical provider already has an independent definition-count
+and divisor-sum test over 1..200, plus literal 0/1/97/120 cases. Its division
+bound avoids the old saturated square guard; a native-word power-of-two caller
+case tests the full usize width without an impractical large-prime search.
+
+Two new caller methods cover the fixed campaign result and zero/unit/native-word
+boundaries. Run the existing canonical provider unit as well, unless an exact
+matching completed result can be reused. Three methods are planned; native
+execution is unrun and the finding stays open until verified.
+
+Keep original evidence frozen. Use the shared cache, host lock, one core/job,
+and disk guards. Prune the previous graph batch's completed owned outputs at
+the next free slot. No full workspace or Lean run is claimed, and per-file
+unit-only coverage remains unmeasured.
