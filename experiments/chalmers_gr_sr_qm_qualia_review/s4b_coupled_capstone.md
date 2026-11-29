@@ -29,6 +29,8 @@ Applying the second inlet to the first edge value leaves a strictly positive edg
 
 ## Replay
 
+The review receipt binds the executed Python controls, Rust test, and Lean axiom audit to the replay sources and shared fixture. [Source-bound review receipt](evidence/s4b_review_receipt.json)
+
 From the repository root, use Lean 4.33.0 and the Python GR package dependencies. The source dependencies for the Lean audit can be built in scoped targets.
 
 ```sh
