@@ -14,22 +14,27 @@ From the repository root:
 
 ```powershell
 py -3.12 -m apps.codex_search.atlas.build_reader_site --revision HEAD --out .reader-site
-py -3.12 -m http.server 4174 --bind 127.0.0.1 --directory .reader-site
+py -3.12 -m apps.codex_search.atlas.serve_reader_site --directory <printed-edition-directory>
 ```
 
 Open the commit directory printed by the build. A claim deep link appends
 its ID as the URL fragment, for example `#DER-52`. Atlas files are
-served in their native formats. Git source links use the repository's
-existing access controls. Host the generated directory only where readers
-are authorized to see its contents.
+served in their native formats. Links from those originals to `dag/`,
+`lean4/`, and `lean-toolchain` redirect to the GitHub blob for the
+edition commit in `edition.json`. The same redirect is the Vercel
+middleware for those paths. Pilot pages link to their Markdown, JSON
+and BibTeX files in the same edition directory. Git source links use
+the repository's existing access controls. Host the generated directory
+only where readers are authorized to see its contents.
 
 ### Protected Vercel preview
 
 The Git-connected Omega Codex project builds from the repository root.
 `vercel.json` builds the checked-out commit with Python 3.12 and serves
 `dist/derivation-atlas` at the preview root. The rendered edition badge
-and source links identify that commit. Access to all generated files is
-through the project's Vercel Authentication.
+and source links identify that commit. Requests for `dag/`, `lean4/`,
+and `lean-toolchain` redirect to that commit's GitHub blobs. Access to
+all generated files is through the project's Vercel Authentication.
 
 ## Configured Supabase Project
 

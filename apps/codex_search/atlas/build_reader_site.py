@@ -11,6 +11,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from apps.codex_search.atlas.domain.services import render_thin_heatmap_html
+from apps.codex_search.atlas.pinned_sources import pilot_reader_links
 from apps.codex_search.atlas.use_cases.build_dag_v2_reader import (
     BuildDagV2ThinReaderUseCase,
 )
@@ -76,11 +77,13 @@ def build_reader_site(repo: Path, revision: str, out: Path, *, site_root: bool =
             out_root=publish / "pilot", edition_label=commit,
         ).unwrap()
         model["source_base_href"] = f"https://github.com/dbccpage/omega_codex/blob/{commit}/"
-        model["pilot_pages"] = [
-            {"id": claim, "href": f"./pilot/editions/{commit}/{claim.lower().replace('-', '_')}.html"}
-            for claim in pilot.pages
-        ]
+        model["pilot_pages"] = [pilot_reader_links(commit, claim) for claim in pilot.pages]
         shutil.move(snapshot / "atlas", publish / "atlas")
+        (publish / "edition.json").write_text(
+            json.dumps({"commit": commit, "source_base": model["source_base_href"]}, indent=2) + "\n",
+            encoding="utf-8",
+            newline="\n",
+        )
         (publish / "index.html").write_text(render_thin_heatmap_html(model), encoding="utf-8", newline="\n")
         publish.rename(target)
     return target
