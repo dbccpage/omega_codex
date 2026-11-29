@@ -52,6 +52,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md:721`
+  - [Source-edition lines 721](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/010_pregenesis_to_minimal_symbol_systems/paper.md#L721)
   - `external:sha256:7cd90f66662c2628f0fcc5d8fb3154cfa6b0c4274de439fb73be21b2eb5673f7:106-109`
-  - `atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/paper_claim_ledger.md:23`
+  - [Source-edition ledger, line 23](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/paper_claim_ledger.md#L23)

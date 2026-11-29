@@ -8,7 +8,9 @@
 
 ## 1. Abstract & Formal Statement
 
-WDP-P001-004 records that a supplied binary tag can separate one collapsed pair and retain the old report. Finding tags and satisfying many conflicts are separate questions. The DAG node PG-REFINE-SEPARATES points at the same Pre-Genesis section and at Paper001.lean symbol supplied_tag_separates. WDP-P001-003 is a negative boundary: the displayed seven-entry survivor sequence is a chosen ledger example, not a native law. Grammar files sn.ebnf and mssn.ebnf sit under 001_sn_mssn/code/grammar, and WDP-P001-014 says the MSS grammar has 22 listed public starts, which is not 22 completed semantic adapters.
+[Eschaton claim WDP-P001-004](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#wdp-p001-004).
+
+WDP-P001-004 records that a supplied binary tag can separate one collapsed pair and retain the old report. Finding tags and satisfying many conflicts are separate questions. The DAG node PG-REFINE-SEPARATES points at the same Pre-Genesis section and at Paper001.lean symbol supplied_tag_separates. WDP-P001-003 is a negative boundary: the displayed seven-entry survivor sequence is a chosen ledger example, not a native law. Grammar files sn.ebnf and mssn.ebnf sit under atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/code/grammar, and WDP-P001-014 says the MSS grammar has 22 listed public starts, which is not 22 completed semantic adapters.
 
 ### Governing Obligation
 Let one supplied binary tag separate one collapsed pair, and keep the seven-entry survivor sequence and the 22 grammar starts from becoming laws.
@@ -34,9 +36,9 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean#L1257)
-- [`atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/Paper.lean::refine_separates`](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean)
-- [`atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
-- [`atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean::supplied_tag_separates`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
+- [`atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean::refine_separates`](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean)
+- [`atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
+- [`atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean::supplied_tag_separates`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness`

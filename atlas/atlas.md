@@ -1,6 +1,6 @@
 # Omega Codex Atlas
 
-[TFQM source edition](#tfqm-edition)
+[TFQM source edition](#tfqm-edition) · [Omega Codex Eschaton](#omega-codex-eschaton)
 
 *A story of the cosmos in which every step carries its receipt, and every debt is written where it was incurred.*
 
@@ -8905,3 +8905,9 @@ All `1026` DAG nodes in [`dag/derivation_dag.json`](../dag/derivations/tfqm/deri
 
 <!-- end tfqm atlas index -->
 <!-- TFQM integrated edition ends -->
+
+<a id="omega-codex-eschaton"></a>
+
+## Omega Codex Eschaton
+
+Follow the [paper](archive/000_eschaton/paper.md) from a two-history collision to the finite separation task and the homological obstruction. The [little DAG](archive/000_eschaton/paper.md#a-first-experiment) identifies the supplied terms and the remaining question about the primitive parties.

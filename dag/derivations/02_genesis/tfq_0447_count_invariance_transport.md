@@ -36,8 +36,8 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Derivation/IsoCollapse.lean::collapsed_transport`](../../../lean4/Imported/GenesisDerivation/Derivation/IsoCollapse.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/finite_obstruction_calculus/genesis/code/rust/src/canonical.rs::the_key_is_invariant_under_every_renaming`](../../../atlas/finite_obstruction_calculus/genesis/code/rust/src/canonical.rs)
-- [`atlas/finite_obstruction_calculus/genesis/code/rust/src/closure.rs::a_single_collapsed_pair_transports_under_renaming`](../../../atlas/finite_obstruction_calculus/genesis/code/rust/src/closure.rs)
+- [`atlas/archive/030_genesis/code/rust/src/canonical.rs::the_key_is_invariant_under_every_renaming`](../../../atlas/archive/030_genesis/code/rust/src/canonical.rs)
+- [`atlas/archive/030_genesis/code/rust/src/closure.rs::a_single_collapsed_pair_transports_under_renaming`](../../../atlas/archive/030_genesis/code/rust/src/closure.rs)
 
 ---
 
@@ -50,5 +50,5 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/genesis_source.txt:607-618`
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/genesis_source.txt:759-772`
+  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:607-618`
+  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:759-772`

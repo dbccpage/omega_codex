@@ -40,7 +40,7 @@ admitted data. Supply and admission remain distinct operations.
 | [domains](domains/README.md) | Declared database, protocol and geometric applications |
 | [_images](_images) | Schematics retained with the corresponding lesson identifiers |
 
-The active combined paper is [From Pre-Genesis to MSS-N](/atlas/archive/020_finite_obstruction_calculus/010_pregenesis_to_minimal_symbol_systems/paper.md).
+The active combined paper is [Omega Codex Eschaton](../../atlas/archive/000_eschaton/paper.md).
 The Rust primitive owner is [omega_ooutwire_primitives](../../../omega_engine/crates_rs/omega_ooutwire_primitives/src/lib.rs);
 its planned name is `omega_genesis`. The [WDP construction](/atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/derivations/genesis_construction.md)
 is the executable continuation from literal `<>` through recorded admissions

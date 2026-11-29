@@ -8,7 +8,9 @@
 
 ## 1. Abstract & Formal Statement
 
-Historical ledger row WDP-P000-001, read in 000_genesis_19l57g1/code/fixtures/historical_claim_ledger.md, separates absent input, the empty word, literal <>, and an admitted ground. The same four-row table is in opened Pre-Genesis paper.md section 1 and Genesis paper.md section 1. An absent option payload is not an object-level empty word, and a grammar start need not accept that empty word. The finite statement still required is four distinct host conditions with an explicit premise that the host can represent absence. Later code must not collapse those four rows into one carrier.
+[Eschaton claim E-01](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#e-01).
+
+Historical ledger row WDP-P000-001, read in atlas/archive/030_genesis/code/fixtures/historical_claim_ledger.md, separates absent input, the empty word, literal <>, and an admitted ground. The same four-row table is in opened Pre-Genesis paper.md section 1 and Genesis paper.md section 1. An absent option payload is not an object-level empty word, and a grammar start need not accept that empty word. The finite statement still required is four distinct host conditions with an explicit premise that the host can represent absence. Later code must not collapse those four rows into one carrier.
 
 ### Governing Obligation
 Absent input, empty word, literal <>, and admitted ground remain four host conditions, each with what has not followed.
@@ -30,10 +32,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`absent: missing declaration obligation: a four-constructor host condition in 000_pre_genesis_to_mssn/lean4/Paper.lean matching ledger row WDP-P000-001`](../../lean4/)
+- [`absent: missing declaration obligation: a four-constructor host condition in atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean matching ledger row WDP-P000-001`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`absent: no local rust twin located for atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/code/rust/src/main.rs`](../../code/rust/src/)
+- [`absent: no local rust twin located for atlas/archive/010_pregenesis_to_minimal_symbol_systems/code/rust/src/main.rs`](../../code/rust/src/)
 - [`absent: missing obligation: an enum in crate pre_mssn_preservation with those four host conditions`](../../code/rust/src/)
 
 ---

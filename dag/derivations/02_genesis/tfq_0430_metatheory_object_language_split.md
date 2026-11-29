@@ -40,7 +40,7 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Derivation/Bridge.lean::order_visible_to_metatheory`](../../../lean4/Imported/GenesisDerivation/Derivation/Bridge.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/finite_obstruction_calculus/genesis/code/rust/src/token.rs::tokens_are_forgotten_by_the_key`](../../../atlas/finite_obstruction_calculus/genesis/code/rust/src/token.rs)
+- [`atlas/archive/030_genesis/code/rust/src/token.rs::tokens_are_forgotten_by_the_key`](../../../atlas/archive/030_genesis/code/rust/src/token.rs)
 
 ---
 
@@ -54,6 +54,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/genesis_source.txt:79-85`
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/genesis_source.txt:87-93`
+  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:79-85`
+  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:87-93`
   - `external:sha256:ad3ab47c05abcec0f914042f034960d1143a7d7f023e1b4cedbfc0efd6023a3a:7`

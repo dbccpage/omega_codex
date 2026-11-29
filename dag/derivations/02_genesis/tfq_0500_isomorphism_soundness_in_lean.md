@@ -39,7 +39,7 @@ In accordance with strict constructive principles:
 - [`lean4/PregenesisIsomorphismSoundness.lean::pgwIsoSwapInvolutive`](../../../lean4/PregenesisIsomorphismSoundness.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/finite_obstruction_calculus/genesis/code/rust/src/canonical.rs::canonical_bruteforce`](../../../atlas/finite_obstruction_calculus/genesis/code/rust/src/canonical.rs)
+- [`atlas/archive/030_genesis/code/rust/src/canonical.rs::canonical_bruteforce`](../../../atlas/archive/030_genesis/code/rust/src/canonical.rs)
 
 ---
 
@@ -52,8 +52,8 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/closeout.txt:60`
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/closeout.txt:379`
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/continuation.txt:1045-1059`
+  - `atlas/archive/030_genesis/docs/sources/closeout.txt:60`
+  - `atlas/archive/030_genesis/docs/sources/closeout.txt:379`
+  - `atlas/archive/030_genesis/docs/sources/continuation.txt:1045-1059`
   - `dag/derivations/independent/pgw-isomorphism-soundness-in-lean.md:5`
   - `dag/derivations/evidence/lean_receipts/campaign_pgw-isomorphism-soundness-in-lean_lean_replay.json:6`

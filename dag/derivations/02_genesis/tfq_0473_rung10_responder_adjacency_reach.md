@@ -56,6 +56,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/continuation.txt:311`
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/continuation.txt:455-464`
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/closeout.txt:349-352`
+  - `atlas/archive/030_genesis/docs/sources/continuation.txt:311`
+  - `atlas/archive/030_genesis/docs/sources/continuation.txt:455-464`
+  - `atlas/archive/030_genesis/docs/sources/closeout.txt:349-352`

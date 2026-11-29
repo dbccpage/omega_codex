@@ -10,6 +10,8 @@
 
 ## 1. Abstract & Formal Statement
 
+[Eschaton claim WDP-P001-019](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#wdp-p001-019).
+
 WDP-P001-019 is a negative boundary: the pinned SnCarrier implementation does not establish unrestricted old-image recovery or its advertised carrier cardinalities. Domain restriction and a corrected cardinality theorem remain open. The ledger names SnCarrierDischarge.lean, which is present beside Paper001.lean, and says it imports the education SnCarrier module. DAG node PG-SN-CARRIER records the same tension: Pre-Genesis section 10 presents the education carrier as corrected, while this ledger row says it is defective. The node bottleneck leaves off-image refusal and the advertised cardinalities unestablished.
 
 ### Governing Obligation
@@ -44,7 +46,7 @@ In accordance with strict constructive principles:
 - [`education/2_symmetric_group_presentations/lean4/SnCarrier.lean::sectionLift`](../../../education/2_symmetric_group_presentations/lean4/SnCarrier.lean)
 - [`education/2_symmetric_group_presentations/lean4/SnTheorems.lean::ground_carrier_empty`](../../../education/2_symmetric_group_presentations/lean4/SnTheorems.lean)
 - [`education/2_symmetric_group_presentations/lean4/SnTheorems.lean::old_image_base`](../../../education/2_symmetric_group_presentations/lean4/SnTheorems.lean)
-- [`atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/SnCarrierDischarge.lean`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/SnCarrierDischarge.lean)
+- [`atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/SnCarrierDischarge.lean`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/SnCarrierDischarge.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:f153673a66e02df95e99c7d046cf7edd90d654f74547e54678f3b3ecb3008a8e::MssnFunctorBridge`

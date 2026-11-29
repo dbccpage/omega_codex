@@ -21,7 +21,7 @@ The 38-glyph inventory is a chosen presentation alphabet:
 The [grammar](../grammar/mssn.ebnf) declares how its marks may be combined.
 The alphabet index counts available glyphs; a Genesis stage records admitted
 structure; an MSS row names a proposed capability. These indices are independent.
-The active mathematical account is [From Pre-Genesis to MSS-N](/atlas/archive/020_finite_obstruction_calculus/010_pregenesis_to_minimal_symbol_systems/paper.md).
+The active mathematical account is [Omega Codex Eschaton](../../../atlas/archive/000_eschaton/paper.md).
 
 This note replaces the former claims that particular alphabet keys force
 relations, counting, homology or transfinite reflection. The useful construction
