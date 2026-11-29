@@ -4,6 +4,8 @@
 
 Consolidated the three manuscripts and reconciled their claim registers. The new edition adds a finite replay, a source-section concordance and explicit open questions about the primitive parties and their terms. The historical records below retain all six change-log bodies. Dates and statements of past verification refer to the program named above each extract.
 
+The stack review restored the satisfied-initial-requirements term for terminal separation, reconciled the repaired S(n) lift with its historical counterexamples, tightened axiom-report validation and identified the pinned inventory for replaying the Genesis source audit.
+
 ## 010 · program · historical record
 
 [Historical file at consolidation](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/010_pregenesis_to_minimal_symbol_systems/paper_change_log.md)

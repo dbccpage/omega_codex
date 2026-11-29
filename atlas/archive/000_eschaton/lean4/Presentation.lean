@@ -1,5 +1,6 @@
 import Paper001
 import SnCarrierDischarge
+import SnTheorems
 
 namespace Eschaton.Presentation
 
@@ -23,4 +24,6 @@ theorem recovery_with_alias :
 #print axioms old_image_injective
 #print axioms refusal_token_not_recovered
 #print axioms carrier_card_table_disagrees_with_higher
+#print axioms SnTheorems.old_image_base
+#print axioms SnTheorems.ground_carrier_empty
 end Eschaton.Presentation

@@ -1,6 +1,7 @@
 path	estate	name_style	dag_registration	referencing_dag_ids	linked_reviewed_subjects
 atlas/archive/000_eschaton/.gitkeep	atlas-archive		no-direct-reference		
 atlas/archive/000_eschaton/code/replay.py	atlas-archive		no-direct-reference		
+atlas/archive/000_eschaton/code/tests/test_axiom_reports.py	atlas-archive		no-direct-reference		
 atlas/archive/000_eschaton/code/tests/test_eschaton.py	atlas-archive		no-direct-reference		
 atlas/archive/000_eschaton/docs/portable_keys.md	atlas-archive		no-direct-reference		
 atlas/archive/000_eschaton/docs/replay.md	atlas-archive		no-direct-reference		
