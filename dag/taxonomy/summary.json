@@ -29,7 +29,7 @@
     "experiments/direct-reference": 11,
     "experiments/no-direct-reference": 1967,
     "lean/direct-reference": 1229,
-    "lean/no-direct-reference": 2654,
+    "lean/no-direct-reference": 2531,
     "normal-forms/no-direct-reference": 369,
     "rust/direct-reference": 1159,
     "rust/no-direct-reference": 4569

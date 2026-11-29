@@ -185,7 +185,7 @@ def test_t2_f7_lake_dirs_excluded_from_3651_lean_count(
 ) -> None:
     assert len(lean_corpus["lean_files"]) == 3668
     assert not any("/.lake/" in p for p in lean_corpus["lean_files"])
-    assert (repo_root / "lean4/TfqmAuthorization").is_dir()
+    assert (repo_root / "lean4/TfqmAuth").is_dir()
 
 
 @pytest.mark.tier2
@@ -340,13 +340,13 @@ def test_t2_f8_7_orphan_lean_doc_yamls_identified_without_silent_loss(
     assert total == 123
     expected_orphans = sorted(
         [
-            "lean4/Tfqm/BornHermitianTraceRepresentation.lean.doc.yaml",
-            "lean4/Tfqm/BornLinearExtension.lean.doc.yaml",
-            "lean4/Tfqm/QcConcatenation.lean.doc.yaml",
-            "lean4/Tfqm/QcEntropySink.lean.doc.yaml",
-            "lean4/Tfqm/QcRepairQueue.lean.doc.yaml",
-            "lean4/Tfqm/QcSelfObstruction.lean.doc.yaml",
-            "lean4/Tfqm/lakefile.lean.doc.yaml",
+            "governance/lean4/Tfqm/BornHermitianTraceRepresentation.lean.doc.yaml",
+            "governance/lean4/Tfqm/BornLinearExtension.lean.doc.yaml",
+            "governance/lean4/Tfqm/QcConcatenation.lean.doc.yaml",
+            "governance/lean4/Tfqm/QcEntropySink.lean.doc.yaml",
+            "governance/lean4/Tfqm/QcRepairQueue.lean.doc.yaml",
+            "governance/lean4/Tfqm/QcSelfObstruction.lean.doc.yaml",
+            "governance/lean4/Tfqm/lakefile.lean.doc.yaml",
         ]
     )
     assert orphans == expected_orphans
