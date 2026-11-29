@@ -64,6 +64,20 @@ All finite extensions below hold **only on their supplied terms** (`AuthorityEff
 - **Checked presheaf projections and mismatch:** The 3D and 4D fixtures supply two top simplices, two selected shared vertices, and a map to the four-event causal diamond. The incompatible fixture has zero Hasse restriction defect and shared-past mismatch two under entrywise distance. Relabeling permutes the pairs and applies the same basis permutation to both marginals. The optional DFM LP certifies a separate fit on its declared edge order and spanning-tree gauge. The general signed coupling remains open. [Implementation](src/gr_l1/application/pipelines/presheaf_lp_coupling.py)
 - **Indirect comparison-map references & quarantined sources:** `QM-229` weak-field PPN (`regge_gravity_ghz_chern_control.py` — naming trap containing zero Regge calculus), `QM-218` Page–Wootters clock dressing, `DER-12801` 20-qubit HaPPY min-cut (340 equalities vs 40 unit deficits, negative control), and `WittenPairing` are comparison-map references only. `lean4/ReggeWdwCore.lean` and the 11 Tier D `omega_general_relativity` scaffolds remain quarantined/excluded. Parallel M2 (`GR002`: `ReggeFiniteAction.lean`, `RaveraDfmCartanRegge.lean`, `HorizonReportFibre.lean`, `ObserverRefinementAndLGGR.lean`, `WittenSpectralPairing.lean`) and M3 (`gr_l1.infrastructure.rust_bridge` extensions) track Lean and Rust parity separately.
 
+### Edge-derived ordered dual-cell word
+
+Supplied terms: two triangles with squared edge lengths `1`, `1`, and `4/5`. The cosine at each unit corner is `(1 + 1 - 4/5) / 2 = 3/5`, and the complementary sine is `4/5`. Base point `0`. Orientations `+1` and `+1`. The first hinge plane is the base frame. The path to the second hinge is triangle `0-3-4`, a rotation in the coordinate plane `(1, 2)`. Multiplication order is `T U T^{-1}` on hinge 1, then the same form on hinge 2.
+
+The word whose two hinge rotations are both those cosine-law matrices has product
+
+`[[-3/125, -608/625, -144/625], [96/125, 81/625, -392/625], [16/25, -24/125, 93/125]]`.
+
+That product is not the identity. The comparison class “edge-derived orthogonal dual 3-cell words on one closed curved complex” stays unresolved. An algebraic control that places the second rotation at `T^{-1} U^{-1} T` does multiply to the identity. On that control, omitting the second transport and reversing the second orientation each leave a non-identity product. The rational boost with diagonal `5/4` and off-diagonal `3/4` is refused with `NON_ORTHOGONAL_FACTOR`. The Freudenthal scalar derivative still prints `sqrt(3)/2 + 1`, and that printed value equals `1 + sqrt(3)/2`. The scalar counterexample function is unchanged.
+
+The S4b detector transport is a Lorentzian normal-plane rotation and stays outside this checker. `TFQ-1137` stays `OPEN`. AuthorityEffect: None.
+
+Parent revision `c61c0ecac22947e1feecb4d562ad19eec405d29c`. Executable check from `experiments/general_relativity`: `py -3.12 -m pytest code/tests/test_dual_cell_word.py` (2 passed). Source inspection: `ordered_dual_cell_bianchi_word` multiplies the supplied orthogonal factors as `∏_h T_h U_h^{σ_h} T_h^{-1}`. [Word](src/gr_l1/domain/regge/dual_cell_word.py) · [Test](code/tests/test_dual_cell_word.py)
+
 ## Sources and replay
 
 - Source integration provenance: read-only source revision `27f89173efe4a2d98ce0ec48a618f0800595de30` / integration base `origin/main` `a32f21cbe0aaa85cac3c776878ae75093d5aef25`, documented in [SOURCE_TRIAGE_2026-11-28.md](SOURCE_TRIAGE_2026-11-28.md).
