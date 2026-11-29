@@ -2,14 +2,14 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.capstone_recertification_receipt.v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-28T00:56:53Z",
+  "generated_at_utc": "2026-11-29T01:11:17Z",
   "command_line": "py -3.12 experiments/chalmers/code/python/verify_capstone_recertification.py --write-receipt",
   "pinned_git_revision": "e62b834471eaa85453fb23fa0e4a9fc5ec48e070",
   "tracked_file_count": 20,
   "tracked_sha256": {
     "experiments/chalmers/docs/capstone_contract.md": "bb9bfcf0c8da6802e851bb6900d297285adf73afcde541c41148b022720dc01d",
     "experiments/chalmers/capstone_manifest.json": "6b51d836295b6bedd96f43d6d5f3716b080c9260a137e4fc06de48ec565d3f77",
-    "experiments/chalmers/paper.md": "5c0e7ba9728fc04e5f34458747046421d01fb4d0cf3b70fa4c5c1ddef5c07995",
+    "experiments/chalmers/paper.md": "4037e470f8802e6a73c28c52ce9727a9337d852ec5cad452b7ee40423087705c",
     "experiments/chalmers/paper_claim_ledger.md": "94cc69f609fe981df675ee22c24dffba8e37e36079c57ea40ace50dc4b33ffd8",
     "experiments/chalmers/paper_change_log.md": "47f418fabae87e2a0d790a58bc7ec371066149b9bb4a89093129d858af40caa0",
     "experiments/chalmers/README.md": "11711d6df59ec84e8a8c42ff7e71895bc72e1c10975636f97442f1da3718fc73",
@@ -29,7 +29,7 @@
     "experiments/chalmers_gr_sr_qm_qualia_review/lean4/ForkCNonCircularIndependence.lean": "bb0484d6b59aea75ac8b9d4d7feaf1331ee803753ab166d38961980e110b7d4b"
   },
   "bound_receipts_sha256": {
-    "experiments/chalmers/evidence/unified_package_receipt.json": "687cdcea1f3c90a38862df2f305047dab3a155298ff51b953d52805c2654b3b2",
+    "experiments/chalmers/evidence/unified_package_receipt.json": "d6e99eedec4def7036b8e4209e2df67c70b0f6c809517d611773c600699f8df5",
     "experiments/chalmers/evidence/unified_lean4_receipt.json": "1afbc577a947fc141b46933d41d6b9f8f476c1fb665965607323c9c34285b587",
     "experiments/chalmers_gr_sr_qm_qualia_review/evidence/survival_lean4_compilation_receipt.json": "fb4bc629573da810ed6c83b7d28d1c8a244af2d7d1718acbacffaf2cbff286f9",
     "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json": "06557b681efe1d14d1a53f48226a0d06d833a6e26f31d630819fb0b09175034e",

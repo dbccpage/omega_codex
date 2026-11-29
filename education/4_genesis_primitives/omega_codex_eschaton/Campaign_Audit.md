@@ -71,8 +71,11 @@ Imagine two people holding the same microwave sky map. One counts sets of concen
 | 6 · Research experiments and computation | [S6.1](https://github.com/dbccpage/omega_codex/pull/645) · [S6.2](https://github.com/dbccpage/omega_codex/pull/647) · [S6.3](https://github.com/dbccpage/omega_codex/pull/648) · [S6.4](https://github.com/dbccpage/omega_codex/pull/649) · [S6.5](https://github.com/dbccpage/omega_codex/pull/650) |
 | 7 · Clock, quantum, crossover and audit | [S7.1](https://github.com/dbccpage/omega_codex/pull/651) · [S7.2](https://github.com/dbccpage/omega_codex/pull/652) · [S7.3](https://github.com/dbccpage/omega_codex/pull/653) · [S7.4](https://github.com/dbccpage/omega_codex/pull/655) |
 
+## Offline archive scope
+
+Jeremy settled the intake question for this review. In his words, “There is no archive worth reviewing at this point.” The [coverage ledger](coverage_ledger.json) records his decision. The 1,164 repository/path pairs above count the two pinned online sources. The size and contents of any offline collection remain unknown.
+
 ## What remains before sign-off?
 
-- The offline archive row awaits a location or attachment and provenance from Jeremy. Its population and contents are unknown. The published file totals above have explicit online denominators.
 - Three repository-wide checks report existing failures. `build_dag --check` encounters the retired WDP receipt path, `validate_derivation_dag` encounters the DER-52 Rust path, and `migrate_dag_to_rust_checks --check` encounters the absent DER-9704 Rust binding. The PR records the runs and its post-commit Atlas evidence.
 - Jeremy retains campaign sign-off. The [story map](EPIC_OMEGA_CODEX_ESCHATON.md) and [finite quantum lesson](Finite_Quantum_Fixtures.md) retain the open research questions, including the passage from residuals to physical weights in TFQ-0355.

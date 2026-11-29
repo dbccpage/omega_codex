@@ -10584,15 +10584,16 @@
     }
   ],
   "later_queue": {
-    "offline_archives": "See offline_archives. Awaiting the provider, provenance and a finite inventory.",
+    "offline_archives": "Jeremy selected no offline material for the current review. See offline_archives for his decision.",
     "other_declarations": "Inventory-only entries retain that disposition. Declaration-level reviews are enumerated by file and name."
   },
   "offline_archives": [
     {
       "provider": "Jeremy",
-      "disposition": "pending_intake",
+      "disposition": "out_of_scope_for_current_review",
       "story": "S7.4",
-      "provenance": null
+      "provenance": null,
+      "scope_decision": "There is no archive worth reviewing at this point."
     }
   ],
   "genesis_root_tree": "17a3c22a8ceed7704f8a30095bb1246c491ec324",
