@@ -1,6 +1,6 @@
 """Independent finite enumerations checked against each archive's implementation."""
 
-from itertools import product
+from itertools import combinations, product
 from pathlib import Path
 import sys
 import unittest
@@ -13,6 +13,8 @@ for program in ("010_pregenesis_to_minimal_symbol_systems",
 import genesis_checks as genesis
 import preservation as pre
 import sn_mssn_checks as sn
+from derivation.model import AdmitDatum, Impose, Supply, certify, replay
+from derivation.observe import profiles, separable
 
 
 class PaperExamples(unittest.TestCase):
@@ -52,6 +54,18 @@ class PaperExamples(unittest.TestCase):
         self.assertEqual(pre.boundary(3, edges, (1, 1, 1)), (0, 0, 0))
         self.assertEqual(pre.triangle_h1_class(False, (1, 1, 1)), 1)
         self.assertEqual(pre.triangle_h1_class(True, (1, 1, 1)), 0)
+
+    def test_initial_unresolved_requirement_blocks_fresh_closure(self):
+        history = [Supply("<>"), AdmitDatum("a"), AdmitDatum("b"), Impose(0, 1)]
+        regime = replay(history)
+        self.assertTrue(certify(history, regime))
+        self.assertEqual(regime.reqs, {(0, 1)})
+        self.assertEqual(profiles(regime), (frozenset(), frozenset()))
+        self.assertFalse(separable(regime, 0, 1))
+        n = len(regime.data)
+        fresh = set(combinations(range(n), 2)) - regime.reqs
+        self.assertEqual(fresh, set())
+        self.assertLessEqual(2 * len(regime.reqs), n * (n - 1))
 
     def test_unit_cost_actions(self):
         acts = ("datum", "form", "inst")
