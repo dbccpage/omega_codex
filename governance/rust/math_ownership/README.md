@@ -265,9 +265,12 @@ custody and the separate reverse-edge counterexample. The generic graph finding
 stays open, so the economics file remains dirty; per-file unit-only coverage is
 unmeasured.
 
-The [graph-potential batch](SLICE_3_GRAPH_POTENTIALS.md) reuses canonical
-holonomy transport for exact positive-rational equations. Its source-bound
-routine precedes code; native execution and ownership closure remain pending.
+The [graph-potential batch](SLICE_3_GRAPH_POTENTIALS.md) retires the economics
+graph kernels and reuses canonical holonomy bidirectional transport and cycle
+consistency through an actual bounded math solver. The reverse-edge false
+refusal is repaired. Nineteen selected local package units passed, including
+independent witness search over 4,096 three-node graphs. Native product overflow
+remains a bounded refusal; coverage is unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.

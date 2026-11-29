@@ -27,9 +27,23 @@ and rational arithmetic belong to the existing math crates.
 Six new solver methods include an independent 4,096-graph three-node oracle
 using bounded direct cross-product equations. Two new economics regressions
 join its five existing methods, with six existing rational-carrier methods:
-nineteen selected package units expected. No local result is claimed yet.
-The graph finding stays open until those checks and the complete audit pass.
+nineteen selected package units were planned. Their passing execution and
+verified finding closure are recorded below.
 
 The provider catalog is partial and per-file unit-only coverage is unmeasured.
 No full workspace or Lean run, unrestricted completeness or financial theorem
 is claimed. Existing container limits do not meter every BigInt allocation.
+
+Current focused local verification
+
+Local verification at a3da2af787fbfd036987cbf85abf9018e4c68ef6: 19 unit and 0
+integration methods passed, zero failed or ignored. The actual --lib/--test
+commands and reversible raw logs are recorded in
+graph_potential_local_verification.json. Per-file unit-only coverage remains
+unmeasured.
+
+The [local integration record](graph_potential_local_verification.json) binds
+the current ownership artifacts and verifies the original receipt at its own
+historical revision. Original plans and published evidence remain frozen. The
+user authorizes local Rust tests and review as the merge gate, ignoring CircleCI
+credit failures and app goal status.
