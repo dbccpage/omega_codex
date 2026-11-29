@@ -120,8 +120,8 @@
         "meaning": "Historical parity coverage; no new execution recorded by this review.",
         "sha256": "810e99309240a05b81120b1570e0a5a51de98cb9731daf856919d5b3691fd740"
       },
-      "gap": "Cycle search is scoped to caller/target paths and may prepend an undeclared caller-to-target edge; unrelated graph cycles escape.",
-      "required": "Check every declared component and self-loop, report only declared-edge cycles, and keep identical-hash refusal separate. Regress W2.",
+      "gap": "The cycle search covers only caller/target paths and may prepend an undeclared edge. The interface accepts hashes and a call graph. It has no authenticated producer or evaluator identity or role-separation policy, so distinct hashes cannot establish independent evaluation.",
+      "required": "Check every declared component and self-loop, report only declared-edge cycles, and keep identical-hash refusal separate (W2). Bind authenticated producer and evaluator identities to their roles and enforce the policy requiring distinct identities. Add regressions for the same authenticated principal with unequal hashes, missing identity or authentication evidence for either role, and a valid authenticated pair under the separation policy with distinct hashes and an acyclic graph.",
       "proof_obligations": "open"
     },
     {

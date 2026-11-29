@@ -73,7 +73,14 @@ certification eligibility from being absent here.
 
 The application check passed, and six negative controls rejected a stale source
 hash, missing symbol, eligibility promotion, closed obligation, missing form and
-a path outside the repository. Markdown relative links resolved. The existing
+a path outside the repository. The association regression tests also substitute an existing checker,
+reference test or historical envelope belonging to another form and check the
+historical envelope subject. Run the following from the repository root.
+
+```shell
+python -m unittest discover -s governance/rust -p test_normal_forms_application.py
+```
+ Markdown relative links resolved. The existing
 make-contract verify-scores command passed in non-strict mode for each of the
 three historical source records, with one absent-subject warning each because
 their original source paths moved. No clean binding or score improvement is
