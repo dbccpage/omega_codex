@@ -1,0 +1,70 @@
+{
+  "schema": "omega_codex.chalmers.s4b_review_receipt.v1",
+  "AuthorityEffect": "None",
+  "source_revision": "3fd06edc90b45eae98fc4069269a546d32078a8d",
+  "source_sha256": {
+    "experiments/chalmers_gr_sr_qm_qualia_review/s4b_coupled_capstone.py": "9b859cc625cacc79b62085657ee09252a97d5c6a16d112ff374d6108ef7c3a58",
+    "experiments/chalmers_gr_sr_qm_qualia_review/test_s4b_coupled_capstone.py": "ea0a2947066c0070e231c929f89fa1f71866212172c4baf04682b0ec2ebd6a20",
+    "experiments/chalmers_gr_sr_qm_qualia_review/lean4/S4bCoupledCapstone.lean": "90610e146ce76485ef6a4ed1bc7fa97012a77ce2f5269c8d5742f372242871a7",
+    "experiments/chalmers_gr_sr_qm_qualia_review/evidence/s4b_fixture.json": "97337799f8ed77faf6c4f6895a6c1dff079c07ccc83628d5f6cf6a8a6d9b3e5d",
+    "code/rust/Cargo.lock": "dbe3c894c3e994d4d55b332d5d23d812c243daf946dc1ce9655d51d24b88e4b7",
+    "code/rust/checks/checks_g07/Cargo.toml": "37c54e0f6b43ca8ce064da5e65db5eec3e2def256ec51cb02639e86190ebfb70",
+    "code/rust/checks/checks_g07/tests/test_chalmers_s4b_coupled_capstone.rs": "3e7297f0f0a7d0cfeac9b957da0da5ea6519116fc24d22b6c069b807d08a4b30",
+    "experiments/general_relativity/src/gr_l1/domain/regge/lorentzian_regge.py": "9b5d4c1e35f92ffac7bba3f8f465f40e501818d2e4b76dcb33018fc1d5a09df7",
+    "experiments/general_relativity/lean4/GR002/ExactRat.lean": "f74c6fc607463ea98132b7e15544908eb79edd2fc8ed695ec64ed30c2113704f",
+    "experiments/general_relativity/lean4/GR002/ConformalScaleDescent.lean": "01aab542fa50fda0235a14a267f030308d8e302f8331b7abc132ada547affd0d",
+    "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean": "34bd3beb02101abbe0882885fcd55e55273fecb71b99169f17c1d80d5f089ebe"
+  },
+  "python": {
+    "version": "3.12.14",
+    "controls_passed": 5,
+    "stationary_pair": true,
+    "cross_residual_enclosure": [
+      "39140290900112929/18446744073709551616",
+      "39140290984513475/18446744073709551616"
+    ],
+    "opposite_sheet_load_enclosures": [
+      [
+        "184073020698891058907151/18446744073709551616",
+        "184073020711882481052841/18446744073709551616"
+      ],
+      [
+        "21989239283242092865847/9223372036854775808",
+        "43978478568080060398477/18446744073709551616"
+      ]
+    ]
+  },
+  "rust": {
+    "version": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+    "test_target": "test_chalmers_s4b_coupled_capstone",
+    "tests_passed": 1,
+    "scope": "Spin(2) lift, matter derivative and sensitivity using the Python gravity enclosures"
+  },
+  "lean": {
+    "version": "4.33.0",
+    "theorem_axioms": {
+      "fixture_inertia": [
+        "propext",
+        "Quot.sound"
+      ],
+      "old_star_refuses_nonzero_offsets": [
+        "propext",
+        "Quot.sound"
+      ],
+      "wrong_signature_refused": [
+        "propext",
+        "Quot.sound"
+      ],
+      "balanced_load_stationary": [
+        "propext",
+        "Quot.sound"
+      ],
+      "changed_load_moves_residual": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "scope": "Fixture signature predicates and generic rational balance identities"
+  },
+  "capstone": "UNRESOLVED"
+}
