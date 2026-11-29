@@ -1,0 +1,6 @@
+{
+  "encoding": "utf-8",
+  "raw_stdout_bytes": 1132,
+  "raw_stdout_sha256": "6ee163a98ca58f5176e4f402ef484cc369f50b270fce4ffa0c25fd33a4edeb47",
+  "stdout": "   Compiling engine_number_theory v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\number_theory)\n   Compiling omega_economics v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\sciences\\economics)\n    Finished `test` profile [unoptimized] target(s) in 15.93s\n     Running unittests lib.rs (C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\omega_economics-56fae9ab1ee8dd1e.exe)\n\nrunning 6 tests\ntest adverse_selection::gcd_math_ownership::wide_and_negative_public_pool_means_keep_exact_parts ... ok\ntest adverse_selection::l4_boundary_tests_00cec11c::admits_within_capacity_and_refuses_overflow ... ok\ntest adverse_selection::quality_pool_checks::only_qualities_at_or_below_the_reserve_enter ... ok\ntest adverse_selection::quality_pool_checks::an_empty_admitted_pool_is_refused ... ok\ntest adverse_selection::tests::new_and_fence ... ok\ntest adverse_selection::gcd_math_ownership::accepted_guard_and_magnitude_error_payloads_keep_order ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 170 filtered out; finished in 0.00s\n\n"
+}
