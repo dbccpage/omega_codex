@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): Off-image retraction for S_n: old_image_base', nonDescent_iff_off_image (PFP-57) Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), PFP-57. A check exists (education/2_symmetric_group_presentations/lean4/SnOffImage.lean (outside lean4/; no node)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (medium value): Off-image retraction for S_n: old_image_base', nonDescent_iff_off_image (PFP-57) Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), PFP-57. A check exists (education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean (outside lean4/; no node)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "4c7e0613566287eca6c396bf1dda1dadaa4d9a668a02ec628140bc2a5217aff3",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

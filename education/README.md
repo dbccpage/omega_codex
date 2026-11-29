@@ -20,16 +20,14 @@ in-repo copies under `atlas/`. That edit changed 379 files.
 identities, counts and inventory digest at import, and under `post_import_edits` the folder
 renames and each edited file with its original and current sha256.
 
-Since 2026-11-06 the folders carry numbered prefixes in reading order: Pre-Genesis, S(n),
-MSS-N, Genesis, then the Witnessed Difference Programme. The two Genesis folders that were under
-`research/` (6 and 7) moved here at the same time; they were written in this repository and are
-not part of the import.
+The [Eschaton reading path](000_eschaton/README.md) groups Pre-Genesis, S(n),
+and MSS-N ahead of Genesis and the Witnessed Difference Programme. The two
+Genesis folders numbered 6 and 7 moved here from `research/` on 2026-11-06.
+They were written in this repository. The counts below describe the imports.
 
 | Folder | Stage | Files |
 | --- | --- | ---: |
-| [1_pregenesis_empty_mark](1_pregenesis_empty_mark/README.md) | Pre-Genesis | 26 imported |
-| [2_symmetric_group_presentations](2_symmetric_group_presentations/README.md) | S(n) | 97 imported |
-| [3_minimal_symbol_systems](3_minimal_symbol_systems/README.md) | MSS-N | 346 imported |
+| [000_eschaton](000_eschaton/README.md) | Pre-Genesis, S(n), MSS-N | 26 + 97 + 346 imported |
 | [4_genesis_primitives](4_genesis_primitives/README.md) | Genesis | 158 imported |
 | [5_genesis_reading_notes](5_genesis_reading_notes/README.md) | Genesis | 77 imported |
 | [6_genesis_foundations](6_genesis_foundations/this_repo.md) | Genesis | 3, written here |
@@ -39,12 +37,13 @@ not part of the import.
 
 This destination import does not establish that the upstream files were deleted,
 that ownership transferred, or that all included mathematics or code is correct.
-Apart from the edits recorded under `post_import_edits`, only this wrapper and its provenance manifest are new editorial material.
+The Eschaton reading path records the new locations of the three strands. The import manifest preserves their earlier locations and digests.
 
 ## Dependencies and replay limits
 
 The folders retain executable source as well as prose: Python, Lean, Rust, SQL
-and notebooks. None was executed or built for this migration review. Old test
+and notebooks. The [Eschaton grammar commands](000_eschaton/README.md) use the
+retained in-repo recognizer. Old test
 receipts remain historical evidence at their recorded source and environment;
 they are not fresh QM test results. The five included Lean toolchain files all
 declare Lean 4.35.0, which is not a claim that those packages were rebuilt here.

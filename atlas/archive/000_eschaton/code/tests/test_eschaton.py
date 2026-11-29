@@ -5,10 +5,11 @@ from pathlib import Path
 import sys
 import unittest
 
-ARCHIVE = Path(__file__).resolve().parents[3]
-for program in ("010_pregenesis_to_minimal_symbol_systems",
-                "020_symmetric_groups_and_minimal_symbol_systems", "030_genesis"):
-    sys.path.insert(0, str(ARCHIVE / program / "code"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from replay import GENESIS, PRE, SN
+
+for program in (PRE, SN, GENESIS):
+    sys.path.insert(0, str(program / "code"))
 
 import genesis_checks as genesis
 import preservation as pre

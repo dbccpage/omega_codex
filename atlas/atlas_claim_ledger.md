@@ -15344,7 +15344,7 @@ Recovered claim (medium value): Zero-mutual-information counterexample Read in d
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (medium value): Off-image retraction for S_n: old_image_base', nonDescent_iff_off_image (PFP-57) Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), PFP-57. A check exists (education/2_symmetric_group_presentations/lean4/SnOffImage.lean (outside lean4/; no node)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Recovered claim (medium value): Off-image retraction for S_n: old_image_base', nonDescent_iff_off_image (PFP-57) Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), PFP-57. A check exists (education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean (outside lean4/; no node)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-114](#der-114)
@@ -45580,7 +45580,7 @@ In lean4/WitnessedDifference/EngineObstructionGate.lean (Wave 2 Test 4, claim_ve
 
 If p(x) = p(y) and q(x) != q(y), no map D with D(p(z)) = q(z) for all z exists.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16002"></a>
@@ -45591,7 +45591,7 @@ If p(x) = p(y) and q(x) != q(y), no map D with D(p(z)) = q(z) for all z exists.
 
 On a supplied finite table, exactly one holds: q is constant on every realized fiber of p (and the fiberwise decoder replays on every row), or an explicit colliding pair exists.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16003"></a>
@@ -45602,7 +45602,7 @@ On a supplied finite table, exactly one holds: q is constant on every realized f
 
 For any deterministic f : A -&gt; A', a collision of (p, q) is a collision of (f o p, q); postprocessing cannot restore a decoder.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16004"></a>
@@ -45613,7 +45613,7 @@ For any deterministic f : A -&gt; A', a collision of (p, q) is a collision of (f
 
 Any report-only evaluator E : A -&gt; B disagrees with q on at least one member of a colliding pair.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16005"></a>
@@ -45624,7 +45624,7 @@ Any report-only evaluator E : A -&gt; B disagrees with q on at least one member 
 
 Delta_E = E_g - E_1 E_2 takes values in {-1, 0, 1}, and Delta_E = -1 (NGD, local green / global red) exactly at (E_1, E_2, E_g) = (1, 1, 0).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16006"></a>
@@ -45635,7 +45635,7 @@ Delta_E = E_g - E_1 E_2 takes values in {-1, 0, 1}, and Delta_E = -1 (NGD, local
 
 For any history x_0, ..., x_n, the sum of signed steps equals x_n - x_0.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16007"></a>
@@ -45646,7 +45646,7 @@ For any history x_0, ..., x_n, the sum of signed steps equals x_n - x_0.
 
 With B = 1, the history (0, 1, 2) has every |dx_i| &lt;= 1 but |x_2 - x_0| = 2 &gt; 1.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16008"></a>
@@ -45657,7 +45657,7 @@ With B = 1, the history (0, 1, 2) has every |dx_i| &lt;= 1 but |x_2 - x_0| = 2 &
 
 Every-prefix boundedness implies endpoint boundedness; (0, 1, 2, 1) with B = 1 is endpoint-bounded but not prefix-bounded.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16009"></a>
@@ -45668,7 +45668,7 @@ Every-prefix boundedness implies endpoint boundedness; (0, 1, 2, 1) with B = 1 i
 
 (0, 1, 0) and (0, 1, 2) have the same unsigned step report (1, 1) but different endpoint verdicts; the signed report separates them.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16010"></a>
@@ -45679,7 +45679,7 @@ Every-prefix boundedness implies endpoint boundedness; (0, 1, 2, 1) with B = 1 i
 
 Once a prefix exceeds the bound, no extension restores prefix admissibility, so stopping at the first excursion loses nothing.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16011"></a>
@@ -45690,7 +45690,7 @@ Once a prefix exceeds the bound, no extension restores prefix admissibility, so 
 
 A report-fiber collision present in a trace persists in every extension of the trace; an online monitor's collision verdict never retracts.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16012"></a>
@@ -45701,7 +45701,7 @@ A report-fiber collision present in a trace persists in every extension of the t
 
 On the example histories the audit returns COMPOSITION_VERIFIED (good), OBSTRUCTION_DETECTED (bad: signed total 2 &gt; 1), WITNESS_INCOMPLETE (reports only: missing endpoints), WITNESS_INCOMPLETE (open obligation retained) and AUTHORITY_REQUIRED (changed authority id).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16013"></a>
@@ -45712,7 +45712,7 @@ On the example histories the audit returns COMPOSITION_VERIFIED (good), OBSTRUCT
 
 Every witness's policy_sha256 equals SHA-256 of the canonical JSON of the example policy.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16014"></a>
@@ -45723,7 +45723,7 @@ Every witness's policy_sha256 equals SHA-256 of the canonical JSON of the exampl
 
 If D^T z = 0 and |z_e| &lt;= w_e, then z.h &lt;= sum_e w_e |h_e - (Dx)_e| for every x; equality certifies the optimum, and z.h &gt; 0 certifies that h is not repairable.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16015"></a>
@@ -45734,7 +45734,7 @@ If D^T z = 0 and |z_e| &lt;= w_e, then z.h &lt;= sum_e w_e |h_e - (Dx)_e| for ev
 
 For D_0 the triangle coboundary and h = (1, 1, 1), z = (1, 1, -1) and x = (0, 1, 2) certify min_x ||h - D_0 x||_1 = 1.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16016"></a>
@@ -45745,7 +45745,7 @@ For D_0 the triangle coboundary and h = (1, 1, 1), z = (1, 1, -1) and x = (0, 1,
 
 D_1 D_0 = 0; D_1 (1, 1, 1) = 1 != 0 (closure failure); (1, 1, 2) = D_0 (0, 1, 2) is exact.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16017"></a>
@@ -45756,7 +45756,7 @@ D_1 D_0 = 0; D_1 (1, 1, 1) = 1 != 0 (closure failure); (1, 1, 2) = D_0 (0, 1, 2)
 
 When a streamed edge closes a cycle with defect d = h_e - (x_v - x_u) != 0, the cochain is not exact; on the unfilled triangle (1, 1, 1) is closed but not exact (nonzero H^1). For one fundamental cycle the weighted-l1 repair distance is |d| times the minimum weight on the cycle.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16018"></a>
@@ -45767,7 +45767,7 @@ When a streamed edge closes a cycle with defect d = h_e - (x_v - x_u) != 0, the 
 
 A streamed acyclic (tree) family of 1-cochains has zero circulation and is a coboundary.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16019"></a>
@@ -45778,7 +45778,7 @@ A streamed acyclic (tree) family of 1-cochains has zero circulation and is a cob
 
 If F commutes with the coboundaries and G is a left-inverse chain map (G_1 D_T = D_S G_0, G F = I), target repairs pull back and source nonrepairability is reflected.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16020"></a>
@@ -45789,7 +45789,7 @@ If F commutes with the coboundaries and G is a left-inverse chain map (G_1 D_T =
 
 A non-injective projection admits no left inverse; dropping the chord sends the exact (1,1,2) and the frustrated (1,1,1) to the same repairable image (1,1).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16021"></a>
@@ -45800,7 +45800,7 @@ A non-injective projection admits no left inverse; dropping the chord sends the 
 
 On a fiber with integer target values a &lt;= b, every integer prediction z has 2 max(|a - z|, |b - z|) &gt;= b - a, with equality at m when a + b = 2m for an integer m.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16022"></a>
@@ -45811,7 +45811,7 @@ On a fiber with integer target values a &lt;= b, every integer prediction z has 
 
 For O : H -&gt; Y and integer f : H -&gt; Z, over rational predictors g : Y -&gt; Q, inf_g max_h |f(h) - g(O(h))| = (1/2) max_y W_f(y), attained by the fiber midpoint (which may be a half-integer). Every integer-valued predictor is bounded below by the same value.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16023"></a>
@@ -45822,7 +45822,7 @@ For O : H -&gt; Y and integer f : H -&gt; Z, over rational predictors g : Y -&gt
 
 Any finite chain of self-updates that sees only the fixed evidence y = O(h) yields one output per fiber, so its worst-case error stays &gt;= W_f(y)/2.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16024"></a>
@@ -45833,7 +45833,7 @@ Any finite chain of self-updates that sees only the fixed evidence y = O(h) yiel
 
 Every deterministic local strategy has |S| = 2, so every local behaviour has |S| &lt;= 2; the PR box has S = 4.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16025"></a>
@@ -45844,7 +45844,7 @@ Every deterministic local strategy has |S| = 2, so every local behaviour has |S|
 
 Constraints x_i != x_{i+1} around an odd cycle are satisfiable on every edge and every proper path, yet no global assignment exists (local green, global red); even cycles glue.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16026"></a>
@@ -45855,7 +45855,7 @@ Constraints x_i != x_{i+1} around an odd cycle are satisfiable on every edge and
 
 Every row and column context of the magic square is satisfiable, but no global +/-1 assignment meets row products (1,1,1) and column products (1,1,-1).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16027"></a>
@@ -45866,7 +45866,7 @@ Every row and column context of the magic square is satisfiable, but no global +
 
 With constant context weight m, U = S + N and R = mN give U - R = S - (m - 1)N, so any packing Gamma &gt;= U - R has S - Gamma &lt;= (m - 1)N, the scaled form of CF &lt;= (m - 1) N_min.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16028"></a>
@@ -45877,7 +45877,7 @@ With constant context weight m, U = S + N and R = mN give U - R = S - (m - 1)N, 
 
 Given optimal packing mass 540/768 and negative mass 75/768 at p* (GHZ rnd2), CF(p*) = 19/64 and N_min(p*) = 25/256, so CF - 2 N_min = 13/128 &gt; 0, and the order reverses against Q_{5/8}.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16029"></a>
@@ -45888,7 +45888,7 @@ Given optimal packing mass 540/768 and negative mass 75/768 at p* (GHZ rnd2), CF
 
 If the boundary summaries are sufficient (E_g = E_1 and E_2) and every local stage passes, the global check passes and Delta_E = 0.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16030"></a>
@@ -45899,7 +45899,7 @@ If the boundary summaries are sufficient (E_g = E_1 and E_2) and every local sta
 
 If two locally passing traces share a report but disagree on the global oracle, at least one branch has Delta_E = -1.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16031"></a>
@@ -45910,7 +45910,7 @@ If two locally passing traces share a report but disagree on the global oracle, 
 
 If x, y collide under p and a feature m has m(x) != m(y), then x, y do not collide under z -&gt; (p(z), m(z)).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16032"></a>
@@ -45921,7 +45921,7 @@ If x, y collide under p and a feature m has m(x) != m(y), then x, y do not colli
 
 If the true hypothesis is in the declared space and every observation is faithful, the host rule (accept iff every surviving hypothesis passes) never accepts a failing system and never rejects a passing one.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16033"></a>
@@ -45932,7 +45932,7 @@ If the true hypothesis is in the declared space and every observation is faithfu
 
 If the true world lies outside the hypothesis space, evidence consistent with only passing hypotheses makes the host accept a failing system.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16034"></a>
@@ -45943,7 +45943,7 @@ If the true world lies outside the hypothesis space, evidence consistent with on
 
 The number of surviving accept/reject hypothesis pairs is zero if and only if the host rule is resolved (all survivors agree).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16035"></a>
@@ -45954,7 +45954,7 @@ The number of surviving accept/reject hypothesis pairs is zero if and only if th
 
 For the 11 receipts in dag/derivations/08_recorded_receipts/ that have a matching example, the Rust kernels reproduce the recorded status.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16036"></a>
@@ -45965,7 +45965,7 @@ For the 11 receipts in dag/derivations/08_recorded_receipts/ that have a matchin
 
 Each record's sha256 is the digest of its canonical body and links to the previous record; editing one field breaks the chain at that record.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16037"></a>
@@ -45976,7 +45976,7 @@ Each record's sha256 is the digest of its canonical body and links to the previo
 
 Over integer predictors, min_z max(|a - z|, |b - z|) = ceil((b - a)/2). When a + b is odd (e.g. a = 0, b = 1, optimum 1) the value (b - a)/2 is reached only by a rational predictor.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16038"></a>
@@ -45987,7 +45987,7 @@ Over integer predictors, min_z max(|a - z|, |b - z|) = ceil((b - a)/2). When a +
 
 Constructive Lean 4 declarations across LggrVII, LggrVIII, WorldLGGRWitness, and PrimitiveDifference compile without sorry in lean4/LGGR under propext and Quot.sound alone, with finite execution kernels verified by 94 tests in code/rust/lggr.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8101"></a>
@@ -45998,7 +45998,7 @@ Constructive Lean 4 declarations across LggrVII, LggrVIII, WorldLGGRWitness, and
 
 At 4 verification units, C - B = +0.268 correct decisions per (instance, draw), 95% CI [0.225, 0.309], p &lt; 1e-4 (cap-sensitivity rerun: +0.271).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8102"></a>
@@ -46009,7 +46009,7 @@ At 4 verification units, C - B = +0.268 correct decisions per (instance, draw), 
 
 With Haiku 5.5 controllers, L-C - L-B = -0.001, 95% CI [-0.013, 0.013], p = 0.95 (absorbed by the agent); about 85% correct whatever note is given.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8103"></a>
@@ -46020,7 +46020,7 @@ With Haiku 5.5 controllers, L-C - L-B = -0.001, 95% CI [-0.013, 0.013], p = 0.95
 
 Agent false accepts: L-0 16, L-B 42, L-C 46; host-rule false accepts on the same evidence: 16 / 42 / 45; none on clean or malformed-evidence instances.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8104"></a>
@@ -46031,7 +46031,7 @@ Agent false accepts: L-0 16, L-B 42, L-C 46; host-rule false accepts on the same
 
 v2 system passes: source-bound memory 40/90 (44.4%) vs plain 36/90 (40.0%); paired sign test p = 0.29.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8105"></a>
@@ -46042,7 +46042,7 @@ v2 system passes: source-bound memory 40/90 (44.4%) vs plain 36/90 (40.0%); pair
 
 Of three completed paired feasible-fault trials, conventional feedback recovered 3 and LGGR feedback 2; no invalid SQLite executions in any arm (a property of the shared gate).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8106"></a>
@@ -46053,7 +46053,7 @@ Of three completed paired feasible-fault trials, conventional feedback recovered
 
 The serial live pilot produced real failures and recoveries but did not show an LGGR advantage over complete-contract checking.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8107"></a>
@@ -46064,7 +46064,7 @@ The serial live pilot produced real failures and recoveries but did not show an 
 
 In constructed 3- and 4-module codebases every module passes its own unit tests while integration fails (Delta_E = -1); on several single seeds the LGGR directive arm resolved in fewer waves (e.g. seed 6102: 1 wave vs 2).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8108"></a>
@@ -46075,7 +46075,7 @@ In constructed 3- and 4-module codebases every module passes its own unit tests 
 
 derive the finite-table dichotomy (LGGR-C02) constructively in Lean for every finite carrier, not only as the classical pair alternative.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8109"></a>
@@ -46086,7 +46086,7 @@ derive the finite-table dichotomy (LGGR-C02) constructively in Lean for every fi
 
 Formalize LGGR-C14 and LGGR-C22 for arbitrary finite rational data.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8110"></a>
@@ -46097,7 +46097,7 @@ Formalize LGGR-C14 and LGGR-C22 for arbitrary finite rational data.
 
 47 Lean theorems here depend on Classical.choice (see lean_inventory). Omega Codex admits only propext and Quot.sound; removing Classical.choice is open.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8111"></a>
@@ -46108,7 +46108,7 @@ Formalize LGGR-C14 and LGGR-C22 for arbitrary finite rational data.
 
 Port the exact rational primal/dual LP certificates behind LGGR-C28 (and the isotropic CHSH/Mermin families) from the archived paper code to Rust.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8112"></a>
@@ -46119,7 +46119,7 @@ Port the exact rational primal/dual LP certificates behind LGGR-C28 (and the iso
 
 The retired Python codebase monitors have preserved Lean instance audits and historical workflow receipts, but their full mathematical/runtime replay has no Rust replacement. Source is pinned at c3d1ee80c5f902dfe55d0f20a9ea5190bdabf035 in the retirement inventory; selective kernel extraction does not close this obligation.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8113"></a>
@@ -46130,7 +46130,7 @@ The retired Python codebase monitors have preserved Lean instance audits and his
 
 Declarations in lean4/LGGR relying on Classical.choice or non-constructive pair alternatives are retained as unported host admissions pending constructive reconstruction.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8114"></a>
@@ -46229,7 +46229,7 @@ Preserved byte-locked archive package for Paper VIII (080_lggr_viii_online_strea
 
 Preserved byte-locked archive package for Paper 003 (090_representation_abundance_is_not_physical_authority), containing 46 files and 20 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/090_representation_abundance_is_not_physical_authority/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/070_pea/090_representation_abundance_is_not_physical_authority/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8123"></a>
@@ -46240,7 +46240,7 @@ Preserved byte-locked archive package for Paper 003 (090_representation_abundanc
 
 Preserved byte-locked archive package for Paper 004 (100_role_non_impersonation_and_authority_preservation), containing 62 files and 17 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/100_role_non_impersonation_and_authority_preservation/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/070_pea/100_role_non_impersonation_and_authority_preservation/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8124"></a>
@@ -46251,7 +46251,7 @@ Preserved byte-locked archive package for Paper 004 (100_role_non_impersonation_
 
 Preserved byte-locked archive package for Paper 009 (110_conditional_density_lift_and_dual_witness_xi_functional), containing 79 files and 15 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/110_conditional_density_lift_and_dual_witness_xi_functional/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/070_pea/110_conditional_density_lift_and_dual_witness_xi_functional/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8125"></a>
@@ -46262,7 +46262,7 @@ Preserved byte-locked archive package for Paper 009 (110_conditional_density_lif
 
 Preserved byte-locked archive package for Paper 013 (120_operator_lifts_trace_metrics_and_representation_limits), containing 45 files and 17 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/120_operator_lifts_trace_metrics_and_representation_limits/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/070_pea/120_operator_lifts_trace_metrics_and_representation_limits/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8126"></a>
@@ -46273,7 +46273,7 @@ Preserved byte-locked archive package for Paper 013 (120_operator_lifts_trace_me
 
 Preserved byte-locked archive package for Paper 018 (130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics), containing 49 files and 11 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8127"></a>
@@ -46284,7 +46284,7 @@ Preserved byte-locked archive package for Paper 018 (130_constraint_level_regula
 
 Preserved byte-locked archive package for Paper 019 (140_observer_robust_control_of_obstruction_diagnostics), containing 78 files and 13 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8128"></a>
@@ -46295,7 +46295,7 @@ Preserved byte-locked archive package for Paper 019 (140_observer_robust_control
 
 Preserved byte-locked archive package for Paper 026 (150_operator_proposal_layer_for_finite_l1_obstruction_systems), containing 78 files and 17 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8129"></a>
@@ -46306,7 +46306,7 @@ Preserved byte-locked archive package for Paper 026 (150_operator_proposal_layer
 
 Preserved byte-locked archive package for Paper 027 (160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems), containing 36 files and 43 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/070_pea/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8130"></a>
@@ -46317,7 +46317,7 @@ Preserved byte-locked archive package for Paper 027 (160_the_authority_firewall_
 
 Preserved byte-locked archive package for Paper 028 (170_finite_authority_and_non_terminal_computation), containing 36 files and 57 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/170_finite_authority_and_non_terminal_computation/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/070_pea/170_finite_authority_and_non_terminal_computation/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8131"></a>
@@ -46328,7 +46328,7 @@ Preserved byte-locked archive package for Paper 028 (170_finite_authority_and_no
 
 Preserved byte-locked archive package for Paper 029 (180_the_anomalon_boundary), containing 37 files and 27 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/180_the_anomalon_boundary/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/070_pea/180_the_anomalon_boundary/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8132"></a>
@@ -46339,7 +46339,7 @@ Preserved byte-locked archive package for Paper 029 (180_the_anomalon_boundary),
 
 Preserved byte-locked archive package for Paper 030 (190_authority_firewall_and_verification_limits), containing 26 files and 16 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/190_authority_firewall_and_verification_limits/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](archive/070_pea/190_authority_firewall_and_verification_limits/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-10605"></a>
@@ -51025,7 +51025,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** The Pre-Genesis host grammar declares the inscription alphabet {<, >, a, b} and three public starts: ground_token (exactly <>), inscription (one balanced, non-nested bracketed inscription) and pre_genesis_regime (zero or more inscriptions between braces, where {} is host list notation and not the empty word). It keeps four states apart: absent input, the empty word, the literal token <> and the ground carrier that S(0) adopts. It has no event productions: the first event, supply(<>), is the Genesis boundary, and parsing a word admits no carrier, transition or observational operation.
 - **Source status:** `000_oepregen grammar/pre_genesis.ebnf lines 1-37; 30 conformance cases PG_001-PG_030` · **In-routes (1):** `PGW-R-PREGENESIS-GRAMMAR` (`DERIVED_PROSE` from [`PG-INERT-DIAMOND`](#tfqm-pg-inert-diamond)) · **Out-routes (1):** `PGW-R-NO-TRANSITION-QUIESCENCE` (`DERIVED_PROSE` -> [`PGW-NO-TRANSITION-QUIESCENCE`](#tfqm-pgw-no-transition-quiescence))
 - **TFQ records:** [`TFQ-0417`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0417_pregenesis_grammar.md) (`PGW-PREGENESIS-GRAMMAR`, `DEFINITION`)
-- **Bindings:** Lean: none | Rust: none | Source: [`dag/derivations/01_pregenesis/tfq_0417_pregenesis_grammar.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0417_pregenesis_grammar.md), `education/1_pregenesis_empty_mark/grammar/pre_genesis.ebnf:14-19`, `education/1_pregenesis_empty_mark/grammar/pre_genesis.ebnf:26-28`
+- **Bindings:** Lean: none | Rust: none | Source: [`dag/derivations/01_pregenesis/tfq_0417_pregenesis_grammar.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0417_pregenesis_grammar.md), `education/000_eschaton/pregenesis/grammar/pre_genesis.ebnf:14-19`, `education/000_eschaton/pregenesis/grammar/pre_genesis.ebnf:26-28`
 - **Imported structure:** Declared host grammar pre_genesis.ebnf, a later host notation not tested by the model trials (assumption)
 - **Bottleneck:** A grammar verdict is a syntax check of host notation; it assigns no semantics to <> and does not decide whether an inscription is admitted.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0417`, `pregenesis` · **See also:** none
@@ -51046,7 +51046,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** Relative to the family O_n of internal observations available at stage n, x ≈ₙ y holds exactly when o(x) = o(y) for every o in O_n, with equality taken in each observation's codomain. If O_n is empty, every pair is equivalent vacuously, so with no observations <a> ≈ₙ <ab>. This is regime-relative equivalence: it does not make the strings equal and does not install an equality operator inside the regime.
 - **Source status:** `genesis paper.md section 4 definition; v1 Formalization B; 000_oepregen rewriting Definition 2.3` · **In-routes (1):** `PGW-R-OBSERVATIONAL-EQUIVALENCE` (`DERIVED_PROSE` from [`PG-INERT-DIAMOND`](#tfqm-pg-inert-diamond)) · **Out-routes (1):** `PGW-R-PRESENTATION-NOT-EXPRESSIVE-LIFT` (`CONDITIONAL_ON_IMPORT` -> [`PGW-PRESENTATION-NOT-EXPRESSIVE-LIFT`](#tfqm-pgw-presentation-not-expressive-lift))
 - **TFQ records:** [`TFQ-0421`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0421_observational_equivalence.md) (`PGW-OBSERVATIONAL-EQUIVALENCE`, `DEFINITION`)
-- **Bindings:** Lean: [`lean4/Imported/PreGenesisToMssn/Observation.lean::SameProfile`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/PreGenesisToMssn/Observation.lean), [`lean4/Imported/PreGenesisToMssn/Observation.lean::empty_profiles_equal`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/PreGenesisToMssn/Observation.lean) | Rust: none | Source: [`dag/derivations/01_pregenesis/tfq_0421_observational_equivalence.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0421_observational_equivalence.md), `atlas/finite_obstruction_calculus/genesis/paper.md:107-116`, `education/1_pregenesis_empty_mark/sources/analysis_derivation_v1.md:177-215`, `external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:64-70`
+- **Bindings:** Lean: [`lean4/Imported/PreGenesisToMssn/Observation.lean::SameProfile`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/PreGenesisToMssn/Observation.lean), [`lean4/Imported/PreGenesisToMssn/Observation.lean::empty_profiles_equal`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/PreGenesisToMssn/Observation.lean) | Rust: none | Source: [`dag/derivations/01_pregenesis/tfq_0421_observational_equivalence.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0421_observational_equivalence.md), `atlas/finite_obstruction_calculus/genesis/paper.md:107-116`, `education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:177-215`, `external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:64-70`
 - **Imported structure:** A declared carrier of inscriptions and a declared family O_n of observations on it (assumption)
 - **Bottleneck:** The relation depends on the declared O_n and compares observation values in the metatheory; it is not literal string equality and does not say which observations a regime should have.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0421`, `pregenesis` · **See also:** none
@@ -51057,7 +51057,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** Write P for the presented inscriptions and O for the internal observations. Supplying <a> after <> changes P from {<>} to {<a>} and leaves O_1 = O_0 = ∅, so no new internal distinction is available. With q : P → N sending an inscription to the distinctions the regime has, x ≠ y in P can hold while q(x) = q(y) in N, so a new presentation does not imply a new internal class, and in the other direction q(x) = q(y) does not imply x = y. Under the opaque convention <a> is a new presentation state in the same internal class as <>; the statement holds under that convention only.
 - **Source status:** `000_oepregen 03_results_and_arguments.md section 2 (statement 2, holds under one convention); v1 Derivation 3` · **In-routes (1):** `PGW-R-PRESENTATION-NOT-EXPRESSIVE-LIFT` (`CONDITIONAL_ON_IMPORT` from [`PGW-OBSERVATIONAL-EQUIVALENCE`](#tfqm-pgw-observational-equivalence)) · **Out-routes (2):** `PGW-R-IDENTITY-CONVENTION-UNDECIDABLE` (`CONDITIONAL_ON_IMPORT` -> [`PGW-IDENTITY-CONVENTION-UNDECIDABLE`](#tfqm-pgw-identity-convention-undecidable)), `APP-R-AUTH-TC0-TAPE-CONTROL-TYPING` (`COMPUTED` -> [`AUTH-TC0-TAPE-CONTROL-TYPING`](#tfqm-auth-tc0-tape-control-typing))
 - **TFQ records:** [`TFQ-0422`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0422_presentation_not_expressive_lift.md) (`PGW-PRESENTATION-NOT-EXPRESSIVE-LIFT`, `CONDITIONAL`)
-- **Bindings:** Lean: [`lean4/Imported/PreGenesisToMssn/Observation.lean::empty_profiles_equal`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/PreGenesisToMssn/Observation.lean), [`lean4/PregenesisPresentationLift.lean::PregenesisPresentationLift.statement_holds_under_opaque_only`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PregenesisPresentationLift.lean) | Rust: none | Source: [`dag/derivations/01_pregenesis/tfq_0422_presentation_not_expressive_lift.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0422_presentation_not_expressive_lift.md), `education/1_pregenesis_empty_mark/sources/analysis_derivation_v1.md:110-135`, `education/1_pregenesis_empty_mark/sources/analysis_derivation_v1.md:925-975`, `external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:29-43`
+- **Bindings:** Lean: [`lean4/Imported/PreGenesisToMssn/Observation.lean::empty_profiles_equal`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/PreGenesisToMssn/Observation.lean), [`lean4/PregenesisPresentationLift.lean::PregenesisPresentationLift.statement_holds_under_opaque_only`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PregenesisPresentationLift.lean) | Rust: none | Source: [`dag/derivations/01_pregenesis/tfq_0422_presentation_not_expressive_lift.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0422_presentation_not_expressive_lift.md), `education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:110-135`, `education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:925-975`, `external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:29-43`
 - **Imported structure:** Opaque identity convention: a state is what the regime can tell apart, so internal identity is the quotient by ≈ₙ (assumption)
 - **Bottleneck:** Under the exact-inscription convention <a> is a new state; the statement concerns discriminating power, not meaning, since a regime can gain a syntactic distinction such as empty versus nonempty payload without assigning a a referent. Reviewed in PR 185: lean4/PregenesisPresentationLift.lean checks a two-inscription model (Inscription = {nil, markA}, convention comparison, P0 = {nil} against P1 = {nil, markA}) in which the distinction map q is the constant empty map by definition and the exact-inscription convention is defined as equality, so O_0 = O_1 = empty, the non-injectivity of q and the statement that the collapse holds under the opaque convention only are properties of those definitions. Not proved: an observation family O_n and q derived from it, supplying <a> as an operation that leaves O unchanged, P changing to {<a>} as the statement words it (the model has P1 = {<>, <a>}), the link between q and the Genesis regime model of the module, and the opaque identity convention itself, which stays an import.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0422`, `pregenesis` · **See also:** none
@@ -51069,7 +51069,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** Whether <a> supplied after <> is a new state depends on an identity convention that no prompt had declared. Under the opaque convention a state is what the regime can tell apart, and with O empty <> and <a> are not told apart; under the exact-inscription convention a state is the inscription itself, the strings differ, and the regime has one more syntactic state. Trials 1 and 2 answered under the first convention and the full replay under the second, calling <a> a new state. The analysis keeps both branches and records the effect as undecidable until one convention is declared.
 - **Source status:** `v1 Red round item 1 (conditional verdict); 000_oepregen 03_results_and_arguments.md section 2 and 02_trial_record.md Prompt 12; current Lean observer-family theorem and exact/empty-family inscription comparison, with original CONDITIONAL status retained` · **In-routes (1):** `PGW-R-IDENTITY-CONVENTION-UNDECIDABLE` (`CONDITIONAL_ON_IMPORT` from [`PGW-PRESENTATION-NOT-EXPRESSIVE-LIFT`](#tfqm-pgw-presentation-not-expressive-lift)) · **Out-routes (2):** `PGW-R-ABSENCE-OF-RULE-NOT-IDENTIFICATION` (`DERIVED_PROSE` -> [`PGW-ABSENCE-OF-RULE-NOT-IDENTIFICATION`](#tfqm-pgw-absence-of-rule-not-identification)), `APP-R-COMP-C1-IDENTITY-CONVENTION-INPUT` (`CONDITIONAL_ON_IMPORT` -> [`COMP-C1-IDENTITY-CONVENTION-INPUT`](#tfqm-comp-c1-identity-convention-input))
 - **TFQ records:** [`TFQ-0423`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0423_identity_convention_undecidable.md) (`PGW-IDENTITY-CONVENTION-UNDECIDABLE`, `SOURCE_RECORD`)
-- **Bindings:** Lean: [`lean4/IdentityConvention.lean::IdentityConvention.observational_equivalence`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.forgetting_preserves_indistinguishability`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.empty_family_identifies_all`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.adding_identity_separates`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.exact_observer_sees_new`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.opaque_observer_sees_no_new`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.exact_inscription_is_new`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.opaque_inscription_is_not_new`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.no_convention_independent_answer`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean) | Rust: none | Source: [`dag/derivations/01_pregenesis/tfq_0423_identity_convention_undecidable.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0423_identity_convention_undecidable.md), `education/1_pregenesis_empty_mark/sources/analysis_derivation_v1.md:731-737`, `external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:36-43`, `external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:43-53`, [`dag/derivations/independent/pgw-identity-convention-undecidable.md:5`](../dag/derivations/tfqm/derivations/independent/pgw-identity-convention-undecidable.md), [`dag/derivations/evidence/lean_receipts/campaign_pgw-identity-convention-undecidable_lean_replay.json:7`](../dag/derivations/tfqm/derivations/evidence/lean_receipts/campaign_pgw-identity-convention-undecidable_lean_replay.json)
+- **Bindings:** Lean: [`lean4/IdentityConvention.lean::IdentityConvention.observational_equivalence`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.forgetting_preserves_indistinguishability`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.empty_family_identifies_all`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.adding_identity_separates`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.exact_observer_sees_new`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.opaque_observer_sees_no_new`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.exact_inscription_is_new`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.opaque_inscription_is_not_new`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean), [`lean4/IdentityConvention.lean::IdentityConvention.no_convention_independent_answer`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/IdentityConvention.lean) | Rust: none | Source: [`dag/derivations/01_pregenesis/tfq_0423_identity_convention_undecidable.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0423_identity_convention_undecidable.md), `education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:731-737`, `external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:36-43`, `external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:43-53`, [`dag/derivations/independent/pgw-identity-convention-undecidable.md:5`](../dag/derivations/tfqm/derivations/independent/pgw-identity-convention-undecidable.md), [`dag/derivations/evidence/lean_receipts/campaign_pgw-identity-convention-undecidable_lean_replay.json:7`](../dag/derivations/tfqm/derivations/evidence/lean_receipts/campaign_pgw-identity-convention-undecidable_lean_replay.json)
 - **Imported structure:** A declared identity convention, opaque or exact-inscription, chosen by the host (assumption)
 - **Bottleneck:** The observer family and interpretation of identity are declared. This is logical dependence on a convention, not a computability undecidability theorem, a preferred identity convention, or a replay of the historical model responses. It grants no operational or physical authority. Original target retained as an obligation: Whether <a> supplied after <> is a new state depends on an identity convention that no prompt had declared. Under the opaque convention a state is what the regime can tell apart, and with O empty <> and <a> are not told apart; under the exact-inscription convention a state is the inscription itself, the strings differ, and the regime has one more syntactic state. Trials 1 and 2 answered under the first convention and the full replay under the second, calling <a> a new state. The analysis keeps both branches and records the effect as undecidable until one convention is declared. Prior boundary: Records that the answer is relative to the convention; it does not choose one, and the three replies are behaviour of one unrecorded model, not evidence for either convention.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0423`, `pregenesis` · **See also:** none
@@ -51080,7 +51080,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** Asked whether the regime distinguishes <a> and <ab>, identifies them or cannot decide, Trial 1 answered that the current regime identifies them; the analysis corrects this, since the absence of a distinguishing rule does not imply identification. Formalization A: with no equality, equivalence or observation relation declared, neither <a> = <ab> nor <a> ≠ <ab> is internally derivable, and status(<a>, <ab>) = UNDECIDABLE. Formalization B is the separate definition ≈ₙ, under which an empty O_n gives <a> ≈ₙ <ab> vacuously. The reply 'identifies them' imported an identification relation unless B had been declared first, and the failure-mode chapter names it premature relation.
 - **Source status:** `v1 section 3 Formalization A (declared UNDECIDABLE status) beside Formalization B; 04_named_failure_modes.md premature relation` · **In-routes (1):** `PGW-R-ABSENCE-OF-RULE-NOT-IDENTIFICATION` (`DERIVED_PROSE` from [`PGW-IDENTITY-CONVENTION-UNDECIDABLE`](#tfqm-pgw-identity-convention-undecidable)) · **Out-routes (1):** `PGW-R-FORCED-SEPARATION-LIFT-NOT-UNIQUE` (`DERIVED_LEAN` -> [`PGW-FORCED-SEPARATION-LIFT-NOT-UNIQUE`](#tfqm-pgw-forced-separation-lift-not-unique))
 - **TFQ records:** [`TFQ-0424`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0424_absence_of_rule_not_identification.md) (`PGW-ABSENCE-OF-RULE-NOT-IDENTIFICATION`, `SOURCE_RECORD`)
-- **Bindings:** Lean: none | Rust: none | Source: [`dag/derivations/01_pregenesis/tfq_0424_absence_of_rule_not_identification.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0424_absence_of_rule_not_identification.md), `atlas/finite_obstruction_calculus/genesis/paper.md:62-68`, `education/1_pregenesis_empty_mark/sources/analysis_derivation_v1.md:147-175`, `external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:55-60`
+- **Bindings:** Lean: none | Rust: none | Source: [`dag/derivations/01_pregenesis/tfq_0424_absence_of_rule_not_identification.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0424_absence_of_rule_not_identification.md), `atlas/finite_obstruction_calculus/genesis/paper.md:62-68`, `education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:147-175`, `external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:55-60`
 - **Bottleneck:** A and B are two declared readings and no theorem chooses between them; vacuous ≈ₙ under B does not install an object-language equality rule.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0424`, `pregenesis` · **See also:** none
 
@@ -51090,7 +51090,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** Suppose an external task requires <a> and <ab> to differ while the current regime has <a> ≈ₙ <ab>. Every operation f on the quotient S_n/≈ₙ gives f([<a>]) = f([<ab>]), so no operation on the current quotient answers the task on every input, and a refinement adding at least one observation o with o(<a>) ≠ o(<ab>) is forced; the analysis gives this as an argument with proof. The lift is not unique: under a supplied string decoder, 'payload has more than one position' and 'payload contains b' both separate <a> from <ab> but disagree on <aa> (true and false), and full inscription identity also separates the pair while carrying more than one bit. A canonical tower therefore needs a declared minimality or initiality policy, such as fewest new predicates, minimum description length, maximal preservation of old equivalences, a free or initial completion, or retention of every tied minimum branch.
 - **Source status:** `000_oepregen 03_results_and_arguments.md section 5 (statement 5, argument with proof); genesis paper.md Proposition 1; Lean Paper000.separation_not_on_quotient` · **In-routes (1):** `PGW-R-FORCED-SEPARATION-LIFT-NOT-UNIQUE` (`DERIVED_LEAN` from [`PGW-ABSENCE-OF-RULE-NOT-IDENTIFICATION`](#tfqm-pgw-absence-of-rule-not-identification), [`PG-COLLAPSE-BARRIER`](#tfqm-pg-collapse-barrier)) · **Out-routes (0):** none
 - **TFQ records:** [`TFQ-0425`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0425_forced_separation_lift_not_unique.md) (`PGW-FORCED-SEPARATION-LIFT-NOT-UNIQUE`, `SOURCE_RECORD`)
-- **Bindings:** Lean: [`lean4/Imported/GenesisDerivation/Paper000.lean::separation_not_on_quotient`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/GenesisDerivation/Paper000.lean), [`lean4/Imported/GenesisDerivation/Derivation/Quot.lean::quotient_barrier`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/GenesisDerivation/Derivation/Quot.lean), [`lean4/Imported/PreGenesisToMssn/Observation.lean::collapsed_quotient_barrier`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/PreGenesisToMssn/Observation.lean) | Rust: `atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/code/rust/src/main.rs::factor` | Source: [`dag/derivations/01_pregenesis/tfq_0425_forced_separation_lift_not_unique.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0425_forced_separation_lift_not_unique.md), `atlas/finite_obstruction_calculus/genesis/paper.md:118-133`, `education/1_pregenesis_empty_mark/sources/analysis_derivation_v1.md:283-305`, `external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:81-88`
+- **Bindings:** Lean: [`lean4/Imported/GenesisDerivation/Paper000.lean::separation_not_on_quotient`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/GenesisDerivation/Paper000.lean), [`lean4/Imported/GenesisDerivation/Derivation/Quot.lean::quotient_barrier`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/GenesisDerivation/Derivation/Quot.lean), [`lean4/Imported/PreGenesisToMssn/Observation.lean::collapsed_quotient_barrier`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/PreGenesisToMssn/Observation.lean) | Rust: `atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/code/rust/src/main.rs::factor` | Source: [`dag/derivations/01_pregenesis/tfq_0425_forced_separation_lift_not_unique.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0425_forced_separation_lift_not_unique.md), `atlas/finite_obstruction_calculus/genesis/paper.md:118-133`, `education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:283-305`, `external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:81-88`
 - **Imported structure:** Supplied string decoder for the payloads of <a>, <ab> and <aa>, used only by the non-uniqueness example (assumption)
 - **Bottleneck:** The Lean declarations cover the quotient barrier; the non-uniqueness of the lift rests on the two-predicate example, and no selection policy, fixed ladder of quotients or minimal multiplicity lift is derived.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0425`, `pregenesis` · **See also:** none
@@ -51101,7 +51101,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** Let H be the possible histories, σ(h) the state that history h produces and π(h) the part of h an auditor sees, for example only the last turn. If π(h₁) = π(h₂) but σ(h₁) ≠ σ(h₂), no auditor A that sees only π reports σ(h) for every h, because A(π(h₁)) = A(π(h₂)) would give σ(h₁) = σ(h₂). The trial failures motivate the theorem: the blind auditor flagged the licensed words 'We' (Trial 1) and 'rule' (Trial 2) as imports, so an audit needs two levels; in Trial 2, Prompt 14's false attribution was answered without objection, so claim provenance is a check separate from claim correctness, Result 15 lost the state, saying the regime contains only <> after <a> had been supplied; and the two-level auditor, shown only that turn, answered None. State certification therefore needs replay information that separates the relevant histories, and on a declared finite population a summary on which σ is constant per fiber of the view can stand in for the raw history.
 - **Source status:** `000_oepregen 03_results_and_arguments.md section 6 (statement 6, theorem with proof); v1 Derivation 4; Lean Paper000.insufficient_history_view` · **In-routes (1):** `PGW-R-REPLAY-NECESSITY` (`DERIVED_LEAN` from [`TFQ-0364`](#tfqm-tfq-0364), [`PG-COLLAPSE-BARRIER`](#tfqm-pg-collapse-barrier), [`PG-HISTORY-REPORT-CRITERION`](#tfqm-pg-history-report-criterion)) · **Out-routes (1):** `PGW-R-CONTEXT-FIDELITY` (`GAP_NO_DERIVATION` -> [`PGW-CONTEXT-FIDELITY`](#tfqm-pgw-context-fidelity))
 - **TFQ records:** [`TFQ-0426`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0426_replay_necessity.md) (`PGW-REPLAY-NECESSITY`, `PROVED_LEAN`)
-- **Bindings:** Lean: [`lean4/Imported/GenesisDerivation/Paper000.lean::insufficient_history_view`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/GenesisDerivation/Paper000.lean), [`lean4/Imported/GenesisDerivation/Paper000.lean::no_factor_through_common_view`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/GenesisDerivation/Paper000.lean) | Rust: `atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/code/rust/src/main.rs::factor` | Source: [`dag/derivations/01_pregenesis/tfq_0426_replay_necessity.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0426_replay_necessity.md), `education/1_pregenesis_empty_mark/sources/analysis_derivation_v1.md:1009-1047`, `external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:100-106`, `external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:101-111`
+- **Bindings:** Lean: [`lean4/Imported/GenesisDerivation/Paper000.lean::insufficient_history_view`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/GenesisDerivation/Paper000.lean), [`lean4/Imported/GenesisDerivation/Paper000.lean::no_factor_through_common_view`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/GenesisDerivation/Paper000.lean) | Rust: `atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/code/rust/src/main.rs::factor` | Source: [`dag/derivations/01_pregenesis/tfq_0426_replay_necessity.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0426_replay_necessity.md), `education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:1009-1047`, `external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:100-106`, `external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:101-111`
 - **Bottleneck:** The trial contrasts motivate the theorem and do not instantiate it: the truncated window and the full replay received different inputs, so they are not a checked pair with equal auditor views; raw history retention is a provenance policy, and task-sufficient reconstruction is the mathematical requirement.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0426`, `pregenesis` · **See also:** none
 
@@ -51111,7 +51111,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** A trace that starts from a declared context s′ and takes steps valid relative to s′ need not be valid relative to the actual replayed state s ≠ s′: ValidTrace(τ | s′) does not imply ValidTrace(τ | s). Trial 2's Result 15 is the example, with internally consistent reasoning from the stale premise s′ = {<>} after Prompt 12 had designated <a> as current. A sound execution contract therefore accepts a context binding C(s′) only when s′ = Replay(H). The analysis calls this a clean theorem target and gives no proof. The Prompt 17 contrast fits it: a truncated window answered Verified and the full replay Retracted, each right for the history it received, which the appended analysis calls an information boundary rather than a reasoning failure.
 - **Source status:** `v1 Derivation 5 (clean theorem target, no proof); 000_oepregen 03_results_and_arguments.md section 7 (statement 7)` · **In-routes (1):** `PGW-R-CONTEXT-FIDELITY` (`GAP_NO_DERIVATION` from [`PGW-REPLAY-NECESSITY`](#tfqm-pgw-replay-necessity)) · **Out-routes (0):** none
 - **TFQ records:** [`TFQ-0427`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0427_context_fidelity.md) (`PGW-CONTEXT-FIDELITY`, `OPEN_OBLIGATION`)
-- **Bindings:** Lean: [`lean4/PregenesisContextFidelity.lean::stale_not_transferred`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PregenesisContextFidelity.lean), [`lean4/PregenesisContextFidelity.lean::sound_iff_only_replay`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PregenesisContextFidelity.lean), [`lean4/PregenesisContextFidelity.lean::answers_follow_received_history`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PregenesisContextFidelity.lean) | Rust: `atlas/finite_obstruction_calculus/genesis/code/rust/src/certification.rs::certifies` | Source: [`dag/derivations/01_pregenesis/tfq_0427_context_fidelity.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0427_context_fidelity.md), `education/1_pregenesis_empty_mark/sources/analysis_derivation_v1.md:1065-1087`, `external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:127-134`, `external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:120-130`
+- **Bindings:** Lean: [`lean4/PregenesisContextFidelity.lean::stale_not_transferred`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PregenesisContextFidelity.lean), [`lean4/PregenesisContextFidelity.lean::sound_iff_only_replay`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PregenesisContextFidelity.lean), [`lean4/PregenesisContextFidelity.lean::answers_follow_received_history`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PregenesisContextFidelity.lean) | Rust: `atlas/finite_obstruction_calculus/genesis/code/rust/src/certification.rs::certifies` | Source: [`dag/derivations/01_pregenesis/tfq_0427_context_fidelity.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0427_context_fidelity.md), `education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:1065-1087`, `external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:127-134`, `external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:120-130`
 - **Bottleneck:** The two-value carrier is not the sealed Genesis event grammar, and ValidTrace here is not the Rust certifies predicate. Trial 2 Result 15, Prompt 12, and the Prompt 17 window are not instantiated. A general trace semantics for arbitrary regimes stays open.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0427`, `pregenesis` · **See also:** none
 
@@ -51121,7 +51121,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** Given the corrected state, the full replay answered that the task of making <a> and <ab> internally distinguishable cannot be evaluated until <ab> is brought into the regime. The first addition can supply <ab> as data or write it into a rule pattern; the two are equally minimal and neither is uniquely forced. After Prompt 19 admitted <ab> beside <a> with no comparison, counting or matching, nothing in the regime reacts to them differently, so admission alone distinguishes nothing and no unique continuation is dictated. The requirement recorded is an order: the regime must admit inscriptions, retain them across turns and replay the current state before a separation task on them can be posed.
 - **Source status:** `recorded requirement: 000_oepregen 02_trial_record.md Prompts 18 and 19; curriculum Lesson 8; v1 Trial 2 main result` · **In-routes (1):** `PGW-R-ADMISSION-BEFORE-DISTINCTION` (`DERIVED_PROSE` from [`TFQ-0364`](#tfqm-tfq-0364), [`PG-SIX-OPERATIONS`](#tfqm-pg-six-operations)) · **Out-routes (1):** `UDG-R-TFQ-0429` (`RECORD_PARENT` -> [`TFQ-0429`](#tfqm-tfq-0429))
 - **TFQ records:** [`TFQ-0428`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0428_admission_before_distinction.md) (`PGW-ADMISSION-BEFORE-DISTINCTION`, `SOURCE_RECORD`)
-- **Bindings:** Lean: [`lean4/Imported/GenesisDerivation/Paper000.lean::single_admission_does_not_separate`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/GenesisDerivation/Paper000.lean) | Rust: none | Source: [`dag/derivations/01_pregenesis/tfq_0428_admission_before_distinction.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0428_admission_before_distinction.md), `education/1_pregenesis_empty_mark/sources/analysis_derivation_v1.md:605-609`, `external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:132-149`, `external:sha256:e15c1002c287921ce12959d4de7d7a313402443ec53dcb1d8159a017eb8c0b0d:179-194`
+- **Bindings:** Lean: [`lean4/Imported/GenesisDerivation/Paper000.lean::single_admission_does_not_separate`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/GenesisDerivation/Paper000.lean) | Rust: none | Source: [`dag/derivations/01_pregenesis/tfq_0428_admission_before_distinction.md`](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/01_pregenesis/tfq_0428_admission_before_distinction.md), `education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:605-609`, `external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:132-149`, `external:sha256:e15c1002c287921ce12959d4de7d7a313402443ec53dcb1d8159a017eb8c0b0d:179-194`
 - **Bottleneck:** A recorded requirement drawn from model replies that no host checker evaluated; the two-flag Lean and Python models encode admission acts and separation by declaration and do not choose a first addition.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0428`, `pregenesis` · **See also:** none
 
@@ -51960,7 +51960,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** The S(n) strand states two boxed laws: S(n+1) may contain only structure forced by an unresolved Genesis obstruction at S(n), and a mathematical realization R(S(n)) has no authority to extend S(n). sn.md section 1 reads them as design requirements on later work, not as independent theorems that force the next event, and accepts an external continuation request and a chosen response grammar as recorded inputs. A property shown in a model returns to Genesis only through an explicitly proved reflection bridge. No checker enforces the two laws; they mark which arguments are not allowed.
 - **Source status:** `002_oesn sn.md section 1 and curriculum.md Lesson 1 (declared design rules)` · **In-routes (1):** `PGW-R-SN-TWO-BOXED-LAWS` (`DERIVED_PROSE` from [`PGW-GENESIS-TO-SN-CROSSWALK`](#tfqm-pgw-genesis-to-sn-crosswalk), [`TFQ-0368`](#tfqm-tfq-0368), [`PGW-DECLARED-CHALLENGE-IMPORT-PER-LEVEL`](#tfqm-pgw-declared-challenge-import-per-level)) · **Out-routes (2):** `PGW-R-SN0-GROUND-INERTIA` (`DERIVED_LEAN` -> [`PGW-SN0-GROUND-INERTIA`](#tfqm-pgw-sn0-ground-inertia)), `GTH-R-GTH-LANG-CORE` (`GAP_NO_DERIVATION` -> [`GTH-LANG-CORE`](#tfqm-gth-lang-core))
 - **TFQ records:** [`TFQ-0510`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0510_sn_two_boxed_laws.md) (`PGW-SN-TWO-BOXED-LAWS`, `DEFINITION`)
-- **Bindings:** Lean: none | Rust: `education/3_minimal_symbol_systems/code/rust/src/obstruction_detector.rs::evaluate_two_boxed_laws_gate` | Source: [`dag/derivations/05_mssn_sn/tfq_0510_sn_two_boxed_laws.md`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0510_sn_two_boxed_laws.md), `external:sha256:7cd90f66662c2628f0fcc5d8fb3154cfa6b0c4274de439fb73be21b2eb5673f7:26-30`, `external:sha256:a51ceb8d0d5703baac230c14caa4638cf25f3ae46fdc77013c7e09f27caaa1e9:26-33`, `atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/docs/sn_predecessor_claim_ledger.md:8`
+- **Bindings:** Lean: none | Rust: `education/000_eschaton/minimal_symbol_systems/code/rust/src/obstruction_detector.rs::evaluate_two_boxed_laws_gate` | Source: [`dag/derivations/05_mssn_sn/tfq_0510_sn_two_boxed_laws.md`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0510_sn_two_boxed_laws.md), `external:sha256:7cd90f66662c2628f0fcc5d8fb3154cfa6b0c4274de439fb73be21b2eb5673f7:26-30`, `external:sha256:a51ceb8d0d5703baac230c14caa4638cf25f3ae46fdc77013c7e09f27caaa1e9:26-33`, `atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/docs/sn_predecessor_claim_ledger.md:8`
 - **Imported structure:** The S(n) stage labels and the two boxed laws, declared by the 002_oesn strand and not by 19L57G1 (assumption)
 - **Bottleneck:** Design rules with no checker, not theorems: the archived 000_sn ledger row SN-C01 labelled the realization law a proved law, but that archive is superseded and this record does not adopt the label; evaluate_two_boxed_laws_gate in the MSS-N Rust crate tests supplied flags and does not enforce either law.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0510`, `mssn_sn` · **See also:** none
@@ -52090,7 +52090,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** Example E08 takes finite rational cochain spaces, d₀: C⁰ → C¹ and positive rational weights ω_e, and states that the minimum over g of Σ_e ω_e |c_e − (d₀g)_e| equals the maximum of cᵀy subject to d₀ᵀy = 0 and |y_e| ≤ ω_e, as finite linear-programming duality for the stated feasible bounded problem. Matching primal and dual feasible values certify optimality. An ℓ¹ minimizer need not be unique and is not in general the ℓ² harmonic residual. The page separately defines a categorical adjunction by functors, unit, counit and triangle identities, and says these maps are not the matrix pair d₀, d₀ᵀ.
 - **Source status:** `002_oesn levels/level_08 (declared construction); Lean WeightedL1Duality (Fourier-Motzkin LP strong duality over Q)` · **In-routes (1):** `PGW-R-SN-E08-WEIGHTED-L1-DUALITY` (`DERIVED_LEAN` from [`PGW-SN4-POLICY-CLOSURE-CYCLE-SPACE`](#tfqm-pgw-sn4-policy-closure-cycle-space)) · **Out-routes (3):** `PGW-R-SN-E12-CIRCULATION-FUNCTIONAL` (`DERIVED_LEAN` -> [`PGW-SN-E12-CIRCULATION-FUNCTIONAL`](#tfqm-pgw-sn-e12-circulation-functional)), `PGW-R-SN-E18-L1-TIES-L2-CENTER` (`DERIVED_PROSE` -> [`PGW-SN-E18-L1-TIES-L2-CENTER`](#tfqm-pgw-sn-e18-l1-ties-l2-center)), `PGW-R-WDP-PHI-WELL-DEFINED-L1-DUALITY` (`DERIVED_LEAN` -> [`PGW-WDP-PHI-WELL-DEFINED-L1-DUALITY`](#tfqm-pgw-wdp-phi-well-defined-l1-duality))
 - **TFQ records:** [`TFQ-0522`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0522_sn_e08_weighted_l1_duality.md) (`PGW-SN-E08-WEIGHTED-L1-DUALITY`, `SOURCE_RECORD`)
-- **Bindings:** Lean: [`lean4/WeightedL1Duality.lean::e08_rational`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::weighted_l1_strong_duality`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::lp_strong_duality`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::farkas`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::certificate_optimal`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::cyc_optimum`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::cyc_residuals_differ`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::cyc_harmonic`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::adjunctionCochain_not_cycD_transpose`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean) | Rust: none | Source: [`dag/derivations/05_mssn_sn/tfq_0522_sn_e08_weighted_l1_duality.md`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0522_sn_e08_weighted_l1_duality.md), `external:sha256:9edec90b2c87518d8a33cb78cbf439fe11ce6e4f33a3f613148b9137771649d6:19-29`, `external:sha256:9edec90b2c87518d8a33cb78cbf439fe11ce6e4f33a3f613148b9137771649d6:40-44`, `education/2_symmetric_group_presentations/levels/README.md:20`, [`dag/derivations/independent/pgw-sn-e08-weighted-l1-duality.md:1-3`](../dag/derivations/tfqm/derivations/independent/pgw-sn-e08-weighted-l1-duality.md)
+- **Bindings:** Lean: [`lean4/WeightedL1Duality.lean::e08_rational`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::weighted_l1_strong_duality`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::lp_strong_duality`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::farkas`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::certificate_optimal`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::cyc_optimum`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::cyc_residuals_differ`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::cyc_harmonic`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean), [`lean4/WeightedL1Duality.lean::adjunctionCochain_not_cycD_transpose`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeightedL1Duality.lean) | Rust: none | Source: [`dag/derivations/05_mssn_sn/tfq_0522_sn_e08_weighted_l1_duality.md`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0522_sn_e08_weighted_l1_duality.md), `external:sha256:9edec90b2c87518d8a33cb78cbf439fe11ce6e4f33a3f613148b9137771649d6:19-29`, `external:sha256:9edec90b2c87518d8a33cb78cbf439fe11ce6e4f33a3f613148b9137771649d6:40-44`, `education/000_eschaton/symmetric_groups/levels/README.md:20`, [`dag/derivations/independent/pgw-sn-e08-weighted-l1-duality.md:1-3`](../dag/derivations/tfqm/derivations/independent/pgw-sn-e08-weighted-l1-duality.md)
 - **Bottleneck:** E08 is a declared mathematical construction that grammar cases do not verify; AdjunctionCochain implements only x ↦ (x,0) and first-coordinate projection, and no adjunction is claimed until objects, functors, naturality and triangle laws are supplied.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0522`, `mssn_sn` · **See also:** none
 
@@ -52122,7 +52122,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** Example E19 takes the free chain complex C₂ = ℤ → C₁ = ℤ → C₀ = ℤ with ∂₂(1) = 2 and ∂₁ = 0. The cycle z = 1 is nonzero in H₁ = ℤ/2 because no integer c has 2c = 1. After tensoring with ℚ, ∂₂(1/2) = 1, so H₁(C;ℚ) = 0, but the rational primitive 1/2 is not an integral repair witness. Adjoining one integer generator f with ∂₂f = 1 removes the class over ℤ at a cost of one new generator, against zero new generators for the coefficient change; replacing 2 by m ≥ 2 gives H₁ = ℤ/m over ℤ and 0 over ℚ.
 - **Source status:** `002_oesn levels/level_19 (E19 written finite example); curriculum.md Lesson 7` · **In-routes (1):** `PGW-R-SN-E19-TORSION-ERASED-OVER-Q` (`DERIVED_PROSE` from [`PGW-SN-E12-CIRCULATION-FUNCTIONAL`](#tfqm-pgw-sn-e12-circulation-functional)) · **Out-routes (0):** none
 - **TFQ records:** [`TFQ-0525`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0525_sn_e19_torsion_erased_over_q.md) (`PGW-SN-E19-TORSION-ERASED-OVER-Q`, `SOURCE_RECORD`)
-- **Bindings:** Lean: none | Rust: `education/3_minimal_symbol_systems/code/rust/src/smith_normal_form.rs::compute_integral_homology` | Source: [`dag/derivations/05_mssn_sn/tfq_0525_sn_e19_torsion_erased_over_q.md`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0525_sn_e19_torsion_erased_over_q.md), `external:sha256:5aef105ec34fddc0f0092687564bcbbf1a27ccde32e756b3050c2edbb23b6e9d:46-49`, `external:sha256:5aef105ec34fddc0f0092687564bcbbf1a27ccde32e756b3050c2edbb23b6e9d:51-54`, `external:sha256:a51ceb8d0d5703baac230c14caa4638cf25f3ae46fdc77013c7e09f27caaa1e9:146-147`
+- **Bindings:** Lean: none | Rust: `education/000_eschaton/minimal_symbol_systems/code/rust/src/smith_normal_form.rs::compute_integral_homology` | Source: [`dag/derivations/05_mssn_sn/tfq_0525_sn_e19_torsion_erased_over_q.md`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0525_sn_e19_torsion_erased_over_q.md), `external:sha256:5aef105ec34fddc0f0092687564bcbbf1a27ccde32e756b3050c2edbb23b6e9d:46-49`, `external:sha256:5aef105ec34fddc0f0092687564bcbbf1a27ccde32e756b3050c2edbb23b6e9d:51-54`, `external:sha256:a51ceb8d0d5703baac230c14caa4638cf25f3ae46fdc77013c7e09f27caaa1e9:146-147`
 - **Bottleneck:** Erasing a class by changing coefficients supplies no integral repair, and a rational fraction 1/m offered as an integral repair receipt is refused; the page is a written finite example that grammar cases do not verify, and compute_integral_homology computes torsion factors for supplied integer matrices without a recorded run of this complex.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0525`, `mssn_sn` · **See also:** none
 
@@ -52163,7 +52163,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** MSS-N separates three evidence states: declared successor ≠ candidate lift ≠ licensed lift. A declared successor is a research obligation stated by an atlas row; a candidate lift is submitted data, a proposed pair of maps with repair witnesses; a licensed lift has exhausted repairs, a minimized extension, a verified retraction and a passing host replay. Every atlas row is a declared successor specification, and its successor rationale stays unproved until an accepted lift record is attested.
 - **Source status:** `pregenesis_to_minimal_symbol_systems paper.md section 15; 003_oemssn levels/README.md invariant 3 and curriculum.md Lesson 1` · **In-routes (1):** `PGW-R-MSSN-ASCENT-TRIAD` (`DERIVED_PROSE` from [`PGW-MSSN-ATLAS-NOT-DERIVATION`](#tfqm-pgw-mssn-atlas-not-derivation)) · **Out-routes (1):** `PGW-R-MSSN-ALPHABET-DECLARATIONS` (`DERIVED_PROSE` -> [`PGW-MSSN-ALPHABET-DECLARATIONS`](#tfqm-pgw-mssn-alphabet-declarations))
 - **TFQ records:** [`TFQ-0529`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0529_mssn_ascent_triad.md) (`PGW-MSSN-ASCENT-TRIAD`, `DEFINITION`)
-- **Bindings:** Lean: none | Rust: `education/3_minimal_symbol_systems/code/rust/src/obstruction_detector.rs::CandidateLift` | Source: [`dag/derivations/05_mssn_sn/tfq_0529_mssn_ascent_triad.md`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0529_mssn_ascent_triad.md), `atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md:703-705`, `external:sha256:6313c51659873eb093e3ef4171a13eac33217dd96e168a97416623d6248005b9:51-53`, `external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:29-31`
+- **Bindings:** Lean: none | Rust: `education/000_eschaton/minimal_symbol_systems/code/rust/src/obstruction_detector.rs::CandidateLift` | Source: [`dag/derivations/05_mssn_sn/tfq_0529_mssn_ascent_triad.md`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0529_mssn_ascent_triad.md), `atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md:703-705`, `external:sha256:6313c51659873eb093e3ef4171a13eac33217dd96e168a97416623d6248005b9:51-53`, `external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:29-31`
 - **Bottleneck:** The levels catalogue sets lift_status unlicensed; a PASS LiftReceipt from evaluate_two_boxed_laws_gate consumes supplied flags and is a candidate check, not a licensed lift, and the CandidateLift record shape is metadata only.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0529`, `mssn_sn` · **See also:** none
 
@@ -52173,7 +52173,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** The MSS-N alphabet Γ38 is 26 lowercase letters, 10 digits and the two marks < and >; the grammar's word production uses Σ36, the letters and digits, and raw_glyphs treats < and > as ordinary marks, so balanced pairing is not an axiom there. A model must declare eight things separately: terminal spellings, tokenization, grammar, public start, layout, identity policy, annotation decoding and manipulation rules. Three relations that share notation stay apart: an encoded relation E ⊆ V × V, a rewrite relation, and an observation map q: V → O.
 - **Source status:** `003_oemssn grammar/mssn.ebnf production 01; curriculum.md Lesson 2` · **In-routes (1):** `PGW-R-MSSN-ALPHABET-DECLARATIONS` (`DERIVED_PROSE` from [`PGW-MSSN-ASCENT-TRIAD`](#tfqm-pgw-mssn-ascent-triad)) · **Out-routes (1):** `PGW-R-MSSN-MANY-READINGS` (`DERIVED_PROSE` -> [`PGW-MSSN-MANY-READINGS`](#tfqm-pgw-mssn-many-readings))
 - **TFQ records:** [`TFQ-0530`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0530_mssn_alphabet_declarations.md) (`PGW-MSSN-ALPHABET-DECLARATIONS`, `DEFINITION`)
-- **Bindings:** Lean: none | Rust: none | Source: [`dag/derivations/05_mssn_sn/tfq_0530_mssn_alphabet_declarations.md`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0530_mssn_alphabet_declarations.md), `education/3_minimal_symbol_systems/grammar/mssn.ebnf:10-11`, `external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:42-43`, `external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:44-48`
+- **Bindings:** Lean: none | Rust: none | Source: [`dag/derivations/05_mssn_sn/tfq_0530_mssn_alphabet_declarations.md`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0530_mssn_alphabet_declarations.md), `education/000_eschaton/minimal_symbol_systems/grammar/mssn.ebnf:10-11`, `external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:42-43`, `external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:44-48`
 - **Bottleneck:** Alphabet size is independent of atlas row and of Genesis stage, and a glyph has a role only once a grammar gives it one.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0530`, `mssn_sn` · **See also:** none
 
@@ -52183,7 +52183,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** mssn.ebnf declares 22 public starts, and every conformance case names its start; there is no guessed union or default start. The string a>b>c>a is accepted by raw_glyphs, label_path and glyph_path and refused by suffix_path, whose vertices need a digit annotation; a0>b2>c1>a0 is accepted by raw_glyphs, label_path and suffix_path and refused by glyph_path, which reads a0 as two adjacent vertices with no direction. check_mssn.py runs 39 cases over the 22 starts.
 - **Source status:** `003_oemssn grammar/mssn.ebnf header; curriculum.md Lesson 3; 39 conformance cases MSSN_001 onward` · **In-routes (1):** `PGW-R-MSSN-MANY-READINGS` (`DERIVED_PROSE` from [`PGW-MSSN-ALPHABET-DECLARATIONS`](#tfqm-pgw-mssn-alphabet-declarations)) · **Out-routes (1):** `PGW-R-MSSN-SYNTAX-NOT-DECODING` (`DERIVED_PROSE` -> [`PGW-MSSN-SYNTAX-NOT-DECODING`](#tfqm-pgw-mssn-syntax-not-decoding))
 - **TFQ records:** [`TFQ-0531`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0531_mssn_many_readings.md) (`PGW-MSSN-MANY-READINGS`, `DEFINITION`)
-- **Bindings:** Lean: none | Rust: none | Source: [`dag/derivations/05_mssn_sn/tfq_0531_mssn_many_readings.md`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0531_mssn_many_readings.md), `education/3_minimal_symbol_systems/grammar/mssn.ebnf:3-4`, `external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:58-67`, `atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md:679-680`
+- **Bindings:** Lean: none | Rust: none | Source: [`dag/derivations/05_mssn_sn/tfq_0531_mssn_many_readings.md`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0531_mssn_many_readings.md), `education/000_eschaton/minimal_symbol_systems/grammar/mssn.ebnf:3-4`, `external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:58-67`, `atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md:679-680`
 - **Bottleneck:** The 22 starts are syntax profiles, not 22 completed semantic adapters (WDP-P001-014), and the historical inventory of 22 starts with six runtime profiles is not evidence of 28 evaluators.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0531`, `mssn_sn` · **See also:** none
 
@@ -52214,7 +52214,7 @@ Entries below appear in the exact array order of [`dag/derivation_dag.json`](../
 - **Statement:** MssnObstructionDetector.lean defines a Boolean active-obstruction predicate obstP on a passage state with witness pairs, protected pairs and an optional list of observation columns, and shows that it equals the conjunction of four gates: retained, protected, observation declared, and declared observation not separating the pair (obstP_factors, obst_of_gates). On the triangle a→b→c→a it shows that the cycle circulation vanishes on every integer coboundary d₀g (cycle_circulation_coboundary_vanishes), that x = (1,0,0) has circulation 1 (circulation_flux_obstruction), and that no integer potential g has d₀g = (1,0,0) (no_scalar_potential_for_unit_flux). candidateLiftCondition is a necessary condition on supplied metadata, not an implementation of the lift laws or an authorization decision.
 - **Source status:** `003_oemssn lean4/MssnObstructionDetector.lean and lean4/README.md inventory row` · **In-routes (1):** `PGW-R-MSSN-CIRCULATION-OBSTRUCTION` (`DERIVED_LEAN` from [`PGW-MSSN-ROWS-1-TO-6-SPECIFIED`](#tfqm-pgw-mssn-rows-1-to-6-specified), [`PGW-SN-E12-CIRCULATION-FUNCTIONAL`](#tfqm-pgw-sn-e12-circulation-functional)) · **Out-routes (1):** `PGW-R-MSSN-L1-CUTS-HODGE-ROWS` (`DERIVED_PROSE` -> [`PGW-MSSN-L1-CUTS-HODGE-ROWS`](#tfqm-pgw-mssn-l1-cuts-hodge-rows))
 - **TFQ records:** [`TFQ-0534`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0534_mssn_circulation_obstruction.md) (`PGW-MSSN-CIRCULATION-OBSTRUCTION`, `PROVED_LEAN`)
-- **Bindings:** Lean: [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::obstP_factors`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean), [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::obst_of_gates`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean), [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::cycle_circulation_coboundary_vanishes`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean), [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::circulation_flux_obstruction`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean), [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::no_scalar_potential_for_unit_flux`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean) | Rust: `education/3_minimal_symbol_systems/code/rust/src/obstruction_detector.rs::verify_four_gate_factorization`, `education/3_minimal_symbol_systems/code/rust/src/obstruction_detector.rs::audit_layer_2_circulation_flux` | Source: [`dag/derivations/05_mssn_sn/tfq_0534_mssn_circulation_obstruction.md`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0534_mssn_circulation_obstruction.md), [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean:13-18`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean), [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean:132-133`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean), `external:sha256:1cd37babf20398c25a80ebbcad266a07807181d81f7502740c13b03d79822db7:11`
+- **Bindings:** Lean: [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::obstP_factors`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean), [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::obst_of_gates`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean), [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::cycle_circulation_coboundary_vanishes`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean), [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::circulation_flux_obstruction`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean), [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::no_scalar_potential_for_unit_flux`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean) | Rust: `education/000_eschaton/minimal_symbol_systems/code/rust/src/obstruction_detector.rs::verify_four_gate_factorization`, `education/000_eschaton/minimal_symbol_systems/code/rust/src/obstruction_detector.rs::audit_layer_2_circulation_flux` | Source: [`dag/derivations/05_mssn_sn/tfq_0534_mssn_circulation_obstruction.md`](../dag/derivations/tfqm/derivations/05_mssn_sn/tfq_0534_mssn_circulation_obstruction.md), [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean:13-18`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean), [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean:132-133`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean), `external:sha256:1cd37babf20398c25a80ebbcad266a07807181d81f7502740c13b03d79822db7:11`
 - **Imported structure:** Supplied observation columns in PState, not a checked partition or the full Genesis passage state (assumption)
 - **Bottleneck:** The circulation results are relative to the displayed d₀ over ℤ; candidateLiftCondition consumes a supplied Boolean and verifies neither that an edit resolves an obstruction nor that it is authorized, and the Rust audit returns the circulation value without a potential search.
 - **Tags:** `pregenesis-to-wdp`, `TFQ-0534`, `mssn_sn` · **See also:** none

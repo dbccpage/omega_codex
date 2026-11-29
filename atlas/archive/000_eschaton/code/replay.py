@@ -11,10 +11,10 @@ from tempfile import TemporaryDirectory
 EDITION = Path(__file__).resolve().parents[1]
 ARCHIVE = EDITION.parent
 REPO = EDITION.parents[2]
-PRE = ARCHIVE / "010_pregenesis_to_minimal_symbol_systems"
-SN = ARCHIVE / "020_symmetric_groups_and_minimal_symbol_systems"
+PRE = EDITION / "sources/pregenesis_and_mss"
+SN = EDITION / "sources/symmetric_groups_and_mss"
 GENESIS = ARCHIVE / "030_genesis"
-EDUCATION = REPO / "education/2_symmetric_group_presentations/lean4"
+EDUCATION = REPO / "education/000_eschaton/symmetric_groups/lean4"
 FOUNDATION = REPO / "lean4"
 
 

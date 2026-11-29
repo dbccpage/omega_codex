@@ -39,11 +39,11 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::accepted_only_from_section`](../../../education/2_symmetric_group_presentations/lean4/SnOffImage.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::inImage_iff`](../../../education/2_symmetric_group_presentations/lean4/SnOffImage.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::nonDescent_iff_off_image`](../../../education/2_symmetric_group_presentations/lean4/SnOffImage.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::retraction_stage_strict`](../../../education/2_symmetric_group_presentations/lean4/SnOffImage.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::sectionLift_injective`](../../../education/2_symmetric_group_presentations/lean4/SnOffImage.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::accepted_only_from_section`](../../../education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::inImage_iff`](../../../education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::nonDescent_iff_off_image`](../../../education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::retraction_stage_strict`](../../../education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean::sectionLift_injective`](../../../education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust implementation of the SnCarrier retraction`

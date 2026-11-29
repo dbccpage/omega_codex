@@ -48,6 +48,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `education/3_minimal_symbol_systems/grammar/mssn.ebnf:10-11`
+  - `education/000_eschaton/minimal_symbol_systems/grammar/mssn.ebnf:10-11`
   - `external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:42-43`
   - `external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:44-48`

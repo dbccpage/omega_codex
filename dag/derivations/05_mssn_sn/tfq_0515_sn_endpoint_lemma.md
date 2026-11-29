@@ -40,7 +40,7 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::D2_initial_pointed`](../../../atlas/archive/030_genesis/lean4/Derivation/PrimDiff.lean)
 - [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::irrefl_witness_ne`](../../../atlas/archive/030_genesis/lean4/Derivation/PrimDiff.lean)
 - [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::single_oriented_witness_consistent`](../../../atlas/archive/030_genesis/lean4/Derivation/PrimDiff.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::irrefl_witness_distinct`](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/SnTheorems.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::irrefl_witness_distinct`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/SnTheorems.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of the endpoint lemma in the S(n) strand`

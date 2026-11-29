@@ -12,7 +12,7 @@ At turns 0 and 2 the partner receives exactly the same report. Any decoder must 
 
 The compiler lists no axioms for the four-traversal identity or the general collision argument. It lists `propext` and `Quot.sound` for the concrete readouts, the collision and both Boolean-width bounds. The [receipt](../../../dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json) gives the list for each declaration.
 
-Try the same question with two words, `a` and `ab`. Suppose `a` is an old letter and `b` is new. Erasing new letters sends both words to `a`. Asking instead “can I recover the entire word in the old alphabet?” succeeds on `a` and refuses `ab`. The archived proof characterizes refusal exactly as being outside the embedding's image. This is a source reading with a runnable example. The ledger records its historical revision separately from the compiled spin proof. [Archived WordRecovery](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/WordRecovery.lean)
+Try the same question with two words, `a` and `ab`. Suppose `a` is an old letter and `b` is new. Erasing new letters sends both words to `a`. Asking instead “can I recover the entire word in the old alphabet?” succeeds on `a` and refuses `ab`. The archived proof characterizes refusal exactly as being outside the embedding's image. This is a source reading with a runnable example. The ledger records its historical revision separately from the compiled spin proof. [Archived WordRecovery](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/WordRecovery.lean)
 
 ## The little DAG
 

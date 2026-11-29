@@ -12,8 +12,8 @@ The source edition is Omega Codex at [290860dae465](https://github.com/dbccpage/
 |---|---|
 | Three recorded Pre-Genesis trials | [Experiment design](../../030_genesis/docs/sources/pre_genesis/01_experiment_design.txt) · [Trial record](../../030_genesis/docs/sources/pre_genesis/02_trial_record.txt) · [Full replay transcript](../../030_genesis/docs/sources/pre_genesis/sources/full_replay_transcript.txt). These are dated observations. |
 | Genesis source and engineering | [Source manifest](../../030_genesis/manifests/cited_sources.json) · [Coverage and correspondence](source_coverage.md) · [Portable keys](portable_keys.md). The manifest identifies the acquired bytes. |
-| Proofs and implementations | [010 formal sources](../../010_pregenesis_to_minimal_symbol_systems/lean4) · [020 formal sources](../../020_symmetric_groups_and_minimal_symbol_systems/lean4) · [030 formal sources](../../030_genesis/lean4) · [Edition replay](replay.md). Historical theorem inventories have their own toolchain and scope. |
-| MSS and S(n) grammars | [MSS productions](../../020_symmetric_groups_and_minimal_symbol_systems/code/grammar/mssn.ebnf) · [S(n) productions](../../020_symmetric_groups_and_minimal_symbol_systems/code/grammar/sn.ebnf). Source bibliography includes Hatcher, Algebraic Topology (2002), and Mac Lane, Categories for the Working Mathematician (1971). |
+| Proofs and implementations | [010 formal sources](../sources/pregenesis_and_mss/lean4) · [020 formal sources](../sources/symmetric_groups_and_mss/lean4) · [030 formal sources](../../030_genesis/lean4) · [Edition replay](replay.md). Historical theorem inventories have their own toolchain and scope. |
+| MSS and S(n) grammars | [MSS productions](../sources/symmetric_groups_and_mss/code/grammar/mssn.ebnf) · [S(n) productions](../sources/symmetric_groups_and_mss/code/grammar/sn.ebnf). Source bibliography includes Hatcher, Algebraic Topology (2002), and Mac Lane, Categories for the Working Mathematician (1971). |
 | Handover to WDP | [Witnessed Difference Programme](../../070_witnessed_difference_programme/witnessed_difference_programme.md). Follow a specified protected question, repair image and handover map. |
 | Package, checksum and provenance records | The original [010 instructions](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/010_pregenesis_to_minimal_symbol_systems/README.md), [020 instructions](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/README.md) and [030 instructions](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/README.md) describe their earlier editions. Historical package-manifest checks require those historical files. |
 | S(n) and MSS-N predecessors | [Corrected claim register](../paper_claim_ledger.md) · [Six attributed change logs](../paper_change_log.md). The two archived copies of the S(n) claim ledger have identical content. |
@@ -207,10 +207,10 @@ The finite graph construction also treats cochain pullback, signed words and abe
 
 | Topic | Source owner |
 |---|---|
-| Component totals, constructive union and retraction | [UnionComponents.lean](../../010_pregenesis_to_minimal_symbol_systems/lean4/UnionComponents.lean) |
-| Integral quotient groups and chain representatives | [Homology.lean](../../010_pregenesis_to_minimal_symbol_systems/lean4/Homology.lean) |
-| Wedges, words and nonabelian data | [WedgeHomology.lean](../../010_pregenesis_to_minimal_symbol_systems/lean4/WedgeHomology.lean) |
-| Bell mixtures and finite readouts | [BellMixture.lean](../../010_pregenesis_to_minimal_symbol_systems/lean4/BellMixture.lean) |
+| Component totals, constructive union and retraction | [UnionComponents.lean](../sources/pregenesis_and_mss/lean4/UnionComponents.lean) |
+| Integral quotient groups and chain representatives | [Homology.lean](../sources/pregenesis_and_mss/lean4/Homology.lean) |
+| Wedges, words and nonabelian data | [WedgeHomology.lean](../sources/pregenesis_and_mss/lean4/WedgeHomology.lean) |
+| Bell mixtures and finite readouts | [BellMixture.lean](../sources/pregenesis_and_mss/lean4/BellMixture.lean) |
 | Token-aware erasure | [Erasure.lean](../../030_genesis/lean4/Derivation/Erasure.lean) |
 | Extensional comparison | [Ext.lean](../../030_genesis/lean4/Derivation/Ext.lean) |
 | Canonicalization | [PaperCanonical.lean](../../030_genesis/lean4/PaperCanonical.lean) |

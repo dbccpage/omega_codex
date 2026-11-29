@@ -32,10 +32,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`absent: missing declaration obligation: a four-constructor host condition in atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean matching ledger row WDP-P000-001`](../../lean4/)
+- [`absent: missing declaration obligation: a four-constructor host condition in atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean matching ledger row WDP-P000-001`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`absent: no local rust twin located for atlas/archive/010_pregenesis_to_minimal_symbol_systems/code/rust/src/main.rs`](../../code/rust/src/)
+- [`absent: no local rust twin located for atlas/archive/000_eschaton/sources/pregenesis_and_mss/code/rust/src/main.rs`](../../code/rust/src/)
 - [`absent: missing obligation: an enum in crate pre_mssn_preservation with those four host conditions`](../../code/rust/src/)
 
 ---

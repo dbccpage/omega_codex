@@ -28,7 +28,7 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`absent: missing declaration obligation: separate types for stage index and homology degree in atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean`](../../lean4/)
+- [`absent: missing declaration obligation: separate types for stage index and homology degree in atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`absent: missing obligation: distinct index newtypes in crate pre_mssn_preservation for stage, alphabet size, profile, and homological degree`](../../code/rust/src/)
