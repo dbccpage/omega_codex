@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.capstone_recertification_receipt.v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-29T01:06:07Z",
+  "generated_at_utc": "2026-11-29T01:11:17Z",
   "command_line": "py -3.12 experiments/chalmers/code/python/verify_capstone_recertification.py --write-receipt",
   "pinned_git_revision": "e62b834471eaa85453fb23fa0e4a9fc5ec48e070",
   "tracked_file_count": 20,
@@ -29,7 +29,7 @@
     "experiments/chalmers_gr_sr_qm_qualia_review/lean4/ForkCNonCircularIndependence.lean": "bb0484d6b59aea75ac8b9d4d7feaf1331ee803753ab166d38961980e110b7d4b"
   },
   "bound_receipts_sha256": {
-    "experiments/chalmers/evidence/unified_package_receipt.json": "c0e8cc9b6fd1b06a183ede31ef090d15513e44aa746a5833556848587442cb13",
+    "experiments/chalmers/evidence/unified_package_receipt.json": "d6e99eedec4def7036b8e4209e2df67c70b0f6c809517d611773c600699f8df5",
     "experiments/chalmers/evidence/unified_lean4_receipt.json": "1afbc577a947fc141b46933d41d6b9f8f476c1fb665965607323c9c34285b587",
     "experiments/chalmers_gr_sr_qm_qualia_review/evidence/survival_lean4_compilation_receipt.json": "fb4bc629573da810ed6c83b7d28d1c8a244af2d7d1718acbacffaf2cbff286f9",
     "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json": "06557b681efe1d14d1a53f48226a0d06d833a6e26f31d630819fb0b09175034e",

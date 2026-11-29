@@ -2,9 +2,9 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.unified_package_receipt.v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-29T01:06:07Z",
+  "generated_at_utc": "2026-11-29T01:11:17Z",
   "command_line": "py -3.12 experiments/chalmers/code/python/check_unified_package.py --write-receipt --verify-history",
-  "git_commit": "7f23b0f5926f735c088e8e7b2189ebbebca28647",
+  "git_commit": "7f2223bc1437f104d8705c9a94e0358dbace049b",
   "python_version": "3.12.14",
   "verify_history_checked": true,
   "tracked_file_count": 96,
@@ -319,10 +319,11 @@
         "experiments/chalmers/docs/antibody_catalog.md",
         "experiments/chalmers/docs/conformal_crossover_claim.md",
         "experiments/chalmers/docs/correction_carriers.md",
+        "experiments/chalmers/docs/s4b_coupled_capstone_claim.md",
         "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
         "experiments/chalmers/docs/unified_experiment_protocol.md"
       ],
-      "relative_links_verified": 783
+      "relative_links_verified": 790
     },
     "claim_hygiene_and_terms_gate": {
       "files_scanned": [
