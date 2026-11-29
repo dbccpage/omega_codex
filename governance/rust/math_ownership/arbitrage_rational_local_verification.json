@@ -1,0 +1,310 @@
+{
+  "audit_verification": {
+    "census_check": "PASS",
+    "census_generation": "PASS",
+    "census_source_revision": "b8fed5c0bc2de924932da64751c128c9e0833409",
+    "current_progress": {
+      "bindings": {
+        "census_manifest": "ef663e9e43946110170d87f2b3e9c77e0eeecd9c2106977dc83d85cfd38bf020",
+        "providers": "0b02a167a72100bb3f9b9b04e6e7ea9f68d3c4e165f477e619d416813083c04c",
+        "reviews": "2f645d4f5aeecb26c6735c0583bb74a3208d72c58d0283a51d6bbb015dd7b62f",
+        "tests": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf",
+        "tool": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
+      },
+      "catalog_entries": 40,
+      "census_pr_merge": "d158bc5b1b43e1e82a5d959fa6387a44b9440a84",
+      "dirty": 1507,
+      "layout_prerequisite_merge": "2f2bb82e997771d43c2a5b5ce8299faad25ca2bf",
+      "non_math": 3046,
+      "open_findings": 1520,
+      "ownership_sha256": "5046e1944a619012dcfb2287bb21b1189aa4eafeb96cdcffa883e46a1347b05a",
+      "pending": 0,
+      "pending_by_directory": {},
+      "provider_catalog": "partial_capability_inspection",
+      "pure_math": 1678,
+      "reviewed": 4724,
+      "schema": "omega.rust-math-ownership.inspection/v1",
+      "source_revision": "b8fed5c0bc2de924932da64751c128c9e0833409",
+      "status": "complete",
+      "total_files": 4724
+    },
+    "distinct_git_blobs": 4825,
+    "ownership_check": "PASS",
+    "ownership_generation": "PASS",
+    "raw_git_inputs": 4848,
+    "raw_git_status": "PASS"
+  },
+  "batch": "arbitrage_rational",
+  "bindings": {
+    "code/rust/Cargo.lock": "ab1dfcb55b8f9355294344c84bdc15264b7ab9282625d78221bfcc490bfbdace",
+    "code/rust/Cargo.toml": "2997b883d7544270f0cc048015e1f4f729955faacf3a0f542c918552cf3334e8",
+    "code/rust/number_theory/Cargo.toml": "becb2ff5aa8921fad385967cf3bd1e5b23e18db8aa05832884011d81add4f7a0",
+    "code/rust/number_theory/checked_rational_i128.rs": "93f0549f2bc76633dd9efd67b338e53319af8960f6f979290dddb088229d2fc1",
+    "code/rust/number_theory/lib.rs": "44c7e682e4116c94d0b06b8bd0cf399a93d341a3fed70d51c06fa6c6e0786ec4",
+    "code/rust/number_theory/rational.rs": "4b5d33865abdeffafa0522164ca84eff6c3338ec729007edc4fcf50dca476069",
+    "code/rust/sciences/economics/Cargo.toml": "b84f6809480de15342a3897bc409da24abd424e491cba3dc8fcb6b45ccd2f5d2",
+    "code/rust/sciences/economics/arbitrage.rs": "7a90a6a9e4094f698d4e88caf69cd495a18495eb8608d3b87c48eef3030effeb",
+    "governance/rust/math_ownership/PHASE_1.md": "837fea41e54f9740818b8295fca89a1d5c89a50e00c9fd5321f2dd945a692447",
+    "governance/rust/math_ownership/README.md": "6ef6e01cbfe791f1694ee4153ba782c20233c516d54ed210652e280260c0d1aa",
+    "governance/rust/math_ownership/SLICE_3_ARBITRAGE_RATIONAL.md": "50dbd9b13c01a370456cc94c0af449f65d94036cc7ed493fcea8aa7a36d00908",
+    "governance/rust/math_ownership/arbitrage_rational_local_log_1.json": "f0e814875473633b401925ea1b02b8492a5973bf8de2689019d45f1041df282b",
+    "governance/rust/math_ownership/arbitrage_rational_local_log_2.json": "e55377a115b817fab4f35f5000477d130200c2d9a92de5a6cbfd9615166293f4",
+    "governance/rust/math_ownership/arbitrage_rational_local_log_3.json": "1e1f3eff74791a737c10891fc382b72cb42510790c19343d301ca0d7903593b3",
+    "governance/rust/math_ownership/arbitrage_rational_source_preservation.json": "dc5da5c37c7d2dbeff1b0fc357128bb115f4d9b5936120d1a0f7a0f56796c666",
+    "governance/rust/math_ownership/arbitrage_reverse_edge_counterexample.json": "fcb410a225caad9ce0458a22cf312748eb601cb8731ec15621ba3203bef8e859",
+    "governance/rust/math_ownership/cargo_references.jsonl": "316e35401be5d3b2fa6bf3928c0c66384658d0b91476c79822c65a56b33e5240",
+    "governance/rust/math_ownership/cargo_targets.jsonl": "5f8d55933fc6b6dce60078b06b09ccd752afa38a8df40e15808733a3568ae470",
+    "governance/rust/math_ownership/census_manifest.json": "ef663e9e43946110170d87f2b3e9c77e0eeecd9c2106977dc83d85cfd38bf020",
+    "governance/rust/math_ownership/files.jsonl": "3c9e3a37126d7bfbd227af0285702e9daae0749d29b35cace3e618b52c9ca208",
+    "governance/rust/math_ownership/git_census.jsonl": "19f17d35669f48f738c65a3c85b1d1140fa815071d36a2f89e901ff223ff79fe",
+    "governance/rust/math_ownership/membership_issues.jsonl": "d3c0893c8a1729069335200272a5a93529fe42cb8293a364b52bc024da90a7b2",
+    "governance/rust/math_ownership/ownership.jsonl": "5046e1944a619012dcfb2287bb21b1189aa4eafeb96cdcffa883e46a1347b05a",
+    "governance/rust/math_ownership/providers.jsonl": "0b02a167a72100bb3f9b9b04e6e7ea9f68d3c4e165f477e619d416813083c04c",
+    "governance/rust/math_ownership/review_progress.json": "66c0eef9b73b74cc2c2841c53236f2def22946a05baa561922eba268ec7d9e51",
+    "governance/rust/math_ownership/reviews.jsonl": "2f645d4f5aeecb26c6735c0583bb74a3208d72c58d0283a51d6bbb015dd7b62f",
+    "governance/rust/math_ownership/slice3_arbitrage_graph_routines.jsonl": "7c14bab23b5d1f01f476caf956b52332f0449ac7b30b1e8df10420016f3cdc14",
+    "governance/rust/math_ownership/slice3_arbitrage_rational_receipt.json": "00633fbc2da3271a51ab00405b652a52db42b9ec95db86b7e6a1860d3009cb7c",
+    "governance/rust/math_ownership/slice3_arbitrage_rational_routines.jsonl": "f58321d7cd62a696ad6c28e8d47b6f246ae8cb6581dff7e66b6d101c009ec06c"
+  },
+  "captured_at_utc": "2026-11-29T01:52:17.675471+00:00",
+  "disk_discipline": {
+    "debug_information": false,
+    "free_bytes_after_test": 16652283904,
+    "incremental_output": false,
+    "new_native_build_started": true,
+    "one_native_build_at_a_time": true,
+    "per_worktree_cache_created": false,
+    "shared_target": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+    "start_reserve_bytes": 4294967296,
+    "stop_reserve_bytes": 3221225472
+  },
+  "frozen_original_receipts": [
+    {
+      "binding_revision": "c4434dc3d2bf22364cec95b3171cc084a9b9710a",
+      "bindings_verified": 25,
+      "path": "governance/rust/math_ownership/slice3_arbitrage_rational_receipt.json",
+      "sha256": "00633fbc2da3271a51ab00405b652a52db42b9ec95db86b7e6a1860d3009cb7c",
+      "source_path_at_revision": "governance/rust/math_ownership/slice3_arbitrage_rational_receipt.json"
+    }
+  ],
+  "integrated_main": "bd1885919d185a8634416e040474b9fc2614d345",
+  "limits": [
+    "Partial canonical provider catalog; the separate generic graph finding stays open and arbitrage.rs stays dirty.",
+    "Focused local package units and source review only. Per-file unit-only executable-line coverage remains unmeasured; no full workspace, Lean or physical theorem claim."
+  ],
+  "native_counts": {
+    "failed": 0,
+    "ignored": 0,
+    "integration": 0,
+    "unit": 14
+  },
+  "native_verification": {
+    "cache_preflight": {
+      "captured_at_utc": "2026-11-29T01:41:08.257187+00:00",
+      "current_source_mtime_ns": 1795916023481906000,
+      "newer_cached_variants": [],
+      "old_source_mtime_ns": 1795916023481906000,
+      "policy": "Existing host build lock held across selected run. Refresh only unchanged crate-root source timestamp if a newer cached library lacks the new module. No cache deletion or source/manifest byte change.",
+      "source_bytes_unchanged": true,
+      "source_path": "code/rust/number_theory/lib.rs",
+      "source_sha256": "44c7e682e4116c94d0b06b8bd0cf399a93d341a3fed70d51c06fa6c6e0786ec4",
+      "source_timestamp_refreshed": false,
+      "stale_newer_variants_forcing_freshness": 0
+    },
+    "commands": [
+      {
+        "command": [
+          "cargo",
+          "test",
+          "--offline",
+          "--locked",
+          "--manifest-path",
+          "code/rust/Cargo.toml",
+          "--target-dir",
+          "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+          "-j",
+          "1",
+          "--config",
+          "profile.test.debug=0",
+          "--config",
+          "profile.dev.debug=0",
+          "-p",
+          "engine_number_theory",
+          "--lib",
+          "checked_rational_i128::tests::"
+        ],
+        "disk_stopped": false,
+        "elapsed_seconds": 25.89,
+        "exit_code": 0,
+        "free_bytes": 16658264064,
+        "log": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-arbitrage-rational-local-rust-current-1.log",
+        "log_bytes": 1017,
+        "log_sha256": "4b9d808382620212780ba1eca289c485da3746b8ff1380023722a03f29c56b7d",
+        "result_lines": [
+          "test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 277 filtered out; finished in 0.00s"
+        ],
+        "target_kind": "unit"
+      },
+      {
+        "command": [
+          "cargo",
+          "test",
+          "--offline",
+          "--locked",
+          "--manifest-path",
+          "code/rust/Cargo.toml",
+          "--target-dir",
+          "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+          "-j",
+          "1",
+          "--config",
+          "profile.test.debug=0",
+          "--config",
+          "profile.dev.debug=0",
+          "-p",
+          "engine_number_theory",
+          "--lib",
+          "checked_gcd_i128_tests"
+        ],
+        "disk_stopped": false,
+        "elapsed_seconds": 0.5,
+        "exit_code": 0,
+        "free_bytes": 16658259968,
+        "log": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-arbitrage-rational-local-rust-current-2.log",
+        "log_bytes": 604,
+        "log_sha256": "24598af6f1cf7c85f69af4679ca2507dcdb41e3601d3581a48b8c744fa41bd00",
+        "result_lines": [
+          "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 280 filtered out; finished in 0.03s"
+        ],
+        "target_kind": "unit"
+      },
+      {
+        "command": [
+          "cargo",
+          "test",
+          "--offline",
+          "--locked",
+          "--manifest-path",
+          "code/rust/Cargo.toml",
+          "--target-dir",
+          "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+          "-j",
+          "1",
+          "--config",
+          "profile.test.debug=0",
+          "--config",
+          "profile.dev.debug=0",
+          "-p",
+          "omega_economics",
+          "--lib",
+          "arbitrage::"
+        ],
+        "disk_stopped": false,
+        "elapsed_seconds": 11.187,
+        "exit_code": 0,
+        "free_bytes": 16652283904,
+        "log": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-arbitrage-rational-local-rust-current-3.log",
+        "log_bytes": 997,
+        "log_sha256": "4b4908c6320b8673f3c751235ffcf0105cc8af645c3f4601ca2c89fecbbf2a38",
+        "result_lines": [
+          "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 173 filtered out; finished in 0.00s"
+        ],
+        "target_kind": "unit"
+      }
+    ],
+    "environment": {
+      "CARGO_INCREMENTAL": "0"
+    },
+    "execution_resource_policy": {
+      "logical_processors": 1,
+      "processor_affinity_mask": 1,
+      "scope": "Only this verification harness and inherited children; no global process, toolchain or OS configuration changes."
+    },
+    "finished_at_utc": "2026-11-29T01:41:47.688053+00:00",
+    "head": "c4434dc3d2bf22364cec95b3171cc084a9b9710a",
+    "host_build_lock": {
+      "held_across_complete_run": true,
+      "path": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-ci.lock"
+    },
+    "initial_free_bytes": 16672100352,
+    "reserve_scope": "Selected offline checks with existing dependency cache; no downloads, incremental output or debug information.",
+    "result": "PASS",
+    "schema": "omega.local-rust-selected-verification/v1",
+    "start_reserve_bytes": 4294967296,
+    "started_at_utc": "2026-11-29T01:41:08.930291+00:00",
+    "stop_reserve_bytes": 3221225472,
+    "target_directory": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+    "toolchain": {
+      "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)",
+      "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+      "rustc_verbose": "rustc 1.99.0 (b940084d7 2026-09-28)\nbinary: rustc\ncommit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4\ncommit-date: 2026-09-28\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.0\nLLVM version: 23.1.1"
+    }
+  },
+  "pr": 690,
+  "pre_integration_head": "c4434dc3d2bf22364cec95b3171cc084a9b9710a",
+  "pruning": {
+    "free_after": 16575021056,
+    "free_before": 16569827328,
+    "items": [
+      {
+        "bytes": 1412096,
+        "path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\omega_economics-56fae9ab1ee8dd1e.exe",
+        "sha256": "0092d7987358cf67f8589819882a69bd5061bc5a5cedc28c666b06898d4a0668"
+      },
+      {
+        "bytes": 3780608,
+        "path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\omega_economics-56fae9ab1ee8dd1e.pdb",
+        "sha256": "d1465281b2e5dc4e2879d5891b0609456805840bb367eb87548353b6cc5b2f8b"
+      }
+    ],
+    "scope": "Only completed session-owned selected caller test EXE/PDB outputs; raw logs, source, libraries and number-theory test cache retained",
+    "status": "PRUNED",
+    "tested_head": "c4434dc3d2bf22364cec95b3171cc084a9b9710a"
+  },
+  "published_logs": [
+    {
+      "bytes": 1212,
+      "decoded_stdout_sha256": "4b9d808382620212780ba1eca289c485da3746b8ff1380023722a03f29c56b7d",
+      "path": "governance/rust/math_ownership/arbitrage_rational_local_log_1.json",
+      "sha256": "f0e814875473633b401925ea1b02b8492a5973bf8de2689019d45f1041df282b"
+    },
+    {
+      "bytes": 785,
+      "decoded_stdout_sha256": "24598af6f1cf7c85f69af4679ca2507dcdb41e3601d3581a48b8c744fa41bd00",
+      "path": "governance/rust/math_ownership/arbitrage_rational_local_log_2.json",
+      "sha256": "e55377a115b817fab4f35f5000477d130200c2d9a92de5a6cbfd9615166293f4"
+    },
+    {
+      "bytes": 1201,
+      "decoded_stdout_sha256": "4b4908c6320b8673f3c751235ffcf0105cc8af645c3f4601ca2c89fecbbf2a38",
+      "path": "governance/rust/math_ownership/arbitrage_rational_local_log_3.json",
+      "sha256": "1e1f3eff74791a737c10891fc382b72cb42510790c19343d301ca0d7903593b3"
+    }
+  ],
+  "remediation": {
+    "pre_edit_plans_and_original_verified_receipts_unchanged": true,
+    "preserved_main_resolutions": true,
+    "resolved_findings": 1
+  },
+  "reuse_proof": null,
+  "reused_execution": false,
+  "review": {
+    "checks": [
+      "Actual math carrier privately stores locked Ratio<i128>; zero denominator and either MIN are guarded before upstream normalization. Canonical-part equality retains direct scalar comparison, with no cross-products.",
+      "Checked multiplication normalizes incoming rate first in the domain adapter, then checks normalized numerator and denominator products before final constructor. Cancellable overflow and MIN-product refusal are retained; direct upstream cross-cancelling CheckedMul is not substituted.",
+      "Private economics Frac storage and gcd_pos retired. Thirteen other caller and six old crate-root functions are byte-identical; only report-parts access changes in certify. Domain error mapping, validation, graph traversal/seeding and report tuples retained; API Rustdoc records the known limitation. No Cargo/backend change.",
+      "Six provider methods include bounded independent representative/product searches, literal wide/sign/zero/equality and exact constructor/product boundaries. Two new caller methods supplement three old caller and three existing provider methods: fourteen actual package units passed, zero failed or ignored.",
+      "Separate generic graph finding and independently verified reverse-edge counterexample stay open. The file remains dirty; source-extraction fixture methods are not included in the fourteen package units. No graph completeness or general theorem claim.",
+      "Existing host build lock, shared cache, one Cargo job/core, no debug/incremental output, disk/cache-provenance and interference guards. Original plans/receipts preserved; complete ownership and all raw Git inputs checked. No full workspace/Lean run or per-file unit-only coverage claim."
+    ],
+    "external_review_threads": 0,
+    "result": "No remaining actionable finding in the implementation diff.",
+    "scope": "Self-review and selected local execution; not independent human approval, workspace-wide testing or coverage.",
+    "source_after_test": "Rust sources, Cargo files and test commands remain byte-identical to the tested integration head; only audit and documentation closure follows."
+  },
+  "schema": "omega.rust-math-ownership.local-verification/v1",
+  "source_integration_head": "c4434dc3d2bf22364cec95b3171cc084a9b9710a",
+  "status": "verified",
+  "tested_head": "c4434dc3d2bf22364cec95b3171cc084a9b9710a",
+  "verification_policy": "Jeremy direct instruction 2026-11-28: local Rust tests, review and exact-source merge; ignore CircleCI free-plan failures and blocked-goal UI; keep disposable build output pruned."
+}

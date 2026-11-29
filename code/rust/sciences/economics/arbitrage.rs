@@ -86,11 +86,7 @@ impl std::fmt::Display for ExchangeError {
 
 impl std::error::Error for ExchangeError {}
 
-#[derive(Clone, Copy, PartialEq, Eq)]
-struct Frac {
-    n: i128,
-    d: i128,
-}
+use engine_number_theory::checked_rational_i128::CheckedRationalI128 as Frac;
 
 fn validate_exchange_edge(
     nodes: usize,
@@ -179,6 +175,8 @@ fn verify_all_edges(
 
 impl ExchangePotential {
     /// Edges are `(from, to, numerator, denominator)`: one unit of `from` buys that many of `to`.
+    /// Some valid assignments are refused by the current directional seeding
+    /// rule; the math-ownership audit records its reverse-edge counterexample.
     pub fn certify(
         nodes: usize,
         edges: &[(usize, usize, i128, i128)],
@@ -195,7 +193,7 @@ impl ExchangePotential {
         verify_all_edges(nodes, edges, &potentials)?;
         let potentials = potentials
             .into_iter()
-            .map(|item| item.map(|frac| (frac.n, frac.d)).ok_or(ExchangeError::Arbitrage))
+            .map(|item| item.map(Frac::into_parts).ok_or(ExchangeError::Arbitrage))
             .collect::<Result<Vec<_>, _>>()?;
         Ok(Self { nodes, potentials })
     }
@@ -210,32 +208,12 @@ impl ExchangePotential {
 }
 
 fn frac(n: i128, d: i128) -> Result<Frac, ExchangeError> {
-    if d == 0 || n == i128::MIN || d == i128::MIN {
-        return Err(ExchangeError::Overflow);
-    }
-    let (n, d) = if d < 0 { (-n, -d) } else { (n, d) };
-    let g = gcd_pos(n.abs(), d)?;
-    Ok(Frac { n: n / g, d: d / g })
+    Frac::try_new(n, d).map_err(|_| ExchangeError::Overflow)
 }
 
 fn mul_rate(q: Frac, num: i128, den: i128) -> Result<Frac, ExchangeError> {
     let rate = frac(num, den)?;
-    frac(
-        q.n.checked_mul(rate.n).ok_or(ExchangeError::Overflow)?,
-        q.d.checked_mul(rate.d).ok_or(ExchangeError::Overflow)?,
-    )
-}
-
-fn gcd_pos(mut a: i128, mut b: i128) -> Result<i128, ExchangeError> {
-    if a < 0 || b < 0 {
-        return Err(ExchangeError::Overflow);
-    }
-    while b != 0 {
-        let r = a % b;
-        a = b;
-        b = r;
-    }
-    Ok(a)
+    q.checked_mul(rate).map_err(|_| ExchangeError::Overflow)
 }
 
 #[cfg(test)]
@@ -260,5 +238,56 @@ mod exact_arbitrage_tests {
             &[(0, 1, 2, 1), (1, 2, 2, 1), (0, 2, 3, 1)],
         );
         assert_eq!(err, Err(ExchangeError::Arbitrage));
+    }
+}
+
+#[cfg(test)]
+mod rational_math_ownership {
+    use super::*;
+    #[test]
+    fn canonical_carrier_keeps_wide_normalization_and_public_values() {
+        let wide = 1i128 << 100;
+        assert_eq!(frac(wide * 3, wide * 5).unwrap().into_parts(), (3, 5));
+        assert_eq!(frac(-wide * 3, -wide * 5).unwrap().into_parts(), (3, 5));
+        assert_eq!(frac(0, -i128::MAX).unwrap().into_parts(), (0, 1));
+        let pot = ExchangePotential::certify(2, &[(0, 1, wide * 3, wide * 5)]).unwrap();
+        assert_eq!(
+            (pot.nodes(), pot.potential(0), pot.potential(1)),
+            (2, Some((1, 1)), Some((3, 5)))
+        );
+        let normalized_rate =
+            ExchangePotential::certify(3, &[(0, 1, i128::MAX, 1), (1, 2, 2, 2)]).unwrap();
+        assert_eq!(normalized_rate.potential(2), Some((i128::MAX, 1)));
+        let benign = ExchangePotential::certify(3, &[(0, 1, 3, 2), (1, 2, 2, 3)]).unwrap();
+        assert_eq!(benign.potential(2), Some((1, 1)));
+    }
+    #[test]
+    fn raw_product_and_domain_refusals_keep_their_boundaries() {
+        for (n, d) in [(1, 0), (i128::MIN, 0), (i128::MIN, 2), (0, i128::MIN)] {
+            assert_eq!(
+                frac(n, d).map(Frac::into_parts),
+                Err(ExchangeError::Overflow)
+            );
+        }
+        assert_eq!(
+            ExchangePotential::certify(3, &[(0, 1, i128::MAX, 2), (1, 2, 2, i128::MAX)]),
+            Err(ExchangeError::Overflow)
+        );
+        assert_eq!(
+            ExchangePotential::certify(0, &[]),
+            Err(ExchangeError::Empty)
+        );
+        assert_eq!(
+            ExchangePotential::certify(2, &[(2, 0, 0, 0)]),
+            Err(ExchangeError::Endpoint)
+        );
+        assert_eq!(
+            ExchangePotential::certify(2, &[(0, 1, 0, 1)]),
+            Err(ExchangeError::Rate)
+        );
+        assert_eq!(
+            ExchangePotential::certify(2, &[(0, 1, i128::MIN, 1)]),
+            Err(ExchangeError::Rate)
+        );
     }
 }
