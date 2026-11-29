@@ -955,10 +955,11 @@ pub const CW_CRATE_TESTS: &str = "code/rust/cognitive_warfare/tests";
 /// The integration tests of the LGGR workspace member.
 pub const LGGR_CRATE_TESTS: &str = "code/rust/tests/lggr";
 
-/// Whether `check_rel` is a test file directly under `code/rust/src/cognitive_warfare/tests/`.
+/// Whether `check_rel` is a test file directly under `code/rust/cognitive_warfare/tests/`.
 pub fn is_cw_crate_test(check_rel: &str) -> bool {
     check_rel
         .strip_prefix(CW_CRATE_TESTS)
+        .and_then(|tail| tail.strip_prefix('/'))
         .is_some_and(|name| name.ends_with(".rs") && !name.contains(['/', '\\']))
 }
 
@@ -966,89 +967,75 @@ pub fn is_cw_crate_test(check_rel: &str) -> bool {
 pub fn is_lggr_crate_test(check_rel: &str) -> bool {
     check_rel
         .strip_prefix(LGGR_CRATE_TESTS)
+        .and_then(|tail| tail.strip_prefix('/'))
         .is_some_and(|name| name.ends_with(".rs") && !name.contains(['/', '\\']))
 }
 
-/// The Rust target that carries a listed check, or `None` when there is none.
-///
-/// A path `code/rust/src/checks/<package>/src/bin/<name>.rs` or `.../tests/<name>.rs` names its
-/// target directly. A path `code/rust/tests/...rs` is resolved against the kernel and TFQM
-/// manifests by its registered `[[test]]` path. Anything else (a `.py` path in particular) has no runner: no interpreter is
-/// ever started, and a listed check without a Rust target is an error for the caller.
+#[derive(serde::Deserialize)]
+struct CargoMetadata {
+    packages: Vec<CargoPackage>,
+}
+
+#[derive(serde::Deserialize)]
+struct CargoPackage {
+    name: String,
+    targets: Vec<CargoTarget>,
+}
+
+#[derive(serde::Deserialize)]
+struct CargoTarget {
+    name: String,
+    kind: Vec<String>,
+    src_path: std::path::PathBuf,
+}
+
+/// Find the Cargo bin or integration test registered for this exact check source.
 pub fn resolve_runner(root: &Path, check_rel: &str) -> Option<Runner> {
-    let parts: Vec<&str> = check_rel.split('/').collect();
-    let stem = |file: &str| file.rsplit_once('.').map(|(s, _)| s.to_string()).unwrap_or_else(|| file.to_string());
-    if !check_rel.ends_with(".rs") {
-        return None;
+    try_resolve_runner(root, check_rel).ok().flatten()
+}
+
+pub(crate) fn try_resolve_runner(root: &Path, check_rel: &str) -> Result<Option<Runner>, String> {
+    if crate::dag_v2::store::validate_safe_rel_path(check_rel).is_err()
+        || !check_rel.ends_with(".rs")
+        || !(check_rel.starts_with("code/rust/checks/")
+            || check_rel.starts_with("code/rust/tests/")
+            || is_cw_crate_test(check_rel))
+    {
+        return Ok(None);
     }
-    if is_cw_crate_test(check_rel) {
-        return Some(Runner::Test { package: "inquiry-boundary".into(), name: stem(parts[parts.len() - 1]) });
+    let Ok(source) = root.join(check_rel).canonicalize() else { return Ok(None) };
+    let workspace = root.join("code/rust");
+    for manifest in ["Cargo.toml", "tests/tfqm_engine/Cargo.toml"] {
+        if manifest != "Cargo.toml" && (!check_rel.starts_with("code/rust/tests/") || !workspace.join(manifest).is_file()) {
+            continue;
+        }
+        let out = Command::new("cargo")
+            .args(["metadata", "--offline", "--no-deps", "--format-version", "1", "--manifest-path", manifest])
+            .current_dir(&workspace)
+            .output()
+            .map_err(|e| format!("could not read Cargo metadata for {manifest}: {e}"))?;
+        if !out.status.success() {
+            return Err(format!("Cargo metadata for {manifest}: {}", String::from_utf8_lossy(&out.stderr)));
+        }
+        let metadata: CargoMetadata = serde_json::from_slice(&out.stdout)
+            .map_err(|e| format!("invalid Cargo metadata for {manifest}: {e}"))?;
+        for pkg in metadata.packages {
+            for target in pkg.targets {
+                if target.src_path.file_name() != source.file_name()
+                    || target.src_path.canonicalize().ok().as_ref() != Some(&source)
+                {
+                    continue;
+                }
+                if target.kind.iter().any(|kind| kind == "bin") {
+                    return Ok(Some(Runner::Bin { package: pkg.name, name: target.name }));
+                }
+                if target.kind.iter().any(|kind| kind == "test") {
+                    return Ok(Some(Runner::Test { package: pkg.name, name: target.name }));
+                }
+            }
+        }
     }
-    if is_lggr_crate_test(check_rel) {
-        return Some(Runner::Test { package: "lggr_derivations".into(), name: stem(parts[parts.len() - 1]) });
-    }
-    if parts.len() >= 7 && parts[..4] == ["code", "rust", ".", "checks"] {
-        let package = parts[4].to_string();
-        return match &parts[5..] {
-            [".", "bin", file] => Some(Runner::Bin { package, name: stem(file) }),
-            ["tests", file] => Some(Runner::Test { package, name: stem(file) }),
-            _ => None,
-        };
-    }
-    let in_crate = check_rel.strip_prefix("code/rust")?;
-    let test_tail = in_crate.strip_prefix("tests")?;
-    let packages = [
-        ("code/rust/Cargo.toml", KERNEL_PACKAGE, in_crate.to_owned()),
-        (
-            "code/rust/tests/tfqm_engine/Cargo.toml",
-            "tfqm_engine_integration_tests",
-            format!("../{test_tail}"),
-        ),
-        (
-            "code/rust/sciences/physics/quantum_physics/Cargo.toml",
-            "engine_quantum_physics",
-            format!("../../{in_crate}"),
-        ),
-        (
-            "code/rust/sciences/physics/quantum_physics/electrodynamics/Cargo.toml",
-            "omega_qed",
-            format!("../../{in_crate}"),
-        ),
-        (
-            "code/rust/sciences/physics/quantum_physics/mub/Cargo.toml",
-            "omega_mub",
-            format!("../../{in_crate}"),
-        ),
-        (
-            "code/rust/sciences/physics/quantum_physics/majorana/Cargo.toml",
-            "engine_majorana",
-            format!("../../{in_crate}"),
-        ),
-        (
-            "code/rust/runtime/runtime/Cargo.toml",
-            "engine_runtime",
-            format!("../../../{in_crate}"),
-        ),
-        (
-            "code/rust/checks/normal_forms/Cargo.toml",
-            "normal_forms",
-            format!("../../../{in_crate}"),
-        ),
-        (
-            "code/rust/sciences/physics/quantum_physics/fermion_sign_problem/Cargo.toml",
-            "tfqm_fsp",
-            format!("../../{in_crate}"),
-        ),
-        (
-            "code/rust/core/omega_codex_kernels/Cargo.toml",
-            KERNEL_PACKAGE,
-            format!("../../../{in_crate}"),
-        ),
-    ];
-    packages.iter().find_map(|(manifest_path, package, target_path)| {
-        let manifest = std::fs::read_to_string(root.join(manifest_path)).ok()?;
-        kernel_test_name(&manifest, target_path).map(|name| Runner::Test { package: (*package).into(), name })
-    })
+    Ok(None)
 }
 
 /// The package name of the kernel crate in `code/rust`.
@@ -1121,9 +1108,9 @@ pub fn parse_skipped(output: &str) -> usize {
 }
 
 fn run_check(root: &Path, check_rel: &str) -> Result<CheckRun, String> {
-    let Some(runner) = resolve_runner(root, check_rel) else {
+    let Some(runner) = try_resolve_runner(root, check_rel)? else {
         return Err(format!(
-            "Check {check_rel} has no Rust target under code/rust/src/checks (no interpreter is started for it)"
+            "Check {check_rel} has no registered Rust check target (no interpreter is started for it)"
         ));
     };
     let mut cmd = Command::new("cargo");
@@ -1180,7 +1167,7 @@ mod tests {
             resolve_runner(&repo, "code/rust/tests/ready_intake.rs"),
             Some(Runner::Test { package: "tfqm_engine_integration_tests".into(), name: "ready_intake".into() })
         );
-        let root = Path::new("/nowhere");
+        let root = repo.as_path();
         assert_eq!(
             resolve_runner(root, "code/rust/checks/checks_g03/bin/check_cf_negative_mass.rs"),
             Some(Runner::Bin { package: "checks_g03".into(), name: "check_cf_negative_mass".into() })
@@ -1202,6 +1189,60 @@ mod tests {
         );
         assert_eq!(resolve_runner(root, "code/rust/tests/lggr/sub/x.rs"), None);
         assert_eq!(resolve_runner(root, "code/rust/lggr/lib.rs"), None);
+    }
+
+    fn der_52_checks() -> Vec<(String, Runner)> {
+        use crate::dag_v2::model::{ArtifactLocator, DagNodeV2};
+        let root = codex_check_common::repo_root();
+        let bytes = std::fs::read(root.join("dag/v2/nodes/b2/der-52.json")).unwrap();
+        let node: DagNodeV2 = serde_json::from_slice(&bytes).unwrap();
+        let mut checks = Vec::new();
+        for artifact in node.artifacts {
+            if let ArtifactLocator::RustCheck { crate_name, target, file, .. } = artifact {
+                let (kind, name) = target.split_once(':').unwrap();
+                let runner = match kind {
+                    "bin" => Runner::Bin { package: crate_name, name: name.into() },
+                    "test" => Runner::Test { package: crate_name, name: name.into() },
+                    _ => panic!("unexpected DER-52 target {target}"),
+                };
+                checks.push((file.unwrap(), runner));
+            }
+        }
+        assert_eq!(checks.len(), 4);
+        checks
+    }
+
+    #[test]
+    fn der_52_resolves_registered_sources() {
+        let root = codex_check_common::repo_root();
+        for (file, expected) in der_52_checks() {
+            assert_eq!(try_resolve_runner(&root, &file).unwrap(), Some(expected), "{file}");
+        }
+        for file in [
+            "code/rust/spine/information/local_observation.rs",
+            "code/rust/checks/checks_g03/validate.rs",
+            "code/rust/tests/spine/unregistered.rs",
+        ] {
+            assert_eq!(try_resolve_runner(&root, file).unwrap(), None, "{file}");
+        }
+    }
+
+    #[test]
+    #[ignore = "runs the four native Cargo targets and their scoped Lean checks"]
+    fn der_52_dispatches_four_checks() {
+        use crate::dag_v2::store::{FsStoreReader, StoreReader};
+        let root = codex_check_common::repo_root();
+        let reader = FsStoreReader::new(root.clone(), root.join("dag/v2"));
+        let mut failed = Vec::new();
+        for (file, target) in der_52_checks() {
+            let run = reader.run_rust_check(&file).unwrap();
+            println!("{target:?} exit={} skipped={}\n{}", run.exit_code, run.skipped, run.stdout);
+            if run.exit_code != 0 || run.skipped != 0 {
+                eprintln!("{}", run.stderr);
+                failed.push(file);
+            }
+        }
+        assert!(failed.is_empty(), "failed DER-52 checks: {failed:?}");
     }
 
     #[test]

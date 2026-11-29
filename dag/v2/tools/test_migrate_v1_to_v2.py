@@ -316,6 +316,21 @@ class TestMigrateV1ToV2(unittest.TestCase):
             der_node = json.loads((out / mig.node_rel_path("DER-01")).read_text(encoding="utf-8"))
             self.assertEqual(der_node["gate_status"], "LEGACY_UNATTESTED")
 
+    def test_der_52_preserves_registered_cargo_targets(self) -> None:
+        root = TOOLS_DIR.parents[2]
+        v1 = json.loads((root / "dag/derivation_dag.json").read_bytes())
+        node = next(n for n in v1["nodes"] if n["id"] == "DER-52")
+        shard = json.loads((root / "dag/v2" / mig.node_rel_path(node["id"])).read_bytes())
+        manifest_cache: dict[str, mig.CargoTargets] = {}
+        locators, _ = mig.build_artifact_locators(node, {}, root, {}, manifest_cache, {})
+        checks = [loc for loc in locators if loc["kind"] == "rust_check"]
+        self.assertEqual(len(checks), 4)
+        self.assertEqual(checks, [loc for loc in shard["artifacts"] if loc["kind"] == "rust_check"])
+        for loc in checks:
+            self.assertEqual(loc["bound_sha256"], mig.sha256_bytes((root / loc["file"]).read_bytes()))
+        module = "code/rust/spine/information/local_observation.rs"
+        self.assertEqual(mig.resolve_rust_crate_target(module, manifest_cache, root), ("workspace", "file:local_observation"))
+
     def test_live_migrated_v2_store_integrity(self) -> None:
         repo_root = Path(__file__).resolve().parents[3]
         v2_root = repo_root / "dag/v2"
@@ -324,15 +339,17 @@ class TestMigrateV1ToV2(unittest.TestCase):
             self.skipTest("Live dag/v2/manifest.json not yet generated")
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         self.assertEqual(manifest["schema_version"], "2.0.0")
-        self.assertEqual(manifest["counts"]["nodes"], 4796)
-        self.assertEqual(manifest["counts"]["edges"], 11216)
-        self.assertEqual(manifest["counts"]["lean_modules"], 967)
-        self.assertEqual(manifest["counts"]["lean_theorems"], 23520)
+        v1 = json.loads((repo_root / "dag/derivation_dag.json").read_bytes())
+        counts = manifest["counts"]
+        self.assertEqual(counts["nodes"], len(v1["nodes"]))
+        self.assertEqual(counts["edges"], len(v1["edges"]))
+        self.assertEqual(counts["lean_modules"], len(v1["lean_inventory"]))
+        self.assertEqual(counts["lean_theorems"], sum(m["theorems_checked"] for m in v1["lean_inventory"]))
 
         node_files = list((v2_root / "nodes").rglob("*.json"))
         edge_files = list((v2_root / "edges").rglob("*.json"))
-        self.assertEqual(len(node_files), 4796)
-        self.assertEqual(len(edge_files), 11216)
+        self.assertEqual(len(node_files), counts["nodes"])
+        self.assertEqual(len(edge_files), counts["edges"])
 
         # Verify doubly-linked invariant and no fabricated APPROVED edges
         outgoing_map: dict[str, set[str]] = {}
