@@ -304,8 +304,8 @@ fn build() -> Value {
         ("2|1|3", 2.into(), 1.into(), 3.into()),
     ];
     for (k, p, dd, s) in cases {
-        let (inv, b, s2) = verify_zfnf_scaling_invariance(&p, &dd, &s).unwrap();
-        sc.insert(k.into(), json!([inv, b.terminal, s2.terminal, fraction_str(&s2.primal_obj), fraction_str(&s2.dual_obj)]));
+        let error = verify_zfnf_scaling_invariance(&p, &dd, &s).unwrap_err();
+        sc.insert(k.into(), json!(error.message));
     }
     sc.insert("zero".into(), json!(verify_zfnf_scaling_invariance(&1.into(), &1.into(), &0.into()).unwrap_err().message));
     out.insert("scaling".into(), Value::Object(sc));
@@ -362,7 +362,39 @@ fn relational_outputs_match_python() {
     for (k, wv) in w {
         if let (Some(wm), Some(gm)) = (wv.as_object(), g[k].as_object()) {
             for (k2, wv2) in wm {
-                assert_eq!(&gm[k2], wv2, "{k}.{k2}");
+                if k == "scaling" && k2 != "zero" {
+                    assert!(wv2.is_array(), "preserved historical scalar-only scaling receipt");
+                    assert_eq!(
+                        gm[k2],
+                        json!("MissingFeasibilityWitnessRefusal: A, b, c, x and y must all be supplied")
+                    );
+                } else if k == "jd_forms" && (k2 == "sknf_abc" || k2 == "sknf_spj") {
+                    let historical = if k2 == "sknf_abc" {
+                        json!([true, null])
+                    } else {
+                        json!([false, "SKNF Violation: Component [P,S] does not contain any candidate key"])
+                    };
+                    assert_eq!(wv2, &historical);
+                    assert_eq!(
+                        gm[k2],
+                        json!([
+                            false,
+                            "SKNF_SCREEN_NOT_DECISION: join dependencies require consequence closure and irreducibility checks"
+                        ])
+                    );
+                } else if k == "jd_forms" && k2 == "6nf_triv" {
+                    // Preserve the Python receipt and check the intentional change in Rust.
+                    assert_eq!(wv2, &json!([true, null]));
+                    assert_eq!(
+                        gm[k2],
+                        json!([
+                            false,
+                            "6NF_SCREEN_NOT_DECISION: supplied join dependencies do not establish a complete theory"
+                        ])
+                    );
+                } else {
+                    assert_eq!(&gm[k2], wv2, "{k}.{k2}");
+                }
             }
             assert_eq!(wm.len(), gm.len(), "{k}");
         } else {

@@ -414,7 +414,7 @@ pub fn verify_candidate_keys_antichain(schema: &RelationalSchema) -> (bool, Vec<
     (defects.is_empty(), defects)
 }
 
-/// Is the ZFNF verdict unchanged under a strictly positive rational scale?
+/// Scalar-only compatibility entry point. ZFNF verification requires complete LP witnesses.
 pub fn verify_zfnf_scaling_invariance(
     primal_obj: &Scalar,
     dual_obj: &Scalar,

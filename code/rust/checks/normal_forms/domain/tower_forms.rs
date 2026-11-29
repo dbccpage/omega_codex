@@ -8,7 +8,7 @@
 use std::collections::{BTreeMap, BTreeSet};
 
 use num_rational::BigRational;
-use num_traits::Zero;
+use num_traits::{Signed, Zero};
 
 use super::error::{DomainError, DomainResult};
 use super::scalar::Scalar;
@@ -60,11 +60,11 @@ pub fn is_dbcnf<T: Ord + Clone>(seq: &[T]) -> bool {
 pub struct ZfnfResult {
     /// Terminal route name.
     pub terminal: String,
-    /// Primal objective.
+    /// Recomputed c^T x.
     pub primal_obj: BigRational,
-    /// Dual objective.
+    /// Recomputed b^T y.
     pub dual_obj: BigRational,
-    /// `dual_obj - primal_obj`.
+    /// `primal_obj - dual_obj` under the minimization-primal convention.
     pub duality_gap: BigRational,
     /// Primal feasibility as decided.
     pub primal_feasible: bool,
@@ -72,22 +72,22 @@ pub struct ZfnfResult {
     pub dual_feasible: bool,
 }
 
-/// Optional inputs to [`verify_zfnf`] (the Python `A`, `b`, `c` are `matrix`, `bounds`, `objective`).
+/// Certificate inputs for [`verify_zfnf`]. A, b, c, x and y are required during verification.
 #[derive(Debug, Clone, Default)]
 pub struct ZfnfOptions {
     /// Primal solution vector.
     pub primal_sol: Option<Vec<Scalar>>,
     /// Dual solution vector.
     pub dual_sol: Option<Vec<Scalar>>,
-    /// Constraint matrix `A` (not screened for floats, as in the source).
+    /// Exact rational constraint matrix `A`.
     pub matrix: Option<Vec<Vec<Scalar>>>,
     /// Right-hand side `b`.
     pub bounds: Option<Vec<Scalar>>,
     /// Objective `c`.
     pub objective: Option<Vec<Scalar>>,
-    /// Declared primal feasibility.
+    /// Optional primal feasibility assertion, checked against the candidate.
     pub primal_feasible: Option<bool>,
-    /// Declared dual feasibility.
+    /// Optional dual feasibility assertion, checked against the candidate.
     pub dual_feasible: Option<bool>,
 }
 
@@ -100,61 +100,56 @@ fn reject_float_contamination(values: &[&[Scalar]]) -> DomainResult<()> {
     Ok(())
 }
 
-fn rationals(values: &[Scalar]) -> DomainResult<Vec<BigRational>> {
-    values.iter().map(Scalar::to_rational).collect()
+fn checked_rational(value: &Scalar) -> DomainResult<BigRational> {
+    let rational = value.to_rational()?;
+    if !rational.denom().is_positive() {
+        return Err(DomainError::value(
+            "InvalidRationalRefusal: rationals must be reduced with positive denominators",
+        ));
+    }
+    let reduced = BigRational::new(rational.numer().clone(), rational.denom().clone());
+    if reduced.numer() != rational.numer() || reduced.denom() != rational.denom() {
+        return Err(DomainError::value(
+            "InvalidRationalRefusal: rationals must be reduced with positive denominators",
+        ));
+    }
+    Ok(rational)
 }
 
-fn index_error() -> DomainError {
-    DomainError::index("list index out of range")
+fn rationals(values: &[Scalar]) -> DomainResult<Vec<BigRational>> {
+    values.iter().map(checked_rational).collect()
+}
+
+fn dot_product(left: &[BigRational], right: &[BigRational]) -> BigRational {
+    left.iter().zip(right).map(|(a, b)| a * b).sum()
 }
 
 fn is_primal_solution_feasible(
-    solution: &[Scalar],
-    matrix: Option<&Vec<Vec<Scalar>>>,
-    bounds: Option<&Vec<Scalar>>,
-) -> DomainResult<bool> {
-    let values = rationals(solution)?;
-    if values.iter().any(|v| v < &BigRational::zero()) {
-        return Ok(false);
-    }
-    let (matrix, bounds) = match (matrix, bounds) {
-        (Some(m), Some(b)) => (m, b),
-        _ => return Ok(true),
-    };
-    let expected = rationals(bounds)?;
-    for (row_index, row) in matrix.iter().enumerate() {
-        let mut total = BigRational::zero();
-        for (index, value) in row.iter().enumerate() {
-            total += value.to_rational()? * values.get(index).ok_or_else(index_error)?;
-        }
-        if &total != expected.get(row_index).ok_or_else(index_error)? {
-            return Ok(false);
-        }
-    }
-    Ok(true)
+    solution: &[BigRational],
+    matrix: &[Vec<BigRational>],
+    bounds: &[BigRational],
+) -> bool {
+    solution.iter().all(|value| !value.is_negative())
+        && matrix.iter().zip(bounds).all(|(row, bound)| dot_product(row, solution) >= *bound)
 }
 
 fn is_dual_solution_feasible(
-    solution: &[Scalar],
-    matrix: &[Vec<Scalar>],
-    objective: &[Scalar],
-) -> DomainResult<bool> {
-    let values = rationals(solution)?;
-    let expected = rationals(objective)?;
-    for (column, want) in expected.iter().enumerate() {
-        let mut total = BigRational::zero();
-        for (row, line) in matrix.iter().enumerate() {
-            let entry = line.get(column).ok_or_else(index_error)?.to_rational()?;
-            total += entry * values.get(row).ok_or_else(index_error)?;
-        }
-        if &total < want {
-            return Ok(false);
-        }
-    }
-    Ok(true)
+    solution: &[BigRational],
+    matrix: &[Vec<BigRational>],
+    objective: &[BigRational],
+) -> bool {
+    solution.iter().all(|value| !value.is_negative())
+        && objective.iter().enumerate().all(|(column, cost)| {
+            let total: BigRational = matrix.iter().zip(solution).map(|(row, value)| &row[column] * value).sum();
+            total <= *cost
+        })
 }
 
-/// ZFNF: refuse floats, check primal and dual feasibility, require `dual >= primal`, detect a zero gap.
+/// Check an exact rational minimization-primal / maximization-dual certificate.
+///
+/// Requires A, b, c, x and y. Checks Ax >= b, x >= 0, A^T y <= c and y >= 0,
+/// then recomputes P = c^T x, D = b^T y and the gap P - D.
+/// Optional feasibility declarations are checked against the computed results.
 pub fn verify_zfnf(primal_obj: &Scalar, dual_obj: &Scalar, options: &ZfnfOptions) -> DomainResult<ZfnfResult> {
     let empty: Vec<Scalar> = Vec::new();
     reject_float_contamination(&[
@@ -165,56 +160,108 @@ pub fn verify_zfnf(primal_obj: &Scalar, dual_obj: &Scalar, options: &ZfnfOptions
         options.bounds.as_ref().unwrap_or(&empty),
         options.objective.as_ref().unwrap_or(&empty),
     ])?;
-    let p = primal_obj.to_rational()?;
-    let d = dual_obj.to_rational()?;
-    let gap = &d - &p;
+    for row in options.matrix.iter().flatten() {
+        reject_float_contamination(&[row])?;
+    }
+    let claimed_primal = checked_rational(primal_obj)?;
+    let claimed_dual = checked_rational(dual_obj)?;
+    let (matrix, bounds, objective, primal, dual) = match (
+        options.matrix.as_ref(),
+        options.bounds.as_ref(),
+        options.objective.as_ref(),
+        options.primal_sol.as_ref(),
+        options.dual_sol.as_ref(),
+    ) {
+        (Some(matrix), Some(bounds), Some(objective), Some(primal), Some(dual)) => {
+            (matrix, bounds, objective, primal, dual)
+        }
+        _ => {
+            return Err(DomainError::value(
+                "MissingFeasibilityWitnessRefusal: A, b, c, x and y must all be supplied",
+            ));
+        }
+    };
+    let rows = bounds.len();
+    let columns = objective.len();
+    if matrix.len() != rows
+        || dual.len() != rows
+        || primal.len() != columns
+        || matrix.iter().any(|row| row.len() != columns)
+    {
+        return Err(DomainError::value(
+            "DimensionMismatchRefusal: require A of size m by n, b and y of length m, c and x of length n",
+        ));
+    }
 
-    let mut primal_ok = options.primal_feasible.unwrap_or(true);
-    let mut dual_ok = options.dual_feasible.unwrap_or(true);
-    if let Some(sol) = &options.primal_sol {
-        primal_ok = primal_ok
-            && is_primal_solution_feasible(sol, options.matrix.as_ref(), options.bounds.as_ref())?;
+    let matrix: Vec<Vec<BigRational>> = matrix.iter().map(|row| rationals(row)).collect::<DomainResult<_>>()?;
+    let bounds = rationals(bounds)?;
+    let objective = rationals(objective)?;
+    let primal = rationals(primal)?;
+    let dual = rationals(dual)?;
+    let primal_ok = is_primal_solution_feasible(&primal, &matrix, &bounds);
+    let dual_ok = is_dual_solution_feasible(&dual, &matrix, &objective);
+    let p = dot_product(&objective, &primal);
+    let d = dot_product(&bounds, &dual);
+    let gap = &p - &d;
+    if options.primal_feasible.is_some_and(|declared| declared != primal_ok)
+        || options.dual_feasible.is_some_and(|declared| declared != dual_ok)
+    {
+        return Err(DomainError::value(
+            "FeasibilityDeclarationMismatchRefusal: declarations disagree with checked candidates",
+        ));
     }
-    if let (Some(sol), Some(matrix), Some(objective)) = (&options.dual_sol, &options.matrix, &options.objective) {
-        dual_ok = dual_ok && is_dual_solution_feasible(sol, matrix, objective)?;
+    if claimed_primal != p || claimed_dual != d {
+        return Err(DomainError::value(format!(
+            "ObjectiveMismatchRefusal: declared ({claimed_primal}, {claimed_dual}), recomputed ({p}, {d})"
+        )));
     }
-    let result = |terminal: &str, pf: bool, df: bool| ZfnfResult {
+    let result = |terminal: &str| ZfnfResult {
         terminal: terminal.to_string(),
         primal_obj: p.clone(),
         dual_obj: d.clone(),
         duality_gap: gap.clone(),
-        primal_feasible: pf,
-        dual_feasible: df,
+        primal_feasible: primal_ok,
+        dual_feasible: dual_ok,
     };
     if !primal_ok {
-        return Ok(result("InfeasiblePrimalViolationRefusal", false, dual_ok));
+        return Ok(result("InfeasiblePrimalViolationRefusal"));
     }
-    if !dual_ok || gap < BigRational::zero() {
-        return Ok(result("InfeasibleDualViolationRefusal", primal_ok, false));
+    if !dual_ok {
+        return Ok(result("InfeasibleDualViolationRefusal"));
+    }
+    if gap.is_negative() {
+        return Err(DomainError::value(
+            "WeakDualityViolationRefusal: checked feasible candidates have negative P - D",
+        ));
     }
     if gap.is_zero() {
-        return Ok(result("CertifiedOptimalZeroGap", true, true));
+        return Ok(result("CertifiedOptimalZeroGap"));
     }
-    Ok(result("SuboptimalPositiveGap", true, true))
+    Ok(result("SuboptimalPositiveGap"))
 }
 
-/// Verdict from the discrete Hodge normal form decomposition checker.
+
+/// Result of coordinate checks on a caller-supplied DHNF split.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct DhnfResult {
-    /// Terminal route name.
+    /// Supplied-split consistency or the failed check or policy.
     pub terminal: String,
-    /// `c == d0(p) + h + d1*(q)` held.
+    /// `c` equals the sum of the three supplied component vectors.
     pub exact_reconstructed: bool,
-    /// The three components are pairwise orthogonal.
+    /// The pairwise coordinate dot-product check passed.
     pub orthogonal: bool,
-    /// The harmonic part is zero.
+    /// The supplied `h` vector is zero, including implicit sparse zeros.
     pub harmonic_zero: bool,
 }
 
 /// A 1-cochain keyed by oriented arrow `(u, v)`.
 pub type ArrowCochain = BTreeMap<(i64, i64), BigRational>;
 
-/// DHNF: check reconstruction, pairwise orthogonality, and whether the harmonic part vanishes.
+/// Check a supplied split by exact reconstruction and coordinate dot products.
+///
+/// Full Hodge certification requires `d0`, `d1`, declared compatible inner
+/// products and subspace membership evidence. `allow_harmonic` is the policy
+/// for a consistent split containing a nonzero supplied `h`.
 pub fn verify_dhnf(
     c: &ArrowCochain,
     d0_p: &ArrowCochain,
@@ -222,36 +269,29 @@ pub fn verify_dhnf(
     d1_star_q: &ArrowCochain,
     allow_harmonic: bool,
 ) -> DhnfResult {
-    let zero = BigRational::zero();
     let keys: BTreeSet<(i64, i64)> =
         c.keys().chain(d0_p.keys()).chain(h.keys()).chain(d1_star_q.keys()).copied().collect();
     let get = |m: &ArrowCochain, k: &(i64, i64)| m.get(k).cloned().unwrap_or_else(BigRational::zero);
-    let out = |terminal: &str, a: bool, b: bool, z: bool| DhnfResult {
+    let h_is_zero = h.values().all(Zero::is_zero);
+    let out = |terminal: &str, reconstructed: bool, orthogonal: bool| DhnfResult {
         terminal: terminal.to_string(),
-        exact_reconstructed: a,
-        orthogonal: b,
-        harmonic_zero: z,
+        exact_reconstructed: reconstructed,
+        orthogonal,
+        harmonic_zero: h_is_zero,
     };
     for k in &keys {
         if get(c, k) != get(d0_p, k) + get(h, k) + get(d1_star_q, k) {
-            return out("RoundingDriftRefusal", false, false, false);
+            return out("SplitReconstructionRefusal", false, false);
         }
     }
     let dot = |a: &ArrowCochain, b: &ArrowCochain| {
         keys.iter().fold(BigRational::zero(), |acc, k| acc + get(a, k) * get(b, k))
     };
     if !dot(d0_p, h).is_zero() || !dot(h, d1_star_q).is_zero() || !dot(d0_p, d1_star_q).is_zero() {
-        return out("RoundingDriftRefusal", true, false, false);
+        return out("SplitOrthogonalityRefusal", true, false);
     }
-    let h_is_zero = h.values().all(|v| v == &zero);
-    if h_is_zero && d1_star_q.values().all(|v| v == &zero) {
-        return out("HodgeDecomposedExact", true, true, true);
+    if !h_is_zero && !allow_harmonic {
+        return out("HarmonicPolicyRefusal", true, true);
     }
-    if !h_is_zero {
-        if allow_harmonic {
-            return out("HodgeDecomposedWithHarmonic", true, true, false);
-        }
-        return out("HarmonicObstructionDetected", true, true, false);
-    }
-    out("HodgeDecomposedExact", true, true, false)
+    out("SuppliedSplitConsistent", true, true)
 }
