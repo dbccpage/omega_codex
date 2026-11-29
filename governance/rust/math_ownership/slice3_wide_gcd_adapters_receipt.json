@@ -1,0 +1,75 @@
+{
+  "bindings": {
+    "code/rust/Cargo.lock": "ab1dfcb55b8f9355294344c84bdc15264b7ab9282625d78221bfcc490bfbdace",
+    "code/rust/Cargo.toml": "2997b883d7544270f0cc048015e1f4f729955faacf3a0f542c918552cf3334e8",
+    "code/rust/lie_theory/Cargo.toml": "58952169bd5bf13f7802f7f2085cb9659a29b070cb475e3d5fdb0fd29076255d",
+    "code/rust/lie_theory/lib.rs": "a541e390d90a99876971d488c866f2ead8839eece936aae144ab3050fa613b94",
+    "code/rust/number_theory/Cargo.toml": "becb2ff5aa8921fad385967cf3bd1e5b23e18db8aa05832884011d81add4f7a0",
+    "code/rust/number_theory/rational.rs": "4b5d33865abdeffafa0522164ca84eff6c3338ec729007edc4fcf50dca476069",
+    "code/rust/sciences/economics/Cargo.toml": "b84f6809480de15342a3897bc409da24abd424e491cba3dc8fcb6b45ccd2f5d2",
+    "code/rust/sciences/economics/adverse_selection.rs": "b9173a983aa458c0575f4e339ace04bdcada249cf9570d5aded905b1c94d55c9",
+    "code/rust/sciences/economics/arbitrage.rs": "8c32d2976519cba82833681a950d57da50197e9f20dbebd45dc23ab051122edf",
+    "governance/rust/math_ownership/PHASE_1.md": "837fea41e54f9740818b8295fca89a1d5c89a50e00c9fd5321f2dd945a692447",
+    "governance/rust/math_ownership/README.md": "8c6f56812673e01b9e89a91b2079d84e32a21d1d0b5487a715f90b7c7dfe0cb3",
+    "governance/rust/math_ownership/SLICE_3_WIDE_GCD_ADAPTERS.md": "cea34ac4611e8850d9709cb6549042e003ec49eb7e3f8d63465361a4b513e4c0",
+    "governance/rust/math_ownership/cargo_references.jsonl": "141e49b19d7b1ba13b912787aca2d8a7d12d8a15cd1a0f34146260426de4041c",
+    "governance/rust/math_ownership/cargo_targets.jsonl": "5f8d55933fc6b6dce60078b06b09ccd752afa38a8df40e15808733a3568ae470",
+    "governance/rust/math_ownership/census_manifest.json": "702ee697eb5920c19b75ec9030fae0d78d9010097ce9e0ede0e7787bc06c6f7b",
+    "governance/rust/math_ownership/files.jsonl": "21caa05fcf340713f02c4e7b83f1eb539dcac854820f17450ebf035fd0768add",
+    "governance/rust/math_ownership/git_census.jsonl": "f35b0c423671ba0094631da443a6eec3b69f68146bd4ea1e03facac11739e576",
+    "governance/rust/math_ownership/membership_issues.jsonl": "d3c0893c8a1729069335200272a5a93529fe42cb8293a364b52bc024da90a7b2",
+    "governance/rust/math_ownership/ownership.jsonl": "943dfbc0fa3c4d39adf8471714f942cec762db9c956e26a90810aa6ab9fd0ffd",
+    "governance/rust/math_ownership/providers.jsonl": "7d4e9b64b98be796871191b35bc86091b7841d1987e3c9de194024a17fd9d364",
+    "governance/rust/math_ownership/review_progress.json": "961cc9d1646243cc747ea1cfb50dc6de9a6fd0e11c5c646e24204896640a8a2f",
+    "governance/rust/math_ownership/reviews.jsonl": "f0e02e28163d00cc5eb2fc5c8e6b5645f4609ea64a36ddd570b9f288ed1e2b58",
+    "governance/rust/math_ownership/slice3_wide_gcd_adapters_routines.jsonl": "44df4f285989a59327fcd40cdc7f6a9e1a79de4b088368309c273e36a951aa2f",
+    "governance/rust/math_ownership/wide_gcd_adapters_source_preservation.json": "1b7f056ed82aa930f4b5c8914bdbfc9f2caa05804fe6289458b6f757e1490d82"
+  },
+  "checks": {
+    "census_generation_and_check": "PASS",
+    "complete_ownership_generation_and_check": "PASS",
+    "modified_markdownlint": "PASS",
+    "native_execution": "UNRUN",
+    "original_function_provider_and_cargo_preservation": "PASS"
+  },
+  "commands": [
+    [
+      "-p",
+      "engine_number_theory",
+      "--lib",
+      "checked_gcd_i128_tests"
+    ],
+    [
+      "-p",
+      "engine_lie_theory",
+      "--lib",
+      "so2_tests::"
+    ],
+    [
+      "-p",
+      "engine_lie_theory",
+      "--lib",
+      "so2_gcd_math_ownership::"
+    ],
+    [
+      "-p",
+      "omega_economics",
+      "--lib",
+      "adverse_selection::"
+    ]
+  ],
+  "expected_unit_methods": 13,
+  "limits": [
+    "Both findings remain open until actual focused native execution. The broader arbitrage carrier/normalization/product finding stays open for separate extraction.",
+    "No new carrier, alias, facade, backend, dependency, workspace-wide/Lean run, general theorem or per-file unit-only coverage claim."
+  ],
+  "pre_edit_revision": "b094b12e5c46a84e57441f04beaa14903d34a5f4",
+  "schema": "omega.rust-math-ownership.wide-gcd-adapters-source-publication/v1",
+  "selected_findings": [
+    "MATH-FILE-rust:f3f2b9ab-2967-5aef-b1f1-4d491f4f1e9b",
+    "SCIENCES-1a4bf2ab-e1df-5cdf-9771-1753831d715a-1"
+  ],
+  "source_review": "Two final divisor adapters reuse the actual full-i128 API. Lie BothZero maps to existing Determinant; quality-pool accepted==0 still precedes MIN and exact kind/left/right payloads are preserved. Thirty-two other original functions, provider, all Cargo and arbitrage source remain byte-identical. Four new caller units plus nine retained caller/provider units prepared.",
+  "source_revision": "85d8ffd64f307c48d0155a851d7d72bb91239322",
+  "status": "pending_local_execution"
+}
