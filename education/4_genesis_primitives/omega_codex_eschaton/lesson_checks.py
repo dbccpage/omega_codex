@@ -857,6 +857,20 @@ def check_observer_visibility() -> dict[str, object]:
             "joint_coordinate_examples": 25, "owner_theorems_in_receipt": receipt["theorems_checked"]}
 
 
+def read_verified_lean_receipt(path: Path) -> dict:
+    receipt = json.loads(path.read_text(encoding="utf-8"))
+    if receipt["verified"] is not True or receipt["toolchain"] != "leanprover/lean4:v4.33.0":
+        raise ValueError(f"Expected a verified Lean 4.33.0 receipt at {path}")
+    if len(receipt["dependencies"]) != receipt["theorems_checked"]:
+        raise ValueError(f"Declaration count mismatch in {path}")
+    bindings = [(receipt["source"], receipt["source_sha256"]),
+                *receipt["direct_imports"].items(), *receipt["import_closure"].items()]
+    for source, digest in bindings:
+        if sha256_lf(REPO_ROOT / source) != digest:
+            raise ValueError(f"SHA-256 mismatch for {source} in {path}")
+    return receipt
+
+
 def check_witness_erasure() -> dict[str, object]:
     rows = ((0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6), (2, 3, 6), (2, 4, 5))
     fibres = {}
@@ -888,17 +902,52 @@ def check_witness_erasure() -> dict[str, object]:
     checked = 0
     for label in ("difference_erasure_receipt", "occurrence_cost_receipt", "unary_budget_receipt"):
         meta = ctx["verification_artifacts"][label]
-        r = json.loads((REPO_ROOT / meta["repo_path"]).read_text(encoding="utf-8"))
-        assert r["verified"] and r["toolchain"] == "leanprover/lean4:v4.33.0"
-        assert len(r["dependencies"]) == r["theorems_checked"]
-        for path, digest in [(r["source"], r["source_sha256"]), *r["direct_imports"].items(),
-                             *r["import_closure"].items()]:
-            assert sha256_lf(REPO_ROOT / path) == digest
-        checked += len(r["dependencies"])
+        receipt = read_verified_lean_receipt(REPO_ROOT / meta["repo_path"])
+        checked += len(receipt["dependencies"])
     return {"check": "witness_erasure", "status": "PASS", "colourings": 128,
             "six_report_solutions": 10, "seven_report_solutions": 0, "boundary_predicates": 256,
             "ordinary_sections": 25, "equivariant_sections": 5, "credit_examples": 80,
             "declarations_in_retained_receipts": checked}
+
+
+def check_clock_calibration() -> dict[str, object]:
+    half, third = Fraction(1, 2), Fraction(1, 3)
+    assert half + third + Fraction(1, 4) == Fraction(13, 12)
+    p = (0, half, half + third)
+    for shift in (-3, 0, 5):
+        a, b, c = (x + shift for x in p)
+        assert (b - a, c - b, a - c) == (half, third, -half - third)
+    for k in range(8):
+        assert (7 + 2 * k) - 7 == 2 * ((11 + k) - 11)
+    for t, x in product(range(-3, 4), repeat=2):
+        q, quartic = t * t - x * x, t ** 4 - x ** 4
+        assert (q == 0) == (quartic == 0) and (q < 0) == (quartic < 0)
+        assert (2 * t) ** 2 - (2 * x) ** 2 == 4 * q
+    a, b = Fraction(5, 3), Fraction(4, 3)
+    assert a * a - b * b == 1 and a ** 4 - b ** 4 == Fraction(369, 81)
+    assert a ** 4 - b ** 4 != 1
+
+    ctx = json.loads(CONTEXT_PATH.read_text(encoding="utf-8"))
+    lesson = next(lesson for lesson in ctx["lessons"] if lesson["id"] == "s7_1")
+    cited = set(lesson["lean_declarations"])
+    if len(cited) != 8:
+        raise ValueError("S7.1 must cite eight distinct clock and cone declarations")
+    dependencies = {}
+    for label in ("clock_comparison_binding", "wdp_cone_interval_calibration_verification_binding"):
+        meta = ctx["verification_artifacts"][label]
+        receipt = read_verified_lean_receipt(REPO_ROOT / meta["repo_path"])
+        module_path = Path(receipt["source"]).relative_to("lean4").with_suffix("")
+        module = ".".join(module_path.parts)
+        for name, axioms in receipt["dependencies"].items():
+            dependencies[f"{module}.{name}"] = axioms
+    for name in sorted(cited):
+        if name not in dependencies:
+            raise ValueError(f"Missing S7.1 declaration in Lean receipts: {name}")
+        if set(dependencies[name]) != {"propext", "Quot.sound"}:
+            raise ValueError(f"Unexpected axiom dependencies for {name}: {dependencies[name]}")
+    return {"check": "clock_calibration", "status": "PASS", "integer_plane_points": 49,
+            "boost_quartic_value": str(a ** 4 - b ** 4), "inconsistent_loop": "13/12",
+            "verified_lean_declarations": len(cited)}
 
 
 def check_source_and_receipt_hashes() -> dict[str, object]:
@@ -973,6 +1022,7 @@ def run_all_checks() -> dict[str, object]:
         check_transport_obstruction(),
         check_observer_visibility(),
         check_witness_erasure(),
+        check_clock_calibration(),
         check_source_and_receipt_hashes(),
     ]
     return {
