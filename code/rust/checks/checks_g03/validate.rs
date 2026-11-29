@@ -1237,7 +1237,16 @@ mod tests {
         for (file, target) in der_52_checks() {
             let run = reader.run_rust_check(&file).unwrap();
             println!("{target:?} exit={} skipped={}\n{}", run.exit_code, run.skipped, run.stdout);
-            if run.exit_code != 0 || run.skipped != 0 {
+            let executed = match target {
+                Runner::Bin { .. } => true,
+                Runner::Test { .. } => run.stdout.lines().any(|line| {
+                    line.strip_prefix("test result: ok. ")
+                        .and_then(|rest| rest.split_once(" passed;"))
+                        .and_then(|(count, _)| count.parse::<usize>().ok())
+                        .is_some_and(|count| count > 0)
+                }),
+            };
+            if run.exit_code != 0 || !executed {
                 eprintln!("{}", run.stderr);
                 failed.push(file);
             }
