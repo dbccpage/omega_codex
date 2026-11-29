@@ -801,6 +801,7 @@
 {"kind":["test"],"manifest":"code/rust/sciences/physics/quantum_physics/majorana/Cargo.toml","package":"engine_majorana","path":"code/rust/tests/majorana_syndrome_readout.rs","required_features":[],"target":"test:majorana_syndrome_readout"}
 {"kind":["lib"],"manifest":"code/rust/core/measurement/Cargo.toml","package":"engine_measurement","path":"code/rust/core/measurement/lib.rs","required_features":[],"target":"lib:engine_measurement"}
 {"kind":["lib"],"manifest":"code/rust/number_theory/Cargo.toml","package":"engine_number_theory","path":"code/rust/number_theory/lib.rs","required_features":[],"target":"lib:engine_number_theory"}
+{"kind":["test"],"manifest":"code/rust/number_theory/Cargo.toml","package":"engine_number_theory","path":"code/rust/sciences/physics/quantum_physics/verification/campaigns/advanced_targets.rs","required_features":[],"target":"test:qm_campaign_totient_math_ownership"}
 {"kind":["lib"],"manifest":"code/rust/operad_theory/Cargo.toml","package":"engine_operad_theory","path":"code/rust/operad_theory/lib.rs","required_features":[],"target":"lib:engine_operad_theory"}
 {"kind":["lib"],"manifest":"code/rust/runtime/pipelines/Cargo.toml","package":"engine_pipelines","path":"code/rust/runtime/pipelines/lib.rs","required_features":[],"target":"lib:engine_pipelines"}
 {"kind":["bin"],"manifest":"code/rust/core/policy/Cargo.toml","package":"engine_policy","path":"code/rust/core/policy/bin/policy_gate_eval.rs","required_features":[],"target":"bin:policy_gate_eval"}

@@ -4,11 +4,11 @@ Slice 1 records every authored Rust file under code/rust. It does not classify
 mathematics, mark ownership violations, remove implementations, or measure
 coverage. Those are the later slices in [the Phase 1 plan](PHASE_1.md).
 
-The current census contains **4,727 Rust files** and **1,314 Cargo targets**
+The current census contains **4,727 Rust files** and **1,315 Cargo targets**
 across **92 workspace packages**. All 4,727 Rust paths are tracked; there are no
 ignored or untracked authored Rust paths in this snapshot. The graph routes
 4,642 files, with 85 without a discovered route and 130 explicit membership
-issues. These counts describe source revision `d4a52fc8b`. Historical refresh
+issues. These counts describe source revision `01be24b86`. Historical refresh
 decisions and published receipts remain unchanged.
 
 Slice 2 has completed its [file-level source inspection](INSPECTION.md).
@@ -272,9 +272,11 @@ refusal is repaired. Nineteen selected local package units passed, including
 independent witness search over 4,096 three-node graphs. Native product overflow
 remains a bounded refusal; coverage is unmeasured.
 
-The [QM totient batch](SLICE_3_QM_TOTIENT.md) retires duplicate campaign
-number theory in favor of the actual canonical usize totient. Its source-bound
-routine precedes code; three focused package methods remain unrun.
+The [QM totient batch](SLICE_3_QM_TOTIENT.md) retires duplicate campaign number
+theory in favor of the actual canonical usize API. The stopped monolithic QM
+attempt is preserved. A direct actual-source NT test target now supplies the
+focused check, with1 provider unit and2 integration methods pending; no source
+is copied or moved.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.

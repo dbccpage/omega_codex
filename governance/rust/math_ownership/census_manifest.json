@@ -5,12 +5,12 @@
       "sha256": "b51b340d6883656d85f7e34030ad62fbf1ed75703cccd8eccf8727d361d253cc"
     },
     "cargo_targets.jsonl": {
-      "bytes": 301866,
-      "sha256": "de857a5846077c3f448bbf4f0abd749aa0f3f3c015f674d78bb1929f6e852656"
+      "bytes": 302134,
+      "sha256": "2169b3bc85d560d2ee8974a8c3189fcc57e0a11ac544740f9f0be5bd9928ac28"
     },
     "files.jsonl": {
-      "bytes": 3620008,
-      "sha256": "1dbad1a3f081b5daa2e1fb039fbe592ac012f88f79ebcbfe41bfe68fefeccc42"
+      "bytes": 3620164,
+      "sha256": "0d467a6aaa59827b05c6b141b620f2370cbde87a3be5b8c84d1be71b2b405507"
     },
     "git_census.jsonl": {
       "bytes": 429763,
@@ -12686,9 +12686,9 @@
       "sha256": "356808fbaaefe81c5cf29b5d11805a7e297c30409e6cb03af9979180226ea72f"
     },
     {
-      "bytes": 1166,
+      "bytes": 1307,
       "path": "code/rust/number_theory/Cargo.toml",
-      "sha256": "becb2ff5aa8921fad385967cf3bd1e5b23e18db8aa05832884011d81add4f7a0"
+      "sha256": "3fbca57b0da83ace7cef390e37780bae58590edba8f67638e58317738399121c"
     },
     {
       "bytes": 18915,
@@ -24313,7 +24313,7 @@
   ],
   "links": [],
   "membership": {
-    "declared_roots": 1314,
+    "declared_roots": 1315,
     "issues": 130,
     "reference_edges": 3590,
     "referenced_files": 4642,
@@ -24324,16 +24324,16 @@
     "benchmark": 1,
     "build_hook": 21,
     "example": 68,
-    "implementation": 3407,
-    "integration_test": 964,
+    "implementation": 3406,
+    "integration_test": 965,
     "unknown": 266
   },
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "d4a52fc8bc3be4640b9fa63b6cd3f5e5a0b1f656",
+  "source_revision": "01be24b8672de790933138fa0ed9f14a6b9906de",
   "status": "complete",
-  "target_count": 1314,
+  "target_count": 1315,
   "tool_inputs": [
     {
       "path": "governance/rust/math_ownership/census.py",
