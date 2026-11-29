@@ -270,6 +270,10 @@ custody and the separate reverse-edge counterexample. The generic graph finding
 stays open, so the economics file remains dirty; per-file unit-only coverage is
 unmeasured.
 
+The [graph-potential batch](SLICE_3_GRAPH_POTENTIALS.md) reuses canonical
+holonomy transport for exact positive-rational equations. Its source-bound
+routine precedes code; native execution and ownership closure remain pending.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 
