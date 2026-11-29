@@ -1,0 +1,26 @@
+{
+  "changed_source_decisions": [
+    {
+      "after_sha256": "f8a9306277ff4ce7a60ece49fc720645dde4e46a515908ef64cac7627d429366",
+      "before_sha256": "00274bc2932ff0bd9187a26dbde10f88067fcaa46c4ae5054d38e580d50022fd",
+      "classification": "non_math",
+      "dirty": false,
+      "path": "code/rust/checks/checks_g03/dag_v2/store.rs"
+    },
+    {
+      "after_sha256": "6d0f071dbcb326e56f1b8fcf4416357ab243637b864f83e78bff9a3f3135672e",
+      "before_sha256": "b20bd9dbc298ec26d5be64bd36e02b9fe5f8208d54c8000c04b6324159ba5369",
+      "classification": "non_math",
+      "dirty": true,
+      "path": "code/rust/checks/checks_g03/validate.rs"
+    }
+  ],
+  "existing_math_traversal_prefix_bytes_unchanged": 43440,
+  "integrated_main": "290860dae46550b83032aef2add49f019ffae328",
+  "integration_head": "d4a52fc8bc3be4640b9fa63b6cd3f5e5a0b1f656",
+  "limits": "Classification source review only for incoming checker changes; their independent execution is outside the totient package-unit scope. Existing Kahn finding remains open. No native totient result is claimed.",
+  "new_capabilities": "Cargo target registration/dispatch and typed IO failure handling only; no new math algorithm.",
+  "previous_main": "d511baa68183685cb1cd7c0c59b697c2356f2566",
+  "schema": "omega.rust-math-ownership.qm-totient-upstream-source-review/v1",
+  "selected_totient_canonical_sources_and_all_cargo_unchanged": true
+}

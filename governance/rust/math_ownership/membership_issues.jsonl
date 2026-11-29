@@ -112,6 +112,8 @@
 {"line":34,"path":"code/rust/sciences/physics/quantum_physics/foundations/born_rule/busch_effects.rs","reason":"macro_expansion_not_evaluated","status":"unresolved"}
 {"line":123,"path":"code/rust/sciences/physics/quantum_physics/mub/native/mub6_fixtures.rs","reason":"macro_expansion_not_evaluated","status":"unresolved"}
 {"line":50,"path":"code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/case_tests.rs","reason":"macro_expansion_not_evaluated","status":"unresolved"}
+{"line":235,"path":"code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/mutation_campaign.rs","reason":"macro_expansion_not_evaluated","status":"unresolved"}
+{"line":10,"path":"code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/reference_agreement.rs","reason":"macro_expansion_not_evaluated","status":"unresolved"}
 {"line":30,"path":"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/development.rs","reason":"macro_expansion_not_evaluated","status":"unresolved"}
 {"line":63,"path":"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/json.rs","reason":"macro_expansion_not_evaluated","status":"unresolved"}
 {"line":62,"path":"code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs","reason":"macro_expansion_not_evaluated","status":"unresolved"}
