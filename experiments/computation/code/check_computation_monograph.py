@@ -35,8 +35,12 @@ from urllib.parse import unquote
 sys.dont_write_bytecode = True
 
 CODE_DIR = Path(__file__).resolve().parent
-PACKAGE_DIR = CODE_DIR.parent
-DEFAULT_REPO_ROOT = Path(__file__).resolve().parents[4]
+if CODE_DIR.parent.name == "from_u0_to_computation":
+    PACKAGE_DIR = CODE_DIR.parent
+    DEFAULT_REPO_ROOT = CODE_DIR.parents[3]
+else:
+    PACKAGE_DIR = CODE_DIR.parent.joinpath("from_u0_to_computation")
+    DEFAULT_REPO_ROOT = CODE_DIR.parents[2]
 
 PINNED_SHA256_MANIFEST = "55b3c32a64a69922b4e1e68cc3982928c3c4e68e06d779126bfc3ae8116af0e9"
 PINNED_ADDENDUM_MANIFEST = "dfa9f5f05f99b24d351012a0156dc35cf8270e49e4162f48b9ef52ab70f327a4"
@@ -848,7 +852,15 @@ def check_live_receipt_parity(
 ) -> None:
     repo_resolved = repo_root.resolve()
     pkg_dir = repo_resolved.joinpath("experiments", "computation", "from_u0_to_computation")
-    replay_py = pkg_dir.joinpath("code", "signed_tensor_reframing_replay.py")
+    replay_candidates = (
+        pkg_dir.joinpath("code", "signed_tensor_reframing_replay.py"),
+        repo_resolved.joinpath("experiments", "computation", "code", "signed_tensor_reframing_replay.py"),
+    )
+    replay_py = None
+    for candidate in replay_candidates:
+        if candidate.is_file() and "def build_receipt" in candidate.read_text(encoding="utf-8"):
+            replay_py = candidate
+            break
     receipt_json = pkg_dir.joinpath("evidence", "signed_tensor_reframing_receipt.json")
     rrel = "experiments/computation/from_u0_to_computation/evidence/signed_tensor_reframing_receipt.json"
 
@@ -863,13 +875,13 @@ def check_live_receipt_parity(
         )
         return
 
-    if not replay_py.is_file():
+    if replay_py is None:
         violations.append(
             CheckViolation(
                 "receipt_parity",
-                "experiments/computation/from_u0_to_computation/code/signed_tensor_reframing_replay.py",
+                "experiments/computation/code/signed_tensor_reframing_replay.py",
                 0,
-                "Missing required code/signed_tensor_reframing_replay.py for receipt parity check",
+                "Missing required signed_tensor_reframing_replay.py for receipt parity check",
             )
         )
         return

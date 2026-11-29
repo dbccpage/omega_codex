@@ -28,7 +28,10 @@ from typing import Any
 sys.dont_write_bytecode = True
 
 CODE_DIR = Path(__file__).resolve().parent
-PACKAGE_DIR = CODE_DIR.parent
+if CODE_DIR.parent.name == "from_u0_to_computation":
+    PACKAGE_DIR = CODE_DIR.parent
+else:
+    PACKAGE_DIR = CODE_DIR.parent.joinpath("from_u0_to_computation")
 DEFAULT_RECEIPT_PATH = PACKAGE_DIR.joinpath("evidence", "signed_tensor_reframing_receipt.json")
 
 

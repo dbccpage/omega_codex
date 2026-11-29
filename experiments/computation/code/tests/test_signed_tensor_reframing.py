@@ -20,8 +20,8 @@ sys.dont_write_bytecode = True
 
 TESTS_DIR = Path(__file__).resolve().parent
 CODE_DIR = TESTS_DIR.parent
-PACKAGE_DIR = CODE_DIR.parent
-REPO_ROOT = Path(__file__).resolve().parents[5]
+PACKAGE_DIR = TESTS_DIR.parents[1].joinpath("from_u0_to_computation")
+REPO_ROOT = TESTS_DIR.parents[3]
 
 def load_code_module(module_name: str, directory: Path = CODE_DIR) -> Any:
     if module_name in sys.modules:
@@ -75,7 +75,7 @@ def _all_binary_trees(leaves: list[int]) -> list[Any]:
 
 _REPLAY_MOD = load_code_module("signed_tensor_reframing_replay")
 _MONO_MOD = load_code_module("check_computation_monograph")
-_ROAD_MOD = load_code_module("test_computation_road", PACKAGE_DIR.parent.joinpath("code", "tests"))
+_ROAD_MOD = load_code_module("test_computation_road", TESTS_DIR)
 _CACHED_RECEIPT: dict[str, Any] | None = None
 
 
