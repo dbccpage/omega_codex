@@ -66,6 +66,18 @@
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
+      "content_sha256": "21ac7bf654da4dc83ae97b8d65d54cdc0a118f2277a73c2c9677c1923965e3b8"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "dag/derivations/03_finite_obstruction/der_94_eschaton_shared_table.md",
+      "content_sha256": "9090cafb216bed1b86b5795a4275165c9cc74b3518fb34d720a43624e9f85e20"
     }
   ],
   "bucket": "DERIVED",

@@ -10323,6 +10323,105 @@
       "dag": [
         "DER-384"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "a637c303890ede427472edd6b0886b39c6b31bda",
+      "path": "lean4/WitnessedDifference/CabelloParity.lean",
+      "git_blob": "2f9f52586c5e8bd10b4b1b410deb1f58d0cc6fb4",
+      "sha256_lf": "f39890a149eb1ec31858dda55558d484663441693d60c8c9da2162b26bd62741",
+      "imports": [],
+      "declarations": {
+        "WitnessedDifference.CabelloParity.all_rays_degree_two": {
+          "line": 173,
+          "source_signature": "theorem all_rays_degree_two : ∀ i : Fin 18, degree context i = 2"
+        },
+        "WitnessedDifference.CabelloParity.cabello_valuation_obstruction": {
+          "line": 284,
+          "source_signature": "theorem cabello_valuation_obstruction :\n    ¬ ∃ v : Fin 18 → Nat, ∀ k : Fin 9, (context k).sum v = 1"
+        },
+        "WitnessedDifference.CabelloParity.dropped_context_valuation": {
+          "line": 310,
+          "source_signature": "theorem dropped_context_valuation :\n    ∀ k : Fin 8, (droppedContext k).sum droppedWitness = 1"
+        }
+      },
+      "holds_on": [
+        "one shared natural-number weight per ray on the supplied incidence table"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/CabelloParity.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "An odd total over contexts conflicts with two occurrences of every ray. The fixed partial table admits a valuation.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Finite_Quantum_Fixtures.md",
+      "story": "S7.2",
+      "dag": [
+        "DER-94"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "a637c303890ede427472edd6b0886b39c6b31bda",
+      "path": "lean4/WitnessedDifference/Interference.lean",
+      "git_blob": "ef26703c642cedc426216f82ce459616c3b6a874",
+      "sha256_lf": "98eb1f42ef6b2699fe57ef1b65025aba15b3033d7406db61a7933e905ff600fd",
+      "imports": [
+        "WitnessedDifference.Core"
+      ],
+      "declarations": {
+        "WitnessedDifference.Interference.sorkin_I2_cross": {
+          "line": 27,
+          "source_signature": "theorem sorkin_I2_cross (add : α → α → α) (B : α → α → Int)\n    (additive_left : ∀ x y z, B (add x y) z = B x z + B y z)\n    (additive_right : ∀ x y z, B x (add y z) = B x y + B x z)\n    (a b : α) :\n    B (add a b) (add a b) - B a a - B b b = B a b + B b a"
+        },
+        "WitnessedDifference.Interference.sorkin_I3_biadditive": {
+          "line": 37,
+          "source_signature": "theorem sorkin_I3_biadditive (add : α → α → α) (B : α → α → Int)\n    (additive_left : ∀ x y z, B (add x y) z = B x z + B y z)\n    (additive_right : ∀ x y z, B x (add y z) = B x y + B x z)\n    (a b c : α) :\n    B (add (add a b) c) (add (add a b) c)\n        - B (add a b) (add a b) - B (add a c) (add a c) - B (add b c) (add b c)\n        + B a a + B b b + B c c = 0"
+        }
+      },
+      "holds_on": [
+        "integer-valued biadditive form on the supplied amplitude addition"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/Interference.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "Two-path cross terms survive while the three-path alternating sum vanishes.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Finite_Quantum_Fixtures.md",
+      "story": "S7.2",
+      "dag": [
+        "TFQ-0620"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "a637c303890ede427472edd6b0886b39c6b31bda",
+      "path": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean",
+      "git_blob": "30b4feb3f2f710d2d7b522709010f98bb2a3aeec",
+      "sha256_lf": "7bbd06976978eab486b866ccbf2200bf1dad0494df0fc396a671d5eef857a340",
+      "imports": [],
+      "declarations": {
+        "WitnessedDifference.FiniteCommutatorTrace.trace_commutator": {
+          "line": 148,
+          "source_signature": "theorem trace_commutator {n : Nat} (A B : Mat n) : trace (comm A B) = 0"
+        },
+        "WitnessedDifference.FiniteCommutatorTrace.no_ccr": {
+          "line": 164,
+          "source_signature": "theorem no_ccr {n : Nat} (hn : 0 < n) {c : Int} (hc : c ≠ 0) (Q P : Mat n) :\n    ¬ IsCCR c Q P"
+        }
+      },
+      "holds_on": [
+        "finite square integer matrices, positive dimension and nonzero scalar for the obstruction"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "The zero trace of a commutator obstructs a nonzero scalar identity.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Finite_Quantum_Fixtures.md",
+      "story": "S7.2",
+      "dag": [
+        "DER-113"
+      ]
     }
   ],
   "later_queue": {

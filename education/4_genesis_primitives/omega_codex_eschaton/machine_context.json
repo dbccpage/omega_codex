@@ -275,6 +275,18 @@
     "clock_comparison_binding": {
       "repo_path": "dag/derivations/06_wdp/clock_comparison/evidence/lean_receipts/clock_comparison.json",
       "sha256_lf": "d508693d8bea0eb7b9f0a05b11bc396d51d6c7f9639e3dfa4bc582b8d5e86fd8"
+    },
+    "wdp_cabello_parity_verification_binding": {
+      "repo_path": "dag/derivations/integration/evidence/lean_receipts/wdp_cabello_parity_verification.json",
+      "sha256_lf": "856c25646eaaa6931d7fd1cba8eecea65abec7f1ede959672025f473bf08a19e"
+    },
+    "wdp_interference_verification_binding": {
+      "repo_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_interference_verification.json",
+      "sha256_lf": "b48433d817e1cea95580fb7439ac58a3df491c0a75a8a420fbb6780dd35aacf5"
+    },
+    "wdp_finite_commutator_trace_verification_binding": {
+      "repo_path": "dag/derivations/integration/evidence/lean_receipts/wdp_finite_commutator_trace_verification.json",
+      "sha256_lf": "11dca64b361662483d91ef0c1ac07839e4e7bbbd828de6c3ed0fdc74147bbbd5"
     }
   },
   "sealed_source_inventory": {
@@ -846,6 +858,23 @@
       ],
       "finite_checks": [
         "clock_calibration"
+      ]
+    },
+    {
+      "id": "s7_2",
+      "title": "Can one mark serve nine questions?",
+      "lesson": "Finite_Quantum_Fixtures.md",
+      "lean_declarations": [
+        "WitnessedDifference.CabelloParity.all_rays_degree_two",
+        "WitnessedDifference.CabelloParity.cabello_valuation_obstruction",
+        "WitnessedDifference.CabelloParity.dropped_context_valuation",
+        "WitnessedDifference.Interference.sorkin_I2_cross",
+        "WitnessedDifference.Interference.sorkin_I3_biadditive",
+        "WitnessedDifference.FiniteCommutatorTrace.trace_commutator",
+        "WitnessedDifference.FiniteCommutatorTrace.no_ccr"
+      ],
+      "finite_checks": [
+        "finite_quantum_tables"
       ]
     }
   ]
