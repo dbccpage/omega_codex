@@ -137,7 +137,9 @@ impl StoreReader for FsStoreReader {
 
     fn run_rust_check(&self, rel_check: &str) -> Result<RustCheckRun, GateError> {
         validate_safe_rel_path(rel_check)?;
-        let Some(runner) = crate::validate::resolve_runner(&self.repo_root, rel_check) else {
+        let runner = crate::validate::try_resolve_runner(&self.repo_root, rel_check)
+            .map_err(|msg| GateError::Io { path_hint: rel_check.to_string(), detail: msg })?;
+        let Some(runner) = runner else {
             return Err(GateError::UnsafePath(format!(
                 "No Cargo runner found for {rel_check}"
             )));

@@ -11,7 +11,9 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import posixpath
 import re
+import tomllib
 from pathlib import Path
 from typing import Any
 
@@ -95,74 +97,77 @@ def compute_doc_sha256(doc: dict[str, Any]) -> str:
     return sha256_bytes(canonical_json_bytes(payload))
 
 
-def resolve_rust_crate_target(check_rel: str, manifest_cache: dict[str, str], repo_root: Path) -> tuple[str, str]:
+CargoTargets = dict[str, tuple[str, str]]
+
+
+def cargo_check_targets(repo_root: Path) -> CargoTargets:
+    """Index the workspace and the standalone TFQM test package by repository-relative source."""
+    workspace = repo_root / "code/rust"
+    root_manifest = workspace / "Cargo.toml"
+    if not root_manifest.is_file():
+        return {}
+    with root_manifest.open("rb") as f:
+        members = tomllib.load(f).get("workspace", {}).get("members", [])
+    manifests = {root_manifest, workspace / "tests/tfqm_engine/Cargo.toml"}
+    for member in members:
+        manifests.update(directory / "Cargo.toml" for directory in workspace.glob(member))
+
+    targets: dict[str, tuple[str, str]] = {}
+    for manifest in sorted(manifests):
+        if not manifest.is_file():
+            continue
+        with manifest.open("rb") as f:
+            data = tomllib.load(f)
+        package = data.get("package")
+        if not package:
+            continue
+        directory = manifest.parent.relative_to(repo_root).as_posix()
+        for kind, conventional_dir, auto in (
+            ("test", "tests", "autotests"),
+            ("bin", "src/bin", "autobins"),
+        ):
+            declared = {target["name"]: target.get("path") for target in data.get(kind, [])}
+            for name, path in declared.items():
+                if path is not None:
+                    source = posixpath.normpath(f"{directory}/{path}")
+                    targets[source] = (package["name"], f"{kind}:{name}")
+            parent = manifest.parent / conventional_dir
+            for source in (*parent.glob("*.rs"), *parent.glob("*/main.rs")):
+                name = source.stem if source.parent == parent else source.parent.name
+                if declared.get(name) is not None:
+                    continue
+                if package.get(auto, True) or name in declared:
+                    key = source.relative_to(repo_root).as_posix()
+                    targets.setdefault(key, (package["name"], f"{kind}:{name}"))
+    return targets
+
+
+def resolve_rust_crate_target(
+    check_rel: str, manifest_cache: dict[str, CargoTargets], repo_root: Path
+) -> tuple[str, str]:
+    key = str(repo_root)
+    if key not in manifest_cache:
+        manifest_cache[key] = cargo_check_targets(repo_root)
+    cargo_targets = manifest_cache[key]
+    check_dirs = ("code/rust/checks/", "code/rust/tests/", "code/rust/cognitive_warfare/tests/", "code/rust/src/")
+    if check_rel.startswith(check_dirs) and check_rel in cargo_targets:
+        return cargo_targets[check_rel]
+    # Historical v1 snapshots used src/checks and may lack their Cargo manifests.
     parts = check_rel.split("/")
     stem = Path(check_rel).stem
+    if not cargo_targets and check_rel.startswith("code/rust/tests/lggr/"):
+        return "lggr_derivations", f"test:{stem}"
     if check_rel.startswith("code/rust/src/cognitive_warfare/tests/"):
         return "inquiry-boundary", f"test:{stem}"
-    if check_rel.startswith("code/rust/tests/lggr/"):
-        return "lggr_derivations", f"test:{stem}"
-    if len(parts) >= 7 and parts[:4] == ["code", "rust", "src", "checks"]:
+    if parts[:4] == ["code", "rust", "src", "checks"] and len(parts) >= 7:
         pkg = parts[4]
-        tail = parts[5:]
-        if len(tail) == 3 and tail[0] == "src" and tail[1] == "bin":
+        if parts[5:-1] == ["src", "bin"]:
             return pkg, f"bin:{stem}"
-        if len(tail) == 2 and tail[0] == "tests":
+        if parts[5:-1] == ["tests"]:
             return pkg, f"test:{stem}"
-    if check_rel.startswith("code/rust/tests/"):
-        in_crate = check_rel[len("code/rust/") :]
-        test_tail = in_crate[len("tests/") :]
-        candidates = [
-            ("code/rust/Cargo.toml", "omega_codex_kernels", in_crate),
-            ("code/rust/tests/tfqm_engine/Cargo.toml", "tfqm_engine_integration_tests", f"../{test_tail}"),
-            ("code/rust/src/quantum_physics/Cargo.toml", "engine_quantum_physics", f"../../{in_crate}"),
-            ("code/rust/src/qed/Cargo.toml", "omega_qed", f"../../{in_crate}"),
-            ("code/rust/src/mub/Cargo.toml", "omega_mub", f"../../{in_crate}"),
-            ("code/rust/src/majorana/Cargo.toml", "engine_majorana", f"../../{in_crate}"),
-            ("code/rust/src/runtime/runtime/Cargo.toml", "engine_runtime", f"../../../{in_crate}"),
-            ("code/rust/src/checks/normal_forms/Cargo.toml", "normal_forms", f"../../../{in_crate}"),
-            ("code/rust/src/fsp/Cargo.toml", "tfqm_fsp", f"../../{in_crate}"),
-            ("code/rust/src/core/omega_codex_kernels/Cargo.toml", "omega_codex_kernels", f"../../../{in_crate}"),
-        ]
-        for manifest_rel, pkg, target_path in candidates:
-            if manifest_rel not in manifest_cache:
-                mpath = repo_root / manifest_rel
-                manifest_cache[manifest_rel] = mpath.read_text(encoding="utf-8") if mpath.is_file() else ""
-            mtxt = manifest_cache[manifest_rel]
-            found = _find_cargo_test_name(mtxt, target_path)
-            if found:
-                return pkg, f"test:{found}"
     if check_rel.startswith("code/rust/src/"):
         return "omega_codex_kernels", f"file:{stem}"
     return "workspace", f"file:{stem}"
-
-
-def _find_cargo_test_name(manifest_text: str, target_path: str) -> str | None:
-    in_test = False
-    name = None
-    found = None
-    for raw in manifest_text.splitlines():
-        t = raw.strip()
-        if t.startswith("["):
-            if in_test and found == target_path and name:
-                return name
-            in_test = t == "[[test]]"
-            name = None
-            found = None
-            continue
-        if in_test and "=" in t:
-            k, v = t.split("=", 1)
-            k = k.strip()
-            v = v.strip()
-            if v.startswith('"') and v.endswith('"'):
-                v = v[1:-1]
-                if k == "name":
-                    name = v
-                elif k == "path":
-                    found = v
-    if in_test and found == target_path and name:
-        return name
-    return None
 
 
 def _file_sha256_cached(rel_path: str, repo_root: Path, cache: dict[str, str | None]) -> str | None:
@@ -294,7 +299,7 @@ def build_artifact_locators(
     lean_by_module: dict[str, dict[str, Any]],
     repo_root: Path,
     file_sha_cache: dict[str, str | None],
-    manifest_cache: dict[str, str],
+    manifest_cache: dict[str, CargoTargets],
     reloc: dict[str, str],
 ) -> tuple[list[dict[str, Any]], dict[str, Any] | None]:
     """Losslessly convert all 15 v1 artifact keys and TFQ-* metadata into ArtifactLocator[] + legacy_source_record."""
@@ -664,7 +669,7 @@ def migrate_v1_to_v2(
     lean_by_module = {entry["module"]: entry for entry in v1.get("lean_inventory", [])}
 
     file_sha_cache: dict[str, str | None] = {}
-    manifest_cache: dict[str, str] = {}
+    manifest_cache: dict[str, CargoTargets] = {}
 
     v1_nodes = v1["nodes"]
     v1_edges = v1["edges"]
