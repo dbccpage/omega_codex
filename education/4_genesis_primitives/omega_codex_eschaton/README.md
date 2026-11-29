@@ -41,6 +41,7 @@ python education/4_genesis_primitives/omega_codex_eschaton/audit_coverage.py gen
 - **[Which end did you erase?](Witness_Erasure_and_Budget.md)** — Color the six-row Fano patch, choose a section and prepare a unary budget.
 - **[What would calibrate a clock?](Clock_and_Cone.md)** — Synchronize three clocks and compare two rules that agree on the null cone.
 - **[Can one mark serve nine questions?](Finite_Quantum_Fixtures.md)** — Test a shared assignment on nine rows and compare quadratic and cubic three-path readings.
+- **[Does agreement at every finite stage give you a world?](Crossover_Questions.md)** — Compare finite prefixes with global realization and state three typed questions for a cosmological crossover.
 - **[Classroom checks](lesson_checks.py)** — Run the finite examples and packet hash audit. The [committed report](verification/local_python.json) lists each check and its result.
 - **[machine_context.json](machine_context.json)** — Pinned source/receipt SHA-256 digests, 75-file `Derivation/` census (62 umbrella + `LocalStrategy` + 12 `ParkedAudit`), and lesson declaration map.
 - **[verification/local_python.json](verification/local_python.json)** — Deterministic output of `python lesson_checks.py`.

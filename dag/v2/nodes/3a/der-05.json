@@ -191,7 +191,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "eb2252f54a97458f804968fa1a7d512f5c98e0f3b282868543a58bf7d2deb84c",
+      "content_sha256": "2fcd6d50e286ed90a5c2c6540a8a561fe7709bfb79d147b14f24f7eaba264d39",
       "kind": "local_disk",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/coverage_ledger.json",
       "role": "document_reference"

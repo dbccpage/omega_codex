@@ -37387,7 +37387,9 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md"
+          "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Crossover_Questions.md",
+          "dag/derivations/08_finite_to_continuum/der_177_eschaton_crossover_question.md"
         ],
         "rust_modules": [
           "code/rust/src/presentation/completions/characters.rs"
@@ -133798,7 +133800,8 @@
         "doc_refs": [
           "dag/derivations/08_spine/der_14700_relativity_stage7.md",
           "education/4_genesis_primitives/omega_codex_eschaton/Clock_and_Cone.md",
-          "dag/derivations/08_spine/der_14700_eschaton_calibration.md"
+          "dag/derivations/08_spine/der_14700_eschaton_calibration.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Crossover_Questions.md"
         ],
         "rust_correspondence": "Exhaustively scans all 6,561 integer 2x2 matrices on {-4..4}^4 over 361 reduced rational displacements, all 729 binary quadratic forms quad11 on {-4..4}^3, and the dilate(2) and t^4 - x^4 cone-only countermodels.",
         "rust_modules": [

@@ -971,6 +971,27 @@ def check_finite_quantum_tables() -> dict[str, object]:
             "amplitude_triples": 125, "cubic_residual": 6}
 
 
+def check_prefix_and_scale() -> dict[str, object]:
+    # Lift the inverse of three one binary digit at a time.
+    residues = [0]
+    for k in range(1, 17):
+        modulus = 2 ** k
+        previous = residues[-1]
+        candidates = (previous, previous + modulus // 2)
+        lifts = [x for x in candidates if (3 * x - 1) % modulus == 0]
+        assert len(lifts) == 1
+        residues.append(lifts[0])
+        assert all(residues[k] % (2 ** j) == residues[j] for j in range(k + 1))
+    assert residues[1:7] == [1, 3, 3, 11, 11, 43]
+    for m in range(-50, 51):
+        discrepancy = abs(3 * m - 1)
+        assert discrepancy > 0
+        modulus = 2 ** discrepancy.bit_length()
+        assert (3 * m - 1) % modulus != 0
+    return {"check": "prefix_and_scale", "status": "PASS", "dyadic_levels": 16,
+            "integers_with_explicit_failing_modulus": 101}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -1045,6 +1066,7 @@ def run_all_checks() -> dict[str, object]:
         check_witness_erasure(),
         check_clock_calibration(),
         check_finite_quantum_tables(),
+        check_prefix_and_scale(),
         check_source_and_receipt_hashes(),
     ]
     return {

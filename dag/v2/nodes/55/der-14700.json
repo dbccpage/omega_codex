@@ -78,6 +78,12 @@
       "role": "document_reference",
       "path": "dag/derivations/08_spine/der_14700_eschaton_calibration.md",
       "content_sha256": "e0d86fb7ded730723bde627f260cbe8992e55586f6715217cfc2177f3e9c02e7"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Crossover_Questions.md",
+      "content_sha256": "7e5e58101fb8b9282ce0029cd3a3429b851211b10450814096f6031308defebb"
     }
   ],
   "bucket": "DERIVED",
