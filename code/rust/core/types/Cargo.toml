@@ -15,6 +15,7 @@ path = "lib.rs"
 doctest = false
 
 [dependencies]
+engine_number_theory = { path = "../../number_theory" }
 num-traits = "0.2"
 engine_policy = { path = "../policy" }
 num-bigint = { version = "0.4", features = ["serde"] }

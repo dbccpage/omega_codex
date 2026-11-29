@@ -68,13 +68,7 @@ impl ExactStepWitness {
         if denominator == 0 || numerator == 0 || numerator > denominator {
             return Err(ExactStepWitnessError::NotUnitInterval { numerator, denominator });
         }
-        let mut a = numerator;
-        let mut b = denominator;
-        while b != 0 {
-            let r = a % b;
-            a = b;
-            b = r;
-        }
+        let a = engine_number_theory::rational::gcd_u64(numerator, denominator);
         if a != 1 { return Err(ExactStepWitnessError::NotReduced { gcd: a }); }
         Ok(Self { step_index, numerator, denominator })
     }
@@ -99,5 +93,52 @@ mod tests {
         let rate = LearningRate::new(1, "eta");
         assert!(matches!(ExactStepWitness::certify(&rate, 1, 4), Ok(w) if w.denominator == 4));
         assert!(matches!(ExactStepWitness::certify(&rate, 2, 4), Err(ExactStepWitnessError::NotReduced { .. })));
+    }
+}
+
+#[cfg(test)]
+mod gcd_math_ownership {
+    use super::*;
+    #[test]
+    fn full_width_step_and_not_reduced_payload_are_preserved() {
+        let rate = LearningRate::new(1, "eta");
+        let witness = ExactStepWitness::certify(&rate, u64::MAX - 1, u64::MAX).unwrap();
+        assert_eq!(
+            (witness.step_index, witness.numerator, witness.denominator),
+            (1, u64::MAX - 1, u64::MAX)
+        );
+        assert_eq!(
+            ExactStepWitness::certify(&rate, u64::MAX, u64::MAX),
+            Err(ExactStepWitnessError::NotReduced { gcd: u64::MAX })
+        );
+        assert_eq!(
+            ExactStepWitness::certify(&rate, 2, 4),
+            Err(ExactStepWitnessError::NotReduced { gcd: 2 })
+        );
+        assert_eq!(
+            ExactStepWitness::certify(&rate, 1, 1).unwrap().denominator,
+            1
+        );
+    }
+    #[test]
+    fn label_step_and_unit_interval_refusals_keep_order() {
+        assert_eq!(
+            ExactStepWitness::certify(&LearningRate::new(0, " "), 0, 0),
+            Err(ExactStepWitnessError::EmptyLabel)
+        );
+        assert_eq!(
+            ExactStepWitness::certify(&LearningRate::new(0, "eta"), 0, 0),
+            Err(ExactStepWitnessError::ZeroStep)
+        );
+        let rate = LearningRate::new(1, "eta");
+        for (n, d) in [(0, 1), (1, 0), (2, 1)] {
+            assert_eq!(
+                ExactStepWitness::certify(&rate, n, d),
+                Err(ExactStepWitnessError::NotUnitInterval {
+                    numerator: n,
+                    denominator: d
+                })
+            );
+        }
     }
 }
