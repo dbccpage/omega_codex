@@ -172,8 +172,73 @@ def repair(root: Path) -> dict:
     return record
 
 
+def verify_receipt_update(root: Path, node: dict, artifact: dict, entry: dict, updates: list) -> None:
+    """Accept an explicit replacement only after checking both receipts and the new execution closure."""
+    matches = [
+        update for update in updates
+        if update["node_id"] == node["id"]
+        and update["artifact_index"] == entry["artifact_index"]
+        and update["current_receipt_sha256"] == artifact.get("bound_sha256")
+    ]
+    if len(matches) != 1 or entry["kind"] != "rust_check":
+        raise ValueError(f"Missing unique receipt replacement for {node['id']}")
+    update = matches[0]
+    if artifact.get("kind") != entry["kind"] or artifact.get("file") != entry["current_path"]:
+        raise ValueError(f"Replacement changes the original check identity for {node['id']}")
+
+    def checked_path(relative: str) -> Path:
+        path = (root / relative).resolve()
+        if not path.is_relative_to(root.resolve()) or path == root.resolve():
+            raise ValueError(f"Receipt path outside repository: {relative}")
+        return path
+
+    previous = update["previous_receipt_path"]
+    current = update["current_receipt_path"]
+    if previous != entry["hash_path"] or update["previous_receipt_sha256"] != entry["current_sha256"]:
+        raise ValueError(f"Previous receipt binding differs for {node['id']}")
+    if hashlib.sha256(checked_path(previous).read_bytes()).hexdigest() != update["previous_receipt_sha256"]:
+        raise ValueError(f"Historical receipt bytes differ for {node['id']}")
+    receipt_bytes = checked_path(current).read_bytes()
+    if artifact.get("receipt_path") != current or hashlib.sha256(receipt_bytes).hexdigest() != update["current_receipt_sha256"]:
+        raise ValueError(f"Current receipt binding differs for {node['id']}")
+    receipt = json.loads(receipt_bytes)
+    if receipt.get("schema") != "omega_codex.gated_execution_receipt/2" or receipt.get("result") != "PASS":
+        raise ValueError(f"Replacement receipt did not pass for {node['id']}")
+    for field in ("exit_code", "failures", "errors", "skipped"):
+        if type(receipt.get(field)) is not int or receipt[field] != 0:
+            raise ValueError(f"Replacement receipt has {field} for {node['id']}")
+    if type(receipt.get("tests_run")) is not int or receipt["tests_run"] <= 0:
+        raise ValueError(f"Replacement receipt has no executed tests for {node['id']}")
+    if receipt.get("worktree_clean_for_bound_files") is not True:
+        raise ValueError(f"Replacement receipt lacks a clean source revision for {node['id']}")
+    commit = receipt.get("commit")
+    if not isinstance(commit, str) or len(commit) != 40 or any(c not in "0123456789abcdef" for c in commit):
+        raise ValueError(f"Replacement receipt lacks a Git revision for {node['id']}")
+    bound = receipt.get("bound_sha256")
+    if not isinstance(bound, dict) or not bound or artifact["file"] not in bound:
+        raise ValueError(f"Replacement receipt does not bind its check for {node['id']}")
+    if receipt.get("check") != artifact["file"]:
+        raise ValueError(f"Replacement receipt names another check for {node['id']}")
+    if not isinstance(receipt.get("nodes"), list) or node["id"] not in receipt["nodes"]:
+        raise ValueError(f"Replacement receipt does not cover {node['id']}")
+    for relative, expected in bound.items():
+        if hashlib.sha256(checked_path(relative).read_bytes()).hexdigest() != expected:
+            raise ValueError(f"Replacement execution source differs: {relative}")
+        committed = subprocess.check_output(["git", "-C", str(root), "show", f"{commit}:{relative}"])
+        if hashlib.sha256(committed).hexdigest() != expected:
+            raise ValueError(f"Replacement Git source differs: {relative}")
+
+
 def check(root: Path) -> dict:
+    digest.cache_clear()
     record = load(root / RECORD)
+    update_path = root / "dag/v2/receipts/receipt_binding_updates.json"
+    updates = []
+    if update_path.is_file():
+        replacement_record = load(update_path)
+        if replacement_record.get("schema_version") != "omega_codex.receipt_binding_updates/1":
+            raise ValueError("Invalid receipt replacement record")
+        updates = replacement_record["updates"]
     nodes = {node["id"]: node for path in (root / "dag/v2/nodes").glob("*/*.json") for node in [load(path)]}
     for node in nodes.values():
         expected = hashlib.sha256(node["statement"].encode("utf-8")).hexdigest()
@@ -194,7 +259,7 @@ def check(root: Path) -> dict:
         node = nodes[entry["node_id"]]
         artifact = node["artifacts"][entry["artifact_index"]]
         if artifact[entry["hash_field"]] != entry["current_sha256"]:
-            raise ValueError(f"Repair record differs for {entry['node_id']}")
+            verify_receipt_update(root, node, artifact, entry, updates)
         if entry["review_status"] == "SOURCE_CHANGED_RE_REVIEW_REQUIRED" and node["gate_status"] == "APPROVED":
             raise ValueError(f"Changed evidence needs re-review for {entry['node_id']}")
     return record
