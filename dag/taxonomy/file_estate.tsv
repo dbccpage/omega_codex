@@ -29851,32 +29851,19 @@ lean4/Atpu/AtpuC5Census.lean	lean	pascal-case	no-direct-reference
 lean4/Atpu/AtpuC5Circuit.lean	lean	pascal-case	no-direct-reference		
 lean4/AuditMub6Axioms.lean	lean	pascal-case	no-direct-reference		
 lean4/AuthIncompleteness.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness.lean.doc.yaml	lean		no-direct-reference		
 lean4/AuthIncompleteness/.gitattributes	lean		no-direct-reference		
 lean4/AuthIncompleteness/Core.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/Core.lean.doc.yaml	lean		no-direct-reference		
 lean4/AuthIncompleteness/DirectTM.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/DirectTM.lean.doc.yaml	lean		no-direct-reference		
 lean4/AuthIncompleteness/Externality.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/Externality.lean.doc.yaml	lean		no-direct-reference		
 lean4/AuthIncompleteness/GlobalLift.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/GlobalLift.lean.doc.yaml	lean		no-direct-reference		
 lean4/AuthIncompleteness/MathlibBridge.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/MathlibBridge.lean.doc.yaml	lean		no-direct-reference		
 lean4/AuthIncompleteness/PDBridge.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/PDBridge.lean.doc.yaml	lean		no-direct-reference		
 lean4/AuthIncompleteness/PDModels.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/PDModels.lean.doc.yaml	lean		no-direct-reference		
 lean4/AuthIncompleteness/Replay.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/Replay.lean.doc.yaml	lean		no-direct-reference		
 lean4/AuthIncompleteness/TapeControl.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/TapeControl.lean.doc.yaml	lean		no-direct-reference		
 lean4/AuthIncompleteness/TapeTransition.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/TapeTransition.lean.doc.yaml	lean		no-direct-reference		
 lean4/AuthIncompleteness/Terminal.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/Terminal.lean.doc.yaml	lean		no-direct-reference		
 lean4/AuthIncompleteness/TokenCode.lean	lean	pascal-case	no-direct-reference		
-lean4/AuthIncompleteness/TokenCode.lean.doc.yaml	lean		no-direct-reference		
 lean4/AutoP/AutoPFinite/Boundary.lean	lean	pascal-case	no-direct-reference		
 lean4/AutoP/AutoPFinite/Core.lean	lean	pascal-case	no-direct-reference		
 lean4/AutoP/AutoPFinite/Relations.lean	lean	pascal-case	no-direct-reference		
@@ -29913,9 +29900,7 @@ lean4/BookedPhase/Round6.lean	lean	pascal-case	direct-reference	DER-9807	discret
 lean4/BookedPhase/SupportAware.lean	lean	pascal-case	direct-reference	DER-9806	formal-verification,linear-algebra,quantum-circuits
 lean4/BookedPhase/Unitarity.lean	lean	pascal-case	direct-reference	DER-9817	linear-algebra,quantum-circuits
 lean4/BornEffectValuation.lean	lean	pascal-case	no-direct-reference		
-lean4/BornEffectValuation.lean.doc.yaml	lean		no-direct-reference		
 lean4/BornGaussRat.lean	lean	pascal-case	no-direct-reference		
-lean4/BornGaussRat.lean.doc.yaml	lean		no-direct-reference		
 lean4/BornGaussianFiniteModel.lean	lean	pascal-case	no-direct-reference		
 lean4/BornGaussianFrameRays.lean	lean	pascal-case	no-direct-reference		
 lean4/BornGaussianParallelogramRigidity.lean	lean	pascal-case	no-direct-reference		
@@ -29923,9 +29908,7 @@ lean4/BornGaussianRationalFrameObstruction.lean	lean	pascal-case	no-direct-refer
 lean4/BornGaussianRationalNoColouring.lean	lean	pascal-case	no-direct-reference		
 lean4/BornGaussianTomographyReduction.lean	lean	pascal-case	no-direct-reference		
 lean4/BornHermitianCarrier.lean	lean	pascal-case	no-direct-reference		
-lean4/BornHermitianCarrier.lean.doc.yaml	lean		no-direct-reference		
 lean4/BornHermitianPsdDecomposition.lean	lean	pascal-case	no-direct-reference		
-lean4/BornHermitianPsdDecomposition.lean.doc.yaml	lean		no-direct-reference		
 lean4/BornHermitianTraceRepresentation.lean	lean	pascal-case	no-direct-reference		
 lean4/BornLinearExtension.lean	lean	pascal-case	no-direct-reference		
 lean4/BornNormalization.lean	lean	pascal-case	no-direct-reference		
@@ -30705,22 +30688,16 @@ lean4/FiniteToContinuum/ReachableDyadicGrowth.lean	lean	pascal-case	no-direct-re
 lean4/FiniteToContinuum/RetainedSourceRepair.lean	lean	pascal-case	no-direct-reference		
 lean4/FiniteToContinuum/SourceRealizationBoundary.lean	lean	pascal-case	no-direct-reference		
 lean4/FiniteWignerKernel.lean	lean	pascal-case	no-direct-reference		
-lean4/FiniteWignerKernel.lean.doc.yaml	lean		no-direct-reference		
 lean4/FiniteWignerSimilarity.lean	lean	pascal-case	no-direct-reference		
-lean4/FiniteWignerSimilarity.lean.doc.yaml	lean		no-direct-reference		
 lean4/FiniteWignerTheorem.lean	lean	pascal-case	no-direct-reference		
-lean4/FiniteWignerTheorem.lean.doc.yaml	lean		no-direct-reference		
 lean4/FoliatedFracton2Gauge.lean	lean	pascal-case	no-direct-reference		
 lean4/FourierLandingBypass.lean	lean	pascal-case	no-direct-reference		
 lean4/FreeLinearization.lean	lean	pascal-case	no-direct-reference		
 lean4/GaussIntKernel.lean	lean	pascal-case	no-direct-reference		
 lean4/GaussianMatrixRecoveryLift.lean	lean	pascal-case	no-direct-reference		
 lean4/GenesisCompTM.lean	lean	pascal-case	no-direct-reference		
-lean4/GenesisCompTM.lean.doc.yaml	lean		no-direct-reference		
 lean4/GenesisCompUniv.lean	lean	pascal-case	no-direct-reference		
-lean4/GenesisCompUniv.lean.doc.yaml	lean		no-direct-reference		
 lean4/GenesisComputation.lean	lean	pascal-case	no-direct-reference		
-lean4/GenesisComputation.lean.doc.yaml	lean		no-direct-reference		
 lean4/GenesisContextDecision.lean	lean	pascal-case	no-direct-reference		
 lean4/GleasonBornCompletion.lean	lean	pascal-case	no-direct-reference		
 lean4/GleasonComplexSphere.lean	lean	pascal-case	no-direct-reference		
@@ -30984,7 +30961,6 @@ lean4/Owe3095/IndexedIntervals.lean	lean	pascal-case	direct-reference	DER-16813	
 lean4/Owe3095/RationalAudit.lean	lean	pascal-case	no-direct-reference		
 lean4/PermutationUnitary.lean	lean	pascal-case	no-direct-reference		
 lean4/PhaseBlindFiber.lean	lean	pascal-case	no-direct-reference		
-lean4/PhaseBlindFiber.lean.doc.yaml	lean		no-direct-reference		
 lean4/PhaseBlindPresentation.lean	lean	pascal-case	no-direct-reference		
 lean4/PhaseFiber.lean	lean	pascal-case	no-direct-reference		
 lean4/PhaseKernels/CayleyStep.lean	lean	pascal-case	direct-reference	DER-11507	linear-algebra,quantum-channels,rings-and-algebras
@@ -31377,7 +31353,6 @@ lean4/ReversibilityGate.lean	lean	pascal-case	no-direct-reference
 lean4/RotationGroups.lean	lean	pascal-case	no-direct-reference		
 lean4/RuleCoverageBlindness.lean	lean	pascal-case	direct-reference	DER-104	finite-state-behavior,relational-structures
 lean4/SectorFormHermitian.lean	lean	pascal-case	no-direct-reference		
-lean4/SectorFormHermitian.lean.doc.yaml	lean		no-direct-reference		
 lean4/SideRecordMinimum.lean	lean	pascal-case	direct-reference	DER-209	enumeration,information-theory,sets-and-relations
 lean4/SignedTriangleSwitching.lean	lean	pascal-case	no-direct-reference		
 lean4/SnfRetirement/BqnfSlice.lean	lean	pascal-case	direct-reference	DER-10000,DER-10001,DER-10002,DER-10003,DER-10004,DER-10005	chain-complexes,databases,elementary-number-theory,graph-theory
@@ -31406,7 +31381,6 @@ lean4/TensorTomography.lean	lean	pascal-case	no-direct-reference
 lean4/Tfqm/.gitattributes	lean		no-direct-reference		
 lean4/Tfqm/AdditiveCharacter.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/AdmissionFloor.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/AdmissionFloor.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/AdmitCore.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/AdmitImport.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/AdmitInterpret.lean	lean	pascal-case	no-direct-reference		
@@ -31431,18 +31405,12 @@ lean4/Tfqm/BooleanValuationVsSimplex.lean	lean	pascal-case	no-direct-reference
 lean4/Tfqm/BoostComposition.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/BornGaussianMod2ClassRigidity.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/BornGaussianRationalExtensionObstruction.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/BornHermitianTraceRepresentation.lean.doc.yaml	lean		no-direct-reference		
-lean4/Tfqm/BornLinearExtension.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/BornMatrixCarrier.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/BornMatrixCarrier.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/BornPsdDecomposition.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/BornPsdDecomposition.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/BornRationalRayObstruction.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/BornRationalSphereObstruction.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/BornRationalSphereObstruction.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/BornRedundancyAxioms.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/BornTraceRepresentation.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/BornTraceRepresentation.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/BornUniquenessIntegerSlice.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/BuildabilitySetS.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/CADBranch.lean	lean	pascal-case	no-direct-reference		
@@ -31458,7 +31426,6 @@ lean4/Tfqm/CausalPriceList.lean	lean	pascal-case	no-direct-reference
 lean4/Tfqm/CellGrammar.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/CertificatePilot.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ChainRetraction.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/ChainRetraction.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/ChiralAnomalyInflow.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ChiralSuperconductorCore.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ClassicalActionWave.lean	lean	pascal-case	no-direct-reference		
@@ -31470,14 +31437,12 @@ lean4/Tfqm/CochainObstruction.lean	lean	pascal-case	no-direct-reference
 lean4/Tfqm/CochainWindow.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/CofiberBanachQuotient.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/CollapseBarrier.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/CollapseBarrier.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/CollapseDilations.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/CollarGluing.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ColorTwinCoverage.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/CommutativeFlatMoments.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ComplexCoefficientScalars.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ComplexFieldSelection.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/ComplexFieldSelection.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/Complexification.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/CompositionTensorMub.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ConcreteMubFlatExtension.lean	lean	pascal-case	no-direct-reference		
@@ -32129,7 +32094,6 @@ lean4/Tfqm/DeltoidCuspLiteralSemantics.lean	lean	pascal-case	no-direct-reference
 lean4/Tfqm/DeltoidCuspLiteralVector.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/DeltoidCuspPhaseReduction.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/DemandAccounting.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/DemandAccounting.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/DescentFailureWithoutEscape.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/DilationCount.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/DiquarkAntitripletChannel.lean	lean	pascal-case	no-direct-reference		
@@ -32142,7 +32106,6 @@ lean4/Tfqm/DiscreteQuantumTeleportation.lean	lean	pascal-case	no-direct-referenc
 lean4/Tfqm/DiscreteSpinfoamAmplitudes.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/DiscreteSuperdenseCoding.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/DiscreteTimeStoneSpec.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/DiscreteTimeStoneSpec.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/DiscreteWignerNegativityResource.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/DressingFieldBphzContinuumFence.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/DressingFieldCkmPhysicsFence.lean	lean	pascal-case	no-direct-reference		
@@ -32203,7 +32166,6 @@ lean4/Tfqm/FqhLaughlinBraiding.lean	lean	pascal-case	no-direct-reference
 lean4/Tfqm/FrameAdditivity.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/FramePotentialObstruction.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/FreeMonoidNoniso.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/FreeMonoidNoniso.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/FreshLetterRecoveryContracts.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/FrontierAreaSpectrum.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/FrontierClassical6j.lean	lean	pascal-case	no-direct-reference		
@@ -32251,7 +32213,6 @@ lean4/Tfqm/GaugeTorsionQuadraticObstruction.lean	lean	pascal-case	no-direct-refe
 lean4/Tfqm/GaugeTorsorOriginObstruction.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/GaugeTorusSpectralChecks.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/GaussRatAutomorphisms.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/GaussRatAutomorphisms.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/GenesisCarrierBridge.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/GenesisDemandPolicy.lean	lean	pascal-case	direct-reference	DER-17108	finite-state-behavior,relational-structures
 lean4/Tfqm/GenesisFspBridge.lean	lean	pascal-case	no-direct-reference		
@@ -32284,19 +32245,12 @@ lean4/Tfqm/HeisenbergRepresentationUniqueness.lean	lean	pascal-case	no-direct-re
 lean4/Tfqm/Higher2GroupBraiding.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/HigherDimConductorBounds.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/HilbertLiftCompletion.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/HilbertLiftCompletion.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/HilbertLiftComplexCarrier.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/HilbertLiftComplexCarrier.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/HilbertLiftFiniteTower.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/HilbertLiftFiniteTower.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/HilbertLiftIntrinsicUniformity.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/HilbertLiftIntrinsicUniformity.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/HilbertLiftL2Model.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/HilbertLiftL2Model.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/HilbertLiftOperators.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/HilbertLiftOperators.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/HilbertLiftRationalUniformity.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/HilbertLiftRationalUniformity.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/HilbertMubFamily.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/HilbertMubStructure.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/HilbertPhaseNormalization.lean	lean	pascal-case	no-direct-reference		
@@ -32319,7 +32273,6 @@ lean4/Tfqm/HilbertWalkRationals.lean	lean	pascal-case	no-direct-reference
 lean4/Tfqm/HilbertWalkSameContract.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/HilbertWalkScale.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/HistoryReport.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/HistoryReport.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/HyperGramianObstruction.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/IdentityConvention.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/Imported/ConditionalDensityLift/Xi.lean	lean	pascal-case	no-direct-reference		
@@ -32662,7 +32615,6 @@ lean4/Tfqm/Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean	lean	pasc
 lean4/Tfqm/Imported/import_manifest.json	lean		no-direct-reference		
 lean4/Tfqm/Imported/import_manifest_programmes.json	lean		no-direct-reference		
 lean4/Tfqm/InertDiamond.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/InertDiamond.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/InformationProductBoundary.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/InstantonDyonGas.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/IntegralRefinementC3C6.lean	lean	pascal-case	no-direct-reference		
@@ -32759,7 +32711,6 @@ lean4/Tfqm/NonAbelianGaugeSigns.lean	lean	pascal-case	no-direct-reference
 lean4/Tfqm/NormApproximationFrontier.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/NormalizedTriplesChart.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ObligationMonoid.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/ObligationMonoid.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/ObserverDeclarationRefusal.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ObserverPresheafAxis1WellfoundedAdmission.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ObserverPresheafAxis3Relabeling.lean	lean	pascal-case	no-direct-reference		
@@ -32768,7 +32719,6 @@ lean4/Tfqm/ObserverPresheafReceiptLimits.lean	lean	pascal-case	no-direct-referen
 lean4/Tfqm/OctahedralDepolarizingThreshold.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/OctahedralMubCliftonKent.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/OldImageInjective.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/OldImageInjective.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/OntologyBasic.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/OntologyPrimitiveBridge.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/OperationalAxiomSelection.lean	lean	pascal-case	no-direct-reference		
@@ -32787,7 +32737,6 @@ lean4/Tfqm/PointedObstructionClassifier.lean	lean	pascal-case	no-direct-referenc
 lean4/Tfqm/PolynomialEncoding.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PositivePairMass.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PregenConstructive.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PregenConstructive.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PregenesisContextFidelity.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PregenesisDeclaredInputFloor.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PregenesisDriverBSeventhEvent.lean	lean	pascal-case	no-direct-reference		
@@ -32805,7 +32754,6 @@ lean4/Tfqm/PregenesisWdpIncidenceTransport.lean	lean	pascal-case	no-direct-refer
 lean4/Tfqm/PregenesisWdpPhiWellDefinedL1Duality.lean	lean	pascal-case	direct-reference	DER-17103	algebraic-topology,optimization
 lean4/Tfqm/PrimToQmSelection.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PrimdiffAxioms.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PrimdiffAxioms.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PrimePWignerPhaseSpace.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PrimitiveAdmissibleRepair.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PrimitiveDifferenceBridge.lean	lean	pascal-case	no-direct-reference		
@@ -32822,47 +32770,26 @@ lean4/Tfqm/ProjectionEscapeResidual.lean	lean	pascal-case	no-direct-reference
 lean4/Tfqm/ProjectionFiberPrimitiveDifference.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PromptBellRational.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PromptBornBoundaries.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaries.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope01.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope01.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope02.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope02.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope03.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope03.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope04.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope04.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope05.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope05.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope06.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope06.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope07.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope07.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope08.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope08.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope09.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope09.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope10.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope10.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope11.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope11.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope12.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope12.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope13.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope13.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope14.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope14.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope15.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope15.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope16.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope16.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope17.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope17.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope18.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope18.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope19.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope19.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornBoundaryScope20.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptBornBoundaryScope20.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptBornGap.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PromptBornRay.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PromptBoundaries.lean	lean	pascal-case	no-direct-reference		
@@ -32874,58 +32801,32 @@ lean4/Tfqm/PromptDeclaredInterface.lean	lean	pascal-case	no-direct-reference
 lean4/Tfqm/PromptDynamics.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PromptEntropyExact.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PromptGenesisImplementation.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptGenesisImplementation.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope01.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope01.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope02.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope02.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope03.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope03.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope04.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope04.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope05.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope05.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope06.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope06.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope07.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope07.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope08.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope08.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope09.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope09.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope10.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope10.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope11.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope11.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope12.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope12.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope13.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope13.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope14.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope14.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope15.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope15.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope16.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope16.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope17.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope17.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope18.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope18.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope19.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope19.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1ImportScope20.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1ImportScope20.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptL1Imports.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/PromptL1Imports.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/PromptPhaseScope.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PromptResources.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PromptStructure.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ProtectedAnswerTransport.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/PythagoreanPellTsirelsonConvergence.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/QcConcatenation.lean.doc.yaml	lean		no-direct-reference		
-lean4/Tfqm/QcEntropySink.lean.doc.yaml	lean		no-direct-reference		
-lean4/Tfqm/QcRepairQueue.lean.doc.yaml	lean		no-direct-reference		
-lean4/Tfqm/QcSelfObstruction.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/QuadIncompatibility.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/QuadraticGaussReduction.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/QuantumWalkSymmetricCayley.lean	lean	pascal-case	no-direct-reference		
@@ -32936,26 +32837,21 @@ lean4/Tfqm/README.md	lean		no-direct-reference
 lean4/Tfqm/RENAMES.json	lean		no-direct-reference		
 lean4/Tfqm/RationalLieSpan.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/RealificationJ.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/RealificationJ.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/RectangularQuadraticExclusion.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ReehSchliederImport.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/RefineSeparates.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/RefineSeparates.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/RefinementSubsystemTower.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ReggePachnerWdw.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ReportDynamics.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ResidualDensityBridge.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ResidualSectorWeights.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/ResidualSectorWeights.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/RetainedProfileCecBridge.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/RibbonCategoryCatalog.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/RichardsonErrorMitigation.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/RootDiffStructure.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/RootDiffStructure.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/RouteCFourierLandingBypass.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ScopeFirebreak.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/SectorFormUniqueness.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/SectorFormUniqueness.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/SelectedProjectedMap.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/SharedCharacter.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/SharedKernelAdditiveCharacter.lean	lean	pascal-case	no-direct-reference		
@@ -32963,11 +32859,8 @@ lean4/Tfqm/ShorNineQubitCode.lean	lean	pascal-case	no-direct-reference
 lean4/Tfqm/Simplicial3complexCayleyEvolution.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/SimplicialAreaLawPageCurve.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/SixOperations.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/SixOperations.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/SnCarrierPfp.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/SnCarrierPfp.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/SnOffImageRefusal.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/SnOffImageRefusal.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/SolverFrontier.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/SparseLanding.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/SparseLandingGeneral.lean	lean	pascal-case	no-direct-reference		
@@ -33046,26 +32939,17 @@ lean4/Tfqm/TripleGaugeReduction.lean	lean	pascal-case	no-direct-reference
 lean4/Tfqm/TripleHadamardDephase.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/U1AngleAddition.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/U1CauchyCircleCompletion.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/U1CauchyCircleCompletion.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/U1CayleyProjectiveCircle.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/U1CayleyProjectiveCircle.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/U1ChebyshevCauchyBridge.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/U1ChebyshevCauchyBridge.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/U1CircleIntegerWitness.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/U1CyclotomicTorsionTower.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/U1CyclotomicTorsionTower.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/U1PhaseSynthesis.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/U1PhaseSynthesis.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/U1PowerMapInjectivity.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/U1PowerMapInjectivity.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/U1PythagoreanObstruction.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/U1PythagoreanObstruction.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/U1QuadraticTowerAndCayleyStone.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/U1QuadraticTowerAndCayleyStone.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/U1ResiduesOrderFour.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/U1SelectorBoundary.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/U1SelectorSegment.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/U1SelectorSegment.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/U1TorsionExclusion.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/UniformRuleErasesSeparation.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/UniqueDescendedDynamics.lean	lean	pascal-case	no-direct-reference		
@@ -33074,17 +32958,11 @@ lean4/Tfqm/VarietyFisher.lean	lean	pascal-case	no-direct-reference
 lean4/Tfqm/VarietyGraph.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/WallTransport.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/WdpBridgeObligations.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/WdpBridgeObligations.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/WdpDegree1Window.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/WdpDegree1Window.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/WdpDiagnosticRouting.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/WdpDiagnosticRouting.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/WdpGrowthNoRepair.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/WdpGrowthNoRepair.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/WdpProtectedQuestions.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/WdpProtectedQuestions.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/WdpQuotientSequence.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/WdpQuotientSequence.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/WeightedL1Duality.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/WeylCcrResidual.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/WilsonSpeciesCount.lean	lean	pascal-case	no-direct-reference		
@@ -33103,7 +32981,6 @@ lean4/Tfqm/WorldResidualGrowth.lean	lean	pascal-case	no-direct-reference
 lean4/Tfqm/WorldWGOCSealedRefusal.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ZeroRelInvariance.lean	lean	pascal-case	no-direct-reference		
 lean4/Tfqm/ZeroRelVariety.lean	lean	pascal-case	no-direct-reference		
-lean4/Tfqm/lakefile.lean.doc.yaml	lean		no-direct-reference		
 lean4/Tfqm/majorana_claim_oracle.py	lean		no-direct-reference		
 lean4/Tfqm/provenance.md	lean		no-direct-reference		
 lean4/Tfqm/qm_compose_monoidal_structure.md	lean		no-direct-reference		
@@ -33123,13 +33000,13 @@ lean4/Tfqm/qm_wave6_completion_axiom_audit.md	lean		no-direct-reference
 lean4/Tfqm/qm_wave7_completion.md	lean		no-direct-reference		
 lean4/Tfqm/qm_wave7_completion_axiom_audit.md	lean		no-direct-reference		
 lean4/Tfqm/test_majorana_boundary.py	lean		no-direct-reference		
-lean4/TfqmAuthorization/Omega/AuthorizationComparison.lean	lean	pascal-case	no-direct-reference		
-lean4/TfqmAuthorization/Omega/lake-manifest.json	lean		no-direct-reference		
-lean4/TfqmAuthorization/Omega/lakefile.toml	lean		no-direct-reference		
-lean4/TfqmAuthorization/Omega/lean-toolchain	lean		no-direct-reference		
-lean4/TfqmAuthorization/lake-manifest.json	lean		no-direct-reference		
-lean4/TfqmAuthorization/lakefile.toml	lean		no-direct-reference		
-lean4/TfqmAuthorization/lean-toolchain	lean		no-direct-reference		
+lean4/TfqmAuth/Omega/AuthorizationComparison.lean	lean	pascal-case	no-direct-reference		
+lean4/TfqmAuth/Omega/lake-manifest.json	lean		no-direct-reference		
+lean4/TfqmAuth/Omega/lakefile.toml	lean		no-direct-reference		
+lean4/TfqmAuth/Omega/lean-toolchain	lean		no-direct-reference		
+lean4/TfqmAuth/lake-manifest.json	lean		no-direct-reference		
+lean4/TfqmAuth/lakefile.toml	lean		no-direct-reference		
+lean4/TfqmAuth/lean-toolchain	lean		no-direct-reference		
 lean4/TfqmBornReadout/lake-manifest.json	lean		no-direct-reference		
 lean4/TfqmBornReadout/lakefile.toml	lean		no-direct-reference		
 lean4/TfqmBornReadout/lean-toolchain	lean		no-direct-reference		

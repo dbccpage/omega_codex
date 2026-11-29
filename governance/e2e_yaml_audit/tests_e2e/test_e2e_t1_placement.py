@@ -59,6 +59,7 @@ def test_f8_governance_rust_directory_layout_intact(repo_root: Path) -> None:
 def test_f8_123_lean_doc_yamls_explicitly_accounted(lean_corpus: dict[str, Any]) -> None:
     doc_yamls: list[str] = lean_corpus["doc_yamls"]
     lean_files: list[str] = lean_corpus["lean_files"]
+    assert all(path.startswith("governance/lean4/") for path in doc_yamls)
     total, matched, orphans = verify_lean_doc_yamls(doc_yamls, lean_files)
     assert total == 123, f"Expected 123 *.lean.doc.yaml files, got {total}"
     assert len(matched) == 116, f"Expected 116 matched doc YAMLs, got {len(matched)}"

@@ -103,10 +103,13 @@ def discover_lean_files(repo_root: Path) -> tuple[list[str], list[str]]:
     walk_paths, _ = walk_non_build_files(lean_root)
     disk_full = [f"lean4/{p}" for p in walk_paths]
 
+    governance_docs, _ = walk_non_build_files(repo_root / "governance/lean4")
+    disk_full.extend(f"governance/lean4/{p}" for p in governance_docs if p.endswith(".lean.doc.yaml"))
+
     git_dir = repo_root / ".git"
     if git_dir.exists():
         try:
-            git_lean = git_ls_files(repo_root, "lean4")
+            git_lean = git_ls_files(repo_root, "lean4", "governance/lean4")
             case_map = canonicalize_git_case(disk_full, git_lean)
             disk_full = [case_map[p] for p in disk_full]
         except subprocess.CalledProcessError:

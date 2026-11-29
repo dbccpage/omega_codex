@@ -661,7 +661,7 @@ def find_stray_rust_record_files(repo_root: Path) -> list[str]:
 
 
 def find_stray_lean_record_files(repo_root: Path) -> list[str]:
-    """Find any file inside `governance/lean4/` that does not end with `.contract.score.yaml`."""
+    """Find files in `governance/lean4/` outside the contract and Lean documentation formats."""
     gov_lean_root = repo_root / "governance/lean4"
     if not gov_lean_root.is_dir():
         return []
@@ -670,7 +670,7 @@ def find_stray_lean_record_files(repo_root: Path) -> list[str]:
         dirnames[:] = sorted(d for d in dirnames if d not in BUILD_SKIP_DIRS)
         cur = Path(dirpath)
         for fn in sorted(filenames):
-            if not fn.endswith(".contract.score.yaml"):
+            if not fn.endswith((".contract.score.yaml", ".lean.doc.yaml")):
                 strays.append((cur / fn).relative_to(repo_root).as_posix())
     return sorted(strays)
 
@@ -727,7 +727,7 @@ def verify_lean_doc_yamls(
     matched: list[str] = []
     orphans: list[str] = []
     for doc_rel in sorted(doc_yamls):
-        stem_lean = doc_rel[: -len(".doc.yaml")]
+        stem_lean = doc_rel.removeprefix("governance/").removesuffix(".doc.yaml")
         if stem_lean.lower() in lean_set:
             matched.append(doc_rel)
         else:

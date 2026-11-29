@@ -221,7 +221,7 @@ def rust_records_loaded(repo_root: Path) -> dict[str, Any]:
 
 @pytest.fixture(scope="session")
 def lean_corpus(repo_root: Path) -> dict[str, Any]:
-    """Discover all `lean4/` `.lean` and `.lean.doc.yaml` files (Git-cased) and hash `.lean` sources."""
+    """Discover Lean sources and governance documentation companions, and hash the Lean sources."""
     lean_files, doc_yamls = discover_lean_files(repo_root)
     git_lean = git_ls_files(repo_root, "lean4")
     lean_disk_paths = [repo_root / p for p in lean_files]
