@@ -1,6 +1,6 @@
 # Research paper operations
 
-This package brings Anomalon's paper-authoring workflow into Omega Codex. Run these commands from the Codex repository root with Python 3.12.
+This package brings Anomalon's paper-authoring workflow into Omega Codex. The [operations entry point](../../operations/omega_codex_research_papers/README.md) runs the same CLI. Run these commands from the Codex repository root with Python 3.12.
 
 ```powershell
 py -3.12 -m apps.codex_papers edition scaffold --dest "paper directory" --slug example --title "Example"
