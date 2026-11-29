@@ -1,0 +1,52 @@
+{
+  "schema_version": "omega.scoped-lean-proof.v1",
+  "AuthorityEffect": "None",
+  "obligation": "6nf.trivial_jd_characterization",
+  "node": "OWE-7005",
+  "scope": "Semantic projection/join characterization and maximal-proper reduction; no chase or Rust correctness claim.",
+  "obligation_status": "open_partial_semantic_slice",
+  "other_obligations": "unchanged",
+  "base_revision": "558c0f00c5c630a67cc1d6d17a4556569f6a42dd",
+  "command": "lake build +SnfRetirement.SixNf",
+  "exit_code": 0,
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "source_hash_encoding": "utf8-lf",
+  "sources": {
+    "lean4/SnfRetirement/SixNf.lean": "228227797b62dc519e637bfe78e160761c90e1584343d56f447abf4a439d6431",
+    "lakefile.toml": "6da2e2042cc89f857f2473c7907a923ba9e92d41b8a77145605e02449fd58612",
+    "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+  },
+  "declarations": {
+    "SnfRetirement.SixNf.singleton_maximal_not_cover": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNf.trivial_holds": [
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNf.trivial_jd_characterization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNf.maximalProper_covers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNf.sixNF_iff_not_maximal_holds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNf.row_reconstructs": [],
+    "SnfRetirement.SixNf.holds_iff_lossless": [],
+    "SnfRetirement.SixNf.maximalProper_proper": [],
+    "SnfRetirement.SixNf.maximal_reconstruction_refines": [],
+    "SnfRetirement.SixNf.maximal_holds_of_proper_holds": []
+  },
+  "build_log": {
+    "sha256": "d0b8ab0fa5dcc2da7a911b3b49b12ebcf5d4faf758a5358f324ec84990542cba",
+    "bytes": 1354,
+    "encoding": "base64",
+    "original_bytes": "4oS5IFsyLzJdIEJ1aWx0IFNuZlJldGlyZW1lbnQuU2l4TmYgKDMycykNCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNjY6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYucm93X3JlY29uc3RydWN0cycgZG9lcyBub3QgZGVwZW5kIG9uIGFueSBheGlvbXMNCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNjc6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYuaG9sZHNfaWZmX2xvc3NsZXNzJyBkb2VzIG5vdCBkZXBlbmQgb24gYW55IGF4aW9tcw0KaW5mbzogbGVhbjQvU25mUmV0aXJlbWVudC9TaXhOZi5sZWFuOjE2ODowOiAnU25mUmV0aXJlbWVudC5TaXhOZi5zaW5nbGV0b25fbWF4aW1hbF9ub3RfY292ZXInIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgUXVvdC5zb3VuZF0NCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNjk6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYudHJpdmlhbF9ob2xkcycgZGVwZW5kcyBvbiBheGlvbXM6IFtRdW90LnNvdW5kXQ0KaW5mbzogbGVhbjQvU25mUmV0aXJlbWVudC9TaXhOZi5sZWFuOjE3MDowOiAnU25mUmV0aXJlbWVudC5TaXhOZi50cml2aWFsX2pkX2NoYXJhY3Rlcml6YXRpb24nIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgQ2xhc3NpY2FsLmNob2ljZSwgUXVvdC5zb3VuZF0NCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNzE6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYubWF4aW1hbFByb3Blcl9wcm9wZXInIGRvZXMgbm90IGRlcGVuZCBvbiBhbnkgYXhpb21zDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mLmxlYW46MTcyOjA6ICdTbmZSZXRpcmVtZW50LlNpeE5mLm1heGltYWxQcm9wZXJfY292ZXJzJyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIFF1b3Quc291bmRdDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mLmxlYW46MTczOjA6ICdTbmZSZXRpcmVtZW50LlNpeE5mLm1heGltYWxfcmVjb25zdHJ1Y3Rpb25fcmVmaW5lcycgZG9lcyBub3QgZGVwZW5kIG9uIGFueSBheGlvbXMNCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNzQ6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYubWF4aW1hbF9ob2xkc19vZl9wcm9wZXJfaG9sZHMnIGRvZXMgbm90IGRlcGVuZCBvbiBhbnkgYXhpb21zDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mLmxlYW46MTc1OjA6ICdTbmZSZXRpcmVtZW50LlNpeE5mLnNpeE5GX2lmZl9ub3RfbWF4aW1hbF9ob2xkcycgZGVwZW5kcyBvbiBheGlvbXM6IFtwcm9wZXh0LCBRdW90LnNvdW5kXQ0KQnVpbGQgY29tcGxldGVkIHN1Y2Nlc3NmdWxseSAoMiBqb2JzKS4NCg=="
+  }
+}
