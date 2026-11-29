@@ -227,12 +227,15 @@ routine, historical counterexample and source publication. Per-file unit-only
 coverage remains unmeasured.
 
 The [signed and unsigned GCD consumer batch](SLICE_3_SCALAR_GCD_CONSUMERS.md)
-retires two private signed loops and one inline unsigned loop using the actual
-existing number-theory APIs. Domain guard order, typed refusals and full scalar
-widths stay unchanged; thirteen other old functions are byte-identical. Only one
-already locked normal Core types dependency edge is added. Fifteen selected
-local unit methods are prepared; execution is pending and all three findings
-remain open.
+retires two private signed loops and one inline unsigned loop using actual
+existing number-theory APIs. Fifteen focused local units passed, zero failed or
+ignored, including six new signed/full-width/refusal-order regressions. Domain
+guards, typed errors, thirteen other old functions and provider source stay
+unchanged. One already locked normal Core types dependency edge is added, with
+no new package or reverse path. Its [local
+verification](scalar_gcd_consumers_local_verification.json) preserves
+source-bound routines and the original publication. Per-file unit-only coverage
+remains unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.

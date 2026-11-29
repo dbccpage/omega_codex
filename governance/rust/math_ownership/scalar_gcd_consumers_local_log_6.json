@@ -1,0 +1,6 @@
+{
+  "encoding": "utf-8",
+  "raw_stdout_bytes": 768,
+  "raw_stdout_sha256": "22d58944d39c020bd352f0e1b0904fb103a4adb208e1b3d4184c0a80ba7b6a5b",
+  "stdout": "   Compiling omega_machine_learning v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\sciences\\machine_learning)\n    Finished `test` profile [unoptimized] target(s) in 1.52s\n     Running unittests lib.rs (C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\omega_machine_learning-7729ec82d336253a.exe)\n\nrunning 4 tests\ntest learning_rate::gcd_math_ownership::label_step_and_unit_interval_refusals_keep_order ... ok\ntest learning_rate::tests::exact_witness_holds ... ok\ntest learning_rate::gcd_math_ownership::full_width_step_and_not_reduced_payload_are_preserved ... ok\ntest learning_rate::tests::new_and_fence ... ok\n\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 101 filtered out; finished in 0.00s\n\n"
+}

@@ -1,0 +1,6 @@
+{
+  "encoding": "utf-8",
+  "raw_stdout_bytes": 676,
+  "raw_stdout_sha256": "35f49fdcf6a687de66ddd6537349fe284c2ed5cfd5a6aaf0b915128ce1074138",
+  "stdout": "   Compiling omega_economics v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\sciences\\economics)\n    Finished `test` profile [unoptimized] target(s) in 2.61s\n     Running unittests lib.rs (C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\omega_economics-56fae9ab1ee8dd1e.exe)\n\nrunning 3 tests\ntest capm::gcd_math_ownership::signed_zero_and_full_width_excess_keep_fraction_parts ... ok\ntest capm::tests::new_and_fence ... ok\ntest capm::gcd_math_ownership::signed_minimum_product_and_constructor_refusals_stay_typed ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 169 filtered out; finished in 0.00s\n\n"
+}
