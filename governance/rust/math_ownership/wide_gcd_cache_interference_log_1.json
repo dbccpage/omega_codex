@@ -1,0 +1,6 @@
+{
+  "encoding": "utf-8",
+  "raw_stdout_bytes": 740,
+  "raw_stdout_sha256": "c1ff5bb7c8b42a3dfe295838c6c0c2a81814a2b17573e6b742713825ff8a8c44",
+  "stdout": "   Compiling engine_number_theory v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\rust-layout-math-phase1\\omega_codex\\code\\rust\\number_theory)\n    Finished `test` profile [unoptimized] target(s) in 32.98s\n     Running unittests lib.rs (C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\engine_number_theory-e24c8a8a0896e874.exe)\n\nrunning 3 tests\ntest rational::checked_gcd_i128_tests::full_width_signed_values_and_zeros_keep_positive_divisors ... ok\ntest rational::checked_gcd_i128_tests::minimum_and_both_zero_have_typed_refusals ... ok\ntest rational::checked_gcd_i128_tests::bounded_values_match_independent_divisor_search ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 274 filtered out; finished in 0.03s\n\n"
+}

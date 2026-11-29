@@ -239,6 +239,62 @@
     "interpreter_limits_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/interpreter_limits.json",
       "sha256_lf": "47188bc077b569cf4d0802227064a889ae3f2246ac406dbd224dec729808e3d4"
+    },
+    "reading_f_classes_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json",
+      "sha256_lf": "f56a689b814c73eb7e19a22c09d523a3b2006180fc3d5a1ddf73704679b5ad2c"
+    },
+    "succession_duration_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/succession_duration.json",
+      "sha256_lf": "44a3e17707c67371a01d1e8e1eab2aca44ef7f5c379957afd185ed51ad01984e"
+    },
+    "transport_obstruction_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/transport_obstruction.json",
+      "sha256_lf": "38db0159957cec1c7eaa0aeea3a3ef28885043847dbfbaf470a71d1ea5b93634"
+    },
+    "observer_visibility_receipt": {
+      "repo_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_observer_visibility_verification.json",
+      "sha256_lf": "510993dd6bd12840432fba5322ce2561485e69be643e449d9e97b9e71935e3c0"
+    },
+    "difference_erasure_receipt": {
+      "repo_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_difference_erasure_verification.json",
+      "sha256_lf": "39eed2cde9995b6c430c6e0bcaef88e028079771fb21e82d73e4af6a5d58480f"
+    },
+    "occurrence_cost_receipt": {
+      "repo_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_occurrence_cost_verification.json",
+      "sha256_lf": "5b0da0e36f42a8c20bde2336cb313f494be8a99a0887823a8d2251514a06221b"
+    },
+    "unary_budget_receipt": {
+      "repo_path": "dag/derivations/08_spine/obligation_derivations/evidence/UnaryWitnessBudget.json",
+      "sha256_lf": "a02de47403ef245c47bf99be778b7c994c6c72d7272768d68c2541063791b681"
+    },
+    "wdp_cone_interval_calibration_verification_binding": {
+      "repo_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cone_interval_calibration_verification.json",
+      "sha256_lf": "a21306f0cd5d4a3f8d2b8ea4cb67b26097cc5e3a3ffdcef230df88b803a38828"
+    },
+    "clock_comparison_binding": {
+      "repo_path": "dag/derivations/06_wdp/clock_comparison/evidence/lean_receipts/clock_comparison.json",
+      "sha256_lf": "d508693d8bea0eb7b9f0a05b11bc396d51d6c7f9639e3dfa4bc582b8d5e86fd8"
+    },
+    "wdp_cabello_parity_verification_binding": {
+      "repo_path": "dag/derivations/integration/evidence/lean_receipts/wdp_cabello_parity_verification.json",
+      "sha256_lf": "856c25646eaaa6931d7fd1cba8eecea65abec7f1ede959672025f473bf08a19e"
+    },
+    "wdp_interference_verification_binding": {
+      "repo_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_interference_verification.json",
+      "sha256_lf": "b48433d817e1cea95580fb7439ac58a3df491c0a75a8a420fbb6780dd35aacf5"
+    },
+    "wdp_finite_commutator_trace_verification_binding": {
+      "repo_path": "dag/derivations/integration/evidence/lean_receipts/wdp_finite_commutator_trace_verification.json",
+      "sha256_lf": "11dca64b361662483d91ef0c1ac07839e4e7bbbd828de6c3ed0fdc74147bbbd5"
+    },
+    "ftc_dyadic_dual_threads_verification_binding": {
+      "repo_path": "dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json",
+      "sha256_lf": "5e95dbe91829942e9cbe148526c52aef213ec2bd0b92146118c3c65d841d251e"
+    },
+    "wdp_joint_lorentzian_causal_spinor_verification_binding": {
+      "repo_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json",
+      "sha256_lf": "19c1ee31f98fe4a4907e5e771239c106cf9d9a791af9d4f860faf328f611a866"
     }
   },
   "sealed_source_inventory": {
@@ -707,6 +763,157 @@
       ],
       "finite_checks": [
         "interpreter_limits"
+      ]
+    },
+    {
+      "id": "s6_1",
+      "title": "How many ways can two entries tell 1 from 2?",
+      "lesson": "Reading_F_Classes.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.ReadingFClasses.ternaryDelta",
+        "OmegaCodexEschaton.ReadingFClasses.ternaryResult",
+        "OmegaCodexEschaton.ReadingFClasses.ternary_applies",
+        "OmegaCodexEschaton.ReadingFClasses.ternary_valid",
+        "OmegaCodexEschaton.ReadingFClasses.ternary_item_minimum",
+        "OmegaCodexEschaton.ReadingFClasses.catalog",
+        "OmegaCodexEschaton.ReadingFClasses.catalog_arities",
+        "OmegaCodexEschaton.ReadingFClasses.ternary_outside",
+        "OmegaCodexEschaton.ReadingFClasses.catalog_not_exhaustive"
+      ],
+      "finite_checks": [
+        "reading_f_classes"
+      ]
+    },
+    {
+      "id": "s6_2",
+      "title": "What can the last page of a history tell you?",
+      "lesson": "Succession_and_Duration.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.SuccessionDuration.segment_counts",
+        "OmegaCodexEschaton.SuccessionDuration.endpoint_totals",
+        "OmegaCodexEschaton.SuccessionDuration.no_duration_decoder"
+      ],
+      "finite_checks": [
+        "succession_duration"
+      ]
+    },
+    {
+      "id": "s6_3",
+      "title": "Can you read the inside from the boundary?",
+      "lesson": "Transport_and_Obstruction.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.TransportObstruction.hasSection",
+        "OmegaCodexEschaton.TransportObstruction.outerObserver",
+        "OmegaCodexEschaton.TransportObstruction.face_report_factors",
+        "OmegaCodexEschaton.TransportObstruction.boundary_pair_obstruction",
+        "OmegaCodexEschaton.TransportObstruction.minimum_one_of_outer_flat_obstruction"
+      ],
+      "finite_checks": [
+        "transport_obstruction"
+      ]
+    },
+    {
+      "id": "s6_4",
+      "title": "What does a zero report let you conclude?",
+      "lesson": "Observer_Visibility.md",
+      "lean_declarations": [
+        "WitnessedDifference.ObserverVisibility.scaled_mass",
+        "WitnessedDifference.ObserverVisibility.scaled_j_zero",
+        "WitnessedDifference.ObserverVisibility.no_recovery_modulus",
+        "WitnessedDifference.ObserverVisibility.trivial_kernel_sound",
+        "WitnessedDifference.ObserverVisibility.allGreen_iff_joint_kernel"
+      ],
+      "finite_checks": [
+        "observer_visibility"
+      ]
+    },
+    {
+      "id": "s6_5",
+      "title": "Which end did you erase?",
+      "lesson": "Witness_Erasure_and_Budget.md",
+      "lean_declarations": [
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.forget_marks",
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.boundary_iff",
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.extension_count",
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.seven_impossible",
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.countModels_fano_compression",
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.marked_sat_iff_two_colourable",
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.local_machine_iff_monotone_mixed",
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.pequalsnp_iff_second_end_erasure",
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.grammar_vs_output_length_charge_separation",
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.shared_first_end_two_targets",
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.fano_boundary_projection_equivariant_sections",
+        "OmegaCodex.Computation.UnaryWitnessBudget.prepare_done",
+        "OmegaCodex.Computation.UnaryWitnessBudget.prepare_poly"
+      ],
+      "finite_checks": [
+        "witness_erasure"
+      ]
+    },
+    {
+      "id": "s7_1",
+      "title": "What would calibrate a clock?",
+      "lesson": "Clock_and_Cone.md",
+      "lean_declarations": [
+        "WitnessedDifference.ConeIntervalCalibration.dilate_two_cone_countermodel",
+        "WitnessedDifference.ConeIntervalCalibration.quad11_calibrated_eq_squaredInterval",
+        "WitnessedDifference.ConeIntervalCalibration.quarticConeReadout_null_iff",
+        "WitnessedDifference.ConeIntervalCalibration.quarticConeReadout_not_boost_invariant",
+        "WitnessedDifference.ClockComparison.finite_connected_potential_iff",
+        "WitnessedDifference.ClockComparison.potentials_differ_by_constant",
+        "WitnessedDifference.ClockComparison.triangle_cycle_sum",
+        "WitnessedDifference.ClockComparison.triangle_inconsistent"
+      ],
+      "finite_checks": [
+        "clock_calibration"
+      ]
+    },
+    {
+      "id": "s7_2",
+      "title": "Can one mark serve nine questions?",
+      "lesson": "Finite_Quantum_Fixtures.md",
+      "lean_declarations": [
+        "WitnessedDifference.CabelloParity.all_rays_degree_two",
+        "WitnessedDifference.CabelloParity.cabello_valuation_obstruction",
+        "WitnessedDifference.CabelloParity.dropped_context_valuation",
+        "WitnessedDifference.Interference.sorkin_I2_cross",
+        "WitnessedDifference.Interference.sorkin_I3_biadditive",
+        "WitnessedDifference.FiniteCommutatorTrace.trace_commutator",
+        "WitnessedDifference.FiniteCommutatorTrace.no_ccr"
+      ],
+      "finite_checks": [
+        "finite_quantum_tables"
+      ]
+    },
+    {
+      "id": "s7_3",
+      "title": "Does agreement at every finite stage give you a world?",
+      "lesson": "Crossover_Questions.md",
+      "lean_declarations": [
+        "FiniteToContinuum.DyadicDualThreads.third_spec",
+        "FiniteToContinuum.DyadicDualThreads.third_not_integer",
+        "FiniteToContinuum.DyadicDualThreads.third_prefix_is_natural",
+        "WitnessedDifference.ConeIntervalCalibration.dilate_two_cone_countermodel",
+        "WitnessedDifference.ConeIntervalCalibration.quad11_calibrated_eq_squaredInterval"
+      ],
+      "finite_checks": [
+        "prefix_and_scale"
+      ]
+    },
+    {
+      "id": "s7_4",
+      "title": "What could two parties recover from the same report?",
+      "lesson": "Campaign_Audit.md",
+      "lean_declarations": [
+        "WitnessedDifference.JointLorentzianCausalSpinor.traverseSpin_order4",
+        "WitnessedDifference.JointLorentzianCausalSpinor.spin_traversal_readouts",
+        "WitnessedDifference.JointLorentzianCausalSpinor.collision_blocks_descent",
+        "WitnessedDifference.JointLorentzianCausalSpinor.qBaseVec_collision",
+        "WitnessedDifference.JointLorentzianCausalSpinor.one_bit_lower_bound",
+        "WitnessedDifference.JointLorentzianCausalSpinor.one_bit_upper_bound"
+      ],
+      "finite_checks": [
+        "sheet_and_recovery"
       ]
     }
   ]

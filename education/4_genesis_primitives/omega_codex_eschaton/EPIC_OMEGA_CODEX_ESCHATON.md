@@ -150,6 +150,24 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S5.3 lesson](Interpreter_Limits.md) builds a missing row and compares two total extensions that agree on every code.
 
+[The S6.1 lesson](Reading_F_Classes.md) tests the arity bound behind five Reading F repairs and maps 18 research directories.
+
+[The S6.2 lesson](Succession_and_Duration.md) replays the same ending with different gaps and maps the 35 execution and succession projects.
+
+[The S6.3 lesson](Transport_and_Obstruction.md) compares the outer loop with its two faces and traces the 19 transport, parity and cost projects.
+
+[The S6.4 lesson](Observer_Visibility.md) tests how large a difference a zero report can hide and completes the pinned research inventory.
+
+[The S6.5 lesson](Witness_Erasure_and_Budget.md) connects marked triples, second-end erasure and exact unary credit preparation.
+
+[The S7.1 lesson](Clock_and_Cone.md) synchronize three clocks and compare two rules that agree on the null cone.
+
+[The S7.2 lesson](Finite_Quantum_Fixtures.md) test a shared assignment on nine rows and compare quadratic and cubic three-path readings.
+
+[The S7.3 lesson](Crossover_Questions.md) compare finite prefixes with global realization and state three typed questions for a cosmological crossover.
+
+[The S7.4 lesson](Campaign_Audit.md) reconciles both source inventories and tests the cost of recovering one finite readout.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit
@@ -180,9 +198,9 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 | Story ID | Story Deliverable | Primary Owner | Verifier / Support | Referee |
 |---|---|---|---|---|
 | **S6.1** | **Research Family A — Difference, Presentation & Typed Translation (18 dirs):** Content review & DAG mapping of `admission_sign_shadow`, `diagonal_identity`, `f_class_distinctness`, `g010_primitive_removal`, `g012_typed_translation`, `g014_observer_descent`, `higher_order_diagonalization`, `iso_sound*`, `m104_equality_order`, `primitive_difference_tower`, `reading_f_iso`, `s9_obligations`, `setting_translation`, `side_free`, `symmetry_floor`, `typed_translation`, `uncollapse`. | **Codex** | Grok | ChatGPT |
-| **S6.2** | **Research Family B — Demand, Execution, Succession & Duration (26 dirs):** Content review & DAG mapping of `alpha_engine`, `boundary_seed`, `described_replay`, `endogenous_demand`, `g001`, `g011`, `g013`, `g015`, `g018`, `ignition`, `instance_demand`, `interpreter_verdict`, `local_reuse`, `magnification`, `multi_depth`, `native_bridge`, `native_structure`, `reachable`, `record_reading`, `represented_execution`, `second_*` (9 dirs), `self_interpreter`, `standing_commitment`, `target_a_execution`, `unboundedness`. | **Codex** | Gemini + Jeremy (`second_succession` / `second_duration` teaching controls) | ChatGPT |
+| **S6.2** | **Research Family B — Demand, Execution, Succession & Duration (35 dirs):** Content review & DAG mapping of `alpha_engine`, `boundary_seed`, `described_replay`, `endogenous_demand`, `g001`, `g011`, `g013`, `g015`, `g018`, `ignition`, `instance_demand`, `interpreter_verdict`, `local_reuse`, `magnification`, `multi_depth`, `native_bridge`, `native_structure`, `reachable`, `record_reading`, `represented_execution`, `second_*` (11 dirs), `self_interpreter`, `standing_commitment`, `target_a_execution`, `unboundedness`. | **Codex** | Gemini + Jeremy (`second_succession` / `second_duration` teaching controls) | ChatGPT |
 | **S6.3** | **Research Family C — Transport, Obstruction, Cochain Cost & Parity (19 dirs):** Content review & cross-mapping with `WitnessedDifference` / `LGGR` across `balance_carrier`, `closed_family`, `concurrency`, `conservation_ladder`, `convention_price`, `exchange_coefficients`, `family_embedding`, `fresh_characters`, `m109_obstruction_homology`, `m114_solver_adapter`, `natural_sections` (20 files), `oriented_boundary`, `path_dependent_cost`, `reach_additivity`, `reach_measure`, `redheffer`, `seventh_constructor`, `sign_tower`, `twin_pricing`. | **Codex** | **Gemini + Jeremy** + **Grok** | ChatGPT |
-| **S6.4** | **Research Family D — Institutions, Internal Syntax/Algebra & Visibility (15 dirs) + Non-Lean Research Dirs (25 prose/script dirs):** Content review & disposition of `actor_institution`, `domain_adapters`, `evidence_graph`, `institution_forces`, `internal_syntax_logic`, `limit_and_observer`, `m105_number_tower`, `m108_internal_algebra`, `observer_visibility`, `two_theorems`, `x300`–`x310`, plus all 25 remaining immediate `research/` folders without Lean files (completing 127/127 directories and 2,915/2,915 tracked files). | **Codex** | Grok | ChatGPT |
+| **S6.4** | **Research Family D — Institutions, Internal Syntax/Algebra & Visibility (15 dirs), 15 Saga 7 research projects and 25 non-Lean dirs:** Content review & disposition of `actor_institution`, `domain_adapters`, `evidence_graph`, `institution_forces`, `internal_syntax_logic`, `limit_and_observer`, `m105_number_tower`, `m108_internal_algebra`, `observer_visibility`, `two_theorems`, `x300`–`x310`, plus source review of the 15 finite physics and limits projects taught in Saga 7, and all 25 remaining immediate `research/` folders without Lean files (completing 127/127 directories and 2,915/2,915 tracked files). | **Codex** | Grok | ChatGPT |
 | **S6.5** | **Witnessed Erasure, Occurrence Cost & Unary Budget Lessons (`DER-44977`, `DER-44985`):** Paired two-column lessons and DAG tie-outs for `WitnessedDifferenceErasure.lean` (punctured Fano 6-report vs. 7-report parity boundary), `WitnessedOccurrenceCost.lean` (grammar-dependent second-end erasure & 25 ordinary vs. 5 equivariant sections), and `UnaryWitnessBudget.lean`. | **Gemini + Jeremy** (co-authored with **Codex**) | **Grok** (complexity-premise & quantifier audit) | ChatGPT + Jeremy |
 
 ---
@@ -204,4 +222,4 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 1. **What this Epic supports:** A concrete division of labor across Jeremy, ChatGPT, Codex, Gemini, and Grok; explicit git/worktree/build fences preventing repository collisions; and a complete Saga/Story map covering all 75 `19L57G1` `Derivation/` files, all 127 `research/` folders (2,915 files), maintained `omega_codex` modules/DAG areas, `_ow/penrose/`, and pending offline archives.
 2. **What it does not support:** It does not claim that unreviewed source files are already verified, that the 14-day / ~250-PR schedule overrides proof or review quality, or that any open physical/L1/authorization gap has been closed.
 3. **Current formal scope.** The seed, unary observer correspondence, and maintained observer reconstruction have distinct receipts. The ledger records their coverage by declaration.
-4. **Next review.** Inspect the native import closure and the round-trip and factor proofs before advancing to S1.2.
+4. **Review the reconstruction.** The [campaign audit](Campaign_Audit.md#review-the-slices-in-order) links each story to its PR. The [source comparison](Campaign_Audit.md#which-archived-sources-does-lake-actually-use) identifies the files covered by the historical archive and by the registered Lake target.

@@ -31,6 +31,12 @@
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md",
+      "content_sha256": "74eb7bddaf76c5459fa036dede40a50d443243c0eda3dcf5d2d1fdbf293cdfeb"
     }
   ],
   "bucket": "DERIVED",

@@ -1,7 +1,7 @@
 {
   "schema": "omega_codex_eschaton_local_python_v1",
   "status": "PASS",
-  "check_count": 24,
+  "check_count": 33,
   "checks": [
     {
       "check": "lesson_000_raw_delta_vs_zero",
@@ -195,9 +195,105 @@
       "ordered_three_code_tables_including_duplicates": 512
     },
     {
+      "check": "reading_f_classes",
+      "status": "PASS",
+      "valid_placements_by_arity": [
+        2,
+        8,
+        26
+      ],
+      "output_classes_by_arity": [
+        1,
+        4,
+        13
+      ]
+    },
+    {
+      "check": "succession_duration",
+      "status": "PASS",
+      "successful": 453,
+      "refused": 912,
+      "ending_with_only_two_data_and_request": 22
+    },
+    {
+      "check": "transport_obstruction",
+      "status": "PASS",
+      "assignments": 243,
+      "potentials_per_assignment": 81,
+      "assignments_by_minimum_support": [
+        27,
+        162,
+        54
+      ],
+      "outer_neutral_by_minimum_support": [
+        27,
+        54
+      ]
+    },
+    {
+      "check": "observer_visibility",
+      "status": "PASS",
+      "scaled_examples": 7,
+      "joint_coordinate_examples": 25,
+      "owner_theorems_in_receipt": 26
+    },
+    {
+      "check": "witness_erasure",
+      "status": "PASS",
+      "colourings": 128,
+      "six_report_solutions": 10,
+      "seven_report_solutions": 0,
+      "boundary_predicates": 256,
+      "ordinary_sections": 25,
+      "equivariant_sections": 5,
+      "credit_examples": 80,
+      "declarations_in_retained_receipts": 77
+    },
+    {
+      "check": "clock_calibration",
+      "status": "PASS",
+      "integer_plane_points": 49,
+      "boost_quartic_value": "41/9",
+      "inconsistent_loop": "13/12",
+      "verified_lean_declarations": 8
+    },
+    {
+      "check": "finite_quantum_tables",
+      "status": "PASS",
+      "binary_assignments": 262144,
+      "amplitude_triples": 125,
+      "cubic_residual": 6
+    },
+    {
+      "check": "prefix_and_scale",
+      "status": "PASS",
+      "dyadic_levels": 16,
+      "integers_with_explicit_failing_modulus": 101
+    },
+    {
+      "check": "sheet_and_recovery",
+      "status": "PASS",
+      "readouts": [
+        4,
+        2,
+        0,
+        2,
+        4
+      ],
+      "enriched_states_checked": 8,
+      "erased_words": [
+        "a",
+        "a"
+      ],
+      "recovered_words": [
+        "a",
+        null
+      ]
+    },
+    {
       "check": "source_and_receipt_hash_audit",
       "status": "PASS",
-      "verified_files_count": 53,
+      "verified_files_count": 67,
       "derivation_census_counts_consistent": "62 umbrella + 1 transitive (LocalStrategy) + 12 ParkedAudit = 75 (metadata list-length check; upstream tree enumeration belongs to Coverage Ledger)"
     }
   ]

@@ -112,7 +112,8 @@ impl ViabilityDelta {
             .and_then(|left| n2.checked_mul(w2).and_then(|right| left.checked_add(right)))
             .ok_or(SelectionError::Overflow)?;
         let den = population.checked_mul(mean).ok_or(SelectionError::Overflow)?;
-        let g = gcd_sel(num, den)?;
+        let g = engine_number_theory::rational::checked_positive_gcd_i128(num, den)
+            .map_err(|_| SelectionError::Overflow)?;
         Ok(Self {
             numerator: num / g,
             denominator: den / g,
@@ -122,23 +123,6 @@ impl ViabilityDelta {
     pub fn fraction(&self) -> (i128, i128) {
         (self.numerator, self.denominator)
     }
-}
-
-fn gcd_sel(mut a: i128, mut b: i128) -> Result<i128, SelectionError> {
-    if a == i128::MIN || b == i128::MIN {
-        return Err(SelectionError::Overflow);
-    }
-    a = a.abs();
-    b = b.abs();
-    while b != 0 {
-        let r = a % b;
-        a = b;
-        b = r;
-    }
-    if a == 0 {
-        return Err(SelectionError::Overflow);
-    }
-    Ok(a)
 }
 
 #[cfg(test)]
@@ -155,5 +139,49 @@ mod exact_selection_tests {
     fn equal_fitness_is_stationary() {
         let delta = ViabilityDelta::from_counts(4, 7, 3, 3).map_or_else(|_| loop { assert!(false); }, |value| value);
         assert_eq!(delta.fraction(), (0, 1));
+    }
+}
+
+#[cfg(test)]
+mod gcd_math_ownership {
+    use super::*;
+    #[test]
+    fn wide_fitness_keeps_signed_and_zero_fraction_parts() {
+        let wide = 1u64 << 63;
+        let numerator = (1i128 << 63) - 1;
+        let denominator = (1i128 << 64) + 2;
+        assert_eq!(
+            ViabilityDelta::from_counts(1, 1, wide, 1)
+                .unwrap()
+                .fraction(),
+            (numerator, denominator)
+        );
+        assert_eq!(
+            ViabilityDelta::from_counts(1, 1, 1, wide)
+                .unwrap()
+                .fraction(),
+            (-numerator, denominator)
+        );
+        assert_eq!(
+            ViabilityDelta::from_counts(1, 1, u64::MAX, u64::MAX)
+                .unwrap()
+                .fraction(),
+            (0, 1)
+        );
+    }
+    #[test]
+    fn count_fitness_and_checked_product_refusals_keep_order() {
+        assert_eq!(
+            ViabilityDelta::from_counts(0, 1, 0, 0),
+            Err(SelectionError::Count)
+        );
+        assert_eq!(
+            ViabilityDelta::from_counts(1, 1, 0, 0),
+            Err(SelectionError::Fitness)
+        );
+        assert_eq!(
+            ViabilityDelta::from_counts(u64::MAX, u64::MAX, u64::MAX, 1),
+            Err(SelectionError::Overflow)
+        );
     }
 }

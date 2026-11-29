@@ -4,13 +4,16 @@ Slice 1 records every authored Rust file under code/rust. It does not classify
 mathematics, mark ownership violations, remove implementations, or measure
 coverage. Those are the later slices in [the Phase 1 plan](PHASE_1.md).
 
-The current census contains **4,718 Rust files** and **1,310 Cargo targets**
-across **92 workspace packages**. All 4,718 Rust paths are tracked; there were no
+The current census contains **4,723 Rust files** and **1,312 Cargo targets**
+across **92 workspace packages**. All 4,723 Rust paths are tracked; there were
+no
 ignored or untracked Rust paths in this checkout. No cache roots or links were
-encountered. The graph records target routes for 4,633 files, with 85 files
+encountered. The graph records target routes for 4,638 files, with 85 files
 without a discovered route and 130 explicit membership issues. These counts
-describe source revision `679b26095`, not every checkout. The earlier merged-main
-census had 4,715 files; the [refresh delta](census_refresh_delta.json) records the
+describe source revision `85d8ffd64`, not every checkout. The earlier
+merged-main
+census had 4,715 files; the [refresh delta](census_refresh_delta.json) records
+the
 subsequent source changes without discarding historical decisions.
 
 Slice 2 has completed its [file-level source inspection](INSPECTION.md).
@@ -45,7 +48,8 @@ workspace lockfile include and names current files in its digest map. The
 [publication receipt](wdp_source_bindings_receipt.json) is its frozen pre-CI
 snapshot. The [hosted verification](wdp_source_bindings_verification.json)
 records the passing runtime compilation and filesystem-backed binding test
-at PR #628's exact reviewed head. No math finding is closed by that prerequisite.
+at PR #628's exact reviewed head. No math finding is closed by that
+prerequisite.
 
 The [physics GCD batch](SLICE_3_WEYL.md) replaces the Weyl determinant check
 with the existing number-theory API and retires an unused CLI-test copy.
@@ -87,9 +91,172 @@ simplex module's private scalar exponentiation and uses the canonical Rational
 constructor and actual unsigned power trait. It preserves the full u32 exponent
 range and reduces accepted raw fractions before powering. Three new unit methods
 join the 22-method simplex group. Its original
-[receipt](slice3_probability_power_receipt.json) preserves the publication state;
+[receipt](slice3_probability_power_receipt.json) preserves the publication
+state;
 the [local verification](probability_power_local_verification.json) records all
 22 units passing and closes the finding.
+
+The [Farkas solver](SLICE_3_FARKAS_DOT.md) uses the canonical rational dot
+product for both feasibility and certificate bounds. One provider unit and nine
+solver units passed on the reviewed branch and again on the integrated source.
+The solver finding is resolved. The [pre-CI
+receipt](slice3_farkas_dot_receipt.json),
+[hosted results](slice3_farkas_dot_hosted_verification.json) and
+[integration results](slice3_farkas_dot_integration_verification.json)
+identify the source and checks for each stage.
+
+The [diagonal-state probability batch](SLICE_3_DIAGONAL_PROBABILITY.md) replaces
+GS-003's private simplex validation and half-L1 distance with the existing exact
+finite-probability APIs. Five new caller unit methods, three existing provider
+unit methods and five port integration methods passed locally. The original
+[receipt](slice3_diagonal_probability_receipt.json) preserves publication state;
+the [local verification](diagonal_probability_local_verification.json) closes
+the finding. Physical interpretation remains in quantum physics.
+
+The [science unsigned-GCD batch](SLICE_3_SCIENCE_GCD.md) replaces 14 private
+Euclidean kernels with 15 native-u64 number-theory calls. Its source-bound
+[routines](slice3_science_gcd_routines.jsonl) precede edits. The
+[receipt](slice3_science_gcd_receipt.json) records 43 passing selected unit
+methods, including both provider units and all 14 new domain regressions. All
+14 findings have verified remediation and are resolved.
+
+The [post-inner-product science integration](SCIENCE_POST_INNER_PRODUCTS.md)
+joins verified parents without changing their mathematical source bodies. Its
+[integration receipt](science_post_inner_products_integration.json) gives the
+bindings used before the combined run. Its [execution
+record](science_post_inner_products_verification.json) gives the subsequent
+results. The [final dot-publication
+verification](inner_product_publication_verification.json)
+records PR #641's repeated 39-test pass and observed merge.
+
+The [science reconciliation](science_gcd_reconciliation_verification.json)
+records 80 local unit passes at its original combined source: 43 science, seven
+canonical-root and 30 empty-RREF methods. The [current integration
+record](science_gcd_current_integration_local_verification.json)
+separately proves the unchanged dependency closures and reuses the 43 science
+unit passes.
+
+The [holonomy GCD batch](SLICE_3_HOLONOMY_GCD.md) retires one private u64
+Euclidean loop in exact Smith-form class counts and calls the actual
+number-theory API. Two provider and two consumer unit methods passed locally.
+The [local verification](holonomy_gcd_local_verification.json) closes the
+finding while preserving the original routine and publication receipt. All
+fifty-four other original function bodies remain unchanged.
+
+The [functional sum batch](SLICE_3_FUNCTIONAL_SUM.md) uses the actual canonical
+math owner while preserving its recorded caller contracts. 7 local unit and 0
+integration methods passed, with zero failed or ignored. Its [local
+verification](functional_sum_local_verification.json) records the exact source
+and raw logs, preserves original publication/hosted evidence, and verifies the
+selected remediation. Per-file unit-only coverage remains unmeasured.
+
+The [bounded binomial batch](SLICE_3_BOUNDED_BINOMIALS.md) replaces private
+coefficient kernels in NMR and the H3 integration oracle with the actual
+combinatorics API. Seven local unit methods and one integration method passed,
+with zero failed or ignored. The [local
+verification](bounded_binomial_local_verification.json) closes both findings and
+preserves the original plans and publication receipt. Chemistry remains the
+owner of the physical multiplet interpretation.
+
+The [PO Gaussian batch](SLICE_3_PO_GAUSSIAN.md) uses the actual canonical math
+owner while preserving its recorded caller contracts. 3 local unit and 2
+integration methods passed, with zero failed or ignored. Its [local
+verification](po_gaussian_local_verification.json) records the exact source and
+raw logs, preserves original publication/hosted evidence, and verifies the
+selected remediation. Per-file unit-only coverage remains unmeasured.
+
+The [current Gaussian
+integration](po_gaussian_current_integration_local_verification.json) separately
+records two port methods rerun after PR #622 added kernel source, with three
+unchanged provider units retained under an exact dependency comparison. The
+[upstream ownership refresh](po_gaussian_upstream_source_review.json) inspects
+19 changed files and three additions, leaving six new generic-math findings
+open. All 4,723 files have current ownership decisions.
+
+The [max-form LP verifier batch](SLICE_3_LP_VERIFIER.md) uses the actual
+canonical math owner while preserving its recorded caller contracts. 14 local
+unit and 0 integration methods passed, with zero failed or ignored. Its [local
+verification](lp_verifier_local_verification.json) records the exact source and
+raw logs, preserves original publication/hosted evidence, and verifies the
+selected remediation. Per-file unit-only coverage remains unmeasured.
+
+The [standard-form LP dot batch](SLICE_3_STANDARD_LP_DOT.md) uses the actual
+canonical math owner while preserving its recorded caller contracts. 8 local
+unit and 0 integration methods passed, with zero failed or ignored. Its [local
+verification](standard_lp_dot_local_verification.json) records the exact source
+and raw logs, preserves original publication/hosted evidence, and verifies the
+selected remediation. Per-file unit-only coverage remains unmeasured.
+
+The [Core rational batch](SLICE_3_CORE_RATIONAL_NORMALIZATION.md) retires three
+private reduction/GCD loops using the actual existing canonical rational
+constructor. Sixteen local unit methods passed, zero failed or ignored,
+including six new regressions. Its [local
+verification](core_rational_local_verification.json) records the exact source
+and raw logs while the pre-edit routines and source publication remain frozen.
+Fifty-seven other original function bodies and all dependency files are
+unchanged. Per-file unit-only coverage remains unmeasured.
+
+The [coverage and quorum GCD batch](SLICE_3_COVERAGE_QUORUM_GCD.md) retires two
+private u64 Euclidean kernels with direct canonical number-theory calls,
+preserving domain guard order and full-width values. Eleven local unit methods
+passed, zero failed or ignored, including four new caller regressions. Its
+[local verification](coverage_quorum_gcd_local_verification.json) preserves
+source-bound plans and publication evidence. Sixteen other original function
+bodies are unchanged; only one direct existing-package dependency edge is added.
+Unit-only coverage remains unmeasured.
+
+The [mutation-suite ratio GCD batch](SLICE_3_MUTATION_RATIO_GCD.md) retires one
+private u64 kernel with the actual number-theory API. Seven selected local unit
+methods passed, zero failed or ignored, including two new ratio/JSON
+regressions. Zero-denominator string 0, full-width spelling, all nine other
+original functions and Cargo files remain unchanged. Its [local
+verification](mutation_ratio_gcd_local_verification.json) preserves the source
+publication and the initial compiler stop at the disk threshold; the completed
+retry used one CPU core. No optimizer correctness or unit-only coverage claim is
+made.
+
+The [bounded weighted-cover batch](SLICE_3_WEIGHTED_COVER.md) extracts the
+generic subset optimizer into the actual math solver crate and repairs its
+reproduced pre-existing redundant-transition overflow. Thirteen selected local
+unit methods passed, zero failed or ignored, including independent bounded
+subset enumeration and public JSON/refusal regressions. Domain conversion,
+stable first-reached witness, all nineteen other original functions and Cargo
+files are retained. Its [local
+verification](weighted_cover_local_verification.json) preserves the pre-edit
+routine, historical counterexample and source publication. Per-file unit-only
+coverage remains unmeasured.
+
+The [signed and unsigned GCD consumer batch](SLICE_3_SCALAR_GCD_CONSUMERS.md)
+retires two private signed loops and one inline unsigned loop using actual
+existing number-theory APIs. Fifteen focused local units passed, zero failed or
+ignored, including six new signed/full-width/refusal-order regressions. Domain
+guards, typed errors, thirteen other old functions and provider source stay
+unchanged. One already locked normal Core types dependency edge is added, with
+no new package or reverse path. Its [local
+verification](scalar_gcd_consumers_local_verification.json) preserves
+source-bound routines and the original publication. Per-file unit-only coverage
+remains unmeasured.
+
+The [wide signed GCD batch](SLICE_3_WIDE_GCD_CONSUMERS.md) adds the actual
+checked i128 API without narrowing and retires two domain kernels in biology
+selection and information economics. Eighteen selected local units passed, zero
+failed or ignored, including seven new wide/sign/zero/refusal and independent
+divisor-search methods. All fifty-four old provider and twenty-two other caller
+functions, the entire old math source prefix and Cargo files remain unchanged.
+Five catalog rows are rebound by the prefix proof. Its [local
+verification](wide_gcd_consumers_local_verification.json) preserves the source
+publication and original routines. Per-file unit-only coverage remains
+unmeasured.
+
+The [wide GCD adapter batch](SLICE_3_WIDE_GCD_ADAPTERS.md) reuses the canonical
+i128 API in Lie theory and quality-pool normalization, retiring two private
+kernels. Thirteen selected local units passed, zero failed or ignored, including
+four new wide/sign/zero/error-payload regressions. BothZero/Determinant,
+accepted-count/MIN precedence and exact error payloads are preserved. Thirty-two
+other old functions, provider, Cargo and arbitrage source remain unchanged. Its
+[local verification](wide_gcd_adapters_local_verification.json) records host
+locking and cache provenance. The broader arbitrage finding remains open;
+per-file unit-only coverage is unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
@@ -154,7 +321,8 @@ byte, including the manifest. It accepts a descendant of the recorded source
 revision when all recorded inputs and observations still match. A changed
 source, missing/extra file, altered record, changed generator, or changed
 schema fails verification. The source revision records the checkout used to
-generate the census; it does not claim every file was committed at that revision.
+generate the census; it does not claim every file was committed at that
+revision.
 Git reconciliation records that distinction.
 
 Refresh after deliberate source changes using the generator, inspect the diff,
@@ -179,7 +347,8 @@ There are no filename, topic, crate-membership, or mathematical-content filters.
 A separate Git traversal lists tracked, untracked, and ignored files with
 NUL-delimited paths. Any unexplained difference fails generation. Unreadable
 files and files that change during a read fail. The scanner repeats discovery,
-byte reads, and Git reconciliation after building the reference graph; persistent
+byte reads, and Git reconciliation after building the reference graph;
+persistent
 changes during the scan fail without publishing a new complete bundle.
 
 In-scope file links retain their own path/ID and record their resolved target.
@@ -233,7 +402,8 @@ modules, literal and expression includes, macros, syntax gaps, ambiguous
 modules, raw identifiers, invalid UTF-8, stable IDs, schema constraints,
 and empty review/coverage fields.
 
-Only this governance directory changes in Slice 1. Existing Rust implementations,
+Only this governance directory changes in Slice 1. Existing Rust
+implementations,
 Cargo manifests, lockfiles, and historical inventories retain their bytes.
 Workspace compilation, theorem replay, and the 85 percent unit-coverage floor
 are not outcomes of this slice.

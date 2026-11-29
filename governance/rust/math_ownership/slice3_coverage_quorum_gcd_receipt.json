@@ -1,0 +1,68 @@
+{
+  "bindings": {
+    "code/rust/Cargo.lock": "dbe3c894c3e994d4d55b332d5d23d812c243daf946dc1ce9655d51d24b88e4b7",
+    "code/rust/Cargo.toml": "2997b883d7544270f0cc048015e1f4f729955faacf3a0f542c918552cf3334e8",
+    "code/rust/number_theory/rational.rs": "c9caf470a4d84ed8531a9a5a14f62e62c4dff9df6c6e1df0a96a3189cec2f8ec",
+    "code/rust/protocol/prompt_civilization/Cargo.toml": "120ae54959a18cfaf2850fd0d2cffd132af52c64dcc04b0651d7b86044157259",
+    "code/rust/protocol/prompt_civilization/immune/mod.rs": "483f0c035ee3a297188bf3c0c66e1d1173b0526c1a2986ab5a4b2b45bb625a5d",
+    "code/rust/sciences/chemistry/Cargo.toml": "4cd14e5e3ce341b5a2aba03844e678bdfa4938edb363bb65a58000a07a79e127",
+    "code/rust/sciences/chemistry/adsorption.rs": "34a34ba84422765106da3267a3d225187bd521b4c64a19c4c226038a45f74e9e",
+    "governance/rust/math_ownership/PHASE_1.md": "837fea41e54f9740818b8295fca89a1d5c89a50e00c9fd5321f2dd945a692447",
+    "governance/rust/math_ownership/README.md": "f0ee50199ce2ff3e4b5feff8e8df84518102b1637508577388d331644d01dd24",
+    "governance/rust/math_ownership/SLICE_3_COVERAGE_QUORUM_GCD.md": "b4c6ca6144259604937e275a881a64484ba6b2b898e27d894b5497de1a124fd5",
+    "governance/rust/math_ownership/cargo_references.jsonl": "4cb6fc7cc4f29de37b34b4c18e3445628ece4d1c29dcecdd719b37c1d5067902",
+    "governance/rust/math_ownership/cargo_targets.jsonl": "5f8d55933fc6b6dce60078b06b09ccd752afa38a8df40e15808733a3568ae470",
+    "governance/rust/math_ownership/census_manifest.json": "252db3bd860263c1d2f47f996f92d1c30b703ad866e97200fbe28819630368d9",
+    "governance/rust/math_ownership/coverage_quorum_gcd_source_preservation.json": "54ccf8bcd775b59d324db0cc7d834d6fff610cdaa8a75d6fe6d3d3062170663b",
+    "governance/rust/math_ownership/files.jsonl": "ccf1ea467cfc45c7c7c8959ef464e87e1642bc176ab76124fb8faf0081e351ff",
+    "governance/rust/math_ownership/git_census.jsonl": "274a5b2a9ae25cd593ee203c67ed8f62dcd1ab85764674390db3e17d8d19e178",
+    "governance/rust/math_ownership/membership_issues.jsonl": "d3c0893c8a1729069335200272a5a93529fe42cb8293a364b52bc024da90a7b2",
+    "governance/rust/math_ownership/ownership.jsonl": "04d0b8f07849b6c56fc461cf9e3360184990ea184898b51154efe367d60f3551",
+    "governance/rust/math_ownership/providers.jsonl": "717e70668380d1adaf48159131ab49da21933d35c5d473b07037e0731aa4620d",
+    "governance/rust/math_ownership/review_progress.json": "f2aca872f237b8e3909139cf5faaa4e1f8bf16a3be707c367b0ea271e7006e9f",
+    "governance/rust/math_ownership/reviews.jsonl": "22eba6869d565d72018ebf7a9d07d1bca4b360d1c85edb72d2128ec4d7efa064",
+    "governance/rust/math_ownership/slice3_coverage_quorum_gcd_routines.jsonl": "bc004c1defa13ebbcf452fa7556da5e7d3195880ce4be9cd65776db363cd869e"
+  },
+  "checks": {
+    "census_generation_and_check": "PASS",
+    "complete_ownership_generation_and_check": "PASS",
+    "modified_markdownlint": "PASS",
+    "native_execution": "UNRUN",
+    "offline_full_metadata_and_dependency_delta": "PASS",
+    "source_syntax_and_original_body_preservation": "PASS"
+  },
+  "commands": [
+    [
+      "-p",
+      "engine_number_theory",
+      "--lib",
+      "unsigned_gcd_u64_tests"
+    ],
+    [
+      "-p",
+      "omega_chemistry",
+      "--lib",
+      "adsorption::"
+    ],
+    [
+      "-p",
+      "omega_prompt_civilization",
+      "--lib",
+      "immune::hill"
+    ]
+  ],
+  "expected_unit_methods": 11,
+  "limits": [
+    "Both findings stay open and dirty until actual focused native execution.",
+    "No new mathematical backend, scalar conversion, workspace/Lean build, theorem, authority effect or line-coverage claim."
+  ],
+  "pre_edit_revision": "8499c53e097400f097b594b5aa3cf60af7fb05b4",
+  "schema": "omega.rust-math-ownership.coverage-quorum-gcd-source-publication/v1",
+  "selected_findings": [
+    "SCIENCES-f4f3ccae-20ee-5846-addf-00c93f4ba908-1",
+    "SYSTEMS-IMMUNE-HILL-GCD-001"
+  ],
+  "source_review": "Two existing guarded callsites use actual full-width gcd_u64. Two helpers retire; sixteen other original function bodies remain byte-identical; four meaningful new units. Only one normal existing-package dependency edge and lock entry change; no provider return path.",
+  "source_revision": "e9461ea23ab62383334e17925d4de6f4caefd342",
+  "status": "pending_local_execution"
+}

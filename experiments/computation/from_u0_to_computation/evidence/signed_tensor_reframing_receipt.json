@@ -1,0 +1,1783 @@
+{
+  "abs_failure_count": 448,
+  "abs_failure_witness": {
+    "C": 1,
+    "R": -1,
+    "X": 0,
+    "abs_sum": 2,
+    "bits": [
+      "000",
+      "000",
+      "001",
+      "001"
+    ],
+    "indices": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "two_X": 0
+  },
+  "all_checks_passed": true,
+  "authority_effect": "None",
+  "certificates": {
+    "all_verified": true,
+    "concrete_dual_cert": {
+      "paired_edges_match": true,
+      "paired_nodes_match": true,
+      "verified": true
+    },
+    "disappearing_saving_cert": {
+      "family": "Ladder2x(k+1)",
+      "holds_on": [
+        "S0_lean_core_host",
+        "finite_tensor_contraction_cost"
+      ],
+      "name": "Ladder2x2(2,8)",
+      "outcome": "overheadDominates",
+      "receipt_verified": true,
+      "semantic_cert": {
+        "branch_count": 2,
+        "branch_evals": [
+          {
+            "coeff": 1,
+            "plan_id": "concretePlanRow",
+            "scalar": -74424,
+            "valid_plan": true
+          },
+          {
+            "coeff": 1,
+            "plan_id": "concretePlanCol",
+            "scalar": -55080,
+            "valid_plan": true
+          }
+        ],
+        "checked_domain_size": 4096,
+        "denom_scale": 2,
+        "exact_identity_verified": true,
+        "reconstructed_scaled_scalar": -129504,
+        "retains_pieces_coefficients_and_rule": true,
+        "target_unsplit_scalar": -64752,
+        "verified": true
+      },
+      "supplies_terms": true,
+      "terms": {
+        "carrier_rule": "Exact Int / QNonNeg finite arrays",
+        "cost_rule": "Explicit DecompCostLedger and LowerBoundSpec triples",
+        "term_ids": [
+          "S0_lean_core_host",
+          "finite_tensor_contraction_cost"
+        ]
+      },
+      "upper_resource_cert": {
+        "baseline_min_ops": 272,
+        "baseline_min_peak": 16,
+        "family_name": "Ladder2x2(2,8)",
+        "ledger": {
+          "branch_arith_ops": 10304,
+          "branch_count": 2,
+          "coeff_bits": 1,
+          "max_coeff_abs": 1,
+          "peak_memory_entries": 256,
+          "reconstruction_ops": 2,
+          "total_arith_ops": 10306
+        },
+        "outcome": "overheadDominates",
+        "verdict": "SAVING_DISAPPEARS",
+        "verified": true
+      },
+      "verdict": "SAVING_DISAPPEARS",
+      "verified": true
+    },
+    "obstruction_cert": {
+      "comparison_class": "Entrywise nonnegative Q-valued 4-tensor pairs (R', C' >= 0) with row/column factorizations",
+      "cost_measure": "Directional factor-rank sum rRow + rCol over Q",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "lower_bound": 64,
+      "obstructed": true,
+      "obstruction_resource_cert": {
+        "comparison_class": "Entrywise nonnegative Q-valued 4-tensor pairs (R', C' >= 0) with row/column factorizations",
+        "cost_measure": "Directional factor-rank sum rRow + rCol over Q",
+        "lower_bound": 64,
+        "obstructed": true,
+        "proposed_value": 16,
+        "task": "Exact positive-scale decomposition R' + C' = alpha * crossing3 on Block3^4 (alpha > 0)",
+        "verified": true
+      },
+      "receipt_verified": true,
+      "semantic_cert": {
+        "branch_count": 2,
+        "branch_evals": [
+          {
+            "coeff": 1,
+            "plan_id": "concretePlanRow",
+            "scalar": -74424,
+            "valid_plan": true
+          },
+          {
+            "coeff": 1,
+            "plan_id": "concretePlanCol",
+            "scalar": -55080,
+            "valid_plan": true
+          }
+        ],
+        "checked_domain_size": 4096,
+        "denom_scale": 2,
+        "exact_identity_verified": true,
+        "reconstructed_scaled_scalar": -129504,
+        "retains_pieces_coefficients_and_rule": true,
+        "target_unsplit_scalar": -64752,
+        "verified": true
+      },
+      "signed_witness_cost": 16,
+      "supplies_terms": true,
+      "task": "Exact positive-scale decomposition R' + C' = alpha * crossing3 on Block3^4 (alpha > 0)",
+      "terms": {
+        "carrier_rule": "Exact Int / QNonNeg finite arrays",
+        "cost_rule": "Explicit DecompCostLedger and LowerBoundSpec triples",
+        "term_ids": [
+          "S0_lean_core_host",
+          "finite_tensor_contraction_cost"
+        ]
+      },
+      "verified": true
+    },
+    "saving_cert": {
+      "family": "FramedCrossing8",
+      "holds_on": [
+        "S0_lean_core_host",
+        "finite_tensor_contraction_cost"
+      ],
+      "name": "FramedCrossing8(64,2,4)",
+      "receipt_verified": true,
+      "semantic_cert": {
+        "branch_count": 2,
+        "branch_evals": [
+          {
+            "coeff": 1,
+            "plan_id": "concretePlanRow",
+            "scalar": -74424,
+            "valid_plan": true
+          },
+          {
+            "coeff": 1,
+            "plan_id": "concretePlanCol",
+            "scalar": -55080,
+            "valid_plan": true
+          }
+        ],
+        "checked_domain_size": 4096,
+        "denom_scale": 2,
+        "exact_identity_verified": true,
+        "reconstructed_scaled_scalar": -129504,
+        "retains_pieces_coefficients_and_rule": true,
+        "target_unsplit_scalar": -64752,
+        "verified": true
+      },
+      "supplies_terms": true,
+      "terms": {
+        "carrier_rule": "Exact Int / QNonNeg finite arrays",
+        "cost_rule": "Explicit DecompCostLedger and LowerBoundSpec triples",
+        "term_ids": [
+          "S0_lean_core_host",
+          "finite_tensor_contraction_cost"
+        ]
+      },
+      "upper_resource_cert": {
+        "baseline_min_ops": 2751496192,
+        "baseline_min_peak": 4194304,
+        "family_name": "FramedCrossing8(64,2,4)",
+        "ledger": {
+          "branch_arith_ops": 2290091008,
+          "branch_count": 2,
+          "coeff_bits": 1,
+          "max_coeff_abs": 1,
+          "peak_memory_entries": 2097152,
+          "reconstruction_ops": 2,
+          "total_arith_ops": 2290091010
+        },
+        "outcome": "netSaving",
+        "verdict": "SAVING_CERTIFIED",
+        "verified": true
+      },
+      "verdict": "SAVING_CERTIFIED",
+      "verified": true
+    },
+    "single_tree_obstruction_cert": {
+      "comparison_class": "All 135,135 valid binary ContractionTree schedules on 8 nodes",
+      "cost_measure": "Exact pairwise contraction treeOps and intermediate treePeak",
+      "family_name": "FramedCrossing8(64,2,4)",
+      "holds_on": [
+        "S0_lean_core_host",
+        "finite_tensor_contraction_cost"
+      ],
+      "lower_bound": 2751496192,
+      "min_peak_lower_bound": 4194304,
+      "n_nodes": 8,
+      "receipt_verified": true,
+      "scope": {
+        "comparison_class": "All 135,135 valid binary ContractionTree schedules on 8 nodes",
+        "cost_measure": "Exact pairwise contraction treeOps and intermediate treePeak",
+        "task": "Contract unsplit 8-node FramedCrossing8(64, 2, 4) tensor network"
+      },
+      "supplies_terms": true,
+      "task": "Contract unsplit 8-node FramedCrossing8(64, 2, 4) tensor network",
+      "terms": {
+        "carrier_rule": "Exact Int / QNonNeg finite arrays",
+        "cost_rule": "Explicit DecompCostLedger and LowerBoundSpec triples",
+        "term_ids": [
+          "S0_lean_core_host",
+          "finite_tensor_contraction_cost"
+        ]
+      },
+      "trees_checked": 135135,
+      "verified": true
+    },
+    "terms_scoped_receipts": {
+      "dynamics_separate_negative_control": {
+        "holds_on": [
+          "S0_lean_core_host",
+          "shared_matter_geometry_dynamics"
+        ],
+        "supplies_terms": false,
+        "verified": false
+      },
+      "framed64_receipt": {
+        "holds_on": [
+          "S0_lean_core_host",
+          "finite_tensor_contraction_cost"
+        ],
+        "supplies_terms": true,
+        "verified": true
+      },
+      "host_terms": {
+        "carrier_rule": "Exact Int / QNonNeg finite arrays",
+        "cost_rule": "Explicit DecompCostLedger and LowerBoundSpec triples",
+        "term_ids": [
+          "S0_lean_core_host",
+          "finite_tensor_contraction_cost"
+        ]
+      },
+      "ladder_k4_receipt": {
+        "holds_on": [
+          "S0_lean_core_host",
+          "finite_tensor_contraction_cost"
+        ],
+        "supplies_terms": true,
+        "verified": true
+      },
+      "nonneg_obstruction_receipt": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "lower_bound_value": 64,
+        "obstructed": true,
+        "proposed_value": 16,
+        "supplies_terms": true,
+        "verified": true
+      }
+    }
+  },
+  "crossing_kernel_3bit": {
+    "abs_failure_count": 448,
+    "abs_failure_witness": {
+      "C": 1,
+      "R": -1,
+      "X": 0,
+      "abs_sum": 2,
+      "bits": [
+        "000",
+        "000",
+        "001",
+        "001"
+      ],
+      "indices": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "two_X": 0
+    },
+    "f2_rank_collapse": {
+      "C_mod2_f2_rank": 8,
+      "R_mod2_f2_rank": 8,
+      "R_plus_C_mod2_f2_rank": 0,
+      "X_f2_rank": 64,
+      "mod2_all_4096_zero_sum": true,
+      "parity_tensor_q_ranks": {
+        "col": 8,
+        "diag": 8,
+        "row": 8
+      },
+      "two_X_mod2_f2_rank": 0
+    },
+    "identity_all_4096_verified": true,
+    "psi_factorization_all_4096_verified": true,
+    "sigma3_asymmetry_witness": {
+      "p_bits": "100",
+      "p_idx": 4,
+      "q_bits": "010",
+      "q_idx": 2,
+      "sigma_pq": -1,
+      "sigma_qp": 1
+    },
+    "single_piece_insufficiency": {
+      "c_alone_collision": {
+        "X_a": 1,
+        "X_b": 0,
+        "input_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_b": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "shared_C": 1
+      },
+      "r_alone_collision": {
+        "X_a": 1,
+        "X_b": 0,
+        "input_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "input_b": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "shared_R": 1
+      },
+      "retains_pieces_coefficients_and_rule": true,
+      "wrong_combination_rule_subtraction": {
+        "R_minus_C": 0,
+        "input": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "two_X": 2
+      }
+    },
+    "value_counts": {
+      "C": {
+        "-1": 224,
+        "0": 3584,
+        "1": 288
+      },
+      "R": {
+        "-1": 224,
+        "0": 3584,
+        "1": 288
+      },
+      "X": {
+        "0": 4032,
+        "1": 64
+      }
+    }
+  },
+  "der193_bridge": {
+    "all_occur": {
+      "all_occur": true,
+      "compact_poly": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "models_compact": 7,
+      "models_raw": 28,
+      "n_declared": 5,
+      "n_occurring": 3,
+      "n_unused": 2,
+      "occurring_vars": [
+        0,
+        1,
+        2
+      ],
+      "poly": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "raw_all_occur": false,
+      "scale_factor": 4,
+      "signed_sum_compact": 6,
+      "signed_sum_raw": 24
+    },
+    "cmp029_width3": {
+      "all_occur": true,
+      "cnf_nodup": true,
+      "encode_decode_roundtrip": true,
+      "k": 3,
+      "mixed_counts": {
+        "all_occur": true,
+        "bit_length": 396,
+        "bit_length_upper_bound": 474,
+        "clauses": 23,
+        "cnf_nodup": true,
+        "encode_decode_roundtrip": true,
+        "k": 3,
+        "max_clause_width": 3,
+        "models": 3,
+        "num_vars": 10
+      },
+      "models_preserved": true,
+      "x012": {
+        "all_occur": true,
+        "bit_length": 136,
+        "bit_length_upper_bound": 181,
+        "clauses": 10,
+        "cnf_nodup": true,
+        "encode_decode_roundtrip": true,
+        "k": 3,
+        "max_clause_width": 3,
+        "models": 7,
+        "num_vars": 6
+      }
+    },
+    "constant_monomial": {
+      "clauses": 4,
+      "models": 0,
+      "n": 1,
+      "num_vars": 3,
+      "poly": [
+        []
+      ],
+      "signed_sum": -2,
+      "zeros": 0
+    },
+    "dedup_00": {
+      "clauses": 5,
+      "cnf_nodup": true,
+      "dedup_poly": [
+        [
+          0
+        ]
+      ],
+      "models": 2,
+      "n": 2,
+      "raw_cnf_nodup": false,
+      "raw_poly": [
+        [
+          0,
+          0
+        ]
+      ],
+      "signed_sum": 0,
+      "syntactic_deg4_collapse": {
+        "dedup_degree": 1,
+        "raw_degree": 4,
+        "raw_poly": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "empty_poly": {
+      "clauses": 0,
+      "models": 4,
+      "n": 2,
+      "num_vars": 2,
+      "poly": [],
+      "signed_sum": 4,
+      "zeros": 4
+    },
+    "guard3_base_cases": {
+      "branch1_empty_poly": {
+        "n": 2,
+        "poly": [],
+        "signed_sum": 4,
+        "solver_called": false,
+        "steps": 1
+      },
+      "branch2_small_numv": {
+        "n": 1,
+        "num_vars_3": 3,
+        "poly": [
+          [
+            0
+          ]
+        ],
+        "signed_sum": 0,
+        "solver_called": false,
+        "steps": 10
+      },
+      "branch3_promise_solver": {
+        "n": 3,
+        "num_vars_3": 6,
+        "poly": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "promise_verified": true,
+        "signed_sum": 6,
+        "solver_called": true
+      }
+    },
+    "guarded_signed_sum_with_3": {
+      "branch1_empty_poly": {
+        "n": 2,
+        "poly": [],
+        "signed_sum": 4,
+        "solver_called": false,
+        "steps": 1
+      },
+      "branch2_small_numv": {
+        "n": 1,
+        "num_vars_3": 3,
+        "poly": [
+          [
+            0
+          ]
+        ],
+        "signed_sum": 0,
+        "solver_called": false,
+        "steps": 10
+      },
+      "branch3_mixed_counts": {
+        "n": 3,
+        "num_vars_3": 10,
+        "poly": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "promise_verified": true,
+        "signed_sum": -2,
+        "solver_called": true
+      },
+      "branch3_promise_solver": {
+        "n": 3,
+        "num_vars_3": 6,
+        "poly": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "promise_verified": true,
+        "signed_sum": 6,
+        "solver_called": true
+      },
+      "hostile_promise_solver_all_passed": true
+    },
+    "mixed_counts": {
+      "all_occur": true,
+      "bit_length": 354,
+      "clauses": 20,
+      "cmp029_width3": {
+        "all_occur": true,
+        "bit_length": 396,
+        "bit_length_upper_bound": 474,
+        "clauses": 23,
+        "cnf_nodup": true,
+        "encode_decode_roundtrip": true,
+        "k": 3,
+        "max_clause_width": 3,
+        "models": 3,
+        "num_vars": 10
+      },
+      "cnf_nodup": true,
+      "encode_decode_roundtrip": true,
+      "max_clause_width": 4,
+      "models": 3,
+      "n": 3,
+      "num_vars": 9,
+      "poly": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "signed_sum": -2,
+      "tensor_contraction_models": 3,
+      "zeros": 3
+    },
+    "x012": {
+      "all_occur": true,
+      "bit_length": 100,
+      "clauses": 7,
+      "cmp029_width3": {
+        "all_occur": true,
+        "bit_length": 136,
+        "bit_length_upper_bound": 181,
+        "clauses": 10,
+        "cnf_nodup": true,
+        "encode_decode_roundtrip": true,
+        "k": 3,
+        "max_clause_width": 3,
+        "models": 7,
+        "num_vars": 6
+      },
+      "cnf_nodup": true,
+      "encode_decode_roundtrip": true,
+      "max_clause_width": 4,
+      "models": 7,
+      "n": 3,
+      "num_vars": 5,
+      "poly": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "signed_sum": 6,
+      "tensor_contraction_models": 7,
+      "zeros": 7
+    }
+  },
+  "f2_rank_collapse": {
+    "C_mod2_f2_rank": 8,
+    "R_mod2_f2_rank": 8,
+    "R_plus_C_mod2_f2_rank": 0,
+    "X_f2_rank": 64,
+    "mod2_all_4096_zero_sum": true,
+    "parity_tensor_q_ranks": {
+      "col": 8,
+      "diag": 8,
+      "row": 8
+    },
+    "two_X_mod2_f2_rank": 0
+  },
+  "grouped_pieces_lemma2": {
+    "c_col_bits": [
+      12,
+      11,
+      8
+    ],
+    "c_row_bits": [
+      8,
+      11,
+      12
+    ],
+    "c_sum_bound": 22,
+    "col_ranks": [
+      4096,
+      960,
+      64
+    ],
+    "lambda": 6,
+    "max_abs_by_i": [
+      1,
+      2,
+      1
+    ],
+    "rho": {
+      "den": 12,
+      "num": 11
+    },
+    "rho_den": 12,
+    "rho_num": 11,
+    "row_ranks": [
+      64,
+      960,
+      4096
+    ],
+    "sum_identity_holds": true,
+    "t": 2,
+    "t1_lambda3": {
+      "binom_bounds": [
+        1,
+        1
+      ],
+      "c_col_bits": [
+        6,
+        4
+      ],
+      "c_row_bits": [
+        4,
+        6
+      ],
+      "c_sum_bound": 11,
+      "c_sum_by_i": [
+        10,
+        10
+      ],
+      "checked_inputs": 4096,
+      "col_ranks": [
+        64,
+        8
+      ],
+      "denom_scale": 2,
+      "lambda": 3,
+      "max_abs_by_i": [
+        1,
+        1
+      ],
+      "piece_count": 2,
+      "row_ranks": [
+        8,
+        64
+      ],
+      "sum_identity_holds": true,
+      "t": 1
+    },
+    "t2_lambda6": {
+      "active_parity_inputs_checked": 262144,
+      "binom_bounds": [
+        1,
+        2,
+        1
+      ],
+      "c_col_bits": [
+        12,
+        11,
+        8
+      ],
+      "c_row_bits": [
+        8,
+        11,
+        12
+      ],
+      "c_sum_bound": 22,
+      "c_sum_by_i": [
+        20,
+        22,
+        20
+      ],
+      "col_ranks": [
+        4096,
+        960,
+        64
+      ],
+      "denom_scale": 4,
+      "lambda": 6,
+      "matrix_dim": 4096,
+      "max_abs_by_i": [
+        1,
+        2,
+        1
+      ],
+      "piece_count": 3,
+      "row_ranks": [
+        64,
+        960,
+        4096
+      ],
+      "sum_identity_holds": true,
+      "t": 2,
+      "total_domain_inputs": 16777216
+    }
+  },
+  "hadamard_ccz_bridge": {
+    "ccz_booking_split": {
+      "sum_matches_ccz": true,
+      "total_signed_sum": 6,
+      "x0_false_degree": 0,
+      "x0_false_poly": [],
+      "x0_false_signed_sum": 4,
+      "x0_true_degree": 2,
+      "x0_true_poly": [
+        [
+          0,
+          1
+        ]
+      ],
+      "x0_true_signed_sum": 2
+    },
+    "degree_le_2_dichotomy": {
+      "agree_with_ccz_count": 0,
+      "all_divisible_by_4": true,
+      "all_third_diff_zero": true,
+      "ccz_third_diff_nonzero": true,
+      "polynomials_checked": 128,
+      "spectrum_histogram": {
+        "-4": 28,
+        "-8": 1,
+        "0": 70,
+        "4": 28,
+        "8": 1
+      }
+    },
+    "mixed_counts": {
+      "amplitude_000": [
+        -2,
+        0
+      ],
+      "amplitude_000_im": 0,
+      "amplitude_000_re": -2,
+      "clauses": 20,
+      "equals_signed_sum": true,
+      "models": 3,
+      "n": 3,
+      "poly": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "scale_exponent": 6,
+      "scaled_unitary": true,
+      "signed_sum": -2
+    },
+    "x012": {
+      "amplitude_000": [
+        6,
+        0
+      ],
+      "amplitude_000_im": 0,
+      "amplitude_000_re": 6,
+      "clauses": 7,
+      "equals_signed_sum": true,
+      "models": 7,
+      "n": 3,
+      "poly": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "scale_exponent": 6,
+      "scaled_unitary": true,
+      "signed_sum": 6
+    }
+  },
+  "identity_checked_inputs": 4096,
+  "losing_families": {
+    "Ladder2x(k+1)": {
+      "bond_dims": {
+        "D": 2,
+        "Q": 8
+      },
+      "family_name": "Ladder2x(k+1)",
+      "instances": [
+        {
+          "branch_ops_list": [
+            5152,
+            5152
+          ],
+          "branch_trees_checked": 945,
+          "cost_measure": "ops_and_memory",
+          "family": "Ladder2x(k+1)",
+          "ledger": {
+            "branch_arith_ops": 10304,
+            "branch_count": 2,
+            "coeff_bits": 1,
+            "max_coeff_abs": 1,
+            "peak_memory_entries": 256,
+            "reconstruction_ops": 2,
+            "total_arith_ops": 10306
+          },
+          "name": "Ladder2x2(2,8)",
+          "outcome": "overheadDominates",
+          "params": {
+            "D": 2,
+            "Q": 8,
+            "k": 1
+          },
+          "unsplit": {
+            "min_ops_any_tree": 272,
+            "min_peak_any_tree": 16,
+            "peak_at_min_ops": 16,
+            "trees_checked": 15
+          },
+          "verdict": "SAVING_DISAPPEARS"
+        },
+        {
+          "branch_ops_list": [
+            32800,
+            29216,
+            29216,
+            25632
+          ],
+          "branch_trees_checked": 34459425,
+          "cost_measure": "ops_and_memory",
+          "family": "Ladder2x(k+1)",
+          "ledger": {
+            "branch_arith_ops": 116864,
+            "branch_count": 4,
+            "coeff_bits": 1,
+            "max_coeff_abs": 1,
+            "peak_memory_entries": 512,
+            "reconstruction_ops": 4,
+            "total_arith_ops": 116868
+          },
+          "name": "Ladder2x3(2,8)",
+          "outcome": "overheadDominates",
+          "params": {
+            "D": 2,
+            "Q": 8,
+            "k": 2
+          },
+          "unsplit": {
+            "min_ops_any_tree": 6176,
+            "min_peak_any_tree": 256,
+            "peak_at_min_ops": 256,
+            "trees_checked": 945
+          },
+          "verdict": "SAVING_DISAPPEARS"
+        },
+        {
+          "branch_ops_list": [
+            81952,
+            78368,
+            53280,
+            49696,
+            78368,
+            74784,
+            49696,
+            46112
+          ],
+          "branch_trees_verified": 8,
+          "cost_measure": "ops_and_memory",
+          "family": "Ladder2x(k+1)",
+          "ledger": {
+            "branch_arith_ops": 512256,
+            "branch_count": 8,
+            "coeff_bits": 1,
+            "max_coeff_abs": 1,
+            "peak_memory_entries": 2048,
+            "reconstruction_ops": 8,
+            "total_arith_ops": 512264
+          },
+          "name": "Ladder2x4(2,8)",
+          "outcome": "overheadDominates",
+          "params": {
+            "D": 2,
+            "Q": 8,
+            "k": 3
+          },
+          "unsplit": {
+            "min_ops_any_tree": 16416,
+            "min_peak_any_tree": 256,
+            "peak_at_min_ops": 256,
+            "trees_checked": 135135
+          },
+          "verdict": "SAVING_DISAPPEARS"
+        }
+      ]
+    },
+    "SeriesCells": {
+      "base_cell": "FramedCrossing8(64,2,4)",
+      "family_name": "SeriesCells",
+      "instances": [
+        {
+          "cost_measure": "ops",
+          "family": "SeriesCells",
+          "ledger": {
+            "branch_arith_ops": 9160364036,
+            "branch_count": 4,
+            "coeff_bits": 1,
+            "max_coeff_abs": 1,
+            "peak_memory_entries": 2097152,
+            "reconstruction_ops": 4,
+            "total_arith_ops": 9160364040
+          },
+          "name": "SeriesCells(k=2,64,2,4)",
+          "outcome": "overheadDominates",
+          "params": {
+            "D": 64,
+            "D_c": 2,
+            "D_d": 4,
+            "k": 2
+          },
+          "unsplit": {
+            "min_ops_any_tree": 5502992385,
+            "min_peak_any_tree": 4194304,
+            "peak_at_min_ops": 16777216,
+            "trees_checked": 135135
+          },
+          "verdict": "SAVING_DISAPPEARS"
+        },
+        {
+          "cost_measure": "ops",
+          "family": "SeriesCells",
+          "ledger": {
+            "branch_arith_ops": 27481092112,
+            "branch_count": 8,
+            "coeff_bits": 1,
+            "max_coeff_abs": 1,
+            "peak_memory_entries": 2097152,
+            "reconstruction_ops": 8,
+            "total_arith_ops": 27481092120
+          },
+          "name": "SeriesCells(k=3,64,2,4)",
+          "outcome": "overheadDominates",
+          "params": {
+            "D": 64,
+            "D_c": 2,
+            "D_d": 4,
+            "k": 3
+          },
+          "unsplit": {
+            "min_ops_any_tree": 8254488578,
+            "min_peak_any_tree": 4194304,
+            "peak_at_min_ops": 16777216,
+            "trees_checked": 135135
+          },
+          "verdict": "SAVING_DISAPPEARS"
+        }
+      ]
+    },
+    "instances": [
+      {
+        "branch_ops_list": [
+          5152,
+          5152
+        ],
+        "branch_trees_checked": 945,
+        "cost_measure": "ops_and_memory",
+        "family": "Ladder2x(k+1)",
+        "ledger": {
+          "branch_arith_ops": 10304,
+          "branch_count": 2,
+          "coeff_bits": 1,
+          "max_coeff_abs": 1,
+          "peak_memory_entries": 256,
+          "reconstruction_ops": 2,
+          "total_arith_ops": 10306
+        },
+        "name": "Ladder2x2(2,8)",
+        "outcome": "overheadDominates",
+        "params": {
+          "D": 2,
+          "Q": 8,
+          "k": 1
+        },
+        "unsplit": {
+          "min_ops_any_tree": 272,
+          "min_peak_any_tree": 16,
+          "peak_at_min_ops": 16,
+          "trees_checked": 15
+        },
+        "verdict": "SAVING_DISAPPEARS"
+      },
+      {
+        "branch_ops_list": [
+          32800,
+          29216,
+          29216,
+          25632
+        ],
+        "branch_trees_checked": 34459425,
+        "cost_measure": "ops_and_memory",
+        "family": "Ladder2x(k+1)",
+        "ledger": {
+          "branch_arith_ops": 116864,
+          "branch_count": 4,
+          "coeff_bits": 1,
+          "max_coeff_abs": 1,
+          "peak_memory_entries": 512,
+          "reconstruction_ops": 4,
+          "total_arith_ops": 116868
+        },
+        "name": "Ladder2x3(2,8)",
+        "outcome": "overheadDominates",
+        "params": {
+          "D": 2,
+          "Q": 8,
+          "k": 2
+        },
+        "unsplit": {
+          "min_ops_any_tree": 6176,
+          "min_peak_any_tree": 256,
+          "peak_at_min_ops": 256,
+          "trees_checked": 945
+        },
+        "verdict": "SAVING_DISAPPEARS"
+      },
+      {
+        "branch_ops_list": [
+          81952,
+          78368,
+          53280,
+          49696,
+          78368,
+          74784,
+          49696,
+          46112
+        ],
+        "branch_trees_verified": 8,
+        "cost_measure": "ops_and_memory",
+        "family": "Ladder2x(k+1)",
+        "ledger": {
+          "branch_arith_ops": 512256,
+          "branch_count": 8,
+          "coeff_bits": 1,
+          "max_coeff_abs": 1,
+          "peak_memory_entries": 2048,
+          "reconstruction_ops": 8,
+          "total_arith_ops": 512264
+        },
+        "name": "Ladder2x4(2,8)",
+        "outcome": "overheadDominates",
+        "params": {
+          "D": 2,
+          "Q": 8,
+          "k": 3
+        },
+        "unsplit": {
+          "min_ops_any_tree": 16416,
+          "min_peak_any_tree": 256,
+          "peak_at_min_ops": 256,
+          "trees_checked": 135135
+        },
+        "verdict": "SAVING_DISAPPEARS"
+      },
+      {
+        "cost_measure": "ops",
+        "family": "SeriesCells",
+        "ledger": {
+          "branch_arith_ops": 9160364036,
+          "branch_count": 4,
+          "coeff_bits": 1,
+          "max_coeff_abs": 1,
+          "peak_memory_entries": 2097152,
+          "reconstruction_ops": 4,
+          "total_arith_ops": 9160364040
+        },
+        "name": "SeriesCells(k=2,64,2,4)",
+        "outcome": "overheadDominates",
+        "params": {
+          "D": 64,
+          "D_c": 2,
+          "D_d": 4,
+          "k": 2
+        },
+        "unsplit": {
+          "min_ops_any_tree": 5502992385,
+          "min_peak_any_tree": 4194304,
+          "peak_at_min_ops": 16777216,
+          "trees_checked": 135135
+        },
+        "verdict": "SAVING_DISAPPEARS"
+      },
+      {
+        "cost_measure": "ops",
+        "family": "SeriesCells",
+        "ledger": {
+          "branch_arith_ops": 27481092112,
+          "branch_count": 8,
+          "coeff_bits": 1,
+          "max_coeff_abs": 1,
+          "peak_memory_entries": 2097152,
+          "reconstruction_ops": 8,
+          "total_arith_ops": 27481092120
+        },
+        "name": "SeriesCells(k=3,64,2,4)",
+        "outcome": "overheadDominates",
+        "params": {
+          "D": 64,
+          "D_c": 2,
+          "D_d": 4,
+          "k": 3
+        },
+        "unsplit": {
+          "min_ops_any_tree": 8254488578,
+          "min_peak_any_tree": 4194304,
+          "peak_at_min_ops": 16777216,
+          "trees_checked": 135135
+        },
+        "verdict": "SAVING_DISAPPEARS"
+      }
+    ]
+  },
+  "module": "signed_tensor_reframing_replay",
+  "nonneg_rank_obstruction": {
+    "comparison_class": "Entrywise nonnegative Q-valued 4-tensor pairs (R', C' >= 0) with row/column factorizations",
+    "cost_measure": "Directional factor-rank sum rRow + rCol over Q",
+    "lower_bound": 64,
+    "monograph_mirror_scope": {
+      "comparison_class": "Entrywise nonnegative integer tensors R', C' >= 0 (ZeroSumFree natAddMonoid cone)",
+      "cost_measure": "Directional factor-rank sum rRow + rCol where R' has row rank rRow and C' has column rank rCol",
+      "task": "Decompose positive integer multiple alpha * crossingX = R' + C' on 3-bit tuples (alpha > 0)"
+    },
+    "nonneg_rank_sum_lower_bound": 64,
+    "scope": {
+      "comparison_class": "Entrywise nonnegative Q-valued 4-tensor pairs (R', C' >= 0) with row/column factorizations",
+      "cost_measure": "Directional factor-rank sum rRow + rCol over Q",
+      "task": "Exact positive-scale decomposition R' + C' = alpha * crossing3 on Block3^4 (alpha > 0)"
+    },
+    "signed_c_col_rank": 8,
+    "signed_r_row_rank": 8,
+    "signed_rank_sum": 16,
+    "task": "Exact positive-scale decomposition R' + C' = alpha * crossing3 on Block3^4 (alpha > 0)"
+  },
+  "nonneg_rank_sum_lower_bound": 64,
+  "party_pseudometric_witnesses": {
+    "boundaries": {
+      "lorentzian_or_backreaction_claimed": false,
+      "nonconstructive_spectral_oracle_claimed": false
+    },
+    "bounded_zero_to_one_verified": true,
+    "distance_matrix": [
+      [
+        {
+          "den": 1,
+          "num": 0
+        },
+        {
+          "den": 1,
+          "num": 0
+        },
+        {
+          "den": 6,
+          "num": 5
+        },
+        {
+          "den": 2,
+          "num": 1
+        }
+      ],
+      [
+        {
+          "den": 1,
+          "num": 0
+        },
+        {
+          "den": 1,
+          "num": 0
+        },
+        {
+          "den": 6,
+          "num": 5
+        },
+        {
+          "den": 2,
+          "num": 1
+        }
+      ],
+      [
+        {
+          "den": 6,
+          "num": 5
+        },
+        {
+          "den": 6,
+          "num": 5
+        },
+        {
+          "den": 1,
+          "num": 0
+        },
+        {
+          "den": 3,
+          "num": 1
+        }
+      ],
+      [
+        {
+          "den": 2,
+          "num": 1
+        },
+        {
+          "den": 2,
+          "num": 1
+        },
+        {
+          "den": 3,
+          "num": 1
+        },
+        {
+          "den": 1,
+          "num": 0
+        }
+      ]
+    ],
+    "hub_wire_lower_bound": {
+      "comparison_class": "Two-hub wire restrictions over Q induced by party bipartitions on {0, 1, 2, 3}",
+      "cost_measure": "Total bit capacity wireBitLength across cut wires and induced rank lower bound 2^bits",
+      "crossing_wires": [
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "diag_partner_cut_bits": 0,
+      "diag_partner_cut_rank_lower_bound": 1,
+      "row_cut_bits": 6,
+      "row_cut_rank_lower_bound": 64,
+      "task": "Evaluate two-hub wire restriction capacity across party bipartitions on 3-bit crossing wires"
+    },
+    "metric_separated": false,
+    "non_separation_witness": {
+      "dist": {
+        "den": 1,
+        "num": 0
+      },
+      "u": 0,
+      "v": 1
+    },
+    "parties": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "quotient_classes": [
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "row_crossing_pseudometric": {
+      "bounded_zero_to_one_verified": true,
+      "distance_matrix": [
+        [
+          {
+            "den": 1,
+            "num": 0
+          },
+          {
+            "den": 1,
+            "num": 0
+          },
+          {
+            "den": 6,
+            "num": 5
+          },
+          {
+            "den": 2,
+            "num": 1
+          }
+        ],
+        [
+          {
+            "den": 1,
+            "num": 0
+          },
+          {
+            "den": 1,
+            "num": 0
+          },
+          {
+            "den": 6,
+            "num": 5
+          },
+          {
+            "den": 2,
+            "num": 1
+          }
+        ],
+        [
+          {
+            "den": 6,
+            "num": 5
+          },
+          {
+            "den": 6,
+            "num": 5
+          },
+          {
+            "den": 1,
+            "num": 0
+          },
+          {
+            "den": 3,
+            "num": 1
+          }
+        ],
+        [
+          {
+            "den": 2,
+            "num": 1
+          },
+          {
+            "den": 2,
+            "num": 1
+          },
+          {
+            "den": 3,
+            "num": 1
+          },
+          {
+            "den": 1,
+            "num": 0
+          }
+        ]
+      ],
+      "key_distances": {
+        "d_01": {
+          "den": 1,
+          "num": 0
+        },
+        "d_02": {
+          "den": 6,
+          "num": 5
+        },
+        "d_03": {
+          "den": 2,
+          "num": 1
+        },
+        "d_23": {
+          "den": 3,
+          "num": 1
+        }
+      },
+      "metric_separated": false,
+      "non_separation_witness": {
+        "dist": {
+          "den": 1,
+          "num": 0
+        },
+        "u": 0,
+        "v": 1
+      },
+      "parties": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "quotient_classes": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "symmetry_verified": true,
+      "triangle_inequality_verified": true,
+      "zero_diagonal_verified": true
+    },
+    "symmetry_verified": true,
+    "triangle_inequality_verified": true,
+    "zero_diagonal_verified": true
+  },
+  "ranks_over_q": {
+    "col": {
+      "C": 8,
+      "R": 64,
+      "X": 64
+    },
+    "diag": {
+      "C": 29,
+      "R": 29,
+      "X": 1
+    },
+    "row": {
+      "C": 64,
+      "R": 8,
+      "X": 64
+    }
+  },
+  "schema_version": "1.0.0",
+  "scope_fence": {
+    "does_not_support": "Unconditional SAT runtime bounds, Boolean circuit separations, nonconstructive spectral-point cost oracles, Lorentzian spacetime geometry, or shared matter-geometry backreaction.",
+    "narrowest_claim": "Checks exact 3-bit and 6-bit octonion crossing decompositions, Fraction RREF Q-ranks, nonnegative rank-sum >= 64 obstruction, k=1 and k=2 surrounding tensor-network contractions, subset-DP contraction cost ledgers on FramedCrossing8 vs Ladder2x(k+1) and SeriesCells, constructive rational party pseudometrics, dual certificates, and the 4-guard DER-193/CMP-029/Hadamard-CCZ bridge.",
+    "supports": "Deterministic zero-float replay parity with Computation.SignedTensorCrossing and FromU0ToComputation.SignedTensorReframing."
+  },
+  "signed_rank_sum": 16,
+  "single_piece_insufficiency": {
+    "c_alone_collision": {
+      "X_a": 1,
+      "X_b": 0,
+      "input_a": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_b": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "shared_C": 1
+    },
+    "r_alone_collision": {
+      "X_a": 1,
+      "X_b": 0,
+      "input_a": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_b": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "shared_R": 1
+    },
+    "retains_pieces_coefficients_and_rule": true,
+    "wrong_combination_rule_subtraction": {
+      "R_minus_C": 0,
+      "input": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_X": 2
+    }
+  },
+  "surrounding_network": {
+    "k1_4corner": {
+      "all_plans_valid": true,
+      "branch_c_scalar": -55080,
+      "branch_r_scalar": -74424,
+      "branch_scalars": [
+        -74424,
+        -55080
+      ],
+      "branch_sum": -129504,
+      "denom_scale": 2,
+      "distinct_branch_trees": true,
+      "exact_match": true,
+      "k": 1,
+      "scaled_unsplit_scalar": -129504,
+      "unsplit_scalar": -64752
+    },
+    "k2_coupled": {
+      "all_plans_valid": true,
+      "branch_scalars": [
+        247862464,
+        -1206272,
+        -59323568,
+        195285008
+      ],
+      "branch_scalars_by_mode": {
+        "CC": 195285008,
+        "CR": -59323568,
+        "RC": -1206272,
+        "RR": 247862464
+      },
+      "branch_sum": 382617632,
+      "denom_scale": 4,
+      "distinct_branch_trees": true,
+      "exact_match": true,
+      "k": 2,
+      "scaled_unsplit_scalar": 382617632,
+      "unsplit_scalar": 95654408
+    }
+  },
+  "terms_and_hygiene": {
+    "float_count": 0,
+    "terminology": "terms"
+  },
+  "value_counts": {
+    "C": {
+      "-1": 224,
+      "0": 3584,
+      "1": 288
+    },
+    "R": {
+      "-1": 224,
+      "0": 3584,
+      "1": 288
+    },
+    "X": {
+      "0": 4032,
+      "1": 64
+    }
+  },
+  "winning_family": {
+    "family_name": "FramedCrossing8",
+    "instances": [
+      {
+        "branch_c_min_ops": 143655424,
+        "branch_r_min_ops": 143655424,
+        "branch_trees_checked": 34459425,
+        "cost_measure": "ops_and_memory",
+        "family": "FramedCrossing8",
+        "ledger": {
+          "branch_arith_ops": 287310848,
+          "branch_count": 2,
+          "coeff_bits": 1,
+          "max_coeff_abs": 1,
+          "peak_memory_entries": 524288,
+          "reconstruction_ops": 2,
+          "total_arith_ops": 287310850
+        },
+        "name": "FramedCrossing8(32,2,4)",
+        "ops_saved": 56630270,
+        "outcome": "netSaving",
+        "params": {
+          "D": 32,
+          "D_c": 2,
+          "D_d": 4
+        },
+        "peak_reduction_ratio": {
+          "den": 1,
+          "num": 2
+        },
+        "unsplit": {
+          "min_ops_any_tree": 343941120,
+          "min_peak_any_tree": 1048576,
+          "peak_at_min_ops": 4194304,
+          "trees_checked": 135135
+        },
+        "verdict": "SAVING_CERTIFIED"
+      },
+      {
+        "branch_c_min_ops": 1145045504,
+        "branch_r_min_ops": 1145045504,
+        "branch_trees_checked": 34459425,
+        "cost_measure": "ops_and_memory",
+        "family": "FramedCrossing8",
+        "ledger": {
+          "branch_arith_ops": 2290091008,
+          "branch_count": 2,
+          "coeff_bits": 1,
+          "max_coeff_abs": 1,
+          "peak_memory_entries": 2097152,
+          "reconstruction_ops": 2,
+          "total_arith_ops": 2290091010
+        },
+        "name": "FramedCrossing8(64,2,4)",
+        "ops_saved": 461405182,
+        "outcome": "netSaving",
+        "params": {
+          "D": 64,
+          "D_c": 2,
+          "D_d": 4
+        },
+        "peak_reduction_ratio": {
+          "den": 1,
+          "num": 2
+        },
+        "unsplit": {
+          "min_ops_any_tree": 2751496192,
+          "min_peak_any_tree": 4194304,
+          "peak_at_min_ops": 16777216,
+          "trees_checked": 135135
+        },
+        "verdict": "SAVING_CERTIFIED"
+      },
+      {
+        "branch_c_min_ops": 313549390336,
+        "branch_r_min_ops": 313549390336,
+        "branch_trees_checked": 34459425,
+        "cost_measure": "ops",
+        "family": "FramedCrossing8",
+        "ledger": {
+          "branch_arith_ops": 627098780672,
+          "branch_count": 2,
+          "coeff_bits": 1,
+          "max_coeff_abs": 1,
+          "peak_memory_entries": 536870912,
+          "reconstruction_ops": 2,
+          "total_arith_ops": 627098780674
+        },
+        "name": "FramedCrossing8(128,2,32)",
+        "ops_saved": 633474251774,
+        "outcome": "savingCertified",
+        "params": {
+          "D": 128,
+          "D_c": 2,
+          "D_d": 32
+        },
+        "peak_reduction_ratio": {
+          "den": 1,
+          "num": 1
+        },
+        "unsplit": {
+          "min_ops_any_tree": 1260573032448,
+          "min_peak_any_tree": 536870912,
+          "peak_at_min_ops": 536870912,
+          "trees_checked": 135135
+        },
+        "verdict": "SAVING_CERTIFIED"
+      },
+      {
+        "branch_c_min_ops": 55575040,
+        "branch_r_min_ops": 55575040,
+        "branch_trees_checked": 34459425,
+        "cost_measure": "memory",
+        "family": "FramedCrossing8",
+        "ledger": {
+          "branch_arith_ops": 111150080,
+          "branch_count": 2,
+          "coeff_bits": 1,
+          "max_coeff_abs": 1,
+          "peak_memory_entries": 131072,
+          "reconstruction_ops": 2,
+          "total_arith_ops": 111150082
+        },
+        "name": "FramedCrossing8(32,2,2)",
+        "ops_saved": -23061506,
+        "outcome": "neutralOrMixed",
+        "params": {
+          "D": 32,
+          "D_c": 2,
+          "D_d": 2
+        },
+        "peak_reduction_ratio": {
+          "den": 1,
+          "num": 4
+        },
+        "unsplit": {
+          "min_ops_any_tree": 88088576,
+          "min_peak_any_tree": 524288,
+          "peak_at_min_ops": 1048576,
+          "trees_checked": 135135
+        },
+        "verdict": "SAVING_CERTIFIED"
+      }
+    ]
+  },
+  "zero_float_mode": true
+}

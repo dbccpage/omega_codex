@@ -1,0 +1,139 @@
+{
+  "after_metadata_sha256": "3c2be466e3e2bb97cee3e132afea1ec398a7b3d6117e2024142e1c2f33242013",
+  "all_other_dependency_graph_edges_unchanged": true,
+  "base": "db106d13f9de3a6ff62c4ff49c13a1514bafac5f",
+  "before_metadata_sha256": "a96dc040c1986561edac80d4e2d9410ce7e858255510f8e7e860ddbfb5952e8b",
+  "cargo_metadata_commands": [
+    [
+      "cargo",
+      "metadata",
+      "--offline",
+      "--locked",
+      "--format-version",
+      "1",
+      "--manifest-path",
+      "code/rust/Cargo.toml"
+    ],
+    [
+      "cargo",
+      "metadata",
+      "--offline",
+      "--locked",
+      "--format-version",
+      "1",
+      "--manifest-path",
+      "code/rust/Cargo.toml"
+    ]
+  ],
+  "dependency_change": {
+    "engine_types": {
+      "added": [
+        "engine_number_theory"
+      ],
+      "removed": []
+    }
+  },
+  "files": [
+    {
+      "changed_functions": [
+        "normalize_sign_and_reduce"
+      ],
+      "draft": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-next-scalar-gcd-draft\\witness.rs",
+      "draft_sha256": "e36ad8e0e5641e1697d56fe46ea8becd9dcad49f87b998e8776d4db4934a2c01",
+      "new_unit_methods": 2,
+      "path": "code/rust/core/types/witness.rs",
+      "removed_functions": [
+        "gcd_abs"
+      ],
+      "source_sha256": "036243aaddbabd683186d954db43782bed892750f48044f1c0fd6597f1b5f4e2",
+      "unchanged_original_functions": 3
+    },
+    {
+      "changed_functions": [
+        "excess_return"
+      ],
+      "draft": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-next-scalar-gcd-draft\\capm.rs",
+      "draft_sha256": "9da5d5f48818a64e5af65c9681870c3ed7bb82b94c8de664b4b589e67de488e5",
+      "new_unit_methods": 2,
+      "path": "code/rust/sciences/economics/capm.rs",
+      "removed_functions": [
+        "gcd_i64"
+      ],
+      "source_sha256": "a8594f153954f517d81dd3869af3fe1a6ef74f239ca6462c065bff1bc3097d7d",
+      "unchanged_original_functions": 5
+    },
+    {
+      "changed_functions": [
+        "certify"
+      ],
+      "draft": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-next-scalar-gcd-draft\\learning_rate.rs",
+      "draft_sha256": "2d633c7e19d250bacb3d73a33834693dcb07c20e9bf41e0b25728ba47e9b3041",
+      "new_unit_methods": 2,
+      "path": "code/rust/sciences/machine_learning/learning_rate.rs",
+      "removed_functions": [],
+      "source_sha256": "7e96913c9fc70dc43338646589fef9ee718442f190917a731424840025b79ddc",
+      "unchanged_original_functions": 5
+    }
+  ],
+  "limits": "Metadata is not a Cargo build or unit execution. Draft paths identify session-owned preparation only; canonical implementation is in the recorded workspace paths.",
+  "lock_after_sha256": "ab1dfcb55b8f9355294344c84bdc15264b7ab9282625d78221bfcc490bfbdace",
+  "lock_before_sha256": "dbe3c894c3e994d4d55b332d5d23d812c243daf946dc1ce9655d51d24b88e4b7",
+  "manifest_after_sha256": "97ea181bda4a2cb42a1a436352c45f5249fff04dda864e5372babe104ddfd235",
+  "manifest_before_sha256": "08867d047733252666032986a3eaf76e9174423166bccba09e02ef73759e5ed9",
+  "method": "Whole syntax-tree function texts compared byte-for-byte. Two private Euclidean loops and one inline loop retire; all thirteen other original functions remain byte-identical.",
+  "new_packages": [],
+  "provider_has_no_path_to_engine_types": true,
+  "provider_transitive_package_names": [
+    "approx",
+    "autocfg",
+    "block-buffer",
+    "bytemuck",
+    "cfg-if",
+    "cpufeatures",
+    "crypto-common",
+    "digest",
+    "engine_combinatorics",
+    "engine_kernel",
+    "engine_number_theory",
+    "equivalent",
+    "foldhash",
+    "generic-array",
+    "hashbrown",
+    "hex",
+    "indexmap",
+    "itoa",
+    "libc",
+    "libm",
+    "linear_algebra",
+    "matrixmultiply",
+    "memchr",
+    "nalgebra",
+    "nalgebra-macros",
+    "num-bigint",
+    "num-complex",
+    "num-integer",
+    "num-rational",
+    "num-traits",
+    "paste",
+    "proc-macro2",
+    "quote",
+    "rawpointer",
+    "safe_arch",
+    "serde",
+    "serde_core",
+    "serde_derive",
+    "serde_json",
+    "sha2",
+    "simba",
+    "subtle",
+    "syn",
+    "thiserror",
+    "thiserror-impl",
+    "typenum",
+    "unicode-ident",
+    "version_check",
+    "wide",
+    "zmij"
+  ],
+  "status": "PASS"
+}

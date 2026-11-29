@@ -14,7 +14,7 @@ use serde_json::{json, Value};
 pub const REQUEST_SCHEMA: &str = "omega.wdp.mutation-suite-request.v1";
 pub const RESPONSE_SCHEMA: &str = "omega.wdp.mutation-suite-analysis.v1";
 /// Hard bound: the exact cover table has `2^MAX_KILLED` entries.
-pub const MAX_KILLED: usize = 20;
+pub const MAX_KILLED: usize = engine_solvers::solver_weighted_set_cover::MAX_UNIVERSE_BITS;
 
 #[derive(Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -30,19 +30,12 @@ fn refuse(code: &str, detail: impl std::fmt::Display) -> String {
     format!("{code}: {detail}")
 }
 
-fn gcd(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        (a, b) = (b, a % b);
-    }
-    a
-}
-
 /// `num/den` in lowest terms, or `0` when the denominator is zero.
 fn ratio(num: u64, den: u64) -> String {
     if den == 0 || num == 0 {
         return "0".into();
     }
-    let g = gcd(num, den);
+    let g = engine_number_theory::rational::gcd_u64(num, den);
     if den / g == 1 {
         (num / g).to_string()
     } else {
@@ -82,7 +75,7 @@ fn validate(request: &Request) -> Result<(), String> {
 }
 
 /// Exact least total price of members separating point 0 from every killed
-/// point, with the least-index witness reached by the ascending-state program.
+/// point, with the first witness reached by the ascending-state program.
 fn min_cover(
     columns: &[Vec<u64>],
     prices: &[u64],
@@ -107,44 +100,17 @@ fn min_cover(
                 .fold(0usize, |mask, (bit, _)| mask | (1 << bit))
         })
         .collect();
-    let full = (1usize << killed.len()) - 1;
-    let total = prices
-        .iter()
-        .try_fold(0u64, |acc, p| acc.checked_add(*p))
-        .ok_or_else(|| refuse("PRICE_OVERFLOW", "the suite price exceeds u64"))?;
-    let inf = total
-        .checked_add(1)
-        .ok_or_else(|| refuse("PRICE_OVERFLOW", "the suite price exceeds u64"))?;
-    let mut best = vec![inf; full + 1];
-    let mut choice: Vec<Option<(usize, usize)>> = vec![None; full + 1];
-    best[0] = 0;
-    for state in 0..=full {
-        if best[state] >= inf {
-            continue;
+    use engine_solvers::solver_weighted_set_cover::{minimum_cost_cover, CoverError};
+    minimum_cost_cover(killed.len(), &masks, prices).map_err(|error| match error {
+        CoverError::UniverseTooLarge => {
+            refuse("CAP_OUT_OF_BOUNDS", "too many mutants for the exact cover")
         }
-        for (t, &mask) in masks.iter().enumerate() {
-            if mask == 0 {
-                continue;
-            }
-            let next = state | mask;
-            let cost = best[state] + prices[t];
-            if cost < best[next] {
-                best[next] = cost;
-                choice[next] = Some((state, t));
-            }
+        CoverError::PriceOverflow => refuse("PRICE_OVERFLOW", "the suite price exceeds u64"),
+        CoverError::Uncoverable => {
+            refuse("COVER_UNREACHABLE", "killed mutant with no covering test")
         }
-    }
-    let mut witness = Vec::new();
-    let mut state = full;
-    while state != 0 {
-        let (prev, t) = choice[state]
-            .ok_or_else(|| refuse("COVER_UNREACHABLE", "killed mutant with no covering test"))?;
-        witness.push(t);
-        state = prev;
-    }
-    witness.sort_unstable();
-    witness.dedup();
-    Ok((best[full], witness))
+        _ => refuse("COVER_INPUT_INVALID", error),
+    })
 }
 
 fn institution(columns: &[Vec<u64>], n_points: usize) -> Result<Institution, String> {
@@ -293,5 +259,111 @@ mod tests {
         let mut arity = request(json!([[0, 1]]), json!([1]), 2);
         arity["test_ids"] = json!(["a", "b"]);
         assert_eq!(code(arity), "COLUMN_ARITY");
+    }
+}
+
+#[cfg(test)]
+mod gcd_math_ownership {
+    use super::*;
+
+    #[test]
+    fn ratio_spelling_keeps_zero_convention_and_full_native_range() {
+        for (n, d, expected) in [
+            (0, 0, "0"),
+            (u64::MAX, 0, "0"),
+            (0, u64::MAX, "0"),
+            (u64::MAX, u64::MAX, "1"),
+            (u64::MAX, u64::MAX / 3, "3"),
+            (
+                u64::MAX - 1,
+                u64::MAX,
+                "18446744073709551614/18446744073709551615",
+            ),
+            (6, 9, "2/3"),
+            (4, 2, "2"),
+        ] {
+            assert_eq!(ratio(n, d), expected);
+        }
+    }
+
+    #[test]
+    fn analysis_json_keeps_large_price_and_empty_suite_ratios() {
+        let request = json!({
+            "schema": REQUEST_SCHEMA,
+            "test_ids": ["t0", "t1"],
+            "columns": [[0, 1], [0, 0]],
+            "prices": [1, u64::MAX - 2],
+            "n_points": 2,
+        });
+        let out = analyse(&request).unwrap();
+        assert_eq!(out["mutation_score"], "1");
+        assert_eq!(out["ease_ratio"], "1/18446744073709551614");
+        assert_eq!(out["ease_cost"], 1);
+        assert_eq!(out["ease_witness"], json!([0]));
+        assert_eq!(out["status"], "VERIFIED_FINITE");
+        assert_eq!(out["authority_effect"], "None");
+        let empty = analyse(&json!({
+            "schema": REQUEST_SCHEMA, "test_ids": [], "columns": [], "prices": [], "n_points": 1,
+        }))
+        .unwrap();
+        assert_eq!(empty["mutation_score"], "0");
+        assert_eq!(empty["ease_ratio"], "0");
+        assert_eq!(empty["ease_cost"], 0);
+        assert_eq!(empty["ease_witness"], json!([]));
+    }
+}
+
+#[cfg(test)]
+mod cover_math_ownership {
+    use super::*;
+
+    fn request(columns: Value, prices: Value, n: usize) -> Value {
+        let ids: Vec<String> = (0..columns.as_array().unwrap().len())
+            .map(|i| format!("t{i}"))
+            .collect();
+        json!({"schema": REQUEST_SCHEMA, "test_ids": ids, "columns": columns, "prices": prices, "n_points": n})
+    }
+
+    #[test]
+    fn large_legal_price_and_stable_witness_reach_public_json() {
+        let out = analyse(&request(json!([[0, 1]]), json!([u64::MAX - 1]), 2)).unwrap();
+        assert_eq!(out["ease_cost"], json!(u64::MAX - 1));
+        assert_eq!(out["ease_witness"], json!([0]));
+        assert_eq!(out["ease_ratio"], "1");
+        assert_eq!(out["mutation_score"], "1");
+        assert_eq!(out["status"], "VERIFIED_FINITE");
+        assert_eq!(out["authority_effect"], "None");
+        let tie = analyse(&request(
+            json!([[0, 1, 0], [0, 0, 1], [0, 1, 1]]),
+            json!([1, 1, 2]),
+            3,
+        ))
+        .unwrap();
+        assert_eq!(tie["ease_cost"], 2);
+        assert_eq!(tie["ease_witness"], json!([2]));
+        assert_eq!(tie["ease_ratio"], "1/2");
+    }
+
+    #[test]
+    fn price_and_capacity_refusals_keep_their_boundaries() {
+        let overflow = "PRICE_OVERFLOW: the suite price exceeds u64";
+        assert_eq!(
+            analyse(&request(json!([[0, 1]]), json!([u64::MAX]), 2)),
+            Err(overflow.into())
+        );
+        assert_eq!(
+            analyse(&request(json!([[0, 1], [0, 0]]), json!([u64::MAX, 1]), 2)),
+            Err(overflow.into())
+        );
+        let no_kills = analyse(&request(json!([[0, 0]]), json!([u64::MAX]), 2)).unwrap();
+        assert_eq!(no_kills["ease_cost"], 0);
+        assert_eq!(no_kills["ease_witness"], json!([]));
+        assert_eq!(no_kills["ease_ratio"], "0");
+        let mut column = vec![1u64; 22];
+        column[0] = 0;
+        assert_eq!(
+            analyse(&request(json!([column]), json!([1]), 22)),
+            Err("CAP_OUT_OF_BOUNDS: too many mutants for the exact cover".into())
+        );
     }
 }

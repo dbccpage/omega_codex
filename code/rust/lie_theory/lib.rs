@@ -83,17 +83,6 @@ impl So2Carrier {
     }
 }
 
-fn gcd_i128(mut left: i128, mut right: i128) -> Result<i128, So2Error> {
-    left = left.checked_abs().ok_or(So2Error::Overflow)?;
-    right = right.checked_abs().ok_or(So2Error::Overflow)?;
-    while right != 0 {
-        let remainder = left.checked_rem(right).ok_or(So2Error::Overflow)?;
-        left = right;
-        right = remainder;
-    }
-    Ok(left)
-}
-
 fn verify_cross_ratio(
     square_num: i128,
     square_den: i128,
@@ -115,7 +104,12 @@ fn verify_cross_ratio(
 fn reduced_square_ratio(off_num: i128, off_den: i128) -> Result<(i128, i128), So2Error> {
     let square_num = off_num.checked_mul(off_num).ok_or(So2Error::Overflow)?;
     let square_den = off_den.checked_mul(off_den).ok_or(So2Error::Overflow)?;
-    let content = gcd_i128(square_num, square_den)?;
+    use engine_number_theory::rational::{checked_positive_gcd_i128, PositiveGcdI128Error};
+    let content =
+        checked_positive_gcd_i128(square_num, square_den).map_err(|error| match error {
+            PositiveGcdI128Error::BothZero => So2Error::Determinant,
+            PositiveGcdI128Error::SignOverflow { .. } => So2Error::Overflow,
+        })?;
     if content == 0 {
         return Err(So2Error::Determinant);
     }
@@ -191,5 +185,37 @@ mod algebraic_fields_error_tests {
                 size: 2
             })
         ));
+    }
+}
+
+#[cfg(test)]
+mod so2_gcd_math_ownership {
+    use super::*;
+    #[test]
+    fn wide_and_signed_blocks_keep_exact_square_ratios() {
+        let wide = 1i128 << 50;
+        for (n, d) in [
+            (wide * 3, wide * 5),
+            (-wide * 3, wide * 5),
+            (wide * 3, -wide * 5),
+        ] {
+            assert_eq!(admit_so2(n, d).unwrap().determinant(), (9, 25));
+        }
+        assert_eq!(admit_so2(0, wide * 5).unwrap().determinant(), (0, 1));
+    }
+    #[test]
+    fn denominator_multiplication_and_zero_content_refusals_keep_order() {
+        assert_eq!(
+            admit_so2(i128::MIN, 0).map(|x| x.determinant()),
+            Err(So2Error::Denominator)
+        );
+        for (n, d) in [(i128::MIN, 1), (1, i128::MIN), (i128::MAX, 1)] {
+            assert_eq!(
+                admit_so2(n, d).map(|x| x.determinant()),
+                Err(So2Error::Overflow)
+            );
+        }
+        assert_eq!(reduced_square_ratio(0, 0), Err(So2Error::Determinant));
+        assert_eq!(reduced_square_ratio(i128::MIN, 0), Err(So2Error::Overflow));
     }
 }

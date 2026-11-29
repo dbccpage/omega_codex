@@ -37,9 +37,32 @@ def _load_null_cone_checks():
 
 
 def _load_speculative_pkg():
-    if str(_EXP_ROOT) not in sys.path:
-        sys.path.insert(0, str(_EXP_ROOT))
-    return importlib.import_module("speculative")
+    if "speculative" in sys.modules:
+        return sys.modules["speculative"]
+    spec = importlib.util.spec_from_file_location(
+        "speculative",
+        _SPEC_DIR / "__init__.py",
+        submodule_search_locations=[str(_SPEC_DIR)],
+    )
+    assert spec is not None and spec.loader is not None
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules["speculative"] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def _load_build_records():
+    name = "_pr601_null_cone_build_records"
+    if name in sys.modules:
+        return sys.modules[name]
+    spec = importlib.util.spec_from_file_location(
+        name, _NC_DIR / "scripts" / "build_records.py"
+    )
+    assert spec is not None and spec.loader is not None
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[name] = mod
+    spec.loader.exec_module(mod)
+    return mod
 
 
 def test_pr601_finding1a_schlafli_path_exiting_cone_at_t_0_1_rejected() -> None:
@@ -74,9 +97,7 @@ def test_pr601_finding3_active_dag_modification_fails_pydantic_gate() -> None:
 
 
 def test_pr601_finding4_unknown_depends_on_id_rejected_before_hashing() -> None:
-    if str(_NC_DIR / "scripts") not in sys.path:
-        sys.path.insert(0, str(_NC_DIR / "scripts"))
-    from build_records import build_typed_payload
+    build_typed_payload = _load_build_records().build_typed_payload
 
     dag = json.loads((_NC_DIR / "2_dag.json").read_text(encoding="utf-8"))
     rec = json.loads(

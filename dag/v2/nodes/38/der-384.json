@@ -67,6 +67,12 @@
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/clock_comparison/README.md",
       "role": "document_reference"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Clock_and_Cone.md",
+      "content_sha256": "fb0a34df1694fa5e1829253a2a81837eb2e6e1f087c6307a396b6cbb76a31972"
     }
   ],
   "bucket": "DERIVED",

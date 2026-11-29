@@ -2,6 +2,7 @@
 //! Two-phase Bland simplex proposes; independent primal/dual replay certifies.
 //! Unlike free weighted-L1 projection, positivity constraints are retained.
 
+use linear_algebra::exact_field::matrix;
 use num_rational::BigRational as Q;
 use num_traits::{One, Signed, Zero};
 use thiserror::Error;
@@ -41,10 +42,6 @@ fn canonical(value: Q) -> Result<Q, StandardLpError> {
         return Err(StandardLpError::InvalidInput);
     }
     Ok(Q::new(value.numer().clone(), value.denom().clone()))
-}
-
-fn dot(a: &[Q], b: &[Q]) -> Q {
-    a.iter().zip(b).map(|(x, y)| x * y).sum()
 }
 
 fn pivot(tableau: &mut [Vec<Q>], row: usize, column: usize) {
@@ -135,18 +132,15 @@ impl StandardLp {
         self.matrix
             .iter()
             .zip(&self.rhs)
-            .all(|(r, b)| dot(r, &candidate.primal) == *b)
+            .all(|(r, b)| matrix::dot(r, &candidate.primal).is_ok_and(|value| value == *b))
             && (0..n).all(|j| {
-                let pairing: Q = self
-                    .matrix
-                    .iter()
-                    .zip(&candidate.dual)
-                    .map(|(r, y)| &r[j] * y)
-                    .sum();
-                pairing <= self.costs[j]
+                let column: Vec<_> = self.matrix.iter().map(|r| r[j].clone()).collect();
+                matrix::dot(&column, &candidate.dual).is_ok_and(|pairing| pairing <= self.costs[j])
             })
-            && dot(&self.costs, &candidate.primal) == candidate.value
-            && dot(&self.rhs, &candidate.dual) == candidate.value
+            && matrix::dot(&self.costs, &candidate.primal)
+                .is_ok_and(|value| value == candidate.value)
+            && matrix::dot(&self.rhs, &candidate.dual)
+                .is_ok_and(|value| value == candidate.value)
     }
 
     fn build_phase_one_tableau(&self, signs: &[Q]) -> (Vec<Vec<Q>>, Vec<usize>) {
@@ -302,5 +296,149 @@ mod tests {
                 .value,
             q(0)
         );
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_dot_regressions {
+    use super::*;
+
+    fn q(n: i64) -> Q {
+        Q::from_integer(n.into())
+    }
+
+    #[test]
+    fn literal_fractional_and_arbitrary_precision_values() {
+        let lp = StandardLp::new(vec![q(1) / q(2)], vec![vec![q(2) / q(3)]], vec![q(1)]).unwrap();
+        assert!(lp.verify(&StandardLpSolution {
+            primal: vec![q(3) / q(2)],
+            dual: vec![q(3) / q(4)],
+            value: q(3) / q(4),
+            pivots: 0,
+        }));
+        let huge = Q::from_integer(num_bigint::BigInt::from(1u8) << 200usize);
+        let lp = StandardLp::new(vec![q(1)], vec![vec![q(1)]], vec![huge.clone()]).unwrap();
+        assert!(lp.verify(&StandardLpSolution {
+            primal: vec![huge.clone()],
+            dual: vec![q(1)],
+            value: huge,
+            pivots: 0,
+        }));
+    }
+
+    #[test]
+    fn shape_and_scalar_guards_precede_pairings() {
+        let lp = StandardLp::new(vec![q(1)], vec![vec![q(1)]], vec![q(1)]).unwrap();
+        let valid = StandardLpSolution {
+            primal: vec![q(1)],
+            dual: vec![q(1)],
+            value: q(1),
+            pivots: 0,
+        };
+        let invalid = Q::new_raw(1.into(), 0.into());
+        let mut wrong_shape = valid.clone();
+        wrong_shape.primal.clear();
+        wrong_shape.value = invalid.clone();
+        assert!(!lp.verify(&wrong_shape));
+        wrong_shape = valid.clone();
+        wrong_shape.dual.push(q(0));
+        assert!(!lp.verify(&wrong_shape));
+        for scalar in [invalid.clone(), Q::new_raw(1.into(), (-1).into())] {
+            let mut bad = valid.clone();
+            bad.primal[0] = scalar.clone();
+            assert!(!lp.verify(&bad));
+            bad = valid.clone();
+            bad.dual[0] = scalar.clone();
+            assert!(!lp.verify(&bad));
+            bad = valid.clone();
+            bad.value = scalar;
+            assert!(!lp.verify(&bad));
+        }
+        assert_eq!(
+            StandardLp::new(vec![invalid], vec![vec![q(1)]], vec![q(1)]),
+            Err(StandardLpError::InvalidInput)
+        );
+        let normalized = StandardLp::new(
+            vec![Q::new_raw((-1).into(), (-1).into())],
+            vec![vec![q(1)]],
+            vec![q(1)],
+        )
+        .unwrap();
+        assert!(normalized.verify(&valid));
+    }
+
+    #[test]
+    fn constraints_objectives_and_negative_duals_keep_standard_form_terms() {
+        let lp = StandardLp::new(
+            vec![q(3), q(2)],
+            vec![vec![q(1), q(0)], vec![q(0), q(1)]],
+            vec![q(2), q(5)],
+        )
+        .unwrap();
+        let valid = StandardLpSolution {
+            primal: vec![q(2), q(5)],
+            dual: vec![q(3), q(2)],
+            value: q(16),
+            pivots: 0,
+        };
+        assert!(lp.verify(&valid));
+        let mut bad = valid.clone();
+        bad.primal[0] = q(3);
+        assert!(!lp.verify(&bad));
+        bad = valid.clone();
+        bad.primal[0] = q(-1);
+        assert!(!lp.verify(&bad));
+        bad = valid.clone();
+        bad.dual[0] = q(4);
+        assert!(!lp.verify(&bad));
+        bad = valid.clone();
+        bad.dual[0] = q(2);
+        assert!(!lp.verify(&bad));
+        bad = valid;
+        bad.value = q(15);
+        assert!(!lp.verify(&bad));
+        let negative_cost = StandardLp::new(vec![q(-1)], vec![vec![q(1)]], vec![q(2)]).unwrap();
+        assert!(negative_cost.verify(&StandardLpSolution {
+            primal: vec![q(2)],
+            dual: vec![q(-1)],
+            value: q(-2),
+            pivots: 0
+        }));
+        let negative_bound = StandardLp::new(vec![q(3)], vec![vec![q(-1)]], vec![q(-2)]).unwrap();
+        assert!(negative_bound.verify(&StandardLpSolution {
+            primal: vec![q(2)],
+            dual: vec![q(-3)],
+            value: q(6),
+            pivots: 0
+        }));
+    }
+
+    #[test]
+    fn zero_dimensions_keep_vacuous_equalities_and_dual_bounds() {
+        let empty = StandardLp::new(vec![], vec![], vec![]).unwrap();
+        let candidate = StandardLpSolution {
+            primal: vec![],
+            dual: vec![],
+            value: q(0),
+            pivots: 0,
+        };
+        assert!(empty.verify(&candidate));
+        let no_columns = StandardLp::new(vec![], vec![vec![]], vec![q(0)]).unwrap();
+        assert!(no_columns.verify(&StandardLpSolution {
+            primal: vec![],
+            dual: vec![q(-2)],
+            value: q(0),
+            pivots: 0
+        }));
+        let no_rows = StandardLp::new(vec![q(1)], vec![], vec![]).unwrap();
+        let candidate = StandardLpSolution {
+            primal: vec![q(0)],
+            dual: vec![],
+            value: q(0),
+            pivots: 0,
+        };
+        assert!(no_rows.verify(&candidate));
+        let negative_cost = StandardLp::new(vec![q(-1)], vec![], vec![]).unwrap();
+        assert!(!negative_cost.verify(&candidate));
     }
 }

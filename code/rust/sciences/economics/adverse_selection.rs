@@ -148,17 +148,6 @@ impl QualityPoolError {
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct QualityPool { accepted: u64, rejected: u64, numer: i128, denom: i128 }
 
-fn gcd_i128(mut left: i128, mut right: i128) -> Result<i128, QualityPoolError> {
-    left = left.checked_abs().ok_or_else(|| QualityPoolError::new("gcd absolute value overflow", left, right))?;
-    right = right.checked_abs().ok_or_else(|| QualityPoolError::new("gcd absolute value overflow", left, right))?;
-    while right != 0 {
-        let next = left.checked_rem(right).ok_or_else(|| QualityPoolError::new("gcd remainder failed", left, right))?;
-        left = right;
-        right = next;
-    }
-    Ok(left)
-}
-
 fn tally_reserve_pool(qualities: &[i64], reserve: i64) -> Result<(u64, u64, i128), QualityPoolError> {
     let mut accepted = 0u64;
     let mut rejected = 0u64;
@@ -185,13 +174,29 @@ fn verify_roster_count(accepted: u64, rejected: u64, total_len: usize) -> Result
 
 fn reduce_pool_mean(numer: i128, accepted: u64) -> Result<(i128, i128), QualityPoolError> {
     if accepted == 0 {
-        return Err(QualityPoolError::new("no quality meets the reserve", 0, numer));
+        return Err(QualityPoolError::new(
+            "no quality meets the reserve",
+            0,
+            numer,
+        ));
     }
-    let divisor = gcd_i128(numer, i128::from(accepted))?;
-    let red_numer = numer.checked_div(divisor).ok_or_else(|| QualityPoolError::new("mean reduction failed", numer, divisor))?;
-    let denom = i128::from(accepted).checked_div(divisor).ok_or_else(|| QualityPoolError::new("mean denominator failed", i128::from(accepted), divisor))?;
+    let divisor =
+        engine_number_theory::rational::checked_positive_gcd_i128(numer, i128::from(accepted))
+            .map_err(|_| {
+                QualityPoolError::new("gcd absolute value overflow", numer, i128::from(accepted))
+            })?;
+    let red_numer = numer
+        .checked_div(divisor)
+        .ok_or_else(|| QualityPoolError::new("mean reduction failed", numer, divisor))?;
+    let denom = i128::from(accepted).checked_div(divisor).ok_or_else(|| {
+        QualityPoolError::new("mean denominator failed", i128::from(accepted), divisor)
+    })?;
     if denom <= 0 {
-        return Err(QualityPoolError::new("mean denominator is not positive", denom, 0));
+        return Err(QualityPoolError::new(
+            "mean denominator is not positive",
+            denom,
+            0,
+        ));
     }
     Ok((red_numer, denom))
 }
@@ -256,5 +261,47 @@ mod l4_boundary_tests_00cec11c {
         assert!(zero_cap.is_err());
         assert_eq!(BoundaryError00cec11c::EmptyAdmission.violated_invariant(), "admitted_items >= 1");
         assert_eq!(BoundaryError00cec11c::CapacityZero.violated_invariant(), "capacity_bound >= 1");
+    }
+}
+
+#[cfg(test)]
+mod gcd_math_ownership {
+    use super::*;
+    #[test]
+    fn wide_and_negative_public_pool_means_keep_exact_parts() {
+        for quality in [i64::MAX, i64::MIN] {
+            let pool = QualityPool::try_at_reserve(&[quality, quality, quality], quality).unwrap();
+            assert_eq!(
+                (pool.accepted(), pool.rejected(), pool.numer(), pool.denom()),
+                (3, 0, i128::from(quality), 1)
+            );
+        }
+        let wide = 1i128 << 100;
+        assert_eq!(reduce_pool_mean(wide * 3, 5), Ok((wide * 3, 5)));
+    }
+    #[test]
+    fn accepted_guard_and_magnitude_error_payloads_keep_order() {
+        for numer in [0, 7, i128::MIN] {
+            let error = reduce_pool_mean(numer, 0).unwrap_err();
+            assert_eq!(
+                (error.kind(), error.left(), error.right()),
+                ("no quality meets the reserve", 0, numer)
+            );
+        }
+        let error = reduce_pool_mean(i128::MIN, 1).unwrap_err();
+        assert_eq!(
+            (error.kind(), error.left(), error.right()),
+            ("gcd absolute value overflow", i128::MIN, 1)
+        );
+        let empty = QualityPool::try_at_reserve(&[], 9).unwrap_err();
+        assert_eq!(
+            (empty.kind(), empty.left(), empty.right()),
+            ("a quality roster is nonempty", 0, 9)
+        );
+        let rejected = QualityPool::try_at_reserve(&[5], 1).unwrap_err();
+        assert_eq!(
+            (rejected.kind(), rejected.left(), rejected.right()),
+            ("no quality meets the reserve", 1, 0)
+        );
     }
 }

@@ -8,7 +8,7 @@
 
 **Counterexamples / Excluded Scope:** Bare canonical `U0` admits no non-injective equivariant self-map; its unordered occurrence quotient is a subsingleton. L3 and L5 remain open. No performed execution or general programmable-computer claim follows from these static theorems.
 
-**Lean / Rust / Receipt Pointers:** The [canonical bridge](pfp_classical_computation/lean4/CanonicalU0Bridge.lean) contains the transport theorems and prints their axiom dependencies. [Review regressions](pfp_classical_computation/tests/test_pr587_review_regressions.py) check the witness and replay boundaries; [fixture revalidation](pfp_classical_computation/evidence/pr587_fixture_revalidation.json) preserves the earlier fixture records. No new Rust theorem check is registered.
+**Lean / Rust / Receipt Pointers:** The [canonical bridge](pfp_classical_computation/lean4/CanonicalU0Bridge.lean) contains the transport theorems and prints their axiom dependencies. [Review regressions](../computation/code/tests/test_pr587_review_regressions.py) check the witness and replay boundaries; [fixture revalidation](pfp_classical_computation/evidence/pr587_fixture_revalidation.json) preserves the earlier fixture records. No new Rust theorem check is registered.
 
 countermodel: An embedded two-pole orbit and a fixed occurrence state can coexist with an unrelated fixed-state transition `c -> d`; the earlier verifier accepted its readout change.
 
@@ -16,7 +16,7 @@ obstructs: Existence of a `U0` embedding alone does not connect an arbitrary fin
 
 **AuthorityEffect:** `None`  
 **Formal Modules:** [WitnessedInternalTransition.lean](pfp_classical_computation/lean4/WitnessedInternalTransition.lean), [WitnessedTransitionSupportBridge.lean](pfp_classical_computation/lean4/WitnessedTransitionSupportBridge.lean)  
-**Host Verifier & Packet:** [transition_verifier.py](pfp_classical_computation/pfp_cc/transition_verifier.py), [witnessed_internal_transition.yaml](pfp_classical_computation/yaml/packets/witnessed_internal_transition.yaml)  
+**Host Verifier & Packet:** [transition_verifier.py](../computation/code/pfp_cc/transition_verifier.py), [witnessed_internal_transition.yaml](pfp_classical_computation/yaml/packets/witnessed_internal_transition.yaml)  
 **Source Note:** Equal-to-different construction recorded in [fugu.md](fugu.md) and the source definitions of `U0` / `UnorderedOccurrence` in [UnnamedStructure.lean](../../lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean)
 
 ## 1. Reconstructed Occurrence Obstruction and Why Bare `U0` Cannot Host This Transition
@@ -73,7 +73,7 @@ Extending only from distinct unordered pairs `PairLabel H` to unordered two-copy
 
 ## 5. Target Level Separation (`L1`–`L5`) & Residual Deduplication Policy
 
-Every candidate verified by `WITNESSED_INTERNAL_TRANSITION_U0_V1` in [transition_verifier.py](pfp_classical_computation/pfp_cc/transition_verifier.py) records its achieved levels independently so failure to reach higher levels never erases verified lower-level results:
+Every candidate verified by `WITNESSED_INTERNAL_TRANSITION_U0_V1` in [transition_verifier.py](../computation/code/pfp_cc/transition_verifier.py) records its achieved levels independently so failure to reach higher levels never erases verified lower-level results:
 
 | Level | Meaning | Status of `fugu.md` `UnorderedPair` Construction | Status of `4`-State `H × H` Control |
 |---|---|---|---|

@@ -68,6 +68,12 @@
       ]
     },
     {
+      "kind": "local_disk",
+      "role": "secondary_lean_source",
+      "path": "lean4/OmegaCodexEschaton/TransportObstruction.lean",
+      "content_sha256": "f3a219241a7f0b0e315d0ce62e97693e436ccb93744c249badcd7d9ef58c2ba6"
+    },
+    {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
       "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -88,6 +94,30 @@
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "dag/derivations/03_finite_obstruction/der_133_chord_square_transport.md",
+      "content_sha256": "742df719fe68569568192a47df74fdf98f2d715c6e66c5a580349dfd650d716b"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Transport_and_Obstruction.md",
+      "content_sha256": "7dc0cc1e09b879bec9b541ec282203fff7f9b2cb1ee83320d60db82db3707c54"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_3.json",
+      "content_sha256": "01b0c70ca5428763953abedf99019d54ffc1f8a5b50b3a16314ed5a6b1b66997"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/transport_obstruction.json",
+      "content_sha256": "38db0159957cec1c7eaa0aeea3a3ef28885043847dbfbaf470a71d1ea5b93634"
     }
   ],
   "bucket": "DERIVED",

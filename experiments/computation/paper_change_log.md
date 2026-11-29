@@ -1,0 +1,15 @@
+# Paper change log: From U0 to computation and its meaning
+
+## v0.1 - 2026-11-28
+
+Created [paper.md](paper.md), [paper_claim_ledger.md](paper_claim_ledger.md), and this change log for the computation research map.
+
+Recorded the graph census on this checkout: schema `computation-research-0.1`, status `SOURCE_REVIEW_IN_PROGRESS`, 32 nodes all bucket `OWED`, authority `None`, 73 edges (`59` `requires_review_of`, `14` `provides_comparison`), 22 terms, and the stored review totals `2529 / 1808 / 4 / 717`. Fifteen terms are `SUPPLIED_OR_TO_BE_CONSTRUCTED`. Seven are `SUPPLIED_FOR_THIS_COMPARISON`.
+
+No node was discharged. No card under [dag/derivations](dag/derivations) was edited. Claim strings inside [dag/computation_dag.json](dag/computation_dag.json) were left unchanged. The companion ledgers under `from_u0_to_computation/` and `witnessed_difference_erasure/` were not revised. `OWE-51` remains open there.
+
+The package [README](README.md) now links this trio.
+
+## v0.1.1 - 2026-11-28
+
+Added [comp_merge_epic_plan.md](comp_merge_epic_plan.md) beside [comp_merge.jsonl](comp_merge.jsonl). The plan schedules one monograph in this `paper.md`. It does not write that monograph and does not discharge a node. The index text now points at the plan.

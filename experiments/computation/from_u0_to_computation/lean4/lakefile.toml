@@ -13,5 +13,6 @@ roots = [
   "FromU0ToComputation.QuantumCircuitBridge",
   "FromU0ToComputation.AlgebrizationQueryEvasion",
   "FromU0ToComputation.CyclotomicQFT",
-  "FromU0ToComputation.BoundaryProjectionBridge"
+  "FromU0ToComputation.BoundaryProjectionBridge",
+  "FromU0ToComputation.SignedTensorReframing"
 ]

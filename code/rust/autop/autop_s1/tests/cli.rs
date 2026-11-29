@@ -6,6 +6,10 @@ fn fixture() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("examples/hidden_chord.atp")
 }
 
+fn scratch_folder() -> PathBuf {
+    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../../../.lake/autop_s1_cli_tests")
+}
+
 fn cli(args: &[&str]) -> Output {
     Command::new(env!("CARGO_BIN_EXE_autop-s1"))
         .args(args)
@@ -17,12 +21,7 @@ fn cli(args: &[&str]) -> Output {
 fn executable_exhibits_different_repairs_and_refuses_wrong_fixture_replay() {
     let source = fixture();
     let source = source.to_str().unwrap();
-    let repo = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .ancestors()
-        .nth(5)
-        .unwrap()
-        .to_path_buf();
-    let folder = repo.join(".lake/autop_s1_cli_tests");
+    let folder = scratch_folder();
     std::fs::create_dir_all(&folder).unwrap();
     let stamp = std::time::SystemTime::now()
         .duration_since(std::time::UNIX_EPOCH)
@@ -135,11 +134,7 @@ fn executable_rejects_invalid_options_and_oversize_input() {
         assert_eq!(cli(&args).status.code(), Some(1));
     }
     assert!(cli(&["--help"]).status.success());
-    let folder = source
-        .ancestors()
-        .nth(5)
-        .unwrap()
-        .join(".lake/autop_s1_cli_tests");
+    let folder = scratch_folder();
     std::fs::create_dir_all(&folder).unwrap();
     let stamp = std::time::SystemTime::now()
         .duration_since(std::time::UNIX_EPOCH)

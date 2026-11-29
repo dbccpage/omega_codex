@@ -15,9 +15,9 @@ const SX: &str = "deficiency_lp/simplex.rs";
 const LAT: &str = "latency_endpoints.rs";
 const TASK: &str = "task_compression.rs";
 
-const LEAN_PREFIX: &str = "../../lean4";
-const SRC_PREFIX: &str = ".";
-const TEST_PREFIX: &str = "tests";
+const LEAN_PREFIX: &str = "../../../lean4/";
+const SRC_PREFIX: &str = "../../../code/rust/src/";
+const TEST_PREFIX: &str = "../../../code/rust/tests/";
 
 struct Note {
     dir: &'static str,
@@ -82,7 +82,7 @@ const SUITES: &[(&str, usize, usize)] = &[
 ];
 
 fn root() -> &'static Path {
-    Path::new(env!("CARGO_MANIFEST_DIR")).ancestors().nth(4).unwrap()
+    Path::new(env!("CARGO_MANIFEST_DIR")).ancestors().nth(3).unwrap()
 }
 
 fn read(n: &Note) -> Vec<u8> {

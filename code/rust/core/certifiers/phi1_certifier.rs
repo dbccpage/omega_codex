@@ -35,8 +35,7 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_6897bce4<T> for std::result::Res
     }
 }
 use num_rational::BigRational;
-use num_traits::Zero;
-use linear_algebra::exact_field::matrix as exact_matrix;
+use engine_solvers::solver_lp_max_form_certificate::{verify_max_form_pair, MaxFormLpError};
 use engine_functional::phi1::{Phi1FormReplayError, Phi1Functional};
 use engine_types::{
     EvidenceStatus, ImplementationState, NormativeEffect, OperationalEffect, ReleaseAuthority,
@@ -219,39 +218,6 @@ pub enum CertificateError {
 pub struct Phi1Verifier;
 
 impl Phi1Verifier {
-    fn check_primal_dual_feasibility(
-        primal: &[BigRational],
-        dual: &[BigRational],
-        a: &[Vec<BigRational>],
-        b: &[BigRational],
-        c: &[BigRational],
-    ) -> Result<(), CertificateError> {
-        let zero = BigRational::zero();
-        if primal.iter().any(|value| value < &zero) || dual.iter().any(|value| value < &zero) {
-            return Err(CertificateError::Infeasible);
-        }
-
-        for (row, bound) in a.iter().zip(b) {
-            let value = exact_matrix::dot(row, primal)
-                .map_err(|_| CertificateError::Infeasible)?;
-            if value > *bound {
-                return Err(CertificateError::Infeasible);
-            }
-        }
-
-        for (column, c_val) in c.iter().enumerate() {
-            let transpose_value = a
-                .iter()
-                .zip(dual)
-                .map(|(row, dual_value)| row[column].clone() * dual_value.clone())
-                .sum::<BigRational>();
-            if transpose_value < *c_val {
-                return Err(CertificateError::Infeasible);
-            }
-        }
-        Ok(())
-    }
-
     /// Verify a maximum-form LP primal/dual pair using exact rational arithmetic.
     ///
     /// The convention is:
@@ -277,26 +243,11 @@ impl Phi1Verifier {
         let a = a.as_ref();
         let b = b.as_ref();
         let c = c.as_ref();
-        let row_count = a.len();
-        let column_count = primal.len();
-
-        if b.len() != row_count
-            || dual.len() != row_count
-            || c.len() != column_count
-            || a.iter().any(|row| row.len() != column_count)
-        {
-            return Err(CertificateError::Infeasible);
-        }
-
-        Self::check_primal_dual_feasibility(primal, dual, a, b, c)?;
-
-        let primal_objective = exact_matrix::dot(c, primal)
-            .map_err(|_| CertificateError::Infeasible)?;
-        let dual_objective = exact_matrix::dot(b, dual)
-            .map_err(|_| CertificateError::Infeasible)?;
-        if primal_objective != dual_objective {
-            return Err(CertificateError::DualityGapDetected);
-        }
+        let (primal_objective, dual_objective) = verify_max_form_pair(primal, dual, a, b, c)
+            .map_err(|error| match error {
+                MaxFormLpError::Infeasible => CertificateError::Infeasible,
+                MaxFormLpError::DualityGap => CertificateError::DualityGapDetected,
+            })?;
 
         Ok(Phi1Certificate {
             primal: primal.to_vec(),

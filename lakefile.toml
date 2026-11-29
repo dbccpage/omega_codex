@@ -978,7 +978,8 @@ roots = [
   "Computation.ExplicitExpanderFamily",
   "Computation.ShortcutsAndQuantitativeErasure",
   "Computation.SparseCountingCompiler",
-  "Computation.BoundaryProjectionBridge"
+  "Computation.BoundaryProjectionBridge",
+  "Computation.SignedTensorCrossing"
 ]
 
 # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
@@ -1655,3 +1656,23 @@ roots = ["Derivation.G1Class"]
 name = "EschatonInterpreterLimits"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.InterpreterLimits"]
+
+[[lean_lib]]
+name = "EschatonResearchFClass"
+srcDir = "atlas/eschaton/sources/f7bc4af9/research/f_class_distinctness/lean"
+roots = ["FClassDistinctness"]
+
+[[lean_lib]]
+name = "EschatonReadingFClasses"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ReadingFClasses"]
+
+[[lean_lib]]
+name = "EschatonSuccessionDuration"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.SuccessionDuration"]
+
+[[lean_lib]]
+name = "EschatonTransportObstruction"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.TransportObstruction"]

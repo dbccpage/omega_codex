@@ -74,15 +74,6 @@ pub struct AdmittedHillQuorum {
     gates: usize,
 }
 
-fn hill_gcd(mut left: u64, mut right: u64) -> u64 {
-    while right != 0 {
-        let remainder = left % right;
-        left = right;
-        right = remainder;
-    }
-    left
-}
-
 impl AdmittedHillQuorum {
     fn validate_hill_params(
         gates: &[&str],
@@ -115,7 +106,7 @@ impl AdmittedHillQuorum {
                 return Err(HillError::Gates);
             }
         }
-        if hill_gcd(numer, denom) != 1 {
+        if engine_number_theory::rational::gcd_u64(numer, denom) != 1 {
             return Err(HillError::Unreduced);
         }
         Ok(Self {
@@ -158,5 +149,51 @@ mod hill_tests {
     fn an_unreduced_fraction_is_refused() {
         let quorum = AdmittedHillQuorum::try_new(&["danger"], 1, 2, 4);
         assert!(matches!(quorum, Err(HillError::Unreduced)));
+    }
+}
+
+#[cfg(test)]
+mod hill_math_ownership {
+    use super::*;
+
+    #[test]
+    fn full_width_reduced_quotients_keep_all_carrier_fields() {
+        let actual =
+            AdmittedHillQuorum::try_new(&["danger", "thymus"], u32::MAX, u64::MAX - 1, u64::MAX)
+                .unwrap();
+        assert_eq!(
+            (
+                actual.numer(),
+                actual.denom(),
+                actual.coefficient(),
+                actual.gates()
+            ),
+            (u64::MAX - 1, u64::MAX, u32::MAX, 2)
+        );
+        assert!(AdmittedHillQuorum::try_new(&["danger"], 1, 1, 1).is_ok());
+        assert!(AdmittedHillQuorum::try_new(&["danger"], 1, 1, u64::MAX).is_ok());
+        assert_eq!(
+            AdmittedHillQuorum::try_new(&["danger"], 1, u64::MAX, u64::MAX),
+            Err(HillError::Unreduced)
+        );
+    }
+
+    #[test]
+    fn guard_order_precedes_reducedness_without_repairing_input() {
+        for (gates, coefficient, n, d, expected) in [
+            (&[][..], 0, 0, 0, HillError::Gates),
+            (&["unknown"][..], 0, 0, 0, HillError::Coefficient),
+            (&["unknown"][..], 1, 0, 0, HillError::Fraction),
+            (&["unknown"][..], 1, 2, 4, HillError::Gates),
+            (&["danger", "danger"][..], 1, 2, 4, HillError::Gates),
+            (&["danger"][..], 1, 2, 4, HillError::Unreduced),
+            (&["danger"][..], 1, 0, 1, HillError::Fraction),
+            (&["danger"][..], 1, 2, 1, HillError::Fraction),
+        ] {
+            assert_eq!(
+                AdmittedHillQuorum::try_new(gates, coefficient, n, d),
+                Err(expected)
+            );
+        }
     }
 }

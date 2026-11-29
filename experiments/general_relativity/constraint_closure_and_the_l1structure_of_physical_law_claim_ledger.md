@@ -49,3 +49,47 @@
 - **Pytest Test Suite Status:** Prior recorded snapshot (not re-run in this correspondence pass): 286 passed, 11 skipped, 0 failures across 8 workers.
 - **Lean 4 Mechanized Theorems:** Prior pre-refactor snapshot (not a fresh Lake run): 20 theorems across 6 modules, with the earlier note `lake build` clean, 0 sorry.
 - **Evidence Scope:** Receipts certify scoped finite computations, tests, and formal checks only.
+
+---
+
+## 4. 2026-11-28 Source Integration Addendum — Source Rev `27f89173e` / Base `a32f21cbe`
+
+All rows below record **terms-scoped** integrations from read-only source revision `27f89173efe4a2d98ce0ec48a618f0800595de30` (integration base `origin/main` `a32f21cbe0aaa85cac3c776878ae75093d5aef25`; see [SOURCE_TRIAGE_2026-11-28.md](SOURCE_TRIAGE_2026-11-28.md)). Formal distinction, structural obstruction, operational specification, and performed witnessing are tracked separately.
+
+### 4.1 Scoped Milestone M4 Integration Rows
+
+| Integration ID | Supplied Terms & Separation Layer | Exact Status | Code / Test Locus |
+|---|---|---|---|
+| **GR-INT-M4.1** | **Non-Abelian Borel DFM & 3-Layer Ledger:** On connected finite carrier graphs and $P_5 = \{0 < \{1,2\} < 3 < 4\}$ over exact `Fraction` $GL(2,\mathbb{Q})$ / $B_2(\mathbb{Q}) = T \ltimes N$, spanning-tree gauge fixing separates `GaugeTrivial`, `FlatNontrivial` (Local-Green / Global-Red), and `Curved` connections (`DIAMOND_EDGES`), checks two-stage dressing ($u_N$ then $u_T$) with $T_1 \to T_2$ cycle trace/det intertwiners, checks $P_5$ incidence DGA Bianchi $D_A K = 0$, and emits the 3-layer `QM-207..211` `residual_import_ledger` (finite invariant vs completion import vs residual structural import). | **OPERATIONAL_SPEC & PERFORMED_WITNESSING** (`Fraction`-exact Python domain; `TFQ-1137` stays `OPEN`) | [`src/gr_l1/domain/cochain/nonabelian_dfm.py`](src/gr_l1/domain/cochain/nonabelian_dfm.py), [`code/tests/test_dfm_horizon_lggr_coupling.py`](code/tests/test_dfm_horizon_lggr_coupling.py) |
+| **GR-INT-M4.2** | **Finite Horizon Report-Fibre, LGGR & $n^2$ Refinement:** On finite carriers ($n \le 4096$ / $256$) over exact integers/`Fraction`, reversible steps preserve report read-back existence (`readBack_after_step_iff`), fibre sizes, and collision counts (`DER-12800`/`12802`), while $[[1,1],[1,-1]]$ ($\det = -2$, $K^2 = 2I$) exhibits the $1/2$-extension obstruction for an integer-linear left inverse; `find_lggr_witness` / `exact_pair_factor_or_lggr_witness` separate quotient-factoring pairs from Local-Green/Global-Red witnesses; `check_observer_refinement_budget` checks reverse factoring, no-forward-factor under strict refinement, $s + |\mathrm{Rel}(s)| \le n^2$, and `ghost_unrealized` under explicit `ScopeFence` (`frozen_directed_colimit_claimed=False`). | **OPERATIONAL_SPEC & PERFORMED_WITNESSING** (Finite constructive models only; zero astrophysical black-hole or continuum claims) | [`src/gr_l1/domain/presheaf/horizon_report_fibre.py`](src/gr_l1/domain/presheaf/horizon_report_fibre.py), [`code/tests/test_dfm_horizon_lggr_coupling.py`](code/tests/test_dfm_horizon_lggr_coupling.py) |
+| **GR-INT-M4.3** | Checked two-vertex projections of the finite 3D and 4D fixtures. | **PERFORMED_WITNESSING** for the fixtures and local certificates. General coupling remains **OPEN**. | See the claim below. |
+
+#### GR-INT-M4.3: Checked finite overlap fixtures
+
+- **Statement** In the mapped four-event diamond fixtures for the 3D and 4D simplex boundaries, the compatible case has zero Hasse and shared-past mismatch. The incompatible case has Hasse sum zero and shared-past entrywise mismatch two. The optional spanning-tree DFM fit has its own exact LP certificate on the supplied complex.
+- **Holds On (Terms)** Two distinct top simplices in the supplied complex, two selected vertices in their intersection, an explicit correspondence to two root events and two patch events, and a complete density assignment on the checked diamond. The mismatch report uses the selected metric and per-pair tolerance. The DFM fit uses the ordered edges and the spanning-tree gauge of the supplied complex.
+- **Discharges / Extends** Checks the declared projection, the fixture arithmetic, and each local computation on its own terms. General simplicial–presheaf coupling and a signed repair operator for the overlap data remain open.
+- **Counterexamples / Excluded Scope** The mismatch report compares symmetric distances directly, with no repair variables.
+  countermodel: In the four-event product-state diamond, swapping the two patch labels changes the old unsigned scalar fit from zero to four while the Hasse defect sum stays four and the shared-past distance stays two.
+  obstructs: A certificate for the unsigned scalar fit cannot establish a relabeling-invariant overlap obstruction or agreement of the Hasse restrictions.
+- **Lean / Rust / Receipt Pointers** [Checked projection and mismatch report](src/gr_l1/application/pipelines/presheaf_lp_coupling.py), [exact LP verifier](src/gr_l1/domain/cochain/dual_certificate.py), and [fixture replays](code/tests/test_dfm_horizon_lggr_coupling.py).
+
+### 4.2 Open Fence (`TFQ-1137`), 2026-10-21 `ravera_dfm_dossier.md` Errata, and Quarantined Sources
+
+- **`TFQ-1137` (`DFM-REGGE-GRAVITY-FENCE`) remains `OPEN`:** Per [ravera_dfm_dossier.md](../../dag/derivations/24_dressing_field/ravera_dfm_dossier.md) (§5 & Unified DAG audit), constructing a full 4D Regge simplicial geometry, deriving hinge transport from edge-length data, and constructing a $\mathrm{Spin}^+(1,3;\mathbb{Q}(i))$ spin-frame dressing preserving the coupled discrete Dirac action around curved 2-hinges remains uncompleted.
+- **2026-10-21 Audited Errata Applied:**
+  - `TFQ-1135` (`DFM-P3.9-TRANSPORT`): lowered from `PROVED_LEAN` to **`PROVED_PROSE`** (prose and Rust/Python replays only).
+  - `TFQ-1136` (`DFM-P3.9-HINGE`): lowered from `PROVED_LEAN` to **`COMPUTATIONALLY_CHECKED`** (`bianchi_loop` in Lean checks $2\times 2$ boost-plane inverse-word cancellation. The 4D 3-cell Bianchi obligation remains open).
+  - `TFQ-1106` (`DFM-P3.2-TWO-STAGE`): lowered from `PROVED_LEAN` to **`COMPUTATIONALLY_CHECKED`** (Lean `spanning_tree_nonabelian_mat2_factorization` covers one fixed `Mat2Rat` triangle; $B_2(\mathbb{Q})$ two-stage dressing lives in Python/Rust).
+  - `TFQ-1130`, `TFQ-1131` (§3.8 Gribov / `SU(3)`): lowered from `PROVED_LEAN` to **`COMPUTATIONALLY_CHECKED`** (Lean checks diagonal/commutative rational triples, not non-Abelian $SU(3)$).
+  - `DFM-CODE-PATHS`: legacy `code/ravera_dfm_dossier_replay.py` and `rust/ravera_dfm_finite_to_continuum.rs` are absent; actual checkout paths are `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs` and `verification/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs`.
+- **Quarantined & Parallel Milestones:** `lean4/ReggeWdwCore.lean` (unproved false `Prop`s and vacuous `→ True` predicates) and the 11 Tier D `omega_general_relativity` slop scaffolds remain quarantined/excluded. Parallel M2 Core Lean 4.33.0 targets (`GR002/ReggeFiniteAction.lean`, `GR002/RaveraDfmCartanRegge.lean`, `GR002/HorizonReportFibre.lean`, `GR002/ObserverRefinementAndLGGR.lean`, `GR002/WittenSpectralPairing.lean`) and M3 Rust-bridge targets (`domain/ports.py`, `infrastructure/rust_bridge/physics_crates_bridge.py`) are tracked in their respective slices.
+
+### 4.3 Indirect / Comparison-Map References (Not Direct GR Derivations)
+
+| Source ID | Source Path | Role & Explicit Comparison-Map Boundary |
+|---|---|---|
+| `QM-229` (PPN) | [`atlas/archive/quantum_like_files/code/regge_gravity_ghz_chern_control.py`](../../atlas/archive/quantum_like_files/code/regge_gravity_ghz_chern_control.py) | **Indirect comparison-map (naming trap):** contains **zero Regge calculus**; weak-field PPN solar-system benchmark (`(1+gamma)/2`, `(2+2*gamma-beta)/3`) and `QM-230`/`231` toy controls only. |
+| `QM-218` (Page–Wootters) | [`atlas/archive/quantum_like_files/code/page_wootters_tsirelson_wigner_control.py`](../../atlas/archive/quantum_like_files/code/page_wootters_tsirelson_wigner_control.py) | **Indirect comparison-map:** $\mathbb{Z}_4$ relational-time clock dressing $D^\dagger W D = S_C \otimes I_2$ over $\mathbb{Q}(i)$ for `wdw_constraint.py` comparison, not simplicial Regge geometry. |
+| `DER-12801` (HaPPY 340/40) | [`dag/derivations/12_black_holes/der_12801_happy_mincut.md`](../../dag/derivations/12_black_holes/der_12801_happy_mincut.md) | **Indirect comparison-map (negative control):** 20-qubit HaPPY patch gives 340 intervals with $S(A)=\text{mincut}$ and **40** with $S(A)=\text{mincut}-1$; continuum RT stays imported and toy-to-duality stays open. |
+| `WittenPairing` | [`lean4/WittenPairing.lean`](../../lean4/WittenPairing.lean) | **Indirect comparison-map:** weighted spectral pairing companion to `GR002/HodgeDiracSUSY.lean` showing zero Witten index does not exclude ground modes. |

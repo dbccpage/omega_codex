@@ -164,6 +164,14 @@ pub fn gcd_usize(a: usize, b: usize) -> usize {
     a.gcd(&b)
 }
 
+/// Greatest common divisor over the full native `u64` range.
+///
+/// `gcd_u64(0, 0) = 0`; a single zero returns the other operand. No value is
+/// narrowed to the platform's pointer width or converted to a signed integer.
+pub fn gcd_u64(a: u64, b: u64) -> u64 {
+    a.gcd(&b)
+}
+
 /// Refusals when a positive GCD must fit in the signed input representation.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, thiserror::Error)]
 pub enum PositiveGcdError {
@@ -715,6 +723,123 @@ mod checked_gcd_tests {
                     checked_positive_gcd_i64(left, right),
                     expected,
                     "left={left}, right={right}"
+                );
+            }
+        }
+    }
+}
+
+#[cfg(test)]
+mod unsigned_gcd_u64_tests {
+    use super::gcd_u64;
+
+    #[test]
+    fn native_width_boundaries_and_zero_convention() {
+        for (left, right, expected) in [
+            (0, 0, 0),
+            (0, u64::MAX, u64::MAX),
+            (u64::MAX, 0, u64::MAX),
+            (u64::MAX, u64::MAX, u64::MAX),
+            (u64::MAX, u64::MAX - 1, 1),
+            (1u64 << 63, 0, 1u64 << 63),
+            (1u64 << 63, u64::MAX - 1, 2),
+            (91, 77, 7),
+        ] {
+            assert_eq!(gcd_u64(left, right), expected);
+        }
+    }
+
+    #[test]
+    fn bounded_values_match_independent_divisor_search() {
+        for left in 0u64..=128 {
+            for right in 0u64..=128 {
+                let expected = (1..=left.max(right))
+                    .rev()
+                    .find(|divisor| left % divisor == 0 && right % divisor == 0)
+                    .unwrap_or(0);
+                assert_eq!(gcd_u64(left, right), expected, "left={left}, right={right}");
+            }
+        }
+    }
+}
+
+/// Refusals when a positive GCD must fit the signed i128 representation.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, thiserror::Error)]
+pub enum PositiveGcdI128Error {
+    #[error("the magnitude of {value} does not fit in i128")]
+    SignOverflow { value: i128 },
+    #[error("zero and zero have no positive greatest common divisor")]
+    BothZero,
+}
+
+/// Positive full-width i128 GCD with left-then-right checked magnitudes.
+///
+/// Refuses either i128::MIN even if a reduced answer could fit, and (0, 0).
+/// No value is narrowed to i64, u64 or pointer width.
+pub fn checked_positive_gcd_i128(left: i128, right: i128) -> Result<i128, PositiveGcdI128Error> {
+    let left = left
+        .checked_abs()
+        .ok_or(PositiveGcdI128Error::SignOverflow { value: left })?;
+    let right = right
+        .checked_abs()
+        .ok_or(PositiveGcdI128Error::SignOverflow { value: right })?;
+    let divisor = left.gcd(&right);
+    if divisor == 0 {
+        Err(PositiveGcdI128Error::BothZero)
+    } else {
+        Ok(divisor)
+    }
+}
+
+#[cfg(test)]
+mod checked_gcd_i128_tests {
+    use super::{checked_positive_gcd_i128, PositiveGcdI128Error};
+    #[test]
+    fn full_width_signed_values_and_zeros_keep_positive_divisors() {
+        let wide = 1i128 << 100;
+        for (left, right, expected) in [
+            (wide * 3, wide * 5, wide),
+            (-wide * 3, wide * 5, wide),
+            (wide * 3, -wide * 5, wide),
+            (-wide * 3, -wide * 5, wide),
+            (0, -i128::MAX, i128::MAX),
+            (-i128::MAX, 0, i128::MAX),
+            (i128::MAX, i128::MAX - 1, 1),
+        ] {
+            assert_eq!(checked_positive_gcd_i128(left, right), Ok(expected));
+        }
+    }
+    #[test]
+    fn minimum_and_both_zero_have_typed_refusals() {
+        for (left, right) in [
+            (i128::MIN, 0),
+            (0, i128::MIN),
+            (i128::MIN, 2),
+            (2, i128::MIN),
+            (i128::MIN, i128::MIN),
+        ] {
+            assert_eq!(
+                checked_positive_gcd_i128(left, right),
+                Err(PositiveGcdI128Error::SignOverflow { value: i128::MIN })
+            );
+        }
+        assert_eq!(
+            checked_positive_gcd_i128(0, 0),
+            Err(PositiveGcdI128Error::BothZero)
+        );
+    }
+    #[test]
+    fn bounded_values_match_independent_divisor_search() {
+        for left in -64i128..=64 {
+            for right in -64i128..=64 {
+                let expected = (1..=left.abs().max(right.abs()))
+                    .rev()
+                    .find(|d| left % d == 0 && right % d == 0)
+                    .ok_or(PositiveGcdI128Error::BothZero);
+                assert_eq!(
+                    checked_positive_gcd_i128(left, right),
+                    expected,
+                    "{left} {right}"
                 );
             }
         }

@@ -96,18 +96,9 @@ impl SiteBalance {
     pub fn total(&self) -> u64 { self.total }
 
     pub fn coverage_ratio(&self) -> (u64, u64) {
-        let g = witness_gcd_u64(self.occupied, self.total);
+        let g = engine_number_theory::rational::gcd_u64(self.occupied, self.total);
         (self.occupied / g, self.total / g)
     }
-}
-
-fn witness_gcd_u64(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        let r = a % b;
-        a = b;
-        b = r;
-    }
-    a
 }
 
 #[cfg(test)]
@@ -123,5 +114,40 @@ mod site_balance_checks {
     #[test]
     fn empty_surface_is_refused() {
         assert!(matches!(SiteBalance::try_new(0, 0), Err(SiteBalanceError::EmptySurface)));
+    }
+}
+
+#[cfg(test)]
+mod gcd_math_ownership {
+    use super::*;
+
+    #[test]
+    fn coverage_keeps_zero_full_and_native_maximum_ratios() {
+        for (occupied, vacant, expected) in [
+            (0, u64::MAX, (0, 1)),
+            (u64::MAX, 0, (1, 1)),
+            (u64::MAX - 1, 1, (u64::MAX - 1, u64::MAX)),
+            (6, 9, (2, 5)),
+        ] {
+            let actual = SiteBalance::try_new(occupied, vacant).unwrap();
+            assert_eq!(actual.coverage_ratio(), expected);
+            assert_eq!(actual.total(), occupied + vacant);
+        }
+    }
+
+    #[test]
+    fn surface_refusals_keep_empty_and_checked_total_semantics() {
+        assert_eq!(
+            SiteBalance::try_new(0, 0),
+            Err(SiteBalanceError::EmptySurface)
+        );
+        assert_eq!(
+            SiteBalance::try_new(u64::MAX, 1),
+            Err(SiteBalanceError::Overflow)
+        );
+        assert_eq!(
+            SiteBalance::try_new(1, u64::MAX),
+            Err(SiteBalanceError::Overflow)
+        );
     }
 }

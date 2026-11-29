@@ -734,6 +734,289 @@ def check_interpreter_limits() -> dict[str, object]:
             "ordered_three_code_tables_including_duplicates": ordered_tables}
 
 
+def check_reading_f_classes() -> dict[str, object]:
+    swap = {0: 0, 1: 2, 2: 1}
+    counts = []
+    named = {(1,), (1, 1), (1, 2), (1, 0), (0, 1)}
+
+    def canonical(row):
+        return min(row, tuple(swap[x] for x in row))
+
+    for arity in (1, 2, 3):
+        questions = [q for q in product((None, 0, 1, 2), repeat=arity) if None in q]
+        valid = []
+        for row in product(range(3), repeat=arity):
+            def matches(question, value):
+                return tuple(value if x is None else x for x in question) == row
+            if any(matches(q, 1) != matches(q, 2) for q in questions):
+                valid.append(row)
+        classes = {canonical(row) for row in valid}
+        counts.append((len(valid), len(classes)))
+        if arity <= 2:
+            assert classes == {canonical(row) for row in named if len(row) == arity}
+        else:
+            assert (1, 1, 1) in classes and (1, 1, 1) not in named
+    assert counts == [(2, 1), (8, 4), (26, 13)]
+    return {"check": "reading_f_classes", "status": "PASS",
+            "valid_placements_by_arity": [n for n, _ in counts],
+            "output_classes_by_arity": [n for _, n in counts]}
+
+
+def check_succession_duration() -> dict[str, object]:
+    # D adds a datum, F adds a unary form, Q imposes (0,1), S supplies a token.
+    def replay(events):
+        data = forms = 0
+        requirement = False
+        gaps = []
+        tail = 0
+        for event in events:
+            if event == "D":
+                gaps.append(tail)
+                tail = 0
+                data += 1
+            elif event == "F":
+                forms += 1
+                tail += 1
+            elif event == "Q":
+                if data < 2:
+                    return None
+                if not requirement:
+                    requirement = True
+                    tail += 1
+        return (data, forms, requirement), (tuple(gaps), tail)
+
+    before = replay("DFD")
+    after = replay("DDF")
+    assert before == ((2, 1, False), ((0, 1), 0))
+    assert after == ((2, 1, False), ((0, 0), 1))
+    assert replay("DQD") is None
+    assert replay("DDQ") == replay("SDDQQ")
+    accepted = refused = pinned = 0
+    for length in range(6):
+        for events in product("DFQS", repeat=length):
+            run = replay(events)
+            if run is None:
+                refused += 1
+                continue
+            accepted += 1
+            (data, forms, requirement), (gaps, tail) = run
+            assert len(gaps) == data
+            assert sum(gaps) + tail == forms + int(requirement)
+            if (data, forms, requirement) == (2, 0, True):
+                pinned += 1
+                assert (gaps, tail) == ((0, 0), 1)
+    assert accepted + refused == 1365 and pinned > 0
+    return {"check": "succession_duration", "status": "PASS", "successful": accepted,
+            "refused": refused, "ending_with_only_two_data_and_request": pinned}
+
+
+def check_transport_obstruction() -> dict[str, object]:
+    # Edge order is 01, 13, 03, 32, 20. A potential labels the four vertices.
+    edges = ((0, 1), (1, 3), (0, 3), (3, 2), (2, 0))
+    gradients = [tuple((u[b] - u[a]) % 3 for a, b in edges)
+                 for u in product(range(3), repeat=4)]
+    prices = [0, 0, 0]
+    neutral = [0, 0]
+    for w in product(range(3), repeat=5):
+        a, b, chord, c, d = w
+        first, second = (a + b - chord) % 3, (chord + c + d) % 3
+        outer = (a + b + c + d) % 3
+        assert (first + second) % 3 == outer
+        price = min(sum(x != y for x, y in zip(w, gradient)) for gradient in gradients)
+        assert (price == 0) == (first == second == 0)
+        assert price == (0 if w in gradients else 1 if 0 in (first, second, outer) else 2)
+        prices[price] += 1
+        if outer == 0:
+            neutral[price] += 1
+    assert prices == [27, 162, 54] and neutral == [27, 54]
+    return {"check": "transport_obstruction", "status": "PASS",
+            "assignments": sum(prices), "potentials_per_assignment": len(gradients),
+            "assignments_by_minimum_support": prices, "outer_neutral_by_minimum_support": neutral}
+
+
+def check_observer_visibility() -> dict[str, object]:
+    edges = ((3, 0), (3, 1), (4, 1), (4, 2), (5, 2), (5, 0))
+    for scale in (-5, -1, 0, 1, 2, 4, 100):
+        values = [(0, 0)] * 3 + [(0, scale)] * 3
+        differences = [(values[b][0] - values[a][0], values[b][1] - values[a][1])
+                       for a, b in edges]
+        assert differences == [(0, -scale)] * 6
+        assert sum(abs(x) for x, _ in differences) == 0
+        assert sum(abs(x) + abs(y) for x, y in differences) == 6 * abs(scale)
+    for x, y in product(range(-2, 3), repeat=2):
+        assert ((x == 0 and y == 0) == (abs(x) + abs(y) == 0))
+    ctx = json.loads(CONTEXT_PATH.read_text(encoding="utf-8"))
+    binding = ctx["verification_artifacts"]["observer_visibility_receipt"]
+    receipt = json.loads((REPO_ROOT / binding["repo_path"]).read_text(encoding="utf-8"))
+    assert receipt["verified"] and receipt["toolchain"] == "leanprover/lean4:v4.33.0"
+    assert sha256_lf(REPO_ROOT / receipt["source"]) == receipt["source_sha256"]
+    assert receipt["direct_imports"] == {} and receipt["import_closure"] == {}
+    assert receipt["dependencies"]["no_recovery_modulus"] == ["propext", "Quot.sound"]
+    assert receipt["dependencies"]["trivial_kernel_sound"] == []
+    return {"check": "observer_visibility", "status": "PASS", "scaled_examples": 7,
+            "joint_coordinate_examples": 25, "owner_theorems_in_receipt": receipt["theorems_checked"]}
+
+
+def read_verified_lean_receipt(path: Path) -> dict:
+    receipt = json.loads(path.read_text(encoding="utf-8"))
+    if receipt["verified"] is not True or receipt["toolchain"] != "leanprover/lean4:v4.33.0":
+        raise ValueError(f"Expected a verified Lean 4.33.0 receipt at {path}")
+    if len(receipt["dependencies"]) != receipt["theorems_checked"]:
+        raise ValueError(f"Declaration count mismatch in {path}")
+    bindings = [(receipt["source"], receipt["source_sha256"]),
+                *receipt["direct_imports"].items(), *receipt["import_closure"].items()]
+    for source, digest in bindings:
+        if sha256_lf(REPO_ROOT / source) != digest:
+            raise ValueError(f"SHA-256 mismatch for {source} in {path}")
+    return receipt
+
+
+def check_witness_erasure() -> dict[str, object]:
+    rows = ((0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6), (2, 3, 6), (2, 4, 5))
+    fibres = {}
+    for tape in product((0, 1), repeat=7):
+        if all(len({tape[a], tape[b], tape[c]}) == 2 for a, b, c in rows):
+            fibres.setdefault(tape[:3], []).append(tape)
+    assert set(fibres) == {(0, 0, 0), (1, 1, 1)}
+    left, right = fibres[(0, 0, 0)], fibres[(1, 1, 1)]
+    flip = lambda t: tuple(1 - x for x in t)
+    assert len(left) == len(right) == 5
+    assert all(flip(t) != t for t in left + right)
+    sections = list(product(left, right))
+    assert len(sections) == 25 and sum(flip(a) == b for a, b in sections) == 5
+    # For each outside predicate on the eight boundary triples, count full lifts independently.
+    boundaries = list(product((0, 1), repeat=3))
+    for mask in range(256):
+        outside = {b for i, b in enumerate(boundaries) if mask & (1 << i)}
+        count = sum(t[:3] in outside for t in left + right)
+        assert count == 5 * len(set(fibres) & outside)
+    for a, b, c in boundaries:
+        assert ((a != b or a != c) == (len({a, b, c}) == 2))
+    # Repeated multiplication is the credit update performed at each fixed exponent.
+    for size, coefficient, degree in product(range(5), range(4), range(4)):
+        credits = coefficient
+        for _ in range(degree):
+            credits *= size + 1
+        assert credits == coefficient * (size + 1) ** degree
+    ctx = json.loads(CONTEXT_PATH.read_text(encoding="utf-8"))
+    checked = 0
+    for label in ("difference_erasure_receipt", "occurrence_cost_receipt", "unary_budget_receipt"):
+        meta = ctx["verification_artifacts"][label]
+        receipt = read_verified_lean_receipt(REPO_ROOT / meta["repo_path"])
+        checked += len(receipt["dependencies"])
+    return {"check": "witness_erasure", "status": "PASS", "colourings": 128,
+            "six_report_solutions": 10, "seven_report_solutions": 0, "boundary_predicates": 256,
+            "ordinary_sections": 25, "equivariant_sections": 5, "credit_examples": 80,
+            "declarations_in_retained_receipts": checked}
+
+
+def check_clock_calibration() -> dict[str, object]:
+    half, third = Fraction(1, 2), Fraction(1, 3)
+    assert half + third + Fraction(1, 4) == Fraction(13, 12)
+    p = (0, half, half + third)
+    for shift in (-3, 0, 5):
+        a, b, c = (x + shift for x in p)
+        assert (b - a, c - b, a - c) == (half, third, -half - third)
+    for k in range(8):
+        assert (7 + 2 * k) - 7 == 2 * ((11 + k) - 11)
+    for t, x in product(range(-3, 4), repeat=2):
+        q, quartic = t * t - x * x, t ** 4 - x ** 4
+        assert (q == 0) == (quartic == 0) and (q < 0) == (quartic < 0)
+        assert (2 * t) ** 2 - (2 * x) ** 2 == 4 * q
+    a, b = Fraction(5, 3), Fraction(4, 3)
+    assert a * a - b * b == 1 and a ** 4 - b ** 4 == Fraction(369, 81)
+    assert a ** 4 - b ** 4 != 1
+
+    ctx = json.loads(CONTEXT_PATH.read_text(encoding="utf-8"))
+    lesson = next(lesson for lesson in ctx["lessons"] if lesson["id"] == "s7_1")
+    cited = set(lesson["lean_declarations"])
+    if len(cited) != 8:
+        raise ValueError("S7.1 must cite eight distinct clock and cone declarations")
+    dependencies = {}
+    for label in ("clock_comparison_binding", "wdp_cone_interval_calibration_verification_binding"):
+        meta = ctx["verification_artifacts"][label]
+        receipt = read_verified_lean_receipt(REPO_ROOT / meta["repo_path"])
+        module_path = Path(receipt["source"]).relative_to("lean4").with_suffix("")
+        module = ".".join(module_path.parts)
+        for name, axioms in receipt["dependencies"].items():
+            dependencies[f"{module}.{name}"] = axioms
+    for name in sorted(cited):
+        if name not in dependencies:
+            raise ValueError(f"Missing S7.1 declaration in Lean receipts: {name}")
+        if set(dependencies[name]) != {"propext", "Quot.sound"}:
+            raise ValueError(f"Unexpected axiom dependencies for {name}: {dependencies[name]}")
+    return {"check": "clock_calibration", "status": "PASS", "integer_plane_points": 49,
+            "boost_quartic_value": str(a ** 4 - b ** 4), "inconsistent_loop": "13/12",
+            "verified_lean_declarations": len(cited)}
+
+
+def check_finite_quantum_tables() -> dict[str, object]:
+    rows = ((0, 3, 8, 17), (0, 7, 9, 14), (1, 2, 8, 15), (1, 5, 10, 14),
+            (2, 4, 10, 13), (3, 4, 9, 11), (5, 7, 12, 16), (6, 11, 13, 16),
+            (6, 12, 15, 17))
+    assert [sum(ray in row for row in rows) for ray in range(18)] == [2] * 18
+    marks = {9, 10, 15, 16, 17}
+    assert [len(marks.intersection(row)) for row in rows] == [1] * 8 + [2]
+    masks = [sum(1 << ray for ray in row) for row in rows]
+    assert not any(all((assignment & mask).bit_count() == 1 for mask in masks)
+                   for assignment in range(1 << 18))
+
+    def third(a, b, c, weight):
+        return (weight(a + b + c) - weight(a + b) - weight(a + c) - weight(b + c)
+                + weight(a) + weight(b) + weight(c))
+    for a, b, c in product(range(-2, 3), repeat=3):
+        assert third(a, b, c, lambda x: x * x) == 0
+    assert third(1, 1, 1, lambda x: x ** 3) == 6
+    return {"check": "finite_quantum_tables", "status": "PASS", "binary_assignments": 262144,
+            "amplitude_triples": 125, "cubic_residual": 6}
+
+
+def check_prefix_and_scale() -> dict[str, object]:
+    # Lift the inverse of three one binary digit at a time.
+    residues = [0]
+    for k in range(1, 17):
+        modulus = 2 ** k
+        previous = residues[-1]
+        candidates = (previous, previous + modulus // 2)
+        lifts = [x for x in candidates if (3 * x - 1) % modulus == 0]
+        assert len(lifts) == 1
+        residues.append(lifts[0])
+        assert all(residues[k] % (2 ** j) == residues[j] for j in range(k + 1))
+    assert residues[1:7] == [1, 3, 3, 11, 11, 43]
+    for m in range(-50, 51):
+        discrepancy = abs(3 * m - 1)
+        assert discrepancy > 0
+        modulus = 2 ** discrepancy.bit_length()
+        assert (3 * m - 1) % modulus != 0
+    return {"check": "prefix_and_scale", "status": "PASS", "dyadic_levels": 16,
+            "integers_with_explicit_failing_modulus": 101}
+
+
+def check_sheet_and_recovery() -> dict[str, object]:
+    marks = ((1, 0), (0, 1), (-1, 0), (0, -1))
+    readouts = []
+    reports = {}
+    for star in ("equilateral", "flat"):
+        for index, (real, imag) in enumerate(marks):
+            square = (real * real - imag * imag, 2 * real * imag)
+            coarse = (star, square)
+            reading = (1 + real) ** 2 + imag ** 2
+            reports.setdefault(coarse, set()).add(reading)
+            sheet = index >= 2
+            decoded = 2 if square == (-1, 0) else (0 if sheet else 4)
+            assert decoded == reading
+            if star == "equilateral":
+                readouts.append(reading)
+    assert reports["equilateral", (1, 0)] == {0, 4}
+    assert readouts + readouts[:1] == [4, 2, 0, 2, 4]
+    words = ("a", "ab")
+    erased = ["".join(letter for letter in word if letter == "a") for word in words]
+    recovered = [word if all(letter == "a" for letter in word) else None for word in words]
+    assert erased == ["a", "a"] and recovered == ["a", None]
+    return {"check": "sheet_and_recovery", "status": "PASS", "readouts": readouts + readouts[:1],
+            "enriched_states_checked": 8, "erased_words": erased, "recovered_words": recovered}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -801,6 +1084,15 @@ def run_all_checks() -> dict[str, object]:
         check_passage_attachment(),
         check_boundary_weights(),
         check_interpreter_limits(),
+        check_reading_f_classes(),
+        check_succession_duration(),
+        check_transport_obstruction(),
+        check_observer_visibility(),
+        check_witness_erasure(),
+        check_clock_calibration(),
+        check_finite_quantum_tables(),
+        check_prefix_and_scale(),
+        check_sheet_and_recovery(),
         check_source_and_receipt_hashes(),
     ]
     return {

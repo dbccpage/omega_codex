@@ -8,7 +8,23 @@ import re
 import subprocess
 import tempfile
 
-ROOT = Path(__file__).resolve().parents[1]
+class ComputationRoot(type(Path())):
+    """Send logical derivation names to the dag directory."""
+
+    def __truediv__(self, other):
+        return self.joinpath(other)
+
+    def joinpath(self, *parts):
+        relative = Path(*parts)
+        text = str(relative).replace("\\", "/")
+        if text.startswith("./"):
+            text = text[2:]
+        if text == "computation_dag.json" or text == "derivations" or text.startswith("derivations/"):
+            return Path(self, "dag", relative)
+        return Path(self, relative)
+
+
+ROOT = ComputationRoot(Path(__file__).resolve().parents[1])
 PACKAGE = "experiments/computation/from_u0_to_computation/lean4/"
 EVIDENCE_REVISION = "85c26cfd3ecf00ef4f7060325b6a7b44210aa797"
 
@@ -120,6 +136,39 @@ def restore_group(repo, entries):
         require(proc.wait() == 0, "git cat-file")
 
 
+# Inventory rows keep their recorded path. These working-tree copies moved under code/.
+# valid() still requires the recorded size and sha256, so an edited copy is not accepted.
+PYTHON_MOVED = {
+    "experiments/computation/from_u0_to_computation/code/ca_shortcut_and_hierarchy.py": "experiments/computation/code/ca_shortcut_and_hierarchy.py",
+    "experiments/computation/from_u0_to_computation/code/dag_computation_census.py": "experiments/computation/code/dag_computation_census.py",
+    "experiments/computation/from_u0_to_computation/code/exact_qi_circuit_replay.py": "experiments/computation/code/exact_qi_circuit_replay.py",
+    "experiments/computation/from_u0_to_computation/code/multiway_causal_check.py": "experiments/computation/code/multiway_causal_check.py",
+    "experiments/computation/from_u0_to_computation/code/prefix_complexity_census.py": "experiments/computation/code/prefix_complexity_census.py",
+    "experiments/computation/from_u0_to_computation/code/test_computation_road.py": "experiments/computation/code/tests/test_computation_road.py",
+    "experiments/computation/from_u0_to_computation/code/tests/__init__.py": "experiments/computation/code/tests/__init__.py",
+    "experiments/computation/from_u0_to_computation/code/tests/test_computation_road_suite.py": "experiments/computation/code/tests/test_computation_road_suite.py",
+    "experiments/computation/from_u0_to_computation/code/toffoli_and_ski_check.py": "experiments/computation/code/toffoli_and_ski_check.py",
+    "experiments/computation/sources/snapshot_recovery/tier1_lean_spec_spotcheck.py": "experiments/computation/code/tier1_lean_spec_spotcheck_snapshot.py",
+    "experiments/computation/witnessed_difference_erasure/code/erasure_census.py": "experiments/computation/code/erasure_census.py",
+    "experiments/computation/witnessed_difference_erasure/code/review_bridges_check.py": "experiments/computation/code/review_bridges_check.py",
+    "experiments/computation/witnessed_difference_erasure/sources/fano_retraction_gambit/check_gambit.py": "experiments/computation/code/check_gambit.py",
+    "experiments/computation/witnessed_difference_erasure/sources/review_526_witnesses/check_526.py": "experiments/computation/code/check_526.py",
+    "experiments/z_jhc/pfp_classical_computation/check_packet.py": "experiments/computation/code/check_packet.py",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/__init__.py": "experiments/computation/code/pfp_cc/__init__.py",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/canonical.py": "experiments/computation/code/pfp_cc/canonical.py",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/immune.py": "experiments/computation/code/pfp_cc/immune.py",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/operad_runner.py": "experiments/computation/code/pfp_cc/operad_runner.py",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/oracles.py": "experiments/computation/code/pfp_cc/oracles.py",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/prompt_family.py": "experiments/computation/code/pfp_cc/prompt_family.py",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/providers.py": "experiments/computation/code/pfp_cc/providers.py",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/transition_verifier.py": "experiments/computation/code/pfp_cc/transition_verifier.py",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/workflow.py": "experiments/computation/code/pfp_cc/workflow.py",
+    "experiments/z_jhc/pfp_classical_computation/run_campaign.py": "experiments/computation/code/run_campaign.py",
+    "experiments/z_jhc/pfp_classical_computation/tests/test_pfp_classical_computation.py": "experiments/computation/code/tests/test_pfp_classical_computation.py",
+    "experiments/z_jhc/pfp_classical_computation/tests/test_pr587_review_regressions.py": "experiments/computation/code/tests/test_pr587_review_regressions.py",
+}
+
+
 def resolve_sources(rows, root=ROOT):
     repos = repositories()
     cache = cache_dir() / "sources"
@@ -144,7 +193,8 @@ def resolve_sources(rows, root=ROOT):
             require(re.fullmatch(r"[0-9a-f]{40}", snap["blob"]) and
                     blob_at(repos[snap["repository"]], snap["revision"], snap["path"]) == snap["blob"],
                     f"unbound revision, path or blob for {row['id']}")
-        candidates = ([root.parents[1] / rel] if owner == "omega_codex" else []) + [repo / rel, dest]
+        moved = PYTHON_MOVED.get(rel.as_posix())
+        candidates = ([repo / relative(moved)] if moved else []) + ([root.parents[1] / rel] if owner == "omega_codex" else []) + [repo / rel, dest]
         found = next((p for p in dict.fromkeys(candidates) if valid(p, row)), None)
         if found is None and owner == "openai-math" and (repo / rel).is_file():
             public = (repo / rel).read_bytes().replace(b"\r\n", b"\n")
@@ -166,6 +216,7 @@ def resolve_sources(rows, root=ROOT):
 
 
 def load_context(root=ROOT):
+    root = ComputationRoot(root)
     graph = json.loads((root / "computation_dag.json").read_bytes())
     graph["source_root"] = str(repositories()["omega_codex"])
     rows = [json.loads(line) for line in (root / graph["source_inventory"]).read_bytes().splitlines()]

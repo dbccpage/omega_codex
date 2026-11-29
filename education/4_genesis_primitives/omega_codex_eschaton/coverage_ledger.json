@@ -9679,12 +9679,913 @@
       "dag": [
         "DER-17"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e1634e516c6089e19ab80facf7cf6f7e625d0bdc",
+      "path": "lean4/OmegaCodexEschaton/ReadingFClasses.lean",
+      "git_blob": "ae01971c029c7f933fc6375febf90ce1caf7df87",
+      "sha256_lf": "5c47d30f3c47b96fb4bb30d9535013bbcd76e9ef82a4abbefc2c9c80a45aba0d",
+      "imports": [
+        "FClassDistinctness",
+        "OmegaCodexEschaton.ResponsePrices"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.ReadingFClasses.ternaryDelta": {
+          "line": 10,
+          "source_signature": "def ternaryDelta : List Item"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.ternaryResult": {
+          "line": 12,
+          "source_signature": "def ternaryResult : Regime"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.ternary_applies": {
+          "line": 14,
+          "source_signature": "theorem ternary_applies : applyDelta R2F ternaryDelta = some ternaryResult"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.ternary_valid": {
+          "line": 16,
+          "source_signature": "theorem ternary_valid : validResponse R2F 1 2 ternaryDelta"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.ternary_item_minimum": {
+          "line": 20,
+          "source_signature": "theorem ternary_item_minimum :\n    (ternaryDelta.length, aritySum ternaryDelta) = (2, 3) ∧\n    ∀ δ, validResponse R2F 1 2 δ → ternaryDelta.length ≤ δ.length"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.catalog": {
+          "line": 25,
+          "source_signature": "def catalog : List Regime"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.catalog_arities": {
+          "line": 27,
+          "source_signature": "theorem catalog_arities (s : Regime) (h : s ∈ catalog) :\n    s.forms = [1] ∨ s.forms = [2]"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.ternary_outside": {
+          "line": 32,
+          "source_signature": "theorem ternary_outside (s : Regime) (h : s ∈ catalog) :\n    ¬ Nonempty (Iso ternaryResult s)"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.catalog_not_exhaustive": {
+          "line": 42,
+          "source_signature": "theorem catalog_not_exhaustive :\n    ∃ δ s, δ.length = 2 ∧ validResponse R2F 1 2 δ ∧ applyDelta R2F δ = some s ∧\n      ∀ t ∈ catalog, ¬ Nonempty (Iso s t)"
+        }
+      },
+      "holds_on": [
+        "R2F, pair (1,2), full item grammar, item-only cost"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ReadingFClasses.lean",
+      "correspondence": "counterexample",
+      "decision": "A ternary two-item valid output has no isomorphism into any of the five named outputs.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Reading_F_Classes.md",
+      "story": "S6.1",
+      "dag": [
+        "OWE-6191"
+      ],
+      "evidence": "verification/reading_f_classes.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e1634e516c6089e19ab80facf7cf6f7e625d0bdc",
+      "path": "atlas/eschaton/sources/f7bc4af9/research/f_class_distinctness/lean/FClassDistinctness.lean",
+      "git_blob": "9eb0751c2c0d4cd321f08d18d0c3d0baf5cd90b6",
+      "sha256_lf": "0684cd59bce9932f688b965c540c9961dd163f97b638cc2ea2fdca8b30a8c324",
+      "imports": [
+        "Derivation.Minimality",
+        "Derivation.MinimalityF"
+      ],
+      "declarations": {
+        "FClassDistinctness.one_form_fmap": {
+          "line": 105,
+          "source_signature": "theorem one_form_fmap {r s : Regime} (iso : Iso r s)\n    (hr : r.forms.length = 1) (hs : s.forms.length = 1) :\n    iso.fmap 0 = 0"
+        },
+        "FClassDistinctness.five_classes_pairwise_noniso": {
+          "line": 212,
+          "source_signature": "theorem five_classes_pairwise_noniso :\n    (Iso MarkF LinkF → False) ∧\n    (Iso MarkF DiagF → False) ∧\n    (Iso MarkF OutF → False) ∧\n    (Iso MarkF InF → False) ∧\n    (Iso LinkF DiagF → False) ∧\n    (Iso LinkF OutF → False) ∧\n    (Iso LinkF InF → False) ∧\n    (Iso DiagF OutF → False) ∧\n    (Iso DiagF InF → False) ∧\n    (Iso OutF InF → False)"
+        },
+        "FClassDistinctness.validResponse_R2F": {
+          "line": 230,
+          "source_signature": "theorem validResponse_R2F (δ : List Item) (s : Regime)\n    (happ : applyDelta R2F δ = some s) (hsep : separable s 1 2) :\n    validResponse R2F 1 2 δ"
+        },
+        "FClassDistinctness.five_valid_pairwise_noniso": {
+          "line": 278,
+          "source_signature": "theorem five_valid_pairwise_noniso :\n    validResponse R2F 1 2 deltaMarkF ∧\n    validResponse R2F 1 2 deltaDiagF ∧\n    validResponse R2F 1 2 deltaLinkF ∧\n    validResponse R2F 1 2 deltaOutF ∧\n    validResponse R2F 1 2 deltaInF ∧\n    (Iso MarkF LinkF → False) ∧\n    (Iso MarkF DiagF → False) ∧\n    (Iso MarkF OutF → False) ∧\n    (Iso MarkF InF → False) ∧\n    (Iso LinkF DiagF → False) ∧\n    (Iso LinkF OutF → False) ∧\n    (Iso LinkF InF → False) ∧\n    (Iso DiagF OutF → False) ∧\n    (Iso DiagF InF → False) ∧\n    (Iso OutF InF → False)"
+        }
+      },
+      "holds_on": [
+        "five named unary or binary representatives on R2F"
+      ],
+      "omega_owner": "atlas/eschaton/sources/f7bc4af9/research/f_class_distinctness/lean/FClassDistinctness.lean",
+      "correspondence": "equality",
+      "decision": "Reuse of the upstream theorem as written. The pairwise comparisons quantify over five outputs.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Reading_F_Classes.md",
+      "story": "S6.1",
+      "dag": [
+        "OWE-6191"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "research/f_class_distinctness/lean/FClassDistinctness.lean",
+      "git_blob": "9eb0751c2c0d4cd321f08d18d0c3d0baf5cd90b6",
+      "sha256_lf": "0684cd59bce9932f688b965c540c9961dd163f97b638cc2ea2fdca8b30a8c324",
+      "imports": [
+        "Derivation.Minimality",
+        "Derivation.MinimalityF"
+      ],
+      "declarations": {
+        "FClassDistinctness.one_form_fmap": {
+          "line": 105,
+          "source_signature": "theorem one_form_fmap {r s : Regime} (iso : Iso r s)\n    (hr : r.forms.length = 1) (hs : s.forms.length = 1) :\n    iso.fmap 0 = 0"
+        },
+        "FClassDistinctness.five_classes_pairwise_noniso": {
+          "line": 212,
+          "source_signature": "theorem five_classes_pairwise_noniso :\n    (Iso MarkF LinkF → False) ∧\n    (Iso MarkF DiagF → False) ∧\n    (Iso MarkF OutF → False) ∧\n    (Iso MarkF InF → False) ∧\n    (Iso LinkF DiagF → False) ∧\n    (Iso LinkF OutF → False) ∧\n    (Iso LinkF InF → False) ∧\n    (Iso DiagF OutF → False) ∧\n    (Iso DiagF InF → False) ∧\n    (Iso OutF InF → False)"
+        },
+        "FClassDistinctness.validResponse_R2F": {
+          "line": 230,
+          "source_signature": "theorem validResponse_R2F (δ : List Item) (s : Regime)\n    (happ : applyDelta R2F δ = some s) (hsep : separable s 1 2) :\n    validResponse R2F 1 2 δ"
+        },
+        "FClassDistinctness.five_valid_pairwise_noniso": {
+          "line": 278,
+          "source_signature": "theorem five_valid_pairwise_noniso :\n    validResponse R2F 1 2 deltaMarkF ∧\n    validResponse R2F 1 2 deltaDiagF ∧\n    validResponse R2F 1 2 deltaLinkF ∧\n    validResponse R2F 1 2 deltaOutF ∧\n    validResponse R2F 1 2 deltaInF ∧\n    (Iso MarkF LinkF → False) ∧\n    (Iso MarkF DiagF → False) ∧\n    (Iso MarkF OutF → False) ∧\n    (Iso MarkF InF → False) ∧\n    (Iso LinkF DiagF → False) ∧\n    (Iso LinkF OutF → False) ∧\n    (Iso LinkF InF → False) ∧\n    (Iso DiagF OutF → False) ∧\n    (Iso DiagF InF → False) ∧\n    (Iso OutF InF → False)"
+        }
+      },
+      "holds_on": [
+        "five named unary or binary representatives on R2F"
+      ],
+      "omega_owner": "atlas/eschaton/sources/f7bc4af9/research/f_class_distinctness/lean/FClassDistinctness.lean",
+      "correspondence": "equality",
+      "decision": "Reuse of the upstream theorem as written. The pairwise comparisons quantify over five outputs.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Reading_F_Classes.md",
+      "story": "S6.1",
+      "dag": [
+        "OWE-6191"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "14a47b71cb5a5c8374e305d08777224c9441e08d",
+      "path": "lean4/OmegaCodexEschaton/SuccessionDuration.lean",
+      "git_blob": "02990664d90e7f97633774dcd5d7514a44085ad2",
+      "sha256_lf": "5ec455bdefe1fd0d6b587b1848ea90eae7671ab8425daffc1a5e16118f662978",
+      "imports": [
+        "WitnessedDifference.RungRoundCounts"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.SuccessionDuration.segment_counts": {
+          "line": 42,
+          "source_signature": "theorem segment_counts (h : List RungEvent) {b r : RungRegime}\n    (hr : replayRung h b = some r) :\n    ∃ ss t, durationSegments b h = some (ss, t) ∧\n      ss.length = growths b h ∧ ss.sum + t = rest b h"
+        },
+        "OmegaCodexEschaton.SuccessionDuration.endpoint_totals": {
+          "line": 72,
+          "source_signature": "theorem endpoint_totals (h : List RungEvent) {b r : RungRegime}\n    (hr : replayRung h b = some r) :\n    ∃ ss t, durationSegments b h = some (ss, t) ∧\n      ss.length = growthCountFromState b r ∧ ss.sum + t = restSumFromState b r"
+        },
+        "OmegaCodexEschaton.SuccessionDuration.no_duration_decoder": {
+          "line": 81,
+          "source_signature": "theorem no_duration_decoder :\n    ¬ ∃ f : RungRegime → List Nat × Nat, ∀ h r, replayRung h genesisRegime = some r →\n      durationSegments genesisRegime h = some (f r)"
+        }
+      },
+      "holds_on": [
+        "successful finite native replay from the given base",
+        "the CHANGING round reading, integer counts in Nat, and data-increasing growths"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SuccessionDuration.lean",
+      "correspondence": "extension",
+      "decision": "The segment vector realizes the two endpoint totals. Its entries and tail can vary at fixed endpoints.",
+      "disposition": "reconstructed_in_omega",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Succession_and_Duration.md",
+      "story": "S6.2",
+      "dag": [
+        "DER-134"
+      ],
+      "evidence": "verification/succession_duration.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "14a47b71cb5a5c8374e305d08777224c9441e08d",
+      "path": "lean4/WitnessedDifference/RungRoundCounts.lean",
+      "git_blob": "67514e6b49f1cefa14caf8ddffdfba73a18b4055",
+      "sha256_lf": "7b644095f591290f3c94a728363ac4dd8010321969059df42a4e7664ee13f0f8",
+      "imports": [
+        "WitnessedDifference.RungIso"
+      ],
+      "declarations": {
+        "WitnessedDifference.RungRoundCounts.step_kinds": {
+          "line": 221,
+          "source_signature": "theorem step_kinds {r r' : RungRegime} {e : RungEvent} (h : stepRung r e = some r') :\n    (r' = r ∧ growthW r r' = 0 ∧ restW r r' = 0 ∧ changeW r r' = 0 ∧\n      ∀ t, afterW t r r' = 0) ∨\n    (r'.data = r.data + 1 ∧ rungElems r' = rungElems r + 1 ∧ growthW r r' = 1 ∧\n      restW r r' = 0 ∧ changeW r r' = 1 ∧ ∀ t, afterW t r r' = 0) ∨\n    (r'.data = r.data ∧ rungElems r' = rungElems r + 1 ∧ growthW r r' = 0 ∧\n      restW r r' = 1 ∧ changeW r r' = 1 ∧\n      ∀ t, afterW t r r' = if t < r.data then 1 else 0)"
+        },
+        "WitnessedDifference.RungRoundCounts.growths_rest_from_regimes": {
+          "line": 376,
+          "source_signature": "theorem growths_rest_from_regimes (h : List RungEvent) {b r : RungRegime}\n    (hr : replayRung h b = some r) :\n    growths b h = WitnessedDifference.WdpBatch11.growthCountFromState b r ∧\n      rest b h = WitnessedDifference.WdpBatch11.restSumFromState b r"
+        },
+        "WitnessedDifference.RungRoundCounts.pinned_by_requirement": {
+          "line": 660,
+          "source_signature": "theorem pinned_by_requirement (h : List RungEvent)\n    (hr : replayRung h genesisRegime = some baseR2L) :\n    rest genesisRegime h = 1 ∧ after 1 genesisRegime h = 1"
+        }
+      },
+      "holds_on": [
+        "successful finite native replay from the given base",
+        "the CHANGING round reading, integer counts in Nat, and data-increasing growths"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/RungRoundCounts.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "Counts changing rounds and proves that a request for the two existing data can force the entire rest count into the tail.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Succession_and_Duration.md",
+      "story": "S6.2",
+      "dag": [
+        "DER-134"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "14a47b71cb5a5c8374e305d08777224c9441e08d",
+      "path": "lean4/WitnessedDifference/WdpBatch11.lean",
+      "git_blob": "1cc93f16c93b39a31bb40ad055752b00e93abf9f",
+      "sha256_lf": "3cef30055b7f54f63336d389ceab4fa429a6504aa7cd5e4fb15883581745be7f",
+      "imports": [
+        "WitnessedDifference.WdpBatch10"
+      ],
+      "declarations": {
+        "WitnessedDifference.WdpBatch11.durationSegments": {
+          "line": 103,
+          "source_signature": "def durationSegments (base : RungRegime) (h : List RungEvent) : Option (List Nat × Nat)"
+        },
+        "WitnessedDifference.WdpBatch11.rung7_duration_under_changing_and_gap_countermodels": {
+          "line": 127,
+          "source_signature": "theorem rung7_duration_under_changing_and_gap_countermodels :\n    (∀ base r : RungRegime,\n      rungElems base + (r.data - base.data) ≤ rungElems r →\n      growthCountFromState base r + restSumFromState base r = rungElems r - rungElems base) ∧\n    replayRung durHistoryGapBeforeSecondGrowth genesisRegime =\n      replayRung durHistoryGapAfterSecondGrowth genesisRegime ∧\n    (replayRung durHistoryGapBeforeSecondGrowth genesisRegime).isSome = true ∧\n    durationSegments genesisRegime durHistoryGapBeforeSecondGrowth = some ([0, 1], 0) ∧\n    durationSegments genesisRegime durHistoryGapAfterSecondGrowth = some ([0, 0], 1)"
+        }
+      },
+      "holds_on": [
+        "successful finite native replay from the given base",
+        "the CHANGING round reading, integer counts in Nat, and data-increasing growths"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/WdpBatch11.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "The native gap fold and two successful histories with unequal gap vectors provide the counterexample.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Succession_and_Duration.md",
+      "story": "S6.2",
+      "dag": [
+        "DER-134"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "67e8fc671a101753e49f590dd898937d8f13388c",
+      "path": "lean4/OmegaCodexEschaton/TransportObstruction.lean",
+      "git_blob": "5b0ba9d3bd1fd33686f7c1971864d1df81790cfe",
+      "sha256_lf": "f3a219241a7f0b0e315d0ce62e97693e436ccb93744c249badcd7d9ef58c2ba6",
+      "imports": [
+        "WitnessedDifference.ChordSquareRepairPrice",
+        "LGGR.PrimitiveDifference"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.TransportObstruction.hasSection": {
+          "line": 13,
+          "source_signature": "def hasSection (w : E5 → G) : Prop"
+        },
+        "OmegaCodexEschaton.TransportObstruction.outerObserver": {
+          "line": 17,
+          "source_signature": "def outerObserver : PrimitiveDifference (E5 → G) Prop"
+        },
+        "OmegaCodexEschaton.TransportObstruction.face_report_factors": {
+          "line": 25,
+          "source_signature": "theorem face_report_factors :\n    ∃ F : G × G → Prop, ∀ w : E5 → G, F (flux1 P w, flux2 P w) ↔ hasSection P w"
+        },
+        "OmegaCodexEschaton.TransportObstruction.boundary_pair_obstruction": {
+          "line": 30,
+          "source_signature": "theorem boundary_pair_obstruction (Φ : G) (hΦ : Φ ≠ P.e) :\n    fluxOuter P (wCtr P P.e) = fluxOuter P (wCtr P Φ) ∧\n    (fluxOuter P (wCtr P P.e), hasSection P (wCtr P P.e)) ≠\n      (fluxOuter P (wCtr P Φ), hasSection P (wCtr P Φ)) ∧\n    (∃ F : (outerObserver P).ResidualQuotient → G,\n      ∀ w, F ((outerObserver P).classOf w) = fluxOuter P w) ∧\n    ¬ (∃ F : (outerObserver P).ResidualQuotient → G × Prop,\n      ∀ w, F ((outerObserver P).classOf w) = (fluxOuter P w, hasSection P w))"
+        },
+        "OmegaCodexEschaton.TransportObstruction.minimum_one_of_outer_flat_obstruction": {
+          "line": 46,
+          "source_signature": "theorem minimum_one_of_outer_flat_obstruction [DecidableEq G] (w : E5 → G)\n    (hOuter : fluxOuter P w = P.e) (hNo : ¬ hasSection P w) :\n    (∃ θ : V4 → G, suppMass P (residual P w θ) = 1) ∧\n    (∀ θ : V4 → G, 1 ≤ suppMass P (residual P w θ))"
+        }
+      },
+      "holds_on": [
+        "five directed edges and four vertices with group-valued transports",
+        "equality of outer products defines the observation classes",
+        "one edge per nonidentity residual for each four-vertex potential"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/TransportObstruction.lean",
+      "correspondence": "extension",
+      "decision": "Outer classes carry the boundary reading. Opposite face defects obstruct a combined section verdict. On the obstructed neutral-boundary class the least edge support is exactly one.",
+      "disposition": "reconstructed_in_omega",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Transport_and_Obstruction.md",
+      "story": "S6.3",
+      "dag": [
+        "DER-133"
+      ],
+      "evidence": "verification/transport_obstruction.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "67e8fc671a101753e49f590dd898937d8f13388c",
+      "path": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+      "git_blob": "f383b3a405889bf39bb7ca67da92f8c5723a4b26",
+      "sha256_lf": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
+      "imports": [
+        "WitnessedDifference.NaturalSectionHolonomy"
+      ],
+      "declarations": {
+        "WitnessedDifference.ChordSquareRepairPrice.section_iff_faces_flat": {
+          "line": 374,
+          "source_signature": "theorem section_iff_faces_flat :\n    (∃ s : HSec (family (chord P w)), HIsNatural (family (chord P w)) s) ↔\n      (flux1 P w = P.e ∧ flux2 P w = P.e)"
+        },
+        "WitnessedDifference.ChordSquareRepairPrice.outer_zero_but_obstructed": {
+          "line": 398,
+          "source_signature": "theorem outer_zero_but_obstructed (Φ : G) (hΦ : Φ ≠ P.e) :\n    fluxOuter P (wCtr P Φ) = P.e ∧\n      ¬ ∃ s : HSec (family (chord P (wCtr P Φ))), HIsNatural (family (chord P (wCtr P Φ))) s"
+        },
+        "WitnessedDifference.ChordSquareRepairPrice.ctr_identity_has_section": {
+          "line": 407,
+          "source_signature": "theorem ctr_identity_has_section :\n    ∃ s : HSec (family (chord P (wCtr P P.e))), HIsNatural (family (chord P (wCtr P P.e))) s"
+        },
+        "WitnessedDifference.ChordSquareRepairPrice.repair_mass_zero_iff_section": {
+          "line": 572,
+          "source_signature": "theorem repair_mass_zero_iff_section :\n    (∃ θ : V4 → G, suppMass P (residual P w θ) = 0) ↔\n      (∃ s : HSec (family (chord P w)), HIsNatural (family (chord P w)) s)"
+        },
+        "WitnessedDifference.ChordSquareRepairPrice.repair_mass_le_one_iff": {
+          "line": 705,
+          "source_signature": "theorem repair_mass_le_one_iff :\n    (∃ θ : V4 → G, suppMass P (residual P w θ) ≤ 1) ↔\n      (flux1 P w = P.e ∨ flux2 P w = P.e ∨ flux2 P w = P.inv (flux1 P w))"
+        }
+      },
+      "holds_on": [
+        "five directed edges and four vertices with group-valued transports",
+        "equality of outer products defines the observation classes",
+        "one edge per nonidentity residual for each four-vertex potential"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "The maintained five-edge family supplies the two sections tests and the sharp repair criteria.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Transport_and_Obstruction.md",
+      "story": "S6.3",
+      "dag": [
+        "DER-133"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "67e8fc671a101753e49f590dd898937d8f13388c",
+      "path": "lean4/LGGR/PrimitiveDifference.lean",
+      "git_blob": "0a7a28933a985850992c4c739cec87d79f4e5a55",
+      "sha256_lf": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
+      "imports": [],
+      "declarations": {
+        "OmegaCore.PrimitiveDifference.localGreenGlobalRed_pair_witness_and_obstruction": {
+          "line": 460,
+          "source_signature": "theorem localGreenGlobalRed_pair_witness_and_obstruction\n    (P : PrimitiveDifference α β) (φ : α → γ) (ψ : α → η)\n    (hφ : P.InvariantCongruent φ)\n    {x y : α} (hxy : P.ZeroRel x y) (hne : ψ x ≠ ψ y) :\n    φ x = φ y ∧\n      (φ x, ψ x) ≠ (φ y, ψ y) ∧\n      (∃ F : P.ResidualQuotient → γ,\n        ∀ x : α, F (P.classOf x) = φ x) ∧\n      ¬ (∃ F : P.ResidualQuotient → γ × η,\n        ∀ x : α, F (P.classOf x) = (φ x, ψ x))"
+        }
+      },
+      "holds_on": [
+        "five directed edges and four vertices with group-valued transports",
+        "equality of outer products defines the observation classes",
+        "one edge per nonidentity residual for each four-vertex potential"
+      ],
+      "omega_owner": "lean4/LGGR/PrimitiveDifference.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "A separating pair in one observation class precludes a quotient decoder for the paired report.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Transport_and_Obstruction.md",
+      "story": "S6.3",
+      "dag": [
+        "DER-133"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "5cabc3b0af27c014ba83501fbcb241f73a84c90c",
+      "path": "lean4/WitnessedDifference/ObserverVisibility.lean",
+      "git_blob": "2ae8a83e26716a689daf956fd70dd59381bad6a9",
+      "sha256_lf": "c38a7ecec054bbfd3f151007077c1bb0b878fa65fb239bec61cf8acc5d55cd94",
+      "imports": [],
+      "declarations": {
+        "WitnessedDifference.ObserverVisibility.scaled_mass": {
+          "line": 356,
+          "source_signature": "theorem scaled_mass (lam : Int) :\n    sumNu vGauge (patch3_edges.map (cob (scaled_s lam))) = 6 * lam.natAbs"
+        },
+        "WitnessedDifference.ObserverVisibility.scaled_j_zero": {
+          "line": 375,
+          "source_signature": "theorem scaled_j_zero (lam : Int) :\n    Jwatch coord (patch3_edges.map (cob (scaled_s lam))) = 0"
+        },
+        "WitnessedDifference.ObserverVisibility.no_recovery_modulus": {
+          "line": 393,
+          "source_signature": "theorem no_recovery_modulus (f : Nat → Nat) :\n    ∃ lam : Int,\n      Jwatch coord (patch3_edges.map (cob (scaled_s lam))) = 0 ∧\n      f (Jwatch coord (patch3_edges.map (cob (scaled_s lam)))) <\n        sumNu vGauge (patch3_edges.map (cob (scaled_s lam)))"
+        },
+        "WitnessedDifference.ObserverVisibility.trivial_kernel_sound": {
+          "line": 406,
+          "source_signature": "theorem trivial_kernel_sound (NG : Gauge G) (NH : Gauge H) (f : LinCon NG NH)\n    (ker : ∀ x, f.toFun x = NH.zero → x = NG.zero)\n    (xs : List G) (green : ∀ x ∈ xs, f.toFun x = NH.zero) :\n    sumNu NG xs = 0"
+        },
+        "WitnessedDifference.ObserverVisibility.allGreen_iff_joint_kernel": {
+          "line": 207,
+          "source_signature": "theorem allGreen_iff_joint_kernel {NG : Gauge G} {NH : Gauge H}\n    (fs : List (LinCon NG NH)) (xs : List G) :\n    allGreen fs xs ↔ ∀ x ∈ xs, inJointKer fs x"
+        }
+      },
+      "holds_on": [
+        "supplied pointed carrier, faithful natural-valued gauge and contractive watcher",
+        "three patches, three overlaps and the six directed edges of the scaled integer-pair fixture"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/ObserverVisibility.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "The classroom example uses the maintained coordinate watcher. The formal result defeats every finite bound based only on its reading.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Observer_Visibility.md",
+      "story": "S6.4",
+      "dag": [
+        "DER-110"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "357ea887b1bd8142ef8ba08e50b0d30b6e236414",
+      "path": "lean4/Computation/WitnessedDifferenceErasure.lean",
+      "git_blob": "bb51fe7e1594676e5107eeb86293a9c96e68dc6d",
+      "sha256_lf": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+      "imports": [
+        "Computation.TagColouring",
+        "Computation.SATGraphGadgets"
+      ],
+      "declarations": {
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.forget_marks": {
+          "line": 59,
+          "source_signature": "theorem forget_marks {α : Type} {n : Nat} (rows : Fin n → Report α) :\n    (∃ readout : α → Bool, ∀ i, Mixed readout (rows i)) ↔\n      ∃ mark : Fin n → Bool, ∃ readout : α → Bool, ∀ i, Marked readout (rows i) (mark i)"
+        },
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.boundary_iff": {
+          "line": 98,
+          "source_signature": "theorem boundary_iff (a b c : Bool) :\n    (∃ u v w z : Bool, six a b c u v w z = true) ↔ a = b ∧ b = c"
+        },
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.extension_count": {
+          "line": 128,
+          "source_signature": "theorem extension_count (a b c : Bool) :\n    extensionCount a b c = (if a = b ∧ b = c then 5 else 0)"
+        },
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.seven_impossible": {
+          "line": 116,
+          "source_signature": "theorem seven_impossible (a b c u v w z : Bool) :\n    ¬ (six a b c u v w z = true ∧ mixedBit a b c = true)"
+        },
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.countModels_fano_compression": {
+          "line": 354,
+          "source_signature": "theorem countModels_fano_compression (n a b c : Nat) (outside : List (Report Nat))\n    (ha : a < n) (hb : b < n) (hc : c < n)\n    (hout : ∀ r ∈ outside, r.anchor < n ∧ r.left < n ∧ r.right < n) :\n    countModels (n + 4) (fanoPatch a b c n (n + 1) (n + 2) (n + 3) ++ outside) =\n      5 * ((allBits n).filter fun env =>\n        checkAllMixed env outside &&\n        (evalList env a == evalList env b) &&\n        (evalList env b == evalList env c)).length"
+        },
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.marked_sat_iff_two_colourable": {
+          "line": 462,
+          "source_signature": "theorem marked_sat_iff_two_colourable (n : Nat) (pairs : List (Report Nat × Bool))\n    (hwf : TagColouring.WF n (markedEdges pairs)) :\n    (∃ readout : Nat → Bool, ∀ p ∈ pairs, Marked readout p.1 p.2) ↔\n      TagColouring.Colourable n 2 (markedEdges pairs)"
+        },
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.local_machine_iff_monotone_mixed": {
+          "line": 606,
+          "source_signature": "theorem local_machine_iff_monotone_mixed {w : Nat} (m : LocalTableau.Machine w)\n    (s : Fin w → Bool) (t : Nat) :\n    (∃ choices, LocalTableau.run m s choices t m.accept = true) ↔\n      ∃ r : MonoPort (SATGraphGadgets.Wire (LocalTableau.Var w)) → Bool,\n        AllMixed r (signedToMonotone (SATGraphGadgets.clauses (LocalTableau.formula m s t)))"
+        }
+      },
+      "holds_on": [
+        "two Boolean poles and finite triples",
+        "fresh interior ports in the attached six-report patch"
+      ],
+      "omega_owner": "lean4/Computation/WitnessedDifferenceErasure.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "A marked pair witnesses a difference. Six rows force equal boundary poles with five lifts, and a seventh mixed boundary row is inconsistent.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Witness_Erasure_and_Budget.md",
+      "story": "S6.5",
+      "dag": [
+        "DER-44977"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "357ea887b1bd8142ef8ba08e50b0d30b6e236414",
+      "path": "lean4/Computation/WitnessedOccurrenceCost.lean",
+      "git_blob": "4db69d8feedc39c8f0df94bc7f64967d95c74c15",
+      "sha256_lf": "e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef",
+      "imports": [
+        "Computation.CostModelIndependence"
+      ],
+      "declarations": {
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.pequalsnp_iff_second_end_erasure": {
+          "line": 103,
+          "source_signature": "theorem pequalsnp_iff_second_end_erasure (M : CostModel) (pair : Word → Word → Word) :\n    PEqualsNP M pair ↔\n      ∀ (R : Word → Word → Prop), PolyCheckableRel M pair R →\n        ∀ c k : Nat, InP M (EraseRelSecondEnd c k R)"
+        },
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.grammar_vs_output_length_charge_separation": {
+          "line": 330,
+          "source_signature": "theorem grammar_vs_output_length_charge_separation :\n    (Nonempty (PairLen tpair) ∧\n     Nonempty (Projection fnModel tpair) ∧\n     Nonempty (PairTransport fnModel tpair) ∧\n     SameRunChargeAsOutputLength fnModel ∧\n     PEqualsNP fnModel tpair ∧\n     (∀ L : Word → Prop,\n       (InP fnModel L ↔ Nonempty (DecidablePred L)) ∧\n       (NP fnModel tpair L ↔ Nonempty (DecidablePred L)))) ∧\n    (Nonempty (PairLen tpair) ∧\n     Nonempty (Projection (oOutLenModel diagOracle) tpair) ∧\n     Nonempty (PairTransport (oOutLenModel diagOracle) tpair) ∧\n     SameRunChargeAsOutputLength (oOutLenModel diagOracle) ∧\n     NP (oOutLenModel diagOracle) tpair (searchLang diagOracle) ∧\n     ¬ InP (oOutLenModel diagOracle) (searchLang diagOracle) ∧\n     ¬ PEqualsNP (oOutLenModel diagOracle) tpair)"
+        },
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.shared_first_end_two_targets": {
+          "line": 443,
+          "source_signature": "theorem shared_first_end_two_targets (P : SmallestSharedFirstEnd) :\n    (∃ s : P.X → P.Occ, IsSection P.fst s) ∧\n    (¬ ∃ s : P.X → P.Occ, IsSection P.fst s ∧ RespectsSwap P.fst P.swap s) ∧\n    (¬ ∃ s : P.X → P.Occ, IsSection P.fst s ∧ FixesSectionOnBase P.swap s)"
+        },
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.fano_boundary_projection_equivariant_sections": {
+          "line": 552,
+          "source_signature": "theorem fano_boundary_projection_equivariant_sections :\n    legalFanoTuples7.length = 10 ∧\n    (legalFanoTuples7.filter fun t => decide (flipFanoTuple7 t = t)).length = 0 ∧\n    allFanoBoundarySections.length = 25 ∧\n    equivariantFanoBoundarySections.length = 5 ∧\n    ∃ s : Bool → FanoTuple7,\n      (∀ pole : Bool, fanoTupleHolds (s pole) = true) ∧\n      IsEquivariantSection (fun t : FanoTuple7 => t.1) flipFanoTuple7 Bool.not s"
+        }
+      },
+      "holds_on": [
+        "supplied cost model, word pairing, polynomial bound and grammar",
+        "specified base and total-space actions for equivariance"
+      ],
+      "omega_owner": "lean4/Computation/WitnessedOccurrenceCost.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "The paired relation and cost grammar control erasure. The true Fano boundary has 25 ordinary and five flip-equivariant sections.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Witness_Erasure_and_Budget.md",
+      "story": "S6.5",
+      "dag": [
+        "DER-44985"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "357ea887b1bd8142ef8ba08e50b0d30b6e236414",
+      "path": "lean4/Computation/UnaryWitnessBudget.lean",
+      "git_blob": "4cbcbd70195562f426b5b64f5e04f6cc24076b66",
+      "sha256_lf": "579e8cfd822747c4811da5172ccf4afc559ba7b21f9a08632bd5b8e7f08ed95e",
+      "imports": [
+        "Computation.StackCounting",
+        "Computation.TapePairMap"
+      ],
+      "declarations": {
+        "OmegaCodex.Computation.UnaryWitnessBudget.prepare_done": {
+          "line": 86,
+          "source_signature": "theorem prepare_done (c d : Nat) (x y : Word) :\n    (prepare c d).Done (layout x [] [] [] y [] [])\n      (layout x [] (tokens (c*(x.length+1)^d)) (tokens (x.length+1)) y [] [])\n      (prepareTicks c d x.length)"
+        },
+        "OmegaCodex.Computation.UnaryWitnessBudget.prepare_poly": {
+          "line": 98,
+          "source_signature": "theorem prepare_poly (c d : Nat) : PolyBounded (prepareTicks c d)"
+        }
+      },
+      "holds_on": [
+        "seven-slot machine with unit stack instructions",
+        "supplied coefficient c and fixed exponent d"
+      ],
+      "omega_owner": "lean4/Computation/UnaryWitnessBudget.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "The existing stack routine prepares exactly the supplied polynomial number of unary credits and has polynomial instruction count for fixed parameters.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Witness_Erasure_and_Budget.md",
+      "story": "S6.5",
+      "dag": [
+        "DER-16238"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "b632294c2f784c4687796ae0e89e89a0bb67b3ed",
+      "path": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "git_blob": "62b91aafdc7ecfd91e0c898abb29f8f2af7e518c",
+      "sha256_lf": "9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04",
+      "imports": [
+        "WitnessedDifference.ConeDilation"
+      ],
+      "declarations": {
+        "WitnessedDifference.ConeIntervalCalibration.dilate_two_cone_countermodel": {
+          "line": 502,
+          "source_signature": "theorem dilate_two_cone_countermodel :\n    (∀ t x : Q, FutureCausal (dilate 2 t x).1 (dilate 2 t x).2 ↔ FutureCausal t x) ∧\n    squaredInterval (dilate 2 1 0).1 (dilate 2 1 0).2 = 4 ∧\n    squaredInterval 1 0 = 1"
+        },
+        "WitnessedDifference.ConeIntervalCalibration.quad11_calibrated_eq_squaredInterval": {
+          "line": 490,
+          "source_signature": "theorem quad11_calibrated_eq_squaredInterval {A B C : Q}\n    (h1 : quad11 A B C 1 1 = 0) (h2 : quad11 A B C 1 (-1) = 0)\n    (hclock : quad11 A B C 1 0 = 1) (t x : Q) :\n    quad11 A B C t x = squaredInterval t x"
+        },
+        "WitnessedDifference.ConeIntervalCalibration.quarticConeReadout_null_iff": {
+          "line": 519,
+          "source_signature": "theorem quarticConeReadout_null_iff (t x : Q) :\n    quarticConeReadout t x = 0 ↔ squaredInterval t x = 0"
+        },
+        "WitnessedDifference.ConeIntervalCalibration.quarticConeReadout_not_boost_invariant": {
+          "line": 588,
+          "source_signature": "theorem quarticConeReadout_not_boost_invariant :\n    Normalized (5 / 3) (4 / 3) ∧\n    quarticConeReadout 1 0 = 1 ∧\n    quarticConeReadout (boost (5 / 3) (4 / 3) 1 0).1 (boost (5 / 3) (4 / 3) 1 0).2 = 369 / 81 ∧\n    quarticConeReadout (boost (5 / 3) (4 / 3) 1 0).1 (boost (5 / 3) (4 / 3) 1 0).2 ≠\n      quarticConeReadout 1 0"
+        }
+      },
+      "holds_on": [
+        "rational 1+1 plane, two null directions",
+        "quadratic candidate class and reference (1,0) for uniqueness"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "Scale-two dilation and a non-invariant quartic separate the null and calibration tests.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Clock_and_Cone.md",
+      "story": "S7.1",
+      "dag": [
+        "DER-14700"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "b632294c2f784c4687796ae0e89e89a0bb67b3ed",
+      "path": "lean4/WitnessedDifference/ClockComparison.lean",
+      "git_blob": "aec9631384dd44b9be18a00748debf31bc43babd",
+      "sha256_lf": "ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621",
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization",
+        "WitnessedDifference.Observer",
+        "WitnessedDifference.Succession"
+      ],
+      "declarations": {
+        "WitnessedDifference.ClockComparison.finite_connected_potential_iff": {
+          "line": 188,
+          "source_signature": "theorem finite_connected_potential_iff {n : Nat} (g : Graph (Fin n)) {root : Fin n}\n    (connected : ∀ v, Nonempty (g.Walk root v)) :\n    (∃ p, g.Potential p) ↔ ∀ v (w : g.Walk v v), g.sum w = 0"
+        },
+        "WitnessedDifference.ClockComparison.potentials_differ_by_constant": {
+          "line": 199,
+          "source_signature": "theorem potentials_differ_by_constant {V : Type} (g : Graph V) {root : V}\n    (connected : ∀ v, Nonempty (g.Walk root v)) {p q : V → Q}\n    (hp : g.Potential p) (hq : g.Potential q) :\n    ∀ v, q v = p v + (q root - p root)"
+        },
+        "WitnessedDifference.ClockComparison.triangle_cycle_sum": {
+          "line": 291,
+          "source_signature": "theorem triangle_cycle_sum : triangle.sum triangleWalk = 13 / 12"
+        },
+        "WitnessedDifference.ClockComparison.triangle_inconsistent": {
+          "line": 303,
+          "source_signature": "theorem triangle_inconsistent : ¬ ∃ p, triangle.Potential p"
+        }
+      },
+      "holds_on": [
+        "finite connected comparison graph, rational offsets, reversal negates offset"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/ClockComparison.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "Vanishing closed sums classify consistent clocks, whose potentials differ by a constant.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Clock_and_Cone.md",
+      "story": "S7.1",
+      "dag": [
+        "DER-384"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "a637c303890ede427472edd6b0886b39c6b31bda",
+      "path": "lean4/WitnessedDifference/CabelloParity.lean",
+      "git_blob": "2f9f52586c5e8bd10b4b1b410deb1f58d0cc6fb4",
+      "sha256_lf": "f39890a149eb1ec31858dda55558d484663441693d60c8c9da2162b26bd62741",
+      "imports": [],
+      "declarations": {
+        "WitnessedDifference.CabelloParity.all_rays_degree_two": {
+          "line": 173,
+          "source_signature": "theorem all_rays_degree_two : ∀ i : Fin 18, degree context i = 2"
+        },
+        "WitnessedDifference.CabelloParity.cabello_valuation_obstruction": {
+          "line": 284,
+          "source_signature": "theorem cabello_valuation_obstruction :\n    ¬ ∃ v : Fin 18 → Nat, ∀ k : Fin 9, (context k).sum v = 1"
+        },
+        "WitnessedDifference.CabelloParity.dropped_context_valuation": {
+          "line": 310,
+          "source_signature": "theorem dropped_context_valuation :\n    ∀ k : Fin 8, (droppedContext k).sum droppedWitness = 1"
+        }
+      },
+      "holds_on": [
+        "one shared natural-number weight per ray on the supplied incidence table"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/CabelloParity.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "An odd total over contexts conflicts with two occurrences of every ray. The fixed partial table admits a valuation.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Finite_Quantum_Fixtures.md",
+      "story": "S7.2",
+      "dag": [
+        "DER-94"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "a637c303890ede427472edd6b0886b39c6b31bda",
+      "path": "lean4/WitnessedDifference/Interference.lean",
+      "git_blob": "ef26703c642cedc426216f82ce459616c3b6a874",
+      "sha256_lf": "98eb1f42ef6b2699fe57ef1b65025aba15b3033d7406db61a7933e905ff600fd",
+      "imports": [
+        "WitnessedDifference.Core"
+      ],
+      "declarations": {
+        "WitnessedDifference.Interference.sorkin_I2_cross": {
+          "line": 27,
+          "source_signature": "theorem sorkin_I2_cross (add : α → α → α) (B : α → α → Int)\n    (additive_left : ∀ x y z, B (add x y) z = B x z + B y z)\n    (additive_right : ∀ x y z, B x (add y z) = B x y + B x z)\n    (a b : α) :\n    B (add a b) (add a b) - B a a - B b b = B a b + B b a"
+        },
+        "WitnessedDifference.Interference.sorkin_I3_biadditive": {
+          "line": 37,
+          "source_signature": "theorem sorkin_I3_biadditive (add : α → α → α) (B : α → α → Int)\n    (additive_left : ∀ x y z, B (add x y) z = B x z + B y z)\n    (additive_right : ∀ x y z, B x (add y z) = B x y + B x z)\n    (a b c : α) :\n    B (add (add a b) c) (add (add a b) c)\n        - B (add a b) (add a b) - B (add a c) (add a c) - B (add b c) (add b c)\n        + B a a + B b b + B c c = 0"
+        }
+      },
+      "holds_on": [
+        "integer-valued biadditive form on the supplied amplitude addition"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/Interference.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "Two-path cross terms survive while the three-path alternating sum vanishes.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Finite_Quantum_Fixtures.md",
+      "story": "S7.2",
+      "dag": [
+        "TFQ-0620"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "a637c303890ede427472edd6b0886b39c6b31bda",
+      "path": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean",
+      "git_blob": "30b4feb3f2f710d2d7b522709010f98bb2a3aeec",
+      "sha256_lf": "7bbd06976978eab486b866ccbf2200bf1dad0494df0fc396a671d5eef857a340",
+      "imports": [],
+      "declarations": {
+        "WitnessedDifference.FiniteCommutatorTrace.trace_commutator": {
+          "line": 148,
+          "source_signature": "theorem trace_commutator {n : Nat} (A B : Mat n) : trace (comm A B) = 0"
+        },
+        "WitnessedDifference.FiniteCommutatorTrace.no_ccr": {
+          "line": 164,
+          "source_signature": "theorem no_ccr {n : Nat} (hn : 0 < n) {c : Int} (hc : c ≠ 0) (Q P : Mat n) :\n    ¬ IsCCR c Q P"
+        }
+      },
+      "holds_on": [
+        "finite square integer matrices, positive dimension and nonzero scalar for the obstruction"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/FiniteCommutatorTrace.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "The zero trace of a commutator obstructs a nonzero scalar identity.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Finite_Quantum_Fixtures.md",
+      "story": "S7.2",
+      "dag": [
+        "DER-113"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "96ce6da4699d3c7b25908a00ea27bb67ed0c32d4",
+      "path": "lean4/FiniteToContinuum/DyadicDualThreads.lean",
+      "git_blob": "5006cad85962d3b64fa5ef63967943d848b6a4b8",
+      "sha256_lf": "1b139ffd8177a4aaf80dac3ca112f917669b527b95d28e1ecd095db6f3924ef6",
+      "imports": [
+        "WitnessedDifference.DyadicPresentation"
+      ],
+      "declarations": {
+        "FiniteToContinuum.DyadicDualThreads.third_spec": {
+          "line": 64,
+          "source_signature": "theorem third_spec (n : Nat) : third n < 2 ^ n ∧ (3 * third n) % 2 ^ n = 1 % 2 ^ n"
+        },
+        "FiniteToContinuum.DyadicDualThreads.third_not_integer": {
+          "line": 110,
+          "source_signature": "theorem third_not_integer :\n    ¬ ∃ m : Int, ∀ n : Nat, m % ((2 : Int) ^ n) = ((third n : Nat) : Int)"
+        },
+        "FiniteToContinuum.DyadicDualThreads.third_prefix_is_natural": {
+          "line": 182,
+          "source_signature": "theorem third_prefix_is_natural (n : Nat) :\n    ∀ j, j ≤ n → ((third n : Nat) : Int) % ((2 : Int) ^ j) = ((third j : Nat) : Int)"
+        }
+      },
+      "holds_on": [
+        "integer source, residues modulo the powers of two, specified bonding maps"
+      ],
+      "omega_owner": "lean4/FiniteToContinuum/DyadicDualThreads.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "The inverse-of-three thread agrees with some integer at each finite cutoff and with no single integer at all cutoffs.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Crossover_Questions.md",
+      "story": "S7.3",
+      "dag": [
+        "DER-177"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "96ce6da4699d3c7b25908a00ea27bb67ed0c32d4",
+      "path": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "git_blob": "62b91aafdc7ecfd91e0c898abb29f8f2af7e518c",
+      "sha256_lf": "9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04",
+      "imports": [
+        "WitnessedDifference.ConeDilation"
+      ],
+      "declarations": {
+        "WitnessedDifference.ConeIntervalCalibration.dilate_two_cone_countermodel": {
+          "line": 502,
+          "source_signature": "theorem dilate_two_cone_countermodel :\n    (∀ t x : Q, FutureCausal (dilate 2 t x).1 (dilate 2 t x).2 ↔ FutureCausal t x) ∧\n    squaredInterval (dilate 2 1 0).1 (dilate 2 1 0).2 = 4 ∧\n    squaredInterval 1 0 = 1"
+        },
+        "WitnessedDifference.ConeIntervalCalibration.quad11_calibrated_eq_squaredInterval": {
+          "line": 490,
+          "source_signature": "theorem quad11_calibrated_eq_squaredInterval {A B C : Q}\n    (h1 : quad11 A B C 1 1 = 0) (h2 : quad11 A B C 1 (-1) = 0)\n    (hclock : quad11 A B C 1 0 = 1) (t x : Q) :\n    quad11 A B C t x = squaredInterval t x"
+        }
+      },
+      "holds_on": [
+        "supplied rational plane, quadratic constraint and unit calibration"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "Cone-equivalent presentations can disagree on an interval reading, so the named readout requires calibration.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Crossover_Questions.md",
+      "story": "S7.3",
+      "dag": [
+        "DER-14700"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e1a27969dc91f1003fc0d07b05cd98801bf21e01",
+      "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "git_blob": "6900db871ce21515a46cb18b1f81acce7e1c679f",
+      "sha256_lf": "34bd3beb02101abbe0882885fcd55e55273fecb71b99169f17c1d80d5f089ebe",
+      "imports": [],
+      "declarations": {
+        "WitnessedDifference.JointLorentzianCausalSpinor.traverseSpin_order4": {
+          "line": 927,
+          "source_signature": "theorem traverseSpin_order4 (x : Spin2LiftState) :\n    traverseSpin (traverseSpin (traverseSpin (traverseSpin x))) = x"
+        },
+        "WitnessedDifference.JointLorentzianCausalSpinor.spin_traversal_readouts": {
+          "line": 942,
+          "source_signature": "theorem spin_traversal_readouts :\n    let x0 : Spin2LiftState"
+        },
+        "WitnessedDifference.JointLorentzianCausalSpinor.collision_blocks_descent": {
+          "line": 966,
+          "source_signature": "theorem collision_blocks_descent {X C R : Type} {q : X → C} {p : X → R}\n    (hc : TranslationCollision q p) (hd : Descends q p) : False"
+        },
+        "WitnessedDifference.JointLorentzianCausalSpinor.qBaseVec_collision": {
+          "line": 972,
+          "source_signature": "theorem qBaseVec_collision :\n    TranslationCollision qBaseVec spinReadoutNum4"
+        },
+        "WitnessedDifference.JointLorentzianCausalSpinor.one_bit_lower_bound": {
+          "line": 982,
+          "source_signature": "theorem one_bit_lower_bound {n : Nat} (tag : Spin2LiftState → Fin n → Bool)\n    (hd : Descends (addTag qBaseVec tag) spinReadoutNum4) : 1 ≤ n"
+        },
+        "WitnessedDifference.JointLorentzianCausalSpinor.one_bit_upper_bound": {
+          "line": 996,
+          "source_signature": "theorem one_bit_upper_bound :\n    Descends (addTag qBaseVec sheetTag) spinReadoutNum4"
+        }
+      },
+      "holds_on": [
+        "star and projected base vector",
+        "fixed-width Boolean tags",
+        "supplied calibrated squared-amplitude reading"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "Coarse-report collision and matching one-bit upper and lower bounds on the finite spin lift.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Campaign_Audit.md",
+      "story": "S7.4",
+      "dag": [
+        "DER-16579"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/WordRecovery.lean",
+      "git_blob": "a3b32c55933ff493de590128179e9aa046c87855",
+      "sha256_lf": "115e34f18cf9097ebca3160c3cac5f7d2ed770bbf40db84c5c021380f2dcf37f",
+      "imports": [
+        "Paper"
+      ],
+      "declarations": {
+        "PreMssn.WordRecovery.recover_word_refuses_iff": {
+          "line": 190,
+          "source_signature": "theorem recover_word_refuses_iff {B : Type u} (old : B → Prop) [DecidablePred old]\n    (word : List B) :\n    recoverWord old word = .inr () ↔ ¬∃ source, embed old source = word"
+        },
+        "PreMssn.WordRecovery.erasure_homomorphism": {
+          "line": 208,
+          "source_signature": "theorem erasure_homomorphism {B : Type u} (old : B → Prop) [DecidablePred old]\n    (x y : List B) : eraseWord old (x++y) = eraseWord old x ++ eraseWord old y"
+        },
+        "PreMssn.WordRecovery.erasure_recovers_old": {
+          "line": 212,
+          "source_signature": "theorem erasure_recovers_old {B : Type u} (old : B → Prop) [DecidablePred old]\n    (word : List {b // old b}) : eraseWord old (embed old word) = word"
+        },
+        "PreMssn.WordRecovery.erasure_loses_new": {
+          "line": 220,
+          "source_signature": "theorem erasure_loses_new {B : Type u} (old : B → Prop) [DecidablePred old]\n    (b : B) (new : ¬old b) : eraseWord old [b] = []"
+        }
+      },
+      "holds_on": [
+        "decidable old-letter predicate",
+        "word embedding and total erasure"
+      ],
+      "omega_owner": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/WordRecovery.lean",
+      "correspondence": "correspondence_verified",
+      "decision": "Historical source reading plus finite classroom correspondence for refusal and erasure.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Universe-polymorphic alphabet and decidable old-letter predicate.",
+      "lesson": "Campaign_Audit.md",
+      "story": "S7.4",
+      "dag": []
     }
   ],
   "later_queue": {
-    "S2-S5": "All other sealed declaration families, including ParkedAudit, according to the charter.",
-    "S6-S7": "All research leaves including the six files at the research root, computation, physical bridges and remaining maintained corpora.",
-    "WordRecovery": "Archived WordRecovery.lean remains in the inventory for the later encoding and recovery lesson."
+    "offline_archives": "See offline_archives. Awaiting the provider, provenance and a finite inventory.",
+    "other_declarations": "Inventory-only entries retain that disposition. Declaration-level reviews are enumerated by file and name."
   },
   "offline_archives": [
     {
@@ -9738,6 +10639,13 @@
       "git_blob": "1fa8becce211eb621fb72be34863bb234b5bb158",
       "story": "S4.1",
       "decision": "Prints the dependencies of five named theorems and lists them in its executable output."
+    },
+    {
+      "path": "research/f_class_distinctness/lean/FClassDistinctness.lean",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "git_blob": "9eb0751c2c0d4cd321f08d18d0c3d0baf5cd90b6",
+      "story": "S6.1",
+      "decision": "Reuses the exact five archived Reading F representatives, their validity and pair comparisons, and the one-form arity lemma. The ternary witness is a separate construction."
     }
   ],
   "parked_audit_review": [
@@ -9825,5 +10733,145 @@
       "disposition": "historical_probe",
       "decision": "Imports `Derivation` with `IsoCollapse` to check joint elaboration."
     }
-  ]
+  ],
+  "research_content_reviews": [
+    {
+      "story": "S6.1",
+      "file": "research_readings/s6_1.json",
+      "directories": [
+        "research/admission_sign_shadow",
+        "research/diagonal_identity",
+        "research/f_class_distinctness",
+        "research/g010_primitive_removal",
+        "research/g012_typed_translation",
+        "research/g014_observer_descent",
+        "research/higher_order_diagonalization",
+        "research/iso_sound",
+        "research/iso_sound_lean",
+        "research/m104_equality_order",
+        "research/primitive_difference_tower",
+        "research/reading_f_iso",
+        "research/s9_obligations",
+        "research/setting_translation",
+        "research/side_free",
+        "research/symmetry_floor",
+        "research/typed_translation",
+        "research/uncollapse"
+      ]
+    },
+    {
+      "story": "S6.2",
+      "file": "research_readings/s6_2.json",
+      "directories": [
+        "research/alpha_engine",
+        "research/boundary_seed",
+        "research/described_replay",
+        "research/endogenous_demand",
+        "research/g001_target_charter",
+        "research/g011_finitary_substrate",
+        "research/g013_trace_calculus",
+        "research/g015_autonomous_stepping",
+        "research/g018_self_hosting",
+        "research/ignition",
+        "research/instance_demand",
+        "research/interpreter_verdict",
+        "research/local_reuse",
+        "research/magnification",
+        "research/multi_depth",
+        "research/native_bridge",
+        "research/native_structure",
+        "research/reachable",
+        "research/record_reading",
+        "research/represented_execution",
+        "research/second_class",
+        "research/second_duration",
+        "research/second_engine",
+        "research/second_index",
+        "research/second_iso",
+        "research/second_nofirst",
+        "research/second_profile",
+        "research/second_response",
+        "research/second_run",
+        "research/second_succession",
+        "research/second_symmetry",
+        "research/self_interpreter",
+        "research/standing_commitment",
+        "research/target_a_execution",
+        "research/unboundedness"
+      ]
+    },
+    {
+      "story": "S6.3",
+      "file": "research_readings/s6_3.json",
+      "directories": [
+        "research/balance_carrier",
+        "research/closed_family",
+        "research/concurrency",
+        "research/conservation_ladder",
+        "research/convention_price",
+        "research/exchange_coefficients",
+        "research/family_embedding",
+        "research/fresh_characters",
+        "research/m109_obstruction_homology",
+        "research/m114_solver_adapter",
+        "research/natural_sections",
+        "research/oriented_boundary",
+        "research/path_dependent_cost",
+        "research/reach_additivity",
+        "research/reach_measure",
+        "research/redheffer",
+        "research/seventh_constructor",
+        "research/sign_tower",
+        "research/twin_pricing"
+      ]
+    },
+    {
+      "story": "S6.4",
+      "file": "research_readings/s6_4.json",
+      "directories": [
+        "research/actor_institution",
+        "research/coherent_process_limits",
+        "research/domain_adapters",
+        "research/endogenous_continuum",
+        "research/evidence_graph",
+        "research/institution_forces",
+        "research/internal_syntax_logic",
+        "research/limit_and_observer",
+        "research/m105_number_tower",
+        "research/m108_internal_algebra",
+        "research/observer_visibility",
+        "research/p200_operational_protocols",
+        "research/p201_relational_spacetime",
+        "research/p203_composite_systems",
+        "research/p204_operational_valuations",
+        "research/p208a_path_interference",
+        "research/p208b_contextuality_nonlocality",
+        "research/p208c_commutator_tomography",
+        "research/p209a_wigner_phase_space",
+        "research/p209b_clifford_symplectic",
+        "research/p209c_stabilizer_codes",
+        "research/p209d_nonclassical_horizons",
+        "research/qm_bridge",
+        "research/target_b_dynamics",
+        "research/two_theorems",
+        "research/x300_observer_information",
+        "research/x301_formal_semantics",
+        "research/x302_operational_reasoning",
+        "research/x303_bounded_agency",
+        "research/x310_vertical_integration"
+      ]
+    }
+  ],
+  "research_support_review": "research_readings/s6_4_support.json",
+  "source_index_reconciliation": {
+    "omega_index_revision": "bf95a156dba2ba3562804493cdadbfbf789a7317",
+    "additions": [
+      {
+        "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+        "git_blob": "6900db871ce21515a46cb18b1f81acce7e1c679f",
+        "dag": "DER-16579",
+        "story": "S7.4"
+      }
+    ]
+  }
 }

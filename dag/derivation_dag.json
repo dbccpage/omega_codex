@@ -23643,7 +23643,8 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "dag/derivations/06_wdp/tfq_0620_wdp_qs06_higher_order_interference_born_rule_difference.md"
+          "dag/derivations/06_wdp/tfq_0620_wdp_qs06_higher_order_interference_born_rule_difference.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md"
         ]
       }
     },
@@ -30634,7 +30635,9 @@
           "code/rust/src/checks/checks_g03/tests/test_cf_negative_mass.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
+          "dag/derivations/03_finite_obstruction/der_94_eschaton_shared_table.md"
         ]
       }
     },
@@ -32134,7 +32137,10 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "dag/derivations/09_information/der_110_observer_visibility_unbounded_all_green_gap.md"
+          "dag/derivations/09_information/der_110_observer_visibility_unbounded_all_green_gap.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Observer_Visibility.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_4.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_4_support.json"
         ],
         "rust_modules": [
           "code/rust/src/spine/information/observer_coverage.rs"
@@ -32307,7 +32313,8 @@
           "code/rust/src/checks/checks_g10/tests/test_finite_commutator_trace_mutations.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md"
         ]
       }
     },
@@ -33673,7 +33680,14 @@
           "code/rust/src/checks/checks_g09/tests/test_chord_square_repair_price_mutations.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/03_finite_obstruction/der_133_chord_square_transport.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Transport_and_Obstruction.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_3.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/transport_obstruction.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/TransportObstruction.lean"
         ]
       }
     },
@@ -33760,10 +33774,16 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md"
+          "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Succession_and_Duration.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_2.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/succession_duration.json"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/rung_counts.rs"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/SuccessionDuration.lean"
         ]
       }
     },
@@ -37367,7 +37387,9 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md"
+          "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Crossover_Questions.md",
+          "dag/derivations/08_finite_to_continuum/der_177_eschaton_crossover_question.md"
         ],
         "rust_modules": [
           "code/rust/src/presentation/completions/characters.rs"
@@ -48210,7 +48232,8 @@
         ],
         "rust_receipt_json": "dag/derivations/06_wdp/clock_comparison/evidence/rust_verification.json",
         "doc_refs": [
-          "dag/derivations/06_wdp/clock_comparison/README.md"
+          "dag/derivations/06_wdp/clock_comparison/README.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Clock_and_Cone.md"
         ]
       }
     },
@@ -109423,8 +109446,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open: every valid two-item response on R2F is isomorphic to one of the five named representatives (Lean …",
-      "statement": "Recovered claim (low value): Open: every valid two-item response on R2F is isomorphic to one of the five named representatives (Lean completeness of the mu1 catalog). Legacy source: research/f_class_distinctness/CLAIMS.md:CL-FCD-CATALOG. Listed in the legacy claim map legacy_2026-11-09/L57-research-06.map.json as L57-research-06/fcd-catalog-completeness-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "Completeness of the two-item Reading F repair catalog with new-form arity at most two",
+      "statement": "The archived unrestricted two-item question on R2F has a counterexample. The valid two-item ternary response has a single form of arity 3, which excludes isomorphism with each of the five named unary or binary outputs (ReadingFClasses.catalog_not_exhaustive). The remaining Lean question is whether every valid length-two response whose new forms have arity at most two yields an output isomorphic to one of MarkF, DiagF, LinkF, OutF and InF. The original intake is recorded in research/f_class_distinctness/CLAIMS.md at CL-FCD-CATALOG.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -109438,7 +109461,14 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/owe_6191_reading_f_catalog.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Reading_F_Classes.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_1.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/ReadingFClasses.lean"
         ]
       }
     },
@@ -133768,7 +133798,10 @@
           "code/rust/src/checks/checks_g09/tests/test_relativity_stage7_mutations.rs"
         ],
         "doc_refs": [
-          "dag/derivations/08_spine/der_14700_relativity_stage7.md"
+          "dag/derivations/08_spine/der_14700_relativity_stage7.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Clock_and_Cone.md",
+          "dag/derivations/08_spine/der_14700_eschaton_calibration.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Crossover_Questions.md"
         ],
         "rust_correspondence": "Exhaustively scans all 6,561 integer 2x2 matrices on {-4..4}^4 over 361 reduced rational displacements, all 729 binary quadratic forms quad11 on {-4..4}^3, and the dilate(2) and t^4 - x^4 cone-only countermodels.",
         "rust_modules": [
@@ -141553,7 +141586,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md"
         ]
       }
     },
@@ -151199,10 +151233,13 @@
           "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean",
           "dag/derivations/integration/parallel_50_4305_4354/der_16534_response_prices.md",
           "education/4_genesis_primitives/omega_codex_eschaton/Response_Prices.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/response_prices.json"
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/response_prices.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/Reading_F_Classes.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json"
         ],
         "lean_files": [
-          "lean4/OmegaCodexEschaton/ResponsePrices.lean"
+          "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+          "lean4/OmegaCodexEschaton/ReadingFClasses.lean"
         ]
       }
     },
@@ -174382,7 +174419,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44977_witnessed_difference_erasure.md",
-          "experiments/computation/witnessed_difference_erasure/paper.md"
+          "experiments/computation/witnessed_difference_erasure/paper.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md"
         ]
       }
     },
@@ -174880,7 +174918,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
-          "experiments/computation/witnessed_difference_erasure/paper.md"
+          "experiments/computation/witnessed_difference_erasure/paper.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md"
         ]
       }
     },
@@ -176303,7 +176342,9 @@
           "code/rust/src/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs"
         ],
         "doc_refs": [
-          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md"
+          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Campaign_Audit.md",
+          "dag/derivations/08_spine/der_16579_eschaton_readout.md"
         ]
       }
     }
