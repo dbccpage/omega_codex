@@ -2,6 +2,8 @@
 
 The [subject crosswalk](dag_subjects.tsv) joins every canonical ID in [the derivation DAG](../derivation_dag.json) to its title, research route, recorded status, and subject review. Start from the ID. Use the [artifact index](artifact_references.tsv) to see the linked documents, Lean sources, Rust modules, checks, adapters, and receipts. The [folder index](estate_folders.tsv) and [file inventory](file_estate.tsv) support reverse lookup across all covered roots. The [derivation folder index](derivation_folders.tsv) provides the same path and DAG lookup in a derivation-only table.
 
+The Eschaton edition updates the file and folder inventories for its four archive directories. The [paper concordance](../../atlas/archive/000_eschaton/docs/sources.md) identifies the historical editions used by the derivation records. The supplied-path comparison remains tied to its original Git revision.
+
 ## Classification
 
 - **Subject.** Use MSC2020 for mathematical logic, metatheory, mathematics, and mathematical computer science. Use PhilPapers for a philosophical question and APS PhySH for a physics topic. A node can have a primary subject and several secondary subjects. The [vocabulary](vocabulary.json) identifies the authority, code, and matching expression for each subject. [MSC2020](https://msc2020.org/MSC_2020.pdf) · [PhilPapers categories](https://philpapers.org/categories.pl) · [APS Physics Subject Headings](https://physh.org/about)

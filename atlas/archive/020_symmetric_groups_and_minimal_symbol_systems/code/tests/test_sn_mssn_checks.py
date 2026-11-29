@@ -128,6 +128,12 @@ def test_ledger_statuses_and_manuscript_boundaries():
     assert bounds["archive_historical"] is True
 
 
+def test_edition_rejects_missing_withdrawal_and_predecessor_qualification():
+    source = checks.PAPER_PATH.read_text(encoding="utf-8")
+    assert not checks.manuscript_boundaries(source.replace("are withdrawn", "stand"))["physics_withdrawn"]
+    assert not checks.manuscript_boundaries(source.replace("historical sources", "new proofs"))["archive_historical"]
+
+
 def test_reproduction_entry_covers_proved_rows():
     report = checks.run_reproduction()
     assert report["ok"] is True

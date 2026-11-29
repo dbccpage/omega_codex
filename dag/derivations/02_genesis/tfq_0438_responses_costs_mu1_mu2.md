@@ -38,8 +38,8 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Derivation/Minimality.lean::aritySum`](../../../lean4/Imported/GenesisDerivation/Derivation/Minimality.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/finite_obstruction_calculus/genesis/code/rust/src/measure.rs::arity_sum`](../../../atlas/finite_obstruction_calculus/genesis/code/rust/src/measure.rs)
-- [`atlas/finite_obstruction_calculus/genesis/code/rust/src/response.rs::response_valid_naive`](../../../atlas/finite_obstruction_calculus/genesis/code/rust/src/response.rs)
+- [`atlas/archive/030_genesis/code/rust/src/measure.rs::arity_sum`](../../../atlas/archive/030_genesis/code/rust/src/measure.rs)
+- [`atlas/archive/030_genesis/code/rust/src/response.rs::response_valid_naive`](../../../atlas/archive/030_genesis/code/rust/src/response.rs)
 
 ---
 
@@ -52,6 +52,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/genesis_source.txt:154-163`
-  - `atlas/finite_obstruction_calculus/genesis/docs/sources/genesis_source.txt:164-167`
-  - `atlas/finite_obstruction_calculus/genesis/paper.md:339-341`
+  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:154-163`
+  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:164-167`
+  - [Source-edition lines 339–341](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L339-L341)

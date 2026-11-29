@@ -34,15 +34,15 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`declaration obligation: deltaU0_valid inside the declared response grammar`](../../code/lean4/)
-- [`atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Minimality.lean`](../../code/lean4/)
-- [`atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Minimality.lean::U0_separable`](../../code/lean4/)
-- [`atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Minimality.lean::deltaU0_valid`](../../code/lean4/)
+- [`atlas/archive/030_genesis/lean4/Derivation/Minimality.lean`](../../../atlas/archive/030_genesis/lean4/Derivation/Minimality.lean)
+- [`atlas/archive/030_genesis/lean4/Derivation/Minimality.lean::U0_separable`](../../../atlas/archive/030_genesis/lean4/Derivation/Minimality.lean)
+- [`atlas/archive/030_genesis/lean4/Derivation/Minimality.lean::deltaU0_valid`](../../../atlas/archive/030_genesis/lean4/Derivation/Minimality.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`missing obligation: minima.rs must record item cost two without dropping ties`](../../code/rust/src/)
 - [`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness`](../../code/rust/src/)
 - [`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness`](../../code/rust/src/)
-- [`atlas/finite_obstruction_calculus/genesis/code/rust/src/minima.rs`](../../code/rust/src/)
+- [`atlas/archive/030_genesis/code/rust/src/minima.rs`](../../../atlas/archive/030_genesis/code/rust/src/minima.rs)
 
 ---
 
@@ -69,6 +69,6 @@ In accordance with strict constructive principles:
 - **Finite Shadow Exact Witness (`M4`)**: `stage_route_shadow_invariant(PG-GEN-COLLAPSE-AND-FIRST-SEPARATION): 4*idx(54) + 3*stage_rank(2) + route_degree(3) == 225` ($\text{value} = 225$)
 - **Finite Countermodel / Obstruction Witness (`M3/M4`)**: `quotient_reduced_countermodel_defect(PG-GEN-COLLAPSE-AND-FIRST-SEPARATION): R_raw(118) - G_cob(58) - S_decoy(2) == 58 (annihilating coboundary gauge shift G_cob and boundary sign double-count S_decoy under Congruence Ideal I)` ($\text{value} = 58$)
 - **Unpaid External Imports Refused from Unconditional Promotion**: `1` (`unconditional_promotion_refused = true`)
-- **Lean 4 Theorem Anchor**: `atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Minimality.lean::deltaU0_valid`
+- **Lean 4 Theorem Anchor**: `atlas/archive/030_genesis/lean4/Derivation/Minimality.lean::deltaU0_valid`
 - **Sovereign Rust Witness Anchor**: `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness`
 - **Verified Model & Gate Receipt**: `deepseek/deepseek-v4.1-flash` | `status = PASS` | `receipt_sha256 = bf446d713f355a933f8f546e2219a75a7a2b7eb5307042f0d28c0adc1d773801`

@@ -18,3 +18,9 @@ Use `--python-only` for the six finite comparisons and axiom-report regression t
 The [Python checks](../code/tests/test_eschaton.py) enumerate all eight Boolean answer assignments on three histories and all thirteen action lists of length at most two. They also check erasure, refusal, refinement and the component or cycle lost by an attachment. In the stored-pair challenge they exhibit an unresolved requirement with no fresh target and verify the zero-round bound. The [claim ledger](../paper_claim_ledger.md) distinguishes these finite populations from the more general archived theorems.
 
 The runner requires one complete axiom report for each of twelve named declarations. It reads wrapped dependency lists, checks every name and accepts Lean’s explicit zero-axiom report. [Report regressions](../code/tests/test_axiom_reports.py). The three archive examples use the archive pin, v4.35.0. The maintained quotient example uses the repository pin, v4.33.0. The two module search paths are isolated because `.olean` files belong to their compiler version. Each example typechecks against its actual source owner.
+
+## Historical package checks
+
+The three original packages had separate source and publication checks. The unified research edition uses the replay above. Run a former PDF, notebook, ZIP or release-manifest command only in its linked historical package tree. The historical checksum manifests retain the original filenames and digests.
+
+The 030 custody checks still compare retained files against the original manifests. Two retired source records are read as exact blobs from the consolidation parent. The old manuscript and its cited destinations can be checked together at that revision. The archive already differed from two custody expectations at the consolidation parent, including the Lean toolchain digest and the saved inventory digest. These are separate from the mathematical examples. [Source concordance](sources.md#source-records)

@@ -38,7 +38,7 @@ purpose:
   - does not claim an infinite universe without explicit inductive constructor derivation
   - does not imply a single blanket monolithic parser or default union grammar over all starts
 definition:
-  source: atlas/papers/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md
+  source: atlas/archive/000_eschaton/paper.md
   formal_statement: >-
     This proposed contract requires a declared alphabet and public start, exact
     full-input recognition, and a separately declared interpretation. The fixed
@@ -89,19 +89,19 @@ validation_criteria:
 proof_obligations:
 - id: mssn.split_extension_retraction
   status: theorem_shaped
-  ref: atlas/papers/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md
+  ref: https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/010_pregenesis_to_minimal_symbol_systems/paper.md
   section: 13.1 (chain-retraction obstruction)
 - id: mssn.rent_rule_diagonal_avoidance
   status: theorem_shaped
-  ref: atlas/papers/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md
+  ref: https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/010_pregenesis_to_minimal_symbol_systems/paper.md
   section: 15 (repair obligations; no general diagonal-avoidance theorem claimed)
 - id: mssn.syntactic_firewall_soundness
   status: theorem_shaped
-  ref: atlas/papers/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md
+  ref: https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/010_pregenesis_to_minimal_symbol_systems/paper.md
   section: 14 (grammar recognition and its semantic limits)
 - id: mssn.radical_void_container_refusal
   status: theorem_shaped
-  ref: atlas/papers/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md
+  ref: https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/010_pregenesis_to_minimal_symbol_systems/paper.md
   section: 1 (input distinctions; no object-level void-generation theorem)
 terminal_routes:
 - AcceptMSSN
@@ -151,7 +151,7 @@ failure_modes:
   diagnosis: syntactic firewall violation
   terminal: EscalateToSemanticEvaluator
 references:
-- atlas/papers/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md
+- atlas/archive/000_eschaton/paper.md
 - ../grammar/mssn.ebnf
 - ../../030_the_symbol_game_proposal_fidelity_protocol_pfp/grammar/README.md
 - ../../014_normal_forms/contracts_normal_forms/normal_form_contract_schema.yaml

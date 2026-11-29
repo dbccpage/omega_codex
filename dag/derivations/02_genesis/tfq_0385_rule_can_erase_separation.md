@@ -30,7 +30,7 @@ In accordance with strict constructive principles:
 - The opened fragments Inertia.lean and Run.lean are not cited for this counterexample.
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`absent: no local rust twin located for atlas/finite_obstruction_calculus/genesis/code/rust/src/imposition.rs`](../../code/rust/src/)
+- [`absent: no local rust twin located for atlas/archive/030_genesis/code/rust/src/imposition.rs`](../../code/rust/src/)
 - [`absent: missing obligation: imposition.rs must be able to show a rule that drops a prior separation`](../../code/rust/src/)
 
 ---

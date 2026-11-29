@@ -1,6 +1,6 @@
 # Atlas claim ledger
 
-[TFQM source edition](#tfqm-edition)
+[TFQM source edition](#tfqm-edition) · [Omega Codex Eschaton claims](#omega-codex-eschaton)
 
 Source: [derivation DAG](../dag/derivation_dag.json) including main at `2cd1e562a`. Each node has one entry, in DAG order. The [Atlas index](atlas.md#dag-index) links to the same entries.
 
@@ -60021,3 +60021,9 @@ Every claim, carrier contract field, gap, discharged gap, and review finding und
 - Retained historical snapshot: `060_superposition_as_the_quotient_fiber` (see `gap_register.yaml` retained_sources & `GAP-FQM-024`)
 - Retained historical snapshot: `122_finite_hilbert_boundary_from_primitive_difference` (see `gap_register.yaml` retained_sources & `GAP-FQM-024`)
 <!-- TFQM integrated edition ends -->
+
+<a id="omega-codex-eschaton"></a>
+
+## Omega Codex Eschaton claims
+
+The [consolidated claim ledger](archive/000_eschaton/paper_claim_ledger.md) retains the historical identifiers, corrections and withdrawals. Compare the [first-separation costs](archive/000_eschaton/paper_claim_ledger.md#wdp-p000-007), [history criterion](archive/000_eschaton/paper_claim_ledger.md#wdp-p001-018) and [S(n) counterexample](archive/000_eschaton/paper_claim_ledger.md#wdp-p001-019).

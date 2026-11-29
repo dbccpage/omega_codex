@@ -9,8 +9,8 @@ and byte-identity counts, not counts of proved or independently reviewed results
 
 ## What was checked
 
-The [inventory manifest](../manifests/source_inventory.json) binds the
-[complete pinned file inventory](../manifests/source_inventory_detail.json)
+The [inventory manifest](../../030_genesis/manifests/source_inventory.json) binds the
+[complete pinned file inventory](../../030_genesis/manifests/source_inventory_detail.json)
 by SHA-256. The historical review is retained outside the release package. Its `full_pinned_source_file_inventory` retains every expected path,
 Git blob hash, byte count, and file mode; that large inventory is stored once.
 The new manifest adds a complete top-level and research crosswalk, current
@@ -37,7 +37,7 @@ verification result. Source labels such as `PROVED_THEOREM` and
 
 ## Current source record
 
-The [closeout, sections 9.4–10](sources/closeout.txt#L479-L587)
+The [closeout, sections 9.4–10](../../030_genesis/docs/sources/closeout.txt#L479-L587)
 records three independent judgments:
 
 | Question | Recorded judgment |
@@ -55,7 +55,7 @@ gate injection coverage, the comparison requested within the source run,
 and the unestablished input-count floor. Companion work does not retrospectively
 change those source verdicts.
 
-The root [README](sources/genesis_readme.txt) reports a dated local root-package run:
+The root [README](../../030_genesis/docs/sources/genesis_readme.txt) reports a dated local root-package run:
 60 Python source files, 75 Lean modules, and 787 collected Python tests
 (786 passed, one skipped). Its 1,530 axiom reports concern the enumerated
 theorems, not every declaration in the entire repository. Definitions and
@@ -315,15 +315,31 @@ to another, or a completed encoding into an Omega Engine mathematics crate.
 
 ## Reproduce the byte audit
 
-Use a pristine checkout at the full source commit, with Git line-ending
-conversion disabled. The audit reads the supplied checkout and writes only
-its JSON result to standard output. Run from this paper directory:
+Run the following commands from the **Omega Codex repository root**. Supply a pristine 19L57G1 checkout at `f1d56c010e6ba10a3b9418bd7cc5953c067250f2`, checked out with Git line-ending conversion disabled. The script and manifest belong to the retained 030 package. The auditor reads the checkout and prints a JSON receipt.
 
 ```sh
-python code/audit_source.py \
+python atlas/archive/030_genesis/code/audit_source.py \
   --source-root /path/to/pristine/19L57G1 \
-  --manifest manifests/source_inventory.json
+  --manifest atlas/archive/030_genesis/manifests/source_inventory.json
 ```
+
+The manifest requires the companion inventory with SHA-256 `04270ded9d9b2f9165dc8eec73d4efdd18f22963ac2a42b6788322884e75d16a`. The copy on the consolidation parent hashes to `9abb0ad88044900f69ff2b057a1eae1d0f1c419565408f75e8e6900c5fdb5dde`, so the direct command there reports a saved-inventory digest mismatch. The acquisition repository preserves the matching original at Git blob `54b706fc03ad68f37f582e67270127a9c5c3dbc1`. [Original inventory at the acquisition revision](https://github.com/dbccpage/the_symbol_game/blob/51349653252e21fffab5f79bb9f022d3602c7a96/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_genesis_19l57g1/manifests/source_inventory_detail.json)
+
+To reproduce the full audit from this edition, use Git Bash or another POSIX shell with `gh` authenticated for the acquisition repository. Stage the retained manifest and exact companion blob together in a temporary directory. The auditor verifies the companion digest before reading the source population.
+
+```sh
+packet=$(mktemp -d)
+mkdir "$packet/manifests"
+cp atlas/archive/030_genesis/manifests/source_inventory.json "$packet/manifests/"
+gh api -H 'Accept: application/vnd.github.raw+json' \
+  repos/dbccpage/the_symbol_game/git/blobs/54b706fc03ad68f37f582e67270127a9c5c3dbc1 \
+  > "$packet/manifests/source_inventory_detail.json"
+python atlas/archive/030_genesis/code/audit_source.py \
+  --source-root /path/to/pristine/19L57G1 \
+  --manifest "$packet/manifests/source_inventory.json"
+```
+
+At the pinned source commit, this replay checked 3,147 tracked files (70,063,012 bytes), 121 research directories and 239 declaration documents. These counts describe the byte and population audit.
 
 The successful receipt names its exact command, Python and Git versions,
 exit status, manifest digest, and checked population. A missing or altered
@@ -332,7 +348,7 @@ build products and ignored caches in the source checkout; use a separate
 pristine checkout instead of deleting working research outputs.
 
 The isolated controls are in
-[`code/tests/test_source_audit.py`](../code/tests/test_source_audit.py). They
+[`code/tests/test_source_audit.py`](../../030_genesis/code/tests/test_source_audit.py). They
 exercise altered bytes, missing files, a wrong commit, staged deletion,
 untracked and ignored files, symlink substitution, a tampered inventory,
 inconsistent tree metadata, omitted branches, and false declaration hashes.

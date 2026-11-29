@@ -22,7 +22,7 @@ ledger_rows:
 - WDP-CH01-N01
 prerequisites:
 - ../../002_s_n/sn.md
-- atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md
+- atlas/archive/000_eschaton/paper.md
 aliases:
 - wdp_level_00
 - admitted_cut

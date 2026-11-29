@@ -37,7 +37,7 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/PaperWire.lean::portableBytes_injective`](../../../lean4/Imported/GenesisDerivation/PaperWire.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/finite_obstruction_calculus/genesis/code/rust/src/canonical.rs::portable_key_v1`](../../../atlas/finite_obstruction_calculus/genesis/code/rust/src/canonical.rs)
+- [`atlas/archive/030_genesis/code/rust/src/canonical.rs::portable_key_v1`](../../../atlas/archive/030_genesis/code/rust/src/canonical.rs)
 
 ---
 
@@ -50,6 +50,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/genesis/paper.md:484-492`
-  - `atlas/finite_obstruction_calculus/genesis/paper.md:508-521`
-  - `atlas/finite_obstruction_calculus/genesis/code/fixtures/historical_claim_ledger.md:33`
+  - [Source-edition lines 484–492](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L484-L492)
+  - [Source-edition lines 508–521](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L508-L521)
+  - `atlas/archive/030_genesis/code/fixtures/historical_claim_ledger.md:33`
