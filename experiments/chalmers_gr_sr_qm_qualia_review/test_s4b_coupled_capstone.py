@@ -2,7 +2,8 @@
 
 import unittest
 
-from s4b_coupled_capstone import Q, edge_table, evaluate, replay
+from gr_l1.domain.regge.lorentzian_regge import IntrinsicLorentzian4Complex
+from s4b_coupled_capstone import Q, cells, edge_table, evaluate, lift_cycle, replay, unwrap
 
 
 class S4bTest(unittest.TestCase):
@@ -32,3 +33,24 @@ class S4bTest(unittest.TestCase):
         for row in (small, large):
             self.assertLess(row["phase_readout"].hi, 2)
             self.assertGreater(row["opposite_sheet_readout"].lo, 2)
+
+    def test_flat_spin_reference_and_alternate_sheet_matter(self):
+        flat = unwrap(IntrinsicLorentzian4Complex.from_edge_squares(edge_table(Q(0)), cells()))
+        for flip, expected in ((False, -1), (True, 1)):
+            (real, imag), _, sectors, _ = lift_cycle(flat, Q(0), flip_first_lift=flip)
+            self.assertEqual(sectors, 6)
+            for enclosure, value in ((real, expected), (imag, 0)):
+                self.assertLessEqual(enclosure.lo, value)
+                self.assertGreaterEqual(enclosure.hi, value)
+                self.assertLess(enclosure.hi - enclosure.lo, Q(1, 2**55))
+
+        for offset, lo, hi in ((Q(1, 10), 9978, 9979), (Q(1, 5), 2384, 2385)):
+            original = evaluate(offset)
+            alternate = evaluate(offset, flip_first_lift=True)
+            self.assertEqual(original["gravity"], alternate["gravity"])
+            self.assertEqual(original["opposite_sheet_readout"], alternate["phase_readout"])
+            self.assertLess(original["stress_per_intensity"].hi, alternate["stress_per_intensity"].lo)
+            load = alternate["candidate_intensity"]
+            self.assertIsNotNone(load)
+            self.assertLess(lo, load.lo)
+            self.assertLess(load.hi, hi)

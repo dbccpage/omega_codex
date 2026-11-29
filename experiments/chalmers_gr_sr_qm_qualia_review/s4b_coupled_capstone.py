@@ -182,7 +182,7 @@ def multiply(left, right):
     return a * c - b * d, a * d + b * c
 
 
-def lift_cycle(complex_, offset):
+def lift_cycle(complex_, offset, *, flip_first_lift=False):
     value, derivative = (ONE, ZERO), (ZERO, ZERO)
     factors = []
     rational_chart_sectors = 0
@@ -194,8 +194,9 @@ def lift_cycle(complex_, offset):
         c0 = (Q(3, 5), Q(4, 5), Q(0))[i % 3]
         cosine = (c0 + projection) / (1 + projection)
         # The specialized derivative is used only after checking the exact Schur data.
-        if inv.metric_ratio_sq != cosine**2 or inv.sign_n_ab != 1 or not 0 < cosine < 1:
-            raise ValueError("the positive projected cosine branch did not match")
+        if (inv.metric_ratio_sq != cosine**2 or inv.sign_n_ab != int(cosine > 0)
+                or not 0 <= cosine < 1):
+            raise ValueError("the projected acute/right-angle cosine branch did not match")
         sin_mag = root(Interval.point(1 - cosine**2))
         if sin_mag.lo == sin_mag.hi:
             slope = sin_mag.lo / (1 + cosine)
@@ -209,10 +210,13 @@ def lift_cycle(complex_, offset):
         cprime = Interval.point((1 - c0) * projection_prime / (1 + projection) ** 2)
         step = (a, b)
         step_prime = (cprime / (Interval.point(4) * a), -cprime / (Interval.point(4) * b))
+        if flip_first_lift and i == 0:
+            step = (-step[0], -step[1])
+            step_prime = (-step_prime[0], -step_prime[1])
         first, second = multiply(derivative, step), multiply(value, step_prime)
         derivative = (first[0] + second[0], first[1] + second[1])
         value = multiply(value, step)
-        factors.append([str(cosine), a.serial(), b.serial()])
+        factors.append([str(cosine), step[0].serial(), step[1].serial()])
     return value, derivative, rational_chart_sectors, factors
 
 
@@ -331,7 +335,7 @@ def solve_matter(spin):
     return mismatch, node
 
 
-def evaluate(offset, edges=None):
+def evaluate(offset, edges=None, *, flip_first_lift=False):
     complex_ = unwrap(IntrinsicLorentzian4Complex.from_edge_squares(
         edge_table(offset) if edges is None else edges, cells()
     ))
@@ -342,7 +346,9 @@ def evaluate(offset, edges=None):
     port = tuple(cells()[3][:4])
     if port not in complex_.boundary_tetrahedra():
         raise ValueError("the cycle inlet is missing its boundary tetrahedron")
-    spin, spin_prime, rational_sectors, factors = lift_cycle(complex_, offset)
+    spin, spin_prime, rational_sectors, factors = lift_cycle(
+        complex_, offset, flip_first_lift=flip_first_lift
+    )
     gravity, active = gravity_variation(complex_)
     area, area_prime = area_and_derivative(complex_, HINGE)
 

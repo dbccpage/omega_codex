@@ -10,6 +10,10 @@ Use the real signed Regge action on the regular branch, summing `A ε` over inte
 
 A charged mode lives on the six-cell cycle, with preparation through a boundary tetrahedron on the first cell. Its Lorentzian action is minus the positive transverse cost `A/2` times the sum of six squared covariant differences and the squared difference at the inlet. This uses the area `A` of the same timelike hinge and the same transport that goes into the detector. In the parallel frame the solution is affine along the unrolled path from `v` to `conj(z) v`; the field at the attached node is `v = 6 B / (6 + d)`, where the inlet amplitude is `B` and `d = 2 − 2 Re(z)`. Substitution gives reduced matter action `−(A/2) |B|² d/(6+d)`. The normalized two-arm detector with input `v` returns `2 + 2 Re(z)`. The opposite sheet changes this to `2 − 2 Re(z)` and removing the interference term gives the constant `2`.
 
+### Flat-reference spin terms
+
+At zero offset the angles with cosines `3/5` and `4/5` add to `π/2`, and the third angle is `π/2`. The six angles therefore sum to `2π`; the sector-wise lift has flat-limit holonomy `−1`. The earlier `stepLift .flat` uses `+1`. Recovering that flat limit along this family requires a different spin/reference term. Changing one bond lift changes the sign of `z` and changes `d` in the matter action as well as the detector. Solving the matter equations again on that sheet puts the balancing inlet intensities between `9978` and `9979` at offset `1/10` and between `2384` and `2385` at offset `1/5`. [Earlier flat lift](../../lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean) · [Flat-reference control](test_s4b_coupled_capstone.py)
+
 ## Checked result
 
 Let `g` be the gravity variation and `s` the reduced matter variation per unit inlet intensity. In each case define the exact inlet intensity by `−g/s`. The rational intervals below certify signs and distinguish the two cases. This is an existence and sensitivity test at these two prescribed rational geometries.
