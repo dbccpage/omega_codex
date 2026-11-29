@@ -65,6 +65,7 @@ pub mod power_series;
 pub mod quadratic;
 pub mod radical_sum;
 pub mod rational;
+pub mod checked_rational_i128;
 pub mod rational_turns;
 pub mod real_embedding;
 pub mod residue;
