@@ -115,11 +115,22 @@ impl Presentation {
     /// Declare a generator: the listed derivatives are stored and every other variable gets an
     /// explicit zero entry, so a forgotten generator is detected by [`Presentation::build`].
     /// Errors: InvalidName (not an ASCII identifier), ReservedName (`i`, and `t`, which is
-    /// declared only by [`Presentation::with_time_generator`]).
+    /// declared only by [`Presentation::with_time_generator`], and built-in coordinates).
+    /// Unknown or repeated derivative variables reject the entire declaration.
     pub fn declare(&mut self, generator: &str, entries: &[(&str, Poly)]) -> Result<(), PresentationError> {
         check_name(generator)?;
-        if matches!(generator, "i" | "t") {
+        if matches!(generator, "i" | "t") || self.coords.iter().any(|c| c == generator) {
             return Err(PresentationError::ReservedName { name: generator.to_string() });
+        }
+        let variables = self.variables();
+        let mut seen = BTreeSet::new();
+        for &(var, _) in entries {
+            if !variables.iter().any(|v| v == var) {
+                return Err(PresentationError::NoSuchDerivative { generator: generator.into(), var: var.into() });
+            }
+            if !seen.insert(var) {
+                return Err(PresentationError::DuplicateDerivative { generator: generator.into(), var: var.into() });
+            }
         }
         self.declare_unchecked(generator, entries);
         Ok(())
@@ -236,6 +247,7 @@ impl Presentation {
         check_names(&self)?;
         let used = collect_used(&self, polys)?;
         check_table_complete(&self)?;
+        check_coordinate_derivatives(&self)?;
         check_point_complete(&self, &used, point)?;
         check_rules_at_point(&self, point)?;
         // The loop check runs before the compatibility check: the compatibility check rewrites
@@ -318,6 +330,22 @@ fn check_table_complete(pres: &Presentation) -> Result<(), PresentationError> {
     for g in &pres.derivs.declared_generators() {
         if let Some(v) = variables.iter().find(|v| pres.derivs.get(g, v).is_none()) {
             return Err(PresentationError::MissingDerivative { generator: g.clone(), var: v.clone() });
+        }
+    }
+    Ok(())
+}
+
+fn check_coordinate_derivatives(pres: &Presentation) -> Result<(), PresentationError> {
+    let variables = pres.variables();
+    for (generator, var, value) in pres.derivs.entries() {
+        if !variables.contains(var) {
+            return Err(PresentationError::NoSuchDerivative { generator: generator.clone(), var: var.clone() });
+        }
+        if variables.contains(generator) {
+            let expected = if generator == var { Poly::one() } else { Poly::zero() };
+            if *value != expected {
+                return Err(PresentationError::CoordinateDerivative { generator: generator.clone(), var: var.clone() });
+            }
         }
     }
     Ok(())
