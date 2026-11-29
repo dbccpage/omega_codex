@@ -26,10 +26,10 @@ Any normalization that changes data must declare and check the invariant it
 preserves and the information it discards.
 
 All six reviewed forms are currently blocked for certification by this policy.
-The JSON lists specific source gaps and required regressions. Historical reference
-tests are listed as coverage locations; they were not executed for this review.
-The earlier R1/R2/R3/W1/W2/W3 repairs in another worktree are unmerged and supply no
-guarantee for this revision.
+The JSON binds the six checker repairs and records their remaining gaps. R1/R2/R3
+and W1/W2/W3 cover finite executable behavior. Typed incomplete/budget decisions,
+supplied-split evidence, declared graph cycles and exact LP witnesses do not close
+the proof obligations or grant application certification.
 
 This is a review policy and a source/evidence consistency check. It does not
 intercept runtime calls. Consumers must enforce the blocked state before relying

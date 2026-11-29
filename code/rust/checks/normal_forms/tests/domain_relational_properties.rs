@@ -122,6 +122,320 @@ fn pinned() -> Value {
 }
 
 #[test]
+fn six_nf_rejects_fd_implied_join_beyond_trivial_cover() {
+    let heading = attr_set(["A", "B", "C"]);
+    let schema = RelationalSchema::new(
+        heading.clone(),
+        [("A", "B"), ("A", "C")]
+            .into_iter()
+            .map(|(left, right)| FunctionalDependency::from_str(left, right).unwrap())
+            .collect(),
+    );
+    let trivial = JoinDependency::new(heading.clone(), vec![heading.clone(), heading.clone()]).unwrap();
+    let (holds, reason) = normal_forms::domain::check_6nf(&schema, Some(&[trivial]));
+
+    assert!(!holds, "trivial supplied JD must not hide the FD-implied *[AB, AC]");
+    let witness = JoinDependency::new(heading, vec![attr_set(["A", "B"]), attr_set(["A", "C"])]).unwrap();
+    assert!(reason.unwrap().contains(&witness.to_string()));
+
+    for missing in [None, Some([].as_slice())] {
+        let (holds, reason) = normal_forms::domain::check_6nf(&schema, missing);
+        assert!(!holds);
+        assert!(reason.unwrap().contains("SCREEN_NOT_DECISION"));
+    }
+}
+
+#[test]
+fn six_nf_explicit_fd_theory_reports_holds_incomplete_and_budget_unknown() {
+    use normal_forms::domain::{check_6nf_with_theory, SixNfDecision, SixNfTheory};
+
+    for (attrs, determinant, dependent) in [
+        (vec!["A", "B"], "A", "B"),
+        (vec!["A", "B", "C"], "A,B", "C"),
+    ] {
+        let heading = attr_set(attrs);
+        let schema = RelationalSchema::new(
+            heading.clone(),
+            [FunctionalDependency::from_str(determinant, dependent).unwrap()].into_iter().collect(),
+        );
+        let complete = SixNfTheory::FunctionalDependenciesOnly;
+        let trivial = JoinDependency::new(heading.clone(), vec![heading.clone(), heading]).unwrap();
+
+        assert_eq!(check_6nf_with_theory(&schema, complete, 1000).unwrap(), SixNfDecision::Holds);
+        assert_eq!(check_6nf_with_theory(&schema, complete, 0).unwrap(), SixNfDecision::BudgetUnknown);
+        assert_eq!(
+            check_6nf_with_theory(&schema, SixNfTheory::PartialJoinDependencies(&[trivial]), 1000).unwrap(),
+            SixNfDecision::IncompleteTheory,
+        );
+    }
+}
+
+#[test]
+fn six_nf_checks_declared_join_dependency_heading() {
+    use normal_forms::domain::{check_6nf_with_theory, SixNfDecision, SixNfTheory};
+
+    let heading = attr_set(["A", "B", "C"]);
+    let schema = RelationalSchema::new(heading.clone(), Default::default());
+    let asserted = JoinDependency::new(heading, vec![attr_set(["A", "B"]), attr_set(["B", "C"])]).unwrap();
+    assert_eq!(
+        check_6nf_with_theory(&schema, SixNfTheory::PartialJoinDependencies(std::slice::from_ref(&asserted)), 0)
+            .unwrap(),
+        SixNfDecision::Violated(asserted),
+    );
+
+    let wrong_heading = JoinDependency::new(attr_set(["A", "B"]), vec![attr_set(["A"]), attr_set(["B"])]).unwrap();
+    assert!(
+        check_6nf_with_theory(&schema, SixNfTheory::PartialJoinDependencies(&[wrong_heading]), 1000).is_err()
+    );
+
+    let malformed_fd = FunctionalDependency::from_str("Z", "B").unwrap();
+    let malformed_schema = RelationalSchema::new(schema.attributes, [malformed_fd].into_iter().collect());
+    assert!(check_6nf_with_theory(&malformed_schema, SixNfTheory::FunctionalDependenciesOnly, 1000).is_err());
+}
+
+#[test]
+fn sknf_rejects_non_bcnf_schema_with_empty_join_dependencies() {
+    let schema = RelationalSchema::new(
+        attr_set(["A", "B", "C"]),
+        [FunctionalDependency::from_str("B", "C").unwrap()].into_iter().collect(),
+    );
+    assert_eq!(schema.candidate_keys(), vec![attr_set(["A", "B"])]);
+    assert!(!check_bcnf(&schema).0);
+
+    let (holds, reason) = normal_forms::domain::check_sknf(&schema, &[]);
+    assert!(!holds, "empty JD list must not hide the non-superkey dependency B -> C");
+    assert!(reason.unwrap().contains("SKNF requires BCNF"));
+}
+
+#[test]
+fn sknf_requires_explicit_complete_fd_theory() {
+    use normal_forms::domain::{check_sknf, check_sknf_with_theory, SknfDecision, SknfTheory};
+
+    let heading = attr_set(["A", "B", "C"]);
+    let schema = RelationalSchema::new(
+        heading.clone(),
+        [FunctionalDependency::from_str("A", "B,C").unwrap()].into_iter().collect(),
+    );
+    let implied = JoinDependency::new(
+        heading.clone(),
+        vec![attr_set(["A", "B"]), attr_set(["A", "C"])],
+    ).unwrap();
+    let chase = chase_join_dependency(
+        &heading, &schema.dependency_list(), &implied.components, &ChaseOptions::default(),
+    ).unwrap();
+    assert_eq!(chase.is_implied, Some(true));
+    assert_eq!(
+        check_sknf_with_theory(&schema, SknfTheory::FunctionalDependenciesOnly).unwrap(),
+        SknfDecision::Holds,
+    );
+    for declared in [&[][..], std::slice::from_ref(&implied)] {
+        assert_eq!(
+            check_sknf_with_theory(&schema, SknfTheory::PartialJoinDependencies(declared)).unwrap(),
+            SknfDecision::IncompleteTheory,
+        );
+        let (holds, reason) = check_sknf(&schema, declared);
+        assert!(!holds);
+        assert!(reason.unwrap().contains("SKNF_SCREEN_NOT_DECISION"));
+    }
+
+    let no_dependencies = RelationalSchema::new(heading.clone(), Default::default());
+    assert_eq!(
+        check_sknf_with_theory(&no_dependencies, SknfTheory::FunctionalDependenciesOnly).unwrap(),
+        SknfDecision::Holds,
+    );
+    let non_bcnf = RelationalSchema::new(
+        heading,
+        [FunctionalDependency::from_str("B", "C").unwrap()].into_iter().collect(),
+    );
+    assert!(matches!(
+        check_sknf_with_theory(&non_bcnf, SknfTheory::FunctionalDependenciesOnly).unwrap(),
+        SknfDecision::RequiresBcnf(_),
+    ));
+}
+
+#[test]
+fn sknf_does_not_refute_an_unchecked_irreducibility_claim() {
+    use normal_forms::domain::{check_sknf_with_theory, SknfDecision, SknfTheory};
+
+    let heading = attr_set(["A", "B", "C"]);
+    let schema = RelationalSchema::new(
+        heading.clone(),
+        [FunctionalDependency::from_str("A", "B,C").unwrap()].into_iter().collect(),
+    );
+    let components = vec![attr_set(["A", "B"]), attr_set(["A", "C"]), attr_set(["B", "C"])];
+    assert!(!schema.is_superkey(&components[2]));
+    for cover in [components.as_slice(), &components[..2]] {
+        assert_eq!(
+            chase_join_dependency(&heading, &schema.dependency_list(), cover, &ChaseOptions::default())
+                .unwrap().is_implied,
+            Some(true),
+        );
+    }
+    let redundant = JoinDependency::new(heading.clone(), components.clone()).unwrap();
+    assert_eq!(
+        check_sknf_with_theory(
+            &schema, SknfTheory::PartialJoinDependencies(std::slice::from_ref(&redundant)),
+        ).unwrap(),
+        SknfDecision::IncompleteTheory,
+    );
+
+    let pair_keys = RelationalSchema::new(
+        heading.clone(),
+        [("A,B", "C"), ("A,C", "B"), ("B,C", "A")]
+            .into_iter()
+            .map(|(left, right)| FunctionalDependency::from_str(left, right).unwrap())
+            .collect(),
+    );
+    assert!(components.iter().all(|component| pair_keys.is_superkey(component)));
+    assert_eq!(
+        normal_forms::domain::relational::is_5nf_implied_by_keys(
+            &heading, &pair_keys.candidate_keys(), &components,
+        ).unwrap(),
+        Some(false),
+    );
+    assert_eq!(
+        check_sknf_with_theory(&pair_keys, SknfTheory::PartialJoinDependencies(&[redundant])).unwrap(),
+        SknfDecision::IncompleteTheory,
+    );
+}
+
+#[test]
+fn sknf_validates_dependency_carriers() {
+    use normal_forms::domain::{check_sknf_with_theory, SknfTheory};
+
+    let heading = attr_set(["A", "B", "C"]);
+    let schema = RelationalSchema::new(heading.clone(), Default::default());
+    let wrong_heading = JoinDependency::new(
+        attr_set(["A", "B"]), vec![attr_set(["A"]), attr_set(["B"])],
+    ).unwrap();
+    let wrong_arity = JoinDependency { heading: heading.clone(), components: vec![heading.clone()] };
+    let wrong_cover = JoinDependency {
+        heading: heading.clone(),
+        components: vec![attr_set(["A"]), attr_set(["B"])],
+    };
+    for invalid in [wrong_heading, wrong_arity, wrong_cover] {
+        assert!(check_sknf_with_theory(&schema, SknfTheory::PartialJoinDependencies(&[invalid])).is_err());
+    }
+    for (left, right) in [("Z", "B"), ("A", "Z")] {
+        let schema = RelationalSchema::new(
+            heading.clone(),
+            [FunctionalDependency::from_str(left, right).unwrap()].into_iter().collect(),
+        );
+        assert!(check_sknf_with_theory(&schema, SknfTheory::FunctionalDependenciesOnly).is_err());
+    }
+    let empty = RelationalSchema::new(AttrSet::new(), Default::default());
+    assert!(check_sknf_with_theory(&empty, SknfTheory::FunctionalDependenciesOnly).is_err());
+}
+
+#[test]
+fn five_nf_propagates_chase_budget_unknown() {
+    use normal_forms::domain::relational::{check_5nf_with_budget, FiveNfDecision};
+
+    let heading = attr_set(["A", "B", "C"]);
+    let schema = RelationalSchema::new(
+        heading.clone(),
+        [FunctionalDependency::from_str("A", "B,C").unwrap()].into_iter().collect(),
+    );
+    let jd = JoinDependency::new(
+        heading,
+        vec![attr_set(["A", "B"]), attr_set(["A", "C"])],
+    ).unwrap();
+    let decision = check_5nf_with_budget(&schema, std::slice::from_ref(&jd), &[], 0).unwrap();
+    match decision {
+        FiveNfDecision::BudgetUnknown { dependency, chase } => {
+            assert_eq!(dependency, jd);
+            assert_eq!(chase.is_implied, None);
+            assert_eq!(chase.status, "BudgetUnknown");
+            assert!(chase.distinguished_row_index.is_none());
+            assert!(chase.spurious_tuple_witness.is_none());
+        }
+        other => panic!("R3: exhausted key chase must propagate BudgetUnknown, got {other:?}"),
+    }
+}
+
+#[test]
+fn five_nf_preserves_completed_chase_decisions() {
+    use normal_forms::domain::{check_5nf, check_5nf_with_budget, FiveNfDecision};
+
+    let heading = attr_set(["A", "B", "C"]);
+    let schema = RelationalSchema::new(
+        heading.clone(),
+        [FunctionalDependency::from_str("A", "B,C").unwrap()].into_iter().collect(),
+    );
+    let implied = JoinDependency::new(
+        heading.clone(), vec![attr_set(["A", "B"]), attr_set(["A", "C"])],
+    ).unwrap();
+    assert_eq!(
+        check_5nf_with_budget(&schema, std::slice::from_ref(&implied), &[], 1).unwrap(),
+        FiveNfDecision::DeclaredJdsImplied,
+    );
+    assert_eq!(check_5nf(&schema, &[implied], &[]).unwrap(), (true, None));
+
+    let pair_keys = RelationalSchema::new(
+        heading.clone(),
+        [("A,B", "C"), ("A,C", "B"), ("B,C", "A")]
+            .into_iter()
+            .map(|(left, right)| FunctionalDependency::from_str(left, right).unwrap())
+            .collect(),
+    );
+    let non_implied = JoinDependency::new(
+        heading,
+        vec![attr_set(["A", "B"]), attr_set(["A", "C"]), attr_set(["B", "C"])],
+    ).unwrap();
+    assert!(matches!(
+        check_5nf_with_budget(&pair_keys, std::slice::from_ref(&non_implied), &[], 0).unwrap(),
+        FiveNfDecision::BudgetUnknown { .. },
+    ));
+    let decision = check_5nf_with_budget(&pair_keys, std::slice::from_ref(&non_implied), &[], 1).unwrap();
+    match decision {
+        FiveNfDecision::JoinDependencyViolation { dependency, chase } => {
+            assert_eq!(dependency, non_implied);
+            assert_eq!(chase.is_implied, Some(false));
+            assert_eq!(chase.status, "Reject");
+            let witness = chase.spurious_tuple_witness.unwrap();
+            assert!(satisfies_fds(&chase.final_tableau, &pair_keys.dependency_list()));
+            assert!(!chase.final_tableau.contains(&witness));
+            assert!(join_all(&chase.final_tableau, &dependency.components).contains(&witness));
+        }
+        other => panic!("completed non-implication must retain its counterexample, got {other:?}"),
+    }
+    let (holds, reason) = check_5nf(&pair_keys, &[non_implied], &[]).unwrap();
+    assert!(!holds);
+    assert!(reason.unwrap().contains("not logically implied"));
+}
+
+#[test]
+fn five_nf_keeps_prerequisites_and_trivial_jds_outside_budget_search() {
+    use normal_forms::domain::{check_5nf_with_budget, FiveNfDecision};
+
+    let heading = attr_set(["A", "B", "C"]);
+    let schema = RelationalSchema::new(heading.clone(), Default::default());
+    let trivial = JoinDependency::new(heading.clone(), vec![heading.clone(), attr_set(["A"])]).unwrap();
+    assert_eq!(
+        check_5nf_with_budget(&schema, &[trivial], &[], 0).unwrap(),
+        FiveNfDecision::DeclaredJdsImplied,
+    );
+    let non_bcnf = RelationalSchema::new(
+        heading.clone(),
+        [FunctionalDependency::from_str("B", "C").unwrap()].into_iter().collect(),
+    );
+    assert!(matches!(
+        check_5nf_with_budget(&non_bcnf, &[], &[], 0).unwrap(),
+        FiveNfDecision::Requires4nf(_),
+    ));
+    let mvd = normal_forms::domain::MultivaluedDependency::from_str("A", "B");
+    assert!(matches!(
+        check_5nf_with_budget(&schema, &[], &[mvd], 0).unwrap(),
+        FiveNfDecision::Requires4nf(_),
+    ));
+    let malformed = JoinDependency::new(
+        attr_set(["A", "B"]), vec![attr_set(["A"]), attr_set(["B"])],
+    ).unwrap();
+    assert!(check_5nf_with_budget(&schema, &[malformed], &[], 0).is_err());
+}
+
+
+#[test]
 fn closure_and_candidate_keys_match_brute_force() {
     let data = pinned();
     let cases = data["closure"].as_array().unwrap();

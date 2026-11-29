@@ -1,7 +1,7 @@
 {
   "schema_version": "omega.normal-forms-application-review.v1",
   "AuthorityEffect": "None",
-  "reviewed_revision": "b094b12e5c46a84e57441f04beaa14903d34a5f4",
+  "reviewed_revision": "c21dca3691770a46fcda8de60d1687246868545f",
   "hash_encoding": "utf8-lf",
   "forms": [
     {
@@ -10,7 +10,7 @@
       "source": {
         "path": "code/rust/checks/normal_forms/domain/relational.rs",
         "symbol": "check_6nf",
-        "sha256": "9f3fcbfcbaf9b0dfff70dc09b089e6d6cd65eb922c800a08402c0deeba3b05e1"
+        "sha256": "037a8a958ce1a173c3b746283e872f4f14f69da8133dfe92f2b4090950014c28"
       },
       "contract": {
         "path": "normal_forms/nf.classical.6nf.yaml",
@@ -22,11 +22,12 @@
         "target": "domain_relational_reference",
         "function": "relational_outputs_match_python",
         "meaning": "Historical parity coverage; no new execution recorded by this review.",
-        "sha256": "aa0f500f6f1fd6d3e9dadd3c35dcaa77910adbcdd694112a871d367a7a9511fb"
+        "sha256": "dc094892ec35094456d5ba5826587329c17abbc7e5f3b493dbd637d22141c8c7"
       },
-      "gap": "A declared trivial JD list is accepted without a complete dependency theory or a proof that implied non-trivial JDs are absent.",
-      "required": "Require complete theory terms, reject incomplete screens, and check FD-implied non-trivial JDs. Regress R1 before and after repair.",
-      "proof_obligations": "open"
+      "gap": "Mixed-theory completeness and general proof obligations remain open. Preserve incomplete and BudgetUnknown decisions through consumers.",
+      "required": "Mixed-theory completeness and general proof obligations remain open. Preserve incomplete and BudgetUnknown decisions through consumers.",
+      "proof_obligations": "open",
+      "repair_summary": "Explicit complete FD-only theories use a bounded chase; partial lists remain incomplete and implied non-trivial JDs carry witnesses."
     },
     {
       "id": "nf.classical.sknf",
@@ -34,7 +35,7 @@
       "source": {
         "path": "code/rust/checks/normal_forms/domain/relational.rs",
         "symbol": "check_sknf",
-        "sha256": "9f3fcbfcbaf9b0dfff70dc09b089e6d6cd65eb922c800a08402c0deeba3b05e1"
+        "sha256": "037a8a958ce1a173c3b746283e872f4f14f69da8133dfe92f2b4090950014c28"
       },
       "contract": {
         "path": "normal_forms/nf.classical.sknf.yaml",
@@ -46,11 +47,12 @@
         "target": "domain_relational_reference",
         "function": "relational_outputs_match_python",
         "meaning": "Historical parity coverage; no new execution recorded by this review.",
-        "sha256": "aa0f500f6f1fd6d3e9dadd3c35dcaa77910adbcdd694112a871d367a7a9511fb"
+        "sha256": "dc094892ec35094456d5ba5826587329c17abbc7e5f3b493dbd637d22141c8c7"
       },
-      "gap": "The checker screens listed JD components for key containment without the BCNF prerequisite or a complete theory decision.",
-      "required": "Require BCNF and explicit complete-theory terms; preserve unknown for unsupported mixed theories. Regress R2.",
-      "proof_obligations": "open"
+      "gap": "Mixed-theory closure and irreducibility proofs, and consumer enforcement remain open.",
+      "required": "Mixed-theory closure and irreducibility proofs, and consumer enforcement remain open.",
+      "proof_obligations": "open",
+      "repair_summary": "BCNF is required before an FD-only positive result; mixed theories remain incomplete."
     },
     {
       "id": "nf.classical.5nf",
@@ -58,7 +60,7 @@
       "source": {
         "path": "code/rust/checks/normal_forms/domain/relational.rs",
         "symbol": "check_5nf",
-        "sha256": "9f3fcbfcbaf9b0dfff70dc09b089e6d6cd65eb922c800a08402c0deeba3b05e1"
+        "sha256": "037a8a958ce1a173c3b746283e872f4f14f69da8133dfe92f2b4090950014c28"
       },
       "contract": {
         "path": "normal_forms/nf.classical.5nf.yaml",
@@ -70,11 +72,12 @@
         "target": "domain_relational_reference",
         "function": "relational_outputs_match_python",
         "meaning": "Historical parity coverage; no new execution recorded by this review.",
-        "sha256": "aa0f500f6f1fd6d3e9dadd3c35dcaa77910adbcdd694112a871d367a7a9511fb"
+        "sha256": "dc094892ec35094456d5ba5826587329c17abbc7e5f3b493dbd637d22141c8c7"
       },
-      "gap": "The bounded implication result collapses unknown with false when the chase does not decide.",
-      "required": "Preserve BudgetUnknown through public decisions and consumers, separately from a checked violation witness. Regress R3.",
-      "proof_obligations": "open"
+      "gap": "Positive decisions cover supplied JDs. Establish theory completeness separately and preserve budget uncertainty in consumers.",
+      "required": "Positive decisions cover supplied JDs. Establish theory completeness separately and preserve budget uncertainty in consumers.",
+      "proof_obligations": "open",
+      "repair_summary": "Typed budget decisions separate declared-JD success, checked violations and BudgetUnknown."
     },
     {
       "id": "nf.cochain.dhnf",
@@ -82,7 +85,7 @@
       "source": {
         "path": "code/rust/checks/normal_forms/domain/tower_forms.rs",
         "symbol": "verify_dhnf",
-        "sha256": "e196668955a4b1b9db2205028b177a41c2eb0c4d6072c832838dd2cfd7ddc3fc"
+        "sha256": "c6fd11be65fa101b3f43ad20b855e95ccd071c062df4bd4328801de565eb8b51"
       },
       "contract": {
         "path": "normal_forms/nf.cochain.dhnf.yaml",
@@ -94,11 +97,12 @@
         "target": "domain_forms_reference",
         "function": "forms_outputs_match_python",
         "meaning": "Historical parity coverage; no new execution recorded by this review.",
-        "sha256": "810e99309240a05b81120b1570e0a5a51de98cb9731daf856919d5b3691fd740"
+        "sha256": "839fb6caf57f6398d55db400b5e37aea57220397abbf2db46b0a702855d5b2e9"
       },
-      "gap": "Coordinate reconstruction and orthogonality do not establish Hodge subspace membership; harmonic_zero reporting also needs branch checks.",
-      "required": "Use supplied-split terminals, report harmonic_zero independently, and require operators and compatible inner products for full Hodge claims. Regress W1.",
-      "proof_obligations": "open"
+      "gap": "Full Hodge certification requires operators, compatible inner products and subspace membership evidence.",
+      "required": "Full Hodge certification requires operators, compatible inner products and subspace membership evidence.",
+      "proof_obligations": "open",
+      "repair_summary": "Terminals describe supplied coordinate splits and harmonic_zero is computed independently of refusal branches."
     },
     {
       "id": "nf.recursion.asrf",
@@ -106,7 +110,7 @@
       "source": {
         "path": "code/rust/checks/normal_forms/domain/asrf.rs",
         "symbol": "verify_asrf",
-        "sha256": "f37e224c1da03883b2b00d791d99f61d05cd7c36e02dc6b417850a6c0674bec3"
+        "sha256": "a4c12ee0f4677da23880d82851ef2ddd9540a92cf3b2bb83de80213860cc818d"
       },
       "contract": {
         "path": "normal_forms/nf.recursion.asrf.yaml",
@@ -118,11 +122,12 @@
         "target": "domain_forms_reference",
         "function": "forms_outputs_match_python",
         "meaning": "Historical parity coverage; no new execution recorded by this review.",
-        "sha256": "810e99309240a05b81120b1570e0a5a51de98cb9731daf856919d5b3691fd740"
+        "sha256": "839fb6caf57f6398d55db400b5e37aea57220397abbf2db46b0a702855d5b2e9"
       },
-      "gap": "The cycle search covers only caller/target paths and may prepend an undeclared edge. The interface accepts hashes and a call graph. It has no authenticated producer or evaluator identity or role-separation policy, so distinct hashes cannot establish independent evaluation.",
-      "required": "Check every declared component and self-loop, report only declared-edge cycles, and keep identical-hash refusal separate (W2). Bind authenticated producer and evaluator identities to their roles and enforce the policy requiring distinct identities. Add regressions for the same authenticated principal with unequal hashes, missing identity or authentication evidence for either role, and a valid authenticated pair under the separation policy with distinct hashes and an acyclic graph.",
-      "proof_obligations": "open"
+      "gap": "Authenticated producer/evaluator identities and distinct-principal policy enforcement remain open; unequal hashes alone do not establish separation.",
+      "required": "Authenticated producer/evaluator identities and distinct-principal policy enforcement remain open; unequal hashes alone do not establish separation.",
+      "proof_obligations": "open",
+      "repair_summary": "Cycle detection checks the full declared graph and reports only declared edges; identical hashes refuse separately."
     },
     {
       "id": "nf.runtime.zfnf",
@@ -130,7 +135,7 @@
       "source": {
         "path": "code/rust/checks/normal_forms/domain/tower_forms.rs",
         "symbol": "verify_zfnf",
-        "sha256": "e196668955a4b1b9db2205028b177a41c2eb0c4d6072c832838dd2cfd7ddc3fc"
+        "sha256": "c6fd11be65fa101b3f43ad20b855e95ccd071c062df4bd4328801de565eb8b51"
       },
       "contract": {
         "path": "normal_forms/nf.runtime.zfnf.yaml",
@@ -142,11 +147,12 @@
         "target": "domain_forms_reference",
         "function": "forms_outputs_match_python",
         "meaning": "Historical parity coverage; no new execution recorded by this review.",
-        "sha256": "810e99309240a05b81120b1570e0a5a51de98cb9731daf856919d5b3691fd740"
+        "sha256": "839fb6caf57f6398d55db400b5e37aea57220397abbf2db46b0a702855d5b2e9"
       },
-      "gap": "Optional feasibility defaults, inconsistent LP inequalities/gap sign, and unrecomputed objective declarations can produce an unsupported optimality terminal.",
-      "required": "Require full exact A,b,c,x,y, complete dimensions and nonnegativity, Ax>=b and A^T y<=c, recompute P=c^T x,D=b^T y,P-D, and reject contradictory claims. Regress W3.",
-      "proof_obligations": "open"
+      "gap": "The zero-float optimality proof obligation and application enforcement remain open. Scalar-only compatibility calls now refuse missing witnesses.",
+      "required": "The zero-float optimality proof obligation and application enforcement remain open. Scalar-only compatibility calls now refuse missing witnesses.",
+      "proof_obligations": "open",
+      "repair_summary": "Complete exact LP witnesses and dimensions are required; feasibility, objective declarations and P-D are recomputed."
     }
   ]
 }

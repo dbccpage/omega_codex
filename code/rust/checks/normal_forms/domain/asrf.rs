@@ -1,11 +1,10 @@
 //! Autopoietic self-reference refusal form (ASRF).
 //!
-//! Ports `normal_forms/domain/asrf.py` (contract `nf.recursion.asrf`). A
-//! caller that certifies the state it just generated is refused: identical
-//! hashes, or a directed cycle in the declared call graph through caller and
-//! target. The check composes declared hashes and a declared call graph only.
+//! Compares trimmed declared hashes and checks the declared call graph for cycles.
+//! Full ASRF guard evidence also includes authenticated producer/evaluator roles
+//! and a target digest bound to the evaluated artifact.
 
-use std::collections::{HashMap, HashSet, VecDeque};
+use std::collections::{HashMap, HashSet};
 
 /// Verification result for ASRF.
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -14,15 +13,15 @@ pub struct AsrfResult {
     pub terminal: String,
     /// `Preserve` or `Refuse`.
     pub action: String,
-    /// Not refused.
+    /// The declared-hash and graph screen passed.
     pub admitted: bool,
     /// Detailed status.
     pub status: String,
     /// Why.
     pub reason: String,
-    /// A cycle was found.
+    /// A directed cycle witness was found in the declared graph.
     pub cycle_detected: bool,
-    /// The cycle, when found.
+    /// A closed path of graph edges when a cycle is detected.
     pub detected_cycle: Option<Vec<String>>,
     /// Caller hash (stripped).
     pub caller_hash: String,
@@ -87,37 +86,42 @@ fn normalize(graph: &CallGraph) -> (HashMap<String, Vec<String>>, usize) {
     (adjacency, links)
 }
 
-fn find_path(adjacency: &HashMap<String, Vec<String>>, start: &str, goal: &str) -> Option<Vec<String>> {
-    if !adjacency.contains_key(start) {
-        return None;
-    }
-    let mut visited: HashSet<String> = HashSet::new();
-    let mut queue: VecDeque<Vec<String>> = VecDeque::from([vec![start.to_string()]]);
-    while let Some(path) = queue.pop_front() {
-        let current = path.last().expect("paths are nonempty").clone();
-        if current == goal && path.len() > 1 {
-            return Some(path);
-        }
-        if !visited.insert(current.clone()) {
+fn find_cycle(adjacency: &HashMap<String, Vec<String>>) -> Option<Vec<String>> {
+    let mut roots: Vec<&str> = adjacency.keys().map(String::as_str).collect();
+    roots.sort_unstable();
+    let mut visited = HashSet::new();
+    let mut active_positions = HashMap::new();
+    let mut stack = Vec::new();
+    for root in roots {
+        if !visited.insert(root) {
             continue;
         }
-        for next in adjacency.get(&current).map(Vec::as_slice).unwrap_or(&[]) {
-            if next == goal {
-                let mut p = path.clone();
-                p.push(next.clone());
-                return Some(p);
+        active_positions.insert(root, 0);
+        stack.push((root, 0));
+        while let Some((node, next_index)) = stack.pop() {
+            let neighbors = &adjacency[node];
+            if next_index == neighbors.len() {
+                active_positions.remove(node);
+                continue;
             }
-            if !visited.contains(next) {
-                let mut p = path.clone();
-                p.push(next.clone());
-                queue.push_back(p);
+            let next = neighbors[next_index].as_str();
+            stack.push((node, next_index + 1));
+            if let Some(&start) = active_positions.get(next) {
+                let mut cycle: Vec<String> =
+                    stack[start..].iter().map(|(ancestor, _)| (*ancestor).to_string()).collect();
+                cycle.push(next.to_string());
+                return Some(cycle);
+            }
+            if visited.insert(next) {
+                active_positions.insert(next, stack.len());
+                stack.push((next, 0));
             }
         }
     }
     None
 }
 
-/// ASRF: accept only when the hashes differ and no directed cycle joins caller and target.
+/// ASRF declared-hash and graph screen: unequal hashes and an acyclic call graph.
 pub fn verify_asrf(caller_hash: &str, target_hash: &str, call_graph: &CallGraph) -> AsrfResult {
     if caller_hash.trim().is_empty() || target_hash.trim().is_empty() {
         let ctx = Context {
@@ -135,29 +139,23 @@ pub fn verify_asrf(caller_hash: &str, target_hash: &str, call_graph: &CallGraph)
     }
     let (adjacency, links) = normalize(call_graph);
     let ctx = Context { caller: caller_hash.trim().to_string(), target: target_hash.trim().to_string(), adjacency, links };
-    let (c, t) = (ctx.caller.clone(), ctx.target.clone());
+    let (c, t) = (&ctx.caller, &ctx.target);
     if c == t {
         return result(
             &ctx,
             "SelfReferenceRefusal_IdenticalHashes",
-            "Caller hash equals target hash: direct self-certification cycle refused.".to_string(),
-            Some(vec![c.clone(), t.clone()]),
+            "Caller hash equals target hash: identical declarations refused.".to_string(),
+            None,
         );
     }
-    if let Some(path) = find_path(&ctx.adjacency, &t, &c) {
-        let mut cycle = vec![c.clone()];
-        cycle.extend(path);
-        let reason = format!("Directed cycle detected through caller and target: {}", cycle.join(" -> "));
+    if let Some(cycle) = find_cycle(&ctx.adjacency) {
+        let reason = format!("Directed cycle detected in declared call graph: {}", cycle.join(" -> "));
         return result(&ctx, "SelfReferenceRefusal_CallGraphCycle", reason, Some(cycle));
-    }
-    if let Some(path) = find_path(&ctx.adjacency, &c, &c) {
-        let reason = format!("Directed self-loop on caller detected: {}", path.join(" -> "));
-        return result(&ctx, "SelfReferenceRefusal_CallGraphCycle", reason, Some(path));
     }
     result(
         &ctx,
         "Accept",
-        "Caller hash differs from target hash and call graph contains no cycle through caller and target.".to_string(),
+        "Caller hash differs from target hash and the declared call graph is acyclic.".to_string(),
         None,
     )
 }

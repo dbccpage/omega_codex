@@ -33,10 +33,12 @@ pub use examples::{
 };
 pub use nf_domain_index::{is_tbnf_token_string, NfDomainIndex, NfFamily, NfIndexEntry};
 pub use relational::{
-    attr_set, chase_join_dependency, check_1nf, check_2nf, check_3nf, check_5nf, check_6nf, check_bcnf,
-    check_dependency_preservation, check_dknf, check_etnf, check_lossless_decomposition, check_rfnf, check_sknf,
-    compute_attribute_closure, compute_minimal_cover, evaluate_join_dependency_on_relation, find_candidate_keys,
-    AttrSet, ChaseOptions, ChaseResult, FunctionalDependency, JoinDependency, RelationalSchema, Verdict,
+    attr_set, chase_join_dependency, check_1nf, check_2nf, check_3nf, check_5nf, check_5nf_with_budget,
+    check_6nf, check_6nf_with_theory, check_bcnf, check_dependency_preservation, check_dknf, check_etnf,
+    check_lossless_decomposition, check_rfnf, check_sknf, check_sknf_with_theory, compute_attribute_closure,
+    compute_minimal_cover, evaluate_join_dependency_on_relation, find_candidate_keys, AttrSet, ChaseOptions,
+    ChaseResult, FiveNfDecision, FunctionalDependency, JoinDependency, RelationalSchema, SixNfDecision,
+    SixNfTheory, SknfDecision, SknfTheory, Verdict,
 };
 pub use relational_advanced::{decompose_bcnf_tree, project_functional_dependencies, synthesize_3nf_bernstein};
 pub use relational_extensions::{check_4nf, MultivaluedDependency};
