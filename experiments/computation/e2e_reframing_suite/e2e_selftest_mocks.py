@@ -27,6 +27,7 @@ from typing import Any
 
 from .e2e_common import (
     DEFAULT_SCRATCH_PARENT,
+    MONOGRAPH_SHARED_WORKERS,
     PR611_FORBIDDEN_SEGMENT_TUPLES,
     E2EContext,
     E2EFailure,
@@ -693,7 +694,7 @@ def _stage_mock_pass_repo(
         "experiments/computation/p_vs_np_and_eth_from_genesis.md",
         "experiments/computation/from_first_mark_to_quantum_computing.md",
         "experiments/computation/computation_proofs.md",
-        "experiments/computation/tier1_lean_spec_spotcheck.py",
+        "/".join(("experiments", "computation", "code", "tier1_lean_spec_spotcheck.py")),
         "experiments/computation/tier1_lean_spec_spotcheck_2026-11-26.md",
         "experiments/computation/tier1_lean_spec_spotcheck_receipt.json",
         "atlas/external_lean_sources.md",
@@ -710,8 +711,7 @@ def _stage_mock_pass_repo(
         "experiments/computation/from_u0_to_computation/lean4/lean-toolchain",
         "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean",
         "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean",
-        "experiments/computation/from_u0_to_computation/code/exact_qi_circuit_replay.py",
-        "experiments/computation/from_u0_to_computation/code/multiway_causal_check.py",
+        *("/".join(("experiments", "computation", "code", name)) for name in MONOGRAPH_SHARED_WORKERS),
         "experiments/computation/from_u0_to_computation/evidence/quantum_bridge_receipt.json",
         "experiments/computation/from_u0_to_computation/evidence/multiway_receipt.json",
     )
@@ -729,7 +729,7 @@ def _stage_mock_pass_repo(
         real_repo.joinpath("experiments", "computation", "from_u0_to_computation", "sources"),
         mock_repo.joinpath("experiments", "computation", "from_u0_to_computation", "sources"),
     )
-    for wde_sub in ("code", "evidence"):
+    for wde_sub in ("evidence",):
         shutil.copytree(
             real_repo.joinpath("experiments", "computation", "witnessed_difference_erasure", wde_sub),
             mock_repo.joinpath("experiments", "computation", "witnessed_difference_erasure", wde_sub),
@@ -793,6 +793,23 @@ def _stage_mock_pass_repo(
         real_codex_root=None,
         skip_build_lock=True,
     )
+    for simple_check in ("tests/test_computation_road.py", "dag_computation_census.py"):
+        mock_repo.joinpath("experiments", "computation", "code", simple_check).write_text(
+            "#!/usr/bin/env python3\n"
+            "from __future__ import annotations\n"
+            "import argparse\n"
+            "def main() -> int:\n"
+            "    ap = argparse.ArgumentParser()\n"
+            "    ap.add_argument('--check', action='store_true')\n"
+            "    ap.add_argument('--stdout', action='store_true')\n"
+            "    ap.parse_args()\n"
+            "    return 0\n"
+            "if __name__ == '__main__':\n"
+            "    raise SystemExit(main())\n",
+            encoding="utf-8",
+            newline="\n",
+        )
+
     run_cmd(tmp_ctx, ["git", "init", "-q"], cwd=mock_repo, extra_env=git_env)
     run_cmd(
         tmp_ctx,
@@ -1093,23 +1110,6 @@ def _stage_mock_pass_repo(
         encoding="utf-8",
         newline="\n",
     )
-
-    for simple_check in ("test_computation_road.py", "dag_computation_census.py"):
-        code_dir.joinpath(simple_check).write_text(
-            "#!/usr/bin/env python3\n"
-            "from __future__ import annotations\n"
-            "import argparse\n"
-            "def main() -> int:\n"
-            "    ap = argparse.ArgumentParser()\n"
-            "    ap.add_argument('--check', action='store_true')\n"
-            "    ap.add_argument('--stdout', action='store_true')\n"
-            "    ap.parse_args()\n"
-            "    return 0\n"
-            "if __name__ == '__main__':\n"
-            "    raise SystemExit(main())\n",
-            encoding="utf-8",
-            newline="\n",
-        )
 
     tests_dir.joinpath("test_signed_tensor_reframing.py").write_text(
         "from __future__ import annotations\n"
@@ -2429,17 +2429,18 @@ def run_hermetic_selftest(
                 require_both_t1_and_t2plus=True,
             )
         finally:
-            shutil.rmtree(pr611_col_dir, ignore_errors=True)
+            pr611_col_file.unlink(missing_ok=True)
+        verify_pr611_zero_conflict_fence(mock_ctx)
 
         # 38. M_ADV_S07_PR611_GITIGNORED_ONDISK: gitignored file on disk inside PR #611 fenced directory
         deriv_seg = "".join(("deriva", "tions"))
-        s07_dir = mock_repo.joinpath("experiments", "computation", deriv_seg)
+        s07_dir = mock_repo.joinpath("experiments", "computation", "dag", deriv_seg)
         s07_file = s07_dir.joinpath("ignored_probe.md")
         git_excl = mock_repo.joinpath(".git", "info", "exclude")
         orig_excl = git_excl.read_bytes() if git_excl.is_file() else None
         try:
             git_excl.parent.mkdir(parents=True, exist_ok=True)
-            excl_rule = chr(47).join(("experiments", "computation", deriv_seg, "")) + "\n"
+            excl_rule = chr(47).join(("experiments", "computation", "dag", deriv_seg, "")) + "\n"
             git_excl.write_bytes((orig_excl or b"") + excl_rule.encode("utf-8"))
             s07_dir.mkdir(parents=True, exist_ok=True)
             s07_file.write_text("gitignored collision\n", encoding="utf-8", newline="\n")
@@ -2449,7 +2450,8 @@ def run_hermetic_selftest(
                 require_both_t1_and_t2plus=True,
             )
         finally:
-            shutil.rmtree(s07_dir, ignore_errors=True)
+            s07_file.unlink(missing_ok=True)
+            s07_dir.rmdir()
             if orig_excl is None:
                 git_excl.unlink(missing_ok=True)
             else:
@@ -2646,11 +2648,11 @@ def run_hermetic_selftest(
 
             # Untouched origin/main-inherited PR #611 files MUST pass fence and all PR #611 E2E specs
             om_ctx._cache.clear()
-            require_eq(
-                len(verify_pr611_zero_conflict_fence(om_ctx)),
-                9,
-                "Untouched origin/main PR #611 fence must pass",
-            )
+            fences = verify_pr611_zero_conflict_fence(om_ctx)
+            require_eq(len(fences), 11, "Untouched origin/main PR #611 fence must pass")
+            for name in ("derivations", "computation_dag.json"):
+                path = "/".join(("experiments", "computation", "dag", name))
+                require(path in fences, f"Missing relocated PR #611 fence for {name}")
             for ok_tid in ("T1-FI01-01", "T1-FI15-03", "T2-FI01-05", "T3-CF-26"):
                 om_ok_res = execute_spec_fn(spec_by_id[ok_tid], om_ctx)
                 require_eq(

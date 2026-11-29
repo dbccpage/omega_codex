@@ -10,7 +10,7 @@ $$T(a,b,c,d)=[a=c][b=d].$$
 
 For a chosen split $L|R$, ask for the least $k$ such that $T=\sum_{i=1}^k f_i(L)g_i(R)$ over the binary field. For $ac|bd$, one party tests $a=c$ and the other tests $b=d$. One product suffices and the tensor has a nonzero entry. For $ab|cd$, the four rows are the four coordinate vectors. Each row must be a sum of the same $k$ right-hand factors, so four factors are necessary and sufficient. The split $ad|bc$ permutes these four rows and gives the same minimum. All three descriptions have the same sixteen entries. The terms governing local computation change the answer.
 
-Jeremy H. Carroll gives a complementary test in *Projection Obstruction for Factorized States*. At the graph-state time on the specified Ising ring, local two-site records agree with a maximally mixed product, yet a three-site observable distinguishes them. In that example the record forgets something measured by the task. In the four-bit example the reshaping is invertible. Recording the split alongside the entries lets a reader tell which factor-count question was asked. [Carroll, §§7.6–7.10](../../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md) · [Computation examples of the fiber test](projection_obstruction.md)
+Jeremy H. Carroll gives a complementary test in *Projection Obstruction for Factorized States*. At the graph-state time on the specified Ising ring, local two-site records agree with a maximally mixed product, yet a three-site observable distinguishes them. In that example the record forgets something measured by the task. In the four-bit example the reshaping is invertible. Recording the split alongside the entries lets a reader tell which factor-count question was asked. [Carroll, §§7.6–7.10](../../../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md) · [Computation examples of the fiber test](projection_obstruction.md)
 
 ## Holds On (Terms)
 
@@ -59,4 +59,4 @@ The Lean file imports Std and uses Lean's implicit Init. The Rust tests use the 
 python -B experiments/computation/code/review_corpus.py replay
 ```
 
-[Local Lean](../lean/ComputationReview/TensorPlacement.lean) · [Local Rust](../rust/src/tensor_placement.rs) · [Replay and receipt validation](../code/claims/tensor_placement.py) · [Receipt](tensor_placement.json)
+[Local Lean](../../lean/ComputationReview/TensorPlacement.lean) · [Local Rust](../../rust/src/tensor_placement.rs) · [Replay and receipt validation](../../code/claims/tensor_placement.py) · [Receipt](tensor_placement.json)

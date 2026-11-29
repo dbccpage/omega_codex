@@ -9,7 +9,7 @@
 | Role | Artifacts | Scope & Certification Status |
 |---|---|---|
 | **Philosophical Hypothesis Drafts** | [what_is_computation.md](what_is_computation.md), [what_is_classical_computation.md](what_is_classical_computation.md) | Uncertified companion prose drafts for human review; `what_is_computation.md` withdraws an earlier four-slot framing that read like a prerequisite rather than assessment terms. |
-| **Operational PFP Specification** | [workflow_classical_computation.yaml](yaml/workflow_classical_computation.yaml), [operad_catalog.yaml](yaml/operad_catalog.yaml), [packet.yaml](packet.yaml), `stages/`, `yaml/packets/` | `11`-stage rewrite packet (`check_packet.py`), Thymus screening rules (`WF55`), and `10`-operation typed catalogue (`WF56`). |
+| **Operational PFP Specification** | [workflow_classical_computation.yaml](yaml/workflow_classical_computation.yaml), [operad_catalog.yaml](yaml/operad_catalog.yaml), [packet.yaml](packet.yaml), `stages/`, `yaml/packets/` | `11`-stage rewrite packet (`../../computation/code/check_packet.py`), Thymus screening rules (`WF55`), and `10`-operation typed catalogue (`WF56`). |
 | **Formal Kernel (`Lean 4.33.0`)** | [lean4/ClassicalComputationDefinitive.lean](lean4/ClassicalComputationDefinitive.lean), [lean4/WitnessedInternalTransition.lean](lean4/WitnessedInternalTransition.lean), [lean4/WitnessedTransitionSupportBridge.lean](lean4/WitnessedTransitionSupportBridge.lean) | Standalone (`import Init` only) `54`-theorem core (`10` zero-axiom `[]`, `0 Classical.choice`, `0 sorryAx`) plus the `U0` equal-to-different internal-transition module and downstream support bridge, plus the [canonical C2 bridge](lean4/CanonicalU0Bridge.lean) ([witnessed_internal_transition.md](../witnessed_internal_transition.md)). Checked directly via `lean`; not compiled by CircleCI's `lean` job (which builds only the three core workspace modules). |
 | **Host Pipeline & Committed Evidence** | [`pfp_cc/`](../../computation/code/pfp_cc/), [evidence/](evidence/), [evidence/replay_fixtures/](evidence/replay_fixtures/) | Unified dispatch/replay pipeline (`evaluate_raw_reply`), host-owned Lean type wrapper (`HostVerifyWrapper`) with isolated compiler env, construct-or-countermodel verifier with residual deduplication (`transition_verifier.py` / `WITNESSED_INTERNAL_TRANSITION_U0_V1`), wave `1–4` receipts (`$3.870596` priced OpenAI/Sakana subtotal; NVIDIA/Groq/Cerebras token costs unreported by providers), and `4` committed self-contained offline replay fixtures (`fx_cal01_valid`, `fx_lean_sorry_rejected`, `fx_lean_prob_accepted`, `fx_wit_fugu_construction`). |
 
@@ -27,7 +27,7 @@
 lean experiments/z_jhc/pfp_classical_computation/lean4/ClassicalComputationDefinitive.lean
 
 # 2. Verify two-level packet stages, rewrite spans, and schema fences.
-# check_packet.py still takes the script parent as its packet root. That parent is now
+# ../../computation/code/check_packet.py still takes the script parent as its packet root. That parent is now
 # experiments/computation/code, so this command does not see the yaml packet tree.
 py -3.12 experiments/computation/code/check_packet.py
 

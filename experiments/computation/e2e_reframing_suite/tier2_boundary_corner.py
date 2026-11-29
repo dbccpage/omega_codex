@@ -31,6 +31,7 @@ from .e2e_common import (
     HEAVY_BUILD_COMMS,
     M5_ALL_MARKDOWN_TARGETS,
     PINNED_SIGNED_SUM_COUNT_SHA256,
+    MONOGRAPH_SHARED_WORKERS,
     PR611_FORBIDDEN_SEGMENT_TUPLES,
     E2EContext,
     E2EFailure,
@@ -116,6 +117,11 @@ def _stage_u0_mini_tree_in_scratch(ctx: E2EContext, label: str) -> Path:
                 dst_u0.joinpath(sub_name),
                 ignore=shutil.ignore_patterns("__pycache__", "*.pyc", ".lake", "build"),
             )
+    for name in MONOGRAPH_SHARED_WORKERS:
+        worker = src_u0.parent.joinpath("code", name)
+        dest = dst_u0.parent.joinpath("code", name)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(worker, dest)
     for md_name in ("paper.md", "paper_claim_ledger.md", "paper_change_log.md", "README.md"):
         s_md = src_u0.joinpath(md_name)
         if s_md.is_file():
@@ -1767,19 +1773,17 @@ def _t2_fi14_04(ctx: E2EContext) -> dict[str, Any]:
 
 def _t2_fi14_05(ctx: E2EContext) -> dict[str, Any]:
     src_wde = ctx.repo_root.joinpath("experiments", "computation", "witnessed_difference_erasure")
-    require(src_wde.joinpath("code", "review_bridges_check.py").is_file(), "Missing review_bridges_check.py")
+    worker = src_wde.parent.joinpath("code", "review_bridges_check.py")
+    require(worker.is_file(), "Missing review_bridges_check.py")
     require(src_wde.joinpath("evidence", "review_bridges_receipt.json").is_file(), "Missing review_bridges_receipt.json")
 
     scratch_dir = allocate_scratch_subdir(ctx, "corrupt_wde_receipt")
     try:
         dst_wde = scratch_dir.joinpath("witnessed_difference_erasure")
-        shutil.copytree(
-            src_wde.joinpath("code"),
-            dst_wde.joinpath("code"),
-            ignore=shutil.ignore_patterns("__pycache__", "*.pyc"),
-        )
+        chk_py = scratch_dir.joinpath("code", worker.name)
+        chk_py.parent.mkdir()
+        shutil.copy2(worker, chk_py)
         shutil.copytree(src_wde.joinpath("evidence"), dst_wde.joinpath("evidence"))
-        chk_py = dst_wde.joinpath("code", "review_bridges_check.py")
         r_clean = run_cmd(ctx, [*python_cmd_prefix(), str(chk_py), "--check"], cwd=dst_wde)
         require_eq(r_clean.returncode, 0, f"Positive un-tampered review_bridges_check failed: {r_clean.stderr}")
 
@@ -1974,8 +1978,11 @@ def _t2_fi15_05(ctx: E2EContext) -> dict[str, Any]:
     code_dir = ctx.repo_root.joinpath(
         "experiments", "computation", "from_u0_to_computation", "code"
     )
-    for script_name in ("check_computation_monograph.py", "test_computation_road.py"):
-        sp = code_dir.joinpath(script_name)
+    for sp in (
+        code_dir.joinpath("check_computation_monograph.py"),
+        code_dir.parents[1].joinpath("code", "tests", "test_computation_road.py"),
+    ):
+        script_name = sp.name
         require(sp.is_file(), f"Missing target CLI script {sp}")
         res = run_cmd(ctx, [*python_cmd_prefix(), str(sp), "--invalid-unknown-flag"])
         _require_no_missing_file_stderr(res.stderr, f"{script_name} invalid flag")

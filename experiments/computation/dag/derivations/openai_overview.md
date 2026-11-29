@@ -44,7 +44,7 @@ The paper defines sets of algebraic numbers that can each be enumerated by finit
 
 The biased symmetric-matrix paper draws independent signs on and above the diagonal and mirrors them below it. Its claimed asymptotic concerns this joint law. It discusses earlier independent-entry work by Jain, Sah and Sawhney, among others.
 
-**Local control.** Give each independent sign probability $3/4$ of being positive. In a symmetric two-by-two matrix with rows $(a,b),(b,d)$ the determinant vanishes exactly when $a=d$, with probability $5/8$. If all four entries are independently drawn with the same marginals, the two diagonal products are independent. Each product is positive with probability $5/8$, so equality has probability $(5/8)^2+(3/8)^2=17/32$. The [local checker](../code/claims/openai_overview.py) also enumerates the 8 and 16 weighted inputs. This finite calculation tests the difference between copying a bit and drawing a second bit. The manuscript’s asymptotic remains an external claim.
+**Local control.** Give each independent sign probability $3/4$ of being positive. In a symmetric two-by-two matrix with rows $(a,b),(b,d)$ the determinant vanishes exactly when $a=d$, with probability $5/8$. If all four entries are independently drawn with the same marginals, the two diagonal products are independent. Each product is positive with probability $5/8$, so equality has probability $(5/8)^2+(3/8)^2=17/32$. The [local checker](../../code/claims/openai_overview.py) also enumerates the 8 and 16 weighted inputs. This finite calculation tests the difference between copying a bit and drawing a second bit. The manuscript’s asymptotic remains an external claim.
 
 [CMP-005](cmp-005.md) · [CMP-018](cmp-018.md) · [CMP-031](cmp_031.md) · [Manuscript statement](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-sharp-singularity-rate-for-biased-symmetric-sign-matrices-October-4-2026/build/sections/01-introduction.tex#L2-L26) · [Manuscript and citation](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-sharp-singularity-rate-for-biased-symmetric-sign-matrices-October-4-2026/README.md)
 
@@ -102,7 +102,7 @@ The existing review also covers three central targets. Family 378 reports a coun
 
 ## Checks
 
-The [catalog checker](../code/claims/openai_overview.py) matches the overview against the independent manuscript map by exact family ID and decoded PDF path. It reconstructs the table from those sources and the two earlier local lists, verifies the selected statement and credit files, and checks the links from the DAG cards. Run `python -B experiments/computation/code/review_corpus.py replay --check-pdf-blobs` to hash all 730 local PDFs against the digest of their paths and Git blobs in the pinned upstream tree.
+The [catalog checker](../../code/claims/openai_overview.py) matches the overview against the independent manuscript map by exact family ID and decoded PDF path. It reconstructs the table from those sources and the two earlier local lists, verifies the selected statement and credit files, and checks the links from the DAG cards. Run `python -B experiments/computation/code/review_corpus.py replay --check-pdf-blobs` to hash all 730 local PDFs against the digest of their paths and Git blobs in the pinned upstream tree.
 
 ## Unresolved questions
 

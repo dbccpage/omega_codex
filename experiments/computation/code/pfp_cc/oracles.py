@@ -212,7 +212,7 @@ def compute_verifier_digest() -> str:
         return _VERIFIER_DIGEST_CACHE
     h = hashlib.sha256()
     for rel in ("pfp_cc/canonical.py", "pfp_cc/oracles.py", "pfp_cc/transition_verifier.py", "pfp_cc/prompt_family.py"):
-        p = PKG_ROOT / rel
+        p = Path(__file__).resolve().parent.parent / rel
         h.update(rel.encode("utf-8") + b"\0" + p.read_bytes() + b"\0")
     if YAML_PACKETS_DIR.is_dir():
         for pkt in sorted(YAML_PACKETS_DIR.glob("*.yaml")):

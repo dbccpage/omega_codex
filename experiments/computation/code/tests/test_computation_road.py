@@ -24,7 +24,7 @@ from typing import Any
 
 SUITE_DIR = Path(__file__).resolve().parent
 CODE_DIR = SUITE_DIR.parent
-PACKAGE_DIR = CODE_DIR.parent / "from_u0_to_computation"
+PACKAGE_DIR = CODE_DIR.parent.joinpath("from_u0_to_computation")
 DEFAULT_OUTPUT_PATH = PACKAGE_DIR.joinpath("evidence", "python_suite_receipt.json")
 
 WORKER_MODULES = (
@@ -93,13 +93,23 @@ def load_sibling_module(module_name: str) -> Any:
     return module
 
 
+def receipt_path(path: Path) -> str:
+    """Keep the original package-relative names in the published receipt."""
+    if path.is_relative_to(PACKAGE_DIR):
+        return path.relative_to(PACKAGE_DIR).as_posix()
+    if path.parent == SUITE_DIR and path.name != "test_computation_road.py":
+        return f"code/tests/{path.name}"
+    return f"code/{path.name}"
+
+
 def discover_code_py_files() -> list[Path]:
-    names = [CODE_DIR / f"{name}.py" for name in WORKER_MODULES]
-    names.extend(
-        SUITE_DIR / name
+    files = list(PACKAGE_DIR.joinpath("code").rglob("*.py"))
+    files.extend(CODE_DIR.joinpath(f"{name}.py") for name in WORKER_MODULES)
+    files.extend(
+        SUITE_DIR.joinpath(name)
         for name in ("__init__.py", "test_computation_road.py", "test_computation_road_suite.py")
     )
-    return sorted(names)
+    return sorted(files, key=receipt_path)
 
 
 def scan_source_ast_exactness(source: str, filename: str = "<memory>") -> list[dict[str, Any]]:
@@ -457,9 +467,11 @@ def run_suite_in_memory() -> dict[str, Any]:
 
     bad_ids: set[str] = set()
     for tc, _ in result.errors + result.failures:
+        tc = getattr(tc, "test_case", tc)
         bad_ids.add(f"{tc.__class__.__name__}.{tc._testMethodName}")
     skip_ids: set[str] = set()
     for tc, _ in result.skipped:
+        tc = getattr(tc, "test_case", tc)
         skip_ids.add(f"{tc.__class__.__name__}.{tc._testMethodName}")
 
     test_cases = []
@@ -488,7 +500,7 @@ def build_receipt() -> dict[str, Any]:
         raise AssertionError(f"Unit test suite failed: {unittest_summary}")
 
     py_files = discover_code_py_files()
-    rel_files = [p.relative_to(PACKAGE_DIR).as_posix() for p in py_files]
+    rel_files = [receipt_path(p) for p in py_files]
 
     ast_violations = 0
     forbidden_imports = 0

@@ -4,7 +4,7 @@ AuthorityEffect None
 
 ## Statement
 
-The paper index contains **114 unique rows**, each with its own title, source path, claimed scope, suggested action and proposed tracks. It gives 101 rows a positive relevance flag. A row recommends where to look. To find the evidence behind it, follow the row's source ID, its numbered scope document when available, and the comparator or manuscript named there. The crosswalk records the original line, a digest of that line, its catalog ID and its local comparison nodes. [Crosswalk](paper_routing.json) · [Original index snapshot](../sources/snapshot_recovery/computation_program_valuable_papers.jsonl)
+The paper index contains **114 unique rows**, each with its own title, source path, claimed scope, suggested action and proposed tracks. It gives 101 rows a positive relevance flag. A row recommends where to look. To find the evidence behind it, follow the row's source ID, its numbered scope document when available, and the comparator or manuscript named there. The crosswalk records the original line, a digest of that line, its catalog ID and its local comparison nodes. [Crosswalk](paper_routing.json) · [Original index snapshot](../../sources/snapshot_recovery/computation_program_valuable_papers.jsonl)
 
 ## Holds On (Terms)
 
@@ -34,4 +34,4 @@ Row 89 cites a directory about four-state Potts reconstruction. Family 229 links
 
 ## Lean / Rust / Receipt Pointers
 
-The checker resolves the original 114 line identities, joins numbered entries to the primary scope records, compares manuscript paths and distinct comparator filenames, and verifies the three local manuscript hashes. The Lean and Rust evidence belongs to the referenced computation claims. The handoff from a catalog suggestion to a proof still requires the original statement, its imports and a replay on the specified terms. [Checker](../code/claims/paper_routing.py) · [Crosswalk and counts](paper_routing.json) · [Local machine-cost proof](../lean/ComputationReview/TableSum.lean) · [Rust execution](../rust/src/table_sum.rs)
+The checker resolves the original 114 line identities, joins numbered entries to the primary scope records, compares manuscript paths and distinct comparator filenames, and verifies the three local manuscript hashes. The Lean and Rust evidence belongs to the referenced computation claims. The handoff from a catalog suggestion to a proof still requires the original statement, its imports and a replay on the specified terms. [Checker](../../code/claims/paper_routing.py) · [Crosswalk and counts](paper_routing.json) · [Local machine-cost proof](../../lean/ComputationReview/TableSum.lean) · [Rust execution](../../rust/src/table_sum.rs)

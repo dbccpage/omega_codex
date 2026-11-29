@@ -3968,6 +3968,21 @@ def verify_frozen_sources_manifests(repo_root: Path) -> dict[str, Any]:
     return {"checked_count": len(checked_files), "checked_files": checked_files}
 
 
+MONOGRAPH_SHARED_WORKERS = (
+    "ca_shortcut_and_hierarchy.py",
+    "dag_computation_census.py",
+    "exact_qi_circuit_replay.py",
+    "multiway_causal_check.py",
+    "prefix_complexity_census.py",
+    "toffoli_and_ski_check.py",
+    "tests/__init__.py",
+    "tests/test_computation_road.py",
+    "tests/test_computation_road_suite.py",
+    "review_bridges_check.py",
+    "erasure_census.py",
+)
+
+
 PR611_FORBIDDEN_SEGMENT_TUPLES: tuple[tuple[str, ...], ...] = (
     ("".join(("computation_file_", "catalog.jsonl")),),
     ("experiments", "computation", ".gitattributes"),
@@ -3977,6 +3992,8 @@ PR611_FORBIDDEN_SEGMENT_TUPLES: tuple[tuple[str, ...], ...] = (
     ("experiments", "computation", "".join(("source_", "inventory.jsonl"))),
     ("experiments", "computation", "code"),
     ("experiments", "computation", "derivations"),
+    ("experiments", "computation", "dag", "derivations"),
+    ("experiments", "computation", "dag", "".join(("computation_", "dag.json"))),
     ("experiments", "computation", "sources"),
 )
 
@@ -4332,7 +4349,14 @@ def audit_estate_ast_hygiene_and_links(ctx: E2EContext) -> dict[str, Any]:
     )
     require(u0_code.is_dir(), f"Missing {u0_code}")
     py_files = sorted(p for p in u0_code.rglob("*.py") if "__pycache__" not in p.parts)
-    require(len(py_files) >= 4, f"Expected >= 4 Python files in {u0_code}, found {len(py_files)}")
+    shared_code = u0_code.parents[1].joinpath("code")
+    for name in MONOGRAPH_SHARED_WORKERS:
+        if name in ("erasure_census.py", "review_bridges_check.py"):
+            continue
+        worker = shared_code.joinpath(name)
+        require(worker.is_file(), f"Missing monograph source {name}")
+        py_files.append(worker)
+    require(len(py_files) >= 12, f"Expected the 12 monograph sources, found {len(py_files)}")
     for pf in py_files:
         require_eq(scan_file_ast_exactness(pf), [], f"AST gate on {pf.name}")
         src = pf.read_text(encoding="utf-8")

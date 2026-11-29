@@ -24,7 +24,7 @@ The source identifies three parts of the printed Appendix C sketch that lack a c
 
 ### Source account
 
-The external files carry Anthropic's Apache-2.0 notice. The source inventory binds the exact bytes and identifies each review. Direct imports are in the proof-package import ledger. [Source inventory](../source_inventory.jsonl) · [Import ledger](external_package_imports.jsonl)
+The external files carry Anthropic's Apache-2.0 notice. The source inventory binds the exact bytes and identifies each review. Direct imports are in the proof-package import ledger. [Source inventory](../../source_inventory.jsonl) · [Import ledger](external_package_imports.jsonl)
 
 | Module | Role in the argument |
 | --- | --- |

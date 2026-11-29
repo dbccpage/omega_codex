@@ -337,7 +337,6 @@ def _cf_17(ctx: E2EContext) -> dict[str, Any]:
     qi_py = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
         "code",
         "exact_qi_circuit_replay.py",
     )
@@ -387,7 +386,6 @@ def _cf_19(ctx: E2EContext) -> dict[str, Any]:
     mw_py = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
         "code",
         "multiway_causal_check.py",
     )
@@ -463,7 +461,6 @@ def _cf_22(ctx: E2EContext) -> dict[str, Any]:
     wde_py = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "witnessed_difference_erasure",
         "code",
         "review_bridges_check.py",
     )
@@ -477,13 +474,13 @@ def _cf_23(ctx: E2EContext) -> dict[str, Any]:
     code_dir = ctx.repo_root.joinpath(
         "experiments", "computation", "from_u0_to_computation", "code"
     )
-    for script_name, args, ckey in (
-        ("signed_tensor_reframing_replay.py", ["--check"], "replay_cli_check"),
-        ("check_computation_monograph.py", [], "check_computation_monograph_live"),
-        ("test_computation_road.py", ["--check"], "road_check_std"),
+    for script, args, ckey in (
+        (code_dir.joinpath("signed_tensor_reframing_replay.py"), ["--check"], "replay_cli_check"),
+        (code_dir.joinpath("check_computation_monograph.py"), [], "check_computation_monograph_live"),
+        (code_dir.parents[1].joinpath("code", "tests", "test_computation_road.py"), ["--check"], "road_check_std"),
     ):
-        r = run_cmd(ctx, [*python_cmd_prefix(), str(code_dir.joinpath(script_name)), *args], cache_key=ckey)
-        require_eq(r.returncode, 0, f"{script_name} failed: {r.stderr}")
+        r = run_cmd(ctx, [*python_cmd_prefix(), str(script), *args], cache_key=ckey)
+        require_eq(r.returncode, 0, f"{script.name} failed: {r.stderr}")
     return {"frozen_files_verified": man_res["checked_count"]}
 
 

@@ -4,7 +4,7 @@ AuthorityEffect None
 
 ## Statement
 
-Give a deterministic reader a table with one independent Boolean entry for each word of length $d$. It may adapt its next point query to the answers so far and must return the exact sum of the entries. **The minimum worst-case query budget is $2^d$.** In fact, every correct reader asks every one of those addresses on every input table. Reading them in order attains the bound. The local Lean proof permits requests at other word lengths and counts repeated requests. [Local proof](../lean/ComputationReview/TableSum.lean)
+Give a deterministic reader a table with one independent Boolean entry for each word of length $d$. It may adapt its next point query to the answers so far and must return the exact sum of the entries. **The minimum worst-case query budget is $2^d$.** In fact, every correct reader asks every one of those addresses on every input table. Reading them in order attains the bound. The local Lean proof permits requests at other word lengths and counts repeated requests. [Local proof](../../lean/ComputationReview/TableSum.lean)
 
 The ETH development by Claude (Anthropic) gives a different measurement of the same task on bounded natural-valued entries. Its example runs one machine at every depth. It enters and returns from both solver calls and table-routing calls. If a lookup at the outer table costs $t$, the source recurrence for this machine is
 
@@ -14,7 +14,7 @@ W(d+1,t)   = 2(W(d,t+2) + 2) + 1
 W(d,t) + 5 = 2^d · (t + 2d + 5).
 ```
 
-At depth three and unit price, the execution reads eight words, adds seven pairs of numbers, enters 38 calls and returns from 38. That gives 91 charged operations. The exported upstream run bound permits 96. Its sharper recurrence already appears as `cost_toy` in the source. The local work proves the Boolean query minimum, rechecks the recurrence in Lean, and exercises a separate frame-by-frame execution in Rust. [Upstream recurrence and run, lines 121–139](https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/machines/Tower/Toy/Meets.lean#L121-L139) · [Local execution](../rust/src/table_sum.rs)
+At depth three and unit price, the execution reads eight words, adds seven pairs of numbers, enters 38 calls and returns from 38. That gives 91 charged operations. The exported upstream run bound permits 96. Its sharper recurrence already appears as `cost_toy` in the source. The local work proves the Boolean query minimum, rechecks the recurrence in Lean, and exercises a separate frame-by-frame execution in Rust. [Upstream recurrence and run, lines 121–139](https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/machines/Tower/Toy/Meets.lean#L121-L139) · [Local execution](../../rust/src/table_sum.rs)
 
 ## Holds On (Terms)
 
@@ -63,4 +63,4 @@ Counting entries over $2^d$ independent positions gives an exponential query bou
 
 ## Lean / Rust / Receipt Pointers
 
-The proof imports the locally inventoried binary-word enumeration and duplicate-free length comparison from `FromU0ToComputation.AlgorithmicComplexity`. Its source and compiled module are both hash-bound. The kernel reports `propext` and `Quot.sound` for the exact-budget theorem. The scan theorem uses `propext` alone. The Rust interpreter uses standard-library vectors and checks every Boolean table through depth three, all single missing entries through depth four, and ordered addresses, charges and maximum frame count through depth eight. The receipt distinguishes the pinned external source readings from the native local replays. [Lean](../lean/ComputationReview/TableSum.lean) · [Rust](../rust/src/table_sum.rs) · [Checker](../code/claims/table_sum.py) · [Receipt](table_sum.json)
+The proof imports the locally inventoried binary-word enumeration and duplicate-free length comparison from `FromU0ToComputation.AlgorithmicComplexity`. Its source and compiled module are both hash-bound. The kernel reports `propext` and `Quot.sound` for the exact-budget theorem. The scan theorem uses `propext` alone. The Rust interpreter uses standard-library vectors and checks every Boolean table through depth three, all single missing entries through depth four, and ordered addresses, charges and maximum frame count through depth eight. The receipt distinguishes the pinned external source readings from the native local replays. [Lean](../../lean/ComputationReview/TableSum.lean) · [Rust](../../rust/src/table_sum.rs) · [Checker](../../code/claims/table_sum.py) · [Receipt](table_sum.json)

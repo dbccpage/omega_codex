@@ -118,12 +118,27 @@ EPISTEMIC_TERM_REGEXES: tuple[str, ...] = (
     ),
 )
 
+RELOCATED_WORKERS = (
+    "ca_shortcut_and_hierarchy.py",
+    "dag_computation_census.py",
+    "exact_qi_circuit_replay.py",
+    "multiway_causal_check.py",
+    "prefix_complexity_census.py",
+    "toffoli_and_ski_check.py",
+    "tests/__init__.py",
+    "tests/test_computation_road.py",
+    "tests/test_computation_road_suite.py",
+    "review_bridges_check.py",
+)
+RELOCATED_PATHS = frozenset(f"experiments/computation/code/{name}" for name in (*RELOCATED_WORKERS, "erasure_census.py"))
+
 PR611_EXACT_FORBIDDEN_PATHS = frozenset(
     {
         "computation_file_catalog.jsonl",
         "experiments/computation/.gitattributes",
         "experiments/computation/README.md",
         "experiments/computation/computation_dag.json",
+        "experiments/computation/dag/computation_dag.json",
         "experiments/computation/import_ledger.jsonl",
         "experiments/computation/source_inventory.jsonl",
     }
@@ -132,6 +147,7 @@ PR611_EXACT_FORBIDDEN_PATHS = frozenset(
 PR611_FORBIDDEN_PREFIXES: tuple[str, ...] = (
     "experiments/computation/code/",
     "experiments/computation/derivations/",
+    "experiments/computation/dag/derivations/",
     "experiments/computation/sources/",
 )
 
@@ -359,6 +375,14 @@ def _walk_confined_path(
     cur = base_dir.resolve()
     if not cur.is_relative_to(repo_root_resolved):
         return False, False, None, f"Base directory escapes repository root: {base_dir}"
+
+    # Only the direct, physical citation to a relocated worker may cross the shared code directory.
+    target = cur.joinpath(raw_rel).resolve()
+    if target.is_relative_to(repo_root_resolved) and target.is_file():
+        logical = target.relative_to(repo_root_resolved).as_posix()
+        direct = Path(os.path.relpath(target, cur)).as_posix()
+        if logical in RELOCATED_PATHS and raw_rel == direct:
+            return True, False, target, logical
 
     parts = raw_rel.replace("\\", "/").split("/")
     hit_pr611 = False
@@ -1553,7 +1577,7 @@ def validate_markdown_file_links(
                 continue
             resolved_target = maybe_target
             target_rel = info_or_rel
-            if is_pr611_forbidden_rel(target_rel):
+            if target_rel not in RELOCATED_PATHS and is_pr611_forbidden_rel(target_rel):
                 violations.append(
                     CheckViolation(
                         "pr611_link",
@@ -2614,9 +2638,12 @@ def check_monograph_tree(repo_root: Path, *, fixture: bool = False) -> dict[str,
         py_targets.extend(
             sorted(p for p in code_dir.rglob("*.py") if "__pycache__" not in p.parts)
         )
-    wde_bridge_py = wde_dir.joinpath("code", "review_bridges_check.py")
-    if wde_bridge_py.is_file():
-        py_targets.append(wde_bridge_py)
+    for name in RELOCATED_WORKERS:
+        worker = pkg_dir.parent.joinpath("code", name)
+        if worker.is_file():
+            py_targets.append(worker)
+        else:
+            violations.append(CheckViolation("missing_worker", worker.relative_to(repo_resolved).as_posix(), 0, "Missing relocated worker"))
 
     for py_p in py_targets:
         counts["python_files_checked"] += 1
@@ -2699,6 +2726,9 @@ def build_minimal_valid_stage(stage_root: Path) -> None:
     )
 
     _write_lf(lean_dir.joinpath("Mod.lean"), "-- line 1\n-- line 2\ndef xVal : Nat := 1\n")
+
+    for name in RELOCATED_WORKERS:
+        _write_lf(code_dir.parent.parent.joinpath("code", name), "# Fixture worker\n".rstrip() + chr(10))
 
     worker_src = CODE_DIR.joinpath("signed_tensor_reframing_replay.py")
     code_dir.mkdir(parents=True, exist_ok=True)

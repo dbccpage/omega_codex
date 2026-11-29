@@ -131,7 +131,7 @@ def _rw_03(ctx: E2EContext) -> dict[str, Any]:
     """Cubic phase-sum & Hadamard-CCZ amplitude pipeline (QuantumCircuitBridge -> DER-193 -> #4-SAT)."""
     # Step 1: Certify Z[i] QuantumCircuitBridge replay
     qi_py = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "code", "exact_qi_circuit_replay.py"
+        "experiments", "computation", "code", "exact_qi_circuit_replay.py"
     )
     r_qi = run_cmd(ctx, [*python_cmd_prefix(), str(qi_py), "--check"], cache_key="qi_replay_check")
     require_eq(r_qi.returncode, 0, "Step 1 exact_qi_circuit_replay --check")
@@ -294,10 +294,10 @@ def _rw_06(ctx: E2EContext) -> dict[str, Any]:
     """Discovery-Projection-Reconstruction cross-estate synthesis (U0 <-> WDE <-> Chalmers)."""
     # Step 1: Execute all 3 cross-estate replay checks
     mw_py = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "code", "multiway_causal_check.py"
+        "experiments", "computation", "code", "multiway_causal_check.py"
     )
     wde_py = ctx.repo_root.joinpath(
-        "experiments", "computation", "witnessed_difference_erasure", "code", "review_bridges_check.py"
+        "experiments", "computation", "code", "review_bridges_check.py"
     )
     sr_py = ctx.repo_root.joinpath(
         "experiments", "computation", "from_u0_to_computation", "code", "signed_tensor_reframing_replay.py"
@@ -357,7 +357,7 @@ def _rw_07(ctx: E2EContext) -> dict[str, Any]:
     # Step 4: Run test_computation_road.py --check
     rd = run_cmd(
         ctx,
-        [*python_cmd_prefix(), str(code_dir.joinpath("test_computation_road.py")), "--check"],
+        [*python_cmd_prefix(), str(code_dir.parents[1].joinpath("code", "tests", "test_computation_road.py")), "--check"],
         cache_key="road_check_std",
     )
     require_eq(rd.returncode, 0, "Step 4 test_computation_road.py --check")
