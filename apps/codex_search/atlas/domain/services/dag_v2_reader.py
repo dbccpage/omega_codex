@@ -513,6 +513,32 @@ def build_thin_heatmap_model(
     )
 
 
+def _featured_derivation_links(model: Mapping[str, Any]) -> str:
+    """HTML anchors for each pilot reading and its Markdown, JSON and BibTeX exports."""
+    pages = model.get("pilot_pages") or []
+    if not isinstance(pages, list):
+        return ""
+    items: list[str] = []
+    labels = (
+        ("href", "Read {claim}"),
+        ("markdown_href", "{claim} Markdown"),
+        ("json_href", "{claim} JSON"),
+        ("bibtex_href", "{claim} BibTeX"),
+    )
+    for pilot in pages:
+        if not isinstance(pilot, Mapping):
+            continue
+        claim = str(pilot.get("id") or "")
+        for key, template in labels:
+            href = pilot.get(key)
+            if not isinstance(href, str) or not href:
+                continue
+            if any(ord(ch) < 32 for ch in href) or "\\" in href or href.startswith("//") or ":" in href:
+                continue
+            items.append(f'<a href="{_escape_html(href)}">{_escape_html(template.format(claim=claim))}</a>')
+    return "".join(items)
+
+
 def render_thin_heatmap_html(model: Mapping[str, Any]) -> str:
     """Render standalone, accessible, XSS-safe DOM-only horizontal heat-map reader HTML."""
     edition = _escape_html(str(model.get("edition_revision", "")))
@@ -523,6 +549,8 @@ def render_thin_heatmap_html(model: Mapping[str, Any]) -> str:
         .replace(">", "\\u003e")
         .replace("&", "\\u0026")
     )
+    featured = _featured_derivation_links(model)
+    featured_hidden = "" if featured else " hidden"
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -571,7 +599,7 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
   <input id="search" type="search" placeholder="ID, title or layer" style="padding:6px 10px;width:260px">
   <span id="edge-summary" class="mono"></span>
 </div>
-<nav id="pilot-links" aria-label="Featured derivations" hidden></nav>
+<nav id="pilot-links" aria-label="Featured derivations"{featured_hidden}>{featured}</nav>
 <nav id="stages" aria-label="Reading stages and unplaced nodes"></nav>
 <div id="legend" class="legend" aria-label="Status legend"></div>
 <section id="list-panel" class="panel" aria-label="Filtered nodes"><h2 id="list-title">Nodes</h2><div id="rows"></div>
@@ -613,14 +641,6 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
   let page = 0;
   const pageSize = 100;
   const stageLabel = stage => stage.toLowerCase().replaceAll("_", " ");
-  const pilotLinks = document.getElementById("pilot-links");
-  for (const pilot of DATA.pilot_pages || []) {{
-    const a = document.createElement("a");
-    a.href = pilot.href;
-    a.textContent = "Read " + pilot.id;
-    pilotLinks.appendChild(a);
-  }}
-  pilotLinks.hidden = !pilotLinks.children.length;
   const edgeParts = Object.entries(DATA.edge_gate_status_counts).map(([k,v]) => k + ": " + v);
   document.getElementById("edge-summary").textContent = "Edges (" + DATA.edge_count + "): " + (edgeParts.join(", ") || "none");
 
@@ -778,11 +798,20 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
       showSources("Prose sources", node.media.prose);
       const pilot = (DATA.pilot_pages || []).find(page => page.id === node.id);
       if (pilot) {{
-        const a = document.createElement("a");
-        a.className = "tab-link";
-        a.href = pilot.href;
-        a.textContent = "Read the illustrated derivation";
-        pane.appendChild(a);
+        const exports = [
+          [pilot.href, "Read the illustrated derivation"],
+          [pilot.markdown_href, "Markdown"],
+          [pilot.json_href, "JSON"],
+          [pilot.bibtex_href, "BibTeX"]
+        ];
+        for (const [href, label] of exports) {{
+          if (typeof href !== "string" || !href || href.includes(":") || href.startsWith("//") || href.includes("\\\\")) continue;
+          const a = document.createElement("a");
+          a.className = "tab-link";
+          a.href = href;
+          a.textContent = label;
+          pane.appendChild(a);
+        }}
       }}
     }} else if (activeTab === "Lean") {{
       showSources("Lean source", node.media.lean);
