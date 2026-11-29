@@ -41,3 +41,7 @@ py -3 governance/rust/index_records.py gaps --crate omega_mub --limit 20
 ```
 
 See `code/rust/Makefile` for standard target names (`check-contracts`, `verify-scores`, `test-oracles`, `delta-manifest`, `build-index`, `clean`).
+
+## Normal forms application review
+
+See [the six-form application policy](records/src/checks/normal_forms/README.md) for current source bindings, known checker gaps, and the consistency check. All six reviewed forms remain blocked for certification.

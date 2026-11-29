@@ -62,7 +62,7 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 | **Maintained `omega_codex` Lean Roots & Libraries** | `ZeroEquivalence.lean`, `PrimitiveDifference.lean`, `MirrorNonIdentification.lean`, `lean4/OmegaCodex/`, `lean4/DerivationSources/` (`RecoveryRegime`), `lean4/WitnessedDifference/`, `lean4/LGGR/`, `lean4/FiniteToContinuum/` | Existing repo estate | Reuse-first mapping required per slice |
 | **Maintained `omega_codex` DAG & Education** | `dag/derivations/01_pregenesis/` .. `08_succession/`, `education/` | Existing repo estate | Read via Atlas packet before each slice; preserve open boundaries (`tfq_0332`, `tfq_0355`) |
 | **External Physics & Cosmology Corpus** | `_ow/penrose/` (5 CCC papers + transcripts) | 15 tracked files (+ `raw/` capture) | Cleaned & provenance-tagged in Saga 0 |
-| **Offline Historical Archives** | Supplied incrementally by Jeremy | Pending intake | Tracked in explicit `pending_intake` ledger; never guessed |
+| **Offline Historical Archives** | Jeremy selects material for intake | Outside the current review | [S7.4 scope decision](Campaign_Audit.md#offline-archive-scope) |
 
 ---
 
@@ -104,7 +104,7 @@ The [native observer](../../../lean4/OmegaCodexEschaton/Observation.lean) comple
 
 For archival recovery, pull the declarations the lesson uses, pin their source and test the maintained statements. The [PreMssn profile lesson](Genesis_Reconstruction.md#what-the-archive-already-proved) captures the first such overlap. The historical project also contains image, word-recovery and pointed graph results. The ledger tracks their separate scope. Consider a path-scoped CI receipt replay for changes to the Eschaton modules and their inputs.
 
-Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-52 Rust path. For DER-9704, locate an actual owner check or record the missing binding as open. Regenerate the affected registries, compare the before/after failure lists, and run all three estate gates before reporting a repair.
+The [S7.4 DAG maintenance record](verification/s74_dag_maintenance.json) compares all three repository checks before and after repairing the four WDP receipt paths and the DER-52 Rust locators. DER-9704 has a Lean receipt and an open Rust binding. All three checks still exit 1. The builder stops at the legacy Python-to-Rust path mapping, the validator at DER-53, and the migration check at DER-9706.
 
 ### Saga 2 — Primitive Difference, First Distinction & Authorization Boundaries
 *Goal: Reconstruct and cross-link the foundational distinction, involution/categorical initiality, and report-collision families while protecting open authorization boundaries.* (~25–30 PRs)
@@ -219,7 +219,7 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 ## 5. Summary of Artifact Scope (Claim Hygiene Statement)
 
-1. **What this Epic supports:** A concrete division of labor across Jeremy, ChatGPT, Codex, Gemini, and Grok; explicit git/worktree/build fences preventing repository collisions; and a complete Saga/Story map covering all 75 `19L57G1` `Derivation/` files, all 127 `research/` folders (2,915 files), maintained `omega_codex` modules/DAG areas, `_ow/penrose/`, and pending offline archives.
+1. **What this Epic supports:** A concrete division of labor across Jeremy, ChatGPT, Codex, Gemini, and Grok; explicit git/worktree/build fences preventing repository collisions; and a complete Saga/Story map covering all 75 `19L57G1` `Derivation/` files, all 127 `research/` folders (2,915 files), maintained `omega_codex` modules/DAG areas, `_ow/penrose/`, and Jeremy’s decision on offline archive scope.
 2. **What it does not support:** It does not claim that unreviewed source files are already verified, that the 14-day / ~250-PR schedule overrides proof or review quality, or that any open physical/L1/authorization gap has been closed.
 3. **Current formal scope.** The seed, unary observer correspondence, and maintained observer reconstruction have distinct receipts. The ledger records their coverage by declaration.
 4. **Review the reconstruction.** The [campaign audit](Campaign_Audit.md#review-the-slices-in-order) links each story to its PR. The [source comparison](Campaign_Audit.md#which-archived-sources-does-lake-actually-use) identifies the files covered by the historical archive and by the registered Lake target.
