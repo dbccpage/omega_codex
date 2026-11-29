@@ -41,9 +41,9 @@ represented by null or an absent field. The term ID supplies the immutable
 label; `term_definer` records the changing node relationship.
 
 A replay reuses the tip when its digest matches. Restoring a previously recorded
-snapshot makes a new revision. Writers through this adapter serialize through a
-PostgreSQL transaction advisory lock. A different snapshot requires a strictly
-later finite effective time. Live views show data effective at the transaction
+snapshot makes a new revision. The PostgreSQL adapter uses a transaction
+advisory lock and reads the revision tip at READ COMMITTED after acquiring the
+lock. A different snapshot requires a strictly later finite effective time. Live views show data effective at the transaction
 time, and receipts must match both the artifact and its owner by that time.
 A removed node remains available in its earlier intervals.
 

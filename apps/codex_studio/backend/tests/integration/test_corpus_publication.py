@@ -93,11 +93,22 @@ def test_tip_reuse_removal_and_restoration(clean_corpus_engine: Engine) -> None:
         assert conn.scalar(text("SELECT statement FROM codex_studio.term WHERE term_id = 'T'")) == "T"
 
 
-def test_concurrent_ingests_wait_and_publish_one_chain(clean_corpus_engine: Engine) -> None:
+@pytest.mark.parametrize("isolation_level", ["READ COMMITTED", "REPEATABLE READ"])
+def test_concurrent_ingests_wait_and_publish_one_chain(
+    clean_corpus_engine: Engine, isolation_level: str
+) -> None:
     engine = clean_corpus_engine
-    repo = _repository(engine)
+    option = isolation_level.lower().replace(" ", r"\ ")
+    writer_engine = create_engine(
+        engine.url, connect_args={"options": "-c default_transaction_isolation=" + option}
+    )
+    repo = _repository(writer_engine)
     a, b = _snapshot("N-1"), _snapshot("N-2")
-    with ThreadPoolExecutor(max_workers=2) as pool:
+    with contextlib.ExitStack() as cleanup:
+        cleanup.callback(writer_engine.dispose)
+        pool = cleanup.enter_context(ThreadPoolExecutor(max_workers=2))
+        with writer_engine.connect() as writer:
+            assert writer.scalar(text("SHOW default_transaction_isolation")) == isolation_level.lower()
         with engine.begin() as lock:
             lock.execute(text("SELECT pg_advisory_xact_lock(712438201, 1)"))
             first = pool.submit(repo.ingest_snapshot, a, T1)
@@ -113,7 +124,9 @@ def test_concurrent_ingests_wait_and_publish_one_chain(clean_corpus_engine: Engi
                     if waiting == 2:
                         break
                     sleep(0.02)
-                assert waiting == 2
+                assert waiting == 2, [
+                    future.result() for future in (first, second) if future.done()
+                ]
         first_result, second_result = first.result(15), second.result(15)
     last = second_result.unwrap()
     assert _node_ids(engine) == {"N-2"}

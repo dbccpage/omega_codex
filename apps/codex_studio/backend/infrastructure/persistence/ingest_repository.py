@@ -101,7 +101,8 @@ class PostgresCorpusIngestRepository:
         """Apply idempotent bulk COPY + SQL SCD Type 2 diff for the full snapshot."""
         try:
             with self.engine.begin() as sa_conn:
-                # Serialize the revision tip read and publication in this database.
+                # A waiting writer must see the preceding commit on its first tip read.
+                sa_conn.execute(text("SET TRANSACTION ISOLATION LEVEL READ COMMITTED"))
                 sa_conn.execute(text("SELECT pg_advisory_xact_lock(712438201, 1)"))
                 latest_row = sa_conn.execute(
                     text(
