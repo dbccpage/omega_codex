@@ -11,7 +11,6 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "code"))
-from deposit_paths import walk_files
 
 MANIFEST_NAME = "MANIFEST.sha256"
 SUMS_NAME = "SHA256SUMS"
@@ -39,6 +38,8 @@ def package_root() -> Path:
 
 
 def iter_files(root: Path) -> list[Path]:
+    from deposit_paths import walk_files
+
     return walk_files(root, EXCLUDED_DIRS, EXCLUDED_NAMES, EXCLUDED_SUFFIXES)
 
 
@@ -65,7 +66,10 @@ def render_sums(root: Path, manifest: Path) -> str:
 
 def main(argv: list[str]) -> int:
     root = package_root()
-    if (root.parent / "000_eschaton/paper.md").is_file() and not (root / "paper.md").is_file():
+    if (root / "RELEASE_RETIRED").is_file() or (
+        (root.parent / "000_eschaton/paper.md").is_file()
+        and not (root / "paper.md").is_file()
+    ):
         print("This package was consolidated. Its README links to the historical release tree.")
         return 1
     manifest = root / MANIFEST_NAME

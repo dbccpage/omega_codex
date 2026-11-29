@@ -4,7 +4,7 @@ defaultTargets = ["DemandAndRecovery"]
 
 [[lean_lib]]
 name = "Paper001"
-srcDir = "../../../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4"
+srcDir = "../../../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4"
 
 [[lean_lib]]
 name = "DemandAndRecovery"
