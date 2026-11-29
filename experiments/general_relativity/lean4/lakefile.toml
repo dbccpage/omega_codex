@@ -36,6 +36,11 @@ roots = [
   "GR002.ObserverCovariantPairing",
   "GR002.PatchGluingHorizon",
   "GR002.ConformalScaleDescent",
+  "GR002.ReggeFiniteAction",
+  "GR002.RaveraDfmCartanRegge",
+  "GR002.HorizonReportFibre",
+  "GR002.ObserverRefinementAndLGGR",
+  "GR002.WittenSpectralPairing",
 ]
 
 [[lean_lib]]

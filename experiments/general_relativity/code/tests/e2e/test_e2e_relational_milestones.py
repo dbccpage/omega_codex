@@ -692,9 +692,10 @@ def test_f1_t1_lean4_intrinsic_lorentzian_regge_compiles_core_only(
     e2e: Any, gr_lean4_dir: Path, tmp_path: Path
 ) -> None:
     """T1-F1-05: ``GR002/IntrinsicLorentzianRegge.lean`` compiles in Core Lean 4 only."""
-    _audit_lean_module(
+    audited = _audit_lean_module(
         e2e, gr_lean4_dir, "IntrinsicLorentzianRegge", ["SqTable", "cmMat", "gramMat"], tmp_path
     )
+    assert audited == gr_lean4_dir / "GR002" / "IntrinsicLorentzianRegge.lean"
 
 
 @pytest.mark.tier1
@@ -702,7 +703,7 @@ def test_f2_t1_strong_lp_duality_lean_compiles_and_exposes_core_theorems(
     e2e: Any, gr_lean4_dir: Path, tmp_path: Path
 ) -> None:
     """T1-F2-01: ``GR002/StrongLPDuality.lean`` compiles and exposes all 4 strong LP theorems."""
-    _audit_lean_module(
+    audited = _audit_lean_module(
         e2e,
         gr_lean4_dir,
         "StrongLPDuality",
@@ -714,6 +715,7 @@ def test_f2_t1_strong_lp_duality_lean_compiles_and_exposes_core_theorems(
         ],
         tmp_path,
     )
+    assert audited == gr_lean4_dir / "GR002" / "StrongLPDuality.lean"
 
 
 @pytest.mark.tier1
@@ -731,7 +733,7 @@ def test_f2_t1_strong_lp_duality_axioms_standard_only(
     e2e: Any, gr_lean4_dir: Path, tmp_path: Path
 ) -> None:
     """T1-F2-03: All 4 strong LP theorems use only {propext, Classical.choice, Quot.sound}."""
-    _audit_lean_module(
+    audited = _audit_lean_module(
         e2e,
         gr_lean4_dir,
         "StrongLPDuality",
@@ -743,6 +745,7 @@ def test_f2_t1_strong_lp_duality_axioms_standard_only(
         ],
         tmp_path,
     )
+    assert audited == gr_lean4_dir / "GR002" / "StrongLPDuality.lean"
 
 
 @pytest.mark.tier1
@@ -928,7 +931,7 @@ def test_f3_t1_lean4_observer_covariant_pairing_compiles_core_only(
     e2e: Any, gr_lean4_dir: Path, tmp_path: Path
 ) -> None:
     """T1-F3-05: ``GR002/ObserverCovariantPairing.lean`` compiles in Core Lean 4 only."""
-    _audit_lean_module(
+    audited = _audit_lean_module(
         e2e,
         gr_lean4_dir,
         "ObserverCovariantPairing",
@@ -941,6 +944,7 @@ def test_f3_t1_lean4_observer_covariant_pairing_compiles_core_only(
         ],
         tmp_path,
     )
+    assert audited == gr_lean4_dir / "GR002" / "ObserverCovariantPairing.lean"
 
 
 @pytest.mark.tier1
@@ -1293,13 +1297,14 @@ def test_f7_t1_lean4_conformal_scale_descent_compiles_core_only(
     e2e: Any, gr_lean4_dir: Path, tmp_path: Path
 ) -> None:
     """T1-F7-05: ``GR002/ConformalScaleDescent.lean`` compiles in Core Lean 4 only."""
-    _audit_lean_module(
+    audited = _audit_lean_module(
         e2e,
         gr_lean4_dir,
         "ConformalScaleDescent",
         ["ZeroRel", "ObsQuotient", "ActiveObstruction", "ExternalScaleTerms", "descend_exists_iff"],
         tmp_path,
     )
+    assert audited == gr_lean4_dir / "GR002" / "ConformalScaleDescent.lean"
 
 
 @pytest.mark.tier1
@@ -1369,13 +1374,14 @@ def test_f8_t1_lean4_descend_exists_iff_and_dichotomy_theorems_axioms_clean(
     e2e: Any, gr_lean4_dir: Path, tmp_path: Path
 ) -> None:
     """T1-F8-05: ``descend_exists_iff`` and dichotomy theorems use Core standard axioms only."""
-    _audit_lean_module(
+    audited = _audit_lean_module(
         e2e,
         gr_lean4_dir,
         "ConformalScaleDescent",
         ["descend_exists_iff", "ActiveObstruction"],
         tmp_path,
     )
+    assert audited == gr_lean4_dir / "GR002" / "ConformalScaleDescent.lean"
 
 
 @pytest.mark.tier1
@@ -1497,10 +1503,12 @@ def test_f1_t2_refuses_float_and_bool_edge_squares(e2e: Any) -> None:
     _require_complex_factory(e2e)
     bad_float = dict(_canonical_lorentz_4simplex_squares())
     bad_float[(0, 1)] = -1.0  # type: ignore[assignment]
-    _assert_refusal(_construct_intrinsic_4complex, e2e, bad_float, [(0, 1, 2, 3, 4)])
+    refusal = _assert_refusal(_construct_intrinsic_4complex, e2e, bad_float, [(0, 1, 2, 3, 4)])
+    assert refusal is not None
     bad_bool = dict(_canonical_lorentz_4simplex_squares())
     bad_bool[(0, 1)] = True  # type: ignore[assignment]
-    _assert_refusal(_construct_intrinsic_4complex, e2e, bad_bool, [(0, 1, 2, 3, 4)])
+    refusal = _assert_refusal(_construct_intrinsic_4complex, e2e, bad_bool, [(0, 1, 2, 3, 4)])
+    assert refusal is not None
 
 
 @pytest.mark.tier2
@@ -1519,7 +1527,7 @@ def test_f1_t2_rejects_degenerate_zero_cayley_menger_minor(e2e: Any) -> None:
         (2, 4): Fraction(0),
         (3, 4): Fraction(0),
     }
-    _assert_refusal(_construct_intrinsic_4complex, e2e, degen, [(0, 1, 2, 3, 4)])
+    assert _assert_refusal(_construct_intrinsic_4complex, e2e, degen, [(0, 1, 2, 3, 4)]) is not None
 
 
 @pytest.mark.tier2
@@ -1527,7 +1535,7 @@ def test_f1_t2_rejects_wrong_signature_euclidean_4_0(e2e: Any) -> None:
     """T2-F1-03: Rejects Euclidean (4,0) 4-simplex where all s_ij = 1."""
     _require_complex_factory(e2e)
     eucl = {(i, j): Fraction(1) for i in range(5) for j in range(i + 1, 5)}
-    _assert_refusal(_construct_intrinsic_4complex, e2e, eucl, [(0, 1, 2, 3, 4)])
+    assert _assert_refusal(_construct_intrinsic_4complex, e2e, eucl, [(0, 1, 2, 3, 4)]) is not None
 
 
 @pytest.mark.tier2
@@ -1546,7 +1554,7 @@ def test_f1_t2_rejects_wrong_signature_split_2_2(e2e: Any) -> None:
         (2, 3): Fraction(0),
         (2, 4): Fraction(0),
     }
-    _assert_refusal(_construct_intrinsic_4complex, e2e, split, [(0, 1, 2, 3, 4)])
+    assert _assert_refusal(_construct_intrinsic_4complex, e2e, split, [(0, 1, 2, 3, 4)]) is not None
 
 
 @pytest.mark.tier2
@@ -1640,7 +1648,7 @@ def test_f2_t2_strong_duality_zero_weights_degenerate_box(
     _audit_lean_module(
         e2e, gr_lean4_dir, "StrongLPDuality", ["weighted_l1_strong_duality_exists"], tmp_path
     )
-    _run_lean_module_probe(
+    stdout, _ = _run_lean_module_probe(
         e2e,
         gr_lean4_dir,
         tmp_path,
@@ -1664,6 +1672,7 @@ def test_f2_t2_strong_duality_zero_weights_degenerate_box(
         "#print axioms e2e_f2_t2_02_zero_weights_inst\n"
         "end E2EProbes\n",
     )
+    assert "e2e_f2_t2_02_zero_weights_inst" in stdout
 
 
 @pytest.mark.tier2
@@ -1672,7 +1681,7 @@ def test_f2_t2_strong_duality_empty_index_m_zero_or_n_zero(
 ) -> None:
     """T2-F2-03: Empty m=0 or n=0 problem elaborates cleanly in Core Lean 4 with gap=0."""
     _audit_lean_module(e2e, gr_lean4_dir, "StrongLPDuality", ["lp_strong_duality_exists"], tmp_path)
-    _run_lean_module_probe(
+    stdout, _ = _run_lean_module_probe(
         e2e,
         gr_lean4_dir,
         tmp_path,
@@ -1702,6 +1711,7 @@ def test_f2_t2_strong_duality_empty_index_m_zero_or_n_zero(
         "#print axioms e2e_f2_t2_03_empty_mn_inst\n"
         "end E2EProbes\n",
     )
+    assert "e2e_f2_t2_03_empty_mn_inst" in stdout
 
 
 @pytest.mark.tier2
@@ -1710,7 +1720,7 @@ def test_f2_t2_farkas_infeasible_system_produces_certificate(
 ) -> None:
     """T2-F2-04: Infeasible A=[[1],[-1]], b=[0,-1] admits Farkas witness via farkas_core."""
     _audit_lean_module(e2e, gr_lean4_dir, "StrongLPDuality", ["farkas_core"], tmp_path)
-    _run_lean_module_probe(
+    stdout, _ = _run_lean_module_probe(
         e2e,
         gr_lean4_dir,
         tmp_path,
@@ -1743,6 +1753,7 @@ def test_f2_t2_farkas_infeasible_system_produces_certificate(
         "#print axioms e2e_f2_t2_04_farkas_inst\n"
         "end E2EProbes\n",
     )
+    assert "e2e_f2_t2_04_farkas_inst" in stdout
 
 
 @pytest.mark.tier2
@@ -1774,8 +1785,8 @@ def test_f3_t2_refuses_nonpositive_zero_and_negative_boost_t(e2e: Any) -> None:
     obs = _construct_observer_frame(e2e, dim=4)
     n4 = _n4_matrix()
     for bad_t in (Fraction(0), Fraction(-1, 2)):
-        _assert_refusal(trans_fn, n4, obs, bad_t)
-        _assert_refusal(boost_fn, bad_t, 4)
+        assert _assert_refusal(trans_fn, n4, obs, bad_t) is not None
+        assert _assert_refusal(boost_fn, bad_t, 4) is not None
 
 
 @pytest.mark.tier2
@@ -1787,10 +1798,10 @@ def test_f3_t2_refuses_float_and_bool_in_pairing_and_boost(e2e: Any) -> None:
     trans_fn = e2e.require_public_api("gr_l1.domain.regge.lorentz_norm", ["joint_boost_transport"])
     obs = _construct_observer_frame(e2e, dim=4)
     n4 = _n4_matrix()
-    _assert_refusal(trans_fn, n4, obs, 2.0)
-    _assert_refusal(trans_fn, n4, obs, True)
+    assert _assert_refusal(trans_fn, n4, obs, 2.0) is not None
+    assert _assert_refusal(trans_fn, n4, obs, True) is not None
     bad_x = [[0.0 if i == 0 and j == 0 else Fraction(0) for j in range(4)] for i in range(4)]
-    _assert_refusal(pair_fn, bad_x, obs)
+    assert _assert_refusal(pair_fn, bad_x, obs) is not None
 
 
 @pytest.mark.tier2
@@ -1892,15 +1903,15 @@ def test_f4_t2_refuses_non_psd_and_non_hermitian_and_unnormalized_patch_state(e2
     """T2-F4-02: Refuses non-PSD, non-Hermitian, and non-unit-trace patch states."""
     dm = e2e.require_public_api("gr_l1.domain.presheaf.density", ["DensityMatrix"])
     gr = e2e.require_public_api("gr_l1.domain.presheaf.basic_matrix", ["GaussianRational"])
-    _assert_refusal(dm.try_from_raw, 2, [2, 0, 0, -1])
-    _assert_refusal(
+    assert _assert_refusal(dm.try_from_raw, 2, [2, 0, 0, -1]) is not None
+    assert _assert_refusal(
         dm.try_from_raw,
         2,
         [gr.new(Fraction(1, 2), 0), gr.new(0, 1), gr.zero(), gr.new(Fraction(1, 2), 0)],
-    )
-    _assert_refusal(
+    ) is not None
+    assert _assert_refusal(
         dm.try_from_raw, 2, [gr.new(Fraction(1, 3), 0), 0, 0, gr.new(Fraction(1, 3), 0)]
-    )
+    ) is not None
 
 
 @pytest.mark.tier2
@@ -2149,7 +2160,7 @@ def test_f7_t2_refuses_nonpositive_rescaling_zero_and_negative_lambda(e2e: Any) 
     """T2-F7-01: Refuses zero and negative conformal rescaling factor lambda."""
     t = _make_conformal_table(e2e, {(0, 1): Fraction(2), (0, 2): Fraction(1)})
     for bad_lam in (Fraction(0), Fraction(-2)):
-        _assert_refusal(t.rescale, bad_lam)
+        assert _assert_refusal(t.rescale, bad_lam) is not None
 
 
 @pytest.mark.tier2
@@ -2157,43 +2168,43 @@ def test_f7_t2_refuses_float_and_bool_in_conformal_table_and_scale_terms(e2e: An
     """T2-F7-02: Refuses float and bool in ConformalEdgeTable and ExternalScaleTerms."""
     cls_t = e2e.require_public_api("gr_l1.domain.regge.conformal_descent", ["ConformalEdgeTable"])
     cls_s = e2e.require_public_api("gr_l1.domain.regge.conformal_descent", ["ExternalScaleTerms"])
-    _assert_refusal(cls_t.from_edge_squares, {(0, 1): 1.5})
-    _assert_refusal(cls_t.from_edge_squares, {(0, 1): False})
-    _assert_refusal(
+    assert _assert_refusal(cls_t.from_edge_squares, {(0, 1): 1.5}) is not None
+    assert _assert_refusal(cls_t.from_edge_squares, {(0, 1): False}) is not None
+    assert _assert_refusal(
         cls_s.create, length_scale=1.5, time_scale=1.5, mass_scale=Fraction(1)
-    )
-    _assert_refusal(
+    ) is not None
+    assert _assert_refusal(
         cls_s.create, length_scale=True, time_scale=True, mass_scale=Fraction(1)
-    )
+    ) is not None
 
 
 @pytest.mark.tier2
 def test_f7_t2_refuses_all_null_zero_edge_table_for_ratio_quotient(e2e: Any) -> None:
     """T2-F7-03: Refuses empty {} or all-zero null edge table with no nonzero reference edge."""
     cls_t = e2e.require_public_api("gr_l1.domain.regge.conformal_descent", ["ConformalEdgeTable"])
-    _assert_refusal(cls_t.from_edge_squares, {})
+    assert _assert_refusal(cls_t.from_edge_squares, {}) is not None
     all_zero = _unwrap_ok(
         cls_t.from_edge_squares({(0, 1): Fraction(0), (0, 2): Fraction(0)})
     )
-    _assert_refusal(all_zero.projective_ratios)
+    assert _assert_refusal(all_zero.projective_ratios) is not None
 
 
 @pytest.mark.tier2
 def test_f7_t2_refuses_nonpositive_external_scale_terms(e2e: Any) -> None:
     """T2-F7-04: Refuses zero or negative length/time/mass scale in ExternalScaleTerms."""
     cls_s = e2e.require_public_api("gr_l1.domain.regge.conformal_descent", ["ExternalScaleTerms"])
-    _assert_refusal(
+    assert _assert_refusal(
         cls_s.create,
         length_scale=Fraction(0),
         time_scale=Fraction(0),
         mass_scale=Fraction(1),
-    )
-    _assert_refusal(
+    ) is not None
+    assert _assert_refusal(
         cls_s.create,
         length_scale=Fraction(1),
         time_scale=Fraction(1),
         mass_scale=Fraction(-1),
-    )
+    ) is not None
 
 
 @pytest.mark.tier2
@@ -2246,10 +2257,10 @@ def test_f8_t2_refuses_unknown_observable_name(e2e: Any) -> None:
         ["ObservableKind", "classify_observable_descent"],
     )
     if hasattr(mod, "ObservableKind"):
-        _assert_refusal(mod.ObservableKind, "nonexistent_curvature_invariant")
+        assert _assert_refusal(mod.ObservableKind, "nonexistent_curvature_invariant") is not None
     else:
         t = _make_conformal_table(e2e, _canonical_conformal_lorentz_edges())
-        _assert_refusal(sym, t, observable="nonexistent_curvature_invariant")
+        assert _assert_refusal(sym, t, observable="nonexistent_curvature_invariant") is not None
 
 
 @pytest.mark.tier2
@@ -2275,7 +2286,7 @@ def test_f8_t2_lean4_cone_not_determine_interval_countermodel(
         ["ActiveObstruction", "descend_exists_iff"],
         tmp_path,
     )
-    _run_lean_module_probe(
+    stdout, _ = _run_lean_module_probe(
         e2e,
         gr_lean4_dir,
         tmp_path,
@@ -2314,6 +2325,7 @@ def test_f8_t2_lean4_cone_not_determine_interval_countermodel(
         "#print axioms e2e_f8_t2_05_cone_vs_interval_inst\n"
         "end E2EConfProbes\n",
     )
+    assert "e2e_f8_t2_05_cone_vs_interval_inst" in stdout
 
 
 @pytest.mark.tier2
