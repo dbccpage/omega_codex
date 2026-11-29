@@ -1,0 +1,189 @@
+{
+  "schema": "omega.local-rust-selected-verification/v1",
+  "head": "91c3cbe6993d9983e5e6d1a1b9286be0ebebc54b",
+  "started_at_utc": "2026-11-29T00:46:45.744940+00:00",
+  "target_directory": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+  "toolchain": {
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)",
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "rustc_verbose": "rustc 1.99.0 (b940084d7 2026-09-28)\nbinary: rustc\ncommit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4\ncommit-date: 2026-09-28\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.0\nLLVM version: 23.1.1"
+  },
+  "environment": {
+    "CARGO_INCREMENTAL": "0"
+  },
+  "start_reserve_bytes": 4294967296,
+  "stop_reserve_bytes": 3221225472,
+  "reserve_scope": "Selected offline checks with existing dependency cache; no downloads, incremental output or debug information.",
+  "initial_free_bytes": 26232139776,
+  "commands": [
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--target-dir",
+        "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+        "-j",
+        "1",
+        "--config",
+        "profile.test.debug=0",
+        "--config",
+        "profile.dev.debug=0",
+        "-p",
+        "engine_number_theory",
+        "--lib",
+        "checked_gcd_i128_tests"
+      ],
+      "target_kind": "unit",
+      "exit_code": 0,
+      "elapsed_seconds": 34.375,
+      "log": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-wide-gcd-consumers-local-rust-current-1.log",
+      "log_sha256": "c1ff5bb7c8b42a3dfe295838c6c0c2a81814a2b17573e6b742713825ff8a8c44",
+      "log_bytes": 740,
+      "result_lines": [
+        "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 274 filtered out; finished in 0.03s"
+      ],
+      "disk_stopped": false,
+      "free_bytes": 26497687552
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--target-dir",
+        "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+        "-j",
+        "1",
+        "--config",
+        "profile.test.debug=0",
+        "--config",
+        "profile.dev.debug=0",
+        "-p",
+        "engine_number_theory",
+        "--lib",
+        "checked_gcd_tests"
+      ],
+      "target_kind": "unit",
+      "exit_code": 0,
+      "elapsed_seconds": 2.032,
+      "log": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-wide-gcd-consumers-local-rust-current-2.log",
+      "log_sha256": "3a22992e671289deef1db3410b96434af2adbabb5ad4841f66fedd5b02059ebc",
+      "log_bytes": 611,
+      "result_lines": [
+        "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 274 filtered out; finished in 0.01s"
+      ],
+      "disk_stopped": false,
+      "free_bytes": 26500173824
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--target-dir",
+        "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+        "-j",
+        "1",
+        "--config",
+        "profile.test.debug=0",
+        "--config",
+        "profile.dev.debug=0",
+        "-p",
+        "engine_number_theory",
+        "--lib",
+        "unsigned_gcd_u64_tests"
+      ],
+      "target_kind": "unit",
+      "exit_code": 0,
+      "elapsed_seconds": 2.265,
+      "log": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-wide-gcd-consumers-local-rust-current-3.log",
+      "log_sha256": "6f542c7b33605e333b0a7047a1ddc1437e4bd915ae14792ef9a2806d7636d8a4",
+      "log_bytes": 502,
+      "result_lines": [
+        "test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 275 filtered out; finished in 0.01s"
+      ],
+      "disk_stopped": false,
+      "free_bytes": 26502574080
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--target-dir",
+        "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+        "-j",
+        "1",
+        "--config",
+        "profile.test.debug=0",
+        "--config",
+        "profile.dev.debug=0",
+        "-p",
+        "omega_biology",
+        "--lib",
+        "selection::"
+      ],
+      "target_kind": "unit",
+      "exit_code": 0,
+      "elapsed_seconds": 52.75,
+      "log": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-wide-gcd-consumers-local-rust-current-4.log",
+      "log_sha256": "62ba5c6f310343464f1b6cbaad4b6136a8e438810d9fa4b23f4413ed03d65484",
+      "log_bytes": 52801,
+      "result_lines": [
+        "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 117 filtered out; finished in 0.00s"
+      ],
+      "disk_stopped": false,
+      "free_bytes": 26562945024
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--target-dir",
+        "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+        "-j",
+        "1",
+        "--config",
+        "profile.test.debug=0",
+        "--config",
+        "profile.dev.debug=0",
+        "-p",
+        "omega_economics",
+        "--lib",
+        "information_economics::"
+      ],
+      "target_kind": "unit",
+      "exit_code": 101,
+      "elapsed_seconds": 60.156,
+      "log": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-wide-gcd-consumers-local-rust-current-5.log",
+      "log_sha256": "6d462c614d765e2e6aac0447c0ee54492b0e94a957b652fc4ad0de0260fc5e69",
+      "log_bytes": 1047,
+      "result_lines": [],
+      "disk_stopped": false,
+      "free_bytes": 26368081920
+    }
+  ],
+  "result": "FAIL",
+  "execution_resource_policy": {
+    "processor_affinity_mask": 1,
+    "logical_processors": 1,
+    "scope": "Only this verification harness and inherited children; no global process, toolchain or OS configuration changes."
+  }
+}

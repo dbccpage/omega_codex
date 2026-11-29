@@ -1,0 +1,47 @@
+{
+  "base": "c40c95388ef89b8b3b673d76aa68627a3f935a2e",
+  "cargo_files_unchanged": true,
+  "files": [
+    {
+      "after_sha256": "fc4bc74f9a39da596907ec4814a919e94319aebab71edee45c40ef463babffa8",
+      "before_sha256": "42c82eb928e10ab041dfb8170c905c11d8ed4d4610a02a8abb0bf1a84ec32dd4",
+      "changed_functions": [
+        "from_counts"
+      ],
+      "new_unit_methods": 2,
+      "path": "code/rust/sciences/biology/selection.rs",
+      "removed_functions": [
+        "gcd_sel"
+      ],
+      "unchanged_original_functions": 8
+    },
+    {
+      "after_sha256": "ce19142b7bcac83742f0de2341fbef9b50005db8eb6e4225e6af0c902b4c4b8a",
+      "before_sha256": "8d6fa0766d9fe0cbc48e6e2009c32ba8eb74fde800ec4b3d6ce27120dce9dfce",
+      "changed_functions": [
+        "reduce_voi_fraction"
+      ],
+      "new_unit_methods": 2,
+      "path": "code/rust/sciences/economics/information_economics.rs",
+      "removed_functions": [
+        "gcd_i128"
+      ],
+      "unchanged_original_functions": 14
+    }
+  ],
+  "method": "Complete old number-theory byte prefix preserved; whole caller function texts compared byte-for-byte. Only two final divisor calls change and two private loops retire; independent test fragments formatted separately.",
+  "provider": {
+    "all_original_functions_unchanged": 54,
+    "new_public_api": [
+      "checked_positive_gcd_i128",
+      "PositiveGcdI128Error"
+    ],
+    "new_sha256": "4b5d33865abdeffafa0522164ca84eff6c3338ec729007edc4fcf50dca476069",
+    "new_unit_methods": 3,
+    "old_prefix_bytes": 25367,
+    "old_prefix_unchanged": true,
+    "old_sha256": "c9caf470a4d84ed8531a9a5a14f62e62c4dff9df6c6e1df0a96a3189cec2f8ec",
+    "path": "code/rust/number_theory/rational.rs"
+  },
+  "status": "PASS"
+}

@@ -162,7 +162,8 @@ fn reduce_voi_fraction(
     if numerator < 0 {
         return Err(InformationError::Negative);
     }
-    let g = gcd_i128(numerator, total)?;
+    let g = engine_number_theory::rational::checked_positive_gcd_i128(numerator, total)
+        .map_err(|_| InformationError::Overflow)?;
     Ok((numerator / g, total / g))
 }
 
@@ -191,23 +192,6 @@ impl ValueOfInformation {
     }
 }
 
-fn gcd_i128(mut a: i128, mut b: i128) -> Result<i128, InformationError> {
-    if a == i128::MIN || b == i128::MIN {
-        return Err(InformationError::Overflow);
-    }
-    a = a.abs();
-    b = b.abs();
-    while b != 0 {
-        let r = a % b;
-        a = b;
-        b = r;
-    }
-    if a == 0 {
-        return Err(InformationError::Overflow);
-    }
-    Ok(a)
-}
-
 #[cfg(test)]
 mod exact_information_tests {
     use super::*;
@@ -223,5 +207,54 @@ mod exact_information_tests {
     fn a_null_action_has_zero_value() {
         let voi = ValueOfInformation::perfect(&[3, 1], 1, &[4, 4]).map_or_else(|_| loop { assert!(false); }, |value| value);
         assert_eq!((voi.numerator(), voi.denominator()), (0, 1));
+    }
+}
+
+#[cfg(test)]
+mod gcd_math_ownership {
+    use super::*;
+    #[test]
+    fn wide_public_value_and_divisor_keep_exact_fraction_parts() {
+        let value =
+            ValueOfInformation::perfect(&[u64::MAX, 1], 2, &[i64::MAX, 0, 0, i64::MAX]).unwrap();
+        assert_eq!(
+            (value.numerator(), value.denominator()),
+            (i128::from(i64::MAX), 1i128 << 64)
+        );
+        let zero = ValueOfInformation::perfect(&[u64::MAX, 1], 1, &[5, 5]).unwrap();
+        assert_eq!((zero.numerator(), zero.denominator()), (0, 1));
+        let wide = 1i128 << 100;
+        assert_eq!(reduce_voi_fraction(wide * 3, 0, wide * 5), Ok((3, 5)));
+    }
+    #[test]
+    fn shape_prior_negative_and_overflow_refusals_keep_order() {
+        assert_eq!(
+            ValueOfInformation::perfect(&[], 0, &[]),
+            Err(InformationError::Shape)
+        );
+        assert_eq!(
+            ValueOfInformation::perfect(&[0, 0], 1, &[1, 1]),
+            Err(InformationError::Prior)
+        );
+        assert_eq!(
+            ValueOfInformation::perfect(&[1, 1], usize::MAX, &[]),
+            Err(InformationError::Overflow)
+        );
+        assert_eq!(
+            reduce_voi_fraction(0, 1, 0),
+            Err(InformationError::Negative)
+        );
+        assert_eq!(
+            reduce_voi_fraction(i128::MAX, -1, 1),
+            Err(InformationError::Overflow)
+        );
+        assert_eq!(
+            reduce_voi_fraction(0, 0, 0),
+            Err(InformationError::Overflow)
+        );
+        assert_eq!(
+            reduce_voi_fraction(0, 0, i128::MIN),
+            Err(InformationError::Overflow)
+        );
     }
 }
