@@ -27,3 +27,11 @@ Keep original evidence frozen. Use the shared cache, host lock, one core/job,
 and disk guards. Prune the previous graph batch's completed owned outputs at
 the next free slot. No full workspace or Lean run is claimed, and per-file
 unit-only coverage remains unmeasured.
+
+Upstream source refresh
+
+The [checker source review](qm_totient_upstream_source_review.json) records two
+merged source updates to Cargo registration/dispatch and error handling. The
+existing Kahn traversal finding remains open; its source prefix is byte-identical.
+No new math capability was added. This update is integrated before the first
+totient native run; the scoped units do not execute those checker dispatchers.

@@ -8,7 +8,7 @@ The current census contains **4,727 Rust files** and **1,314 Cargo targets**
 across **92 workspace packages**. All 4,727 Rust paths are tracked; there are no
 ignored or untracked authored Rust paths in this snapshot. The graph routes
 4,642 files, with 85 without a discovered route and 130 explicit membership
-issues. These counts describe source revision `65a5c655b`. Historical refresh
+issues. These counts describe source revision `d4a52fc8b`. Historical refresh
 decisions and published receipts remain unchanged.
 
 Slice 2 has completed its [file-level source inspection](INSPECTION.md).
