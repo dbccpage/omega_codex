@@ -2202,6 +2202,7 @@ name = "omega_economics"
 version = "0.1.0"
 dependencies = [
  "engine_number_theory",
+ "engine_solvers",
 ]
 
 [[package]]

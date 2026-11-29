@@ -70,6 +70,7 @@ pub enum ExchangeError {
     Rate,
     Overflow,
     Arbitrage,
+    Computation(GraphPotentialError),
 }
 
 impl std::fmt::Display for ExchangeError {
@@ -80,121 +81,41 @@ impl std::fmt::Display for ExchangeError {
             Self::Rate => write!(f, "exchange rate numerator and denominator must be positive"),
             Self::Overflow => write!(f, "checked rational arithmetic overflow"),
             Self::Arbitrage => write!(f, "cycle is inconsistent with every positive potential"),
+            Self::Computation(error) => write!(f, "exact graph computation refused: {error}"),
         }
     }
 }
 
-impl std::error::Error for ExchangeError {}
-
-use engine_number_theory::checked_rational_i128::CheckedRationalI128 as Frac;
-
-fn validate_exchange_edge(
-    nodes: usize,
-    from: usize,
-    to: usize,
-    num: i128,
-    den: i128,
-) -> Result<(), ExchangeError> {
-    if from >= nodes || to >= nodes {
-        return Err(ExchangeError::Endpoint);
-    }
-    if num <= 0 || den <= 0 {
-        return Err(ExchangeError::Rate);
-    }
-    Ok(())
-}
-
-fn apply_predicted_potential(
-    to: usize,
-    predicted: Frac,
-    potentials: &mut [Option<Frac>],
-    queue: &mut Vec<usize>,
-) -> Result<(), ExchangeError> {
-    match potentials[to] {
-        None => {
-            potentials[to] = Some(predicted);
-            queue.push(to);
-            Ok(())
-        }
-        Some(existing) if existing == predicted => Ok(()),
-        Some(_) => Err(ExchangeError::Arbitrage),
-    }
-}
-
-fn relax_node_edges(
-    nodes: usize,
-    node: usize,
-    current: Frac,
-    edges: &[(usize, usize, i128, i128)],
-    potentials: &mut [Option<Frac>],
-    queue: &mut Vec<usize>,
-) -> Result<(), ExchangeError> {
-    for &(from, to, num, den) in edges {
-        validate_exchange_edge(nodes, from, to, num, den)?;
-        if from == node {
-            let predicted = mul_rate(current, num, den)?;
-            apply_predicted_potential(to, predicted, potentials, queue)?;
+impl std::error::Error for ExchangeError {
+    fn source(&self) -> Option<&(dyn std::error::Error + 'static)> {
+        match self {
+            Self::Computation(error) => Some(error),
+            _ => None,
         }
     }
-    Ok(())
 }
 
-fn propagate_from_start(
-    nodes: usize,
-    start: usize,
-    edges: &[(usize, usize, i128, i128)],
-    potentials: &mut [Option<Frac>],
-) -> Result<(), ExchangeError> {
-    potentials[start] = Some(frac(1, 1)?);
-    let mut queue = vec![start];
-    let mut head = 0usize;
-    while head < queue.len() {
-        let node = *queue.get(head).ok_or(ExchangeError::Endpoint)?;
-        head = head.checked_add(1).ok_or(ExchangeError::Overflow)?;
-        let current = potentials[node].ok_or(ExchangeError::Arbitrage)?;
-        relax_node_edges(nodes, node, current, edges, potentials, &mut queue)?;
-    }
-    Ok(())
-}
-
-fn verify_all_edges(
-    nodes: usize,
-    edges: &[(usize, usize, i128, i128)],
-    potentials: &[Option<Frac>],
-) -> Result<(), ExchangeError> {
-    for &(from, to, num, den) in edges {
-        validate_exchange_edge(nodes, from, to, num, den)?;
-        let left = potentials[from].ok_or(ExchangeError::Arbitrage)?;
-        let right = potentials[to].ok_or(ExchangeError::Arbitrage)?;
-        if mul_rate(left, num, den)? != right {
-            return Err(ExchangeError::Arbitrage);
-        }
-    }
-    Ok(())
-}
+use engine_solvers::solver_graph_potentials::{
+    positive_rational_potentials, GraphPotentialError,
+};
 
 impl ExchangePotential {
     /// Edges are `(from, to, numerator, denominator)`: one unit of `from` buys that many of `to`.
-    /// Some valid assignments are refused by the current directional seeding
-    /// rule; the math-ownership audit records its reverse-edge counterexample.
+    /// Roots each weak component at its minimum currency index with value one.
+    /// Validation precedes exact consistency; native products may still refuse
+    /// overflow even when cancellation or another common scaling could fit.
     pub fn certify(
         nodes: usize,
         edges: &[(usize, usize, i128, i128)],
     ) -> Result<Self, ExchangeError> {
-        if nodes == 0 || nodes > 32 {
-            return Err(ExchangeError::Empty);
-        }
-        let mut potentials: Vec<Option<Frac>> = vec![None; nodes];
-        for start in 0..nodes {
-            if potentials[start].is_none() {
-                propagate_from_start(nodes, start, edges, &mut potentials)?;
-            }
-        }
-        verify_all_edges(nodes, edges, &potentials)?;
-        let potentials = potentials
-            .into_iter()
-            .map(|item| item.map(Frac::into_parts).ok_or(ExchangeError::Arbitrage))
-            .collect::<Result<Vec<_>, _>>()?;
+        let potentials = positive_rational_potentials(nodes, edges).map_err(|error| match error {
+            GraphPotentialError::NodeCount => ExchangeError::Empty,
+            GraphPotentialError::Endpoint => ExchangeError::Endpoint,
+            GraphPotentialError::NonpositiveRate => ExchangeError::Rate,
+            GraphPotentialError::NativeOverflow => ExchangeError::Overflow,
+            GraphPotentialError::Inconsistent => ExchangeError::Arbitrage,
+            error @ GraphPotentialError::Backend(_) => ExchangeError::Computation(error),
+        })?;
         Ok(Self { nodes, potentials })
     }
 
@@ -205,15 +126,6 @@ impl ExchangePotential {
     pub fn potential(&self, node: usize) -> Option<(i128, i128)> {
         self.potentials.get(node).copied()
     }
-}
-
-fn frac(n: i128, d: i128) -> Result<Frac, ExchangeError> {
-    Frac::try_new(n, d).map_err(|_| ExchangeError::Overflow)
-}
-
-fn mul_rate(q: Frac, num: i128, den: i128) -> Result<Frac, ExchangeError> {
-    let rate = frac(num, den)?;
-    q.checked_mul(rate).map_err(|_| ExchangeError::Overflow)
 }
 
 #[cfg(test)]
@@ -244,6 +156,17 @@ mod exact_arbitrage_tests {
 #[cfg(test)]
 mod rational_math_ownership {
     use super::*;
+    use engine_number_theory::checked_rational_i128::CheckedRationalI128 as Frac;
+
+    fn frac(n: i128, d: i128) -> Result<Frac, ExchangeError> {
+        Frac::try_new(n, d).map_err(|_| ExchangeError::Overflow)
+    }
+
+    fn mul_rate(q: Frac, num: i128, den: i128) -> Result<Frac, ExchangeError> {
+        let rate = frac(num, den)?;
+        q.checked_mul(rate).map_err(|_| ExchangeError::Overflow)
+    }
+
     #[test]
     fn canonical_carrier_keeps_wide_normalization_and_public_values() {
         let wide = 1i128 << 100;
@@ -288,6 +211,43 @@ mod rational_math_ownership {
         assert_eq!(
             ExchangePotential::certify(2, &[(0, 1, i128::MIN, 1)]),
             Err(ExchangeError::Rate)
+        );
+    }
+}
+
+#[cfg(test)]
+mod graph_math_ownership {
+    use super::*;
+
+    #[test]
+    fn reverse_quote_and_disconnected_currency_get_exact_witness() {
+        let report = ExchangePotential::certify(3, &[(1, 0, 2, 1)]).unwrap();
+        assert_eq!(report.nodes(), 3);
+        assert_eq!(report.potential(0), Some((1, 1)));
+        assert_eq!(report.potential(1), Some((1, 2)));
+        assert_eq!(report.potential(2), Some((1, 1)));
+        assert_eq!(report.potential(3), None);
+        let (n0, d0) = report.potential(0).unwrap();
+        let (n1, d1) = report.potential(1).unwrap();
+        assert_eq!(n0 * d1, n1 * 2 * d0);
+    }
+
+    #[test]
+    fn duplicate_antiparallel_and_validation_errors_keep_domain_meaning() {
+        let report =
+            ExchangePotential::certify(2, &[(1, 0, 2, 1), (1, 0, 4, 2), (0, 1, 1, 2)]).unwrap();
+        assert_eq!(report.potential(1), Some((1, 2)));
+        assert_eq!(
+            ExchangePotential::certify(2, &[(1, 0, 2, 1), (0, 1, 2, 1)]),
+            Err(ExchangeError::Arbitrage)
+        );
+        assert_eq!(
+            ExchangePotential::certify(2, &[(0, 0, 2, 1), (2, 0, 1, 1)]),
+            Err(ExchangeError::Endpoint)
+        );
+        assert_eq!(
+            ExchangePotential::certify(33, &[]),
+            Err(ExchangeError::Empty)
         );
     }
 }
