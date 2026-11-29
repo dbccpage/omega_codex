@@ -62,7 +62,7 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 | **Maintained `omega_codex` Lean Roots & Libraries** | `ZeroEquivalence.lean`, `PrimitiveDifference.lean`, `MirrorNonIdentification.lean`, `lean4/OmegaCodex/`, `lean4/DerivationSources/` (`RecoveryRegime`), `lean4/WitnessedDifference/`, `lean4/LGGR/`, `lean4/FiniteToContinuum/` | Existing repo estate | Reuse-first mapping required per slice |
 | **Maintained `omega_codex` DAG & Education** | `dag/derivations/01_pregenesis/` .. `08_succession/`, `education/` | Existing repo estate | Read via Atlas packet before each slice; preserve open boundaries (`tfq_0332`, `tfq_0355`) |
 | **External Physics & Cosmology Corpus** | `_ow/penrose/` (5 CCC papers + transcripts) | 15 tracked files (+ `raw/` capture) | Cleaned & provenance-tagged in Saga 0 |
-| **Offline Historical Archives** | Supplied incrementally by Jeremy | Pending intake | Tracked in explicit `pending_intake` ledger; never guessed |
+| **Offline Historical Archives** | Jeremy selects material for intake | Outside the current review | [S7.4 scope decision](Campaign_Audit.md#offline-archive-scope) |
 
 ---
 
@@ -219,7 +219,7 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 ## 5. Summary of Artifact Scope (Claim Hygiene Statement)
 
-1. **What this Epic supports:** A concrete division of labor across Jeremy, ChatGPT, Codex, Gemini, and Grok; explicit git/worktree/build fences preventing repository collisions; and a complete Saga/Story map covering all 75 `19L57G1` `Derivation/` files, all 127 `research/` folders (2,915 files), maintained `omega_codex` modules/DAG areas, `_ow/penrose/`, and pending offline archives.
+1. **What this Epic supports:** A concrete division of labor across Jeremy, ChatGPT, Codex, Gemini, and Grok; explicit git/worktree/build fences preventing repository collisions; and a complete Saga/Story map covering all 75 `19L57G1` `Derivation/` files, all 127 `research/` folders (2,915 files), maintained `omega_codex` modules/DAG areas, `_ow/penrose/`, and Jeremy’s decision on offline archive scope.
 2. **What it does not support:** It does not claim that unreviewed source files are already verified, that the 14-day / ~250-PR schedule overrides proof or review quality, or that any open physical/L1/authorization gap has been closed.
 3. **Current formal scope.** The seed, unary observer correspondence, and maintained observer reconstruction have distinct receipts. The ledger records their coverage by declaration.
 4. **Review the reconstruction.** The [campaign audit](Campaign_Audit.md#review-the-slices-in-order) links each story to its PR. The [source comparison](Campaign_Audit.md#which-archived-sources-does-lake-actually-use) identifies the files covered by the historical archive and by the registered Lake target.
