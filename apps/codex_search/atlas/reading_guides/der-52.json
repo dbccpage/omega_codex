@@ -64,7 +64,7 @@
   },
   "math": {
     "title": "Why the three constraints conflict",
-    "lead": "The table gives one filling for each pair. Now test whether the same three values could pass all three rules.",
+    "lead": "Fill boxes A, B, and C with 0 or 1. AB and BC require matching values. CA requires a difference. Could one filling keep all three rules?",
     "notation": [
       [
         "a, b, c",
@@ -91,8 +91,8 @@
     },
     "steps": [
       {
-        "title": "Read a pair from the table",
-        "explanation": "Take the row AB + CA. A and B both hold 0. C holds 1, so it differs from A. The Rust fixture tests that each of the three rule pairs has a filling."
+        "title": "Check one pair",
+        "explanation": "Set A and B to 0, and C to 1. AB is satisfied because the zeros match. CA is satisfied because 1 differs from 0. The Rust fixture tests that each of the three rule pairs has a filling."
       },
       {
         "title": "Try to keep all three",
