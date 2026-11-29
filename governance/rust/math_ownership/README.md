@@ -248,13 +248,15 @@ verification](wide_gcd_consumers_local_verification.json) preserves the source
 publication and original routines. Per-file unit-only coverage remains
 unmeasured.
 
-The [wide GCD adapter batch](SLICE_3_WIDE_GCD_ADAPTERS.md) reuses the actual
-canonical i128 API in Lie theory and quality-pool normalization. It preserves
-zero-case codes, guard order and exact error payloads while retiring two private
-kernels. Thirty-two other old functions, the provider and Cargo files remain
-unchanged. Thirteen selected package unit methods are prepared; execution is
-pending and both findings remain open. The broader arbitrage rational-carrier
-finding stays open for its separate extraction.
+The [wide GCD adapter batch](SLICE_3_WIDE_GCD_ADAPTERS.md) reuses the canonical
+i128 API in Lie theory and quality-pool normalization, retiring two private
+kernels. Thirteen selected local units passed, zero failed or ignored, including
+four new wide/sign/zero/error-payload regressions. BothZero/Determinant,
+accepted-count/MIN precedence and exact error payloads are preserved. Thirty-two
+other old functions, provider, Cargo and arbitrage source remain unchanged. Its
+[local verification](wide_gcd_adapters_local_verification.json) records host
+locking and cache provenance. The broader arbitrage finding remains open;
+per-file unit-only coverage is unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
