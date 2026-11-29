@@ -9293,6 +9293,7 @@ code/rust/checks/checks_g09/pyjson.rs	rust	snake-case	no-direct-reference
 code/rust/checks/checks_g09/register_m5.rs	rust	snake-case	no-direct-reference		
 code/rust/checks/checks_g09/tests/priced_observation_digests.rs	rust	snake-case	direct-reference	DER-340	discrete-optimization,information-theory
 code/rust/checks/checks_g09/tests/register_m5_dag_nodes.rs	rust	snake-case	no-direct-reference		
+code/rust/checks/checks_g09/tests/support/current_custody.rs	rust	snake-case	no-direct-reference		
 code/rust/checks/checks_g09/tests/support/lggr_custody.rs	rust	snake-case	no-direct-reference		
 code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs	rust	snake-case	direct-reference	DER-349	formal-verification,model-theory,relational-structures
 code/rust/checks/checks_g09/tests/test_activation_density.rs	rust	snake-case	direct-reference	DER-9132	optimization,ordered-fields,real-analysis
@@ -20424,6 +20425,9 @@ dag/derivations/integration/verification/evidence/gated_execution_receipts/curre
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_product_of_experts.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_single_crossing_registered.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_engine_certificate_boundary.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_f2_dyadic_schedules.json	derivations		direct-reference	DER-9703	numerical-analysis,ordered-fields,real-analysis
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_f2_fundamental_calculus.json	derivations		direct-reference	DER-9702	metric-completion,numerical-analysis,real-analysis
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_f2_score_bounds.json	derivations		direct-reference	DER-9705	inequalities,ordered-fields,real-analysis
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_lggr_cochain_recovery.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_lggr_collision_recovery.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/historical/README.md	derivations		no-direct-reference		

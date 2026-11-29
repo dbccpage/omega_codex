@@ -50545,7 +50545,8 @@
         "doc_refs": [
           "dag/derivations/09_information/f2_fundamental_calculus/README.md"
         ],
-        "rust_correspondence": "Replays the finite FTC identities and error bounds on exact rational partitions and checks the refusal fixtures."
+        "rust_correspondence": "Replays the finite FTC identities and error bounds on exact rational partitions and checks the refusal fixtures.",
+        "rust_receipt_json": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_f2_fundamental_calculus.json"
       }
     },
     {
@@ -50667,7 +50668,8 @@
         "doc_refs": [
           "dag/derivations/09_information/f2_dyadic_schedules/README.md"
         ],
-        "rust_correspondence": "Replays dyadic cut points, mesh identities and the rational error bounds on exact schedules."
+        "rust_correspondence": "Replays dyadic cut points, mesh identities and the rational error bounds on exact schedules.",
+        "rust_receipt_json": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_f2_dyadic_schedules.json"
       }
     },
     {
@@ -50835,7 +50837,8 @@
         "doc_refs": [
           "dag/derivations/09_information/f2_score_bounds/README.md"
         ],
-        "rust_correspondence": "Replays the score and Horner bounds on exact rational polynomial pairs and dyadic schedules."
+        "rust_correspondence": "Replays the score and Horner bounds on exact rational polynomial pairs and dyadic schedules.",
+        "rust_receipt_json": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_f2_score_bounds.json"
       }
     },
     {

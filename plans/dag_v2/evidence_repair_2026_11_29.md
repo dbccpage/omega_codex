@@ -44,7 +44,10 @@ The strict graph gate still requires individually reviewed edge terms and
 current execution evidence. This repair supplies file bindings and subject
 classification. The local library backfill remains paused.
 
-The repaired Rust store check passes schema and source hashes, bidirectional
-links, deductive acyclicity, supplied terms and stored Lean evidence. It
-continues to report 15 historical Rust-receipt failures and eight stale
-claim-correspondence reviews. Edge terms approval remains open.
+At the initial repair head, the Rust store check passed schema and source
+hashes, bidirectional links, deductive acyclicity, supplied terms and stored
+Lean evidence. It reported 15 Rust-receipt failures and eight stale
+claim-correspondence reviews. The
+[receipt and review follow-up](receipt_review_repair_2026_11_29.md) repairs
+those bindings with retained-byte verification, three current replays and
+eight source reviews. Edge terms approval remains open.

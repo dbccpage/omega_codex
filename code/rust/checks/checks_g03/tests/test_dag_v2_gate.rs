@@ -1925,3 +1925,40 @@ fn receipt_relocation_maps_reject_cycles_and_unsafe_destinations() {
         assert!(check_failed(&verify_store(&mem, &opts), GateCheckId::SchemaValid));
     }
 }
+
+#[test]
+fn new_current_rust_files_need_no_historical_move_row_and_still_require_identical_bytes() {
+    let (mut mem, opts) = base_memory_fixture();
+    let current = "code/rust/checks/checks_g03/tests/test_new_current.rs";
+    let helper = "code/rust/checks/checks_g03/tests/support/current_custody.rs";
+    let source = "// current check\n";
+    let helper_bytes = "// current helper\n";
+    mem.insert_repo_text(current, source);
+    mem.insert_repo_text(helper, helper_bytes);
+    let receipt_path = "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/new_current_receipt.json";
+    mem.insert_repo_text(receipt_path, serde_json::json!({
+        "schema": "omega_codex.gated_execution_receipt/2",
+        "exit_code": 0, "result": "PASS", "tests_run": 1,
+        "failures": 0, "errors": 0, "skipped": 0,
+        "bound_sha256": {
+            current: sha256_hex(source.as_bytes()),
+            helper: sha256_hex(helper_bytes.as_bytes())
+        }
+    }).to_string());
+    let path = format!("nodes/{}/{}.json", shard_prefix("MED-002"), fs_stem("MED-002"));
+    let mut node: DagNodeV2 = serde_json::from_slice(&mem.v2_files[&path]).unwrap();
+    node.artifacts.push(ArtifactLocator::RustCheck {
+        role: "rust_check".to_string(), crate_name: "checks_g03".to_string(),
+        target: "test:test_new_current".to_string(), test_name: None,
+        file: Some(current.to_string()), receipt_path: Some(receipt_path.to_string()),
+        bound_sha256: None, correspondence_status: None,
+    });
+    put_node(&mut mem, &node);
+    assert_eq!(verify_store(&mem, &opts).status, GateStatus::Pass);
+    mem.insert_repo_text(helper, "// changed current helper\n");
+    assert!(check_failed(&verify_store(&mem, &opts), GateCheckId::RustReceiptValid));
+    mem.repo_files.remove(helper);
+    let old_shadow = "code/rust/src/checks/checks_g03/tests/support/current_custody.rs";
+    mem.insert_repo_text(old_shadow, helper_bytes);
+    assert!(check_failed(&verify_store(&mem, &opts), GateCheckId::RustReceiptValid));
+}
