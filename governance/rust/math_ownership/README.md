@@ -4,13 +4,13 @@ Slice 1 records every authored Rust file under code/rust. It does not classify
 mathematics, mark ownership violations, remove implementations, or measure
 coverage. Those are the later slices in [the Phase 1 plan](PHASE_1.md).
 
-The current census contains **4,722 Rust files** and **1,312 Cargo targets**
-across **92 workspace packages**. All 4,722 Rust paths are tracked; there were
+The current census contains **4,723 Rust files** and **1,312 Cargo targets**
+across **92 workspace packages**. All 4,723 Rust paths are tracked; there were
 no
 ignored or untracked Rust paths in this checkout. No cache roots or links were
-encountered. The graph records target routes for 4,637 files, with 85 files
+encountered. The graph records target routes for 4,638 files, with 85 files
 without a discovered route and 130 explicit membership issues. These counts
-describe source revision `24bb96ed0`, not every checkout. The earlier
+describe source revision `604b12bbd`, not every checkout. The earlier
 merged-main
 census had 4,715 files; the [refresh delta](census_refresh_delta.json) records
 the
@@ -171,7 +171,7 @@ records two port methods rerun after PR #622 added kernel source, with three
 unchanged provider units retained under an exact dependency comparison. The
 [upstream ownership refresh](po_gaussian_upstream_source_review.json) inspects
 19 changed files and three additions, leaving six new generic-math findings
-open. All 4,722 files have current ownership decisions.
+open. All 4,723 files have current ownership decisions.
 
 The [max-form LP verifier batch](SLICE_3_LP_VERIFIER.md) uses the actual
 canonical math owner while preserving its recorded caller contracts. 14 local
@@ -214,6 +214,17 @@ verification](mutation_ratio_gcd_local_verification.json) preserves the source
 publication and the initial compiler stop at the disk threshold; the completed
 retry used one CPU core. No optimizer correctness or unit-only coverage claim is
 made.
+
+The [bounded weighted-cover batch](SLICE_3_WEIGHTED_COVER.md) extracts the
+generic subset optimizer into the actual math solver crate and repairs its
+reproduced pre-existing redundant-transition overflow. Thirteen selected local
+unit methods passed, zero failed or ignored, including independent bounded
+subset enumeration and public JSON/refusal regressions. Domain conversion,
+stable first-reached witness, all nineteen other original functions and Cargo
+files are retained. Its [local
+verification](weighted_cover_local_verification.json) preserves the pre-edit
+routine, historical counterexample and source publication. Per-file unit-only
+coverage remains unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.

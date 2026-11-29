@@ -1,0 +1,31 @@
+{
+  "base": "dafdeb139e3c2ed6105dfd2f837313de04048457",
+  "cargo_files_unchanged": true,
+  "files": [
+    {
+      "after_sha256": "a9db184f92b9da637fc2403f15776a28b29e21fd05b033fbfff175238efc9b9d",
+      "before_sha256": "48e9684d983e16d1b7ffab885778fd7016676fbd1176751ffdc15120d41cd257",
+      "changed_functions": [
+        "min_cover"
+      ],
+      "new_functions": [
+        "cover_math_ownership::large_legal_price_and_stable_witness_reach_public_json",
+        "cover_math_ownership::price_and_capacity_refusals_keep_their_boundaries",
+        "cover_math_ownership::request"
+      ],
+      "path": "code/rust/wdp_engine/mutation_suite.rs",
+      "unchanged_original_functions": 11
+    },
+    {
+      "after_sha256": "20332a554be6f5d3004fffd6122751176ad515dc88693286ba4118dd9d394b8a",
+      "before_sha256": "3407334f39b48203743f16afe3611c013ab424c516a1ae1cd4b0ed5cabf75795",
+      "changed_functions": [],
+      "new_functions": [],
+      "path": "code/rust/solvers/lib.rs",
+      "unchanged_original_functions": 8
+    }
+  ],
+  "method": "Whole Rust syntax-tree function text compared byte-for-byte. Only the WDP min_cover adapter changes; bound now refers to the canonical constant. One crate export and actual math implementation added.",
+  "new_math_sha256": "b476c8a4505a60298c72b25b60c885283d6b1f9cc2bcb787ae3f3bf71f9c689a",
+  "status": "PASS"
+}

@@ -1,25 +1,25 @@
 {
   "bindings": {
-    "census_manifest": "0591c9abfe3457ffaf74f5a8e4f2010f375e7aea20c78bf03758d2b73644db42",
-    "providers": "a9d63228f9745296aea3c8bf8c127005af95a586cd5ebbfeeeafff0506b961ed",
-    "reviews": "bff93bce757a3f5d4596d7d7676b8c0942f8164c7522ae86acb4da7b5f0f86a0",
+    "census_manifest": "a61acf5ab003c20aea22adf4a1693f28eea270e3896a9014ef297dbd90f5c24c",
+    "providers": "efab020421f9fa9dd5ce980dc700dbf8c5b471ab313cee38e523704d95965789",
+    "reviews": "884869973076d4d71a5d5fdbfaf1cd9b0d06a8750b23cadbaf8a5b5628f89d9e",
     "tests": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf",
     "tool": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
   },
-  "catalog_entries": 37,
+  "catalog_entries": 38,
   "census_pr_merge": "d158bc5b1b43e1e82a5d959fa6387a44b9440a84",
   "dirty": 1514,
   "layout_prerequisite_merge": "2f2bb82e997771d43c2a5b5ce8299faad25ca2bf",
   "non_math": 3046,
   "open_findings": 1527,
-  "ownership_sha256": "a508278ed88e66918ca9dd71a418438902dc9674483db130ee8e74f5d559ac54",
+  "ownership_sha256": "8a209226c236d6ba575b7e5e1c6b2e66b89a0c688e35d5e972947e54a414538c",
   "pending": 0,
   "pending_by_directory": {},
   "provider_catalog": "partial_capability_inspection",
-  "pure_math": 1676,
-  "reviewed": 4722,
+  "pure_math": 1677,
+  "reviewed": 4723,
   "schema": "omega.rust-math-ownership.inspection/v1",
-  "source_revision": "24bb96ed041d4baf1f1bf3fe6929ded1f2c2ad3f",
+  "source_revision": "604b12bbd55fd14e7aafef5c765e6ef6abacebaf",
   "status": "complete",
-  "total_files": 4722
+  "total_files": 4723
 }

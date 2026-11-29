@@ -44,6 +44,7 @@ pub mod solver_sat_multiscale_repair;
 pub mod solver_sat_unsat_core;
 pub mod solver_spectrum_laplacian;
 pub mod solver_spectrum_periodic;
+pub mod solver_weighted_set_cover;
 
 /// Canonical re-export alias matching Paper 006 (GS-003) §G.9 specification.
 pub mod q_obstruction_solver {

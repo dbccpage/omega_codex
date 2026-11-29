@@ -1,20 +1,20 @@
 {
   "artifacts": {
     "cargo_references.jsonl": {
-      "bytes": 750899,
-      "sha256": "4cb6fc7cc4f29de37b34b4c18e3445628ece4d1c29dcecdd719b37c1d5067902"
+      "bytes": 751086,
+      "sha256": "141e49b19d7b1ba13b912787aca2d8a7d12d8a15cd1a0f34146260426de4041c"
     },
     "cargo_targets.jsonl": {
       "bytes": 301372,
       "sha256": "5f8d55933fc6b6dce60078b06b09ccd752afa38a8df40e15808733a3568ae470"
     },
     "files.jsonl": {
-      "bytes": 3616161,
-      "sha256": "fe2cf89b961bcb2f27acc97c616fc6805cb2773e91dbe7307fcce408e59a1aad"
+      "bytes": 3616904,
+      "sha256": "7f5d15ad72ce18d2d8bf009bdf0568f445d0c5e848238408f075156f63db7b1f"
     },
     "git_census.jsonl": {
-      "bytes": 429309,
-      "sha256": "274a5b2a9ae25cd593ee203c67ed8f62dcd1ab85764674390db3e17d8d19e178"
+      "bytes": 429390,
+      "sha256": "f35b0c423671ba0094631da443a6eec3b69f68146bd4ea1e03facac11739e576"
     },
     "membership_issues.jsonl": {
       "bytes": 17183,
@@ -34,10 +34,10 @@
     "encountered_roots": [],
     "policy_sha256": "922338d80979f2122ad8e158b541dd376b119c0135a27451ac88b04b6d6e4471"
   },
-  "file_count": 4722,
+  "file_count": 4723,
   "independent_census": {
     "counts": {
-      "tracked": 4722
+      "tracked": 4723
     },
     "excluded_git_paths": [],
     "filesystem_only": [],
@@ -20046,9 +20046,9 @@
       "sha256": "e35d40bccb03b5152b52d732573e7d452d8f36c05291c20ab54e36d68bbe6ca2"
     },
     {
-      "bytes": 6322,
+      "bytes": 6357,
       "path": "code/rust/solvers/lib.rs",
-      "sha256": "3407334f39b48203743f16afe3611c013ab424c516a1ae1cd4b0ed5cabf75795"
+      "sha256": "20332a554be6f5d3004fffd6122751176ad515dc88693286ba4118dd9d394b8a"
     },
     {
       "bytes": 16585,
@@ -20219,6 +20219,11 @@
       "bytes": 68502,
       "path": "code/rust/solvers/solver_spectrum_periodic.rs",
       "sha256": "25622308fef48f5b26401fc90ea5517c5106b9a3832d7c7c9cabfceeef9885b0"
+    },
+    {
+      "bytes": 7630,
+      "path": "code/rust/solvers/solver_weighted_set_cover.rs",
+      "sha256": "b476c8a4505a60298c72b25b60c885283d6b1f9cc2bcb787ae3f3bf71f9c689a"
     },
     {
       "bytes": 6243,
@@ -23071,9 +23076,9 @@
       "sha256": "ad2400264172aaeb8e1e111fd679211bc2923da5774f9b63c09d5479479c501b"
     },
     {
-      "bytes": 11940,
+      "bytes": 13379,
       "path": "code/rust/wdp_engine/mutation_suite.rs",
-      "sha256": "48e9684d983e16d1b7ffab885778fd7016676fbd1176751ffdc15120d41cd257"
+      "sha256": "a9db184f92b9da637fc2403f15776a28b29e21fd05b033fbfff175238efc9b9d"
     },
     {
       "bytes": 23689,
@@ -24290,8 +24295,8 @@
   "membership": {
     "declared_roots": 1312,
     "issues": 130,
-    "reference_edges": 3587,
-    "referenced_files": 4637,
+    "reference_edges": 3588,
+    "referenced_files": 4638,
     "without_target_reference": 85
   },
   "package_count": 92,
@@ -24299,14 +24304,14 @@
     "benchmark": 1,
     "build_hook": 21,
     "example": 68,
-    "implementation": 3404,
+    "implementation": 3405,
     "integration_test": 962,
     "unknown": 266
   },
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "24bb96ed041d4baf1f1bf3fe6929ded1f2c2ad3f",
+  "source_revision": "604b12bbd55fd14e7aafef5c765e6ef6abacebaf",
   "status": "complete",
   "target_count": 1312,
   "tool_inputs": [
