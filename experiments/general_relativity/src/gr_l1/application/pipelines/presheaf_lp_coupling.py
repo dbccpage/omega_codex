@@ -592,6 +592,230 @@ def run_3d_s3_presheaf_lp_coupling(
     )
 
 
+@dataclass(frozen=True, slots=True)
+class SignedTriangleRepair:
+    """Three separate outputs of one oriented triangular overlap."""
+
+    hasse_restriction_defect: Fraction
+    shared_past_mismatch: Fraction
+    certified_repair_cost: Fraction
+    verdict: Literal["compatible", "obstructed"]
+    repair_on_edges: tuple[Fraction, ...]
+    dual_witness: tuple[Fraction, ...]
+    oriented_edges: tuple[tuple[int, int], ...]
+    total_signs: tuple[int, int]
+    repairs_unsigned_countermodel: bool = False
+    inlet_solve_consumer: bool = False
+    authority_effect: str = "None"
+
+
+def _order_sign(source: tuple[int, ...], target: tuple[int, ...]) -> int:
+    position = {vertex: index for index, vertex in enumerate(source)}
+    permutation = [position[vertex] for vertex in target]
+    sign = 1
+    for i, left in enumerate(permutation):
+        for right in permutation[i + 1 :]:
+            if left > right:
+                sign = -sign
+    return sign
+
+
+def _face_inclusion_sign(cell: tuple[int, ...], face: tuple[int, ...]) -> int:
+    omitted = [index for index, vertex in enumerate(cell) if vertex not in set(face)]
+    induced = tuple(vertex for vertex in cell if vertex in set(face))
+    boundary = 1 if omitted[0] % 2 == 0 else -1
+    return boundary * _order_sign(induced, face)
+
+
+def _oriented_edges(triangle: tuple[int, int, int]) -> tuple[tuple[int, int], ...]:
+    a, b, c = triangle
+    return ((a, b), (b, c), (c, a))
+
+
+def _triangle_coboundary(triangle: tuple[int, int, int]) -> tuple[tuple[Fraction, ...], ...]:
+    index = {vertex: column for column, vertex in enumerate(triangle)}
+    rows: list[tuple[Fraction, ...]] = []
+    for tail, head in _oriented_edges(triangle):
+        row = [Fraction(0), Fraction(0), Fraction(0)]
+        row[index[tail]] = Fraction(-1)
+        row[index[head]] = Fraction(1)
+        rows.append(tuple(row))
+    return tuple(rows)
+
+
+def _parse_chart_triple(
+    values: tuple[int | Fraction, int | Fraction, int | Fraction], label: str
+) -> Result[tuple[Fraction, Fraction, Fraction], DomainError]:
+    parsed: list[Fraction] = []
+    for item in values:
+        exact = coerce_exact_fraction(item)
+        if isinstance(exact, Err):
+            return Err(DomainError(exact.error.code, f"{label}: {exact.error.message}"), True)
+        parsed.append(exact.value)
+    return Ok((parsed[0], parsed[1], parsed[2]))
+
+
+def _incident_tetrahedra(
+    complex_obj: SimplicialComplex, triangle: tuple[int, int, int]
+) -> Result[tuple[tuple[int, ...], tuple[int, ...]], DomainError]:
+    if complex_obj.max_dim != 3:
+        return Err(DomainError("INVALID_DIMENSION", "The triangle adapter uses a 3-complex"), True)
+    face = tuple(sorted(triangle))
+    incident = [
+        cell
+        for cell in complex_obj.cells.get(3, [])
+        if set(face) <= set(cell)
+    ]
+    if len(incident) != 2:
+        return Err(
+            DomainError("NOT_A_TRIANGULAR_OVERLAP", f"Expected two cofaces, found {len(incident)}"),
+            True,
+        )
+    return Ok((incident[0], incident[1]))
+
+
+def _chart_defect(
+    left: tuple[Fraction, Fraction, Fraction],
+    right: tuple[Fraction, Fraction, Fraction],
+    signs: tuple[int, int],
+) -> tuple[Fraction, Fraction, Fraction]:
+    return (
+        signs[0] * left[0] - signs[1] * right[0],
+        signs[0] * left[1] - signs[1] * right[1],
+        signs[0] * left[2] - signs[1] * right[2],
+    )
+
+
+def _certified_edge_repair(
+    defect: tuple[Fraction, Fraction, Fraction], triangle: tuple[int, int, int]
+) -> Result[tuple[Fraction, tuple[Fraction, ...], tuple[Fraction, ...]], DomainError]:
+    operator = _triangle_coboundary(triangle)
+    solved = solve_exact_l1_quotient_checked(defect, operator)
+    if isinstance(solved, Err):
+        return solved
+    certificate = solved.value
+    verified = verify_exact_primal_dual_certificate(
+        operator, defect, certificate.primal_alpha, certificate.dual_witness
+    )
+    if isinstance(verified, Err):
+        return verified
+    if verified.value != certificate.primal_obj:
+        return Err(DomainError("CERTIFICATE_MISMATCH", "Repair cost did not match"), True)
+    alpha = certificate.primal_alpha
+    repair = tuple(
+        sum((row[column] * alpha[column] for column in range(3)), Fraction(0)) for row in operator
+    )
+    return Ok((verified.value, repair, certificate.dual_witness))
+
+
+def evaluate_signed_triangular_overlap(
+    complex_obj: SimplicialComplex,
+    triangle: tuple[int, int, int],
+    chart_edge_values: tuple[
+        tuple[int | Fraction, int | Fraction, int | Fraction],
+        tuple[int | Fraction, int | Fraction, int | Fraction],
+    ],
+    chart_vertex_values: tuple[
+        tuple[int | Fraction, int | Fraction, int | Fraction],
+        tuple[int | Fraction, int | Fraction, int | Fraction],
+    ],
+    orientation_signs: tuple[int, int] = (1, 1),
+    *,
+    repair_matrix: object | None = None,
+) -> Result[SignedTriangleRepair, DomainError]:
+    """Repair one triangular overlap through its face-inclusion defect.
+
+    The S4b inlet solve is not a consumer. This report does not repair the
+    unsigned patch-label fit. AuthorityEffect: None.
+    """
+    if repair_matrix is not None:
+        return Err(DomainError("REPAIR_MATRIX_SUPPLIED", "The repair map is derived here"), True)
+    if len(triangle) != 3 or len(set(triangle)) != 3:
+        return Err(DomainError("INVALID_TRIANGLE", "Expected three distinct vertices"), True)
+    if orientation_signs not in ((1, 1), (1, -1), (-1, 1), (-1, -1)):
+        return Err(DomainError("INVALID_ORIENTATION", "Signs must be +1 or -1"), True)
+    incident = _incident_tetrahedra(complex_obj, triangle)
+    if isinstance(incident, Err):
+        return incident
+    left_edges = _parse_chart_triple(chart_edge_values[0], "chart edge 0")
+    if isinstance(left_edges, Err):
+        return left_edges
+    right_edges = _parse_chart_triple(chart_edge_values[1], "chart edge 1")
+    if isinstance(right_edges, Err):
+        return right_edges
+    left_vertices = _parse_chart_triple(chart_vertex_values[0], "chart vertex 0")
+    if isinstance(left_vertices, Err):
+        return left_vertices
+    right_vertices = _parse_chart_triple(chart_vertex_values[1], "chart vertex 1")
+    if isinstance(right_vertices, Err):
+        return right_vertices
+    total_signs = (
+        _face_inclusion_sign(incident.value[0], triangle) * orientation_signs[0],
+        _face_inclusion_sign(incident.value[1], triangle) * orientation_signs[1],
+    )
+    defect = _chart_defect(left_edges.value, right_edges.value, total_signs)
+    hasse = sum((abs(item) for item in defect), Fraction(0))
+    shared = sum(
+        (abs(left_vertices.value[index] - right_vertices.value[index]) for index in range(3)),
+        Fraction(0),
+    )
+    repaired = _certified_edge_repair(defect, triangle)
+    if isinstance(repaired, Err):
+        return repaired
+    cost, repair, witness = repaired.value
+    obstructed = hasse != 0 or shared != 0 or cost != 0
+    return Ok(
+        SignedTriangleRepair(
+            hasse_restriction_defect=hasse,
+            shared_past_mismatch=shared,
+            certified_repair_cost=cost,
+            verdict="obstructed" if obstructed else "compatible",
+            repair_on_edges=repair,
+            dual_witness=witness,
+            oriented_edges=_oriented_edges(triangle),
+            total_signs=total_signs,
+        )
+    )
+
+
+def unsigned_patch_label_fit(
+    presheaf: QuantumPresheaf,
+) -> Result[dict[str, object], DomainError]:
+    """Sum defects on the smaller patch label.
+
+    Swapping which state sits on that label changes this scalar. The Hasse sum
+    and the shared-past distance stay put. This is not a signed repair.
+    """
+    mismatch = evaluate_presheaf_mismatch(presheaf)
+    if isinstance(mismatch, Err):
+        return mismatch
+    patches = [
+        event.label
+        for event in presheaf.causal_set.events
+        if len(presheaf.causal_set.causal_past_labels(event)) == 3
+    ]
+    if len(patches) != 2:
+        return Err(DomainError("PATCH_COUNT", "Expected two patch events"), True)
+    smaller = min(patches)
+    fit = sum(
+        (
+            defect
+            for _tail, head, defect in mismatch.value.cech_report.edge_defects
+            if head == smaller
+        ),
+        Fraction(0),
+    )
+    return Ok(
+        {
+            "unsigned_scalar_fit": fit,
+            "hasse_restriction_defect": mismatch.value.cech_report.zero_coboundary_norm,
+            "shared_past_mismatch": mismatch.value.overlap_mismatch_sum,
+            "repairs_signed_triangle": False,
+            "authority_effect": "None",
+        }
+    )
+
+
 def run_4d_s4_presheaf_lp_coupling(
     *,
     compatible: bool = False,
@@ -620,4 +844,7 @@ __all__ = [
     "extract_simplicial_d0_and_overlap",
     "run_3d_s3_presheaf_lp_coupling",
     "run_4d_s4_presheaf_lp_coupling",
+    "evaluate_signed_triangular_overlap",
+    "unsigned_patch_label_fit",
+    "SignedTriangleRepair",
 ]
