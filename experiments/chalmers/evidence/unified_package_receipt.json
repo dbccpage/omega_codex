@@ -2,14 +2,14 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.unified_package_receipt.v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-28T00:56:51Z",
-  "command_line": "py -3.12 experiments/chalmers/code/python/check_unified_package.py --write-lean-receipt --write-receipt --verify-history",
-  "git_commit": "a26a3546b68d42234a437a35cb12898f6ee1b621",
-  "python_version": "3.12.10",
+  "generated_at_utc": "2026-11-29T01:06:07Z",
+  "command_line": "py -3.12 experiments/chalmers/code/python/check_unified_package.py --write-receipt --verify-history",
+  "git_commit": "7f23b0f5926f735c088e8e7b2189ebbebca28647",
+  "python_version": "3.12.14",
   "verify_history_checked": true,
   "tracked_file_count": 96,
   "tracked_sha256": {
-    "experiments/chalmers/paper.md": "5c0e7ba9728fc04e5f34458747046421d01fb4d0cf3b70fa4c5c1ddef5c07995",
+    "experiments/chalmers/paper.md": "4037e470f8802e6a73c28c52ce9727a9337d852ec5cad452b7ee40423087705c",
     "experiments/chalmers/paper_claim_ledger.md": "94cc69f609fe981df675ee22c24dffba8e37e36079c57ea40ace50dc4b33ffd8",
     "experiments/chalmers/paper_change_log.md": "47f418fabae87e2a0d790a58bc7ec371066149b9bb4a89093129d858af40caa0",
     "experiments/chalmers/README.md": "11711d6df59ec84e8a8c42ff7e71895bc72e1c10975636f97442f1da3718fc73",
@@ -317,11 +317,12 @@
         "experiments/chalmers/docs/capstone_contract.md",
         "experiments/chalmers/docs/Chalmers_condensed.md",
         "experiments/chalmers/docs/antibody_catalog.md",
+        "experiments/chalmers/docs/conformal_crossover_claim.md",
         "experiments/chalmers/docs/correction_carriers.md",
         "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
         "experiments/chalmers/docs/unified_experiment_protocol.md"
       ],
-      "relative_links_verified": 776
+      "relative_links_verified": 783
     },
     "claim_hygiene_and_terms_gate": {
       "files_scanned": [
