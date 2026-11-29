@@ -3,7 +3,7 @@
   "schema": "omega_codex.chalmers.capstone_manifest.v1",
   "pinned_git_revision": "e62b834471eaa85453fb23fa0e4a9fc5ec48e070",
   "capstone_contract_path": "experiments/chalmers/docs/capstone_contract.md",
-  "survival_triage_record_path": "experiments/chalmers_gr_sr_qm_qualia_review/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md",
+  "survival_triage_record_path": "experiments/chalmers/reviews/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md",
   "current_disposition": "UNRESOLVED",
   "estate_counts": {
     "ledger_rows": 62,
@@ -101,7 +101,7 @@
     },
     {
       "id": "ADAPTER-RESIDUAL-TO-4D-COMPLEX",
-      "from": "experiments/chalmers_gr_sr_qm_qualia_review/lean4/JointConstraintResidual.lean",
+      "from": "experiments/chalmers/lean4/review/JointConstraintResidual.lean",
       "to": "Shared 24-pentachoron 1+3 simplicial complex",
       "gap": "Graph cochains and fixed-boundary quadratic action8 at (1,2,3) lack a typed map from the 24-pentachoron metric, momenta, or scalar constraints.",
       "target_gates": [
@@ -110,7 +110,7 @@
     },
     {
       "id": "ADAPTER-PRESHEAF-TO-METRIC",
-      "from": "experiments/chalmers_gr_sr_qm_qualia_review/lean4/CausalPresheafReadout.lean",
+      "from": "experiments/chalmers/lean4/review/CausalPresheafReadout.lean",
       "to": "Shared metric poset & participant carrier",
       "gap": "No adapter identifying poset vertices, amplitudes, or S_3 vs Spin(2) connection (preserving commutator targets) with the shared complex.",
       "target_gates": [
@@ -120,7 +120,7 @@
     },
     {
       "id": "ADAPTER-FORKC-ENCOUNTER-TERMS",
-      "from": "experiments/chalmers_gr_sr_qm_qualia_review/lean4/ForkCNonCircularIndependence.lean::FirstPersonEncounterTerms",
+      "from": "experiments/chalmers/lean4/review/ForkCNonCircularIndependence.lean::FirstPersonEncounterTerms",
       "to": "experiments/chalmers/lean4/ChalmersCore.lean::FirstPersonEncounterTerms",
       "gap": "Arbitrary reader interface vs 3-boolean flag struct; requires distinct naming or justified adapter under OWE-11005 (keeping OWE-117 separate).",
       "target_gates": [
@@ -278,25 +278,25 @@
   ],
   "survival_prototypes": [
     {
-      "path": "experiments/chalmers_gr_sr_qm_qualia_review/lean4/JointLorentzianCausalSpinor.lean",
+      "path": "experiments/chalmers/lean4/review/JointLorentzianCausalSpinor.lean",
       "status": "PRESERVED_PROTOTYPE_PROMOTED_AS_DER_16579",
       "mainline_owner": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
       "scope_note": "EUCLIDEAN So4Q dot4 covariance, nonzero-leading-minor domain, proper_image also matched by 4-row classical table."
     },
     {
-      "path": "experiments/chalmers_gr_sr_qm_qualia_review/lean4/JointConstraintResidual.lean",
+      "path": "experiments/chalmers/lean4/review/JointConstraintResidual.lean",
       "status": "UNPROMOTED_PROTOTYPE_SPLIT_SLICE_4",
       "mainline_owner": null,
       "scope_note": "Direct-sum C^1 (+) C^0 integer dual bound + fixed-boundary quadratic action8 at (1,2,3) (w=3 fixed, central_w=4); separate from 24-pentachoron Regge action."
     },
     {
-      "path": "experiments/chalmers_gr_sr_qm_qualia_review/lean4/CausalPresheafReadout.lean",
+      "path": "experiments/chalmers/lean4/review/CausalPresheafReadout.lean",
       "status": "UNPROMOTED_PROTOTYPE_CONDITIONAL_SLICE_5",
       "mainline_owner": null,
       "scope_note": "Truncated 3-skeleton homogeneous Bool->Bool->Int DGA + GaussInt deco + sign walk; OWE-3042 and OWE-3054 remain open."
     },
     {
-      "path": "experiments/chalmers_gr_sr_qm_qualia_review/lean4/ForkCNonCircularIndependence.lean",
+      "path": "experiments/chalmers/lean4/review/ForkCNonCircularIndependence.lean",
       "status": "UNPROMOTED_PROTOTYPE_SCOPED_SLICE_6_OWE_11005",
       "mainline_owner": null,
       "scope_note": "Conditional information-flow boundary on Boolean BridgeExpr; FirstPersonEncounterTerms is an arbitrary reader distinct from ChalmersCore 3-Bool flags."

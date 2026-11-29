@@ -9,7 +9,7 @@ zero network calls. Verifies:
      `CH-03` fixed `twoBreidbartOp` vs analytic Helstrom ceiling) semantic-quantifier scopes,
      with negative-control mutation tests.
   3. Active-index synchronization across `experiments/chalmers/` and
-     `experiments/chalmers_gr_sr_qm_qualia_review/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md`
+     `experiments/chalmers/reviews/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md`
      (Slice 3 merged `PR #598`, flattened `code/rust/checks/`, updated `308`/`68` counts).
   4. Exact integer defeating-control replays (4-row classical proper-image table, direct-sum vs
      erased scalar residual, fixed-`w` central variations `(0, 0, 4)` of `action8`, and
@@ -34,12 +34,11 @@ import unittest
 SCRIPT_PATH = Path(__file__).resolve()
 CHALMERS_ROOT = SCRIPT_PATH.parents[2]
 REPO_ROOT = SCRIPT_PATH.parents[4]
-SURVIVAL_ROOT = REPO_ROOT / "experiments" / "chalmers_gr_sr_qm_qualia_review"
 
 MANIFEST_RELPATH = "experiments/chalmers/capstone_manifest.json"
 CONTRACT_RELPATH = "experiments/chalmers/docs/capstone_contract.md"
 SYNTHESIS_RELPATH = (
-    "experiments/chalmers_gr_sr_qm_qualia_review/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md"
+    "experiments/chalmers/reviews/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md"
 )
 DEFAULT_RECEIPT_PATH = (
     CHALMERS_ROOT / "evidence" / "capstone_recertification_receipt.json"
@@ -93,15 +92,15 @@ TRACKED_RECERTIFICATION_FILES = (
     SYNTHESIS_RELPATH,
     "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
     "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
-    "experiments/chalmers_gr_sr_qm_qualia_review/lean4/JointConstraintResidual.lean",
-    "experiments/chalmers_gr_sr_qm_qualia_review/lean4/CausalPresheafReadout.lean",
-    "experiments/chalmers_gr_sr_qm_qualia_review/lean4/ForkCNonCircularIndependence.lean",
+    "experiments/chalmers/lean4/review/JointConstraintResidual.lean",
+    "experiments/chalmers/lean4/review/CausalPresheafReadout.lean",
+    "experiments/chalmers/lean4/review/ForkCNonCircularIndependence.lean",
 )
 
 BOUND_EVIDENCE_RECEIPTS = (
     "experiments/chalmers/evidence/unified_package_receipt.json",
     "experiments/chalmers/evidence/unified_lean4_receipt.json",
-    "experiments/chalmers_gr_sr_qm_qualia_review/evidence/survival_lean4_compilation_receipt.json",
+    "experiments/chalmers/evidence/survival_lean4_compilation_receipt.json",
     "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json",
     "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json",
 )

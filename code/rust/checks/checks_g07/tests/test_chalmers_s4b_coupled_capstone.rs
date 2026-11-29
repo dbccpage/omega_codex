@@ -4,7 +4,7 @@ use num_rational::BigRational as Q;
 use serde_json::Value;
 
 const FIXTURE: &str = include_str!(
-    "../../../../../experiments/chalmers_gr_sr_qm_qualia_review/evidence/s4b_fixture.json"
+    "../../../../../experiments/chalmers/evidence/s4b_fixture.json"
 );
 
 type Complex = [Interval; 2];

@@ -13,7 +13,7 @@ from pathlib import Path
 from gr_l1.domain.regge.lorentzian_regge import IntrinsicLorentzian4Complex
 from gr_l1.domain.result import Err
 
-FIXTURE = Path(__file__).parent / "evidence" / "s4b_fixture.json"
+FIXTURE = Path(__file__).resolve().parents[2] / "evidence" / "s4b_fixture.json"
 A, B, HI_B = 6, 7, 15
 EDGE = (A, HI_B)
 HINGE = (A, B, HI_B)
