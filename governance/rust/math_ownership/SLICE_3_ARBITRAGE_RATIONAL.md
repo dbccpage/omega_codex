@@ -27,3 +27,17 @@ requires an actual solver survey and correctness repair. Add that open finding;
 the file stays dirty after scalar ownership is repaired. This batch does not
 certify graph completeness. Historical plans and receipts remain frozen;
 per-file unit-only coverage is unmeasured, with no workspace-wide or Lean run.
+
+Current focused local verification
+
+Local verification at c4434dc3d2bf22364cec95b3171cc084a9b9710a: 14 unit and 0
+integration methods passed, zero failed or ignored. The actual --lib/--test
+commands and reversible raw logs are recorded in
+arbitrage_rational_local_verification.json. Per-file unit-only coverage remains
+unmeasured.
+
+The [local integration record](arbitrage_rational_local_verification.json) binds
+the current ownership artifacts and verifies the original receipt at its own
+historical revision. Original plans and published evidence remain frozen. The
+user authorizes local Rust tests and review as the merge gate, ignoring CircleCI
+credit failures and app goal status.

@@ -260,11 +260,15 @@ per-file unit-only coverage is unmeasured.
 
 The [arbitrage rational batch](SLICE_3_ARBITRAGE_RATIONAL.md) extracts the
 complete scalar carrier, normalization and checked products into actual
-number-theory code using the locked backend. It preserves overflow before
-cross-cancellation, typed domain mappings and report parts. A separately
-reproduced generic graph-solver finding remains open, so the economics file
-stays dirty after scalar repair. Fourteen focused package methods are prepared;
-native execution is pending.
+number-theory code backed by the locked library. Fourteen selected package units
+passed, zero failed or ignored, including eight new oracle/boundary/adapter
+methods. Raw component-product overflow remains refused before
+cross-cancellation. Thirteen other caller and six old root functions, graph code
+and Cargo files are retained. Its [local
+verification](arbitrage_rational_local_verification.json) preserves source
+custody and the separate reverse-edge counterexample. The generic graph finding
+stays open, so the economics file remains dirty; per-file unit-only coverage is
+unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
