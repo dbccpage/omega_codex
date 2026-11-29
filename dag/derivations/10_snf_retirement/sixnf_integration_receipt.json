@@ -1,0 +1,67 @@
+{
+  "AuthorityEffect": "None",
+  "build_log": {
+    "bytes": 1351,
+    "encoding": "base64",
+    "original_bytes": "4oS5IFsyLzJdIFJlcGxheWVkIFNuZlJldGlyZW1lbnQuU2l4TmYNCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNjY6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYucm93X3JlY29uc3RydWN0cycgZG9lcyBub3QgZGVwZW5kIG9uIGFueSBheGlvbXMNCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNjc6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYuaG9sZHNfaWZmX2xvc3NsZXNzJyBkb2VzIG5vdCBkZXBlbmQgb24gYW55IGF4aW9tcw0KaW5mbzogbGVhbjQvU25mUmV0aXJlbWVudC9TaXhOZi5sZWFuOjE2ODowOiAnU25mUmV0aXJlbWVudC5TaXhOZi5zaW5nbGV0b25fbWF4aW1hbF9ub3RfY292ZXInIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgUXVvdC5zb3VuZF0NCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNjk6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYudHJpdmlhbF9ob2xkcycgZGVwZW5kcyBvbiBheGlvbXM6IFtRdW90LnNvdW5kXQ0KaW5mbzogbGVhbjQvU25mUmV0aXJlbWVudC9TaXhOZi5sZWFuOjE3MDowOiAnU25mUmV0aXJlbWVudC5TaXhOZi50cml2aWFsX2pkX2NoYXJhY3Rlcml6YXRpb24nIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgQ2xhc3NpY2FsLmNob2ljZSwgUXVvdC5zb3VuZF0NCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNzE6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYubWF4aW1hbFByb3Blcl9wcm9wZXInIGRvZXMgbm90IGRlcGVuZCBvbiBhbnkgYXhpb21zDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mLmxlYW46MTcyOjA6ICdTbmZSZXRpcmVtZW50LlNpeE5mLm1heGltYWxQcm9wZXJfY292ZXJzJyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIFF1b3Quc291bmRdDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mLmxlYW46MTczOjA6ICdTbmZSZXRpcmVtZW50LlNpeE5mLm1heGltYWxfcmVjb25zdHJ1Y3Rpb25fcmVmaW5lcycgZG9lcyBub3QgZGVwZW5kIG9uIGFueSBheGlvbXMNCmluZm86IGxlYW40L1NuZlJldGlyZW1lbnQvU2l4TmYubGVhbjoxNzQ6MDogJ1NuZlJldGlyZW1lbnQuU2l4TmYubWF4aW1hbF9ob2xkc19vZl9wcm9wZXJfaG9sZHMnIGRvZXMgbm90IGRlcGVuZCBvbiBhbnkgYXhpb21zDQppbmZvOiBsZWFuNC9TbmZSZXRpcmVtZW50L1NpeE5mLmxlYW46MTc1OjA6ICdTbmZSZXRpcmVtZW50LlNpeE5mLnNpeE5GX2lmZl9ub3RfbWF4aW1hbF9ob2xkcycgZGVwZW5kcyBvbiBheGlvbXM6IFtwcm9wZXh0LCBRdW90LnNvdW5kXQ0KQnVpbGQgY29tcGxldGVkIHN1Y2Nlc3NmdWxseSAoMiBqb2JzKS4NCg==",
+    "sha256": "c531ebbf09ff7a9e28fedecbe399e5a2e2998a963b52c5ec4bf35be2ef13721d"
+  },
+  "checked_revision": "fdb53f832fb8bc029a46df80bed2df3f2cea072c",
+  "command": "lake build +SnfRetirement.SixNf",
+  "compiled_artifact": {
+    "path": ".lake/build/lib/lean/SnfRetirement/SixNf.olean",
+    "sha256": "58551045874062eb329bfa4b7004ba4cac571e7835aa2710c489381343ef28e3"
+  },
+  "declarations": {
+    "SnfRetirement.SixNf.holds_iff_lossless": [],
+    "SnfRetirement.SixNf.maximalProper_covers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNf.maximalProper_proper": [],
+    "SnfRetirement.SixNf.maximal_holds_of_proper_holds": [],
+    "SnfRetirement.SixNf.maximal_reconstruction_refines": [],
+    "SnfRetirement.SixNf.row_reconstructs": [],
+    "SnfRetirement.SixNf.singleton_maximal_not_cover": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNf.sixNF_iff_not_maximal_holds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNf.trivial_holds": [
+      "Quot.sound"
+    ],
+    "SnfRetirement.SixNf.trivial_jd_characterization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "exit_code": 0,
+  "historical_elaboration": {
+    "path": "dag/derivations/10_snf_retirement/sixnf_semantic_slice_receipt.json",
+    "preserved": true,
+    "sha256": "2f5b14691b80cd73ce3b3cef5d480c24998d166a3d334884a3fa0ea8e8ebab74",
+    "source_revision": "1b60ae0bb31f75e0cf5cb8b41fe3ea8dccbfe039"
+  },
+  "limits": [
+    "Lake replayed a matching previously elaborated module; no fresh compiler run is claimed by this integration receipt.",
+    "The semantic model does not prove the FD chase or Rust decision procedure.",
+    "All certification policies and remaining proof obligations retain their states."
+  ],
+  "node": "OWE-7005",
+  "obligation": "6nf.trivial_jd_characterization",
+  "obligation_status": "open_partial_semantic_slice",
+  "remaining_obligations": "unchanged",
+  "schema_version": "omega.scoped-lean-integration.v1",
+  "source_hash_encoding": "utf8-lf",
+  "sources": {
+    "lakefile.toml": "27278e62de1353e1e383a1cc24633e35e57475f0e6954e4e6a6b56745cbfb4ad",
+    "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "lean4/SnfRetirement/SixNf.lean": "228227797b62dc519e637bfe78e160761c90e1584343d56f447abf4a439d6431"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "verification_mode": "cached_module_replayed_by_lake"
+}
