@@ -1186,6 +1186,7 @@ roots = [
   "PhaseKernels.CayleyStep",
   "PhaseKernels.QiMatrixCayley",
   "PhaseKernels.ClassicalBranchResidual",
+  "PhaseKernels.PointSourceCurvature",
   "PhaseKernels.TransferSums"
 ]
 [[lean_lib]]

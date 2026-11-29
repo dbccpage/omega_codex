@@ -14,38 +14,24 @@ fn totient(n: usize) -> Result<usize, &'static str> {
     if n == 0 {
         return Err("conductor 0");
     }
-    let mut counted = 0usize;
-    for k in 1..=n {
-        if gcd(k, n) == 1 {
-            counted += 1;
-        }
-    }
-    let mut formula = n;
-    let mut rest = n;
-    let mut prime = 2usize;
-    while prime.saturating_mul(prime) <= rest {
-        if rest % prime == 0 {
-            formula = formula / prime * (prime - 1);
-            while rest % prime == 0 {
-                rest /= prime;
-            }
-        }
-        prime += 1;
-    }
-    if rest > 1 {
-        formula = formula / rest * (rest - 1);
-    }
-    if counted != formula {
-        return Err("totient readings disagree");
-    }
-    Ok(counted)
+    Ok(engine_number_theory::polynomial::euler_phi(n))
 }
 
-fn gcd(mut a: usize, mut b: usize) -> usize {
-    while b != 0 {
-        let r = a % b;
-        a = b;
-        b = r;
+#[cfg(test)]
+mod math_ownership {
+    use super::*;
+
+    #[test]
+    fn public_campaign_keeps_its_exact_result() {
+        assert_eq!(verify(), Ok(4));
+        assert_eq!((totient(3), totient(4), totient(12)), (Ok(2), Ok(2), Ok(4)));
     }
-    a
+
+    #[test]
+    fn zero_unit_and_native_word_boundaries_keep_their_policy() {
+        assert_eq!(totient(0), Err("conductor 0"));
+        assert_eq!(totient(1), Ok(1));
+        let high_power = 1usize << (usize::BITS - 1);
+        assert_eq!(totient(high_power), Ok(high_power / 2));
+    }
 }

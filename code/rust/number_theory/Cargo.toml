@@ -31,3 +31,6 @@ thiserror = "2"
 # Wire round-trips of the serialisable exact types.
 serde_json = "1.0"
 
+[[test]]
+name = "qm_campaign_totient_math_ownership"
+path = "../sciences/physics/quantum_physics/verification/campaigns/advanced_targets.rs"

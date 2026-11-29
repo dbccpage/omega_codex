@@ -232,10 +232,11 @@ pub fn receipt_json(outcomes: &[MutantOutcome]) -> String {
 const MEANING: &str = "case-data rejection campaign: measures how the engine rejects wrong presentations, not how sensitive the test suite is to changes of the engine source";
 const INDEPENDENT: &str = "an independent source-level campaign during review found R = 30/39 = 0.77 on non-equivalent mutants of the engine source; tests for its survivors were added (term limit zero, Kind::is_failure and Kind::combine, nonzero witness, poison through neg and sub, value of i)";
 
-const RECEIPT: &str =
-    include_str!("../../../../../../../dag/derivations/evidence/least_action/classical_action_wave_engine/mutation_receipt.json");
-const RECEIPT_PATH: &str =
-    concat!(env!("CARGO_MANIFEST_DIR"), "/../../../../../../../../evidence/least_action/classical_action_wave_engine/mutation_receipt.json");
+macro_rules! fixture_path {
+    () => { concat!(env!("CARGO_MANIFEST_DIR"), "/../../../../../../../dag/derivations/evidence/least_action/classical_action_wave_engine/mutation_receipt.json") };
+}
+const RECEIPT_PATH: &str = fixture_path!();
+const RECEIPT: &str = include_str!(fixture_path!());
 
 #[test]
 fn every_non_equivalent_mutant_is_killed_and_equivalent_ones_survive() {
@@ -268,6 +269,8 @@ fn regenerate_receipt() {
     let fresh = receipt_json(&campaign().unwrap());
     if std::env::var("TFQM_WRITE_EVIDENCE").is_ok() {
         std::fs::write(RECEIPT_PATH, &fresh).unwrap();
+        assert_eq!(std::fs::read_to_string(RECEIPT_PATH).unwrap(), fresh);
+    } else {
+        assert_eq!(fresh, RECEIPT);
     }
-    assert_eq!(fresh, RECEIPT);
 }

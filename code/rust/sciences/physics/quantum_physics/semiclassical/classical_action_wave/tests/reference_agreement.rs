@@ -6,9 +6,12 @@
 use tfqm_classical_action_wave::{all_reports, Kind};
 
 const REF: &str =
-    include_str!("../../../../../../../dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json");
-const ROWS: &str =
-    include_str!("../../../../../../../dag/derivations/evidence/least_action/classical_action_wave_engine/rust_rows.jsonl");
+    include_str!(concat!(env!("CARGO_MANIFEST_DIR"), "/../../../../../../../dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json"));
+macro_rules! fixture_path {
+    () => { concat!(env!("CARGO_MANIFEST_DIR"), "/../../../../../../../dag/derivations/evidence/least_action/classical_action_wave_engine/rust_rows.jsonl") };
+}
+const ROWS_PATH: &str = fixture_path!();
+const ROWS: &str = include_str!(fixture_path!());
 
 /// The text of the reference record of one check, from its name to the closing brace.
 fn block(name: &str) -> &'static str {
@@ -32,8 +35,6 @@ fn recorded_rows_equal_fresh_output_byte_for_byte() {
     assert_eq!(fresh, ROWS);
 }
 
-const ROWS_PATH: &str =
-    concat!(env!("CARGO_MANIFEST_DIR"), "/../../../../../../../../evidence/least_action/classical_action_wave_engine/rust_rows.jsonl");
 
 /// Rewrites rust_rows.jsonl from the library only when the environment variable
 /// `TFQM_WRITE_EVIDENCE` is set (the variable of the crate `tfqm_variety_fisher`); without it the
@@ -44,8 +45,10 @@ fn regenerate_rows() {
     let fresh: String = all_reports().iter().map(|r| r.to_json() + "\n").collect();
     if std::env::var("TFQM_WRITE_EVIDENCE").is_ok() {
         std::fs::write(ROWS_PATH, &fresh).unwrap();
+        assert_eq!(std::fs::read_to_string(ROWS_PATH).unwrap(), fresh);
+    } else {
+        assert_eq!(fresh, ROWS);
     }
-    assert_eq!(fresh, ROWS);
 }
 
 #[test]

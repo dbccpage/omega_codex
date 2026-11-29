@@ -1,0 +1,171 @@
+{
+  "schema_version": "2.0.0",
+  "proposal_id": "CAW-point-source-kernel-review",
+  "snapshot_revision": 1,
+  "target_kind": "subgraph",
+  "gate_status": "QUARANTINED_UNVERIFIED",
+  "nodes": [
+    {
+      "schema_version": "2.0.0",
+      "id": "OWE-CAW-REAL-KERNEL",
+      "code": "OWE-CAW-REAL-KERNEL",
+      "title": "Real point-source kernel for the bounded quartic test",
+      "statement": "Review the uniform Jacobi lower bound and distributional residual for the unique real flat-weight point-source branch of the bounded rational potential in the companion note.",
+      "statement_sha256": "ed397d0fa1dbb0e99e6263aacabdb9a336b1996471b3b7da94de070658ee6f70",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "holds_on": [
+        "caw_real_line_flat_weight_regular_short_time"
+      ],
+      "defines_terms": [],
+      "subjects": [
+        {
+          "code": "645b6143-f550-4fbd-9800-3a1da372088f",
+          "key": "schrodinger-equation",
+          "label": "Schroedinger equation",
+          "review_slug": "owe-caw-real-kernel",
+          "role": "primary",
+          "statement_sha256": "ed397d0fa1dbb0e99e6263aacabdb9a336b1996471b3b7da94de070658ee6f70",
+          "system": "PhySH"
+        }
+      ],
+      "outgoing_edge_ids": [],
+      "incoming_edge_ids": [],
+      "related_results": [
+        "DER-11514",
+        "DER-15101"
+      ],
+      "artifacts": [
+        {
+          "kind": "local_disk",
+          "role": "review_evidence",
+          "path": "experiments/classical_action_waves/bounded_kernel_followup.md",
+          "content_sha256": "23b764b539adf51ede90f3ad8c7ba765b0525ef6a4f8b40c66e1d87c59e371d0"
+        },
+        {
+          "kind": "local_disk",
+          "role": "review_evidence",
+          "path": "lean4/PhaseKernels/PointSourceCurvature.lean",
+          "content_sha256": "627b2eb51467e992d96edecadbd9337aedb99c7d4c1e8db420e95590063fab08"
+        },
+        {
+          "kind": "local_disk",
+          "role": "review_evidence",
+          "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/point_source_review.rs",
+          "content_sha256": "0557d9f548f62021a1eb692af0f738a779a956e0a7d124af8be3ad5a06ab9ba0"
+        }
+      ],
+      "revision": 1,
+      "gate_status": "QUARANTINED_UNVERIFIED"
+    },
+    {
+      "schema_version": "2.0.0",
+      "id": "OWE-CAW-STATIONARY-MAP",
+      "code": "OWE-CAW-STATIONARY-MAP",
+      "title": "Physical domain of the planar Coulomb square map",
+      "statement": "Extend the planar square-map differential identity to a specified fixed-energy physical domain, even sector, Green function source and weighted measure. Audit any spectral reconstruction as a separate conclusion.",
+      "statement_sha256": "90fa9731df7b47f225645ef32b2e13e677224e86fb9b9c8f1c513a3e18598d70",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "holds_on": [
+        "caw_planar_coulomb_weighted_even_pullback"
+      ],
+      "defines_terms": [],
+      "subjects": [
+        {
+          "code": "645b6143-f550-4fbd-9800-3a1da372088f",
+          "key": "schrodinger-equation",
+          "label": "Schroedinger equation",
+          "review_slug": "owe-caw-stationary-map",
+          "role": "primary",
+          "statement_sha256": "90fa9731df7b47f225645ef32b2e13e677224e86fb9b9c8f1c513a3e18598d70",
+          "system": "PhySH"
+        }
+      ],
+      "outgoing_edge_ids": [],
+      "incoming_edge_ids": [],
+      "related_results": [
+        "DER-11514"
+      ],
+      "artifacts": [
+        {
+          "kind": "local_disk",
+          "role": "review_evidence",
+          "path": "experiments/classical_action_waves/bounded_kernel_followup.md",
+          "content_sha256": "23b764b539adf51ede90f3ad8c7ba765b0525ef6a4f8b40c66e1d87c59e371d0"
+        },
+        {
+          "kind": "local_disk",
+          "role": "review_evidence",
+          "path": "lean4/PhaseKernels/PointSourceCurvature.lean",
+          "content_sha256": "627b2eb51467e992d96edecadbd9337aedb99c7d4c1e8db420e95590063fab08"
+        },
+        {
+          "kind": "local_disk",
+          "role": "review_evidence",
+          "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/point_source_review.rs",
+          "content_sha256": "0557d9f548f62021a1eb692af0f738a779a956e0a7d124af8be3ad5a06ab9ba0"
+        }
+      ],
+      "revision": 1,
+      "gate_status": "QUARANTINED_UNVERIFIED"
+    },
+    {
+      "schema_version": "2.0.0",
+      "id": "OWE-CAW-FLOW-BRIDGE",
+      "code": "OWE-CAW-FLOW-BRIDGE",
+      "title": "Analytic bridge for the one-dimensional classification",
+      "statement": "Derive the real C4 flow, inverse and asymptotic hypotheses that connect the rational coefficient identities to the manuscript all-source classification.",
+      "statement_sha256": "890a36c0790657da54c82994592478c5d64286a610554e67b84a527f43d278e9",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "holds_on": [
+        "caw_stationary_c4_regular_flow_connected_interval"
+      ],
+      "defines_terms": [],
+      "subjects": [
+        {
+          "code": "645b6143-f550-4fbd-9800-3a1da372088f",
+          "key": "schrodinger-equation",
+          "label": "Schroedinger equation",
+          "review_slug": "owe-caw-flow-bridge",
+          "role": "primary",
+          "statement_sha256": "890a36c0790657da54c82994592478c5d64286a610554e67b84a527f43d278e9",
+          "system": "PhySH"
+        }
+      ],
+      "outgoing_edge_ids": [],
+      "incoming_edge_ids": [],
+      "related_results": [
+        "DER-11514"
+      ],
+      "artifacts": [
+        {
+          "kind": "local_disk",
+          "role": "review_evidence",
+          "path": "experiments/classical_action_waves/paper.md",
+          "content_sha256": "ccee29aed28a7f20362b775523c1c7251c4bc2c57ae44991e218c0c412600c4c"
+        },
+        {
+          "kind": "local_disk",
+          "role": "review_evidence",
+          "path": "lean4/PhaseKernels/PointSourceCurvature.lean",
+          "content_sha256": "627b2eb51467e992d96edecadbd9337aedb99c7d4c1e8db420e95590063fab08"
+        },
+        {
+          "kind": "local_disk",
+          "role": "review_evidence",
+          "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/point_source_review.rs",
+          "content_sha256": "0557d9f548f62021a1eb692af0f738a779a956e0a7d124af8be3ad5a06ab9ba0"
+        }
+      ],
+      "revision": 1,
+      "gate_status": "QUARANTINED_UNVERIFIED"
+    }
+  ],
+  "edges": [],
+  "terms_docs": []
+}
