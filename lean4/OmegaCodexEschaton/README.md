@@ -4,6 +4,8 @@
 
 Maintained destination for the piecemeal Lean `v4.33.0` (core Lean only, zero Mathlib, zero `sorry`) Genesis-to-Cosmos reconstruction and correspondence modules in `omega_codex`.
 
+The [Eschaton archive](../../atlas/archive/000_eschaton/README.md) links the manuscript to its historical sources and edition replay. The [education companion](../../education/000_eschaton/README.md) introduces the Pre-Genesis, S(n), and MSS-N material.
+
 ## Current Build-Status Boundary
 
 The [native observer](Observation.lean) builds with `lake build EschatonObservation`. Its only project dependencies are `ZeroEquivalence` and `PrimitiveDifference`. Use [ObservationCompat](ObservationCompat.lean) (`lake build EschatonObservationCompat`) to compare against recovered Genesis. From the [lesson directory](../../education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md#the-maintained-observer), run `python verify_obs_descent.py --target native` or `--target compat` to check the corresponding receipt.

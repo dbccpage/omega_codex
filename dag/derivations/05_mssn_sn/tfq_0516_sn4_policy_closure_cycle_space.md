@@ -40,7 +40,7 @@ In accordance with strict constructive principles:
 - [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.complete_graph_cycle_rank_identity`](../../../atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
 - [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.sn4_terminal_demand_empty_with_retained_history`](../../../atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
 - [`lean4/Imported/GenesisDerivation/Derivation/Rounds.lean::closedRun_round_bound_from_empty`](../../../atlas/archive/030_genesis/lean4/Derivation/Rounds.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::dual_ledger_independence_at_stage_4`](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/SnTheorems.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::dual_ledger_independence_at_stage_4`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/SnTheorems.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of the S(4) ledger or of K_m cycle-space dimension`

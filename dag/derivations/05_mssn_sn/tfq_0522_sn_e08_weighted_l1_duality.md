@@ -59,5 +59,5 @@ In accordance with strict constructive principles:
 - **Cited Source Lines**:
   - `external:sha256:9edec90b2c87518d8a33cb78cbf439fe11ce6e4f33a3f613148b9137771649d6:19-29`
   - `external:sha256:9edec90b2c87518d8a33cb78cbf439fe11ce6e4f33a3f613148b9137771649d6:40-44`
-  - `education/2_symmetric_group_presentations/levels/README.md:20`
+  - `education/000_eschaton/symmetric_groups/levels/README.md:20`
   - `dag/derivations/independent/pgw-sn-e08-weighted-l1-duality.md:1-3`

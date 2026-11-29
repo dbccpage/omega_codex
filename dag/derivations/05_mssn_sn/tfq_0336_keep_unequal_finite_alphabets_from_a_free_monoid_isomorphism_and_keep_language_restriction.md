@@ -35,11 +35,11 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean#L1257)
-- [`atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean`](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean)
-- [`atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean::unequal_finite_alphabets_not_iso`](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean)
-- [`atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
-- [`atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean::no_discrete_equivalence`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
-- [`atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean::no_free_monoid_iso`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
+- [`atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean)
+- [`atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean::unequal_finite_alphabets_not_iso`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean)
+- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
+- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean::no_discrete_equivalence`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
+- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean::no_free_monoid_iso`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness`

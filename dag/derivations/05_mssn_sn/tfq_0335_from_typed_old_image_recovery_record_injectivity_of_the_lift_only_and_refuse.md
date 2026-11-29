@@ -36,13 +36,13 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean#L1257)
-- [`atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean::old_image_injective`](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean)
-- [`atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
-- [`atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean::off_image_not_implied`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
-- [`atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean::old_image_injective`](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
-- [`education/2_symmetric_group_presentations/lean4/SnOffImage.lean::SnOffImage.accepted_only_from_section`](../../../education/2_symmetric_group_presentations/lean4/SnOffImage.lean)
-- [`education/2_symmetric_group_presentations/lean4/SnOffImage.lean::SnOffImage.nonDescent_iff_off_image`](../../../education/2_symmetric_group_presentations/lean4/SnOffImage.lean)
-- [`education/2_symmetric_group_presentations/lean4/SnOffImage.lean::SnOffImage.old_image_base'`](../../../education/2_symmetric_group_presentations/lean4/SnOffImage.lean)
+- [`atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean::old_image_injective`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean)
+- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
+- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean::off_image_not_implied`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
+- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean::old_image_injective`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
+- [`education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean::SnOffImage.accepted_only_from_section`](../../../education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean)
+- [`education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean::SnOffImage.nonDescent_iff_off_image`](../../../education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean)
+- [`education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean::SnOffImage.old_image_base'`](../../../education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_sn_off_image_refusal_witness`

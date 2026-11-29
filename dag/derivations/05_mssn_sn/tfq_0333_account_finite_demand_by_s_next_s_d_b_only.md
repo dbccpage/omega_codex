@@ -32,7 +32,7 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`demand_accounting` in the archived Lean source](../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean)
+- [`demand_accounting` in the archived Lean source](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
 
 ### Sovereign Rust Certifiers
 *Computational witness tracked under `theory_of_finite_qm` crate.*

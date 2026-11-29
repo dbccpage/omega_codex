@@ -38,7 +38,7 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Paper000.lean::no_factor_through_common_view`](../../../lean4/Imported/GenesisDerivation/Paper000.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/010_pregenesis_to_minimal_symbol_systems/code/rust/src/main.rs::factor`](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/code/rust/src/main.rs)
+- [`atlas/archive/000_eschaton/sources/pregenesis_and_mss/code/rust/src/main.rs::factor`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/code/rust/src/main.rs)
 
 ---
 
@@ -51,6 +51,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `education/1_pregenesis_empty_mark/sources/analysis_derivation_v1.md:1009-1047`
+  - `education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:1009-1047`
   - `external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:100-106`
   - `external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:101-111`

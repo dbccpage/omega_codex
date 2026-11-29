@@ -39,8 +39,8 @@ In accordance with strict constructive principles:
 ### Lean 4 Theorems
 - [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::genesis_underivable`](../../../atlas/archive/030_genesis/lean4/Derivation/Inertia.lean)
 - [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::supply_no_op`](../../../atlas/archive/030_genesis/lean4/Derivation/Inertia.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_carrier_empty`](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/SnTheorems.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_presentation_vs_carrier`](../../../atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/SnTheorems.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_carrier_empty`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/SnTheorems.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_presentation_vs_carrier`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/SnTheorems.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of the S(0) ground in the S(n) strand`

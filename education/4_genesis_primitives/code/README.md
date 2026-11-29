@@ -8,7 +8,7 @@
 | [`tests/test_genesis_grammar.py`](tests/test_genesis_grammar.py) | Pytest replay of the same cases. |
 
 The shared S(n) Python models and the curriculum runner live once, in
-[`../../2_symmetric_group_presentations/code/`](../../2_symmetric_group_presentations/code/README.md). The byte-identical copies
+[`../../000_eschaton/symmetric_groups/code/`](../../000_eschaton/symmetric_groups/code/README.md). The byte-identical copies
 that used to sit here were removed on 2026-10-06.
 
 ```bash
