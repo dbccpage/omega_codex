@@ -10,7 +10,7 @@ no
 ignored or untracked Rust paths in this checkout. No cache roots or links were
 encountered. The graph records target routes for 4,638 files, with 85 files
 without a discovered route and 130 explicit membership issues. These counts
-describe source revision `a8537e2f9`, not every checkout. The earlier
+describe source revision `b39b74efe`, not every checkout. The earlier
 merged-main
 census had 4,715 files; the [refresh delta](census_refresh_delta.json) records
 the
@@ -236,6 +236,14 @@ no new package or reverse path. Its [local
 verification](scalar_gcd_consumers_local_verification.json) preserves
 source-bound routines and the original publication. Per-file unit-only coverage
 remains unmeasured.
+
+The [wide signed GCD batch](SLICE_3_WIDE_GCD_CONSUMERS.md) extends the actual
+canonical API to i128 without narrowing, then retires two domain kernels in
+biology selection and information economics. The entire old number-theory byte
+prefix and twenty-two other caller functions are unchanged; Cargo files stay
+fixed. Three provider and four caller units are added, with eighteen selected
+package methods prepared. Native execution is pending and both findings stay
+open.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
