@@ -10285,9 +10285,9 @@
           "three_window_frustrated_parity_obstruction"
         ],
         "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
-          "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
+          "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
           "code/rust/tests/spine/information.rs"
         ],
         "doc_refs": [
@@ -10296,7 +10296,7 @@
           "dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/local_observation.rs"
+          "code/rust/spine/information/local_observation.rs"
         ]
       },
       "defines_terms": []
@@ -50681,6 +50681,7 @@
         "lean_file": "lean4/WitnessedDifference/F2/CompatibilityProbe.lean",
         "lean_module": "WitnessedDifference.F2.CompatibilityProbe",
         "receipt_json": "dag/derivations/09_information/f2_real_host_audit/evidence/lean.json",
+        "rust_checks": [],
         "lean_theorems": [
           "point_iff_increment",
           "max_iff_increment",
