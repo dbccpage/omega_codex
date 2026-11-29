@@ -315,15 +315,31 @@ to another, or a completed encoding into an Omega Engine mathematics crate.
 
 ## Reproduce the byte audit
 
-Use a pristine checkout at the full source commit, with Git line-ending
-conversion disabled. The audit reads the supplied checkout and writes only
-its JSON result to standard output. Run from this paper directory:
+Run the following commands from the **Omega Codex repository root**. Supply a pristine 19L57G1 checkout at `f1d56c010e6ba10a3b9418bd7cc5953c067250f2`, checked out with Git line-ending conversion disabled. The script and manifest belong to the retained 030 package. The auditor reads the checkout and prints a JSON receipt.
 
 ```sh
-python code/audit_source.py \
+python atlas/archive/030_genesis/code/audit_source.py \
   --source-root /path/to/pristine/19L57G1 \
-  --manifest manifests/source_inventory.json
+  --manifest atlas/archive/030_genesis/manifests/source_inventory.json
 ```
+
+The manifest requires the companion inventory with SHA-256 `04270ded9d9b2f9165dc8eec73d4efdd18f22963ac2a42b6788322884e75d16a`. The copy on the consolidation parent hashes to `9abb0ad88044900f69ff2b057a1eae1d0f1c419565408f75e8e6900c5fdb5dde`, so the direct command there reports a saved-inventory digest mismatch. The acquisition repository preserves the matching original at Git blob `54b706fc03ad68f37f582e67270127a9c5c3dbc1`. [Original inventory at the acquisition revision](https://github.com/dbccpage/the_symbol_game/blob/51349653252e21fffab5f79bb9f022d3602c7a96/omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_genesis_19l57g1/manifests/source_inventory_detail.json)
+
+To reproduce the full audit from this edition, use Git Bash or another POSIX shell with `gh` authenticated for the acquisition repository. Stage the retained manifest and exact companion blob together in a temporary directory. The auditor verifies the companion digest before reading the source population.
+
+```sh
+packet=$(mktemp -d)
+mkdir "$packet/manifests"
+cp atlas/archive/030_genesis/manifests/source_inventory.json "$packet/manifests/"
+gh api -H 'Accept: application/vnd.github.raw+json' \
+  repos/dbccpage/the_symbol_game/git/blobs/54b706fc03ad68f37f582e67270127a9c5c3dbc1 \
+  > "$packet/manifests/source_inventory_detail.json"
+python atlas/archive/030_genesis/code/audit_source.py \
+  --source-root /path/to/pristine/19L57G1 \
+  --manifest "$packet/manifests/source_inventory.json"
+```
+
+At the pinned source commit, this replay checked 3,147 tracked files (70,063,012 bytes), 121 research directories and 239 declaration documents. These counts describe the byte and population audit.
 
 The successful receipt names its exact command, Python and Git versions,
 exit status, manifest digest, and checked population. A missing or altered
