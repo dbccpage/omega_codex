@@ -226,9 +226,9 @@ Wave-3A (`8641c0fac`, `f16e496d2`) hardened five soundness boundaries across thi
 
 ### 6.6 Conformal crossover and metric-derived readout
 
-The conformal crossover comparison applies the report-descent test from §6.5 to a finite model of matching across a boundary. A positive rescaling preserves the local scale-free reports. The identity and track swap then give the same reports and deliver a record to different ports. An independently matched calibration port determines the delivery on the stated two-track terms. This isolates the extra matching term that a physical crossover would have to supply. [Crossover claim](docs/conformal_crossover_claim.md) · [Penrose source comparison and replay](docs/conformal_crossover.md)
+The conformal crossover comparison applies the report-descent test from §6.5 to a finite model of matching across a boundary. A positive rescaling preserves the local scale-free reports. The identity and track swap then give the same reports and deliver a record to different ports. An independently matched calibration port determines the delivery on the stated two-track terms. This isolates the extra matching term in the finite comparison. Penrose’s proposed physical crossover remains an open question. [Crossover claim](docs/conformal_crossover_claim.md) · [Penrose source comparison and replay](docs/conformal_crossover.md)
 
-The S4b pilot asks how a readout can instead be derived from the geometry. Its two stationary solutions share the same boundary intervals on the 24-pentachoron complex. Changing the matter inlet makes the first interior edge value nonstationary, and the two solutions have distinct calibrated `Spin(2)` readouts. The result holds on the declared spin sheet and regular Lorentzian branch. The finite detector comparison leaves the participant-record and encounter-law terms open. [S4b claim](docs/s4b_coupled_capstone_claim.md) · [Action, detector, and replay](docs/s4b_coupled_capstone.md)
+The S4b pilot derives a readout from the geometry. Its two stationary solutions share the same boundary intervals on the 24-pentachoron complex. Changing the matter inlet makes the first interior edge value nonstationary, and the two solutions have distinct calibrated `Spin(2)` readouts. The result holds on the declared spin sheet and regular Lorentzian branch. The finite detector comparison leaves the participant-record and encounter-law terms open. [S4b claim](docs/s4b_coupled_capstone_claim.md) · [Action, detector, and replay](docs/s4b_coupled_capstone.md)
 
 Together these results give the capstone a finite example of when a report needs a matching term and a finite example of matter–geometry variation reaching a detector. The remaining typed adapters and the acceptance terms for `REALIZED ON T` are in the [capstone contract](docs/capstone_contract.md).
 
@@ -238,7 +238,7 @@ Together these results give the capstone a finite example of when a report needs
 
 ## 7. Data, Code, and Formal Verification Availability
 
-All checks run offline with Python `3.12` and standalone Lean `4.33.0` (zero `lake build`, zero `runs/`):
+The unified package gate runs offline with Python `3.12` and standalone Lean `4.33.0` (zero `lake build`, zero `runs/`):
 
 ```powershell
 py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history
