@@ -1435,8 +1435,10 @@ def build_residual_import_ledger() -> tuple[ResidualImportLedgerEntry, ...]:
             ),
             finite_status="exactly computed",
             completion_step=(
-                "direct limit of the refinement tower is Q/Z; Cauchy completion gives "
-                "R/Z and the one-parameter group"
+                "for fixed initial order d, the half-step tower gives the subgroup "
+                "union over k >= 0 of ((1/(d*2^k)) Z) / Z, a proper subgroup of Q/Z. "
+                "It is dense in R/Z "
+                "and completes to R/Z in the circle metric"
             ),
             completion_status="imported: completeness of R and strong continuity (Stone)",
             residual_import=(

@@ -126,6 +126,11 @@ def test_exact_quotient_port_cross_checks_objectives_residual_and_closure() -> N
         replace(honest.value, dual_obj=Fraction(0)),
         replace(honest.value, is_closed=True),
         replace(honest.value, weights=(Fraction(2),)),
+        replace(honest.value, primal_obj=True),  # type: ignore[arg-type]
+        replace(honest.value, dual_obj=1.0),  # type: ignore[arg-type]
+        replace(honest.value, duality_gap=0.0),  # type: ignore[arg-type]
+        replace(honest.value, primal_residual=(1.0,)),  # type: ignore[arg-type]
+        replace(honest.value, weights=(True,)),  # type: ignore[arg-type]
     ):
         result = verify_exact_quotient_port_parity(Port(tampered), omega, d0)
         assert isinstance(result, Err)
@@ -200,6 +205,44 @@ def test_regge_4d_parser_and_parity_negative_controls() -> None:
     tampered = replace(base_res.value, closed_s4_pentatopes=241)
     parity_fail = verify_regge_4d_domain_parity(tampered)
     assert parity_fail.is_err() and parity_fail.error.code == "REGGE_4D_PARITY_MISMATCH"
+
+
+def test_regge_4d_typed_receipt_cannot_contradict_replayed_or_recorded_checks() -> None:
+    original = load_and_verify_regge_4d_receipt()
+    assert isinstance(original, Ok)
+    receipt = original.value
+    assert verify_regge_4d_domain_parity(receipt).is_ok()
+    for field in (
+        "closed_s4_closure", "closed_s4_nondegenerate", "closed_s4_simple",
+        "refinement_volume_conserved", "refinement_defect_bound_holds", "holonomy_identity",
+        "manufactured_bound_accepts", "manufactured_bound_rejects",
+    ):
+        tampered = replace(receipt, **{field: False})  # type: ignore[arg-type]
+        mutated = verify_regge_4d_domain_parity(tampered)
+        assert isinstance(mutated, Err) and mutated.error.code == "REGGE_4D_PARITY_MISMATCH", field
+    for field in ("closure", "nondegenerate", "simple"):
+        pentatope = replace(receipt.orthogonal_pentatope, **{field: False})  # type: ignore[arg-type]
+        mutated = verify_regge_4d_domain_parity(replace(receipt, orthogonal_pentatope=pentatope))
+        assert isinstance(mutated, Err) and mutated.error.code == "REGGE_4D_PARITY_MISMATCH", field
+
+
+def test_ravera_typed_receipt_cannot_contradict_pillar9_checks() -> None:
+    original = load_ravera_dfm_dossier_pillar9()
+    assert isinstance(original, Ok)
+    receipt = original.value
+    assert verify_cartan_regge_dfm_parity(receipt).is_ok()
+    for field in (
+        "all_nine_pillars_pass", "boost_preserves_minkowski_metric",
+        "boost_velocity_addition_group_law_holds", "induced_spacetime_metric_lorentz_invariant",
+        "dressed_levi_civita_connection_lorentz_invariant", "dressed_connection_metric_compatible",
+        "artificial_hinge_holonomy_is_identity",
+        "substantial_hinge_dressed_trace_matches_spin_trace",
+        "discrete_bianchi_identity_holds_around_3cell",
+    ):
+        tampered = replace(receipt, **{field: False})  # type: ignore[arg-type]
+        mutated = verify_cartan_regge_dfm_parity(tampered)
+        assert isinstance(mutated, Err), field
+        assert mutated.error.code == "CARTAN_REGGE_PARITY_MISMATCH", field
 
 
 def test_ravera_dfm_pillar9_fixture_live_and_tfq1137_fence() -> None:
@@ -335,6 +378,20 @@ def test_finite_cli_qm122_fail_closed_and_prebuilt_simplicial_parity() -> None:
         )
         assert parity_res.is_ok()
         assert parity_res.value.qm122_gravity_verified is True
+
+
+def test_spin_receipt_distinguishes_skipped_enumeration() -> None:
+    identity = [[Fraction(i == j) for j in range(3)] for i in range(3)]
+    for size in (12, 13, 16):
+        result = verify_spin_structure_obstruction_parity(
+            vertex_count=size,
+            edges=[(i, (i + 1) % size) for i in range(size)],
+            faces=[[(i, True) for i in range(size)]],
+            rotations=[identity] * size,
+        )
+        assert isinstance(result, Ok)
+        assert result.value.receipt.flat_lift_count == 1 << (size - 1)
+        assert result.value.exhaustive_lift_match is (True if size == 12 else None)
 
 
 def test_spin_structure_w2_parity_and_negative_controls() -> None:

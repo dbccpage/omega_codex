@@ -241,6 +241,10 @@ def test_p5_dga_bianchi_and_residual_import_ledger() -> None:
         "QM-211",
     )
     assert all(entry.authority_effect == "None" for entry in ledger)
+    clock = next(entry for entry in ledger if entry.import_id == "QM-211")
+    assert "proper subgroup of Q/Z" in clock.completion_step
+    assert "(1/(d*2^k))" in clock.completion_step
+    assert "completes to R/Z" in clock.completion_step
 
 
 def test_nonabelian_dfm_refusals() -> None:

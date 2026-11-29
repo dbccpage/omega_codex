@@ -93,7 +93,7 @@ class SpinStructureParityReport:
 
     receipt: SpinStructureReceipt
     spin2_baseline_order: int
-    exhaustive_lift_match: bool
+    exhaustive_lift_match: bool | None  # None when enumeration was skipped.
     authority_effect: str = "None"
 
 
@@ -131,6 +131,23 @@ def verify_exact_quotient_port_parity(
     if isinstance(res, Err):
         return res
     out = res.value
+    scalars = (out.primal_obj, out.dual_obj, out.duality_gap)
+    vectors: tuple[tuple[Fraction, ...], ...] = (
+        out.primal_alpha, out.primal_residual, out.dual_witness,
+    )
+    if out.weights is not None:
+        vectors = (*vectors, out.weights)
+    if not all(isinstance(value, Fraction) for value in scalars) or not all(
+        isinstance(vector, tuple) and all(isinstance(value, Fraction) for value in vector)
+        for vector in vectors
+    ):
+        return Err(
+            DomainError(
+                "EXACT_QUOTIENT_CERTIFICATE_MISMATCH",
+                "Port result must contain exact Fraction scalars and tuples",
+            ),
+            refusal=True,
+        )
     cert = verify_exact_primal_dual_certificate(
         requested_d0, requested_omega, out.primal_alpha, out.dual_witness,
     )
@@ -396,8 +413,13 @@ def _check_pentatope_simplicity_and_closure(
 def verify_regge_4d_domain_parity(
     receipt: Regge4DReceipt,
 ) -> Result[Regge4DParityReport, DomainError]:
-    """Cross-check Rust regge_4d receipt against independent exact Fraction computations."""
-    if receipt.authority_effect != "None" or receipt.float_arithmetic:
+    """Replay the single-cell, topology count, refinement volume and holonomy fixtures.
+
+    The other Rust flags are recorded terms required to hold in the supplied
+    receipt. They do not become independently replayed properties of this report.
+    """
+    if (receipt.authority_effect != "None" or receipt.float_arithmetic is not False
+            or receipt.scalar != "BigRational"):
         return Err(
             DomainError("AUTHORITY_OR_EXACTNESS_VIOLATION", "Receipt failed authority/exactness"),
             refusal=True,
@@ -436,13 +458,29 @@ def verify_regge_4d_domain_parity(
         and chi == receipt.closed_s4_euler_characteristic
         and signed_vol == receipt.orthogonal_pentatope.signed_volume
         and vol_sq == receipt.orthogonal_pentatope.volume_squared
-        and child_count == receipt.refinement_children
-        and ref_vol_sum == signed_vol
-        and simple_ok
-        and closure_ok
+        and receipt.orthogonal_pentatope.euler_characteristic == 1
+        and receipt.orthogonal_pentatope.nondegenerate is (signed_vol != 0)
+        and simple_ok and receipt.orthogonal_pentatope.simple is simple_ok
+        and closure_ok and receipt.orthogonal_pentatope.closure is closure_ok
         and d3_d4_ok
-        and hol_id == receipt.holonomy_identity
+        and child_count == receipt.refinement_children
+        and ref_vol_sum == signed_vol and receipt.refinement_volume_conserved is True
+        and hol_id and receipt.holonomy_identity is hol_id
     )
+    recorded_flags = (
+        receipt.closed_s4_closure,
+        receipt.closed_s4_nondegenerate,
+        receipt.closed_s4_simple,
+        receipt.refinement_defect_bound_holds,
+        receipt.manufactured_bound_accepts,
+        receipt.manufactured_bound_rejects,
+    )
+    if (not all(flag is True for flag in recorded_flags)
+            or receipt.flat_einstein_hilbert != 0 or receipt.refinement_flat_proxy != 0):
+        return Err(
+            DomainError("REGGE_4D_PARITY_MISMATCH", "Recorded Regge 4D terms failed"),
+            refusal=True,
+        )
     if not matches:
         return Err(
             DomainError(
@@ -717,12 +755,24 @@ def _dfm_tetrad_fixtures() -> tuple[list[list[Fraction]], list[list[Fraction]]]:
     return e0, e1
 
 
+@dataclass(frozen=True, slots=True)
+class _DfmGeometryChecks:
+    metric_invariant: bool
+    connection_invariant: bool
+    metric_compatible: bool
+    artificial_identity: bool
+    dressed_trace_matches: bool
+    bianchi_holds: bool
+    plane_trace: Fraction
+    holonomy_trace: Fraction
+
+
 def _verify_dfm_connection_and_bianchi(
     eta: Sequence[Sequence[Fraction]],
     e0: Sequence[Sequence[Fraction]],
     e1: Sequence[Sequence[Fraction]],
     e0_inv: Sequence[Sequence[Fraction]],
-) -> Result[tuple[bool, Fraction, Fraction, bool], DomainError]:
+) -> Result[_DfmGeometryChecks, DomainError]:
     l0 = _mat_mul(_boost_x4(Fraction(1, 3)), _rot_yz4(Fraction(3, 5), Fraction(4, 5)))
     l1 = _mat_mul(_boost_x4(Fraction(-2, 5)), _rot_yz4(Fraction(5, 13), Fraction(12, 13)))
     l2 = _boost_x4(Fraction(3, 5))
@@ -746,7 +796,7 @@ def _verify_dfm_connection_and_bianchi(
         return e0g_inv_res
     om_g = _mat_mul(l0, _mat_mul(om, l1_inv))
     gam_g = _mat_mul(e0g_inv_res.value, _mat_mul(om_g, e1g))
-    compatible = metric_inv and (gam == gam_g) and (_mat_mul(_mat_t(gam), _mat_mul(g0, gam)) == g1)
+    compatible = _mat_mul(_mat_t(gam), _mat_mul(g0, gam)) == g1
 
     h_art = _mat_mul(
         _mat_mul(l0, l1_inv),
@@ -763,20 +813,23 @@ def _verify_dfm_connection_and_bianchi(
     h2 = _mat_mul(e0_inv, _mat_mul(_mat_mul(l1, l2_inv), e0))
     h3 = _mat_mul(e0_inv, _mat_mul(_mat_mul(l2, l0_inv), e0))
     id4 = _mat_eye(4)
-    bianchi_ok = (
-        h_art == id4
-        and _mat_trace(h_sub_d) == tr_sub
-        and _mat_mul(h1, _mat_mul(h2, h3)) == id4
-        and h1 != id4
-    )
-    return Ok((compatible, tr_plane, tr_sub, bianchi_ok))
+    return Ok(_DfmGeometryChecks(
+        metric_invariant=metric_inv,
+        connection_invariant=gam == gam_g,
+        metric_compatible=compatible,
+        artificial_identity=h_art == id4,
+        dressed_trace_matches=_mat_trace(h_sub_d) == tr_sub,
+        bianchi_holds=_mat_mul(h1, _mat_mul(h2, h3)) == id4 and h1 != id4,
+        plane_trace=tr_plane,
+        holonomy_trace=tr_sub,
+    ))
 
 
 def verify_cartan_regge_dfm_parity(
     receipt: RaveraDfmPillar9Receipt,
 ) -> Result[CartanReggeParityReport, DomainError]:
     """Verify Pillar 9 Cartan-Regge tetrad DFM parity while keeping TFQ-1137 OPEN."""
-    if not receipt.tfq_1137_open or receipt.tfq_1137_status != "OPEN":
+    if receipt.tfq_1137_open is not True or receipt.tfq_1137_status != "OPEN":
         return Err(
             DomainError(
                 "TFQ_1137_FENCE_VIOLATION",
@@ -793,10 +846,8 @@ def verify_cartan_regge_dfm_parity(
     b1, b2 = Fraction(1, 3), Fraction(1, 2)
     b_add = (b1 + b2) / (Fraction(1) + b1 * b2)
     lam1, lam2, lam_add = _boost_x4(b1), _boost_x4(b2), _boost_x4(b_add)
-    group_ok = (
-        _mat_mul(_mat_t(lam1), _mat_mul(eta, lam1)) == eta
-        and _mat_mul(lam1, lam2) == lam_add
-    )
+    preserves_eta = _mat_mul(_mat_t(lam1), _mat_mul(eta, lam1)) == eta
+    group_ok = _mat_mul(lam1, lam2) == lam_add
     e0, e1 = _dfm_tetrad_fixtures()
     e0_inv_res = _mat_inv(e0)
     if isinstance(e0_inv_res, Err):
@@ -804,15 +855,23 @@ def verify_cartan_regge_dfm_parity(
     conn_res = _verify_dfm_connection_and_bianchi(eta, e0, e1, e0_inv_res.value)
     if isinstance(conn_res, Err):
         return conn_res
-    compatible, tr_plane, tr_sub, bianchi_ok = conn_res.value
+    checks = conn_res.value
+    compared_flags = (
+        (preserves_eta, receipt.boost_preserves_minkowski_metric),
+        (group_ok, receipt.boost_velocity_addition_group_law_holds),
+        (checks.metric_invariant, receipt.induced_spacetime_metric_lorentz_invariant),
+        (checks.connection_invariant, receipt.dressed_levi_civita_connection_lorentz_invariant),
+        (checks.metric_compatible, receipt.dressed_connection_metric_compatible),
+        (checks.artificial_identity, receipt.artificial_hinge_holonomy_is_identity),
+        (checks.dressed_trace_matches, receipt.substantial_hinge_dressed_trace_matches_spin_trace),
+        (checks.bianchi_holds, receipt.discrete_bianchi_identity_holds_around_3cell),
+    )
     matches = (
-        group_ok
-        and compatible
-        and bianchi_ok
-        and tr_plane == receipt.substantial_hinge_boost_plane_trace
-        and tr_sub == receipt.substantial_hinge_holonomy_trace
-        and receipt.all_nine_pillars_pass
-        and receipt.discrete_bianchi_identity_holds_around_3cell
+        all(actual and stated is True for actual, stated in compared_flags)
+        and checks.plane_trace == receipt.substantial_hinge_boost_plane_trace
+        and checks.holonomy_trace == receipt.substantial_hinge_holonomy_trace
+        # The dossier records the other pillars. This verifier replays Pillar 9.
+        and receipt.all_nine_pillars_pass is True
     )
     if not matches:
         return Err(
@@ -822,10 +881,10 @@ def verify_cartan_regge_dfm_parity(
     return Ok(
         CartanReggeParityReport(
             boost_group_law_holds=group_ok,
-            metric_compatible=compatible,
-            substantial_plane_trace=tr_plane,
-            substantial_holonomy_trace=tr_sub,
-            bianchi_3cell_holds=bianchi_ok,
+            metric_compatible=checks.metric_compatible,
+            substantial_plane_trace=checks.plane_trace,
+            substantial_holonomy_trace=checks.holonomy_trace,
+            bianchi_3cell_holds=checks.bianchi_holds,
             tfq_1137_status="OPEN",
             errata_2026_10_21_respected=True,
         )
@@ -1044,7 +1103,7 @@ def verify_spin_structure_obstruction_parity(
         len(edges), parities, obstruction_bits, edges, vertex_count
     )
     obs_mask = [1 if b else 0 for b in obstruction_bits]
-    exhaustive_ok = True
+    exhaustive_ok = None
     if len(edges) <= 12:
         brute_count = sum(
             1
@@ -1070,7 +1129,7 @@ def verify_spin_structure_obstruction_parity(
             refusal=True,
         )
     spin2_order = int(str(spin_lift_test()["spin_order"]))
-    if not exhaustive_ok or spin2_order != 4:
+    if exhaustive_ok is False or spin2_order != 4:
         return Err(DomainError("SPIN_PARITY_FAILED", "Exhaustive lift or Spin(2) mismatch"), True)
     return Ok(
         SpinStructureParityReport(
