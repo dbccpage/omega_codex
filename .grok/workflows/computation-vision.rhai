@@ -4,7 +4,7 @@ let meta = #{
     when_to_use: "Draft one computation monograph and research program from experiments/computation and lean4/Computation. Read-only. Does not edit the repo. /computation-vision",
     phases: [
         #{ title: "Propose", detail: "Eight readers, up to four proposals each" },
-        #{ title: "Lean", detail: "One Lean argument per proposal, fail closed" },
+        #{ title: "Lean", detail: "One Lean declaration source review per proposal, fail closed" },
         #{ title: "Adversary", detail: "One round, four seats" },
         #{ title: "Draft", detail: "One monograph and research program" },
     ],
@@ -123,8 +123,13 @@ fn starts_with(s, prefix) {
 
 fn allowed_path(p) {
     let path = trimmed(p);
-    if path == "" {
+    if path == "" || path.contains("\\") {
         return false;
+    }
+    for segment in path.split("/") {
+        if segment == "" || segment == "." || segment == ".." {
+            return false;
+        }
     }
     starts_with(path, "experiments/computation/")
         || starts_with(path, "lean4/Computation/")
@@ -400,7 +405,7 @@ for p in proposals {
         }
     }
 }
-log(survivors.len().to_string() + " proposals passed Lean; " + dropped.len().to_string() + " dropped");
+log(survivors.len().to_string() + " proposals passed Lean source review; " + dropped.len().to_string() + " dropped");
 
 phase("Adversary");
 let seat0 = [];
