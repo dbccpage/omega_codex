@@ -164,7 +164,7 @@ def test_g4_three_page_pilot_and_full_disposable_t7_cor_workflow(tmp_path: Path)
     missed caption/export negative control, credit-only skip replay, coherent rebuild & historical preservation."""
     # Build disposable fixture workspace copying all bound pilot sources
     fixture_ws = tmp_path / "fixture_ws"
-    manifest_src = REPO_ROOT / "plans" / "dag_v2" / "pilot_source_manifest.json"
+    manifest_src = REPO_ROOT / "plans" / "dag_v2" / "pilot_current_manifest.json"
     manifest = json.loads(manifest_src.read_text(encoding="utf-8"))
 
     # Also add an explicit credit-only source on OWE-3665 to test text/credit-only dependency precision
@@ -201,7 +201,7 @@ def test_g4_three_page_pilot_and_full_disposable_t7_cor_workflow(tmp_path: Path)
     (fixture_ws / "prior_receipt_der52.json").write_text(
         json.dumps({"target_id": "DER-52", "status": "PASS"}), encoding="utf-8"
     )
-    fixture_manifest_path = fixture_ws / "pilot_source_manifest.json"
+    fixture_manifest_path = fixture_ws / "pilot_current_manifest.json"
     fixture_manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
 
     out_root = tmp_path / "pilot_out"
@@ -372,7 +372,7 @@ def test_clean_architecture_domain_purity_for_all_dag_v2_services() -> None:
 def test_p2_9_and_p2_10_pilot_canonical_binding_and_immutable_editions(tmp_path: Path) -> None:
     """P2 #9 & P2 #10: Canonical prose edits update example/caption across formats; editions are write-once immutable."""
     fixture_ws = tmp_path / "ws_pilot_p2"
-    manifest_src = REPO_ROOT / "plans" / "dag_v2" / "pilot_source_manifest.json"
+    manifest_src = REPO_ROOT / "plans" / "dag_v2" / "pilot_current_manifest.json"
     manifest = json.loads(manifest_src.read_text(encoding="utf-8"))
     for page in manifest["pages"]:
         for src in page["sources"]:
@@ -389,7 +389,7 @@ def test_p2_9_and_p2_10_pilot_canonical_binding_and_immutable_editions(tmp_path:
         encoding="utf-8",
     )
     manifest["pages"][0]["sources"][1]["sha256"] = _sha256_bytes(der52_prose.read_bytes())
-    manifest_path = fixture_ws / "pilot_source_manifest.json"
+    manifest_path = fixture_ws / "pilot_current_manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
 
     out_root = tmp_path / "pilot_out"

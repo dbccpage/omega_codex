@@ -1,0 +1,104 @@
+{
+  "claim_id": "DER-49",
+  "source_revision": "ecd7eda048f9e5ffc9b640590295efef3fda97c1",
+  "statement_sha256": "b61e8e4f58f285fea1e988417382c9ea74ee065af8c5c79804c470168c41077f",
+  "sources": [
+    {
+      "label": "Matrix-word claim in the derivation",
+      "path": "dag/derivations/06_wdp/der_49_wdp_trotter_char_poly_spectral_invariance.md",
+      "start_line": 65,
+      "end_line": 77,
+      "sha256": "4c77a0aa7916be959239142c92a93e462f7a85106390f2df438e1a7ea712f2d8"
+    },
+    {
+      "label": "Scope of the Lean rational checks",
+      "path": "lean4/WitnessedDifference/TrotterCharPoly.lean",
+      "start_line": 1,
+      "end_line": 17,
+      "sha256": "81c3376af11eca130e706463bb040e441d5c850ab83dafc7b3d347853c13a0d2"
+    },
+    {
+      "label": "Rust tests for cyclic trace and a noncyclic change",
+      "path": "code/rust/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs",
+      "start_line": 197,
+      "end_line": 236,
+      "sha256": "1057ebceab05b7f3da234153c92b7912281410367040920e475263eb029678ed"
+    }
+  ],
+  "prose": {
+    "title": "Which card orders bring you back to the start?",
+    "prompt": "You have three arrow cards. Play them in order. You may play a card only if its arrow starts where you are now. The route closes if, after the third card, you are back where you began.",
+    "example": {
+      "caption": "Read each arrow from start to finish",
+      "columns": [
+        "Card",
+        "Arrow"
+      ],
+      "rows": [
+        [
+          "A",
+          "1 → 2"
+        ],
+        [
+          "B",
+          "2 → 3"
+        ],
+        [
+          "C",
+          "3 → 1"
+        ]
+      ]
+    },
+    "prediction": "ABC closes the route 1 → 2 → 3 → 1. Start at B’s arrow for BCA. Start at A’s arrow for ACB. Where do you finish, or where do you get stuck?",
+    "answer": "BCA gives 2 → 3 → 1 → 2. It closes at 2. With ACB you move from 1 to 2 and get stuck. The next card starts at 3.",
+    "takeaway": "Moving the front card to the back is a cyclic rotation. It changes where this loop begins. Swapping B and C breaks the route. The Math tab shows how the trace counts closed starts for these cards.",
+    "scope": "The three arrow cards are a small example of how order can affect the trace of a matrix product."
+  },
+  "math": {
+    "title": "Count the closed routes with trace",
+    "lead": "Think of each card as a 3 × 3 grid. Rows are starting places and columns are finishing places. A 1 marks an allowed step. The product grid records the effect of playing the cards in order.",
+    "notation": [
+      [
+        "E(i,j)",
+        "The grid for one arrow from place i to place j. It has a 1 in row i, column j, and 0 elsewhere."
+      ],
+      [
+        "A, B, C",
+        "The card grids E(1,2), E(2,3), and E(3,1). ABC means multiply them in that order."
+      ],
+      [
+        "Trace",
+        "Add the entries at (1,1), (2,2), and (3,3). These are the places where start and finish agree."
+      ]
+    ],
+    "condition": {
+      "formula": [
+        "E(i,j) E(j,k) = E(i,k)"
+      ],
+      "explanation": "The first arrow ends at j and the next begins at the same place. Write the two legs as a single route from i to k. If the places fail to match, the product is the zero grid."
+    },
+    "steps": [
+      {
+        "title": "Follow ABC",
+        "explanation": "A then B takes you from 1 to 3. Appending C returns you to 1. The product has a 1 in row 1, column 1, giving trace 1.",
+        "calculation": [
+          "A B = E(1,3)",
+          "A B C = E(1,1)"
+        ]
+      },
+      {
+        "title": "Start at B, then try the swap",
+        "explanation": "BCA closes at 2, so its trace is also 1. In ACB the 2 at the end of A differs from the 3 at the start of C. The product is the zero grid and its trace is 0.",
+        "calculation": [
+          "B C A = E(2,2)",
+          "A C B = 0"
+        ]
+      }
+    ],
+    "scope": "These three cards illustrate trace. The cited Rust tests check separate finite rational examples. The cited Lean file checks arithmetic on recorded fractions for M = 1, 2, and 3. The broader claim about matrix products and characteristic polynomials still needs a matching formal proof."
+  },
+  "next_work": {
+    "task": "Proposed first Lean proof. For arbitrary 3 × 3 integer matrices A and B, prove tr(AB) = tr(BA) by expanding and exchanging the two finite sums. Then use it to justify one cyclic rotation of a product.",
+    "completion": "That proves only the trace part. Reconcile the remaining statements about quadratic trace, determinant, characteristic polynomial, transpose reversal, and non-cyclic splitting with matching declarations or narrow the recorded claim. For each retained proof link, identify its exact use and attach its Edge Terms record."
+  }
+}

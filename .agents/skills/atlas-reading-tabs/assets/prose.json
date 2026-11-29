@@ -1,0 +1,23 @@
+{
+  "title": "<Question the reader will answer>",
+  "prompt": "<Name the pieces, tell the reader how to use them, and show a first move if needed>",
+  "example": {
+    "caption": "<What the rows show, in terms the prompt has introduced>",
+    "columns": [
+      "<Short case name>",
+      "<Value to inspect>",
+      "<Value to compare>"
+    ],
+    "rows": [
+      [
+        "<Case label>",
+        "<First value>",
+        "<Second value>"
+      ]
+    ]
+  },
+  "prediction": "<Ask the reader for a specific result they can get from the table>",
+  "answer": "<Work the decisive move or comparison using the actual values>",
+  "takeaway": "<Name the pattern after showing how the example behaves>",
+  "scope": "<Say in plain language what stayed fixed and where the example applies>"
+}

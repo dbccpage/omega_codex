@@ -207,7 +207,7 @@ def test_g0_atlas_25_file_custody_on_disk_and_negative_controls() -> None:
 
 def test_g0_pilot_source_manifest_on_disk_and_t7_cor_staleness_control() -> None:
     """G0/T7-COR: Verify strictly 3-page pilot manifest against on-disk SHA-256 and test controlled staleness."""
-    manifest_path = REPO_ROOT / "plans" / "dag_v2" / "pilot_source_manifest.json"
+    manifest_path = REPO_ROOT / "plans" / "dag_v2" / "pilot_current_manifest.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
 
     val = validate_pilot_source_manifest(manifest)

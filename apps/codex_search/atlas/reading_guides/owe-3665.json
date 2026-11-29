@@ -1,0 +1,104 @@
+{
+  "claim_id": "OWE-3665",
+  "source_revision": "ecd7eda048f9e5ffc9b640590295efef3fda97c1",
+  "statement_sha256": "e910fdcb6a54cfec2729a09365b85608f049f6cecb3f18216b593c5f23f5ad84",
+  "sources": [
+    {
+      "label": "Fixed numeric model and Lean shift results",
+      "path": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
+      "start_line": 9,
+      "end_line": 42,
+      "sha256": "a1fe5f314beeda7847ce8297f7014b80bda2570658eef62732f6d124a90f2457"
+    },
+    {
+      "label": "Closure and remaining bridge in the follow-up",
+      "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
+      "start_line": 5,
+      "end_line": 7,
+      "sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482"
+    }
+  ],
+  "prose": {
+    "title": "Can rankings stay put while pass decisions change?",
+    "prompt": "Two entries have scores. A score passes if it is strictly below 2. Try the rule on both scores, then add 100 to each score and try it again.",
+    "example": {
+      "caption": "Add 100 to both scores and keep the cutoff at 2",
+      "columns": [
+        "Round",
+        "Entry A",
+        "Entry B",
+        "Cutoff"
+      ],
+      "rows": [
+        [
+          "Before",
+          "0",
+          "1",
+          "2"
+        ],
+        [
+          "After",
+          "100",
+          "101",
+          "2"
+        ]
+      ]
+    },
+    "prediction": "Which entry has the lower score in each round? Mark each entry pass or fail in both rounds.",
+    "answer": "A has the lower score in both rounds. Before the shift, 0 and 1 are below 2, so both pass. After it, 100 and 101 are above 2, so both fail.",
+    "takeaway": "Ranking compares one score with the other. The pass rule compares each score with the same fixed number. The shift preserves the ranking and changes both decisions.",
+    "scope": "This example changes only the scores. The pass rule and cutoff stay fixed."
+  },
+  "math": {
+    "title": "Check the ranking and the fixed cutoff",
+    "lead": "Compare A with B to get the ranking. Compare each score with 2 to get its pass decision. Those are two different comparisons.",
+    "notation": [
+      [
+        "a, b",
+        "Starting scores for A and B, here 0 and 1. The scores are whole numbers 0 and up."
+      ],
+      [
+        "s",
+        "Any one score being tested."
+      ],
+      [
+        "T(s)",
+        "True when the score s passes."
+      ],
+      [
+        "⇔",
+        "Read as “if and only if.” The two sides are true together or false together."
+      ],
+      [
+        "≥",
+        "At least, so 100 ≥ 2 means 100 fails."
+      ]
+    ],
+    "condition": {
+      "formula": [
+        "a < b ⇔ a + 100 < b + 100",
+        "T(s) ⇔ s < 2"
+      ],
+      "explanation": "The first line moves both scores together. In the second line, the score moves but 2 stays fixed."
+    },
+    "steps": [
+      {
+        "title": "Ring the lower score in each row",
+        "explanation": "A stays below B after the shift.",
+        "calculation": [
+          "0 < 1",
+          "100 < 101"
+        ]
+      },
+      {
+        "title": "Test the same entry before and after",
+        "explanation": "A passes at 0 and fails at 100. B also goes from pass to fail. Any test that treats 0 and 100 the same must give the wrong verdict on one of those scores.",
+        "calculation": [
+          "0 < 2",
+          "100 ≥ 2"
+        ]
+      }
+    ],
+    "scope": "DER-33665 proves this obstruction for the numeric model with carrier bound 2, signature 9, and the refusal flag off. Its archived example about structural alignment is a separate claim. A bridge through report-grounded dominance still needs its own terms."
+  }
+}

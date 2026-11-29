@@ -1,0 +1,26 @@
+{
+  "title": "<Name the check the reader will carry out>",
+  "lead": "<Recall the example and the exact task in plain language>",
+  "notation": [
+    [
+      "<Symbol>",
+      "<Point to the object, row, or value this symbol stands for>"
+    ]
+  ],
+  "condition": {
+    "formula": [
+      "<State the rule, split into short logical lines>"
+    ],
+    "explanation": "<Read the rule in words and say what the reader compares or computes>"
+  },
+  "steps": [
+    {
+      "title": "<First worked move>",
+      "explanation": "<Substitute actual values and explain what changes or why it follows>",
+      "calculation": [
+        "<Short calculation with the example's actual values>"
+      ]
+    }
+  ],
+  "scope": "<State where the example applies and what the evidence establishes. Name a remaining gap when the sources record one.>"
+}
