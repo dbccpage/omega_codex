@@ -140,6 +140,10 @@ pub enum PresentationError {
         /// The name.
         name: String,
     },
+    /// A generator declaration listed a differentiation variable twice.
+    DuplicateDerivative { generator: String, var: String },
+    /// A built-in coordinate or time derivative disagrees with the coordinate basis.
+    CoordinateDerivative { generator: String, var: String },
     /// A mutation or edit named a rule that does not exist.
     NoSuchRule {
         /// The index.
@@ -180,6 +184,10 @@ impl PresentationError {
             PresentationError::ReservedName { name } => format!("reserved_name:{}", n(name)),
             PresentationError::InvalidName { name } => format!("invalid_name:{}", n(name)),
             PresentationError::NoSuchRule { index } => format!("no_such_rule:{}", index),
+            PresentationError::DuplicateDerivative { generator, var } =>
+                format!("duplicate_derivative:{}:{}", n(generator), n(var)),
+            PresentationError::CoordinateDerivative { generator, var } =>
+                format!("coordinate_derivative:{}:{}", n(generator), n(var)),
             PresentationError::NoSuchDerivative { generator, var } => {
                 format!("no_such_derivative:{}:{}", n(generator), n(var))
             }
