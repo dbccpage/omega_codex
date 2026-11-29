@@ -1,0 +1,269 @@
+{
+  "audit_verification": {
+    "census_check": "PASS",
+    "census_generation": "PASS",
+    "census_source_revision": "604b12bbd55fd14e7aafef5c765e6ef6abacebaf",
+    "current_progress": {
+      "bindings": {
+        "census_manifest": "a61acf5ab003c20aea22adf4a1693f28eea270e3896a9014ef297dbd90f5c24c",
+        "providers": "efab020421f9fa9dd5ce980dc700dbf8c5b471ab313cee38e523704d95965789",
+        "reviews": "884869973076d4d71a5d5fdbfaf1cd9b0d06a8750b23cadbaf8a5b5628f89d9e",
+        "tests": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf",
+        "tool": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
+      },
+      "catalog_entries": 38,
+      "census_pr_merge": "d158bc5b1b43e1e82a5d959fa6387a44b9440a84",
+      "dirty": 1514,
+      "layout_prerequisite_merge": "2f2bb82e997771d43c2a5b5ce8299faad25ca2bf",
+      "non_math": 3046,
+      "open_findings": 1527,
+      "ownership_sha256": "8a209226c236d6ba575b7e5e1c6b2e66b89a0c688e35d5e972947e54a414538c",
+      "pending": 0,
+      "pending_by_directory": {},
+      "provider_catalog": "partial_capability_inspection",
+      "pure_math": 1677,
+      "reviewed": 4723,
+      "schema": "omega.rust-math-ownership.inspection/v1",
+      "source_revision": "604b12bbd55fd14e7aafef5c765e6ef6abacebaf",
+      "status": "complete",
+      "total_files": 4723
+    },
+    "distinct_git_blobs": 4824,
+    "ownership_check": "PASS",
+    "ownership_generation": "PASS",
+    "raw_git_inputs": 4847,
+    "raw_git_status": "PASS"
+  },
+  "batch": "weighted_cover",
+  "bindings": {
+    "code/rust/Cargo.lock": "dbe3c894c3e994d4d55b332d5d23d812c243daf946dc1ce9655d51d24b88e4b7",
+    "code/rust/Cargo.toml": "2997b883d7544270f0cc048015e1f4f729955faacf3a0f542c918552cf3334e8",
+    "code/rust/solvers/Cargo.toml": "0321c972088ae8d4ebf17426447162205488907db3051b017efb2f841ccc35f6",
+    "code/rust/solvers/lib.rs": "20332a554be6f5d3004fffd6122751176ad515dc88693286ba4118dd9d394b8a",
+    "code/rust/solvers/solver_weighted_set_cover.rs": "b476c8a4505a60298c72b25b60c885283d6b1f9cc2bcb787ae3f3bf71f9c689a",
+    "code/rust/wdp_engine/Cargo.toml": "2329ca3abbcd3fd8c15da36ef844daf90fb562617f23a5509c43f9556c3685ea",
+    "code/rust/wdp_engine/mutation_suite.rs": "a9db184f92b9da637fc2403f15776a28b29e21fd05b033fbfff175238efc9b9d",
+    "governance/rust/math_ownership/PHASE_1.md": "837fea41e54f9740818b8295fca89a1d5c89a50e00c9fd5321f2dd945a692447",
+    "governance/rust/math_ownership/README.md": "ba7de2b38a1c3ad28859ffba1d025ae1a2eebecb058fa1793dff44764e69585e",
+    "governance/rust/math_ownership/SLICE_3_WEIGHTED_COVER.md": "d5c1336279901ec7240ff6db5dea2cb1c24c2f3a61c4c50ffdb8b99bbc14b1bc",
+    "governance/rust/math_ownership/cargo_references.jsonl": "141e49b19d7b1ba13b912787aca2d8a7d12d8a15cd1a0f34146260426de4041c",
+    "governance/rust/math_ownership/cargo_targets.jsonl": "5f8d55933fc6b6dce60078b06b09ccd752afa38a8df40e15808733a3568ae470",
+    "governance/rust/math_ownership/census_manifest.json": "a61acf5ab003c20aea22adf4a1693f28eea270e3896a9014ef297dbd90f5c24c",
+    "governance/rust/math_ownership/files.jsonl": "7f5d15ad72ce18d2d8bf009bdf0568f445d0c5e848238408f075156f63db7b1f",
+    "governance/rust/math_ownership/git_census.jsonl": "f35b0c423671ba0094631da443a6eec3b69f68146bd4ea1e03facac11739e576",
+    "governance/rust/math_ownership/membership_issues.jsonl": "d3c0893c8a1729069335200272a5a93529fe42cb8293a364b52bc024da90a7b2",
+    "governance/rust/math_ownership/ownership.jsonl": "8a209226c236d6ba575b7e5e1c6b2e66b89a0c688e35d5e972947e54a414538c",
+    "governance/rust/math_ownership/providers.jsonl": "efab020421f9fa9dd5ce980dc700dbf8c5b471ab313cee38e523704d95965789",
+    "governance/rust/math_ownership/review_progress.json": "70f6a2df015cee339c22fbb4403509de272d6d790a129028f7ef736c3efb7675",
+    "governance/rust/math_ownership/reviews.jsonl": "884869973076d4d71a5d5fdbfaf1cd9b0d06a8750b23cadbaf8a5b5628f89d9e",
+    "governance/rust/math_ownership/slice3_weighted_cover_receipt.json": "563b31376ded57d743ee89bc25e66a2fe6aee33a190122abf8f4f82d5ef13458",
+    "governance/rust/math_ownership/slice3_weighted_cover_routines.jsonl": "a4cc7a8bf581c0852b4051024aff93c90dcd646d7ff602f2ffa984eb8557f8bb",
+    "governance/rust/math_ownership/weighted_cover_local_log_1.json": "c93bbe9db099683a44247fdd4e08792d8ad7d2f40b6cfc8f36e80002c7ea1823",
+    "governance/rust/math_ownership/weighted_cover_local_log_2.json": "5017644c94ae06059ca6b06ad85e62d141e3bd503e3d26570d5b8d88f0e43293",
+    "governance/rust/math_ownership/weighted_cover_preexisting_counterexample.json": "5e215685d6c29a9d8933976df3b0be2473caba6e204bd668523aadf7309b88f3",
+    "governance/rust/math_ownership/weighted_cover_source_preservation.json": "f77baf6e410912bf3b8d57e1da895a69bbd8292ea70985feb5bda14b4a950479"
+  },
+  "captured_at_utc": "2026-11-29T00:26:23.571255+00:00",
+  "disk_discipline": {
+    "completed_test_binary_pruning": {
+      "free_after": 5780246528,
+      "free_before": 5731352576,
+      "items": [
+        {
+          "bytes": 789504,
+          "path": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-weighted-cover-preexisting-counterexample.exe",
+          "sha256": "feb9cd9b186b31e5b1af8044a07c2bb28e0128ec4dd13fb02c23da7b8c96d42a"
+        },
+        {
+          "bytes": 6323200,
+          "path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\engine_solvers-4e4d833864128e33.exe",
+          "sha256": "f818d47d6181c7ebc7d09a2ce90481e8fd23fd017b524b427214212400d1c5e8"
+        },
+        {
+          "bytes": 8065024,
+          "path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\engine_solvers-4e4d833864128e33.pdb",
+          "sha256": "3943cddbd86d955d6e9391d0582dd1dd3a6140566a30f807f0962efa8fa7f331"
+        },
+        {
+          "bytes": 16946688,
+          "path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\engine_wdp-ce997115d0c8365a.exe",
+          "sha256": "3ffc585f67860913e71c0012df87a5321e5c12c2250cc317ac638a714506e3f5"
+        },
+        {
+          "bytes": 16764928,
+          "path": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\engine_wdp-ce997115d0c8365a.pdb",
+          "sha256": "639a29e8285a48de2e52ac59ca86fc60efd6605b20580c6a9f496fa43fdff26d"
+        }
+      ],
+      "scope": "Only completed session-owned test EXE/PDB outputs and the completed extracted-source fixture EXE; raw logs, source, libraries, history and incremental dependencies retained",
+      "status": "PRUNED",
+      "tested_head": "5cbf4372c2cb58f34d8d6d13face2e32e8b19706"
+    },
+    "debug_information": false,
+    "free_bytes_after_test": 5732564992,
+    "incremental_output": false,
+    "new_native_build_started": true,
+    "one_native_build_at_a_time": true,
+    "per_worktree_cache_created": false,
+    "shared_target": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+    "start_reserve_bytes": 4294967296,
+    "stop_reserve_bytes": 3221225472
+  },
+  "frozen_original_receipts": [
+    {
+      "binding_revision": "5cbf4372c2cb58f34d8d6d13face2e32e8b19706",
+      "bindings_verified": 23,
+      "path": "governance/rust/math_ownership/slice3_weighted_cover_receipt.json",
+      "sha256": "563b31376ded57d743ee89bc25e66a2fe6aee33a190122abf8f4f82d5ef13458",
+      "source_path_at_revision": "governance/rust/math_ownership/slice3_weighted_cover_receipt.json"
+    }
+  ],
+  "integrated_main": "dafdeb139e3c2ed6105dfd2f837313de04048457",
+  "limits": [
+    "Per-file 85 percent unit-only executable-line coverage remains unmeasured; Slice 4 is incomplete.",
+    "Only the recorded selected unit/integration methods ran; no full workspace or Lean build is claimed.",
+    "The provider catalog remains partial; remaining ownership findings are not certified by this batch."
+  ],
+  "native_counts": {
+    "failed": 0,
+    "ignored": 0,
+    "integration": 0,
+    "unit": 13
+  },
+  "native_verification": {
+    "commands": [
+      {
+        "command": [
+          "cargo",
+          "test",
+          "--offline",
+          "--locked",
+          "--manifest-path",
+          "code/rust/Cargo.toml",
+          "--target-dir",
+          "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+          "-j",
+          "1",
+          "--config",
+          "profile.test.debug=0",
+          "--config",
+          "profile.dev.debug=0",
+          "-p",
+          "engine_solvers",
+          "--lib",
+          "solver_weighted_set_cover::tests::"
+        ],
+        "disk_stopped": false,
+        "elapsed_seconds": 66.25,
+        "exit_code": 0,
+        "free_bytes": 5742415872,
+        "log": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-weighted-cover-local-rust-current-1.log",
+        "log_bytes": 63836,
+        "log_sha256": "9231d54c3d48c74d96dc924d3805aed89706047a18ac2834f72f0c0d0c21d790",
+        "result_lines": [
+          "test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 224 filtered out; finished in 0.04s"
+        ],
+        "target_kind": "unit"
+      },
+      {
+        "command": [
+          "cargo",
+          "test",
+          "--offline",
+          "--locked",
+          "--manifest-path",
+          "code/rust/Cargo.toml",
+          "--target-dir",
+          "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+          "-j",
+          "1",
+          "--config",
+          "profile.test.debug=0",
+          "--config",
+          "profile.dev.debug=0",
+          "-p",
+          "engine_wdp",
+          "--lib",
+          "mutation_suite::"
+        ],
+        "disk_stopped": false,
+        "elapsed_seconds": 318.563,
+        "exit_code": 0,
+        "free_bytes": 5732564992,
+        "log": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-weighted-cover-local-rust-current-2.log",
+        "log_bytes": 340712,
+        "log_sha256": "7c3dbea56642553dc83a3d42744fe9b278fdc93c4b4804b996e4f5b9f6ab52a2",
+        "result_lines": [
+          "test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 1059 filtered out; finished in 0.00s"
+        ],
+        "target_kind": "unit"
+      }
+    ],
+    "environment": {
+      "CARGO_INCREMENTAL": "0"
+    },
+    "execution_resource_policy": {
+      "logical_processors": 1,
+      "processor_affinity_mask": 1,
+      "scope": "Only this verification harness and inherited children; no global process, toolchain or OS configuration changes."
+    },
+    "finished_at_utc": "2026-11-29T00:23:56.029449+00:00",
+    "head": "5cbf4372c2cb58f34d8d6d13face2e32e8b19706",
+    "initial_free_bytes": 5853872128,
+    "reserve_scope": "Selected offline checks with existing dependency cache; no downloads, incremental output or debug information.",
+    "result": "PASS",
+    "schema": "omega.local-rust-selected-verification/v1",
+    "start_reserve_bytes": 4294967296,
+    "started_at_utc": "2026-11-29T00:17:30.944763+00:00",
+    "stop_reserve_bytes": 3221225472,
+    "target_directory": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+    "toolchain": {
+      "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)",
+      "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+      "rustc_verbose": "rustc 1.99.0 (b940084d7 2026-09-28)\nbinary: rustc\ncommit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4\ncommit-date: 2026-09-28\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.0\nLLVM version: 23.1.1"
+    }
+  },
+  "pr": 678,
+  "pre_integration_head": "5cbf4372c2cb58f34d8d6d13face2e32e8b19706",
+  "published_logs": [
+    {
+      "bytes": 64820,
+      "decoded_stdout_sha256": "9231d54c3d48c74d96dc924d3805aed89706047a18ac2834f72f0c0d0c21d790",
+      "path": "governance/rust/math_ownership/weighted_cover_local_log_1.json",
+      "sha256": "c93bbe9db099683a44247fdd4e08792d8ad7d2f40b6cfc8f36e80002c7ea1823"
+    },
+    {
+      "bytes": 344190,
+      "decoded_stdout_sha256": "7c3dbea56642553dc83a3d42744fe9b278fdc93c4b4804b996e4f5b9f6ab52a2",
+      "path": "governance/rust/math_ownership/weighted_cover_local_log_2.json",
+      "sha256": "5017644c94ae06059ca6b06ad85e62d141e3bd503e3d26570d5b8d88f0e43293"
+    }
+  ],
+  "remediation": {
+    "pre_edit_plans_and_original_verified_receipts_unchanged": true,
+    "preserved_main_resolutions": true,
+    "resolved_findings": 1
+  },
+  "reuse_proof": null,
+  "reused_execution": false,
+  "review": {
+    "checks": [
+      "Actual generic positive-u64 weighted set-cover DP now resides in the math solver crate; WDP only performs domain conversion and refusal mapping. Existing normal dependency and all Cargo files unchanged.",
+      "Skip redundant nonprogressing transitions before checked addition; predecessor states strictly decrease on reconstruction. All DP-path masks are distinct and prices sum within the checked suite-price sentinel.",
+      "Retain the 20-bit bound, empty-universe shortcut, nonempty total==MAX refusal, sorted unique stable first-reached witness and public WDP JSON/status/authority semantics. Do not claim globally lexicographically minimal witness.",
+      "Eleven other WDP and eight solver-root original function texts are byte-identical. Prior GCD resolution and historical receipts stay frozen.",
+      "Independent input-subset enumeration tests all four-mask universes up to three bits under three price patterns. Literal tie/overlap/full-width/empty/typed-error/20-bit and public JSON regression cases exercise actual package APIs.",
+      "Historical extracted-source panic reproduction includes a positive control and exact overflow payload check; its two fixture methods are not counted as remediation package units.",
+      "No workspace-wide, Lean, theorem or unit-only coverage claim. Sequential shared-cache execution follows the other chat native job; one Cargo job, one process core, no debug or incremental output and disk guard."
+    ],
+    "external_review_threads": 0,
+    "result": "No remaining actionable finding in the implementation diff.",
+    "scope": "Self-review and selected local execution; not independent human approval, workspace-wide testing or coverage.",
+    "source_after_test": "Rust sources, Cargo files and test commands remain byte-identical to the tested integration head; only audit and documentation closure follows."
+  },
+  "schema": "omega.rust-math-ownership.local-verification/v1",
+  "source_integration_head": "5cbf4372c2cb58f34d8d6d13face2e32e8b19706",
+  "status": "verified",
+  "tested_head": "5cbf4372c2cb58f34d8d6d13face2e32e8b19706",
+  "verification_policy": "Jeremy direct instruction 2026-11-28: local Rust tests, review and exact-source merge; ignore CircleCI free-plan failures and blocked-goal UI; keep disposable build output pruned."
+}

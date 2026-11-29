@@ -215,12 +215,16 @@ publication and the initial compiler stop at the disk threshold; the completed
 retry used one CPU core. No optimizer correctness or unit-only coverage claim is
 made.
 
-The [bounded weighted-cover batch](SLICE_3_WEIGHTED_COVER.md) extracts a newly
-identified generic optimizer into the actual math solver crate. It repairs the
-independently reproduced pre-existing redundant-transition overflow, retains WDP
-JSON/refusal and stable witness behavior, and adds bounded subset-oracle and
-public JSON regressions. Thirteen focused package units are prepared; execution
-is pending and the new finding remains open.
+The [bounded weighted-cover batch](SLICE_3_WEIGHTED_COVER.md) extracts the
+generic subset optimizer into the actual math solver crate and repairs its
+reproduced pre-existing redundant-transition overflow. Thirteen selected local
+unit methods passed, zero failed or ignored, including independent bounded
+subset enumeration and public JSON/refusal regressions. Domain conversion,
+stable first-reached witness, all nineteen other original functions and Cargo
+files are retained. Its [local
+verification](weighted_cover_local_verification.json) preserves the pre-edit
+routine, historical counterexample and source publication. Per-file unit-only
+coverage remains unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
