@@ -1,20 +1,20 @@
 {
   "artifacts": {
     "cargo_references.jsonl": {
-      "bytes": 751086,
-      "sha256": "141e49b19d7b1ba13b912787aca2d8a7d12d8a15cd1a0f34146260426de4041c"
+      "bytes": 751281,
+      "sha256": "316e35401be5d3b2fa6bf3928c0c66384658d0b91476c79822c65a56b33e5240"
     },
     "cargo_targets.jsonl": {
       "bytes": 301372,
       "sha256": "5f8d55933fc6b6dce60078b06b09ccd752afa38a8df40e15808733a3568ae470"
     },
     "files.jsonl": {
-      "bytes": 3616904,
-      "sha256": "21caa05fcf340713f02c4e7b83f1eb539dcac854820f17450ebf035fd0768add"
+      "bytes": 3617663,
+      "sha256": "3c9e3a37126d7bfbd227af0285702e9daae0749d29b35cace3e618b52c9ca208"
     },
     "git_census.jsonl": {
-      "bytes": 429390,
-      "sha256": "f35b0c423671ba0094631da443a6eec3b69f68146bd4ea1e03facac11739e576"
+      "bytes": 429473,
+      "sha256": "19f17d35669f48f738c65a3c85b1d1140fa815071d36a2f89e901ff223ff79fe"
     },
     "membership_issues.jsonl": {
       "bytes": 17183,
@@ -34,10 +34,10 @@
     "encountered_roots": [],
     "policy_sha256": "922338d80979f2122ad8e158b541dd376b119c0135a27451ac88b04b6d6e4471"
   },
-  "file_count": 4723,
+  "file_count": 4724,
   "independent_census": {
     "counts": {
-      "tracked": 4723
+      "tracked": 4724
     },
     "excluded_git_paths": [],
     "filesystem_only": [],
@@ -12701,6 +12701,11 @@
       "sha256": "0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48"
     },
     {
+      "bytes": 7280,
+      "path": "code/rust/number_theory/checked_rational_i128.rs",
+      "sha256": "93f0549f2bc76633dd9efd67b338e53319af8960f6f979290dddb088229d2fc1"
+    },
+    {
       "bytes": 9313,
       "path": "code/rust/number_theory/circle_haar.rs",
       "sha256": "164b0b0ea7583e098bcbaa3cfe3c10c62d8d5e79d7ae6237d3075fb0f0cf58d2"
@@ -12791,9 +12796,9 @@
       "sha256": "850513fc52bc1ace71efa281461f7b084323063d8df99e47246622df720dc748"
     },
     {
-      "bytes": 6067,
+      "bytes": 6098,
       "path": "code/rust/number_theory/lib.rs",
-      "sha256": "c982782eedccca1b5b388328f892a957cb5b91543fe1226bc7ea1bb5a418f1f3"
+      "sha256": "44c7e682e4116c94d0b06b8bd0cf399a93d341a3fed70d51c06fa6c6e0786ec4"
     },
     {
       "bytes": 83452,
@@ -16061,9 +16066,9 @@
       "sha256": "6ca412896de0a06fc79f5a90896cb14a47306d238fb42a02b35f80e13a51979c"
     },
     {
-      "bytes": 7969,
+      "bytes": 9591,
       "path": "code/rust/sciences/economics/arbitrage.rs",
-      "sha256": "8c32d2976519cba82833681a950d57da50197e9f20dbebd45dc23ab051122edf"
+      "sha256": "7a90a6a9e4094f698d4e88caf69cd495a18495eb8608d3b87c48eef3030effeb"
     },
     {
       "bytes": 5618,
@@ -24295,8 +24300,8 @@
   "membership": {
     "declared_roots": 1312,
     "issues": 130,
-    "reference_edges": 3588,
-    "referenced_files": 4638,
+    "reference_edges": 3589,
+    "referenced_files": 4639,
     "without_target_reference": 85
   },
   "package_count": 92,
@@ -24304,14 +24309,14 @@
     "benchmark": 1,
     "build_hook": 21,
     "example": 68,
-    "implementation": 3405,
+    "implementation": 3406,
     "integration_test": 962,
     "unknown": 266
   },
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "85d8ffd64f307c48d0155a851d7d72bb91239322",
+  "source_revision": "b8fed5c0bc2de924932da64751c128c9e0833409",
   "status": "complete",
   "target_count": 1312,
   "tool_inputs": [

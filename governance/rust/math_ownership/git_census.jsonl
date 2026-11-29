@@ -2529,6 +2529,7 @@
 {"git_status":"tracked","path":"code/rust/number_theory/binary_field.rs"}
 {"git_status":"tracked","path":"code/rust/number_theory/certified_angles.rs"}
 {"git_status":"tracked","path":"code/rust/number_theory/character_sums.rs"}
+{"git_status":"tracked","path":"code/rust/number_theory/checked_rational_i128.rs"}
 {"git_status":"tracked","path":"code/rust/number_theory/circle_haar.rs"}
 {"git_status":"tracked","path":"code/rust/number_theory/cyclotomic.rs"}
 {"git_status":"tracked","path":"code/rust/number_theory/cyclotomic120.rs"}

@@ -4,13 +4,13 @@ Slice 1 records every authored Rust file under code/rust. It does not classify
 mathematics, mark ownership violations, remove implementations, or measure
 coverage. Those are the later slices in [the Phase 1 plan](PHASE_1.md).
 
-The current census contains **4,723 Rust files** and **1,312 Cargo targets**
-across **92 workspace packages**. All 4,723 Rust paths are tracked; there were
+The current census contains **4,724 Rust files** and **1,312 Cargo targets**
+across **92 workspace packages**. All 4,724 Rust paths are tracked; there were
 no
 ignored or untracked Rust paths in this checkout. No cache roots or links were
-encountered. The graph records target routes for 4,638 files, with 85 files
+encountered. The graph records target routes for 4,639 files, with 85 files
 without a discovered route and 130 explicit membership issues. These counts
-describe source revision `85d8ffd64`, not every checkout. The earlier
+describe source revision `b8fed5c0b`, not every checkout. The earlier
 merged-main
 census had 4,715 files; the [refresh delta](census_refresh_delta.json) records
 the
@@ -257,6 +257,14 @@ other old functions, provider, Cargo and arbitrage source remain unchanged. Its
 [local verification](wide_gcd_adapters_local_verification.json) records host
 locking and cache provenance. The broader arbitrage finding remains open;
 per-file unit-only coverage is unmeasured.
+
+The [arbitrage rational batch](SLICE_3_ARBITRAGE_RATIONAL.md) extracts the
+complete scalar carrier, normalization and checked products into actual
+number-theory code using the locked backend. It preserves overflow before
+cross-cancellation, typed domain mappings and report parts. A separately
+reproduced generic graph-solver finding remains open, so the economics file
+stays dirty after scalar repair. Fourteen focused package methods are prepared;
+native execution is pending.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.

@@ -1,0 +1,71 @@
+{
+  "bindings": {
+    "code/rust/Cargo.lock": "ab1dfcb55b8f9355294344c84bdc15264b7ab9282625d78221bfcc490bfbdace",
+    "code/rust/Cargo.toml": "2997b883d7544270f0cc048015e1f4f729955faacf3a0f542c918552cf3334e8",
+    "code/rust/number_theory/Cargo.toml": "becb2ff5aa8921fad385967cf3bd1e5b23e18db8aa05832884011d81add4f7a0",
+    "code/rust/number_theory/checked_rational_i128.rs": "93f0549f2bc76633dd9efd67b338e53319af8960f6f979290dddb088229d2fc1",
+    "code/rust/number_theory/lib.rs": "44c7e682e4116c94d0b06b8bd0cf399a93d341a3fed70d51c06fa6c6e0786ec4",
+    "code/rust/number_theory/rational.rs": "4b5d33865abdeffafa0522164ca84eff6c3338ec729007edc4fcf50dca476069",
+    "code/rust/sciences/economics/Cargo.toml": "b84f6809480de15342a3897bc409da24abd424e491cba3dc8fcb6b45ccd2f5d2",
+    "code/rust/sciences/economics/arbitrage.rs": "7a90a6a9e4094f698d4e88caf69cd495a18495eb8608d3b87c48eef3030effeb",
+    "governance/rust/math_ownership/PHASE_1.md": "837fea41e54f9740818b8295fca89a1d5c89a50e00c9fd5321f2dd945a692447",
+    "governance/rust/math_ownership/README.md": "829d37c3910039090d4b1f13edf70152b1c3f363d7622d99ee3508c6d47ecd97",
+    "governance/rust/math_ownership/SLICE_3_ARBITRAGE_RATIONAL.md": "f6e5279706746f38ed1f568c13b5f27b5d25ecfd57fb04a5bec00b09ca693649",
+    "governance/rust/math_ownership/arbitrage_rational_source_preservation.json": "dc5da5c37c7d2dbeff1b0fc357128bb115f4d9b5936120d1a0f7a0f56796c666",
+    "governance/rust/math_ownership/arbitrage_reverse_edge_counterexample.json": "fcb410a225caad9ce0458a22cf312748eb601cb8731ec15621ba3203bef8e859",
+    "governance/rust/math_ownership/cargo_references.jsonl": "316e35401be5d3b2fa6bf3928c0c66384658d0b91476c79822c65a56b33e5240",
+    "governance/rust/math_ownership/cargo_targets.jsonl": "5f8d55933fc6b6dce60078b06b09ccd752afa38a8df40e15808733a3568ae470",
+    "governance/rust/math_ownership/census_manifest.json": "ef663e9e43946110170d87f2b3e9c77e0eeecd9c2106977dc83d85cfd38bf020",
+    "governance/rust/math_ownership/files.jsonl": "3c9e3a37126d7bfbd227af0285702e9daae0749d29b35cace3e618b52c9ca208",
+    "governance/rust/math_ownership/git_census.jsonl": "19f17d35669f48f738c65a3c85b1d1140fa815071d36a2f89e901ff223ff79fe",
+    "governance/rust/math_ownership/membership_issues.jsonl": "d3c0893c8a1729069335200272a5a93529fe42cb8293a364b52bc024da90a7b2",
+    "governance/rust/math_ownership/ownership.jsonl": "f332a39e5b9bce654b4a6158d4018ed2329118407625b314de6e38b55d5d0980",
+    "governance/rust/math_ownership/providers.jsonl": "612b35ec226c9a8cf2be7af956680ccdc69f75220b60b363b4b5991f54a12251",
+    "governance/rust/math_ownership/review_progress.json": "a812ecdb45eaba9f8f104ab2ff5ee504a1752d9126b3a5759befc59211deb4b7",
+    "governance/rust/math_ownership/reviews.jsonl": "f8bc0b5e88c744e3806336d96ee7471aea1716b73d15b98c5491e7a3e1e17fde",
+    "governance/rust/math_ownership/slice3_arbitrage_graph_routines.jsonl": "7c14bab23b5d1f01f476caf956b52332f0449ac7b30b1e8df10420016f3cdc14",
+    "governance/rust/math_ownership/slice3_arbitrage_rational_routines.jsonl": "f58321d7cd62a696ad6c28e8d47b6f246ae8cb6581dff7e66b6d101c009ec06c"
+  },
+  "checks": {
+    "census_generation_and_check": "PASS",
+    "complete_ownership_generation_and_check": "PASS",
+    "function_type_and_cargo_preservation": "PASS",
+    "modified_markdownlint": "PASS",
+    "native_execution": "UNRUN"
+  },
+  "commands": [
+    [
+      "-p",
+      "engine_number_theory",
+      "--lib",
+      "checked_rational_i128::tests::"
+    ],
+    [
+      "-p",
+      "engine_number_theory",
+      "--lib",
+      "checked_gcd_i128_tests"
+    ],
+    [
+      "-p",
+      "omega_economics",
+      "--lib",
+      "arbitrage::"
+    ]
+  ],
+  "expected_unit_methods": 14,
+  "limits": [
+    "Scalar finding stays open until native execution passes. Separate generic graph finding remains open and file dirty after scalar repair.",
+    "Five standalone source-extraction fixture methods are historical counterexample evidence, not part of fourteen package units.",
+    "No new backend/Cargo edge, full workspace/Lean run, general theorem, graph completeness or per-file unit-only coverage claim."
+  ],
+  "new_open_graph_finding": "SCIENCES-6b3a2fba-b723-59e2-94e9-538207fd1ec1-2",
+  "pre_edit_revision": "bd1885919d185a8634416e040474b9fc2614d345",
+  "schema": "omega.rust-math-ownership.arbitrage-rational-source-publication/v1",
+  "selected_findings": [
+    "SCIENCES-6b3a2fba-b723-59e2-94e9-538207fd1ec1-1"
+  ],
+  "source_review": "Complete private scalar carrier, normalization and multiplication extracted into actual checked math type using locked upstream normalization. Strict pre-normalization guards and raw native component-product-before-reduction refusal retained. Domain adapters map errors/report parts; thirteen other caller and six old crate-root functions unchanged. Graph code and known reverse-edge refusal retained and separately marked dirty; API Rustdoc records its limitation. No Cargo/backend change.",
+  "source_revision": "b8fed5c0bc2de924932da64751c128c9e0833409",
+  "status": "pending_local_execution"
+}
