@@ -81,17 +81,6 @@ impl std::fmt::Display for CapmExcessError {
 
 impl std::error::Error for CapmExcessError {}
 
-fn gcd_i64(left: i64, right: i64) -> Result<i64, CapmExcessError> {
-    let mut a = left.checked_abs().ok_or(CapmExcessError::Overflow)?;
-    let mut b = right.checked_abs().ok_or(CapmExcessError::Overflow)?;
-    while b != 0 {
-        let next = a % b;
-        a = b;
-        b = next;
-    }
-    if a == 0 { Ok(1) } else { Ok(a) }
-}
-
 impl CapmExcessWitness {
     pub fn try_for_capm(
         model: &Capm,
@@ -118,10 +107,54 @@ impl CapmExcessWitness {
             .beta_numerator
             .checked_mul(self.market_excess)
             .ok_or(CapmExcessError::Overflow)?;
-        let divisor = gcd_i64(numerator, self.beta_denominator)?;
+        let divisor = engine_number_theory::rational::checked_positive_gcd_i64(
+            numerator, self.beta_denominator,
+        ).map_err(|_| CapmExcessError::Overflow)?;
         Ok((
             numerator.checked_div(divisor).ok_or(CapmExcessError::Overflow)?,
             self.beta_denominator.checked_div(divisor).ok_or(CapmExcessError::Overflow)?,
         ))
+    }
+}
+
+#[cfg(test)]
+mod gcd_math_ownership {
+    use super::*;
+    #[test]
+    fn signed_zero_and_full_width_excess_keep_fraction_parts() {
+        for (beta, den, rf, market, expected) in [
+            (3, 2, 4, 6, (3, 1)),
+            (-3, 2, 4, 6, (-3, 1)),
+            (0, 7, 4, 6, (0, 1)),
+            (i64::MAX, 1, 0, 1, (i64::MAX, 1)),
+            (-i64::MAX, 1, 0, 1, (-i64::MAX, 1)),
+        ] {
+            let model = Capm::new(usize::try_from(den).unwrap(), "beta");
+            let witness = CapmExcessWitness::try_for_capm(&model, beta, den, rf, market).unwrap();
+            assert_eq!(witness.excess_return(), Ok(expected));
+        }
+    }
+    #[test]
+    fn signed_minimum_product_and_constructor_refusals_stay_typed() {
+        let model = Capm::new(1, "beta");
+        for (beta, market) in [(i64::MIN, 1), (i64::MAX, 2)] {
+            let witness = CapmExcessWitness::try_for_capm(&model, beta, 1, 0, market).unwrap();
+            assert_eq!(witness.excess_return(), Err(CapmExcessError::Overflow));
+        }
+        assert_eq!(
+            CapmExcessWitness::try_for_capm(&model, 1, 0, 0, 1),
+            Err(CapmExcessError::NonPositiveDenominator)
+        );
+        assert_eq!(
+            CapmExcessWitness::try_for_capm(&model, 1, 2, 0, 1),
+            Err(CapmExcessError::DegreeMismatch {
+                degree: 1,
+                denominator: 2
+            })
+        );
+        assert_eq!(
+            CapmExcessWitness::try_for_capm(&model, 1, 1, i64::MIN, i64::MAX),
+            Err(CapmExcessError::Overflow)
+        );
     }
 }

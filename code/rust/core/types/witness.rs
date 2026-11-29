@@ -68,21 +68,6 @@ impl std::fmt::Display for ExactSignError {
 
 impl std::error::Error for ExactSignError {}
 
-fn gcd_abs(mut a: i64, mut b: i64) -> Result<i64, ExactSignError> {
-    if a < 0 {
-        a = a.checked_neg().ok_or(ExactSignError::Overflow)?;
-    }
-    if b < 0 {
-        b = b.checked_neg().ok_or(ExactSignError::Overflow)?;
-    }
-    while b != 0 {
-        let r = a.checked_rem(b).ok_or(ExactSignError::Overflow)?;
-        a = b;
-        b = r;
-    }
-    Ok(a)
-}
-
 fn normalize_sign_and_reduce(mut numer: i64, mut denom: i64) -> Result<(i64, i64), ExactSignError> {
     if denom == 0 {
         return Err(ExactSignError::ZeroDenom);
@@ -91,7 +76,8 @@ fn normalize_sign_and_reduce(mut numer: i64, mut denom: i64) -> Result<(i64, i64
         numer = numer.checked_neg().ok_or(ExactSignError::Overflow)?;
         denom = denom.checked_neg().ok_or(ExactSignError::Overflow)?;
     }
-    let g = gcd_abs(numer, denom)?;
+    let g = engine_number_theory::rational::checked_positive_gcd_i64(numer, denom)
+        .map_err(|_| ExactSignError::Overflow)?;
     Ok((
         numer.checked_div(g).ok_or(ExactSignError::Overflow)?,
         denom.checked_div(g).ok_or(ExactSignError::Overflow)?,
@@ -124,5 +110,72 @@ mod exact_sign_tests {
         ));
         assert!(matches!(exact_trichotomy(0, 1), Ok(ExactSign::Zero)));
         assert!(matches!(exact_trichotomy(1, 0), Err(ExactSignError::ZeroDenom)));
+    }
+}
+
+#[cfg(test)]
+mod gcd_math_ownership {
+    use super::*;
+    #[test]
+    fn signed_boundaries_normalize_after_existing_guards() {
+        for (n, d, expected) in [
+            (
+                -6,
+                9,
+                ExactSign::Negative {
+                    numer: -2,
+                    denom: 3,
+                },
+            ),
+            (
+                6,
+                -9,
+                ExactSign::Negative {
+                    numer: -2,
+                    denom: 3,
+                },
+            ),
+            (-6, -9, ExactSign::Positive { numer: 2, denom: 3 }),
+            (0, -i64::MAX, ExactSign::Zero),
+            (
+                i64::MAX,
+                i64::MAX,
+                ExactSign::Positive { numer: 1, denom: 1 },
+            ),
+            (
+                -i64::MAX,
+                i64::MAX,
+                ExactSign::Negative {
+                    numer: -1,
+                    denom: 1,
+                },
+            ),
+            (
+                i64::MAX,
+                1,
+                ExactSign::Positive {
+                    numer: i64::MAX,
+                    denom: 1,
+                },
+            ),
+        ] {
+            assert_eq!(exact_trichotomy(n, d), Ok(expected));
+        }
+    }
+    #[test]
+    fn zero_denominator_and_minimum_refusals_keep_order() {
+        assert_eq!(
+            exact_trichotomy(i64::MIN, 0),
+            Err(ExactSignError::ZeroDenom)
+        );
+        for (n, d) in [
+            (i64::MIN, 1),
+            (i64::MIN, 2),
+            (i64::MIN, -1),
+            (0, i64::MIN),
+            (1, i64::MIN),
+        ] {
+            assert_eq!(exact_trichotomy(n, d), Err(ExactSignError::Overflow));
+        }
     }
 }

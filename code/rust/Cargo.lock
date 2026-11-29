@@ -1291,6 +1291,7 @@ version = "0.1.0"
 dependencies = [
  "engine_functional",
  "engine_kernel",
+ "engine_number_theory",
  "engine_policy",
  "nalgebra",
  "num-bigint",

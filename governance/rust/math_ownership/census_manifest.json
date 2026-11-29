@@ -10,7 +10,7 @@
     },
     "files.jsonl": {
       "bytes": 3616904,
-      "sha256": "7f5d15ad72ce18d2d8bf009bdf0568f445d0c5e848238408f075156f63db7b1f"
+      "sha256": "e2c6ec155c8d911e157ce0610ffaabdf312470a45f5a2ff77c96f7f89c04bbf2"
     },
     "git_census.jsonl": {
       "bytes": 429390,
@@ -46,9 +46,9 @@
   },
   "inputs": [
     {
-      "bytes": 86938,
+      "bytes": 86963,
       "path": "code/rust/Cargo.lock",
-      "sha256": "dbe3c894c3e994d4d55b332d5d23d812c243daf946dc1ce9655d51d24b88e4b7"
+      "sha256": "ab1dfcb55b8f9355294344c84bdc15264b7ab9282625d78221bfcc490bfbdace"
     },
     {
       "bytes": 5933,
@@ -8871,9 +8871,9 @@
       "sha256": "f0efabaf2a00af5a109fffff6cfd3fa1c31d845c7e49fdd5c56aa5f162032bce"
     },
     {
-      "bytes": 930,
+      "bytes": 986,
       "path": "code/rust/core/types/Cargo.toml",
-      "sha256": "08867d047733252666032986a3eaf76e9174423166bccba09e02ef73759e5ed9"
+      "sha256": "97ea181bda4a2cb42a1a436352c45f5249fff04dda864e5372babe104ddfd235"
     },
     {
       "bytes": 4624,
@@ -9371,9 +9371,9 @@
       "sha256": "c62b23e45f61a0d9674e0b2d08e54b5dc6fa8a71789b30bcb044e7a81ca9982b"
     },
     {
-      "bytes": 3877,
+      "bytes": 5338,
       "path": "code/rust/core/types/witness.rs",
-      "sha256": "036243aaddbabd683186d954db43782bed892750f48044f1c0fd6597f1b5f4e2"
+      "sha256": "e36ad8e0e5641e1697d56fe46ea8becd9dcad49f87b998e8776d4db4934a2c01"
     },
     {
       "bytes": 9062,
@@ -16091,9 +16091,9 @@
       "sha256": "448cc62b499c1516d368a7cfa8fe09e444597506cd7fd45e315dac5fed7af7d3"
     },
     {
-      "bytes": 4147,
+      "bytes": 5481,
       "path": "code/rust/sciences/economics/capm.rs",
-      "sha256": "a8594f153954f517d81dd3869af3fe1a6ef74f239ca6462c065bff1bc3097d7d"
+      "sha256": "9da5d5f48818a64e5af65c9681870c3ed7bb82b94c8de664b4b589e67de488e5"
     },
     {
       "bytes": 3641,
@@ -16471,9 +16471,9 @@
       "sha256": "eeb7e5be76b96ee360bd1ca5ef7233486d7e8890f8d1dff55b591142bfe226fb"
     },
     {
-      "bytes": 3608,
+      "bytes": 5119,
       "path": "code/rust/sciences/machine_learning/learning_rate.rs",
-      "sha256": "7e96913c9fc70dc43338646589fef9ee718442f190917a731424840025b79ddc"
+      "sha256": "2d633c7e19d250bacb3d73a33834693dcb07c20e9bf41e0b25728ba47e9b3041"
     },
     {
       "bytes": 7525,
@@ -24311,7 +24311,7 @@
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "604b12bbd55fd14e7aafef5c765e6ef6abacebaf",
+  "source_revision": "a8537e2f9e18e371fbd2f7667646933a16ae16db",
   "status": "complete",
   "target_count": 1312,
   "tool_inputs": [
