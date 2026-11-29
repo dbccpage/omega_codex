@@ -110,9 +110,7 @@ def _load_comparator(cfg_path: Path) -> dict[str, Any]:
     }
 
 
-def build_receipt(threesum_root: Path | None = None) -> dict[str, Any]:
-    if threesum_root is None:
-        threesum_root = REPO_ROOT.joinpath("experiments", "anthropic_math_ideas", "3sum-apsp")
+def build_receipt() -> dict[str, Any]:
     std_path = REPO_ROOT.joinpath("lean4", "Computation", "StandardTapeClasses.lean")
     u0_dir = PACKAGE_DIR.joinpath("lean4", "FromU0ToComputation")
     if not std_path.is_file():
@@ -216,9 +214,15 @@ def build_receipt(threesum_root: Path | None = None) -> dict[str, Any]:
         },
         {
             "id": "3sum_apsp_EndStatement",
-            "challenge_file": threesum_root.joinpath("EndStatement.lean"),
-            "comparator_json": threesum_root.joinpath("comparator-endstatement.json"),
-            "solution_dir": threesum_root.joinpath("ThreeSumApsp"),
+            "challenge_file": REPO_ROOT.joinpath(
+                "experiments", "anthropic_math_ideas", "3sum-apsp", "EndStatement.lean"
+            ),
+            "comparator_json": REPO_ROOT.joinpath(
+                "experiments", "anthropic_math_ideas", "3sum-apsp", "comparator-endstatement.json"
+            ),
+            "solution_dir": REPO_ROOT.joinpath(
+                "experiments", "anthropic_math_ideas", "3sum-apsp", "ThreeSumApsp"
+            ),
             "machine_model": "Zero-Mathlib 9-instruction BitVec W word RAM (W >= b*(log2 n + 1)), integer BigO via T^den <= K n^num, plus ModelChecks footprint lower bounds",
             "baseline_delta": (
                 "EndStatement.lean imports nothing, has 0 Classical/noncomputable markers, and sets enable_nanoda: true "
@@ -269,10 +273,10 @@ def build_receipt(threesum_root: Path | None = None) -> dict[str, Any]:
     }
 
 
-def _verify_double_run(threesum_root: Path | None = None) -> tuple[dict[str, Any], str, int]:
-    r1 = build_receipt(threesum_root)
+def _verify_double_run() -> tuple[dict[str, Any], str, int]:
+    r1 = build_receipt()
     s1 = json.dumps(r1, indent=2, sort_keys=True) + "\n"
-    r2 = build_receipt(threesum_root)
+    r2 = build_receipt()
     s2 = json.dumps(r2, indent=2, sort_keys=True) + "\n"
     if s1 != s2:
         raise RuntimeError("Double-run determinism check failed")
@@ -284,10 +288,9 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--stdout", action="store_true", help="Emit JSON to stdout.")
     parser.add_argument("--check", action="store_true", help="Run checks without writing output.")
-    parser.add_argument("--threesum-root", type=Path, help="Directory containing the historical ThreeSum–APSP source")
     args = parser.parse_args(argv)
 
-    receipt, digest, nbytes = _verify_double_run(args.threesum_root)
+    receipt, digest, nbytes = _verify_double_run()
     text = json.dumps(receipt, indent=2, sort_keys=True) + "\n"
     if args.stdout:
         sys.stdout.buffer.write(text.encode("utf-8"))

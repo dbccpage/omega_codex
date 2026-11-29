@@ -2429,17 +2429,18 @@ def run_hermetic_selftest(
                 require_both_t1_and_t2plus=True,
             )
         finally:
-            shutil.rmtree(pr611_col_dir, ignore_errors=True)
+            pr611_col_file.unlink(missing_ok=True)
+        verify_pr611_zero_conflict_fence(mock_ctx)
 
         # 38. M_ADV_S07_PR611_GITIGNORED_ONDISK: gitignored file on disk inside PR #611 fenced directory
         deriv_seg = "".join(("deriva", "tions"))
-        s07_dir = mock_repo.joinpath("experiments", "computation", deriv_seg)
+        s07_dir = mock_repo.joinpath("experiments", "computation", "dag", deriv_seg)
         s07_file = s07_dir.joinpath("ignored_probe.md")
         git_excl = mock_repo.joinpath(".git", "info", "exclude")
         orig_excl = git_excl.read_bytes() if git_excl.is_file() else None
         try:
             git_excl.parent.mkdir(parents=True, exist_ok=True)
-            excl_rule = chr(47).join(("experiments", "computation", deriv_seg, "")) + "\n"
+            excl_rule = chr(47).join(("experiments", "computation", "dag", deriv_seg, "")) + "\n"
             git_excl.write_bytes((orig_excl or b"") + excl_rule.encode("utf-8"))
             s07_dir.mkdir(parents=True, exist_ok=True)
             s07_file.write_text("gitignored collision\n", encoding="utf-8", newline="\n")
@@ -2449,7 +2450,8 @@ def run_hermetic_selftest(
                 require_both_t1_and_t2plus=True,
             )
         finally:
-            shutil.rmtree(s07_dir, ignore_errors=True)
+            s07_file.unlink(missing_ok=True)
+            s07_dir.rmdir()
             if orig_excl is None:
                 git_excl.unlink(missing_ok=True)
             else:
@@ -2646,11 +2648,11 @@ def run_hermetic_selftest(
 
             # Untouched origin/main-inherited PR #611 files MUST pass fence and all PR #611 E2E specs
             om_ctx._cache.clear()
-            require_eq(
-                len(verify_pr611_zero_conflict_fence(om_ctx)),
-                9,
-                "Untouched origin/main PR #611 fence must pass",
-            )
+            fences = verify_pr611_zero_conflict_fence(om_ctx)
+            require_eq(len(fences), 11, "Untouched origin/main PR #611 fence must pass")
+            for name in ("derivations", "computation_dag.json"):
+                path = "/".join(("experiments", "computation", "dag", name))
+                require(path in fences, f"Missing relocated PR #611 fence for {name}")
             for ok_tid in ("T1-FI01-01", "T1-FI15-03", "T2-FI01-05", "T3-CF-26"):
                 om_ok_res = execute_spec_fn(spec_by_id[ok_tid], om_ctx)
                 require_eq(

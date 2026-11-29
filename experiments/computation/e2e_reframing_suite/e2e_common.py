@@ -4349,7 +4349,14 @@ def audit_estate_ast_hygiene_and_links(ctx: E2EContext) -> dict[str, Any]:
     )
     require(u0_code.is_dir(), f"Missing {u0_code}")
     py_files = sorted(p for p in u0_code.rglob("*.py") if "__pycache__" not in p.parts)
-    require(len(py_files) >= 4, f"Expected >= 4 Python files in {u0_code}, found {len(py_files)}")
+    shared_code = u0_code.parents[1].joinpath("code")
+    for name in MONOGRAPH_SHARED_WORKERS:
+        if name in ("erasure_census.py", "review_bridges_check.py"):
+            continue
+        worker = shared_code.joinpath(name)
+        require(worker.is_file(), f"Missing monograph source {name}")
+        py_files.append(worker)
+    require(len(py_files) >= 12, f"Expected the 12 monograph sources, found {len(py_files)}")
     for pf in py_files:
         require_eq(scan_file_ast_exactness(pf), [], f"AST gate on {pf.name}")
         src = pf.read_text(encoding="utf-8")

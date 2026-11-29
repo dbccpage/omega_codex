@@ -64,7 +64,7 @@ Counts in this table are the exact fields of `tier1_lean_spec_spotcheck_receipt.
 
 ### Replaying the recorded scan
 
-The six-spec receipt records the Lean package at revision `7d7875ae2b5f9a3f0c5ca0dd3076dbcec555630f`. Use its `experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation` directory with `--u0-dir`. The exact ThreeSum–APSP tree is available at `5add6bb4b7d4dc2872e14464e8fa3b6159fc0d6a:experiments/anthropic_math_ideas/3sum-apsp`. Both spot-check scripts accept that directory via `--threesum-root`. The recorded `EndStatement.lean` SHA-256 is `4291e3f05781cea42f9d672ff73ceac1f6d1a0c3021038e94372fa8f7e1ad987`.
+The six-spec receipt records the Lean package at revision `7d7875ae2b5f9a3f0c5ca0dd3076dbcec555630f`. Use its `experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation` directory with `--u0-dir`. The exact ThreeSum–APSP tree is available at `5add6bb4b7d4dc2872e14464e8fa3b6159fc0d6a:experiments/anthropic_math_ideas/3sum-apsp`. Pass that directory to the live `code/tier1_lean_spec_spotcheck.py` checker via `--threesum-root`. The snapshot-recovery script retains its original directory conventions. Its directory scan accepts an empty tree, so use the live checker for the U0 module count. The recorded `EndStatement.lean` SHA-256 is `4291e3f05781cea42f9d672ff73ceac1f6d1a0c3021038e94372fa8f7e1ad987`.
 
 The live checker’s `--check` compares the serialized receipt byte for byte, including the absolute challenge paths. For exact historical replay, use the input locations recorded in `tier1_lean_spec_spotcheck_receipt.json`. Use `--stdout` to inspect a current checkout’s scan without updating the recorded receipt.
 

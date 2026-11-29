@@ -9,7 +9,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from checkout_sources import check_source_bytes, check_visible_capture
-from custody import ROOT, relative
+from custody import ROOT, relative, revision_bytes
 from graph_checks import check_requested_readings
 from registry import first_difference, published_record
 
@@ -68,7 +68,8 @@ class ReceiptValidation(unittest.TestCase):
         rows = list(map(json.loads, (ROOT / graph["checkout_inventory"]).read_bytes().splitlines()))
         row = next(r for r in rows if "bridge_commit" in r["paths"] and
                    r.get("git_source", {}).get("path") == "experiments/computation/.gitattributes")
-        raw = (ROOT / ".gitattributes").read_bytes()
+        origin = row["git_source"]
+        raw = revision_bytes({"source_root": str(ROOT.parents[1])}, origin["revision"], origin["path"])
         wrong = dict(row, git_source=dict(row["git_source"], path="experiments/computation/README.md"))
         with patch("checkout_sources.read", return_value=raw):
             check_source_bytes([row])
