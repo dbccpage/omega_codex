@@ -56,3 +56,14 @@ py -3.12 7_paper_rewritten_checks.py
 lean 8_proofs.lean
 cargo run --offline --manifest-path ../../../code/rust/Cargo.toml -p engine_wdp --example validate_claim_dag -- experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/records/claim_dag.json
 ```
+
+## Rust replay
+
+The workspace member below runs the native calculations. Its README gives the Python comparison command and the pinned Lean toolchain. The packaging script builds a standalone archive with both reference implementations. [Rust replay and usage](../../../code/rust/sciences/physics/relativity/null_cone_replay/README.md)
+
+```sh
+cargo run --locked --manifest-path ../../../code/rust/Cargo.toml -p null-cone-replay
+python scripts/package_rust_replay.py null-cone-replay-0.2.3.zip
+```
+
+The library examples compute optical data, regulated spectra, local curvature contractions, free AdS thermal traces and Gaussian backreaction directly from physical inputs. [Run the calculations and inspect the checks](../../../code/rust/sciences/physics/relativity/null_cone_replay/NATIVE_CALCULATIONS.md)
