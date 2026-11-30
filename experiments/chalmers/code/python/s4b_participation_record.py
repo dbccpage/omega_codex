@@ -77,6 +77,8 @@ _HIDDEN_FROM_POLICY = (
 
 def _ordered_endpoints(pair: tuple[str, str]) -> tuple[Q, Q]:
     """Parse one interval. A reversed pair is not an interval."""
+    if not isinstance(pair, (tuple, list)) or len(pair) != 2:
+        raise ValueError("INTERVAL_ENDPOINT_COUNT")
     lo = Q(pair[0])
     hi = Q(pair[1])
     if lo > hi:
@@ -469,7 +471,7 @@ def run() -> dict[str, object]:
         "frame": frame,
         "jt_clock_control": jt,
         "dark_copy": dark_copy,
-        "verdicts": _verdicts(replays, frame, jt, dark_copy),
+        "verdicts": _verdicts(replays, frame, jt, dark_copy, bands=bands),
         "provenance": {
             "existing_s4b": (
                 "Shared boundary squares, solved brackets, residual signs, selected sheet, "
@@ -508,29 +510,54 @@ def _replay_grid_complete(replays: list[dict[str, object]]) -> bool:
     return set(seen) == required and all(count == 1 for count in seen.values())
 
 
-def _g5_behavior(replays: list[dict[str, object]]) -> bool:
-    if not _replay_grid_complete(replays):
-        return False
+def _g5_behavior(
+    replays: list[dict[str, object]],
+    bands: tuple[tuple[str, str], tuple[str, str]],
+) -> bool:
+    """Check the recorded intervention, policy and score for each preparation."""
     try:
-        retained = [row for row in replays if row["mode"] == "retained"]
-        erased = [row for row in replays if row["mode"] == "erased"]
-        exchanged = [row for row in replays if row["mode"] == "exchanged"]
-        return (
-            all(
-                row["score"] == 1 and row["action"] == ACTIONS[row["preparation_class"]]
-                for row in retained
-            )
-            and all(row["score"] == 0 and row["action"] == ABSTAIN for row in erased)
-            and all(
-                row["score"] == 0 and row["leaking_control_score"] == 1
-                for row in exchanged
-            )
-            and all(
-                row["action"] == ACTIONS[1 - row["preparation_class"]]
-                for row in exchanged
-            )
-        )
-    except (KeyError, TypeError, IndexError):
+        if not _replay_grid_complete(replays):
+            return False
+        first, second = map(_ordered_endpoints, bands)
+        if first[1] >= second[0]:
+            return False
+        detectors = (first, second)  # Each published band is its class's full enclosure.
+        inlets = {
+            row["preparation_class"]: Q(row["preparation_inlet"])
+            for row in replays
+            if row["mode"] == "retained"
+        }
+        if set(inlets.values()) != {INLET_A, INLET_B}:
+            return False
+
+        for row in replays:
+            own = row["preparation_class"]
+            mode = row["mode"]
+            if type(own) is not int or Q(row["preparation_inlet"]) != inlets[own]:
+                return False
+            if _ordered_endpoints(row["detector_outcome"]) != detectors[own]:
+                return False
+            record = row["supplied_record"]
+            supplied = None if record is None else _ordered_endpoints(record)
+            expected_record, expected_action = {
+                "retained": (detectors[own], ACTIONS[own]),
+                "erased": (None, ABSTAIN),
+                "exchanged": (detectors[1 - own], ACTIONS[1 - own]),
+            }[mode]
+            if supplied != expected_record:
+                return False
+
+            action = decision_policy(record, bands)
+            control = label_leaking_policy(record, own)
+            if not (
+                row["action"] == action == expected_action
+                and row["score"] == score_action(action, own) == int(mode == "retained")
+                and row["leaking_control_action"] == control == ACTIONS[own]
+                and row["leaking_control_score"] == score_action(control, own) == 1
+            ):
+                return False
+        return True
+    except (KeyError, TypeError, ValueError, IndexError, ZeroDivisionError):
         return False
 
 
@@ -562,15 +589,25 @@ def _verdicts(
     frame: dict[str, object],
     jt: dict[str, object],
     dark_copy: dict[str, object],
+    *,
+    bands: tuple[tuple[str, str], tuple[str, str]],
 ) -> dict[str, str]:
-    g5_ok = _g5_behavior(replays)
+    g5_ok = _g5_behavior(replays, bands)
     try:
+        selected = tuple(map(_ordered_endpoints, frame["selected_readouts"]))
+        images = tuple(map(_ordered_endpoints, frame["frame_images"]))
+        first_band, second_band = map(_ordered_endpoints, bands)
         g6_frame_ok = (
-            frame["actions_agree"] is True
+            len(selected) == 2
+            and images == selected
+            and first_band[1] < second_band[0]
+            and set(selected) == {first_band, second_band}
+            and frame["actions"] == [decision_policy(pair, bands) for pair in frame["frame_images"]]
+            and frame["actions_agree"] is True
             and frame["inlet_change_disjoints_readouts"] is True
             and frame["sheet_change_actions"]["agree"] is False
         )
-    except (KeyError, TypeError):
+    except (KeyError, TypeError, ValueError, IndexError, ZeroDivisionError):
         g6_frame_ok = False
     g6_ok = g6_frame_ok and _clock_collision_from_states(jt)
     return {

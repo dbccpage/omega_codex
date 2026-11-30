@@ -95,7 +95,9 @@ The defeating control is the same transcript: a map that separates the extension
 
 **G5.** SCOPED. The retained certified interval selects the later query. Erasure abstains and scores 0. On exchange the action is the query of the supplied record, and the score against the preparation's own class is 0. The retained certified model record controls a declared query selector. Instrument-generated outcomes, retained-correction dynamics, and execution of the selected query remain open.
 
-That G5 statement is emitted only when the replay has exactly one row for each of preparation classes 0 and 1 crossed with retained, erased, and exchanged, and those rows meet the action and score checks. A missing or duplicate row yields `CHECK_FAILED`. The G6 clock clause compares `clock_reports` and `phase_index` at the selected state indices, and the collision is equality of those reports together with inequality of those phase indices. A reversed record abstains, and band validation rejects a reversed endpoint.
+G5 checks all six rows against the published bands. Each inlet keeps its class and detector enclosure across the three modes. The supplied record must equal the full enclosure of the same preparation on retention, be absent on erasure, and equal the other preparation’s full enclosure on exchange. The checker runs the policy on each supplied record and recomputes both scores. Replacing the two exchanged records with `[1, 1]` makes the policy abstain and yields `CHECK_FAILED` for the recorded queries.
+
+G6 compares both rational endpoints of each frame image with its selected enclosure. Replacing each enclosure with its midpoint preserves both query labels and fails this check. The four-bin clock check separately compares the selected states for equal clock reports and unequal phase indices.
 
 **G6.** SCOPED. The SO(2) factor `|u|^2 = 1` leaves both certified readouts, and therefore the later query, unchanged. Changing the inlet separates the readouts. The flipped-bond sheet does not agree with the selected sheet. The 4-bin clock control is a colliding pair for a clock-only report. S4b does not implement the Lorentz matching in (3.60).
 
