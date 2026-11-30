@@ -1,35 +1,50 @@
 #!/usr/bin/env python3
-"""Local SQLite + FTS5 Research Memory & Bounded Evidence Packet Builder for Omega Codex.
+"""PostgreSQL DAG memory and bounded packets; explicit SQLite paths remain offline caches.
 
 Thin backward-compatible facade delegating to the Clean Architecture layers under `apps.codex_search.atlas`.
 """
 from __future__ import annotations
 
 import os
-from pathlib import Path
 import sqlite3
 import sys
+from pathlib import Path
 from typing import Any
 
 _REPO_ROOT = str(Path(__file__).resolve().parents[3])
 if _REPO_ROOT not in sys.path:
     sys.path.insert(0, _REPO_ROOT)
 
-from apps.codex_search.atlas.controllers import DEFAULT_OPENAI_STORES, run_memory_cli, unwrap_or_value_error
+from apps.codex_search.atlas.controllers import (
+    DEFAULT_OPENAI_STORES as DEFAULT_OPENAI_STORES,  # noqa: PLC0414 -- legacy facade re-export
+)
+from apps.codex_search.atlas.controllers import run_memory_cli, unwrap_or_value_error
 from apps.codex_search.atlas.controllers.container import AtlasContainer
 from apps.codex_search.atlas.domain.models import (
-    TOKEN_ESTIMATE_METHOD,
+    TOKEN_ESTIMATE_METHOD as TOKEN_ESTIMATE_METHOD,  # noqa: PLC0414 -- legacy facade re-export
+)
+from apps.codex_search.atlas.domain.models import (
     ExportSummary,
     ResultCard,
-    estimate_tokens,
-    packet_wire_size,
+)
+from apps.codex_search.atlas.domain.models import (
+    estimate_tokens as estimate_tokens,  # noqa: PLC0414 -- legacy facade re-export
+)
+from apps.codex_search.atlas.domain.models import (
+    packet_wire_size as packet_wire_size,  # noqa: PLC0414 -- legacy facade re-export
 )
 from apps.codex_search.atlas.domain.ports import ValidatedExportBundle
-from apps.codex_search.atlas.domain.services import sanitize_fts_query
+from apps.codex_search.atlas.domain.services import (
+    sanitize_fts_query as sanitize_fts_query,  # noqa: PLC0414 -- legacy facade re-export
+)
 from apps.codex_search.atlas.infrastructure import (
-    init_db,
+    init_db as init_db,  # noqa: PLC0414 -- legacy facade re-export
+)
+from apps.codex_search.atlas.infrastructure import (
     resolve_snapshot_on_conn,
-    verified_export_lines as _verified_export_lines,
+)
+from apps.codex_search.atlas.infrastructure import (
+    verified_export_lines as _verified_export_lines,  # noqa: F401 -- legacy facade re-export
 )
 
 
@@ -37,8 +52,9 @@ def _default_repo_root() -> Path:
     return Path(__file__).resolve().parents[3]
 
 
-def _container(db_path: Path, repo_root: Path | None = None) -> AtlasContainer:
-    return AtlasContainer(repo_root=repo_root or _default_repo_root(), db_path=Path(db_path))
+def _container(db_path: Path | None, repo_root: Path | None = None) -> AtlasContainer:
+    return AtlasContainer(repo_root=repo_root or _default_repo_root(),
+                          db_path=Path(db_path) if db_path is not None else None)
 
 
 def _validate_export_bundle(export_dir: Path) -> tuple[dict[str, Any], str, Path, Path, Path, Path]:

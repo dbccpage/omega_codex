@@ -438,3 +438,60 @@ def test_offline_upgrade_sql_applies_to_an_empty_database(pg_database_url: str) 
         admin.dispose()
         if script_path.exists():
             script_path.unlink()
+
+
+def test_shared_connection_commit_covers_corpus_and_query_projection(clean_corpus_engine: Engine) -> None:
+    engine = clean_corpus_engine
+    repo = _repository(engine)
+    snapshot = _snapshot("N-1")
+    with engine.begin() as connection:
+        connection.execute(text("CREATE TABLE public.shared_query_publication (revision TEXT PRIMARY KEY)"))
+    with engine.begin() as connection:
+        result = repo.ingest_snapshot_on_connection(connection, snapshot, T1).unwrap()
+        assert connection.in_transaction()
+        raw = connection.connection.dbapi_connection
+        raw.execute("INSERT INTO public.shared_query_publication VALUES (%s)", ("git-edition",))
+        assert connection.scalar(text("SELECT count(*) FROM codex_studio.snapshot_rev")) == 1
+        with engine.connect() as observer:
+            assert observer.scalar(text("SELECT count(*) FROM codex_studio.snapshot_rev")) == 0
+            assert observer.scalar(text("SELECT count(*) FROM public.shared_query_publication")) == 0
+    with engine.connect() as observer:
+        assert observer.scalar(text("SELECT count(*) FROM codex_studio.snapshot_rev")) == 1
+        assert observer.scalar(text("SELECT count(*) FROM public.shared_query_publication")) == 1
+    repeated = repo.ingest_snapshot(snapshot, T2).unwrap()
+    assert repeated.reused_existing_rev
+    assert repeated.rev_seq == result.rev_seq
+
+
+def test_shared_connection_rollback_covers_corpus_and_query_projection(clean_corpus_engine: Engine) -> None:
+    engine = clean_corpus_engine
+    repo = _repository(engine)
+    with engine.begin() as connection:
+        connection.execute(text("CREATE TABLE public.shared_query_publication (revision TEXT PRIMARY KEY)"))
+    with pytest.raises(RuntimeError, match="query publication refused"), engine.begin() as connection:
+
+        repo.ingest_snapshot_on_connection(connection, _snapshot("N-1"), T1).unwrap()
+        raw = connection.connection.dbapi_connection
+        raw.execute("INSERT INTO public.shared_query_publication VALUES (%s)", ("git-edition",))
+        raise RuntimeError("query publication refused")
+    with engine.connect() as observer:
+        assert observer.scalar(text("SELECT count(*) FROM codex_studio.snapshot_rev")) == 0
+        assert observer.scalar(text("SELECT count(*) FROM codex_studio.node_presence")) == 0
+        assert observer.scalar(text("SELECT count(*) FROM public.shared_query_publication")) == 0
+
+
+def test_shared_connection_typed_refusal_allows_caller_to_roll_back(clean_corpus_engine: Engine) -> None:
+    engine = clean_corpus_engine
+    repo = _repository(engine)
+    valid = _snapshot("N-1")
+    bad = replace(valid, nodes=(replace(valid.nodes[0], statement="bad\0statement"),))
+    with pytest.raises(RuntimeError, match="corpus publication refused"), engine.begin() as connection:
+
+        result = repo.ingest_snapshot_on_connection(connection, bad, T1)
+        assert result.is_err
+        assert result.unwrap_err().code is StudioErrorCode.PERSISTENCE_ERROR
+        raise RuntimeError("corpus publication refused")
+    with engine.connect() as observer:
+        assert observer.scalar(text("SELECT count(*) FROM codex_studio.snapshot_rev")) == 0
+        assert observer.scalar(text("SELECT count(*) FROM codex_studio.node_presence")) == 0
+    assert repo.ingest_snapshot(valid, T1).is_ok

@@ -54,7 +54,14 @@ from apps.codex_search.atlas.use_cases import (
 class AtlasContainer:
     """Dependency-injection container for the Atlas bounded context."""
 
-    def __init__(self, repo_root: Path, db_path: Path | None = None) -> None:
+    def __init__(
+        self,
+        repo_root: Path,
+        db_path: Path | None = None,
+        *,
+        backend: str | None = None,
+        postgres_uri: str | None = None,
+    ) -> None:
         self.repo_root = Path(repo_root).resolve()
         self.ops_dir = Path(__file__).resolve().parents[1]
         self.atlas_dir = self.repo_root / "atlas"
@@ -65,7 +72,22 @@ class AtlasContainer:
         )
         self.fs = LocalFileSystemAdapter()
         self.git = SubprocessGitRepository(self.repo_root)
-        self.store = SqliteResearchMemoryStore(self.db_path)
+        selected = backend or ("sqlite" if db_path is not None else "postgres")
+        if selected == "postgres":
+            from apps.codex_search.atlas.infrastructure.local_postgres import (
+                local_postgres_dsn,
+            )
+            from apps.codex_search.atlas.infrastructure.postgres_memory_store import (
+                PostgresResearchMemoryStore,
+            )
+
+            self.postgres_dsn = local_postgres_dsn(self.repo_root, postgres_uri)
+            self.store = PostgresResearchMemoryStore(self.postgres_dsn)
+        elif selected == "sqlite":
+            self.store = SqliteResearchMemoryStore(self.db_path)
+        else:
+            raise ValueError("backend must be postgres or sqlite")
+        self.backend = selected
         self.bundle_reader = FileSystemExportBundleReader()
         self.bundle_writer = FileSystemExportBundleWriter()
         self.yaml_parser = PyYamlParserAdapter()
@@ -80,11 +102,31 @@ class AtlasContainer:
         self.pdf_renderer = InkscapePdfRendererAdapter()
         self.script_runner = SubprocessScriptRunnerAdapter(self.ops_dir, self.repo_root)
 
+    def sync_dag(
+        self, revision: str = "HEAD", batch_size: int = 128, dry_run: bool = False
+    ) -> dict:
+        if self.backend != "postgres":
+            raise ValueError("Direct DAG refresh requires the PostgreSQL backend")
+        from apps.codex_search.atlas.infrastructure.postgres_git_dag_sync import (
+            PostgresGitDagSync,
+        )
+
+        return PostgresGitDagSync(self.postgres_dsn).sync(
+            self.repo_root,
+            revision,
+            batch_size,
+            dry_run,
+        )
+
     def export_snapshot(self) -> ExportSnapshotUseCase:
         return ExportSnapshotUseCase(self.git, self.bundle_writer)
 
     def build_memory_db(self) -> BuildMemoryDbUseCase:
-        return BuildMemoryDbUseCase(self.bundle_reader, self.store, graph_store=self.graph_store)
+        if self.backend != "sqlite":
+            raise ValueError("Bundle ingestion requires explicit offline SQLite; use sync_dag for PostgreSQL")
+        return BuildMemoryDbUseCase(
+            self.bundle_reader, self.store, graph_store=self.graph_store
+        )
 
     def get_result(self) -> GetResultUseCase:
         return GetResultUseCase(self.store)
@@ -163,7 +205,9 @@ class AtlasContainer:
         pg_sync = PsycopgPostgresMemorySync(postgres_uri)
         embedder: FastEmbedProvider | OpenAIEmbeddingProvider | None = None
         if embedding_provider == "fastembed":
-            embedder = FastEmbedProvider(model_name=embedding_model or "BAAI/bge-small-en-v1.5")
+            embedder = FastEmbedProvider(
+                model_name=embedding_model or "BAAI/bge-small-en-v1.5"
+            )
         elif embedding_provider == "openai":
             embedder = OpenAIEmbeddingProvider(
                 api_key=openai_api_key,

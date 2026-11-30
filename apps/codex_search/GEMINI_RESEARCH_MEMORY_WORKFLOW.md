@@ -28,19 +28,19 @@ flowchart TD
     Q["Task Intake: DAG Obligation, Bug, Paper Question, or Product Feature"] --> S0
     S0["Surface 0: Standing Triage Shelf & Negative Witnesses\nsource_triage_registry.jsonl + research_notes + negative_witnesses"]
     S0 -->|"Known trap or settled source"| Pin["Reuse banked disposition & countermodels"]
-    S0 -->|"Needs graph, terms, or status"| S1["Surface 1: Relational Hypergraph + FTS\nPostgreSQL omega_memory.* / local omega_memory.sqlite3"]
+    S0 -->|"Needs graph, terms, or status"| S1["Surface 1: Relational Hypergraph + FTS\nLocal PostgreSQL omega_memory.*"]
     S1 -->|"Filter by snapshot, status, MSC/PhySH subject, holds_on"| Packet["Bounded EvidencePacket (2,500-4,000 est. tokens)"]
     Packet -->|"Cross-terminology gap"| S2["Surface 2: Semantic Vector Search\npgvector RRF + hosted vector_stores.search"]
     S2 -->|"Candidate file_id or chunk_id"| S3["Surface 3: Exact Source Span & Host Compilers\nfetch-source (commit + line_span) -> Rust probe -> Lean 4.33.0"]
     Packet -->|"Exact file & line_span known"| S3
-    S3 -->|"Pass + Receipt"| Bank["Update DAG/code, re-export delta, bank triage/witnesses"]
+    S3 -->|"Pass + Receipt"| Bank["Update DAG/code, sync committed DAG, bank triage/witnesses"]
     S3 -->|"Refuted by probe"| Neg["Record countermodel: & obstructs: on active card"]
 ```
 
 | Surface | Backing Store | Authoritative Over | Never Use For | Typical Cost |
 | --- | --- | --- | --- | --- |
 | **0. Standing Shelf & Negative Witnesses** | `apps/codex_search/state/source_triage_registry.jsonl`, `omega_memory.research_notes`, `ResultCard.negative_witnesses` | Already-vetted paper verdicts (`PROMOTE_TO_SLICE`, `DEFECT_NOTE`), known subscript slips, and `countermodel:` / `obstructs:` boundaries | Discovering unseen files | `0` LLM tokens (`<10 ms`) |
-| **1. Relational Hypergraph + FTS** | PostgreSQL `omega_memory.*` (`supabase_research_memory_schema.sql`) & local `apps/codex_search/omega_memory.sqlite3` | Snapshot-pinned `effective_status`, `holds_on` / `term_versions`, conjunctive `inference_steps` (`step_premises`), `MSC2020`/`PhySH`/`PhilPapers` subjects, `Q1`–`Q4` work queues, exact identifier/theorem/slug lookup | Substituting for a compiler check | `0` LLM tokens (`<50 ms`) |
+| **1. Relational Hypergraph + FTS** | Local PostgreSQL `omega_memory.*`; SQLite is an explicit offline cache | Snapshot-pinned `effective_status`, `holds_on` / `term_versions`, conjunctive `inference_steps` (`step_premises`), `MSC2020`/`PhySH`/`PhilPapers` subjects, `Q1`–`Q4` work queues, exact identifier/theorem/slug lookup | Substituting for a compiler check | `0` LLM tokens (`<50 ms`) |
 | **2. Semantic Vector Stores** | PostgreSQL `pgvector` (`vector(384)` on `claim_versions` + `retrieval_chunks`) & hosted stores (`anomalon_vec_store_001`/`002`, Gemini Context Cache for long PDFs) | Cross-vocabulary discovery across `atlas/archive/`, `C:\.ana\library`, `lean4/`, and `code/rust/` when exact symbols or MSC codes are unknown | Deciding whether a claim is `ESTABLISHED` vs `OPEN`, or filtering without a snapshot/edition guard | `0` generation tokens for search (`embedding_text_sha256` cache reuses unchanged chunks) |
 | **3. Pinned Git Blobs & Host Verifiers** | `fetch-source` / Git worktree + `lake build`, `check_primitive_difference`, `cargo test --offline`, `gated_execution`, `omega_symbol_game` | Exact source lines for editing, Lean 4 type/axiom checking (`propext`, `Quot.sound`), and exact-rational Rust execution receipts | Broad exploratory search across 30,000 files | Host CPU only |
 
@@ -49,11 +49,13 @@ flowchart TD
 ## 3. Core Operating Rules for Gemini Sessions
 
 ### Rule 1: Keep the Main Coordinator Context Lean (`2,500–4,000` Token Packet First)
+
 - Begin every derivation, code repair, or product-extraction task by pulling a **bounded `EvidencePacket`** (`token_budget` between `2,500` and `4,000` estimated tokens) rather than reading full dossiers or ledgers into the main conversation.
 - Read the packet's `holds_on` definitions (`included_term_definitions`), `evidence_state`, `subject_taxonomy`, `negative_witnesses`, and `missing_evidence_warnings` together before planning edits.
 - Then call `fetch-source` (or `read_file` in the active worktree after checking `snapshot_revision`) **only** on the specific `line_span`s you need to inspect or edit.
 
 ### Rule 2: Delegate Long Archive/Paper Reads to Isolated Subagents or Cached Contexts
+
 - When a task requires reading a 30–80 page monograph in `atlas/archive/` or multiple external papers from `C:\.ana\library`, **do not** load raw full-text documents into the primary coding conversation.
 - In Antigravity / multi-agent Gemini setups, dispatch a read-only `research` subagent (or a single cached-context Gemini call when running via API) with a strict extraction schema:
   - Exact equation/lemma text and source `line_span` / section,
@@ -63,16 +65,19 @@ flowchart TD
 - Only the compact structured summary (`<1,000` tokens) enters the main coordinator context, and the source disposition is immediately banked to `source_triage_registry.jsonl` (`triage add`) or `omega_memory.research_notes`.
 
 ### Rule 3: Query Relational Guards *Before* Semantic Ranking
+
 - Whenever PostgreSQL (`omega_memory`) is available, filter on structured columns **inside** the query before ranking by BM25 or cosine distance:
   - `claim_version = resolved_snapshot` (never mix historical snapshots in unversioned queries),
   - `edition = 'active_codex'` and `role != 'generated_index'` (exclude `tfqm_pinned`, `archive_snapshot`, `recovered_source`, and `CLAIM_LEDGER.md` boilerplate unless `--include-historical` is intentional),
   - `subject_filter` via `omega_memory.hybrid_search_claims_filtered(...)` or `--subject <MSC_OR_KEY>` so high-frequency words (`witness`, `quotient`, `kernel`, `trace`) in unrelated mathematical areas cannot crowd out target-domain claims.
 
 ### Rule 4: Probe Before Proving (`woland-unverified-source-claim-fails-host-check`)
+
 - Before spending turns constructing a Lean 4 proof or porting an algorithm into `omega_engine`, write and execute a small deterministic Rust probe (exact `num-rational` / integer arithmetic) or finite Lean check (`decide` / `#eval` on a declared finite carrier) covering degenerate cases (`0`, `1`, `2` elements, identity maps, non-transitive group actions, disconnected graphs).
 - If the probe finds a counterexample, **stop formalizing the false statement**: record `countermodel: ...` and `obstructs: ...` directly in the active claim dossier so future sessions inherit the obstruction automatically.
 
 ### Rule 5: Treat Indexed `.lean` and `.rs` Chunks as a Cross-Estate Symbol Map, Not Working Files
+
 - Indexing `lean4/` and `code/rust/` in `retrieval_chunks` (with `source_category = 'lean_rust_python_source'`) solves a major bottleneck: finding existing helper lemmas, type definitions, and Rust check harnesses across `958+` Lean modules and `10` check crates without slow full-tree regex scans.
 - Once FTS or `pgvector` identifies `lean4/WitnessedDifference/...` or `code/rust/src/...`, always read the current file from the active Git worktree before editing, and check `git log -n 1 -- <path>` if `snapshot_revision` lags `HEAD`.
 
@@ -81,10 +86,11 @@ flowchart TD
 ## 4. Playbook A: Moving Faster on DAG & Mechanization Slices (`Q1` -> `Q4`)
 
 ### Step 1: Select a Disjoint Slice by Queue and Subject
+
 Use `work-queue` locally (or query `omega_memory.claim_versions` in PostgreSQL) scoped to one subject area so related definitions and Lean imports stay hot in cache:
 
 ```powershell
-# Local SQLite + FTS5 CLI (defaults to apps/codex_search/omega_memory.sqlite3)
+# Local PostgreSQL DAG CLI (shared Studio connection settings)
 python apps/codex_search/atlas/omega_memory.py work-queue --limit 0
 python apps/codex_search/atlas/omega_memory.py work-queue --queue Q3 --subject 68Q45 --limit 10
 python apps/codex_search/atlas/omega_memory.py work-queue --queue Q4 --subject 68Q45 --limit 10
@@ -121,6 +127,7 @@ LIMIT 20;
 ```
 
 ### Step 2: Pull the Term Cluster and Bounded Packet
+
 Choose neighboring claims that share the exact same `holds_on` terms (`depth` 1 or 2) so one Lean module or Rust test suite can close an entire compatible cluster without mixing incompatible assumptions:
 
 ```powershell
@@ -129,6 +136,7 @@ python apps/codex_search/atlas/omega_memory.py build-packet "OWE-51 DER-52" --to
 ```
 
 ### Step 3: Search Indexed Lean & Rust Code for Reusable Infrastructure
+
 Before writing new definitions from scratch, query both lexical FTS and hybrid RRF for existing structures on the same terms:
 
 ```powershell
@@ -162,26 +170,31 @@ LIMIT 10;
 ```
 
 ### Step 4: Execute Scoped Host Checks, Record Receipts, and Sync Only the Delta
+
 1. Check for active `lake`, `lean`, `cargo`, or `rustc` processes across worktrees before starting a heavy build; run targeted checks (`lake build <Module>`, `cargo test --offline --manifest-path code/rust/Cargo.toml -p <crate> --test <test>`).
 2. Verify axiom dependencies (`propext` and `Quot.sound` ceiling where applicable) via `check_primitive_difference --module <Module> --verify-receipt`.
 3. Update the five-field active dossier heading and check formatting with `omega_memory.py check-card <ID> <PATH>`.
-4. After committing, export the new snapshot (`export_vertex_ai_markdown.py --revision HEAD`), run `omega_memory.py build-db`, and run `omega_memory.py embedding-delta --from-snapshot <PREV_SHA>` (omitting `--snapshot` so the CLI selects the newly indexed commit SHA, or passing `--snapshot <CURR_HEX_SHA>`—note that `--snapshot` accepts 4–40 hex characters rather than symbolic Git refs like `HEAD`) so **only newly changed `embedding_text_sha256` hashes** are sent to the embedding model before upserting to PostgreSQL.
+4. After committing, run `omega_memory.py sync-dag --revision HEAD` to stream the committed DAG directly into local PostgreSQL. Then run `omega_memory.py embedding-delta --from-snapshot <PREV_SHA>`. The refresh starts no embedding worker. Any later embedding operation should reuse matching text hashes and respect the edition's declared input scope.
 
 ---
 
 ## 5. Playbook B: Mining `atlas/archive/` and External Literature Without Re-Reading
 
 1. **Check the Standing Shelf first (`0` tokens):**
+
    ```powershell
    python apps/codex_search/vector_store_workflow.py triage list
    ```
+
    Also check `omega_memory.research_notes` for the target `claim_id` or `source_path`. If a paper or archive chapter already carries `PROMOTE_TO_SLICE`, `CONTEXT_ONLY`, or `DEFECT_NOTE`, reuse that note directly.
 2. **Scoped Historical Search (Explicit Opt-In Only):**
    When reconstructing an unported archive result from `atlas/archive/` or `tfqm`, pass `--include-historical` (or query `edition IN ('archive_snapshot', 'tfqm_pinned')` explicitly in PostgreSQL) so historical claims are explicitly labeled as source provenance rather than active DAG theorems:
+
    ```powershell
    python apps/codex_search/atlas/omega_memory.py search "meron cluster fermion sign" --include-historical --limit 6
    python apps/codex_search/vector_store_workflow.py search --corpus literature --query "meron cluster algorithm fermion sign" --max-results 5
    ```
+
 3. **Subagent Isolation + Primary Fixture Check:**
    Have an isolated `research` subagent read the candidate `file_id` (`vector_store_workflow.py read --file-id ...`) or `atlas/archive/...` file, verify matrix signs/subscripts against primary JSON/PDF fixtures, and return a compact candidate specification.
 4. **Bank the Outcome Immediately:**
@@ -228,19 +241,22 @@ When designing or hardening an Omega Engine subsystem (for example, a cochain ob
 Before enabling or updating hosted Supabase / PostgreSQL synchronization from a newly merged `main` commit:
 
 1. **Run the PostgreSQL Upgrade & Repeat-Application Preflight Locally (`0` cloud risk):**
+
    ```powershell
    uv run --offline --python 3.12 --with pgserver --with "psycopg[binary]" `
      python apps/codex_search/atlas/verify_postgres_schema_migration.py --ephemeral
    ```
+
    This spins up an ephemeral PostgreSQL 16 + `pgvector` server, loads the pre-taxonomy schema (`269e72a22`), populates multi-snapshot rows and embeddings, upgrades via `supabase_research_memory_schema.sql`, verifies `fts_doc`, `snapshot_seq`, `hybrid_search_claims_filtered`, and non-superuser RLS (`anon` / `authenticated` / `service_role`), re-applies the schema a second time to check zero index/column churn, and runs four negative-control schema mutations. When running `--postgres-uri` against a hosted staging server, confirm `"role_attributes_verified_non_bypass": true` alongside `"status": "PASS"` in the JSON receipt so the RLS check reflects non-superuser, non-`BYPASSRLS` roles.
 
-2. **Export the Committed Snapshot & Compute Only Changed Embedding Hashes:**
+2. **Refresh the Committed DAG & Inspect Changed Embedding Hashes:**
+
    ```powershell
-   python apps/codex_search/atlas/export_vertex_ai_markdown.py --revision HEAD
-   python apps/codex_search/atlas/omega_memory.py build-db
+   python apps/codex_search/atlas/omega_memory.py sync-dag --revision HEAD
    python apps/codex_search/atlas/omega_memory.py embedding-delta --from-snapshot <PREV_SHA> --limit 50
    ```
-   (`--revision` on the exporter resolves Git refs such as `HEAD`; `--from-snapshot` and optional `--snapshot` on `omega_memory.py` take indexed 4–40 character hex commit prefixes, defaulting `--snapshot` to the latest indexed snapshot.)
+
+   (`--revision` on the direct refresh resolves Git refs such as `HEAD`; `--from-snapshot` and optional `--snapshot` on `omega_memory.py` take indexed 4–40 character hex commit prefixes, defaulting `--snapshot` to the latest indexed snapshot.)
    Reuse cached 384-d vectors for every `reused` `embedding_text_sha256` (`92%+` across typical commits), compute embeddings only for `new` digests, and load the new snapshot transactionally using `service_role` credentials stored strictly in environment variables (never committed).
 
 ---

@@ -7,7 +7,10 @@ import json
 from typing import Any
 
 from apps.codex_search.atlas.domain.models import LineSpan, ResultCard
-from apps.codex_search.atlas.domain.ports import GitRepositoryPort, ResearchMemoryStorePort
+from apps.codex_search.atlas.domain.ports import (
+    GitRepositoryPort,
+    ResearchMemoryStorePort,
+)
 from apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
 from apps.codex_search.atlas.domain.services import (
     CARD_FIELDS,
@@ -44,7 +47,7 @@ class GetDependenciesUseCase:
         payload = dict(res.unwrap())
         if hasattr(self._store, "list_node_edges"):
             edges_res = self._store.list_node_edges(
-                result_id,
+                payload["root_result_id"],
                 snapshot=payload.get("snapshot_revision", snapshot),
                 include_non_deductive=include_non_deductive,
             )
@@ -113,7 +116,7 @@ class GetTermClusterUseCase:
         if cone_res.is_err:
             return Err(cone_res.unwrap_err())
         cone = cone_res.unwrap()
-        root_id = result_id.upper()
+        root_id = cone["root_result_id"]
         if root_id not in cone["nodes"]:
             return Err(Refusal(AtlasErrorCode.UNKNOWN_RESULT, f"Unknown result: {result_id}"))
         card_res = self._store.get_result(root_id, snapshot=cone["snapshot_revision"], follow_discharge=False)

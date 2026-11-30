@@ -1,10 +1,16 @@
-# Agent Guide: OpenAI Vector Store Retrieval & Token-Saving Workflows
+# Agent Guide: PostgreSQL DAG Memory and Source Retrieval
 
 - **Location:** `apps/codex_search/` (also aliased via `code/python/` junction)
 - **Target Audience:** Autonomous Agents, Swarms, and Human Researchers
-- **Cluster Capacity:** `18,306` indexed documents | `2.36 GB` indexed data | `0` attachment failures
+- **Historical hosted-store inventory:** `18,306` indexed documents | `2.36 GB` indexed data | `0` attachment failures
 - **Epistemic Rule (`AuthorityEffect: None`):** Vector search results, retrieved Markdown snapshots, and `gpt-6.2-astra` syntheses serve strictly as candidate pointers. Every result holds only on declared `Terms` (`holds_on` / `supplies_terms`) and requires a passing host `Receipt` from Lean `4.33.0` (`lake build`) or Rust (`cargo test --offline`).
-- **Unified Gemini + PostgreSQL + FTS + Vector Workflow:** See [GEMINI_RESEARCH_MEMORY_WORKFLOW.md](GEMINI_RESEARCH_MEMORY_WORKFLOW.md) for the end-to-end operating playbook across PostgreSQL (`omega_memory.*`), SQLite FTS5 (`omega_memory.sqlite3`), `pgvector` / hosted vector stores, `atlas/archive/`, Lean/Rust source chunks, and Anomalon's Omega Engine.
+- **Unified Gemini + PostgreSQL + FTS + Vector Workflow:** See [GEMINI_RESEARCH_MEMORY_WORKFLOW.md](GEMINI_RESEARCH_MEMORY_WORKFLOW.md) for the end-to-end operating playbook across local PostgreSQL (`omega_memory.*` and Studio), an optional explicit SQLite cache, `pgvector` / hosted vector stores, `atlas/archive/`, Lean/Rust source chunks, and Anomalon's Omega Engine.
+
+The default DAG workflow is local PostgreSQL. Run the bounded direct sync
+after committing, then request a source-pinned packet. The
+[Atlas guide](atlas/README.md) describes the commands and input scope.
+Paper intake and vector backfill are separate and remain paused. Hosted
+store inventories below retain their historical context.
 
 ---
 

@@ -1,12 +1,51 @@
 # Derivation packets
 
-Start a derivation slice from an indexed Git snapshot. The exporter reads committed bytes. The SQLite database holds multiple snapshots, so the same index can also show what changed between two commits. Run these commands at the repository root.
+PostgreSQL is the default local DAG store. It shares the Studio connection
+settings and keeps multiple committed editions. Git retains the source and
+evidence bytes. Run these commands at the repository root after committing:
 
 ```sh
-python apps/codex_search/atlas/export_vertex_ai_markdown.py --revision HEAD
-python apps/codex_search/atlas/omega_memory.py build-db --export-dir apps/codex_search
+python apps/codex_search/atlas/omega_memory.py sync-dag --revision HEAD
 python apps/codex_search/atlas/omega_memory.py build-packet "OWE-51 DER-52" --token-budget 3000
 ```
+
+The refresh reads committed Git blobs and streams bounded PostgreSQL COPY
+batches. It writes no JSONL bundle or SQLite copy. Studio's temporal corpus
+and the query projection commit together, and the new edition becomes
+queryable only after validation. Repeating the same sealed edition is a
+checked no-op. Previous editions and receipt bytes remain available.
+
+The default connection comes from the shared Studio environment file:
+CODEX_STUDIO_DATABASE_URL, LOCAL_POSTGRES_URI, then OMEGA_POSTGRES_URI.
+It must resolve to localhost. CODEX_STUDIO_ENV_FILE selects another local
+settings file. Connection strings and passwords are never printed.
+Use --revision with a Git ref when syncing; use the returned hexadecimal
+revision with --snapshot when reading a pinned edition.
+
+The direct projection contains all claims, terms, typed edges, locators,
+referenced receipts and canonical five-field claim sections. Every claim
+also has its exact registered-statement source span. Bulk historical prose
+and external papers are outside this refresh. Existing full-prose editions
+remain readable with --snapshot. This changes the declared input scope of
+embedding deltas; a retired text hash does not delete an older edition.
+
+The DAG refresh does not start paper ingestion or an embedding worker.
+Matching existing DAG vectors can be reused. Generating additional vectors
+is a separate operation. Full-text search, exact lookup, packets, work
+queues, card checks and source fetches work without new embeddings.
+
+SQLite remains an explicitly selected offline cache for existing bundles:
+
+```sh
+python apps/codex_search/atlas/omega_memory.py --backend sqlite --db LOCAL_CACHE.sqlite3 build-db --export-dir EXISTING_BUNDLE
+python apps/codex_search/atlas/omega_memory.py --db LOCAL_CACHE.sqlite3 get-result DER-52
+```
+
+There is no automatic fallback to SQLite when PostgreSQL is unavailable.
+Manual historical exports remain supported, but they are not a prerequisite
+for a DAG refresh. Use sync-dag --dry-run to validate inputs without writes.
+The legacy build-db name also performs the direct PostgreSQL refresh unless
+SQLite is explicitly selected.
 
 Use the packet as the initial research prompt. Read its terms, evidence state, scope exclusions, and missing-evidence warnings together. The default is 3,000 **estimated** tokens. Use 2,500–4,000 for a slice. The packet measures its serialized output using the larger of two estimates based on whitespace words and UTF-8 bytes. When space is tight, an exact match keeps its claim, supplier statements, and typed links in a compact form. `omitted_count` records every budget omission and the output names omissions that fit. Narrow the question to one claim when necessary. Use `get-result ID` for the complete stored record.
 
@@ -50,7 +89,7 @@ When touching an active derivation dossier, give each edited claim a single head
 
 Record a failed approach where it belongs. Write one sentence beginning with `countermodel:` to describe the example and one beginning with `obstructs:` to state precisely which inference it defeats. The exporter attaches the text, Git blob digest, and exact source line to the claim. Preserve any distinction between a finite computation and a theorem. Historical editions and generated ledgers retain their source wording. The worked example is the [active DER-52 section](../../../dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md).
 
-After committing the slice, repeat the export and database build above. Check the edited heading and compare the indexed revisions.
+After committing the slice, run the direct PostgreSQL refresh above. Check the edited heading and compare the indexed revisions.
 
 ```sh
 python apps/codex_search/atlas/omega_memory.py check-card DER-52 dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md
