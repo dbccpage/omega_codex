@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from fractions import Fraction
 
+import pytest
+
 from gr_l1.domain.cochain.relative_extension import lattice_anisotropy
 from gr_l1.domain.regge.kasner import curved_vacuum_test
 from gr_l1.domain.regge.kasner_refinement import (
@@ -44,6 +46,11 @@ def test_reference_identity_and_boundary_enclosure() -> None:
     low, high = cube_root_enclosure(Fraction(1, 4), 20)
     assert low ** 3 <= Fraction(1, 4) <= high ** 3
     assert low < high
+
+
+def test_cube_root_enclosure_rejects_a_negative_target() -> None:
+    with pytest.raises(ValueError, match="nonnegative"):
+        cube_root_enclosure(Fraction(-1), 10)
 
 
 def test_three_meshes_keep_boundary_and_do_not_kill_curvature() -> None:

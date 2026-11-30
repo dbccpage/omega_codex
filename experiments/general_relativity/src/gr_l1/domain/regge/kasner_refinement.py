@@ -35,6 +35,8 @@ SLAB_END = Fraction(2)
 
 def cube_root_enclosure(target: Fraction, bits: int) -> tuple[Fraction, Fraction]:
     """Return (lo, hi) with lo^3 <= target <= hi^3 after ``bits`` bisections."""
+    if target < 0:
+        raise ValueError("cube root enclosure requires a nonnegative target")
     low = Fraction(0)
     high = Fraction(1)
     while high * high * high <= target:
