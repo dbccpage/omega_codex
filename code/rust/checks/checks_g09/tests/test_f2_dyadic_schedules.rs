@@ -103,6 +103,23 @@ const MUTANTS: &[Mutation] = &[
     ),
 ];
 
+const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v2/f2_dyadic_schedules.json";
+const ORACLE_SOURCE: &str = "lean4/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean";
+
+fn oracle_source(root: &std::path::Path) -> Result<String, String> {
+    lggr_custody::read_verified_input(root, REPLAY_MANIFEST, ORACLE_SOURCE)
+}
+
+#[test]
+fn canonical_oracle_selection_has_no_historical_fallback() {
+    lggr_custody::assert_oracle_selection(
+        oracle_source,
+        REPLAY_MANIFEST,
+        ORACLE_SOURCE,
+        &format!("{DIR}/OracleSuffix.lean"),
+    );
+}
+
 fn read(name: &str) -> String {
     std::fs::read_to_string(recorded_path(&repo_root(), std::path::Path::new(DIR).join(name)))
         .unwrap()
@@ -161,7 +178,7 @@ fn source_custody_and_anchors() {
     if std::env::var("OMEGA_F2_DYADIC_RECORD").as_deref() == Ok("1") {
         return;
     }
-    let m: serde_json::Value = serde_json::from_str(&std::fs::read_to_string(repo_root().join("dag/v2/receipts/f2_replay_sources/f2_dyadic_schedules.json")).unwrap()).unwrap();
+    let m: serde_json::Value = serde_json::from_str(&std::fs::read_to_string(repo_root().join(REPLAY_MANIFEST)).unwrap()).unwrap();
     assert_eq!(
         m["lggr_i_source_revision"],
         "5a132051a6ca5f44eed0d3e72c964d524b04208f"
@@ -187,7 +204,7 @@ fn source_custody_and_anchors() {
         "lean4/WitnessedDifference/F2/IntervalDomain.lean",
         "lean-toolchain",
         "dag/derivation_layout.tsv",
-        "lean4/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean",
+        ORACLE_SOURCE,
         "code/rust/checks/checks_g09/tests/support/current_custody.rs",
     ]
     .into_iter()
@@ -621,7 +638,7 @@ fn executable_agreement_and_corruptions() {
     let input = dir.0.join("comparison.tsv");
     std::fs::write(
         &source,
-        format!("{}\n{}", H.original(), read("OracleSuffix.lean")),
+        format!("{}\n{}", H.original(), oracle_source(&repo_root()).expect("verified canonical oracle")),
     )
     .unwrap();
     let run = |text: &str| {

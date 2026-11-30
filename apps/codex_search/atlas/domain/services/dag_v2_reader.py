@@ -789,8 +789,40 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
         + "\\n\\nRust Checks (" + node.media_availability.rust_checks + "):\\n"
         + JSON.stringify(node.media.rust_checks, null, 2);
     }} else if(activeTab === "Connections"){{
-      pre.textContent = "Edges:\\n" + JSON.stringify(node.connections, null, 2)
-        + "\\n\\nPresentation Transitions:\\n" + JSON.stringify(node.presentation_transitions || [], null, 2);
+      const connections = readingText("div", "", "reading");
+      connections.appendChild(readingText("p", "Follow a connected node to read its claim. Arrows and relation labels follow the recorded graph."));
+      for (const [heading, incoming] of [["Incoming connections", true], ["Outgoing connections", false]]) {{
+        connections.appendChild(readingText("h3", heading));
+        const edges = (node.connections || []).filter(edge => incoming ? edge.to_id === node.id : edge.from_id === node.id);
+        if (!edges.length) {{
+          connections.appendChild(readingText("p", "No recorded " + heading.toLowerCase() + "."));
+          continue;
+        }}
+        const list = document.createElement("ul");
+        for (const edge of edges) {{
+          const peerId = incoming ? edge.from_id : edge.to_id;
+          const peer = byId[peerId];
+          const item = document.createElement("li");
+          const label = peerId + (peer ? " · " + peer.title : " · absent from this edition");
+          const link = readingText(peer ? "a" : "span", label);
+          if (peer) {{
+            link.href = "#" + encodeURIComponent(peerId);
+            link.setAttribute("data-peer-id", peerId);
+          }}
+          item.appendChild(link);
+          item.appendChild(readingText("p", edge.from_id + " → " + edge.to_id + " · " + edge.kind
+            + " · " + (edge.is_deductive ? "deductive" : "reading or context") + " · gate=" + edge.gate_status));
+          if (edge.note) item.appendChild(readingText("p", edge.note));
+          list.appendChild(item);
+        }}
+        connections.appendChild(list);
+      }}
+      const raw = readingDisclosure("Raw connection records");
+      pre.textContent = JSON.stringify({{edges: node.connections || [], presentation_transitions: node.presentation_transitions || []}}, null, 2);
+      raw.appendChild(pre);
+      connections.appendChild(raw);
+      pane.appendChild(connections);
+      return;
     }} else {{
       pre.textContent = JSON.stringify({{
         edition: DATA.edition_revision,
@@ -811,13 +843,6 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
       showSources("Checks", node.media.rust_checks);
     }} else if (activeTab === "Receipts") {{
       showSources("Registered receipts", (node.receipt_paths || []).map(path => ({{path}})));
-    }} else if (activeTab === "Connections") {{
-      const map = readingText("a", "Inspect " + node.id + " on the map");
-      map.href = mapFocusHref(node.id);
-      pane.prepend(map, renderConnectionWork(node, connectionGroups(node)));
-      const raw = readingDisclosure("Raw connection records");
-      raw.append(pre);
-      pane.append(raw);
     }}
   }}
 

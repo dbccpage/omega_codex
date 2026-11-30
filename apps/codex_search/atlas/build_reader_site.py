@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -28,7 +29,7 @@ def _git(repo: Path, *args: str) -> bytes:
 
 
 def _load_reading_guides(repo: Path, commit: str, statements: dict[str, str]) -> dict[str, dict]:
-    """Select guides with matching statements and unchanged source bytes."""
+    """Keep guides fresh at this edition and byte-bound to their cited commit."""
     guides: dict[str, dict] = {}
     paths = _git(repo, "ls-tree", "-rz", "--name-only", commit, "--", READING_GUIDES)
     for path in paths.decode().split("\0"):
@@ -40,16 +41,34 @@ def _load_reading_guides(repo: Path, commit: str, statements: dict[str, str]) ->
         if claim_id not in statements or statements[claim_id] != guide["statement_sha256"]:
             print(f"{claim_id} guide needs review after a statement change", file=sys.stderr)
             continue
+        cited_revision = guide.get("source_revision", "")
+        if not isinstance(cited_revision, str) or not re.fullmatch(r"[0-9a-f]{40}", cited_revision):
+            print(f"{claim_id} guide needs an immutable source revision", file=sys.stderr)
+            continue
+        try:
+            resolved = _git(repo, "rev-parse", "--verify", "--end-of-options", f"{cited_revision}^{{commit}}")
+        except subprocess.CalledProcessError:
+            print(f"{claim_id} guide needs an available source revision", file=sys.stderr)
+            continue
+        if resolved.decode().strip() != cited_revision:
+            print(f"{claim_id} guide source revision must identify a commit", file=sys.stderr)
+            continue
         for source in guide["sources"]:
             try:
                 contents = _git(repo, "show", f"{commit}:{source['path']}")
+                cited_contents = _git(repo, "show", f"{cited_revision}:{source['path']}")
             except subprocess.CalledProcessError:
                 break
-            if hashlib.sha256(contents).hexdigest() != source["sha256"]:
+            if any(hashlib.sha256(raw).hexdigest() != source["sha256"] for raw in (contents, cited_contents)):
                 break
-            if not 1 <= source["start_line"] <= source["end_line"] <= len(contents.splitlines()):
+            first, last = source["start_line"], source["end_line"]
+            if (
+                type(first) is not int or type(last) is not int
+                or not 1 <= first <= last
+                or any(last > len(raw.splitlines()) for raw in (contents, cited_contents))
+            ):
                 raise ValueError(f"Invalid source span in {path}")
-            references.append({**source, "revision": guide["source_revision"]})
+            references.append({**source, "revision": cited_revision})
         else:
             if not references or claim_id in guides:
                 raise ValueError(f"Missing sources or duplicate guide in {path}")

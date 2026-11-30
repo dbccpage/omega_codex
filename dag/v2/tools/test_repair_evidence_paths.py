@@ -5,6 +5,196 @@ import pytest
 from dag.v2.tools.repair_evidence_paths import current_path, rewrite_artifact_paths
 
 
+def _retry_fixture(root, *, missing_later=False):
+    import hashlib
+    import json
+    import subprocess
+
+    def put(relative, value):
+        path = root / relative
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(value, indent=2) + "\n", encoding="utf-8")
+
+    inventory = root / "code/rust/physics_inventory"
+    inventory.mkdir(parents=True)
+    (inventory / "relocation_map.jsonl").write_text(
+        '\n'.join(json.dumps({"from": f"old/{letter}.txt", "to": f"current/{letter}.txt"}) for letter in "ab") + "\n",
+        encoding="utf-8",
+    )
+    (inventory / "flattening_map.jsonl").write_text("", encoding="utf-8")
+    (root / "current").mkdir()
+    (root / "current/a.txt").write_bytes(b"changed A source\n")
+    if not missing_later:
+        (root / "current/b.txt").write_bytes(b"changed B source\n")
+    graph = {"nodes": [{"id": f"DER-{letter.upper()}", "artifacts": {"doc_refs": [f"old/{letter}.txt"]}} for letter in "ab"]}
+    put("dag/derivation_dag.json", graph)
+    put("dag/build_dag_inputs.json", {"artifacts": ["old/a.txt", "old/b.txt"]})
+    for letter in "ab":
+        statement = f"The {letter} claim remains unchanged."
+        put(f"dag/v2/nodes/test/DER-{letter.upper()}.json", {
+            "id": f"DER-{letter.upper()}", "statement": statement,
+            "statement_sha256": hashlib.sha256(statement.encode()).hexdigest(),
+            "artifacts": [{"kind": "local_disk", "path": f"old/{letter}.txt", "content_sha256": hashlib.sha256(f"original {letter}".encode()).hexdigest()}],
+            "gate_status": "APPROVED", "revision": 1,
+        })
+    put("dag/v2/manifest.json", {"snapshot_seq": 7, "migrated_from_v1_sha256": hashlib.sha256((root / "dag/derivation_dag.json").read_bytes()).hexdigest()})
+    (root / "dag/v2/receipts").mkdir()
+    subprocess.run(["git", "init", "-q", str(root)], check=True)
+    subprocess.run(["git", "-C", str(root), "add", "--", "dag", "code/rust/physics_inventory", "current"], check=True)
+    subprocess.run(["git", "-C", str(root), "-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
+                    "commit", "--no-gpg-sign", "-qm", "Original repair inputs"], check=True)
+    paths = ["dag/derivation_dag.json", "dag/build_dag_inputs.json", "dag/v2/manifest.json",
+             "dag/v2/nodes/test/DER-A.json", "dag/v2/nodes/test/DER-B.json"]
+    return {relative: (root / relative).read_bytes() for relative in paths}
+
+
+def test_missing_later_destination_leaves_every_live_repair_output_untouched(tmp_path, monkeypatch):
+    import sys
+
+    from dag.v2.tools import repair_evidence_paths as repair
+
+    original = _retry_fixture(tmp_path, missing_later=True)
+    monkeypatch.setattr(repair, "ROOT", tmp_path)
+    monkeypatch.setattr(sys, "argv", ["repair_evidence_paths", "--apply"])
+    with pytest.raises(ValueError, match="DER-B: unresolved"):
+        repair.main()
+    assert {relative: (tmp_path / relative).read_bytes() for relative in original} == original
+    assert not (tmp_path / repair.RECORD).exists()
+
+
+def test_retry_after_later_destination_is_fixed_keeps_all_original_bindings(tmp_path):
+    import hashlib
+
+    from dag.v2.tools import repair_evidence_paths as repair
+
+    _retry_fixture(tmp_path, missing_later=True)
+    with pytest.raises(ValueError, match="DER-B: unresolved"):
+        repair.repair(tmp_path)
+    (tmp_path / "current/b.txt").write_bytes(b"changed B source\n")
+    record = repair.repair(tmp_path)
+    assert {(entry["node_id"], entry["previous_path"], entry["previous_sha256"]) for entry in record["entries"]} == {
+        (f"DER-{letter.upper()}", f"old/{letter}.txt", hashlib.sha256(f"original {letter}".encode()).hexdigest()) for letter in "ab"
+    }
+    assert repair.check(tmp_path) == record
+
+
+def test_interrupted_partial_application_resumes_the_prepared_original_ledger(tmp_path, monkeypatch):
+    import hashlib
+    import json
+
+    from dag.v2.tools import repair_evidence_paths as repair
+
+    _retry_fixture(tmp_path)
+    install = repair._install_payload
+
+    def interrupt_after_first_node(target, raw, staging):
+        install(target, raw, staging)
+        if target.name == "DER-A.json":
+            raise KeyboardInterrupt("simulated interruption after applying DER-A")
+
+    with monkeypatch.context() as injected:
+        injected.setattr(repair, "_install_payload", interrupt_after_first_node)
+        with pytest.raises(KeyboardInterrupt, match="DER-A"):
+            repair.repair(tmp_path)
+    assert json.loads((tmp_path / "dag/v2/nodes/test/DER-A.json").read_text())["revision"] == 2
+    assert json.loads((tmp_path / "dag/v2/nodes/test/DER-B.json").read_text())["revision"] == 1
+    assert not (tmp_path / repair.RECORD).exists()
+    record = repair.repair(tmp_path)
+    assert record["changed_nodes"] == ["DER-A", "DER-B"]
+    assert len(record["entries"]) == 2
+    for entry in record["entries"]:
+        letter = entry["node_id"][-1].lower()
+        assert entry["previous_path"] == f"old/{letter}.txt"
+        assert entry["previous_sha256"] == hashlib.sha256(f"original {letter}".encode()).hexdigest()
+    assert json.loads((tmp_path / "dag/v2/manifest.json").read_text())["snapshot_seq"] == 8
+    assert repair.check(tmp_path) == record
+    recorded_bytes = (tmp_path / repair.RECORD).read_bytes()
+    with pytest.raises(ValueError, match="Repair already recorded"):
+        repair.repair(tmp_path)
+    assert (tmp_path / repair.RECORD).read_bytes() == recorded_bytes
+
+
+def test_versioned_receipt_ledgers_are_preserved_and_duplicate_current_bindings_refuse(tmp_path):
+    import copy
+    import json
+
+    from dag.v2.tools.repair_evidence_paths import _receipt_updates
+
+    directory = tmp_path / "dag/v2/receipts"
+    directory.mkdir(parents=True)
+    old = {"node_id": "DER-A", "artifact_index": 0, "previous_receipt_path": "original.json",
+           "previous_receipt_sha256": "a" * 64, "current_receipt_path": "current/v2/a.json",
+           "current_receipt_sha256": "b" * 64}
+    new = {**old, "current_receipt_path": "current/v3/a.json", "current_receipt_sha256": "c" * 64,
+           "superseded_receipt_path": old["current_receipt_path"]}
+    base = directory / "receipt_binding_updates.json"
+    versioned = directory / "receipt_binding_updates_v2.json"
+    base.write_text(json.dumps({"schema_version": "omega_codex.receipt_binding_updates/1", "updates": [old]}), encoding="utf-8")
+    original_bytes = base.read_bytes()
+    versioned.write_text(json.dumps({"schema_version": "omega_codex.receipt_binding_updates/1", "updates": [new]}), encoding="utf-8")
+    (directory / "receipt_binding_updates_backup.json").write_text("not a ledger", encoding="utf-8")
+    assert _receipt_updates(tmp_path) == [old, new]
+    assert base.read_bytes() == original_bytes
+    duplicate = directory / "receipt_binding_updates_v3.json"
+    duplicate.write_text(json.dumps({"schema_version": "omega_codex.receipt_binding_updates/1", "updates": [copy.deepcopy(new)]}), encoding="utf-8")
+    with pytest.raises(ValueError, match="Duplicate current receipt replacement"):
+        _receipt_updates(tmp_path)
+    conflicting = {**new, "node_id": "DER-B", "current_receipt_sha256": "d" * 64}
+    duplicate.write_text(json.dumps({"schema_version": "omega_codex.receipt_binding_updates/1", "updates": [conflicting]}), encoding="utf-8")
+    with pytest.raises(ValueError, match="Ambiguous current receipt path"):
+        _receipt_updates(tmp_path)
+
+
+def test_known_preimage_reversion_cannot_publish_a_completed_repair_ledger(tmp_path, monkeypatch):
+    import hashlib
+
+    from dag.v2.tools import repair_evidence_paths as repair
+
+    before = _retry_fixture(tmp_path)
+    install = repair._install_payload
+
+    def revert_first_node_during_second_install(target, raw, staging):
+        install(target, raw, staging)
+        if target.name == "DER-B.json":
+            (tmp_path / "dag/v2/nodes/test/DER-A.json").write_bytes(before["dag/v2/nodes/test/DER-A.json"])
+
+    with monkeypatch.context() as injected:
+        injected.setattr(repair, "_install_payload", revert_first_node_during_second_install)
+        with pytest.raises(ValueError, match="not fully applied: dag/v2/nodes/test/DER-A.json"):
+            repair.repair(tmp_path)
+    assert not (tmp_path / repair.RECORD).exists()
+    record = repair.repair(tmp_path)
+    assert len(record["entries"]) == 2
+    assert record["entries"][0]["previous_sha256"] == hashlib.sha256(b"original a").hexdigest()
+    assert repair.check(tmp_path) == record
+
+
+def test_corrupted_prepared_payload_refuses_before_retry_changes_live_files(tmp_path, monkeypatch):
+    import json
+
+    from dag.v2.tools import repair_evidence_paths as repair
+
+    _retry_fixture(tmp_path)
+    install = repair._install_payload
+
+    def interrupt(target, raw, staging):
+        install(target, raw, staging)
+        raise KeyboardInterrupt("interrupted")
+
+    with monkeypatch.context() as injected:
+        injected.setattr(repair, "_install_payload", interrupt)
+        with pytest.raises(KeyboardInterrupt):
+            repair.repair(tmp_path)
+    staging = tmp_path / repair.JOURNAL_DIRECTORY
+    journal = json.loads((staging / "journal.json").read_text())
+    last = len(journal["writes"]) - 1
+    (staging / f"{last:06d}.after").write_bytes(b"corrupted planned record")
+    live = {row["path"]: (tmp_path / row["path"]).read_bytes() if (tmp_path / row["path"]).is_file() else None for row in journal["writes"]}
+    with pytest.raises(ValueError, match="Repair recovery payload differs"):
+        repair.repair(tmp_path)
+    assert {path: (tmp_path / path).read_bytes() if (tmp_path / path).is_file() else None for path in live} == live
+
+
 def test_relocation_chain_reaches_current_path():
     moves = {"code/rust/old.rs": "code/rust/intermediate.rs", "code/rust/intermediate.rs": "code/rust/current.rs"}
     assert current_path("code/rust/old.rs", moves) == "code/rust/current.rs"

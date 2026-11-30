@@ -17,7 +17,7 @@ from apps.codex_search.atlas.infrastructure.git_dag_projection import (
 
 CHECK = "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs"
 RECORDER = "code/rust/checks/checks_g07/gated_execution.rs"
-MANIFEST = "dag/v2/receipts/f2_replay_sources/f2_fundamental_calculus.json"
+MANIFEST = "dag/v2/receipts/f2_replay_sources/v2/f2_fundamental_calculus.json"
 CANONICAL = "dag/derivations/09_information/f2_fundamental_calculus/sources.json"
 LEAN_RECEIPT = "dag/derivations/09_information/f2_fundamental_calculus/lean.json"
 HELPER = "code/rust/checks/checks_g09/tests/support/current_custody.rs"

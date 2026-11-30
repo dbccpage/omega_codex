@@ -111,6 +111,23 @@ const MUTANTS: &[Mutation] = &[
     ),
 ];
 
+const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v2/f2_score_bounds.json";
+const ORACLE_SOURCE: &str = "lean4/DerivationSources/N09Information/F2ScoreBounds/OracleSuffix.lean";
+
+fn oracle_source(root: &std::path::Path) -> Result<String, String> {
+    lggr_custody::read_verified_input(root, REPLAY_MANIFEST, ORACLE_SOURCE)
+}
+
+#[test]
+fn canonical_oracle_selection_has_no_historical_fallback() {
+    lggr_custody::assert_oracle_selection(
+        oracle_source,
+        REPLAY_MANIFEST,
+        ORACLE_SOURCE,
+        &format!("{DIR}/OracleSuffix.lean"),
+    );
+}
+
 fn read(name: &str) -> String {
     std::fs::read_to_string(recorded_path(&repo_root(), std::path::Path::new(DIR).join(name)))
         .unwrap()
@@ -182,7 +199,7 @@ fn source_custody_and_anchors() {
     let m: serde_json::Value = serde_json::from_str(
         &std::fs::read_to_string(
             repo_root()
-                .join("dag/v2/receipts/f2_replay_sources/f2_score_bounds.json"),
+                .join(REPLAY_MANIFEST),
         )
         .unwrap(),
     )
@@ -220,7 +237,7 @@ fn source_custody_and_anchors() {
         "lakefile.toml",
         "lean-toolchain",
         "dag/derivation_layout.tsv",
-        "lean4/DerivationSources/N09Information/F2ScoreBounds/OracleSuffix.lean",
+        ORACLE_SOURCE,
         "code/rust/checks/checks_g09/tests/support/current_custody.rs",
     ]
     .into_iter()
@@ -414,7 +431,7 @@ fn lean_oracle_replay_and_corruptions() {
     let scratch = deps_dir();
     let run_dir = TempDir::new("f2-score-bounds-oracle");
     let oracle_src = run_dir.0.join("ScoreBoundsOracle.lean");
-    let combined = format!("{}\n{}", H.original(), read("OracleSuffix.lean"));
+    let combined = format!("{}\n{}", H.original(), oracle_source(&repo_root()).expect("verified canonical oracle"));
     std::fs::write(&oracle_src, combined).unwrap();
 
     let table_path = run_dir.0.join("comparison.tsv");

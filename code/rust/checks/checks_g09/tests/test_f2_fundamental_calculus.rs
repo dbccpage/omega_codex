@@ -81,6 +81,23 @@ const MUTANTS: &[Mutation] = &[
     ),
 ];
 
+const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v2/f2_fundamental_calculus.json";
+const ORACLE_SOURCE: &str = "lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean";
+
+fn oracle_source(root: &std::path::Path) -> Result<String, String> {
+    lggr_custody::read_verified_input(root, REPLAY_MANIFEST, ORACLE_SOURCE)
+}
+
+#[test]
+fn canonical_oracle_selection_has_no_historical_fallback() {
+    lggr_custody::assert_oracle_selection(
+        oracle_source,
+        REPLAY_MANIFEST,
+        ORACLE_SOURCE,
+        &format!("{DIR}/OracleSuffix.lean"),
+    );
+}
+
 fn read(name: &str) -> String {
     std::fs::read_to_string(recorded_path(&repo_root(), std::path::Path::new(DIR).join(name)))
         .unwrap()
@@ -126,11 +143,11 @@ fn compile(text: &str) -> Compiled {
 #[test]
 fn source_custody_and_anchors() {
     H.assert_table_well_formed(MUTANTS);
-    let m: serde_json::Value = serde_json::from_str(&std::fs::read_to_string(repo_root().join("dag/v2/receipts/f2_replay_sources/f2_fundamental_calculus.json")).unwrap()).unwrap();
+    let m: serde_json::Value = serde_json::from_str(&std::fs::read_to_string(repo_root().join(REPLAY_MANIFEST)).unwrap()).unwrap();
     let mut expected: std::collections::BTreeSet<String> = [
         "lean-toolchain",
         "dag/derivation_layout.tsv",
-        "lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean",
+        ORACLE_SOURCE,
         "code/rust/checks/checks_g09/tests/support/current_custody.rs",
         "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "code/rust/checks/checks_g09/lean_mutation.rs",
@@ -509,7 +526,7 @@ fn executable_agreement_and_corruptions() {
     let input = dir.0.join("comparison.tsv");
     std::fs::write(
         &source,
-        format!("{}\n{}", H.original(), read("OracleSuffix.lean")),
+        format!("{}\n{}", H.original(), oracle_source(&repo_root()).expect("verified canonical oracle")),
     )
     .unwrap();
     let run = |text: &str| {
