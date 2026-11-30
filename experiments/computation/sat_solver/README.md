@@ -18,3 +18,15 @@ We also decompressed `hamd_broken_crown_n8_v31_k1_sat.cnf.xz`, solved it indepen
 ## What remains open
 
 The published runner expects a separate Frobenius checkout. We did not independently time it. The next informative test would freeze the solver builds before an independent evaluator selects held-out instances, then run identical inputs under the same resource limits, publish per-instance logs, and check SAT assignments and UNSAT proofs. That would show how much of the reported advantage carries beyond these families. A finite benchmark also leaves the worst-case complexity of SAT open. [Runner instructions](https://github.com/lukehutch/SAT-benchmarks/blob/b40ea6e233ce894555433c3052c1a5fa943c6bc3/src/BENCHMARK_RUNNER.md) · [Computation experiment on formula encodings](../dag/derivations/network_encodings.md)
+
+## Using Zed in Omega Codex
+
+Hutchison also publishes the MIT-licensed Zed language and its Rust integer constraint solver. We pinned both to `d6d5d044d63629aa0ecc4795536b8d0aa196f0dc` for a replay of the [witnessed-difference experiment](../witnessed_difference_erasure/README.md). The benchmark runner still requires a separate Frobenius executable or checkout. [Zed license](https://github.com/zedlanguage/zed/blob/d6d5d044d63629aa0ecc4795536b8d0aa196f0dc/LICENSE) · [Integer solver](https://github.com/zedlanguage/zed/blob/d6d5d044d63629aa0ecc4795536b8d0aa196f0dc/crates/zed-domains/src/utvpi.rs)
+
+The [Zed source](zed_witnessed_pairs/difference.zed) expresses two rules. A named pair must have different Boolean values. An erased triple accepts any assignment containing both values. The [Rust replay](zed_witnessed_pairs/src/main.rs) executes all four pair inputs and all eight triple inputs through the Zed reference kernel. For named pairs it also encodes each graph edge as `x + y = 1` on integer variables bounded to zero or one, then calls Zed’s public solver. On all 1,024 simple labelled graphs on five vertices it agreed with independent Boolean enumeration. It returned 376 satisfying assignments, one per satisfiable graph. Each assignment passed a direct check on every vertex and edge. The other 648 graphs had no colouring. The triple check covers the truth table of one report. Solving a conjunction of erased triples is a further experiment.
+
+Run the [standalone example](zed_witnessed_pairs/Cargo.toml) from the repository root with Rust and Cargo. The first run fetches the pinned dependencies.
+
+```sh
+cargo run --locked --manifest-path experiments/computation/sat_solver/zed_witnessed_pairs/Cargo.toml
+```
