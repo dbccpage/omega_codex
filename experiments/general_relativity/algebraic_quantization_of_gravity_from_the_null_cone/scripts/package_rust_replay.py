@@ -9,7 +9,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 HERE = Path(__file__).resolve().parent.parent
 REPO = HERE.parents[2]
 CRATE = REPO / "code/rust/sciences/physics/relativity/null_cone_replay"
-PREFIX = "null-cone-replay-0.2.0/"
+PREFIX = "null-cone-replay-0.2.1/"
 
 
 def files():
@@ -32,6 +32,8 @@ def files():
         "src/gram.rs",
         "src/source.rs",
         "verification/compare.py",
+        "verification/mutations.py",
+        "verification/mutation-results.txt",
         "verification/requirements.txt",
         "verification/reference_hashes.json",
         "verification/rust-results.json",
