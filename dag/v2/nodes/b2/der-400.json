@@ -53,7 +53,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -61,7 +61,7 @@
     {
       "bound_sha256": "1851813d1e0257314e09192190580f2b08f2448e3c20ba36835ed52febefb44e",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_located_cell_prices_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_located_cell_prices_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_located_cell_prices_mutations.json",
       "role": "rust_check",
@@ -78,7 +78,7 @@
     {
       "content_sha256": "21eff05124ff03f1e9f14a9ca5986ac00bfec859e675d52339f73e58271f1ac8",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/supply.rs",
+      "path": "code/rust/spine/supply.rs",
       "role": "rust_implementation"
     },
     {
@@ -122,7 +122,7 @@
     "N03",
     "N05"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LocatedCellPrices.lean (formal distinction only): with EM (excluded middle over Prop), BoolComp (every predicate on every type has a Boolean characteristic function) and UniqueChoiceBool (a total single-valued relation into Bool is the graph of a function) as definitions, BoolComp is EM together with UniqueChoiceBool (boolComp_iff); each of the four implications into reading Bl that DER-103 leaves OPEN, quantified over every Setting, is equivalent to BoolComp (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, jointly open_cells_priced); UniqueChoiceBool is a Boolean readout of the decided propositions (uniqueChoiceBool_iff_decided_readout); the least relation on a pair is located exactly when identity with each endpoint has a Boolean characteristic function (edge_located_iff) and that, asked of every carrier with two distinct points, gives EM (edge_located_schema_em); locatedness of every observer apartness of DER-90 is equivalent to the weak law together with UniqueChoiceBool (located_schema_iff). PRICED, not derived free, not refuted; no statement that the principles lack a derivation in the host.",
   "statement_sha256": "647eb1166c34276828b58480d044040903f4301486f5f46eeed48a500fe696ba",

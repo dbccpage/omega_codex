@@ -30,7 +30,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     },
     {
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The two magma parenthesizations give 7 and 3. The literal graph answer selects edge 3 although removing any of the three cycle edges works. The cochain prompts supply no input data.",
   "statement_sha256": "301580e3f58141b8a994e1a143ed8c54bb1274b9a95834e9a5a93bf9d2c0845f",

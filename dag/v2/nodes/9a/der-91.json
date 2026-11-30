@@ -49,7 +49,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -57,7 +57,7 @@
     {
       "bound_sha256": "c36b204505717b3977eb276b31d37ae56800bcbe215666b3add98e1230e60a6a",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/test_general_boundary_cancellation_mutations.rs",
+      "file": "code/rust/checks/checks_g10/tests/test_general_boundary_cancellation_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_general_boundary_cancellation_mutations"
@@ -121,7 +121,7 @@
     "N28",
     "OQ-02"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/GeneralBoundaryCancellation.lean: states the list-level chain identity coeffN tau (pushN (bdN sigma)) = 0 for every sigma, tau : List Nat (d2_zero_unrestricted), with the declared alternating sign sgn i = (-1)^i over Int and facets sigma.eraseIdx i. The argument is the deletion-order pairing: for a < b the ordered pairs (b, a) and (a, b - 1) give the same codimension-two list (eraseIdx_swap) with opposite signs (sgn_cancel), and the triangular reindexing is exact (tri_transpose, coeff_rect, dterm_cancel). No well-formedness hypothesis appears. Negative fixtures, decided: the signless composite on [0, 1, 2] has coefficient 2 at each vertex and on [0, 1, 2, 3] coefficient 2 at [0, 1], while the signed composite is 0 (signless_countermodel, signless_countermodel_dim3), so the vanishing rests on the declared signs; the pseudo-cell [0, 0, 1] still cancels at [0] and [1] while positions 0 and 1 give the same facet and the slot [0] collects 4 ordered terms against 2 for [0, 1, 2] (illformed_countermodel). This is the general case of LocalGlobalObstruction.boundary_cancellation_tet_signed (DER-13). It is a chain identity only: it states no cochain exactness beyond d o d = 0 on list chains and does not discharge IMG-01 (non-abelian presheaf cohomology stays IMAGINED).",
   "statement_sha256": "c74164371d565fe7fb9846c87d535924ea780688c0a3480c87bc78208f956430",

@@ -106,7 +106,7 @@
     {
       "bound_sha256": "d3cd3912fc9e878b35855e2ea9c14c9c61ee9d2a3b192d2948bf8dfd47155dce",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_seed_twentyfourth_fifth.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_seed_twentyfourth_fifth.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_seed_twentyfourth_fifth"
@@ -141,7 +141,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the twenty-fourth and twenty-fifth pin carriers, reading C-I3 keeps a merged term unfilled and keeps a bystander mark, and a family of triple sums decides a zero-loop antisymmetric excess exactly when its rank equals C(n-1, 2). Task: decide whether such an excess is an exact gradient. Comparison class: families of ordered triples of distinct terms below n. Cost: the rank of the around-sums on the quotient by gradients. Map, Record, Rename, and Swap stay on OWE-5021 and OWE-5022. Equality with Phi_1 is OWE-37, discharged by DER-11300 for antisymmetric tables, the class here (shiftSum_antisymmetric).",
   "statement_sha256": "1ef09f4b07c47a87138ed9739b5d25ac1d60287049f668fcd0d67a6e85595f3f",

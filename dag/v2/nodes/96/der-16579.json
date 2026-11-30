@@ -111,15 +111,15 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "6e1a2087bf0b87282f73c4ad60523c544c95c8f15d03e5926935f7f031aa0534",
+      "bound_sha256": "7e92dbe7d584e833d83aa638b13a1c73f85207be263ef5effab683307b0dbf9e",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_chalmers_s3_joint_lorentzian_spinor"
@@ -131,19 +131,20 @@
       "role": "document_reference"
     },
     {
+      "content_sha256": "820f47df4c4e58d148b5db0443b72a94ffa27b0a351f8d85183afcceb2cc2405",
       "kind": "local_disk",
-      "role": "document_reference",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/Campaign_Audit.md",
-      "content_sha256": "e64046fc62d2413dfe555a4c972827ef797ce0a3cba333aeb64883a953680e7e"
+      "role": "document_reference"
     },
     {
+      "content_sha256": "d60e4073933f941409c4b692b5539c624d38c637037b227b4477e674ad3122e8",
       "kind": "local_disk",
-      "role": "document_reference",
       "path": "dag/derivations/08_spine/der_16579_eschaton_readout.md",
-      "content_sha256": "d60e4073933f941409c4b692b5539c624d38c637037b227b4477e674ad3122e8"
+      "role": "document_reference"
     }
   ],
   "bucket": "DERIVED",
+  "claim_role": "construction",
   "code": "CHALMERS-S3-SHARED-1P3-SPINOR",
   "defines_terms": [],
   "gate_status": "LEGACY_UNATTESTED",
@@ -169,11 +170,46 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Promotes WitnessedDifference.JointLorentzianCausalSpinor (94 checked Lean 4.33.0 theorems, zero classical axioms, exact zero-float Rust replay): a single shared rational squared-interval table lSq determines table consistency, timelike tracks, spatial slice minors, 24 pentachora (3,1) Lorentzian inertia (rejecting (2,2) table tampered22 via tampered_2_2_rejected), 6-sector hinge holonomy, cover-compatible order-4 Spin2LiftState transitions, 1-bit sheet report descent, and proper joint SR x GR x QM image (excluding ⟨1, negP, 4⟩) on six declared terms.",
-  "statement_sha256": "e1b2e56f34324837b810781fc95cd079f0f79995b58707d346f03f5f1ef5c884",
+  "statement_sha256": "401c9ccb974443782640529f835d0d9edaade8d23f6836f94c7df3e008f36ddd",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
-  "subjects": [],
+  "subjects": [
+    {
+      "code": "6287ac05-d956-4c3c-9882-8ea7a798f964",
+      "key": "general-relativity",
+      "label": "General relativity",
+      "review_slug": "shared-lorentzian-simplex-table-and-spinor-readout",
+      "role": "primary",
+      "statement_sha256": "401c9ccb974443782640529f835d0d9edaade8d23f6836f94c7df3e008f36ddd",
+      "system": "PhySH"
+    },
+    {
+      "code": "15A66",
+      "key": "clifford-algebra",
+      "label": "Clifford algebras, spinors",
+      "review_slug": "shared-lorentzian-simplex-table-and-spinor-readout",
+      "role": "secondary",
+      "statement_sha256": "401c9ccb974443782640529f835d0d9edaade8d23f6836f94c7df3e008f36ddd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "52",
+      "key": "combinatorial-geometry",
+      "label": "Convex and discrete geometry",
+      "review_slug": "shared-lorentzian-simplex-table-and-spinor-readout",
+      "role": "secondary",
+      "statement_sha256": "401c9ccb974443782640529f835d0d9edaade8d23f6836f94c7df3e008f36ddd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered finite rational table supplies Lorentzian simplex inertia, hinge transport and a two-sheet spin lift. The six supplied terms and finite readout distinguish its scope from a continuum field equation.",
+    "reviewed_statement_sha256": "401c9ccb974443782640529f835d0d9edaade8d23f6836f94c7df3e008f36ddd",
+    "slug": "shared-lorentzian-simplex-table-and-spinor-readout",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
   "title": "Shared 1+3 simplicial Cauchy sandwich, 24 pentachora (3,1) inertia, cover-compatible Spin(2) lift, 1-bit sheet memory, and proper SR x GR x QM image"
 }

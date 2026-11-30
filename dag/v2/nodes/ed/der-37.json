@@ -27,7 +27,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -35,15 +35,15 @@
     {
       "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_admission_replay"
     },
     {
-      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "bound_sha256": "e6e7c7a46952c6ddc96f7b4aec638b608965eb73f777f68f2f795e54ffcb954e",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_wdp_earlier_layers_suites"
@@ -51,7 +51,7 @@
     {
       "content_sha256": "ffbceda9a5de6af470672cd08a69999d19fd90261a36670257be658115b0a4ae",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/observers/pair_transport.rs",
+      "path": "code/rust/presentation/observers/pair_transport.rs",
       "role": "rust_implementation"
     },
     {
@@ -61,7 +61,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -109,7 +109,7 @@
     "N27",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/Source25PairTransport.lean, establishes finite-list summation laws (sum_congr, sum_zero, sum_add, sum_mul_right, sum_swap), pointwise and operator identity between matrix incidence pushforward P M P^T and endpoint fiber summation across arbitrary vertex maps q including non-injective identifications and empty fibers (incidence_entry, matrix_push_is_source_fiber_sum, matrix_operator_equals_fiber_operator), and exact preservation and reflection of all five declared edit steps (identify, remove, fill, addTerm, addAssertion), partial-run refusals, intermediate state sequences, and separate term/assertion addition prices (all_declared_steps_preserved_and_reflected, every_partial_run_and_paid_trace_preserved).",
   "statement_sha256": "a8813884505b8da218abc1fb7eb58b0eaecdf0b6c77cfee5c60a6fb414e70188",

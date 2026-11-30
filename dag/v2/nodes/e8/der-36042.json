@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The ring adds the (0,3) hop to the open chain. Its ordered-fermion sign changes when the occupation between its endpoints changes, while an adjacent hop has no intervening site.",
   "statement_sha256": "7bf2539904a2e48f7b2d8386da0f4131e598ed6c4958ef4b0dbf6158100b17e7",

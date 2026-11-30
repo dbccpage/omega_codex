@@ -33,29 +33,29 @@
       ]
     },
     {
-      "bound_sha256": "7f9a67352124f561cd07e0bf8b8cf20e1567c5ae392356e69f95c1b6e67934c3",
+      "bound_sha256": "b3d733ac5b5a0fa2aa2a5e3befc3267dbe1627b196ffa94193ca30ffd928a162",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/m23_programme_protocols.rs",
+      "file": "code/rust/cognitive_warfare/tests/m23_programme_protocols.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:m23_programme_protocols"
     },
     {
-      "content_sha256": "cdb458fcc27e08ec19227ef582ccbdfee795f8ec5a16cf07673f4ee060327346",
+      "content_sha256": "b4e519574c92fe08b3f7756a216a2587fda9830553b490b22626f128977c7cc4",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/economics_benchmark/files.rs",
+      "path": "code/rust/cognitive_warfare/economics_benchmark/files.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "eecf69f4ff774967711c91f1f53be72ca01f7ff42ceb144d4c39525a38869049",
+      "content_sha256": "2762d8ca8d791bbd8c906c8ef5f3ac991c6adacfe84e896d4023a78965b8eea7",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/longitudinal/archive.rs",
+      "path": "code/rust/cognitive_warfare/longitudinal/archive.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "2ea4702dc14e3c0d4d8693e82811da505848ceae6526f3e117b2a42f3c86bc5a",
+      "content_sha256": "956c13e43fa9f76849bc123febfa1c475dd6f51496121a77ef0419d523fa3c61",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/ranking_campaign/archive.rs",
+      "path": "code/rust/cognitive_warfare/ranking_campaign/archive.rs",
       "role": "rust_implementation"
     },
     {
@@ -77,7 +77,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -101,7 +101,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "code/rust/src/cognitive_warfare/tests/m23_programme_protocols.rs reads all twelve M23 Markdown documents under dag/derivations/cw_migration/source/documentation/ and checks their byte lengths, SHA-256 digests, first H1 headings, crosswalk and unit-taxonomy row keys, and literal path bindings in economics_benchmark/files.rs, longitudinal/archive.rs, and ranking_campaign/archive.rs (4 distinct native archive inputs vs 8 documents outside those archive lists), with corruption, truncation, heading, and missing-reference controls. CognitiveWarfare.Source.ProgrammeProtocols checks the 3+3+6 document partition, 4-input archive subset, byte-identity vs prose-truth separation, bijective 8-key crosswalk indexing, class-sum conservation under arbitrary supplied labelings, and non-interference with DER-10535 across 18 theorems. These checks establish raw-byte custody and manifest bindings; sentence-level experimental claims stay open, and atlas spine numerals remain at DER-10535.",
   "statement_sha256": "c539e9aac4c61e34ae064e8d98d7082c991b3780bb36f9a154e1add0f6cd8399",

@@ -1,5 +1,8 @@
 # DAG version 2 planning package
 
+The [current evidence and pilot repair](evidence_repair_2026_11_29.md) records
+the refreshed graph bindings, taxonomy and three-page reader edition.
+
 **Status:** Planning only. **AuthorityEffect:** None.
 **Packaged:** 26 November 2026.
 

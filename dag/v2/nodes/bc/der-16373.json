@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "bfe38af109a618b13277a13fc351483462886c4721fbb9247337c70970133ee6",
+      "bound_sha256": "247cb6e0f109537fb66b8e68aa3d4a3a18b3df455358475f42e2f8697a8cb3c2",
       "crate": "tfqm_engine_integration_tests",
       "file": "code/rust/tests/ready_followup.rs",
       "kind": "rust_check",
@@ -11,7 +11,7 @@
     {
       "content_sha256": "78cbecc77c0c67eae1ee206cbdf7952c8f6289d5b64ac78e6b1adfdb534d9671",
       "kind": "local_disk",
-      "path": "code/rust/src/finite_probability/pfp_realification_j.rs",
+      "path": "code/rust/finite_probability/pfp_realification_j.rs",
       "role": "rust_implementation"
     },
     {
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Solving MJ=JM in two real dimensions gives M=aI+bJ. Then M²=−I requires 2ab=0 and a²−b²=−1, hence a=0 and b=±1. In blocks, intertwining J forces the form [[P,−Q],[Q,P]], the realification of P+iQ. Block multiplication and transpose give product and adjoint preservation, multiplication by i acts as J, and the real trace is twice the real part of the complex trace. Exact checks include rectangular maps and an out-of-image matrix.",
   "statement_sha256": "befabfa4f01d141a65433e1767627f46e605b6957018ff932db515f3fc4d4a8a",

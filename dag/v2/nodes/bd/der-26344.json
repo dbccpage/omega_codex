@@ -31,7 +31,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     },
     {
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the labelled C5 fixture the local-complement sequence [2,4,3,1,0] reaches the specified relabelling. The reachability and closure checks give exactly 132 orbit states. LC preserves cut rank because crossing rows or columns change only by elementary additions.",
   "statement_sha256": "f07258fdb974c9a94f631ef2eacf374db949a20ccf7091e2b35198f7fcb0077e",

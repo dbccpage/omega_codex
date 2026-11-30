@@ -38,7 +38,7 @@
     {
       "bound_sha256": "1391dbff2b3ac563b19eb3be7a4947b3d1860bd541f6f32b6de38489b85db503",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_fourth.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_fourth.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_fourth"
@@ -72,7 +72,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the fourth pin carrier, the free count plus the bra count equals r plus 2, and the bra-once shift is a bijection on indices up to r. Lattice paths to (i, j) equal the binomial count choose(i+j, i). The sum of 2^k from 0 through 100 equals 2^101 minus 1, by the closed recurrence. Task: count sequences by the recurrence. Comparison class: lattice paths and the powers of two through round 100. Cost: the path count and the summed powers. Historical helper declarations are not restated one by one.",
   "statement_sha256": "07cc61e244a9738b33f9d81f2353063337b031110ad82d95c850fc19752cea69",

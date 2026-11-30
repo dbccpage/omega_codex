@@ -40,9 +40,9 @@
       ]
     },
     {
-      "bound_sha256": "112cbb4ad317a926f7c1e5d2b267565d43d99643309f642420836692985fb911",
+      "bound_sha256": "3cd199a0daa5d274570c50f78288a72f4a51d1ad2c3bd73288bcf839e987af34",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_twentythird.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_twentythird.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_twentythird"
@@ -76,7 +76,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the twenty-third pin carrier, the example triple (1, -1, 0) on edges (0, 1), (1, 2), and (2, 0) has gauge 0 and shift sum 2, and the cost at n = 3 is 5. The example cost is n plus the least shift sum. The zero gauge is at most the shift sum at gauge (1, 0). A term count reaches another exactly when the other count is positive or both counts are zero. Task: compare term counts on this three-term example. Comparison class: term counts on this example. Cost: n plus the least shift sum on the example. Equality with Phi_1 is OWE-37, discharged by DER-11300 for antisymmetric tables only; this table is not antisymmetric, so only the identity at each gauge and the lower bound of DER-11300 apply.",
   "statement_sha256": "d5327f95071b4dd001c7c563e734ffad2660eac5e9c9e649591641bf43a4600a",

@@ -22,7 +22,7 @@
     {
       "bound_sha256": "2defd9f168a61500df710be9827d54a4b939b38fcd0e7ca2e47726b8a44dd1ec",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_twentieth.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_twentieth.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_twentieth"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the twentieth pin carrier, two orders of add-term 2, add-term 3, and add assertion 1 r 0 end at one state whose added count is 3, and a removal followed by an identification diverges from that added count. Task: compare the two orders and the removal-identification path. Comparison class: the six orders explored by the shipped breadth-first search, and the two-step removal path. Cost: the added count.",
   "statement_sha256": "e2bad329f9f4fea8dbede43db3fe27d2e1dab0bc2e1e196f62c874222e20e02a",

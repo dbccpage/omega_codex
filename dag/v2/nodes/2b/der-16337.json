@@ -3,7 +3,7 @@
     {
       "bound_sha256": "8667f484857e4394a5e1bceff2afc9bb9cb3adaf8f253a00d7e0935c8fc0767c",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_ready_intake_receipts.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_ready_intake_receipts"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The original Lean host records the following theorem. The overlapping cup and internal differential restrict to strict chains and obey graded Leibniz on any poset. The Rust check binds the declaration and its recorded dependencies to the archived source and successful elaboration.",
   "statement_sha256": "e2e250aa7c3a93ce2e5f186a1f9b525e1be41b6e5cdd669686afece3c0ca01e2",

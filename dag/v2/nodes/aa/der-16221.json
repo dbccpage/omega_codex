@@ -22,7 +22,7 @@
       ]
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -32,7 +32,7 @@
     {
       "content_sha256": "e6026ac2db799635bc3bdbbf13900462f5eba5e3244321d5ecd6c49f063d0fdb",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/refined_mark_pairs.rs",
+      "path": "code/rust/spine/succession/refined_mark_pairs.rs",
       "role": "rust_implementation"
     },
     {
@@ -75,7 +75,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Refine each mixed mark by its previous slot and axis. Compatible ordered pairs in the output split equivariantly into two copies of the input pairs, with both inverse equations. Cross-source pairs cancel in sign-opposite pairs. Forgetting origins recovers the cardinality obstruction for ordinary pairs. The Rust census checks copy_compatible on every pair of the 24 names with label in {0, 1}, slot and axis booleans, and history in {[], [false], [true]}, and on every pair of output bits (2304 rows), with the name map the identity; checks that the compatible ordered pairs are exactly the 48 pairs that agree on slot, axis, and history, including the 24 diagonal pairs and both orders of the remaining pairs, and that the 264 ordered pairs with equal labels but unequal slot, axis, or history stay incompatible; checks that split and join are inverses on each of the 96 compatible mixed pairs and on both copies of each of the 48 compatible input pairs; checks that the identity renaming and the renaming that swaps labels 0 and 1 and preserves slot, axis, and history satisfy split_natural on every mixed compatible pair (192 rows), while a map that flips the slot fails sameSlot on all 24 names and is not used as a renaming; checks cross_cancels for every output bit, every ordered pair of distinct source bits, and every a and b in {-2, -1, 0, 1, 2} (100 rows) and same_source_survives for every output bit, every source bit, and those a and b (100 rows); records that for output false, both sources false, and a = b = 1 the cross sum is 2; and checks chart_size, which does not read names, on every pair of points with coordinates in {-2, -1, 0, 1, 2} (625 rows), while a history of length 2 is not a row, a coordinate of 3 is not a row, and every carrier, every renaming, and every integer pair stay in Lean.",
   "statement_sha256": "5da664e050b3c6be75b240b580fb7b4fa7c9cfeb46867f6f83ab7379bb204e2f",

@@ -29,7 +29,7 @@
     {
       "bound_sha256": "df69c680fa84cc028220c6477ab69c9e5f88d3c106609596a7682f39eabf048f",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_return_pairing_bridge.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_return_pairing_bridge.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_return_pairing_bridge"
@@ -70,7 +70,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On a supplied weighted cycle family, scaled charges determine the stage values exactly on sectors with nonzero base charge, and paired minima and resolved diagonal capacity induce the same polarization on common integer stages. The paired-partner return gives the ordered four-position comparison and Gaussian quarter turn. A common anchor shift preserves the pairing while an independent shift can change it. Gaussian-rational squared-coordinate descent is equivalent to row sparsity in the finite common-denominator model. The sectors, staged readout, and comparison inputs are supplied.",
   "statement_sha256": "79c06743c4bbe35ff556a2fd259ca7e6b3a906dbbc26a918e3dd87f7fb79ffda",

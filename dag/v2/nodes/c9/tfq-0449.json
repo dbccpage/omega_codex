@@ -28,7 +28,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -36,13 +36,13 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -52,7 +52,7 @@
     {
       "content_sha256": "5160a6320af671d9f4e8c3ad59fdab4005216f714d3eeddc1015da478bfca71e",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/demand_closure.rs",
+      "path": "code/rust/spine/succession/demand_closure.rs",
       "role": "rust_implementation"
     },
     {
@@ -70,7 +70,7 @@
     {
       "content_sha256": "a873603f0b0c3ee749ac94020c59476f3d2e6e0aca6e429a65c55d938a50e16d",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/genesis_and_sn.rs",
+      "path": "code/rust/wdp/genesis_and_sn.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -103,7 +103,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Under closed baseline conditions, tree census of readings L and F confirms that all branches terminate in finite steps. All branches terminate in the closed baseline reading tree census.",
   "statement_sha256": "76f9d8b996bdad4ff48fb35366580e9e5d60e316232917fc9193039e0ede28c1",

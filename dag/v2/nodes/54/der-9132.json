@@ -37,7 +37,7 @@
     {
       "bound_sha256": "7fa043f857ac5b905a5b213a7f4055d0d9226ff52cf0ec5c98d1b5cd5ce55cc3",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_single_crossing_registered.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_single_crossing_registered.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_single_crossing_registered"
@@ -45,7 +45,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -53,7 +53,7 @@
     {
       "bound_sha256": "6325af595048881b8f9c4d52dead79e98bcc1d54f858de9156df16d4e7f98dbc",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_activation_density.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_activation_density.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_activation_density"
@@ -61,7 +61,7 @@
     {
       "content_sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g09/src/activation_density.rs",
+      "path": "code/rust/checks/checks_g09/activation_density.rs",
       "role": "rust_implementation"
     },
     {
@@ -149,7 +149,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For a supplied decidably ordered field and lo<=star<=hi, derivatives on the open interval, strict positive/negative signs on the two sides, and an explicit interior mean-value witness for every closed subinterval imply strict increase to star, strict decrease after star and a unique global maximizer. An interior crossing on [0,1] is stationary. Existing derivative uniqueness, activation-score differentiation and Fermat proofs are reused. The rational quadratic constructs every required witness; a checked endpoint spike preserves all interior derivatives but defeats the maximum and mean-value property. Three archived integer sign proofs are reused unchanged. This conditional theorem does not construct a real host or derive mean-value existence for the paper curves, and does not establish an all-input numerical equivalence theorem. A source-bound Rust port now covers the original float64 curve and grid optimizer with explicit platform and API limits. Full F3 import and LGGR deletion eligibility remain false. The real-analysis host for the default curves and the regular real-curve theorem are now supplied by OWE-204. The core schema retains the explicit mean-value premise on other fields and other curves.",
   "statement_sha256": "f5efc0b01b28c228e3fddaa23479935a68e9935dd39175a8dfedcd56f5e6bf7b",

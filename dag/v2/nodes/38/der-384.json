@@ -59,7 +59,7 @@
     {
       "content_sha256": "a8c19f38aeab802ec511d8632ee56210f601418cb961a40b76b3743eb9e718f1",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/clock_comparison.rs",
+      "path": "code/rust/wdp/clock_comparison.rs",
       "role": "rust_implementation"
     },
     {
@@ -69,10 +69,10 @@
       "role": "document_reference"
     },
     {
+      "content_sha256": "fb0a34df1694fa5e1829253a2a81837eb2e6e1f087c6307a396b6cbb76a31972",
       "kind": "local_disk",
-      "role": "document_reference",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/Clock_and_Cone.md",
-      "content_sha256": "fb0a34df1694fa5e1829253a2a81837eb2e6e1f087c6307a396b6cbb76a31972"
+      "role": "document_reference"
     }
   ],
   "bucket": "DERIVED",
@@ -118,7 +118,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Given local clock observers with registered succession, retained rational readouts on a common scale, and declared event matches on a finite connected bidirected graph with antisymmetric comparison offsets, a global additive correction fits all offsets exactly when every closed walk has sum zero. The potential is unique up to a common additive constant, and independent clock-origin changes preserve closed sums and exactness. A three-clock example has pairwise satisfiable offsets 1/2, 1/3 and 1/4 with nonzero cycle sum 13/12. This is a synchronization result for supplied comparisons. Elapsed time on a physical history requires a separate clock law.",
   "statement_sha256": "418ba1577387dcb99913efd43fb8ffe9674e399416d891e9ae9c126a0d42d0dd",

@@ -21,7 +21,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -29,13 +29,13 @@
     {
       "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+      "file": "code/rust/checks/checks_g08/bin/check_one_way_of_seeing.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_one_way_of_seeing"
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -45,7 +45,7 @@
     {
       "content_sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/counting_account.rs",
+      "path": "code/rust/spine/information/counting_account.rs",
       "role": "rust_implementation"
     },
     {
@@ -55,7 +55,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -92,7 +92,7 @@
     "N20",
     "RT-11"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.BookkeepingObstruction (Slice S6, 4 theorems, zero placeholders, zero Classical.choice): shows that the two-sector nonnegative cone is self-dual (nonneg_pairs_self_dual), decomposes into single-sector components with zero cross-pairing (nonneg_splits_with_zero_pairing), and admits only 8 cost-preserving integer linear automorphisms (cost_preserving_is_signed_permutation).",
   "statement_sha256": "f94a922df1c4ce6b4eacdfed3d98724164c99a5b18bf0bfad6358b24ea2ff8f8",

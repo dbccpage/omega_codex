@@ -15,7 +15,7 @@
     {
       "content_sha256": "463dfa2c40bfea14bac4ff8fcd92046181a52ea943df555ac74470faff0d6c23",
       "kind": "local_disk",
-      "path": "code/rust/src/mub/examples/grade_one_remaining.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/mub/examples/grade_one_remaining.rs",
       "role": "document_reference"
     }
   ],
@@ -44,7 +44,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "DER-24703. Take U=I and any nonzero constant four-tick history. Both shifts fix the history. The source's nonidentity fixture distinguishes them. Recovered claim (low value): 4-tick history state for Gaussian-rational U with U^4=I has zero constraint residual for the lowering shift and nonzero for the raising shift. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md (sha256 b94f95b02e21), regge_gravity_ghz_chern_finite_maps.rs (c). Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "9613d4b3a9f9b5925fe95165913a9b85bd9e7707d1a86d6f484d1d03c7e60e51",

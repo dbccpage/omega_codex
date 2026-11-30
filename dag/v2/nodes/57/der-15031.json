@@ -28,7 +28,7 @@
     {
       "bound_sha256": "b83a7cb76d237d227b97a860c1a10991c33513f39fa7d3eaa484eb680216a8e9",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_lorentz_sprinkling_obstruction"
@@ -36,7 +36,7 @@
     {
       "bound_sha256": "821e3a85c14682ac4766db1efcad4f740179677e25de77de0c1848c429204824",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_lorentz_sprinkling_obstruction_mutations.json",
       "role": "rust_check",
@@ -45,7 +45,7 @@
     {
       "content_sha256": "5e845181084d74060242971a4240274aa92c375c1edb5527aa010f062e23044e",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs",
+      "path": "code/rust/spine/information/lorentz_sprinkling_obstruction.rs",
       "role": "rust_implementation"
     },
     {
@@ -80,7 +80,7 @@
     "N25",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LorentzSprinklingObstruction.lean (Wave 1 Test 2, claim_version v1; imports WitnessedDifference.CausalOrder and WitnessedDifference.MyrheimMeyer; explicit (t, x) coordinates with (u, v) = (t - x, t + x) correspondence; dependencies within propext and Quot.sound): certifies forward L1 box escape |t_m| + |x_m| > R for all m >= floor(R / (|u(e)| * (k - 1))) + 1 whenever k > 1, R > 0, and u(e) != 0 (expanding_u_ray_box_escape), plus inverse-boost escape on v(e) != 0 (inverse_boost_v_ray_box_escape); exhibits the contracting null-ray countermodel e = (1, 1) (corresponding to (u, v) = (0, 2)) where iterBoost (5/4) (3/4) (1, 1) m = (1/2^m, 1/2^m) remains inside |t| + |x| <= 2 for every m while the inverse boost escapes (contracting_null_ray_countermodel); and certifies non-preservation of every lattice a Z x a Z (5a/4 notin a Z for a > 0: lattice_one_step_not_integer_multiple) together with exact reduced iterates iterBoost (5/4) (3/4) (1, 0) m = ((2^(2m) + 1)/2^(m+1), (1 - 2^(2m))/2^(m+1)) having odd coprime numerators (gcd = 1) and exact reduced denominator 2^(m+1) for every m >= 1 (threeFifths_iter_unit_timelike_exact). Replayed in exact CheckedRat Rust up to m = 12 with killed contracting-ray mutation.",
   "statement_sha256": "aa5dcdcfd21fc6e88da8bd1d56e3ae17c4d4dd1df66b03c9f02b21ae4132b902",

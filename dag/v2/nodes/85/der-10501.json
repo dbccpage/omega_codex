@@ -25,9 +25,9 @@
       "target": "test:cw_paper000"
     },
     {
-      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "bound_sha256": "3fb7b26410bb82fb57c44a8a878931865c7c94b05b594fdedfbf13442755c57b",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_grade_one_pairs.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_grade_one_pairs"
@@ -39,7 +39,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "There is no Nat-valued budget that drops at every index, and there is no Nat-valued refinement count that drops at every index. The hypothesis of a total descent is contradictory; the checked statement is that negation, not a bound on one recorded execution.",
   "statement_sha256": "39b540b2414a40216ec3ced02abd64ac28b054fe79847bf793c7ed4236ee049c",

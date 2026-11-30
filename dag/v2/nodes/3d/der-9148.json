@@ -17,7 +17,7 @@
     {
       "bound_sha256": "d0ae314269754b542dfab96154425c4df26dd209624dd857fd0026ada6e1a84a",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_boundary_receipt.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_boundary_receipt.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_boundary_receipt"
@@ -55,7 +55,7 @@
     "N00",
     "N03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For a supplied framed byte list, receipt emits the existing literal supply event exactly at bytes 3C 3E and emits no event for other frames. Prefixing that event to any presented replay preserves its result, including refusal. Rust compares the 65,793 short frames and five longer controls with Lean and checks unchanged replay outcomes for the 365 bounded and 13 named DER-33 cases. Framing and arrival are supplied. OWE-05 remains open.",
   "statement_sha256": "e59690be7084cb712ba3a3c724b555c479b9ce64881845218fb6a10e024b8793",

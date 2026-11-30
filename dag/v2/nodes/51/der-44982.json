@@ -64,7 +64,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "370bcdfe4c5cf22ccfd2d33361b60c568c2cf15001f20353267f46e40b952e0b",
+      "content_sha256": "43015bc0954f180096d4219ed5564aca1354d9023cffcb5d93795bb735d07ca5",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
@@ -74,7 +74,7 @@
   "claim_role": "construction",
   "code": "COMP-PARSIMONIOUS-PATCH-ALGEBRA",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -96,7 +96,7 @@
     "N01",
     "N21"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/ParsimoniousPatchAlgebra.lean (core-only Lean 4.33.0, 27 public theorems, 4 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): every decidable k-ary Boolean relation R is realized by an explicitly finite (allPorts Nodup and exhaustive, equivalently indexed over Fin (k + m) via LinearParsimoniousRealizedFin) strictly 3-uniform, strictly linear monotone witnessed-difference patch with exact x1 parsimonious interior extension iff R is invariant under global pole flip (arbitrary_arity_linear_parsimonious, linearParsimoniousRealized_iff_fin, arbitrary_arity_linear_parsimonious_fin), including the 27-vertex 16-mask ternary census and deterministic self-dual gate relOr3. Scope: characterizes expressible boundary signatures without claiming minimum patch size or settling OWE-51.",
   "statement_sha256": "6a08bc8e02b352bbfa1b246b6bf32855c4527e4b69bc085da37b93354bba041f",

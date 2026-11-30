@@ -235,7 +235,7 @@
     {
       "bound_sha256": "2139a97bbf1079be80b8fb073ff2654406a7ecdc3e8c3f8c5f004762770dbba2",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_discrete_schrodinger_refinement"
@@ -243,7 +243,7 @@
     {
       "bound_sha256": "e30e1310568cd294ce12af18cb62adb784b1cc8aa1b21d805583db46aa89cc2b",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_discrete_schrodinger_refinement_mutations.json",
       "role": "rust_check",
@@ -252,7 +252,7 @@
     {
       "content_sha256": "74d6bcec9737bb80302db757985f07382406e54966ff0310650289205a794a91",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/discrete_schrodinger_refinement.rs",
+      "path": "code/rust/spine/information/discrete_schrodinger_refinement.rs",
       "role": "rust_implementation"
     },
     {
@@ -290,7 +290,7 @@
     "OQ-05",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean (Wave 1 Test 1a, claim_version v1; imports WitnessedDifference.ConstructiveRationalHost and WitnessedDifference.ConstructiveOrderedField; dependencies within propext and Quot.sound): classifies N = 4 quadratic kernel degeneracy and non-unitarity (der15001_n4_column0, der15001_n4_modes, der15001_n4_non_unitary, der15001_n4_no_scalar_positive_power); constructs the exact cyclotomic quotient Q[w]/Phi_{4p}(w) for odd primes p >= 5 with faithful cofQ_injective, exact Gauss-sum norm G conj(G) = p without square roots (der15001_gauss_sum_norm), exact Fourier diagonalization V chi_k = z^{-(4a)^(-1) k^2} chi_k (der15001_dense_V_eigenvalue), exact period-p recurrence V^p = I (der15001_dense_V_pow_p_eq_id), and site-zero mass |(V delta_0)_0|^2 = 1/p (der15001_dense_V_delta0_site0_norm); certifies uniform rough site-zero discrepancy |(U delta_0)_0|^2 - 1/p >= 113/160 at tau = 1/(4 p^2) (der15001_rough_site0_discrepancy); over ordered-field ComplexOf F with SmallAngleEmbedding p F (constructively inhabited at p = 5 over F_5 = Q(sqrt 5)(sqrt((5 + sqrt 5)/8)) in der15001_small_angle_embedding_p5_inhabited), certifies one-step Cayley satisfaction for twoModeStateF (isCayleyStepF_twoModeState), smooth regularity budget (der15001_smooth_regularity_budget), one-slice estimate 0 <= P(V psi) - P(U psi) <= 18432/(625 p^2) (der15001_smooth_one_slice_positive), and scalar-multiplier fixed-time separation comparing mode-1 multiplier 1 vs (cayley1F ...)^(p^2): 0 vs >= 9/640000 at T = 1/64 (der15001_smooth_fixed_time_negative), leaving explicit cross-carrier dense-operator transport, intertwining, Cayley iteration uniqueness, and general prime SmallAngleEmbedding constructions owed before claiming a full single-carrier operator theorem; and certifies odd-grid out-of-band sampling discrepancy 1/50 vs 49/50 forcing error >= 12/25 (der15001_out_of_band_sampling_negative). OWE-120 stays open. Exact private-validated GaussMat and Cyclo4p plus Sturm-interval (width <= 2^(-20)) Rust replay confirms all bounds for p in {5, 7, 11, 13, 17} and odd N in {3, 5, 7, 9} and rejects malformed matrix/cyclotomic dimensions.",
   "statement_sha256": "0a3aff8dc693e26f9b42d1ededa3e778551920ad68743a159aecc6d2553963c9",

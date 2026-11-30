@@ -35,7 +35,7 @@
     {
       "bound_sha256": "7916d6b11ba2d2a5d0d8732b6c02c12999cc981201d10a39df974020b869f4f1",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_mixing_classification.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_mixing_classification.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_mixing_classification"
@@ -43,7 +43,7 @@
     {
       "bound_sha256": "e6b23b708142af6682fa3dbb392e33c98cd39dd77771e2dc64aa62fc15252a93",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_weight_keeping_not_forced_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_weight_keeping_not_forced_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_weight_keeping_not_forced_mutations.json",
       "role": "rust_check",
@@ -52,7 +52,7 @@
     {
       "content_sha256": "e7a16178cf42be8347d0802e40f9e586043292266e4ad6f924d5a83dcf572b9c",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/mixing_classification.rs",
+      "path": "code/rust/spine/information/mixing_classification.rs",
       "role": "rust_implementation"
     },
     {
@@ -86,7 +86,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/WeightKeepingNotForced.lean (new core-only derivation, no imports, axioms within propext and Quot.sound; answers the question of OWE-10300 in the negative; formalises a result reported by an external model run (GPT-6.2 Astra), rewritten here and checked in Lean). Finite carriers and reversible recoding: the mixing code M(a, b) = (a + b, a - b) maps the box C n = {|a| <= n, |b| <= n} into D n = {u = v mod 2, |u + v| <= 2n, |u - v| <= 2n}, the integer decoder I(u, v) = ((u + v)/2, (u - v)/2) maps D n into C n, and they are inverse there (encode_mem, decode_encode, decode_mem, encode_decode, bijection). M is not onto the integer pairs (mix_not_onto), M M = 2 (mix_twice, iterate_first), and no finite list closed under M holds a pair with nonzero first coordinate (no_finite_closed_set). Additivity over disjoint pieces: R1(a, b) = |a| + |b| adds over sign-compatible pieces (natAbs_add_compatible, r1_additive) and is normalised (r1_zero, r1_unit_left, r1_unit_right). No common scale: no rational p/q with q != 0 has q R1(M s) = p R1(s) on C 1, since (1, 0) needs 2 and (1, 1) needs 1 (r1_table_10, r1_table_11, no_common_scale). Bundle: bookkeeping_does_not_force_keeping. So weight keeping under mixing is a term of its own, not a consequence of these four; the follow-ups (which recodings take disjoint partitions to disjoint partitions, and a pair-carrier refinement for the quadratic chart) are OWE-10302.",
   "statement_sha256": "d8b63b2eef8a28b36207c830eb5bfe05070c6e520732b1c296ba29ebdc2c4b44",

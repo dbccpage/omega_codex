@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "10c26acda4245b6eaa63279e7c272daf4b2d539e7dde5b7e6406ff27ae47195e",
+      "bound_sha256": "0e97ef2151008f46748b3936910899201d4cb9b9f20d93a9dea402e34c4c495b",
       "crate": "tfqm_engine_integration_tests",
       "file": "code/rust/tests/ready_intake.rs",
       "kind": "rust_check",
@@ -9,9 +9,9 @@
       "target": "test:ready_intake"
     },
     {
-      "content_sha256": "7052cb877e70b2cd9df706983c2a9e27d2d05eb4ffe762fd61106e8472a9be28",
+      "content_sha256": "90d36a277fee7ad2e0142872959f886b7e0d7bd267cf2af33083286253e6bacd",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/difference_transport_channel.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/channels/difference_transport_channel.rs",
       "role": "rust_implementation"
     },
     {
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The two-outcome measure-and-prepare construction sends a nonzero traceless Hermitian X to any traceless Hermitian Y of no larger trace norm. Absolute homogeneity and CPTP monotonicity give a scalar multiple of trace norm. The exact Rust control exercises the construction with rational sign certificates.",
   "statement_sha256": "62cdccda302aa710f8015e84a805e30dc48a6051fde8c81b15d275d097b48c40",

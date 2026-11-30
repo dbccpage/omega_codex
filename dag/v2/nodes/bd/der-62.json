@@ -41,7 +41,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -49,7 +49,7 @@
     {
       "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_admission_replay"
@@ -57,7 +57,7 @@
     {
       "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_wdp_layer6_suites"
@@ -69,7 +69,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -162,7 +162,7 @@
     "N30",
     "OQ-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization of WitnessedDifference.GaussianIntQuantumReadout (24 theorems, zero sorry, zero Classical.choice): provides finite constructive model discharges across IMG-02 through IMG-10 over Z[i], establishing the two-point Parseval norm identity |z0+z1|^2 + |z0-z1|^2 = 2(|z0|^2+|z1|^2), Born projector norm completeness, 2-adic non-existence of unscaled integer Hadamard (2*a^2 != b^2 for b>0), Weyl-Heisenberg anticommutation XZ = -ZX, 3-basis qubit MUB uniform overlap, Bell state non-zero Schmidt determinant vs product-state vanishing, discrete Noether charge conservation, Landauer 2-to-1 erasure non-invertibility, and self-hosting diagonal negation obstruction.",
   "statement_sha256": "b29bbc2ffa432cb99f24ce37958fdffc10f340bc4db92f25348174ef5d8e897f",

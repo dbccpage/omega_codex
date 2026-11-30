@@ -34,7 +34,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -58,7 +58,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Restricted growth words of lengths 2, 3, and 4 number 2, 5, and 15. For every pair of such words of one length, refinement agrees with the existence of a consistent label translation. The pairs number 4 + 25 + 225 = 254. Refinement is unchanged when both words are relabelled by any of the 2, 6, and 24 permutations of their positions. The words 0, 0, 1 and 0, 1, 1 fail refinement in that order and have no translation. In the ranking grid of budgets 0, 2, 4, 8, and 16 with three methods and three repetitions, which has 5 * 3 * 3 = 45 cells, each method takes 3 of the 9 rotation slots. These are finite identities in CognitiveWarfare.SyntheticTrials. The relational no-go stays at DER-154.",
   "statement_sha256": "ecd576914d36f0b0c528354a7efd613d7a7839d842a2b49378da74ce5710865a",

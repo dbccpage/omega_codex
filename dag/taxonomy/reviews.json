@@ -399,7 +399,7 @@
   {
     "dag_id": "DER-33",
     "code": "OMEGA-ADMISSION-REPLAY-WDP-BRIDGE",
-    "statement_sha256": "70543a28ac4c8b168efdfedb4538152c877e8d68dffe651f37172ec69592de1e",
+    "statement_sha256": "d57fce21cf096232edbb4f239a8470faf068dc364648ce08a511ff8a63a9ea52",
     "primary": "formal-verification",
     "secondary": [
       "finite-state-behavior",
@@ -29152,7 +29152,7 @@
   {
     "dag_id": "OWE-3300",
     "code": "INTAKE-3300",
-    "statement_sha256": "4c7e0613566287eca6c396bf1dda1dadaa4d9a668a02ec628140bc2a5217aff3",
+    "statement_sha256": "339062b5831efd756252ec29b8c1631d097b506398c2cbbe5effe17a411d7eee",
     "primary": "group-theory",
     "secondary": [
       "finite-state-behavior",
@@ -52113,14 +52113,14 @@
   {
     "dag_id": "OWE-6191",
     "code": "INTAKE-6191",
-    "statement_sha256": "219c293cb1eb773ad6de3f8e761bdf0aff4d299ac2dc0aee7569a14149e458a5",
+    "statement_sha256": "681ef244abdf3acb3f9f77b16c2f043525c9ee2361e9049808059dbca28eb750",
     "primary": "relational-structures",
     "secondary": [
       "discrete-optimization"
     ],
     "role": "open-obligation",
-    "slug": "completeness-of-two-item-reading-f-response-catalogue",
-    "rationale": "Five representatives are supplied. The remaining quantifier ranges over every valid two-item response on the stated reading-F regime."
+    "slug": "reading-f-two-item-arity-three-counterexample-and-binary-remainder",
+    "rationale": "The registered arity-three response defeats the unrestricted five-output catalog. Completeness for length-two responses restricted to unary and binary new forms remains open on reading F."
   },
   {
     "dag_id": "OWE-6192",
@@ -59540,5 +59540,82 @@
       "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44",
       "basis": "shared-lean-declarations"
     }
+  },
+  {
+    "dag_id": "DER-16579",
+    "code": "CHALMERS-S3-SHARED-1P3-SPINOR",
+    "statement_sha256": "401c9ccb974443782640529f835d0d9edaade8d23f6836f94c7df3e008f36ddd",
+    "primary": "general-relativity",
+    "secondary": [
+      "clifford-algebra",
+      "combinatorial-geometry"
+    ],
+    "role": "construction",
+    "slug": "shared-lorentzian-simplex-table-and-spinor-readout",
+    "rationale": "The registered finite rational table supplies Lorentzian simplex inertia, hinge transport and a two-sheet spin lift. The six supplied terms and finite readout distinguish its scope from a continuum field equation."
+  },
+  {
+    "dag_id": "OWE-10709",
+    "code": "METRIC-REGGE-LOOP-TERMS",
+    "statement_sha256": "5bd3777d6ab8b8b9533facf89dcead3574954c8a74f23ce305129cbacd92b263",
+    "primary": "general-relativity",
+    "secondary": [
+      "combinatorial-geometry",
+      "group-theory"
+    ],
+    "role": "supplied-terms",
+    "slug": "finite-metric-table-hinge-gluing-and-clock-terms",
+    "rationale": "Names the metric edge table, Pythagorean rotation, hinge gluing and clock calibration supplied to the finite holonomy construction. These terms specify the model."
+  },
+  {
+    "dag_id": "OWE-10710",
+    "code": "OWE-10701-GEOMETRIC-ROOT-BRANCH",
+    "statement_sha256": "a0751f7f41e71d9ac387e3660c1a95e6915c4d1e7399f7954ef1a31ff2523c7c",
+    "primary": "differential-geometry",
+    "secondary": [
+      "relativity",
+      "variational-calculus"
+    ],
+    "role": "open-obligation",
+    "slug": "lorentzian-simplex-branch-and-boundary-variation",
+    "rationale": "The remaining problem selects a nondegenerate square-root branch, Lorentzian signature and boundary variations beyond the finite box construction."
+  },
+  {
+    "dag_id": "OWE-10711",
+    "code": "OWE-10705-BACKREACTION",
+    "statement_sha256": "5445031dc1b5ec936ff128de28c4759e85280c7506a44036cfb74c339895905d",
+    "primary": "general-relativity",
+    "secondary": [
+      "variational-calculus",
+      "combinatorial-geometry"
+    ],
+    "role": "open-obligation",
+    "slug": "lorentzian-regge-matter-stationary-action",
+    "rationale": "Asks for interior hinge variation balanced by nonzero matter on a shared Lorentzian complex beyond the registered finite coupling."
+  },
+  {
+    "dag_id": "OWE-10712",
+    "code": "OWE-10706-LORENTZIAN-CONTINUUM",
+    "statement_sha256": "c3a9e33e76af23fd60ddacee6d4ce4ce24957340f181b42a4ad2d21532e5147a",
+    "primary": "numerical-analysis",
+    "secondary": [
+      "general-relativity",
+      "differential-geometry"
+    ],
+    "role": "open-obligation",
+    "slug": "shape-regular-lorentzian-refinement-and-pde-control",
+    "rationale": "Asks for refinement comparison maps and continuum error control. Finite dyadic box scaling supplies only its recorded discrete model."
+  },
+  {
+    "dag_id": "OWE-11005",
+    "code": "OWE-11004-CONSTITUTIVE-PRESENCE",
+    "statement_sha256": "a843c2d019642ca44cb86d5eb9f23602fc1ee0a0a7060e961d3a9cb3a10185af",
+    "primary": "philosophy-of-mind",
+    "secondary": [
+      "epistemology"
+    ],
+    "role": "open-obligation",
+    "slug": "constitutive-presence-bridge-and-dark-copy-boundary",
+    "rationale": "Asks for explicit encounter terms supporting a constitutive presence bridge, retaining the dark-copy projection obstruction."
   }
 ]

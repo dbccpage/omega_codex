@@ -36,7 +36,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -44,7 +44,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -64,7 +64,7 @@
     {
       "content_sha256": "56ba87255cf5b930ba52f88692952e2853a06b82a4d282ab02c4562dadf39785",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/quantum_foundations.rs",
+      "path": "code/rust/wdp/quantum_foundations.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -103,7 +103,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Extensivity across disjoint replicas gives the weighted L1 gauges: a gauge with disjoint additivity and degree-1 homogeneity on each axis is a weighted L1, and it is the unweighted L1 when every unit vector has gauge 1 (DER-11040). The text of this node before 2026-11-17 said the two properties isolate L1 as the one such norm; its Lean file does not state that. L1 satisfies disjoint additivity and degree-1 homogeneity; squared L2 violates scaling and unsquared L2 violates disjoint additivity.",
   "statement_sha256": "26653adcb77a35d95de16da0dc1f642411a5c84986d9b051d7c11c7a8f0828f8",

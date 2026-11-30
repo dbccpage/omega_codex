@@ -40,9 +40,9 @@
       ]
     },
     {
-      "bound_sha256": "1249e1e87cf9ca84ff0da98914233ca2e43876ebb5b6841c3f7c977eaa0b5867",
+      "bound_sha256": "c544c892e3b5d31418486b686e5da794e0d9eaa29c8f35bf05badc12c4248360",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/m33_replay_situated_practice.rs",
+      "file": "code/rust/cognitive_warfare/tests/m33_replay_situated_practice.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:m33_replay_situated_practice"
@@ -72,7 +72,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -96,7 +96,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ReplaySituatedPractice specifies N-SIT-01 through N-SIT-15 and U-SIT-01 through U-SIT-15, each with manuscript.md, positive.json, and negative.json: 45 N paths and 45 U paths, across 25 theorems concerning the manifest and the stated cadence, transfer, role, CHSH, and receipt models. code/rust/src/cognitive_warfare/tests/m33_replay_situated_practice.rs reads the 90 copied files, checks the exact names, lengths, SHA-256 digests and record formats, and tests five selected positive/negative data contrasts. This is not a run of the original attempt scripts or of replay_observer_context.rs, which reads edition fixtures. The paper 009 to 014 warrant numerals stay at DER-10525.",
   "statement_sha256": "77b182b42bb378bf46bd58cffedc5815729d6ae004dbfbd2df6a898ca4640f9a",

@@ -1,5 +1,5 @@
 //! Quantitative LinearControl closure, F2 score bounds, Horner controls, and Lean oracle checks.
-#[path = "../../checks_g09/tests/support/lggr_custody.rs"]
+#[path = "../../checks_g09/tests/support/current_custody.rs"]
 mod lggr_custody;
 use checks_g09::lean_mutation::{gate_on, run_captured, Compiled, Harness, Mutation, TempDir};
 use codex_check_common::{recorded_path, repo_root};
@@ -111,6 +111,23 @@ const MUTANTS: &[Mutation] = &[
     ),
 ];
 
+const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v2/f2_score_bounds.json";
+const ORACLE_SOURCE: &str = "lean4/DerivationSources/N09Information/F2ScoreBounds/OracleSuffix.lean";
+
+fn oracle_source(root: &std::path::Path) -> Result<String, String> {
+    lggr_custody::read_verified_input(root, REPLAY_MANIFEST, ORACLE_SOURCE)
+}
+
+#[test]
+fn canonical_oracle_selection_has_no_historical_fallback() {
+    lggr_custody::assert_oracle_selection(
+        oracle_source,
+        REPLAY_MANIFEST,
+        ORACLE_SOURCE,
+        &format!("{DIR}/OracleSuffix.lean"),
+    );
+}
+
 fn read(name: &str) -> String {
     std::fs::read_to_string(recorded_path(&repo_root(), std::path::Path::new(DIR).join(name)))
         .unwrap()
@@ -182,7 +199,7 @@ fn source_custody_and_anchors() {
     let m: serde_json::Value = serde_json::from_str(
         &std::fs::read_to_string(
             repo_root()
-                .join("operations/cicd/receipts/hypothesis_h_review/lggr_relocation/f2_score_bounds_sources.json"),
+                .join(REPLAY_MANIFEST),
         )
         .unwrap(),
     )
@@ -204,7 +221,7 @@ fn source_custody_and_anchors() {
     assert_eq!(m["horner_linear_control_constructed"], true);
 
     let mut expected: BTreeSet<String> = [
-        "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs",
         "code/rust/checks/checks_g09/lean_mutation.rs",
         "code/rust/checks/checks_g09/textscan.rs",
@@ -219,6 +236,9 @@ fn source_custody_and_anchors() {
         "dag/derivations/09_information/f2_minimum_polynomial/sources.json",
         "lakefile.toml",
         "lean-toolchain",
+        "dag/derivation_layout.tsv",
+        ORACLE_SOURCE,
+        "code/rust/checks/checks_g09/tests/support/current_custody.rs",
     ]
     .into_iter()
     .map(str::to_owned)
@@ -237,7 +257,6 @@ fn source_custody_and_anchors() {
     }
     expected.insert("lean4/WitnessedDifference/F2/ScoreBounds.lean".to_owned());
     for name in [
-        "OracleSuffix.lean",
         "axioms.txt",
         "theorem_types.txt",
         "comparison.tsv",
@@ -248,9 +267,7 @@ fn source_custody_and_anchors() {
     let actual: BTreeSet<_> = inputs
         .iter()
         .map(|i| {
-            let p = i["path"].as_str().unwrap();
-            p.strip_prefix("code/rust/checks/")
-                .map_or_else(|| p.to_owned(), |s| format!("code/rust/src/checks/{s}"))
+            i["path"].as_str().unwrap().to_owned()
         })
         .collect();
     assert_eq!(actual, expected, "complete declared source closure");
@@ -414,7 +431,7 @@ fn lean_oracle_replay_and_corruptions() {
     let scratch = deps_dir();
     let run_dir = TempDir::new("f2-score-bounds-oracle");
     let oracle_src = run_dir.0.join("ScoreBoundsOracle.lean");
-    let combined = format!("{}\n{}", H.original(), read("OracleSuffix.lean"));
+    let combined = format!("{}\n{}", H.original(), oracle_source(&repo_root()).expect("verified canonical oracle"));
     std::fs::write(&oracle_src, combined).unwrap();
 
     let table_path = run_dir.0.join("comparison.tsv");

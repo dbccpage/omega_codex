@@ -3,7 +3,7 @@
     {
       "bound_sha256": "6f3ecb4fc73f80b1c9b02c03c3a3106fcc40507f75b2ca9a6a163ffcb3d71fa4",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
+      "file": "code/rust/checks/checks_g06/bin/profile_preorder_and_generator_models.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:profile_preorder_and_generator_models"
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Equivariant deterministic repairs preserve symmetry at every round, including a pair of distinct triangle sites. Full recovery of all histories of length k requires and admits exactly 2^k memory values. Indexed landmarks or asymmetric input and the distinction task remain terms. Historical obligation: OWED: In lean4/ProfilePreorderAndGenerator.lean (DER-23 and DER-26) and lean4/WitnessedDifference/BridgeObligationReductions.lean (DER-56), the exact radius-d separation threshold is n <= 2 * d + 2, adaptiveRadius reading internal tag-store length retains separation across all rounds, direct shortcut-edge rewiring restores distance 1 <= 2 * d + 2 for all d >= 0 (shortcut_edge_repair_restores_radius_one_visibility), indexed periodic landmark beacons at spacing 0 < s <= 2 * d + 2 bound nearest-landmark distance by d + 1 and separate all vertices via (i / s, i % s) (indexed_periodic_landmark_restores_fixed_radius_separation), and factoring k-round history retention through a task quotient of size qCard <= mCard or a w-round sliding window (2^w <= mCard) retains target separation within bounded memory mCard < 2^k (quotient_target_retention_within_bounded_memory, sliding_window_memory_retention_and_full_history_shortfall). Conversely, without rewiring or indexed landmarks, fixed-distance endpoints at dist >= 2 * d + 3 exceed the radius-d horizon (fixed_distance_exceeds_horizon_without_rewiring), uniform unindexed interior tagging leaves deep-interior profiles identical at d + 1 != d + 2 (uniform_unindexed_mutation_preserves_interior_collision), anonymous periodic beacons collide across period shifts i vs. i + s, and unquotiented full 2^k history separation under mCard < 2^k has positive capacity shortfall 1 <= 2^k - mCard, keeping endogenous non-supplied shortcut/landmark acquisition and unquotiented sub-2^k full-history retention OWED.",
   "statement_sha256": "1b62e5cfd1dc8ac4152530894762928ce831b139df0994bec22bcb09c0f94b85",

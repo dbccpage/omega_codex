@@ -37,7 +37,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -45,7 +45,7 @@
     {
       "bound_sha256": "198e4fc2c2131486d8dba9bc6f58e8454e46d0fffa9817c686f8befed6d097e5",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_relativity_m6_m7.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_relativity_m6_m7.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_relativity_m6_m7"
@@ -53,7 +53,7 @@
     {
       "content_sha256": "1bb4979e4bc61aba8bc4e42c1f063dbbfab18b3a07681ba6167250c141b0a1df",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/causal_order.rs",
+      "path": "code/rust/spine/information/causal_order.rs",
       "role": "rust_implementation"
     },
     {
@@ -89,7 +89,7 @@
     "N24",
     "N25"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/CausalOrder.lean, establishes bounded walk transitivity and rank-increasing acyclicity vs three-step cyclic self-loops on finite step graphs, and on the supplied (1+1) rational Lorentzian terms OWE-10600 checks lightcone interval factorization, strict partial order laws and orthochronous rational boost invariance of timelikeLt, spacelike non-transitivity ((0,0) to (1,2) to (2,0)), and coordinate-time order reversal on spacelike pairs under the (5/4, 3/4) boost.",
   "statement_sha256": "e609bcc23c1b3d8787df3208242e2c48c8e90bd5a59eaf6c27e9952b590e2acf",

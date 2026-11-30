@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The composite encoding reflects equality of attained values exactly when its first stage reflects their equality and the second stage reflects equality on the first stage's attained image.",
   "statement_sha256": "8e3f6f0792c291acf859eb08f1e469c8f86892f092e0b94ba37131010bd6c8ef",

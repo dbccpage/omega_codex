@@ -30,7 +30,7 @@
     {
       "content_sha256": "a72459c10c61abbb3cf661aad07a7a802f9ed31933ae7dbfba7c3c7fe995333d",
       "kind": "local_disk",
-      "path": "code/rust/src/runtime/symbol_host_runtime/src/rewriting/operation_tests.rs",
+      "path": "code/rust/runtime/symbol_host_runtime/rewriting/operation_tests.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Critical pairs of the system {ab->c, bc->a} are exactly one: abc -> (cc, aa).",
   "statement_sha256": "26e18e721afc42524b60c25f1db391212b0431890d01fbcc9f2f8f9c73452236",

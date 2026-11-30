@@ -25,8 +25,8 @@
     },
     {
       "bound_sha256": "0df8f1742b79434ac33ea4a3323b9f6e0cad1db7b68ffc02b74b041c7b9b6b34",
-      "crate": "omega_codex_kernels",
-      "file": "code/rust/src/checks/checks_g02/src/label_exchange.rs",
+      "crate": "workspace",
+      "file": "code/rust/checks/checks_g02/label_exchange.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "file:label_exchange"
@@ -34,7 +34,7 @@
     {
       "bound_sha256": "447ad2c66b653f067b26fc014c5444f92d5f7a942c2d76c8b5f8a0de50b4e0a1",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_label_exchange.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_label_exchange.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_label_exchange"
@@ -42,7 +42,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -81,7 +81,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/IncidenceLabelExchange.lean (section 6 of dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md; formal distinctions only, none an operational specification or a performed witnessing). An end exchange assigns to each incidence an involution of the two end labels. The generated identification keeps each local pair apart exactly when the renamed links do (no_local_collapse_iff_renamed). A completion exists for the links exactly when one exists for the renamed links (completion_invariant). Admissions: S0_lean_core_host, and the two-pole model of DER-9140. Not claimed: a selected end, an intrinsic orientation, or any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3978.",
   "statement_sha256": "23a6aff8d89594e13961f4b63aa215adfe7cadb688674ca808aadd166b634119",

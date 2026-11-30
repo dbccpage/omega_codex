@@ -38,7 +38,7 @@
       ]
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -48,7 +48,7 @@
     {
       "bound_sha256": "b052a9937d67b91da49fa0153c8c73575a77cbfe8122fc2daaf6b7c432803e49",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_one_bit_reconstruction.json",
       "role": "rust_check",
@@ -57,7 +57,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -65,7 +65,7 @@
     {
       "content_sha256": "40b6eda87035e07d836c2826ef32dbc59bdf6a3e781dfb4907455d4ac19bef74",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/lggr_one_bit_reconstruction.rs",
+      "path": "code/rust/spine/information/lggr_one_bit_reconstruction.rs",
       "role": "rust_implementation"
     },
     {
@@ -108,7 +108,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "E14 one-bit reconstruction for the complete five-field defect packet. Both packet-plus-local and packet-plus-global equality are equivalent to diagnostic equality; either supplied absolute verdict determines the other, and both packet/bit pairs factor through the diagnostic quotient. All six source leaf statements, both pair definitions and the published root are retained. Four leaf proof terms and the root are reused unchanged after LF normalization; two finite equivalence statements have constructive replacements, with original terms and prerequisite proofs preserved and replayed separately. Full-packet bridges invoke current Omega delta reconstruction and kind/bit equivalences; actual source/Omega quotient factors, computation, correspondence, source uniqueness and transported factor existence connect the entire source result. Twenty-three active declarations are checked: eight axiom-free and fifteen using only propext and/or Quot.sound. Rust reuses the finite factor engine and independently reconstructs both verdicts, rejecting malformed packets and incompatible packet/bit combinations. The executable comparison covers all eight traces, all 64 ordered pairs and all 8192 signed-i8 packet/bit inputs in both directions. Four admissible inputs per direction correspond to the four absolute dashboards. This is a supplied finite Boolean-verdict theorem, not evaluator adequacy, physical reconstruction or complete publication migration. Published papers are unchanged and LGGR deletion remains disabled.",
   "statement_sha256": "18856236dd3b09873ddcf7657693fe0bbbb2417f0acc7691dd713f90734a1760",

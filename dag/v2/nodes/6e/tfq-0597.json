@@ -37,7 +37,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -45,7 +45,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -53,7 +53,7 @@
     {
       "content_sha256": "9e491ea570e5944187af98c82282f61236777373ff2af50ce5adefa714b6711d",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/observers/faithful.rs",
+      "path": "code/rust/presentation/observers/faithful.rs",
       "role": "rust_implementation"
     },
     {
@@ -71,7 +71,7 @@
     {
       "content_sha256": "d2f7a00a8ffee3e93f89accef498a58c2f4f0eff4a0231562efd137472f42862",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch20_relative_completeness.rs",
+      "path": "code/rust/wdp/chapters/ch20_relative_completeness.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -109,7 +109,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Every history admitting a certificate transports soundly across faithful representations under observer indexing.",
   "statement_sha256": "cf6a8d59760539c983aec3589502754a814c0e06a56ac50f11260db8578b08ca",

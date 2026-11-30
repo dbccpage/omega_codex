@@ -17,8 +17,8 @@
     },
     {
       "bound_sha256": "523f38b0d119101ee80163b057e8d9b101cb600ca8ed446b73e6c5b14fc67893",
-      "crate": "omega_codex_kernels",
-      "file": "code/rust/src/checks/checks_g02/src/rebuild_oneway.rs",
+      "crate": "workspace",
+      "file": "code/rust/checks/checks_g02/rebuild_oneway.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "file:rebuild_oneway"
@@ -26,7 +26,7 @@
     {
       "bound_sha256": "faa23b5ae57ea6c54071b6b4004961025d51817143246bc076f84bcdbce70ad4",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_rebuild_oneway.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_rebuild_oneway.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_rebuild_oneway"
@@ -34,7 +34,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -74,7 +74,7 @@
     "N03",
     "N04"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/RebuildOneWay.lean (the statement rebuild_o_iff of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, N8 of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11; formal distinctions only, none an operational specification or a performed witnessing). The reading O of DER-705 is the predicate OneWay of DER-331 (o_iff_oneway). Therefore O holds of the least relation on a supplied pair exactly when the endpoints differ (rebuild_o_iff), which is the theorem rebuild_oneway_iff of DER-331. Admissions: S0_lean_core_host, the least-relation rebuild of DER-331, and the reading O of DER-705. Not claimed: a tenth column of the matrix of DER-103; a decision of the four OPEN cells into Bl (OWE-44); any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3976.",
   "statement_sha256": "db9e81d7d72245605504e80645ae67020e952c7f97137ae5a26d7c1aea7cdbcd",

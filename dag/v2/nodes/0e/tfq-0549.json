@@ -44,7 +44,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -52,7 +52,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -60,7 +60,7 @@
     {
       "bound_sha256": "50d5d2eb17f87911d5ac64d741d1deb8d65b3b109427f2854d9032e4e8c23657",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs",
+      "file": "code/rust/checks/checks_g05/bin/check_cycle_balance_phi1.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_cycle_balance_phi1"
@@ -68,7 +68,7 @@
     {
       "bound_sha256": "7119c1d03baa5931a084e58fe0d986e28315968a45e2c3fb4412a8a4006bc423",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_cycle_balance_phi1.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_cycle_balance_phi1.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_cycle_balance_phi1"
@@ -76,7 +76,7 @@
     {
       "bound_sha256": "1f13909a319cb7c34e573b2ad34b2fb581aeed9c233b6d90832b73b5fcd8fe82",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/src/bin/check_dossier_homology.rs",
+      "file": "code/rust/checks/checks_g06/bin/check_dossier_homology.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_dossier_homology"
@@ -96,7 +96,7 @@
     {
       "content_sha256": "a5d7e8f5455024dfcd85951dfd79c1429259234b69c6c3a89b9fbacd9191cce2",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/cochains.rs",
+      "path": "code/rust/wdp/cochains.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -141,7 +141,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Higher-degree difference operators enforce combinatorial conservation laws and expose non-orientable topological torsion obstructions. Degree-2 nilpotence holds algebraically and $\\mathbb{R}P^2$ exhibits a strict half-integer vs integer repair gap. Correction note (2026-11-10, resolved in lean4/WitnessedDifference/WdpBatch2.lean): the docstring of rp2_delta1_double_right_inverse used to read the decided table identity delta^1 * R = 2 * I_10 as H^2(RP^2; Int) = 0 with a right inverse over Int. That reading was false, and the docstring now says what the identity gives: the right inverse (1/2) R over the rationals only, and over Int that twice every integer 2-cochain is a coboundary; H^2(RP^2; Int) = Z/2. On the 10 x 15 table of delta^1 the module states that every column has an even sum (rp2_column_sum_even), that the defined total rp2TotalBoundary h differs from 1 for every integer 1-cochain h (rp2_no_integral_repair_for_single_triangle), and, in rp2_single_triangle_not_integer_coboundary, that the sum over the ten triangles of (delta^1 h)(t) computed from the table equals rp2TotalBoundary h and that no integer 1-cochain h has delta^1 h equal to the single-triangle indicator e_0 on the ten triangles. By column 0 of the decided identity, 2 e_0 is delta^1 of an integer 1-cochain, while e_0 is not. This is the mode Z certificate of the legacy certified challenge c019_h2_obstruction_extension (PFP@8050c66, CHALLENGE.md section 3; case base_z_rp2_obstructed_01): a modulus m >= 2 and an integer chain Z whose boundary is 0 mod m and whose pairing with the target is nonzero mod m; here m = 2 and Z is the sum of the ten triangles. That H^2(RP^2; Int) is exactly Z/2 (that the class of e_0 generates the cokernel of delta^1) is the standard value and is not derived in the module. The statements of the 26 earlier theorems are unchanged; the module has one new theorem (27 in total) and a regenerated receipt.",
   "statement_sha256": "71f3ac48a463577194eca79a2f30a072c4329a67fe7372d203d0e55f9d608f3c",

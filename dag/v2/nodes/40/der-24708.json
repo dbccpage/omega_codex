@@ -30,7 +30,7 @@
     {
       "content_sha256": "483eca0c8413ee49ff9655ea963c132d1cd1f3a0dedec155dbd6fa5874754733",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/threshold_repair_certificate.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/error_correction/threshold_repair_certificate.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Threshold bound C(p/p_th)^ceil(d/2): least odd d with bound below tau is d=7 for C=1, ratio 1/10, tau=1/1000.",
   "statement_sha256": "4b35b15863e0a4f54abb8a71ed2974e38ea86e54bff1c5d2c8a508ab7f5f7442",

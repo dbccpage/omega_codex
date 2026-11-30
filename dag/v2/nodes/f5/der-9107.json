@@ -25,7 +25,7 @@
       ]
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -35,7 +35,7 @@
     {
       "bound_sha256": "64368b4215226f818dd0880dcbad1f0bc48c63c09c34632548e56d61dec930a9",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_lggr_local_dashboard"
@@ -43,7 +43,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -51,7 +51,7 @@
     {
       "content_sha256": "cb7e5cd58c703421a3bd1d54618bf997528a421a17709472c97596ba5cdc3e8e",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/lggr_local_dashboard.rs",
+      "path": "code/rust/spine/information/lggr_local_dashboard.rs",
       "role": "rust_implementation"
     },
     {
@@ -92,7 +92,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The exact published singleton samples (true,true,true) and (true,true,false) have equal local-pass counts and equal lengths, but different global-pass counts, NGD counts and signed defect sums. The two fixture definitions, three source proof declarations and complete five-conjunct E3 root declaration are retained unchanged under the already matched source definitions. Existing E1/E2 adapters transport the full result to Omega counters. The current remote Omega example has a common passing prefix and originally states three conjuncts; its exact relation to the source pair is established, and its existing global-count separation proof is reused. Three further theorems rule out a function of local-pass count alone reproducing each output on every sample. Ten of the eleven theorems have empty axiom sets and the remaining correspondence theorem uses only propext. Rust reuses the independently computed E2 counts and pointwise sums, adds a separate NGD count, and retains all five witness conditions. Actual source/Omega Lean and Rust agree on all 5329 ordered pairs of lists of length zero through two; seven corrupted comparison tables and eight false Lean variants are rejected. Partial collisions, unequal lengths, empty samples, ordering and occurrence multiplicity are checked. This is a formal counterexample on supplied Boolean verdicts, not empirical evaluator adequacy, a weighted kernel claim or complete publication migration.",
   "statement_sha256": "7ebf96fee5fd6c353d109982ca0df55c4fb5bc65de162fb6c1c0b5b0ef777a5b",

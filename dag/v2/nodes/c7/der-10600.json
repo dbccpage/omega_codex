@@ -25,7 +25,7 @@
     {
       "bound_sha256": "70b71575d669369f9464982a6d979ee78a34976140f52d7fa92bb9afdd013cd0",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/inquiry_boundary.rs",
+      "file": "code/rust/cognitive_warfare/tests/inquiry_boundary.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:inquiry_boundary"
@@ -33,7 +33,7 @@
     {
       "content_sha256": "aec4d886a41b28a992a9f7cc3df620f6056a7e28279ec6dd57d1b44bacbccd78",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/lib.rs",
+      "path": "code/rust/cognitive_warfare/lib.rs",
       "role": "rust_implementation"
     },
     {
@@ -43,7 +43,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.InquiryBoundary, 8 theorems check the following. Every question of the old grammar gives equal answers on records with the same first bit, so the second bit is not definable there, while the expanded grammar reads it. The first bit recovers the current question and not the future one, and no deterministic postprocessing repairs a supplied collision. Calibration on one context does not force transfer to the other. Without a mandate there is no authorization, and a present field can hold invalid evidence. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/lib.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/inquiry_boundary.rs (15 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "bed74bfcfbfc0d1d1756a803cd5dfc668f8866e7db408ea590c826ff033d6e7c",

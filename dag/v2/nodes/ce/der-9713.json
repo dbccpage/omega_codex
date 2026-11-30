@@ -18,7 +18,7 @@
     {
       "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
       "role": "rust_check",
@@ -58,7 +58,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean (imports CfNegativeMassFixtures (DER-164)). One theorem, pvii_c14, names LGGR-PVII-C-14 by citing the certificates already computed in DER-164: CF(p*) = 19/64, 2 N_min(p*) = 25/128, CF(p*) exceeds twice N_min(p*), and both conjuncts of the ranking reversal against Q_{5/8}. It adds no new certificate; the legacy real-valued inequality and the 7 N_min remark are not stated.",
   "statement_sha256": "bcbac27df7e3a9a36a9ff40ac26c2fea15d3f9aaa4c3410b2b266c6b87c383e0",

@@ -53,7 +53,7 @@
     {
       "bound_sha256": "06a82040094fe4e1b1c0e6f2b9ad46fdaa03b57167d0320e73c2b88a563480a2",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_cayley_menger_schlafli.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_cayley_menger_schlafli.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_cayley_menger_schlafli"
@@ -61,7 +61,7 @@
     {
       "bound_sha256": "79707a3c931f266ebc4c1e830d825df37e38dec9e6bc0568f1161df3390fe120",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_cayley_menger_schlafli_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_cayley_menger_schlafli_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cayley_menger_schlafli_mutations.json",
       "role": "rust_check",
@@ -70,7 +70,7 @@
     {
       "content_sha256": "935f16830b096d3e3413236df277ec52d4e15cef4f1a21b886bd7e95aa2a4a01",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/cayley_menger_schlafli.rs",
+      "path": "code/rust/spine/information/cayley_menger_schlafli.rs",
       "role": "rust_implementation"
     },
     {
@@ -107,7 +107,7 @@
     "N28",
     "N30"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/CayleyMengerSchlafli.lean (Wave 1 Test 1b, claim_version v1, radian units; imports WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): constructs the zero-sum barycentric-gradient Gram matrix B = (b_{ij}) and its rational tangent jet dB from G^(-1) (baryGram_symm, baryGram_row_sum_zero, dGinv_product_rule); derives the radical-free rational Schlafli cancellation identity sum_{0 <= i < j <= d} T_{ij} = 0 identically in pure Q for all invertible d-simplices and explicit 6-hinge d = 3 and 10-hinge d = 4 specializations (schlafli_upper_sum_zero, schlafli_rational_d3, schlafli_rational_d4); certifies the 2x2 Jacobi complementary minor identity ((d - 2)!)^2 H_{ij}^2 = det(G) P_{ij} with unimodular base-vertex reindexing and algebraic reduction under the abstract Q-valued cancellation interface SchlafliAngleBridge to sum hingeContent_{ij} dTheta_{ij} = 0 (jacobi_complementary_minor_2x2, hinge_content_sq_d3_12, hinge_content_sq_d4_12, schlafli_geometric_sum_zero); and computes the exact fixed-boundary origin-stellar squared-link Regge Hessian K = (1/4) 1 1^T (with non-vacuous QuadExt 3 radical cancellation in stellar_radical_cancellation and stellar_radical_cancellation_qrad3), showing all 3 interior-vertex translation modes span ker K and quotient rank is 1 (stellarHessian_all_quarter, stellar_kernel_iff_sum_zero, stellar_translation_modes_span_kernel, stellar_quotient_rank_one). OWE-10701 part (a) stays explicitly open: SchlafliAngleBridge lives over Q without enforcing rtP_{ij}^2 = P_{ij}, positive root branches, or ((d-2)!)^2 volFactor^2 = det(G) (admitting non-geometric scales on s = 3/2 regular tetrahedra while excluding stellar B_{ii} = 1/2 roots), so both multi-radical geometric host/normalization realization with a nontrivial inhabitant and analytic differentiable arccos remain owed. Exact BigRational Rust replay verifies asymmetric d = 3 and d = 4 Schlafli cancellation, Jacobi identities, stellar Hessian rank/kernel, normal-sign mutation, and verify_schlafli_bridge_geometric_laws rejection of the s = 3/2 fake-normalization fixture.",
   "statement_sha256": "e712ed7107822e36627b9bc008eb3b18657ef0d56e1d7e6653f33dd1069a456b",

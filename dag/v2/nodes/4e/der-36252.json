@@ -43,7 +43,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     },
     {
@@ -73,7 +73,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In the original three-element amplitude fixture, weights alone carry information 1 and combining them with the readout gives 3. The weights fail to determine that readout.",
   "statement_sha256": "5fcab205c27756af9a0d2b36a13ab353a894ab9e48d6b62e2d2712265dd68776",

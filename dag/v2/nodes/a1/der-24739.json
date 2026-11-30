@@ -32,7 +32,7 @@
     {
       "content_sha256": "3bde0411e9c60a2b639a56aa4d2422a123f0ab4a12065af4e6853477a60835ac",
       "kind": "local_disk",
-      "path": "code/rust/src/homology/src/integral_chain_equivalence.rs",
+      "path": "code/rust/homology/integral_chain_equivalence.rs",
       "role": "document_reference"
     }
   ],
@@ -55,7 +55,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For p:S→T and i:T→S, d_T b=pz lifts to d_S(ib−Hz)=z on source cycles when ip−id=dH+Hd. For a target cycle y and cocycle α, the source cycle iy and source cocycle α∘p have the same nonzero pairing by pi−id=dG+Gd.",
   "statement_sha256": "c43b2664716bd1c5b5697e7e45b9f59cd0e3146b7034bbcc39017a6175818a89",

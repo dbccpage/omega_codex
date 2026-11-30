@@ -59,7 +59,7 @@
     {
       "bound_sha256": "b83a7cb76d237d227b97a860c1a10991c33513f39fa7d3eaa484eb680216a8e9",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_lorentz_sprinkling_obstruction"
@@ -67,7 +67,7 @@
     {
       "bound_sha256": "821e3a85c14682ac4766db1efcad4f740179677e25de77de0c1848c429204824",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_lorentz_sprinkling_obstruction_mutations.json",
       "role": "rust_check",
@@ -76,7 +76,7 @@
     {
       "content_sha256": "5e845181084d74060242971a4240274aa92c375c1edb5527aa010f062e23044e",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs",
+      "path": "code/rust/spine/information/lorentz_sprinkling_obstruction.rs",
       "role": "rust_implementation"
     },
     {
@@ -112,7 +112,7 @@
     "N25",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LorentzSprinklingObstruction.lean (Wave 1 Test 2, claim_version v1; imports WitnessedDifference.CausalOrder and WitnessedDifference.MyrheimMeyer; equal-weight permutation pairs (sigma, tau) in S_N x S_N weighted (N!)^(-2); dependencies within propext and Quot.sound): certifies four exact finite results on random 2D orders: (1) strictly increasing null rescaling u |-> k u, v |-> v / k (and positive-Doppler Lorentz boosts) preserve rank pairs (sigma, tau) identically (boost_preserves_rank_pairs, nullRescale_preserves_rank_pairs); (2) simultaneous point relabelling (sigma, tau) |-> (sigma o pi, tau o pi) is a bijection on S_N x S_N preserving comparability count C_N and its exact distribution (relabel_bijection_preserves_relCount_and_dist); (3) for every distinct unordered pair {i, j} (N >= 2), comparability holds on exact half of S_N x S_N, yielding E[C_N] = N(N - 1)/4 and E[R_N] = 1/2 with zero grid bias (perm_pair_comparability_half, random2d_expected_relCount_and_frac); and (4) exact variance Var(C_N) = N(N - 1)(2 N + 5)/72 and Var(R_N) = (2 N + 5)/(18 N(N - 1)), matching the M -> infty limit of DER-15032 (random2d_exact_variance). Explicitly separated from the continuous causal-diamond Poisson/uniform sprinkling reading, which requires a continuous zero-tie product measure and is recorded as a stated physical reading on its declared terms rather than a theorem of S0_lean_core_host. Independently confirmed by exhaustive Rust S_N x S_N enumeration for N = 2, 3, 4, 5 (4, 36, 576, 14,400 pairs).",
   "statement_sha256": "9d90bce8e6d3d296235418847bc880ea941b1dc56f2b3fe0abb9e55ab1a07c43",

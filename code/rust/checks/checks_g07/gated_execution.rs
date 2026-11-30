@@ -18,7 +18,9 @@
 //! every repository Lean source in the transitive import closure of the owner's module. A
 //! change to an imported theorem therefore makes the receipt stale even when the suite and the
 //! node's own module are unchanged. The bytes of the test harness the check links against
-//! (this crate's library) are NOT bound.
+//! (this crate's library) are normally not bound. The three current F2 replays additionally
+//! bind their explicit current input manifests, every declared input, and this recorder and
+//! its binary entry point. A malformed current manifest prevents recording or validation.
 //!
 //! A receipt is a self-reported attestation: the recorder ran the suite and wrote the counts.
 //! The reader validates it strictly (every field present with its type, owners, command, gate,
@@ -199,15 +201,21 @@ pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
     }
 }
 
+fn new_current_receipt_path(check: &str, root: &Path) -> PathBuf {
+    root.join(RECEIPT_DIR).join("current").join("v4").join(format!("{}.json", stem(check)))
+}
+
 fn current_receipt_path(check: &str, root: &Path) -> PathBuf {
     let current = root.join(RECEIPT_DIR).join("current");
     let filename = format!("{}.json", stem(check));
-    let revision = current.join("v2").join(&filename);
-    if revision.exists() {
-        revision
-    } else {
-        current.join(filename)
-    }
+    [
+        new_current_receipt_path(check, root),
+        current.join("v3").join(&filename),
+        current.join("v2").join(&filename),
+    ]
+    .into_iter()
+    .find(|path| path.is_file())
+    .unwrap_or_else(|| current.join(filename))
 }
 
 fn node_checks(node: &Value) -> Vec<&str> {
@@ -292,7 +300,24 @@ pub fn lean_import_closure_files(root: &Path, module: &str) -> Vec<String> {
 
 /// The check, the Lean source and Lean receipt of every node that lists it, and every
 /// repository Lean source in the transitive import closure of each such node's module.
-pub fn bound_files(check: &str, owner_nodes: &[Value], root: &Path) -> Vec<String> {
+fn current_f2_manifest(check: &str) -> Option<String> {
+    let family = match check {
+        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => "f2_fundamental_calculus",
+        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs" => "f2_dyadic_schedules",
+        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => "f2_score_bounds",
+        _ => return None,
+    };
+    Some(format!("dag/v2/receipts/f2_replay_sources/v2/{family}.json"))
+}
+
+fn safe_relative_path(path: &str) -> bool {
+    !path.is_empty()
+        && !path.contains(['\\', ':'])
+        && path.split('/').all(|part| !part.is_empty() && part != "." && part != "..")
+        && Path::new(path).components().all(|part| matches!(part, std::path::Component::Normal(_)))
+}
+
+pub fn bound_files(check: &str, owner_nodes: &[Value], root: &Path) -> Result<Vec<String>, String> {
     let mut files = BTreeSet::from([check.to_string()]);
     for node in owner_nodes {
         let arts = &node["artifacts"];
@@ -305,11 +330,57 @@ pub fn bound_files(check: &str, owner_nodes: &[Value], root: &Path) -> Vec<Strin
             files.extend(lean_import_closure_files(root, m));
         }
     }
-    files.into_iter().collect()
+    if let Some(manifest) = current_f2_manifest(check) {
+        let bytes = std::fs::read(root.join(&manifest)).map_err(|e| format!("cannot read current F2 input manifest {manifest}: {e}"))?;
+        let value: Value = serde_json::from_slice(&bytes).map_err(|e| format!("invalid current F2 input manifest {manifest}: {e}"))?;
+        let inputs = value["inputs"].as_array().filter(|inputs| !inputs.is_empty())
+            .ok_or_else(|| format!("{manifest}: inputs must be a nonempty array"))?;
+        let mut declared = BTreeSet::new();
+        for input in inputs {
+            let path = input["path"].as_str().filter(|path| safe_relative_path(path))
+                .ok_or_else(|| format!("{manifest}: input path must be a safe repository-relative path"))?;
+            let digest = input["sha256"].as_str().filter(|digest| digest.len() == 64 && digest.bytes().all(|b| b.is_ascii_hexdigit() && !b.is_ascii_uppercase()))
+                .ok_or_else(|| format!("{manifest}: input {path} must declare a lowercase SHA-256"))?;
+            let actual = sha256_path(&root.join(path)).ok_or_else(|| format!("{manifest}: cannot read declared input {path}"))?;
+            if actual != digest {
+                return Err(format!("{manifest}: declared input bytes differ for {path}"));
+            }
+            if !declared.insert(path.to_string()) {
+                return Err(format!("{manifest}: duplicate input {path}"));
+            }
+        }
+        let provenance = &value["current_replay_sources"];
+        let canonical = provenance["canonical_manifest_path"].as_str().filter(|path| safe_relative_path(path))
+            .ok_or_else(|| format!("{manifest}: missing safe canonical manifest path"))?;
+        let canonical_sha = provenance["canonical_manifest_sha256"].as_str()
+            .ok_or_else(|| format!("{manifest}: missing canonical manifest digest"))?;
+        if sha256_path(&root.join(canonical)).as_deref() != Some(canonical_sha) {
+            return Err(format!("{manifest}: canonical manifest bytes differ for {canonical}"));
+        }
+        files.extend(declared);
+        files.insert(manifest);
+        files.insert(canonical.into());
+        for file in [
+            "code/rust/checks/checks_g07/gated_execution.rs",
+            "code/rust/checks/checks_g07/bin/gated_execution.rs",
+            "code/rust/checks/checks_g07/select_checks.rs",
+            "code/rust/checks/checks_g07/pyjson.rs",
+            "code/rust/checks/checks_g07/lib.rs",
+            "code/rust/checks/checks_g07/Cargo.toml",
+            "code/rust/checks/checks_g09/lib.rs",
+            "code/rust/checks/checks_g09/Cargo.toml",
+            "code/rust/checks/common/Cargo.toml",
+            "code/rust/Cargo.toml",
+            "code/rust/Cargo.lock",
+        ] {
+            files.insert(file.into());
+        }
+    }
+    Ok(files.into_iter().collect())
 }
 
 /// `cargo test` of the one integration-test target `check` (`<crate>/tests/<stem>.rs`), with
-/// test output shown so that printed `SKIP` lines are counted. The two scoped F2 suites
+/// test output shown so that printed `SKIP` lines are counted. The scoped F2 suites
 /// use libtest's ignore attribute to opt into their live Lean checks.
 pub fn expected_command(check: &str) -> Vec<String> {
     let p = Path::new(check);
@@ -321,7 +392,7 @@ pub fn expected_command(check: &str) -> Vec<String> {
         .map(|s| s.to_string())
         .collect();
     if matches!(
-        check.strip_prefix("code/rust/checks").or_else(|| check.strip_prefix("code/rust/checks/")),
+        check.strip_prefix("code/rust/checks/").or_else(|| check.strip_prefix("code/rust/src/checks/")),
         Some(
             "checks_g09/tests/test_f2_fundamental_calculus.rs"
                 | "checks_g09/tests/test_f2_interval_domain.rs"
@@ -436,8 +507,35 @@ pub struct Hooks<'a> {
     pub run: &'a dyn Fn(&str, &Path, &[String]) -> RunOutput,
 }
 
+/// Preserve one raw captured run without overwriting any earlier attempt.
+fn save_run_output(directory: &Path, check: &str, env_vars: &[String], output: &RunOutput) -> Result<(), String> {
+    std::fs::create_dir_all(directory).map_err(|e| format!("cannot create gated execution log directory: {e}"))?;
+    let nanos = SystemTime::now().duration_since(UNIX_EPOCH).map_err(|e| e.to_string())?.as_nanos();
+    let attempt = directory.join(format!("{}-{}-{nanos}", stem(check), std::process::id()));
+    std::fs::create_dir(&attempt).map_err(|e| format!("cannot create unique gated execution attempt log: {e}"))?;
+    for (filename, contents) in [("stdout.log", output.stdout.as_bytes()), ("stderr.log", output.stderr.as_bytes())] {
+        std::fs::write(attempt.join(filename), contents).map_err(|e| format!("cannot preserve {filename}: {e}"))?;
+    }
+    let metadata = json!({"check": check, "command": expected_command(check), "gate_variables_set_to_one": env_vars,
+        "exit_code": output.exit_code, "recorded_at": utc_now_iso()});
+    std::fs::write(attempt.join("run.json"), metadata.to_string()).map_err(|e| format!("cannot preserve run metadata: {e}"))?;
+    Ok(())
+}
+
+fn finish_run_output(check: &str, env_vars: &[String], mut output: RunOutput) -> RunOutput {
+    if let Some(directory) = std::env::var_os("OMEGA_GATED_EXECUTION_LOG_DIR") {
+        if let Err(error) = save_run_output(Path::new(&directory), check, env_vars, &output) {
+            output.exit_code = -1;
+            output.stderr.push_str(&format!("\n{error}"));
+        }
+    }
+    output
+}
+
 /// Run the check's command from `root` with every gate variable set to "1". A run that cannot
 /// start or exceeds [`RUN_TIMEOUT_SECS`] is reported as exit code -1 with the reason on stderr.
+/// When OMEGA_GATED_EXECUTION_LOG_DIR is set, preserve a unique attempt directory containing
+/// captured stdout, stderr and command metadata; a logging failure also fails the run.
 pub fn run_gated(check: &str, root: &Path, env_vars: &[String]) -> RunOutput {
     let command = expected_command(check);
     let mut cmd = Command::new(&command[0]);
@@ -447,7 +545,7 @@ pub fn run_gated(check: &str, root: &Path, env_vars: &[String]) -> RunOutput {
     }
     let mut child = match cmd.spawn() {
         Ok(c) => c,
-        Err(e) => return RunOutput { exit_code: -1, stdout: String::new(), stderr: format!("cannot start {}: {e}", command[0]) },
+        Err(e) => return finish_run_output(check, env_vars, RunOutput { exit_code: -1, stdout: String::new(), stderr: format!("cannot start {}: {e}", command[0]) }),
     };
     fn drain<R: Read + Send + 'static>(r: Option<R>) -> std::thread::JoinHandle<String> {
         std::thread::spawn(move || {
@@ -478,7 +576,7 @@ pub fn run_gated(check: &str, root: &Path, env_vars: &[String]) -> RunOutput {
         stderr.push_str(&format!("\ntimed out after {RUN_TIMEOUT_SECS} seconds"));
     }
     let exit_code = if timed_out { -1 } else { status.and_then(|s| s.code()).map(i64::from).unwrap_or(-1) };
-    RunOutput { exit_code, stdout: out.join().unwrap_or_default(), stderr }
+    finish_run_output(check, env_vars, RunOutput { exit_code, stdout: out.join().unwrap_or_default(), stderr })
 }
 
 fn utc_now_iso() -> String {
@@ -573,7 +671,7 @@ pub fn build_receipt_with(check: &str, owner_nodes: &[Value], root: &Path, hooks
     if env_vars.is_empty() {
         return Err(format!("{check} is not gated by an environment variable; nothing to record"));
     }
-    let files = bound_files(check, owner_nodes, root);
+    let files = bound_files(check, owner_nodes, root)?;
     let before = digests(&files, root)?;
     let proc = (hooks.run)(check, root, &env_vars);
     let after = digests(&files, root)?;
@@ -656,7 +754,7 @@ fn is_rustc_version(s: &str) -> bool {
 
 /// The 2026-11 Rust layout move kept each crate, test target and relative path.
 fn relocated_rust_suite(recorded: &str, current: &str) -> bool {
-    match (recorded.strip_prefix("code/rust/checks/"), current.strip_prefix("code/rust/checks")) {
+    match (recorded.strip_prefix("code/rust/src/checks/"), current.strip_prefix("code/rust/checks/")) {
         (Some(old), Some(new)) => old == new,
         _ => false,
     }
@@ -936,7 +1034,11 @@ fn classify_v1(check: &str, data: &Value, owner_nodes: &[Value], root: &Path, en
     if data["environment"] != Value::Object(gate) {
         return done(rec, SKIPPED, None);
     }
-    let mut expected: BTreeSet<String> = bound_files(check, owner_nodes, root).into_iter().collect();
+    let files = match bound_files(check, owner_nodes, root) {
+        Ok(files) => files,
+        Err(problem) => return done(rec, MALFORMED, Some(vec![problem])),
+    };
+    let mut expected: BTreeSet<String> = files.into_iter().collect();
     expected.remove(check);
     expected.insert(py.clone());
     let recorded = data["bound_sha256"].as_object().cloned().unwrap_or_default();
@@ -1008,7 +1110,11 @@ pub fn classify(check: &str, owner_nodes: &[Value], root: &Path) -> Value {
     if data["environment"] != Value::Object(gate) {
         return done(rec, SKIPPED, None);
     }
-    let expected: BTreeSet<String> = bound_files(check, owner_nodes, root).into_iter().collect();
+    let files = match bound_files(check, owner_nodes, root) {
+        Ok(files) => files,
+        Err(problem) => return done(rec, MALFORMED, Some(vec![problem])),
+    };
+    let expected: BTreeSet<String> = files.into_iter().collect();
     let mut current_hashes = data["bound_sha256"].as_object().cloned().unwrap_or_default();
     let recorded_check = data["check"].as_str().unwrap_or("");
     let suite_moved = relocated_rust_suite(recorded_check, check);
@@ -1146,7 +1252,7 @@ pub fn main(args: &[String]) -> i32 {
             let [check] = rest else { return usage_error("exactly one check is required") };
             if cmd != "replay" {
                 let path = if cmd == "record-current" {
-                    current_receipt_path(check, &root)
+                    new_current_receipt_path(check, &root)
                 } else {
                     receipt_path(check, &root)
                 };
@@ -1306,18 +1412,200 @@ mod tests {
 
     #[test]
     fn command_names_the_crate_manifest_and_target() {
-        assert_eq!(
-            expected_command("code/rust/src/checks/checks_g07/tests/test_x_mutations.rs"),
-            ["cargo", "test", "--offline", "--manifest-path", "code/rust/checks/checks_g07/Cargo.toml", "--test", "test_x_mutations", "--", "--nocapture"]
-        );
-        for target in ["test_f2_fundamental_calculus", "test_f2_interval_domain", "test_f2_registration"] {
-            let check = format!("code/rust/src/checks/checks_g09/tests/{target}.rs");
+        for prefix in ["code/rust/checks", "code/rust/src/checks"] {
             assert_eq!(
-                expected_command(&check),
-                ["cargo", "test", "--offline", "--manifest-path", "code/rust/checks/checks_g09/Cargo.toml",
-                    "--test", target, "--", "--nocapture", "--include-ignored"]
+                expected_command(&format!("{prefix}/checks_g07/tests/test_x_mutations.rs")),
+                ["cargo", "test", "--offline", "--manifest-path", &format!("{prefix}/checks_g07/Cargo.toml"),
+                    "--test", "test_x_mutations", "--", "--nocapture"]
             );
+            for target in ["test_f2_fundamental_calculus", "test_f2_interval_domain", "test_f2_registration"] {
+                assert_eq!(
+                    expected_command(&format!("{prefix}/checks_g09/tests/{target}.rs")),
+                    ["cargo", "test", "--offline", "--manifest-path", &format!("{prefix}/checks_g09/Cargo.toml"),
+                        "--test", target, "--", "--nocapture", "--include-ignored"]
+                );
+            }
         }
+        assert!(relocated_rust_suite(
+            "code/rust/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+            "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+        ));
+        assert!(!relocated_rust_suite(
+            "code/rust/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+            "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
+        ));
+    }
+
+    const F2_CHECK: &str = "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs";
+    const F2_HELPER: &str = "code/rust/checks/checks_g09/tests/support/current_custody.rs";
+    const CANONICAL: &str = "dag/derivations/09_information/f2_fundamental_calculus/sources.json";
+
+    fn fixture_write(root: &Path, relative: &str, text: &str) {
+        let path = root.join(relative);
+        std::fs::create_dir_all(path.parent().unwrap()).unwrap();
+        std::fs::write(path, text).unwrap();
+    }
+
+    fn current_fixture() -> checks_g09::lean_mutation::TempDir {
+        let tmp = checks_g09::lean_mutation::TempDir::new("current-f2-recorder");
+        fixture_write(&tmp.0, F2_CHECK, r#"fn gate() { let _ = std::env::var("OMEGA_TEST_LEAN_MUTATIONS"); }"#);
+        fixture_write(&tmp.0, F2_HELPER, "// current byte checker");
+        fixture_write(&tmp.0, CANONICAL, "{}");
+        let value = json!({
+            "inputs": [
+                {"path": F2_CHECK, "sha256": sha256_path(&tmp.0.join(F2_CHECK)).unwrap()},
+                {"path": F2_HELPER, "sha256": sha256_path(&tmp.0.join(F2_HELPER)).unwrap()}
+            ],
+            "current_replay_sources": {
+                "canonical_manifest_path": CANONICAL,
+                "canonical_manifest_sha256": sha256_path(&tmp.0.join(CANONICAL)).unwrap()
+            }
+        });
+        fixture_write(&tmp.0, &current_f2_manifest(F2_CHECK).unwrap(), &value.to_string());
+        for file in bound_files(F2_CHECK, &[], &tmp.0).unwrap() {
+            if !tmp.0.join(&file).exists() {
+                fixture_write(&tmp.0, &file, "// fixture execution source");
+            }
+        }
+        tmp
+    }
+
+    #[test]
+    fn current_f2_binds_all_declared_inputs_canonical_manifest_and_recorder() {
+        let root = codex_check_common::repo_root();
+        for check in [
+            F2_CHECK,
+            "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
+            "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs",
+        ] {
+            let files: BTreeSet<String> = bound_files(check, &[], &root).unwrap().into_iter().collect();
+            let manifest = current_f2_manifest(check).unwrap();
+            let value: Value = serde_json::from_slice(&std::fs::read(root.join(&manifest)).unwrap()).unwrap();
+            assert!(files.contains(&manifest));
+            for input in value["inputs"].as_array().unwrap() {
+                assert!(files.contains(input["path"].as_str().unwrap()));
+            }
+            assert!(files.contains(value["current_replay_sources"]["canonical_manifest_path"].as_str().unwrap()));
+            for required in [F2_HELPER, "code/rust/checks/checks_g07/gated_execution.rs",
+                "code/rust/checks/checks_g07/bin/gated_execution.rs",
+                "code/rust/checks/checks_g07/select_checks.rs", "code/rust/Cargo.lock"] {
+                assert!(files.contains(required), "{check}: {required}");
+            }
+        }
+        let tmp = current_fixture();
+        fixture_write(&tmp.0, "Owner.lean", "-- owner");
+        fixture_write(&tmp.0, "owner-receipt.json", "{}");
+        let nodes = [json!({"artifacts": {"lean_file": "Owner.lean", "receipt_json": "owner-receipt.json"}})];
+        let files = bound_files(F2_CHECK, &nodes, &tmp.0).unwrap();
+        assert!(files.contains(&"Owner.lean".to_string()));
+        assert!(files.contains(&"owner-receipt.json".to_string()));
+    }
+
+    #[test]
+    fn current_manifest_rejects_missing_malformed_escaping_duplicate_and_changed_inputs() {
+        for replacement in [
+            "not JSON".to_string(),
+            "{}".into(),
+            json!({"inputs": []}).to_string(),
+            json!({"inputs": [{"path":"../escape", "sha256":"0".repeat(64)}]}).to_string(),
+            json!({"inputs": [{"path":"C:/escape", "sha256":"0".repeat(64)}]}).to_string(),
+            json!({"inputs": [{"path":"missing.rs", "sha256":"0".repeat(64)}]}).to_string(),
+        ] {
+            let tmp = current_fixture();
+            fixture_write(&tmp.0, &current_f2_manifest(F2_CHECK).unwrap(), &replacement);
+            assert!(bound_files(F2_CHECK, &[], &tmp.0).is_err(), "{replacement}");
+        }
+        let tmp = current_fixture();
+        let manifest = current_f2_manifest(F2_CHECK).unwrap();
+        let original = std::fs::read_to_string(tmp.0.join(&manifest)).unwrap();
+        let mut value: Value = serde_json::from_str(&original).unwrap();
+        let duplicate = value["inputs"][0].clone();
+        value["inputs"].as_array_mut().unwrap().push(duplicate);
+        fixture_write(&tmp.0, &manifest, &value.to_string());
+        assert!(bound_files(F2_CHECK, &[], &tmp.0).unwrap_err().contains("duplicate"));
+        fixture_write(&tmp.0, &manifest, &original);
+        fixture_write(&tmp.0, F2_HELPER, "// changed input");
+        assert!(bound_files(F2_CHECK, &[], &tmp.0).unwrap_err().contains("bytes differ"));
+        fixture_write(&tmp.0, F2_HELPER, "// current byte checker");
+        fixture_write(&tmp.0, CANONICAL, "changed");
+        assert!(bound_files(F2_CHECK, &[], &tmp.0).unwrap_err().contains("canonical manifest bytes differ"));
+        std::fs::remove_file(tmp.0.join(manifest)).unwrap();
+        assert!(bound_files(F2_CHECK, &[], &tmp.0).is_err());
+    }
+
+    #[test]
+    fn current_input_manifest_and_recorder_changes_during_execution_are_rejected() {
+        for changed in [F2_HELPER.to_string(), current_f2_manifest(F2_CHECK).unwrap(),
+            "code/rust/checks/checks_g07/gated_execution.rs".into()] {
+            let tmp = current_fixture();
+            let run = |_: &str, root: &Path, _: &[String]| {
+                fixture_write(root, &changed, "changed during execution");
+                RunOutput { exit_code: 0, stdout: "test result: ok. 1 passed; 0 failed; 0 ignored".into(), stderr: String::new() }
+            };
+            let hooks = Hooks { lean_version: &|| "Lean (version 4.33.0)".into(), rustc_version: &|| "rustc 1.90.0".into(), run: &run };
+            assert!(build_receipt_with(F2_CHECK, &[], &tmp.0, &hooks).unwrap_err().contains("bound files changed"));
+        }
+    }
+
+    #[test]
+    fn skipped_or_dirty_current_runs_cannot_claim_verified_execution() {
+        let tmp = current_fixture();
+        let init = Command::new("git").args(["init", "-q"]).current_dir(&tmp.0).output().unwrap();
+        assert!(init.status.success());
+        let run = |_: &str, _: &Path, _: &[String]| RunOutput {
+            exit_code: 0, stdout: "SKIP gated proof
+ test result: ok. 1 passed; 0 failed; 0 ignored".into(), stderr: String::new()
+        };
+        let hooks = Hooks { lean_version: &|| "Lean (version 4.33.0)".into(), rustc_version: &|| "rustc 1.90.0".into(), run: &run };
+        let receipt = build_receipt_with(F2_CHECK, &[], &tmp.0, &hooks).unwrap();
+        assert_eq!(receipt["result"], "FAIL");
+        assert_eq!(receipt["skipped"], 1);
+        assert_eq!(receipt["worktree_clean_for_bound_files"], false);
+        assert!(receipt_problems(&receipt, F2_CHECK, &[], &tmp.0).iter().any(|p| p.contains("bound files were not clean")));
+    }
+
+    #[test]
+    fn recording_a_current_replay_keeps_the_previous_current_receipt_frozen() {
+        let tmp = checks_g09::lean_mutation::TempDir::new("current-receipt-path");
+        let original = format!("{RECEIPT_DIR}/current/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &original, "historical receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&original));
+        let prior = format!("{RECEIPT_DIR}/current/v2/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &prior, "previous versioned receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&prior));
+        let third = format!("{RECEIPT_DIR}/current/v3/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &third, "v3 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&third));
+        let fresh = new_current_receipt_path(F2_CHECK, &tmp.0);
+        assert_ne!(fresh, tmp.0.join(&third));
+        assert_ne!(fresh, tmp.0.join(&original));
+        assert_ne!(fresh, tmp.0.join(&prior));
+        std::fs::create_dir_all(fresh.parent().unwrap()).unwrap();
+        std::fs::write(&fresh, "fresh replay receipt bytes").unwrap();
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), fresh);
+        assert_eq!(std::fs::read_to_string(tmp.0.join(third)).unwrap(), "v3 receipt bytes");
+        assert_eq!(std::fs::read_to_string(tmp.0.join(original)).unwrap(), "historical receipt bytes");
+        assert_eq!(std::fs::read_to_string(tmp.0.join(prior)).unwrap(), "previous versioned receipt bytes");
+    }
+
+    #[test]
+    fn durable_logs_preserve_each_attempt_and_fail_on_unwritable_directory() {
+        let tmp = checks_g09::lean_mutation::TempDir::new("gated-run-logs");
+        let output = RunOutput { exit_code: 7, stdout: "failed mutation\n".into(), stderr: "compiler error\n".into() };
+        for _ in 0..2 {
+            save_run_output(&tmp.0, F2_CHECK, &["OMEGA_TEST_LEAN_MUTATIONS".into()], &output).unwrap();
+        }
+        let attempts: Vec<_> = std::fs::read_dir(&tmp.0).unwrap().map(|entry| entry.unwrap().path()).collect();
+        assert_eq!(attempts.len(), 2);
+        for attempt in attempts {
+            assert_eq!(std::fs::read_to_string(attempt.join("stdout.log")).unwrap(), output.stdout);
+            assert_eq!(std::fs::read_to_string(attempt.join("stderr.log")).unwrap(), output.stderr);
+            let value: Value = serde_json::from_slice(&std::fs::read(attempt.join("run.json")).unwrap()).unwrap();
+            assert_eq!(value["exit_code"], 7);
+            assert_eq!(value["command"], json!(expected_command(F2_CHECK)));
+        }
+        fixture_write(&tmp.0, "regular-file", "cannot be a directory");
+        assert!(save_run_output(&tmp.0.join("regular-file"), F2_CHECK, &[], &output).is_err());
     }
 
     #[test]

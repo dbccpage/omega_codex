@@ -20,13 +20,13 @@
     {
       "content_sha256": "f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14",
       "kind": "local_disk",
-      "path": "code/rust/src/ravera_dfm/lib.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b",
       "kind": "local_disk",
-      "path": "code/rust/src/ravera_dfm/main.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/main.rs",
       "role": "rust_implementation"
     },
     {
@@ -55,7 +55,7 @@
     "N20",
     "N23"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For rational 2-by-2 matrices on the triangle rooted at vertex 0 with tree links 01 and 12 and chord 02, fix the root gauge to the identity and supply right inverses for the two tree links and the two non-root gauge matrices. The prescribed ordered matrix dressing sends both gauged tree links to the identity and leaves the dressed chord equal to U02 * (U12_inv * U01_inv).",
   "statement_sha256": "dca6f3303f6e7b7f3551dc52cc0090acc2455289c537f260bf6ff279256c16c7",

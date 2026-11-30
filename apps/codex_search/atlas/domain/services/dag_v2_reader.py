@@ -5,11 +5,13 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
 import json
-from typing import Any, Mapping, Sequence
+from collections.abc import Mapping, Sequence
+from dataclasses import dataclass
+from typing import Any
 
 from ..rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from .reading_tabs import READING_TABS_CSS, READING_TABS_JS
 
 ATLAS_25_MANIFEST: tuple[tuple[str, str, str], ...] = (
     ("PROVENANCE.json", "json", "External-source provenance register and digests."),
@@ -184,14 +186,16 @@ def validate_pilot_source_manifest(manifest: Mapping[str, Any]) -> Result[dict[s
                         f"Output {out.get('output_id')} on {cid} has unresolved source dependencies.",
                     )
                 )
-        if cid == "DER-49":
-            if page.get("page_mode") != "discrepancy_audit" or page.get("correspondence_status") != "UNRESOLVED":
-                return Err(
-                    Refusal(
-                        AtlasErrorCode.VALIDATION_ERROR,
-                        "DER-49 must remain page_mode='discrepancy_audit' with correspondence_status='UNRESOLVED' while mismatch remains.",
-                    )
+        if cid == "DER-49" and (
+            page.get("page_mode") != "discrepancy_audit"
+            or page.get("correspondence_status") != "UNRESOLVED"
+        ):
+            return Err(
+                Refusal(
+                    AtlasErrorCode.VALIDATION_ERROR,
+                    "DER-49 must remain page_mode='discrepancy_audit' with correspondence_status='UNRESOLVED' while mismatch remains.",
                 )
+            )
 
     return Ok({"validated_pages": list(PILOT_CLAIM_IDS), "edition_revision": manifest.get("edition_revision", "")})
 
@@ -586,6 +590,7 @@ header{{display:flex;justify-content:space-between;align-items:center;gap:12px;b
 pre{{white-space:pre-wrap;word-break:break-word;margin:0;font:13px/1.45 Consolas,monospace}}
 footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}}
 @media(max-width:720px){{.row{{grid-template-columns:1fr}}header{{flex-direction:column;align-items:flex-start}}}}
+{READING_TABS_CSS}
 </style>
 </head>
 <body>
@@ -735,17 +740,18 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
     }});
   }}
 
+{READING_TABS_JS}
   function renderTab(node){{
     const pane = document.getElementById("tab-pane");
     pane.replaceChildren();
     const activeButton = document.querySelector('#tabs [aria-selected="true"]');
     pane.setAttribute("aria-labelledby", activeButton.id);
     const pre = document.createElement("pre");
-    function showSources(title, records) {{
+    function showSources(title, records, container = pane) {{
       if (!records.length) return;
       const heading = document.createElement("h3");
       heading.textContent = title;
-      pane.appendChild(heading);
+      container.appendChild(heading);
       const list = document.createElement("ul");
       for (const record of records) {{
         const path = record.file || record.path;
@@ -753,10 +759,15 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
         const parts = path.split("/");
         if (parts.some(part => part === "" || part === "." || part === "..")) continue;
         const item = document.createElement("li");
-        const label = path + (record.target ? " · " + record.target : "");
+        const label = record.label || path + (record.target ? " · " + record.target : "");
         if (DATA.source_base_href) {{
           const a = document.createElement("a");
-          a.href = DATA.source_base_href + parts.map(part => encodeURIComponent(part)).join("/");
+          const base = /^[0-9a-f]{{40}}$/.test(record.revision || "")
+            ? DATA.source_base_href.replace(DATA.edition_revision + "/", record.revision + "/")
+            : DATA.source_base_href;
+          const lines = Number.isInteger(record.start_line) && Number.isInteger(record.end_line)
+            ? "#L" + record.start_line + "-L" + record.end_line : "";
+          a.href = base + parts.map(part => encodeURIComponent(part)).join("/") + lines;
           a.textContent = label;
           item.appendChild(a);
         }} else {{
@@ -764,15 +775,13 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
         }}
         list.appendChild(item);
       }}
-      if (list.children.length) pane.appendChild(list);
+      if (list.children.length) container.appendChild(list);
     }}
-    if(activeTab === "Prose"){{
-      pre.textContent = node.statement + "\\n\\nTerms (holds_on): " + (node.holds_on.join(", ") || "none")
-        + "\\nMedia availability: " + JSON.stringify(node.media_availability, null, 2);
-    }} else if(activeTab === "Math"){{
-      pre.textContent = "Statement (" + node.statement_sha256 + "):\\n" + node.statement
-        + "\\n\\nReviewed routes:\\n" + JSON.stringify(node.reviewed_routes || [], null, 2);
-    }} else if(activeTab === "Lean"){{
+    if (activeTab === "Prose" || activeTab === "Math") {{
+      renderReadingTab(pane, node, activeTab, showSources);
+      return;
+    }}
+    if(activeTab === "Lean"){{
       pre.textContent = "Status: " + node.media_availability.lean + "\\n" + JSON.stringify(node.media.lean, null, 2);
     }} else if(activeTab === "Rust"){{
       pre.textContent = "Rust Implementation (" + node.media_availability.rust_implementation + "):\\n"
@@ -780,8 +789,40 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
         + "\\n\\nRust Checks (" + node.media_availability.rust_checks + "):\\n"
         + JSON.stringify(node.media.rust_checks, null, 2);
     }} else if(activeTab === "Connections"){{
-      pre.textContent = "Edges:\\n" + JSON.stringify(node.connections, null, 2)
-        + "\\n\\nPresentation Transitions:\\n" + JSON.stringify(node.presentation_transitions || [], null, 2);
+      const connections = readingText("div", "", "reading");
+      connections.appendChild(readingText("p", "Follow a connected node to read its claim. Arrows and relation labels follow the recorded graph."));
+      for (const [heading, incoming] of [["Incoming connections", true], ["Outgoing connections", false]]) {{
+        connections.appendChild(readingText("h3", heading));
+        const edges = (node.connections || []).filter(edge => incoming ? edge.to_id === node.id : edge.from_id === node.id);
+        if (!edges.length) {{
+          connections.appendChild(readingText("p", "No recorded " + heading.toLowerCase() + "."));
+          continue;
+        }}
+        const list = document.createElement("ul");
+        for (const edge of edges) {{
+          const peerId = incoming ? edge.from_id : edge.to_id;
+          const peer = byId[peerId];
+          const item = document.createElement("li");
+          const label = peerId + (peer ? " · " + peer.title : " · absent from this edition");
+          const link = readingText(peer ? "a" : "span", label);
+          if (peer) {{
+            link.href = "#" + encodeURIComponent(peerId);
+            link.setAttribute("data-peer-id", peerId);
+          }}
+          item.appendChild(link);
+          item.appendChild(readingText("p", edge.from_id + " → " + edge.to_id + " · " + edge.kind
+            + " · " + (edge.is_deductive ? "deductive" : "reading or context") + " · gate=" + edge.gate_status));
+          if (edge.note) item.appendChild(readingText("p", edge.note));
+          list.appendChild(item);
+        }}
+        connections.appendChild(list);
+      }}
+      const raw = readingDisclosure("Raw connection records");
+      pre.textContent = JSON.stringify({{edges: node.connections || [], presentation_transitions: node.presentation_transitions || []}}, null, 2);
+      raw.appendChild(pre);
+      connections.appendChild(raw);
+      pane.appendChild(connections);
+      return;
     }} else {{
       pre.textContent = JSON.stringify({{
         edition: DATA.edition_revision,
@@ -790,49 +831,18 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
         discrepancy_record: node.discrepancy_record,
         taxonomy_review: node.taxonomy_review,
         obligation_outcomes: node.obligation_outcomes || [],
+        reviewed_routes: node.reviewed_routes || [],
         external_credits: node.external_credits || []
       }}, null, 2);
     }}
     pane.appendChild(pre);
-    if (activeTab === "Prose") {{
-      showSources("Prose sources", node.media.prose);
-      const pilot = (DATA.pilot_pages || []).find(page => page.id === node.id);
-      if (pilot) {{
-        const exports = [
-          [pilot.href, "Read the illustrated derivation"],
-          [pilot.markdown_href, "Markdown"],
-          [pilot.json_href, "JSON"],
-          [pilot.bibtex_href, "BibTeX"]
-        ];
-        for (const [href, label] of exports) {{
-          if (typeof href !== "string" || !href || href.includes(":") || href.startsWith("//") || href.includes("\\\\")) continue;
-          const a = document.createElement("a");
-          a.className = "tab-link";
-          a.href = href;
-          a.textContent = label;
-          pane.appendChild(a);
-        }}
-      }}
-    }} else if (activeTab === "Lean") {{
+    if (activeTab === "Lean") {{
       showSources("Lean source", node.media.lean);
     }} else if (activeTab === "Rust") {{
       showSources("Implementation", node.media.rust_implementation);
       showSources("Checks", node.media.rust_checks);
     }} else if (activeTab === "Receipts") {{
       showSources("Registered receipts", (node.receipt_paths || []).map(path => ({{path}})));
-    }} else if (activeTab === "Connections") {{
-      const list = document.createElement("ul");
-      for (const edge of node.connections) {{
-        const peer = edge.from_id === node.id ? edge.to_id : edge.from_id;
-        if (!Object.hasOwn(byId, peer)) continue;
-        const item = document.createElement("li");
-        const a = document.createElement("a");
-        a.href = "#" + encodeURIComponent(peer);
-        a.textContent = peer + " · " + edge.kind + " · " + edge.gate_status;
-        item.appendChild(a);
-        list.appendChild(item);
-      }}
-      pane.prepend(list);
     }}
   }}
 
@@ -928,10 +938,10 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
 
 __all__ = [
     "ATLAS_25_MANIFEST",
-    "Atlas25CustodyReport",
-    "AtlasFileRecord",
     "EXPECTED_FORMAT_COUNTS",
     "PILOT_CLAIM_IDS",
+    "Atlas25CustodyReport",
+    "AtlasFileRecord",
     "PilotStalenessReport",
     "build_thin_heatmap_model",
     "evaluate_pilot_staleness",

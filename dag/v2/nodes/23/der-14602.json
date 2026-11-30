@@ -29,7 +29,7 @@
     {
       "bound_sha256": "05d05a166c41e809484b50b2b52c284e494dd0fff770570fa7612e01f96be8a3",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_quantum_stage6.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_quantum_stage6"
@@ -37,7 +37,7 @@
     {
       "bound_sha256": "e9b4cf2854d97ca22655f166197f12c2e9d51fdfd8e9496eb27d913c02b875e8",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_quantum_stage6_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_quantum_stage6_mutations.json",
       "role": "rust_check",
@@ -46,7 +46,7 @@
     {
       "content_sha256": "749c1ede311af7ebabf5b99c9679540b66b56275aa21d6f560fb371c8c9611f5",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/quantum_stage6.rs",
+      "path": "code/rust/spine/information/quantum_stage6.rs",
       "role": "rust_implementation"
     },
     {
@@ -84,7 +84,7 @@
     "N27",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/QuadraticPathHolonomy.lean (formal distinction and algebraic bridge; imports WitnessedDifference.QuadraticPathSum and WitnessedDifference.GraphTallyCohomology; dependencies within propext and Quot.sound; stakes no generic sign-problem claim and no numerical turn-scale constant): defines walkPhase C z turnLen G gamma := iph C z turnLen (Walk.tally gamma) over any PhaseCarrier A, establishing multiplicative concatenation transport (walkPhase_nil, walkPhase_append), endpoint-only phase dependence whenever classOf G G.w = zeroClass G (walkPhase_exact_indep), relative interference phase between coterminal walks via closed-loop tally gamma1 * gamma2^{-1} (relative_phase_eq_loop_tally), and closed-loop phase invariance across cohomologous 1-cochains (loop_phase_cohomologous_eq). Instantiates quadDiamondGraph a (4 places, 4 links, compCount = 1, cycle rank k = 1) with chord coordinate 2 * a (quadDiamond_compCount, quadDiamond_h1_coord, quadDiamond_h1_nonzero, quadDiamond_exact_iff_a_zero) and identifies the m-branch walk-phase sum on quadMiddleGraph m a x0 x2 with QuadraticPathSum.quadratic_middle_sum_general (midBranchWalk_tally, quadMiddleGraph_sum_eq_quadratic_middle_sum_general). Integer-only Rust replay computes Stage 5 H^1(G; Z) cycle ranks across quadDiamondGraph, quadMiddleGraph, and T-step lattice graphs over Z/n (n = 3, 4, 5, T = 2, 3: b1 = 10, 16, 21, 33, 36, 56) alongside cyclotomic middle sums.",
   "statement_sha256": "6eb0fc717621e5fb3a077664ed19dd001e1241754eeec9cc39cb3cda73200cb1",

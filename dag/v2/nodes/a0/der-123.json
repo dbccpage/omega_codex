@@ -52,7 +52,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -60,7 +60,7 @@
     {
       "bound_sha256": "00488dad81d748df7cb5e60a333b1cfb2fcf637a38189e33a553f1fa195b1eea",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_scoped_authorization_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_scoped_authorization_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_scoped_authorization_mutations"
@@ -97,7 +97,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/ScopedAuthorization.lean (core-only reconstruction of 19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Policy.lean and Chain.lean, with the textbook units 08, 10 and 11 read for labels; layer formal distinction): the response policy asserts a claim iff the family Knows it and otherwise demurs with a retained residual list (respond_assert_iff, respond_demur_iff); a demurral carries a pair of data with equal signatures and unequal claim (demur_carries_witness); the demurred claim, with unsettled data marked 0 and settled values shifted by one, is always known and has no mark on D iff the claim is known (demurred_known, demurred_total_iff). Under the named admission ScopedSound, a hypothesis on the rule, no rule authorizes a claim with a residual (scoped_sound_refuses_residual), knowsB is ScopedSound and every ScopedSound rule authorizes only what knowsB authorizes (knowsB_scoped_sound, scoped_sound_le_knowsB). On a nonempty carrier knowsB authorizes two constant claims that agree nowhere (authorization_not_correctness) and every family knows two claims that agree nowhere (determination_not_truth); agreement is a further question (truth_is_a_further_question) and with the target admitted as a member agreement gives knowledge and agreement is known (truth_from_admitted_target, agreement_known_of_admitted). For pair claims, sameness is never supported, apartness never refuted, supported apartness and refuted sameness persist under extension, every family has an extension refuting sameness of distinct data, and sameness survives all extensions iff x = y (same_never_supported, apart_never_refuted, apart_persists, same_refuted_persists, same_never_established, same_survives_iff_eq); sameRel [] 0 1 holds and sameRel [id] 0 1 fails (identity_not_absolute). Negative fixtures: an always-authorizing rule is not ScopedSound (unsound_rule_exists); the empty carrier (no_correctness_on_empty_carrier, empty_carrier_no_determination_gap); no admitted target (agreement_not_known_without_target). No minimum is claimed. Admissions without a catalog key, named in the module: ScopedSound as a hypothesis, the 0 mark, the admitted target, the supplied indicator member, the three-valued Outcome. The words knows, authorization, determination and truth are labels for definitions. Differences from the source: knowsB is decide of Knows; residual_answerable is imported from FamilyKnowledge; evidence_is_not_a_digest is not carried. OPEN/OWED: any rule beyond scoped soundness, any derivation of ScopedSound.",
   "statement_sha256": "6edda694731a47f6abb12f80b2235782460b7b3735d45afb4eddb59b6698c777",

@@ -29,7 +29,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -39,7 +39,7 @@
   "claim_role": "characterization",
   "code": "CW-M29-INSTITUTIONS-CORE",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -55,7 +55,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.InstitutionsCore, 8 theorems check the following. An admitted relation that preserves an invariant cannot relate states that the invariant separates. A question is recoverable from a summary exactly when it is constant on the summary fibres of the actual image, for one question and for a profile of questions. A side record recovers a question exactly when the question is constant on states with equal summary and equal side value, so distinct answers on one summary need distinct side codes. The equalities a = b and b = c with c different from a are contradictory, and a jointly acceptable action is acceptable to each party. This is the Paper 002 core with the image as a quotient, and InquiryBoundary imports it. Axioms used are within propext and Quot.sound.",
   "statement_sha256": "7ead22ecdcbf3ce1724c0c4eabb898973ed11b3ff26becda6423d262dcbc13e0",

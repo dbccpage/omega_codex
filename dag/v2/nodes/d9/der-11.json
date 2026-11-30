@@ -34,9 +34,9 @@
       "role": "secondary_lean_source"
     },
     {
-      "bound_sha256": "935c7110c2a3b6a6e794a7cba1012babee47a97b8db336558816a71395096e47",
+      "bound_sha256": "9fa98321052dca39a4c3603d83207a697fc7b7f3be7adb2f51afe49042fa381f",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_lggr_finite_decoder_recovery"
@@ -135,7 +135,7 @@
     "RT-05",
     "RT-10"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Over any finite history list H : List Hist with DecidableEq V, state factors through report on H iff state is constant on report-fibers, realized constructively by first-match lookup decodeFin without Classical.choice (OQ-06); on the report image of H, decodeFin is invariant under list reordering/duplication and fallback default changes, while off-image queries return defaultS (RT-10); global UnaryCongruent S phi is equivalent to fiber constancy across all finite lists D : List alpha, whereas fiber constancy on a single fixed list D = [false] is strictly weaker (RT-05).",
   "statement_sha256": "f4681fd57585656712dba3c593d87055b139f44a9cb771ee549ec18bc21776e1",

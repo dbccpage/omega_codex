@@ -50,7 +50,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -58,7 +58,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -66,7 +66,7 @@
     {
       "content_sha256": "301b0d29ff42c4ec38251d2eb2a2772410b12005856ac5b4139a5fe10bbade09",
       "kind": "local_disk",
-      "path": "code/rust/src/presentation/observers/histories.rs",
+      "path": "code/rust/presentation/observers/histories.rs",
       "role": "rust_implementation"
     },
     {
@@ -84,7 +84,7 @@
     {
       "content_sha256": "15aba8624a7c5fd037f577ff074e5c093df00806f3ed33e3efd46cdd1f009a37",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/observer_completion.rs",
+      "path": "code/rust/wdp/observer_completion.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -122,7 +122,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Evaluating future observations from finite histories requires optimizing cost across transition graphs with state restoration. In the declared 8-state model, optimal observation costs satisfy $15/4 < 4 < 6$.",
   "statement_sha256": "6aa88b91cf9d8c7b15a010e3314b9af9f125de576403475395fc8bdb2b6ea9fd",

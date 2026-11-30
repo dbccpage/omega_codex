@@ -28,9 +28,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4ebb0a10fd3b7a36acc6680ce141aef620403c13723c60f824483bc4d9b1ef79",
+      "content_sha256": "941084677485557c70e675d397fa6d03245ed0cae09d7cb616731cd778f52575",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/entanglement.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/information/entanglement.rs",
       "role": "document_reference"
     }
   ],
@@ -38,7 +38,7 @@
   "claim_role": "verification",
   "code": "INTAKE-RESULT-4689",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Cayley hyperdeterminant three-tangle: GHZ 1, W 0.",
   "statement_sha256": "bcaaf3fb8687ef026f0a9df209cb90f22f58dea3d33e9a91ac2e42cc6ef07ab1",

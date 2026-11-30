@@ -30,7 +30,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     },
     {
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The 108 evidence records reference 102 distinct loss files. The totals are 810 WEAKENED, 307 PRESERVED, 182 UNKNOWN and 103 DROPPED. All 102 disclose the supplied challenge and 98 disclose externally decided values.",
   "statement_sha256": "e301eb91e0ab1af7db96c17ce2d6fd565cff5d90cb2d9f57943d1f1788c98376",

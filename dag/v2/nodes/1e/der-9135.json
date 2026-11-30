@@ -28,7 +28,7 @@
     {
       "bound_sha256": "d9435d771954c7540127791d27996517e71df0b55d10741f36ccdb8587dddee5",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/src/bin/check_acquisition_minimax.rs",
+      "file": "code/rust/checks/checks_g06/bin/check_acquisition_minimax.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_acquisition_minimax"
@@ -36,23 +36,23 @@
     {
       "content_sha256": "fe94a8f7ed7269aea2ddeb3b0c0dce7472e0866a68a28c2d2a3b27ffe88cf006",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g06/src/acquisition_minimax.rs",
+      "path": "code/rust/checks/checks_g06/acquisition_minimax.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "d181fbf6464550dd45fe7e0b1c42d9e4d993dd7479f98d83e3582d76a8106ea1",
+      "content_sha256": "5c1ad7965f360e7fdbcbadcf2b09c4d773be1465cbe5a64e0c4d5e0ecda744c7",
       "kind": "local_disk",
-      "path": "code/rust/src/tools/der117_bridge/main.rs",
+      "path": "code/rust/tools/der117_bridge/main.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "ba9e4ba7315c9a39ae2a869c89d39775b6b3e844a8e74daecdb512c8826944e2",
       "kind": "local_disk",
-      "path": "code/rust/src/tools/der117_bridge/build.rs",
+      "path": "code/rust/tools/der117_bridge/build.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -95,7 +95,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In a declared residual-family model, a plan may stop at a common admissible action. A priced read either has the same state as its only child or has at least two children of smaller natural rank. Under exact local Bellman row conditions, a row fits a budget exactly when a finite deterministic plan fits it. A finite value is the least feasible worst-case additive observation cost and a missing value denotes impossibility in the model. Lean checks these statements and the seven nonempty DER-117 three-way rows, with minimum cost 1 for choosing a common action. Rust runs the existing Codex solver and the unchanged source-pinned Anomalon module on identical action and observation tables. The solvers agree on value, selected observation and terminal action for 147,484 nonempty rows across 16,388 requests, and on the full-mask budget verdicts. The reference verifier rejects eight certificate corruptions. The seven three-way Lean row values and choices agree with both Rust solvers. The action tables, outcomes and prices are supplied. Dispatch authority, arbitrary-input Rust-to-Lean translation and empirical outcomes are outside the result.",
   "statement_sha256": "eb53affc2a148ac917accbc59c03895a9297213270dd6cb5d0d10f81dd777d8b",

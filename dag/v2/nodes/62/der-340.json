@@ -116,7 +116,7 @@
     {
       "bound_sha256": "98d4d587f6a7fe42873cc9e9e748fd9386c442bbd2e564ebcf0a906bbf8eabf2",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/priced_observation_digests.rs",
+      "file": "code/rust/checks/checks_g09/tests/priced_observation_digests.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/priced_observation_digests.json",
       "role": "rust_check",
@@ -125,7 +125,7 @@
     {
       "bound_sha256": "9b3f87ed91deeb5e44c9f1cc0b625386349d2f2cbc42afafe093157d88580176",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_priced_observation_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_priced_observation_mutations.json",
       "role": "rust_check",
@@ -206,7 +206,7 @@
     "N28",
     "N30"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For a finite state set and finite shelf of deterministic state-preserving measurements with natural-number prices, a fixed suite suffices exactly when it hits the separating set of every equal-report, different-answer pair. The minimum fixed cost is the least sum of member prices over sufficient suites. On each free-report fiber the Bellman value is the minimum worst-case summed read price over correct finite deterministic trees and is attained when finite. The report-first adaptive optimum is the maximum of the fiber optima and is at most the fixed optimum. Both optima are finite exactly when no equal-report, different-answer pair is indistinguishable by the entire shelf. Positive common price scaling preserves the rational costs and optimal choices. Lean establishes these claims. Rust checks the source receipt, statement digests and proof mutations. OBL-04 is closed for the declared finite scope. The Anomalon comparison archived in PR #97 reports zero disagreements on 376,306 instances across F, H and three named witnesses, with Fano evaluated for fixed suites only. The pinned mutation report records detection of the tie-break, max-to-min and off-by-one changes inside F and a clean run after reverting them.",
   "statement_sha256": "9ffad7e0a81045eda244cf2add17cb309064f00c91118550ef5ca59e1d7c56eb",

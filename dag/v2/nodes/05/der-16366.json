@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "bfe38af109a618b13277a13fc351483462886c4721fbb9247337c70970133ee6",
+      "bound_sha256": "247cb6e0f109537fb66b8e68aa3d4a3a18b3df455358475f42e2f8697a8cb3c2",
       "crate": "tfqm_engine_integration_tests",
       "file": "code/rust/tests/ready_followup.rs",
       "kind": "rust_check",
@@ -11,7 +11,7 @@
     {
       "content_sha256": "51bd38a86f24355178081a7df7c437c9481b1c4ca5fcb7d0033fb04a91912957",
       "kind": "local_disk",
-      "path": "code/rust/src/sheaf_theory/src/empirical_presheaf/parity.rs",
+      "path": "code/rust/sheaf_theory/empirical_presheaf/parity.rs",
       "role": "rust_implementation"
     },
     {
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "A choice of x₀ forces the other bits by xᵢ₊₁=xᵢ xor tᵢ. The two arc solutions matching on the shared path glue around the closing edge exactly when xor(t)=0. In that case the two global assignments with weights ½ reproduce each uniform edge law and NCF=1. For odd parity every deterministic assignment hits a zero cell, so every feasible packing coefficient vanishes and NCF=0. The checks enumerate all 8+16+32 targets and verify the packing values.",
   "statement_sha256": "47f5f260e25fad49a9d574eb2ad5c6c09423d5e23365086178fb21fd1024014a",

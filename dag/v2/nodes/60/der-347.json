@@ -35,7 +35,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -43,14 +43,14 @@
     {
       "bound_sha256": "b2077369bcd064aab6b43e61be569db2201876cbc82dca4f65e065cf9ec75c14",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_quadratic_path_sum_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_quadratic_path_sum_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_quadratic_path_sum_mutations.json",
       "role": "rust_check",
       "target": "test:test_quadratic_path_sum_mutations"
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -60,7 +60,7 @@
     {
       "content_sha256": "13586c370ac7d77f194177867b0bf9825e4ff8b82fca6830c3325411d216a7c0",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/quadratic_path_sum.rs",
+      "path": "code/rust/spine/succession/quadratic_path_sum.rs",
       "role": "rust_implementation"
     },
     {
@@ -112,7 +112,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/QuadraticPathSum.lean (new statements for the fifth slice of the study 'where action first appears' of 2026-11-13; nothing copied from a legacy repository; only import WitnessedDifference.PathSum (DER-344), whose AmpCarrier, sum and its list laws, sq and intAmps are used, and through it PhaseCarrier and pow of DER-343; formal statements on declared finite lists; none is an operational specification or a performed witnessing, and none is a statement about a physical system, an integral, a limit or an equation of motion). Supplied and not derived: the quadratic cost a ((x - x0)^2 + (x2 - x)^2) with integers a, x0, x2; the carrier AmpCarrier in which amplitudes add (path_amplitude_carrier, OWE-118), whose product is not assumed commutative; in the general statements an element z with pow z n = one. No statement says z is primitive. (1) Integer phase. iph z n k is pow z of the residue of the integer k modulo n. Adding a multiple of n to k does not change it (iph_add_turns), and with n > 0 and pow z n = one it sends sums to products (iph_add). (2) Shift. A sum over a list respects equality on the members of the list (sum_congr_mem). The sum of f ((x + 1) mod (n + 1)) over x < n + 1 is the sum of f (sum_shift_one). For g : Int -> A with g (y + n) = g y for all y, the sum over x < n of g (x + c) is the sum of g x, for a natural number c (sum_shift) and for an integer c with n > 0 (sum_shift_int). (3) The law. Two integer identities (quad_algebra, square_period, odd_constant) carry the algebra. General form (quadratic_middle_sum_general): if n > 0, pow z n = one and integers v, t satisfy a ((v + v - 1) + (v + v - 1)) = n t, then the sum over x < n of iph (a ((x - x0)^2 + (x2 - x)^2)) equals iph (a (v v + v v - (v + v) + 1) (x2 - x0)^2) times the sum over y < n of iph (a (y y + y y)). The second factor does not contain x0 or x2. Odd case (quadratic_middle_sum): for n = h + h + 1 the first factor is iph (a (h + 1) (x2 - x0)^2), and h + 1 is the inverse of 2 modulo n. Two units (two_units_middle_sum): for n = 2 the first factor is iph (a (x2 - x0)^2). (4) Fixtures. The Gaussian integers are built as pairs of integers with gi = (0, 1) and pow gi 4 = one (gauss, gi_turn). With n = 4 and a = 1 no integers v, t satisfy the hypothesis (four_units_no_shift), and the middle sum with ends 0 and x2 is (0, 0) for x2 in [0, 2] and (0, 4) for x2 in [1, 3] (four_units_middle_sum), so its size depends on the ends. The Eisenstein integers are built as pairs with ew = (0, 1) and pow ew 3 = one (eisenstein, ew_turn); at n = 3 and a = 1 the second factor is (-1, -2) (three_units_factor), and the law holds for all integer ends with that factor (three_units_middle_sum). Minima: none stated. Admissions: S0_lean_core_host; S5_additive_cost_target (the quadratic cost is an input); path_amplitude_carrier (OWE-118). Witnessed in the Rust mirror only, not Lean statements: for n up to 24 and |a| at most n the hypothesis has a solution v exactly when n / gcd(n, 2a) is odd; the general law on the integer group ring of the cyclic group for n up to 12. Compared and not imported: DER-175 nontrivial_sum_zero; DER-107 stationary_iff_variation (stationarity on integer polynomial weights; no theorem joins it to the factor in front). OPEN/OWED, not carried: a carrier with a primitive root for general n (OWE-49); the converse of the hypothesis and the vanishing of the middle sum for ends of one parity when n / gcd(n, 2a) is even, beyond the fixture at four units; the size of the second factor; any statement that the path through the midpoint is stationary; a conserved count and every limit.",
   "statement_sha256": "b797f27813ae780bab1d21b007418a5dc4f8b48b24154216cd20c05b5c6d4fc7",

@@ -31,7 +31,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -39,13 +39,13 @@
     {
       "bound_sha256": "ff1b00e7a8466aa06d3053a2db624d75e5c6ab4e09ff00a898e82fe6c9133309",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_report_grounded_improvement_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_report_grounded_improvement_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_report_grounded_improvement_mutations"
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -55,7 +55,7 @@
     {
       "content_sha256": "1657ab8f2ef5c68697f3a580b135b40599cf7162b3fca89904c03afafc2ec51a",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/report_grounded_improvement.rs",
+      "path": "code/rust/spine/information/report_grounded_improvement.rs",
       "role": "rust_implementation"
     },
     {
@@ -107,7 +107,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/ReportGroundedImprovement.lean (core-only reconstruction of CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean and ReviewCountermodels.lean, with the charged horizon written fresh against the unelaborated Mathlib text of papers/research/source_repo_support/quantum_relational_rsi/OmegaQuantumRelationalRsi/Core.lean; layer structural obstruction (DAG layer string 3_POST_SEAL_SEPARATION_AND_RETENTION, that of the parent), no reading beyond the stated relation): for a transitive strict relation gt and a chain improving at every step below m, gt holds between any two of the first m+1 states (chain_dominates); if gt is also irreflexive and grounded in a report (invariant when either argument is replaced by a state of equal report), the reports along the chain are pairwise different (report_collision); with every report below n, no trajectory improves at every step k < n (finite_carrier_bound, no decidability needed, via pigeonhole_inj_le of OmegaCodex.ProfilePreorderAndGenerator), with the existence form under DecidableRel gt (finite_carrier_bound_exists); for every n >= 1 the capped-report relation (grounded, irreflexive and transitive by capDom_grounded, capDom_irrefl, capDom_trans) has reports below n and improves at every step k+1 < n, so n is not replaceable by n-1 (finite_carrier_bound_sharp); if every improvement strictly lowers a Nat budget B, some step k < B 0 + 1 fails (budget_horizon) and combined, some step k < min n (B 0 + 1) fails (charged_horizon), both parts of the minimum being attained (charged_horizon_sharp, carrier_binding_instance, budget_binding_instance). Task: keep improving strictly; comparison class: trajectories Nat -> S under grounded irreflexive transitive gt with reports below n (and charged to a falling budget for the horizon); cost measure: number of consecutive improving steps. Negative fixture: with one report value, gt y x := x < y on Nat and the identity trajectory is irreflexive, transitive, improves at every step and is not grounded (grounding_necessary). Differences from the source: the finite-prefix form replaces the infinite trajectory and the DecidableEq carrier list; the legacy bound k <= card is not sharp and the sharp form is k < n; every improvement is charged directly, with no purification predicate (the monotone-budget hypothesis belongs to the omitted lift_budget lemmas); no Fintype. Admissions: Lean core host, supplied state type, strict relation and report map, grounding and charging as hypotheses, report carrier {0..n-1} in Nat. OPEN/OWED: succ_is_structurally_aligned (alignment countermodel, not carried; grounding_necessary corresponds to growing_trajectory_is_not_report_grounded); the purification-event count; the statement that a finite alphabet does not bound histories is prose only.",
   "statement_sha256": "f856c39198f0aeacd2c9c852115f1d03ee874aa382a35c1f45be62cac10d7724",

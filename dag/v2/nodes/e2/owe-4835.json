@@ -15,7 +15,7 @@
     {
       "content_sha256": "463dfa2c40bfea14bac4ff8fcd92046181a52ea943df555ac74470faff0d6c23",
       "kind": "local_disk",
-      "path": "code/rust/src/mub/examples/grade_one_remaining.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/mub/examples/grade_one_remaining.rs",
       "role": "document_reference"
     }
   ],
@@ -39,7 +39,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "DER-24835. For all 341 ordered families with zero through four fibres of size 0–3, independent Cartesian enumeration agrees with mixed-radix rank and unrank at every index. The empty product has one section and an empty fibre gives zero. The replay uses least-significant coordinate first. Recovered claim (low value): Finite Pi type: product of fiber sizes and mixed-radix rank/unrank of sections, checked against Cartesian enumeration for all families of up to 4 fibers of size up to 3 Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md (sha256 5d68b71e3f2d), row T:homotopy_type_theory/pi_type.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "acc36665cea995cfc5d17c0ebedae9b0d455a0ce66f79085ef8296dd8ccb71bd",

@@ -1,9 +1,9 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "84f8be14b78a163e2bbf55229eb3f83a1c3493dd7cd959c0ff21900a4d9ae6ca",
+      "bound_sha256": "bb84b6b5b3ed03e0a872d1468731cc581749b292c56db522d762bf0b815e7c44",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_snf_retirement_m1"
@@ -38,7 +38,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The contract nf.classical.3nf declares obligation 3nf.zaniolo_membership with declared status theorem_shaped. Under functional dependencies, Codd's transitive-dependence condition and Zaniolo's superkey-or-prime condition define the same schemas. The Lean checker is_3nf_compliant implements the second condition on a caller-supplied list of non-trivial dependencies. The declaration does not discharge the obligation. No Lean module in this repo states it.",
   "statement_sha256": "8b6641f4b9c17ee4913f04e59809f9bdbb9ee66d51d58b1e3baacb30c47ef6e0",

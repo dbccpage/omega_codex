@@ -38,7 +38,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "A matching hash, a diverging replay, a self-reported strategic intent, and an observed strategic flip are classed strategic deception. The same public shape with intent none and an encoder divergence is classed an encoding fault. A self-report without a trace, a hash mismatch, intent none on a strategic trace, and a divergence without a trace stay unclassified. Two records can share both public hashes and the divergence bit and still receive different classes. The authority bit on this module stays false, including beside the strategic class. These are finite records in CognitiveWarfare.Papers009to014. The report-only acceptor floor stays at DER-153.",
   "statement_sha256": "098542f649ba4d0b6b1a3d7ca45b832165e6e50fdacc7660f1075d241b9593fc",

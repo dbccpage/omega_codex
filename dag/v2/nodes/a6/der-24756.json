@@ -30,7 +30,7 @@
     {
       "content_sha256": "60e33ec1d2ac4fe6c9f4bf6c7623fce07de1ee455775e03be8b51d17e2552976",
       "kind": "local_disk",
-      "path": "code/rust/src/algebraic_fields/src/commutant.rs",
+      "path": "code/rust/algebraic_fields/commutant.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Commutant dimension: diag(0,1,2) has commutant dim 3, diag(0,0,1) has dim 5.",
   "statement_sha256": "ad566612175a850e75771c8c295f90446f556c66ac5d8f6d2b755db354e0ee99",

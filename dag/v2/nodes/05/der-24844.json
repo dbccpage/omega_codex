@@ -17,9 +17,9 @@
       ]
     },
     {
-      "bound_sha256": "183e029bbc1c1e7702a58a2b0080850de6c12ce7c7d30275a63f5cd110c5cc08",
+      "bound_sha256": "8c3474dba4d96738b9f662aff49ab691be45ffc324ba8afa367ab14c1d46c8fa",
       "crate": "checks_g04",
-      "file": "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs",
+      "file": "code/rust/checks/checks_g04/tests/grade_two_agent_5.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:grade_two_agent_5"
@@ -39,7 +39,7 @@
     {
       "content_sha256": "50f78cb443ed6f679e840f76937132906633ed9855134c4c8aeda411c94ff5e1",
       "kind": "local_disk",
-      "path": "code/rust/src/finite_probability/pfp_chain_retraction.rs",
+      "path": "code/rust/finite_probability/pfp_chain_retraction.rs",
       "role": "document_reference"
     }
   ],
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For inclusion j of the hollow tetrahedron into the solid, the degree-two source class maps to zero. Its induced rank is zero on a one-dimensional source, which obstructs a left chain inverse. The exact rational rank and retraction-equation checks also accept a filled-face control.",
   "statement_sha256": "fcd687fb76da65bfab45a8ae079e06606a28fc24806f10cffc949a9ad5e68f13",

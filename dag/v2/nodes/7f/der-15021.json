@@ -45,7 +45,7 @@
     {
       "bound_sha256": "b08382a4f49f70c7b49887845049940217cf34b59cd0f85e5d9613ee6a0ca87d",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_residue_refinement"
@@ -53,7 +53,7 @@
     {
       "bound_sha256": "2418ee2c1472cf3f16a84a8f80625cd55465d3fa77902d3558e69b1d042bb4c8",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_residue_refinement_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_residue_refinement_mutations.json",
       "role": "rust_check",
@@ -62,7 +62,7 @@
     {
       "content_sha256": "974329760107512623a05de63745b6996cc474439a12bd3f7499b13b46f0c4b0",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/residue_refinement.rs",
+      "path": "code/rust/spine/information/residue_refinement.rs",
       "role": "rust_implementation"
     },
     {
@@ -98,7 +98,7 @@
     "N28",
     "N32"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/ResidueRefinement.lean (Wave 2 Test 1c, claim_version v1; imports Reasoning.ReportClosure, Reasoning.ReportDescent, Reasoning.SummarySufficiency, and WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): separates fixed-population sampling under a fibre-constant report (Regime B) from row-preserving record growth under fixed channels (Regime C). For Regime B, constructs Option Int sampleDecode with soundness, visited exactness, unvisitedCount monotonicity, and sharp n - w_min + 1 distinct-draw coverage (sampleDecode_sound, sampleDecode_visited_exact, unvisitedCount_mono, distinct_draws_cover_all_fibres, distinct_draws_worst_case_sharp); establishes the division-free Bernoulli core (v - u)^N (v + N u) <= v^(N + 1) (nat_bernoulli_inv_bound) and exact rational bound (1 - p)^N <= 1 / (1 + N p) (q_one_sub_pow_le_inv) across three explicitly separated miss measures -- named-fibre miss, expected missing mass, and c-scaled all-fibre union miss (named_fibre_miss_bound, expected_missing_mass_bound, all_fibre_union_miss_bound) -- with the c = 2 equiprobable countercheck refuting the unscaled 1 / (1 + N p_min) all-fibre claim (two_equiprobable_fibres_refutes_unscaled_all_fibre_bound), plus without-replacement binomial domination C(n - w, N) * n^N <= C(n, N) * (n - w)^N (without_replacement_binomial_le_iid). For Regime C, establishes the exact one-record residue accounting law R_{N+1} = R_N + 2 * conflictsWithLast (record_append_residue_law), duplicate-channel stall R_t = 2 (duplicate_channel_stall), quadratic drift return family R_N = N(N - 1) refuting every C / N^k (k >= 1) polynomial decay bound (drift_return_family_quadratic_residue, drift_return_refutes_every_polynomial_decay), and fixed-capacity b-bit modulo collision for n > 2^b (fixed_capacity_modulo_collision). Replayed in exact BigInt/BigRational Rust across 818 without-replacement grid points with killed Lean mutations M04..M05.",
   "statement_sha256": "67ac356a66355237291d55169c7f905ea2679fb7a8f91827d3c295bd4b816b83",

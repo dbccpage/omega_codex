@@ -51,7 +51,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -59,21 +59,21 @@
     {
       "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_admission_replay"
     },
     {
-      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "bound_sha256": "e6e7c7a46952c6ddc96f7b4aec638b608965eb73f777f68f2f795e54ffcb954e",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_wdp_earlier_layers_suites"
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -83,7 +83,7 @@
     {
       "content_sha256": "6102cc56aeb35ec67cabf46d7b126465b049ec366c55e7a52344c82df9939750",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/finite_distinction.rs",
+      "path": "code/rust/spine/succession/finite_distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -93,7 +93,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -148,7 +148,7 @@
     "N16",
     "N22"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Wd2 formalizes finite-horizon relations and their word kernels, the no-escape equivalence, shortest separating words, endpoint-factored reports, and the greatest observation-preserving update congruence and minimal deterministic quotient. For WD2-T2, stabilization_horizon_le_card_sub_b0 establishes N ≤ cardS − b 0 for a supplied class-count sequence with strict growth before N and b N ≤ cardS. sharp_chain_general_witness exhibits a separating word of length m − 2 for m ≥ 2, and sharp_m5_bound checks selected five-state relations. Rust checks the first stable horizon on chains of sizes 2–9 and the count bound on sampled machines. Open in Lean are the class-count bridge for arbitrary finite machines and the exact first stable horizon of the sharp family. WD2-T6 is formalized by rInfinity_coarsest_congruence and minimal_deterministic_quotient_factorization.",
   "statement_sha256": "67377262cebc4fd625e42a4de0e047712befa882b5cbda8750d0e2819231ff03",

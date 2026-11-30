@@ -30,7 +30,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     },
     {
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The independent C025 checker calls verify_independent on complex floating-point arrays with tolerance 10⁻⁹. A positive discrepancy of 10⁻¹⁰ passes that numeric comparison. The exact projector-algebra routine is a separate function.",
   "statement_sha256": "6bee5b9fa4580d78b4a1053a69d6bc6bebaa4084e942121b6011f3abfbf34bae",

@@ -3,7 +3,7 @@
     {
       "bound_sha256": "3418c31656436e61fbc44ca37b2397e312c5ebd064dc91dfdac57bbb5e5e52d5",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/ir_kernel.rs",
+      "file": "code/rust/checks/normal_forms/tests/ir_kernel.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:ir_kernel"
@@ -11,7 +11,7 @@
     {
       "bound_sha256": "69229f20765341a44c954caa77d91a488e79968b64b51c53276a736929f10f37",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/ir_lowering.rs",
+      "file": "code/rust/checks/normal_forms/tests/ir_lowering.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:ir_lowering"
@@ -19,7 +19,7 @@
     {
       "bound_sha256": "4c7794189e1dcdc21e4d012275fdadf0f64d4ac412519b3825058affce231070",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/ir_pyrandom.rs",
+      "file": "code/rust/checks/normal_forms/tests/ir_pyrandom.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:ir_pyrandom"
@@ -27,7 +27,7 @@
     {
       "bound_sha256": "90a1d38f435b123f0667011f3c45f73480259852141e2304c4bca569d393cd74",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/ir_subsumption.rs",
+      "file": "code/rust/checks/normal_forms/tests/ir_subsumption.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:ir_subsumption"
@@ -35,7 +35,7 @@
     {
       "bound_sha256": "98305071ddede4c79dde373a45a8d792fb25afbb21479300c51023080a8e47aa",
       "crate": "normal_forms",
-      "file": "code/rust/src/checks/normal_forms/tests/ir_wiring.rs",
+      "file": "code/rust/checks/normal_forms/tests/ir_wiring.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:ir_wiring"
@@ -43,37 +43,37 @@
     {
       "content_sha256": "ffc4eeee008274d437b1d497b78eec5b2176685e87bd31f9136e61119637e338",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/ir/kernel.rs",
+      "path": "code/rust/checks/normal_forms/ir/kernel.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "1ca910709161fec775cd3c628b7baed70b293ddaba48015c57a69205f4a6832a",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/ir/lowering.rs",
+      "path": "code/rust/checks/normal_forms/ir/lowering.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "13fd975c8cbf5fff36ada4d0938e1063229a0edba6727b5e35bdad8ed1a1cec6",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/ir/mod.rs",
+      "path": "code/rust/checks/normal_forms/ir/mod.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "bae8e7d1efb2789ebccfb1693e7f32820862afcd6a63ad3e4f5e7dacf2bf0a5a",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/ir/pyrandom.rs",
+      "path": "code/rust/checks/normal_forms/ir/pyrandom.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "2b7dbcafcb81e93b1817b8efd6c3c8c26f181e73d90de25335c76b05cda3061e",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/ir/subsumption.rs",
+      "path": "code/rust/checks/normal_forms/ir/subsumption.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "380ac0dc9c8626c917e0ccdbfc4ab58f84f6da0493446d01b33368fea0786b2c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/normal_forms/src/ir/wiring.rs",
+      "path": "code/rust/checks/normal_forms/ir/wiring.rs",
       "role": "rust_implementation"
     },
     {
@@ -108,7 +108,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The Rust module code/rust/src/checks/normal_forms/src/ir ports the IR kernel, subsumption, pipeline wiring and the lowering to SQL text from the simplex-normal-forms Python package at source commit 17a9adf. Its 31 tests in 5 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.",
   "statement_sha256": "f720fbf710b2af03836dcc700b5fc0ebfcbd4d9f12040a1037109fa57dce29a0",

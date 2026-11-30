@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The source direction from kernel inclusion to an interpretation map uses a choice principle and is not ported. ObserverBridge remains at DER-158. The choice-free carrier fixtures are DER-10524.",
   "statement_sha256": "b73e3123ed66b4e44fd3f6406dc09005715ce0ae37e12d8810db042f06368e59",

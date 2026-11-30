@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Starting at P=diag(1,0) with Q the all-ones matrix divided by 2, the trace of the unnormalized sequential state is 1/2 for P then Q and 1/4 for Q then P.",
   "statement_sha256": "843456a5da61b1532efedc725fee357964bb097f3e620de9ede3361b5b158766",

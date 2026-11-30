@@ -31,7 +31,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -39,13 +39,13 @@
     {
       "bound_sha256": "86a58a9255ad426927e77d8e3dc11134869906b8190e783a6ca9d0b20aded5a9",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_chalmers_paths3_to_5_mainline"
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -55,7 +55,7 @@
     {
       "content_sha256": "e2e40b3135858a1bad83cf879b265fabe1fe84a143813a44365424fc5e59e952",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/cech_to_holonomy_bridge.rs",
+      "path": "code/rust/spine/information/cech_to_holonomy_bridge.rs",
       "role": "rust_implementation"
     },
     {
@@ -94,7 +94,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Bridges C5 5-qubit cycle-graph vs maximally mixed 180-entry 2-marginal report equality and 5-context stabilizer separation (unnormalized 32 vs 0; normalized 1 vs 0) with nonzero H1Z2 class, CH-07 19-sector 12-qubit triangle cocycle bounds ((9+3*sqrt(2))/16 > 5/8 > 1/2), and S3 tidal loop invariance across 1,296 vertex regaugings with zero Z2 homomorphism detectors on S0_lean_core_host and ruler_presentation_terms.",
   "statement_sha256": "81632c535d286c976b0f07ba22e9422b1d2ca14fe9404a2e99152a0e5f8c293f",

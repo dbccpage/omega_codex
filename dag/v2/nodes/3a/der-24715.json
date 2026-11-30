@@ -27,7 +27,7 @@
     {
       "bound_sha256": "5e98b86a09b546abfb5f6b1fff5cee79b212a692d83c9022c8f61e4d0cf7cf26",
       "crate": "checks_g04",
-      "file": "code/rust/src/checks/checks_g04/tests/test_gamma_reconciliation.rs",
+      "file": "code/rust/checks/checks_g04/tests/test_gamma_reconciliation.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_gamma_reconciliation"
@@ -47,7 +47,7 @@
     {
       "content_sha256": "8fe92603b505b0161aa53ba20bbf4f53130a9dd8f9ede36cf5c2b583ed2691fa",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_engine/src/solver_of_solvers.rs",
+      "path": "code/rust/wdp_engine/solver_of_solvers.rs",
       "role": "document_reference"
     }
   ],
@@ -70,7 +70,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For any finite list of rational face rows and any edge cochain, a rational combination of those rows matches all face evaluations. Thus the transpose block solves (d₁B)γ₀ = d₁ω, even with dependent rows. Every other solution differs by a kernel element.",
   "statement_sha256": "27851f7f43ac390fb320fb34740764d2a5da1bdf61fea4982b2f621635dae2e5",

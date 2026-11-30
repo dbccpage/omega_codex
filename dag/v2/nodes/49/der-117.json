@@ -42,7 +42,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -50,7 +50,7 @@
     {
       "bound_sha256": "94d61dc70148c62e4539e8703e2b29edbd75f4a5209f3a2608093f0e433e7d26",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/test_action_sufficiency_mutations.rs",
+      "file": "code/rust/checks/checks_g10/tests/test_action_sufficiency_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_action_sufficiency_mutations"
@@ -58,13 +58,13 @@
     {
       "bound_sha256": "d9435d771954c7540127791d27996517e71df0b55d10741f36ccdb8587dddee5",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/src/bin/check_acquisition_minimax.rs",
+      "file": "code/rust/checks/checks_g06/bin/check_acquisition_minimax.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_acquisition_minimax"
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -74,7 +74,7 @@
     {
       "content_sha256": "d5138b439957e72f0d7b8ed1b9afbd11b3025ec90402d09237efcdc12d3b1a8d",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/action_and_path_cost.rs",
+      "path": "code/rust/spine/information/action_and_path_cost.rs",
       "role": "rust_implementation"
     },
     {
@@ -137,7 +137,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/ActionSufficiency.lean (core-only reconstruction of CW@15df75f:lean4/Finite.lean policy_iff_fibers, documentation/programme/research_core.md sections 3-5, claims.md ACT-04 to ACT-06, fixtures/institution.json; formal distinction for the iff, structural obstruction and exact finite comparison for the fixtures; no institutional or mandate reading): over arbitrary listed carriers (P, D, Act, DecidableEq D, Bool permissions, declared default action) a listed policy pi : D -> Act with allowed p (pi (Q p)) = true for every listed p exists iff every listed p0 has an action of dflt :: acts permitted for all listed p with Q p = Q p0 (policy_iff_fibers), the policy being built by List.find? over the fiber test with fallback to the default (policy, policy_listed, policy_fiber_ok, fiberOK_iff); if acts lists every action the restriction to listed actions is dropped (policy_iff_fibers_complete); with an empty action type the fiber condition holds vacuously yet no function Unit -> Empty exists, so the default is an admission (empty_fiber_condition_vacuous, empty_action_no_policy); deciding a query q from the report is the bridge's FiberConstant over a full listing (query_policy_iff_fiberConstant). Fixture three-way-v1: permitted actions {a,b}, {b,c}, {a,c} pairwise share an action and have no common action (helly_pairwise_share, helly_no_common_action), so no policy on a constant report exists (helly_no_constant_policy), while the full two-test signature admits one (full_signature_policy). Over the 9 non-repeating adaptive trees on {t1, t2} (allTrees, allTrees_length, allTrees_complete, allTrees_nonrepeating), with cost the worst case over the three models of the total price of tests on the path, the least cost of a tree solving the acting task is 1 and of a tree solving identification is 11 (act_min_cost, identify_min_cost, with class-level forms act_min_cost_class, identify_min_cost_class); the ratio 11 to 1 is specific to this fixture and these prices. Negative fixtures: stop_not_acting, t2_alone_acting (cost 10), t1_alone_not_identifying, t2_alone_not_identifying. Differences from the source: listed carriers and find? instead of the choice principle; policy restricted to listed actions (otherwise the iff is not true as stated); the ACT-06 no-solution certificate is not carried as a general theorem and the full-signature passage is carried as an instance. Admissions: DecidableEq on reports, listed carriers, Bool-valued permissions, declared default action, deterministic truthful test table, Nat prices. OPEN/OWED: the general no-solution certificate, other fixtures, budgets, unreliable or repeated tests.",
   "statement_sha256": "b3e55f15bdb6162364f1ef848490a142bf7e0aa58bb3e686c44db31e6efd5b80",

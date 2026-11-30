@@ -19,9 +19,9 @@
       ]
     },
     {
-      "bound_sha256": "dc60a717c1da3c7d8c5b6d93b1aaf45fa0c2e68cd6ea5d9ba48f2fa20e8ad349",
+      "bound_sha256": "b9db4ae8b38cada8504c86039ae416062883d36133daad2739d38b8ee725ba61",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_snf_retirement_m9"
@@ -29,7 +29,7 @@
     {
       "content_sha256": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g03/src/bqnf_slice.rs",
+      "path": "code/rust/checks/checks_g03/bqnf_slice.rs",
       "role": "rust_implementation"
     },
     {
@@ -65,7 +65,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On a filled triangle (v0, v1, v2) with the alternating boundary d1 g = g(v1,v2) - g(v0,v2) + g(v0,v1), d1 composed with d0 is zero. The repair residual of a cochain against a potential (the source repair_op) composes additively: repairing by beta and then by alpha is repairing by alpha + beta. The zero potential is the identity repair, and every repair leaves d1 unchanged. These are d1t_d0_cancellation, repair_composition, repair_identity and repair_preserves_d1t in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-4546.",
   "statement_sha256": "50ac4a140638b21ac729de8ab58d13357c631f028accb9c680c95dac8890e8db",

@@ -31,7 +31,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -39,7 +39,7 @@
     {
       "bound_sha256": "2cd6ca79d6cd6f51ecbbb373f21c737cea046abfb82b18846d887bce1d8848a5",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_gaussian_born_and_ladder"
@@ -47,7 +47,7 @@
     {
       "content_sha256": "35d672df541ec4454f07c1e7b9d5286670525ce68b9259b5f97e7dbb07672baf",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/born_presentation_bridge.rs",
+      "path": "code/rust/spine/information/born_presentation_bridge.rs",
       "role": "rust_implementation"
     },
     {
@@ -87,7 +87,7 @@
     "N21",
     "N22"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/BornPresentationBridge.lean, checks on quarter-turn terms (OWE-10301) that the Born weight readout (a1, a2) -> a1^2 + a2^2 satisfies the c = 2 Parseval balance under H_2 while erasing relative sign needed to predict the next interference step, and constructs the nine 4 x 4 Hermitian involutions of the Mermin-Peres 3 x 3 square over Z[i], showing row/column pairwise commutativity, row products +I, column products +I, +I, -I, and refuting all 512 context-independent {+1, -1} value assignments.",
   "statement_sha256": "6a63c7c87a62cab24ecacadb17e170afdbc1894b6bc71ca66a262e33ee59340c",

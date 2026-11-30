@@ -30,7 +30,7 @@
     {
       "content_sha256": "d67d794943b41a928e7a64ac898150c88217e8e4032a51615b15b52075b2d910",
       "kind": "local_disk",
-      "path": "code/rust/src/functional/src/loss_curvature.rs",
+      "path": "code/rust/functional/loss_curvature.rs",
       "role": "document_reference"
     }
   ],
@@ -54,7 +54,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The all-ones two-by-two matrix and all-ones test vectors give bilinear pairing four with both vector infinity norms one. The entrywise sum attains four and the largest entry is one.",
   "statement_sha256": "903985abe39c6a3040c8a6fc67846dc6258a86fdc3cb8c275a4154db97839af6",

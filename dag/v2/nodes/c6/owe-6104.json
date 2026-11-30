@@ -21,7 +21,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     }
   ],
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "DER-26104. The two magma parenthesizations give 7 and 3. The literal graph answer selects edge 3 although removing any of the three cycle edges works. The cochain prompts supply no input data. Recovered claim (low value): Pilot truth: x*y=2x-y gives (3*2)*1=7 != 3=3*(2*1); graph_repair req_0 expects edge 3 though any edge of 1->2->3->1 works; cochain_defect prompts carry no data. Legacy source: pfp/infrastructure/pilot_runner.py:get_ground_truth. Listed in the legacy claim map legacy_2026-11-10/PFP-40.map.json as PFP-40/pilot-ground-truth-defects; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "dba9b5bfd9d857cbcf9c0e4d37c0010fdcd7875518cc66006a15ec929def60df",

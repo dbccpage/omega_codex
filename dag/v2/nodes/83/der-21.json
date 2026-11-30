@@ -37,7 +37,7 @@
     {
       "bound_sha256": "6f3ecb4fc73f80b1c9b02c03c3a3106fcc40507f75b2ca9a6a163ffcb3d71fa4",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
+      "file": "code/rust/checks/checks_g06/bin/profile_preorder_and_generator_models.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:profile_preorder_and_generator_models"
@@ -45,7 +45,7 @@
     {
       "bound_sha256": "5f8dfb4247e6dc2bab46a8d7be12ec7e2b1882b136c076be7f01d042b7e1d679",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
+      "file": "code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_profile_preorder_and_generator"
@@ -61,7 +61,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/distinction.rs",
+      "path": "code/rust/spine/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -71,7 +71,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -116,7 +116,7 @@
     "N15",
     "N19"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On any carrier alpha and binary relation E : alpha -> alpha -> Prop, complete incoming+outgoing profile equality ProfileEquiv E is an equivalence relation, and mutual comparability MutualComp E is an equivalence relation whenever IsPreorder E holds. For any preorder E, ProfileEquiv E x y <-> MutualComp E x y (profileEquiv_iff_mutualComp_of_preorder), and for any equivalence relation E, ProfileEquiv E x y <-> E x y (profileEquiv_iff_rel_of_equivalence), while D2 on Bool shows that ProfileEquiv strictly generalizes MutualComp without reflexivity (profileEquiv_strictly_generalizes_mutualComp_without_refl) and boolLeq shows that directed non-relation does not coincide with class inequality (directed_not_rel_ne_class_ineq_on_preorder). For any RelationRefinement fine coarse, collapseMap is surjective (collapseMap_surjective) and injective iff reverse refinement holds (collapseMap_injective_iff_reverse_refinement), retaining distinct fine classes and fine nonzero Kernel defects inside coarse zero classes (failed_identification_retains_two_classes, symmetry_failure_retains_multiplicity, coarse_zero_coexists_with_fine_nonzero).",
   "statement_sha256": "afa664c798ef820bfb86cc4aaa5cd8cf3376dca71bc9a62df2c950921e46faff",

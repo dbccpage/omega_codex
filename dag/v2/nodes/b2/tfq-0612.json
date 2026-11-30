@@ -25,7 +25,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -33,7 +33,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -51,16 +51,17 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4",
+      "content_sha256": "ae6047d776c432ed6ef6817f6384dd3be83b1c0f698f7aaa9f50935fd0770e7d",
       "kind": "local_disk",
-      "path": "code/rust/src/po/core_types.rs",
+      "path": "code/rust/po/core_types.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
   "bucket": "DERIVED",
   "claim_alignment": {
-    "note": "Earlier statement: A_1 (trace-one Hermitian operators) carries the Jordan product and Lie bracket. That is false as written (A = B = I/2 gives trace 1/2 and 0), and the recorded theorems concern a Boolean retraction model; restated to them and the derivation corrected.",
-    "reviewed": "2026-11-17",
+    "note": "Earlier statement: A_1 (trace-one Hermitian operators) carries the Jordan product and Lie bracket. That is false as written (A = B = I/2 gives trace 1/2 and 0), and the recorded theorems concern a Boolean retraction model; restated to them and the derivation corrected. Current source correspondence reviewed by Codex in dag/v2/receipts/claim_alignment_source_review_2026_11_29.json. This review binds the narrowed registered statement and retains its stated exclusions.",
+    "reviewed": "2026-11-29",
+    "reviewed_statement_sha256": "500a71f55d4c8e2826d5e00cfbc55939e894b4ee2c7875e26db2c365aee92b9b",
     "status": "MATCHED"
   },
   "claim_role": "countermodel",
@@ -95,7 +96,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In a two-Boolean-field state model, the retraction that clears the leftover bit is idempotent and lands on the slice, the ambient step leaves the slice while its retraction is the identity there (retract_idempotent, retract_lands_on_slice, orbit_leaves, projected_identity, leftover_with_still_picture); an engine can see a positive residual without authorizing, and reading the residual as authorization disagrees with that engine (residual_does_not_entail_authorization, collapse_disagrees_with_legal_engine); a residual is not a coboundary without an adapter (residual_not_coboundary_without_adapter). Not established here: any Hermitian operator, Jordan product, Lie bracket or trace geometry. In the written derivation those products act on the ambient Hermitian space, not on the trace-one slice A_1, which is not closed under them.",
   "statement_sha256": "500a71f55d4c8e2826d5e00cfbc55939e894b4ee2c7875e26db2c365aee92b9b",

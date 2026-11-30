@@ -23,7 +23,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -31,7 +31,7 @@
     {
       "bound_sha256": "14348c2fec1dc8b9ce86b402910c764c8858e6afb7ea5aa19de49072a8880220",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_woland_selected_recheck_verdict.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_woland_selected_recheck_verdict.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_woland_selected_recheck_verdict"
@@ -76,7 +76,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Fix a final candidate, its host-custodied manifest, an effective acceptance, and supplied historical replay and receipt data. The newest eligible replay pair determines the verdict. If no pair is eligible there is no host check on record. If the selected action's acceptance is stale, the verdict is CURRENT_ACCEPTANCE_UNCHECKED even when the pair is blocked. For a current action, blocking precedes receipt evaluation. For a current unblocked pair with a receipt, binding mismatch precedes manifest mismatch, and a correctly bound receipt on the final manifest gives CHECK_PASSED at exit zero or CHECK_FAILED otherwise. The verdict reads no other receipt once the pair is fixed.",
   "statement_sha256": "052dd8b463158d1c5ddd84b6e62ef2f59c696f9601c914f5c36486849e422bbc",

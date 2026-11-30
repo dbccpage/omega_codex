@@ -25,7 +25,7 @@
     {
       "content_sha256": "463dfa2c40bfea14bac4ff8fcd92046181a52ea943df555ac74470faff0d6c23",
       "kind": "local_disk",
-      "path": "code/rust/src/mub/examples/grade_one_remaining.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/mub/examples/grade_one_remaining.rs",
       "role": "document_reference"
     },
     {
@@ -37,7 +37,7 @@
     {
       "content_sha256": "5b9646214604913fc328ae7a66a4a96f8cabd8307897ff332f75a33c50e2eec2",
       "kind": "local_disk",
-      "path": "code/rust/src/mub/native/d6_exact_tangent_obstruction.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/mub/native/d6_exact_tangent_obstruction.rs",
       "role": "document_reference"
     }
   ],
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The canonical triple gives an 18×12 exact Jacobian. The nonzero phase vector iv is in its kernel since the squared-modulus derivative is proportional to a(−b)+ba. Rank–nullity gives rank ≤11 and cokernel dimension ≥7.",
   "statement_sha256": "49ccd2c3f9200144e7c454520d400f11a09b4dac71e980f87bdecb5f6f41ad8d",

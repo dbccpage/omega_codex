@@ -22,7 +22,7 @@
     {
       "bound_sha256": "c532a736a70ab8104e0ebc21b451a00a4a6ab35da69c30dfe4363418cf519e17",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_four_interval_gluing.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_four_interval_gluing"
@@ -55,7 +55,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For four nonempty closed integer intervals, the grammar of subsets of the twelve ordered cross inequalities has 4096 masks. The Lean result equates the Boolean acceptance test with soundness for all integer endpoint assignments. Mask 4095 selects all twelve inequalities and is the sole sound mask in this grammar. The independent Rust search reproduces that survivor on the 50625 bounded configurations. OWE-05 and IMG-03 remain open.",
   "statement_sha256": "598eb25a29d1d40f9530bfed0e88eed0c7afc6f4998ec186953d7de68c730d10",

@@ -43,7 +43,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -59,7 +59,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/distinction.rs",
+      "path": "code/rust/spine/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -145,7 +145,7 @@
     "N15",
     "N27"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Among the 16 binary relations on Bool, 4 are irreflexive (empty, D2, D2rev, S2Bool); D2 has trivial automorphism group while S2Bool has automorphism group C2 = {id, flip} acting freely and transitively as a C2-torsor; idempotent closure and diagonal merger collapse difference.",
   "statement_sha256": "30904a7b2a969259b9cb507b53e980acbf12c673e998cd4022efec9ab143a481",

@@ -24,7 +24,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -32,7 +32,7 @@
     {
       "bound_sha256": "a487088c05028f182a4b4fa4a3b38ae3acbd8018401cc1a3874e44a9b42dd6de",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs",
+      "file": "code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_apartness_schema_prices_mutations"
@@ -48,7 +48,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/distinction.rs",
+      "path": "code/rust/spine/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -92,7 +92,7 @@
     "N03",
     "N04"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/ApartnessSchemaPrices.lean: states the logical price of observer-apartness schemas quantified over every observer DiffObs X R over every Type. Cotransitivity of every observer apartness is equivalent to WLEM (forall P, not P or not not P) (cotrans_schema_iff_wlem); stability of every observer zero relation is equivalent to DNE (stability_schema_iff_dne); locatedness of every observer apartness implies WLEM (located_schema_implies_wlem). WLEM and DNE are the price of the schema, never hypotheses. Pointwise decidability discharges the laws at a single observer (located_of_decidable, obsApart_cotrans_of_decidable); the concrete Bool fixture boolObs is cotransitive and located by decide, and an oriented one-edge relation on three points is not cotransitive (oriented_not_cotrans), so the cost lies in the unrestricted schema. OPEN: the converse of located_schema_implies_wlem (WLEM to the locatedness schema) is not carried; it would need a function-comprehension principle beyond WLEM, and no finite countermodel can settle it because every decidable relation is located. The four legacy Bl cells (A, Bs, Bc, F into Bl) therefore stay OPEN and must not be read as refuted or as independence results.",
   "statement_sha256": "b9a3bc270fb97cc8d8e7796f030d80fc20e2c36064707835f56b24dc78cdccc0",

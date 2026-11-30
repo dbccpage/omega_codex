@@ -25,11 +25,46 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "OWED (split from finite matter-coupling discharge OWE-10705 and passive metric-to-holonomy DER-16574): Requires a 4D simplicial Regge-plus-matter stationary action in which interior hinge variations balance nonzero matter stress-energy on a shared Lorentzian complex.",
   "statement_sha256": "5445031dc1b5ec936ff128de28c4759e85280c7506a44036cfb74c339895905d",
   "status_detail": "OPEN_PROOF_OBLIGATION",
-  "subjects": [],
+  "subjects": [
+    {
+      "code": "6287ac05-d956-4c3c-9882-8ea7a798f964",
+      "key": "general-relativity",
+      "label": "General relativity",
+      "review_slug": "lorentzian-regge-matter-stationary-action",
+      "role": "primary",
+      "statement_sha256": "5445031dc1b5ec936ff128de28c4759e85280c7506a44036cfb74c339895905d",
+      "system": "PhySH"
+    },
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "lorentzian-regge-matter-stationary-action",
+      "role": "secondary",
+      "statement_sha256": "5445031dc1b5ec936ff128de28c4759e85280c7506a44036cfb74c339895905d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "52",
+      "key": "combinatorial-geometry",
+      "label": "Convex and discrete geometry",
+      "review_slug": "lorentzian-regge-matter-stationary-action",
+      "role": "secondary",
+      "statement_sha256": "5445031dc1b5ec936ff128de28c4759e85280c7506a44036cfb74c339895905d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Asks for interior hinge variation balanced by nonzero matter on a shared Lorentzian complex beyond the registered finite coupling.",
+    "reviewed_statement_sha256": "5445031dc1b5ec936ff128de28c4759e85280c7506a44036cfb74c339895905d",
+    "slug": "lorentzian-regge-matter-stationary-action",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
   "title": "Coupled 4D simplicial Regge-plus-matter stationary backreaction obligation split from OWE-10705"
 }

@@ -1,15 +1,18 @@
-"""PostgreSQL 16 + pgvector implementation of ResearchMemoryStorePort & DagV2MemoryPort."""
+"""PostgreSQL + pgvector implementation of ResearchMemoryStorePort & DagV2MemoryPort."""
 
 from __future__ import annotations
 
-from contextlib import AbstractContextManager
 import json
 import math
 import re
-from typing import Any, Callable, Iterable, Sequence
+from collections.abc import Callable, Iterable, Sequence
+from contextlib import AbstractContextManager
+from typing import Any
 
 from apps.codex_search.atlas.domain.models import ExportSummary, SnapshotRevision
 from apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+
+from .postgres_dag_queries import PostgresDagQueries
 
 _VECTOR_DIM = 384
 _ID_TOKEN_RE = re.compile(r"\b(?:DER|OWE|TFQ|IMG|SYS|MED|THE|ENG)[-_][0-9]{1,5}\b|\b[A-Za-z0-9_]{4,}\b")
@@ -105,8 +108,8 @@ class _TransactionAbort(Exception):
         self.refusal = refusal
 
 
-class PostgresResearchMemoryStore:
-    """psycopg 3 adapter backed by `omega_memory.*` (PostgreSQL 16 + pgvector)."""
+class PostgresResearchMemoryStore(PostgresDagQueries):
+    """psycopg 3 adapter backed by `omega_memory.*` (PostgreSQL + pgvector)."""
 
     def __init__(self, dsn: str) -> None:
         self._dsn = dsn
@@ -128,7 +131,7 @@ class PostgresResearchMemoryStore:
                         """
                         SELECT snapshot_revision
                         FROM omega_memory.snapshots
-                        WHERE LOWER(snapshot_revision) LIKE LOWER(%s) || '%%'
+                        WHERE is_published = TRUE AND LOWER(snapshot_revision) LIKE LOWER(%s) || '%%'
                         ORDER BY snapshot_revision ASC
                         """,
                         (req,),
@@ -148,14 +151,14 @@ class PostgresResearchMemoryStore:
                     SELECT snapshot_revision
                     FROM omega_memory.snapshots
                     WHERE is_published = TRUE
-                    ORDER BY created_at DESC, snapshot_seq DESC, snapshot_revision DESC
+                    ORDER BY snapshot_seq DESC, created_at DESC, snapshot_revision DESC
                     LIMIT 1
                     """
                 ).fetchone()
                 if not row:
                     return Err(Refusal(AtlasErrorCode.NO_SNAPSHOTS, "No published snapshots in omega_memory"))
                 return Ok(str(row[0]))
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 -- adapter Refusal boundary
             return Err(Refusal(AtlasErrorCode.STORAGE_ERROR, f"Postgres resolve_snapshot failed: {exc}"))
 
     def replace_snapshot(
@@ -207,172 +210,171 @@ class PostgresResearchMemoryStore:
                 for _ in man_lines:
                     pass
 
-            with self._connect() as conn:
-                with conn.transaction():
-                    conn.execute("DELETE FROM omega_memory.snapshots WHERE snapshot_revision = %s", (snap,))
+            with self._connect() as conn, conn.transaction():
+                conn.execute("DELETE FROM omega_memory.snapshots WHERE snapshot_revision = %s", (snap,))
+                conn.execute(
+                    """
+                    INSERT INTO omega_memory.snapshots
+                    (snapshot_revision, declared_input_scope, total_cards, total_sections, total_chunks, is_published)
+                    VALUES (%s, %s, %s, %s, %s, TRUE)
+                    """,
+                    (
+                        snap,
+                        summary.declared_input_scope,
+                        summary.total_result_cards,
+                        summary.total_exported_sections,
+                        summary.total_exported_chunks,
+                    ),
+                )
+                cards_count = 0
+                for c, card_emb_lit in parsed_cards:
+                    rid = c["result_id"]
+                    raw_tax = c.get("subject_taxonomy") or {}
+                    prim = raw_tax.get("primary_subject") or {}
                     conn.execute(
                         """
-                        INSERT INTO omega_memory.snapshots
-                        (snapshot_revision, declared_input_scope, total_cards, total_sections, total_chunks, is_published)
-                        VALUES (%s, %s, %s, %s, %s, TRUE)
+                        INSERT INTO omega_memory.claim_versions (
+                            claim_id, claim_version, code, title, layer, bucket, status_detail,
+                            effective_status, tripartite_classification, human_reviewed,
+                            human_review_record, verification_types, evidence_state, statement,
+                            holds_on, defines_terms, discharged_by, lean_module, lean_file,
+                            lean_theorems, lean_receipt, rust_checks, doc_refs,
+                            receipt_binding_scope, counterexamples, primary_subject_key,
+                            primary_subject_code, claim_role, descriptive_slug, subject_taxonomy,
+                            outgoing_edge_ids, incoming_edge_ids, gate_status, statement_sha256,
+                            node_revision, content_sha256, embedding
+                        ) VALUES (
+                            %s, %s, %s, %s, %s, %s, %s, %s, %s, %s,
+                            %s::jsonb, %s, %s::jsonb, %s, %s, %s, %s, %s, %s,
+                            %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s::jsonb,
+                            %s, %s, %s, %s, %s, %s, %s::vector
+                        )
                         """,
                         (
+                            rid,
                             snap,
-                            summary.declared_input_scope,
-                            summary.total_result_cards,
-                            summary.total_exported_sections,
-                            summary.total_exported_chunks,
+                            c.get("code", ""),
+                            c.get("title", ""),
+                            c.get("layer", ""),
+                            c.get("bucket", ""),
+                            c.get("status_detail", ""),
+                            c.get("effective_status", ""),
+                            c.get("tripartite_classification", "UNCLASSIFIED"),
+                            bool(c.get("human_reviewed", False)),
+                            json.dumps(c.get("human_review_record")) if c.get("human_review_record") else None,
+                            list(c.get("verification_types") or ()),
+                            json.dumps(c.get("evidence_state") or {}),
+                            c.get("statement", ""),
+                            list(c.get("holds_on") or ()),
+                            list(c.get("defines_terms") or ()),
+                            list(c.get("discharged_by") or ()),
+                            c.get("lean_module"),
+                            c.get("lean_file"),
+                            list(c.get("lean_theorems") or ()),
+                            c.get("lean_receipt"),
+                            list(c.get("rust_checks") or ()),
+                            list(c.get("doc_refs") or ()),
+                            c.get("receipt_binding_scope", ""),
+                            list(c.get("counterexamples_and_excluded_scope") or ()),
+                            c.get("primary_subject_key") or prim.get("key"),
+                            c.get("primary_subject_code") or prim.get("code"),
+                            c.get("claim_role") or raw_tax.get("claim_role"),
+                            c.get("descriptive_slug") or raw_tax.get("descriptive_slug"),
+                            json.dumps(raw_tax) if raw_tax else None,
+                            list(c.get("outgoing_edge_ids") or ()),
+                            list(c.get("incoming_edge_ids") or ()),
+                            str(c.get("gate_status", "LEGACY_UNATTESTED")),
+                            c.get("statement_sha256"),
+                            int(c.get("revision", 1)),
+                            c.get("content_sha256", ""),
+                            card_emb_lit,
                         ),
                     )
-                    cards_count = 0
-                    for c, card_emb_lit in parsed_cards:
-                        rid = c["result_id"]
-                        raw_tax = c.get("subject_taxonomy") or {}
-                        prim = raw_tax.get("primary_subject") or {}
+                    if prim and prim.get("key"):
                         conn.execute(
                             """
-                            INSERT INTO omega_memory.claim_versions (
-                                claim_id, claim_version, code, title, layer, bucket, status_detail,
-                                effective_status, tripartite_classification, human_reviewed,
-                                human_review_record, verification_types, evidence_state, statement,
-                                holds_on, defines_terms, discharged_by, lean_module, lean_file,
-                                lean_theorems, lean_receipt, rust_checks, doc_refs,
-                                receipt_binding_scope, counterexamples, primary_subject_key,
-                                primary_subject_code, claim_role, descriptive_slug, subject_taxonomy,
-                                outgoing_edge_ids, incoming_edge_ids, gate_status, statement_sha256,
-                                node_revision, content_sha256, embedding
-                            ) VALUES (
-                                %s, %s, %s, %s, %s, %s, %s, %s, %s, %s,
-                                %s::jsonb, %s, %s::jsonb, %s, %s, %s, %s, %s, %s,
-                                %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s::jsonb,
-                                %s, %s, %s, %s, %s, %s, %s::vector
-                            )
+                            INSERT INTO omega_memory.claim_subjects (
+                                claim_id, claim_version, subject_role, subject_key,
+                                subject_system, subject_code, subject_label
+                            ) VALUES (%s, %s, 'primary', %s, %s, %s, %s)
+                            ON CONFLICT DO NOTHING
                             """,
                             (
                                 rid,
                                 snap,
-                                c.get("code", ""),
-                                c.get("title", ""),
-                                c.get("layer", ""),
-                                c.get("bucket", ""),
-                                c.get("status_detail", ""),
-                                c.get("effective_status", ""),
-                                c.get("tripartite_classification", "UNCLASSIFIED"),
-                                bool(c.get("human_reviewed", False)),
-                                json.dumps(c.get("human_review_record")) if c.get("human_review_record") else None,
-                                list(c.get("verification_types") or ()),
-                                json.dumps(c.get("evidence_state") or {}),
-                                c.get("statement", ""),
-                                list(c.get("holds_on") or ()),
-                                list(c.get("defines_terms") or ()),
-                                list(c.get("discharged_by") or ()),
-                                c.get("lean_module"),
-                                c.get("lean_file"),
-                                list(c.get("lean_theorems") or ()),
-                                c.get("lean_receipt"),
-                                list(c.get("rust_checks") or ()),
-                                list(c.get("doc_refs") or ()),
-                                c.get("receipt_binding_scope", ""),
-                                list(c.get("counterexamples_and_excluded_scope") or ()),
-                                c.get("primary_subject_key") or prim.get("key"),
-                                c.get("primary_subject_code") or prim.get("code"),
-                                c.get("claim_role") or raw_tax.get("claim_role"),
-                                c.get("descriptive_slug") or raw_tax.get("descriptive_slug"),
-                                json.dumps(raw_tax) if raw_tax else None,
-                                list(c.get("outgoing_edge_ids") or ()),
-                                list(c.get("incoming_edge_ids") or ()),
-                                str(c.get("gate_status", "LEGACY_UNATTESTED")),
-                                c.get("statement_sha256"),
-                                int(c.get("revision", 1)),
-                                c.get("content_sha256", ""),
-                                card_emb_lit,
+                                prim.get("key", ""),
+                                prim.get("system", ""),
+                                prim.get("code", ""),
+                                prim.get("label", ""),
                             ),
                         )
-                        if prim and prim.get("key"):
+                    for sec in raw_tax.get("secondary_subjects") or ():
+                        if sec.get("key"):
                             conn.execute(
                                 """
                                 INSERT INTO omega_memory.claim_subjects (
                                     claim_id, claim_version, subject_role, subject_key,
                                     subject_system, subject_code, subject_label
-                                ) VALUES (%s, %s, 'primary', %s, %s, %s, %s)
+                                ) VALUES (%s, %s, 'secondary', %s, %s, %s, %s)
                                 ON CONFLICT DO NOTHING
                                 """,
                                 (
                                     rid,
                                     snap,
-                                    prim.get("key", ""),
-                                    prim.get("system", ""),
-                                    prim.get("code", ""),
-                                    prim.get("label", ""),
+                                    sec.get("key", ""),
+                                    sec.get("system", ""),
+                                    sec.get("code", ""),
+                                    sec.get("label", ""),
                                 ),
                             )
-                        for sec in raw_tax.get("secondary_subjects") or ():
-                            if sec.get("key"):
-                                conn.execute(
-                                    """
-                                    INSERT INTO omega_memory.claim_subjects (
-                                        claim_id, claim_version, subject_role, subject_key,
-                                        subject_system, subject_code, subject_label
-                                    ) VALUES (%s, %s, 'secondary', %s, %s, %s, %s)
-                                    ON CONFLICT DO NOTHING
-                                    """,
-                                    (
-                                        rid,
-                                        snap,
-                                        sec.get("key", ""),
-                                        sec.get("system", ""),
-                                        sec.get("code", ""),
-                                        sec.get("label", ""),
-                                    ),
-                                )
-                        cards_count += 1
+                    cards_count += 1
 
-                    chk_count = 0
-                    for ck, ck_emb_lit in parsed_chunks:
-                        conn.execute(
-                            """
-                            INSERT INTO omega_memory.retrieval_chunks (
-                                chunk_id, snapshot_revision, parent_section_id, doc_id,
-                                chunk_ordinal, total_chunks_in_section, is_continuation,
-                                continuation_of_chunk, source_path, source_blob_sha256,
-                                source_category, role, edition, section_status,
-                                line_start, line_end, asserted_claims, mentioned_claims,
-                                holds_on, word_count, embedding_text_sha256, record_sha256,
-                                raw_body, text, embedding
-                            ) VALUES (
-                                %s, %s, %s, %s, %s, %s, %s, %s, %s, %s,
-                                %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s::vector
-                            )
-                            """,
-                            (
-                                ck["chunk_id"],
-                                snap,
-                                ck["parent_section_id"],
-                                ck["doc_id"],
-                                ck["chunk_ordinal"],
-                                ck["total_chunks_in_section"],
-                                bool(ck.get("is_continuation", False)),
-                                ck.get("continuation_of_chunk"),
-                                ck["source_path"],
-                                ck["source_blob_sha256"],
-                                ck["source_category"],
-                                ck["role"],
-                                ck["edition"],
-                                ck["section_status"],
-                                ck["line_span"][0],
-                                ck["line_span"][1],
-                                list(ck.get("asserted_claims") or ()),
-                                list(ck.get("mentioned_claims") or ()),
-                                list(ck.get("holds_on") or ()),
-                                ck["word_count"],
-                                ck["embedding_text_sha256"],
-                                ck["record_sha256"],
-                                ck.get("raw_body", ""),
-                                ck["text"],
-                                ck_emb_lit,
-                            ),
+                chk_count = 0
+                for ck, ck_emb_lit in parsed_chunks:
+                    conn.execute(
+                        """
+                        INSERT INTO omega_memory.retrieval_chunks (
+                            chunk_id, snapshot_revision, parent_section_id, doc_id,
+                            chunk_ordinal, total_chunks_in_section, is_continuation,
+                            continuation_of_chunk, source_path, source_blob_sha256,
+                            source_category, role, edition, section_status,
+                            line_start, line_end, asserted_claims, mentioned_claims,
+                            holds_on, word_count, embedding_text_sha256, record_sha256,
+                            raw_body, text, embedding
+                        ) VALUES (
+                            %s, %s, %s, %s, %s, %s, %s, %s, %s, %s,
+                            %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s::vector
                         )
-                        chk_count += 1
+                        """,
+                        (
+                            ck["chunk_id"],
+                            snap,
+                            ck["parent_section_id"],
+                            ck["doc_id"],
+                            ck["chunk_ordinal"],
+                            ck["total_chunks_in_section"],
+                            bool(ck.get("is_continuation", False)),
+                            ck.get("continuation_of_chunk"),
+                            ck["source_path"],
+                            ck["source_blob_sha256"],
+                            ck["source_category"],
+                            ck["role"],
+                            ck["edition"],
+                            ck["section_status"],
+                            ck["line_span"][0],
+                            ck["line_span"][1],
+                            list(ck.get("asserted_claims") or ()),
+                            list(ck.get("mentioned_claims") or ()),
+                            list(ck.get("holds_on") or ()),
+                            ck["word_count"],
+                            ck["embedding_text_sha256"],
+                            ck["record_sha256"],
+                            ck.get("raw_body", ""),
+                            ck["text"],
+                            ck_emb_lit,
+                        ),
+                    )
+                    chk_count += 1
             return Ok(
                 {
                     "dsn": self._dsn,
@@ -383,7 +385,7 @@ class PostgresResearchMemoryStore:
             )
         except _TransactionAbort as abort:
             return Err(abort.refusal)
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 -- adapter Refusal boundary
             return Err(Refusal(AtlasErrorCode.STORAGE_ERROR, f"Postgres replace_snapshot failed: {exc}"))
 
     def upsert_dag_v2_snapshot(
@@ -405,174 +407,173 @@ class PostgresResearchMemoryStore:
             "storage_objects": 0,
         }
         try:
-            with self._connect() as conn:
-                with conn.transaction():
-                    for sys_row in subject_systems:
-                        conn.execute(
-                            """
-                            INSERT INTO omega_memory.subject_systems
-                            (system, domain, label, url, code_pattern, cross_domain_default_edge)
-                            VALUES (%s, %s, %s, %s, %s, %s)
-                            ON CONFLICT (system) DO UPDATE SET
-                                domain = EXCLUDED.domain,
-                                label = EXCLUDED.label,
-                                url = EXCLUDED.url,
-                                code_pattern = EXCLUDED.code_pattern,
-                                cross_domain_default_edge = EXCLUDED.cross_domain_default_edge
-                            """,
-                            (
-                                sys_row["system"],
-                                sys_row["domain"],
-                                sys_row["label"],
-                                sys_row.get("url"),
-                                sys_row.get("code_pattern"),
-                                sys_row.get("cross_domain_default_edge", "motivates_bridge"),
-                            ),
-                        )
-                        counts["subject_systems"] += 1
-                    for e in edges:
-                        conn.execute(
-                            """
-                            INSERT INTO omega_memory.edge_transitions (
-                                edge_id, snapshot_revision, from_id, to_id, kind, is_deductive,
-                                premise_group_ids, terms_applied, gate_status, gate_receipt_sha256,
-                                note, note_sha256
-                            ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
-                            ON CONFLICT (edge_id, snapshot_revision) DO UPDATE SET
-                                gate_status = EXCLUDED.gate_status,
-                                gate_receipt_sha256 = EXCLUDED.gate_receipt_sha256,
-                                terms_applied = EXCLUDED.terms_applied,
-                                note = EXCLUDED.note
-                            """,
-                            (
-                                e["edge_id"],
-                                snapshot_revision,
-                                e["from_id"],
-                                e["to_id"],
-                                e["kind"],
-                                bool(e.get("is_deductive", e["kind"] != "motivates_bridge")),
-                                list(e.get("premise_group_ids") or ()),
-                                list(e.get("terms_applied") or ()),
-                                e.get("gate_status", "LEGACY_UNATTESTED"),
-                                e.get("gate_receipt_sha256"),
-                                e.get("note", ""),
-                                e.get("note_sha256"),
-                            ),
-                        )
-                        counts["edges"] += 1
-                    for d in terms_docs:
-                        conn.execute(
-                            """
-                            INSERT INTO omega_memory.edge_terms_docs (
-                                doc_id, edge_id, snapshot_revision, title, rule_ids, terms_applied,
-                                rationale, countermodels_and_excluded_scope, witness_locators,
-                                approval_status, doc_sha256, reviewer_ref
-                            ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s::jsonb, %s, %s, %s)
-                            ON CONFLICT (doc_id, edge_id, snapshot_revision) DO UPDATE SET
-                                approval_status = EXCLUDED.approval_status,
-                                doc_sha256 = EXCLUDED.doc_sha256
-                            """,
-                            (
-                                d["doc_id"],
-                                d["edge_id"],
-                                snapshot_revision,
-                                d["title"],
-                                list(d.get("rule_ids") or ()),
-                                list(d.get("terms_applied") or ()),
-                                d["rationale"],
-                                list(d.get("countermodels_and_excluded_scope") or ()),
-                                json.dumps(d.get("witness_locators") or ()),
-                                d.get("approval_status", "PENDING"),
-                                d["doc_sha256"],
-                                d.get("reviewer_ref"),
-                            ),
-                        )
-                        counts["terms_docs"] += 1
-                    for loc in locators:
-                        conn.execute(
-                            """
-                            INSERT INTO omega_memory.artifact_locators (
-                                snapshot_revision, target_kind, target_id, locator_ordinal, kind, role,
-                                locator_payload, health_status, content_sha256, is_truncated,
-                                body_omitted, head_excerpt, byte_size, storage_key
-                            ) VALUES (%s, %s, %s, %s, %s, %s, %s::jsonb, %s, %s, %s, %s, %s, %s, %s)
-                            ON CONFLICT (snapshot_revision, target_kind, target_id, locator_ordinal) DO UPDATE SET
-                                health_status = EXCLUDED.health_status,
-                                is_truncated = EXCLUDED.is_truncated,
-                                body_omitted = EXCLUDED.body_omitted,
-                                head_excerpt = EXCLUDED.head_excerpt
-                            """,
-                            (
-                                snapshot_revision,
-                                loc["target_kind"],
-                                loc["target_id"],
-                                int(loc["locator_ordinal"]),
-                                loc["kind"],
-                                loc["role"],
-                                json.dumps(loc.get("locator_payload") or {}),
-                                loc.get("health_status", "UNVERIFIED_EXTERNAL"),
-                                loc.get("content_sha256"),
-                                bool(loc.get("is_truncated", False)),
-                                bool(loc.get("body_omitted", False)),
-                                loc.get("head_excerpt"),
-                                loc.get("byte_size"),
-                                loc.get("storage_key"),
-                            ),
-                        )
-                        counts["locators"] += 1
-                    for rec in gate_receipts:
-                        conn.execute(
-                            """
-                            INSERT INTO omega_memory.gate_receipts (
-                                snapshot_revision, target_kind, target_id, schema_version,
-                                status, mode, checks, receipt_sha256, evaluated_at_utc
-                            ) VALUES (%s, %s, %s, %s, %s, %s, %s::jsonb, %s, %s)
-                            ON CONFLICT (snapshot_revision, target_kind, target_id) DO UPDATE SET
-                                status = EXCLUDED.status,
-                                checks = EXCLUDED.checks,
-                                receipt_sha256 = EXCLUDED.receipt_sha256
-                            """,
-                            (
-                                snapshot_revision,
-                                rec["target_kind"],
-                                rec["target_id"],
-                                rec["schema_version"],
-                                rec["status"],
-                                rec.get("mode"),
-                                json.dumps(rec.get("checks") or []),
-                                rec["receipt_sha256"],
-                                rec["evaluated_at_utc"],
-                            ),
-                        )
-                        counts["gate_receipts"] += 1
-                    for sto in storage_objects:
-                        conn.execute(
-                            """
-                            INSERT INTO omega_memory.storage_objects (
-                                object_sha256, storage_key, original_path, media_type, size_bytes,
-                                source_category, body_omitted, is_truncated, head_excerpt, head_excerpt_bytes
-                            ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
-                            ON CONFLICT (object_sha256) DO NOTHING
-                            """,
-                            (
-                                sto["object_sha256"],
-                                sto["storage_key"],
-                                sto["original_path"],
-                                sto.get("media_type", "text/plain"),
-                                int(sto["size_bytes"]),
-                                sto.get("source_category", "dag_v2_locator"),
-                                bool(sto.get("body_omitted", False)),
-                                bool(sto.get("is_truncated", False)),
-                                sto.get("head_excerpt"),
-                                int(sto.get("head_excerpt_bytes", 0)),
-                            ),
-                        )
-                        counts["storage_objects"] += 1
+            with self._connect() as conn, conn.transaction():
+                for sys_row in subject_systems:
+                    conn.execute(
+                        """
+                        INSERT INTO omega_memory.subject_systems
+                        (system, domain, label, url, code_pattern, cross_domain_default_edge)
+                        VALUES (%s, %s, %s, %s, %s, %s)
+                        ON CONFLICT (system) DO UPDATE SET
+                            domain = EXCLUDED.domain,
+                            label = EXCLUDED.label,
+                            url = EXCLUDED.url,
+                            code_pattern = EXCLUDED.code_pattern,
+                            cross_domain_default_edge = EXCLUDED.cross_domain_default_edge
+                        """,
+                        (
+                            sys_row["system"],
+                            sys_row["domain"],
+                            sys_row["label"],
+                            sys_row.get("url"),
+                            sys_row.get("code_pattern"),
+                            sys_row.get("cross_domain_default_edge", "motivates_bridge"),
+                        ),
+                    )
+                    counts["subject_systems"] += 1
+                for e in edges:
+                    conn.execute(
+                        """
+                        INSERT INTO omega_memory.edge_transitions (
+                            edge_id, snapshot_revision, from_id, to_id, kind, is_deductive,
+                            premise_group_ids, terms_applied, gate_status, gate_receipt_sha256,
+                            note, note_sha256
+                        ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+                        ON CONFLICT (edge_id, snapshot_revision) DO UPDATE SET
+                            gate_status = EXCLUDED.gate_status,
+                            gate_receipt_sha256 = EXCLUDED.gate_receipt_sha256,
+                            terms_applied = EXCLUDED.terms_applied,
+                            note = EXCLUDED.note
+                        """,
+                        (
+                            e["edge_id"],
+                            snapshot_revision,
+                            e["from_id"],
+                            e["to_id"],
+                            e["kind"],
+                            bool(e.get("is_deductive", e["kind"] != "motivates_bridge")),
+                            list(e.get("premise_group_ids") or ()),
+                            list(e.get("terms_applied") or ()),
+                            e.get("gate_status", "LEGACY_UNATTESTED"),
+                            e.get("gate_receipt_sha256"),
+                            e.get("note", ""),
+                            e.get("note_sha256"),
+                        ),
+                    )
+                    counts["edges"] += 1
+                for d in terms_docs:
+                    conn.execute(
+                        """
+                        INSERT INTO omega_memory.edge_terms_docs (
+                            doc_id, edge_id, snapshot_revision, title, rule_ids, terms_applied,
+                            rationale, countermodels_and_excluded_scope, witness_locators,
+                            approval_status, doc_sha256, reviewer_ref
+                        ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s::jsonb, %s, %s, %s)
+                        ON CONFLICT (doc_id, edge_id, snapshot_revision) DO UPDATE SET
+                            approval_status = EXCLUDED.approval_status,
+                            doc_sha256 = EXCLUDED.doc_sha256
+                        """,
+                        (
+                            d["doc_id"],
+                            d["edge_id"],
+                            snapshot_revision,
+                            d["title"],
+                            list(d.get("rule_ids") or ()),
+                            list(d.get("terms_applied") or ()),
+                            d["rationale"],
+                            list(d.get("countermodels_and_excluded_scope") or ()),
+                            json.dumps(d.get("witness_locators") or ()),
+                            d.get("approval_status", "PENDING"),
+                            d["doc_sha256"],
+                            d.get("reviewer_ref"),
+                        ),
+                    )
+                    counts["terms_docs"] += 1
+                for loc in locators:
+                    conn.execute(
+                        """
+                        INSERT INTO omega_memory.artifact_locators (
+                            snapshot_revision, target_kind, target_id, locator_ordinal, kind, role,
+                            locator_payload, health_status, content_sha256, is_truncated,
+                            body_omitted, head_excerpt, byte_size, storage_key
+                        ) VALUES (%s, %s, %s, %s, %s, %s, %s::jsonb, %s, %s, %s, %s, %s, %s, %s)
+                        ON CONFLICT (snapshot_revision, target_kind, target_id, locator_ordinal) DO UPDATE SET
+                            health_status = EXCLUDED.health_status,
+                            is_truncated = EXCLUDED.is_truncated,
+                            body_omitted = EXCLUDED.body_omitted,
+                            head_excerpt = EXCLUDED.head_excerpt
+                        """,
+                        (
+                            snapshot_revision,
+                            loc["target_kind"],
+                            loc["target_id"],
+                            int(loc["locator_ordinal"]),
+                            loc["kind"],
+                            loc["role"],
+                            json.dumps(loc.get("locator_payload") or {}),
+                            loc.get("health_status", "UNVERIFIED_EXTERNAL"),
+                            loc.get("content_sha256"),
+                            bool(loc.get("is_truncated", False)),
+                            bool(loc.get("body_omitted", False)),
+                            loc.get("head_excerpt"),
+                            loc.get("byte_size"),
+                            loc.get("storage_key"),
+                        ),
+                    )
+                    counts["locators"] += 1
+                for rec in gate_receipts:
+                    conn.execute(
+                        """
+                        INSERT INTO omega_memory.gate_receipts (
+                            snapshot_revision, target_kind, target_id, schema_version,
+                            status, mode, checks, receipt_sha256, evaluated_at_utc
+                        ) VALUES (%s, %s, %s, %s, %s, %s, %s::jsonb, %s, %s)
+                        ON CONFLICT (snapshot_revision, target_kind, target_id) DO UPDATE SET
+                            status = EXCLUDED.status,
+                            checks = EXCLUDED.checks,
+                            receipt_sha256 = EXCLUDED.receipt_sha256
+                        """,
+                        (
+                            snapshot_revision,
+                            rec["target_kind"],
+                            rec["target_id"],
+                            rec["schema_version"],
+                            rec["status"],
+                            rec.get("mode"),
+                            json.dumps(rec.get("checks") or []),
+                            rec["receipt_sha256"],
+                            rec["evaluated_at_utc"],
+                        ),
+                    )
+                    counts["gate_receipts"] += 1
+                for sto in storage_objects:
+                    conn.execute(
+                        """
+                        INSERT INTO omega_memory.storage_objects (
+                            object_sha256, storage_key, original_path, media_type, size_bytes,
+                            source_category, body_omitted, is_truncated, head_excerpt, head_excerpt_bytes
+                        ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+                        ON CONFLICT (object_sha256) DO NOTHING
+                        """,
+                        (
+                            sto["object_sha256"],
+                            sto["storage_key"],
+                            sto["original_path"],
+                            sto.get("media_type", "text/plain"),
+                            int(sto["size_bytes"]),
+                            sto.get("source_category", "dag_v2_locator"),
+                            bool(sto.get("body_omitted", False)),
+                            bool(sto.get("is_truncated", False)),
+                            sto.get("head_excerpt"),
+                            int(sto.get("head_excerpt_bytes", 0)),
+                        ),
+                    )
+                    counts["storage_objects"] += 1
             return Ok(counts)
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 -- adapter Refusal boundary
             return Err(Refusal(AtlasErrorCode.STORAGE_ERROR, f"Postgres upsert_dag_v2_snapshot failed: {exc}"))
 
-    def search(
+    def _search_rows(
         self,
         query: str,
         limit: int = 10,
@@ -843,7 +844,7 @@ class PostgresResearchMemoryStore:
                         "chunk_hits": chunk_hits,
                     }
                 )
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 -- adapter Refusal boundary
             return Err(Refusal(AtlasErrorCode.STORAGE_ERROR, f"Postgres search failed: {exc}"))
 
     def get_edge(self, edge_id: str, snapshot: str | None = None) -> Result[dict[str, Any] | None, Refusal]:
@@ -906,7 +907,7 @@ class PostgresResearchMemoryStore:
                         ],
                     }
                 )
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 -- adapter Refusal boundary
             return Err(Refusal(AtlasErrorCode.STORAGE_ERROR, f"Postgres get_edge failed: {exc}"))
 
     def list_node_edges(
@@ -937,16 +938,12 @@ class PostgresResearchMemoryStore:
                     """,
                     (snap, node_id),
                 ).fetchall()
-                fmt = lambda r: {
-                    "edge_id": r[0],
-                    "from_id": r[1],
-                    "to_id": r[2],
-                    "kind": r[3],
-                    "is_deductive": bool(r[4]),
-                    "terms_applied": list(r[5] or ()),
-                    "gate_status": r[6],
-                    "note": r[7],
-                }
+                def fmt(r: Any) -> dict:
+                    return {
+                        "edge_id": r[0], "from_id": r[1], "to_id": r[2], "kind": r[3],
+                        "is_deductive": bool(r[4]), "terms_applied": list(r[5] or ()),
+                        "gate_status": r[6], "note": r[7],
+                    }
                 return Ok(
                     {
                         "snapshot_revision": snap,
@@ -955,7 +952,7 @@ class PostgresResearchMemoryStore:
                         "incoming": [fmt(r) for r in in_rows],
                     }
                 )
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 -- adapter Refusal boundary
             return Err(Refusal(AtlasErrorCode.STORAGE_ERROR, f"Postgres list_node_edges failed: {exc}"))
 
     def get_artifact_locators(
@@ -995,7 +992,7 @@ class PostgresResearchMemoryStore:
                         for r in rows
                     ]
                 )
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 -- adapter Refusal boundary
             return Err(Refusal(AtlasErrorCode.STORAGE_ERROR, f"Postgres get_artifact_locators failed: {exc}"))
 
     def get_gate_receipt(
@@ -1030,7 +1027,7 @@ class PostgresResearchMemoryStore:
                         "evaluated_at_utc": row[5],
                     }
                 )
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 -- adapter Refusal boundary
             return Err(Refusal(AtlasErrorCode.STORAGE_ERROR, f"Postgres get_gate_receipt failed: {exc}"))
 
     def list_subject_systems(self) -> Result[list[dict[str, Any]], Refusal]:
@@ -1052,5 +1049,5 @@ class PostgresResearchMemoryStore:
                         for r in rows
                     ]
                 )
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 -- adapter Refusal boundary
             return Err(Refusal(AtlasErrorCode.STORAGE_ERROR, f"Postgres list_subject_systems failed: {exc}"))

@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "N31"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-12802. DER-12800 carries read-back existence across a reversible step for every carrier, but the count of states over each report value only on its four-state fixture (fibres_after_tangle); Rust checks the count for every bijection of 0..n with n at most 5. A Lean statement for every finite carrier (a complete duplicate-free list of states, a reversible step, a report with decidable equality on its values: the fibre of r after the step at b has as many states as the fibre of r at b) needs a permutation argument on lists that the core-only module does not carry.",
   "statement_sha256": "89bc30cd7d7c5de451f474af9a4e90b365dbeb54a8d6bc44ee5dc2e83d13d00c",

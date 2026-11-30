@@ -22,7 +22,7 @@
     {
       "bound_sha256": "ba30265a50cd526f17a55eea6acff092a766b07f3c8c38e6fc235888faac1219",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_twentyfourth.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_twentyfourth.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_twentyfourth"
@@ -56,7 +56,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the twenty-fourth pin carrier, one swap moves a single mark, a record of two filled marks is the pair of counts, a rename keeps the filled count, and swapping term names 0 and 1 twice returns the marks and keeps the balance bit at the image. The term-name swap is a renaming example, not the pin's relation exchange. Task: compare a mark list with its swap and its rename. Comparison class: Boolean mark lists and the filled-count record. Cost: the filled count, which the rename preserves. Reading C-I3 stays on DER-9302. The filled-mark cost and told-iff stay on DER-148. Historical helper declarations are not restated one by one.",
   "statement_sha256": "9a640c3cb4ad427342577f471d5c332c80e2cf95446e47d5bf86d21b4e710603",

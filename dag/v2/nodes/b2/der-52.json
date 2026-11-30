@@ -74,7 +74,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -134,7 +134,7 @@
     "RT-08",
     "RT-10"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LocalCompatibility.lean, constructs the Classical.choice-free Lean-core port of local observation completion and multi-window overlap compatibility: establishes constructive section-backed and quotient-level decoding criteria for observation maps obs : E -> R modulo a repair equivalence equiv (decoder_iff, quotient_decoder_iff), concrete 3-bit XOR repair-class recovery vs. blind-observer collision (concrete_binary_decoder, blind_observer_collision), cleared-denominator integer locality, conditioning, and two-state common-report separation bounds (abs_le_iff, abs_triangle, local_readout_bound, conditioning_bound, common_report_error), discrete triangle circulation and exchange-sign identities (triangle_circulation_invariant, corrected_triangle_gradient, actual_exchange_product, six_negative_hops_do_not_exchange), and the necessary agreement of any two restrictions of a supplied global section on their overlap (local_section_compatibility_necessary). The Boolean triangle theorem states that each window is satisfiable and the three constraints have no common assignment (three_window_frustrated_parity_obstruction). The Rust three_window_frustration fixture also checks joint satisfiability for each pair of windows. The all-length cycle, arc-cover, and noncontextual-fraction claims in L035-B11 are separate from this finite triangle result.",
   "statement_sha256": "fe2dadb84112da095470819143de4cd77ffa723a68deddf2d8ea6fc8b2652789",

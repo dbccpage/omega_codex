@@ -34,7 +34,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -42,7 +42,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -66,7 +66,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/distinction.rs",
+      "path": "code/rust/spine/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -84,7 +84,7 @@
     {
       "content_sha256": "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+      "path": "code/rust/wdp_standalone_calculi/witnessed_reasoning.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -121,7 +121,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Decidable step checker and replay soundness for finite Horn-clause derivations with explicit premise references. Constructively formalized in Lean 4.33.0 module WitnessedDifference.ExecutableReasoning across 17 checked declaration(s).",
   "statement_sha256": "5af384f91a352d63add5d90b3348f32722719f18807e344fd347b771ee3a3947",

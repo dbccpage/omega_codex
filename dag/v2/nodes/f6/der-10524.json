@@ -39,7 +39,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "No function agrees with both the constant-false carrier and the constant-true carrier on Unit. A selector supplies a reading. The accepting carrier and the rejecting carrier share an interpretation, and no transport from the accepting carrier to the rejecting carrier preserves acceptance. A commuting record of that transport has the same obstruction. Image-level acceptance and image-level operation hold from a Bool carrier that accepts only true into an empty acceptor, and transport from that carrier still has no witness. A raw record with only the carrier field filled is not sent to contact by a terminalizer that asks for the other three fields as well. These are finite records in CognitiveWarfare.Papers004to008. The kernel join stays at DER-158.",
   "statement_sha256": "1542d43e43b8c1344f4a004f72e3c86f126ab157806c78ff0c8f7dee9b02fc90",

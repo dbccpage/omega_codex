@@ -55,7 +55,7 @@
     {
       "bound_sha256": "bca6b16e6ed72e6269afb1af2a1a7faa4169ef652f036e5c94d39d1d91a0b2dc",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_transport_identifiability.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_transport_identifiability.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_transport_identifiability"
@@ -95,7 +95,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For a supplied rational plane and proper orthogonal integer transport, every unit rational pair defines a representation and its generator determines all integer values. Relative transport at totals 2 and 3 equals the free generator. A calibrated first component 3/5 leaves exactly the rotations (3/5,4/5) and (3/5,-4/5); their first-component histories agree at every integer. A signed second component in a fixed calibrated reference resolves the branch and determines the representation. Passive reflection carries the references too. The carrier, composition, record-to-operation binding and calibration are supplied; OWE-05 and IMG-03 remain open.",
   "statement_sha256": "1f2ab906da5a489146b3861444080323d0fc94551c31950b62cb87896fcc4de3",

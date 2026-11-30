@@ -31,7 +31,7 @@
       ]
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -41,7 +41,7 @@
     {
       "bound_sha256": "7e20e7da44b72e2b6c2cabbc4acc15e10a1af6e7edbe40db69847aab19d7d66e",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_full_residual.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_full_residual.json",
       "role": "rust_check",
@@ -50,7 +50,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -58,7 +58,7 @@
     {
       "content_sha256": "6cc2b5ec36b9d26a9bb138abdf322dd8410141495e1d74a459af981859940b30",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/lggr_full_residual.rs",
+      "path": "code/rust/spine/information/lggr_full_residual.rs",
       "role": "rust_implementation"
     },
     {
@@ -101,7 +101,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "With a supplied G1 boundary-slice equivalence and independent complete duplicate-free finite corpora, the evaluated global path sum equals the boundary sum of local kernel products plus evaluator, weight and interaction residual sums. Neither G2 weight factorization nor G3 evaluator conjunction is assumed. The integer theorem defines weight defect from actual global weight minus the local product and reuses the published four-term proof. A carrier-general theorem constructs this discrepancy using an explicitly supplied additive inverse. Both new theorems apply to a typed example with totals 63 = 63 - 10 + 12 - 2, failures of G2 and G3, and a necessary interaction term. Rust validates G1 before separately computing all four terms; 65536 nonnegative integer/rational cases cover independent verdicts and four global-weight patterns, and 1000 signed rational weight/verdict cases exercise an explicit signed checker; both compare exactly with actual Lean. The nonnegative paper-model wrapper separately rejects negative weights. This is conditional finite bookkeeping over supplied weights, verdicts and corpora; it does not establish real-exponential realization, operational corpus adequacy or complete publication migration.",
   "statement_sha256": "edd047a0c9df282ae7e99c306d1ac2bf9c571312f57e03c5c5f60c7af210afcb",

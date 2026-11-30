@@ -24,9 +24,9 @@
       ]
     },
     {
-      "bound_sha256": "86334514a6b29c437a2dcb896352d40534b976047ac8e9dbf2448f7e73209c35",
+      "bound_sha256": "6eac904859e559b9f3a60ea348cdfbe36d1dc575f711b4f3b83e06e95bf86c0f",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/m35_archive_owed_census.rs",
+      "file": "code/rust/cognitive_warfare/tests/m35_archive_owed_census.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:m35_archive_owed_census"
@@ -56,7 +56,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -80,7 +80,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ArchiveOwedCensus specifies the 5-file census manifest and checks file-bucket conservation (841 + 121 + 5 + 208 = 1175), 1622 ledger rows with 447 member rows, the 999 <= 1175 distinct-digest bound, empty gap reconciliation, paper-by-paper open-obligation sums (745 + 247 + 665 + 806 = 2463), historical DAG fields (41002 nodes, papers_009_012_in_dag = false), and separation from live DAG counts across 9 theorems. code/rust/src/cognitive_warfare/tests/m35_archive_owed_census.rs verifies raw byte lengths and SHA-256 digests of the five JSON/JSONL snapshot files, recounts every bucket and subtotal, and tests corruption and subtotal-mutation controls. These checks reconcile the copied snapshot only, do not re-read another machine's archive or discharge listed obligations, and leave archive index numerals at DER-10531.",
   "statement_sha256": "a55deba9403236db3eb0c6c24f7fd6b9b80e8f9b9ee65e05dd2f9a2781df3a66",

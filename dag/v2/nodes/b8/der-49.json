@@ -49,7 +49,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -57,7 +57,7 @@
     {
       "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_admission_replay"
@@ -65,15 +65,15 @@
     {
       "bound_sha256": "ce07df90ab1781b9e3cda465f03cb32d11624eaf742a7297cd25cf330ee182a3",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/trotter_characteristic_polynomials.rs",
+      "file": "code/rust/checks/checks_g02/bin/trotter_characteristic_polynomials.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:trotter_characteristic_polynomials"
     },
     {
-      "bound_sha256": "1b8def537a28c27e6db0380c7dc4b01005e9a49f1df34113f5abd4d981e20e64",
+      "bound_sha256": "1057ebceab05b7f3da234153c92b7912281410367040920e475263eb029678ed",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_trotter_characteristic_polynomials"
@@ -85,7 +85,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -129,7 +129,7 @@
     "N20",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/TrotterCharPoly.lean, establishes cyclic permutation invariance of the trace, quadratic trace invariant, determinant, and full characteristic polynomial of 3x3 integer/ring matrix products (including Trotter-ordered operator words), shows transpose reversal invariance comparing forward and reversed update words, and exhibits non-cyclic word-order pairs where trace and characteristic polynomial split.",
   "statement_sha256": "b61e8e4f58f285fea1e988417382c9ea74ee065af8c5c79804c470168c41077f",

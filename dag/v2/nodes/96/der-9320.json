@@ -19,7 +19,7 @@
     {
       "bound_sha256": "f263c38251b02b3ea286ac721bc200ed2db738eda634bef2c6bd0fa049e58cf4",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_nineteenth.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_nineteenth.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_nineteenth"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the nineteenth pin carrier, the side rewrite of pair (0, 2) keeps three terms, and the shipped one-pair census at bound 3 and 12 rounds is the live home of that census. Task: keep three terms under the one-pair rewrite. Comparison class: the anchored walks of that census. Cost: the term count, which stays 3. The length returned by that function is not a closed form outside this call.",
   "statement_sha256": "d971270a379f73b3fc094f878fc3ecccaef7cf4bab711f2f711314c318ab3616",

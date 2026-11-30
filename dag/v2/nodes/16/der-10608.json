@@ -39,7 +39,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "de782602b4391ce1dbc465670ac8f120262b47c9fff9c7f3014c6f6bc11a3d29",
+      "content_sha256": "2bfeed762dc5916b432df63e720e4c74a3b06ed3c4c771ec41ba8f84af6e9e17",
       "kind": "local_disk",
       "path": "experiments/institutional_dark_age/paper_claim_ledger.md",
       "role": "document_reference"
@@ -49,7 +49,7 @@
   "claim_role": "characterization",
   "code": "CW-OBSERVER-COMPLETION",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "A decoder on the supplied case list exists exactly when the panel covers every target-distinct pair tied by the initial report. A permitted tree agrees on states with equal allowed replies. Witnesses include a Boolean (0,1,1) bundle ban, a four-world unit-cost path of two with all three identities required in every decoding support, and disjoint joint supports with equal full coordinate marginals. Path and union billing are separate contracts. The general six-optimizer hierarchy and solver validation have separate argument and execution evidence.",
   "statement_sha256": "64f058c99085a0442f2d0437d8ae8577667b3d6fd46c50a62950efa6fafbd496",

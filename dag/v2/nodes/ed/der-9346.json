@@ -104,7 +104,7 @@
     {
       "bound_sha256": "f068e918b64c1e64dc6ec48534d156bdb0c2f598bf54166d5f2d11c53383f054",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_seed_ninth_tenth_close.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_seed_ninth_tenth_close.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_seed_ninth_tenth_close"
@@ -146,7 +146,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Ninth task: count two-relation renaming orbits at every total, including 7 and 8, with no n <= 3, total <= 6, or r <= 8 cap. Ninth comparison class: lex-least representatives of eight multiplicities under the swap of the two terms, and one-term states, which have a trivial renaming group. Ninth cost measure: this count is not a minimum. It is (C(t + 7, 7) + (C(t / 2 + 3, 3) when t is even, else 0)) / 2. Integer division is not linear: (C(15, 7) + C(7, 3)) / 2 = 3235 and C(15, 7) / 2 = 3217. The count at total 7 is 1716 and at total 8 is 3235. The twenty-fourth L1 4-tuple reversal is a different count (18 at total 2); this count at total 2 is 20. Tenth task: reach the one-term state tagged clearable from empty tagged nothing-left. Tenth comparison class: sequences of PairExcessCost.Step whose outgoing tag is Leftover.holds of that step (reading C-L2). The incoming tag is not an input. Lean module WitnessedDifference.H3SeedNinthTenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the ninth seed (DER-9311; row partial), the tenth seed (DER-9312; row partial). It does not change any seed row.",
   "statement_sha256": "e62c9cca3bb2332be5d822a65ea71b0da5ea8a103a617e83a8bc8ccf38e0d408",

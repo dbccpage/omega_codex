@@ -28,9 +28,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "79d9cddeaf379305a948c3e78eb153664eabd479a28150235450e64b39f0a613",
+      "content_sha256": "4c9ba8a4dbd690e3edd1b582ff6b137c718acfb3eb9d3f4724fb1d50ea76b5c2",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/u1_phase_completion.rs",
+      "path": "code/rust/algebraic_fields/u1_phase_completion.rs",
       "role": "document_reference"
     }
   ],
@@ -38,7 +38,7 @@
   "claim_role": "verification",
   "code": "INTAKE-RESULT-4780",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Half-angle tower level 2 has norm 1/20.",
   "statement_sha256": "3a8c56ac0bb6cbf621afda13671448f824ece897412f6e2f5a91f3600a8ae357",

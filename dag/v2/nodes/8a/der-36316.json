@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Using the original Derivation.Basic definitions, neither R2L nor R2F has a well-formed context, so every pair of natural indices is collapsed, including out-of-range indices.",
   "statement_sha256": "a07d9a7163310fb44b2979ef81b78ef65a1a17c8da7f29215bad94fa14f10b4e",

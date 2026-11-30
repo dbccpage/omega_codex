@@ -29,7 +29,7 @@
     {
       "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
       "role": "rust_check",
@@ -70,7 +70,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/Cochains.lean (LGGR ledger rows at their stated types; no imports). d1 after d0 vanishes and exactness holds on the stated complex (d1_d0_and_exactness); the triangle dual (1, 1, -1) gives repair distance one, attained at (0, 1, 2) (triangle_repair_distance_one); open chains are exact (open_chain_exactness) and chord circulation h1 + h2 - h3 obstructs closure (cycle_closure_obstruction); a left-inverse retraction pulls repairs back (retraction_pulls_back_repairs) and a collision blocks a left inverse (collision_blocks_left_inverse); the integer two-point fibre minimax with a + b = 2m and midpoint attainment (observer_fiber_two_point_minimax); the scaled packing mass identity (contextual_fraction_packing_mass_identity); absolute-value helpers absInt_nonneg, absInt_eq_zero, absInt_of_nonneg, absInt_of_nonpos. LGGR-PVIII-C-11 and LGGR-PVIII-C-12 stay open; the real-valued fibre theorem and the real supremum are not stated.",
   "statement_sha256": "6eef144a3f36f2b7cbafaf6f3016e9694844996f1bd38d7250ea0c93c2421874",

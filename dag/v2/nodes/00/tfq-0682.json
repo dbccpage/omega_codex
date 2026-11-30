@@ -19,7 +19,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -27,7 +27,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -47,7 +47,7 @@
     {
       "content_sha256": "7e0f1869d536afdd2588f906256093b1104a1e09b1cc7bc5c0ef600ad71156c2",
       "kind": "local_disk",
-      "path": "code/rust/src/po/relational_spacetime.rs",
+      "path": "code/rust/po/relational_spacetime.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -85,7 +85,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Unconditional discrete Regge-Bianchi conservation identity and flat hinge system characterization on finite simplicial complexes. Constructively formalized in Lean 4.33.0 module ProjectionObstruction.Curvature.ReggeBianchi across 2 checked declaration(s).",
   "statement_sha256": "03bdc7aa9188c9f01f2ef3f39b601e5b98932c82262fb5c1e59c2451ef1d8921",

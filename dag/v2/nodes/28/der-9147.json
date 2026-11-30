@@ -30,7 +30,7 @@
     {
       "bound_sha256": "6a871e5df50f2991b562dc182b20b35ac23fd13b51178decba8319ca3839b93c",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_return_orbit.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_return_orbit.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_return_orbit"
@@ -65,7 +65,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Cancellation with a supplied undo removes adjacent inverse pairs. If the step is its own undo, the double step acts as identity. For an injective step at a supplied seed with distinct double-step arrival, bounding every even arrival by the seed and double-step arrival is equivalent to fourth-step closure. The orbit has four distinct arrivals, realizes the cyclic return product, and decides equality of forward histories by residues modulo four. With the undo, lifted labels decide all mixed word arrivals. A six-step example has inverse cancellation, alternating parity and a distinct double-step arrival, and fails fourth-step closure. Earlier reciprocity still has to supply the surviving double step and the even-arrival bound.",
   "statement_sha256": "3109fc83a2842bf92f115ec6aa9953e1fc650a088470988fdd42945b9ba84625",

@@ -26,7 +26,7 @@
     {
       "bound_sha256": "f28e0ce46b6b9aa8178bc1f7a47b4aff8ba9b3672a29a353ddd92f186ddcc655",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_bell_fragment_gluing.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_bell_fragment_gluing.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_bell_fragment_gluing"
@@ -64,7 +64,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For the supplied DER-9161 fragments and any shared B0/B1 numerator t, the conditional-independence gluing P0*P1/M, with zero where M vanishes, is the four-bit joint d+p*chsh+t*b0*b1 at scale 16d. It has the isotropic report and shared moment 16t, and is nonnegative exactly when 2p-d <= t <= d-2p. Two pointwise facets give the converse, so both fragments accept t exactly when a nonnegative joint keeps t. Rust checks 524 parameter triples and arbitrary fragment witnesses.",
   "statement_sha256": "11ca34bed688d4aa0d47871326612de2bf048b56d4621ea39582e984243911fc",

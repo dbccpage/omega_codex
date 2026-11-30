@@ -21,7 +21,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     }
   ],
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "DER-26157. The taxonomy assigns false to homology preservation for ATTACH_2CELL and REMOVE_1CELL and true for CONTRACT_EDGE, GAUGE_TRANSFORM and REWRITE_EXPRESSION. These are the author's declared flags. Recovered claim (low value): Move taxonomy flags ATTACH_2CELL and REMOVE_1CELL as homology-changing and CONTRACT_EDGE, GAUGE_TRANSFORM, REWRITE as homology-preserving. Legacy source: pfp/infrastructure/yaml/taxonomy/claimed_moves.yaml. Listed in the legacy claim map legacy_2026-11-10/PFP-40.map.json as PFP-40/claimed-move-homology-flags; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "4d503a6e3578f567a2ada613368541e0d7bafe96b6b34d6cbf7288d4566a67d9",

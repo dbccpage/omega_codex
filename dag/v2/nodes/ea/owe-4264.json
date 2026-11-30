@@ -3,13 +3,13 @@
     {
       "content_sha256": "2a4d222b9b0c34f63fbb0533b89b06cc8e625bae4dd0c3a67732f1ed38378a1a",
       "kind": "local_disk",
-      "path": "code/rust/src/auth_incompleteness/replay_packet.rs",
+      "path": "code/rust/auth_incompleteness/replay_packet.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "f4895f694f7cdff4d2a854ba9981a50d3717509d37a687ea64aa57cf1ea19842",
+      "content_sha256": "6c335d5d0d23b457efed054a2ecdece0e2136789db461bb694e48a76cbdb397b",
       "kind": "local_disk",
-      "path": "code/rust/src/auth_incompleteness/tests/replay_packet.rs",
+      "path": "code/rust/auth_incompleteness/tests/replay_packet.rs",
       "role": "rust_implementation"
     },
     {
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): AIT-G3: concrete SHA-256 replay packet with 23 unit cases and 21 rejected mutations Read in dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/authorization_incompleteness_theory_claim_ledger.md (sha256 2f6a9075292e), Ledger row AIT-G3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6336153bbf58468c3332d1a9c4ed5f9a42248b6e4ab25ac86aa688743775fe69",

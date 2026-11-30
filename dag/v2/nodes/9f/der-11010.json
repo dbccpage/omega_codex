@@ -36,7 +36,7 @@
     {
       "bound_sha256": "1ba7b2eb96c56a65fac06f444e38f946ad0e0bd1cb587b66d61ccea1c299074d",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_sequential_retention.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_sequential_retention.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_sequential_retention"
@@ -44,7 +44,7 @@
     {
       "bound_sha256": "780d20cb6063b96447d053a6037c622893c9995841355fed27769a18e6f15d69",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_sequential_retention_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_sequential_retention_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_sequential_retention_mutations.json",
       "role": "rust_check",
@@ -53,7 +53,7 @@
     {
       "content_sha256": "c28ab83a54d5b7e5d2ac1bafcf30cfd86f18d957609e49775dc9c1a67de9cc67",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/sequential_retention.rs",
+      "path": "code/rust/spine/information/sequential_retention.rs",
       "role": "rust_implementation"
     },
     {
@@ -89,7 +89,7 @@
     "N22",
     "OQ-06"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/SequentialRetention.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the statement comes from the Omega Engine synthesis of 2026-11-16 and nothing is copied from a legacy repository; layer formal distinction with an operational specification of the lookup decoder, no reading of any ledger, institution or model). On a supplied list carrier X with a record O1 held now, a report O2 that arrives later, a query q and a summary tau of the record: Adequate says that listed states with equal summary and equal later report have equal query values; Conflict b b' says that two listed states with records b and b' have equal later reports and different query values; Proper says that tau separates the two ends of every conflict. A summary is adequate exactly when it is proper (adequate_iff_proper), with no hypothesis on O1, O2 or q. Joint determination of q by the record and the later report holds exactly when no record value conflicts with itself (jointlyDetermined_iff_no_loop); it is what keeping the whole record achieves (identity_adequate_iff), and an adequate summary exists only then (adequate_jointlyDetermined). A finer summary of an adequate one is adequate (adequate_of_factor). Adequacy is the existence of a decoder from the summary and the later report, given by a search of the carrier (lookup_decodes, adequate_of_decoder, adequate_iff_decoder). With a constant later report adequacy is factoring through the summary (one_shot), the setting of DER-209. Fixtures, by decide: parity of two bits needs the first bit kept and is not determined by it alone (parity_keep_bit, parity_constant_fails, parity_needs_two_values, parity_not_one_shot); when the later report repeats the record the constant summary is adequate (repeat_constant_adequate); on the pentagon, x in Fin 5 with later report x or x + 1, a three-valued summary is adequate and no two-valued one is, while the query alone takes five values (penta_three_adequate, penta_two_fails, tau2_eta, penta_needs_three, penta_one_shot_needs_identity). Minimum: task, answer q on every listed state from the summary and the later report; comparison class, every summary of the record with an unrestricted decoder; cost measure, the number of summary values; the fixture values are 2, 1 and 3. The identification of the least count with the chromatic number of the conflict graph is the definition of that number and is not a Lean statement; the count against every later report at once is OWE-9010. Known area: zero-error coding with side information at the decoder; no novelty is claimed and no search of the literature has been made.",
   "statement_sha256": "de96c945b0e40e48aa29bd43e2c8d013369a7d429cee298d34910cca0163fdbc",

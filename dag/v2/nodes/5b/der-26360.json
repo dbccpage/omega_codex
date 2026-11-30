@@ -31,7 +31,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     },
     {
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Eliminating the fourth charge factors the cubic as −3(a+b)(b+c)(c+a). An opposite pair cancels, forcing the remaining two charges to cancel. For three charges a zero is necessary, two are opposite, and a singleton must be zero.",
   "statement_sha256": "d5632830a44ddc7a478fd4f4f57fcdf3614b5ad7d22ee45787341fd0bad747be",

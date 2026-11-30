@@ -17,7 +17,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -25,7 +25,7 @@
     {
       "bound_sha256": "d053a067373a228af0ee9989b51fcdfb0f408d50048c8735a58ddfbde7c118ef",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_woland_acceptance_successor.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_woland_acceptance_successor.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_woland_acceptance_successor"
@@ -69,7 +69,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Fix a completed, correctly bound, exit-zero host recheck as the last recheck. An admitted successor keeps the checker and prior source paths, binds the parent state, and changes the command and source ID. Across the four combinations of current acceptance and final manifest, CHECK_PASSED holds exactly when the original acceptance remains current and the checked manifest remains final. The successor gives OPEN_RESIDUAL with CURRENT_ACCEPTANCE_UNCHECKED and mismatch COMMAND, even when the final manifest also differs. Either comparison alone loses a verdict distinction. All four Lean theorems have empty axiom dependencies. Rust checks all four combinations.",
   "statement_sha256": "680e33802cd4323358b34773e8fa470c0e3fc711921cf1a4c7fb445612a75dc3",

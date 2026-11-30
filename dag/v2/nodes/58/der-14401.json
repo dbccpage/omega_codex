@@ -43,7 +43,7 @@
     {
       "bound_sha256": "f2b64a1218e3331fa16bcbfab273f583e48e0e66c44b668b88fa4874c8ecc4c5",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_higher_categories_stage4.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_higher_categories_stage4.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_higher_categories_stage4"
@@ -51,7 +51,7 @@
     {
       "bound_sha256": "ddd8980fa8282b7e875614619ea7bfe3b84209160fe4398d594b070026fc6a08",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_higher_categories_stage4_mutations.json",
       "role": "rust_check",
@@ -60,7 +60,7 @@
     {
       "content_sha256": "78b8e8aed1101f8eee73e27527ef8e00a892ca00ae8bdc22bdebac13e4674f87",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/higher_categories_stage4.rs",
+      "path": "code/rust/spine/information/higher_categories_stage4.rs",
       "role": "rust_implementation"
     },
     {
@@ -99,7 +99,7 @@
     "N17",
     "N18"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/RelatedFamily2Groupoid.lean (formal distinction and structural obstruction; imports FamilyRelations, WitnessedIdentityGroupoid, and CoherentPresentation2Groupoid; dependencies within propext and Quot.sound): lifts heterogeneous families D : HFamily and walk equations E : Equations D to a non-strict syntactic path 2-groupoid familyPath2Groupoid D E : Coherent2Groupoid with whiskering and horizontal-vertical interchange on Congruence E and RelatedWalk E (congruence_whiskerL, congruence_whiskerR, congruence_hcomp, relatedWalk_whiskerL, relatedWalk_whiskerR, relatedWalk_interchange). Embeds walks into bundled WPath via walkWPath (walkWPath_mapPair, walkWPath_single_fwd, walkWPath_append_eq, symm_trans_rev, walkWPath_reverse_eq), characterizes RespectsEquations E and PresIso quotient descent via witnessed 2-paths WPath2 (walkWPath u) (walkWPath v) (respectsEquations_iff_wpath2, congruence_walkIso_eq, relation_descent_iff_wpath2), and shows both freeClosure D and relatedClosure D E sound preserve natural sections and closed-walk NonZeroPair actions (freeClosure_natural_and_loops, relatedClosure_iso_mk_mapPair, relatedClosure_hom_loop_actions_iff, relatedClosure_walk_to_base, relatedClosure_closed_walk_actions_iff), retiring family_arrow_relations_terms on OWE-31 and heterogeneous_family_closure_terms on OWE-32 as DISCHARGED_BY DER-14401. Exhibits frustrated parallel-arrow collapse on xorObs where negIso ~ refl violates RespectsEquations and blocks WPath2 and descent (walkIso_xorIdArrowWalk, walkIso_xorNegArrowWalk, not_respectsEquations_xorCollapseEq, xorCollapseEq_no_wpath2_and_no_descent) alongside sound double-flip loop descent retaining the negIso section obstruction (respectsEquations_xorDoubleFlipEq, xorNegPath_moves_pair, xorDoubleFlip_relatedClosure_no_section). Integer-only Rust replay checks a 4-object Bool/Fin 2 diamond (28 sampled walks -> 16 certified classes across 4 x 4 object pairs, 2 natural sections), sound xor_obs double-flip loop (15 walks -> 2 classes), typed CarrierWitnessMismatch and ReadoutWitnessMismatch refusals, and a 58-candidate two-object parallel-crossing equation census (30 sound + 28 refused).",
   "statement_sha256": "d1f1a83b5ffd8ac1d4a3ae9167037818c8a7e1af82dccff66a48f2a2b7dafa53",

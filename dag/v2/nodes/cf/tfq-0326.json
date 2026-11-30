@@ -19,7 +19,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -27,7 +27,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -47,7 +47,7 @@
     {
       "content_sha256": "4be50012d6de513ed980af2128554457bfe5952113ff58d01e5261312148ff74",
       "kind": "local_disk",
-      "path": "code/rust/src/po/simplicial.rs",
+      "path": "code/rust/po/simplicial.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -87,7 +87,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The quotient seminorm Phi_1([H]) = min_T ||H - d_0 T||_{1,w} on Q^1 = C^1 / im(d_0) is the written definition; this module records only the weak-duality interface. Scope note: in this node's module (ProjectionObstruction.DualWitness.WeakDuality) weak_duality_bound has the form dual <= primal -> dual <= primal, and the weak_duality field of DualWitnessCertificateCore is supplied by whoever builds a certificate. The derivation of dual <= primal from box feasibility and the cocycle condition is carried by DER-115 (weak_duality_of_box_cocycle, DualWitnessCertificateCore.ofBoxCocycle).",
   "statement_sha256": "930aec16424c5c4558275569ecf614e6e91ea7309651ef80cefde4a8248df3e9",

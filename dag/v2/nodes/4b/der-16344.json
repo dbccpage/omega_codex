@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "10c26acda4245b6eaa63279e7c272daf4b2d539e7dde5b7e6406ff27ae47195e",
+      "bound_sha256": "0e97ef2151008f46748b3936910899201d4cb9b9f20d93a9dea402e34c4c495b",
       "crate": "tfqm_engine_integration_tests",
       "file": "code/rust/tests/ready_intake.rs",
       "kind": "rust_check",
@@ -11,7 +11,7 @@
     {
       "content_sha256": "dc97426a64fd18de652a9e08da27ff5b95357d94792da44df387712d87681d68",
       "kind": "local_disk",
-      "path": "code/rust/src/linear_algebra/src/gauge_pair_transport.rs",
+      "path": "code/rust/linear_algebra/gauge_pair_transport.rs",
       "role": "rust_implementation"
     },
     {
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Every gradient pushes forward to a gradient precisely when there are at most two target vertices, at most one occupied fibre, or equal fibre sizes. Otherwise a three-cycle certifies obstruction.",
   "statement_sha256": "502e90245bd5f8e8841b17298cf24927846ff99c9946999fb16d9e941a60cced",

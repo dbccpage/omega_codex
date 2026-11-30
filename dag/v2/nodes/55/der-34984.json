@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The recorded counts are 20,375 for enumeration and 125 each for direct reconstruction and the cochain route. The latter saves 20,250 against enumeration and zero against direct reconstruction.",
   "statement_sha256": "555e5e5f4cebccc76badcc8d85ed51ed22bcc158885942ca343941ecf231d5ff",

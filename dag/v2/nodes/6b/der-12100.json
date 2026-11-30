@@ -37,7 +37,7 @@
     {
       "bound_sha256": "f5975d8c33906f44c2670791e168cc47ef56d79b4b96c77ec61f7be2ad8e7b67",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_former_closure.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_former_closure.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_former_closure"
@@ -45,7 +45,7 @@
     {
       "bound_sha256": "170bec84840a008f945080777c85b72151893a3cea33f223d703c1fe8a0163cd",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_former_closure_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_former_closure_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_former_closure_mutations.json",
       "role": "rust_check",
@@ -90,7 +90,7 @@
     "N03",
     "N05"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/FormerClosure.lean (formal distinction only; the statement is relative to one declared comparison class): the inductive predicate Formed X on carriers has the formers atom, unit, empty, proof P (PLift P), prod, arrow with arbitrary domain, subtype and quot of a formed carrier, sigma with a formed index and formed fibres, pi with arbitrary domain and formed fibres, wtype (well-founded trees W A B with a formed shape sort and arbitrary arities) and onto (target of an onto map from a formed carrier). Over a supplied sort with at most one point every formed carrier has at most one point (formed_atMostOne, by one induction; atMostOne_w for the W case), so no irreflexive relation on it relates anything (formed_no_floor). DER-401's Code is part of the grammar (code_formed) and its interp_atMostOne is recovered (interp_atMostOne_again). As consequences of closure, Bool, Prop, Unit+Unit and Option Unit are not formed (bool_not_formed, prop_not_formed, sum_not_formed, option_not_formed); the proofs of every proposition are formed while Prop is not (prop_roles_apart). Dropping a side condition gives two points: Sigma over Bool with Unit fibres, Unit -> Bool, W Bool (fun _ => Empty) (sigma_index_needed, pi_fibres_needed, wtype_shape_needed); over Bool the atom already has two (atom_needs_hypothesis). A composite carrier (Sigma over a quotient of X -> X, fibres proofs times a W type over a subtype) is covered in one statement (composite_atMostOne). Not claimed: OWE-201 (host-wide statement), minimality of the side conditions beyond the three fixtures, or any parametricity argument; sum, Prop as a carrier and inductives with two or more constructors remain boundaries.",
   "statement_sha256": "8c19c27eac7abce8c7e3c9990861d5bda12edaa4f5a4f289241de6d75499d584",

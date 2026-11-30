@@ -35,9 +35,9 @@
       ]
     },
     {
-      "bound_sha256": "93dbcc7a0bbbf8c82dbb5808b4d13ae470c47b0b061bb9df8b7d771a14a6f029",
+      "bound_sha256": "73afc79a1f3f4883f3783940146f8c433b89b222627749138b2360418b93d115",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/m20_query_intervention_notes.rs",
+      "file": "code/rust/cognitive_warfare/tests/m20_query_intervention_notes.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:m20_query_intervention_notes"
@@ -45,37 +45,37 @@
     {
       "content_sha256": "4cb4fcd6d8dd454761e6b20b8485dcf44066400118314ae7b8a02792f7ce8555",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/adaptive_queries.rs",
+      "path": "code/rust/cognitive_warfare/adaptive_queries.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "859aaf5cae54b687c17fb660059c904affff4e9ae2f1ce778303bc2894c6bd50",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/certified_guarded_transition_planner.rs",
+      "path": "code/rust/cognitive_warfare/certified_guarded_transition_planner.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "4b6f873ca084891ead4a914061c99bede26fa7d8ac167afc2ee4fb1af6850555",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/guarded_updates.rs",
+      "path": "code/rust/cognitive_warfare/guarded_updates.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "a351c6275dba2a8fd00a3ec4c881be4946a272a2fe01ad173a24a976f14b81ed",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/intervention_planning.rs",
+      "path": "code/rust/cognitive_warfare/intervention_planning.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "1be2b103d505fa0f38a5fc591da037c33d9412fe298a03ac67a55ef8c6ac743c",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/latency_endpoints.rs",
+      "path": "code/rust/cognitive_warfare/latency_endpoints.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "9db695976fe65d7e92473a7e96f2fbcf46a857bdc53624d17546d288e850b020",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/prefix_budget.rs",
+      "path": "code/rust/cognitive_warfare/prefix_budget.rs",
       "role": "rust_implementation"
     },
     {
@@ -97,7 +97,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -121,7 +121,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "code/rust/src/cognitive_warfare/tests/m20_query_intervention_notes.rs reads all 18 copied M20 READMEs under dag/derivations/cw_migration/source/ and checks their byte lengths, SHA-256 digests, nonempty headings, exact archived destination links across six Lean modules, six Rust source files, and six Rust test targets (11, 2, 2, 1, 1, and 1 note bindings), ported target existence, and the planner results.json sibling, with byte-corruption, truncation, and per-role link controls. CognitiveWarfare.Source.QueryInterventionNotes checks the 18-note partition, separation between citation and note reading, finite-prefix budget bounds, guarded-word safety and transactional rollback, strict open-margin deadlines and enclosure thresholds, query indistinguishability obstruction, and closed-set intervention refusal across every finite horizon. The six cited historical targets passed 65 fixture cases on 2026-11-17 without reading the notes. Existing module registrations remain at DER-10575, DER-10588, DER-10590, DER-10591, DER-10594, and DER-10595. The adaptive query budget stays at DER-152.",
   "statement_sha256": "224bb988a5d2666efa2e90c63b449a250a360a8685bdaab7ee7b6b1fb39e0336",

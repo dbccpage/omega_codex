@@ -34,9 +34,9 @@
       ]
     },
     {
-      "bound_sha256": "416052322ac3befcb7f059bb0a9be8fde854f8989fa649c3e11c6da7c17cafd2",
+      "bound_sha256": "29f3e26f6847f214471d6a346dafd8f67b800f818fe9e6122c1499c33dd9d47c",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_claim_terms.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_claim_terms.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_claim_terms"
@@ -44,16 +44,16 @@
     {
       "bound_sha256": "5a6316e030dea5f8135ce6318aa8ffd3f64abe7e2624f654a55190771c8d80b0",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_claim_terms_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_claim_terms_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_claim_terms_mutations.json",
       "role": "rust_check",
       "target": "test:test_claim_terms_mutations"
     },
     {
-      "content_sha256": "20e189b7096a582b9d4e8b0f62e3386b71702d197bab1f9bb8b950b5fdf6c580",
+      "content_sha256": "959d0b2e77adce6edff4ac7f497f7a59e0852669536bfc666b80ce4957a167de",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g03/src/claim_terms.rs",
+      "path": "code/rust/checks/checks_g03/claim_terms.rs",
       "role": "rust_implementation"
     },
     {
@@ -86,7 +86,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/Reasoning/ClaimTerms.lean (new core-only derivation, Milestone 10.1; axioms within propext and Quot.sound; no imports; an operational specification of a check, not a performed witnessing). A claim is a node with a bucket, the list holdsOn of terms it holds on and an optional receipt digest; a catalog maps each term to its provider and supplies_terms links run from a provider to the node holding on its term. nodeOk is the terms part of the DAG validator for one node: non-empty holdsOn, a receipt on a derived node, every term resolved, every provider a node and, unless the node is imagined, owed, and the links ending at the node coming from exactly its owed providers other than itself. If the base passes and no new link ends at a base node, the spliced book passes exactly when every new claim passes (splice_ok_iff, splice_base_preserved, from bucketOf_splice, bucketOk_splice, filter_dst_nil, incoming_splice, nodeOk_splice); without that condition a passing base and a passing claim splice into a failing book (edge_into_base_breaks). Fixtures by decide: an accepted claim (base_ok, claim_accepted, withImagined_ok) and refusals for an unknown term, a missing link, an extra link, a derived claim with no receipt, a claim with no terms, an owed claim on an imagined provider and an absent provider (unknown_term_refused, missing_link_refused, extra_link_refused, derived_without_receipt_refused, no_terms_refused, owed_on_imagined_refused, absent_provider_refused); an imagined claim on an imagined provider passes with no link and fails with one (imagined_on_imagined_accepted). The Rust module code/rust/src/checks/checks_g03/src/claim_terms.rs gives the types Terms, Receipt and Claim, emits claims as DAG nodes with their required supplies_terms links, re-reads each receipt digest against the check's bytes, and runs the full validator on the canonical DAG with the claims spliced in; its tests admit derived, owed and imagined claims and refuse unknown terms, missing or extra links, missing, changed or transplanted receipts, Claim Hygiene words, dangling node ids and a claim counted twice, and the one-claim check agrees with the validator on eleven mutations. That differential test found that a first model asking a link from every provider differed from the validator, which asks links only from owed providers; the Lean and Rust rules were corrected. Seven statement mutations fail to compile. Not claimed: that a claim's statement is true, that nodeOk covers the validator's other rules, or that the Omega Engine emits claims this way (OWE-11000).",
   "statement_sha256": "d7ae2def1242b58a18da71733bc3ffcee2a5d6876505a95073bd41f114bdc38e",

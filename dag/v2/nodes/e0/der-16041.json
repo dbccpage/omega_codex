@@ -53,7 +53,7 @@
       ]
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -63,13 +63,13 @@
     {
       "content_sha256": "56c7f9cad74ca7b679ecfc74a0875fdbf886552ebc30df0bbc8002899d2eccc6",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/marked_graph_bounds.rs",
+      "path": "code/rust/spine/succession/marked_graph_bounds.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "8f227290048603b7f4b786854841bcfdd4800bf65f225bb63890476b6d2d9b9a",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g07/src/bin/check_obligation_models.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_obligation_models.rs",
       "role": "rust_implementation"
     },
     {
@@ -121,7 +121,7 @@
     "N30",
     "N31"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Barbour and Smolin v1, section 4, specifies the connections between vertices in the marked ball. The source note pairs all five definitions with text or equation (5), and identifies the graph extension of the ring terminology. On the triangle-tail example Lean computes both induced and traversed-edge readings, giving first distinctions at one and two. Every reachable vertex is within n−1 steps. Any common covering radius bounds K. The certified markedDecision enumerates b^(a−1) assignments on balls of sizes a,b, fixes the mark and reconstructs an inverse by scanning the source ball. Component isomorphisms at radius n−1 extend to automorphisms by acting inside a component or interchanging two components and fixing the rest. Rigidity and being told apart are equivalent on every finite simple graph. For the deterministic DER-39 action increasing the radius and reading cumulative ball size, discreteness of behavioral equivalence on the initial vertex states implies every distinct pair is told apart. The exact reciprocal-radius score lies between n/(n−1) and n. A connected maximizer exists for every n≥6 and the maximum at six is six. The static finite action is the score. The other variety is represented by powers of the adjacency table and a list of exact square-root radicands, evaluated on the three-vertex path. The Rust census reads the triangle-tail induced and traversed-edge charts at radii zero, one, and two, the three-vertex path's six squared row distances at power one and the middle return of two walks, and the six-vertex score (6, 1); that census does not list every finite simple graph and does not show that rigidity is equivalent to being told apart on every such graph.",
   "statement_sha256": "ab541c097d19285b7ff01252a00f0508bd905dd78c08265bf1ac62b3c22024cf",

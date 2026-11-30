@@ -42,7 +42,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The sealed result records 24 valid wires, opcode hits and exact matches over 24 offline turns, with eight turns at each of three fixed latencies. The source attributes them to a mock returning the expected wire.",
   "statement_sha256": "80a0967f53661e2c30646b89df3ebc1c3650f6a0d722a9bcbf285f474f2f39c8",

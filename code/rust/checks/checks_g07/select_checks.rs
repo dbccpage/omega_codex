@@ -365,9 +365,9 @@ impl Repo {
     }
 
     /// The Rust files reached from `rel` through module references, `rel` included; crate
-    /// roots (`src/lib.rs`) are not entered.
+    /// roots (`lib.rs` and `src/lib.rs`) are not entered.
     pub fn rs_module_closure(&mut self, rel: &str) -> BTreeSet<String> {
-        let enter = |f: &str| f.ends_with(".rs") && !f.ends_with("/src/lib.rs");
+        let enter = |f: &str| f.ends_with(".rs") && !f.ends_with("/lib.rs");
         let all = closure(&BTreeSet::from([rel.to_string()]), |f| if enter(f) { self.rs_dependencies(f) } else { BTreeSet::new() });
         all.into_iter().filter(|f| enter(f)).collect()
     }
@@ -486,7 +486,7 @@ impl Repo {
         let info = self.crate_of(rel);
 
         if let Some(info) = &info {
-            let src = join(&info.dir, ".");
+            let src = info.dir.clone();
             for extra in ["Cargo.toml", "Cargo.lock"] {
                 let f = join(&info.dir, extra);
                 if self.is_file(&f) {
@@ -495,7 +495,9 @@ impl Repo {
             }
             let file_name = rel.rsplit('/').next().unwrap_or("");
             let stem = file_name.trim_end_matches(".rs");
-            let in_lib = rel.starts_with(&format!("{src}/")) && !rel.starts_with(&format!("{src}/bin/"));
+            let in_lib = rel.starts_with(&format!("{src}/"))
+                && !rel.starts_with(&format!("{src}/bin/"))
+                && !rel.starts_with(&format!("{}/tests/", info.dir));
             let is_root = in_lib && here == src && (file_name == "lib.rs" || file_name == "main.rs");
             // the directory holding this module's children, and the one holding its siblings
             let children = if file_name == "mod.rs" || is_root { here.clone() } else { join(&here, stem) };
@@ -533,7 +535,7 @@ impl Repo {
                 if paths.is_empty() {
                     continue;
                 }
-                let dep_src = join(dep_dir, ".");
+                let dep_src = dep_dir.clone();
                 let manifest = join(dep_dir, "Cargo.toml");
                 if self.is_file(&manifest) {
                     deps.insert(manifest);
@@ -1139,6 +1141,17 @@ mod tests {
         assert!(keys.contains("OMEGA_TEST_LEAN_MUTATIONS") && !calls);
         assert!(lean_usage("fn f() { std::process::Command::new(\"lake\"); }").1);
         assert!(lean_usage("const C: &[&str] = &[\"lean\", \"--version\"];").1);
+    }
+
+    #[test]
+    fn module_closure_excludes_flattened_library_roots_but_keeps_referenced_modules() {
+        let root = codex_check_common::repo_root();
+        let mut repo = Repo::modules_only(&root);
+        let files = repo.rs_module_closure("code/rust/checks/checks_g07/tests/test_check_environment_axiom_census.rs");
+        assert!(files.contains("code/rust/checks/checks_g07/check_environment_axiom_census.rs"));
+        assert!(files.contains("code/rust/checks/checks_g07/pyjson.rs"));
+        assert!(files.iter().all(|path| !path.ends_with("/lib.rs")), "{files:?}");
+        assert!(!files.contains("code/rust/checks/checks_g09/lean_mutation.rs"), "{files:?}");
     }
 
     #[test]

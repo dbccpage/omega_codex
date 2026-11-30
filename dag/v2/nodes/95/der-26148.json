@@ -30,7 +30,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     },
     {
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The v1 policy lists propext and Quot.sound and records RR-AXIOM on the Classical.choice injection. The research registrar delegates to a sealed-evidence set check whose policy adds Classical.choice.",
   "statement_sha256": "7f94395468825ce07e9202878935439c53bb90ec06dd735189fde064d2ac1a78",

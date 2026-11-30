@@ -100,7 +100,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -108,7 +108,7 @@
     {
       "bound_sha256": "02618f76936440da6254add865cbdef6d163926f219024b41807d4005cd8dabf",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_obstruction_readings_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_obstruction_readings_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_obstruction_readings_mutations"
@@ -161,7 +161,7 @@
     "N04",
     "N12"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/ObstructionReadings.lean (core-only reconstruction on lists of H3V7N5QF@e38945d:lean4/Seventeenth/State.lean, Step.lean, Perform.lean, Answers.lean, Rename.lean and lean4/Twentieth/Order.lean, with the definitions they need from lean4/H3V7N5QF/Finite.lean and Cost.lean; operational specification of a change system, not a performed witnessing): specifies a state of listed terms, listed asserted pairs and two names a and b, the four kinds of change with no ban on x r x (Step17, a Type), the local-cause reading M1 and the outcome reading M2 of an obstructed change, unobstructed sequences Reach17 and all sequences ReachAll. Readings: M1 implies M2 on every state (m1_imp_m2) and the two agree on loop-free states (m1_iff_m2_of_loopFree; the identification case is DER-87's identification_obstructed_iff through hasXrx_identify_iff); HasXrx iff not LoopFree with no excluded middle (hasXrx_iff_not_loopFree); unobstructed changes keep loop-freeness (Step17.loopFree_out, Reach17.loopFree); every change, obstructed or not, keeps well-formedness, non-empty terms, merged names and repeat-free listings (Step17.wf, Step17.nonempty, Step17.names_stay_merged, Step17.nodup and the ReachAll versions). Refuse and perform on givenA: no unobstructed sequence of any length reaches a state asserting some x r x (no_xrx_unobstructed, refusal_does_not_enter), performing the obstructed identification is one change to oneLoop and two changes to oneTerm (perform_first_givenA), and on loop-free states removing first equals performing first and then removing the loop (remove_first_eq_perform_first). Cost bound: task reach t from givenA (givenB), comparison class Reach17, cost measure number of changes n, bound costA t <= n + 3 (costB t <= n + 4), a lower bound only (cost_lower_bound_A, cost_lower_bound_B); the same inequality over the larger class ReachAll fails at oneLoop after one change with costA 6 and costB 8 (cost_bound_fails_A, cost_bound_fails_B). Reach17.arb_gone holds on unobstructed sequences and arb_not_gone is a ReachAll countermodel to it. Renaming by an injective map commutes with the four changes and carries Step17 with its M1 status, Reach17, ReachAll, HasXrx and LoopFree (rename_commutes, rename_remove, rename_identify, Step17.renamed_obstructedM1, Reach17.rename, ReachAll.rename, hasXrx_rename, loopFree_rename). Two cost measures: task reach the listed state cleared (oneTerm) from givenA, comparison class all Step17 sequences (ReachAll) with the minimum attained inside Reach17; by number of changes the minima are 1 and 2 (fewest_cleared, fewest_oneTerm, merged_needs_two); by the signed size difference addedCount the values are -1 and -2, so the two measures order the two results oppositely (additions_diverge). The fewest-changes values belong to listings: clearedRev, the terms of cleared listed in the other order, is not one change from givenA (fewest_depends_on_listing); this refutes OWE-41 as worded, checked in Lean by owe41_counterexample in lean4/WitnessedDifference/Owe41Counterexample.lean. Negative fixtures: loopy_disagree (loop-freeness is needed for M2 to M1), perform_first_givenA, remove_first_needs_loopFree, cost_bound_fails_A, cost_bound_fails_B, arb_not_gone, rename_needs_injective, fewest_depends_on_listing. Differences from the source: lists with an own dedup in place of finite sets (membership, no repeats and idempotence stated: mem_dedup, dedup_nodup, dedup_idem); no excluded middle; the cost bound is derived on Reach17 directly because Omega has no base step relation and no base cost bound on this carrier; the lower bounds for the fewest-changes values are added; the failure of the cost bound is stated as the failure of a named inequality on a named class. Admissions outside the catalog: chosen carrier List Nat with states as listings, chosen names a = 0 and b = 1, chosen reading M1 for Reach17, chosen cost formulas costA and costB, chosen reading addedCount, Function.Injective for renamings, LoopFree where stated. Not carried: the base-step embedding (no base Step in Omega on this carrier), attainment of the cost bound for every target (OWED), and the two computed checks order-invariance-20 and named-round-equals-cost-18.",
   "statement_sha256": "21726213ec5defdc9147ac548bbb4c362340c56984277e5af17a46bd42576ad9",

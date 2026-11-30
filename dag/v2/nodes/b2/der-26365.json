@@ -18,7 +18,7 @@
     {
       "bound_sha256": "3eb96b89d91e630d46f6a5d328560978bef4780fee52ff981e6d209d31a3b4e7",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+      "file": "code/rust/checks/checks_g02/tests/grade_two_fixtures.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:grade_two_fixtures"
@@ -54,9 +54,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "1b40cc706ad6aa3c69187957d8a80ca0afe42dec379c0c4fd3614a5bdce8356b",
+      "content_sha256": "03a022b44f4e88b71fbb1da0bc4f39b098ea729382f010ce0f005bc249d7fa85",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/examples/grade_two_readouts.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/examples/grade_two_readouts.rs",
       "role": "document_reference"
     }
   ],
@@ -79,7 +79,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "W(2,3)=9 by six avoiding words of length eight and none of length nine, with the pinned binary CNF independently refuted by a checked DRAT trace.",
   "statement_sha256": "beac1fe8ed2e9ca61753a79d360abe59fdfe1dea791dfbce1abbcba9479c168c",

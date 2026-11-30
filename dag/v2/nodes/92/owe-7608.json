@@ -1,9 +1,9 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "37620971d9ac8734da38965c426373118726360c38b15cd2f6d290b0fdc5ecaa",
+      "bound_sha256": "d96b92684f0a6538ed6647976881933712bc5731e5711810df08fd731613f9a8",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_snf_retirement_m6"
@@ -39,7 +39,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The wiring module states that leaf, sequential, and parallel passes emit authorized false, and that only a guard pass whose verifier identity differs from the producer identity and whose outcome is authorized sets authorized true. certified_implies_authorized stays false. The declaration does not discharge the obligation. No Lean module in this repo states it.",
   "statement_sha256": "aa164e1251790c12605eda7edf74aa3ce57fad9a5fc0c8960f65cb0814459a7e",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "bfe38af109a618b13277a13fc351483462886c4721fbb9247337c70970133ee6",
+      "bound_sha256": "247cb6e0f109537fb66b8e68aa3d4a3a18b3df455358475f42e2f8697a8cb3c2",
       "crate": "tfqm_engine_integration_tests",
       "file": "code/rust/tests/ready_followup.rs",
       "kind": "rust_check",
@@ -11,7 +11,7 @@
     {
       "content_sha256": "d5ab65612bffe0b953c892fd628588f17fb4dfba209eae4735c55c1219f37d7b",
       "kind": "local_disk",
-      "path": "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs",
+      "path": "code/rust/sheaf_theory/empirical_presheaf/model.rs",
       "role": "rust_implementation"
     },
     {
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Let M record the cells hit by each deterministic assignment. For feasible b≥0, Mb≤e, and dual β≥0, Mᵀβ≥1, we have 1ᵀb ≤ βᵀMb ≤ βᵀe. Equality certifies a maximum packing and its fraction exactly. The checker verifies the primal and dual witnesses on even and odd parity models and rejects a changed objective.",
   "statement_sha256": "d8db5114ce594caa7418392150dcca1073674b8d96851b2ab98f82cc5609dd55",

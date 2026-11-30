@@ -18,7 +18,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -26,7 +26,7 @@
     {
       "bound_sha256": "be1ef8fc0e05da717cb54f66e494ae6290f4786519a8ba936a49111274d30dad",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_engine_evidence.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_engine_evidence.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_engine_evidence"
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "If a child lists a required parent key and digest, and current lookup for that key is missing or differs, then the child's parent binding check fails.",
   "statement_sha256": "3107a9491faae0a8bacd8f9a7ca8f0652f473983705c570c3380c6132c786bdc",

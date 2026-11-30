@@ -21,7 +21,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     }
   ],
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "DER-26360. Eliminating the fourth charge factors the cubic as −3(a+b)(b+c)(c+a). An opposite pair cancels, forcing the remaining two charges to cancel. For three charges a zero is necessary, two are opposite, and a singleton must be zero. Recovered claim (low value): For n<=4 every solution of sum q = sum q^3 = 0 is vector-like: with d=-(a+b+c), a^3+b^3+c^3+d^3 = -3(a+b)(b+c)(c+a), so a pair cancels, then the rest. Legacy source: workflows/tasks/certified_challenges/c031_anomaly_free_u1_charges/CHALLENGE.md:3. Listed in the legacy claim map legacy_2026-11-10/PFP-47.map.json as PFP-47/u1-no-chiral-n-le-4; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "df8e581dbe6bb18205333bcb72619d597e60096911c8b3062a9358cea9fdc53e",

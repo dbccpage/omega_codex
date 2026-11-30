@@ -1,9 +1,9 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "97bc141fc485a6cc256b812c76d4f8a3ea7bbaf2c6b80db3bfd5439801eaf966",
+      "bound_sha256": "1abfd9711042656cde4e6729fce593751e48329c5c9915c03f1cba3162b68db6",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_snf_retirement_m5"
@@ -38,7 +38,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The contract nf.runtime.zfnf declares this proof obligation, whitespace collapsed: id zfnf.zero_float_optimality, status theorem_shaped, ref ../math/18_math_zero_float_law_and_exact_rational_lp_solvers.md, section 1. The Zero-Float Law and Exact Duality. The declaration does not discharge the obligation. No Lean module in this repo states it.",
   "statement_sha256": "46a974178144921d4ce96e7364ac2f969c2de3f154eb7c3bd84d2a43587100be",

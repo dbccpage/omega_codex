@@ -25,7 +25,7 @@
     {
       "content_sha256": "d0b61e577811aedf604bee15bf006ec485d30e3b4ca1e8e0ad1e7d9d2e1c2578",
       "kind": "local_disk",
-      "path": "code/rust/src/tools/energy_slope_harness/main.rs",
+      "path": "code/rust/tools/energy_slope_harness/main.rs",
       "role": "rust_implementation"
     },
     {
@@ -76,7 +76,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "With a supplied rational Hamiltonian and a five-state fixture, momenta minus one and one have equal energies and opposite polynomial slopes. Identity updates preserve that collision. One admitted clamped shift separates the pair and is a shortest separating word. For the supplied Compression data, the behavioral relation pulls back along the compression. Rust compares the declared small grids with Moore refinement, covering 14,040 pairs. The formula, grid, and updates are supplied modelling inputs.",
   "statement_sha256": "9317553d832b03d24d1e8f92dafb229ba4be54ae87dcef23c33fd1dcfec21805",

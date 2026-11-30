@@ -34,7 +34,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -42,7 +42,7 @@
     {
       "bound_sha256": "198e4fc2c2131486d8dba9bc6f58e8454e46d0fffa9817c686f8befed6d097e5",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_relativity_m6_m7.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_relativity_m6_m7.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_relativity_m6_m7"
@@ -50,7 +50,7 @@
     {
       "content_sha256": "1d8103b1d0a0f1ab8bcfc73881122a3163ebc063415b442a7a4e40b127138b8d",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/myrheim_meyer.rs",
+      "path": "code/rust/spine/information/myrheim_meyer.rs",
       "role": "rust_implementation"
     },
     {
@@ -82,7 +82,7 @@
     "N24",
     "N25"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/MyrheimMeyer.lean, establishes for every n >= 2 that the n x n two-dimensional causal diamond (N = n^2 vertices) has exact ordering fraction (n + 3) / (2 (n + 1)) (diamond_ordering_fraction), bounded in (1/2, 3/4) for all n >= 4 (diamond_bounds_of_ge4), so the tie-reporting rational classifier against [1, 1/2, 8/35, 1/10] yields [1] at n = 2, the exact tie [1, 2] at n = 3, and [2] for n >= 4; also checks unique Hasse cover generation and minimality and 2 x 2 diamond Mobius inversion.",
   "statement_sha256": "7df8421896b07a2cc3f83638ee727aaf273203ffe10d53747b5e920164a41041",

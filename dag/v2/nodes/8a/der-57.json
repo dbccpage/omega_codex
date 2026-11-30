@@ -46,7 +46,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -54,7 +54,7 @@
     {
       "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_admission_replay"
@@ -62,7 +62,7 @@
     {
       "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_wdp_layer6_suites"
@@ -74,7 +74,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -118,7 +118,7 @@
     "N28",
     "N33"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.GuardedScheduleTopology (29 theorems, zero sorry, zero Classical.choice): formalizes the exact 5-gate admission-and-view guard topology, the 2-state one-bit retention automaton across refinement and projection schedules, and exact positive-cost commutation boundaries relating to OWE-12.",
   "statement_sha256": "c39b8080e7b18931c2b023b64d3b7214798a7fb485a439b2820b30777aa2980f",

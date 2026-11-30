@@ -41,7 +41,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -49,7 +49,7 @@
     {
       "bound_sha256": "cef1fe00302ccdfa0f630e80740ec58dfe75dd9fc8a890313d36cc5f0e598c4e",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/test_horn_soundness_transfer_mutations.rs",
+      "file": "code/rust/checks/checks_g10/tests/test_horn_soundness_transfer_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_horn_soundness_transfer_mutations"
@@ -65,7 +65,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/distinction.rs",
+      "path": "code/rust/spine/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -96,7 +96,7 @@
   "research_map_refs": [
     "N03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/HornSoundnessTransfer.lean (core-only reconstruction of 19L57G1@217130a:research/s9_obligations/lean/S9Obligations/AxiomLattice.lean; structural obstruction over one chosen two-variable Horn grammar with atoms r x x, r x y, r y x, r y y and an optional identity atom x = y, clause sets as lists): a clause set transfers (every model on every type relates only non-identical points) iff it entails irreflexivity iff it contains a falsum-headed clause (transfers_iff_entails_irrefl, transfers_iff_has_falsum, entails_irrefl_iff_has_falsum), with the full relation on a one-point type as countermodel for sets without a falsum clause (full_models_of_no_falsum) and no single atom-headed clause transferring (atom_head_does_not_transfer). For pure sets (no identity atom), transfer above the point (types with two distinct points) iff a falsum clause iff entails irreflexivity, through one-point full implies two-point full (pure_one_point_full_implies_two_point_full, pure_above_point_iff_has_falsum, pure_above_point_iff_entails_irrefl). Negative fixtures, decided: transfer_fixtures, pure_above_point_fixtures; the clause r x x -> x = y transfers above the point yet has a reflexive one-point model, so it neither entails irreflexivity nor transfers on all types and is not pure (forces_singleton_countermodel), so the pure hypothesis cannot be dropped. Above-point identification: sets whose models all satisfy r x x -> x = y transfer above the point (transfers_above_point_of_entails_forces_singleton); the converse is carried only with an explicit DecidableEq instance on the carrier (transfers_above_point_imp_entails_forces_singleton, bool_converse_fixture), named as an admission and not refuted without it. Differences from the source: transfers is stated as a separate definition whose equivalence with entailing irreflexivity is carried by irrefl_witness_ne; dotted legacy predicates become plain functions; the finite sweep table over carriers 1 to 4 is not carried. OPEN: the converse without DecidableEq; grammars beyond two variables.",
   "statement_sha256": "6d16a5d13977bb1eadd6d0bfea4bb5371945d5c25d7f97c67d721f959329de8c",

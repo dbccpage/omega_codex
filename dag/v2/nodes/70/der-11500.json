@@ -48,7 +48,7 @@
     {
       "bound_sha256": "f13e19d00b3eb5b1134e95dec3ea1123957443f27adec5656662584532986fe7",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_quadratic_mass_keeping.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_quadratic_mass_keeping.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_quadratic_mass_keeping"
@@ -56,7 +56,7 @@
     {
       "bound_sha256": "6ed8121602dada04f67a678f50dddd617b49ae4875e32bd508ac181bbd0f7d67",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_quadratic_mass_keeping_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_quadratic_mass_keeping_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_quadratic_mass_keeping_mutations.json",
       "role": "rust_check",
@@ -65,13 +65,13 @@
     {
       "content_sha256": "c7c2d096d4b2929e1d6bd0bf599e89a0bd4f7a46ae8ce0ff586f67f560529c6a",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/phase_kernels/quadratic_mass_keeping.rs",
+      "path": "code/rust/spine/information/phase_kernels/quadratic_mass_keeping.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "aa18e3962d20f94ac8d2aa0c76259d7fbc49aeed09c6aa02c9b7e7e9e7fef68d",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/phase_kernels/ring.rs",
+      "path": "code/rust/spine/information/phase_kernels/ring.rs",
       "role": "rust_implementation"
     },
     {
@@ -119,7 +119,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/PhaseKernels/QuadraticMassKeeping.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext and Quot.sound; restates the Scalars, sumTo and pow toolkit of DER-176). Terms: S is a commutative ring with one and no zero divisors, z has exact order p, p is an odd prime given as Euclid's property over Int and p not dividing 2, and the phase of an integer k is zp k = z^(k mod p). For c(d) = alpha d^2 + beta d + gamma with p not dividing alpha and y, y' distinct mod p, the rows of K(y, x) = z^(c(x - y)) pair to zero: the sum over x < p of z^(c(x - y) - c(x - y')) is 0 (row_orth); each row pairs with itself to p ones (row_diag). Read with conj z = z^(-1), these say K K* = p I; that reading is a further term (the pairing of IMG-03). If p divides 4 a w - 1, the sum over x of z^(a (x - y)^2 + k x) is G(a) z^(k y - w k^2) with G(a) the sum over x of z^(a x^2) (plane_wave, which needs only z^p = 1). Fixture: Z/7 with z = 2 of order 3. Rust, integers only, zero in Z[z] read in characteristic zero: over all p^p cost tables at p = 3, 5, 7 exactly the quadratic tables keep mass (18, 100 and 294 of them); the reading 'all counts equal' agrees with reduction modulo Phi_5 on all 3125 tables at p = 5; the plane-wave law holds as an identity of count vectors to p = 11, and for the general cost to p = 7. Controls: the cubic d^3 fails at p = 7, the doubled spatial factor of an earlier draft fails exactly when p does not divide k y, and at the composite modulus 9 mass keeping holds exactly when 3 does not divide alpha. The converse for every odd prime (mass keeping forces a quadratic cost) is a cited theorem on planar functions and stays owed as OWE-9500. Known results; no novelty is claimed. Five statement mutations fail to compile.",
   "statement_sha256": "871dd424eecd916f31c4db8a2db6cfbc030596a99e780dffa4036ddfa8bee028",

@@ -1,0 +1,107 @@
+{
+  "claim_id": "DER-52",
+  "source_revision": "ecd7eda048f9e5ffc9b640590295efef3fda97c1",
+  "statement_sha256": "fe2dadb84112da095470819143de4cd77ffa723a68deddf2d8ea6fc8b2652789",
+  "sources": [
+    {
+      "label": "Lean proof for the Boolean triangle",
+      "path": "lean4/WitnessedDifference/LocalCompatibility.lean",
+      "start_line": 163,
+      "end_line": 175,
+      "sha256": "0bb63f9a93dd4816ef127ccb017161adda0691f93b034f4affebd627a99ce782"
+    },
+    {
+      "label": "Rust checks for the three pairs",
+      "path": "code/rust/spine/information/local_observation.rs",
+      "start_line": 205,
+      "end_line": 218,
+      "sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a"
+    },
+    {
+      "label": "Counterexample in the derivation",
+      "path": "dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md",
+      "start_line": 52,
+      "end_line": 59,
+      "sha256": "1b56ddf4571f67c75959e76b055f278184b5e1f45df3a5d45dce3e581c0e1a5f"
+    }
+  ],
+  "prose": {
+    "title": "Can one filling satisfy all three rules?",
+    "prompt": "Fill boxes A, B, and C with 0s and 1s. The AB rule says A and B must match. BC also requires a match. CA requires C and A to differ.",
+    "example": {
+      "caption": "Each row keeps two of the three rules",
+      "columns": [
+        "Keep",
+        "A",
+        "B",
+        "C"
+      ],
+      "rows": [
+        [
+          "AB + BC",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "AB + CA",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "BC + CA",
+          "0",
+          "1",
+          "1"
+        ]
+      ]
+    },
+    "prediction": "In the first row, both matches work. Check the other rows too. Can you find a single filling that also makes C and A differ while keeping both matches?",
+    "answer": "No. Pick either value for A. The AB rule passes that value to B, and the BC rule passes it on to C. Now A and C match, but the CA rule says they must differ.",
+    "takeaway": "Each pair works because it can use its own filling. A solution for all three would have to use the same filling throughout.",
+    "scope": "This is the three-box example with two match rules and one differ rule."
+  },
+  "math": {
+    "title": "Why the three constraints conflict",
+    "lead": "Fill boxes A, B, and C with 0 or 1. AB and BC require matching values. CA requires a difference. Could one filling keep all three rules?",
+    "notation": [
+      [
+        "a, b, c",
+        "The values in boxes A, B, and C. Each is 0 or 1."
+      ],
+      [
+        "∧",
+        "Read this as “and.” Both conditions use the same values."
+      ],
+      [
+        "≠",
+        "The two values differ."
+      ],
+      [
+        "⇒",
+        "Read this as “so.” The left side forces the right side."
+      ]
+    ],
+    "condition": {
+      "formula": [
+        "a = b ∧ b = c ∧ c ≠ a"
+      ],
+      "explanation": "Read from left to right. AB and BC ask for matches. CA asks for a difference."
+    },
+    "steps": [
+      {
+        "title": "Check one pair",
+        "explanation": "Set A and B to 0, and C to 1. AB is satisfied because the zeros match. CA is satisfied because 1 differs from 0. The Rust fixture tests that each of the three rule pairs has a filling."
+      },
+      {
+        "title": "Try to keep all three",
+        "explanation": "The two match rules force a and c to have the same value. That contradicts the third rule. The Lean proof does this for either starting value.",
+        "calculation": [
+          "a = b ∧ b = c ⇒ a = c"
+        ]
+      }
+    ],
+    "scope": "The Boolean triangle proves that pairwise satisfiability can fail to give a common filling. It covers these three rules. Results about arbitrary cycles or covers need their own arguments."
+  }
+}

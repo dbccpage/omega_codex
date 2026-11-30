@@ -43,7 +43,7 @@
     {
       "bound_sha256": "b3abd74ae1f046c2c365bab9185c9183ff07aa572c46437be90c5523707009cc",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_cohomology_stage5.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_cohomology_stage5"
@@ -51,7 +51,7 @@
     {
       "bound_sha256": "d0b44d3508751bf87bd52f5a2aebb97d1378ed6eae23875352b02ef68737d4d2",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cohomology_stage5_mutations.json",
       "role": "rust_check",
@@ -60,7 +60,7 @@
     {
       "content_sha256": "0ec14e7aa9ab96a92f0a6ca251df5b3246d76614541dfa800d71aa5f1538ea2f",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/cohomology_stage5.rs",
+      "path": "code/rust/spine/information/cohomology_stage5.rs",
       "role": "rust_implementation"
     },
     {
@@ -108,7 +108,7 @@
     "N18",
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean (formal distinction and structural obstruction; imports Reasoning.ReportClosure, WitnessedDifference.CechContextCohomology, WitnessedDifference.ComponentHolonomy, and WitnessedDifference.RelatedFamily2Groupoid; dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 schema guards and Fork5 Heyting separation): defines LocalGlobalSystem and CompleteLocalGlobalSystem (no_global_of_obstruction, localFine_of_globalExists, global_iff_obstruction_empty) and instantiates all three target domains: reasoningClosureCompleteInstance for DER-13004 report-closure residue pairs vs joint decoders (reasoningClosure_global_iff_recoverable, reasoningClosure_r12_separation), contextualityCompleteInstance for DER-116 and DER-14501 Z/2 Cech classes (contextuality_benchmarks_in_schema), and gaugeHolonomyInstance plus oneObjectBoolCompleteInstance for DER-361 natural sections vs closed-walk NonZeroPair holonomy (gaugeHolonomy_xor_and_square_obstructions). Establishes in S0_lean_core_host with zero WLEM that LoopFixed, LocalLoopPairs, fixed-point-free loop obstruction inhabitation, and HIsNatural section existence are equivalent across D, freeClosure D, and relatedClosure D E sound (loopFixed_iff_freeClosure, loopFixed_iff_relatedClosure, localLoopPairs_iff_closures, owe33_closure_obstruction_iff), retiring obstruction_witness_under_closure_terms on OWE-33 as DISCHARGED_BY DER-14502. Contrasts constructive gluing under ComponentRoutes D (routed_gluing_constructive) with proposition-indexed two-object sign families SignPropFamily p where LoopObstruction is empty (signPropFamily_localLoopPairs, signPropFamily_loopObstruction_empty) and unrouted gluing is equivalent to WLEM (unrestrictedGluing_on_signFamilies_iff_wlem, owe28_unrestrictedGluing_implies_wlem), retiring holonomy_root_choice_terms on OWE-28 as PRICED (WLEM / DER-14502), alongside the 5-element Fork5 Heyting lattice separation (fork5_heyting_wlem_separation). Integer-only Rust replay checks a 512-system report-closure census, contextuality and holonomy instances (including a 6-point Klein-4 multi-loop guard), closure invariance, and size <= 4 Heyting controls vs Fork5.",
   "statement_sha256": "f24bb6b891097b069fd85f2b27f2eadd10dc9f27019a717b9f36e0878b6a79a4",

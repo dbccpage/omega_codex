@@ -31,7 +31,7 @@
     {
       "bound_sha256": "cd2c268852f70404fa9e412c910ea8187ab7aecafa21fad6d4316d43e332189e",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_sixteenth.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_sixteenth.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_sixteenth"
@@ -65,7 +65,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the sixteenth pin carrier, the one-term fragment has four states and sixteen pairs, and the shipped carrying census at bound 3 is the Rust check of this node. Task: count carrying results inside a finite bound. Comparison class: the one-term fragment and the shipped census at bounds (1, 2, 2) and (3, 5, 2). Cost: the potential of one state, which is at most 2 on that fragment. The finite search returned by that shipped census is this node's Rust check. The carrying criterion for every well-formed state stays OWE-26.",
   "statement_sha256": "6e22e8f3c03ab809f5ca2fad3c202dffcd9cf26cc074b7970657ef1a2e57b52c",

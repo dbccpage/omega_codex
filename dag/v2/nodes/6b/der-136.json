@@ -44,7 +44,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -52,7 +52,7 @@
     {
       "bound_sha256": "e8e069819559932336043d3128e911481eb963e34dc2d328b076f281cf65567c",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_stake_demand_inertia_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_stake_demand_inertia_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_stake_demand_inertia_mutations"
@@ -133,7 +133,7 @@
     "N27",
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/StakeDemandInertia.lean (core-only reconstruction of 19L57G1@217130a:research/second_nofirst/lean/SecondNoFirst/NoFirst.lean, Inert.lean, Run.lean; layer formal distinction), over RungIso's wf, separable, collapsed and Demand and WdpBatch10's declared two-sided Stake: a demand at a pair depends on the stake only through that pair's label (demand_depends_only_on_label, label_locality_instance); regimes with equal data count, forms, instances and rules have the same demands (separable_of_sameCore, demand_of_sameCore); on a well-formed regime appending a form changes no separability (not_derivable_of_new_form, separable_addForm), so an accepted supply, impose or admitForm event changes no demand of any stake (demand_inert_step), while datum, rule and instance admission are each shown not inert by one decided finite witness (admitDatum_not_inert, admitRuleAll_not_inert, admitInst_not_inert); an inert accepted history from a well-formed base reaches only regimes with exactly the base's demands (demands_replay_inert, demandAt_inert_run, take_succ_split, stateAt_pred_some), so no successor index is a first-demand index and the only possible index is 0, at which the base itself has the demand (no_first_demand_under_inert_run, first_demand_index_zero, via WdpBatch10.successor_first_demand_not_inert; inert_run_instance; the source form is no_demand_is_first_under_an_inert_run); at a regime with no instances a held pair i<j<data is a demand iff the stake labels it apart, with rules allowed, and at a regime with no forms every apart-labelled held pair is a demand, tied to WdpBatch10's Boolean demand test (collapsed_of_no_insts, demand_iff_apart_of_no_insts, apart_demand_of_no_forms, demandAtPairBool_iff_demand_of_no_insts, no_insts_instance). Negative fixtures: admitForm_needs_wf (a stray instance on an unadmitted form, so the well-formedness hypothesis is needed, also at run level in run_needs_wf_fixture), datum_run_first_demand_two (two admitDatum events give first-demand index 2, so the inertness hypothesis is needed), needs_no_insts_fixture (a regime with a form and an instance has an apart-labelled held pair that is no demand). Minima: none stated. Admissions without a catalog key, named in the module: chosen carrier RungRegime with Nat-indexed data and List components, declared stake supplied and not an event, InertEvent as the chosen predicate for the three inert kinds, well-formed base hypothesis. Differences from the source: Omega's carrier and RungIso.Demand replace the sealed kernel; the inert-run statement is for accepted histories only; collapsed_of_not_separable and demand_needs_label are cited from RungIso, not restated; inertness of the three kinds is stated per accepted event and not as a claim that no other event is inert for any stake. OPEN/OWED: whether datum or rule admission is inert at some regime and stake is not stated.",
   "statement_sha256": "09f896d3fc39091d3eb4799400f4158fc4781a287f496c417fda7c078cf2632b",

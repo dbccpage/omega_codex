@@ -41,9 +41,9 @@
       ]
     },
     {
-      "bound_sha256": "500aac3a8158743b25049bf059b00473a51e4cfa757a9b26f6e8dad91c54db98",
+      "bound_sha256": "2a2d24dd7ce21c453fc209281b5012650e19e7925c60213070dfcf0ada81202e",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_learning_swarm_stage9"
@@ -51,7 +51,7 @@
     {
       "bound_sha256": "a77c36b73d561c10958cbc2e284e6217419379557c3ab0183c1078600930add8",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_learning_swarm_stage9_mutations.json",
       "role": "rust_check",
@@ -60,7 +60,7 @@
     {
       "content_sha256": "6d0c95f8cd571770e7bc52ac7d69fbfa261e7573447deef6c0cce12c204434a8",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/learning_swarm_stage9.rs",
+      "path": "code/rust/spine/information/learning_swarm_stage9.rs",
       "role": "rust_implementation"
     },
     {
@@ -96,7 +96,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/SwarmClaimLedgerContract.lean (formal operational specification and claim contract; imports Reasoning.ClaimTerms and WitnessedDifference.EngineReasoningGates; dependencies within propext and Quot.sound): verifies local-checker elevation (elevateClaim_accepted_spec, elevateClaim_without_localCheck_refused, elevateClaim_missing_receipt_refused, elevateClaim_changed_statement_refused, claims_raised_without_local_check_zero), mandatory zero-silence closed-plus-abstained batch accounting (exhaustion_never_verifiedRefutation, total_accounting_closed_plus_abstained_eq_total, total_accounting_abstention_split, zero_silent_runs_of_batchAccounted, silent_run_breaks_batchAccounted) with checked microdollarsPerClosedOpt, frozen held-out non-leakage (heldOutDisjointBool_iff_heldOutDisjoint, heldOut_non_leakage_of_disjoint, heldOut_leakage_refused), and distinct-checker Woland separation (woland_separation_of_accepted, woland_shared_checker_refused, woland_cross_gate_shared_id_refused) instantiated on the canonical 32 = 16 + 16 obligation manifest (6 closed, 26 abstained = 4 verified refutations + 22 exhaustion, 0 silent, 3,300,000 total microdollars, 550,000 microdollars per closed problem, omega = 101 != woland = 202), replayed in code/rust/src/spine/information/learning_swarm_stage9.rs and omega_solvers::router_swarm_learning_client in anomalon.",
   "statement_sha256": "3dea3884886ca194a74e70a2139e3f7b19845bbb2dba835abfb1426dd14f9b88",

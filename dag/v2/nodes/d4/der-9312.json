@@ -29,7 +29,7 @@
     {
       "bound_sha256": "7a63f26407f0406a4fba64340ca80908efc0be5609e3e43f4b257c680ddfe83d",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_tenth.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_tenth.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_tenth"
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the tenth pin carrier, the clearable tagged result is reached in three changes and not in fewer, and that cost is 3 against a size of 1. One bare step is a step, and a cross step is not that bare step. Task: reach the clearable tagged result from the start. Comparison class: tagged walks and the one-step bare criterion. Cost: the number of changes, which is 3 for the clearable result. Reading C-L2 is the statement that a leftover tag is part of the result.",
   "statement_sha256": "8d66dab5aaa7e9d6e42fb035e62e88c36b8d0f99239b698b7e750b484e9100e3",

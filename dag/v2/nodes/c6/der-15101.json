@@ -21,25 +21,25 @@
     {
       "content_sha256": "58a453412e10c5b87ae16939e465f47920dc848d03b113203e41ebdc75b88aae",
       "kind": "local_disk",
-      "path": "code/rust/src/classical_action_wave/lib.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/lib.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "4d21d1e02cbc3d7033c4930a96c9ce9e0292f33d8c2303217141ccf5df57f409",
       "kind": "local_disk",
-      "path": "code/rust/src/classical_action_wave/cases.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/cases.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad",
+      "content_sha256": "ee541d89f6fca1efe9716c46cc3aded625c3b88b34c9b258a3441745e6b4c036",
       "kind": "local_disk",
-      "path": "code/rust/src/classical_action_wave/wave.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/wave.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "bc594104dda98de5161566dd2acbf34f97775e7ee333eed258c7817192efb071",
+      "content_sha256": "250abe1765a6a9f94efb0db944a81e1bf8af29c2e9dcaf5d35c17da4a5d97dcf",
       "kind": "local_disk",
-      "path": "code/rust/src/classical_action_wave/laurent.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/laurent.rs",
       "role": "rust_implementation"
     },
     {
@@ -53,7 +53,7 @@
   "claim_role": "theorem",
   "code": "TFQM-CLASSICAL-ACTION-WAVE-BRANCH-SUM",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -67,7 +67,7 @@
     "N20",
     "N23"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On a supplied commutative ring with time and one spatial derivation and fixed coefficients I, h, mi and V, the doubled wave residual of a finite branch sum equals the sum of its individual residuals. The summed wave has zero residual exactly when the individual residuals sum to zero. In particular, a finite sum of zero-residual waves has zero residual.",
   "statement_sha256": "56045494e9d22d403fdd60ca8d2d0014016b944837659c061679fe4edf8282ba",

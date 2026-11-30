@@ -31,15 +31,15 @@
     {
       "bound_sha256": "aa0c6e34a716b3ff97a825adf37f7f7fc2cfb476d55b5c6f09a826e957d28230",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_signed_bell_reconstruction.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_signed_bell_reconstruction.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_signed_bell_reconstruction"
     },
     {
-      "bound_sha256": "75dbcd447936a4e0c808f1b629e8a5a368c5062a5a530522e00e78361fb41785",
+      "bound_sha256": "6c1b3ab0f836b87f66e864bd3a2eef521b9b3e69c79c47d0606c00b6d2c401f9",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_cf_negative_mass.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_cf_negative_mass.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_cf_negative_mass"
@@ -123,7 +123,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For a supplied binary two-setting report, a signed section reproduces all reported moments after the declared scaling. On the supplied isotropic CHSH family with visibility p/d between zero and one and d positive, the minimum negative mass of normalized signed extensions is max(0,p/d-1/2), attained by the signed section, and a nonnegative joint exists exactly when 2p is at most d. For an all-correlations-one report the canonical signed section has negative mass 3/8 but the same report has a nonnegative joint. The scope is finite signed weights at a common integer scale.",
   "statement_sha256": "47f37ef35f269966b19c215ca26bca0923565e3d13c241bd55b987e45893b77e",

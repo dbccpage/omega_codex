@@ -17,7 +17,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -25,7 +25,7 @@
     {
       "bound_sha256": "956b1c76e6d50a63bc63aed79bf3399b4a733aa9bd63885fab0285bb9a242b10",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_woland_final_candidate.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_woland_final_candidate.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_woland_final_candidate"
@@ -69,7 +69,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Fix a completed, correctly bound host recheck that exited zero on one checked manifest. Two endings expose the same recheck report. One retains that manifest and the other has a different final manifest. No deterministic decoder of the recheck report is exact on both endings. Any report-only decoder that avoids a false pass must withhold CHECK_PASSED on both. A host-custodied observation of manifest equality makes the verdict exact: matching manifests give CHECK_PASSED and differing manifests give OPEN_RESIDUAL with CHECK_NOT_ON_FINAL_CANDIDATE. With the observation withheld, the model leaves both endings open with the comparison unobserved. All four Lean theorems have empty axiom dependencies. The Rust fixture passes all four combinations.",
   "statement_sha256": "bdc4118fce6182ad3e9b7eec2d0b849f9672dfa7d4f50c303f78b659c4c2ea98",

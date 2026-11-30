@@ -27,7 +27,7 @@
     {
       "content_sha256": "f47dd821093bcd989ae8583e2c24eb363524dc18bbeecd51e67bddc331e72305",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch02_residuals_witness.rs",
+      "path": "code/rust/wdp/chapters/ch02_residuals_witness.rs",
       "role": "rust_implementation"
     },
     {
@@ -67,7 +67,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For the seven Rust witness tags Registration, Distinction, Residual, Observation, Evaluation, Reaccess, and Receipt, a same-tag request passes the adapter gate. For distinct source and target tags the gate passes exactly when the ordered adapter is declared, and otherwise returns ScopeViolation. Lean models declarations as ordered tag pairs. Rust compares exact adapter names and checks all 49 ordered tag pairs, testing missing, reversed, and exact declarations on each of the 42 cross-tag pairs. Passing concerns declaration membership; hypothesis validity and token construction are separate.",
   "statement_sha256": "63c519f2b994437b56f6c465ecd6476ddcf95e01569516fcd427840ebb2098bc",

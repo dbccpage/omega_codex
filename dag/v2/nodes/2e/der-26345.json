@@ -31,7 +31,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     },
     {
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The labelled P4 orbit has 11 states and excludes the relabelled path. At cut {0,1} the matrices have rows 00,10 and 10,11 respectively, giving binary ranks 1 and 2.",
   "statement_sha256": "918074612f2db63356e7a7a2746666eaf256ff1e01d5a8456521ddef7b0e813f",

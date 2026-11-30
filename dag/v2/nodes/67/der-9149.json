@@ -21,15 +21,15 @@
     {
       "bound_sha256": "07a77add168c634bbf5247b44a4ca5f02236d4c17ac54d8d63081af36a5daef7",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_receipt_admission.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_receipt_admission.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_receipt_admission"
     },
     {
-      "content_sha256": "94914ec998608605e6934bda6159a33d5d4196d1330bcba5b07621236c2d07df",
+      "content_sha256": "1b7346ce778adadc78034d7260e188f5fd4dcb896cca8dcdab82dd98e3204ee8",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g07/src/check_admission_replay.rs",
+      "path": "code/rust/checks/checks_g07/check_admission_replay.rs",
       "role": "rust_implementation"
     },
     {
@@ -66,7 +66,7 @@
     "N00",
     "N03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For a supplied frame, carrier, and Boolean report, exact receipt and matching supplied scopes with exactly one occupant in each report fiber yield a unique unordered occurrence. Complementing the report preserves licensing. Rust compares 744 indexed cases with Lean and a direct fiber count, including exactly four licenses. Framing, arrival, the report and its trusted binding to the presentation are inputs. OWE-05 remains open.",
   "statement_sha256": "178e7ef2debcafebf690caa40567a3e3e5859b03089a058516eddeef8eeb5543",

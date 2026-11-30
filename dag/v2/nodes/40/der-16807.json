@@ -21,7 +21,7 @@
     {
       "bound_sha256": "0fe28b764f5463570db83bd40b1c5a89341c2da07923cf11cf5927f0dc484942",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_certificate_refusal.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_certificate_refusal.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_certificate_refusal"
@@ -29,7 +29,7 @@
     {
       "bound_sha256": "c53ac126955489ebdf75cbbb762d3701b1bed3231b5a361c571f74c06252ee18",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_check_certificate_refusal.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_check_certificate_refusal.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_check_certificate_refusal"
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The two count imbalances decide certificate existence on lists over −2 to 2. Enumerating all five extensions at six steps gives 11,301 certificates and 4,324 refusals. The independent Rust search agrees on all 15,625 words.",
   "statement_sha256": "335584d23422ff24885f897e81e9730dd23e19b140d3a81065deb9ac20dcf675",

@@ -28,7 +28,7 @@
     {
       "bound_sha256": "a96b531bdb37ae46509564f1f63fd1cdabbfb25389d4a395e019866031fa6469",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_identification_undo_census.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_identification_undo_census.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_identification_undo_census"
@@ -36,7 +36,7 @@
     {
       "bound_sha256": "b66ba7be1e0089ae88f8cfd2aff9b1b5c1e5c9013990fcb23f1db366229b860e",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_check_identification_undo_census.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_check_identification_undo_census.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_check_identification_undo_census"
@@ -77,7 +77,7 @@
     "N27",
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "FINITE_COMPUTATION. Enumerated all states with at most 4 terms and at most 3 assertions over two relations (8051 states) and every ordered pair of distinct terms (86850 instances). For each instance an exhaustive search over every single change after the identification, with a search over bijective renamings, found 31898 undone and 54952 not undone; the bare criterion (u or v occurs in no assertion) gave 0 disagreements. Cost measure: 1459242 single changes examined by the search (changes, not renamings; 7792395 renamings tried in the run). Leftover outcomes of the identifications: 0 nothing left, 31898 clearable, 54952 uncleared; every instance fell in exactly one outcome (at this bound coverage follows from the size change of each move plus the undone test; same for all 351365 changes: 242771, 53642, 54952). Argument order (u,v) against (v,u) differed in 0 pairs (follows from the symmetric criterion). With the two relations exchanged, the outcome differed in 0 of 86850 instances (finite observation for identifications; the legacy open item O2 is not settled in general). Exact restorations: 9670 instances, all with a bare term. Control: the empty two-term state. Negative cases: the criterion both terms bare disagrees on (2 terms, 0 r 0), pair (0,1); a non-renaming restoration is refused. These counts instantiate undone_identify_iff_bare, undone_of_bare, bare_of_undone, exact_undo_gives_bare, addition_nothing_left, removal_clearable, identify_clearable_iff, identify_uncleared_iff, outcomes_exclusive_nl_cl, outcomes_exclusive_cl_un and twoEmpty_identify_restored of DER-146. A pass does not show larger states, restoration by two or more changes, or O2 in general. Source: H3V7N5QF@e38945d.",
   "statement_sha256": "e62372b921e405f68db25c7cbfd64e9a8df974c2cdc16ce14c04378d6d4c34eb",

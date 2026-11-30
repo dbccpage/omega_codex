@@ -1,9 +1,9 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98",
+      "bound_sha256": "5419af63878a35450b6c9854ae96763cb3c80405df17472d7193d7daff283fcf",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_snf_retirement_m3"
@@ -47,7 +47,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.replay_is_deterministic, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. equal_history_replay gives identical replay for equal event lists from a common state. Discharged by DER-16203.",
   "statement_sha256": "8b31af8ccda951dfa738c6865c03e20176235e39b4ea7c6a73dc151a1227cf61",

@@ -1871,3 +1871,109 @@ fn p1_2_and_p2_6_matched_requires_sha256_and_7_joint_parents_pass() {
     let r_7p = verify_store(&mem, &opts);
     assert_eq!(r_7p.status, GateStatus::Pass, "7-parent check failed: {:?}", r_7p.checks);
 }
+
+#[test]
+fn rust_receipt_resolves_recorded_move_chains_and_rejects_changed_bytes() {
+    let (mut mem, opts) = base_memory_fixture();
+    let old = "code/rust/src/checks/checks_g03/tests/test_move.rs";
+    let middle = "code/rust/src/reviewed/checks_g03/tests/test_move.rs";
+    let current = "code/rust/checks/checks_g03/tests/test_move.rs";
+    mem.insert_repo_text(
+        "code/rust/physics_inventory/relocation_map.jsonl",
+        serde_json::json!({"from": old, "to": middle}).to_string(),
+    );
+    mem.insert_repo_text(
+        "code/rust/physics_inventory/flattening_map.jsonl",
+        serde_json::json!({"source": middle, "target": current}).to_string(),
+    );
+    let code = "// unchanged witness\n";
+    mem.insert_repo_text(current, code);
+    let receipt = serde_json::json!({
+        "schema": "omega_codex.gated_execution_receipt/2",
+        "exit_code": 0, "result": "PASS", "tests_run": 1,
+        "failures": 0, "errors": 0, "skipped": 0,
+        "bound_sha256": {old: sha256_hex(code.as_bytes())}
+    });
+    let receipt_path = "dag/derivations/moved_rust_receipt.json";
+    mem.insert_repo_text(receipt_path, receipt.to_string());
+    let path = format!("nodes/{}/{}.json", shard_prefix("MED-002"), fs_stem("MED-002"));
+    let mut node: DagNodeV2 = serde_json::from_slice(&mem.v2_files[&path]).unwrap();
+    node.artifacts.push(ArtifactLocator::RustCheck {
+        role: "rust_check".to_string(), crate_name: "checks_g03".to_string(),
+        target: "test:test_move".to_string(), test_name: None,
+        file: Some(current.to_string()), receipt_path: Some(receipt_path.to_string()),
+        bound_sha256: None, correspondence_status: None,
+    });
+    put_node(&mut mem, &node);
+    assert_eq!(verify_store(&mem, &opts).status, GateStatus::Pass);
+    mem.insert_repo_text(current, "// changed witness\n");
+    assert!(check_failed(&verify_store(&mem, &opts), GateCheckId::RustReceiptValid));
+}
+
+#[test]
+fn receipt_relocation_maps_reject_cycles_and_unsafe_destinations() {
+    for target in ["../outside.rs", "code/rust/src/cycle.rs"] {
+        let (mut mem, opts) = base_memory_fixture();
+        let source = "code/rust/src/cycle.rs";
+        let destination = if target == source { "code/rust/middle.rs" } else { target };
+        let mut rows = serde_json::json!({"source": source, "target": destination}).to_string();
+        if target == source {
+            rows.push('\n');
+            rows.push_str(&serde_json::json!({"source": destination, "target": source}).to_string());
+        }
+        mem.insert_repo_text("code/rust/physics_inventory/flattening_map.jsonl", rows);
+        assert!(check_failed(&verify_store(&mem, &opts), GateCheckId::SchemaValid));
+    }
+}
+
+#[test]
+fn new_current_rust_files_need_no_historical_move_row_and_still_require_identical_bytes() {
+    for (edition, historical) in [
+        ("v2", false),
+        ("v3", false),
+        ("before_derivation_source_layout", true),
+    ] {
+        check_rust_receipt_inputs(edition, historical);
+    }
+}
+
+fn check_rust_receipt_inputs(edition: &str, historical: bool) {
+    let (mut mem, opts) = base_memory_fixture();
+    let current = "code/rust/checks/checks_g03/tests/test_new_current.rs";
+    let helper = "code/rust/checks/checks_g03/tests/support/current_custody.rs";
+    let source = "// current check\n";
+    let helper_bytes = "// current helper\n";
+    mem.insert_repo_text(current, source);
+    mem.insert_repo_text(helper, helper_bytes);
+    let receipt_path = format!("dag/derivations/integration/verification/evidence/gated_execution_receipts/current/{edition}/new_current_receipt.json");
+    mem.insert_repo_text(&receipt_path, serde_json::json!({
+        "schema": "omega_codex.gated_execution_receipt/2",
+        "exit_code": 0, "result": "PASS", "tests_run": 1,
+        "failures": 0, "errors": 0, "skipped": 0,
+        "bound_sha256": {
+            current: sha256_hex(source.as_bytes()),
+            helper: sha256_hex(helper_bytes.as_bytes())
+        }
+    }).to_string());
+    let path = format!("nodes/{}/{}.json", shard_prefix("MED-002"), fs_stem("MED-002"));
+    let mut node: DagNodeV2 = serde_json::from_slice(&mem.v2_files[&path]).unwrap();
+    node.artifacts.push(ArtifactLocator::RustCheck {
+        role: "rust_check".to_string(), crate_name: "checks_g03".to_string(),
+        target: "test:test_new_current".to_string(), test_name: None,
+        file: Some(current.to_string()), receipt_path: Some(receipt_path),
+        bound_sha256: None, correspondence_status: None,
+    });
+    put_node(&mut mem, &node);
+    assert_eq!(verify_store(&mem, &opts).status, GateStatus::Pass);
+    mem.insert_repo_text(helper, "// changed current helper\n");
+    assert!(check_failed(&verify_store(&mem, &opts), GateCheckId::RustReceiptValid));
+    mem.repo_files.remove(helper);
+    let old_shadow = "code/rust/src/checks/checks_g03/tests/support/current_custody.rs";
+    mem.insert_repo_text(old_shadow, helper_bytes);
+    let report = verify_store(&mem, &opts);
+    if historical {
+        assert_eq!(report.status, GateStatus::Pass);
+    } else {
+        assert!(check_failed(&report, GateCheckId::RustReceiptValid), "{edition}");
+    }
+}

@@ -3,7 +3,7 @@
     {
       "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+      "file": "code/rust/checks/checks_g08/bin/check_one_way_of_seeing.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_one_way_of_seeing"
@@ -59,7 +59,7 @@
     "N20",
     "RT-11"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The 18-field comparison on integer pairs fails the proposed conservation equation at two basis vectors. Conservation costs an additional term. Historical obligation: OWED: Priced as NEEDED by DER-14600 on base TwoMoves.Comparison. Bare counting cost exhibits a +4 two-sector quadratic capacity defect (DER-77: counting_defect_two_sector), allows a four-probe table reaching score 4 that violates quadratic capacity 8 > 4 (DER-79: ceiling_table_violates_capacity), and DER-14600 (WitnessedDifference.InnerSeparabilityCountermodel) instantiates l1PairComparison : TwoMoves.Comparison on Int x Int satisfying all 18 base Comparison fields while refuting CapacityConservation at u = (1, 0), w = (0, 1) with 8 != 4 (not_l1Pair_capacityConservation; 240/625 pairs on [-2, 2]^2), retiring capacity_conservation_terms as NEEDED DER-14600. Supplying witness capacity conservation under two-sector re-presentation (CapacityConservation and UpperCapacity in WitnessedDifference.TwoMoves) prices the quadratic conservation law.",
   "statement_sha256": "8f4aa5daac76fa44c457fcceba3109196165095f84dcf6bd8774225ff5098997",

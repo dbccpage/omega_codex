@@ -1,9 +1,9 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "183e029bbc1c1e7702a58a2b0080850de6c12ce7c7d30275a63f5cd110c5cc08",
+      "bound_sha256": "8c3474dba4d96738b9f662aff49ab691be45ffc324ba8afa367ab14c1d46c8fa",
       "crate": "checks_g04",
-      "file": "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs",
+      "file": "code/rust/checks/checks_g04/tests/grade_two_agent_5.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:grade_two_agent_5"
@@ -44,7 +44,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "All eight recovered wire fixtures replay, including the refused output-to-output and missing-return cases. The accepted six-port handshake uses four distinct endpoints, leaving ports 4 and 7 unwired. The source enforces at most one use, not total use of every port.",
   "statement_sha256": "e6c01570667752477e818d0108a3ec1fa1ac0ea12a902a77f22af6dd34bbe7e4",

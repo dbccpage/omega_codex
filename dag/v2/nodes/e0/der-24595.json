@@ -18,7 +18,7 @@
     {
       "bound_sha256": "f7d33c6f49b21c27fab5ca9ee3750f1052557a8a93fab88dac761ca413e2d7f5",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_original_hosts.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_grade_one_original_hosts.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_grade_one_original_hosts"
@@ -73,7 +73,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "All ten numbered source benchmarks replay. The complementary set-algebra checks establish double complement and both De Morgan laws on arbitrary predicates in the original classical host. On a singleton the asserted double-complement law for arbitrary predicates yields double-negation elimination for every proposition. The ten original benchmarks replay on the classical host.",
   "statement_sha256": "037a17ac8ce50f3a4e96243ddb1a3cb1111c3c3f6a9b8c0b2aa072dab90e8372",

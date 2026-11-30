@@ -19,7 +19,7 @@
     {
       "bound_sha256": "a03146a6947fbefe2276396cd5c54c8326defe4adc9d846dc82e0ecbdcefe25d",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_finite_fixtures.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_grade_one_finite_fixtures.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_grade_one_finite_fixtures"
@@ -39,7 +39,7 @@
     {
       "content_sha256": "85adc3f10b06102976976a9045a48143953e6a9569d0c939366c0c7427087e0a",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/regge_gravity_ghz_chern_finite_maps.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/gravity/regge_gravity_ghz_chern_finite_maps.rs",
       "role": "document_reference"
     }
   ],
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Phase damping with Pythagorean Kraus entries multiplies coherence by (p/q)^n exactly; three applications with (3,4,5) give 27/125.",
   "statement_sha256": "8b42fd1c0e91f501a9a6c657c14e3095f9045cbf1d245a0b88d987affce8d93e",

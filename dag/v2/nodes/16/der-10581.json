@@ -31,9 +31,9 @@
       ]
     },
     {
-      "bound_sha256": "a4687b5937082195fd2f2d5144bbb6f3b7db129f93ac4981eafa731bda05ce68",
+      "bound_sha256": "9657b1864b8093abc920f1478070180df8890a62010ce275f40a6f47c52ea59d",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/m30_replay_observer_context.rs",
+      "file": "code/rust/cognitive_warfare/tests/m30_replay_observer_context.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:m30_replay_observer_context"
@@ -63,7 +63,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -87,7 +87,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The M30 manifest comprises N-OBS-01 through N-OBS-15 and U-OBS-01 through U-OBS-15 from the 2026-11-15 run, each with manuscript.md, positive.json and negative.json. code/rust/src/cognitive_warfare/tests/m30_replay_observer_context.rs reads these 90 destination files, checks exact directory membership, byte lengths, SHA-256 pins, manuscript fields and record roles, and singles out the mutation key in N-OBS-07/negative.json. Its semantic checks cover the N-OBS-01 collision and injective control and the U-OBS-01 fixed versus enlarged evidence sets. CognitiveWarfare.Source.ReplayObserverContext specifies the duplicate-free partition, report-fiber obstruction, Case A invariance, conditional Case B shrinkage, refusal of disallowed or retroactive updates, and separation of certification and authorization from decoder existence across 16 theorems. Binding these copies neither runs replay_observer_context.rs on them nor replaces the papers 009-014 warrant numerals at DER-10525.",
   "statement_sha256": "929d0c9a11d5f308ee42537157b76ef7c1b922b6403956aa89bb22709ae170fd",

@@ -26,7 +26,7 @@
       ]
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -36,7 +36,7 @@
     {
       "bound_sha256": "110fb73502d391a17fe908fde02f781802d7e25a724a176d1cc14fbddfaf86f1",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_decomposition.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_decomposition.json",
       "role": "rust_check",
@@ -45,7 +45,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -53,7 +53,7 @@
     {
       "content_sha256": "a352dca08779352b7371f4a2a7a2463e4a49f960bc2f539cda6ee8bf039f7a54",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/lggr_decomposition.rs",
+      "path": "code/rust/spine/information/lggr_decomposition.rs",
       "role": "rust_implementation"
     },
     {
@@ -94,7 +94,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For every finite list of supplied Boolean evaluation triples, the exact source counts satisfy EGD = NGD + PGD and EGD + ZDR = length, including empty lists and repeated occurrences. The source pointwise and subtraction proof terms and complete root delegation are retained after LF normalization. Two original count inductions elaborate with Classical.choice; all four original leaf proofs remain archived and replayed separately, while the two active proof terms derive the unchanged statements from existing Omega split and partition identities through exact E1/E6 adapters. Existing Omega subtraction is also reused. Eleven active Lean declarations are checked: three axiom-free and eight using only propext and Quot.sound. The additive equations give count bounds and the guarded complement; natural subtraction alone admits inconsistent supplied counts. Rust independently computes signed occurrence counts and checks arithmetic overflow and both identities. Actual Lean source/Omega calculations agree on the reused E6 table of all 37449 ordered lists of lengths zero through five; twelve corrupted tables and twelve false Lean variants are rejected. Balanced but false count records are rejected by trace comparison. The finite census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim is made.",
   "statement_sha256": "33babfd53a450286ee804ff518964d0da1f0dbb9fcfdcfc840f6a541d6a1b236",

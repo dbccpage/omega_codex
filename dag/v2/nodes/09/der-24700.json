@@ -28,9 +28,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f96aca4c65e4f3b9cdbb5ff59aa6a3a213714111170338281597077c708ba765",
+      "content_sha256": "4cac4f3debd65e19f1eddeb5d03e7cc1f64a2382adfcd91cb3c12bb0ca4210d4",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs",
       "role": "document_reference"
     }
   ],
@@ -38,7 +38,7 @@
   "claim_role": "finite-census",
   "code": "INTAKE-RESULT-4700",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Z/3 labellings of the 5-edge diamond: 243 labellings in 9 gauge classes of 27 (3^b1 classes of size 3^(V-1)).",
   "statement_sha256": "1d22cdab87e42b9c2e9638188c864bbf824eb990df467a5c3219f84455dc2aed",

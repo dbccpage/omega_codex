@@ -27,7 +27,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -35,7 +35,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -55,7 +55,7 @@
     {
       "content_sha256": "b23c043c4a092b4d40c7fdfd777398911f6ce6270fd9e3de261425104e6b8603",
       "kind": "local_disk",
-      "path": "code/rust/src/po/covering_edge.rs",
+      "path": "code/rust/po/covering_edge.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -93,7 +93,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Separation and factorization obstruction between passive evaluator readout kernels and administrative authorization boundaries. Constructively formalized in Lean 4.33.0 module ProjectionObstruction.Factorization.EvalAuthFactor across 10 checked declaration(s).",
   "statement_sha256": "f6911c6f5adfc4206719ebe796fbdfdc1220b0e79db74b1c36f2314e6915590b",

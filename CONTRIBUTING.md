@@ -15,7 +15,6 @@ and three semantic mutations in Lean and Rust.
 The review distinguishes foreign recorded counters from performed replay and
 does not close the H campaign's open obligations.
 
-
 Omega Codex develops one reviewed piece at a time. Existing files remain in place. The immediate setup step adds no legacy source imports and changes no mathematical claims.
 
 ## Product exploration status — 2026-11-14
@@ -52,6 +51,19 @@ under `.lake/` before invoking the checker. See
 - CI: per-PR gates run through local-gate (`operations/cicd/gates.toml`); hosted Actions are not used.
 
 The source-bound receipt in `dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json` records the earlier local theorem check. Running the checker normally prints a fresh result without rewriting that receipt.
+
+## PostgreSQL DAG refresh
+
+After committing a DAG slice, run the bounded direct refresh. Paper intake
+and embedding backfills remain separate operations.
+
+```powershell
+python apps/codex_search/atlas/omega_memory.py sync-dag --revision HEAD
+python apps/codex_search/atlas/omega_memory.py build-packet DER-52 --token-budget 3000
+```
+
+The [Atlas guide](apps/codex_search/atlas/README.md) covers pinned editions,
+shared local connection settings and explicit offline SQLite caches.
 
 ## Local commands
 

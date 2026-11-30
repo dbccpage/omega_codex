@@ -69,7 +69,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -77,7 +77,7 @@
     {
       "bound_sha256": "13c840af41cd5ee83b995b9805e435572daecc723cb87aeb4c2f548d32f3e229",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_footprint_commutation_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_footprint_commutation_mutations.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_footprint_commutation_mutations"
@@ -113,7 +113,7 @@
     "N18",
     "N26"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/FootprintCommutation.lean (core-only reconstruction of 19L57G1@217130a:research/concurrency/lean/CommuteSquare.lean, Footprint.lean, Carrier.lean, research/represented_execution/lean/Product.lean, Schedule.lean; layer formal distinction): on a three-coordinate state, for supplied Bool read and write footprints that are disjoint in the Bernstein sense and operations that respect them (keep unwritten loci, write only from read loci), the two operations commute (disjoint_commutes), interference and disjointness are symmetric and the one-locus footprints are pairwise disjoint (interferes_symm, isDisjoint_symm, single_pairwise_disjoint); coordinate updates respect their footprint so their pairwise commutation is derived (updAt_respects, updAt_commute); the packed carrier has unpack3_pack3, pack3_lt, unpack3_lt. For guarded events with an Option-valued step, disjoint footprints give run [x,y] = run [y,x] (guarded_pair_commutes), and this discharges the commutation hypothesis of commuting_swap_preserves_run (footprint_swap_preserves_run). On the packed pair m*a+b, left and right moves commute when the right one keeps its range (left_right_comm); on the two-point system two schedules reach the same datum and record different tapes, and the destuttered one-locus projection equals the solo run (square_on_the_outcome, square_fails_on_the_tape, locus1_is_its_own_run, locus2_is_its_own_run). Negative fixtures: write_write_conflict, read_write_conflict, lying_footprint_fails, left_right_needs_range, coupling_breaks_the_square, interfering_events_do_not_commute, guard_reads_needed. No minimum is claimed. Admissions without a catalog key, named in the module: supplied footprints and guards, Respects as definition, chosen carrier, readouts. Differences from the source: the any-g reading of the square is false and g must keep its range; 0<m dropped; update commutation derived, not unfolded; the tape section uses an explicit step function, not the legacy control machine. OPEN/OWED: legacy obs_one_locus, the full trace quotient of R-MAZURKIEWICZ (only order-on-tape is carried), footprints derived from operations; the IMG-02 node is mentioned only.",
   "statement_sha256": "ba140e55c17ef5f0a3983dac03790f115dc1e754a433b5e1da174b4df15de80c",

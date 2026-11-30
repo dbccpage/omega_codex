@@ -69,9 +69,9 @@
       ]
     },
     {
-      "content_sha256": "4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7",
+      "content_sha256": "ecef604651c7c64ed192789e1a66499fe681945cc9a05511b1cda8859b911c85",
       "kind": "local_disk",
-      "path": "code/rust/src/variety_graph/lib.rs",
+      "path": "code/rust/variety_graph/lib.rs",
       "role": "rust_implementation"
     },
     {
@@ -85,7 +85,7 @@
   "claim_role": "characterization",
   "code": "TFQM-VARIETY-GRAPH-SMALL-GRAPHS",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -100,7 +100,7 @@
     "N30",
     "N31"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On a symmetric, irreflexive Boolean adjacency table, TFQM and DER-332 marked-neighbourhood isomorphism are equivalent at every radius. For connected graphs, every distinct pair is separated at some radius if and only if all automorphisms are the identity. Every connected graph on 2, 3 or 4 vertices has a nonidentity automorphism. The connected six-vertex graph with edges 02, 03, 05, 12, 14 and 23 separates every distinct pair and has K_02 = 2, K_13 = 1 and R_0 = 2.",
   "statement_sha256": "a7a1ea48c563e27913ceba6b6139d92ada2add64db26d2d649f4dd30c392e5a4",

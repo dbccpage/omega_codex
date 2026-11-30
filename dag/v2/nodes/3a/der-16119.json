@@ -19,7 +19,7 @@
       ]
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -29,7 +29,7 @@
     {
       "content_sha256": "f9e36ef32084365692bc7411aabc8058070037ad2f59c9873b2fd27d28a079b7",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/symmetric_repair_memory.rs",
+      "path": "code/rust/spine/succession/symmetric_repair_memory.rs",
       "role": "rust_implementation"
     },
     {
@@ -72,7 +72,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Every deterministic equivariant repair of a symmetric initial state preserves its site-report collisions, including on a rotated triangle. Every bounded encoder of full k-bit histories has a colliding pair below 2^k states. Binary evaluation attains that bound. The Rust census checks bit lengths 0 through 8: every encoder into fewer than 2^k values collides on two distinct length-k words, with every table listed for k through 3 and unused-value exhaustion for k from 4 through 8, and base-two evaluation separates those words at the bounds 2^k and 2^k+1. On the eight binary markings of the directed triangle, every rotation-commuting update keeps a rotation-fixed state reporting the same value at Fin 3 sites 0 and 1 through round 8. OWE-13 stays priced: a supplied indexed landmark remains a term.",
   "statement_sha256": "68bf0aa8f399878f88f5557313c8dde967a1376957446fd0c3662241bfb0276e",

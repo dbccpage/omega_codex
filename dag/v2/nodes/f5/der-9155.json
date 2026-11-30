@@ -25,7 +25,7 @@
     {
       "bound_sha256": "c532a736a70ab8104e0ebc21b451a00a4a6ab35da69c30dfe4363418cf519e17",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_four_interval_gluing.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_four_interval_gluing"
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For three supplied split-cycle charts with declared shared root and overlap, pairwise joint attainment gives a shared overlap value and separately minimum-attaining potentials for all three charts. For four supplied nonempty integer intervals, the twelve directed cross-inequalities give a common point, and each condition is necessary within that grammar. Rust checks all 4096 candidate subsets on 50625 bounded configurations and checks a separate binary-link obstruction. A global vertex-carrier gluing map has not been supplied. OWE-05 and IMG-03 remain open.",
   "statement_sha256": "6b160b8d0e872f5523977c31a26afedb318f419cb352f92f9b90e44c56442af9",

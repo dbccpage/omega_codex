@@ -28,9 +28,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "1de319b16ff9e167ee2ec35ae1b8fef65f663ba4a6cdf074906dd9f14dbdef3a",
+      "content_sha256": "5abe4bbfa009d11c344da660e6ed930bef9d49af281be44bad4ae5e807d959dd",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/exact_channel.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/channels/exact_channel.rs",
       "role": "document_reference"
     }
   ],
@@ -38,7 +38,7 @@
   "claim_role": "countermodel",
   "code": "INTAKE-RESULT-4804",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Transpose map is not CP: exact Choi PSD test refuses it with a replayed negative vector.",
   "statement_sha256": "070c577028b83d5df6cb8ec199e7ee20397e25dfb6e2f65b84d3e9247ecba321",

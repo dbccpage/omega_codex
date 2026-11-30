@@ -18,7 +18,7 @@
     {
       "bound_sha256": "5460851b9982becf8e3e8140ad1c1b81490fd0085f5fb550f16f380591afd01e",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_remainder.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_agent_four_remainder.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_agent_four_remainder"
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The first heading of the pinned C055 assignment challenge says C053. Its next paragraph records that C053 was the planned number and C055 the built package.",
   "statement_sha256": "30b3993bd4fc65b3686084808863b57a8f5a6bea0df9ab010c680e31aa579d0f",

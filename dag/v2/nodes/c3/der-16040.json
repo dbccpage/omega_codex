@@ -25,7 +25,7 @@
       ]
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -35,7 +35,7 @@
     {
       "content_sha256": "c23cad37b11cb241049213bef2f46fe8aa0841a91d4e4557d0c7de50752725c1",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/trace_and_gluing.rs",
+      "path": "code/rust/spine/succession/trace_and_gluing.rs",
       "role": "rust_implementation"
     },
     {
@@ -84,7 +84,7 @@
     "N19",
     "N20"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The sheet and trivial lifts have identical visible traces for every initial state and horizon, so no trace predicate classifies hidden two-step irreflexivity. Three overlapping three-slot probes and a separate anchor fit in six slots. Independent Boolean writes to the nine probe positions and anchor are equivalent to slot injectivity and require at least ten slots. Endogenous terms forcing the hidden distinction and independent allocation remain open. For arbitrary HFamily, unrestricted gluing selects representatives of every setoid and entails excluded middle. The three-element Heyting chain separates weak excluded middle from excluded middle at the propositional level. A choice operation suffices for unrestricted gluing, and ClassicalComponentGluing supplies a checked classical host instance. DER-14502 gives the exact WLEM equivalence for sign families. No equivalence between unrestricted gluing and excluded middle is asserted. The Rust census compares the sheet and trivial lifts on the four states of Bool × Bool for horizons 0 through 8, places the three overlapping three-slot windows and the separate anchor on six slots including the shared cell, finds no injection of ten labels into fewer than ten slots and one injective ten-slot board, and separates weak excluded middle from excluded middle on the three-element Heyting chain; that census does not list every lift and does not decide unrestricted gluing, choice, or an equivalence with excluded middle.",
   "statement_sha256": "4d8b39bd582fa97891423712b59f06183aca1eebead632749cd0f6def21732a7",

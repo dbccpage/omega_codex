@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "10c26acda4245b6eaa63279e7c272daf4b2d539e7dde5b7e6406ff27ae47195e",
+      "bound_sha256": "0e97ef2151008f46748b3936910899201d4cb9b9f20d93a9dea402e34c4c495b",
       "crate": "tfqm_engine_integration_tests",
       "file": "code/rust/tests/ready_intake.rs",
       "kind": "rust_check",
@@ -11,7 +11,7 @@
     {
       "content_sha256": "4818f1946678fe0c7eea74edc4180ea8d8a7758c1e09994ce09b81aa7f00bc03",
       "kind": "local_disk",
-      "path": "code/rust/src/quantum_physics/src/campaigns/gleason.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/verification/campaigns/gleason.rs",
       "role": "rust_implementation"
     },
     {
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "A trace-one 4×4 Cabello witness gives all 18 expectations in [0,1] and unit context sums, yet its exhibited eigenvector has eigenvalue −1/2.",
   "statement_sha256": "62eaa45dcde635274bcb38552ab0234485fd52bc52f2429140656743f2c60e6e",

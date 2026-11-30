@@ -114,7 +114,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "370bcdfe4c5cf22ccfd2d33361b60c568c2cf15001f20353267f46e40b952e0b",
+      "content_sha256": "43015bc0954f180096d4219ed5564aca1354d9023cffcb5d93795bb735d07ca5",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
@@ -124,7 +124,7 @@
   "claim_role": "countermodel",
   "code": "COMP-ORACLE-TAPE-BGS",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -143,7 +143,7 @@
     "N01",
     "N21"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/OracleTapeBGS.lean (core-only Lean 4.33.0, 37 public theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): extends StandardTapeClasses (DER-16233) with an explicit write/clear/query oracle tape conserving StandardP/StandardNP identically at the empty oracle, constructs a 20-state quadratic-time verifier placing oracleSearchLang O in OracleNP O, constructs the computable stage-diagonalizing separating oracle bgsOracle with not OraclePEqualsNP bgsOracle (bgs_separating_oracle), and constructs the fuel-stabilized length-padded bounded-halting collapsing oracle bgsCollapseOracle via UnaryWitnessBudget (DER-16220) establishing OraclePEqualsNP bgsCollapseOracle (bgs_collapsing_oracle) and bgs_full_relativization : (exists B, not OraclePEqualsNP B) /\\ (exists A, OraclePEqualsNP A). Scope: two-sided relativization barrier; unrelativized OWE-51 remains OPEN.",
   "statement_sha256": "a9533c6910c7ef264eb42099005e3f197cfb45db4ed3fa89137f6929e05680db",

@@ -18,7 +18,7 @@
     {
       "bound_sha256": "a03146a6947fbefe2276396cd5c54c8326defe4adc9d846dc82e0ecbdcefe25d",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_finite_fixtures.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_grade_one_finite_fixtures.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_grade_one_finite_fixtures"
@@ -38,7 +38,7 @@
     {
       "content_sha256": "c81c9199f519b675478cfaf05ac1d144a7e6b0547486219ca39e4ebcc409817b",
       "kind": "local_disk",
-      "path": "code/rust/src/algebraic_fields/src/smith_form.rs",
+      "path": "code/rust/algebraic_fields/smith_form.rs",
       "role": "document_reference"
     }
   ],
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Smith normal form checked on all 729 2x3 matrices with entries in {-1,0,1}, det U=±1, det V=±1.",
   "statement_sha256": "aa6eb208284583ad3e99156e3a9b01d438caaf294c2f238262b602b5683b8224",

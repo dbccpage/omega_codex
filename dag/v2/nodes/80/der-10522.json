@@ -35,7 +35,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Block-OR sends the masks 000100 and 001000 to the key (0, 1, 0), and rule 30 futures on those masks differ. The masks 000101 and 001010 share one key, and rule 110 futures on those masks differ. For rule 90, the left cell after two steps equals rule 90 on the three left cells. The flipped left cell equals rule 165 on the three flipped left cells. The searched table of other rules stays a host log. The fibre criterion stays at DER-117.",
   "statement_sha256": "376ae23b725d786d9b874bac13e0242ba07f85f1bfc22439e9b01280c22062dd",

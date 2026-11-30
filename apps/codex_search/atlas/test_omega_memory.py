@@ -64,7 +64,6 @@ Verifies:
 """
 import hashlib
 import json
-import os
 import sqlite3
 import subprocess
 import tempfile
@@ -78,9 +77,10 @@ MEMORY_SCRIPT = REPO_ROOT / "apps/codex_search/atlas/omega_memory.py"
 SCHEMA_SQL_PATH = REPO_ROOT / "apps/codex_search/atlas/supabase_research_memory_schema.sql"
 
 import sys
+
 sys.path.insert(0, str(REPO_ROOT / "apps/codex_search/atlas"))
-import export_vertex_ai_markdown as exporter_mod  # noqa: E402
-import omega_memory as memory_mod  # noqa: E402
+import export_vertex_ai_markdown as exporter_mod
+import omega_memory as memory_mod
 
 
 class TestExporterAndResearchMemory(unittest.TestCase):
@@ -364,13 +364,13 @@ class TestExporterAndResearchMemory(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             export = Path(folder)
             db = export / "test.sqlite3"
-            summary = dict(snapshot_revision=snapshot, total_result_cards=0,
-                           total_exported_chunks=0, total_exported_sections=0, manifest_rows=1)
+            summary = {"snapshot_revision": snapshot, "total_result_cards": 0,
+                           "total_exported_chunks": 0, "total_exported_sections": 0, "manifest_rows": 1}
             manifest = export / "vertex_ai_manifest.jsonl"
             for name, key in [("result_cards", "result_cards"), ("vertex_ai_sections", "sections"),
                               ("vertex_ai_chunks", "chunks"), ("vertex_ai_manifest", "manifest")]:
                 path = export / f"{name}.jsonl"
-                raw = json.dumps(dict(path="a", snapshot_revision=snapshot)).encode() if path == manifest else b""
+                raw = json.dumps({"path": "a", "snapshot_revision": snapshot}).encode() if path == manifest else b""
                 path.write_bytes(raw)
                 summary[f"{key}_jsonl_sha256"] = hashlib.sha256(raw).hexdigest()
             summary_file = export / "export_summary.json"
@@ -381,12 +381,14 @@ class TestExporterAndResearchMemory(unittest.TestCase):
 
             def change_manifest(path):
                 validated = preflight(path)
-                manifest.write_bytes(json.dumps(dict(path="b", snapshot_revision=snapshot)).encode())
+                manifest.write_bytes(json.dumps({"path": "b", "snapshot_revision": snapshot}).encode())
                 return validated
 
-            with patch.object(memory_mod, "_validate_export_bundle", side_effect=change_manifest):
-                with self.assertRaisesRegex(ValueError, "SHA-256 mismatch.*during import"):
-                    memory_mod.cmd_build_db(export, db)
+            with (
+                patch.object(memory_mod, "_validate_export_bundle", side_effect=change_manifest),
+                self.assertRaisesRegex(ValueError, "SHA-256 mismatch.*during import"),
+            ):
+                memory_mod.cmd_build_db(export, db)
             conn = sqlite3.connect(db)
             try:
                 self.assertEqual(conn.execute("SELECT * FROM snapshots").fetchone()[1], "original")
@@ -513,7 +515,7 @@ class TestExporterAndResearchMemory(unittest.TestCase):
         }
 
         # Case (a) & (d): Open question inside der_01.md with negated "DER-01 does not discharge it"
-        owners, asserted, mentioned, status = exporter_mod.classify_section_claims(
+        _owners, asserted, mentioned, status = exporter_mod.classify_section_claims(
             heading_path=["Open question"],
             body="OWE-02 remains open; DER-01 does not discharge it.",
             doc_owners=["DER-01", "OWE-02"],
@@ -525,7 +527,7 @@ class TestExporterAndResearchMemory(unittest.TestCase):
         self.assertEqual(mentioned, ["DER-01"])
 
         # Case (b): Parent heading naming DER-01 while subsection discusses an unresolved extension
-        _, asserted_b, mentioned_b, status_b = exporter_mod.classify_section_claims(
+        _, asserted_b, _mentioned_b, status_b = exporter_mod.classify_section_claims(
             heading_path=["DER-01 Main Result", "Unresolved extension"],
             body="Whether this extends to the non-compact regime remains open.",
             doc_owners=["DER-01"],
@@ -1132,7 +1134,7 @@ class TestExporterAndResearchMemory(unittest.TestCase):
         2. `dag/taxonomy/dag_subjects.tsv`, `vocabulary.json`, and `atlas_relocations.tsv` integrate into `ResultCard`,
            `claim_subjects`, `fts_cards`, `get-result` (by descriptive slug), `search --subject`, `work-queue --subject`,
            and bounded `build-packet` (`packet_wire_size == estimated_tokens_used <= token_budget`).
-        3. Default CLI export and DB paths resolve under `<repo_root>/apps/codex_search` and never create `<repo_root>/build`.
+        3. Default export and explicitly selected offline DB paths resolve under `<repo_root>/apps/codex_search` and never create `<repo_root>/build`.
         """
         with tempfile.TemporaryDirectory() as tmpdir:
             tmp = Path(tmpdir)
@@ -1339,20 +1341,21 @@ class TestExporterAndResearchMemory(unittest.TestCase):
             subprocess.run(["git", "add", "dag"], cwd=tmp, check=True)
             subprocess.run(["git", "commit", "-m", "taxonomy fixture"], cwd=tmp, check=True, stdout=subprocess.DEVNULL)
 
-            # 3. Run exporter and build-db using DEFAULT paths (no --output-dir, no --db, no --export-dir!)
+            # 3. Keep the legacy bundle paths; explicitly select its offline SQLite cache.
             subprocess.run(
                 [sys.executable, str(EXPORTER_SCRIPT), "--repo-root", str(tmp), "--revision", "HEAD"],
                 cwd=tmp,
                 check=True,
                 stdout=subprocess.DEVNULL,
             )
-            from apps.codex_search.atlas.controllers import run_memory_cli
             import io
             from contextlib import redirect_stdout
 
+            from apps.codex_search.atlas.controllers import run_memory_cli
+
             buf = io.StringIO()
             with redirect_stdout(buf):
-                run_memory_cli(["build-db"], repo_root=tmp)
+                run_memory_cli(["--db", str(db_path), "build-db"], repo_root=tmp)
             build_out = json.loads(buf.getvalue())
             self.assertEqual(Path(build_out["db_path"]), db_path.resolve())
             self.assertFalse((tmp / "build").exists(), "Exporter/CLI must never re-create <repo_root>/build")

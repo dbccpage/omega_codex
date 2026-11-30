@@ -1,89 +1,89 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "dcbad36277b5a308f6914a0443f92319bbce7ba8098b0ea8aeca7ca383ca2841",
+      "bound_sha256": "9fb4dfc649a06886a2273c1e51fa43a8191122c880b48eb5897fef9a9a2d6f43",
       "crate": "inquiry-boundary",
-      "file": "code/rust/src/cognitive_warfare/tests/papers_009_011.rs",
+      "file": "code/rust/cognitive_warfare/tests/papers_009_011.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:papers_009_011"
     },
     {
-      "content_sha256": "31079e1da00b22dace33c2e8e2a550e0ab3c1fe5370b5665cd3717434ea510cc",
+      "content_sha256": "215a5243799c96fd0b1ce0fb159d410b410d93796299dc7e4722b309e3d3e430",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/archived_lean.rs",
+      "path": "code/rust/cognitive_warfare/archived_lean.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "203a3c9839eeb9c4faab9fa91f83910179d2b1f674b586727b7056daa54f1370",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
+      "path": "code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "8b15bda99f21b023bc54ea4455cd7fa2dbf13a32890ade634bb2c5b620e9b10e",
+      "content_sha256": "9484f5a5b81924b4978c3d7be34ccd335cb34aa37adec82908ba7d0665211435",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/bin/replay_observer_context.rs",
+      "path": "code/rust/cognitive_warfare/bin/replay_observer_context.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "ae8e722872d63bfb6e7d0c5a6f122909d8d6bba5d80ad2237b9185e055b1f4d8",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/bin/replay_papers_009_011.rs",
+      "path": "code/rust/cognitive_warfare/bin/replay_papers_009_011.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "95f8680281ec93f2940e2083f1fc86197857c9f63201306d729291cc2859a0ee",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/papers_009_011.rs",
+      "path": "code/rust/cognitive_warfare/papers_009_011.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "35b9184321c81700131a1c2a65c0d36e39b40e408bf9a82e4f19fccc28f3e337",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/assertion_audit.rs",
+      "path": "code/rust/cognitive_warfare/assertion_audit.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c2398ecc59c565731ccaaf9b650da2e1bc8e36779768e0c686bea455d962905c",
+      "content_sha256": "818e2ef8740b82f4971fcdf8e545fc66e265652843f3b5690ce06f45bd7e2e97",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/blind_source.rs",
+      "path": "code/rust/cognitive_warfare/blind_source.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "821f2b5628991b86ee7dc86b8268416db035aae9821438001d897aae324a84fc",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/epistemic_witnesses.rs",
+      "path": "code/rust/cognitive_warfare/epistemic_witnesses.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "017f59b9619ff0f204ddab8b1659fc626018d6121fd38415dd9916c8e8922b47",
+      "content_sha256": "01bce8b59a3227c73fba2e95421e8b8ed8785e49f2dc6a228fe640569404de1a",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/institution.rs",
+      "path": "code/rust/cognitive_warfare/institution.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "45243b12bfe4c03e6c0e5d79c146dede47cd5603e4d9481a4f90aa22e8a935ad",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/institutional_correction.rs",
+      "path": "code/rust/cognitive_warfare/institutional_correction.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "517d3b26bd3298f55809a61a6566af4180085ac922db573398444d64083da17b",
+      "content_sha256": "4f7152bd46263d98699851aef8ca11e628438542c2454320287cad38ac8215bb",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/institutional_dark_age.rs",
+      "path": "code/rust/cognitive_warfare/institutional_dark_age.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "8d6f0a16858a2ae43e3a18920fbea2f53f3f61f88265aa692b4ce1d0ab460c88",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/py.rs",
+      "path": "code/rust/cognitive_warfare/py.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "f193753f220219e91423abcc6059660f63a0e89561e760a4e282bd6a8ef8b64c",
       "kind": "local_disk",
-      "path": "code/rust/src/cognitive_warfare/src/situated_inquiry.rs",
+      "path": "code/rust/cognitive_warfare/situated_inquiry.rs",
       "role": "rust_implementation"
     },
     {
@@ -99,7 +99,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -123,7 +123,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The source replays bell_neg_mass_next20/replay_next20.py and papers_009_011/replay_papers_009_011.py, with its test test_papers_009_011.py, are ported to Rust in code/rust/src/cognitive_warfare: src/archived_lean.rs, src/papers_009_011.rs with its seven submodules, and the bins replay_bell_neg_mass_next20 and replay_papers_009_011; the bin replay_observer_context was changed to share src/archived_lean.rs. On 2026-11-17 the crate test code/rust/src/cognitive_warfare/tests/papers_009_011.rs passed its 23 tests and both bins exited 0. The Bell bin elaborates the archived BellNegMass.lean with Lean 4.35.0, and its fresh receipt equalled dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json. The papers bin's fresh Lean axiom output equalled the three committed axiom receipts, and its four suites equalled their committed JSON receipts. With no Python here, the source's Python-to-Rust cross-checks are replaced by these comparisons with committed receipts. The crate test is this node's Rust check; the two bins are not test files and are not Rust checks here. The DAG validator records a discharge only through a DERIVED node with Lean theorems, and no such node checks the port: the registered Lean of papers 009 to 014 at DER-10525 states other results, and the archived Lean that the papers bin replays is not registered in lean4/: it is elaborated with Lean 4.35.0, and two SituatedInquiry theorems use Classical.choice. So the node stays open.",
   "statement_sha256": "a134087287f89e5132a4929fe46235ce4becf71c01a2913cf9462aff8ef86f4c",

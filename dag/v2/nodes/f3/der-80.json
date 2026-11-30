@@ -27,7 +27,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -35,13 +35,13 @@
     {
       "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+      "file": "code/rust/checks/checks_g08/bin/check_one_way_of_seeing.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_one_way_of_seeing"
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -51,7 +51,7 @@
     {
       "content_sha256": "c8a8565ab57afa63db17449571ef8266fd7e4a2c87f65ddf67ceed663d17b1fa",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/pair_scalars.rs",
+      "path": "code/rust/spine/information/pair_scalars.rs",
       "role": "rust_implementation"
     },
     {
@@ -61,7 +61,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -100,7 +100,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.ReadoutPlurality (Slice S5, 10 theorems, zero placeholders, zero Classical.choice): shows that two-sector comparison on [3,4,0] conserves the quadratic total (50 = 50) but breaks the quartic total (1348 != 2402), while over QS2 (Z[sqrt(2)]) both the standard quadratic readout and its Galois conjugate are nonnegative, conserve two-sector totals, and normalise to 289/289 = 1 on 17*c = (-(3+8*sqrt(2)), 12-2*sqrt(2)) yet diverge with reversed sector ordering, and the equal-weight average g_half(a+b*sqrt(2)) = a^2 + 2*b^2 fails multiplicativity (17 != 9).",
   "statement_sha256": "f2ca52671291613aff89acc36130007435b9b6fdafe9d8e6ddfe32cce45cda4b",

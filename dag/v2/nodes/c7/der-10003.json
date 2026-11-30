@@ -16,9 +16,9 @@
       ]
     },
     {
-      "bound_sha256": "dc60a717c1da3c7d8c5b6d93b1aaf45fa0c2e68cd6ea5d9ba48f2fa20e8ad349",
+      "bound_sha256": "b9db4ae8b38cada8504c86039ae416062883d36133daad2739d38b8ee725ba61",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_snf_retirement_m9"
@@ -26,7 +26,7 @@
     {
       "content_sha256": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g03/src/bqnf_slice.rs",
+      "path": "code/rust/checks/checks_g03/bqnf_slice.rs",
       "role": "rust_implementation"
     },
     {
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Where a face is three oriented arrows whose endpoints match head to tail, d1 composed with d0 is zero. This is d1_d0_of_declared_face in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. The filled-triangle form and the repair composition, identity, and d1 preservation laws are DER-10007.",
   "statement_sha256": "dd072c061f97aecd67a56c66b51a1007c31e568eb7995e16daaa406c7e280b82",

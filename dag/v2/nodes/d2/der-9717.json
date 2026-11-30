@@ -22,7 +22,7 @@
     {
       "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
       "crate": "checks_g05",
-      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+      "file": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
       "role": "rust_check",
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean (LGGR-C32 to LGGR-C34 on a finite hypothesis list; no imports). The host accepts when every survivor passes, rejects when every survivor fails and defers on a mix. When the true hypothesis is in the declared space and the observations are its own predictions, accept never lands on a failing system and reject never on a passing one (host_sound_in_model); for the witness space with predictions [[1],[0]], verdicts [true, false] and observation (0, 1) the host accepts a failing system (host_false_accept_out_of_model); for a nonempty survivor list the verdict pairs vanish exactly when the verdict is resolved (verdict_pairs_zero_iff_resolved); filter helpers filter_false_of_nil, filter_nil_of_false. An empty survivor list is a model mismatch, not a resolved verdict.",
   "statement_sha256": "a57eed20a3dd7770abd77b0c54c55a255401f7db9e726976321d97bdb7c03b58",

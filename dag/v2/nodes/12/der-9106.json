@@ -24,7 +24,7 @@
       ]
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -34,7 +34,7 @@
     {
       "bound_sha256": "6c0b9bb18d9f4910610c7513027734e6b1319ab415e54bcfc172198a2fdda6bf",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_count_gap.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_lggr_count_gap"
@@ -42,7 +42,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -50,7 +50,7 @@
     {
       "content_sha256": "4a283d0a6825cad36a96bd4d7e1d5e3c91f2e7e3b8a250d133ea3623f9179a28",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/lggr_count_gap.rs",
+      "path": "code/rust/spine/information/lggr_count_gap.rs",
       "role": "rust_implementation"
     },
     {
@@ -101,7 +101,7 @@
     "N28",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For every finite list of supplied Boolean evaluator triples, including the empty list, the global-pass count minus the local-pass count in Int equals the sum of pointwise evaluator defects. Local pass means conjunction of the two local verdicts. The published predicates, counters and map-sum definition are retained exactly and identified with the current remote Omega definitions; the complete source E2 conclusion is obtained from DER-162 global_minus_local_eq_sumDelta through the existing E1 source-count adapter. Eight correspondence/boundary theorems have empty axiom sets; the E2 identity depends only on propext and Quot.sound. Independent Rust computes both pass counts and the pointwise sum separately, retaining negative values, duplicate occurrences and ordered defect vectors. Actual Lean compares source and Omega results with fresh Rust on all 37449 lists of length zero through five; seven corrupted comparison tables and eight false Lean variants are rejected. This is an integer bookkeeping identity on supplied verdicts, without division, weight assumptions, inferred global verdicts, empirical adequacy or complete publication migration.",
   "statement_sha256": "e8b51afc37ba8367375810bf9cc975d0ca5e1c478b516ef58c28b569d9465259",

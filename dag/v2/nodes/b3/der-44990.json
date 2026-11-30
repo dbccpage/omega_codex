@@ -70,7 +70,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "370bcdfe4c5cf22ccfd2d33361b60c568c2cf15001f20353267f46e40b952e0b",
+      "content_sha256": "43015bc0954f180096d4219ed5564aca1354d9023cffcb5d93795bb735d07ca5",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
@@ -80,7 +80,7 @@
   "claim_role": "construction",
   "code": "COMP-SHORTCUTS-AND-QUANTITATIVE-ERASURE",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -100,7 +100,7 @@
     "N01",
     "N21"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/ShortcutsAndQuantitativeErasure.lean (core-only Lean 4.33.0, 36 public theorems, 3 with zero axioms, 49 receipt-checked theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) constructs the duplicate-free exhaustive model list allGraphAssemblyModels edges of exact cardinality 2 ^ numComponents n edges (graphAssembly_models_count_eq_two_pow_components) and deduces expanderG_shortcut_beside_contraction (exact model count 2 via numComponents = 1 on expanderG t right beside ContractionDeriv's >= 2^(N_t / 43) lower bound), contrasted with unsatisfiable parity-frustrated triangleParityConflict_unsat; (2) establishes parallel_eq_compact_and_bit_flip_sensitive (k comparisons and 2k-wire single-bit sensitivity beside full-table 2^(2k)); and (3) separates the abstract graph-visit counter (solvePartialErasure_spec, paired with functional_closure_lookup_depth_counterexample exhibiting quadratic nested-closure lookup comparisons) from the linearly-threaded SizedArr indexed-array solver (bipartiteAdjCheckArr_spec, solvePartialErasureArr_spec, quantitative_erasure_regimes_arr), which charges every Array.replicate cell initialization, indexed Array read, Array.set write, frontier stack push/pop, edge check, and DFS cons step in <= 2^r * (13n + 21m + 7) store operations under unit-cost indexed-array access. Scope: separates representation-specific lower bounds from relation shortcuts; OWE-51 stays OPEN.",
   "statement_sha256": "e1b10fa7c7ed52bb904ee7c7c42b587e2e0bf0d73e2185ca23152b01325072b5",

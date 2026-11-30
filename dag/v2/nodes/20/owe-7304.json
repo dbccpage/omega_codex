@@ -1,9 +1,9 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "97bc141fc485a6cc256b812c76d4f8a3ea7bbaf2c6b80db3bfd5439801eaf966",
+      "bound_sha256": "1abfd9711042656cde4e6729fce593751e48329c5c9915c03f1cba3162b68db6",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_snf_retirement_m5"
@@ -39,7 +39,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.receipt_unverified_firewall, status theorem_shaped, ref ow/omega_engine_pfp_v0.2/grammar/README.md, section Source and wire boundaries. The declaration does not discharge the obligation. No Lean module in this repo states it.",
   "statement_sha256": "4d91fe85b9b9e4f3839ee23d8591c2d77fb65ae9389bca3d730f14e491a78a0a",

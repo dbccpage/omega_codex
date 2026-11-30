@@ -26,7 +26,7 @@
     {
       "bound_sha256": "96984439f892170cdd90108ff56e631a26876e433aeeece386ec40b6eef7be77",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_engine_obstruction_gate"
@@ -34,7 +34,7 @@
     {
       "bound_sha256": "f899890d86723286b648875aa0c96d910fefefffb493f7c25ad6254eae83791a",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_engine_certificate_boundary.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_engine_certificate_boundary.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_engine_certificate_boundary.json",
       "role": "rust_check",
@@ -43,7 +43,7 @@
     {
       "content_sha256": "a4def0979d0824a59a267d3a1da4f900402b2b38b25d67a0b28dce60a1e204a1",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/engine_obstruction_gate.rs",
+      "path": "code/rust/spine/information/engine_obstruction_gate.rs",
       "role": "rust_implementation"
     },
     {
@@ -81,7 +81,7 @@
     "N18",
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On a supplied finite table with decidable equality and an explicit resource capacity, checkFactorRows accepts exactly bounded rows realizing an image-scoped Factor; checkMinResidue soundly and completely checks the lex-first MinResidue within capacity. Both reject over-capacity tables, and the factor checker also rejects over-capacity certificates. Accepted positive and negative certificates are mutually exclusive. The Rust independent verifiers enforce the same 4096-record policy as decide_table. This does not authenticate external provenance counters, validate Stage A inputs, establish runtime activation, or close any OWE node. See the separate Hypothesis H review for source pins, finite comparison and remaining questions.",
   "statement_sha256": "e2d7dd255b82dcb8c02988bdf27081ed894ed584db58b6cb6f3ee9cd9efcd329",

@@ -53,7 +53,7 @@
     {
       "bound_sha256": "49105d8ca04998c32a81e83085c77d267c16ac329d45344c7895aec81f87a88b",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_relativity_stage7.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_relativity_stage7.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_relativity_stage7"
@@ -61,7 +61,7 @@
     {
       "bound_sha256": "1bbea5d6662163a5c845cc370f17b9d6f9e4f03139f30f21a6d2c7638945ed67",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_relativity_stage7_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_relativity_stage7_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_relativity_stage7_mutations.json",
       "role": "rust_check",
@@ -70,7 +70,7 @@
     {
       "content_sha256": "487458feff1961081d8fed3dc97d5ca5ea321487052b4e30f163a3d8f12d1cc7",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/relativity_stage7.rs",
+      "path": "code/rust/spine/information/relativity_stage7.rs",
       "role": "rust_implementation"
     },
     {
@@ -111,7 +111,7 @@
     "N28",
     "N30"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/NonabelianCurvatureShadow.lean (formal finite graph connection holonomy and abelianization quotient; imports WitnessedDifference.RulerTransport, WitnessedDifference.FiniteGravityObstructions, and WitnessedDifference.GraphTallyCohomology; dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 refinements swap01Perm_not_affine, affineFlip01Perm_isAffine, twoGenBouquetGraph, and shared_end_relabel_cannot_trivialize_z5Witness): defines signed-walk FrameGraph transport walkBij and vertex gauge transformations gaugeTransform establishing walkBij_gauge_covariant, walkBij_closed_loop_conjugacy, and rooted flat_iff_closed_loops_id; establishes abelianShadow_vanishes_on_commutator and abelianShadowMod2_vanishes_on_commutator so commutator loops on squareCommutatorFrame and twoGenBouquetGraph induce zeroClass in Stage 5 H1Class (commutator_plaquette_h1_zero, shadowCochain_squareCommutatorFrame_h1_zero, bouquet_commutator_walkBij_and_tally_zero); constructs nonzero-curvature Fin 5 A_5 commutator plaquettes [swap01Bij, z5WitnessBij] = (0 1 2) and [affineFlip01Bij, z5WitnessBij] = (0 4)(1 2) (z5_commutator_nontrivial_invisible) plus the 4D V4 foldTurn4 commutator plaquette moving e4_1 to -e4_0 (fold4_commutator_nontrivial_invisible), all invisible to every abelian Int and Z/2 shadow; and establishes independent_end_relabel_trivializes_z5Witness alongside shared_end_relabel_cannot_trivialize_z5Witness, retiring ruler_presentation_terms on OWE-10707 as NEEDED DER-14701. Integer-only Rust replay audits all 14,400 S_5 x S_5 pairs (840 flat + 13,560 curved, [S_5, S_5] = A_5 of size 60) and 144 / 576 / 2,304 SO(4, Z) foldTurn4 pairs (48 + 96 distinct-operator split).",
   "statement_sha256": "f843b5c3ddcefc52fac0ebacdc71c3fa6e199fb46375dc51391eb734c0b2aae9",

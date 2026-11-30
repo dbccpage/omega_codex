@@ -23,7 +23,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -31,7 +31,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -51,7 +51,7 @@
     {
       "content_sha256": "d6237367ee11bfef93c1aa472912f1f2fadb2fd17e3cd50399340a23a0de843a",
       "kind": "local_disk",
-      "path": "code/rust/src/gauge_selection/gs001_m_compatible.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs001_m_compatible.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -88,7 +88,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Under maximal bounded-linear symmetry across transitive automorphism orbits, the M-compatible gauge norm collapses to uniform weighted l1.",
   "statement_sha256": "00d12980ac38e85c6a15bd5e332328c6a646e58acc9d66c1001991da55337c48",

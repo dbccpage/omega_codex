@@ -25,7 +25,7 @@
       ]
     },
     {
-      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -35,7 +35,7 @@
     {
       "content_sha256": "53d465c58c5a1caff14f280ad97ff44643399121a25b456f1141c19d08b7fcf1",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/succession/local_tableau.rs",
+      "path": "code/rust/spine/succession/local_tableau.rs",
       "role": "rust_implementation"
     },
     {
@@ -80,7 +80,7 @@
   "research_map_refs": [
     "N01"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For any bounded-tap Boolean tape, the compiled CNF has a model iff a branch sequence accepts after the declared clock. Its clause count is at most w+t*w*2^(k+1)+1 with gate clauses of width at most k+2. The Rust census reads gate clause counts and widths on input lists of length 0, 1, and 2, and on one machine of width 2, tap length at most 1, and clock at most 2, where a compiled model exists exactly when some branch sequence accepts and the clause count obeys that bound; that census does not decide the claim for every machine.",
   "statement_sha256": "7042d15ea2f7601281204e32581cc1a60f5156a4984304422e007621d96a74f0",

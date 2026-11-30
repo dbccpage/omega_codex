@@ -3,7 +3,7 @@
     {
       "bound_sha256": "8667f484857e4394a5e1bceff2afc9bb9cb3adaf8f253a00d7e0935c8fc0767c",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_ready_intake_receipts.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_ready_intake_receipts"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The original Lean host records the following theorem. In the all-degree parity DGA an odd connection a has DₐFₐ=0 (Bianchi). The Rust check binds the declaration and its recorded dependencies to the archived source and successful elaboration.",
   "statement_sha256": "4c45601a8b16b3b06327b43a2db6b8b3ea34366196048bfb6b747ab67fced216",

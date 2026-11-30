@@ -26,15 +26,15 @@
     {
       "bound_sha256": "2026d95bfb24963a78d54827b3373c66074e2143d26dc4ed4c28b4a535ce1db6",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/src/bin/check_cf_negative_mass.rs",
+      "file": "code/rust/checks/checks_g03/bin/check_cf_negative_mass.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_cf_negative_mass"
     },
     {
-      "bound_sha256": "75dbcd447936a4e0c808f1b629e8a5a368c5062a5a530522e00e78361fb41785",
+      "bound_sha256": "6c1b3ab0f836b87f66e864bd3a2eef521b9b3e69c79c47d0606c00b6d2c401f9",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_cf_negative_mass.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_cf_negative_mass.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_cf_negative_mass"
@@ -75,7 +75,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Every deterministic assignment violates at least two of eight contexts. The greatest feasible joint packing is zero, so CF is 1. The minimum unweighted cellwise L1 distance over rational noncontextual marginals is 4, attained by the uniform distribution on 64 assignments. The cochain repair problem instead takes vertex potentials.",
   "statement_sha256": "7a0e39633558ec99ed187a306e1047d12554ebcedba44e1ffe70870717fd911d",

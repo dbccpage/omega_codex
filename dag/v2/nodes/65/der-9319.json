@@ -20,7 +20,7 @@
     {
       "bound_sha256": "70fd1fa48fbed5a186afe4e68e667037c98480957f1668bfa73dbadd704f8ad1",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_eighteenth.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_eighteenth.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_eighteenth"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the eighteenth pin carrier, an injective letter supply exceeds every bound, the orbit size times the stabilizer size on two letters equals the factorial of that count, and the named removal round equals the anchored cost. Task: compare the orbit-stabilizer product with the factorial, and the named round with the anchored cost. Comparison class: injections from a finite letter supply, and the anchored walk that removes one pair. Cost: the anchored cost of that named round. The Rust check calls the shipped letter_supply at arguments 3, 1, and 25.",
   "statement_sha256": "7ecd564e5d5b7289ef5263d918b96b0b0418a9ff91ebf89f50110ed72c78602b",

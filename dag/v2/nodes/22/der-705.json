@@ -40,8 +40,8 @@
     },
     {
       "bound_sha256": "7c96869b0fe6f3d3cd422681d1a2659c767e3f355a15b021175d3856d4566265",
-      "crate": "omega_codex_kernels",
-      "file": "code/rust/src/checks/checks_g02/src/one_way_reading.rs",
+      "crate": "workspace",
+      "file": "code/rust/checks/checks_g02/one_way_reading.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "file:one_way_reading"
@@ -49,7 +49,7 @@
     {
       "bound_sha256": "b34fcf118d9b1493c59c55e6aff669cbec04d2e9d9074b3e2b4c3a848c568fcb",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/tests/test_one_way_reading.rs",
+      "file": "code/rust/checks/checks_g02/tests/test_one_way_reading.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_one_way_reading"
@@ -57,7 +57,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -117,7 +117,7 @@
     "N03",
     "N04"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/OneWayReading.lean (section B of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11, taken over with the same arguments; formal distinctions only, none an operational specification or a performed witnessing). O says the designated edge runs from a to b and not back. O implies W and D (imp_o_w, imp_o_d). O excludes Bs on every setting (o_excludes_bs). Sixteen countermodels separate O from A, Bs, Bc, Bl, C, E and F in both directions (nimp_o_a, nimp_o_bs, nimp_o_bc, nimp_o_bl, nimp_o_c, nimp_o_e, nimp_o_f, nimp_w_o, nimp_a_o, nimp_bs_o, nimp_bc_o, nimp_bl_o, nimp_c_o, nimp_d_o, nimp_e_o, nimp_f_o). Fixture lemmas record the carriers (oLoop_o, oLoop_not_a, d2_no_back, d2Bare_o, d2Merged_o, s2_back). Admissions: S0_lean_core_host, and the nine readings of DER-103. Not claimed: a tenth column of the matrix kind / cell_sound of DER-103; a decision of the four OPEN cells into Bl (OWE-44); the near-duplicate rebuild characterization OWE-3976; any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3197, OWE-3198, OWE-3199, OWE-3201 through OWE-3216, and OWE-3261.",
   "statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60",

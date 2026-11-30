@@ -36,7 +36,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -44,7 +44,7 @@
     {
       "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_wave2_and_po"
@@ -64,7 +64,7 @@
     {
       "content_sha256": "e414e869cd04a30dd16d85ad3aac86f40d11daab2fe6294759f4655a55cc18c7",
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/core_types.rs",
+      "path": "code/rust/wdp/core_types.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -101,7 +101,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Admitting phase rotations requires passing from Gaussian integers to the Gaussian rational field $\\mathbb{Q}(i)$. $\\mathbb{Z}[i]$ is not a field while $\\mathbb{Q}(i)$ is; orthogonal complex structures on $\\mathbb{Q}^2$ are classified by $\\pm J_0$.",
   "statement_sha256": "7f38993df7ca545edd844b95c3c24162c107c4d1e87d81165099b750e0ed71bc",

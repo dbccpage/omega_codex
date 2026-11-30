@@ -38,7 +38,7 @@
     {
       "bound_sha256": "9be4f2040e7587c74d0291beb956afe8d37ec17f20af5464eecc4a2bb9904fef",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_rational_form_transport.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_rational_form_transport.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_rational_form_transport"
@@ -73,7 +73,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For a supplied rational c, the transport T=[[0,-1],[1,2c]] preserves the form H=[[1,c],[c,1]], which is positive definite when c^2 < 1. A rational S with S^T S=H exists exactly when 1-c^2 is a rational square, and then S carries T to the rational rotation (c,s). At c=1/2 no such S exists, though T is an integer matrix of order six. The form, transport and coordinate notion are supplied. Rust checks the identities on 979 rationals, the 25 square cases and an independent bounded search.",
   "statement_sha256": "1e68a722e0889b93eb6fa4e70fe580b4cb86ec13826921665ff60e02174d0801",

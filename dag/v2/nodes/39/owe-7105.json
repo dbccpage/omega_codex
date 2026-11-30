@@ -1,9 +1,9 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98",
+      "bound_sha256": "5419af63878a35450b6c9854ae96763cb3c80405df17472d7193d7daff283fcf",
       "crate": "checks_g03",
-      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+      "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_snf_retirement_m3"
@@ -38,7 +38,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The contract nf.derivation.apnf declares this proof obligation, whitespace collapsed: id apnf.indist_equivalence_theorem, status upstream_theorem, ref https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/lean4/Derivation/Apartness.lean, section lean4/Derivation/Apartness.lean. The declaration does not discharge the obligation. No Lean module in this repo states it.",
   "statement_sha256": "ab1a1428560f99e0fa89a93b8fc71fa3c20869b5beb6fc89ae5a60974205dca2",

@@ -13,7 +13,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "WeightedProfileDefect, RationalChshGluing, BinaryCycleFeasibility, OneClickGluing, and CochainExactness of the source repository use core Rat and grind, which bring in Classical.choice, so they are not in lean4/CognitiveWarfare/Source and none of their theorems is checked here. Porting them to the repository's Q rationals is owed. Bounded loss of the same milestones is DER-10576, the pairwise obstruction is DER-10577, and the context-graph boundary is DER-10578.",
   "statement_sha256": "5a354bc4cdd86a4b45ac35ab605c594ce5cf05db05c84e4c35785d9d1e384571",

@@ -30,7 +30,7 @@
     {
       "content_sha256": "965a3f4799c7b62d6a48967f791215d2349859c95726c714a325bc30fae5955a",
       "kind": "local_disk",
-      "path": "code/rust/src/finite_probability/pfp_demand_accounting.rs",
+      "path": "code/rust/finite_probability/pfp_demand_accounting.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "With W=B={a}, D={b} and a≠b, both sides of the proposed cardinality equality are 1. The extraneous deletion and the overlapping addition cancel numerically.",
   "statement_sha256": "d4c34a2b9ed00353899c391cf62d07777a383e5c4c2f77fc8ea7f03789c4f2d7",

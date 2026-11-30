@@ -88,7 +88,7 @@
     {
       "bound_sha256": "e14b1b6735494ca539d539fbcaf0a0a34d75f9b26046f9498ad126dc4fc927a0",
       "crate": "checks_g06",
-      "file": "code/rust/src/checks/checks_g06/src/bin/check_omega_codex_seam.rs",
+      "file": "code/rust/checks/checks_g06/bin/check_omega_codex_seam.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_omega_codex_seam"
@@ -96,7 +96,7 @@
     {
       "bound_sha256": "d69a29eb3df9b309a2c60e727d031af266f14575dafb875beff04a234e339413",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_one_way_of_seeing.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_one_way_of_seeing.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_one_way_of_seeing"
@@ -104,13 +104,13 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -120,11 +120,11 @@
     {
       "content_sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/counting_account.rs",
+      "path": "code/rust/spine/information/counting_account.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e1b167c182679e81b7aeee2c2948845fe1b24039084d4f427a03f0912576b97b",
+      "content_sha256": "583b3a135c8930c25ff11e281b60de32dcca4ce976a2983e6e6e289ccacd42c8",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/02_glossary.md",
       "role": "document_reference"
@@ -191,7 +191,7 @@
     "OQ-07",
     "RT-11"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean/OmegaCodex/Core.lean: on a declared repeat-free sector list, a cost that is disjoint-support additive, nonnegatively homogeneous, and sign-symmetric equals the counting cost with weights read off single cuts (counting_cost_forced, cost_head, decompose), and weights are equal along any cost-preserving relabeling (weight_equal_along_relabeling); a probe within the declared weights never reads more than the counting cost on a sector list (sector_bound, pairingOn_le_costOn) and on two sectors (pairing_le_countCost); the two-sector counting account with stagings (1, 0), (0, 1) and probes (1, 1), (1, -1) has correlators (1, 1, 1, -1), readout sum 4, basis defect +4, nonnegative normalized tables with both marginals 1/2 (pr_correlators, pr_account_reaches_four, basis_defect_four, prob4_nonneg, prob4_normalized, prob4_marginal_left, prob4_marginal_right), and its comparison changes the total cost pair-dependently (comparison_changes_total); (1, 0) is independent of (1, -1) for every rational multiple while the reverse fails at a = -1, b = 1, (1, 0) is read at full cost by the family (1, s) and (1, -1) by one probe only (e1_independent_of_fminus, fminus_not_independent_of_e1, e1_certificate_family, fminus_certificate_unique); nonnegative pairs are self-dual and split with zero pairing (nonneg_pairs_self_dual, nonneg_pair_splits); an additive, sign-respecting, cost-preserving map of the two-sector counting account sends the two unit stagings to one of the eight signed permutation pairs (signed_permutation_of_counting_invariant, counting_symmetries_are_signed_permutations); the counting cost doubles under the double map and the counting capacity scales by 4 (countCost_double, countCapacity_doubling); the third-order sum of iabs vanishes on nonnegative values (iabs_third_order_sum_zero). Declared: the sector list, the three cost laws, the probe bound, the readout prescription prob4.",
   "statement_sha256": "4084daf7958c45f0240becb522152fd194540dd351c571435e6fb1d76f287e6a",

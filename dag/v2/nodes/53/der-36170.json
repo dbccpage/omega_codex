@@ -43,7 +43,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     },
     {
@@ -73,7 +73,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The forever program's zero- and one-fuel observations agree at [0] but step differently. Under the upstream next-step premises the program and active datum determine the next active datum.",
   "statement_sha256": "f1c4766464ff8f97b1aff04c56bf7eb259b62aef1637370db1c4be21576d1296",

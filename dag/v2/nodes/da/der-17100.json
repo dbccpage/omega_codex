@@ -30,7 +30,7 @@
     {
       "content_sha256": "d064fe08f621e93178039a9f605b55ce467aac7e8ae8e8138848a8197c98fc52",
       "kind": "local_disk",
-      "path": "code/rust/src/functional/src/aggregation.rs",
+      "path": "code/rust/functional/aggregation.rs",
       "role": "document_reference"
     }
   ],
@@ -54,7 +54,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On values 0, 10, 0, 0 the sole edge from index 0 to index 2 has defect zero. Averaging the two blocks of size two changes the edge defect to five.",
   "statement_sha256": "f87c78136172c11f8df08d9147e6367f1b52fed0d7b0b647a4dfdf98a4b751be",

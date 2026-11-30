@@ -22,7 +22,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -30,7 +30,7 @@
     {
       "bound_sha256": "e54d7af24c6e4c22fd2c92ddffccbfdc8e7af54f470a9c63ceacdd658f1eedc5",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_woland_first_binding_mismatch.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_woland_first_binding_mismatch.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_woland_first_binding_mismatch"
@@ -72,7 +72,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Woland reports the first mismatched binding field. Current acceptance uses CHECKER_ID, COMMAND, SOURCE in that order, comparing an absent source as the empty string. Receipt binding uses CHECKER_ID, COMMAND, INITIAL_TASK, SOURCE in that order, and checks source only when the action binds a nonempty source. Each returned field differs and every earlier applicable field agrees. No mismatch is returned exactly when all applicable comparisons agree.",
   "statement_sha256": "958a513d34134c007f5280c1e409634f73f5b4597c143b835197150af59c3109",

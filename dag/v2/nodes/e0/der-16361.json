@@ -3,7 +3,7 @@
     {
       "bound_sha256": "0c6a1e6baee25a21916af0f44f9eaa404b9eac58c643c7474ecb69656617845c",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_ready_followup_evidence.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_ready_followup_evidence.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_ready_followup_evidence"
@@ -52,7 +52,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Repeat the partition comparison with up to three data, one form, arity three and four instances. Both partitions have 57,266 classes on 338,650 regimes with zero falsifiers. In the separate seed-42 sweep of 10,000 higher-arity cases allowing two forms, both have 4,218 classes and zero falsifiers. Exhaustiveness applies to the one-form census. The two-form extension is sampled.",
   "statement_sha256": "f7a3a218b3599b97d8dd65963250a44e1248c6ffae112b8cc881615273338ce3",

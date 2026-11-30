@@ -3,7 +3,7 @@
     {
       "bound_sha256": "0c6a1e6baee25a21916af0f44f9eaa404b9eac58c643c7474ecb69656617845c",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_ready_followup_evidence.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_ready_followup_evidence.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_ready_followup_evidence"
@@ -52,7 +52,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Enumerate well-formed dummy-token regimes with up to three data, two forms, arity two and three instances. Compare the refined key with exhaustive relabeling in both directions by grouping keys. A split or a merge gives a falsifying pair. The replay found 56,020 regimes, 5,698 classes on each side and zero falsifiers. Every output field matched the pinned record.",
   "statement_sha256": "355275810f2630d1ecc816e2644d9b2f286ba706dd13661847f1f04518ff3378",

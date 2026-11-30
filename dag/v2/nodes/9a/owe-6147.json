@@ -21,7 +21,7 @@
     {
       "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs",
       "role": "document_reference"
     }
   ],
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "DER-26147. All nine named twins record the Lean evidence as DROPPED and rely on Python. T061 and T066 use the plural possessive in the source. Recovered claim (low value): Every research-tree twin (T023,T058-T062,T065,T066,T072) books the tree's Lean as a DROPPED loss row: 'not cited; the replay rests on the tree's Python'. Legacy source: pfp/infrastructure/tower_research/level_engine/adapters/T058.py:LOSS_ROWS. Listed in the legacy claim map legacy_2026-11-10/PFP-37.map.json as PFP-37/twins-drop-tree-lean; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "fe104734e77e35b3f5cf7bcd034cf8c63e9c2d650db6f2914694c49995861885",

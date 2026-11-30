@@ -108,7 +108,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -116,7 +116,7 @@
     {
       "bound_sha256": "63693cc1067414a1a42625aa2def8140d9ac61af5610a6ad2751c94a3eb76fa9",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_phase_kernels_m5_extensions"
@@ -124,7 +124,7 @@
     {
       "content_sha256": "8c7f5512fa50fce973caaee6bd1bf8ac455ca2fdd78918e21ae901ad7efa77cd",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/phase_kernels/classical_branch_residual.rs",
+      "path": "code/rust/spine/information/phase_kernels/classical_branch_residual.rs",
       "role": "rust_implementation"
     },
     {
@@ -161,7 +161,7 @@
     "N20",
     "N23"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/PhaseKernels/ClassicalBranchResidual.lean, discharges OWE-3012 through OWE-3018 over differential Q(i)-algebras QiDiffAlg R n and inhabited formal power series SeriesQi: establishes the exact coupled Madelung identity without dropped terms, exact single-branch Schrodinger satisfaction under H = 0 and C = 0 iff Delta a = 0, exact Q-modified HJ balance H + Q = 0, plane-wave zero Bohmian curvature, and the formal Gaussian-at-rest series gaussSeries sigma satisfying H = 0 and C = 0 while leaving origin residual ratio -hbar^2 / (4 m sigma^2) != 0 (series_gaussian_rest_origin_ratio). Continuum PDE convergence remains outside scope.",
   "statement_sha256": "816e2add1bc6e8c997b0a4a115aa7163e6217d7b5173758adc91970c8f0b8a01",

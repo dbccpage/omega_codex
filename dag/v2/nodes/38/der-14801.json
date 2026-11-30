@@ -39,7 +39,7 @@
     {
       "bound_sha256": "da0158ef5775a15bf350aa8b4983a4a728a5a8be79b7e76ae940154c8fddad59",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_reasoning_gates_stage8.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_reasoning_gates_stage8"
@@ -47,7 +47,7 @@
     {
       "bound_sha256": "b043f46a008079ea69b95f24b626868c382a51f517f590cfdfcfcd903bcf5228",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_reasoning_gates_stage8_mutations.json",
       "role": "rust_check",
@@ -56,7 +56,7 @@
     {
       "content_sha256": "d01d4299edc2462915b15311880f9cf3c8d61417c87251b29adc09794c4c3af4",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/reasoning_gates_stage8.rs",
+      "path": "code/rust/spine/information/reasoning_gates_stage8.rs",
       "role": "rust_implementation"
     },
     {
@@ -91,7 +91,7 @@
     "N15",
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/TranscriptEvaluatorConverse.lean (formal distinction and operational specification on the ProbeAcquisition carrier; imports WitnessedDifference.ProbeAcquisition; dependencies within propext and Quot.sound): defines the component-merging representative cls : Tr -> Nat -> Nat by structural recursion on the probe transcript T without choosing a consistent actor and sets closureEval T x y := decide (cls T x = cls T y); characterizes closureEval_eq_true_iff_eqvSame against inductive equivalence closure EqvSame T; establishes consistent_factors_cls and consistent_cls_of_consistent so instantiating Fixes n T at p and cls T yields fixes_implies_closureEval_acquires, closureEval_acquires_iff_fixes, and fixes_iff_exists_sharp_eval for all n : Nat and T : Tr (discharging OWE-18 transcript_evaluator_converse_terms on R4 as DISCHARGED_BY DER-14801), together with executable Bool decision equivalences transcriptConsistentBool_iff_exists_consistent, fixesBool_iff_fixes, and sharpBool_iff_sharp; and records negative controls chain_transcript_separates_sameT, out_of_range_bridge_breaks_restricted_closure, and two_false_probes_do_not_fix plus exhaustive partial-transcript censuses at n = 3 (27 transcripts: 24 consistent, 3 inconsistent, 17 fixing = 14 consistent + 3 vacuous, 14/14 closureEval sharp vs 11/14 sameT sharp, 6 raw sameT nontransitive) and n = 4 (729 transcripts: 470 consistent, 259 inconsistent, 250/250 consistent fixing sharp under closureEval vs 129/250 under sameT; 16/20 3-link positive spanning trees), replayed in code/rust/src/spine/information/reasoning_gates_stage8.rs.",
   "statement_sha256": "8ec1d531f68f9b63e2383515865c99ca07699c6910886e719847b075a4f93f68",

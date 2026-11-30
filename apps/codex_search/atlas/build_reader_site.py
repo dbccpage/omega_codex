@@ -3,9 +3,12 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
+import re
 import shutil
 import subprocess
+import sys
 import tarfile
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -17,11 +20,69 @@ from apps.codex_search.atlas.use_cases.build_dag_v2_reader import (
 )
 from apps.codex_search.atlas.use_cases.render_pilot_pages import RenderPilotPagesUseCase
 
-PILOT_MANIFEST = "plans/dag_v2/pilot_source_manifest.json"
+PILOT_MANIFEST = "plans/dag_v2/pilot_current_manifest.json"
+READING_GUIDES = "apps/codex_search/atlas/reading_guides"
 
 
 def _git(repo: Path, *args: str) -> bytes:
     return subprocess.check_output(["git", "-C", str(repo), *args])
+
+
+def _load_reading_guides(repo: Path, commit: str, nodes: list[dict]) -> dict[str, dict]:
+    """Keep guides fresh at this edition and byte-bound to their cited commit."""
+    statements = {node["id"]: node["statement"] for node in nodes}
+    guides: dict[str, dict] = {}
+    paths = _git(repo, "ls-tree", "-rz", "--name-only", commit, "--", READING_GUIDES)
+    for path in paths.decode().split("\0"):
+        if not path.endswith(".json"):
+            continue
+        guide = json.loads(_git(repo, "show", f"{commit}:{path}"))
+        claim_id = guide["claim_id"]
+        references = []
+        statement = statements.get(claim_id)
+        if (
+            statement is None
+            or hashlib.sha256(statement.encode("utf-8")).hexdigest() != guide["statement_sha256"]
+        ):
+            print(f"{claim_id} guide needs review after a statement change", file=sys.stderr)
+            continue
+        cited_revision = guide.get("source_revision", "")
+        if not isinstance(cited_revision, str) or not re.fullmatch(r"[0-9a-f]{40}", cited_revision):
+            print(f"{claim_id} guide needs an immutable source revision", file=sys.stderr)
+            continue
+        try:
+            resolved = _git(repo, "rev-parse", "--verify", "--end-of-options", f"{cited_revision}^{{commit}}")
+        except subprocess.CalledProcessError:
+            print(f"{claim_id} guide needs an available source revision", file=sys.stderr)
+            continue
+        if resolved.decode().strip() != cited_revision:
+            print(f"{claim_id} guide source revision must identify a commit", file=sys.stderr)
+            continue
+        for source in guide["sources"]:
+            try:
+                contents = _git(repo, "show", f"{commit}:{source['path']}")
+                cited_contents = _git(repo, "show", f"{cited_revision}:{source['path']}")
+            except subprocess.CalledProcessError:
+                break
+            if any(hashlib.sha256(raw).hexdigest() != source["sha256"] for raw in (contents, cited_contents)):
+                break
+            first, last = source["start_line"], source["end_line"]
+            if (
+                type(first) is not int or type(last) is not int
+                or not 1 <= first <= last
+                or any(last > len(raw.splitlines()) for raw in (contents, cited_contents))
+            ):
+                raise ValueError(f"Invalid source span in {path}")
+            references.append({**source, "revision": cited_revision})
+        else:
+            if not references or claim_id in guides:
+                raise ValueError(f"Missing sources or duplicate guide in {path}")
+            guides[claim_id] = {"prose": guide["prose"], "math": guide["math"], "sources": references}
+            if "next_work" in guide:
+                guides[claim_id]["next_work"] = guide["next_work"]
+            continue
+        print(f"{claim_id} guide needs review after a source change", file=sys.stderr)
+    return guides
 
 
 def build_reader_site(repo: Path, revision: str, out: Path, *, site_root: bool = False) -> Path:
@@ -38,8 +99,11 @@ def build_reader_site(repo: Path, revision: str, out: Path, *, site_root: bool =
         mode, _, name = entry.partition("\t")
         if mode.startswith("100"):
             atlas_files.append(f"atlas/{name}")
-    manifest = json.loads(_git(repo, "show", f"{commit}:{PILOT_MANIFEST}"))
-    paths = {"dag/v2/nodes", "dag/v2/edges", PILOT_MANIFEST, *atlas_files}
+    pilot_manifest = PILOT_MANIFEST
+    if not _git(repo, "ls-tree", commit, "--", pilot_manifest):
+        pilot_manifest = "plans/dag_v2/pilot_source_manifest.json"
+    manifest = json.loads(_git(repo, "show", f"{commit}:{pilot_manifest}"))
+    paths = {"dag/v2/nodes", "dag/v2/edges", pilot_manifest, *atlas_files}
     for page in manifest["pages"]:
         for source in page["sources"]:
             path = source["path"]
@@ -73,9 +137,10 @@ def build_reader_site(repo: Path, revision: str, out: Path, *, site_root: bool =
         publish = staging / "site"
         publish.mkdir()
         pilot = RenderPilotPagesUseCase().execute(
-            workspace_root=snapshot, manifest_path=snapshot / PILOT_MANIFEST,
+            workspace_root=snapshot, manifest_path=snapshot / pilot_manifest,
             out_root=publish / "pilot", edition_label=commit,
         ).unwrap()
+        model["reading_guides"] = _load_reading_guides(repo, commit, model["nodes"])
         model["source_base_href"] = f"https://github.com/dbccpage/omega_codex/blob/{commit}/"
         model["pilot_pages"] = [pilot_reader_links(commit, claim) for claim in pilot.pages]
         shutil.move(snapshot / "atlas", publish / "atlas")

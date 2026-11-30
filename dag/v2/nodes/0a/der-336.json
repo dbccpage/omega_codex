@@ -49,7 +49,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -57,7 +57,7 @@
     {
       "bound_sha256": "3a9383d2e6cd05b490f06357bef8eb3b81a7a0376074908652b4ceb9c4608d87",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/src/bin/check_discrete_fisher.rs",
+      "file": "code/rust/checks/checks_g07/bin/check_discrete_fisher.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_discrete_fisher"
@@ -65,7 +65,7 @@
     {
       "bound_sha256": "f9814855b410356235fb26b7f500fcb5cd841e9de787480f77e1b51b8c2a669e",
       "crate": "checks_g07",
-      "file": "code/rust/src/checks/checks_g07/tests/test_check_discrete_fisher.rs",
+      "file": "code/rust/checks/checks_g07/tests/test_check_discrete_fisher.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_check_discrete_fisher"
@@ -73,14 +73,14 @@
     {
       "bound_sha256": "5d7128c4d1f61ca36f1910c1d5442d8aeca630c7bcf17fe990466f914adc791d",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_discrete_fisher_mutations.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs",
       "kind": "rust_check",
       "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_discrete_fisher_mutations.json",
       "role": "rust_check",
       "target": "test:test_discrete_fisher_mutations"
     },
     {
-      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -90,7 +90,7 @@
     {
       "content_sha256": "0e569dca4d3b78e2ba9bf8ecf1f4e9b5a0af3f517f1f89c6d6228b1c72d513ba",
       "kind": "local_disk",
-      "path": "code/rust/src/spine/information/discrete_fisher.rs",
+      "path": "code/rust/spine/information/discrete_fisher.rs",
       "role": "rust_implementation"
     },
     {
@@ -133,7 +133,7 @@
     "N30",
     "N31"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/DiscreteFisher.lean (new statements for the fourth slice of the study 'Three action principles, one witness?' of 2026-11-12; nothing copied from a legacy repository; no other module imported; source: L. Smolin, arXiv:1506.02938 v1, eq. (31) and eq. (52), Supplied as read from a text extraction and recorded in dag/derivations/06_wdp/notes/wdp_discrete_fisher.md; the statements are formal identities on finite integer tables; none is an operational specification or a performed witnessing, and none is a statement about a physical system, an integral, a derivative, a limit or an equation of motion). Declared presentation: a table a of integers stands for the square roots of a positive table rho, rho_k = a_k * a_k; pair x y is the square of y - x; energy a n is the sum of pair (a k) (a (k+1)) for k < n; bump a j e moves entry j by e. Four times energy is one finite form of the integrand of the source's eq. (31). Moving the middle of three entries p, c, q by e changes the two terms that contain it by exactly e * (2 * (2c - p - q)) + 2 * e^2 (amp_step), and on a chain the whole sum changes by the same amount when an interior entry is moved (energy_bump, from energy_bump_before, energy_bump_at, energy_bump_after, bump_at, bump_off); the coefficient of e is minus twice the second difference and nothing remains beyond 2 * e^2. That coefficient is zero exactly when p + q = 2c (first_order_zero_iff); then no move lowers the two terms (amp_step_min) and every nonzero move raises them (amp_step_min_strict, using sq_nonneg and sq_pos); when p + q is not 2c the moves by +1 and by -1 give different values (amp_step_not_flat). Task, comparison class and cost measure of this one minimum: task: choose the middle entry given its two neighbours; comparison class: all integer moves of that entry; cost measure: the sum of the two squared differences that contain it. Moving a square root c by e moves its square by e * (2c) + e^2 (rho_step). The two first-order coefficients are linked cross-multiplied, over the integers with no division (these coefficients are for the sum itself, G = energy; the finite check reports slopes of 4 G): d * (2c) = 2 * (2c - p - q) iff d * c + (p + q - 2c) = 0 (density_coeff_cross), equivalently e * (2 * (2c - p - q)) = d * (e * (2c)) for every integer move e (density_coeff_all_moves); for c nonzero there is at most one such d (density_coeff_unique) and, given the equation, it is zero exactly when p + q = 2c (density_coeff_zero_iff); without c nonzero uniqueness fails, with c = p = q = 0, d = 0 and d = 1 (density_coeff_unique_needs_nonzero); and for p = 0, c = 2, q = 1 no integer d exists, since it would need d * 2 = 3 (density_coeff_not_integral), so the coefficient is a fraction in general and the integer statement is the cross-multiplied one. Three ways to write one term of the sum from the squares alone, compared with 4 * pair a b: (b^2 - a^2)^2 = pair a b * (a + b)^2, so dividing by the square of the mean of the two square roots gives 4 * pair a b with no remainder (mid_exact); (b^2 - a^2)^2 = 4 * pair a b * a^2 + (b - a)^3 * (b + 3a), so dividing by the left square leaves a remainder of third order in the difference (forward_split), positive on the table 1, 2 and negative on the table 2, 1 (forward_defect_positive, forward_defect_negative); 2 * (b^2 - a^2)^2 = 4 * pair a b * (a^2 + b^2) - 2 * (pair a b)^2, so dividing by the mean of the two squares leaves a remainder of fourth order (mean_split) that is never positive (mean_le). Six supporting lemmas write 2x, 3x, 4x as sums for the term-by-term comparison used in the proofs. Not established: the sum around a closed ring in Lean, any statement with the division carried out, the quotient -4 * (second difference) / a_j as a fraction in Lean (only its cross-multiplied form is stated), the particle form of the source's variety (its eqs. 6 to 9), its error term, which way of writing the term the source intends, any limit, and any equation of motion (OWE-116). Finite computation with exact fractions in code/rust/src/checks/checks_g07/src/bin/check_discrete_fisher.rs over the 1080 rings of 3 to 6 points with entries 1, 2, 3: the ring form of the step holds in 29970 of 29970 cases; the mid form equals four times the sum on every ring; the forward remainder is positive on 925 rings, negative on 143 and zero on the 12 constant rings; the mean remainder is positive on none; the rings with zero second difference at every site are the 12 constant rings; the exact first-order change per unit of rho_j equals -4 * (second difference) / a_j at 5994 of 5994 sites for the mid form and at 666 of 5994 sites for each of the other two; on the three rings (M, M+1, M, M-1) with M = 10, 100, 1000 the relative difference for the forward form is 7111/532400, 6105601/41212040000 and 6010506001/4012012004000000. Mutations in code/rust/src/checks/checks_g09/tests/test_discrete_fisher_mutations.rs: 15 mutants fail to compile; 14 of them are refuted in the mutant file by concrete integers (8 of the 9 older mutants and all 6 mutants M10 to M15 of the density-coefficient theorems). The finite check in code/rust/src/checks/checks_g07 also checks, as exact integers at all 5994 sites, that the coefficient of 4 G in a_j is -8 times the second difference, that of rho_j is 2 a_j, and slope * a_j = -4 * (second difference) for the first form, with 0 failures; the slope (of 4 G per unit of rho_j) is not an integer at 1332 sites.",
   "statement_sha256": "9a436af70744ee06baefdacb5c4bf259dd1446f4974758cfb163cb1300052dbe",

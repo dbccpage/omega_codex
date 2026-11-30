@@ -68,7 +68,8 @@ class BuildPacketUseCase:
                 return Err(card_res.unwrap_err())
             c = card_res.unwrap()
             if c:
-                enqueue_card(c, f"fts_card_hit (bm25={h['bm25_score']:.2f})")
+                rank = "rrf" if h.get("ranking_method") == "RRF" else "bm25"
+                enqueue_card(c, f"fts_card_hit ({rank}={h['bm25_score']:.2f})")
                 for did in c.get("discharged_by", []):
                     d_res = self._store.get_card_by_id(snap, did)
                     if d_res.is_err:

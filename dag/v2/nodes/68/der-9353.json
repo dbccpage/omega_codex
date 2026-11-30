@@ -165,9 +165,9 @@
       ]
     },
     {
-      "bound_sha256": "7c29d899656a5235a5052d8f5a27e2deb2dbb5db607d51c61ab446b8ee021a97",
+      "bound_sha256": "71404427430acae6519b83df1132089576010ae9890d9d087b9f2c7074ff006d",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_seed_third_fourth.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_seed_third_fourth.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_seed_third_fourth"
@@ -209,7 +209,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Carrier: WitnessedDifference.AdditiveReachContainment (DER-149), imported and not edited. A writing is a Bij with a supplied inverse, in place of Equiv.Perm. Size counts below the bound N. Step commutation, the every-writing cost, and result_iff_A / result_iff_B ask Preserves N. reach_iff_some_writing quantifies over every Bij, as the pin's two-line argument does. Task: reach a legal well-formed state from a bound-preserving writing of givenA or givenB, and count two-term rounds, binomial words, the bra-once image, and the free unordered pairs of the two multiplicities. Comparison class: chains of Step N from rename pi givenA or rename pi givenB for Preserves N pi, and the counted states twoA / twoB of round r. Cost measure: the number of steps, the size difference n + 3 or n + 4, and the number of states, words, and unordered pairs. Lean module WitnessedDifference.H3SeedThirdFourth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the third seed (DER-9305; row partial), the fourth seed (DER-9306; row partial). It does not change any seed row.",
   "statement_sha256": "28e2e629f0f9144a527254072c4205abadad24268e33da9128ad6058e30605ce",

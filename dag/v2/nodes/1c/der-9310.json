@@ -38,7 +38,7 @@
     {
       "bound_sha256": "c140dd5d54cf30146816f8a39748c1dd31625a7d86d57fbfcc765c40ff4c3326",
       "crate": "checks_g10",
-      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_eighth.rs",
+      "file": "code/rust/checks/checks_g10/tests/h3_discharge_eighth.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:h3_discharge_eighth"
@@ -72,7 +72,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the eighth pin carrier, adding a term, adding either relation, removing, and identifying each change the size by one on the concrete states named in the module, and one rename preserves the size. costA8 on this carrier is the r-part cost plus the s-atom count, and one s-addition from the given state to both relations keeps the r-part. Task: compare the size before and after one concrete step, and compare that cost on this one state. Comparison class: those five steps on the given state and the one-term state, plus this one carrier. Cost: the absolute change in size, which is 1 on each of those steps, and the r-part cost plus the s-atom count on this state. The two-name statement for every well-formed state stays OWE-42.",
   "statement_sha256": "0c21d1245f29c6dbdd4c29694319627e92702d3a224eb0672d2a6167e04c2078",

@@ -43,7 +43,7 @@
     {
       "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_agent_four_final.rs",
       "role": "document_reference"
     }
   ],
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Every prefix of a chain satisfying its successive link checks satisfies those same checks. A proper prefix has a different length, so an independently pinned length can detect truncation.",
   "statement_sha256": "0ebc4e1d4dfdd5d8d48273d56d6b89e7a8b5e9b228b5b8369f75e0cb2d0d7cbd",

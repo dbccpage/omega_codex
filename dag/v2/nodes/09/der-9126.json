@@ -32,7 +32,7 @@
     {
       "bound_sha256": "8f8bb8b1131dce78ae07cdbab93450e72554b5737930f46be636a6d825af4637",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_f2_calculus.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_f2_calculus"
@@ -40,7 +40,7 @@
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
-      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "file": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "bin:check_primitive_difference"
@@ -48,7 +48,7 @@
     {
       "bound_sha256": "0b5334f10f9fc7ac71a784a8923bf9644bba18fffd370d0fb872f60fa6e79ee7",
       "crate": "checks_g09",
-      "file": "code/rust/src/checks/checks_g09/tests/test_activation_foc.rs",
+      "file": "code/rust/checks/checks_g09/tests/test_activation_foc.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_activation_foc"
@@ -56,7 +56,7 @@
     {
       "content_sha256": "cec8af5d5ae16fc31591f6583694ba3bfd1b429fa85f6d98f881a37b313b83c3",
       "kind": "local_disk",
-      "path": "code/rust/src/checks/checks_g09/src/activation_foc.rs",
+      "path": "code/rust/checks/checks_g09/activation_foc.rs",
       "role": "rust_implementation"
     },
     {
@@ -110,7 +110,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For supplied field-valued C and D differentiable at a with derivatives c and d, S(x)=C(x)*(1-D(x)) has derivative c*(1-D(a))-C(a)*d. At an interior local maximum relative to [0,1], c*(1-D(a))=C(a)*d. Rational examples exhibit a quadratic peak and give counterexamples to omitting interiority, differentiability or treating stationarity as sufficient. The archived integer expression and conditional rearrangement are retained as algebraic baselines. This is the local-calculus F2 reconstruction; the literal real-valued source specialization remains open, complete_f2_import and LGGR deletion eligibility stay false.",
   "statement_sha256": "0a3b48eed3cdcc5117c7eec4d4dc8b58e05efc8b195450567778bd82cd23cddd",

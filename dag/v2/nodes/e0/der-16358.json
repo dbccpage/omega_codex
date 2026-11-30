@@ -3,7 +3,7 @@
     {
       "bound_sha256": "0c6a1e6baee25a21916af0f44f9eaa404b9eac58c643c7474ecb69656617845c",
       "crate": "checks_g08",
-      "file": "code/rust/src/checks/checks_g08/tests/test_ready_followup_evidence.rs",
+      "file": "code/rust/checks/checks_g08/tests/test_ready_followup_evidence.rs",
       "kind": "rust_check",
       "role": "rust_check",
       "target": "test:test_ready_followup_evidence"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The original-host proof receipt records the following result. For k ≥ 2 the smoothed Gram family gives a complete finite-dimensional quantum table with k² settings per party. Its signed extension minimizes negative mass and has strictly positive minimum. Dividing the comparison bound by that minimum gives CF/N_min ≥ 3k − 4 + 3/(k+1). Choosing k > max(C,0) + 4 gives CF/N_min > C. The archived build records both the bound and the existential theorem with their original dependencies.",
   "statement_sha256": "a452d8f468da20cc5a7fd54f47ffe3be0b46c6a3e3a971927631233f6c7dcb2c",
