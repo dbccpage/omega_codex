@@ -401,8 +401,12 @@ def equation_residual(row, inlet):
     return row["gravity"] + Interval.point(inlet) * row["stress_per_intensity"]
 
 
-def readout_enclosure(lo, hi):
-    """Outward spin readout 2 + 2 Re(z) from the projected cosine formula."""
+def readout_enclosure(lo, hi, *, flip_first_lift=False):
+    """Outward spin readout 2 + 2 Re(z) from the projected cosine formula.
+
+    flip_first_lift negates both components of the first factor, the same
+    sheet selection as evaluate().
+    """
     x = Interval(Q(lo), Q(hi))
     x2 = x * x
     sixteen = Interval.point(16)
@@ -416,6 +420,8 @@ def readout_enclosure(lo, hi):
             root((one + cosine) / TWO),
             -root((one - cosine) / TWO),
         )
+        if flip_first_lift and sector == 0:
+            step = (-step[0], -step[1])
         value = multiply(value, step)
     return TWO + TWO * value[0]
 
@@ -454,7 +460,7 @@ def solve_edge_for_inlet(inlet, lo, hi, *, flip_first_lift=False, width=Q(1, 100
             lo, left_row, left_residual, left_sign = mid, mid_row, mid_residual, mid_sign
         else:
             hi, right_row, right_residual, right_sign = mid, mid_row, mid_residual, mid_sign
-    readout = readout_enclosure(lo, hi)
+    readout = readout_enclosure(lo, hi, flip_first_lift=flip_first_lift)
     return {
         "authority_effect": "None",
         "scope_obligation": "OWE-10711",

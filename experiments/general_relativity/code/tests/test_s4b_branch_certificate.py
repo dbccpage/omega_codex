@@ -133,6 +133,18 @@ def test_fixture_subintervals_distinguish_vector_reversal() -> None:
         assert got.value["s4b_reversal_distinguished"] is True
 
 
+def test_flipped_bond_contains_the_pilot_sign_flip() -> None:
+    pilot = _pilot()
+    row = pilot.evaluate(pilot.Q(1, 10), flip_first_lift=True)
+    readout = row["phase_readout"]
+    certified = certify_s4b_branch(*WIDE)
+    assert certified.is_ok(), certified.error.code if certified.is_err() else certified
+    flipped = tuple(Fraction(item) for item in certified.value["flipped_bond_enclosure"])
+    wrong = tuple(Fraction(item) for item in certified.value["wrong_sheet_enclosure"])
+    assert flipped[0] <= readout.lo <= readout.hi <= flipped[1]
+    assert wrong[0] <= readout.lo <= readout.hi <= wrong[1]
+
+
 def test_branch_certificate_separates_the_short_arc_sheet() -> None:
     certificates = _closed_certificates()
     assert certificates
@@ -157,6 +169,7 @@ def test_branch_certificate_separates_the_short_arc_sheet() -> None:
         flipped = tuple(Fraction(item) for item in cert["flipped_bond_enclosure"])
         assert chosen[1] < wrong[0] or wrong[1] < chosen[0]
         assert chosen[1] < flipped[0] or flipped[1] < chosen[0]
+        assert not (wrong[1] < flipped[0] or flipped[1] < wrong[0])
         assert cert["rational_return_controls"]["rational_return_distinguishes_reversal"] is True
         assert isinstance(cert["s4b_reversal_distinguished"], bool)
         assert cert["comparison_class"].startswith("One 24-cell lapse-2 family")

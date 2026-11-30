@@ -272,11 +272,6 @@ class ComplexInterval:
     im_lo: Fraction
     im_hi: Fraction
 
-    def scale_imag_sign(self, sign: int) -> ComplexInterval:
-        if sign == 1:
-            return self
-        return ComplexInterval(self.re_lo, self.re_hi, -self.im_hi, -self.im_lo)
-
     def mul(self, other: ComplexInterval) -> ComplexInterval:
         real_bounds = [
             self.re_lo * other.re_lo,
@@ -340,7 +335,6 @@ def _spin_product(lo: Fraction, hi: Fraction, *, flip_first: bool) -> ComplexInt
         c0 = (Fraction(3, 5), Fraction(4, 5), Fraction(0))[sector % 3]
         factor = _short_arc_factor(_cosine_on_interval(c0, lo, hi))
         if flip_first and sector == 0:
-            factor = factor.scale_imag_sign(-1).scale_imag_sign(1)
             factor = ComplexInterval(-factor.re_hi, -factor.re_lo, -factor.im_hi, -factor.im_lo)
         value = value.mul(factor)
     return value

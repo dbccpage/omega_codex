@@ -686,26 +686,63 @@ def _chart_defect(
     )
 
 
+RepairVectors = tuple[
+    tuple[Fraction, Fraction, Fraction],
+    tuple[Fraction, Fraction, Fraction],
+    tuple[Fraction, Fraction, Fraction],
+]
+
+
+def _equal_residual_repair(defect: tuple[Fraction, Fraction, Fraction]) -> RepairVectors:
+    share = sum(defect, Fraction(0)) / 3
+    repair = (
+        defect[0] - share,
+        defect[1] - share,
+        defect[2] - share,
+    )
+    alpha = (Fraction(0), repair[0], repair[0] + repair[1])
+    if share == 0:
+        sign = Fraction(0)
+    elif share > 0:
+        sign = Fraction(1)
+    else:
+        sign = Fraction(-1)
+    return alpha, repair, (sign, sign, sign)
+
+
+def _image(
+    operator: tuple[tuple[Fraction, ...], ...], alpha: tuple[Fraction, Fraction, Fraction]
+) -> tuple[Fraction, Fraction, Fraction]:
+    columns = range(3)
+    return (
+        sum((operator[0][column] * alpha[column] for column in columns), Fraction(0)),
+        sum((operator[1][column] * alpha[column] for column in columns), Fraction(0)),
+        sum((operator[2][column] * alpha[column] for column in columns), Fraction(0)),
+    )
+
+
 def _certified_edge_repair(
     defect: tuple[Fraction, Fraction, Fraction], triangle: tuple[int, int, int]
 ) -> Result[tuple[Fraction, tuple[Fraction, ...], tuple[Fraction, ...]], DomainError]:
+    """Return the equal-residual repair, not an arbitrary optimal LP vertex.
+
+    The residual is (s/3, s/3, s/3), where s is the sum of the defect. The
+    repair is the defect minus that residual. Global sign reversal sends this
+    repair and its constant witness to their negatives.
+    """
     operator = _triangle_coboundary(triangle)
+    alpha, repair, witness = _equal_residual_repair(defect)
+    if _image(operator, alpha) != repair:
+        return Err(DomainError("CANONICAL_REPAIR", "The equal residual is not a coboundary"), True)
+    verified = verify_exact_primal_dual_certificate(operator, defect, alpha, witness)
+    if isinstance(verified, Err):
+        return verified
     solved = solve_exact_l1_quotient_checked(defect, operator)
     if isinstance(solved, Err):
         return solved
-    certificate = solved.value
-    verified = verify_exact_primal_dual_certificate(
-        operator, defect, certificate.primal_alpha, certificate.dual_witness
-    )
-    if isinstance(verified, Err):
-        return verified
-    if verified.value != certificate.primal_obj:
+    if verified.value != solved.value.primal_obj:
         return Err(DomainError("CERTIFICATE_MISMATCH", "Repair cost did not match"), True)
-    alpha = certificate.primal_alpha
-    repair = tuple(
-        sum((row[column] * alpha[column] for column in range(3)), Fraction(0)) for row in operator
-    )
-    return Ok((verified.value, repair, certificate.dual_witness))
+    return Ok((verified.value, repair, witness))
 
 
 def evaluate_signed_triangular_overlap(

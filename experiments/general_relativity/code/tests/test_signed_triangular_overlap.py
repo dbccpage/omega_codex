@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from fractions import Fraction
 from itertools import permutations
 
 from gr_l1.application.pipelines.presheaf_lp_coupling import (
@@ -68,8 +69,8 @@ def test_obstructed_triangle_is_not_a_relabeling_of_the_compatible_case() -> Non
     assert report.shared_past_mismatch == 0
     assert report.certified_repair_cost == 1
     assert report.verdict == "obstructed"
-    assert report.repair_on_edges == (0, 0, 0)
-    assert report.dual_witness != (0, 0, 0)
+    assert report.repair_on_edges == (Fraction(-2, 3), Fraction(1, 3), Fraction(1, 3))
+    assert report.dual_witness == (Fraction(-1), Fraction(-1), Fraction(-1))
 
 
 def test_relabeling_and_orientation_preserve_the_verdict() -> None:
@@ -80,8 +81,8 @@ def test_relabeling_and_orientation_preserve_the_verdict() -> None:
     cycled = evaluate_signed_triangular_overlap(
         complex_obj,
         (1, 2, 0),
-        ((0, 1, 0), (0, 0, 0)),
-        ((0, 1, 0), (0, 0, 0)),
+        ((0, 0, 1), (0, 0, 0)),
+        ((0, 0, 1), (0, 0, 0)),
         (1, 1),
     )
     flipped = evaluate_signed_triangular_overlap(
@@ -103,6 +104,34 @@ def test_relabeling_and_orientation_preserve_the_verdict() -> None:
     )
     assert original.value.shared_past_mismatch == cycled.value.shared_past_mismatch == 1
     assert flipped.value.shared_past_mismatch == 1
+    mixed = evaluate_signed_triangular_overlap(
+        complex_obj,
+        (0, 1, 2),
+        ((-2, -1, 2), (0, 0, 0)),
+        (ZERO, ZERO),
+        (1, 1),
+    )
+    reversed_mixed = evaluate_signed_triangular_overlap(
+        complex_obj,
+        (0, 1, 2),
+        ((-2, -1, 2), (0, 0, 0)),
+        (ZERO, ZERO),
+        (-1, -1),
+    )
+    assert isinstance(mixed, Ok) and isinstance(reversed_mixed, Ok)
+    assert mixed.value.hasse_restriction_defect == 5
+    assert reversed_mixed.value.hasse_restriction_defect == 5
+    assert mixed.value.shared_past_mismatch == reversed_mixed.value.shared_past_mismatch == 0
+    assert mixed.value.certified_repair_cost == reversed_mixed.value.certified_repair_cost == 1
+    assert mixed.value.verdict == reversed_mixed.value.verdict == "obstructed"
+    assert _same_signed_permutation(
+        mixed.value.repair_on_edges,
+        mixed.value.dual_witness,
+        reversed_mixed.value.repair_on_edges,
+        reversed_mixed.value.dual_witness,
+    )
+    assert Fraction(0) not in mixed.value.repair_on_edges
+    assert Fraction(0) not in reversed_mixed.value.repair_on_edges
 
 
 def _product_diamond(patches: tuple[tuple[int, DensityMatrix], ...]) -> QuantumPresheaf:

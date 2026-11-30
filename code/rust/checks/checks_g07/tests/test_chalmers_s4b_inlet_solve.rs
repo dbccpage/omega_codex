@@ -118,8 +118,10 @@ fn inlet_solve_replays_readout_and_residual_sign_without_gram_inertia() {
             endpoint_readouts.push(readout);
         }
         let bound = enclosure(&case["readout_enclosure"]);
-        assert!(endpoint_readouts[0].hi() <= bound.hi());
-        assert!(endpoint_readouts[1].lo() >= bound.lo());
+        for endpoint in &endpoint_readouts {
+            assert!(bound.lo() <= endpoint.lo());
+            assert!(endpoint.hi() <= bound.hi());
+        }
         readout_bounds.push(bound);
     }
     assert!(readout_bounds[0].hi() < readout_bounds[1].lo());

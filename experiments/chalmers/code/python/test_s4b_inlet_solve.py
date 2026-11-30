@@ -1,6 +1,7 @@
 """Inlet-driven S4b edge solve. AuthorityEffect: None. OWE-10711 stays open."""
 
 import json
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -21,6 +22,50 @@ WINDOW_B = (Q(19, 100), Q(21, 100))
 
 def _inside(inner, outer):
     return Q(outer[0]) <= Q(inner[0]) <= Q(inner[1]) <= Q(outer[1])
+
+
+_COMPARED_FIELDS = (
+    "declared_inlet",
+    "bracket",
+    "residual_signs",
+    "readout_enclosure",
+    "sheet",
+)
+
+
+def assert_saved_fixture(path, fresh_cases):
+    """Compare a saved fixture with a fresh solve. This function does not write."""
+    loaded = json.loads(path.read_text(encoding="utf-8"))
+    if loaded.get("existence") is not True:
+        raise AssertionError("existence")
+    if loaded.get("local_uniqueness") != "unresolved":
+        raise AssertionError("local_uniqueness")
+    if "ok" in loaded:
+        raise AssertionError("ok")
+    cases = loaded.get("cases")
+    if not isinstance(cases, list) or len(cases) != len(fresh_cases):
+        raise AssertionError("cases")
+    for saved, computed in zip(cases, fresh_cases, strict=True):
+        for field in _COMPARED_FIELDS:
+            if saved.get(field) != computed[field]:
+                raise AssertionError(field)
+
+
+def write_inlet_solve_fixture(path=EVIDENCE):
+    """Regenerate the fixture. The tests do not call this."""
+    record = {
+        "authority_effect": "None",
+        "scope_obligation": "OWE-10711",
+        "discharges_obligation": False,
+        "capstone": "UNRESOLVED",
+        "existence": True,
+        "local_uniqueness": "unresolved",
+        "cases": [
+            solve_edge_for_inlet(INLET_A, *WINDOW_A),
+            solve_edge_for_inlet(INLET_B, *WINDOW_B),
+        ],
+    }
+    path.write_text(json.dumps(record, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
 
 class InletSolveTest(unittest.TestCase):
@@ -82,20 +127,42 @@ class InletSolveTest(unittest.TestCase):
         bound = readout_enclosure(Q(1, 10), Q(1, 10))
         self.assertLessEqual(bound.lo, row["phase_readout"].lo)
         self.assertLessEqual(row["phase_readout"].hi, bound.hi)
+        flipped = evaluate(Q(1, 10), flip_first_lift=True)
+        flipped_bound = readout_enclosure(Q(1, 10), Q(1, 10), flip_first_lift=True)
+        self.assertLessEqual(flipped_bound.lo, flipped["phase_readout"].lo)
+        self.assertLessEqual(flipped["phase_readout"].hi, flipped_bound.hi)
+
+    def test_flipped_sheet_readout_contains_both_endpoints(self):
+        solved = solve_edge_for_inlet(Q(10000), Q(19, 200), Q(21, 200), flip_first_lift=True)
+        self.assertTrue(solved["existence"])
+        self.assertEqual(solved["sheet"], "flipped_bond")
+        self.assertEqual(solved["residual_signs"], [1, -1])
+        bound = [Q(item) for item in solved["readout_enclosure"]]
+        for endpoint in solved["endpoint_readout"]:
+            self.assertLessEqual(bound[0], Q(endpoint[0]))
+            self.assertLessEqual(Q(endpoint[1]), bound[1])
 
     def test_fixture_matches_the_solved_record(self):
-        record = {
-            "authority_effect": "None",
-            "scope_obligation": "OWE-10711",
-            "discharges_obligation": False,
-            "capstone": "UNRESOLVED",
-            "existence": True,
-            "local_uniqueness": "unresolved",
-            "cases": [self.left, self.right],
-        }
-        EVIDENCE.write_text(json.dumps(record, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-        loaded = json.loads(EVIDENCE.read_text(encoding="utf-8"))
-        self.assertEqual(Q(loaded["cases"][0]["declared_inlet"]), INLET_A)
-        self.assertEqual(Q(loaded["cases"][1]["declared_inlet"]), INLET_B)
-        self.assertEqual(loaded["local_uniqueness"], "unresolved")
-        self.assertNotIn("ok", loaded)
+        before = EVIDENCE.read_bytes()
+        assert_saved_fixture(EVIDENCE, [self.left, self.right])
+        self.assertEqual(EVIDENCE.read_bytes(), before)
+
+    def test_corrupted_fixture_fails_without_rewriting_it(self):
+        committed = EVIDENCE.read_bytes()
+        payload = '{"existence": false, "cases": []}\n'
+        with tempfile.TemporaryDirectory() as tmp:
+            scratch = Path(tmp) / "fixture.json"
+            scratch.write_text(payload, encoding="utf-8")
+            with self.assertRaises(AssertionError):
+                assert_saved_fixture(scratch, [self.left, self.right])
+            self.assertEqual(scratch.read_text(encoding="utf-8"), payload)
+        self.assertEqual(EVIDENCE.read_bytes(), committed)
+
+
+if __name__ == "__main__":
+    import sys
+
+    if "--write-fixture" in sys.argv:
+        write_inlet_solve_fixture()
+    else:
+        unittest.main()
