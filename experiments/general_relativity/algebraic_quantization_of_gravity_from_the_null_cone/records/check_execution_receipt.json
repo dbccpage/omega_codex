@@ -4,13 +4,13 @@
   "source_pdf_file": "3_paper.pdf",
   "source_pdf_sha256": "d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af",
   "checks_file": "8_checks.py",
-  "checks_sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
+  "checks_sha256": "2eac9f162c418db8879dc477c9f7dc5a5e977ec9ba6c40e30dd6a0ec36f8abf1",
   "lean_file": "8_proofs.lean",
   "lean_sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
   "rewritten_checks_file": "7_paper_rewritten_checks.py",
-  "rewritten_checks_sha256": "064e8ad152e6de7cc3f65ad2bb6c99f57d8594c657194631f3679f3d584dacb3",
+  "rewritten_checks_sha256": "691dda2eab837c94ea2be28e8d34ad8045ef86aa0e79ce9e847c8fd8893cc4cd",
   "dag_file": "2_dag.json",
-  "dag_sha256": "321e34c601ac3e36427c10f9f1afffe50b6d727f51ea5587b785748ca61b61d0",
+  "dag_sha256": "434db0d7663aca9b9af0543ae70beafcaaa1eef8fc68af8f00022e9aa4597c15",
   "all_passed": true,
   "claims_passed": [
     "C1",
@@ -79,7 +79,7 @@
     },
     "C5": {
       "claim_uuid": "609702b5-3b6f-5539-add2-8c70df2b88ad",
-      "claim_content_sha256": "02a7b80c12aad9c609152a5c6b93df087c2cea2645039d8afaade92f61c235fd",
+      "claim_content_sha256": "8894c8c5a613466e4cf58e0c869f987997a84813286d0390c4edcd1ea45b0be5",
       "check": "algebra_extension_and_unitarity",
       "passed": true,
       "checks_count": 2
@@ -100,10 +100,10 @@
     },
     "C7b": {
       "claim_uuid": "a1c05efd-17a7-5952-b410-f8fdd1874676",
-      "claim_content_sha256": "10af66f5f16a98b5836b68390ce40eb0d9f15fa6d831262daf6b866820dbf449",
+      "claim_content_sha256": "b21f037315a53f96075d263694517e4c2db398a74f1740bda6bfa59f09f9b962",
       "check": "uv_cutoff_heuristic_and_nonuniform_limit",
       "passed": true,
-      "checks_count": 2
+      "checks_count": 3
     },
     "C7c": {
       "claim_uuid": "91d64b8c-054d-5ec2-9b2d-9aa85d10f481",
@@ -114,21 +114,21 @@
     },
     "C7": {
       "claim_uuid": "f00bd3ac-3e46-570d-ac59-305144b67000",
-      "claim_content_sha256": "d05c18b16f648ccc00a0414ab75170076399814200db4cc588f40b8c63903983",
+      "claim_content_sha256": "fd6b2d39a8b3cc450049f51aa92af109d713768850c20608ab31e60d10f74051",
       "check": "uv_zero_point_and_angular_blindness",
       "passed": true,
-      "checks_count": 7
+      "checks_count": 8
     },
     "C8a": {
       "claim_uuid": "70ea39db-0bde-5127-a8ce-1aa87422de94",
-      "claim_content_sha256": "002a71370c89285e261cce9423cea7f5fea1d9f131bb25690dea51c096963887",
+      "claim_content_sha256": "6b0b5f7d6ea9cfe24be5cf09e26934b840ff8aa68c069ec057971604ae001b0e",
       "check": "bounded_area_trace_iff_finite_dim",
       "passed": true,
       "checks_count": 2
     },
     "C8": {
       "claim_uuid": "b65a7340-eac2-5e5b-b9f1-a4cd433bbf62",
-      "claim_content_sha256": "8df84cc90b9cf0be592d5ee160ec35e28504e94fddf6e16e7d48dfd582ec351b",
+      "claim_content_sha256": "1b69c51a63ec0bff8f918486fbeeee6b560814d7c75f798ac15dfd501f9c840d",
       "check": "boosted_correlator_and_cycle_bound",
       "passed": true,
       "checks_count": 3
@@ -142,7 +142,7 @@
     },
     "C9": {
       "claim_uuid": "865951b9-c471-5e1c-9649-349d6e6e56b0",
-      "claim_content_sha256": "aca41e843917b5017985e15c04788b74f1502dc3272045c581bfe78404f46f4c",
+      "claim_content_sha256": "3d90e821ec2d9b4e7d97e18a577f2e0b6eaf853723e8f9ea4bfbdba666a6895f",
       "check": "ads_disjoint_cut_convergence",
       "passed": true,
       "checks_count": 1
@@ -156,10 +156,10 @@
     },
     "C11": {
       "claim_uuid": "081b17a4-db69-5b43-b03c-4fe7f5ce3d81",
-      "claim_content_sha256": "b1f6e6583318dd2ecf3f4830b8f7258071d8b67670601c72224fcf6719a562fb",
+      "claim_content_sha256": "456167157c2871a14be6349d426bbb4b87a1f4122c14211ff1e477a8e44eca98",
       "check": "schwarzschild_sen_log_coefficient",
       "passed": true,
-      "checks_count": 5
+      "checks_count": 6
     },
     "C12a": {
       "claim_uuid": "6366e89c-238b-5184-8bca-c7b3ef7e562a",
@@ -177,7 +177,7 @@
     },
     "C12": {
       "claim_uuid": "a82467b1-6250-59e5-931e-781477dc454e",
-      "claim_content_sha256": "b6d886dc309ed8068805aeed663c39344dac7dbd125c03c1f9c4cd7111e31d52",
+      "claim_content_sha256": "ed15ad30669c8fb3f241983bcc9070b2f516d005a57b20265bec54c4ec515307",
       "check": "two_boundary_factorization_and_correlator",
       "passed": true,
       "checks_count": 2
@@ -191,14 +191,14 @@
     },
     "C13": {
       "claim_uuid": "a3f86582-7f44-55a6-9beb-3fe11b0dcde7",
-      "claim_content_sha256": "4ef0f1bc45999f2b7bfebd80da20e61f1ea139da5e904f2fa6545fbce27199c2",
+      "claim_content_sha256": "15dab08fcf26516765338accc06b2d220544a87d80a5d7a14fff70f38a3f6ffb",
       "check": "semiclassical_and_backreaction",
       "passed": true,
       "checks_count": 3
     },
     "C14": {
       "claim_uuid": "54cd09e9-6b62-540c-b709-15ef2aec21ea",
-      "claim_content_sha256": "5812ae61cd3a9376baeea49da8a7936c3bffa26df7fd8a6e145b0d5cb6cd31e3",
+      "claim_content_sha256": "2f91733216fa0acedeb5333b7b731096475425e7b63cb8713422ec3ff28530a7",
       "check": "lorentzian_axioms_and_d40_weight",
       "passed": true,
       "checks_count": 2

@@ -289,7 +289,7 @@ def algebra_extension_and_unitarity():
     has_fn20 = "defer to future work whether different choices of ω in Section 4.2 yield unitarily equivalent" in PAPER_FLAT
     return [
         (has_fn20, "Footnote 20 explicitly defers unitary equivalence across pure extensions omega"),
-        ("(4.2d)" in PAPER_MD and "(4.16)" in PAPER_MD, "(4.2d) and pure extension (4.16) present in 3_paper.md"),
+        ("We obtain the GNS Hilbert space" in PAPER_FLAT and all(tag in PAPER_MD for tag in ("(4.2d)", "(4.16)", "(4.17)", "(4.18)")), "Source locates the chosen-state GNS construction and the nonlinear relations"),
     ]
 
 
@@ -363,6 +363,7 @@ def uv_cutoff_heuristic_and_nonuniform_limit():
         for n_val, l_val in ((4, 4), (50, 50))
     )
     return [
+        ("closure of the domain of Q" in PAPER_FLAT and "projections onto finite readings extend by zero" in PAPER_FLAT, "C7b: Appendix C.2 explicitly constructs the clock on M"),
         (has_fn18 and has_finite_L, "C7b: Footnote 18 heuristic and Appendix C.2 finite-set L scope verified in 3_paper.md"),
         (nonunif_ok, "C7b: f_N(L) = N/(L+N) -> 0 at fixed N while sup_N f_N(L) = 1 (non-uniform regulator limit)"),
     ]
@@ -493,7 +494,8 @@ def uv_zero_point_and_angular_blindness():
         (has_fn18 and has_finite_L, "Footnote 18 heuristic and finite-set L scope in Appendix C.2 verified in 3_paper.md"),
         (inf_mean_ok, "infinite-mean diagonal witness preserves dense domain and 1 - 2^{-N} finite-cutoff probability"),
         (mode_cost_ok, f"two-cutoff (L,K) experiment: clock-only grows {clock_grows_with_L} while k+l(l+1)/k<=6 saturates at {combined_b6_saturates[0]}"),
-        (proj_noncomm_ok, "noncommuting [P_clock, P_Q] != 0 makes product PQ non-self-adjoint and non-idempotent"),
+        ("Since the corner data is fixed" in PAPER_FLAT and "(D.50)" in PAPER_MD and "(D.55)" in PAPER_MD, "Appendix D.3 bounds localized classical radiative deformations"),
+        (proj_noncomm_ok, "generic noncommuting matrix projections make their product PQ non-self-adjoint and non-idempotent"),
         (markov_ok, f"spectral Markov rank bound verified: R={R_low} >= {low_proj_trace} >= m(1-E/Lambda)={markov_rhs}"),
     ]
 
@@ -520,7 +522,7 @@ def bounded_area_trace_iff_finite_dim():
     exceeds_ok = n_exceed * math.exp(-s_star_test) > m_cap
     return [
         (has_521_523 and mono_ok, "C8a: (5.21d)-(5.23b) bounded-area operator bounds e^{-s_*} <= e^{-s} <= 1"),
-        (bounds_ok and exceeds_ok, "C8a: N exp(-s_*) <= Tr(exp(-s)) <= N implies Tr(exp(-s)) < oo iff dim H_D < oo"),
+        (bounds_ok and exceeds_ok, "C8a: N exp(-s_*) <= Tr(P exp(-s) P) <= N for rank-N P implies Tr(exp(-s)) < oo iff dim H_D < oo"),
     ]
 
 
@@ -620,6 +622,7 @@ def schwarzschild_sen_log_coefficient(slack: float = 1.0):
     x_num = math.sqrt(257 / 347)
     return [
         (sp.simplify(lhs_g - rhs_g) == 0, "(5.67b) Gauss equation verified on spherical cut"),
+        (alpha / (alpha + 1) == x2_val and alpha / (alpha + sp.Rational(1, 2)) == q_val, "Power-law CDF moments realize x^2 and q at the same exponent"),
         (c_anom == sp.Rational(106, 45), "(5.67c) conformal anomaly coefficient = 106/45"),
         (alpha == sp.Rational(257, 90) and sp.simplify(q_val / (1 - q_val) - 2 * alpha) == 0, "(5.68) q = 257/302"),
         (sp.simplify(q_val / (2 * (1 - q_val)) - sp.Rational(1, 2) - sp.Rational(106, 45)) == 0, "(5.69) fixed-mass Sen coefficient = 106/45"),
@@ -787,7 +790,7 @@ def semiclassical_and_backreaction():
     has_app_d2_sub = "subtract the local vacuum singularity before taking coincidence" in PAPER_FLAT
     return [
         (sp.simplify(c2 - (sp.Rational(1, 2) * (1 + 2 * g0) * h12 + h1**2)) == 0, "(6.12) second-variation backreaction identity holds"),
-        (on_shell_ok and noncomm_smear_breaks, "(6.14)-(6.15) smearing preserves ker(L) for on-shell filters while generic non-preserving filters fail"),
+        (on_shell_ok and noncomm_smear_breaks, "on-shell test modes solve Lh=0 and a hypothetical spacetime filter can take a mode off shell"),
         (has_app_d2_sub, "Appendix D.2 p. 71 local vacuum singularity subtraction passage verified in 3_paper.md"),
     ]
 
@@ -1168,7 +1171,7 @@ def dissection_conformance_tests() -> list[tuple[bool, str]]:
     headings = re.findall(r"^## \d+\. .*$", diss, flags=re.M)
     has_6 = len(headings) == 6
     has_tags = all(t in diss for t in ("the paper shows", "the paper assumes", "the paper claims"))
-    has_4col = "| Imported thing | First appears (Source location) | Would have to be | The paper gives |" in diss
+    has_4col = "| Structure or condition | Source location | Question for the application | What the paper gives |" in diss
     n_disc = len(re.findall(r"^### 1\.\d+ ", diss, flags=re.M))
     n_conc = len(re.findall(r"^### 2\.\d+ ", diss, flags=re.M))
     n_math = len(re.findall(r"^### 4\.\d+ ", diss, flags=re.M))
@@ -1235,6 +1238,9 @@ def build_pdf() -> list[tuple[bool, str]]:
     hr { border: none; border-top: 0.5pt solid #ccc; margin: 16pt 0; }
     math { font-size: 10.2pt; }
     """
+    source = HERE / "5_dissection.md"
+    title = source.read_text(encoding="utf-8").splitlines()[0].removeprefix("# ").replace("*", "")
+    pandoc_version = subprocess.check_output(["pandoc", "--version"], text=True).splitlines()[0]
     src_hash16 = source_hash("5_dissection.md")
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = pathlib.Path(tmp)
@@ -1243,7 +1249,7 @@ def build_pdf() -> list[tuple[bool, str]]:
         html_path = tmp_dir / "dissection.html"
         raw_pdf = tmp_dir / "raw.pdf"
         subprocess.run(
-            ["pandoc", str(HERE / "5_dissection.md"), "-s", "--mathml", "-c", str(css_path), "--embed-resources", "-o", str(html_path), "--metadata", "pagetitle=Null-Cone Gravity Dissection"],
+            ["pandoc", str(HERE / "5_dissection.md"), "-s", "--mathml", "-c", str(css_path), "--embed-resources", "-o", str(html_path), "--metadata", f"pagetitle={title}"],
             check=True,
         )
         local_appdata = pathlib.Path(os.environ.get("LOCALAPPDATA", ""))
@@ -1253,11 +1259,14 @@ def build_pdf() -> list[tuple[bool, str]]:
             pathlib.Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"),
             *pw_shells,
         ]
+        system_chromium = shutil.which("chromium")
+        if system_chromium:
+            candidates.append(pathlib.Path(system_chromium))
         browser_exe = next((p for p in candidates if p.is_file()), None)
         with sync_playwright() as p:
             browser = p.chromium.launch(executable_path=str(browser_exe)) if browser_exe else p.chromium.launch()
             page = browser.new_page()
-            page.goto(html_path.as_uri(), wait_until="load")
+            page.set_content(html_path.read_text(encoding="utf-8"), wait_until="load")
             page.pdf(path=str(raw_pdf), format="Letter", print_background=True, margin={"top": "0.85in", "bottom": "0.85in", "left": "0.9in", "right": "0.9in"})
             browser.close()
 
@@ -1265,9 +1274,9 @@ def build_pdf() -> list[tuple[bool, str]]:
         out_pdf = HERE / "5_dissection.pdf"
         with fitz.open(raw_pdf) as doc:
             doc.set_metadata({
-                "title": "The null-cone quantum gravity paper, taken apart and put back together",
+                "title": title,
                 "keywords": f"source-sha256-{src_hash16}",
-                "creator": f"pandoc 3.7.0.2 + mathml + playwright {browser_label} + PyMuPDF {fitz.VersionBind}",
+                "creator": f"{pandoc_version} + mathml + playwright {browser_label} + PyMuPDF {fitz.VersionBind}",
             })
             doc.save(out_pdf, garbage=4, deflate=True)
 
@@ -1298,7 +1307,7 @@ def build_pdf() -> list[tuple[bool, str]]:
             "toolchain": f"pandoc --mathml + playwright {browser_label} + PyMuPDF/{fitz.VersionBind}",
             "contact_sheet": "records/dissection_contact_sheet.png",
             "limits": [
-                "xelatex/tectonic were unavailable on PATH; offline Pandoc MathML Core + local Chromium/Chrome print-to-PDF was used instead.",
+                "Rendered with Pandoc MathML and local Chromium/Chrome print-to-PDF.",
                 "PDF typesetting checks formatting and character integrity, not mathematical validity.",
             ],
         }
@@ -1337,7 +1346,7 @@ def selftest() -> list[tuple[bool, str]]:
     res.append((not all(ok for ok, _ in post_tests(bad_q)), "selftest 1 (dropped word in quote): caught"))
 
     # 2. Insert a banned in-house term
-    bad_term = REPLIES.replace("cleanly executed", "witnessed cleanly")
+    bad_term = REPLIES.replace("The paper proposes", "The witness proposes", 1)
     res.append((not all(ok for ok, _ in post_tests(bad_term)), "selftest 2 (in-house term in post): caught"))
 
     # 3. Over-500-char post

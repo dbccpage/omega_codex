@@ -1,11 +1,11 @@
 {
   "schema": "reader-design-conformance/v1",
   "source_md": "5_dissection.md",
-  "source_sha256": "401e7fbcc02624b58e79c90f888d5aad1915b4e39d8dcd152e39abe14e013c4b",
+  "source_sha256": "e446713b8a74fdf8c69dc392bd5e734d9bd4b7a7d0fa4b16008381f54a7d0765",
   "sections": [
     "## 1. Sections 5.3\u20136.2 and Appendix E, sentence by sentence",
     "## 2. The Conclusion, sentence by sentence",
-    "## 3. What enters from nowhere: the imported machinery",
+    "## 3. Dependencies, scope conditions, and unresolved steps",
     "## 4. The mathematics, in plain terms",
     "## 5. Put back together: what the paper establishes",
     "## 6. For anyone who wants to push back"
