@@ -103,13 +103,35 @@ def receipt_path(path: Path) -> str:
 
 
 def discover_code_py_files() -> list[Path]:
-    files = list(PACKAGE_DIR.joinpath("code").rglob("*.py"))
-    files.extend(CODE_DIR.joinpath(f"{name}.py") for name in WORKER_MODULES)
+    files: list[Path] = []
+    for path in PACKAGE_DIR.joinpath("code").rglob("*.py"):
+        if "computation-suite-loader" in path.read_text(encoding="utf-8")[:240]:
+            continue
+        files.append(path)
+    suite_modules = (
+        *WORKER_MODULES,
+        "signed_tensor_reframing_replay",
+        "check_computation_monograph",
+    )
+    files.extend(CODE_DIR.joinpath(f"{name}.py") for name in suite_modules)
     files.extend(
         SUITE_DIR.joinpath(name)
-        for name in ("__init__.py", "test_computation_road.py", "test_computation_road_suite.py")
+        for name in (
+            "__init__.py",
+            "test_computation_road.py",
+            "test_computation_road_suite.py",
+            "test_signed_tensor_reframing.py",
+        )
     )
-    return sorted(files, key=receipt_path)
+    seen: set[str] = set()
+    unique: list[Path] = []
+    for path in files:
+        key = str(path.resolve())
+        if key in seen or not path.is_file():
+            continue
+        seen.add(key)
+        unique.append(path)
+    return sorted(unique, key=receipt_path)
 
 
 def scan_source_ast_exactness(source: str, filename: str = "<memory>") -> list[dict[str, Any]]:

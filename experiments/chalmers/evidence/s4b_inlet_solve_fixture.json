@@ -1,0 +1,146 @@
+{
+  "authority_effect": "None",
+  "capstone": "UNRESOLVED",
+  "cases": [
+    {
+      "authority_effect": "None",
+      "bracket": [
+        "507/5120",
+        "162241/1638400"
+      ],
+      "branch_interval": [
+        "19/200",
+        "21/200"
+      ],
+      "capstone": "UNRESOLVED",
+      "comparison_class": "One declared inlet on the 24-cell family, one interior edge, branch-certified offset bracket",
+      "declared_inlet": "349/10",
+      "discharges_obligation": false,
+      "endpoint_gravity": [
+        [
+          "99456816077263637/2305843009213693952",
+          "795654528674802383/18446744073709551616"
+        ],
+        [
+          "397829587891896867/9223372036854775808",
+          "198914793960121753/4611686018427387904"
+        ]
+      ],
+      "endpoint_readout": [
+        [
+          "23232679780053/18446744073709551616",
+          "23232679780089/18446744073709551616"
+        ],
+        [
+          "5808312978497/4611686018427387904",
+          "2904156489253/2305843009213693952"
+        ]
+      ],
+      "endpoint_residuals": [
+        [
+          "56365938169/18446744073709551616",
+          "56422631457/18446744073709551616"
+        ],
+        [
+          "-46393875113/4611686018427387904",
+          "-185518807173/18446744073709551616"
+        ]
+      ],
+      "endpoint_stress": [
+        [
+          "-22798122414102319/18446744073709551616",
+          "-11399061207051159/9223372036854775808"
+        ],
+        [
+          "-22798262503131639/18446744073709551616",
+          "-11399131251565819/9223372036854775808"
+        ]
+      ],
+      "existence": true,
+      "local_uniqueness": "unresolved",
+      "readout_enclosure": [
+        "10787549788969/9223372036854775808",
+        "24890832102031/18446744073709551616"
+      ],
+      "residual_signs": [
+        1,
+        -1
+      ],
+      "scope_obligation": "OWE-10711",
+      "sheet": "sector_wise_short_arc",
+      "uniqueness_gap": "residual derivative is not enclosed"
+    },
+    {
+      "authority_effect": "None",
+      "bracket": [
+        "326001/1638400",
+        "163001/819200"
+      ],
+      "branch_interval": [
+        "19/100",
+        "21/100"
+      ],
+      "capstone": "UNRESOLVED",
+      "comparison_class": "One declared inlet on the 24-cell family, one interior edge, branch-certified offset bracket",
+      "declared_inlet": "166/5",
+      "discharges_obligation": false,
+      "endpoint_gravity": [
+        [
+          "1513845306734792435/18446744073709551616",
+          "378461326697498127/4611686018427387904"
+        ],
+        [
+          "189231178674832111/2305843009213693952",
+          "189231178681732119/2305843009213693952"
+        ]
+      ],
+      "endpoint_readout": [
+        [
+          "376068030734285/18446744073709551616",
+          "23504251920895/1152921504606846976"
+        ],
+        [
+          "376072623384269/18446744073709551616",
+          "376072623384305/18446744073709551616"
+        ]
+      ],
+      "endpoint_residuals": [
+        [
+          "38937049853/4611686018427387904",
+          "2434428117/288230376151711744"
+        ],
+        [
+          "-308251139765/18446744073709551616",
+          "-154097969849/9223372036854775808"
+        ]
+      ],
+      "endpoint_stress": [
+        [
+          "-45597745511644369/18446744073709551616",
+          "-2849859094477773/1152921504606846976"
+        ],
+        [
+          "-22798941832075251/9223372036854775808",
+          "-45597883664150501/18446744073709551616"
+        ]
+      ],
+      "existence": true,
+      "local_uniqueness": "unresolved",
+      "readout_enclosure": [
+        "372742480573539/18446744073709551616",
+        "379398173488497/18446744073709551616"
+      ],
+      "residual_signs": [
+        1,
+        -1
+      ],
+      "scope_obligation": "OWE-10711",
+      "sheet": "sector_wise_short_arc",
+      "uniqueness_gap": "residual derivative is not enclosed"
+    }
+  ],
+  "discharges_obligation": false,
+  "existence": true,
+  "local_uniqueness": "unresolved",
+  "scope_obligation": "OWE-10711"
+}

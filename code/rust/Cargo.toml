@@ -18,6 +18,7 @@ members = [
     "sciences/physics/quantum_physics",
     "sciences/physics/quantum_physics/electrodynamics",
     "sciences/physics/relativity/general_relativity",
+    "sciences/physics/relativity/null_cone_replay",
     "algebraic_fields",
     "sheaf_theory",
     "genesis_tm",
