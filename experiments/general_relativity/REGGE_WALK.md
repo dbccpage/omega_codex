@@ -83,6 +83,10 @@ Parent revision `c61c0ecac22947e1feecb4d562ad19eec405d29c`. Executable check fro
 
 The independent checker reads bound intervals for one interior-edge step and recomputes `g + B s`, the signed hinge action, and the absolute curvature mass from those supplied intervals. It does not derive the intervals from the offsets. Acceptance requires both residual enclosures to keep a strict sign and the whole after enclosure to lie strictly closer to zero, on a branch certificate for the declared interval. The exact primal–dual result covers the weighted one-row model `F0 + J z` only. On inlet `349/10`, the measured step from `1/8` to `1/10` is accepted, and the step from `1/10` to `1/5` is refused with `NOT_IMPROVING`. A float endpoint, the wrong sheet, a step outside the declared interval, and the degenerate window `[5/2, 7/2]` are refused. The residual derivative stays unenclosed. AuthorityEffect: None. [Checker](src/gr_l1/domain/regge/regge_update_checker.py) · [Test](code/tests/test_regge_update_checker.py)
 
+### Generated boundary fillings
+
+Vertices `(0, 1, 2)` carry the counting inner product. The held-out connected filling `(2, 1, 1)` is fixed before its residual. Product preparations `(1, 0, 0)`, `(0, 1, 0)`, and `(1, 1, 0)` obey `(-1, -1, 1) = 0`. Direct residuals are `0`, `(0, 0, 1)`, and `(0, 0, 2)`. The residual Gram has rank `1`, so this generated family is not complete. The in-span control is complete, and `diag(1, -1)` is refused with `INDEFINITE_GRAM`. Unexamined fillings stay open. AuthorityEffect: None. Source lines 237–263 at `c216f62153`. Check: `py -3.12 -m pytest code/tests/test_boundary_filling.py` (5 passed). [Witness](src/gr_l1/domain/presheaf/boundary_filling.py)
+
 ## Sources and replay
 
 - Source integration provenance: read-only source revision `27f89173efe4a2d98ce0ec48a618f0800595de30` / integration base `origin/main` `a32f21cbe0aaa85cac3c776878ae75093d5aef25`, documented in [SOURCE_TRIAGE_2026-11-28.md](SOURCE_TRIAGE_2026-11-28.md).
