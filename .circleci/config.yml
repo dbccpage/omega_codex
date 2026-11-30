@@ -194,6 +194,8 @@ jobs:
 
 workflows:
   main:
+    # Remove this condition to resume CircleCI for this repository.
+    when: false
     jobs:
       - governance-audit
       - rust
