@@ -99,6 +99,10 @@ Hinge `(0, 1, 2)` in the rational-boost star has boost `((257/32, 255/32), (255/
 
 The `t = 1` reference has Ricci `0` and Kretschmann `64/27`. Meshes `2`, `4`, and `8` on `[1, 2]` share the boundary `660561/1048576`. The node and cell placements of `u'' = (10/9)u^4` keep positive gaps `33/1024`, `1/128`, and `1/512`. Midpoint sources stay positive. Slash and backslash combinatorial deficits are both `0`. The stencil-cost rows stay `1` and `7/5`. Sampled enclosures and solved grid states are stored separately. These levels do not establish continuum convergence, and they do not solve the unreduced hinge-deficit system. AuthorityEffect: None. Source lines 316–328 at `c216f62153`. Check: `py -3.12 -m pytest code/tests/test_kasner_refinement.py` (2 passed). [Witness](src/gr_l1/domain/regge/kasner_refinement.py)
 
+### Null-cone clock at two cutoffs
+
+The form is `ε(n, ℓ) = n + ℓ(ℓ + 1)`, with constraint `c_(1,0,0) - c_(2,1,0) = 0` and missing modes read as `0`. For `E = 4` the confining count is `10` at every pair with `N ≥ 4` and `L ≥ 1`, while the unconstrained count grows from `16` to `200`. The rational orthonormal family inside that sublevel has size `8` and supplies the Markov bound `8/3` at `Λ = 6`. The exact constrained rank on `ε ≤ 6` is `17`. A state allowed before truncation fails after `ℓ > 0` is dropped. These runs do not establish the limiting clock form. Roadmap D.1 stays open. AuthorityEffect: None. Source lines 82–89 and 343–350 at `c216f62153`. Check: `py -3.12 -m pytest code/tests/test_null_cone_clock.py` (2 passed). [Witness](src/gr_l1/domain/presheaf/null_cone_clock.py)
+
 ## Sources and replay
 
 - Source integration provenance: read-only source revision `27f89173efe4a2d98ce0ec48a618f0800595de30` / integration base `origin/main` `a32f21cbe0aaa85cac3c776878ae75093d5aef25`, documented in [SOURCE_TRIAGE_2026-11-28.md](SOURCE_TRIAGE_2026-11-28.md).
