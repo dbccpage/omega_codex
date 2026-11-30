@@ -93,6 +93,18 @@ def test_branch_exit_wrong_sheet_and_digest_are_refused() -> None:
     assert degenerate.error.code == "INVALID_LORENTZIAN_1_3_SIGNATURE"
 
 
+def test_malformed_bound_fields_are_refused() -> None:
+    zero_denominator = check_regge_update(_record(proposed_offset="1/0"))
+    assert isinstance(zero_denominator, Err)
+    assert zero_denominator.error.code == "INVALID_RATIONAL"
+
+    record = _record()
+    record["proposed_offset"] = object()
+    invalid_record = check_regge_update(record)
+    assert isinstance(invalid_record, Err)
+    assert invalid_record.error.code == "INVALID_RECORD"
+
+
 def test_checker_source_does_not_import_the_inlet_solver() -> None:
     source = (
         Path(__file__).parents[2]

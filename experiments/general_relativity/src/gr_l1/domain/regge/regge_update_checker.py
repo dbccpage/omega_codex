@@ -59,7 +59,7 @@ def _fraction(value: object, label: str) -> Result[Fraction, DomainError]:
     if isinstance(value, str):
         try:
             return Ok(Fraction(value))
-        except ValueError:
+        except (ValueError, ZeroDivisionError):
             return Err(DomainError("INVALID_RATIONAL", f"{label} is not a rational"), True)
     return Err(DomainError("INVALID_RATIONAL", f"{label} has type {type(value).__name__}"), True)
 
@@ -186,7 +186,11 @@ def _bound_offsets(
     missing = [key for key in _BOUND_KEYS if key not in record]
     if missing:
         return Err(DomainError("MISSING_FIELD", "Missing " + ", ".join(missing)), True)
-    if record.get("digest") != record_digest(record):
+    try:
+        digest = record_digest(record)
+    except (TypeError, ValueError):
+        return Err(DomainError("INVALID_RECORD", "Bound fields must be JSON encodable"), True)
+    if record.get("digest") != digest:
         return Err(DomainError("DIGEST_MISMATCH", "The bound-field digest does not match"), True)
     identity = _declared_identity(record)
     if isinstance(identity, Err):
