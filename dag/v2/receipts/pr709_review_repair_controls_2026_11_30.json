@@ -1,0 +1,338 @@
+{
+  "schema": "omega_codex.pr709_review_repair_controls/1",
+  "authority_effect": "None",
+  "source_revision": "7643d20c03365a55259b8b4e74807eb632611f2f",
+  "baseline_revision": "47c219b73b63f694774872a5daecb66704663286",
+  "dispositions": {
+    "F-01": "ACCEPT_AND_FIX",
+    "F-02": "ACCEPT_AND_FIX",
+    "F-03": "ACCEPT_AND_FIX",
+    "F-04": "ACCEPT_AND_FIX"
+  },
+  "source_sha256": {
+    "apps/codex_search/atlas/build_reader_site.py": "fc0d15a03aceaf942537521ca774998d40d3ca6d866849a4c9049e244636ccbb",
+    "apps/codex_search/atlas/domain/services/dag_v2_reader.py": "0f5f8d5803b56a1772b25aa3beef71eaaa8d8a4c2cd9e4eb0a9318f328f60d6a",
+    "apps/codex_search/atlas/tests/test_git_dag_receipt_bindings.py": "a3d9e05e8fa7921d3ed37b04742606643cad8048178dee276fbd2127f861133f",
+    "apps/codex_search/atlas/tests/test_reader_connections_and_guides.py": "77a6f7e90ec6d983b0d276ddcea7fd957fc5d296b9a9ac6eb15871f190f8db71",
+    "code/rust/checks/checks_g07/gated_execution.rs": "695691bfeda16808641d41f800963837e49adbd76b87a7b53c92e01db8252e11",
+    "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs": "2e7e9b57bf7cc8601a1742b90bb2d8f99937ca9da234ced42fafa8c3cfab894f",
+    "code/rust/checks/checks_g09/tests/support/current_custody.rs": "98b35cf0278c85fae34e48ee615c10fa753ed4d45d9de78d308d38db3159d553",
+    "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs": "b0274885c06355439b99a09bd58f5a0cfc48f27d5904f3028b24e99bffe6d523",
+    "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs": "e1819379563a07cb80fbfe0e2e61ecdbfbf11d75a3566d4e9ccee36f7a1c6d7d",
+    "dag/v2/receipts/f2_replay_sources/v2/f2_dyadic_schedules.json": "37f744f2b51c616989310d66b26fcfab0914659add577a43ce9b69cf98ab6512",
+    "dag/v2/receipts/f2_replay_sources/v2/f2_fundamental_calculus.json": "a65bed74ca248e6ac8ba907e2172ed656f08266a94378c1bb45923f0789d8138",
+    "dag/v2/receipts/f2_replay_sources/v2/f2_score_bounds.json": "64f58ddd0d9f5c3c889d3d379429342ab73a2498f58cc9ad79ea7d576cc4a3e2",
+    "dag/v2/tools/repair_evidence_paths.py": "8b20b940940eaabe297ebd2d272e2b9ab44b61cb7ac787521834a35f5695f95b",
+    "dag/v2/tools/test_repair_evidence_paths.py": "e291ded0e96d63085c7ce79dcc619401ede44f625a8d4d6ad77a52ca9dc8d691"
+  },
+  "old_oracle_custody_counterexample": {
+    "schema": "omega_codex.p1_old_custody_probe/1",
+    "baseline_revision": "47c219b73b63f694774872a5daecb66704663286",
+    "fixture_commit": "fe6e24d35ff720ca29bf2af1ae4305fb19fe7919",
+    "old_helper_sha256": "fc23e6534f936932efd46ac1fbb15b27190604ce70b8ac2142bfbe1307e5f41e",
+    "unchanged_common_source_sha256": "3be99a9f96d55eac71e66ffa7d9f6ce1901488d280ede39d6f113a0f3deebb97",
+    "layout_sha256": "c9eef4ac134cc1f8122cef7a4d1c0b9022e4907f23b927d9d50c93915dbe4233",
+    "scope": "Selection/custody counterexample only. No Lean execution or theorem result is asserted. Exact old helper and unchanged common recorded_path are used; three deliberately unbound historical shadows are present.",
+    "families": [
+      {
+        "family": "f2_fundamental_calculus",
+        "old_custody_passed": true,
+        "manifest": "dag/v2/receipts/f2_replay_sources/f2_fundamental_calculus.json",
+        "manifest_input_count": 23,
+        "canonical_path": "lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean",
+        "canonical_sha256": "a950bc0e91569440d4fe07f6d798328949cd067f8a50dd2532251f54b265cb39",
+        "selected_old_path": "dag/derivations/09_information/f2_fundamental_calculus/OracleSuffix.lean",
+        "selected_old_sha256": "f277fb93e76e422177a620aa315cd3a5737ee34081be6346e507a93a1ba722cf",
+        "old_suite_read_buffer_sha256": "f277fb93e76e422177a620aa315cd3a5737ee34081be6346e507a93a1ba722cf",
+        "selected_path_and_sha_differ_from_verified_canonical": true
+      },
+      {
+        "family": "f2_dyadic_schedules",
+        "old_custody_passed": true,
+        "manifest": "dag/v2/receipts/f2_replay_sources/f2_dyadic_schedules.json",
+        "manifest_input_count": 24,
+        "canonical_path": "lean4/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean",
+        "canonical_sha256": "cfb4272e2a1f7988a7473982906c86464b359865043f69f8fa3c0e7d14de08e9",
+        "selected_old_path": "dag/derivations/09_information/f2_dyadic_schedules/OracleSuffix.lean",
+        "selected_old_sha256": "7d2b46a8bb94bdf2613c4f38888b01fdd3b492506980ad6b5019e7b1d2131dad",
+        "old_suite_read_buffer_sha256": "7d2b46a8bb94bdf2613c4f38888b01fdd3b492506980ad6b5019e7b1d2131dad",
+        "selected_path_and_sha_differ_from_verified_canonical": true
+      },
+      {
+        "family": "f2_score_bounds",
+        "old_custody_passed": true,
+        "manifest": "dag/v2/receipts/f2_replay_sources/f2_score_bounds.json",
+        "manifest_input_count": 30,
+        "canonical_path": "lean4/DerivationSources/N09Information/F2ScoreBounds/OracleSuffix.lean",
+        "canonical_sha256": "b9b93a34881b4a79de6ebf84238354e94afc044b4d846062e1f4c311f1558b9f",
+        "selected_old_path": "dag/derivations/09_information/f2_score_bounds/OracleSuffix.lean",
+        "selected_old_sha256": "994b7e74bb87d93ac4d8e9bb9074dab8279f96480ab9f0540c82a29a7430dce8",
+        "old_suite_read_buffer_sha256": "994b7e74bb87d93ac4d8e9bb9074dab8279f96480ab9f0540c82a29a7430dce8",
+        "selected_path_and_sha_differ_from_verified_canonical": true
+      }
+    ],
+    "receipt_bound_file_count": 62,
+    "all_receipt_bound_files_match_before_and_after": true,
+    "bound_git_status_clean": true,
+    "historical_shadows_added": 3
+  },
+  "old_reader_and_guide_counterexamples": {
+    "schema": "omega_codex.p2_red_green/1",
+    "checked_at": "2026-11-30T00:36:21.399566+00:00",
+    "baseline_revision": "47c219b73b63f694774872a5daecb66704663286",
+    "source_files": {
+      "apps/codex_search/atlas/build_reader_site.py": {
+        "baseline_sha256": "9298fef404261b8686be8853b4252bd37bc7aa5eeaee64f765a2df5e001d0a27",
+        "current_sha256": "fc0d15a03aceaf942537521ca774998d40d3ca6d866849a4c9049e244636ccbb"
+      },
+      "apps/codex_search/atlas/domain/services/dag_v2_reader.py": {
+        "baseline_sha256": "12a529eff641f7b179210fa63c7f178d41d1674c551dadbfc3967465daf47e23",
+        "current_sha256": "0f5f8d5803b56a1772b25aa3beef71eaaa8d8a4c2cd9e4eb0a9318f328f60d6a"
+      }
+    },
+    "guide_citation": {
+      "fixture_historical_commit": "d6739c084e892a22a6b68883d1299383cc9e53b0",
+      "fixture_build_commit": "d7702936b1a8a3010729a65451db56ef96bf411e",
+      "historical_sha256": "20044dfdde9c2681fcde44a4cb3350920fb3a7ace75284626addfeec460a0755",
+      "current_sha256": "af1ef8b67b71031dc34adb6222b97a12b3299c19bde0dd84da47387c6634f148",
+      "baseline_accepted_mismatched_historical_citation": true,
+      "current_rejected_mismatch": true,
+      "current_diagnostic": "DER-49 guide needs review after a source change"
+    },
+    "standalone_connections": {
+      "baseline_page_errors": [
+        "mapFocusHref is not defined"
+      ],
+      "baseline_peer_click_timed_out": true,
+      "current_page_errors": [],
+      "current_peer_opened": "DER-52",
+      "baseline_generated_html_sha256": "f896116411d1f97650d1b53ad018829d0d7b3bd216471742ecdafd12a7089da3",
+      "current_generated_html_sha256": "388e08208e65e1148907972b17ae7af5f1d5252a0e6afcd735a0a3ebc97120dc"
+    },
+    "scope": "Two P2 regressions only. Old functions loaded from exact baseline Git bytes; current functions from working source. Disposable Git/HTTP/browser fixtures; no Cargo, Lake, DB, deployment or receipt mutations."
+  },
+  "python_and_browser_tests": {
+    "tests": 53,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "junit_sha256": "73b582d25380e5668daa07ba8c0538104f3b84840784bbb30644a1a8e63733e1"
+  },
+  "full_reader_localhost": {
+    "edition": "7643d20c03365a55259b8b4e74807eb632611f2f",
+    "checks": [
+      {
+        "width": 1280,
+        "claim": "DER-49",
+        "followed_peer": "DER-14"
+      },
+      {
+        "width": 1280,
+        "claim": "DER-52",
+        "followed_peer": "DER-11"
+      },
+      {
+        "width": 1280,
+        "claim": "OWE-3665",
+        "followed_peer": "DER-154"
+      },
+      {
+        "width": 390,
+        "claim": "DER-49",
+        "followed_peer": "DER-14"
+      },
+      {
+        "width": 390,
+        "claim": "DER-52",
+        "followed_peer": "DER-11"
+      },
+      {
+        "width": 390,
+        "claim": "OWE-3665",
+        "followed_peer": "DER-154"
+      }
+    ],
+    "page_errors": []
+  },
+  "native_runs": [
+    {
+      "node": "DER-9702",
+      "check": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_fundamental_calculus.json",
+      "receipt_sha256": "41947855afaf54b54deb0671e5b6a14030b261b0a9fb63524023c3c248dcc889",
+      "tests_run": 6,
+      "bound_files": 37,
+      "duration_seconds": 408.58
+    },
+    {
+      "node": "DER-9703",
+      "check": "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_dyadic_schedules.json",
+      "receipt_sha256": "190b0f0da0d419cb056e6b844e0c9ee34fe09bef320f08c68789b31e3e396912",
+      "tests_run": 6,
+      "bound_files": 38,
+      "duration_seconds": 431.53
+    },
+    {
+      "node": "DER-9705",
+      "check": "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_score_bounds.json",
+      "receipt_sha256": "91d17f8f2e3510f6865be7c933fbf8d9d8d1a92542be93ac91827cbda0d169e5",
+      "tests_run": 6,
+      "bound_files": 44,
+      "duration_seconds": 359.7
+    }
+  ],
+  "failed_score_attempt": {
+    "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/attempts/test_f2_score_bounds_windows_lock.json",
+    "receipt_sha256": "bab919a3e42541ee4eba60f0b82f7bf10816573163c67f8a0fc5372711eb3dbc",
+    "recorder_sha256": "8ff6f28e58476cb4869794fc649203b9c6ba18ea1682843a8696237337e0698f",
+    "reason": "Windows Cargo target recorder self-lock; exit 101 before tests"
+  },
+  "native_command_logs": [
+    {
+      "name": "review-p1-red-probe",
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-File",
+        "compile_and_run.ps1"
+      ],
+      "exit_code": 0,
+      "log_sha256": "a8d16a0a46e891277e89a0f75d28089cc30c422091e2251f75d17528070ea44f"
+    },
+    {
+      "name": "review-recorder-tests",
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g07",
+        "--lib",
+        "gated_execution::tests::",
+        "--",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "exit_code": 0,
+      "log_sha256": "0a41788213745e1b564bb91145860192e2522c877ac1bf8980eba7effd94c99a"
+    },
+    {
+      "name": "oracle-selection-score",
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g07",
+        "--test",
+        "test_f2_score_bounds",
+        "canonical_oracle_selection",
+        "--",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "exit_code": 0,
+      "log_sha256": "1cf23af891e068c5bbe34795ac9aa7b66c8ab63e50ab6d8b5d074864b448eaf8"
+    },
+    {
+      "name": "review-g03-gate-tests",
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g03",
+        "--test",
+        "test_dag_v2_gate",
+        "--",
+        "--nocapture",
+        "--test-threads=1"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c923ebda8d4ae0da15ff6c15de8be22974476dd102f121825514bda47dc29a15"
+    },
+    {
+      "name": "replay-f2_fundamental_calculus",
+      "command": [
+        "gated_execution.exe",
+        "record-current",
+        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c2505b68e74d97b6ffac7f8134421ceb46269d57a0ebbff8934150d090b23af7"
+    },
+    {
+      "name": "replay-f2_dyadic_schedules",
+      "command": [
+        "gated_execution.exe",
+        "record-current",
+        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs"
+      ],
+      "exit_code": 0,
+      "log_sha256": "9f326f9754fd290d0ae41fc671504a1867b2ce72c11b21e389e5dd7d1be48b52"
+    },
+    {
+      "name": "replay-f2_score_bounds",
+      "command": [
+        "gated_execution.exe",
+        "record-current",
+        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs"
+      ],
+      "exit_code": 1,
+      "log_sha256": "69a23a79b99b62be87d4edd7ba0ae08bf290de4d4090e4b9c18123812f30a8a6"
+    },
+    {
+      "name": "replay-f2_score_bounds-retry",
+      "command": [
+        "gated_execution.exe",
+        "record-current",
+        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs"
+      ],
+      "exit_code": 0,
+      "log_sha256": "9da33d576c2dbc4eed3fe9d5efdcf119ddf18ca4a20e1aeed7b69015fab546e2"
+    }
+  ],
+  "required_workspace_build": {
+    "command": [
+      "cargo",
+      "build",
+      "--offline",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "--workspace"
+    ],
+    "exit_code": 0,
+    "log_sha256": "327d4953d4d5382c5521dc2e1febf956cfa62a4b1b06066851f3cb2a87576eec"
+  },
+  "native_profile": {
+    "CARGO_PROFILE_DEV_DEBUG": "0",
+    "CARGO_PROFILE_TEST_DEBUG": "0",
+    "CARGO_INCREMENTAL": "0",
+    "CARGO_BUILD_JOBS": "2",
+    "RUST_TEST_THREADS": "1"
+  },
+  "scope": "Local regression and exact-source execution records. Raw logs remain local; log digests identify retained attempts. No claim of historical shadow use, human review, real-host witnessing, hosted CI execution, or general mathematical completion.",
+  "historical_json_files_unchanged": 329,
+  "independent_internal_post_audit": {
+    "result": "PASS",
+    "report_sha256": "e033bc6098fb9b174534b71e1ff37e163699f7e568da7bde703f67dc6c3586a3",
+    "authority_effect": "None"
+  },
+  "full_store_gate": {
+    "mode": "migrated-baseline",
+    "status": "PASS",
+    "checks": 9,
+    "failures": 0,
+    "warnings": 2148,
+    "receipt_sha256": "2fd9a06f56306e46a7c1285cdb6cda151a5e2a27a19abc8a7da4eb58cb8d507b",
+    "run_checks": false
+  }
+}
