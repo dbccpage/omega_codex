@@ -63,3 +63,7 @@ Source inspection: `regge_update_checker.py` contains neither `solve_edge_for_in
 The historical `UNRESOLVED` sentence in [capstone_contract.md](capstone_contract.md) stays in place. AuthorityEffect: None.
 
 G1 reuses the inhabited 24-pentachoron complex and adds no common model of participant records. G1 stays open. G2 records the inlet-driven pair as scoped evidence toward `OWE-10711`, with `discharges_obligation` false. G2 stays open. G3 records the branch sheet and detector transport as scoped evidence toward `OWE-10710`, with `discharges_obligation` false. G3 stays open. G4, G5, G6, and G7 are unchanged and open. G8 is open: these slice receipts are not the single capstone receipt, no Lean file in this chain was edited, and no DAG row was added. The republication checklist gate was not run. The capstone remains `UNRESOLVED`.
+
+## Participation-record replay
+
+A later run reads the same certified enclosures and scores one fixed policy with the record retained, erased, and exchanged. The table and the G5–G7 verdicts are in `s4b_participation_record.md`. AuthorityEffect: None. `discharges_obligation` is false. The capstone remains `UNRESOLVED`.
