@@ -9,7 +9,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 HERE = Path(__file__).resolve().parent.parent
 REPO = HERE.parents[2]
 CRATE = REPO / "code/rust/sciences/physics/relativity/null_cone_replay"
-PREFIX = "null-cone-replay-0.2.1/"
+PREFIX = "null-cone-replay-0.2.2/"
 
 
 def files():
@@ -41,7 +41,7 @@ def files():
     )
     # Ship every Rust source and test, including both runnable examples.
     names = sorted(set(names).union(
-        str(path.relative_to(CRATE)) for tree in ("src", "examples", "tests")
+        path.relative_to(CRATE).as_posix() for tree in ("src", "examples", "tests")
         for path in (CRATE / tree).rglob("*.rs")
     ))
     content = {name: (CRATE / name).read_bytes() for name in names}
