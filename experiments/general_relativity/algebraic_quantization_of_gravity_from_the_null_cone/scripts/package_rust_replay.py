@@ -9,7 +9,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 HERE = Path(__file__).resolve().parent.parent
 REPO = HERE.parents[2]
 CRATE = REPO / "code/rust/sciences/physics/relativity/null_cone_replay"
-PREFIX = "null-cone-replay-0.1.0/"
+PREFIX = "null-cone-replay-0.2.0/"
 
 
 def files():
@@ -22,6 +22,9 @@ def files():
         "lean/lean-toolchain",
         "lean/8_proofs.lean",
         "tests/replay.rs",
+        "NATIVE_CALCULATIONS.md",
+        "fixtures/native_cone.json",
+        "verification/native-results.json",
         "src/main.rs",
         "src/analytic.rs",
         "src/geometry.rs",
@@ -34,6 +37,11 @@ def files():
         "verification/rust-results.json",
         "verification/lean-axioms.txt",
     )
+    # Ship every Rust source and test, including both runnable examples.
+    names = sorted(set(names).union(
+        str(path.relative_to(CRATE)) for tree in ("src", "examples", "tests")
+        for path in (CRATE / tree).rglob("*.rs")
+    ))
     content = {name: (CRATE / name).read_bytes() for name in names}
     for copy, original in [
         ("lean/8_proofs.lean", HERE / "8_proofs.lean"),

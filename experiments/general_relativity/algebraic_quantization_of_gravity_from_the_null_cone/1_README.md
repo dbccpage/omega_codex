@@ -63,5 +63,7 @@ The workspace member below runs the native calculations. Its README gives the Py
 
 ```sh
 cargo run --locked --manifest-path ../../../code/rust/Cargo.toml -p null-cone-replay
-python scripts/package_rust_replay.py null-cone-replay-0.1.0.zip
+python scripts/package_rust_replay.py null-cone-replay-0.2.0.zip
 ```
+
+The library examples compute optical data, regulated spectra, local curvature contractions, free AdS thermal traces and Gaussian backreaction directly from physical inputs. [Run the calculations and inspect the checks](../../../code/rust/sciences/physics/relativity/null_cone_replay/NATIVE_CALCULATIONS.md)
