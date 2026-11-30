@@ -84,8 +84,124 @@ class ParticipationRecordTest(unittest.TestCase):
         self.assertEqual(dark["stalks"], [False, True])
         self.assertFalse(dark["constitutive_law_proposed"])
         self.assertTrue(self.report["verdicts"]["G5"].startswith("SCOPED"))
+        self.assertIn(
+            "The retained certified model record controls a declared query selector.",
+            self.report["verdicts"]["G5"],
+        )
         self.assertTrue(self.report["verdicts"]["G6"].startswith("SCOPED"))
         self.assertTrue(self.report["verdicts"]["G7"].startswith("UNDERDETERMINED"))
+        self.assertIn(
+            "This repeats the product-projection argument for the present JSON transcript.",
+            self.report["dark_copy"]["comparison"],
+        )
+
+
+def _passing_context():
+    frame = {
+        "actions_agree": True,
+        "inlet_change_disjoints_readouts": True,
+        "sheet_change_actions": {"agree": False},
+    }
+    dark = {
+        "public_histories_equal": True,
+        "stalks": [False, True],
+        "constitutive_law_proposed": False,
+    }
+    return frame, replay.jt_clock_control(), dark
+
+
+def _complete_rows():
+    rows = []
+    for preparation_class in (0, 1):
+        rows.append(
+            {
+                "preparation_class": preparation_class,
+                "mode": "retained",
+                "action": replay.ACTIONS[preparation_class],
+                "score": 1,
+                "leaking_control_score": 1,
+            }
+        )
+        rows.append(
+            {
+                "preparation_class": preparation_class,
+                "mode": "erased",
+                "action": replay.ABSTAIN,
+                "score": 0,
+                "leaking_control_score": 1,
+            }
+        )
+        rows.append(
+            {
+                "preparation_class": preparation_class,
+                "mode": "exchanged",
+                "action": replay.ACTIONS[1 - preparation_class],
+                "score": 0,
+                "leaking_control_score": 1,
+            }
+        )
+    return rows
+
+
+class VerdictPredicateTest(unittest.TestCase):
+    def test_empty_or_incomplete_replay_fails_g5(self):
+        frame, jt, dark = _passing_context()
+        empty = replay._verdicts([], frame, jt, dark)
+        self.assertEqual(empty["G5"], "CHECK_FAILED")
+        self.assertTrue(empty["G6"].startswith("SCOPED"))
+        rows = _complete_rows()
+        self.assertTrue(replay._verdicts(rows, frame, jt, dark)["G5"].startswith("SCOPED"))
+        self.assertEqual(replay._verdicts(rows[:-1], frame, jt, dark)["G5"], "CHECK_FAILED")
+        self.assertEqual(replay._verdicts(rows + [dict(rows[0])], frame, jt, dark)["G5"], "CHECK_FAILED")
+        collided = [dict(row) for row in rows]
+        collided[0]["mode"] = "erased"
+        self.assertEqual(len(collided), 6)
+        self.assertEqual(replay._verdicts(collided, frame, jt, dark)["G5"], "CHECK_FAILED")
+        mis_scored = [dict(row) for row in rows]
+        mis_scored[0]["score"] = 0
+        self.assertEqual(replay._verdicts(mis_scored, frame, jt, dark)["G5"], "CHECK_FAILED")
+
+    def test_clock_collision_reads_selected_state_values(self):
+        frame, jt, dark = _passing_context()
+        rows = _complete_rows()
+        self.assertTrue(replay._verdicts(rows, frame, jt, dark)["G6"].startswith("SCOPED"))
+        equal_phase = replay.jt_clock_control()
+        equal_phase["phase_index"] = [0, 0, 0, 0]
+        equal_phase["colliding_pair"]["phase_index_equal"] = True
+        self.assertEqual(replay._verdicts(rows, frame, equal_phase, dark)["G6"], "CHECK_FAILED")
+        lying_flags = replay.jt_clock_control()
+        lying_flags["clock_reports_identical"] = False
+        lying_flags["colliding_pair"]["clock_report_equal"] = False
+        lying_flags["colliding_pair"]["phase_index_equal"] = True
+        self.assertTrue(replay._verdicts(rows, frame, lying_flags, dark)["G6"].startswith("SCOPED"))
+        distinct_reports = replay.jt_clock_control()
+        distinct_reports["clock_reports"][1] = ["1", "0", "0", "0"]
+        distinct_reports["colliding_pair"]["clock_report_equal"] = True
+        self.assertEqual(replay._verdicts(rows, frame, distinct_reports, dark)["G6"], "CHECK_FAILED")
+
+    def test_reversed_interval_is_not_a_class(self):
+        bands = (("0", "1"), ("2", "3"))
+        self.assertEqual(replay.decision_policy(("1", "0"), bands), replay.ABSTAIN)
+        self.assertEqual(replay.decision_policy(("1/2", "1/2"), bands), replay.QUERY_CLASS_0)
+        self.assertEqual(replay.decision_policy(("5/2", "5/2"), bands), replay.QUERY_CLASS_1)
+        self.assertEqual(replay.decision_policy(("a", "b"), bands), replay.ABSTAIN)
+        self.assertEqual(
+            replay.decision_policy(("1/2", "1/2"), (("1", "0"), ("2", "3"))),
+            replay.ABSTAIN,
+        )
+        with self.assertRaises(ValueError) as reversed_band:
+            replay._ordered_bands((("1", "0"), ("2", "3")))
+        self.assertEqual(str(reversed_band.exception), "REVERSED_ENDPOINT")
+        with self.assertRaises(ValueError) as overlap:
+            replay._ordered_bands((("0", "2"), ("1", "3")))
+        self.assertEqual(str(overlap.exception), "BANDS_NOT_DISJOINT")
+        with self.assertRaises(ValueError) as touching:
+            replay._ordered_bands((("0", "1"), ("1", "2")))
+        self.assertEqual(str(touching.exception), "BANDS_NOT_DISJOINT")
+        self.assertEqual(
+            replay._ordered_bands((("2", "3"), ("0", "1"))),
+            (("0", "1"), ("2", "3")),
+        )
 
 
 if __name__ == "__main__":

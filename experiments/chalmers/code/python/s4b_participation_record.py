@@ -55,6 +55,8 @@ SCORE_RULE = (
 )
 INSTRUMENT_KIND = "CERTIFIED_MODEL_INTERVAL"
 CALIBRATION = "sector_wise_short_arc; flat-limit holonomy -1; support 2+2 Re(z)"
+_PREPARATION_CLASSES = (0, 1)
+_REPLAY_MODES = ("retained", "erased", "exchanged")
 _COMPARED_FIELDS = (
     "declared_inlet",
     "bracket",
@@ -73,17 +75,34 @@ _HIDDEN_FROM_POLICY = (
 )
 
 
+def _ordered_endpoints(pair: tuple[str, str]) -> tuple[Q, Q]:
+    """Parse one interval. A reversed pair is not an interval."""
+    lo = Q(pair[0])
+    hi = Q(pair[1])
+    if lo > hi:
+        raise ValueError("REVERSED_ENDPOINT")
+    return lo, hi
+
+
 def decision_policy(
     record: tuple[str, str] | None,
     bands: tuple[tuple[str, str], tuple[str, str]],
 ) -> str:
-    """Choose a later query from the instrument interval alone."""
+    """Choose a later query from one ordered instrument interval.
+
+    A missing record, a reversed or unparsable record, or a reversed band abstains.
+    """
     if record is None:
+        return ABSTAIN
+    try:
+        record_lo, record_hi = _ordered_endpoints(record)
+        parsed_bands = [_ordered_endpoints(band) for band in bands]
+    except (TypeError, ValueError, IndexError, ZeroDivisionError):
         return ABSTAIN
     hits = [
         index
-        for index, band in enumerate(bands)
-        if Q(band[0]) <= Q(record[0]) and Q(record[1]) <= Q(band[1])
+        for index, (band_lo, band_hi) in enumerate(parsed_bands)
+        if band_lo <= record_lo and record_hi <= band_hi
     ]
     if len(hits) != 1:
         return ABSTAIN
@@ -105,12 +124,13 @@ def score_action(action: str, preparation_class: int) -> int:
 
 
 def _ordered_bands(enclosures: tuple[tuple[str, str], ...]) -> tuple[tuple[str, str], tuple[str, str]]:
-    ordered = tuple(sorted(enclosures, key=lambda item: (Q(item[0]), Q(item[1]))))
-    if len(ordered) != 2:
+    if len(enclosures) != 2:
         raise ValueError("BAND_COUNT")
-    if not (Q(ordered[0][1]) < Q(ordered[1][0])):
+    parsed = [(_ordered_endpoints(item), item) for item in enclosures]
+    parsed.sort(key=lambda item: (item[0][0], item[0][1]))
+    if not (parsed[0][0][1] < parsed[1][0][0]):
         raise ValueError("BANDS_NOT_DISJOINT")
-    return ordered[0], ordered[1]
+    return parsed[0][1], parsed[1][1]
 
 
 def _class_of(enclosure: tuple[str, str], bands: tuple[tuple[str, str], tuple[str, str]]) -> int:
@@ -226,6 +246,8 @@ def jt_clock_control() -> dict[str, object]:
         for left in range(4)
         for right in range(left, 4)
     ]
+    states = [0, 1]
+    phase_index = [0, 1, 2, 3]
     return {
         "source": "arXiv:2611.34924v1 equation (2.14)",
         "carrier": "finite 4-bin clock, separate from the S4b spin readout",
@@ -233,11 +255,11 @@ def jt_clock_control() -> dict[str, object]:
         "clock_reports": [list(report) for report in reports],
         "clock_reports_identical": len(set(reports)) == 1,
         "overlaps": overlaps,
-        "phase_index": [0, 1, 2, 3],
+        "phase_index": phase_index,
         "colliding_pair": {
-            "states": [0, 1],
-            "clock_report_equal": reports[0] == reports[1],
-            "phase_index_equal": False,
+            "states": states,
+            "clock_report_equal": reports[states[0]] == reports[states[1]],
+            "phase_index_equal": phase_index[states[0]] == phase_index[states[1]],
         },
         "decoder_from_clock_report": "none",
     }
@@ -275,8 +297,10 @@ def _dark_copy(history: dict[str, object]) -> dict[str, object]:
     return {
         "comparison": (
             "Same public transcript, two stalk bits. "
-            "This applies the dark-copy split in phenomenal_presence_independent_of_public_operational_theory "
-            "to this transcript. It is not a new Lean proof."
+            "This repeats the product-projection argument for the present JSON transcript. "
+            "It does not supply a typed adapter to "
+            "phenomenal_presence_independent_of_public_operational_theory, "
+            "and it is not a new Lean proof."
         ),
         "public_histories_equal": public_false == public_true,
         "stalks": [False, True],
@@ -348,7 +372,7 @@ def run() -> dict[str, object]:
             "erased": None,
             "exchanged": tuple(other["detector_outcome"]),
         }
-        for mode in ("retained", "erased", "exchanged"):
+        for mode in _REPLAY_MODES:
             record = supplied[mode]
             action = decision_policy(record, bands)
             leaked = label_leaking_policy(record, preparation["class"])
@@ -459,12 +483,78 @@ def run() -> dict[str, object]:
                 "The finite 4-bin clock is a separate control."
             ),
             "open": (
-                "Single-shot outcome law, residual-derivative enclosure, local uniqueness, "
+                "Single-shot outcome law, execution of the selected query, "
+                "retained-correction dynamics, residual-derivative enclosure, local uniqueness, "
                 "Lorentz frame matching (3.60), a constitutive stalk law, and gates G1-G8 "
                 "as one capstone receipt."
             ),
         },
     }
+
+
+def _replay_grid_complete(replays: list[dict[str, object]]) -> bool:
+    """Require one row for each preparation class crossed with each replay mode."""
+    seen: dict[tuple[object, object], int] = {}
+    for row in replays:
+        if not isinstance(row, dict):
+            return False
+        key = (row.get("preparation_class"), row.get("mode"))
+        seen[key] = seen.get(key, 0) + 1
+    required = {
+        (preparation_class, mode)
+        for preparation_class in _PREPARATION_CLASSES
+        for mode in _REPLAY_MODES
+    }
+    return set(seen) == required and all(count == 1 for count in seen.values())
+
+
+def _g5_behavior(replays: list[dict[str, object]]) -> bool:
+    if not _replay_grid_complete(replays):
+        return False
+    try:
+        retained = [row for row in replays if row["mode"] == "retained"]
+        erased = [row for row in replays if row["mode"] == "erased"]
+        exchanged = [row for row in replays if row["mode"] == "exchanged"]
+        return (
+            all(
+                row["score"] == 1 and row["action"] == ACTIONS[row["preparation_class"]]
+                for row in retained
+            )
+            and all(row["score"] == 0 and row["action"] == ABSTAIN for row in erased)
+            and all(
+                row["score"] == 0 and row["leaking_control_score"] == 1
+                for row in exchanged
+            )
+            and all(
+                row["action"] == ACTIONS[1 - row["preparation_class"]]
+                for row in exchanged
+            )
+        )
+    except (KeyError, TypeError, IndexError):
+        return False
+
+
+def _clock_collision_from_states(jt: dict[str, object]) -> bool:
+    """Read q(x)=q(y) and a(x)!=a(y) from the selected states, not from summary flags."""
+    pair = jt.get("colliding_pair")
+    reports = jt.get("clock_reports")
+    phases = jt.get("phase_index")
+    if not isinstance(pair, dict) or not isinstance(reports, list) or not isinstance(phases, list):
+        return False
+    states = pair.get("states")
+    if (
+        not isinstance(states, list)
+        or len(states) != 2
+        or not all(isinstance(index, int) and not isinstance(index, bool) for index in states)
+        or states[0] == states[1]
+    ):
+        return False
+    left, right = states
+    if min(left, right) < 0 or left >= len(reports) or right >= len(reports):
+        return False
+    if left >= len(phases) or right >= len(phases):
+        return False
+    return reports[left] == reports[right] and phases[left] != phases[right]
 
 
 def _verdicts(
@@ -473,32 +563,24 @@ def _verdicts(
     jt: dict[str, object],
     dark_copy: dict[str, object],
 ) -> dict[str, str]:
-    retained = [row for row in replays if row["mode"] == "retained"]
-    erased = [row for row in replays if row["mode"] == "erased"]
-    exchanged = [row for row in replays if row["mode"] == "exchanged"]
-    g5_ok = (
-        all(row["score"] == 1 and row["action"] == ACTIONS[row["preparation_class"]] for row in retained)
-        and all(row["score"] == 0 and row["action"] == ABSTAIN for row in erased)
-        and all(row["score"] == 0 and row["leaking_control_score"] == 1 for row in exchanged)
-        and all(
-            row["action"] == ACTIONS[1 - row["preparation_class"]]
-            for row in exchanged
+    g5_ok = _g5_behavior(replays)
+    try:
+        g6_frame_ok = (
+            frame["actions_agree"] is True
+            and frame["inlet_change_disjoints_readouts"] is True
+            and frame["sheet_change_actions"]["agree"] is False
         )
-    )
-    g6_ok = (
-        frame["actions_agree"] is True
-        and frame["inlet_change_disjoints_readouts"] is True
-        and frame["sheet_change_actions"]["agree"] is False
-        and jt["clock_reports_identical"] is True
-        and jt["colliding_pair"]["clock_report_equal"] is True
-    )
+    except (KeyError, TypeError):
+        g6_frame_ok = False
+    g6_ok = g6_frame_ok and _clock_collision_from_states(jt)
     return {
         "G5": (
             "SCOPED. The retained certified interval selects the later query. Erasure "
             "abstains and scores 0. On exchange the action is the query of the supplied "
-            "record, and the score against the preparation's own class is 0. The record "
-            "is a certified model interval, so this leaves G5 open for a single-shot "
-            "quantum outcome."
+            "record, and the score against the preparation's own class is 0. The retained "
+            "certified model record controls a declared query selector. Instrument-generated "
+            "outcomes, retained-correction dynamics, and execution of the selected query "
+            "remain open."
             if g5_ok
             else "CHECK_FAILED"
         ),

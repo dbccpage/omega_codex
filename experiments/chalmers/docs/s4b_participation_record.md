@@ -37,7 +37,7 @@ py -3.12 -m unittest discover -s experiments/chalmers/code/python -p test_s4b_pa
 py -3.12 experiments/chalmers/code/python/s4b_participation_record.py
 ```
 
-The unittest run on this worktree reported 5 tests OK in 22.981 seconds. The script prints the table and the JSON report. The fresh solve matched `evidence/s4b_inlet_solve_fixture.json` and did not rewrite it.
+The unittest run on this worktree reported 8 tests OK in 21.592 seconds. The script prints the table and the JSON report. The fresh solve matched `evidence/s4b_inlet_solve_fixture.json` and did not rewrite it.
 
 ## Solved pair
 
@@ -63,6 +63,8 @@ The upper end of class 0 is below the lower end of class 1.
 
 On exchange the participant's action is the class of the supplied record. The score against the preparation's own class is 0. The leak control scores 1 on that same row. The choice followed the record.
 
+The two enclosures are the class bands, so a retained enclosure selects its own class by that construction. The exchange row holds the preparation fixed while the other record changes the action. The retained certified model record controls a declared query selector. Instrument-generated outcomes, retained-correction dynamics, and execution of the selected query remain open.
+
 ## Frame change and the clock control
 
 Both participants receive the same calibration string: `sector_wise_short_arc; flat-limit holonomy -1; support 2+2 Re(z)`.
@@ -87,11 +89,13 @@ The clock control is separate from S4b. On four bins, the state of winding `n` h
 
 The public transcript contains the task, the instrument kind, the calibration, all six replay rows (including the retained record and the later action), and the two frame images. Two extensions add stalk `false` and stalk `true`. Their public fields match. No constitutive law is proposed.
 
-The defeating control is the same transcript: a map that separates the extensions reads the stalk bit, and every function of the public fields agrees. This applies the split in `phenomenal_presence_independent_of_public_operational_theory` to this transcript. It is not a new Lean proof. `OWE-11005` stays open.
+The defeating control is the same transcript: a map that separates the extensions reads the stalk bit, and every function of the public fields agrees. This repeats the product-projection argument for the present JSON transcript. It does not supply a typed adapter to `phenomenal_presence_independent_of_public_operational_theory`, and it is not a new Lean proof. `OWE-11005` stays open.
 
 ## Verdicts
 
-**G5.** SCOPED. The retained certified interval selects the later query. Erasure abstains and scores 0. On exchange the action is the query of the supplied record, and the score against the preparation's own class is 0. The record is a certified model interval, so this leaves G5 open for a single-shot quantum outcome.
+**G5.** SCOPED. The retained certified interval selects the later query. Erasure abstains and scores 0. On exchange the action is the query of the supplied record, and the score against the preparation's own class is 0. The retained certified model record controls a declared query selector. Instrument-generated outcomes, retained-correction dynamics, and execution of the selected query remain open.
+
+That G5 statement is emitted only when the replay has exactly one row for each of preparation classes 0 and 1 crossed with retained, erased, and exchanged, and those rows meet the action and score checks. A missing or duplicate row yields `CHECK_FAILED`. The G6 clock clause compares `clock_reports` and `phase_index` at the selected state indices, and the collision is equality of those reports together with inequality of those phase indices. A reversed record abstains, and band validation rejects a reversed endpoint.
 
 **G6.** SCOPED. The SO(2) factor `|u|^2 = 1` leaves both certified readouts, and therefore the later query, unchanged. Changing the inlet separates the readouts. The flipped-bond sheet does not agree with the selected sheet. The 4-bin clock control is a colliding pair for a clock-only report. S4b does not implement the Lorentz matching in (3.60).
 
@@ -105,4 +109,4 @@ The defeating control is the same transcript: a map that separates the extension
 | `rational_return_controls` | Frame covariance for conjugation of `R(3/5, 4/5)^6`. |
 | Policy introduced in this run | The later task, the three actions, the score, abstention on an empty record, and the exchange result. |
 | Finite 4-bin clock | The colliding clock-only report. It is not an S4b observable. |
-| Still open | A single-shot outcome law, an enclosure of the residual derivative, local uniqueness, Lorentz frame matching (3.60), a constitutive stalk law, and one G1–G8 capstone receipt. |
+| Still open | A single-shot outcome law, execution of the selected query, retained-correction dynamics, an enclosure of the residual derivative, local uniqueness, Lorentz frame matching (3.60), a constitutive stalk law, and one G1–G8 capstone receipt. |
