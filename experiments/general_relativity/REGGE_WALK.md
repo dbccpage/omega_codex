@@ -95,6 +95,10 @@ The ring is `Q` and the weights are `1`. The old datum `(1, 0, 0)` has connectin
 
 Hinge `(0, 1, 2)` in the rational-boost star has boost `((257/32, 255/32), (255/32, 257/32))`. The polynomial residual is `0`, the matrix differs from the identity, and flatness is not certified. Lifts over `Q(sqrt(2))` of Doppler factors `2`, `4`, and `16` project onto the metric boosts `(5/4, 3/4)`, `(17/8, 15/8)`, and `(257/32, 255/32)`. The Dirac action on the probe is `-1 + (1/4)sqrt(2)` before and after the joint change of spinors, frames, and connection. Changing only the first connection moves it to `-(1/2)sqrt(2)`. The flat-star control is certified flat at 32 bits and is excluded from this witness. `TFQ-1137` stays open. AuthorityEffect: None. Source lines 142–155 at `c216f62153`. Check: `py -3.12 -m pytest code/tests/test_curved_hinge_dirac.py` (2 passed). [Witness](src/gr_l1/domain/regge/curved_hinge_dirac.py)
 
+### Kasner slab at three meshes
+
+The `t = 1` reference has Ricci `0` and Kretschmann `64/27`. Meshes `2`, `4`, and `8` on `[1, 2]` share the boundary `660561/1048576`. The node and cell placements of `u'' = (10/9)u^4` keep positive gaps `33/1024`, `1/128`, and `1/512`. Midpoint sources stay positive. Slash and backslash combinatorial deficits are both `0`. The stencil-cost rows stay `1` and `7/5`. Sampled enclosures and solved grid states are stored separately. These levels do not establish continuum convergence, and they do not solve the unreduced hinge-deficit system. AuthorityEffect: None. Source lines 316–328 at `c216f62153`. Check: `py -3.12 -m pytest code/tests/test_kasner_refinement.py` (2 passed). [Witness](src/gr_l1/domain/regge/kasner_refinement.py)
+
 ## Sources and replay
 
 - Source integration provenance: read-only source revision `27f89173efe4a2d98ce0ec48a618f0800595de30` / integration base `origin/main` `a32f21cbe0aaa85cac3c776878ae75093d5aef25`, documented in [SOURCE_TRIAGE_2026-11-28.md](SOURCE_TRIAGE_2026-11-28.md).
