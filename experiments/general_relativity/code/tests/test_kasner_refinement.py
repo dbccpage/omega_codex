@@ -48,12 +48,30 @@ def test_reference_identity_and_boundary_enclosure() -> None:
     assert low < high
 
 
+def test_zero_scalar_residual_can_have_nonzero_ricci() -> None:
+    u, du, ddu = Fraction(1), Fraction(0), Fraction(10, 9)
+    assert ddu - RHS * u**4 == 0
+    assert du**2 - Fraction(4, 9) * u**5 == Fraction(-4, 9)
+
+    # In proper time, g_ii = a_i² with a_i = u^p. Compute the diagonal
+    # Ricci components independently from the three expansion rates H_i.
+    powers = (Fraction(-1), Fraction(-1), Fraction(1, 2))
+    h = tuple(p * du / u for p in powers)
+    dh = tuple(p * (ddu / u - (du / u)**2) for p in powers)
+    ricci_tt = -sum(dhi + hi**2 for dhi, hi in zip(dh, h, strict=True))
+    # All three g_ii equal 1 at this jet.
+    ricci_space = tuple(dhi + hi * sum(h) for dhi, hi in zip(dh, h, strict=True))
+    assert (ricci_tt, *ricci_space) == (
+        Fraction(5, 3), Fraction(-10, 9), Fraction(-10, 9), Fraction(5, 9)
+    )
+
+
 def test_cube_root_enclosure_rejects_a_negative_target() -> None:
     with pytest.raises(ValueError, match="nonnegative"):
         cube_root_enclosure(Fraction(-1), 10)
 
 
-def test_three_meshes_keep_boundary_and_do_not_kill_curvature() -> None:
+def test_three_meshes_keep_boundary_and_compare_profile_sources() -> None:
     outcome = kasner_refinement_report()
     assert isinstance(outcome, Ok)
     report = outcome.value
@@ -61,6 +79,9 @@ def test_three_meshes_keep_boundary_and_do_not_kill_curvature() -> None:
     assert len({level.node_solution[0] for level in report.levels}) == 1
     assert len({level.node_solution[-1] for level in report.levels}) == 1
     assert report.fixed_boundary == report.boundary_low
+    assert tuple(level.solution_gap for level in report.levels) == (
+        Fraction(33, 1024), Fraction(1, 128), Fraction(1, 512)
+    )
     assert report.kretschmann_at_t1 == "64/27"
     assert report.ricci_zero_at_t1 is True
     for level in report.levels:
@@ -69,8 +90,15 @@ def test_three_meshes_keep_boundary_and_do_not_kill_curvature() -> None:
         assert level.cell_solution[0] == 1
         assert level.cell_solution[-1] == report.fixed_boundary
         assert level.node_solution != level.sampled_low
-        assert level.node_curvature_source > 0
-        assert level.cell_curvature_source > 0
+        mid = level.mesh // 2
+        assert level.node_midpoint_profile_source == RHS * level.node_solution[mid]**4
+        left, center, right = level.cell_solution[mid - 1:mid + 2]
+        assert level.cell_midpoint_profile_source == RHS * center**4
+        assert level.cell_stencil_source == RHS * (left**4 + right**4) / 2
+        assert level.node_curvature_source == level.node_midpoint_profile_source > 0
+        assert level.cell_curvature_source == level.cell_midpoint_profile_source > 0
+        if level.mesh == 2:
+            assert level.cell_midpoint_profile_source != level.cell_stencil_source
         assert level.slash_deficit == 0
         assert level.backslash_deficit == 0
         step = Fraction(1, level.mesh)

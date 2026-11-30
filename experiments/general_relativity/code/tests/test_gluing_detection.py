@@ -37,7 +37,8 @@ def test_three_readings_stay_separate_and_h1_drop_does_not_repair() -> None:
     assert report.coefficient_ring == "Q"
     assert report.weights == (1, 1, 1, 1, 1)
     assert all(weight > 0 for weight in report.weights)
-    assert report.connecting_class == 1
+    assert report.connecting_class_old_face_attachment == 1
+    assert report.connecting_class == report.connecting_class_old_face_attachment
     assert report.closure_defect_old_face == 1
     assert report.filled_datum_closed is False
     assert report.l1_hollow == 1
@@ -47,7 +48,7 @@ def test_three_readings_stay_separate_and_h1_drop_does_not_repair() -> None:
     assert report.h1_filled == 0
     assert report.h1_drop_leaves_repair_open is True
     assert report.authority_effect == "None"
-    assert circulation(OLD_CLOSED_DATUM, FACE_K) == report.connecting_class
+    assert circulation(OLD_CLOSED_DATUM, FACE_K) == report.connecting_class_old_face_attachment
 
 
 def test_attachment_exposes_a_defect_and_the_update_repairs_it() -> None:

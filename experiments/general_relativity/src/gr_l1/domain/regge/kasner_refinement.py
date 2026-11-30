@@ -1,8 +1,7 @@
 """Kasner slab at three meshes, away from the singularity.
 
-The combinatorial interior deficit and the symmetry-reduced stencil are
-separate. Ricci at t=1 is 0 and the Kretschmann value is 64/27. The
-discrete curvature source is not set to 0.
+The stencils compare scalar profiles. The analytic Kasner metric at t=1
+has Ricci zero and Kretschmann 64/27. The interior deficit counts triangles.
 
 AuthorityEffect: None.
 """
@@ -20,7 +19,7 @@ SOURCE_REVISION = "c216f621531ccee9e616b44c738758c76a24adf9"
 SOURCE_SPAN = "316-328"
 IMPLEMENTATION_BASE = "b22e001fd996014edbd541f32450516130f83bb3"
 ATLAS_PACKET = (
-    "No Atlas SQLite database was present. The packet substitute is "
+    "The Kasner review packet at 78ab00381c includes the same benchmark as "
     "GR_REVIEW_2026-11-26.md lines 316-328 at c216f62153."
 )
 MESHES: tuple[int, ...] = (2, 4, 8)
@@ -61,6 +60,10 @@ def fixed_right_boundary() -> tuple[Fraction, Fraction, Fraction]:
     return low, high, low
 
 
+def _cell_stencil_source(left: Fraction, right: Fraction) -> Fraction:
+    return RHS * (left ** 4 + right ** 4) / 2
+
+
 def second_difference_residual(
     left: Fraction,
     mid: Fraction,
@@ -68,12 +71,12 @@ def second_difference_residual(
     step: Fraction,
     mode: str,
 ) -> Fraction:
-    """Symmetry-reduced stencil. ``node`` evaluates u^4 at the site; ``cell`` averages neighbors."""
+    """Scalar profile stencil. ``node`` evaluates u^4 at the site; ``cell`` averages neighbors."""
     kinetic = (left - 2 * mid + right) / (step * step)
     if mode == "node":
         source = RHS * mid ** 4
     elif mode == "cell":
-        source = RHS * (left ** 4 + right ** 4) / 2
+        source = _cell_stencil_source(left, right)
     else:
         raise ValueError(mode)
     return kinetic - source
@@ -184,13 +187,24 @@ class MeshLevel:
     cell_max_residual: Fraction
     node_sampled_residual: Fraction
     cell_sampled_residual: Fraction
-    node_curvature_source: Fraction
-    cell_curvature_source: Fraction
+    node_midpoint_profile_source: Fraction
+    cell_midpoint_profile_source: Fraction
+    cell_stencil_source: Fraction
     node_geometric_error: Fraction
     cell_geometric_error: Fraction
     solution_gap: Fraction
     slash_deficit: int
     backslash_deficit: int
+
+    @property
+    def node_curvature_source(self) -> Fraction:
+        """Original name for the node solution's midpoint profile source."""
+        return self.node_midpoint_profile_source
+
+    @property
+    def cell_curvature_source(self) -> Fraction:
+        """Original name for the cell solution's midpoint profile source."""
+        return self.cell_midpoint_profile_source
 
 
 @dataclass(frozen=True, slots=True)
@@ -256,8 +270,9 @@ def _level(mesh: int, boundary: Fraction) -> MeshLevel:
         cell_max_residual=_max_residual(cell, step, "cell"),
         node_sampled_residual=_max_residual(sampled_low, step, "node"),
         cell_sampled_residual=_max_residual(sampled_low, step, "cell"),
-        node_curvature_source=RHS * node[middle] ** 4,
-        cell_curvature_source=RHS * cell[middle] ** 4,
+        node_midpoint_profile_source=RHS * node[middle] ** 4,
+        cell_midpoint_profile_source=RHS * cell[middle] ** 4,
+        cell_stencil_source=_cell_stencil_source(cell[middle - 1], cell[middle + 1]),
         node_geometric_error=node_error,
         cell_geometric_error=cell_error,
         solution_gap=gap,
@@ -276,7 +291,7 @@ def _ricci_is_zero(table: object) -> bool:
 
 
 def kasner_refinement_report() -> Result[KasnerRefinementReport, DomainError]:
-    """Solve the reduced stencil and the combinatorial deficit on one slab."""
+    """Compare two Kasner profile stencils and count interior triangle deficits."""
     jet = curved_vacuum_test()
     if jet["kretschmann"] != "64/27" or not _ricci_is_zero(jet["ricci"]):
         return Err(DomainError("KASNER_REFERENCE", "t=1 Ricci or Kretschmann reference changed"))
@@ -296,11 +311,12 @@ def kasner_refinement_report() -> Result[KasnerRefinementReport, DomainError]:
     gaps = tuple(level.solution_gap > 0 for level in levels)
     deficits = tuple(level.slash_deficit == level.backslash_deficit == 0 for level in levels)
     scope = (
-        "Meshes 2, 4, and 8 on [1, 2]. The node and cell stencils solve "
-        "u''=(10/9)u^4, the symmetry-reduced vacuum equation. "
-        "The slash and backslash deficits are the combinatorial interior Regge count. "
-        "Neither is an unreduced 4D hinge-deficit solve, and the three levels do not "
-        "establish continuum convergence."
+        "Meshes 2, 4, and 8 on [1, 2] compare node and cell approximations to "
+        "the scalar equation u''=(10/9)u^4 satisfied by the Kasner profile u=t^(-2/3). "
+        "On this equation Ricci flatness also requires (u')^2=(4/9)u^5. "
+        "Checking that constraint on the mesh states remains open. The slash and "
+        "backslash deficits count interior triangles. The unreduced 4D hinge-deficit "
+        "solve and continuum convergence remain open."
     )
     return Ok(
         KasnerRefinementReport(

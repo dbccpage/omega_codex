@@ -127,13 +127,16 @@ def _solve(
 
 @dataclass(frozen=True, slots=True)
 class GluingReport:
-    """Separate connecting class, closure defect, and ℓ¹ residual."""
+    """The old-face pair adds (0,1,2) to the hollow triangle on its original edges.
+
+    The new-face extension instead adds (0,1,3) and the two edges through vertex 3.
+    """
 
     coefficient_ring: str
     weights: tuple[int, ...]
     inclusion_old_edge_count: int
     extended_edge_count: int
-    connecting_class: Fraction
+    connecting_class_old_face_attachment: Fraction
     closure_defect_old_face: Fraction
     closure_defect_exposed: Fraction
     closure_defect_repaired: Fraction
@@ -165,6 +168,11 @@ class GluingReport:
     implementation_base: str
     atlas_packet: str
     authority_effect: str = "None"
+
+    @property
+    def connecting_class(self) -> Fraction:
+        """Original name for the class of the old-face attachment."""
+        return self.connecting_class_old_face_attachment
 
 
 @dataclass(frozen=True, slots=True)
@@ -251,7 +259,7 @@ def gluing_detection_report() -> Result[GluingReport, DomainError]:
             weights=tuple(1 for _ in EDGES_EXTENDED),
             inclusion_old_edge_count=len(EDGES_K),
             extended_edge_count=len(EDGES_EXTENDED),
-            connecting_class=connecting,
+            connecting_class_old_face_attachment=connecting,
             closure_defect_old_face=defect_old,
             closure_defect_exposed=defect_exposed,
             closure_defect_repaired=defect_repaired,
