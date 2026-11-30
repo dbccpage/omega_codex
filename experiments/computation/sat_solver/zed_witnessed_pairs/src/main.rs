@@ -2,7 +2,7 @@
 //! for every simple labelled graph on five vertices. An edge records the two
 //! positions named by a witnessed-difference report.
 
-use zed_domains::{UtvpiConstraint, UtvpiSolution, UtvpiSolver, VarId};
+use engine_solvers::solver_sat_dpll::BooleanProblem;
 
 const VERTICES: u32 = 5;
 type Edge = (u32, u32);
@@ -14,61 +14,22 @@ fn has_boolean_colouring(edges: &[Edge]) -> bool {
     })
 }
 
-fn solve_with_zed(edges: &[Edge]) -> bool {
-    let mut solver = UtvpiSolver::new(VERTICES as usize);
-    for i in 0..VERTICES {
-        let var = VarId(i);
-        solver
-            .add(UtvpiConstraint::Lower {
-                var,
-                bound: 0.into(),
-            })
-            .unwrap();
-        solver
-            .add(UtvpiConstraint::Upper {
-                var,
-                bound: 1.into(),
-            })
-            .unwrap();
-    }
-    // Two Boolean values differ exactly when their integer sum is one.
-    for &(i, j) in edges {
-        let (x, y) = (VarId(i), VarId(j));
-        solver
-            .add(UtvpiConstraint::Sum {
-                x,
-                y,
-                bound: 1.into(),
-            })
-            .unwrap();
-        solver
-            .add(UtvpiConstraint::NegSum {
-                x,
-                y,
-                bound: (-1).into(),
-            })
-            .unwrap();
-    }
-    match solver
-        .solve()
-        .expect("solver must decide this bounded system")
-    {
-        UtvpiSolution::Unsat => false,
-        UtvpiSolution::Sat { model, .. } => {
-            assert_eq!(model.len(), VERTICES as usize);
-            assert!(
-                model
-                    .iter()
-                    .all(|value| matches!(value.to_i64(), Some(0 | 1)))
-            );
-            assert!(
-                edges
-                    .iter()
-                    .all(|&(i, j)| model[i as usize] != model[j as usize])
-            );
-            true
-        }
-    }
+fn solve_with_zed(edges: &[Edge]) -> Result<bool, Box<dyn std::error::Error>> {
+    let contexts = edges
+        .iter()
+        .map(|&(i, j)| vec![i as usize, j as usize])
+        .collect::<Vec<_>>();
+    let problem = BooleanProblem::new(VERTICES as usize, &[], &contexts)?;
+    let Some(model) = omega_zed_solver::solve_binary(&problem)? else {
+        return Ok(false);
+    };
+    assert_eq!(model.len(), VERTICES as usize);
+    assert!(
+        edges
+            .iter()
+            .all(|&(i, j)| model[i as usize] != model[j as usize])
+    );
+    Ok(true)
 }
 
 fn check_zed_predicates() -> Result<(), Box<dyn std::error::Error>> {
@@ -116,7 +77,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             .filter(|(index, _)| graph & (1 << index) != 0)
             .map(|(_, edge)| *edge)
             .collect();
-        let found = solve_with_zed(&edges);
+        let found = solve_with_zed(&edges)?;
         assert_eq!(found, has_boolean_colouring(&edges), "graph mask {graph}");
         sat += u32::from(found);
     }
