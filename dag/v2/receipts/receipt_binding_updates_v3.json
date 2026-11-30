@@ -1,0 +1,43 @@
+{
+  "schema_version": "omega_codex.receipt_binding_updates/1",
+  "authority_effect": "None",
+  "source_revision": "62fd0c9d23a9aa7153598331dfc08d4c8f5d6789",
+  "updates": [
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v4/test_f2_fundamental_calculus.json",
+      "current_receipt_sha256": "93850b08e58e8f19d5355645d38d055fdea2a7f46a5456a93e39e548d12ca570",
+      "execution_revision": "62fd0c9d23a9aa7153598331dfc08d4c8f5d6789",
+      "node_id": "DER-9702",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_fundamental_calculus.json",
+      "previous_receipt_sha256": "154711fc0a6175ebcf97902050e09905065a066ba852f7c4bb3c3b33518f133a",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_fundamental_calculus.json",
+      "superseded_receipt_sha256": "41947855afaf54b54deb0671e5b6a14030b261b0a9fb63524023c3c248dcc889",
+      "reason": "Reran the gated suite on the integrated Cargo workspace and its committed inputs."
+    },
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v4/test_f2_dyadic_schedules.json",
+      "current_receipt_sha256": "c3542f9c8776792aa20da938c6f4dc0db41b2206e4f2a4ba84eec609a98562fb",
+      "execution_revision": "62fd0c9d23a9aa7153598331dfc08d4c8f5d6789",
+      "node_id": "DER-9703",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_dyadic_schedules.json",
+      "previous_receipt_sha256": "8e40ada276c5532aeb7391161b5aba9eebb65e2fd54d50a52057d20ca2e23e50",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_dyadic_schedules.json",
+      "superseded_receipt_sha256": "190b0f0da0d419cb056e6b844e0c9ee34fe09bef320f08c68789b31e3e396912",
+      "reason": "Reran the gated suite on the integrated Cargo workspace and its committed inputs."
+    },
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v4/test_f2_score_bounds.json",
+      "current_receipt_sha256": "6548823dbf5ab612bfe17c76a75b12200a3cd82126b74a46be4804a99ae42773",
+      "execution_revision": "62fd0c9d23a9aa7153598331dfc08d4c8f5d6789",
+      "node_id": "DER-9705",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_score_bounds.json",
+      "previous_receipt_sha256": "cafd4ca4822666f196bf32c37173052abe8a89bbcb0cb3edb5e5e071615e2b67",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_score_bounds.json",
+      "superseded_receipt_sha256": "91d17f8f2e3510f6865be7c933fbf8d9d8d1a92542be93ac91827cbda0d169e5",
+      "reason": "Reran the gated suite on the integrated Cargo workspace and its committed inputs."
+    }
+  ]
+}

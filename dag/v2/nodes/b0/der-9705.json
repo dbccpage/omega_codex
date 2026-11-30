@@ -121,11 +121,11 @@
       ]
     },
     {
-      "bound_sha256": "91d17f8f2e3510f6865be7c933fbf8d9d8d1a92542be93ac91827cbda0d169e5",
+      "bound_sha256": "6548823dbf5ab612bfe17c76a75b12200a3cd82126b74a46be4804a99ae42773",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_score_bounds.json",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v4/test_f2_score_bounds.json",
       "role": "rust_check",
       "target": "test:test_f2_score_bounds"
     },
