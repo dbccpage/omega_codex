@@ -202,19 +202,20 @@ pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
 }
 
 fn new_current_receipt_path(check: &str, root: &Path) -> PathBuf {
-    root.join(RECEIPT_DIR).join("current").join("v3").join(format!("{}.json", stem(check)))
+    root.join(RECEIPT_DIR).join("current").join("v4").join(format!("{}.json", stem(check)))
 }
 
 fn current_receipt_path(check: &str, root: &Path) -> PathBuf {
     let current = root.join(RECEIPT_DIR).join("current");
     let filename = format!("{}.json", stem(check));
-    let revision = new_current_receipt_path(check, root);
-    if revision.exists() {
-        revision
-    } else {
-        let previous = current.join("v2").join(&filename);
-        if previous.exists() { previous } else { current.join(filename) }
-    }
+    [
+        new_current_receipt_path(check, root),
+        current.join("v3").join(&filename),
+        current.join("v2").join(&filename),
+    ]
+    .into_iter()
+    .find(|path| path.is_file())
+    .unwrap_or_else(|| current.join(filename))
 }
 
 fn node_checks(node: &Value) -> Vec<&str> {
@@ -1572,12 +1573,17 @@ mod tests {
         let prior = format!("{RECEIPT_DIR}/current/v2/{}.json", stem(F2_CHECK));
         fixture_write(&tmp.0, &prior, "previous versioned receipt bytes");
         assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&prior));
+        let third = format!("{RECEIPT_DIR}/current/v3/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &third, "v3 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&third));
         let fresh = new_current_receipt_path(F2_CHECK, &tmp.0);
+        assert_ne!(fresh, tmp.0.join(&third));
         assert_ne!(fresh, tmp.0.join(&original));
         assert_ne!(fresh, tmp.0.join(&prior));
         std::fs::create_dir_all(fresh.parent().unwrap()).unwrap();
         std::fs::write(&fresh, "fresh replay receipt bytes").unwrap();
         assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), fresh);
+        assert_eq!(std::fs::read_to_string(tmp.0.join(third)).unwrap(), "v3 receipt bytes");
         assert_eq!(std::fs::read_to_string(tmp.0.join(original)).unwrap(), "historical receipt bytes");
         assert_eq!(std::fs::read_to_string(tmp.0.join(prior)).unwrap(), "previous versioned receipt bytes");
     }
