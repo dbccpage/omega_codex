@@ -617,3 +617,7 @@ path = "tests/test_chalmers_conformal_crossover.rs"
 [[test]]
 name = "test_chalmers_s4b_coupled_capstone"
 path = "tests/test_chalmers_s4b_coupled_capstone.rs"
+
+[[test]]
+name = "test_chalmers_s4b_inlet_solve"
+path = "tests/test_chalmers_s4b_inlet_solve.rs"
