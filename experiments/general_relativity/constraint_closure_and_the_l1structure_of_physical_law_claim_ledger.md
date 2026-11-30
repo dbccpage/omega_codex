@@ -65,6 +65,7 @@ All rows below record **terms-scoped** integrations from read-only source revisi
 | **GR-INT-M4.3** | Checked two-vertex projections of the finite 3D and 4D fixtures. | **PERFORMED_WITNESSING** for the fixtures and local certificates. General coupling remains **OPEN**. | See the claim below. |
 | **GR-INT-M4.3b** | One oriented triangle shared by the two tetrahedra of the 4-simplex boundary that contain it. Signed repair variables lie on its three oriented edges. The linear map is the face-inclusion defect of the supplied charts. | **PERFORMED_WITNESSING** for this triangle. General coupling remains **OPEN**. The unsigned-fit countermodel is not repaired. The S4b inlet solve is not a consumer. | See the claim below. |
 | **GR-INT-M4.4** | One generated family of product preparations and connected fillings on vertices `(0, 1, 2)`, with the counting inner product. | **PERFORMED_WITNESSING** for this family. Completeness for unexamined fillings stays **OPEN**. | See the claim below. |
+| **GR-INT-M4.5** | Two finite patches on the same triangle, with one attached vertex, rational cochains, and positive weights. | **PERFORMED_WITNESSING** for this pair. General gluing repair stays **OPEN**. An H¹ drop does not decide repair. | See the claim below. |
 
 #### GR-INT-M4.3: Checked finite overlap fixtures
 
@@ -94,6 +95,16 @@ All rows below record **terms-scoped** integrations from read-only source revisi
   obstructs: reading completeness of the generated family off the in-span control.
   Unexamined fillings stay outside the certificate.
 - **Lean / Rust / Receipt Pointers** [Carrier](src/gr_l1/domain/geometry/two_patch_carrier.py), [filling witness](src/gr_l1/domain/presheaf/boundary_filling.py), [Gram audit](src/gr_l1/domain/solvers/gram_audit.py), and [tests](code/tests/test_boundary_filling.py). AuthorityEffect: None. Source `experiments/general_relativity/GR_REVIEW_2026-11-26.md` lines 237–263 at `c216f621531ccee9e616b44c738758c76a24adf9`. Implementation base `b22e001fd996014edbd541f32450516130f83bb3`. No Atlas SQLite card was present; the packet substitute is that pinned blob. Executable check from `experiments/general_relativity`: `py -3.12 -m pytest code/tests/test_boundary_filling.py --basetemp %TEMP%\gr-t6` (5 passed). `py -3.12 -m ruff check` and `py -3.12 -m mypy --strict` on the new modules reported no issues.
+
+#### GR-INT-M4.5: Gluing detection, repair, and loss
+
+- **Statement** The coefficient ring is `Q` and every edge weight is `1`. The old patch has edges `(0, 1)`, `(1, 2)`, and `(2, 0)`. The new patch adds vertex `3` and edges `(0, 3)` and `(3, 1)`. Inclusion keeps the old edges, restriction drops the new ones, and the coboundary sends a vertex value to head minus tail. The old datum `(1, 0, 0)` has connecting class `1`, closure defect `1` on the old face, and certified `ℓ¹` residual `1`. Filling that face drops `H¹` from `1` to `0` and leaves the datum nonclosed, while the `ℓ¹` residual stays `1`. Extending by zero on the new edges keeps the old readings and gives new-face defect `1`. Setting the edge `(3, 1)` to `1` makes that defect `0` and keeps the old readings and the old residual `1`. Restriction sends `(0, 0, 0, 1, 0)` to `0`. That kernel datum changes the new-face defect from `1` to `0`.
+- **Holds On (Terms)** These two patches, the oriented edges above, rational cochains, and the positive weights `1`. The `ℓ¹` residual is the certified quotient distance to the coboundary. The counting-inner Gram of GR-INT-M4.4 is not a term of this claim.
+- **Discharges / Extends** Checks this pair. The reused controls are `triangle_attachment` and `verify_restriction_contractivity_and_loss`: the `F₂` triangle drops `H¹` from `1` to `0` while `φ` stays `1`, and the loss cocycle sends `(1, -1)` from `φ = 2` to `φ = 0`. `GR002.RestrictionContractivity.f2_triangle_face_attachment_preserves_phi_exposes_d1` and `GR002.LossCocycle.coarse_loss_cocycle_witness` were not rebuilt.
+- **Counterexamples / Excluded Scope** General gluing repair stays open.
+  countermodel: filling the old face drops `H¹` from `1` to `0` while the certified `ℓ¹` residual stays `1`.
+  obstructs: inferring that the old datum was repaired from the vanishing of `H¹`.
+- **Lean / Rust / Receipt Pointers** [Gluing witness](src/gr_l1/domain/cochain/gluing_detection.py), [carrier](src/gr_l1/domain/geometry/two_patch_carrier.py), [exact `ℓ¹` solver](src/gr_l1/domain/solvers/exact_lp.py), and [tests](code/tests/test_gluing_detection.py). AuthorityEffect: None. Source `experiments/general_relativity/GR_REVIEW_2026-11-26.md` lines 265–290 at `c216f621531ccee9e616b44c738758c76a24adf9`. Implementation base `b22e001fd996014edbd541f32450516130f83bb3`. Executable check from `experiments/general_relativity`: `py -3.12 -m pytest code/tests/test_gluing_detection.py --basetemp %TEMP%\gr-t7` (4 passed).
 
 ### 4.2 Open Fence (`TFQ-1137`), 2026-10-21 `ravera_dfm_dossier.md` Errata, and Quarantined Sources
 

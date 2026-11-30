@@ -87,6 +87,10 @@ The independent checker reads bound intervals for one interior-edge step and rec
 
 Vertices `(0, 1, 2)` carry the counting inner product. The held-out connected filling `(2, 1, 1)` is fixed before its residual. Product preparations `(1, 0, 0)`, `(0, 1, 0)`, and `(1, 1, 0)` obey `(-1, -1, 1) = 0`. Direct residuals are `0`, `(0, 0, 1)`, and `(0, 0, 2)`. The residual Gram has rank `1`, so this generated family is not complete. The in-span control is complete, and `diag(1, -1)` is refused with `INDEFINITE_GRAM`. Unexamined fillings stay open. AuthorityEffect: None. Source lines 237–263 at `c216f62153`. Check: `py -3.12 -m pytest code/tests/test_boundary_filling.py` (5 passed). [Witness](src/gr_l1/domain/presheaf/boundary_filling.py)
 
+### Gluing detection, repair, and loss
+
+The ring is `Q` and the weights are `1`. The old datum `(1, 0, 0)` has connecting class `1`, closure defect `1`, and certified `ℓ¹` residual `1`. Filling the face drops `H¹` from `1` to `0` and does not change that residual. An extension by zero on edges `(0, 3)` and `(3, 1)` keeps the old readings and exposes new-face defect `1`. Setting `(3, 1)` to `1` removes that defect. Restriction kills `(0, 0, 0, 1, 0)`, and that kernel datum is what changes the new-face defect. The triangle control keeps `φ = 1` while `H¹` drops, and the loss cocycle sends `φ` from `2` to `0`. General repair stays open. AuthorityEffect: None. Source lines 265–290 at `c216f62153`. Check: `py -3.12 -m pytest code/tests/test_gluing_detection.py` (4 passed). [Witness](src/gr_l1/domain/cochain/gluing_detection.py)
+
 ## Sources and replay
 
 - Source integration provenance: read-only source revision `27f89173efe4a2d98ce0ec48a618f0800595de30` / integration base `origin/main` `a32f21cbe0aaa85cac3c776878ae75093d5aef25`, documented in [SOURCE_TRIAGE_2026-11-28.md](SOURCE_TRIAGE_2026-11-28.md).
