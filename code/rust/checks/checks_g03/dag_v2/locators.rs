@@ -644,6 +644,12 @@ pub fn verify_rust_locator(
     };
 
     if let Some(rp) = receipt_path {
+        let current_edition = rp
+            .strip_prefix("dag/derivations/integration/verification/evidence/gated_execution_receipts/current/")
+            .and_then(|path| path.split_once('/'))
+            .and_then(|(edition, _)| edition.strip_prefix('v'))
+            .is_some_and(|n| !n.is_empty() && n.bytes().all(|b| b.is_ascii_digit()));
+        let resolve = |path: &str| relocate_rust_path(reader, relocations, path, current_edition);
         let val = match memo.read_repo_json(reader, rp) {
             Ok(v) => v,
             Err(e) => {
@@ -703,7 +709,7 @@ pub fn verify_rust_locator(
                     );
                     return;
                 };
-                let resolved = relocate_rust_path(k, relocations);
+                let resolved = resolve(k);
                 match memo.sha256_repo(reader, &resolved) {
                     Ok(actual) if actual == expected => {
                         bound_resolved.insert(k.clone());
@@ -728,7 +734,7 @@ pub fn verify_rust_locator(
                 }
             }
             if let Some(f) = file {
-                let relocated_f = relocate_rust_path(f, relocations);
+                let relocated_f = resolve(f);
                 if !bound_resolved.contains(f) && !bound_resolved.contains(&relocated_f) {
                     record_issue(
                         format!(
@@ -739,7 +745,7 @@ pub fn verify_rust_locator(
                     );
                     return;
                 }
-            } else if !receipt_matches_crate_target(&val, relocations, crate_name, target) {
+            } else if !receipt_matches_crate_target(&val, resolve, crate_name, target) {
                 record_issue(
                     format!(
                         "{context}: RUST_RECEIPT_TARGET_MISMATCH: receipt '{rp}' check/command does not match crate '{crate_name}' target '{target}'"
@@ -793,7 +799,7 @@ pub fn verify_rust_locator(
                     );
                     return;
                 };
-                let resolved = relocate_rust_path(k, relocations);
+                let resolved = resolve(k);
                 match memo.sha256_repo(reader, &resolved) {
                     Ok(actual) if actual == expected => {
                         bound_resolved.insert(k.clone());
@@ -818,7 +824,7 @@ pub fn verify_rust_locator(
                 }
             }
             if let Some(f) = file {
-                let relocated_f = relocate_rust_path(f, relocations);
+                let relocated_f = resolve(f);
                 if !bound_resolved.contains(f) && !bound_resolved.contains(&relocated_f) {
                     record_issue(
                         format!(
@@ -829,7 +835,7 @@ pub fn verify_rust_locator(
                     );
                     return;
                 }
-            } else if !receipt_matches_crate_target(&val, relocations, crate_name, target) {
+            } else if !receipt_matches_crate_target(&val, resolve, crate_name, target) {
                 record_issue(
                     format!(
                         "{context}: RUST_RECEIPT_TARGET_MISMATCH: receipt '{rp}' check/command does not match crate '{crate_name}' target '{target}'"
@@ -929,7 +935,7 @@ pub fn verify_rust_locator(
 
 fn receipt_matches_crate_target(
     val: &Value,
-    relocations: &BTreeMap<String, String>,
+    resolve: impl Fn(&str) -> String,
     crate_name: &str,
     target: &str,
 ) -> bool {
@@ -944,7 +950,7 @@ fn receipt_matches_crate_target(
     let resolved_check = val
         .get("check")
         .and_then(Value::as_str)
-        .map(|s| relocate_rust_path(s, relocations));
+        .map(resolve);
     let check_stem = resolved_check
         .as_deref()
         .and_then(|s| Path::new(s).file_stem())
@@ -983,12 +989,24 @@ fn receipt_matches_crate_target(
     target_matches && crate_matches
 }
 
-fn relocate_rust_path(recorded: &str, relocations: &BTreeMap<String, String>) -> String {
+fn relocate_rust_path(
+    reader: &dyn StoreReader,
+    relocations: &BTreeMap<String, String>,
+    recorded: &str,
+    current_edition: bool,
+) -> String {
+    // A versioned current receipt binds the canonical path, even when it is missing.
+    let check = recorded.strip_prefix("code/rust/checks/");
+    if current_edition && check.is_some() {
+        return recorded.to_owned();
+    }
     if let Some(mapped) = relocations.get(recorded) {
         return mapped.clone();
     }
-    if let Some(rest) = recorded.strip_prefix("code/rust/checks/") {
-        return format!("code/rust/src/checks/{rest}");
+    if let Some(rest) = check {
+        if !reader.repo_file_exists(recorded) {
+            return format!("code/rust/src/checks/{rest}");
+        }
     }
-    recorded.to_string()
+    recorded.to_owned()
 }

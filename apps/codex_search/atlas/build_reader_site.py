@@ -28,8 +28,9 @@ def _git(repo: Path, *args: str) -> bytes:
     return subprocess.check_output(["git", "-C", str(repo), *args])
 
 
-def _load_reading_guides(repo: Path, commit: str, statements: dict[str, str]) -> dict[str, dict]:
+def _load_reading_guides(repo: Path, commit: str, nodes: list[dict]) -> dict[str, dict]:
     """Keep guides fresh at this edition and byte-bound to their cited commit."""
+    statements = {node["id"]: node["statement"] for node in nodes}
     guides: dict[str, dict] = {}
     paths = _git(repo, "ls-tree", "-rz", "--name-only", commit, "--", READING_GUIDES)
     for path in paths.decode().split("\0"):
@@ -38,7 +39,11 @@ def _load_reading_guides(repo: Path, commit: str, statements: dict[str, str]) ->
         guide = json.loads(_git(repo, "show", f"{commit}:{path}"))
         claim_id = guide["claim_id"]
         references = []
-        if claim_id not in statements or statements[claim_id] != guide["statement_sha256"]:
+        statement = statements.get(claim_id)
+        if (
+            statement is None
+            or hashlib.sha256(statement.encode("utf-8")).hexdigest() != guide["statement_sha256"]
+        ):
             print(f"{claim_id} guide needs review after a statement change", file=sys.stderr)
             continue
         cited_revision = guide.get("source_revision", "")
@@ -135,8 +140,7 @@ def build_reader_site(repo: Path, revision: str, out: Path, *, site_root: bool =
             workspace_root=snapshot, manifest_path=snapshot / pilot_manifest,
             out_root=publish / "pilot", edition_label=commit,
         ).unwrap()
-        statements = {node["id"]: node["statement_sha256"] for node in model["nodes"]}
-        model["reading_guides"] = _load_reading_guides(repo, commit, statements)
+        model["reading_guides"] = _load_reading_guides(repo, commit, model["nodes"])
         model["source_base_href"] = f"https://github.com/dbccpage/omega_codex/blob/{commit}/"
         model["pilot_pages"] = [pilot_reader_links(commit, claim) for claim in pilot.pages]
         shutil.move(snapshot / "atlas", publish / "atlas")

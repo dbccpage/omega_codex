@@ -22,6 +22,11 @@ from apps.codex_search.atlas.domain.services import (
 from apps.codex_search.atlas.domain.services.dag_v2_reader import Atlas25CustodyReport
 
 
+GUIDED_STATEMENT = "No Boolean assignment satisfies a = b, b = c, and c ≠ a."
+GUIDED_HASH = hashlib.sha256(GUIDED_STATEMENT.encode("utf-8")).hexdigest()
+GUIDED_NODE = {"id": "DER-52", "statement": GUIDED_STATEMENT, "statement_sha256": GUIDED_HASH}
+
+
 def _git(repo: Path, *args: str) -> str:
     return subprocess.check_output(["git", "-C", str(repo), *args], text=True).strip()
 
@@ -49,49 +54,56 @@ def _guide_repo(
     guide_dir = repo / "apps/codex_search/atlas/reading_guides"
     guide_dir.mkdir(parents=True)
     guide = {
-        "claim_id": "DER-49", "statement_sha256": "s" * 64,
+        "claim_id": "DER-52", "statement_sha256": GUIDED_HASH,
         "source_revision": historical if source_revision is None else source_revision,
         "sources": [{"path": "dag/source.md", "sha256": hashlib.sha256(
             source.read_bytes() if expected is None else expected).hexdigest(),
             "start_line": span[0], "end_line": span[1]}],
         "prose": {"title": "Fixture prose"}, "math": {"title": "Fixture math"},
     }
-    (guide_dir / "der-49.json").write_text(json.dumps(guide), encoding="utf-8")
+    (guide_dir / "der-52.json").write_text(json.dumps(guide), encoding="utf-8")
     return repo, historical, _commit(repo)
 
 
 def test_guide_rejects_current_digest_attached_to_different_historical_bytes(tmp_path: Path) -> None:
     repo, historical, current = _guide_repo(tmp_path, after=b"Changed first line\nSecond line\n")
     assert _git(repo, "show", f"{historical}:dag/source.md") != _git(repo, "show", f"{current}:dag/source.md")
-    assert _load_reading_guides(repo, current, {"DER-49": "s" * 64}) == {}
+    assert _load_reading_guides(repo, current, [GUIDED_NODE]) == {}
 
 
 def test_guide_also_rejects_stale_current_source_with_valid_historical_digest(tmp_path: Path) -> None:
     original = b"First line\nSecond line\n"
     repo, _, current = _guide_repo(tmp_path, after=b"New first line\nSecond line\n", expected=original)
-    assert _load_reading_guides(repo, current, {"DER-49": "s" * 64}) == {}
+    assert _load_reading_guides(repo, current, [GUIDED_NODE]) == {}
 
 
 def test_guide_preserves_verified_prior_commit_and_span_when_current_bytes_match(tmp_path: Path) -> None:
     repo, historical, current = _guide_repo(tmp_path)
-    guide = _load_reading_guides(repo, current, {"DER-49": "s" * 64})["DER-49"]
+    guide = _load_reading_guides(repo, current, [GUIDED_NODE])["DER-52"]
     assert historical != current
     assert guide["sources"][0]["revision"] == historical
     assert (guide["sources"][0]["start_line"], guide["sources"][0]["end_line"]) == (1, 2)
     assert guide["prose"]["title"] == "Fixture prose"
 
 
+def test_guide_rejects_changed_statement_with_unchanged_cached_digest(tmp_path: Path) -> None:
+    repo, _, current = _guide_repo(tmp_path)
+    assert "DER-52" in _load_reading_guides(repo, current, [GUIDED_NODE])
+    changed = {**GUIDED_NODE, "statement": "Some Boolean assignment satisfies all three windows."}
+    assert _load_reading_guides(repo, current, [changed]) == {}
+
+
 @pytest.mark.parametrize("span", [(0, 1), (2, 1), (1, 3), (True, 2), (1, True), (1.0, 2), ("1", 2)])
 def test_guide_rejects_invalid_or_noninteger_spans(tmp_path: Path, span: tuple) -> None:
     repo, _, current = _guide_repo(tmp_path, span=span)
     with pytest.raises(ValueError, match="Invalid source span"):
-        _load_reading_guides(repo, current, {"DER-49": "s" * 64})
+        _load_reading_guides(repo, current, [GUIDED_NODE])
 
 
 @pytest.mark.parametrize("revision", ["HEAD", "a" * 40])
 def test_guide_requires_an_available_immutable_commit(tmp_path: Path, revision: str) -> None:
     repo, _, current = _guide_repo(tmp_path, source_revision=revision)
-    assert _load_reading_guides(repo, current, {"DER-49": "s" * 64}) == {}
+    assert _load_reading_guides(repo, current, [GUIDED_NODE]) == {}
 
 
 def _standalone_reader() -> str:

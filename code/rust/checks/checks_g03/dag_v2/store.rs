@@ -2,7 +2,7 @@
 
 use crate::dag_v2::hash::{fs_stem, shard_prefix};
 use crate::dag_v2::model::{
-    ArtifactLocator, DagNodeV2, EdgeTermsDoc, EdgeTransitionV2, GateError, ManifestV2, SubjectSystemDef,
+    DagNodeV2, EdgeTermsDoc, EdgeTransitionV2, GateError, ManifestV2, SubjectSystemDef,
     VerifyOptions, VocabularyEntry,
 };
 use std::collections::{BTreeMap, BTreeSet};
@@ -474,8 +474,7 @@ pub fn load_store(reader: &dyn StoreReader, opts: &VerifyOptions) -> Result<Load
         }
     }
 
-    let mut relocations = load_receipt_relocations(reader)?;
-    retain_current_rust_paths(reader, &nodes, &mut relocations);
+    let relocations = load_receipt_relocations(reader)?;
 
     Ok(LoadedStore {
         manifest,
@@ -488,52 +487,6 @@ pub fn load_store(reader: &dyn StoreReader, opts: &VerifyOptions) -> Result<Load
         relocations,
         load_errors,
     })
-}
-
-// Current files introduced after the inventories were frozen have no move row.
-// Keep their spelling while the unchanged locator verifier checks their bound bytes.
-fn retain_current_rust_paths(
-    reader: &dyn StoreReader,
-    nodes: &BTreeMap<String, (String, DagNodeV2)>,
-    relocations: &mut BTreeMap<String, String>,
-) {
-    let mut paths = BTreeSet::new();
-    let mut current_paths = BTreeSet::new();
-    let mut receipts = BTreeSet::new();
-    for (_, node) in nodes.values() {
-        for artifact in &node.artifacts {
-            if let ArtifactLocator::RustCheck { file, receipt_path, .. } = artifact {
-                paths.extend(file.iter().cloned());
-                receipts.extend(receipt_path.iter().cloned());
-            }
-        }
-    }
-    for receipt in receipts {
-        // Malformed and unreadable receipts remain failures in the locator verifier.
-        if let Ok(bytes) = reader.read_repo_bytes(&receipt) {
-            if let Ok(value) = serde_json::from_slice::<serde_json::Value>(&bytes) {
-                for key in ["bound_sha256", "file_sha256"] {
-                    if let Some(bound) = value.get(key).and_then(serde_json::Value::as_object) {
-                        paths.extend(bound.keys().cloned());
-                        // Versioned current receipts name current inputs, including absent ones.
-                        // A stale old-spelling shadow must never substitute for a lost current input.
-                        if receipt.starts_with("dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/") {
-                            current_paths.extend(bound.keys().cloned());
-                        }
-                    }
-                }
-            }
-        }
-    }
-    for path in paths {
-        if path.starts_with("code/rust/checks/")
-            && validate_safe_rel_path(&path).is_ok()
-            && !relocations.contains_key(&path)
-            && (current_paths.contains(&path) || reader.repo_file_exists(&path))
-        {
-            relocations.insert(path.clone(), path);
-        }
-    }
 }
 
 fn load_receipt_relocations(reader: &dyn StoreReader) -> Result<BTreeMap<String, String>, GateError> {

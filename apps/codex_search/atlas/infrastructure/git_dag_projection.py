@@ -94,7 +94,12 @@ class GitDagProjection:
         self.manifest = self.json("dag/v2/manifest.json")
         if self.manifest.get("migrated_from_v1_sha256") != self.dag_sha256:
             raise ValueError("DAG v2 manifest does not bind the committed v1 graph")
-        self.v2 = {v["id"]: v for v in self.records("dag/v2/nodes/")}
+        self.v2 = {}
+        for node in self.records("dag/v2/nodes/"):
+            identifier = node["id"]
+            if identifier in self.v2:
+                raise ValueError(f"Duplicate DAG v2 node ID: {identifier}")
+            self.v2[identifier] = node
         if set(self.v2) != set(self.nodes):
             raise ValueError("DAG v1 and v2 claim catalogs differ")
         for identifier, node in self.v2.items():

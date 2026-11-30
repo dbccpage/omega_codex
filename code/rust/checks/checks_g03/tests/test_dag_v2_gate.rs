@@ -1928,6 +1928,16 @@ fn receipt_relocation_maps_reject_cycles_and_unsafe_destinations() {
 
 #[test]
 fn new_current_rust_files_need_no_historical_move_row_and_still_require_identical_bytes() {
+    for (edition, historical) in [
+        ("v2", false),
+        ("v3", false),
+        ("before_derivation_source_layout", true),
+    ] {
+        check_rust_receipt_inputs(edition, historical);
+    }
+}
+
+fn check_rust_receipt_inputs(edition: &str, historical: bool) {
     let (mut mem, opts) = base_memory_fixture();
     let current = "code/rust/checks/checks_g03/tests/test_new_current.rs";
     let helper = "code/rust/checks/checks_g03/tests/support/current_custody.rs";
@@ -1935,8 +1945,8 @@ fn new_current_rust_files_need_no_historical_move_row_and_still_require_identica
     let helper_bytes = "// current helper\n";
     mem.insert_repo_text(current, source);
     mem.insert_repo_text(helper, helper_bytes);
-    let receipt_path = "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/new_current_receipt.json";
-    mem.insert_repo_text(receipt_path, serde_json::json!({
+    let receipt_path = format!("dag/derivations/integration/verification/evidence/gated_execution_receipts/current/{edition}/new_current_receipt.json");
+    mem.insert_repo_text(&receipt_path, serde_json::json!({
         "schema": "omega_codex.gated_execution_receipt/2",
         "exit_code": 0, "result": "PASS", "tests_run": 1,
         "failures": 0, "errors": 0, "skipped": 0,
@@ -1950,7 +1960,7 @@ fn new_current_rust_files_need_no_historical_move_row_and_still_require_identica
     node.artifacts.push(ArtifactLocator::RustCheck {
         role: "rust_check".to_string(), crate_name: "checks_g03".to_string(),
         target: "test:test_new_current".to_string(), test_name: None,
-        file: Some(current.to_string()), receipt_path: Some(receipt_path.to_string()),
+        file: Some(current.to_string()), receipt_path: Some(receipt_path),
         bound_sha256: None, correspondence_status: None,
     });
     put_node(&mut mem, &node);
@@ -1960,5 +1970,10 @@ fn new_current_rust_files_need_no_historical_move_row_and_still_require_identica
     mem.repo_files.remove(helper);
     let old_shadow = "code/rust/src/checks/checks_g03/tests/support/current_custody.rs";
     mem.insert_repo_text(old_shadow, helper_bytes);
-    assert!(check_failed(&verify_store(&mem, &opts), GateCheckId::RustReceiptValid));
+    let report = verify_store(&mem, &opts);
+    if historical {
+        assert_eq!(report.status, GateStatus::Pass);
+    } else {
+        assert!(check_failed(&report, GateCheckId::RustReceiptValid), "{edition}");
+    }
 }

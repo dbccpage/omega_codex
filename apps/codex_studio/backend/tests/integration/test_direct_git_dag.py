@@ -117,6 +117,23 @@ def _source(tmp_path: Path) -> tuple[Path, str]:
     return repo, _git(repo, "rev-parse", "HEAD")
 
 
+@pytest.mark.parametrize("gate_status", ["LEGACY_UNATTESTED", "OWED"])
+def test_dry_run_rejects_duplicate_v2_node_id(tmp_path: Path, gate_status: str) -> None:
+    repo, revision = _source(tmp_path)
+    sync = PostgresGitDagSync("")
+    baseline = sync.sync(repo, revision, dry_run=True)
+    assert (baseline["claims"], baseline["writes"]) == (2, 0)
+
+    duplicate = json.loads((repo / "dag/v2/nodes/00/der-02.json").read_bytes())
+    duplicate["gate_status"] = gate_status
+    _write(repo, "dag/v2/nodes/ff/duplicate.json", duplicate)
+    _git(repo, "add", "dag/v2/nodes")
+    _git(repo, "-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
+         "commit", "--no-gpg-sign", "-qm", "Duplicate DER-02")
+    with pytest.raises(ValueError, match="Duplicate DAG v2 node ID.*DER-02"):
+        sync.sync(repo, "HEAD", dry_run=True)
+
+
 @pytest.fixture
 def direct_store(clean_corpus_engine):
     dsn = clean_corpus_engine.url.render_as_string(hide_password=False).replace(
