@@ -167,7 +167,7 @@ def run_checks() -> list[tuple[bool, str]]:
     out.append((inf_mean_ok, "X1: infinite-mean diagonal witness preserves dense domain and 1-2^{-N} mass"))
     out.append((nonunif_ok, "X1: f_N(L) = N/(L+N) tends to 0 at fixed N while sup_N f_N(L) = 1"))
 
-    # 25-27. X2: Two-cutoff (L, K), [P_clock, P_Q] != 0, and spectral Markov rank bound
+    # 25-27. X2: Two-cutoff (L, K), [P, Q] != 0 in the matrix example, and spectral Markov rank bound
     clock_only = [
         sum(2 * (2 * ell + 1) for _k in range(1, 7) for ell in range(2, L_cut + 1))
         for L_cut in (4, 8, 16, 32)
@@ -187,7 +187,7 @@ def run_checks() -> list[tuple[bool, str]]:
     Q_proj = [[Fraction(1, 2), Fraction(1, 2)], [Fraction(1, 2), Fraction(1, 2)]]
     PQ = mm(P_proj, Q_proj)
     QP = mm(Q_proj, P_proj)
-    out.append((PQ != QP and mm(PQ, PQ) != PQ and [list(r) for r in zip(*PQ)] != PQ, "X2: noncommuting [P_clock, P_Q] != 0 produces non-projector product"))
+    out.append((PQ != QP and mm(PQ, PQ) != PQ and [list(r) for r in zip(*PQ)] != PQ, "X2: noncommuting [P, Q] != 0 in the matrix example produces non-projector product"))
 
     lam = [Fraction(0), Fraction(1), Fraction(1), Fraction(4), Fraction(4)]
     Lambda = Fraction(4)

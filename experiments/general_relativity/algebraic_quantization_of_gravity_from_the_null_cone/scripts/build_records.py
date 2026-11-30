@@ -32,7 +32,7 @@ from apps.codex_papers.domain.models.paper_typing import (
 
 REL_DIR = "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone"
 NS = uuid.UUID("7f3b8c90-9f5c-4c36-8a2b-1c82b6f4e901")
-CRITICAL_CLAIM_IDS = frozenset({"C7b", "C7", "C8", "C9", "C10", "C11", "C12", "C13", "C14"})
+CRITICAL_CLAIM_IDS = frozenset({"C7b", "C7", "C8", "C9", "C10", "C11", "C11a", "C12", "C13", "C14"})
 
 
 def sha(rel: str) -> str:
@@ -136,11 +136,21 @@ def build_typed_payload(dag: dict, receipt: dict | None = None) -> dict:
                 if c["kind"] == "lean"
                 else f"{REL_DIR}/8_checks.py#{c['check']}"
             )
+            method = "lean_kernel" if c["kind"] == "lean" else "finite_test"
+            if c["check"] == "schwarzschild_saddle_source_passages":
+                method = "citation_review"
+                ev_loc = f"{REL_DIR}/3_paper.pdf#page=48"
+                ev_sha = pdf_sha
             ev = ReviewEvidence(
                 locator=ev_loc,
                 sha256=ev_sha,
-                method="lean_kernel" if c["kind"] == "lean" else "finite_test",
-                scope=c["rests_on"],
+                method=method,
+                scope=(
+                    c["rests_on"] + ". Execution checks cited passages and diagnostics only. "
+                    "Assessment of the gravitational argument is a source-based judgment."
+                    if c["layer"] in {"target_audit_claim", "application_condition"}
+                    else c["rests_on"]
+                ),
             )
             # Bind to the exact claim_content_sha256 recorded at check execution time so
             # subsequent edits to 2_dag.json become STALE until 8_checks.py --emit-receipt reruns.
@@ -216,23 +226,23 @@ def build_claim_dag_records(dag: dict) -> list[dict]:
         {
             "type": "node",
             "id": "obl_uv_clock_domain",
-            "title": "Construct closed limiting clock form and uniform bound beyond finite L and fn. 18 in (4.22)/(5.16)",
+            "title": "Establish Gaussian overlap with the limiting clock support as field cutoffs are removed",
             "kind": "obligation",
             "artifact": None,
-            "scope": "Addresses C7b: finite-L scope in App. C.2, fn. 18 heuristic, and non-uniform regulator decay.",
+            "scope": "C7b distinguishes the monotone limit (C.13) from the noncommuting state estimate in Footnote 18.",
         },
         {
             "type": "node",
             "id": "obl_angular_focusing_projector",
-            "title": "Prove App. D.3 transverse-focusing bound Q[h] (D.40) controls full clock-projected space (5.2)",
+            "title": "Determine the spectral consequences of the independent Appendix D.3 focusing check",
             "kind": "obligation",
             "artifact": None,
-            "scope": "Addresses C7: [P_clock, P_Q] != 0 and spectral Markov rank bound on orthogonal high-l states.",
+            "scope": "C7 separates classical angular concentration in (D.50)-(D.55) from spectral bounds for the clock.",
         },
         {
             "type": "node",
             "id": "obl_diamond_finite_dim",
-            "title": "Establish boost-cut commutativity of P_D at S and closed cycle-gluing convergence for dim H_D < oo",
+            "title": "Establish compatible gluing of projected data under a relative boost and convergence of closed cycles",
             "kind": "obligation",
             "artifact": None,
             "scope": "Addresses C8/C8a without presupposing Tr(exp(-s)) < oo (already equivalent to dim H_D < oo).",
@@ -248,15 +258,15 @@ def build_claim_dag_records(dag: dict) -> list[dict]:
         {
             "type": "node",
             "id": "obl_hadamard_counterterms",
-            "title": "Specify full graviton tensor prescription in (6.13), Ward/Bianchi, and map S(ker E^(1)) <= ker E^(1)",
+            "title": "Specify the conserved renormalized coincident graviton tensor in (6.13)",
             "kind": "obligation",
             "artifact": None,
-            "scope": "Addresses C13: extends App. D.2 p. 71 subtraction beyond scalar [63] and identifies smearing map S.",
+            "scope": "C13 asks which finite local terms yield a conserved tensor after Appendix D.2 subtraction.",
         },
         {
             "type": "node",
             "id": "obl_appendix_e3_axiom5",
-            "title": "Independently discharge Lorentzian Axiom 5 (E.17)-(E.18) and closure identity (E.15a) in Appendix E.3",
+            "title": "Identify the earlier dimension, trace and closure results used in Appendix E.3",
             "kind": "obligation",
             "artifact": None,
             "scope": "Addresses C14: Appendix E.3 inherits unresolved obligations (5.39c), (5.45), and single-boundary closure.",
@@ -307,7 +317,7 @@ def build_claim_dag_records(dag: dict) -> list[dict]:
                 "scalar": "Exact rationals (SymPy/Fraction/Lean 4 Nat-Int) and IEEE-754 quadrature cross-checks to 1e-10",
                 "quotient": "Modulo pure-state extension and fixed-resolution regulator L",
                 "positivity": "Cauchy-Schwarz, positive DeWitt metric (4.21c), and PSD Schur complements verified",
-                "composition": "26 layered claims compose via depends_on into 6 goals in 2_dag.json",
+                "composition": f"{len(dag['claims'])} layered claims compose via depends_on into {len(dag['goals'])} goals in 2_dag.json",
                 "availability": "8_checks.py, 7_paper_rewritten_checks.py, and 8_proofs.lean run locally offline",
             },
             "scope": "Finite/symbolic verification of local calculations, bounded countermodels, and custody joins.",
@@ -320,8 +330,8 @@ def build_claim_dag_records(dag: dict) -> list[dict]:
             "to": "obl_uv_clock_domain",
             "kind": "open_obligation",
             "owner": None,
-            "input_contract": "Un-normal-ordered (4.22), finite-L App. C.2, and fn. 18 heuristic (5.16)",
-            "output_contract": "Closed densely defined limiting clock operator and uniform noncommuting bound",
+            "input_contract": "Clock on M in (C.11)-(C.14), finite-mode Wigner estimate and Footnote 18",
+            "output_contract": "Gaussian support estimate after removing angular and radial cutoffs",
             "oracle": lean_oracle,
             "negative_control": "zero_point_angular_sum_diverges, infinite_mean_finite_cutoff_mass, and f_N(L)=N/(L+N) witness",
             "premises": None,
@@ -335,12 +345,12 @@ def build_claim_dag_records(dag: dict) -> list[dict]:
             "to": "obl_angular_focusing_projector",
             "kind": "open_obligation",
             "owner": None,
-            "input_contract": "Clock-only projector P_D (5.2) vs App. D.3 focusing bound (D.40)",
-            "output_contract": "Full-space transverse-focusing control or joint clock-and-focusing form domain",
+            "input_contract": "Independent one-loop focusing bound and nonlinear classical concentration estimates",
+            "output_contract": "Quantum spectral consequences, if any, for the actual clock",
             "oracle": lean_oracle,
-            "negative_control": "two_cutoff_mode_cost_bounds, [P_clock, P_Q] != 0, and spectral_markov_rank_bound",
+            "negative_control": "Model two-cutoff counts, generic noncommuting projections and conditional spectral Markov rank bound",
             "premises": None,
-            "scope": "Upstream transverse-focusing obligation on H_D (C7).",
+            "scope": "Independent diagnostic C7. The main cycle argument C8 has separate hypotheses.",
             "added_since_baseline": False,
         },
         {
@@ -351,26 +361,11 @@ def build_claim_dag_records(dag: dict) -> list[dict]:
             "kind": "open_obligation",
             "owner": None,
             "input_contract": "Non-trivial limiting clock space H_D in (5.19)",
-            "output_contract": "Boost-cut commutativity and cycle-gluing finiteness dim H_D < oo in (5.38)-(5.39c)",
+            "output_contract": "Compatible projected data at the boosted cut and convergence of closed cycles (5.38)-(5.39c)",
             "oracle": lean_oracle,
             "negative_control": "cycle_variance_bound_and_sign_obstruction and C8a Tr(exp(-s)) < oo iff dim H_D < oo",
             "premises": None,
             "scope": "Mathematical dependency C7b -> C8.",
-            "added_since_baseline": False,
-        },
-        {
-            "type": "edge",
-            "id": "edge_focus_to_diamond_dim",
-            "from": "obl_angular_focusing_projector",
-            "to": "obl_diamond_finite_dim",
-            "kind": "open_obligation",
-            "owner": None,
-            "input_contract": "Transverse high-l occupation control on H_D",
-            "output_contract": "Finite-dimensional bounded-area diamond Hilbert space H_D",
-            "oracle": lean_oracle,
-            "negative_control": "spectral_markov_rank_bound in 8_proofs.lean",
-            "premises": None,
-            "scope": "Mathematical dependency C7 -> C8.",
             "added_since_baseline": False,
         },
         {
@@ -396,9 +391,9 @@ def build_claim_dag_records(dag: dict) -> list[dict]:
             "kind": "open_obligation",
             "owner": None,
             "input_contract": "App. D.2 p. 71 local subtraction for (6.14) and tangent modes in (6.6)-(6.12)",
-            "output_contract": "Full graviton tensor prescription in (6.13), Ward/Bianchi, and S(ker E^(1)) <= ker E^(1)",
+            "output_contract": "Full graviton tensor or reduced-phase-space prescription with finite terms satisfying Ward/Bianchi",
             "oracle": None,
-            "negative_control": "S(ker L) <= ker L without [L, S] = 0 vs non-kernel-preserving filter in 8_checks.py",
+            "negative_control": "Generic spacetime filter matrices illustrate kernel preservation only. They do not test gravitational conservation.",
             "premises": None,
             "scope": "Semiclassical backreaction obligation in Section 6.2 (C13).",
             "added_since_baseline": False,
