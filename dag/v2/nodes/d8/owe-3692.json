@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16614. Recovered claim (medium value): demands C (grow w d) = filter of new pairs (d,e), e in w.data, followed by demands C w; growth loses no demand. Legacy source: research/standing_commitment/lean/StandingCommitment/Commitment.lean:demands_grow, demands_persist_under_growth, satB_grow. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sc-demands-grow; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8b5c25d8da4f35c8649e5b52876d028b8beee0bc59045264f1611860cd2011d1",

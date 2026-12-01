@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For distributions pa on n points and pb on m points, every coupling w of (pa,pb) satisfies max(0, pa_i + pb_j - 1) <= w_ij <= min(pa_i, pb_j). Both bounds are attained by some coupling. More generally, for the triple caps used in the Fine construction, t lies in [max(0,u+v-w), min(u,v)]. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/frechet-bounds; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b5ee250c1cec29f2445d122d69e0f4d4006646af4f7e3d3eae14628dc80374cf",

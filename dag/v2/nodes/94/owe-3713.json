@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Sharp = Sufficient (observer's merges imply actor's) and Consistent (observer's separations imply actor's); independent: [[0]] on 2 points sufficient-not-sharp, and a converse witness. Legacy source: research/two_theorems/lean/ResearchTwoTheorems/Sufficiency.lean:sharp_iff_sufficient_and_consistent, sufficient_not_sharp, consistent_not_sufficient, sufficient_consistent_independent. Listed in the legacy claim map legacy_2026-11-09/L57-research-24.map.json as L57-research-24/sharp-iff-sufficient-consistent; main carries only a special case or weaker form (DER-167). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7017585657f0cbf87788a29def8a7445790036dc5ede33c1026341f958affb37",

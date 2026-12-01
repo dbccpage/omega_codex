@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Declared grammar (carrier<=3, <=3 edges, 6 laws, stores, flags): 120,640 candidates; least mu_additive_atoms cost for collapse_fails_law is 5; 4 minima in 2 iso classes (irreflexive, asymmetric). Legacy source: research/thinghood/thing.py:minimality_report; receipts/thing.json:minimality. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/th-min-thing; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b9734578809eab76296fc0e0b5904e79c08a1ef6a373ecd7c71d1dbe6a112dbe",

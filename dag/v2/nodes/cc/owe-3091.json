@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Rust result registered at DER-16372. Native Lean discharge remains open. Recovered claim (medium value): Shannon, relative, Renyi (integer order), min, joint, conditional and total-correlation entropies of rational distributions are exact Q-linear combinations sum gamma_q ln q over primes q. Two such forms are equal as real numbers iff their coefficient vectors are equal, because the ln of the primes are Q-linearly independent by unique factorisation. Order between forms is decided by certified enclosures, or refused (SignUndecided). Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/logform-entropy-equality; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "00ead419684adbe64b22a5df55cee965d7321482e4055224936b6f1120408c01",

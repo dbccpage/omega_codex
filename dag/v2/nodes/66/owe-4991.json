@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-34991. Recovered claim (low value): Gate claims d(x,im C)=||x-Cx||_1 for idempotent C. False in general: C(x,y)=(x+y,0) is idempotent, x=(0,1) gives ||x-Cx||_1=2 but L1 distance to im C=span(1,0) is 1. Legacy source: operads/skills/goo-quotient-general-factor-uniqueness-gate/SKILL.md:The single rule. Listed in the legacy claim map legacy_2026-11-10/PFP-09.map.json as PFP-09/idempotent-residual-not-l1-distance; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6cc01cfab4f268b24d784615bf77c49d0ab84aa79e4fd21db9915b10b547cc56",

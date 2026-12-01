@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Given unitary X', Z' with Z'X' = omega X'Z', X'^d = Z'^d = I on C^d, a unit seed v with Z'v = v determines the intertwiner U with X' = U X U*, Z' = U Z U* by U e_k = X'^k v; the reconstruction is refused for a rescaled seed, a wrong eigenvector, (Z', Z'), the identity as seed, the wrong period -X (since (-X)^3 = -I), a wrong-eigenvalue seed in d = 2, and the doubled representation on C^4. Checked exactly in d = 6 with a non-monomial rational rotation (3/5, -4/5; 4/5, 3/5) and in d = 3. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/weyl-intertwiner-reconstruction; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "83828b651e95eb9298ef52b736268b68bd98004e5674e0cac281fc50a63820a6",

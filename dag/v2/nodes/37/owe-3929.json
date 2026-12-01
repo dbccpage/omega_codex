@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Appendix Y joint supports. Isolated-cost-peak model: channels A and B cost 1, C costs 3. State 0 reads (e,e,e) and state 1 reads (e,-e,e+10), with e in [-1,1]. Sampling only the segment endpoints gives fixed cost 2, but the true cost is 3, because A and B collide at the interior point e = 0. Y.6 exact costs: shared_error (2,2), isolated_collision none, parity (2,2), isolated_cost_peak (3,3). Shared-noise twin (TFQM wdp_appx_joint_support): answer 0 on (e,e) and answer 1 on (e+1, e-1), e in [-1,1]. The 10-world sampler gives fixed = adaptive = 2, with a 4-world segment lower bound. The joint report (0,0) certifies answer 0, but the product of marginal intervals admits both answers there, and (0,1) lies in the marginal box of answer 0 without being a realizable joint report. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/joint-support-endpoint-sampling; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3fa59d307d26dee1fa2db4d324cf956c340efc32495b5d69dea4059ac35201af",

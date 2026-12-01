@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "DER-26344. On the labelled C5 fixture the local-complement sequence [2,4,3,1,0] reaches the specified relabelling. The reachability and closure checks give exactly 132 orbit states. LC preserves cut rank because crossing rows or columns change only by elementary additions. Recovered claim (low value): The hidden \"isomorphism trap\" C5 vs relabel i->2i is LC-equivalent: sequence [2,4,3,1,0] replays exactly (orbit size 132 contains it); no cut-rank separation exists. Legacy source: workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_poison_02_isomorphism_trap_c5.json; generate_cases.py:221. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c024-c5-trap-actually-equivalent; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6e9de9e4fd6522c6179c05c9dcd9c024a18c35c0c66bb9e6feb09ca7e67c9df5",

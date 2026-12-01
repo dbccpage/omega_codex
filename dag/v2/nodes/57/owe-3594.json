@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16831. Recovered claim (medium value): For quarter-turns R_yz, R_xz in SO(4) (integer matrices), U=R_yz R_xz R_yz^T R_xz^T != I (U e0 = e2) although exponent sum is 0; U times the reversed commutator = I. Legacy source: education/004_oepfp/curriculum/200_intermediates/notebooks/lesson_200_10_holonomy_on_directed_graphs.ipynb. Listed in the legacy claim map legacy_2026-11-10/PFP-01.map.json as PFP-01/so4-commutator-holonomy; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "af4a723f377407cbe2a6871b2dd03c3eb9924efc023aaf0908632886ede76e4f",

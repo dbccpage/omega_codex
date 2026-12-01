@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): For a finite-dimensional realizable defect space Y, soundness gives a finite C with I(s) <= C max_a J^a(s); C = 1/min{p(w): w in Y, |w|_1=1}, and C=1 if Y={0}. Legacy source: papers/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md:§4 (LGR-T5B). Listed in the legacy claim map legacy_2026-11-10/LGGR-02.map.json as LGGR-02/finite-dim-recovery-constant; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "98629ffd18c0067b40e1d051c569db50ce08412c546eba2cace0055e5cb69bca",

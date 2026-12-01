@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16616. Recovered claim (medium value): retraction_restores_consistency: if R hits every listed conflict set and every bot derivation's support is listed, no bot derivation has support disjoint from R. Legacy source: research/x302_operational_reasoning/lean/OperationalReasoning.lean:retraction_restores_consistency. Listed in the legacy claim map legacy_2026-11-09/L57-research-25.map.json as L57-research-25/hitting-set-restores-consistency; main carries only a special case or weaker form (code/rust/src/checks/checks_g07/src/check_minimum_hitting_set_retraction.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "9d5ab1bc568a431e74962f41f43c28e9fbaf515a04b7b00a1130c750302e4772",

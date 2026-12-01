@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -44,7 +44,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16838. Recovered claim (medium value): rho = [[0,-1/4,0,0],[-1/4,1/2,0,1/4],[0,0,1/2,0],[0,1/4,0,0]] has trace 1 and v^T rho v >= 0 on every Cabello ray, but (2,1,0,0)^T rho (2,1,0,0) < 0. A frame function that is nonnegative on a finite KS ray set need not come from a state. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_python-0.map.json as qm_python-0/cabello-positivity-gap-witness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b3f62696a68ead81e93f116847880bf218f7e9f7edcb3989771953655a7c209a",

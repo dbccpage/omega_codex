@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For finite groups given by checked Cayley tables (closure, identity, inverses, associativity), the number of commuting ordered pairs equals |G| times the number of conjugacy classes; checked for seven groups including S3 (18), Q8 (40, commuting probability 5/8), D4, A4 and S4; class equation with the computed centre, commutator subgroup and abelianisation (S4/V4 has order 6); a Latin square loop with inverses that is not associative is refused. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/finite-group-commuting-pairs; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "74f3c13f22de13c7ce76d4fb3d1f32e2ed944642b0c589926a5fbca6a8dcce52",

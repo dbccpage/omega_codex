@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Trace-norm contraction under a declared channel is certified by a Heisenberg-picture witness: if W is a sign witness of Lambda(Z) and Lambda*(W) lies in the operator unit ball, then ||Lambda Z||_1 = Tr(Lambda*(W) Z) <= ||Z||_1. Depolarizing noise scales every trace-zero difference by 1-p (the generalized Gell-Mann shapes span); sampled values: 1 -> 7/10 at p = 3/10, sqrt(34)/10 -> 7 sqrt(34)/100, and sqrt(34)/10 -> sqrt(466)/90 through a Pauli channel; every difference reaches every difference of no larger trace norm by an explicit CPTP map. Listed in the legacy claim map tfqm_pfprust_2026-11-11/pfp_quantum-1.map.json as pfp_quantum-1/trace-distance-contraction-heisenberg-certificate; main carries only a special case or weaker form (trace_norm_inequalities.rs:verify_cptp_contractivity). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6201857a1eedda012090c891b7c18390ad56712597d000edb30ad7ba5dc19f8a",

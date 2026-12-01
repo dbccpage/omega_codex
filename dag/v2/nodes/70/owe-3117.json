@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-42. Recovered claim (medium value): The DER-42 statement ('establishes guarded history coherence across parallel path comparisons...') claims more than lean4/GuardedHistoryCoherence.lean carries. The Lean has local lemmas only, and its own header says the simple-connectivity argument is a written proof. Listed in the legacy claim map tfqm_pfprust_2026-11-11/finite_automata-0.map.json as finite_automata-0/der42-statement-overstates; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "83f80a0b08df7eca5040e8be3f0dc4a24727b827214b5f879bd6a2b4ba75cae4",

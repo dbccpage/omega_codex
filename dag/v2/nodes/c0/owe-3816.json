@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For finite sets W (supply), D (demands met) and B (new supply), |(W \\ D) ∪ B| = |W| - |D| + |B| iff |D \\ W| = |(W \\ D) ∩ B|. As a special case, the count s - d + b is exact when D ⊆ W and B is disjoint from W \\ D. Listed in the legacy claim map tfqm_pfprust_2026-11-11/genesis_computation-0.map.json as genesis_computation-0/demand-accounting-set-criterion; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "89a384c8c50ce2c8ed261d684ec401c3be992996eb826ce8437136f41b552764",

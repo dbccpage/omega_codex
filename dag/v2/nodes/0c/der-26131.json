@@ -22,7 +22,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -44,7 +44,7 @@
   "claim_role": "countermodel",
   "code": "INTAKE-RESULT-6131",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The typed-column relation can be empty while all functional and compatibility clauses hold and the claimed join replays. Exactly one type per bound variable requires a total column-typing term.",
   "statement_sha256": "7c57b77de5bd127c40c48dc15b627389694bab289965fa5f27c3521e2f06949c",

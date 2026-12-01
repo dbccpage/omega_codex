@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16616. Recovered claim (medium value): direct_contradiction_conflict_set and valuation_contradiction_conflict_set: derivations of f and notF f (or eqVal x v1, eqVal x v2 with v1!=v2) yield DerivTree bot with support s1++s2. Legacy source: research/x302_operational_reasoning/lean/OperationalReasoning.lean:valuation_contradiction_conflict_set. Listed in the legacy claim map legacy_2026-11-09/L57-research-25.map.json as L57-research-25/conflict-sets; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "30b01e93dd892ca13093f4a508357cb902c084d95ae985079057fa1a307cb423",

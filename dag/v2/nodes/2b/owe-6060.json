@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36060. Recovered claim (low value): demo_meron_2d_benchmark 24/24 wire/opcode/exact-match rates come from generate_mock_model_response copying the expected wire, constant latencies; not a model measurement. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/paper.md:Higher-dimensional meron cluster demonstrations; paper_change_log.md:0.2.0. Listed in the legacy claim map legacy_2026-11-10/PFP-22.map.json as PFP-22/meron-benchmark-offline-mock; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "fb7d5bec5622e55b4485e337338b5a3cb5993025b856c4bdedb87767d4db8fce",

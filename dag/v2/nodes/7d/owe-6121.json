@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): A release manifest links every in-scope claim to a test or one of four obligation kinds; frontier = claims with no test; no self-certification or authority effect. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/scoped_release/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/scoped-release; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "1d190bf69724345f11da29bace83b83d999537900c343cba45df39ef43ee881c",

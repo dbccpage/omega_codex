@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): On Q^2 the binary ray function f(v)=1 on a chosen half of each orthogonal pair (v, v-perp), extended scale-invariantly, satisfies f(v)+f(v-perp)=1 on every orthonormal-direction frame yet has no quadratic representation f(v)=<v,Av>/<v,v>; four test rays (1,0),(0,1),(1,1),(1,2) already contradict any symmetric A. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-1.map.json as qm_rust_dag-1/gleason-d2-rational-binary-frame; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d4943767dd99707d85320f3bd5885784e32f81d0c5bad190a0338df246b4947e",

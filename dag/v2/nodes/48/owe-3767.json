@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For the 2-site, 1-bond Hubbard model with 2 Suzuki slices, r = 3/2, hs = 2, fugacity 3/2 (repulsive and attractive), the direct full-Fock transfer trace (global HS scalar removed) equals the sum over all 16 auxiliary fields of det(I + B_up) det(I + B_down), computed exactly. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/hubbard-hs-determinant-replay; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "bec19186ba55f3d003eafbd59f288b06d27be7dde965316ab5b1a1aef160153f",

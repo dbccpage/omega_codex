@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Exact fusion-ring law checker: unit, commutativity, associativity sum_e N_ab^e N_ec^d = sum_f N_bc^f N_af^d, unique dual, and Frobenius reciprocity N_ab^c = N_{a*c}^{b}. Catalog: Z_m1 x ... pointed, Ising, Fibonacci, semion, toric code, three-fermion, SU(2)_k (rank k+1 <= 32), Rep(S3). Ising sigma^{2L} path counts are [2^{L-1}, 0, 2^{L-1}]. Mutated tables are refused by the exact law they break. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-0.map.json as gauge_field-0/fusion-ring-laws-catalog; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e2b83e741ae554444a7d06b566cd49f54da6022217375d29f5ea46fb889006e0",

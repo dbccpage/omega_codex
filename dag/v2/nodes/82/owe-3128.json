@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -44,7 +44,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16800. Recovered claim (medium value): In F_2^4 with symplectic form <(x1,z1,x2,z2),(x1',z1',x2',z2')> = x1 z1' + z1 x1' + x2 z2' + z2 x2' mod 2, the 15 nonzero labels split into 5 lines of 3 elements. Each line is totally isotropic and pairwise disjoint from the others, and the union is all 15. This is the commuting-Pauli (stabiliser) skeleton of the 5 = d+1 MUBs in d = 4. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-2.map.json as mub_numbertheory-2/char2-d4-isotropic-line-partition; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "cb91d2071223b7c5145c5f38a4b8269b9e7f0518c7effd636306e48e2fcf604f",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Freudenthal 1-to-16 refinement of a 4-simplex: the 16 children are the monotone lattice paths in 2 >= x0 >= x1 >= x2 >= x3 >= 0, mapped by the barycentric map and oriented with the parent. The child volumes sum to the parent volume: an orthogonal pentatope with volume 1/24 has 16 children of volume 1/384. Also, the orthogonal pentatope has Cayley-Menger V^2 = 1/576, and the 3-4-5 triangle has CM area^2 = 36. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-0.map.json as gauge_field-0/freudenthal-refinement; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b891e7dcf78d0fa35784e420c0621df2442a2f47c52742aef162f99054de07bb",

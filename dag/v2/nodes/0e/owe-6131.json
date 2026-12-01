@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -38,7 +38,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Counterexample in DER-26131. The typed-column relation can be empty while all functional and compatibility clauses hold and the claimed join replays. Exactly one type per bound variable requires a total column-typing term. Historical obligation: Recovered claim (low value): Conjunctive queries over typed tables are translated (columns exist, one type per variable, constants typed, outputs range-restricted) and answers equal the recomputed set-semantics join. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/typed_queries/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/typed-queries; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/typed_queries/spec.py; pfp/infrastructure/tower_research/level_engine/payload/typed_queries/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "04b187c0a69f9f83cabf66607573d5b646da21ced21980cd8e9bfcfc457598a4",

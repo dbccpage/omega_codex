@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-17043. Recovered claim (low value): In no_swap_fixed_offdiag_pair the hypothesis x != y is unused: (not x, not y) != (x, y) for every (x, y) : Bool x Bool, decided. Legacy source: textbook/audit/probes/B/p2.lean; textbook/audit/modules/Bridge.md:§11.1. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-00.map.json as L57-textbook-00/swap-offdiag-hyp-unused; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ef10cd2a3eb1d5909c9afb9be73ccfb3b40de557f45d510e9fcf3ed77fb3a6af",

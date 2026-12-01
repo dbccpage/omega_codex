@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-10505. Recovered claim (medium value): gated safe step x a runs step only if safe (step x a), else keeps x; from a safe start every finite gated run stays safe. Overwrite to (true,true) is blocked on Bool x Bool. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:gated_preserves, gated_run_preserves, unsafe_overwrite_is_blocked, concrete_gate_preserves_every_word. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/gated-run-preserves-invariant; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7bb32e899a9d8941cce0a8d4efd2fc310b70573bc0849a5ef45f348070bcc5f5",

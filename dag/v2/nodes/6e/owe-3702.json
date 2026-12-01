@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31701 (run_chain). Recovered claim (medium value): Every realized deterministic tape is a Chain (x_{i+1}=nextOf x_i); [0,1,0,2] is not a Chain for any graph. Legacy source: research/target_b_dynamics/lean/RationalBounds.lean:chain_functional, twist_not_chain, non_density_witness. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/tb-chain-nondensity; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0fb607b1fb9be28e2c12ef6c42aa72776f14f8906d8c62f063474491583e2f6f",

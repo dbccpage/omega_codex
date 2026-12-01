@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): For a nonzero quaternion q over Q, the Euler-Rodrigues matrix R(q) = M(q)/N(q) (M integral when q is) lies in SO(3,Q), R(-q) = R(q), R(sq) = R(q) for s in Q*, R(ab) = R(a)R(b), and R(0) is refused; R(2,1,0,0) is the rotation about x with cos 3/5, sin 4/5. The Pauli matrix model U = aI - i(bX + cY + dZ) is multiplicative and R_jk = Tr(sigma_j U sigma_k U*)/2 equals R(q). Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/su2-so3-adjoint-cover; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "002eeec9b0d9eed129aca0d7c7983da4e8ac5a8f6a48a93fb737fe24f8a66289",

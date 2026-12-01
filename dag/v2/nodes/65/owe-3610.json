@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16418. Recovered claim (medium value): For WF w with violB w (i,j), some repair lies in repairFamily w (i,j), or w is obstructed and augmentation [i] is licensed and satisfies (i,j); budget and license are each needed. Legacy source: lean4/Derivation/Represented.lean:represented_progress,progress_needs_budget,progress_needs_license,repairFamily_sound,repairFamily_complete. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/represented-progress; main carries only a special case or weaker form (lean4/WitnessedDifference/PrimitivePassage.lean:repairFamily,two_rule,repair_exhausted). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5bd9300960b38a78daa8901da487226ee427b4b879dfa55eec2b0d1a0d70674f",

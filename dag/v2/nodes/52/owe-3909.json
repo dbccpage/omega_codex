@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For every finite Genesis regime (datum count n, form arities, instances, uniform all-tuple rules, requirements): the list of slot tuples over {hole} + Fin n with at least one hole enumerates exactly the well-formed contexts (mem_contexts); collapse of two data (equal derivability in every well-formed context) is decided by a Boolean test (collapseTest_correct); find? returns a sound separating witness, and none iff collapsed; per-datum derivability profiles are equal iff collapsed; classCount = Nat.card of the observational quotient; holding two iff classCount >= 2; uniformly ruled forms are exhausted. Listed in the legacy claim map tfqm_pfprust_2026-11-11/tfqm_other-0.map.json as tfqm_other-0/context-decision-procedure; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "20dda41b0539016c4782ff5d5963151eb5af596f80e01850b53bcf7442229427",

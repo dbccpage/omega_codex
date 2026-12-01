@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Package receipt verifier refuses {}, certificate labels, non-hex bytes and unrecomputed digest edits, but an edited receipt with recomputed digests passes; no key, no producer authentication. Legacy source: papers/pfp/003_pfp_host_admitted_failure_detectors/code/host_engine.py:verify_receipt_bytes; code/tests/test_demo_3_host.py::test_verify_receipt_bytes_rejects_forgeries_and_empty. Listed in the legacy claim map legacy_2026-11-10/PFP-16.map.json as PFP-16/receipt-verifier-digest-only; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a07f5d9fc549ee00c9dbf50cce3ad7381441e5f47d645d9ab684f81ded2ec7a2",

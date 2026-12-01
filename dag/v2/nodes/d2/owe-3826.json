@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Among 2-dimensional real algebras with a phase involution, only the complex numbers pass the U(1) selector. Conjugation is forced as the involution. Z/2 and Q8 phase groups are excluded. J^2 = -I with Z[i] embedded in M2(Z) realises the selector. Split-complex numbers (j^2 = 1) and dual numbers (e^2 = 0) fail through zero divisors (qm_062). Listed in the legacy claim map tfqm_pfprust_2026-11-11/genesis_computation-0.map.json as genesis_computation-0/u1-selector-boundary; main carries only a special case or weaker form (DER-72). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f7a94e18660c7814725f5462218da60674fd47964d25c235f4217f77e3788640",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "DER-26346. Local complementation preserves the incident neighbourhood and toggles each edge internal to it. Repeating it restores every entry. A sequence checks equivalence by replay to the exact labelled endpoint. Recovered claim (low value): Local complementation G*v complements the edges inside N(v) and fixes all others; (G*v)*v = G. A vertex sequence is an equivalence certificate, checked by replay to exact labelled equality. Legacy source: workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/reference_solver/graph.py:local_complementation; judge_packet/checkers/independent_checker.py:_local_complement_state. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c024-lc-involution-and-replay; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "1507ce4f79dc4501f6fccb11fd728e6cd3fb7c0051bc62488684f9b7c7233b46",

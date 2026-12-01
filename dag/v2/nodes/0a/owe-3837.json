@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): From a failing Schur step one can build x in Q^n with x^T A x < 0: if the k-th pivot d_k < 0 then x = L^-T e_k gives x^T A x = d_k; if a Schur complement S has S_ii = 0 and S_ij != 0 then x = e_j - t e_i with t = (S_jj + 1) / (2 S_ij) gives x^T S x = -1 < 0, lifted back through L^-T. The witness check is one rational identity (sum_ij x_i A_ij x_j = c with c < 0). Listed in the legacy claim map tfqm_pfprust_2026-11-11/linalg_homology-1.map.json as linalg_homology-1/non-psd-witness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "df6a936e667591fcf1cc2823780b10cd2583fde71eadbea8cc9ee1a1f9b96cff",

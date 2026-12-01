@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): On declared CHSH/Mermin lines: CF=max(0,2v-1) and N_min=max(0,v-1/2) against all real signed extensions, so CF=2N_min there. Legacy source: papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/NegativeMassFamilies.lean:contextual_fraction_exact, negative_mass_exact. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/family-cf-equals-2n; main carries only a special case or weaker form (DER-201). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e250699e0babdcb1e09ab0ce4c9fd37c3a723babd47fe1801911540218e66b7e",

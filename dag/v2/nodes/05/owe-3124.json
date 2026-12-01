@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -26,7 +26,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Let B_0..B_d be d+1 MUBs in C^d. Choose one unit vector from each basis and set rho = sum_b P_b - I. Then Tr rho = (d+1) - d = 1 and Tr rho^2 = (d+1) + 2*C(d+1,2)/d - 2(d+1) + d = d. Since Tr rho^2 = d > 1 = (Tr rho)^2, rho has a negative eigenvalue, so no choice is a density matrix. TFQM checks this by enumerating all 4^5 = 1024 choices for d=4 over Cyc24 and finding a negative 2x2 minor in each. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-1.map.json as mub_numbertheory-1/complete-mub-pseudodensity-identity; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0ed171e0b6a37db3d9e6267e56ff517667f229aeee2e9c034f9a547ca8cc8398",

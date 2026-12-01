@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Disjoint slots l<r: (theta o_l phi) o_{r+|phi|-1} psi = (theta o_r psi) o_l phi, incl. nullary phi; using o_r unshifted is admissible yet gives a different ordering. Legacy source: operads/tests/unit/test_planar_slot_laws.py:test_disjoint_right_slot_reindexes_after_left_splice, test_disjoint_original_slot_can_be_admissible_and_still_be_wrong. Listed in the legacy claim map legacy_2026-11-10/PFP-10.map.json as PFP-10/planar-disjoint-reindex; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ab7c93b4d11614ed5e5743fde6620eda8ec87d2ea3d4335429bb72dee932b049",

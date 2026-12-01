@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-34981. Recovered claim (low value): For 1/2-c*theta: 1/4 at theta*, 1/8 at 3theta*/2, 0 at 2theta*; a zero lower bound at an endpoint does not make the value zero; arithmetic Lean does not verify the analytic bound. Legacy source: operads/catalog/contracts/v1/instructions/adversary-proof-scope-rule.md. Listed in the legacy claim map legacy_2026-11-10/PFP-07.map.json as PFP-07/proof-scope-endpoint; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "1082f9dc64fc91e5d2fb5e468d2d1dd9aafdefb247275294df5856bbd488c1c0",

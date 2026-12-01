@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For 36 of 60 cases the sent 'Case ID' names the expected verdict; both C017 checkers import the reference solver, so they are not independent. Legacy source: papers/pfp/publication/010/claim_ledger.source.md:PFP10-26,PFP10-37. Listed in the legacy claim map legacy_2026-11-10/PFP-25.map.json as PFP-25/p010-leaked-labels-and-shared-solver; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d6480f3289c7d2ec3742e478e6d839ed75795c272ba152741044820be4236492",

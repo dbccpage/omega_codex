@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "DER-26348. The independent C025 checker calls verify_independent on complex floating-point arrays with tolerance 10⁻⁹. A positive discrepancy of 10⁻¹⁰ passes that numeric comparison. The exact projector-algebra routine is a separate function. Recovered claim (low value): The \"independent projector-algebra\" C025 checker embeds Q(zeta_m) into complex floats with tolerance 1e-9; it is not exact and not verify_mub_projector_algebra. Legacy source: workflows/tasks/certified_challenges/c025_mub_prime_power_exact/judge_packet/checkers/independent_checker.py:verify_independent (tol = 1e-9). Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c025-second-checker-float; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e5610b6648382780d413178e5cf896dbe9e2e5f36ce4319bc1984c2ad437683b",

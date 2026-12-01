@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): A rational rotation R in SO(3,Q) lifts to a rational unit quaternion iff its spinor norm class (squarefree class of the Rodrigues quaternion's norm) is 1. The lift is then +-q, with rotation_of_quaternion(q) = R. Of the 24 octahedral rotations (signed permutation matrices), exactly the 12 even ones (the tetrahedral subgroup) lift; the 12 odd ones have class 2. The class is multiplicative. The binary tetrahedral cover has order 24 and does not split. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-1.map.json as fermion_lie-1/spinor-norm-rational-lift; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "fcfc9c446a7147800a6369af2e62afa00e5a327f90b98a07f90e98b7d4a38e88",

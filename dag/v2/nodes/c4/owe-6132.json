@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36132. Recovered claim (low value): A row of Gaussian rationals has unit size iff sum a^2+b^2 = 1; (1,i) has size 2, while squaring without conjugation would give 0. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/unit_rows/lean/UnitRows.lean:pos_unit_size,own_neg_unit_size. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/unit-rows-mirror; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/unit_rows/spec.py; pfp/infrastructure/tower_research/level_engine/payload/unit_rows/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d57a83377032a90750cc7a7fddbea0251e028d116d68a8c80e63bf76d4dec784",

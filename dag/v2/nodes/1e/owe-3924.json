@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31918 (transfer, transfer_control, projected_distances). Recovered claim (low value): With C_P(x) = ||x - P x||_1 and a checked pairwise premise ||P rho - P sigma||_1 <= L ||rho - sigma||_1: C_P(rho) >= C_P(sigma) - (1 + L) ||rho - sigma||_1. A failed premise is a refusal even when the conclusion holds. Receipt E8: rho = (1,2), sigma = (1,0), P = diag(1,0), L = 1/2 gives source distance 2, projection distance 0, C_P(rho) = 2 and lower bound -3. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/projection-transfer-reverse-triangle; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "68fdc04a30ffd8feedccd2361d51a1b67847fc49f27c04c568f486fdff5cbbed",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16302. Recovered claim (high value): d = 3 over Z[omega] (omega^2 = -1 - omega, conj(a + b omega) = (a - b) - b omega). Bases: standard e_y (y in Z_3), and for each a in Z_3 the vectors v_{a,b}(x) = omega^{a x^2 + b x}, b in Z_3. In unnormalised form: <e_y,e_y'> = [y=y']; <v_{a,b},v_{a,b'}> = 3[b=b']; |<e_y,v_{a,b}>|^2 = 1; |<v_{a,b},v_{a',b'}>|^2 = 3 for a != a'. So 4 = d+1 bases with normalised overlaps 1/3 across bases. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-2.map.json as mub_numbertheory-2/qutrit-mub-zomega; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3e9dda6ab75c73f1e34bffd075c48709533e8484e2c6faa08451d47f606a8729",

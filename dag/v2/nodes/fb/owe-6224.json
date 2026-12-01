@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Exhaustive checks on [0..3], Boolean seats, <=3 seats (4369 institutions): L0, L1, L2, L3 hold; e.g. 279616 L1 cases, 48109840 L3 cases, no violation. Legacy source: research/institution_forces/model.py:l1_check. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/if-finite-checks; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f2ab25b480242b603ff70d8c4cccacc2163b00cb7a9da20aec924a87c08af43c",

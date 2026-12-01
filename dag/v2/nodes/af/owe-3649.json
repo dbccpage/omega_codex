@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Finite rectangle over bases EMPTY/L/F, seven stakes, <=4 events: first counts in {2,3,4}; native replay agrees with Python index; endpoint poison refused. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/genesis_g04_replay.py; genesis_g04_poison.py; native_genesis_g04/original/research/second_index/index.py. Listed in the legacy claim map legacy_2026-11-10/PFP-18.map.json as PFP-18/g04-index-rectangle; main carries only a special case or weaker form (DER-106 RungIso.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b51cba56459bd7b9257c27d7e125d9a7c42ddc8dd2a010a349bafdf5eee0a590",

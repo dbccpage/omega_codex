@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): In d=2 frame additivity is unconstrained beyond pairs. (i) On Q^2: f=1 if xy>0 or y=0, and f=0 if xy<0 or x=0, is {0,1}-valued, scale-invariant and sums to 1 on {(x,y),(-y,x)}; no a,b,c satisfy a x^2 + 2bxy + c y^2 = f (x^2+y^2), since (1,0),(0,1),(1,1) force b=1/2 and then (1,2) gives 3 vs 5. (ii) On Q(i)^2: f = 1 on y=0, 0 on x=0, and 1/2 otherwise is a nonnegative frame function that is not quadratic (4/5 vs 1/2 at (2,1)). Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-0.map.json as qm_rust_dag-0/d2-non-quadratic-frame-functions; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "182b0974ebc8dfcf07886235e8cf4cc1af2969b715c151035682a838a04969a4",

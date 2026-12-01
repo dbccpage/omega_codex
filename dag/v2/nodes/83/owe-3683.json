@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31683 (base_exchange_is_an_automorphism, exchange_moves_zero_to_one, keep_labels_exchange_is_an_automorphism, extra_mark_exchange_is_an_automorphism, withdrawal_moves_no_index, exchange_is_not_the_identity). Recovered claim (medium value): At retained=[a,a]: exchange [1,0] is an automorphism under base, keep_labels, extra_mark; withdrawing mark permutations moves no index; exchange != identity. Legacy source: research/side_free/lean/SideFree/Forget.lean:base_exchange_is_an_automorphism, withdrawal_moves_no_index. Listed in the legacy claim map legacy_2026-11-09/L57-research-22.map.json as L57-research-22/sf-retained-rows; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "26bd8211c29e298b307c9028514245b760f68dea0bd8c23ce9d35fe97d61edef",

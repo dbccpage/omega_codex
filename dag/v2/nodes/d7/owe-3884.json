@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): On Z[zeta_12], every mu_12-invariant readout with I3=0 and R(0)=0 is R_{A,B} = A N0 + B N1, where x xbar = N0(x) + N1(x) sqrt3. The linear part vanishes because zeta-1 is a unit, and the invariant quadratic forms make a 2-dimensional space (rank 8 of 10). R_{A,B} is positive iff A>0 and B^2<3A^2. Galois invariance (sqrt3 -> -sqrt3) selects B=0, and R_{1,1}(v+)=11 differs from R_{1,1}(v-)=3 for v+- = 2 +- sqrt3. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-0.map.json as qm_rust_dag-0/zeta12-readout-cone-galois-selection; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0d3128b25408f860f7bc2f830ee13ffb70829dcb88a9a1252ff1dc89d819148e",

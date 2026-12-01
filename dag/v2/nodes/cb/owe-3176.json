@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): RepairQuotientProblem(D in Q^{m x n}, A in Q^{m x k}, w > 0): Gamma_raw(x) = ||Dx||_{1,w} and Gamma_quot(x) = min_u ||Dx + Au||_{1,w}. They agree for every x iff D^T K_w = D^T B_w, where K_w is the weighted box and B_w the box restricted to the annihilator of im A. The checker reduces this to the 2^m sign vertices (MAX_VERTEX_ROWS = 16). For a failed vertex, a Farkas certificate (upper multipliers, annihilator, restriction) yields an explicit (x,u) with a value gap, checked by verify_value_gap. Separately, the zero tests agree iff im D intersect im A = 0 (verify_zero_test_gap). A raw descent test (D d0 = 0) and a quotient descent test (D d0 = A G) are also provided. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-0.map.json as wdp_functional-0/gamma-vertex-farkas-criterion; main carries only a special case or weaker form (DER-255:vertex_table_sufficiency). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ff728528c776fa311bd191bb9fb9e4123fe4789ea5e19cfdde7c38bc407b9e40",

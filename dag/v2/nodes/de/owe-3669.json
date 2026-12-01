@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33669. On the declared six-corner, ten-face F2 complex the mask 4262 is a cocycle whose front/back-edge cup square is outside the coboundary span. DER-16456 supplies the existing representative-change and naturality results. Recovered claim (medium value): On the 6-corner 10-patch closed surface over F2, the front/back-edge square of a test 1-cocycle has class independent of representative, is natural under a declared self-map, and is not a coboundary. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/class_operations/lean/ClassOperations.lean:pos_test_cocycles,pos_class_kept,pos_natural. Listed in the legacy claim map legacy_2026-11-10/PFP-30.map.json as PFP-30/cup-square-rp2; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0deb977615b9a286b9c0a0577298df55b8f5edfebfed770143f0772a06d8c2be",

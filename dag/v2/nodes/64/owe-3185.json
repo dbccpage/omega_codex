@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Reference SNF homology on 51 solved cases matches my independent SNF recomputation: RP2 Z/2, Klein Z+Z/2, Moore Z/p (p<=7), lens Z,Z/p,0,Z, suspended RP2 H2=Z/2, RP2+Klein H1=Z+Z/2+Z/2. Legacy source: c013_integral_homology_torsion/reference_solver/smith_normal_form.py, simplicial_homology.py; judge_packet/cases/*. Listed in the legacy claim map legacy_2026-11-10/PFP-44.map.json as PFP-44/c013-integral-homology-snf-families; main carries only a special case or weaker form (DER-253). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a7ff94c40070c99477bce8e5a1bbc08dd5541e3a64144aee56459fa4ea0a28eb",

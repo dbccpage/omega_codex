@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): At R2L no <=1-item response is valid; in ctxRegime=<3,[1],[(0,[0])]> at (1,2), [newInst 0 [2]] is a mu1 minimum and the seed mark [newForm 1,newInst 1 [1]] is valid, not minimal. Legacy source: research/magnification/lean/Magnification.lean:context_changes_minimum,ctx_min1,bare_mark_not_min_in_context. Listed in the legacy claim map legacy_2026-11-09/L57-research-12.map.json as L57-research-12/mg-context-changes-minimum; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f52a3813403aecb4547a0e9632049a3ff1204a923a8a982638e218dc9d844051",

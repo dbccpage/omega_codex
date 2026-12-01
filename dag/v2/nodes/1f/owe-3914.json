@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Calibrated interval reports: X.1 radius eps = |a| eta + kappa; X.2 verdicts VERIFIED / ABSTAIN / INCONSISTENT / INVALID_REPORT / INVALID_PROPOSAL; X.3 finite alphabet from endpoints plus gap midpoints, with at most 4|X| - 1 nonempty signatures and a finite deterministic lift; X.4 fixed robust cost as a weighted hitting set over separating channels, plus an adaptive recursion. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-0.map.json as wdp_functional-0/calibrated-interval-reports; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "16dbcffdb61d9ba4d2e8563fd8b8c63e1db3cb9090517492c91cd0862d12b52e",

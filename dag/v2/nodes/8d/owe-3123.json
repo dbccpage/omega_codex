@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -51,7 +51,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged natively in core Lean 4.33.0 by DER-11515 (odd prime-power |G(a,b)|^2 = q and nontrivial linear-sum vanishing: PhaseKernels.FiniteFieldGaussNorm) and DER-11516 (prime-field sign law g_p^2 = (-1)^((p-1)/2) p, reality biconditional g_p^- = g_p <-> p = 1 mod 4 under 2*p != 0, and Galois multiplicative-shift action: PhaseKernels.PrimeGaussSignLaw). Covers legacy recovered claim mub_numbertheory-1/gauss-sum-norm-q (tfqm_pfprust_2026-11-11/mub_numbertheory-1.map.json).",
   "statement_sha256": "d1895b9cf6c0c4d5274654d28193077c0b985c8f52fed34bd28ab58fde4c209a",

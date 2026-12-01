@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For a symmetric or Hermitian A over a field with 2 != 0: an invertible S (det +-1) and a diagonal D with S* A S = D. Over an ordered field the signs of D give the inertia (Sylvester). A purely imaginary off-diagonal entry is handled by the shear c = M_ij^{-1}. Listed in the legacy claim map tfqm_pfprust_2026-11-11/linalg_homology-0.map.json as linalg_homology-0/congruence-inertia-certificate; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "9d8966512f319f54ec943b3c73e82e11fd91dbf125641c63f4bf22a96a1ff2c3",

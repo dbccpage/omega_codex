@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Swap 2-complex X_L of a guarded schedule language: vertices are legal orders, edges are legal adjacent swaps, faces are distant squares and braid hexagons. H1 over Q is computed by spanning-tree contraction, leaf-face collapse and BigRational rank, and cross-checked against homology_basis on small components. wdp_guarded_search runs tiers A-E of menus and reports families with H1 > 0 or disconnected X_L, and failures of 'star base implies connected and H1 = 0' and of the kind-compatibility corollary (exit 1 on failure). Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-0.map.json as wdp_functional-0/guarded-swap-h1-census; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "225f13578e9487b8b998771e0e4b537ba4152ee165ebbf8e907942ac943a8622",

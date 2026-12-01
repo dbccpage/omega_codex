@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -38,7 +38,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16808. Recovered claim (medium value): Cochain L1 repair LP (unrestricted potentials) differs from the probability-marginal LP; two disjoint PR boxes have contextual fraction 1 but unweighted L1 distance 4, so CF != distance/2 in general. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/docs/review_response_2026_10_23.md:R09. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/cf-not-half-l1-distance; main carries only a special case or weaker form (DER-201). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "039b4d1621404d96cb735c68e4ad6b3b83bc04747f934a6f55682f53a53944e1",

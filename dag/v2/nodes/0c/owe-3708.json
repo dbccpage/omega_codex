@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31708 (sigCode_lt, resolution_ceiling, not_sharp_of_many_fibers). Recovered claim (medium value): An m-view observer has signatures below 2^m; among any 2^m+1 points it merges a pair, so it cannot be sharp for an actor with more than 2^m fibers. Legacy source: research/two_theorems/lean/ResearchTwoTheorems/Observer.lean:resolution_ceiling, sigCode_lt, not_sharp_of_many_fibers. Listed in the legacy claim map legacy_2026-11-09/L57-research-24.map.json as L57-research-24/resolution-ceiling; main carries only a special case or weaker form (DER-167). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7a001acc80ab6ff71e2d3a433a5ff55fc4089866ec6db07f83e23eba7becf9e9",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): The untagged reifying refusal discipline's stepper equals occurrence admission on every state and event; only the tagged discipline yields a witnessed oriented pair in two admissions. Legacy source: paper/refusal_difference.md:R4; lean4/Derivation/Refusal.lean:reifyUntagged_eq_occurrence/reifyTagged_two_admissions. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/refusal-untagged-is-occurrence; main carries only a special case or weaker form (DER-09 / lean4/RetentionAndRefusal.lean:reifyUntagged_grows_carrier_on_dup,tag_separates_reified_modes). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d8e0a87da52f8d0b562eaaafe637ab5cd07808e6d9f32ef560f502e63a30b453",

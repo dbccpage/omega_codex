@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): W1, W2 are presence- and count-equal, indistinguishable by every V1 question, separated by one V2_ANON share question, and not witness-isomorphic. Legacy source: research/s9_obligations/lean/S9Obligations/WitnessTypes.lean:S9_3_sep_V1_indistinguishable,S9_3_sep_V2_ANON_separates,S9_3_sep_not_isomorphic. Listed in the legacy claim map legacy_2026-11-09/L57-research-18.map.json as L57-research-18/witness-separating-pair; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3de63c62d6d5926e94907fdc52fda1f79d7abfe987133520d768109447ab1e21",

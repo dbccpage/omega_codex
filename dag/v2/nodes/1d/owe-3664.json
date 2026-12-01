@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-16808. The two disjoint PR boxes have CF one and exact minimum unweighted L1 distance four across eight contexts. Recovered claim (medium value): Two disjoint PR-box scenarios: contextual fraction CF=1 but exact unweighted L1 distance to local models is 4, so CF = Phi_w/2 fails; L1 defects add over disjoint covers, CF does not. Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R09; reproduce_findings.py; review_probes.json:contextual_fraction_normalization_counterexample. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/cf-not-half-l1-defect; main carries only a special case or weaker form (DER-201). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d341cef375b5ffae51a1db21fe2e683a1c5b47c28b9b98e918fe758966fc288f",

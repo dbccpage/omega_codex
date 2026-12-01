@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): The exact replay host can report EXECUTED_REPLAYED_EXACT_LAB_EVIDENCE while admission is Refused (PRIME000_CONFORMANCE_PARTIAL, UNSIGNED_LAB_ATTESTATION); unkeyed roots authenticate nothing. Legacy source: papers/pfp/004_pfp_native_verification_and_evidence_custody/paper_claim_ledger.md:P4-03,P4-04,P4-05,P4-13. Listed in the legacy claim map legacy_2026-11-10/PFP-17.map.json as PFP-17/custody-and-admission-split; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d6d3aa082ad5418ef48c83679862abca053c27f869301df1782a39215106b2c6",

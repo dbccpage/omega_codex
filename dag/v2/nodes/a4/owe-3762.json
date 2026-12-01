@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For skew X in so(n,Q) and tau in Q with I + tau X invertible, C_tau(X) = (I - tau X)(I + tau X)^(-1) is in SO(n,Q); the inverse chart refuses rotations with eigenvalue -1; in the plane C_t gives ((1 - t^2), 2t)/(1 + t^2), every rational plane rotation other than -I is a chart image, and parameters compose by (s + t)/(1 - st) (with infinity mapping to -1 in the compactified chart); one-generator steps compose by K = (s + t) X (I + st X^2)^(-1); the chart agrees with the quaternion chart (1, -tau v) on SO(3). Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/cayley-rational-chart; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "13b0b1c9ad8cad26ab23ed8027e2f623b17574f12eb0dac99e8482c2c6451b11",

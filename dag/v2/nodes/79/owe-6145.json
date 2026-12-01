@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "DER-26145. For any finite fixture list and any point outside it, the always-true predicate and the predicate excluding that point agree on every fixture. Passing those fixtures cannot establish that the clause split or input class matches the intended row. Recovered claim (low value): Not established: that each checker's clause split and declared input_class are the right reading of its row. A perfect check of the wrong clause set still checks the wrong set. Legacy source: pfp/infrastructure/tower_evidence/reach/INJECTIONS.md:What this does not establish (each round). Listed in the legacy claim map legacy_2026-11-10/PFP-34.map.json as PFP-34/clause-split-unproved; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7c47cf4092b9fea38c4bb39d4e49cc15260fab7883fa02b5c24171f6c731898c",

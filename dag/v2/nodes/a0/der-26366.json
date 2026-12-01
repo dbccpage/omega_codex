@@ -30,7 +30,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Right regular permutation groups from the four catalog tables have GAP SmallGroups IDs [18,3], [32,3], [32,21], [64,55]. The printed IDs are [18,4], [32,21], [32,45], [64,182]. All four named product laws reproduce the table bytes.",
   "statement_sha256": "df40f63f71508ac59a2f732f52c229c60fcce6aaf72344ac2b503eedde9244bf",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): On n = 2, 3 modes, U_a = ((1+i)/2)(I + gamma_(a+1) gamma_a) for 1 <= a < 2n is unitary, commutes with P, satisfies U_a^2 = i gamma_(a+1) gamma_a and U_a^4 = I, the Artin relation U_a U_(a+1) U_a = U_(a+1) U_a U_(a+1) with U_a, U_(a+1) not commuting, and U_a U_b = U_b U_a for |a-b| >= 2. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/majorana-braid-unitaries; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "91d5cf04f4767eeb5ead920c7a84ba618ee3a613937347ddb1626628f7cec3ad",

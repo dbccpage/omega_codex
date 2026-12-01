@@ -15,7 +15,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -44,7 +44,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "All eight recovered wire fixtures replay, including the refused output-to-output and missing-return cases. The accepted six-port handshake uses four distinct endpoints, leaving ports 4 and 7 unwired. The source enforces at most one use, not total use of every port.",
   "statement_sha256": "e6c01570667752477e818d0108a3ec1fa1ac0ea12a902a77f22af6dd34bbe7e4",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Rust result registered at DER-16371. Native Lean discharge remains open. Recovered claim (medium value): For a rational distribution x, S(x) = -sum x_i ln x_i lies in [lo, hi] with lo = -sum x_i * s_i and hi = lo + sum x_i * tail_i. Here s_i is the M-term partial sum of 2 atanh((y-1)/(y+1)) for ln x_i, and tail_i = 2|z|^(2M+1)/((2M+1)(1-z^2)) bounds the remainder. It also gives purity, power sums and a PURE/MIXED decision for a supplied spectrum. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/entropy-atanh-enclosure; main carries only a special case or weaker form (DER-179). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e3b023ff5e6cd136756391ee0212be264dfad4c646cc1672e1ea8633f1cb72a0",

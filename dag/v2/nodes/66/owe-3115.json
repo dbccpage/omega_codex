@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): On Z2 with trivial Z2 coefficients: (a) sigma(a,b) = ab (AND) is a normalized 2-cocycle and not a coboundary, since delta f(1,1) = f(1) + f(0) + f(1) = 0 != 1 for all four f. (b) omega(a,b,c) = abc is a normalized 3-cocycle and not a normalized coboundary, since delta beta(1,1,1) = 2 beta(1,1) + beta(0,1) + beta(1,0) = 0 != 1. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-1.map.json as fermion_lie-1/z2-group-cocycles; main carries only a special case or weaker form (DER-206). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3fc1ae56944e08c3823f2a974e131c2d6c5345a1c4627aaf017a78e52977444f",
