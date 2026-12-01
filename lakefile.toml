@@ -1549,26 +1549,6 @@ srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N
 roots = ["Derivation.TraceAlgebra"]
 
 [[lean_lib]]
-name = "EschatonResearchLocalReuse"
-srcDir = "atlas/eschaton/sources/f7bc4af9/research/local_reuse/lean"
-roots = ["LocalReuse"]
-
-[[lean_lib]]
-name = "EschatonResearchIgnition"
-srcDir = "atlas/eschaton/sources/f7bc4af9/research/ignition/lean"
-roots = ["Ignition"]
-
-[[lean_lib]]
-name = "EschatonResearchStepping"
-srcDir = "atlas/eschaton/sources/f7bc4af9/research/g015_autonomous_stepping/lean"
-roots = ["AutonomousStepping"]
-
-[[lean_lib]]
-name = "EschatonSupplyAndDemand"
-srcDir = "lean4"
-roots = ["OmegaCodexEschaton.SupplyAndDemand"]
-
-[[lean_lib]]
 name = "EschatonFrozenMinimalityF"
 srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
 roots = ["Derivation.MinimalityF"]
@@ -1657,16 +1637,6 @@ roots = ["Derivation.G1Class"]
 name = "EschatonInterpreterLimits"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.InterpreterLimits"]
-
-[[lean_lib]]
-name = "EschatonResearchFClass"
-srcDir = "atlas/eschaton/sources/f7bc4af9/research/f_class_distinctness/lean"
-roots = ["FClassDistinctness"]
-
-[[lean_lib]]
-name = "EschatonReadingFClasses"
-srcDir = "lean4"
-roots = ["OmegaCodexEschaton.ReadingFClasses"]
 
 [[lean_lib]]
 name = "EschatonSuccessionDuration"
