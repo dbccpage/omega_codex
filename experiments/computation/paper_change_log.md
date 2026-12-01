@@ -29,3 +29,9 @@ No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion m
 ## v0.3.1 - 2026-12-01
 
 The `CMP-008` paragraph now names the card's terms in the live text: deterministic partial updates, with disabled actions observable. The criterion and the counterexample are unchanged. The node stays `OPEN`.
+
+## v0.4 - 2026-12-01
+
+Added chapter 5 to [paper.md](paper.md). `CMP-G10` binds `CMP-013` through `CMP-017`. For a declared cost model and pairing, erasing a polynomially bounded second end leaves a polynomial-cost decision exactly when P equals NP in that model. `OWE-51` stays open. External comparisons do not decide it. This edition does not close P versus NP.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The source file was read and was not re-elaborated.
