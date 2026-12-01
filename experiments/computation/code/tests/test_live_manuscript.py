@@ -1,0 +1,107 @@
+"""The live manuscript matches its ledger, and the two negative controls fail."""
+
+import contextlib
+import io
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+import check_live_manuscript as live
+
+OPENING = (
+    "Computation is foundational. From the two-ended floor upward, the cosmos proceeds by "
+    "finite local rewrites of witnessed distinctions. That proceeding is a computation. "
+    "It is not a machine added after the cosmos is already there, and it is not a status "
+    "granted when a form is filled."
+)
+TAPE = (
+    "A tape and a head are one priced computation, with a grammar and a supply of marks. "
+    "They are not the foundation, and their absence is not the absence of computation."
+)
+EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 8)} | {f"CMP-{index:03d}" for index in range(32)}
+
+
+def _read(name: str) -> str:
+    return (live.REPO / name).read_text(encoding="utf-8")
+
+
+class LiveManuscript(unittest.TestCase):
+    def test_live_ids_match_and_links_resolve(self) -> None:
+        paper = _read(live.PAPER)
+        ledger = _read(live.LEDGER)
+        link_dir = (live.REPO / live.PAPER).parent
+        self.assertEqual(live.check_texts(paper, ledger, link_dir), [])
+        self.assertEqual(set(live.paper_ids(paper)), EXPECTED)
+        rows = {row["id"]: row for row in live.ledger_rows(ledger)}
+        self.assertEqual(set(rows), EXPECTED)
+        self.assertEqual(rows["CMP-G06"]["section"], "1. How to read")
+        self.assertEqual(rows["CMP-G06"]["status"], "RECORDED")
+        self.assertIn("not a permanent census", rows["CMP-G06"]["limit"])
+        self.assertEqual(rows["CMP-G07"]["section"], "2. A draft definition")
+        self.assertEqual(rows["CMP-G07"]["status"], "RECORDED")
+        self.assertIn("would not move a CMP node", rows["CMP-G07"]["limit"])
+        for index in range(32):
+            self.assertEqual(rows[f"CMP-{index:03d}"]["status"], "OPEN")
+        for index in range(1, 8):
+            self.assertEqual(rows[f"CMP-G{index:02d}"]["status"], "RECORDED")
+        self.assertIn(OPENING, paper)
+        self.assertIn(TAPE, paper)
+        self.assertIn("This edition does not answer them.", paper)
+        self.assertIn("four-slot", paper)
+        self.assertNotIn("776", paper)
+        self.assertNotIn("admission", paper.lower())
+        self.assertNotIn("string theory", paper.lower())
+        self.assertNotIn("m-theory", paper.lower())
+        self.assertNotIn("no system measured", paper.lower())
+        checker = Path(live.__file__).read_text(encoding="utf-8")
+        self.assertNotIn("from_u0_to_computation/paper.md", checker)
+        self.assertNotIn("witnessed_difference_erasure/paper.md", checker)
+        for name in (live.PAPER, live.LEDGER):
+            raw = (live.REPO / name).read_bytes()
+            self.assertFalse(raw.startswith(b"\xef\xbb\xbf"))
+            self.assertNotIn(b"\r", raw)
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            code = live.main([])
+        self.assertEqual(code, 0)
+        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=39))
+
+    def test_open_node_marked_recorded_fails(self) -> None:
+        paper = _read(live.PAPER)
+        ledger = _read(live.LEDGER)
+        flipped = ledger.replace(
+            "| `CMP-000` | Node table | Formal host and checks. | `OPEN` |",
+            "| `CMP-000` | Node table | Formal host and checks. | `RECORDED` |",
+            1,
+        )
+        self.assertNotEqual(flipped, ledger)
+        errors = live.check_texts(paper, flipped, None)
+        self.assertTrue(any("CMP-000" in error and "OPEN" in error for error in errors))
+
+    def test_paper_id_absent_from_the_ledger_fails(self) -> None:
+        paper = _read(live.PAPER) + "\n`CMP-G99`\n"
+        ledger = _read(live.LEDGER)
+        errors = live.check_texts(paper, ledger, None)
+        self.assertTrue(any("CMP-G99" in error and "absent from the ledger" in error for error in errors))
+
+    def test_recorded_row_marked_open_fails(self) -> None:
+        paper = _read(live.PAPER)
+        lines: list[str] = []
+        for line in _read(live.LEDGER).splitlines(keepends=True):
+            if line.startswith("| `CMP-G06` |"):
+                line = line.replace("| `RECORDED` |", "| `OPEN` |", 1)
+            lines.append(line)
+        errors = live.check_texts(paper, "".join(lines), None)
+        self.assertTrue(any("CMP-G06" in error and "RECORDED" in error for error in errors))
+
+    def test_missing_relative_link_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            errors = live.check_links("[missing](missing-file.md)", Path(tmp))
+        self.assertEqual(errors, ["missing relative link missing-file.md"])
+
+
+if __name__ == "__main__":
+    unittest.main()
