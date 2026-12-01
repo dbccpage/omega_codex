@@ -201,7 +201,7 @@ pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
     }
 }
 
-const CURRENT_RECEIPT_EDITION: u8 = 6;
+const CURRENT_RECEIPT_EDITION: u8 = 7;
 
 fn new_current_receipt_path(check: &str, root: &Path) -> PathBuf {
     root.join(RECEIPT_DIR).join("current").join(format!("v{CURRENT_RECEIPT_EDITION}")).join(format!("{}.json", stem(check)))
@@ -306,7 +306,7 @@ fn current_f2_manifest(check: &str) -> Option<String> {
         "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => "f2_score_bounds",
         _ => return None,
     };
-    Some(format!("dag/v2/receipts/f2_replay_sources/v3/{family}.json"))
+    Some(format!("dag/v2/receipts/f2_replay_sources/v4/{family}.json"))
 }
 
 fn safe_relative_path(path: &str) -> bool {
@@ -1581,14 +1581,18 @@ mod tests {
         let fifth = format!("{RECEIPT_DIR}/current/v5/{}.json", stem(F2_CHECK));
         fixture_write(&tmp.0, &fifth, "v5 receipt bytes");
         assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&fifth));
+        let sixth = format!("{RECEIPT_DIR}/current/v6/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &sixth, "v6 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&sixth));
         let fresh = new_current_receipt_path(F2_CHECK, &tmp.0);
-        assert_eq!(fresh, tmp.0.join(format!("{RECEIPT_DIR}/current/v6/{}.json", stem(F2_CHECK))));
+        assert_eq!(fresh, tmp.0.join(format!("{RECEIPT_DIR}/current/v7/{}.json", stem(F2_CHECK))));
         assert_ne!(fresh, tmp.0.join(&third));
         assert_ne!(fresh, tmp.0.join(&original));
         assert_ne!(fresh, tmp.0.join(&prior));
         std::fs::create_dir_all(fresh.parent().unwrap()).unwrap();
         std::fs::write(&fresh, "fresh replay receipt bytes").unwrap();
         assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), fresh);
+        assert_eq!(std::fs::read_to_string(tmp.0.join(sixth)).unwrap(), "v6 receipt bytes");
         assert_eq!(std::fs::read_to_string(tmp.0.join(fifth)).unwrap(), "v5 receipt bytes");
         assert_eq!(std::fs::read_to_string(tmp.0.join(fourth)).unwrap(), "v4 receipt bytes");
         assert_eq!(std::fs::read_to_string(tmp.0.join(third)).unwrap(), "v3 receipt bytes");

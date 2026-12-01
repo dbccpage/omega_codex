@@ -54,7 +54,7 @@ def build(family: str, baseline: str) -> dict:
     names = [entry["path"] for entry in inputs]
     if len(names) != len(set(names)):
         raise ValueError(f"Duplicate replay inputs for {family}")
-    prior = f"dag/v2/receipts/f2_replay_sources/v2/{family}.json"
+    prior = f"dag/v2/receipts/f2_replay_sources/v3/{family}.json"
     return {
         **original,
         "inputs": sorted(inputs, key=lambda entry: entry["path"]),
@@ -74,7 +74,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    out = ROOT / "dag/v2/receipts/f2_replay_sources/v3"
+    out = ROOT / "dag/v2/receipts/f2_replay_sources/v4"
     out.mkdir(parents=True, exist_ok=True)
     current = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip()
     for family in FAMILIES:
