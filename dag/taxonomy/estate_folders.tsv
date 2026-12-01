@@ -1,5 +1,5 @@
 path	estate	tracked_files_below	referenced_files_below	dag_ids_linked_below	linked_reviewed_subjects
-atlas/archive	atlas-archive	8120	35	DER-341,DER-16001,DER-16002,DER-16003,DER-16004,DER-16005,DER-16006,DER-16007,DER-16008,DER-16009,DER-16010,DER-16011,DER-16012,DER-16013,DER-16014,DER-16015,DER-16016,DER-16017,DER-16018,DER-16019,DER-16020,DER-16021,DER-16022,DER-16023,DER-16024,DER-16025,DER-16026,DER-16027,DER-16028,DER-16029,DER-16030,DER-16031,DER-16032,DER-16033,DER-16034,DER-16035,DER-16036,DER-16037,DER-16038,DER-16309,DER-16310,DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340,DER-16356,DER-16358,OWE-8101,OWE-8102,OWE-8103,OWE-8104,OWE-8105,OWE-8106,OWE-8107,OWE-8108,OWE-8109,OWE-8110,OWE-8111,OWE-8112,OWE-8113,OWE-8114,OWE-8115,OWE-8116,OWE-8117,OWE-8118,OWE-8119,OWE-8120,OWE-8121,OWE-8122,OWE-8123,OWE-8124,OWE-8125,OWE-8126,OWE-8127,OWE-8128,OWE-8129,OWE-8130,OWE-8131,OWE-8132,TFQ-0600,TFQ-0609,TFQ-0611	algebraic-topology,category-theory,chain-complexes,contextuality,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,graph-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,model-theory,operator-theory,optimization,order-theory,probability,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,scheduling,sets-and-relations,statistics
+atlas/archive	atlas-archive	8103	35	DER-341,DER-16001,DER-16002,DER-16003,DER-16004,DER-16005,DER-16006,DER-16007,DER-16008,DER-16009,DER-16010,DER-16011,DER-16012,DER-16013,DER-16014,DER-16015,DER-16016,DER-16017,DER-16018,DER-16019,DER-16020,DER-16021,DER-16022,DER-16023,DER-16024,DER-16025,DER-16026,DER-16027,DER-16028,DER-16029,DER-16030,DER-16031,DER-16032,DER-16033,DER-16034,DER-16035,DER-16036,DER-16037,DER-16038,DER-16309,DER-16310,DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340,DER-16356,DER-16358,OWE-8101,OWE-8102,OWE-8103,OWE-8104,OWE-8105,OWE-8106,OWE-8107,OWE-8108,OWE-8109,OWE-8110,OWE-8111,OWE-8112,OWE-8113,OWE-8114,OWE-8115,OWE-8116,OWE-8117,OWE-8118,OWE-8119,OWE-8120,OWE-8121,OWE-8122,OWE-8123,OWE-8124,OWE-8125,OWE-8126,OWE-8127,OWE-8128,OWE-8129,OWE-8130,OWE-8131,OWE-8132,TFQ-0600,TFQ-0609,TFQ-0611	algebraic-topology,category-theory,chain-complexes,contextuality,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,graph-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,model-theory,operator-theory,optimization,order-theory,probability,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,scheduling,sets-and-relations,statistics
 atlas/archive/000_eschaton	atlas-archive	100	0		
 atlas/archive/000_eschaton/code	atlas-archive	4	0		
 atlas/archive/000_eschaton/code/tests	atlas-archive	3	0		
@@ -435,7 +435,7 @@ atlas/archive/070_pea/190_authority_firewall_and_verification_limits/docs	atlas-
 atlas/archive/070_pea/190_authority_firewall_and_verification_limits/lean4	atlas-archive	4	0		
 atlas/archive/070_pea/190_authority_firewall_and_verification_limits/scripts	atlas-archive	1	0		
 atlas/archive/070_pea/190_authority_firewall_and_verification_limits/tools	atlas-archive	1	0		
-atlas/archive/070_witnessed_difference_programme	atlas-archive	2363	3	DER-341,DER-16356	algebraic-topology,formal-verification,relational-structures,scheduling
+atlas/archive/070_witnessed_difference_programme	atlas-archive	2349	3	DER-341,DER-16356	algebraic-topology,formal-verification,relational-structures,scheduling
 atlas/archive/070_witnessed_difference_programme/code	atlas-archive	1135	0		
 atlas/archive/070_witnessed_difference_programme/code/additive_tensor	atlas-archive	4	0		
 atlas/archive/070_witnessed_difference_programme/code/antibody_transfer	atlas-archive	8	0		
@@ -806,8 +806,6 @@ atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/so
 atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/superseded_swarms	atlas-archive	14	0		
 atlas/archive/070_witnessed_difference_programme/docs/04_roadmap_and_gaps	atlas-archive	9	0		
 atlas/archive/070_witnessed_difference_programme/evidence	atlas-archive	17	0		
-atlas/archive/070_witnessed_difference_programme/jupyter_notebooks	atlas-archive	14	0		
-atlas/archive/070_witnessed_difference_programme/jupyter_notebooks/supplements	atlas-archive	3	0		
 atlas/archive/070_witnessed_difference_programme/lean4	atlas-archive	192	0		
 atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference	atlas-archive	126	0		
 atlas/archive/070_witnessed_difference_programme/lean4/axioms	atlas-archive	55	0		
@@ -1180,7 +1178,7 @@ atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_glui
 atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/code/tests	atlas-archive	1	0		
 atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4	atlas-archive	6	0		
 atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/receipts	atlas-archive	5	0		
-atlas/archive/quantum_like_files	atlas-archive	167	0		
+atlas/archive/quantum_like_files	atlas-archive	164	0		
 atlas/archive/quantum_like_files/code	atlas-archive	21	0		
 atlas/archive/quantum_like_files/fsp	atlas-archive	129	0		
 atlas/archive/quantum_like_files/fsp/000_meron_sign_problem	atlas-archive	40	0		
@@ -1211,7 +1209,6 @@ atlas/archive/quantum_like_files/fsp/code/sign_sql	atlas-archive	1	0
 atlas/archive/quantum_like_files/fsp/docs	atlas-archive	11	0		
 atlas/archive/quantum_like_files/fsp/lean4	atlas-archive	7	0		
 atlas/archive/quantum_like_files/fsp/normal_forms	atlas-archive	9	0		
-atlas/archive/quantum_like_files/lean4	atlas-archive	3	0		
 atlas/archive/quantum_like_files/majorana	atlas-archive	9	0		
 atlas/archive/quantum_like_files/majorana/docs	atlas-archive	4	0		
 atlas/archive/quantum_like_files/majorana/lean4	atlas-archive	2	0		

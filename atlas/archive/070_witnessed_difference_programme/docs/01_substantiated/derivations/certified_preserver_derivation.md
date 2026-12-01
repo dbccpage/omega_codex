@@ -13,7 +13,7 @@ The central statements are integrated in
 [Chapter 19A](../../witnessed_difference_programme.md#chapter-19a). The written
 derivations now have a [Python certificate reference](../../code/certified_preservers/),
 submitted-witness replay examples, native Rust norm and preserver checkers,
-and an [executed notebook](../../jupyter_notebooks/supplements/110_certified_preservers.ipynb).
+and an executed notebook, `110_certified_preservers.ipynb`, removed from this folder.
 The registered core-only Lean modules
 [CertifiedPreservers](../../lean4/WitnessedDifference/CertifiedPreservers.lean)
 [RationalUnitaryReachability](../../lean4/WitnessedDifference/RationalUnitaryReachability.lean)

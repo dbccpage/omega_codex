@@ -49,8 +49,7 @@ witnessed_difference_programme/
 │   └── axioms/                                     <-- Dimension 3: Consolidated 55 individual *_axioms.txt logs
 │
 ├── evidence/                                       <-- Dimension 1: 17 JSON formal execution receipts
-├── manifests/                                      <-- Dimension 1: Verification and coverage manifests
-└── jupyter_notebooks/                              <-- Dimension 1: 12 illustrative replay notebooks
+└── manifests/                                      <-- Dimension 1: Verification and coverage manifests
 ```
 
 ---

@@ -181,8 +181,8 @@ python scripts/verify_finite_derivations.py --lean PATH_TO_LEAN_4_33_1
 python scripts/build_preserver_notebook.py
 ```
 
-The [notebook](../jupyter_notebooks/supplements/110_certified_preservers.ipynb)
-has eight executed cells; its builder uses the invoking Python interpreter
+The supplement `110_certified_preservers.ipynb` is removed from this folder.
+It had eight executed cells; its builder uses the invoking Python interpreter
 and compares outputs from the paper root and the notebook's directory.
 It is a separate supplement, leaving the historical ten-lesson curriculum
 and its receipt unchanged. The older top-level Trotter notebook was already
