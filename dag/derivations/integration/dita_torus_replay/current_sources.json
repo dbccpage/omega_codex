@@ -3,7 +3,7 @@
   "sources": {
     "code/rust/Cargo.lock": {
       "path": "code/rust/Cargo.lock",
-      "sha256": "04de8fedda5f1dd3645075b9c8ec970bd95520668dc6e87023dd87d8ae748b82"
+      "sha256": "ef6d7b2875e803a0e476be448630a4b9a26d071c083f3bc8855e915b45b67e21"
     },
     "code/rust/src/core/kernel/src/interval.rs": {
       "path": "code/rust/core/kernel/interval.rs",

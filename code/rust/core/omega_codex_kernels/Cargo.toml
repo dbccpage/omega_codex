@@ -15,6 +15,7 @@ path = "../../lib.rs"
 [dependencies]
 engine_finite_probability = { path = "../../math/finite_probability" }
 engine_number_theory = { path = "../../math/number_theory" }
+linear_algebra = { workspace = true }
 num-bigint = { workspace = true }
 num-rational = { workspace = true }
 num-traits = { workspace = true }

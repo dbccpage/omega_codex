@@ -13,7 +13,7 @@
 //!   E[i][j] = tr(I_k(|j><i|)), and compares effects and the post-states on |0><0|.
 //! AuthorityEffect: None.
 
-use num_bigint::BigInt;
+use engine_number_theory::rational::{is_rational_square, sqrt_exact};
 use num_traits::{One, Signed, Zero};
 
 use super::{report, ChapterReport};
@@ -31,22 +31,14 @@ pub fn sorkin_3path_alternating_sum(amplitudes: &[Rat; 3], power: u32) -> Rat {
     p(&[a, b, c]) - p(&[a, b]) - p(&[a, c]) - p(&[b, c]) + p(&[a]) + p(&[b]) + p(&[c])
 }
 
-fn int_sqrt(n: &BigInt) -> Option<BigInt> {
-    if n.is_negative() {
-        return None;
-    }
-    let r = n.sqrt();
-    (&r * &r == *n).then_some(r)
-}
-
 /// The nonnegative rational square root of q, if q is a rational square.
 pub fn rational_sqrt(q: &Rat) -> Option<Rat> {
-    Some(Rat::new(int_sqrt(q.numer())?, int_sqrt(q.denom())?))
+    sqrt_exact(q)
 }
 
 /// Whether q has a rational square root.
 pub fn has_rational_square_root(q: &Rat) -> bool {
-    rational_sqrt(q).is_some()
+    is_rational_square(q)
 }
 
 /// A square root of z = a + bi in Q(i), or None. With r = |z| (which must be

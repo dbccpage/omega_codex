@@ -49,7 +49,7 @@
     {
       "content_sha256": "c210c717413d20f061d437131d3ee8f7d935469a6ff849031fc0789a91be7138",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch19_unpaid_interfaces.rs",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/sources/2c4a3c98ef/ch19_unpaid_interfaces.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -89,7 +89,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Popescu-Rohrlich boxes violate the Bell-CHSH deterministic bound of 2, certifying contextuality as a missing non-negative global table.",
   "statement_sha256": "15bd93f02322f1e5226a3f40248daab1ebe9aa827557c26339e66d43a9b82ebe",

@@ -201,7 +201,7 @@ pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
     }
 }
 
-const CURRENT_RECEIPT_EDITION: u8 = 7;
+const CURRENT_RECEIPT_EDITION: u8 = 8;
 
 fn new_current_receipt_path(check: &str, root: &Path) -> PathBuf {
     root.join(RECEIPT_DIR).join("current").join(format!("v{CURRENT_RECEIPT_EDITION}")).join(format!("{}.json", stem(check)))
@@ -1584,8 +1584,11 @@ mod tests {
         let sixth = format!("{RECEIPT_DIR}/current/v6/{}.json", stem(F2_CHECK));
         fixture_write(&tmp.0, &sixth, "v6 receipt bytes");
         assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&sixth));
+        let seventh = format!("{RECEIPT_DIR}/current/v7/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &seventh, "v7 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&seventh));
         let fresh = new_current_receipt_path(F2_CHECK, &tmp.0);
-        assert_eq!(fresh, tmp.0.join(format!("{RECEIPT_DIR}/current/v7/{}.json", stem(F2_CHECK))));
+        assert_eq!(fresh, tmp.0.join(format!("{RECEIPT_DIR}/current/v8/{}.json", stem(F2_CHECK))));
         assert_ne!(fresh, tmp.0.join(&third));
         assert_ne!(fresh, tmp.0.join(&original));
         assert_ne!(fresh, tmp.0.join(&prior));
