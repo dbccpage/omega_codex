@@ -401,7 +401,7 @@ The reported `#print axioms` census for the six principal theorems is:
 | `ThreePoint.no_same_list_stageMaps` | `propext` |
 | `ThreePoint.eq_of_preserves_g_and_separates` | `propext`, `Quot.sound` |
 
-The whole module should not be labeled axiom-free. `propext` is propositional extensionality; `Quot.sound` identifies related representatives in the quotient. These belong to Lean's core logical foundation, and their reported use remains explicit. See Lean's [Axioms and Computation](https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/). Model API receipts under `_ow/oc_eschaton/prompt_0002/` document model calls; they are distinct from the Lean compiler receipts above.
+The whole module should not be labeled axiom-free. `propext` is propositional extensionality; `Quot.sound` identifies related representatives in the quotient. These belong to Lean's core logical foundation, and their reported use remains explicit. See Lean's [Axioms and Computation](https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/).
 
 ## 8. How we continue together
 

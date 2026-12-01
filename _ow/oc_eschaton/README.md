@@ -43,6 +43,5 @@ python education/4_genesis_primitives/omega_codex_eschaton/lesson_checks.py
 - `replay/` (`lean-toolchain`, `lakefile.toml`) & `replay_three_point.py` — Standalone reproducible Lean `v4.33.0` staging and replay harness.
 - `verification/lean_verification_receipt.json` & `verification/lean_build_output.txt` — Preserved original host run artifacts (untouched).
 - `verification/lean_replay_receipt.json` — Deterministic receipt produced and verified by `replay_three_point.py`.
-- `prompt_0001/`, `prompt_0002/` — Preserved prompt dispatches, raw responses, and API receipts (`gpt-6.2-astra`, `nvidia/nemotron-3-ultra-550b-a55b`, `gpt-6.2-sol`, and Sakana `429` quota log).
 - `Codex_Eschaton_Reconstruction_Prompt.md` — Updated campaign prompt for Codex incorporating PR #610 seed repairs, the 5-member team operating model, and the Epic/Saga/Story plan.
 
