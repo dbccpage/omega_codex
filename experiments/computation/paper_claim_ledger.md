@@ -4,6 +4,8 @@ Each row is a claim in [paper.md](paper.md). Node rows repeat the open obligatio
 
 Status words used here: `RECORDED` means the cited file contained that count or pointer when this edition was written. `OPEN` means the node bucket is `OWED` and this edition does not discharge it.
 
+`CMP-G06` and `CMP-G07` record the file register and the unaccepted draft. They do not discharge a node.
+
 | Claim ID | Section | Claim | Status | Node | Witness | Limit |
 | --- | --- | --- | --- | --- | --- | --- |
 | `CMP-G01` | Discharges / Extends | The graph file has 32 nodes, 73 edges, and 22 terms. Every node bucket is `OWED`. Every node `authority_effect` is `None`. The file status is `SOURCE_REVIEW_IN_PROGRESS`. | `RECORDED` | - | [dag/computation_dag.json](dag/computation_dag.json) | Census of that file on this checkout. Not a replay of each source. |
@@ -11,6 +13,8 @@ Status words used here: `RECORDED` means the cited file contained that count or 
 | `CMP-G03` | Discharges / Extends | The graph records review totals `inventory` 2529, `reviewed_in_full` 1808, `partially_reviewed` 4, `pending` 717. | `RECORDED` | - | [dag/computation_dag.json](dag/computation_dag.json) `review_totals` | Stored totals. This edition did not re-count the inventory. |
 | `CMP-G04` | Counterexamples / Excluded Scope | The companion manuscripts keep their own ledgers. This index does not import their rows as discharges of `CMP-000`-`CMP-031`. | `RECORDED` | - | [from_u0_to_computation/paper_claim_ledger.md](from_u0_to_computation/paper_claim_ledger.md); [witnessed_difference_erasure/paper_claim_ledger.md](witnessed_difference_erasure/paper_claim_ledger.md) | `OWE-51` remains open in those manuscripts. |
 | `CMP-G05` | Holds On (Terms) | Fifteen terms are `SUPPLIED_OR_TO_BE_CONSTRUCTED`. Seven terms are `SUPPLIED_FOR_THIS_COMPARISON`. | `RECORDED` | - | [dag/computation_dag.json](dag/computation_dag.json) `terms_catalog` | Status marks as stored. Not a construction of any term. |
+| `CMP-G06` | 1. How to read | This file is the only live manuscript. The two companion paper.md files are historical editions. The register records those three roles and one row for each tracked file under experiments/computation and experiments/z_jhc. | `RECORDED` | - | [monograph_disposition.jsonl](monograph_disposition.jsonl); [code/monograph_disposition.py](code/monograph_disposition.py) | The row count is the tracked-file count at the revision under check. It is not a permanent census. |
+| `CMP-G07` | 2. A draft definition | The draft is not accepted. Its opening wording is not a theorem. AuthorityEffect is None. The four-slot castle stays withdrawn. Questions 2 through 5 stay closed. In the draft, a tape and a head are one priced case. | `RECORDED` | - | [what_is_computation.md](intake/z_jhc/pfp_classical_computation/what_is_computation.md) | Accepting the opening sentence would settle manuscript wording only. It would not move a CMP node. |
 | `CMP-000` | Node table | Formal host and checks. | `OPEN` | `CMP-000` | [dag/derivations/cmp-000.md](dag/derivations/cmp-000.md) | Card states that review remains open. |
 | `CMP-001` | Node table | Inscription and supplied U0. | `OPEN` | `CMP-001` | [dag/derivations/cmp-001.md](dag/derivations/cmp-001.md) | Card states that review remains open. |
 | `CMP-002` | Node table | Witnessed irreflexivity. | `OPEN` | `CMP-002` | [dag/derivations/cmp-002.md](dag/derivations/cmp-002.md) | Card states that review remains open. |
