@@ -30,7 +30,7 @@ Two review passes inspected PR #610 (`feat/omega-codex-eschaton-seed`, base `d7f
 - **S0.2 (Complete runnable teaching packet):** Restored canonical `lesson_checks.py` (9 Python 3 stdlib checks + SHA-256 packet audit + modest `derivation_census_counts_consistent` scope), `machine_context.json` (75-file `Derivation/` census + LF digests), and `verification/local_python.json` in `education/4_genesis_primitives/omega_codex_eschaton/`, updated `Genesis_Reconstruction.md` (Edition 0.2), and replaced `_ow/oc_eschaton/Genesis_Reconstruction.md` with a pointer.
 - **S0.3 (Single-source GFM handout + receipt + 5 math fixes + visual PDF check):** Added `education/4_genesis_primitives/omega_codex_eschaton/generate_handout.py` generating sequential GFM `projection_quotient_descent.md` and synchronized two-column `.html`/`.pdf` with portable HTTPS links and `verification/handout_receipt.json` (binding generator/Markdown/HTML/PDF SHA-256 digests, `%PDF-`/`%%EOF` + PyMuPDF parse, 3-page count, and zero local `file://` links, while keeping visual layout inspection separate).
 - **S0.4 (Explicit build-status boundary):** Updated `lean4/OmegaCodexEschaton/README.md` distinguishing CircleCI root Lean targets (`PrimitiveDifference`, `MirrorNonIdentification`, `ZeroEquivalence`) from `_ow/oc_eschaton/` opt-in reproducible experiments.
-- **S0.5 (Cleaned Penrose CCC corpus + source-faithful extraction):** Added `_ow/penrose/build_clean_reading_copies.py`, regenerated GFM-clean `meissner_penrose_2025_physics_of_ccc.md` and `markwell_stevens_2023_toward_fixing_framework_ccc.md` from `.tex`, mechanically extracted Curt Jaimungal's raw Substack post body into `penrose_curt_jaimungal_substack_companion.md` with zero added editorial commentary (preserving `_ow/penrose/raw/` untouched), and used neutral acquisition/comparison provenance notices in both transcript files.
+- **S0.5 (Cleaned Penrose CCC corpus + source-faithful extraction):** Added `_ow/penrose/build_clean_reading_copies.py`, regenerated GFM-clean `meissner_penrose_2025_physics_of_ccc.md` and `markwell_stevens_2023_toward_fixing_framework_ccc.md` from `.tex`, mechanically extracted Curt Jaimungal's raw Substack post body into `penrose_curt_jaimungal_substack_companion.md` with zero added editorial commentary (preserving `_ow/penrose/raw/` untouched), and used neutral acquisition/comparison provenance notices in both transcript files. That directory is no longer in the tree.
 
 ### Your Immediate Step 1 Check
 
@@ -43,7 +43,7 @@ Lean toolchain: leanprover/lean4:v4.33.0
 
 1. Fetch `origin`, verify PR #610 is merged into `main`, and read `AGENTS.md`, `CONTRIBUTING.md`, `apps/codex_search/atlas/README.md`, and `education/4_genesis_primitives/omega_codex_eschaton/EPIC_OMEGA_CODEX_ESCHATON.md`.
 2. **Use an isolated git worktree** (`git worktree add ...`) on a dedicated branch (`feat/eschaton-s1-1-obs-descent-bridge`) based directly off `origin/main`. Do not touch any uncommitted files in another checkout/worktree, and stage **only** explicit file paths (`git add -- <paths>`).
-3. Run the three Saga 0 baseline verifiers that still apply (`python education/4_genesis_primitives/omega_codex_eschaton/lesson_checks.py`, `python education/4_genesis_primitives/omega_codex_eschaton/generate_handout.py --check`, `python _ow/penrose/build_clean_reading_copies.py --check-only`). `python _ow/oc_eschaton/replay_three_point.py` still expects the removed `_ow/oc_eschaton/replay/` sandbox files and the removed `_ow/oc_eschaton/verification/` receipts, and it does not complete. Do not re-do Saga 0 unless one of the three remaining checks fails, and proceed directly into **Saga 1 / Story `S1.1`**.
+3. Run the two Saga 0 baseline verifiers that still apply (`python education/4_genesis_primitives/omega_codex_eschaton/lesson_checks.py`, `python education/4_genesis_primitives/omega_codex_eschaton/generate_handout.py --check`). The checker `_ow/penrose/build_clean_reading_copies.py --check-only` was in the removed `_ow/penrose/` directory. `python _ow/oc_eschaton/replay_three_point.py` still expects the removed `_ow/oc_eschaton/replay/` sandbox files and the removed `_ow/oc_eschaton/verification/` receipts, and it does not complete. Do not re-do Saga 0 unless one of the two remaining checks fails, and proceed directly into **Saga 1 / Story `S1.1`**.
 
 Keep Genesis read-only at the explicit pin `f7bc4af97ed616c9f03c791dc038ae65146bd9ff`; a moving `main` link is navigation, not a reproducible source identity. Do not bulk-copy the legacy repository into `omega_codex` or rewrite historical receipts. Record source and target revisions separately; existing receipts may bind a different host, source layout, toolchain, or line-ending convention.
 
@@ -108,10 +108,9 @@ dag/derivations/07_l1_emergence/
 dag/derivations/08_spine/
 dag/derivations/08_succession/
 _ow/oc_eschaton/
-_ow/penrose/
 ```
 
-Follow relevant pointers into other archives and derivation areas, reading actual contents rather than titles alone and recording historical status without promoting unverified material to current claims.
+The `_ow/penrose/` reading copies are no longer in the tree. Follow relevant pointers into other archives and derivation areas, reading actual contents rather than titles alone and recording historical status without promoting unverified material to current claims.
 
 Required pinned `19L57G1` (`f7bc4af97ed616c9f03c791dc038ae65146bd9ff`) areas:
 
