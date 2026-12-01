@@ -1,0 +1,2 @@
+# Keep the MUB(6) snapshot byte-identical to its atlas source on every checkout.
+mub6/** -text -whitespace
