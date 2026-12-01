@@ -152584,7 +152584,7 @@
           "dag/derivations/integration/omega_products_2026-11-13/s4/RESULTS.md",
           "dag/derivations/integration/agent3_grade_one/finite_product_fixtures.sha256",
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
-          "code/rust/atpu/atpu_c5/tests/lean.rs"
+          "dag/derivations/integration/rust_source_review_2026-11-12/sources/ed8d09d6e5/atpu_c5/tests/lean.rs"
         ]
       }
     },
@@ -152766,7 +152766,7 @@
           "dag/derivations/integration/omega_products_2026-11-13/s4/review/REVIEW.md",
           "dag/derivations/integration/agent3_grade_one/finite_product_fixtures.sha256",
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
-          "code/rust/atpu/atpu_c5/tests/lean.rs"
+          "dag/derivations/integration/rust_source_review_2026-11-12/sources/ed8d09d6e5/atpu_c5/tests/lean.rs"
         ]
       }
     },

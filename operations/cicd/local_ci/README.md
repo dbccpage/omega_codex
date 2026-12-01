@@ -9,6 +9,8 @@ reads `operations/cicd/gates.toml`. It runs natively on this machine, with no Do
 |---|---|---|---|
 | `rust_build` | REQUIRED | `code/rust/**` changes | `cargo build --offline --manifest-path code/rust/Cargo.toml --workspace` |
 | `rust_fisher_check_tests_build` | REQUIRED | Fisher and shared check paths declared in `operations/cicd/gates.toml` | Compile the two Fisher integration test targets offline with `--no-run` |
+| `zed_adapter_tests` | REQUIRED | Zed adapter, DPLL interface, or witnessed-pair manifest | Run the standalone adapter tests offline against their lockfile. |
+| `zed_witnessed_pairs_replay` | REQUIRED | Zed adapter, DPLL interface, or witnessed-pair experiment | Run the predicate and five-vertex graph replay offline. |
 | `lean_build` | REQUIRED | `lean4/**`, `lakefile.toml`, `lean-toolchain` or `lake-manifest.json` changes | `lake build` (pinned toolchain, incremental) |
 | `autop_s1` | REQUIRED | AutoP S1, its Lean dependencies, or circuit artifacts declared in `operations/cicd/gates.toml` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored` |
 | `autop_s2` | REQUIRED | AutoP S2 and its S1/workspace dependencies | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2` |
@@ -17,7 +19,7 @@ reads `operations/cicd/gates.toml`. It runs natively on this machine, with no Do
 | `atpu_s4_firmware` | REQUIRED | S4 firmware, shared protocol and workspace manifests | Locked offline release cross-build with `--features device --target thumbv8m.main-none-eabihf` |
 | `suggest_checks` | ADVISORY | every run | `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --bin select_checks --` (lists deeper checks; runs nothing) |
 
-The required checks are selected by the changed paths in `operations/cicd/gates.toml`.
+The required checks are selected by the changed paths in `operations/cicd/gates.toml`. Populate the standalone Zed cache once using the fetch command in the [adapter guide](../../../code/rust/solvers/zed/README.md).
 The S1 gate includes its Lean comparison, which builds its scoped target first.
 The S3 gate likewise builds its core before the Rust/Lean comparison, current
 theorem/axiom receipt check, and semantic definition mutations. The full Lean
@@ -26,8 +28,7 @@ also watch their own Lean sources and current receipts.
 S4 runs a real Lean netlist comparison and synthetic host/firmware-state tests;
 the separate firmware gate links the actual Arm binary. Neither flashes a
 device. The S4 setup installs the Arm target and fills the pinned Cargo cache
-once. The [workspace replay receipts](../receipts/lggr_probability_workspace/) record the S3 and S4
-proof checks and firmware build on the relocated sources. The [pre-QueueTerms receipts](../receipts/tfqm_workspace/before_queue_terms/) retain the preceding S3 and S4 results.
+once. The [S3 and S4 Lean receipts](../receipts/zed_gate_catalog/) bind the current catalog. The [Rust migration receipts](../receipts/rust_migration_m1_m4/) retain the preceding proof checks and firmware bundle.
 Other execution of mutation suites, receipt replays, and Rust check suites is opt-in.
 
 ```powershell

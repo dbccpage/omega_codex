@@ -50,7 +50,7 @@
     {
       "content_sha256": "941968b3bb6e5daf6dc87ae2cfbc45a709969297bded3928c53ef64ed9350043",
       "kind": "local_disk",
-      "path": "code/rust/atpu/atpu_c5/tests/lean.rs",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/sources/ed8d09d6e5/atpu_c5/tests/lean.rs",
       "role": "document_reference"
     }
   ],
@@ -73,7 +73,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Dropping the left input and dropping the right input each disagree with the direct circuit at edge word 0 and label word 1. Reordering edges disagrees at edge word 1 and label word 0. The generated Lean equality fails for each mutated netlist.",
   "statement_sha256": "4450b35bc731dca186261cb9e22b75071bd1fa138e54635eef028ad03fb25563",

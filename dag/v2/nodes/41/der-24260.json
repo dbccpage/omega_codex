@@ -50,7 +50,7 @@
     {
       "content_sha256": "941968b3bb6e5daf6dc87ae2cfbc45a709969297bded3928c53ef64ed9350043",
       "kind": "local_disk",
-      "path": "code/rust/atpu/atpu_c5/tests/lean.rs",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/sources/ed8d09d6e5/atpu_c5/tests/lean.rs",
       "role": "document_reference"
     }
   ],
@@ -73,7 +73,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Replaying all 512 pairs reproduces the saved seven authored statements and the generated netlist equality. Five authored theorems use no axioms, flat_iff_assembles uses propext, and flat_iff_some_labels uses propext and Quot.sound. The generated equality uses no axioms.",
   "statement_sha256": "a220865bbb1237842601ceee4ad835db3159f2ce7d14e5463d035544e6642e49",
