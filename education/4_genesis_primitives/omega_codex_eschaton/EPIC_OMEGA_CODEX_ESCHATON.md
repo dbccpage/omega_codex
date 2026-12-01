@@ -25,7 +25,7 @@ To prevent duplicate trees, unreviewed prose drift, or git collisions across `om
 ### Verified Local Model & API Environment Note
 
 Inspection of the workspace `.env` and `fugu/` runner confirms the following environment variable names are present: `OPENAI_API_KEY` (`gpt-6.2-astra`, `gpt-6.2-sol`), `NVIDIA_API_KEY` (`NVIDIA_MODEL_NEMOTRON_3_ULTRA_550B_A55B` and sibling NVIDIA endpoints), `OPENROUTER_API_KEY`, `ANTHROPIC_API_KEY`, `FUGU_API_KEY`, `GROQ_API_KEY`, and `CEREBRAS_API_KEY`. A standalone `XAI_API_KEY` is not presently set in `.env`. Accordingly:
-1. Bounded Grok handoff packets prepared by Codex or Gemini are executed either **directly by Jeremy in Grok DeepSearch / Heavy** (with raw prompt + response archived under `_ow/oc_eschaton/prompt_NNNN/`) or **via Gemini through a verified OpenRouter / xAI route** once Jeremy confirms the exact model identifier.
+1. Bounded Grok handoff packets prepared by Codex or Gemini are executed either **directly by Jeremy in Grok DeepSearch / Heavy** (raw prompt and response kept with that handoff) or **via Gemini through a verified OpenRouter / xAI route** once Jeremy confirms the exact model identifier. The former archive `_ow/oc_eschaton/prompt_NNNN/` is no longer in the tree.
 2. No agent may invent an unverified Grok endpoint or model string.
 
 ---
@@ -61,7 +61,7 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 | **Frozen Genesis `research/` Tree** | `19L57G1` @ `f7bc4af97ed6`: `research/` | 483 Lean files in 102 Lean-bearing dirs (127 immediate dirs / 2,915 tracked files) | Screened in `cosmology/research-projects.md`; slice-by-slice content disposition required |
 | **Maintained `omega_codex` Lean Roots & Libraries** | `ZeroEquivalence.lean`, `PrimitiveDifference.lean`, `MirrorNonIdentification.lean`, `lean4/OmegaCodex/`, `lean4/DerivationSources/` (`RecoveryRegime`), `lean4/WitnessedDifference/`, `lean4/LGGR/`, `lean4/FiniteToContinuum/` | Existing repo estate | Reuse-first mapping required per slice |
 | **Maintained `omega_codex` DAG & Education** | `dag/derivations/01_pregenesis/` .. `08_succession/`, `education/` | Existing repo estate | Read via Atlas packet before each slice; preserve open boundaries (`tfq_0332`, `tfq_0355`) |
-| **External Physics & Cosmology Corpus** | `_ow/penrose/` (5 CCC papers + transcripts) | 15 tracked files (+ `raw/` capture) | Cleaned & provenance-tagged in Saga 0 |
+| **External Physics & Cosmology Corpus** | The `_ow/penrose/` reading copies are no longer in the tree | 15 tracked files (+ `raw/` capture) were cleaned in Saga 0 | Removed from the tree |
 | **Offline Historical Archives** | Jeremy selects material for intake | Outside the current review | [S7.4 scope decision](Campaign_Audit.md#offline-archive-scope) |
 
 ---
@@ -206,20 +206,20 @@ The [S7.4 DAG maintenance record](verification/s74_dag_maintenance.json) compare
 ---
 
 ### Saga 7 — Clocks, Cones, Finite Quantum Fixtures, Cosmology Questions & Offline Archive Intake
-*Goal: Connect operational clock/cone calibrations, finite quantum fixtures, `FiniteToContinuum`, and the cleaned Penrose CCC corpus without smuggling continuum or Hilbert-lift claims.* (~25–35 PRs)
+*Goal: Connect operational clock/cone calibrations, finite quantum fixtures, `FiniteToContinuum`, and the Penrose CCC papers without smuggling continuum or Hilbert-lift claims. The repository copies under `_ow/penrose/` are no longer in the tree.* (~25–35 PRs)
 
 | Story ID | Story Deliverable | Primary Owner | Verifier / Support | Referee |
 |---|---|---|---|---|
 | **S7.1** | **Operational Protocols, Two-Rate Clocks & Null-Cone Calibration:** Reconstruct/teach `p200_operational_protocols`, `p201_relational_spacetime`, `target_b_dynamics` alongside Omega's `ClockComparison` and `ConeIntervalCalibration` (closed-loop offset criterion, scale-2 dilation multiplying reference squared interval by 4, quartic surrogate failing rational boost check). | **Codex** | **Grok** (Lorentz/conformal cone check) | ChatGPT |
 | **S7.2** | **Finite Interference, Contextuality, Wigner/Stabilizer Fixtures & Open L1 Gap:** Review and teach `p203`–`p209d` and `qm_bridge` alongside `WitnessedDifference` quantum modules, explicitly preserving `07_l1_emergence/tfq_0355` (open residual-to-weight / Hilbert-lift gap). | **Codex** + **Gemini/Jeremy** | Grok | ChatGPT + Jeremy |
-| **S7.3** | **Projective Limits, `FiniteToContinuum` & Formal CCC Crossover Question:** Connect `coherent_process_limits`, `endogenous_continuum`, and `lean4/FiniteToContinuum/` with the cleaned `_ow/penrose/` papers (`meissner_penrose_2025`, `markwell_stevens_2023`, `tod_2015`), formulating exact typed questions on what data a conformal/scale quotient preserves vs. what initial/scale data Yamabe-type crossover equations add—explicitly separating proved finite quotient theorems from open physical bridges. | **Gemini + Jeremy + Codex** | **Grok** (deep physics & Yamabe/crossover audit) | ChatGPT + Jeremy |
+| **S7.3** | **Projective Limits, `FiniteToContinuum` & Formal CCC Crossover Question:** Connect `coherent_process_limits`, `endogenous_continuum`, and `lean4/FiniteToContinuum/` with the CCC papers named in `Crossover_Questions.md` (Meissner–Penrose 2025, Markwell–Stevens 2023, Tod 2015). The repository copies are no longer in the tree. Formulate exact typed questions on what data a conformal/scale quotient preserves and what initial/scale data Yamabe-type crossover equations add, separating proved finite quotient theorems from open physical bridges. | **Gemini + Jeremy + Codex** | **Grok** (deep physics & Yamabe/crossover audit) | ChatGPT + Jeremy |
 | **S7.4** | **Offline Archive Intake & Campaign Closure Audit:** Ingest offline archives as Jeremy supplies them, transition their `pending_intake` rows to reviewed dispositions, verify 100% ledger coverage, run full DAG/Atlas integrity checks, and present final campaign audit for Jeremy's sign-off. | **Jeremy** (supply) + **Codex** (intake) | **Grok** + **Gemini** | **ChatGPT + Jeremy** |
 
 ---
 
 ## 5. Summary of Artifact Scope (Claim Hygiene Statement)
 
-1. **What this Epic supports:** A concrete division of labor across Jeremy, ChatGPT, Codex, Gemini, and Grok; explicit git/worktree/build fences preventing repository collisions; and a complete Saga/Story map covering all 75 `19L57G1` `Derivation/` files, all 127 `research/` folders (2,915 files), maintained `omega_codex` modules/DAG areas, `_ow/penrose/`, and Jeremy’s decision on offline archive scope.
+1. **What this Epic supports:** A concrete division of labor across Jeremy, ChatGPT, Codex, Gemini, and Grok; explicit git/worktree/build fences preventing repository collisions; and a complete Saga/Story map covering all 75 `19L57G1` `Derivation/` files, all 127 `research/` folders (2,915 files), maintained `omega_codex` modules/DAG areas, and Jeremy’s decision on offline archive scope. The `_ow/penrose/` reading copies are no longer in the tree.
 2. **What it does not support:** It does not claim that unreviewed source files are already verified, that the 14-day / ~250-PR schedule overrides proof or review quality, or that any open physical/L1/authorization gap has been closed.
 3. **Current formal scope.** The seed, unary observer correspondence, and maintained observer reconstruction have distinct receipts. The ledger records their coverage by declaration.
 4. **Review the reconstruction.** The [campaign audit](Campaign_Audit.md#review-the-slices-in-order) links each story to its PR. The [source comparison](Campaign_Audit.md#which-archived-sources-does-lake-actually-use) identifies the files covered by the historical archive and by the registered Lake target.

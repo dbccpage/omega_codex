@@ -956,12 +956,12 @@ dag_files:
     - atlas/archive/quantum_like_files/fsp/docs/hamiltonian_origin.md
     - atlas/archive/quantum_like_files/fsp/the_problem_of_the_fermion_sign_claim_ledger.md
     - atlas/archive/quantum_like_files/majorana/docs/majorana_problem_overview.md
-    - atlas/archive/quantum_like_files/mub6/artifacts/mub6_finite_corner_20261011_receipt.json
-    - atlas/archive/quantum_like_files/mub6/completion_supplement.md
-    - atlas/archive/quantum_like_files/mub6/research/finite_corner_and_minor_20261011.md
-    - atlas/archive/quantum_like_files/mub6/research/mub6_review_and_next_derivation.md
-    - atlas/archive/quantum_like_files/mub6/research/next_five_derivations_20261015.md
-    - atlas/archive/quantum_like_files/mub6/scripts/verify_publication.py
+    - experiments/noah_invariant_systems_mub/mub6/artifacts/mub6_finite_corner_20261011_receipt.json
+    - experiments/noah_invariant_systems_mub/mub6/completion_supplement.md
+    - experiments/noah_invariant_systems_mub/mub6/research/finite_corner_and_minor_20261011.md
+    - experiments/noah_invariant_systems_mub/mub6/research/mub6_review_and_next_derivation.md
+    - experiments/noah_invariant_systems_mub/mub6/research/next_five_derivations_20261015.md
+    - experiments/noah_invariant_systems_mub/mub6/scripts/verify_publication.py
     - atlas/atlas.md
     - atlas/atlas_change_log.md
     - atlas/atlas_claim_ledger.md
