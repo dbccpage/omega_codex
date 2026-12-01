@@ -2,12 +2,11 @@
 
 **AuthorityEffect:** None.
 
-Canonical educational packet and campaign coordination home paired with [`../../../lean4/OmegaCodexEschaton/`](../../../lean4/OmegaCodexEschaton/README.md), the pinned `19L57G1` (`f7bc4af97ed616c9f03c791dc038ae65146bd9ff`) source review ([`../cosmology/source-review.md`](../cosmology/source-review.md)), and the reproducible seed archive ([`../../../_ow/oc_eschaton/`](../../../_ow/oc_eschaton/README.md)).
+Canonical educational packet and campaign coordination home paired with [`../../../lean4/OmegaCodexEschaton/`](../../../lean4/OmegaCodexEschaton/README.md) and the pinned `19L57G1` (`f7bc4af97ed616c9f03c791dc038ae65146bd9ff`) source review ([`../cosmology/source-review.md`](../cosmology/source-review.md)). The `_ow/oc_eschaton/` seed archive is no longer in the tree.
 
 ## 1. Campaign Charter, Team Roles & Saga/Story Roadmap
 
 - **[EPIC_OMEGA_CODEX_ESCHATON.md](EPIC_OMEGA_CODEX_ESCHATON.md)** — Five-member operating agreement (**Jeremy**, **ChatGPT**, **Codex**, **Gemini**, **Grok**), anti-mess git/worktree/build fences, 6-part slice Definition of Done, and Sagas `S0`–`S7`.
-- **[Codex_Eschaton_Reconstruction_Prompt.md](../../../_ow/oc_eschaton/Codex_Eschaton_Reconstruction_Prompt.md)** — Ready-to-send operational prompt for Codex aligned with the repaired PR #610 seed and Story `S1.1`.
 
 The [coverage ledger](coverage_ledger.json) records the source populations and declaration-level decisions. [Lesson 001](Genesis_Reconstruction.md#read-the-bridge-in-lean) follows the first compiled correspondence.
 

@@ -7,7 +7,7 @@
 **Pinned revision:** `f7bc4af97ed616c9f03c791dc038ae65146bd9ff`  
 **Pinned toolchain:** `leanprover/lean4:v4.33.0`  
 **Canonical packet directory:** `education/4_genesis_primitives/omega_codex_eschaton/`  
-**Scope of this edition:** the first comparison, agreement, quotient, and descent lessons; a reviewed extension about retaining maps after closure; runnable `lesson_checks.py` and `machine_context.json` companions; and links to the reproducible Lean `v4.33.0` replay (`_ow/oc_eschaton/replay_three_point.py`). The complete sealed reconstruction remains in progress.
+**Scope of this edition:** the first comparison, agreement, quotient, and descent lessons; a reviewed extension about retaining maps after closure; and runnable `lesson_checks.py` and `machine_context.json` companions. The `_ow/oc_eschaton/` seed archive is no longer in the tree. The complete sealed reconstruction remains in progress.
 
 ## 1. What we are reconstructing
 
@@ -380,14 +380,14 @@ The three-class option exists with view `(0,1,2)` and the same `Nat × Nat` resu
 
 ## 7. What the verification record establishes
 
-The committed experimental module ([`ThreePointMapInvalidation.lean`](../../../_ow/oc_eschaton/ThreePointMapInvalidation.lean)) agrees with the Lean block in Sol's response and Gemini's summary after newline normalization. No `sorry`, `admit`, or newly declared axiom occurs in this module.
+The maintained experimental module ([`ThreePointMapInvalidation.lean`](../../../lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean)) agrees with the Lean block in Sol's response and Gemini's summary after newline normalization. No `sorry`, `admit`, or newly declared axiom occurs in this module. The seed copy under `_ow/oc_eschaton/` is no longer in the tree.
 
-In Edition 0.1, the initial review sandbox lacked a Lean executable and the separate audit/Lake files had not yet been bundled alongside the notebook. Edition 0.2 committed the original host artifacts and a standalone clean-checkout replay procedure under [`../../../_ow/oc_eschaton/`](../../../_ow/oc_eschaton/README.md). The `verification/` files from that edition are no longer in the tree.
+In Edition 0.1, the initial review sandbox lacked a Lean executable and the separate audit/Lake files had not yet been bundled alongside the notebook. Edition 0.2 committed the original host artifacts and a standalone clean-checkout replay procedure under `_ow/oc_eschaton/`. That directory is no longer in the tree.
 
-1. **Replay script:** [`replay_three_point.py`](../../../_ow/oc_eschaton/replay_three_point.py) still stages `replay/lakefile.toml`, `replay/lean-toolchain`, and `verification/AuditThreePoint.lean`, and it still reads `verification/lean_build_output.txt` plus the two receipts. Those files are not in the tree, so the script does not complete from this checkout.
-2. **CI build-status boundary:** `_ow/oc_eschaton/` is an opt-in seed experiment; CircleCI's root Lean job currently builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence`, so CI green status alone does not cover `_ow/oc_eschaton/` until promoted into `lean4/OmegaCodexEschaton/`.
+1. **Maintained module:** [`lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean`](../../../lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean) is the copy that remains. The seed replay script and `check_three_point.py` were in the removed directory.
+2. **CI build-status boundary:** CircleCI's root Lean job currently builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence`. CI green status alone does not cover this maintained module.
 
-The finite Python checks in [`lesson_checks.py`](lesson_checks.py) (and the narrow [`check_three_point.py`](../../../_ow/oc_eschaton/check_three_point.py) script) run with the Python standard library only. Together they check the raw-comparison vs. `Zero` distinction, the three non-equivalence counterexamples, unary quotient descent and transition descent, `DeltaConstant O2` vs. cross-observer failure on `O1` classes, the fixed-list vs. all-list compression quantifier gap, the three `ActiveObstruction` gates, the positive-rational ratio quotient, and exhaustive enumeration over all $2^9 = 512$ binary relations on `Fin 3` (5 equivalence relations; equality as the unique `g`-preserving relation separating `1` and `2`).
+The finite Python checks in [`lesson_checks.py`](lesson_checks.py) run with the Python standard library only. Together they check the raw-comparison vs. `Zero` distinction, the three non-equivalence counterexamples, unary quotient descent and transition descent, `DeltaConstant O2` vs. cross-observer failure on `O1` classes, the fixed-list vs. all-list compression quantifier gap, the three `ActiveObstruction` gates, the positive-rational ratio quotient, and exhaustive enumeration over all $2^9 = 512$ binary relations on `Fin 3` (5 equivalence relations; equality as the unique `g`-preserving relation separating `1` and `2`).
 
 The reported `#print axioms` census for the six principal theorems is:
 
@@ -438,8 +438,6 @@ python lesson_checks.py
 
 The script requires only the Python 3 standard library and makes no network calls. Its deterministic JSON output is committed at [`verification/local_python.json`](verification/local_python.json), and `lesson_checks.py` verifies both the finite checks and every SHA-256 digest recorded in [`machine_context.json`](machine_context.json) against the committed files on disk.
 
-The pinned Genesis reference files (`DiffInterface.lean`, `ObsDescent.lean`, `Compression.lean`, `PrimitiveCore.lean`) and the experimental module (`ThreePointMapInvalidation.lean`) live in [`../../../_ow/oc_eschaton/`](../../../_ow/oc_eschaton/README.md). [`replay_three_point.py`](../../../_ow/oc_eschaton/replay_three_point.py) still expects the removed sandbox files `replay/lean-toolchain` and `replay/lakefile.toml`, and the removed files under `verification/`, so that command does not complete a Lean `v4.33.0` compilation or `#print axioms` audit from this checkout.
-
-Note that `ObsDescent.lean` and `Compression.lean` are reference snapshots from `19L57G1` (`f7bc4af97ed616c9f03c791dc038ae65146bd9ff`, also registered in the root `lakefile.toml` under `RecoveryRegime`). The removed `_ow/oc_eschaton/replay/` Lake files had scoped the standalone build to `Derivation.DiffInterface` and `Derivation.ThreePointMapInvalidation`.
+The `_ow/oc_eschaton/` copies of `DiffInterface.lean`, `ObsDescent.lean`, `Compression.lean`, `PrimitiveCore.lean`, and `ThreePointMapInvalidation.lean` are no longer in the tree. `ObsDescent.lean` and `Compression.lean` remain registered from `19L57G1` (`f7bc4af97ed616c9f03c791dc038ae65146bd9ff`) in the root `lakefile.toml` under `RecoveryRegime`. The maintained three-point module is [`lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean`](../../../lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean).
 
 [`machine_context.json`](machine_context.json) records claims, LF-normalized SHA-256 digests, verification scope, and the 75-file `Derivation/` inventory (62 direct umbrella imports + `LocalStrategy` + 12 `ParkedAudit` modules). Its `teaching_prerequisites` describe the pedagogical lesson order, not a graph of Lean declaration dependencies. The raw-comparison definition in Lesson 000 is marked as a teaching unpacking: `DiffInterface.ZeroRel` itself takes a completed `DiffObs` with its proof fields. Neither this inventory nor the present notebook marks any entire sealed module as reconstructed; the campaign advances one reviewed slice at a time under [`EPIC_OMEGA_CODEX_ESCHATON.md`](EPIC_OMEGA_CODEX_ESCHATON.md).
