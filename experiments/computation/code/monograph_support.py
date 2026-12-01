@@ -2,7 +2,9 @@
 
 Each row names a section, a declaration, a limit, and a path in the file
 register. Rows are seeded from the accepted vision ledger and the declaration
-table in the vision verification note. A file class and a chapter number do
+table in the vision verification note. A host outside the register uses a
+registered evidence file only when that file names the declaration; otherwise
+the row uses the verification note. A file class and a chapter number do
 not make a row. The seed is not the whole book. Dropped ledger ids are absent.
 No new proof is stated here.
 
@@ -24,11 +26,16 @@ VERIFICATION = "experiments/computation/computation_vision_verification.md"
 SUPPORT = disposition.SUPPORT_MAP
 REQUIRED = ("ledger_id", "section", "declaration_or_test", "limit", "path")
 CONTROL = "infinitely_often"
-CONTROL_LIMIT = (
-    "Control only. Adds Classical.choice. "
-    "Not the length-zero obstruction and not the proved prefix-absorption bound. "
-    "Axioms: [Classical.choice, Quot.sound, propext]."
+CONTROL_AXIOMS = ("Classical.choice", "Quot.sound", "propext")
+OF_MAP = "of_map_needs_injective"
+OF_MAP_LIMIT = (
+    "Reach.map_reach transports reachability forward along every letter map. "
+    "Injectivity lets Reach.of_map recover source reachability from image reachability. "
+    "With no rewrite rules, the constant map sends [true] and [false] to the same word, "
+    "so their images are reachable by reflexivity, while [true] and [false] are distinct "
+    "and [true] does not reach [false]."
 )
+_AXIOM_NAME = re.compile(r"[A-Za-z_][A-Za-z0-9_.]*")
 _DECL = re.compile(
     r"\[`([^`]+)`\]\(https://github\.com/dbccpage/omega_codex/blob/[0-9a-f]+/([^)#]+)[^)]*\)"
 )
@@ -120,28 +127,81 @@ def ledger_ids_for(declaration: str, section: str, items: dict[str, list[str]], 
     raise ValueError(f"{declaration} in section {section} is not named by {candidates}")
 
 
-def choose_path(host: str, entries: list[dict], register_paths: set[str]) -> str:
+def parse_axioms(cell: str) -> tuple[str, ...]:
+    text = cell.strip().strip("`").strip()
+    if text == "[]":
+        return ()
+    if len(text) < 2 or text[0] != "[" or text[-1] != "]":
+        raise ValueError(f"axiom cell is not a dependency list: {cell}")
+    inner = text[1:-1].strip()
+    if not inner:
+        return ()
+    names = tuple(part.strip() for part in inner.split(","))
+    if any(_AXIOM_NAME.fullmatch(name) is None for name in names):
+        raise ValueError(f"axiom cell has an unreadable dependency: {cell}")
+    return names
+
+
+def control_limit(axioms: str) -> str:
+    found = parse_axioms(axioms)
+    if found != CONTROL_AXIOMS:
+        raise ValueError(
+            "infinitely_often axioms ["
+            + ", ".join(found)
+            + "] are not ["
+            + ", ".join(CONTROL_AXIOMS)
+            + "]"
+        )
+    return (
+        "Control only. Adds Classical.choice. "
+        "Not the length-zero obstruction and not the proved prefix-absorption bound. "
+        "Axioms: [" + ", ".join(found) + "]."
+    )
+
+
+def _misstates_letter_map(term: str) -> bool:
+    return "letter map" in term and "injective" in term
+
+
+def _names_declaration(text: str, declaration: str) -> bool:
+    return re.search(_NAME.format(name=re.escape(declaration)), text) is not None
+
+
+def choose_path(
+    host: str,
+    declaration: str,
+    entries: list[dict],
+    register_paths: set[str],
+    repo: Path,
+    cache: dict[str, str],
+) -> str:
     if host in register_paths:
         return host
     for entry in entries:
         for evidence in entry["evidence"]:
-            if evidence in register_paths:
+            if evidence not in register_paths:
+                continue
+            if evidence not in cache:
+                file_path = repo / evidence
+                cache[evidence] = file_path.read_text(encoding="utf-8") if file_path.is_file() else ""
+            if _names_declaration(cache[evidence], declaration):
                 return evidence
     if VERIFICATION in register_paths:
         return VERIFICATION
-    raise ValueError(f"no register path for {host}")
+    raise ValueError(f"no register path for {declaration}")
 
 
 def limit_text(entries: list[dict], declaration: str, axioms: str) -> str:
     if declaration == CONTROL:
-        if "Classical.choice" not in axioms:
-            raise ValueError("infinitely_often is missing its Classical.choice fence")
-        return CONTROL_LIMIT
+        return control_limit(axioms)
+    if declaration == OF_MAP:
+        return OF_MAP_LIMIT
     terms: list[str] = []
     for entry in entries:
         for term in entry["terms"]:
-            if term not in terms:
-                terms.append(term)
+            if _misstates_letter_map(term) or term in terms:
+                continue
+            terms.append(term)
     if not terms:
         raise ValueError(f"{declaration} has no ledger terms")
     text = "; ".join(terms)
@@ -150,23 +210,38 @@ def limit_text(entries: list[dict], declaration: str, axioms: str) -> str:
     return text
 
 
-def seed_rows(repo: Path = REPO, register_paths: set[str] | None = None) -> list[dict]:
+def seed_rows(
+    repo: Path = REPO,
+    register_paths: set[str] | None = None,
+    verification_text: str | None = None,
+) -> list[dict]:
     ledger = load_ledger(repo)
     by_id = {entry["id"]: entry for entry in ledger["accepted"]}
     dropped = {entry["id"] for entry in ledger["dropped"]}
     if set(by_id) & dropped:
         raise ValueError("an accepted ledger id is also dropped")
-    text = (repo / VERIFICATION).read_text(encoding="utf-8")
+    if verification_text is None:
+        text = (repo / VERIFICATION).read_text(encoding="utf-8")
+    else:
+        text = verification_text
     items = program_items(text)
     if register_paths is None:
         register_paths = {item["path"] for item in disposition.load_register(repo)}
     rows = []
+    cache: dict[str, str] = {}
     for record in declaration_rows(text):
         ids = ledger_ids_for(record["declaration_or_test"], record["section"], items, by_id)
         if any(ledger_id in dropped for ledger_id in ids):
             raise ValueError(f"dropped ledger id seeded for {record['declaration_or_test']}")
         entries = [by_id[ledger_id] for ledger_id in ids]
-        path = choose_path(record["host"], entries, register_paths)
+        path = choose_path(
+            record["host"],
+            record["declaration_or_test"],
+            entries,
+            register_paths,
+            repo,
+            cache,
+        )
         rows.append(
             {
                 "ledger_id": ", ".join(ids),
@@ -259,7 +334,10 @@ def check(repo: Path = REPO) -> list[str]:
     accepted_ids = {entry["id"] for entry in ledger["accepted"]}
     dropped_ids = {entry["id"] for entry in ledger["dropped"]}
     register_paths = {item["path"] for item in disposition.load_register(repo)}
-    expected = seed_rows(repo, register_paths)
+    try:
+        expected = seed_rows(repo, register_paths)
+    except ValueError as exc:
+        return [str(exc)]
     return check_rows(load_support(repo), expected, register_paths, accepted_ids, dropped_ids)
 
 

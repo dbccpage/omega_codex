@@ -57,7 +57,8 @@ class MonographSupport(unittest.TestCase):
         control = rows["infinitely_often"]
         proved = rows["positive_circuit"]
         self.assertEqual(control["path"], proved["path"])
-        self.assertIn("Classical.choice", control["limit"])
+        self.assertIn("Axioms: [Classical.choice, Quot.sound, propext].", control["limit"])
+        self.assertNotIn("sorryAx", control["limit"])
         self.assertNotIn("finite size must exist at every length", control["limit"])
         self.assertIn("finite size must exist at every length", proved["limit"])
         self.assertNotIn("Classical.choice", proved["limit"])
@@ -77,13 +78,47 @@ class MonographSupport(unittest.TestCase):
         self.assertEqual(rows["blindSearch_refusal_tries"]["ledger_id"], "p11")
         self.assertEqual(rows["of_map_needs_injective"]["ledger_id"], "p11")
         self.assertEqual(rows["not_closed_of_unbounded"]["ledger_id"], "p11")
+        for name in ("blindSearch_refusal_tries", "of_map_needs_injective", "not_closed_of_unbounded"):
+            self.assertEqual(rows[name]["path"], support.VERIFICATION)
+            self.assertNotIn("complexity.py", rows[name]["path"])
+        blind = rows["blindSearch_refusal_tries"]["limit"]
+        letter_map = rows["of_map_needs_injective"]["limit"]
+        self.assertNotIn("injective", blind)
+        self.assertNotIn("only when that map is injective", rows["not_closed_of_unbounded"]["limit"])
+        self.assertIn("Reach.map_reach", letter_map)
+        self.assertIn("every letter map", letter_map)
+        self.assertIn("Reach.of_map", letter_map)
+        self.assertIn("[true] does not reach [false]", letter_map)
+        self.assertNotIn("only when that map is injective", letter_map)
+        self.assertFalse(any("only when that map is injective" in row["limit"] for row in rows.values()))
         self.assertEqual(rows["halts_iff"]["path"], support.VERIFICATION)
         bridge = "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean"
         self.assertEqual(rows["signed_and_gi_cancellation_break_support"]["path"], bridge)
-        self.assertEqual(
-            rows["signed_and_gi_cancellation_break_support"]["path"],
-            rows["leftover_with_still_picture"]["path"],
-        )
+        self.assertEqual(rows["leftover_with_still_picture"]["path"], support.VERIFICATION)
+        self.assertEqual(rows["residual_does_not_entail_authorization"]["path"], support.VERIFICATION)
+
+    def test_control_axioms_must_equal_the_verification_cell(self) -> None:
+        text = (support.REPO / support.VERIFICATION).read_text(encoding="utf-8")
+        needle = "[Classical.choice, Quot.sound, propext]"
+        self.assertEqual(text.count(needle), 1)
+        self.assertEqual(support.parse_axioms(needle), support.CONTROL_AXIOMS)
+        self.assertEqual(support.control_limit(needle), support.control_limit("`" + needle + "`"))
+        mutated = text.replace(needle, "[Classical.choice, Quot.sound, propext, sorryAx]", 1)
+        with self.assertRaises(ValueError) as caught:
+            support.seed_rows(verification_text=mutated)
+        self.assertIn("sorryAx", str(caught.exception))
+        self.assertIn("infinitely_often", str(caught.exception))
+        with self.assertRaises(ValueError):
+            support.control_limit("[Classical.choice]")
+        original = support.seed_rows
+        def fail_axioms(*_args, **_kwargs):
+            raise ValueError(str(caught.exception))
+        support.seed_rows = fail_axioms
+        try:
+            errors = support.check()
+        finally:
+            support.seed_rows = original
+        self.assertEqual(errors, [str(caught.exception)])
 
     def test_class_and_chapter_fails(self) -> None:
         errors = support.check_rows(
