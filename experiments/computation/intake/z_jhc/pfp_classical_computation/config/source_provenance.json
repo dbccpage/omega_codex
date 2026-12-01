@@ -24,7 +24,7 @@
     "proposal_fidelity_protocol_pfp/eis/use_cases/antibody_admission.py",
     "omega_codex/.agents/skills/episteme-thymus-negative-selection/SKILL.md",
     "omega_codex/experiments/pfp/operads/code/pfp_operads",
-    "omega_codex/fugu/templates/{standard_base,operad_family,lean_soundness_operad}.yaml"
+    "omega_codex/fugu/templates/{standard_base,operad_family,lean_soundness_operad}.yaml (root fugu directory removed; historical adaptation source)"
   ],
   "owe_05_bundle_counts": {
     "dag_owe_05_occurrence_license": {

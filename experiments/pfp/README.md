@@ -16,7 +16,7 @@
 | `actors/` | **Placeholder (`v0.0` Planned)** — 4-wing `AgentSlice` manifests (`Techne`, `Panepistimion`, `Ooutwire`, `Thanatos`) & generic base swarm runtime without lore. | [`actors/README.md`](actors/README.md), [`02_sibling_pillars_migration_plans.md`](plans/02_sibling_pillars_migration_plans.md) |
 | `institutions/` | **Placeholder (`v0.0` Planned)** — Councils, deliberation receipt chains (`AuthorityEffect: None`), anti-capture checks, and human promotion firewall. | [`institutions/README.md`](institutions/README.md), [`02_sibling_pillars_migration_plans.md`](plans/02_sibling_pillars_migration_plans.md) |
 | `workflows/` | **Placeholder (`v0.0` Planned)** — Tier-A protocol loops, 8-letter DDC tapes (`E, R, C, I, Λ, D, M, T`), bounded repair/fuel, and append-only replay ledgers. | [`workflows/README.md`](workflows/README.md), [`02_sibling_pillars_migration_plans.md`](plans/02_sibling_pillars_migration_plans.md) |
-| `pfp_data/` | **Combined Run Corpus (`33` files)** — `28` combined PFP Markdown records + `5` YAML seed packets moved from `experiments/pfp_data/` (used by `fugu/`). | [`pfp_data/owe_200.md`](pfp_data/owe_200.md), [`pfp_data/seed_03_operad_all_seven_sectors.yaml`](pfp_data/seed_03_operad_all_seven_sectors.yaml) |
+| `pfp_data/` | **Combined Run Corpus (`33` files)** — `28` combined PFP Markdown records + `5` YAML seed packets moved from `experiments/pfp_data/`. The root `fugu/` runner that wrote them is removed. | [`pfp_data/owe_200.md`](pfp_data/owe_200.md), [`pfp_data/seed_03_operad_all_seven_sectors.yaml`](pfp_data/seed_03_operad_all_seven_sectors.yaml) |
 | `plans/` | **Reviewable Migration Plans (`00`–`07`)** — `PROPOSED` architecture, 7-day `v1.0RC` schedules, and source reconciliation reviews awaiting human decision. | [`00_master_pfp_migration_plan.md`](plans/00_master_pfp_migration_plan.md), [`07_oepfp_protocol_core_review_and_plan.md`](plans/07_oepfp_protocol_core_review_and_plan.md) |
 
 ---
@@ -38,5 +38,4 @@ Review of [`education/9_omega_engine_documentation/004_oepfp/`](../../education/
   - Lean `4.33.0`: `lean experiments/pfp/operads/lean4/PfpOperads.lean`
   - Python `3.12`: `py -3.12 -m unittest discover -s experiments/pfp/operads/code/tests -v`
   - Rust (`cargo` offline): `cargo test --offline --manifest-path experiments/pfp/operads/code/rust/Cargo.toml`
-- **Combined `pfp_data` Regression Check (`fugu/`):**
-  - `py -3.12 -m unittest fugu/test_verification.py`
+- **Combined `pfp_data` records:** The root `fugu/` runner and `fugu/test_verification.py` are removed. The combined records stay in `experiments/pfp/pfp_data/`.
