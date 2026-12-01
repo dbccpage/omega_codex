@@ -95,7 +95,7 @@ dag_master_summary_ref: dag_master_extract.yaml
 dag_useful_data:
   dag_master_extract_sha256: d345c09a4eaa45645b0548d0ef2661bf38dd072a400fda2298bd552e6c3631ae
   dag_audit_manifest_ref: dag_audit_manifest.yaml
-  dag_audit_manifest_sha256: 8fc3b343ef57985dd3570f4f08a39e9f828a3a459102fd6015419fd6a6fc2916
+  dag_audit_manifest_sha256: 46772c6f6af7ae43653fb4324de0430698faaf5d0b6c6773bf5834cf730d1c71
   generated_at_utc: '2026-11-25T07:44:33Z'
   sources:
   - path: dag/derivation_dag.json

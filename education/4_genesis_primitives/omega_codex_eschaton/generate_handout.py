@@ -41,7 +41,6 @@ HTML_PATH = HERE / "projection_quotient_descent.html"
 PDF_PATH = HERE / "projection_quotient_descent.pdf"
 RECEIPT_PATH = HERE / "verification" / "handout_receipt.json"
 EXPECTED_PDF_PAGES = 3
-PENROSE_CORPUS_URL = "https://github.com/dbccpage/omega_codex/blob/main/_ow/penrose/README.md"
 
 
 @dataclass(frozen=True)
@@ -374,7 +373,7 @@ assert (p1[0] == 2) != (p2[0] == 2)                            # raw-scale quest
 (6, 3) ──┘
 ```
 
-**Our mathematical question motivated by [Penrose's CCC corpus](../../../_ow/penrose/README.md)** *(our question, not an attributed theorem or proved physical bridge)*:
+**Our mathematical question motivated by Penrose's CCC papers** *(our question, not an attributed theorem or proved physical bridge; the repository copies under `_ow/penrose/` are no longer in the tree)*:
 > *Once a proposed boundary description retains only scale-free classes, which specified continuation questions and update maps satisfy $(\\forall x,\\; q(x) = \\bar{q}(\\pi(x)))$, and which require an explicit scale datum?*""",
         math_html="""\
 <p>Domain <i>P</i> = &#8474;<sub>&gt;0</sub> &times; &#8474;<sub>&gt;0</sub> (strictly positive rationals, so <i>b</i> &ne; 0) and ratio report <i>v</i> : <i>P</i> &rarr; &#8474;<sub>&gt;0</sub>:</p>
@@ -393,7 +392,7 @@ assert (p1[0] == 2) != (p2[0] == 2)</pre>
 <pre class="diagram">(2, 1) ──┐
          ├── π (ratio a/b on Q_{&gt;0} &times; Q_{&gt;0}) ──► Class [a/b = 2]
 (6, 3) ──┘</pre>
-<p><strong>Our question motivated by <a href="https://github.com/dbccpage/omega_codex/blob/main/_ow/penrose/README.md">[Penrose&rsquo;s CCC corpus]</a></strong> <em>(our question, not a proved physical bridge)</em>:<br>
+<p><strong>Our question motivated by Penrose&rsquo;s CCC papers</strong> <em>(our question, not a proved physical bridge; the repository copies are no longer in the tree)</em>:<br>
 <em>Which specified continuation questions satisfy (&forall; <i>x</i>, <i>q</i>(<i>x</i>) = <i>q&#x0304;</i>(<i>&pi;</i>(<i>x</i>))) on the retained classes, and which require additional scale data?</em></p>""",
     ),
 )

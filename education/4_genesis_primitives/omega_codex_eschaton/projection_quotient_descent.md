@@ -217,5 +217,5 @@ assert (p1[0] == 2) != (p2[0] == 2)                            # raw-scale quest
 (6, 3) ──┘
 ```
 
-**Our mathematical question motivated by [Penrose's CCC corpus](../../../_ow/penrose/README.md)** *(our question, not an attributed theorem or proved physical bridge)*:
+**Our mathematical question motivated by Penrose's CCC papers** *(our question, not an attributed theorem or proved physical bridge; the repository copies under `_ow/penrose/` are no longer in the tree)*:
 > *Once a proposed boundary description retains only scale-free classes, which specified continuation questions and update maps satisfy $(\forall x,\; q(x) = \bar{q}(\pi(x)))$, and which require an explicit scale datum?*
