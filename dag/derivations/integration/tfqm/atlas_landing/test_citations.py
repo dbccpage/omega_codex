@@ -1,5 +1,4 @@
 """Regression checks for the citations reviewed on Omega PR 431."""
-import json
 from pathlib import Path
 import tempfile
 import unittest
@@ -21,18 +20,6 @@ class AtlasCitations(unittest.TestCase):
             with patch.object(verify, "ATLAS", atlas):
                 with self.assertRaisesRegex(ValueError, "line or link drift in README.md"):
                     verify.verify_atlas()
-
-    def test_source_map_is_pinned(self):
-        path = Path("archive/tfqm/source_map.rust-workspace.json")
-        data = json.loads((verify.ATLAS / path).read_bytes())
-        data["documents"][0]["source_blob"] = "0" * 40
-        with tempfile.TemporaryDirectory() as temp:
-            atlas = Path(temp)
-            (atlas / path).parent.mkdir(parents=True)
-            (atlas / path).write_text(json.dumps(data), encoding="utf-8")
-            with patch.object(verify, "ATLAS", atlas):
-                with self.assertRaisesRegex(ValueError, "source map differs from its pinned blob"):
-                    verify.source_documents()
 
     def test_born_companion_claim_links(self):
         navigator = (verify.ATLAS / "README.md").read_text(encoding="utf-8")

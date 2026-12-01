@@ -11,9 +11,10 @@ ROOT = HERE.parents[4]
 ATLAS = ROOT / "atlas"
 DAG = ROOT / "dag/derivations/tfqm"
 PIN = "be848a5c3858ec1babe9201464bfc3cb66a2413a"
-# Git blob of the historical source map from the reviewed migration.
-REVIEWED_MAP_BLOB = "64a37a2f97c8045b04cb56b0f9517d4249482ca9"
 SOURCE = "dbccpage/theory_of_finite_quantum_mechanics"
+# "atlas" is the historical tree id. That tree included four original documents
+# at atlas/archive/tfqm/original/. Those copies are removed, so this id is not
+# checked against the remaining inventory. "dag" is still reconstructed.
 TREE_IDS = {"atlas": "b2202c5d16c48752ef61abed2a719f0251581c08",
             "dag": "ef0d1ebdc89e7e82b899b518edfa77a00e067cfe"}
 DOCS = ("README.md", "atlas.md", "atlas_claim_ledger.md", "atlas_change_log.md")
@@ -71,15 +72,6 @@ def tree_id(entries):
     return digest(tree)
 
 
-def source_documents():
-    data = (ATLAS / "archive/tfqm/source_map.rust-workspace.json").read_bytes()
-    require(blob(data) == REVIEWED_MAP_BLOB, "reviewed Atlas source map differs from its pinned blob")
-    source_map = json.loads(data)
-    require(source_map["source_repository"] == SOURCE and source_map["source_revision"] == PIN,
-            "wrong source revision in reviewed Atlas map")
-    return {row["source"]: row["source_blob"] for row in source_map["documents"]}
-
-
 SOURCE_PREFIX = "lean4/DerivationSources/Tfqm/"
 
 
@@ -119,19 +111,14 @@ def verify_dag_tree():
 
 def verify_trees():
     tracked = tracked_files("atlas")
+    require(not any(path.startswith("atlas/archive/tfqm/") for path in tracked),
+            "removed TFQM archive copy is still tracked")
     archive = (HERE / "archive_paths.txt").read_text().splitlines()
     require(len(archive) == len(set(archive)), "duplicate archive path")
     entries = {"PROVENANCE.json": checked_entry(tracked, "atlas/PROVENANCE.json")}
     for name in archive:
         path = "atlas/archive/" + name
         entries["archive/" + name] = checked_entry(tracked, EDITIONS.get(path, path))
-    originals = source_documents()
-    require(set(originals) == {"atlas/" + name for name in DOCS}, "incomplete original Atlas inventory")
-    for name in DOCS:
-        entries[name] = checked_entry(tracked, "atlas/archive/tfqm/original/" + name)
-        require(entries[name][1] == originals["atlas/" + name],
-                f"archived original Atlas document differs from the pinned source: {name}")
-    require(tree_id(entries) == TREE_IDS["atlas"], "atlas differs from its pinned source tree")
     return {"atlas": len(entries), "dag": verify_dag_tree()}
 
 
@@ -209,5 +196,7 @@ def verify_atlas():
 
 
 if __name__ == "__main__":
-    print(json.dumps({"source": PIN, "files": verify_trees(), "tree_ids": TREE_IDS,
+    print(json.dumps({"source": PIN, "files": verify_trees(),
+                      "checked_tree_ids": {"dag": TREE_IDS["dag"]},
+                      "historical_atlas_tree_id": TREE_IDS["atlas"],
                       "graph": verify_graph(), "atlas_lines": verify_atlas()}, indent=2))

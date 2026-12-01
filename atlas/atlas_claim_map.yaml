@@ -118982,6 +118982,7 @@ atlas_passages:
 # atlas/atlas_claim_ledger.md. Not part of claims, dag_to_ledger, or the
 # coverage counts above.
 tfqm_source_claims:
+  source_revision: f8002dc791813ac4233c7d56006bcffa6599d3ad
   source_ledger: atlas/archive/tfqm/atlas_claim_ledger.md
   integrated_ledger: atlas/atlas_claim_ledger.md
   note: Every stage row, Part I node, Part II claim, gap, discharged gap, review finding, TFQ derivation record, corpus restatement, and cited package from the archive TFQM ledger. These lists are not members of claims or dag_to_ledger. Coverage counts above describe claims only. Nine Part I identifiers also appear under claims as different DAG node entries. Those claims rows are unchanged. Indexing a row does not change its ledger status.
