@@ -5,6 +5,7 @@ import argparse
 import hashlib
 import json
 import re
+import tomllib
 from collections import defaultdict
 from itertools import combinations
 from pathlib import Path
@@ -73,16 +74,58 @@ def repeated_blocks(lines: dict[str, list[tuple[str, int]]]) -> dict:
             for k, v in matches.items()}
 
 
-def review_references(value):
-    if isinstance(value, dict):
+def check_lake_roots(package: Path, manifest: dict) -> None:
+    with (package / "lakefile.toml").open("rb") as stream:
+        lake = tomllib.load(stream)
+    roots = manifest["roots"]
+    replays = roots["bridge_replays"]
+    cited = {name for bridge in manifest["bridges"].values() for name in bridge["replay_files"]}
+    if len(replays) != 6 or len(set(replays)) != 6 or set(replays) != cited:
+        raise ValueError("Expected six distinct bridge replays matching the bridge records")
+    required = {"CosmosCheckpoint": [roots["checkpoint"]], "SpineReplays": replays}
+    for target, filenames in required.items():
+        libs = [lib for lib in lake["lean_lib"] if lib["name"] == target]
+        if len(libs) != 1 or target not in lake["defaultTargets"]:
+            raise ValueError(f"Expected one default Lean library named {target}")
+        lib = libs[0]
+        needed = {Path(name).stem for name in filenames}
+        declared = set(lib.get("roots", [target]))
+        missing = sorted(needed - declared)
+        if missing:
+            raise ValueError(f"Missing Lake roots in {target}: {', '.join(missing)}")
+        # Explicit Lake globs override the default one-module glob for each root.
+        # These modules have flat names, so only Name or Name.* includes Name.
+        globs = lib.get("globs", list(declared))
+        if isinstance(globs, str):
+            globs = [globs]
+        excluded = sorted(n for n in needed if n not in globs and f"{n}.*" not in globs)
+        if excluded:
+            raise ValueError(f"Lake globs in {target} omit: {', '.join(excluded)}")
+
+
+def review_references(value, location="$", field=""):
+    """Collect graph citations even when their contents are malformed."""
+    citation_lists = {"prior_checks", "finite_controls", "component_evidence", "external_theorems"}
+    if field in citation_lists or field == "review_evidence":
+        if field == "review_evidence" and isinstance(value, str):
+            yield location, value
+        elif isinstance(value, list):
+            for i, ref in enumerate(value):
+                yield f"{location}[{i}]", ref
+        else:
+            raise ValueError(f"Malformed citation field at {location}")
+    elif isinstance(value, dict):
         for key, item in value.items():
-            yield from review_references(key)
-            yield from review_references(item)
+            path = f"{location}.{key}"
+            if field == "reviewed_v1_incoming" and key == "source":
+                yield path, item
+            else:
+                yield from review_references(item, path, key)
     elif isinstance(value, list):
-        for item in value:
-            yield from review_references(item)
+        for i, item in enumerate(value):
+            yield from review_references(item, f"{location}[{i}]")
     elif isinstance(value, str) and ".json#" in value:
-        yield value
+        yield location, value
 
 
 def check_review_inputs(directory: Path, graph: dict) -> int:
@@ -100,7 +143,9 @@ def check_review_inputs(directory: Path, graph: dict) -> int:
             raise ValueError(f"Reconciliation pin differs from graph: {name}")
 
     count = 0
-    for reference in review_references(graph):
+    for location, reference in review_references(graph):
+        if not isinstance(reference, str) or "#" not in reference:
+            raise ValueError(f"Malformed review reference at {location}: {reference!r}")
         name, _, fragment = reference.partition("#")
         pointer = unquote(fragment)
         try:
@@ -118,7 +163,7 @@ def check_review_inputs(directory: Path, graph: dict) -> int:
                 else:
                     raise ValueError("invalid pointer traversal")
         except (KeyError, IndexError, ValueError) as exc:
-            raise ValueError(f"Unresolved review reference: {reference}") from exc
+            raise ValueError(f"Unresolved review reference at {location}: {reference}") from exc
         count += 1
     return count
 
@@ -129,6 +174,7 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
     if hashlib.sha256(raw_map).hexdigest() != receipt["layout_map_sha256"]:
         raise ValueError("Source map differs from the checkpoint receipt")
     manifest = json.loads(raw_map)
+    check_lake_roots(package, manifest)
     expected = {row["file"]: row["flat_sha256"] for row in manifest["files"].values()}
     if len(expected) != len(manifest["files"]) or expected.keys() & manifest["added"].keys():
         raise ValueError("More than one manifest entry identifies the same current module")
