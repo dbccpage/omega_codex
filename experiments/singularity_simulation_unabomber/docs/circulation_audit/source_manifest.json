@@ -1,0 +1,62 @@
+{
+  "access_date": "2026-11-30",
+  "files": [
+    {
+      "file": "barzun-interview.html",
+      "url": "https://theamericanscholar.org/barzun-interview/",
+      "status": "CAPTURED",
+      "bytes": 113541,
+      "sha256": "acb52d1de468ed96c4f42a1efc23a85d9b8fec78f6965e13045a93aca7ec141f"
+    },
+    {
+      "file": "techmeme.html",
+      "url": "https://www.techmeme.com/",
+      "status": "CAPTURED",
+      "bytes": 448719,
+      "sha256": "f2ff444eb642606cf083fba96921cca389cd9720161acee20554acb619ed32fd"
+    },
+    {
+      "file": "hotz.html",
+      "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "status": "CAPTURED",
+      "bytes": 10907,
+      "sha256": "f5defc13527acd8c4384eb03f7cb8ba0c4c634ed4d014515ee38a8add6060007"
+    },
+    {
+      "file": "techmeme-entry.html",
+      "url": "https://www.techmeme.com/261130/p39",
+      "status": "CAPTURED",
+      "bytes": 470069,
+      "sha256": "3fbc8d197e799a4b84d0a820d4179e3f5fb626cac4bc0dc129a4b2471c8418f2"
+    }
+  ],
+  "specific_reaction": {
+    "url": "https://x.com/shafu0x/status/2127440698261819520",
+    "aggregator_url": "https://www.techmeme.com/261130/p39",
+    "primary_retrieval": "403",
+    "scope": "Wording and attribution read in Techmeme; full original post/context not authenticated."
+  },
+  "additional_first_person_report": {
+    "url": "https://x.com/gnukeith/status/2127399112534351992",
+    "representation": "Techmeme excerpt",
+    "data_independence": "UNKNOWN",
+    "matched_replication": "NOT_ESTABLISHED"
+  },
+  "missing_trend": {
+    "trend_url_or_id_provided_in_this_message": false,
+    "trend_identity": "UNRESOLVED",
+    "prior_search_claim": "Reported by supplied note; not independently reproducible without the identifier."
+  },
+  "barzun_dates": {
+    "interview_year": 1999,
+    "excerpt_first_publication": "2019-03-04",
+    "interviewer": "Mark LaFlaur",
+    "access_date": "2026-11-30"
+  },
+  "private_capture_directory": "C:\\Users\\a343o\\.codex\\worktrees\\dag-v2-evidence-repair\\omega_codex\\.dag-repair-local\\htc-circulation",
+  "supplied_note": {
+    "source_kind": "Text supplied directly in this chat",
+    "preservation": "Wording transcribed; chat spacing/line endings are not an authenticated original file byte stream.",
+    "local_sha256": "a3c8723a5dc11cf7871b02e4fb7603c9dbb6292e8d6355c47323f35adb6392a4"
+  }
+}
