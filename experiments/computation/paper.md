@@ -6,7 +6,7 @@
 
 **AuthorityEffect:** None
 
-This file is the live manuscript for the local computation research map. Chapters 1 through 4 are in this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
+This file is the live manuscript for the local computation research map. Chapters 1 through 5 are in this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
 
 ## 1. How to read
 
@@ -62,7 +62,7 @@ Question 5. How do qubits and the QFT meet the Chalmers experiments?
 
 `CMP-006`. The card states that, on the stated truth-function semantics, formulas made from variables, constants, and XOR do not express conjunction, and that a true constant together with binary NAND suffices for every finite-arity Boolean function on those semantics. The two-input XOR closure omits AND. The NAND closure contains all sixteen functions on two bits. How the gate, the shared reference, the constant, and the repeated inputs are realized and charged stays open on the card.
 
-The bit in this chapter is that relative name. It is not a tape, and it is not a sentence about P versus NP. Cost and the comparison of P with NP stay in the index.
+The bit in this chapter is that relative name. It is not a tape, and it is not a sentence about P versus NP. Cost and the comparison of P with NP are bound in chapter 5. Those nodes stay open.
 
 ## 4. Rewrites and one interpreter
 
@@ -82,7 +82,23 @@ The bit in this chapter is that relative name. It is not a tape, and it is not a
 
 Halting on `CMP-012` asks whether a run in the named class stops. The output reading left open on `CMP-011` asks whether the halted tape presents the value the local interpreter recovered. A halted run can still fail to present that value. This edition keeps those questions apart.
 
-`CMP-013` through `CMP-017` stay open in the index. This edition does not close P versus NP.
+## 5. Cost, erasure, P and NP
+
+`CMP-G10`. This chapter binds [CMP-013](dag/derivations/cmp-013.md) through [CMP-017](dag/derivations/cmp-017.md) to their open cards. Each of those nodes stays an open review obligation. A result here has force only on the terms named by the card it cites. Citing the card does not discharge the node. For a declared cost model and pairing, erasing a polynomially bounded second end leaves a polynomial-cost decision exactly when P equals NP in that model. `OWE-51`, the ordinary binary-tape question, stays open. External comparisons do not decide it. This edition does not close P versus NP.
+
+`CMP-013`. The card states that a clean tape computation counts each enabled transition and composes in exactly `k₁ + 1 + k₂` steps on the intermediate word, and that pair encodings also charge their full bit length. The terms are `HOST`, `COST`, and `MACHINE_ENCODING`. The loose and clean projectors disagree on the one-bit word `1`. Agreement on canonical pairs does not license substitution on arbitrary words. The work remaining asks which prices transport to a different tape, arithmetic machine, or implemented host. For NAND on split one-bit inputs, the card states that Bob alone needs one transmitted bit, and that a labeled public leaf raises the minimum to two bits. The task is that NAND. The comparison class is those two output conventions. The cost is transmitted bits. The difference is the output convention. The factoring, Nash, log-rank, prophet-inequality, and sample-compression notes on the card are external comparisons. They do not decide `OWE-51`.
+
+`CMP-014`. The card states that one finite machine and one polynomial clock decide a language on every binary word, and that clean-word acceptance and terminal-state acceptance define the same class on this tape. The cleanup estimate `|w| + 8t + 6` counts stack instructions. Using it directly as a tape bound skips compilation. TFQ-2603 is one uniform deterministic decider with a polynomial bound over all input lengths. A binary tape still needs an account of parsing and rejecting malformed strings. The work remaining asks what extra representation and overhead would identify this class with another declared host.
+
+`CMP-015`. The card states that a single P verifier receives the encoded input and certificate, and that, for each input, membership is equivalent to existence of a certificate of polynomially bounded bit length. The extra term is `VERIFIER_INPUT`. The card charges verifier time on `2|x| + 2 + |y|` bits. Both `01` and `10` decode to the empty pair. Only `10` is its canonical encoding. Checking a proposed witness leaves the cost of finding it open. The discrete-log note stays a comparison. The uniform search bound and the cost of validating arbitrary encodings stay open. The work remaining asks which bit encoding, branching program, and tape simulation give equivalence with a polynomial-time nondeterministic machine.
+
+`CMP-016`. The card leaves this work open: specify a uniform binary-tape program that emits the whole tableau from the original verifier input, give both directions of satisfiability, and bound the emitted bits and the actual tape transitions in the original input length. Local checks cover the guarded copy. For an enabled copy, the clauses `¬g ∨ ¬new ∨ old` and `¬g ∨ new ∨ ¬old` enforce `new = old`. With the guard enabled, the first clause alone allows a one to become a zero. The second alone allows a zero to become a one. A correct cell-copy constraint still needs start, transition, and acceptance constraints. Independent cell choices can give false acceptance. Emitting the formula on the binary tape remains open.
+
+`CMP-017`. The card asks whether, for the same binary tape and pair encoding, every language with a polynomially bounded P verifier has a deterministic polynomial-time decider. The easy inclusion is separate from the open converse. Function programs charged by output length and finite bounded-query oracle programs satisfy the same four abstract structures and give opposite answers to their internal statements. The converse inclusion, or a language separating the declared ordinary tape classes, remains open. Oracles, nonuniform circuit statements, and the query bounds named on the card are not an ordinary tape-time separation. `OWE-51` is this ordinary open question.
+
+The source [WitnessedOccurrenceCost.lean](../../lean4/Computation/WitnessedOccurrenceCost.lean) states `pequalsnp_iff_second_end_erasure`. For a declared calculus `(M, pair)`, erasing a polynomially bounded second end from any polynomially checkable binary relation leaves a relation decidable in polynomial cost exactly when P equals NP in that model. The file header says that equivalence does not settle `OWE-51`. The source comment records an empty axiom list on that equivalence. This edition did not re-elaborate the file. The same source states that `PEqualsNP` holds for `fnModel` with pairing `tpair`, and that it does not hold for `oOutLenModel` on `diagOracle`, under the same output-length charge and the same pairing. Those opposite answers are not the ordinary tape question. Grammar and run charge stay different. Specializing the declared calculus to the repository binary tape is the open question on `CMP-017`.
+
+[CMP-028](dag/derivations/cmp-028.md), [CMP-029](dag/derivations/cmp-029.md), [CMP-030](dag/derivations/cmp_030.md), and [CMP-031](dag/derivations/cmp_031.md) stay open in the index. They do not decide `OWE-51`. A projection example, an external factorization runtime, and a quantum promise algorithm do not close P versus NP. A signed sum is a counting statement. That obligation is [CMP-018](dag/derivations/cmp-018.md). This chapter does not write it. An ETH consequence needs its own transfer. That comparison stays on `CMP-029`.
 
 ## Statement
 
@@ -162,6 +178,6 @@ The node table is the receipt index. Each card is the obligation. Local Lean and
 
 The package [README](README.md) keeps the projection examples and the source-inventory reading rule. A full reading of a source file is not a discharge of the node that cites it.
 
-Chapters 1 through 4 carry this edition from the register and the unaccepted draft through one interpreter. The node table remains the index of open obligations. Later chapters stay scheduled in [comp_merge_epic_plan.md](comp_merge_epic_plan.md) and are not written in this edition. No node is discharged.
+Chapters 1 through 5 carry this edition from the register and the unaccepted draft through cost, erasure, and the open comparison of P with NP. The node table remains the index of open obligations. Later chapters stay scheduled in [comp_merge_epic_plan.md](comp_merge_epic_plan.md) and are not written in this edition. No node is discharged.
 
 [Claim ledger](paper_claim_ledger.md) | [Change log](paper_change_log.md)
