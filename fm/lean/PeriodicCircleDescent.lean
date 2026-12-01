@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Sobolev.LocalArgumentBranch
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import LocalArgumentBranch
 import Mathlib.Geometry.Manifold.Instances.Sphere
 
 namespace OAI

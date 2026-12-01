@@ -1,4 +1,5 @@
-import OAI.AlgebraicTopology.Cohomology.Singular.StalkExactnessAt
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import StalkExactnessAt
 import Mathlib.Algebra.Homology.QuasiIso
 import Mathlib.CategoryTheory.Sites.LeftExact
 import Mathlib.Topology.Sheaves.Sheafify

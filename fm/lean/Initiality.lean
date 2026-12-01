@@ -1,5 +1,5 @@
-import Derivation.Constitution
-import Derivation.NoOutside
+import Constitution
+import NoOutside
 
 /-!
 # Ultra closure, Stage VII: minimality in a declared comparison class

@@ -1,4 +1,4 @@
-import Derivation.HigherStructure
+import HigherStructure
 
 /-!
 # One-edge attachment: lawful policies, typed refusal, the exact Up

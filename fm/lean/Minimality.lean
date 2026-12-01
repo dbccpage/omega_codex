@@ -1,5 +1,5 @@
-import Derivation.Basic
-import Derivation.Inertia
+import DerivationBasic
+import Inertia
 
 /-!
 # Challenge 3: minimality, non-uniqueness, and the tie family

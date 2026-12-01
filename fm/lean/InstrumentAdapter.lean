@@ -1,5 +1,5 @@
-import WitnessedDifference.AmplitudeBridge
-import WitnessedDifference.EmpiricalModel
+import AmplitudeBridge
+import EmpiricalModel
 
 /-!
 # InstrumentAdapter: Finite qubit Kraus instruments, POVM effects, and post-measurement non-uniqueness

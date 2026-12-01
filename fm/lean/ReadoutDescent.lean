@@ -1,4 +1,4 @@
-import OmegaCodex.Presentation
+import Presentation
 
 /-!
 # Which readouts descend along which maps: reduction in the Z/N family (DER-12200)

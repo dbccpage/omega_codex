@@ -1,4 +1,4 @@
-import WitnessedDifference.FiniteStateEffectReadout
+import FiniteStateEffectReadout
 
 /-!
 # Finite process composition on Gram-factor states

@@ -1,4 +1,4 @@
-import WitnessedDifference.PointedInitiality
+import PointedInitiality
 
 /-!
 # The external witness (SelD): what a mandatory third costs the two-point floor

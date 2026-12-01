@@ -1,4 +1,4 @@
-import WitnessedDifference.RungRoundCounts
+import RungRoundCounts
 
 namespace OmegaCodexEschaton.SuccessionDuration
 

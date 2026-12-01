@@ -1,4 +1,4 @@
-import Derivation.Represented
+import Represented
 
 /-!
 # Ultra closure, Stage IV: the strongest form of Rule 2

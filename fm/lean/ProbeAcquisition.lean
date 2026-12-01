@@ -1,4 +1,4 @@
-import WitnessedDifference.FamilyKnowledge
+import FamilyKnowledge
 
 /-!
 # Probe acquisition: the n(n-1)/2 worst-case bound, lower bound and sufficiency

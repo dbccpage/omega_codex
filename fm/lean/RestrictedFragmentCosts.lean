@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Probability.AffinePhysicalOccupation
-import OAI.Analysis.CircleDomains.Modulus.InterleavedCollarCost
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import AffinePhysicalOccupation
+import InterleavedCollarCost
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import Derivation.DiffInterface
-import Derivation.Compression
+import DiffInterface
+import Compression
 
 /-!
 # Observer descent: the quotient-descent layer over the native observer

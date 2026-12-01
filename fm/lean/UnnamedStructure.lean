@@ -1,5 +1,5 @@
-import WitnessedDifference.Beginning
-import WitnessedDifference.PointingExtraction
+import Beginning
+import PointingExtraction
 
 /-! The unnamed structure as one orbit of a free involution. The coverage proof
 is in Prop. Turning that proof into a case distinction in Type is a separate step. -/

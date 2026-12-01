@@ -1,4 +1,4 @@
-import Derivation.FidelityClosure
+import FidelityClosure
 
 /-!
 # The endogenous fidelity generator

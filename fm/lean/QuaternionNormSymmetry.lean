@@ -1,4 +1,5 @@
-import OAI.AlgebraicGeometry.AbelianModuli.ReferenceFamily.QuadraticCancellationEq
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import QuadraticCancellationEq
 
 /-! # Quaternion Norm Symmetry -/
 

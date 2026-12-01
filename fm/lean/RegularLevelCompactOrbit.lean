@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Topology.RegularLevelOpenOrbit
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import RegularLevelOpenOrbit
 import Mathlib.Topology.Connected.Clopen
 
 namespace OAI

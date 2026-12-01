@@ -1,5 +1,5 @@
 import MirrorNonIdentification
-import OmegaCodex.ReadoutDescent
+import ReadoutDescent
 
 set_option autoImplicit false
 namespace OmegaCodexEschaton.ReportCollision

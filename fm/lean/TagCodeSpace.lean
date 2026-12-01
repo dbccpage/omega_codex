@@ -1,6 +1,7 @@
-import OAI.Analysis.CircleDomains.Selection.TagValidity
-import OAI.Analysis.CircleDomains.Selection.ResidualConstraints
-import OAI.Analysis.CircleDomains.Topology.PathEndpoints
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import TagValidity
+import ResidualConstraints
+import PathEndpoints
 
 namespace OAI
 

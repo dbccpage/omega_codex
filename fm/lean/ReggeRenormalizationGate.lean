@@ -1,9 +1,9 @@
-import Reasoning.ReportDescent
-import WitnessedDifference.FiniteCorrespondenceGate
-import WitnessedDifference.CurvatureRefinement
-import WitnessedDifference.BoxSubdivision
-import WitnessedDifference.LocalGlobalObstructionSchema
-import WitnessedDifference.ChalmersCoreBridge
+import ReportDescent
+import FiniteCorrespondenceGate
+import CurvatureRefinement
+import BoxSubdivision
+import LocalGlobalObstructionSchema
+import ChalmersCoreBridge
 
 /-!
 # ReggeRenormalizationGate: Mainline `M6` Graduation & Renormalization-Step Correspondence Gate (`OWE-10706`)

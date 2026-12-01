@@ -1,4 +1,4 @@
-import Derivation.Initiality
+import Initiality
 
 /-!
 # Horizon: every-stage lawfulness and the budget saturation pin

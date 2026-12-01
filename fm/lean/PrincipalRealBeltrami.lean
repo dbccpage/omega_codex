@@ -1,7 +1,8 @@
-import OAI.Analysis.CircleDomains.Rigidity.ConductivityAlgebra
-import OAI.Analysis.CircleDomains.Rigidity.ConductivityCoefficient
-import OAI.Analysis.CircleDomains.Sobolev.SmoothPlaneSobolev
-import OAI.Analysis.CircleDomains.Topology.PhysicalPlaneCoordinates
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import ConductivityAlgebra
+import ConductivityCoefficient
+import SmoothPlaneSobolev
+import PhysicalPlaneCoordinates
 
 namespace OAI
 

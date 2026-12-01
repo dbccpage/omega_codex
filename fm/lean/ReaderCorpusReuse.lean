@@ -1,6 +1,6 @@
-import Eschaton.FixedReader
-import Derivation.ObsDescent
-import OAI.Computability.BinPacking.Reductions.BinaryCoordinates
+import FixedReader
+import ObsDescent
+import BinaryCoordinates
 
 /-!
 This replay imports the pinned Genesis and external sources listed in the

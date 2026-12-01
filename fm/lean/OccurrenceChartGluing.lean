@@ -1,4 +1,4 @@
-import WitnessedDifference.OccurrenceCoverage
+import OccurrenceCoverage
 
 namespace WitnessedDifference.OccurrenceChartGluing
 

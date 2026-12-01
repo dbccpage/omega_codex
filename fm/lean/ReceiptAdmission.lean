@@ -1,5 +1,5 @@
-import WitnessedDifference.BoundaryReceipt
-import WitnessedDifference.FirstThings
+import BoundaryReceipt
+import FirstThings
 
 namespace WitnessedDifference.ReceiptAdmission
 

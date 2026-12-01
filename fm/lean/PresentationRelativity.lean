@@ -1,6 +1,6 @@
-import Derivation.Compression
-import Derivation.NoOutside
-import Derivation.Generator
+import Compression
+import NoOutside
+import Generator
 
 /-!
 # Comparison-forced refinement and presentation-relative classification

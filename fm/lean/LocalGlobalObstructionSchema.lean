@@ -1,7 +1,7 @@
-import Reasoning.ReportClosure
-import WitnessedDifference.CechContextCohomology
-import WitnessedDifference.ComponentHolonomy
-import WitnessedDifference.RelatedFamily2Groupoid
+import ReportClosure
+import CechContextCohomology
+import ComponentHolonomy
+import RelatedFamily2Groupoid
 
 /-!
 # LocalGlobalObstructionSchema: unified local-section / global-obstruction schema across report closure, Z/2 contextuality, and gauge holonomy; constructive OWE-33 discharge and exact WLEM price of OWE-28 (DER-14502)

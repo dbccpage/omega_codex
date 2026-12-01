@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Selection.VisitCardinality
-import OAI.Analysis.CircleDomains.Topology.PathEndpoints
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import VisitCardinality
+import PathEndpoints
 
 namespace OAI
 

@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Probability.PathOccupation
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PathOccupation
 
 namespace OAI
 

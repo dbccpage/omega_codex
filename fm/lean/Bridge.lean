@@ -1,6 +1,6 @@
-import Derivation.Basic
-import Derivation.Erasure
-import Derivation.PrimDiff
+import DerivationBasic
+import Erasure
+import PrimDiff
 
 /-!
 # The bridge: provenance of the Primitive Difference ingredients

@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import EuclideanPlaneCoordinates
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 import Mathlib.Analysis.Complex.Basic

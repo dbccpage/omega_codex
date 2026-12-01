@@ -1,9 +1,9 @@
-import WitnessedDifference.CechContextCohomology
-import WitnessedDifference.ClassicalZeroClassRetract
-import WitnessedDifference.LocalGlobalObstructionSchema
-import WitnessedDifference.NonabelianCurvatureShadow
-import WitnessedDifference.FiniteCorrespondenceGate
-import WitnessedDifference.ChalmersCoreBridge
+import CechContextCohomology
+import ClassicalZeroClassRetract
+import LocalGlobalObstructionSchema
+import NonabelianCurvatureShadow
+import FiniteCorrespondenceGate
+import ChalmersCoreBridge
 
 /-!
 # CechToHolonomyBridge: Multi-Patch Cech-to-Holonomy Cohomological Bridge (`C_5` + `CH-07` -> `S_3` Curvature)

@@ -1,4 +1,4 @@
-import WitnessedDifference.ShadowPhaseBlindDescent
+import ShadowPhaseBlindDescent
 
 /-!
 # Diagonal retraction on a stated carrier (Milestone 4, slice 1; DER-12400)

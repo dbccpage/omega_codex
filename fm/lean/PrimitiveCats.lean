@@ -1,4 +1,4 @@
-import Derivation.PrimDiff
+import PrimDiff
 
 /-!
 # Categories of primitive difference

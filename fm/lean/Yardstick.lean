@@ -1,6 +1,6 @@
-import Research.UnnamedStructure.C2.UnnamedStructure
-import WitnessedDifference.Beginning
-import WitnessedDifference.TwonessSupply
+import UnnamedStructure
+import Beginning
+import TwonessSupply
 
 /-!
 C1: a yardstick in a declared host and construction grammar.

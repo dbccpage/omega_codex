@@ -1,5 +1,5 @@
-import WitnessedDifference.ConstructiveRationalHost
-import WitnessedDifference.ConstructiveOrderedField
+import ConstructiveRationalHost
+import ConstructiveOrderedField
 
 /-!
 # DiscreteSchrodingerRefinement: Cayley time/space refinement, normalized dense modular steps, and explicit-gap cancellation (DER-15000, DER-15001, DER-15002)

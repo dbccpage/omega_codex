@@ -1,4 +1,4 @@
-import WitnessedDifference.DyadicPresentation
+import DyadicPresentation
 
 /-!
 # Dyadic dual threads

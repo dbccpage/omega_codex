@@ -1,5 +1,5 @@
-import WitnessedDifference.EmpiricalModel
-import WitnessedDifference.EmpiricalRepair
+import EmpiricalModel
+import EmpiricalRepair
 
 /-!
 # CHSH repair floor over the sixteen local assignments (core Int)

@@ -1,4 +1,4 @@
-import Derivation.Basic
+import DerivationBasic
 
 /-!
 # Transport of observational collapse under a datum renaming (R6)

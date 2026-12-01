@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Modulus.HausdorffPayment
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import HausdorffPayment
 import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Topology.UniformSpace.HeineCantor
 

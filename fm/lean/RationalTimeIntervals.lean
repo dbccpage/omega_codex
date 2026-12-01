@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Selection.ResidualConstraints
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import ResidualConstraints
 import Mathlib.Topology.Instances.Rat
 
 namespace OAI

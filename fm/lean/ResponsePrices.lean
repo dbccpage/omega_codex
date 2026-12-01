@@ -1,6 +1,6 @@
-import Derivation.MinimalityF
-import Derivation.RuleBridge
-import Derivation.Rounds
+import MinimalityF
+import RuleBridge
+import Rounds
 
 /-! Costs of preserving every standing requirement while separating one supplied
 pair. The comparison ranges over the sealed four-constructor item grammar. -/

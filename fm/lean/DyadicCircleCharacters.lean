@@ -1,4 +1,4 @@
-import WitnessedDifference.DyadicThreadTopologyPrices
+import DyadicThreadTopologyPrices
 
 /-! OWE-47, route (b). Convergence on the dyadic generators forces a single integer
 exponent, and the generators separate every nonidentity character by a half turn. -/

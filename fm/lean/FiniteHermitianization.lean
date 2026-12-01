@@ -1,4 +1,4 @@
-import WitnessedDifference.DaggerObserverPairing
+import DaggerObserverPairing
 
 /-!
 # Finite rational Hermitianization from a supplied complex structure

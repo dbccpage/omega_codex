@@ -1,4 +1,4 @@
-import Eschaton.FixedReader
+import FixedReader
 import EncounterAlignment
 
 /-!

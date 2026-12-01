@@ -1,6 +1,6 @@
-import WitnessedDifference.UnitCalibration
-import WitnessedDifference.TwoMoves
-import Reasoning.ObservationIdentity
+import UnitCalibration
+import TwoMoves
+import ObservationIdentity
 
 /-!
 # InnerSeparabilityCountermodel: Coupled positive-definite mixing readout and pairwise L1 TwoMoves countermodel (DER-14600)

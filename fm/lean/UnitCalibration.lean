@@ -1,4 +1,4 @@
-import WitnessedDifference.InnerSeparability
+import InnerSeparability
 
 /-!
 # Where the unit of the square readout comes from (DER-12305)

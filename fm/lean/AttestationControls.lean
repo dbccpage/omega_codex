@@ -1,4 +1,4 @@
-import Eschaton.EncounterAttestation
+import EncounterAttestation
 
 /-! Finite checks for the §1 readings. The requests below name two different
 occurrences and two separately identified contents that both happen to be true. -/

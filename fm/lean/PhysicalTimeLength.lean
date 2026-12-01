@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Selection.PhysicalSubpaths
-import OAI.Analysis.CircleDomains.Modulus.PathLengthLocality
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PhysicalSubpaths
+import PathLengthLocality
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import WitnessedDifference.WdpBatch10
+import WdpBatch10
 
 /-!
 # Local tomography and tensor composition

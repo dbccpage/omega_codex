@@ -1,5 +1,5 @@
-import WitnessedDifference.ClassicalCorner
-import WitnessedDifference.ComponentQuantum
+import ClassicalCorner
+import ComponentQuantum
 
 /-!
 # Drop-one dynamics and field imports: real countermodels on finite carriers

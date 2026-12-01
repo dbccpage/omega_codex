@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Topology.BoundaryBumping
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import BoundaryBumping
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import WitnessedDifference.FamilyRelations
-import WitnessedDifference.WitnessedIdentityGroupoid
-import WitnessedDifference.CoherentPresentation2Groupoid
+import FamilyRelations
+import WitnessedIdentityGroupoid
+import CoherentPresentation2Groupoid
 
 /-!
 # RelatedFamily2Groupoid: heterogeneous family path 2-groupoids, WPath2 soundness, and frustrated xorObs arrow relations (DER-14401, OWE-31, OWE-32)

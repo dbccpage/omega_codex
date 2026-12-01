@@ -1,4 +1,4 @@
-import WitnessedDifference.PointingFloor
+import PointingFloor
 
 /-!
 # The beginning as one occurrence with unglued ends

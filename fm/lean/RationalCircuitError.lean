@@ -1,5 +1,5 @@
-import PhaseKernels.QiMatrixCayley
-import WitnessedDifference.F2.DyadicSchedules
+import QiMatrixCayley
+import DyadicSchedules
 
 namespace OmegaCodex.Computation.RationalCircuitError
 

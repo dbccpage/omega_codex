@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Selection.RegularLevelFlow
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import RegularLevelFlow
 import Mathlib.Analysis.Calculus.Deriv.Shift
 
 namespace OAI

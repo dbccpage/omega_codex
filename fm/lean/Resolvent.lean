@@ -1,4 +1,5 @@
-import OAI.Probability.EntangledGames.Basic
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import EntangledGamesBasic
 
 namespace OAI
 

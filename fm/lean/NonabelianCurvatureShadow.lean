@@ -1,6 +1,6 @@
-import WitnessedDifference.RulerTransport
-import WitnessedDifference.FiniteGravityObstructions
-import WitnessedDifference.GraphTallyCohomology
+import RulerTransport
+import FiniteGravityObstructions
+import GraphTallyCohomology
 
 /-!
 # NonabelianCurvatureShadow: Nonabelian frame-graph holonomy vs abelian cohomological shadows (DER-14701)

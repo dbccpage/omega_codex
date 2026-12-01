@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Sobolev.LipschitzArclengthBounds
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import LipschitzArclengthBounds
 import Mathlib.Analysis.Normed.Affine.AddTorsor
 
 namespace OAI

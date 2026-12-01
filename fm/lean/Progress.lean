@@ -1,5 +1,5 @@
-import Derivation.Basic
-import Derivation.Inertia
+import DerivationBasic
+import Inertia
 
 /-!
 # Response existence and pruning theorems

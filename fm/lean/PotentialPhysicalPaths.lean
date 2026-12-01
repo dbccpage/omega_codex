@@ -1,6 +1,7 @@
-import OAI.Analysis.CircleDomains.Probability.DomainPhysicalOccupation
-import OAI.Analysis.CircleDomains.Selection.TaggedPhysicalRestriction
-import OAI.Analysis.CircleDomains.Modulus.IntervalChartCost
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import DomainPhysicalOccupation
+import TaggedPhysicalRestriction
+import IntervalChartCost
 
 namespace OAI
 

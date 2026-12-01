@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Topology.ComponentTopology
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import ComponentTopology
 import Mathlib.Topology.Connected.LocallyConnected
 
 namespace OAI

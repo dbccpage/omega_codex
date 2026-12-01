@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Modulus.DyadicTimeLength
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import DyadicTimeLength
 
 namespace OAI
 

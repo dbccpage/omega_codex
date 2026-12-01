@@ -1,5 +1,5 @@
-import PhaseKernels.QiMatrixCayley
-import WitnessedDifference.FiniteStateEffectReadout
+import QiMatrixCayley
+import FiniteStateEffectReadout
 namespace SpineBridge24
 open WitnessedDifference.FiniteHermitianization
 def pack (A : PhaseKernels.QiMatrixCayley.QiMat 2) : WitnessedDifference.FiniteStateEffectReadout.GMatrix2 := ⟨A 0 0, A 0 1, A 1 0, A 1 1⟩

@@ -1,4 +1,4 @@
-import WitnessedDifference.CountingCost
+import CountingCost
 
 /-!
 # Counting Cost Failure Modes: Ceiling 4, One-Way Independence, and Capacity Violation (Slices S2, S3, S4)

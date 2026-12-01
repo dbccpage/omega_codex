@@ -1,4 +1,5 @@
-import OAI.Topology.CoarseAssembly.BlockOperators
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import BlockOperators
 import Mathlib.Analysis.InnerProductSpace.l2Space
 
 namespace OAI

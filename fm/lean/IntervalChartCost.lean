@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Modulus.FiniteCostChartPaths
-import OAI.Analysis.CircleDomains.Sobolev.LipschitzMappedCost
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import FiniteCostChartPaths
+import LipschitzMappedCost
 
 namespace OAI
 

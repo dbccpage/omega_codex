@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Selection.DyadicTimes
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import DyadicTimes
 import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Analysis.SpecificLimits.Basic
 

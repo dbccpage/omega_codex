@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Probability.PathLawMixtures
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PathLawMixtures
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import Reasoning.ReportDescent
-import WitnessedDifference.LocalGlobalObstructionSchema
-import WitnessedDifference.FiniteCorrespondenceGate
+import ReportDescent
+import LocalGlobalObstructionSchema
+import FiniteCorrespondenceGate
 
 /-!
 # ChalmersCoreBridge: Mainline `EnactedCarrierPi`, `PiShadowTerms`, and Qualia Bridge (`M6`)

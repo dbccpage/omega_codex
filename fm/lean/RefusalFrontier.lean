@@ -1,6 +1,6 @@
-import Derivation.Refusal
-import Derivation.Bridge
-import Derivation.PrimDiff
+import Refusal
+import Bridge
+import PrimDiff
 
 /-!
 # Frontier Run 006: refusal, reflection, and the remaining bridge

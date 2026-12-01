@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Selection.PhysicalDyadicMonotone
-import OAI.Analysis.CircleDomains.Probability.IncreasingMeasureLimit
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PhysicalDyadicMonotone
+import IncreasingMeasureLimit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import Derivation.Basic
+import DerivationBasic
 
 namespace SpineBridgeWitness
 open Derivation

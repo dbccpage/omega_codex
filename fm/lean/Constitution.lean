@@ -1,4 +1,4 @@
-import Derivation.Completion
+import Completion
 
 /-!
 # Ultra closure, Stage V–VI: event production and the constitution

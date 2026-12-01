@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Probability.DyadicPhysicalOccupation
-import OAI.Analysis.CircleDomains.Selection.DyadicPartition
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import DyadicPhysicalOccupation
+import DyadicPartition
 
 namespace OAI
 

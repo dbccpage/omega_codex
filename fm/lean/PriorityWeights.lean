@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Selection.PriorityInterpolation
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PriorityInterpolation
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 import Mathlib.Analysis.Normed.Group.InfiniteSum
 

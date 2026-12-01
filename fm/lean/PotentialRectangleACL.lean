@@ -1,6 +1,7 @@
-import OAI.Analysis.CircleDomains.Sobolev.PotentialLineRegularity
-import OAI.Analysis.CircleDomains.Sobolev.LocalDensityIntegrability
-import OAI.Analysis.CircleDomains.Sobolev.SphereChartLipschitz
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PotentialLineRegularity
+import LocalDensityIntegrability
+import SphereChartLipschitz
 
 namespace OAI
 

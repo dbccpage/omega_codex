@@ -1,4 +1,4 @@
-import Reasoning.EncounterClocks
+import EncounterClocks
 
 /-!
 # ValidTimelikeJunction: Strictly `ValidTimelikePi` Worldline-Junction & `S3` Holonomy Obstruction

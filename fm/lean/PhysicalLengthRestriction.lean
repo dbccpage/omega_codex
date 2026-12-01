@@ -1,6 +1,7 @@
-import OAI.Analysis.CircleDomains.Modulus.DyadicTimeLength
-import OAI.Analysis.CircleDomains.Modulus.PhysicalCompactLength
-import OAI.Analysis.CircleDomains.Probability.DyadicMeasurePartition
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import DyadicTimeLength
+import PhysicalCompactLength
+import DyadicMeasurePartition
 
 namespace OAI
 

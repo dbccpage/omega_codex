@@ -1,4 +1,4 @@
-import WitnessedDifference.FiniteHermitianization
+import FiniteHermitianization
 
 /-!
 # CayleyMengerSchlafli: Squared-Link Gram / Cayley-Menger Certificates, Partial-Inverse `QuadExt D`, Radical-Free Rational Schlafli (`d = 3, 4`), and Stellar Regge Stiffness (`DER-15010`, `DER-15011`)

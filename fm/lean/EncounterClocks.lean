@@ -1,4 +1,4 @@
-import Reasoning.WalkHolonomy
+import WalkHolonomy
 
 namespace Reasoning.EncounterClocks
 

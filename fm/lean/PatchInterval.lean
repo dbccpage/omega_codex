@@ -1,4 +1,4 @@
-import BlackHoles.HappyMincut
+import HappyMincut
 
 open BlackHoles.HappyMincut
 #eval allIntervals380.find? (fun p => intervalEntropy p.1 p.2 != intervalMincut p.1 p.2)

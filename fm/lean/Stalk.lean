@@ -1,4 +1,5 @@
-import OAI.AlgebraicTopology.DeRham.Comparison.SingularPresheaf
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import SingularPresheaf
 import Mathlib.Algebra.Category.ModuleCat.AB
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory

@@ -1,4 +1,4 @@
-import Eschaton.WarrantHistories
+import WarrantHistories
 
 /-!
 # Keeping a party's reader fixed

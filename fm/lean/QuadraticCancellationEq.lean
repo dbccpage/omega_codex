@@ -1,4 +1,5 @@
-import OAI.AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.Reflection
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import Reflection
 import Mathlib
 
 /-! # Quadratic Cancellation Eq -/

@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Topology.AffineIntervalImages
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import AffineIntervalImages
 import Mathlib.MeasureTheory.Measure.Map
 
 namespace OAI

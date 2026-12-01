@@ -1,4 +1,4 @@
-import WitnessedDifference.PathSum
+import PathSum
 
 /-!
 The sum over one middle configuration for the quadratic cost (DER-347).

@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Probability.PathHitLaws
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PathHitLaws
 import Mathlib.Topology.EMetricSpace.VariationOnFromTo
 
 namespace OAI

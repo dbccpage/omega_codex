@@ -1,8 +1,8 @@
-import Reasoning.ReportDescent
-import WitnessedDifference.LocalGlobalObstructionSchema
-import WitnessedDifference.NonabelianCurvatureShadow
-import WitnessedDifference.FiniteHermitianization
-import BlackHoles.HappyMincut
+import ReportDescent
+import LocalGlobalObstructionSchema
+import NonabelianCurvatureShadow
+import FiniteHermitianization
+import HappyMincut
 
 /-!
 # FiniteCorrespondenceGate: Gate 0 (`H_correspondence`, `DER-15009`) — finite translation maps, witness transport, and exact collision obstructions

@@ -1,4 +1,4 @@
-import Derivation.PresentationNaturality
+import PresentationNaturality
 
 /-!
 # Premetric presentation descent

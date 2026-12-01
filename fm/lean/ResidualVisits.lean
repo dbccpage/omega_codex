@@ -1,6 +1,7 @@
-import OAI.Analysis.CircleDomains.Topology.PathTags
-import OAI.Analysis.CircleDomains.Topology.ClosedTimeCounts
-import OAI.Analysis.CircleDomains.Topology.PathTolls
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PathTags
+import ClosedTimeCounts
+import PathTolls
 
 namespace OAI
 

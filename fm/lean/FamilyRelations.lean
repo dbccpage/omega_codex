@@ -1,5 +1,5 @@
-import WitnessedDifference.NaturalSectionHolonomy
-import WitnessedDifference.PresentationIdentity
+import NaturalSectionHolonomy
+import PresentationIdentity
 
 /-! Free and related closures of heterogeneous presentation families. -/
 set_option autoImplicit false

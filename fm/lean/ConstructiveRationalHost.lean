@@ -1,5 +1,5 @@
 import Init.Grind
-import WitnessedDifference.FiniteHermitianization
+import FiniteHermitianization
 
 /-! Reuse Omega's constructive rational quotient as an inhabited ordered-field
 host for the F2 analysis. This supplies standard algebra/order instances without

@@ -1,4 +1,4 @@
-import WitnessedDifference.Succession
+import Succession
 
 /-!
 # DER-500. The naturals recovered from succession, with the composition law priced

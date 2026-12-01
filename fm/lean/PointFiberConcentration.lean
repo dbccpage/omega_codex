@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Topology.ConcentratedCutoffs
-import OAI.Analysis.CircleDomains.Rigidity.PriorityPointTrace
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import ConcentratedCutoffs
+import PriorityPointTrace
 
 namespace OAI
 

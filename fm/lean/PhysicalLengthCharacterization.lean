@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Probability.PhysicalOccupationPushforward
-import OAI.Analysis.CircleDomains.Topology.DyadicOpenCover
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PhysicalOccupationPushforward
+import DyadicOpenCover
 
 namespace OAI
 

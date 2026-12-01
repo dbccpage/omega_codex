@@ -1,6 +1,6 @@
-import WitnessedDifference.WdpBatch9
-import WitnessedDifference.WdpBatch10
-import WitnessedDifference.WdpBatch11
+import WdpBatch9
+import WdpBatch10
+import WdpBatch11
 
 /-!
 # Regime isomorphism on `RungRegime`: well-formedness, counts and transport

@@ -1,4 +1,5 @@
-import OAI.Probability.EntangledGames.SamplingStrategy
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import SamplingStrategy
 
 namespace OAI
 

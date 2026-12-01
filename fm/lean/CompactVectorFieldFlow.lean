@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Topology.CompactLevelTangent
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import CompactLevelTangent
 import Mathlib.Geometry.Manifold.IntegralCurve.UniformTime
 
 namespace OAI

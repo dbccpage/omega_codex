@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Rigidity.PrincipalRealBeltrami
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PrincipalRealBeltrami
 
 namespace OAI
 

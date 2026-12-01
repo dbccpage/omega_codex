@@ -1,4 +1,4 @@
-import Research.UnnamedStructure.C1.Yardstick
+import Yardstick
 
 /-! General reconstruction from a supplied pair, and a separate replay on
 the Boolean presentation that the existing Codex uses. -/

@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Topology.PathTolls
-import OAI.Analysis.CircleDomains.Selection.PreterminalVisits
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PathTolls
+import PreterminalVisits
 
 namespace OAI
 

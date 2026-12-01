@@ -1,4 +1,4 @@
-import WitnessedDifference.WitnessedIdentityGroupoid
+import WitnessedIdentityGroupoid
 
 /-!
 # CoherentPresentation2Groupoid: coherent 2-groupoids, Eckmann-Hilton on 2-loops, and strictness on ungraded presentations (DER-14400)

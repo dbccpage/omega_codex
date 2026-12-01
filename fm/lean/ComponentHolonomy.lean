@@ -1,4 +1,4 @@
-import WitnessedDifference.NaturalSectionHolonomy
+import NaturalSectionHolonomy
 
 /-! The component data used by the holonomy criterion. -/
 set_option autoImplicit false

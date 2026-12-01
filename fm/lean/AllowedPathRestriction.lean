@@ -1,6 +1,7 @@
-import OAI.Analysis.CircleDomains.Selection.AffinePhysicalRestriction
-import OAI.Analysis.CircleDomains.Selection.AffineResidualBounds
-import OAI.Analysis.CircleDomains.Probability.AffineResidualNull
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import AffinePhysicalRestriction
+import AffineResidualBounds
+import AffineResidualNull
 
 namespace OAI
 

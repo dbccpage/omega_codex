@@ -1,8 +1,8 @@
-import Reasoning.EncounterTestimony
-import Reasoning.ReportDescent
-import WitnessedDifference.ResidueRefinement
-import WitnessedDifference.NoSignallingCore
-import WitnessedDifference.ChalmersCoreBridge
+import EncounterTestimony
+import ReportDescent
+import ResidueRefinement
+import NoSignallingCore
+import ChalmersCoreBridge
 
 /-!
 # DyadicEncounterHandover: Interacting Two-Observer `FirstPersonEncounterTerms` Composition Under `Prop. 2`

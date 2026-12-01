@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Selection.RegularLevelFlowOrbit
-import OAI.Analysis.CircleDomains.Selection.RegularContours
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import RegularLevelFlowOrbit
+import RegularContours
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
 
 namespace OAI

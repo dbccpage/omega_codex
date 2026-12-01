@@ -1,4 +1,4 @@
-import WitnessedDifference.ResidueRefinement
+import ResidueRefinement
 
 namespace Reasoning.EncounterTestimony
 

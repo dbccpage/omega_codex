@@ -1,4 +1,4 @@
-import FiniteToContinuum.DyadicDualThreads
+import DyadicDualThreads
 
 /-!
 # DyadicThreadTopologyPrices: Dyadic thread subgroup selection and discrete retopologization prices (DER-14703)

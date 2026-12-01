@@ -1,6 +1,7 @@
-import OAI.Analysis.CircleDomains.Modulus.ConcatenatedIncidenceBounds
-import OAI.Analysis.CircleDomains.Probability.ConcatenatedResidualNull
-import OAI.Analysis.CircleDomains.Topology.BasePathCodes
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import ConcatenatedIncidenceBounds
+import ConcatenatedResidualNull
+import BasePathCodes
 
 namespace OAI
 

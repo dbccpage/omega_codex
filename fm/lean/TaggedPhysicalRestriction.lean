@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Modulus.RestrictedFragmentCosts
-import OAI.Analysis.CircleDomains.Topology.AllowedPathRestriction
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import RestrictedFragmentCosts
+import AllowedPathRestriction
 
 namespace OAI
 

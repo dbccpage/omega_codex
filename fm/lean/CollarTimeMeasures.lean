@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Topology.CountablePathTimes
-import OAI.Analysis.CircleDomains.Probability.DyadicMeasurePartition
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import CountablePathTimes
+import DyadicMeasurePartition
 
 namespace OAI
 

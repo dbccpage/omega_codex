@@ -1,6 +1,6 @@
-import Derivation.Progress
-import Derivation.TransitionTransport
-import Derivation.Minimality
+import Progress
+import TransitionTransport
+import Minimality
 
 /-!
 # The delta-level rule-removal bridge (R4)

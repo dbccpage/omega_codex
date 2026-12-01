@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Topology.SphereLevels
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import SphereLevels
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 namespace OAI

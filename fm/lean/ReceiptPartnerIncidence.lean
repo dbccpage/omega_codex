@@ -1,4 +1,4 @@
-import WitnessedDifference.ReceiptAdmission
+import ReceiptAdmission
 import IncidenceIdentity
 
 namespace WitnessedDifference.ReceiptPartnerIncidence

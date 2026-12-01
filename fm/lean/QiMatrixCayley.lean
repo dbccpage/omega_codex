@@ -1,5 +1,5 @@
-import WitnessedDifference.FiniteHermitianization
-import PhaseKernels.CayleyStep
+import FiniteHermitianization
+import CayleyStep
 /-!
 # Matrices over `ℚ(i)` meet `StarAlg`, and `I + i H` is invertible for self-adjoint `H` (OWE-9504)
 

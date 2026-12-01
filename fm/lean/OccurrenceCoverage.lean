@@ -1,4 +1,4 @@
-import WitnessedDifference.ReceiptPartnerIncidence
+import ReceiptPartnerIncidence
 
 namespace WitnessedDifference.OccurrenceCoverage
 

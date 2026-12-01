@@ -1,4 +1,4 @@
-import WitnessedDifference.F2.IntervalDomain
+import IntervalDomain
 
 /-! F2 accumulation from finite local linear models and controlled remainders.
 Completion and fine schedules, when used, are explicit supplied data. -/

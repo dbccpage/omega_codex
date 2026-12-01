@@ -1,6 +1,6 @@
-import Derivation.ContactBridge
-import Derivation.PrimitiveContact
-import Derivation.PrimitivePassage
+import ContactBridge
+import PrimitiveContact
+import PrimitivePassage
 
 /-!
 # The common replacement kernel: the meet of the two entry strata

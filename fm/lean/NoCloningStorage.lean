@@ -1,4 +1,4 @@
-import WitnessedDifference.GaussianIntQuantumReadout
+import GaussianIntQuantumReadout
 
 /-!
 # No-cloning over Z[i] and the 3/4 bound for classical storage of a qubit

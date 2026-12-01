@@ -10,7 +10,7 @@
 
   All proofs are constructive (zero `placeholders`, zero `Classical.choice`).
 -/
-import WitnessedDifference.WdpBatch9
+import WdpBatch9
 
 namespace WitnessedDifference.WdpBatch10
 

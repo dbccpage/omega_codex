@@ -1,6 +1,6 @@
-import Derivation.Basic
-import Derivation.Inertia
-import Derivation.PrimDiff
+import DerivationBasic
+import Inertia
+import PrimDiff
 
 /-!
 # Refusal as a difference source

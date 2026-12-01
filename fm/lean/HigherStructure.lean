@@ -1,4 +1,4 @@
-import Derivation.PrimitivePassage
+import PrimitivePassage
 
 /-!
 # Earliest higher structure: the first graph and the first simplices

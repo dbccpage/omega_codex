@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Selection.FinitelySuslinian
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import FinitelySuslinian
 import Mathlib.MeasureTheory.Measure.Hausdorff
 import Mathlib.Topology.Order.IntermediateValue
 

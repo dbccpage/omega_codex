@@ -1,5 +1,5 @@
-import Derivation.Represented
-import Derivation.RefusalFrontier
+import Represented
+import RefusalFrontier
 
 /-!
 # Ultra closure, Stage II–III: the common native state and Rule 1

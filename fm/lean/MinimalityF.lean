@@ -1,5 +1,5 @@
-import Derivation.Minimality
-import Derivation.Mention
+import Minimality
+import Mention
 
 /-!
 # Uniqueness up to isomorphism under `mu2`, reading F (R5)

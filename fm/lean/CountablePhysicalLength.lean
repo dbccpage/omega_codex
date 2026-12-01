@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Modulus.PhysicalPieceLength
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PhysicalPieceLength
 
 namespace OAI
 

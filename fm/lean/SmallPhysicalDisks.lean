@@ -1,6 +1,7 @@
-import OAI.Analysis.CircleDomains.Sobolev.SmoothJordanNeighborhoods
-import OAI.Analysis.CircleDomains.Topology.ComponentLocalization
-import OAI.Analysis.CircleDomains.Topology.QuotientTopology
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import SmoothJordanNeighborhoods
+import ComponentLocalization
+import QuotientTopology
 
 namespace OAI
 

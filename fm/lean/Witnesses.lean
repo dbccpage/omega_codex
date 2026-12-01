@@ -1,4 +1,5 @@
-import OAI.Analysis.KLS.Sobolev.WeakDerivatives
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import WeakDerivatives
 
 namespace OAI
 

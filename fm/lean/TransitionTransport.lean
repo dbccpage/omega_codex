@@ -1,4 +1,4 @@
-import Derivation.CountTransport
+import CountTransport
 
 /-!
 # Transition-congruence transport under a datum renaming (R7)

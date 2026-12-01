@@ -1,7 +1,7 @@
-import WitnessedDifference.FiniteHermitianization
-import WitnessedDifference.CayleyMengerSchlafli
-import WitnessedDifference.FiniteGravityObstructions
-import WitnessedDifference.NonabelianCurvatureShadow
+import FiniteHermitianization
+import CayleyMengerSchlafli
+import FiniteGravityObstructions
+import NonabelianCurvatureShadow
 
 /-!
 # MetricInducedReggeHolonomy: Metric-Induced Regge Connection & Interferometer Holonomy (`SD-08D`)

@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Transfer.CoreCrossing
-import OAI.Analysis.CircleDomains.Selection.DustCover
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import CoreCrossing
+import DustCover
 
 namespace OAI
 

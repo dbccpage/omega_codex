@@ -1,4 +1,4 @@
-import WitnessedDifference.FamilyClosureNaturality
+import FamilyClosureNaturality
 
 /-!
 # Natural sections over many objects: walks, forest generators, holonomy

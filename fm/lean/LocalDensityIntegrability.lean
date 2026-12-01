@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Sobolev.SphericalAreaLocalization
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import SphericalAreaLocalization
 import Mathlib.MeasureTheory.Measure.Prod
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 

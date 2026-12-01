@@ -1,4 +1,4 @@
-import WitnessedDifference.LocatedCellPrices
+import LocatedCellPrices
 
 /-!
 # TwonessSupply: two distinct points are supplied, and where the supply can enter

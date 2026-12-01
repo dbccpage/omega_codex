@@ -1,5 +1,5 @@
-import WitnessedDifference.QuadraticPathSum
-import WitnessedDifference.GraphTallyCohomology
+import QuadraticPathSum
+import GraphTallyCohomology
 
 /-!
 # QuadraticPathHolonomy: Multiplicative walk-phase transport, degree-1 H1Class interference holonomy, and time-sliced quadratic middle sums (DER-14602)

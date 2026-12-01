@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Modulus.PriorityWeights
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PriorityWeights
 
 namespace OAI
 

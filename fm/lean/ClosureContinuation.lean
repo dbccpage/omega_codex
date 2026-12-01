@@ -1,6 +1,6 @@
-import OmegaCodexEschaton.ThreePointMapInvalidation
-import Derivation.QuotientRetention
-import Derivation.ResidualClosure
+import ThreePointMapInvalidation
+import QuotientRetention
+import ResidualClosure
 
 /-! The three-point counterexample at the sealed quotient and closure interfaces. -/
 set_option autoImplicit false

@@ -1,7 +1,7 @@
-import WitnessedDifference.Beginning
-import WitnessedDifference.EdgeWithoutNodes
-import WitnessedDifference.ExternalWitness
-import WitnessedDifference.OccurrenceCoverage
+import Beginning
+import EdgeWithoutNodes
+import ExternalWitness
+import OccurrenceCoverage
 
 set_option autoImplicit false
 namespace OmegaCodexEschaton.PointedOccurrence

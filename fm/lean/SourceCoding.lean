@@ -1,4 +1,4 @@
-import Computation.BinaryCoding
+import BinaryCoding
 
 /-!
 # Kraft's inequality and the single-shot source coding bound over integer counts

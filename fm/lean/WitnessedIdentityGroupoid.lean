@@ -1,4 +1,4 @@
-import WitnessedDifference.PresentationIdentity
+import PresentationIdentity
 
 /-!
 # WitnessedIdentityGroupoid: witnessed presentation 1-paths, 2-path homotopies, and interchange (DER-14300, OWE-30)

@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Sobolev.SmoothContours
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import SmoothContours
 import Mathlib.Analysis.Calculus.Implicit
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 import Mathlib.LinearAlgebra.Dual.Lemmas

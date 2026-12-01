@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Modulus.ConfigurationNorm
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import ConfigurationNorm
 import Mathlib.Topology.Maps.Proper.Basic
 
 namespace OAI

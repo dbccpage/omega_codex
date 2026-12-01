@@ -1,5 +1,5 @@
-import WitnessedDifference.BoxReggeAction
-import WitnessedDifference.RulerTransport
+import BoxReggeAction
+import RulerTransport
 
 /-!
 # What separates finite box Regge from finite Einstein-equation analogues (Milestone 7.5)

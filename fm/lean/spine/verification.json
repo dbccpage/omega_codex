@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-30",
+  "working_directory": "fm/lean",
+  "source_revision_for_frozen_files": "b22e001fd996014edbd541f32450516130f83bb3",
+  "active_checkout_head": "df0f279867a4891ffbcf864819861f359c3489bb",
+  "active_inputs_sha256": {
+    "ComputationDescent.lean": "77782439536de13d827f349b9be6ce0de17d10434644a4328ef8f6b74abc50e7",
+    "EncounterAlignment.lean": "474bef7fac5422ad5ad5248a49948f75650e0a336520eb07f3bc2d12bdf957a4",
+    "EncounterCollision.lean": "dc86f0abfbd5260c672809dfac55b88ac87646ceec68ebeb9d93193da52aaa7f",
+    "EncounterPerformance.lean": "92de048e6f677cb7191ff57eadd8729f524d5e2f14da6b087ea1b4a9219f6bc7",
+    "Eschaton.lean": "a65d2d77f92f72e5e7ab74c3e97a7a558adb5b49cb62f8266d393fd200813a72",
+    "PartialObservation.lean": "4cdc7365c2e0541a0b033495919045b00100d30e3b5ab038175c1842e8a0494f",
+    "ReciprocalHandoff.lean": "6192c522a759956e437496a9ab12de3aaabee3720612822a0aba698d587f3b1a",
+    "lake-manifest.json": "f9932fa4bbde79e95652098090940d98e20a0d32171186bdad6f507df61f5b2c",
+    "lakefile.toml": "89f7f13c17641e0f1ddc9a871b3385d5644ad680a3d1bf6bc029f599b77dd44f",
+    "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "spine/replays/matrix_adapter.lean": "74b06af5ca8b24ba520870ebc3934a2385274c62db833131ec500dd0df83964d",
+    "spine/replays/patch_interval.lean": "60f400033d51ece30e88780722c5ffdec43055bb6f7322e546494adf9fc31c7b",
+    "spine/replays/regime_and_colon.lean": "55980fc75ee8b81876f2addc71af8150f83fe15b596a6b5929e5ecd31df64d48",
+    "spine/replays/three_is_not_a_rational_norm.lean": "2429dab66592c584cef588a66ba13e8810dedc09576b528bc6e27b0f1443ae8c",
+    "spine/replays/triangle_factor.lean": "f348861b1f50acaba2df580e7191fe232c909eb984de9f08b9c99a9f89ab9531",
+    "spine/replays/weight_splitting.lean": "b7f143cdab14cfda2159f17c98f210448587b94b4b0babe827752e99040e309a",
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Basic.lean": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+    "spine/sources/lean4/BlackHoles/HappyMincut.lean": "1749175ca39ae547bd8ce440a92d2cd159b0c99fa5570248e42a4b4d2384e0ad",
+    "spine/sources/lean4/PhaseKernels/CayleyStep.lean": "78db1778e63b492124ccc31a5483eea6b62d167e7c95e939043ac69976e97887",
+    "spine/sources/lean4/PhaseKernels/QiMatrixCayley.lean": "0dd608cc620a4a0c57549ff267263cadf7aa91989c4800ca197f0040567b8604",
+    "spine/sources/lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "spine/sources/lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "spine/sources/lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "spine/sources/lean4/WitnessedDifference/FiniteStateEffectReadout.lean": "19bc0c3f3e165ea1c8d14ec980ce9ac99bac11347a1a9b225a6a1680a0d1f3bd"
+  },
+  "graph_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
+  "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "command": [
+    "lake",
+    "build",
+    "EncounterAlignment",
+    "EncounterPerformance",
+    "SpineReplays"
+  ],
+  "exit_code": 0,
+  "build_output": [
+    "ℹ [17/25] Replayed matrix_adapter",
+    "info: spine/replays/matrix_adapter.lean:21:0: 'SpineBridge24.pack_unpack' depends on axioms: [propext, Quot.sound]",
+    "info: spine/replays/matrix_adapter.lean:22:0: 'SpineBridge24.unpack_pack' depends on axioms: [propext, Quot.sound]",
+    "info: spine/replays/matrix_adapter.lean:23:0: 'SpineBridge24.pack_add' depends on axioms: [propext, Quot.sound]",
+    "info: spine/replays/matrix_adapter.lean:24:0: 'SpineBridge24.pack_one' depends on axioms: [propext, Quot.sound]",
+    "info: spine/replays/matrix_adapter.lean:25:0: 'SpineBridge24.pack_star' depends on axioms: [propext, Quot.sound]",
+    "info: spine/replays/matrix_adapter.lean:26:0: 'SpineBridge24.pack_mul' depends on axioms: [propext, Quot.sound]",
+    "info: spine/replays/matrix_adapter.lean:27:0: 'SpineBridge24.pack_trace' depends on axioms: [propext, Quot.sound]",
+    "ℹ [18/25] Replayed three_is_not_a_rational_norm",
+    "info: spine/replays/three_is_not_a_rational_norm.lean:28:0: 'SpineGram.no_positive_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "info: spine/replays/three_is_not_a_rational_norm.lean:29:0: 'SpineGram.triple_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "ℹ [19/25] Replayed triangle_factor",
+    "info: spine/replays/triangle_factor.lean:30:0: 'SpineSquare.three_row_gram' depends on axioms: [propext, Quot.sound]",
+    "info: spine/replays/triangle_factor.lean:31:0: 'SpineSquare.gram_tri' depends on axioms: [propext, Quot.sound]",
+    "info: spine/replays/triangle_factor.lean:32:0: 'SpineSquare.mass_tri' depends on axioms: [propext, Quot.sound]",
+    "ℹ [20/25] Replayed weight_splitting",
+    "info: spine/replays/weight_splitting.lean:5:0: 'SpineRational.splitEntry' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "info: spine/replays/weight_splitting.lean:6:0: 'SpineRational.sameGramDetControl' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "✔ [21/25] Built Derivation.Basic (91s)",
+    "✔ [22/25] Built BlackHoles.HappyMincut (92s)",
+    "ℹ [23/25] Built patch_interval (2.8s)",
+    "info: spine/replays/patch_interval.lean:4:0: some (0, 10)",
+    "info: spine/replays/patch_interval.lean:5:0: some (3, 4)",
+    "ℹ [24/25] Built regime_and_colon (3.7s)",
+    "info: spine/replays/regime_and_colon.lean:24:0: 'SpineBridgeWitness.selective_wf' depends on axioms: [propext, Quot.sound]",
+    "info: spine/replays/regime_and_colon.lean:25:0: 'SpineBridgeWitness.blank_wf' depends on axioms: [propext, Quot.sound]",
+    "info: spine/replays/regime_and_colon.lean:26:0: 'SpineBridgeWitness.selective_separates' depends on axioms: [propext, Quot.sound]",
+    "info: spine/replays/regime_and_colon.lean:27:0: 'SpineBridgeWitness.blank_collapses' depends on axioms: [propext]",
+    "info: spine/replays/regime_and_colon.lean:28:0: 'SpineBridgeWitness.two_readings' does not depend on any axioms",
+    "info: spine/replays/regime_and_colon.lean:29:0: 'SpineBridgeWitness.no_report_decoder' does not depend on any axioms",
+    "Build completed successfully (25 jobs)."
+  ],
+  "axiom_probe": "import EncounterPerformance\nimport matrix_adapter\n#print axioms OmegaCodex.Cosmos.EncounterPerformance.warrantsAt_iff\n#print axioms OmegaCodex.Cosmos.EncounterPerformance.shared_act_suffices\n#print axioms OmegaCodex.Cosmos.EncounterPerformance.Replay.warrants_live_iff\n#print axioms OmegaCodex.Cosmos.EncounterPerformance.Replay.transcript_cannot_warrant\n#print axioms OmegaCodex.Cosmos.EncounterPerformance.Replay.own_indicators\n#print axioms SpineBridge24.pack_unpack\n#print axioms SpineBridge24.unpack_pack\n#print axioms SpineBridge24.pack_add\n#print axioms SpineBridge24.pack_one\n#print axioms SpineBridge24.pack_star\n#print axioms SpineBridge24.pack_mul\n#print axioms SpineBridge24.pack_trace\n",
+  "axioms": {
+    "OmegaCodex.Cosmos.EncounterPerformance.warrantsAt_iff": [],
+    "OmegaCodex.Cosmos.EncounterPerformance.shared_act_suffices": [],
+    "OmegaCodex.Cosmos.EncounterPerformance.Replay.warrants_live_iff": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.EncounterPerformance.Replay.transcript_cannot_warrant": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.EncounterPerformance.Replay.own_indicators": [
+      "propext"
+    ],
+    "SpineBridge24.pack_unpack": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SpineBridge24.unpack_pack": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SpineBridge24.pack_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SpineBridge24.pack_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SpineBridge24.pack_star": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SpineBridge24.pack_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SpineBridge24.pack_trace": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Seven active modules, six review replay inputs and their local dependencies. The v2 bridge resolutions are retained. External Mathlib and comparison hosts were indexed by source."
+}

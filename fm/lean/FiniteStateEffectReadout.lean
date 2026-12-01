@@ -1,4 +1,4 @@
-import WitnessedDifference.FiniteHermitianization
+import FiniteHermitianization
 
 /-!
 # Certified finite states, effects and a trace readout

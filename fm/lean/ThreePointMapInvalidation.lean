@@ -1,4 +1,4 @@
-import Derivation.DiffInterface
+import DiffInterface
 
 namespace DiffInterface
 

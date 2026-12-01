@@ -1,4 +1,4 @@
-import WitnessedDifference.PointingFloor
+import PointingFloor
 
 /-!
 # LocatedCellPrices: what the four cells into the located reading cost

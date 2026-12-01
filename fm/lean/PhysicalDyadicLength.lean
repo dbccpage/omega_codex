@@ -1,6 +1,7 @@
-import OAI.Analysis.CircleDomains.Selection.PhysicalSubpaths
-import OAI.Analysis.CircleDomains.Selection.DyadicTimes
-import OAI.Analysis.CircleDomains.Probability.RectifiableOccupationCode
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PhysicalSubpaths
+import DyadicTimes
+import RectifiableOccupationCode
 
 namespace OAI
 

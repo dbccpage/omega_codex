@@ -1,6 +1,7 @@
-import OAI.Analysis.CircleDomains.Selection.AffineResidualExposure
-import OAI.Analysis.CircleDomains.Selection.NarrowedResidualBounds
-import OAI.Analysis.CircleDomains.Modulus.TimeIncidenceReparametrization
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import AffineResidualExposure
+import NarrowedResidualBounds
+import TimeIncidenceReparametrization
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

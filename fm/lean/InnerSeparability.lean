@@ -1,4 +1,4 @@
-import WitnessedDifference.MixingClassification
+import MixingClassification
 
 /-!
 # Inner separability and mixing force the square of the modulus (DER-12304)

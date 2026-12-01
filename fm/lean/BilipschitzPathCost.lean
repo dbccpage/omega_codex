@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Sobolev.LipschitzArclengthBounds
-import OAI.Analysis.CircleDomains.Probability.PathOccupation
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import LipschitzArclengthBounds
+import PathOccupation
 
 namespace OAI
 

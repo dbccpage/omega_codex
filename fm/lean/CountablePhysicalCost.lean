@@ -1,6 +1,7 @@
-import OAI.Analysis.CircleDomains.Modulus.CountablePhysicalLength
-import OAI.Analysis.CircleDomains.Probability.CollarTimeMeasures
-import OAI.Analysis.CircleDomains.Probability.PhysicalPieceTimeMeasure
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import CountablePhysicalLength
+import CollarTimeMeasures
+import PhysicalPieceTimeMeasure
 
 namespace OAI
 

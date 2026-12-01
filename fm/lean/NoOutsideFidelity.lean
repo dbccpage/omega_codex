@@ -1,5 +1,5 @@
-import Derivation.FidelityClosure
-import Derivation.PresentationRelativity
+import FidelityClosure
+import PresentationRelativity
 
 /-!
 # The operational outside is a noninvertible presentation projection

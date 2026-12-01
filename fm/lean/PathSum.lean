@@ -1,4 +1,4 @@
-import WitnessedDifference.PathAction
+import PathAction
 
 /-!
 The path sum on the finite paths of Succession (TFQ-0550), and its composition law

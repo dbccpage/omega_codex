@@ -1,4 +1,4 @@
-import Derivation.PrimitivePassage
+import PrimitivePassage
 
 /-!
 # Trace stability of separation: what protection buys, and what it does not

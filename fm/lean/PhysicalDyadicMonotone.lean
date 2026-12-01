@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Modulus.PhysicalDyadicLength
-import OAI.Analysis.CircleDomains.Probability.PhysicalOccupationAdd
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PhysicalDyadicLength
+import PhysicalOccupationAdd
 
 namespace OAI
 

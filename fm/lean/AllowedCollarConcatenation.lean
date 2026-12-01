@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Modulus.CountablePhysicalLength
-import OAI.Analysis.CircleDomains.Selection.AllowedCountableConcatenation
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import CountablePhysicalLength
+import AllowedCountableConcatenation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import Derivation.PrimitiveCore
+import PrimitiveCore
 
 /-!
 # Target-relative presentation compression

@@ -1,4 +1,5 @@
-import OAI.AlgebraicTopology.Cohomology.Singular.Functor
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import Functor
 import Mathlib.Topology.Sheaves.Presheaf
 import Mathlib.Algebra.Homology.Functor
 

@@ -1,5 +1,5 @@
-import Derivation.PrimDiff
-import Derivation.PrimitiveCore
+import PrimDiff
+import PrimitiveCore
 
 /-!
 # The passage through Primitive Difference

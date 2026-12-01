@@ -1,4 +1,4 @@
-import Derivation.ContactKernel
+import ContactKernel
 
 /-!
 # Natural selection of an admissible pair, across presentations

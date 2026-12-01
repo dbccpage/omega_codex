@@ -1,4 +1,4 @@
-import Derivation.PrimDiff
+import PrimDiff
 
 /-!
 # Primitive Core: one signature, nine candidate readings, full matrix

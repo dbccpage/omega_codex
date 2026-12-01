@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Selection.CollapseRelation
-import OAI.Analysis.CircleDomains.Selection.Nonseparation
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import CollapseRelation
+import Nonseparation
 import Mathlib.Topology.Compactification.OnePoint.Sphere
 
 namespace OAI

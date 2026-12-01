@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Selection.VisitCounts
-import OAI.Analysis.CircleDomains.Probability.MomentLawBounds
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import VisitCounts
+import MomentLawBounds
 import Mathlib.Probability.Kernel.MeasurableLIntegral
 
 namespace OAI

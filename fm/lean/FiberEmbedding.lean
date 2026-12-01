@@ -1,6 +1,7 @@
-import OAI.Topology.CoarseAssembly.HilbertSum
-import OAI.Topology.CoarseAssembly.FiberConstants
-import OAI.Topology.CoarseAssembly.Conjugation
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import HilbertSum
+import FiberConstants
+import Conjugation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import Eschaton.PrimitiveVocabulary
-import Eschaton.WarrantHistories
+import PrimitiveVocabulary
+import WarrantHistories
 
 /-! An attestation has a requested occurrence, content, and local entries.
 The reading of the request and what constitutes its performance are terms supplied by the parties. -/

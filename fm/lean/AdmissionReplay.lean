@@ -1,5 +1,5 @@
 import MinimalSeparation
-import WitnessedDifference.GenesisConstruction
+import GenesisConstruction
 
 /-!
 # Omega admission moves in the existing WDP history construction

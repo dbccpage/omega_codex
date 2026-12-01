@@ -1,4 +1,4 @@
-import Derivation.QuotientRetention
+import QuotientRetention
 
 /-!
 # Endogenous fidelity closure

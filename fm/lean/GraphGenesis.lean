@@ -1,4 +1,4 @@
-import Derivation.Attachment
+import Attachment
 
 /-!
 # Graph genesis: locating the true boundary of carrier growth

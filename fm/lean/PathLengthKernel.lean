@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Probability.PathLengthMeasure
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PathLengthMeasure
 import Mathlib.MeasureTheory.Measure.GiryMonad
 
 namespace OAI

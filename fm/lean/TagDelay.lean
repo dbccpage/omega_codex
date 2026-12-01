@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Topology.BasePathCodes
-import OAI.Analysis.CircleDomains.Probability.TagTupleMeasure
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import BasePathCodes
+import TagTupleMeasure
 
 namespace OAI
 

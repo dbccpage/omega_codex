@@ -1,6 +1,7 @@
-import OAI.AlgebraicTopology.Cohomology.Singular.LeftExactHomology
-import OAI.AlgebraicTopology.Cohomology.Singular.SheafQuasiIso
-import OAI.AlgebraicTopology.Cohomology.Singular.Stalk
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import LeftExactHomology
+import SheafQuasiIso
+import Stalk
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Sheaf Sections -/

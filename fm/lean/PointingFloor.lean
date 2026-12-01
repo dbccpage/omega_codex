@@ -1,5 +1,5 @@
-import WitnessedDifference.NineReadings
-import WitnessedDifference.PointedInitiality
+import NineReadings
+import PointedInitiality
 
 /-!
 # The pointing floor: what one supplied pair, or one supplied token, already gives

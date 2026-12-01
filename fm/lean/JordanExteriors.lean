@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Selection.OuterContours
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import OuterContours
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 import Mathlib.Topology.Separation.DisjointCover
 

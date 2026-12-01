@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Probability.PathPortionMeasure
-import OAI.Analysis.CircleDomains.Probability.RectifiableOccupationCode
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PathPortionMeasure
+import RectifiableOccupationCode
 
 namespace OAI
 

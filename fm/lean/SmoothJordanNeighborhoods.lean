@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Topology.JordanExteriors
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import JordanExteriors
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 
 namespace OAI

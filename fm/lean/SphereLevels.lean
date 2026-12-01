@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Topology.QuotientTopology
-import OAI.Analysis.CircleDomains.Topology.LevelQuotient
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import QuotientTopology
+import LevelQuotient
 
 namespace OAI
 

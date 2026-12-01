@@ -1,5 +1,6 @@
-import OAI.Analysis.KLS.Sobolev.Foundations
-import OAI.Analysis.KLS.Sobolev.WholeSpace
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import Foundations
+import WholeSpace
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 import Mathlib.Analysis.Calculus.ContDiff.Convolution

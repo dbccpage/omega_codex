@@ -1,4 +1,4 @@
-import Derivation.PrimitiveCore
+import PrimitiveCore
 
 /-!
 # Positive apartness, indistinguishability, and the retained orientation

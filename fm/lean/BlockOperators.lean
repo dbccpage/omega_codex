@@ -1,4 +1,5 @@
-import OAI.Topology.CoarseAssembly.Definitions
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import Definitions
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.Normed.Lp.lpSpace

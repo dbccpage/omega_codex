@@ -1,4 +1,5 @@
-import OAI.Probability.EntangledGames.HilbertSchmidt
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import HilbertSchmidt
 
 namespace OAI
 

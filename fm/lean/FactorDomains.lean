@@ -1,5 +1,5 @@
-import OmegaCodexEschaton.Observation
-import OmegaCodex.ReadoutDescent
+import Observation
+import ReadoutDescent
 import RetentionAndRefusal
 
 /-! The domain of a decoder determines where agreement with a readout fixes it. -/

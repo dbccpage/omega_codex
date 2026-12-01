@@ -1,4 +1,4 @@
-import WitnessedDifference.OccurrenceChartGluing
+import OccurrenceChartGluing
 
 namespace WitnessedDifference.MarkBytePositions
 

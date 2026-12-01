@@ -1,4 +1,4 @@
-import WitnessedDifference.ApartnessSchemaPrices
+import ApartnessSchemaPrices
 
 /-!
 # NineReadings: nine readings of one primitive difference, implication matrix

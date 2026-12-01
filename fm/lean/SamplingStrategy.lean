@@ -1,4 +1,5 @@
-import OAI.Probability.EntangledGames.CoherentFilters
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import CoherentFilters
 
 namespace OAI
 

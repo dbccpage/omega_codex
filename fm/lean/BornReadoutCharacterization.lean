@@ -1,8 +1,8 @@
-import BornObserver.DiagonalRetraction
-import WitnessedDifference.InnerSeparability
-import WitnessedDifference.UnitCalibration
-import WitnessedDifference.InnerSeparabilityCountermodel
-import Reasoning.ReportDescent
+import DiagonalRetraction
+import InnerSeparability
+import UnitCalibration
+import InnerSeparabilityCountermodel
+import ReportDescent
 
 /-!
 # BornReadoutCharacterization: Dephasing-descended, inner-separable, mixing, unit-calibrated Born readout and three-pillar non-redundancy (DER-14601)

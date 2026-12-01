@@ -1,4 +1,4 @@
-import WitnessedDifference.ClassicalCorner
+import ClassicalCorner
 
 /-!
 # Classical shadow and phase-blind descent

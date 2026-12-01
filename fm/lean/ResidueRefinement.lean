@@ -1,7 +1,7 @@
-import Reasoning.ReportClosure
-import Reasoning.ReportDescent
-import Reasoning.SummarySufficiency
-import WitnessedDifference.FiniteHermitianization
+import ReportClosure
+import ReportDescent
+import SummarySufficiency
+import FiniteHermitianization
 
 /-!
 # ResidueRefinement: Test 1c (`H_refinement` Reasoning leg + exploratory `H_participation`, `DER-15020..15022`)

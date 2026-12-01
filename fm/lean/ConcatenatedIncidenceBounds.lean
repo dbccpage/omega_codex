@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Selection.ConcatenatedResidualPieces
-import OAI.Analysis.CircleDomains.Selection.ResidualPieceAssembly
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import ConcatenatedResidualPieces
+import ResidualPieceAssembly
 
 namespace OAI
 

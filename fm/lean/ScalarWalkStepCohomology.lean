@@ -1,5 +1,5 @@
-import WitnessedDifference.ScalarWalkNoMixing
-import WitnessedDifference.GraphTallyCohomology
+import ScalarWalkNoMixing
+import GraphTallyCohomology
 
 /-!
 # ScalarWalkStepCohomology: Scalar vs two-component walk step-graph cohomology (DER-14702)

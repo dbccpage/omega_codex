@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Selection.PhysicalTimeSupport
-import OAI.Analysis.CircleDomains.Modulus.PhysicalLengthRestriction
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import PhysicalTimeSupport
+import PhysicalLengthRestriction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import Eschaton.TwoSidedCorrection
+import TwoSidedCorrection
 
 /-!
 Independent controls for the two-sided pressure example. Combining the two

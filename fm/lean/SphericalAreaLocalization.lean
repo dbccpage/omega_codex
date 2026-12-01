@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Topology.SphereLevels
-import OAI.Analysis.CircleDomains.Topology.SmallPhysicalDisks
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import SphereLevels
+import SmallPhysicalDisks
 import Mathlib.MeasureTheory.Measure.WithDensity
 
 namespace OAI

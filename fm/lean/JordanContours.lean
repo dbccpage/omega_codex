@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Topology.CompactRegularLevelContours
-import OAI.Analysis.CircleDomains.Selection.RegularContours
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import CompactRegularLevelContours
+import RegularContours
 import Mathlib.Geometry.Manifold.Instances.Sphere
 import Mathlib.Geometry.Manifold.Diffeomorph
 import Mathlib.Analysis.Normed.Module.Connected

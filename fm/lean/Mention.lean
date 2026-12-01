@@ -1,4 +1,4 @@
-import Derivation.Basic
+import DerivationBasic
 
 /-!
 # The mention lemma, and the two irrelevance corollaries (R1, R2, R3)

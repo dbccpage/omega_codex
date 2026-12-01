@@ -1,8 +1,8 @@
-import Derivation.ObsDescent
-import Derivation.PrimitiveCore
-import Derivation.PrimitiveCats
-import Derivation.Apartness
-import Derivation.PrimitivePassage
+import ObsDescent
+import PrimitiveCore
+import PrimitiveCats
+import Apartness
+import PrimitivePassage
 
 /-!
 # The contact bridge: the observer's complement against the native strata

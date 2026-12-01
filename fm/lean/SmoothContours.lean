@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Topology.CollarExtension
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import CollarExtension
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.Topology.Order.OrderClosed

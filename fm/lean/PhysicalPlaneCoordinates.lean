@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
-import OAI.Analysis.CircleDomains.Sobolev.PotentialRectangleACL
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import EuclideanPlaneCoordinates
+import PotentialRectangleACL
 
 namespace OAI
 

@@ -1,0 +1,2925 @@
+{
+  "schema": "omega_codex.cosmos_flat_sources.v1",
+  "paths_relative_to": "fm/lean",
+  "original_layout_commit": "71bfd31da1fc5502cee350fd7ea3906e099fddbd",
+  "original_commit_layout": "The original bytes are stored at the flat file name in this commit.",
+  "frozen_index": "spine/index.json",
+  "omega_codex_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
+  "openai_math_source_revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "files": {
+    "ComputationDescent.lean": {
+      "file": "ComputationDescent.lean",
+      "original_sha256": "77782439536de13d827f349b9be6ce0de17d10434644a4328ef8f6b74abc50e7",
+      "flat_sha256": "77782439536de13d827f349b9be6ce0de17d10434644a4328ef8f6b74abc50e7",
+      "imports_renamed": 0
+    },
+    "EncounterAlignment.lean": {
+      "file": "EncounterAlignment.lean",
+      "original_sha256": "474bef7fac5422ad5ad5248a49948f75650e0a336520eb07f3bc2d12bdf957a4",
+      "flat_sha256": "474bef7fac5422ad5ad5248a49948f75650e0a336520eb07f3bc2d12bdf957a4",
+      "imports_renamed": 0
+    },
+    "EncounterCollision.lean": {
+      "file": "EncounterCollision.lean",
+      "original_sha256": "dc86f0abfbd5260c672809dfac55b88ac87646ceec68ebeb9d93193da52aaa7f",
+      "flat_sha256": "dc86f0abfbd5260c672809dfac55b88ac87646ceec68ebeb9d93193da52aaa7f",
+      "imports_renamed": 0
+    },
+    "EncounterPerformance.lean": {
+      "file": "EncounterPerformance.lean",
+      "original_sha256": "92de048e6f677cb7191ff57eadd8729f524d5e2f14da6b087ea1b4a9219f6bc7",
+      "flat_sha256": "92de048e6f677cb7191ff57eadd8729f524d5e2f14da6b087ea1b4a9219f6bc7",
+      "imports_renamed": 0
+    },
+    "Eschaton.lean": {
+      "file": "Eschaton.lean",
+      "original_sha256": "a65d2d77f92f72e5e7ab74c3e97a7a558adb5b49cb62f8266d393fd200813a72",
+      "flat_sha256": "a65d2d77f92f72e5e7ab74c3e97a7a558adb5b49cb62f8266d393fd200813a72",
+      "imports_renamed": 0
+    },
+    "Eschaton/AttestationControls.lean": {
+      "file": "AttestationControls.lean",
+      "original_sha256": "9a7af60cb8563060cfc29d399d3b64a751a9e898b521a4f6217d2aa6158cbca3",
+      "flat_sha256": "9ceff86d5be944d60f94a884dd383c4f210f9f89886a3f9ed189c60f53b443c8",
+      "imports_renamed": 1
+    },
+    "Eschaton/EncounterAttestation.lean": {
+      "file": "EncounterAttestation.lean",
+      "original_sha256": "366f15360da73854f9b1c4c2ea18defb50a5846cdc2b7e7d5cbc9a7e8599dcf7",
+      "flat_sha256": "93932f0093c18442698c5774c5d985cd2b01d8012d5398c74ecd234608c77b05",
+      "imports_renamed": 2
+    },
+    "Eschaton/FixedReader.lean": {
+      "file": "FixedReader.lean",
+      "original_sha256": "0f4b24b70b28a21bcaf6c6b32082a7b272b31dc34da96e526f9541e70ba07e86",
+      "flat_sha256": "00c782c28753fbafdc94e245a8cd8efa3922d049c45b6c4ba23c0716f6a4c433",
+      "imports_renamed": 1
+    },
+    "Eschaton/PrimitiveVocabulary.lean": {
+      "file": "PrimitiveVocabulary.lean",
+      "original_sha256": "0cf7f06ec56d1b1c88a9638aad80ad81cd10e3a44b68436731724b190f8991f0",
+      "flat_sha256": "0cf7f06ec56d1b1c88a9638aad80ad81cd10e3a44b68436731724b190f8991f0",
+      "imports_renamed": 0
+    },
+    "Eschaton/TwoSidedCorrection.lean": {
+      "file": "TwoSidedCorrection.lean",
+      "original_sha256": "dea6f1b080ac04556e8c1796931d4336e67bb1dd1ea4f7ced28966ed3d012b2c",
+      "flat_sha256": "a79a4e47944262dbea11b5ef1c8fc2e5bb5cba91d3e398b3e4d3b4d68c8cd47d",
+      "imports_renamed": 1
+    },
+    "Eschaton/WarrantHistories.lean": {
+      "file": "WarrantHistories.lean",
+      "original_sha256": "809520da5ce989d9082de742cb18d0f0227dbdce653f9c52dddc0a2d17a06193",
+      "flat_sha256": "809520da5ce989d9082de742cb18d0f0227dbdce653f9c52dddc0a2d17a06193",
+      "imports_renamed": 0
+    },
+    "PartialObservation.lean": {
+      "file": "PartialObservation.lean",
+      "original_sha256": "4cdc7365c2e0541a0b033495919045b00100d30e3b5ab038175c1842e8a0494f",
+      "flat_sha256": "4cdc7365c2e0541a0b033495919045b00100d30e3b5ab038175c1842e8a0494f",
+      "imports_renamed": 0
+    },
+    "ReciprocalHandoff.lean": {
+      "file": "ReciprocalHandoff.lean",
+      "original_sha256": "6192c522a759956e437496a9ab12de3aaabee3720612822a0aba698d587f3b1a",
+      "flat_sha256": "6192c522a759956e437496a9ab12de3aaabee3720612822a0aba698d587f3b1a",
+      "imports_renamed": 0
+    },
+    "replays/ReaderCorpusReuse.lean": {
+      "file": "ReaderCorpusReuse.lean",
+      "original_sha256": "4ca1edba394bc0dc2d3371f6a13fe27e0c0e07c577f3d041345e9407aea4d561",
+      "flat_sha256": "708296563ec0ad7aaaab2bce4e2b9ab2ab74f24cd7bc0abd7a3eb6b715f8c77a",
+      "imports_renamed": 3
+    },
+    "replays/TwoSidedCorrectionControls.lean": {
+      "file": "TwoSidedCorrectionControls.lean",
+      "original_sha256": "5cee7355d6fae76ced674fd2dcd152dd4ead9156484dd53ca47451ba79158c85",
+      "flat_sha256": "7e2521258a00aa81a64af462f8a98206625280759226bec1eda2cf5091311d09",
+      "imports_renamed": 1
+    },
+    "spine/replays/matrix_adapter.lean": {
+      "file": "MatrixAdapter.lean",
+      "original_sha256": "74b06af5ca8b24ba520870ebc3934a2385274c62db833131ec500dd0df83964d",
+      "flat_sha256": "6c9e44ed6f7305ee7b4f7754b60622a7bffc40ee2b4250a1ecc4a869a5cfaa9b",
+      "imports_renamed": 2
+    },
+    "spine/replays/patch_interval.lean": {
+      "file": "PatchInterval.lean",
+      "original_sha256": "60f400033d51ece30e88780722c5ffdec43055bb6f7322e546494adf9fc31c7b",
+      "flat_sha256": "9543515ea20e86d1a47bcf44a1bdb1f4671f3ce81ab5c3f78cda375264408277",
+      "imports_renamed": 1
+    },
+    "spine/replays/regime_and_colon.lean": {
+      "file": "RegimeAndColon.lean",
+      "original_sha256": "55980fc75ee8b81876f2addc71af8150f83fe15b596a6b5929e5ecd31df64d48",
+      "flat_sha256": "5935cf8ecbe97db9bfe0665cf56fe0ad61eba1401be0740c3bdf7fcfc26fd36a",
+      "imports_renamed": 1
+    },
+    "spine/replays/three_is_not_a_rational_norm.lean": {
+      "file": "ThreeIsNotARationalNorm.lean",
+      "original_sha256": "2429dab66592c584cef588a66ba13e8810dedc09576b528bc6e27b0f1443ae8c",
+      "flat_sha256": "2429dab66592c584cef588a66ba13e8810dedc09576b528bc6e27b0f1443ae8c",
+      "imports_renamed": 0
+    },
+    "spine/replays/triangle_factor.lean": {
+      "file": "TriangleFactor.lean",
+      "original_sha256": "f348861b1f50acaba2df580e7191fe232c909eb984de9f08b9c99a9f89ab9531",
+      "flat_sha256": "73aa967544580eaecccaa7c9519a17dae1b2d844d8ea6ede8d4d032d1b458002",
+      "imports_renamed": 1
+    },
+    "spine/replays/weight_splitting.lean": {
+      "file": "WeightSplitting.lean",
+      "original_sha256": "b7f143cdab14cfda2159f17c98f210448587b94b4b0babe827752e99040e309a",
+      "flat_sha256": "b7f143cdab14cfda2159f17c98f210448587b94b4b0babe827752e99040e309a",
+      "imports_renamed": 0
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Apartness.lean": {
+      "file": "Apartness.lean",
+      "original_sha256": "e9af3393bbcff170ce220145182b704da34881054fd7beb97691ef04b288d684",
+      "flat_sha256": "f1b622559cca5e8aa874e08f10e3b9e306d6c2084e251073315fa12954e499c5",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Attachment.lean": {
+      "file": "Attachment.lean",
+      "original_sha256": "39f7001b5e1b1fbe299517fe01f0b56629928af23b907ee2e0a05171de55798c",
+      "flat_sha256": "8b2d54bbdd3765a5648fcfbbde968ab62f6934d07fbd5d5b6b805cd09b77b881",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Basic.lean": {
+      "file": "DerivationBasic.lean",
+      "original_sha256": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+      "flat_sha256": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+      "imports_renamed": 0
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Bridge.lean": {
+      "file": "Bridge.lean",
+      "original_sha256": "5dc42aed7ee99c2a2c66219bc875a1db109fbca8ca58d8dd552e72519ddcc3ce",
+      "flat_sha256": "c31ff1a33aac16576aad5fe21da3c655804cec5c846402b4343abbb4df3bcba4",
+      "imports_renamed": 3
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/ClosureSymmetry.lean": {
+      "file": "ClosureSymmetry.lean",
+      "original_sha256": "f1fcba4787d9b409e75185f83693eeb6d8f1c1088e60e080a31eb178230632b7",
+      "flat_sha256": "4de8b064bcc4384f041b5b78727b2321bacb54b422f3ed59b11ae1d64038549a",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Completion.lean": {
+      "file": "Completion.lean",
+      "original_sha256": "f1ee7fda1304d3e6ea8d65dc7b00115672fc8e26257e373fa341a25aa1cd6661",
+      "flat_sha256": "ea029ae7f6edb17e907fc1f725fb3a4181f9e77e0f0827edec60c6375e8596f3",
+      "imports_renamed": 2
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Composing.lean": {
+      "file": "Composing.lean",
+      "original_sha256": "4cfd6fe526456e38bafec8f844b1680f65d133430918858636e5cc87d2fa1525",
+      "flat_sha256": "4cfd6fe526456e38bafec8f844b1680f65d133430918858636e5cc87d2fa1525",
+      "imports_renamed": 0
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Compression.lean": {
+      "file": "Compression.lean",
+      "original_sha256": "61dae37d53399ef40159648dd65d644ecfc666b6c324e72e7386a71377859e95",
+      "flat_sha256": "8517effdf5edb2daf47188656de7b1215c37f0b5b87e8774419b559a4c987064",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Constitution.lean": {
+      "file": "Constitution.lean",
+      "original_sha256": "c77bef4b6ec965ccc6bcc805c8a0bca64773bc2873ddd2112796e503eaa78e94",
+      "flat_sha256": "055c7cb2d41347f31133b18679611f8fd46cba23d32d587726aeb2349e4f03c3",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/ContactBridge.lean": {
+      "file": "ContactBridge.lean",
+      "original_sha256": "1b23a9e7f1b730ab41f6c55bd9f82fb43ef8eefdcebeded9888a507ae2ecc54c",
+      "flat_sha256": "3db3223708a9558f2880033d6a8cea3fce0a093b1e3b16a0cad3887efd4276d0",
+      "imports_renamed": 5
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/ContactKernel.lean": {
+      "file": "ContactKernel.lean",
+      "original_sha256": "ccd296f84f091ef7f9ba6a4de589a04feaf8e13db583f262ee1112a2c13ee2d7",
+      "flat_sha256": "30e75c4547633d5e081479ffcfb4e84126df97ef026be93736ecca916033c181",
+      "imports_renamed": 3
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/CountTransport.lean": {
+      "file": "CountTransport.lean",
+      "original_sha256": "42834f932042070c8ddcce677ada42a032297243f376227b50063bec6a11d2c1",
+      "flat_sha256": "4fdb19f0b0ea89f5ef28abe72aee5d141220ab2181a7558304d6b42906ba178b",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Counting.lean": {
+      "file": "Counting.lean",
+      "original_sha256": "6db7f0d5a8528eadae7678c447fb7d27083ce1ce9ca910ab83cd4524d1ddd5aa",
+      "flat_sha256": "d96898debebf2b2662045d2196031cc841fd77a14a923a5f123ba8888005423d",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/DiffInterface.lean": {
+      "file": "DiffInterface.lean",
+      "original_sha256": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+      "flat_sha256": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+      "imports_renamed": 0
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/EndogenousFidelityGenerator.lean": {
+      "file": "EndogenousFidelityGenerator.lean",
+      "original_sha256": "da23fec966aee7fbdefe171c190748972c7ee12b56fe1ac76a861a4b88026433",
+      "flat_sha256": "75713c6da36011252402ec398f580cda504c163cadebe2896d4f96930080e2d3",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Erasure.lean": {
+      "file": "Erasure.lean",
+      "original_sha256": "a52cdd98aed2dfafbc4ed8eba2a904f813b582071f0c233098fdeb1fea516d30",
+      "flat_sha256": "803e7c7e7ddf4358eb468045f65874a974a18e5e9ccf154738f907e39996a2c4",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/FidelityClosure.lean": {
+      "file": "FidelityClosure.lean",
+      "original_sha256": "188743dd2ed847608f388612627040ef8ecb2a28d75fbb255a738368ca5dbd7c",
+      "flat_sha256": "2144e6fdd9a9c8c10a639e8a08b2fcf2d6f972c4a8c2d849a9d2ea48a60af1cd",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Generator.lean": {
+      "file": "Generator.lean",
+      "original_sha256": "6834f5b4c487030b735dc76ef092c984954b98a6c4df6df94325438aef4112ff",
+      "flat_sha256": "14f823a5170c417992561d82d3f691f46ac3683fa5246946f0d0cff4ce35e4c8",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/GraphGenesis.lean": {
+      "file": "GraphGenesis.lean",
+      "original_sha256": "75e547b8685e9514bbb6584535a39ccb1726fd62b1383af0b0adc9a2b6d54e09",
+      "flat_sha256": "27b9d492c0bbcc648320c5444b923200d70f251955c5a2895b54f5bb6db58222",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/HigherStructure.lean": {
+      "file": "HigherStructure.lean",
+      "original_sha256": "5a14d7c157e19680580cfa2d4d5dc91258273a1a2c78309e2bc071e1bec4cd51",
+      "flat_sha256": "4ca36d8ab7e984eeb1199e409177c066372ef6d8dd156042c45073101ceba106",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Horizon.lean": {
+      "file": "Horizon.lean",
+      "original_sha256": "8251fc44d369e71637d95c1d5b6cd6061835c0bfd27aeadf8dd3956ecaac328a",
+      "flat_sha256": "245446a7b99c5e62ac53253ee7dcae20dde42f79f4e329546a0eab5e1fb4aa5d",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Inertia.lean": {
+      "file": "Inertia.lean",
+      "original_sha256": "c62615cb3757474d20348f6507b8dea4e2de3e3a02268909194a2d0736bbe5ce",
+      "flat_sha256": "a7fe89f980f1ab145431efe999aec169a74a0985fad4a910d7956845ad6f2043",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Initiality.lean": {
+      "file": "Initiality.lean",
+      "original_sha256": "ab1c1ebd328f2c704ece2baa050a38dcabc2ce6fe3e149ae6c0172e6391cafc4",
+      "flat_sha256": "7e5570c01c84ce1cb07d3f9c6e01a696e481e5916463b23ded5e5a4eaee85e2a",
+      "imports_renamed": 2
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Mention.lean": {
+      "file": "Mention.lean",
+      "original_sha256": "68722b804252dd95129d8619db0b2e11ac36d4245747aab1acddea52172f6f03",
+      "flat_sha256": "5c22fe8f7492ba54ce8f10691408bb35f09fb9c77ccc373b428ea3a7074ad16c",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Minimality.lean": {
+      "file": "Minimality.lean",
+      "original_sha256": "647e56fee0f00f27e60fbe70bc8296083f075c48b40009979064c443744bc778",
+      "flat_sha256": "c38892c4225dc00e8723e6accdeb8a8f7120efbe9b9687e58d360f0c2883d2b4",
+      "imports_renamed": 2
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/MinimalityF.lean": {
+      "file": "MinimalityF.lean",
+      "original_sha256": "04ce2ef3fb6b036f885e1595322824ceeaea03123bd29e36817c33af50c05fc6",
+      "flat_sha256": "aa1ac6f6a9469bcb570cce69b3f548d54672b4d929f8dce9179b9a7552725692",
+      "imports_renamed": 2
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/NoOutside.lean": {
+      "file": "NoOutside.lean",
+      "original_sha256": "8da63ea963fcabe5a2fcbc9ec950d937621f1a2bef6468b1c0a63253b151e630",
+      "flat_sha256": "e9ca9bbf074e29a822d247cce9cfbcd1c5f9b3363edd329986ed92f6e5334ef3",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/NoOutsideFidelity.lean": {
+      "file": "NoOutsideFidelity.lean",
+      "original_sha256": "421e14d82f9619e6647d364117eafa3e387e2e945710b3248b19c5782c7ea546",
+      "flat_sha256": "a42f376b90885d84cb16047366e2d7d4a559cfd422f8175a732ff20bf21561b2",
+      "imports_renamed": 2
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/ObsDescent.lean": {
+      "file": "ObsDescent.lean",
+      "original_sha256": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
+      "flat_sha256": "bc2e2567b5ae8af7518cfcaeb90faf8c8546b93158fff3f938fa2308126ad5cb",
+      "imports_renamed": 2
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/PresentationDescent.lean": {
+      "file": "PresentationDescent.lean",
+      "original_sha256": "ee3c6c5f79ef419fae9c7d3524ca2743dfe877eb202a19a87ad07b382d668227",
+      "flat_sha256": "290de0243e0d6d15a0675f90442ac7a888848aa51b8a72144ad71db7294916d0",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/PresentationNaturality.lean": {
+      "file": "PresentationNaturality.lean",
+      "original_sha256": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7",
+      "flat_sha256": "cfb6e8d35e9fe7971a8c6b3ca40a72c81acc8a6393f75ec60d048562f625ae06",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/PresentationRelativity.lean": {
+      "file": "PresentationRelativity.lean",
+      "original_sha256": "862da7363a07b257db7536088d74b5586cb0e0e5631065672655e32529e4aac9",
+      "flat_sha256": "31f84bfd00b64646724b9b6a97f3116169fd4f233359b314038ad4f7139dffa7",
+      "imports_renamed": 3
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/PrimDiff.lean": {
+      "file": "PrimDiff.lean",
+      "original_sha256": "f46c3bc439b7361bf19586e322bf95452b7e316844ae05815f27fcf42552dbea",
+      "flat_sha256": "f46c3bc439b7361bf19586e322bf95452b7e316844ae05815f27fcf42552dbea",
+      "imports_renamed": 0
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/PrimitiveCats.lean": {
+      "file": "PrimitiveCats.lean",
+      "original_sha256": "a6ec08d67334d89008ce5f631ee698336c0f0fc322124702a35ccc3e0be6e5b1",
+      "flat_sha256": "fc7b7375f85c07bb237f963dae159721477f70b4f02c05f77865abce15c79547",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/PrimitiveContact.lean": {
+      "file": "PrimitiveContact.lean",
+      "original_sha256": "448bd29d6e5db6b3a615aa02b28d704f8604c0163e611cebe50860ee87acc23f",
+      "flat_sha256": "71c4254c613b270f2239ad11d0c6ac48d26a5776e200097bbc4b09da6103c8a3",
+      "imports_renamed": 3
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/PrimitiveCore.lean": {
+      "file": "PrimitiveCore.lean",
+      "original_sha256": "013507abbe2be33b5e3049a086d8566a3c0ec615645bcbeec260db08421fcc56",
+      "flat_sha256": "4fa382124e109af05d942cd954bcecb260185db5af928f07b6893467db79666d",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/PrimitivePassage.lean": {
+      "file": "PrimitivePassage.lean",
+      "original_sha256": "e14ca1a035e90e2d28cce2aca46f92425bf6e9304c8d274fbd2a21add09bd8a8",
+      "flat_sha256": "6cd9aca92ae290d620f86868fb4ba87b13834b1ce4385a121b1a61ac561302c3",
+      "imports_renamed": 2
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Progress.lean": {
+      "file": "Progress.lean",
+      "original_sha256": "9f49ca4646b68a93c966b324402d33a033fedb143dc7eea98ec8c8c4c455e3f5",
+      "flat_sha256": "b9ab428e54b283815588b3689ce1a73e7049c3f49d00632e95f9ed821af5152f",
+      "imports_renamed": 2
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/QuotientRetention.lean": {
+      "file": "QuotientRetention.lean",
+      "original_sha256": "fe38f8acab7ff1eaa508f8ddb2c89b0559e29d6f8b25ff213b5efe609155a4df",
+      "flat_sha256": "d5032775b7ca54db3cd8a77b6e569183ad5c1816a6b086fd78c646ab38b851ec",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Refusal.lean": {
+      "file": "Refusal.lean",
+      "original_sha256": "89552213ee8bf60195477a500adf6c97d9a1c66af0878ea41eb86f8b5588fbfa",
+      "flat_sha256": "17953c7bcf8e5ece32b736a5905d1e103375d0811615eb804e3f17fb0fe939e6",
+      "imports_renamed": 3
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/RefusalFrontier.lean": {
+      "file": "RefusalFrontier.lean",
+      "original_sha256": "f3bfd62198a86dd8c5986c9275f0f7104b510615c69f9d6584e592617d789eba",
+      "flat_sha256": "ac47359f810a0af72e002d69c30d08491b9334b1867347abdb6975c9bdef642b",
+      "imports_renamed": 3
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Represented.lean": {
+      "file": "Represented.lean",
+      "original_sha256": "7c331eaa25a877024ef79c22f7f4a5cb7b3e13d740f35acab70cc5dff50caaf6",
+      "flat_sha256": "7c331eaa25a877024ef79c22f7f4a5cb7b3e13d740f35acab70cc5dff50caaf6",
+      "imports_renamed": 0
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/ResidualClosure.lean": {
+      "file": "ResidualClosure.lean",
+      "original_sha256": "c78b7dd4c854db24619b9c9180da5dff568f677b66c0303a619546588361826e",
+      "flat_sha256": "5e56dc2e1ace4be89eeeec98773c3888956ff95cd132ac516821b89cf35de32b",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Rounds.lean": {
+      "file": "Rounds.lean",
+      "original_sha256": "f81985bbff91318e4cab5073c7f2adb9c22d3c719cffb586f50549d7ef2e918d",
+      "flat_sha256": "fe00bda5ce7e4b9f9c9a7c492558f41e97c42afd0e56686cbf077407c605d32d",
+      "imports_renamed": 2
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/RuleBridge.lean": {
+      "file": "RuleBridge.lean",
+      "original_sha256": "909ac832299f4b2fe9fa3dc9c10ec74503fb390180d6d38657dde5cd8cae634d",
+      "flat_sha256": "2421550ef3c7541b01c5f434bd221cfcdc9472ed4854a368db248efecd539cbb",
+      "imports_renamed": 3
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/StableContent.lean": {
+      "file": "StableContent.lean",
+      "original_sha256": "ab6ab867cbed308b4f907d10a6741f4d08583ffdb5198fd1f10b40adc705d0af",
+      "flat_sha256": "1bb34cb4776b30137d5ce24e9f527c785e868f57445206b9d488ac8cd8f187ff",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/030_genesis/lean4/Derivation/TransitionTransport.lean": {
+      "file": "TransitionTransport.lean",
+      "original_sha256": "5ac8d7c851033bbe43b7f2aa990aaccf6f676a903afd6f9f16e0481f97d3da29",
+      "flat_sha256": "02aebefd415dcf66ab5cbd48d34fd43142e7c8ece21bec102346448a6c83ed70",
+      "imports_renamed": 1
+    },
+    "spine/sources/atlas/archive/100_cognitive_warfare/080_mathematics_without_a_human_container/lean/ObserverBridge.lean": {
+      "file": "ObserverBridge.lean",
+      "original_sha256": "a64ed4097b6b354e20a5ca11b3e93d1510bd4b99a82b22abcc69b5fcb0cf5a88",
+      "flat_sha256": "a64ed4097b6b354e20a5ca11b3e93d1510bd4b99a82b22abcc69b5fcb0cf5a88",
+      "imports_renamed": 0
+    },
+    "spine/sources/atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/lean/CarrierBridge.lean": {
+      "file": "CarrierBridge.lean",
+      "original_sha256": "3f6d29ad471da2cdd8b7a6ee5c0c0f8249fb401ae5200ef583742d821730142a",
+      "flat_sha256": "3f6d29ad471da2cdd8b7a6ee5c0c0f8249fb401ae5200ef583742d821730142a",
+      "imports_renamed": 0
+    },
+    "spine/sources/atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/lean/WTFATA.lean": {
+      "file": "WTFATA.lean",
+      "original_sha256": "501313f916ce7ae65588df8811bbb5e7df56151896eb36aac157c97e6fd928be",
+      "flat_sha256": "501313f916ce7ae65588df8811bbb5e7df56151896eb36aac157c97e6fd928be",
+      "imports_renamed": 0
+    },
+    "spine/sources/atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/lean/SituatedInquiry.lean": {
+      "file": "SituatedInquiry.lean",
+      "original_sha256": "59cf03318795ac8afebe723f8332e7e94c7d17cd2808729f7c99943a7f55b63e",
+      "flat_sha256": "59cf03318795ac8afebe723f8332e7e94c7d17cd2808729f7c99943a7f55b63e",
+      "imports_renamed": 0
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicGeometry/AbelianModuli/ReferenceFamily/Hermitian/Reflection.lean": {
+      "file": "Reflection.lean",
+      "original_sha256": "948eba003a43d10e230d8b1bcdd7b0462685412714acdc7f545219f6f67cca3a",
+      "flat_sha256": "d10e495596aa3046fe868083f169a5d700ab9fe16b4a7c7b3559d5fc3eaee904",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicGeometry/AbelianModuli/ReferenceFamily/LinearReflection.lean": {
+      "file": "LinearReflection.lean",
+      "original_sha256": "dc400c6188c8b667efb2203bb327e7c22c164d27d24a81dc9d8593a5ad48658d",
+      "flat_sha256": "dc400c6188c8b667efb2203bb327e7c22c164d27d24a81dc9d8593a5ad48658d",
+      "imports_renamed": 0
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicGeometry/AbelianModuli/ReferenceFamily/QuadraticCancellationEq.lean": {
+      "file": "QuadraticCancellationEq.lean",
+      "original_sha256": "20ef3a87a52136fcafd425aea68abeb71c465a372bbacebe5d80c13638edf48a",
+      "flat_sha256": "e4ebf9a314025be9938fcc83a758c0e978104a1b90121f265f417844536d7e55",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicGeometry/AbelianModuli/ReferenceFamily/QuaternionNormSymmetry.lean": {
+      "file": "QuaternionNormSymmetry.lean",
+      "original_sha256": "b14740db6b4e5e4bfec70115a7b5257a6b953dc48e8ea789efd043f6f903b7db",
+      "flat_sha256": "79bfe9a6ef6781dd2db946505f7405135bbcdf5f50ee3f421d95e4bae5f6593a",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/Basic.lean": {
+      "file": "SingularBasic.lean",
+      "original_sha256": "1a641eb21a3089ec0b9f63c69b40c6e6aac52a1bedaf43aa9dcd690aaa1adaf5",
+      "flat_sha256": "1a641eb21a3089ec0b9f63c69b40c6e6aac52a1bedaf43aa9dcd690aaa1adaf5",
+      "imports_renamed": 0
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/Coefficients.lean": {
+      "file": "Coefficients.lean",
+      "original_sha256": "dc3e9d234d1e9d6b53da346753f4815e037858c706e83fd3942d95a74042771c",
+      "flat_sha256": "03aa6682155c18715488df80d21c7a4029d485e193b1690856b61ce2e5102e7a",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/Functor.lean": {
+      "file": "Functor.lean",
+      "original_sha256": "4a8cbc71b24b450f0123455a73eeeaf8bcb6495a335e4405aa7de26ce8d7a8ca",
+      "flat_sha256": "e697c40db10ee64ef3b8ff550e88371f3276fad8c270ddf873f697f61977e93a",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/LeftExactHomology.lean": {
+      "file": "LeftExactHomology.lean",
+      "original_sha256": "82a4f446a7902f88e59e36530c9cf05e626f9b176953ff3cf027bf403782add8",
+      "flat_sha256": "82a4f446a7902f88e59e36530c9cf05e626f9b176953ff3cf027bf403782add8",
+      "imports_renamed": 0
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/SheafGluing.lean": {
+      "file": "SheafGluing.lean",
+      "original_sha256": "67053c530c80682730fe4c27216c0b9ab1a5fedc20adc91ce7cf2fa173dae42e",
+      "flat_sha256": "8632b630208dd64514b962b9d092ad5b07ae877563d5f23bc02fc0be10e9185e",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/SheafQuasiIso.lean": {
+      "file": "SheafQuasiIso.lean",
+      "original_sha256": "61ac966c11ef07dbdba6c80df4d24f705675f60b7cb413fbf13521e2da0b60c0",
+      "flat_sha256": "6773c2caf5d55aa69e3a09c85e53afc62204fde38ee0eeb01f9fb25e3a1f8d5f",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/SheafSections.lean": {
+      "file": "SheafSections.lean",
+      "original_sha256": "0abbf27950356ab623480886fed6d96b70693ff76670ca6314201607ba014b79",
+      "flat_sha256": "7f9bfb0a906b357f27591b9f6746b1f211a2cd5e9e79acd8b80d89adcb5d4396",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/Stalk.lean": {
+      "file": "Stalk.lean",
+      "original_sha256": "1c983560fb0c8d7fc9ff07143d588928f45953bf97002ffa43f67086d033d5f3",
+      "flat_sha256": "8d26d690c5710e30f7dbcbcc756066bd6711971ca21656a7a91f1efc2a0cd59b",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/Cohomology/Singular/StalkExactnessAt.lean": {
+      "file": "StalkExactnessAt.lean",
+      "original_sha256": "2d71f0eafd9ed329ed82535125facebd0635186b38f51aac434435b567cbe693",
+      "flat_sha256": "513752c7d0490b1fd11c3465fd78a67ff78a3d85939559712143b4048a2b8b9d",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/AlgebraicTopology/DeRham/Comparison/SingularPresheaf.lean": {
+      "file": "SingularPresheaf.lean",
+      "original_sha256": "23eab523236e05f7d837a2ef6c31ad5ec7e6138e869a582d755339547bbba79c",
+      "flat_sha256": "4598209b993bea217ffde37f0a876433c92ed5669735939e6bfbd0a4ebd34006",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/LengthArea.lean": {
+      "file": "LengthArea.lean",
+      "original_sha256": "d72400f513be1e69ca706e1adafbf992c8dafb9dbfde7976deb102421b926c79",
+      "flat_sha256": "d72400f513be1e69ca706e1adafbf992c8dafb9dbfde7976deb102421b926c79",
+      "imports_renamed": 0
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/AffinePhysicalArclength.lean": {
+      "file": "AffinePhysicalArclength.lean",
+      "original_sha256": "2279c33177e78c39e6fe17826e980a600be6958711b51799ff24dbe070998089",
+      "flat_sha256": "67a6c2e0bebed6a08490f4a8fcb681014077255d90c9bbb30eba0fcfd60246e3",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/AffineRectifiableLength.lean": {
+      "file": "AffineRectifiableLength.lean",
+      "original_sha256": "88cab0921a19c4be07a908a290cfe3ef28df34b75b8de1d9fed1b27d69fd4edd",
+      "flat_sha256": "94e828fa89a26c44d64610b75cfa9fabe68c6438ca745ff7ab2192c8becd606d",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/BilipschitzPathCost.lean": {
+      "file": "BilipschitzPathCost.lean",
+      "original_sha256": "65f2b41b23a8d8b11e93c41c2bfc37aa1f964034d6273a2d4105426efde617f4",
+      "flat_sha256": "26cd47b21c4911aa8f06d0a49787de66706f00ee2cb8fd7ae9aa752ef8708c43",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/CollarConcatenationCost.lean": {
+      "file": "CollarConcatenationCost.lean",
+      "original_sha256": "b9ed321aaf5580025ecafe306eaab8a7170aa6f0f84e0a1ad55381c9ce7f00c2",
+      "flat_sha256": "72eb85d66de32ac2db69d5ce5aebbb6749b82331f665684cac9d91cc677e6026",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/ConcatenatedIncidenceBounds.lean": {
+      "file": "ConcatenatedIncidenceBounds.lean",
+      "original_sha256": "6dc694fe296a07559a4d0ae1555022bd64eeb23a55b61bf936ca0b425574677a",
+      "flat_sha256": "4918e2950f86776366de3a697d0a2b05238b8d1271e69bc88ae8e670dc610b05",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/ConfigurationNorm.lean": {
+      "file": "ConfigurationNorm.lean",
+      "original_sha256": "89976562b98176b1fb7fd78948416717c8a7a6beabcdde8f905d6b3098c34eb7",
+      "flat_sha256": "b45ee9d1c74c9ad7002ee5c34fe35862fcd251b77704582f09c0756536d3d0fa",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/CountableConcatenationLength.lean": {
+      "file": "CountableConcatenationLength.lean",
+      "original_sha256": "54c279a97202d3b7e46933006ce5f4179cd6904dae01ea32a77b9d8c5991e26a",
+      "flat_sha256": "90aa28a23d6a5a1e562385d2edeec086ffee5c745c4092d7d4b584a0a7a024c5",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/CountableImageIncidence.lean": {
+      "file": "CountableImageIncidence.lean",
+      "original_sha256": "b1fb600bd94ef956e820f05b689e817818833ca01fa1bbb85e17b5ba20c28122",
+      "flat_sha256": "9718187ea929bed02b5a2af779dd132df033ae0db193e19d3a6be8ca0f354665",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/CountablePhysicalCost.lean": {
+      "file": "CountablePhysicalCost.lean",
+      "original_sha256": "4f75717cc5b64911afa1859731dd7a320bc9d7267c5f2914c3478d29e1fb4ee7",
+      "flat_sha256": "317f060a9a7fb36f53342954a398cc4cfab2ac3ea4c85c0f28376a6480b7e987",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/CountablePhysicalLength.lean": {
+      "file": "CountablePhysicalLength.lean",
+      "original_sha256": "ab93d3fdafe35d5f396f4f9464e219fc486c06d6953ea6d22250d51bde356402",
+      "flat_sha256": "7cd21b1276d115808b19d93a3ba2087a32eb133780ffae4eeab9327cc7b257f2",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/DyadicTimeLength.lean": {
+      "file": "DyadicTimeLength.lean",
+      "original_sha256": "f0dd51136f35a373feab14052763f8dc00b132d57eb0968465ae7b56250b365b",
+      "flat_sha256": "f19aa4694ca1a7ab8d335a31473640414919558f9c6a21016070d2a63224221e",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/FiniteCostChartPaths.lean": {
+      "file": "FiniteCostChartPaths.lean",
+      "original_sha256": "4b11bd3caf77efd6731e8bdd208b8ef840b90f057b6ad7f5f460f9b2159cfad4",
+      "flat_sha256": "1c959e2c68d093ab38d8d6a0fa13c1dee998329e4c2cd23b4c665b0da5e9ac5e",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/HausdorffPayment.lean": {
+      "file": "HausdorffPayment.lean",
+      "original_sha256": "0cbdd30eb6c672bb11b157968c6f492557235596dd57fc38723b0a0569f276cc",
+      "flat_sha256": "42c105b10140f88a651c7608bfcb21a59bae1702ae89079e770e5ab5f5caeeb6",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/HitNormTopology.lean": {
+      "file": "HitNormTopology.lean",
+      "original_sha256": "216cd4f51a54db31943950a0c190cad0e435dd987d6aec496b2482f9e3f86c00",
+      "flat_sha256": "c170ec00c29dd7f3d66f5ba5482308c1c1f989c470397958fcab0c89b768a50f",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/InterleavedCollarCost.lean": {
+      "file": "InterleavedCollarCost.lean",
+      "original_sha256": "c387cb135e2ef8ec7f0ce2c06d341372f391d791d681d506dcf8b17f7755f385",
+      "flat_sha256": "f26e961cc7be10daf0f339b7a7fb493d9a76c972d7c47eebf1330533e36763f4",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/IntervalChartCost.lean": {
+      "file": "IntervalChartCost.lean",
+      "original_sha256": "a80c2e2a6f6a4beccd0854fcdd49f0ebca8c85377a2f0197409d9202f2cdade6",
+      "flat_sha256": "06efab1c4d8868be7f9eb305e825dc340908345e711e8c916bab77698f161c54",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/NormalizedArgumentBasic.lean": {
+      "file": "NormalizedArgumentBasic.lean",
+      "original_sha256": "3192b8cc21b53a18d19a69683f953fe5bec3cf25c6e0d79d711fe854be0237cd",
+      "flat_sha256": "3192b8cc21b53a18d19a69683f953fe5bec3cf25c6e0d79d711fe854be0237cd",
+      "imports_renamed": 0
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/PathLengthKernel.lean": {
+      "file": "PathLengthKernel.lean",
+      "original_sha256": "47012af9da88d6178071fa450d9ac348db6070791f89cdc13fb19ea4d51be507",
+      "flat_sha256": "252d9a20d01cd84748cbfd3967f68217e7211371aac27c4756af7a59a7dce0b9",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/PathLengthLocality.lean": {
+      "file": "PathLengthLocality.lean",
+      "original_sha256": "1b218c4ddfbce89ea3e9828126a93f41787f3415e26518176d890cff207ec6c1",
+      "flat_sha256": "eb3f18d7a9da25e99e9c3d512c098698d69ac5bd4c9ca248d9c7effa7221d577",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/PathVariation.lean": {
+      "file": "PathVariation.lean",
+      "original_sha256": "20bc8d3ff43da85a891f48d0434dfb21bd3292efb453144052c85984428eded4",
+      "flat_sha256": "191712cb06d7e1ae1b823db72b8b41571eff35079734d123059eff66d638d30c",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/PhysicalCompactLength.lean": {
+      "file": "PhysicalCompactLength.lean",
+      "original_sha256": "a9cb353bebe2866ab41cb473a555d2940ec2b676571a6b6912ae9de146a65d54",
+      "flat_sha256": "3682f1b1b7c7c1aad10e9a7173d57457e4a75c697ccd8754a4de7c5a29f4ad0d",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/PhysicalDyadicLength.lean": {
+      "file": "PhysicalDyadicLength.lean",
+      "original_sha256": "f99787af05bc552c88696b0bc084f6f834eefb34feb368db6b8ebd6852df8445",
+      "flat_sha256": "1a69beb9d9062fb0c7509e0439b8c44640ad5522aba9a9ff5180b6ac7d0dce9f",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/PhysicalLengthCharacterization.lean": {
+      "file": "PhysicalLengthCharacterization.lean",
+      "original_sha256": "94539fa0ed04d8574991021feba04265d81358859adc5a1dd9fe90ccf65ef8f0",
+      "flat_sha256": "532f17068f51fd741692dd927e418a08ff8090b76fbee67ce9bb56c28366477d",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/PhysicalLengthRestriction.lean": {
+      "file": "PhysicalLengthRestriction.lean",
+      "original_sha256": "48412f4564933e95959c7fccf524e9442527e56460a608a963c0928674b34de2",
+      "flat_sha256": "3d83b20f1fe89d48c8818cea70a5c7818ec3ea09ccc440eccd37113600d2748e",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/PhysicalPieceLength.lean": {
+      "file": "PhysicalPieceLength.lean",
+      "original_sha256": "d7435f9d97890cc3a962c09024299b91c6dc7b24036f821b72214a972d9dc51f",
+      "flat_sha256": "f24af5e59f4476857e920c9999ffeb09d45ace726bee4c54f435aa335469772d",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/PhysicalTimeLength.lean": {
+      "file": "PhysicalTimeLength.lean",
+      "original_sha256": "a9913ca2c62e87271cb4bd2032c15ad4a74bcd28273581d3429010e8fdf382f3",
+      "flat_sha256": "3ffa53d0d3231d50425005a82708a82bdd2e0718654339faa948c4f011b381f4",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/PositivePhysicalCost.lean": {
+      "file": "PositivePhysicalCost.lean",
+      "original_sha256": "4f266527a4673804be191729f02a0566daf98161cd80862e19c710b48e6a1813",
+      "flat_sha256": "87fb6ac00e015ae35aafc051a62fe4d5283a4c49d8cf7e10ab7595c02a3557a0",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/PriorityWeights.lean": {
+      "file": "PriorityWeights.lean",
+      "original_sha256": "b8f7f63358864c2486cdbfcda612b5cdf808219923b3db2e25a0d3d54c21920a",
+      "flat_sha256": "fc44bb03a215f36e906777771f50dea4eb8ca79dc6799d435cfda7a798c8ddeb",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/ResidualIncidence.lean": {
+      "file": "ResidualIncidence.lean",
+      "original_sha256": "3bb3ba5b76d753c536de2304355366c1e0c27692cb8665a4302a9624c104c5d2",
+      "flat_sha256": "dd93fe3c951083cec9d7134beb08c830ab8814e6d52bbc3589ad162ec79daf04",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/RestrictedFragmentCosts.lean": {
+      "file": "RestrictedFragmentCosts.lean",
+      "original_sha256": "f256eaf624190310a0ee7af385d08bf75b0650aa40988ae9d8d0664e33e5546a",
+      "flat_sha256": "e1a1debdd31407960af23b71f9fcecf476a459984add52eea5b5e389ae5f99ad",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Modulus/TimeIncidenceReparametrization.lean": {
+      "file": "TimeIncidenceReparametrization.lean",
+      "original_sha256": "ca4235511711de2c99a856e086a6dada7ac1a6e233ee3f10a13bee7e133fde11",
+      "flat_sha256": "6ed8943c448b443d1747c0174ddf271687671a9c1c7f011ba71721fb629ad75b",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/AffinePhysicalOccupation.lean": {
+      "file": "AffinePhysicalOccupation.lean",
+      "original_sha256": "d6fb254b765afd46493959b170625040c8957af5089896893125fd433b37b09c",
+      "flat_sha256": "08b75de25b295fd2f28605e1476d54a2fb3bf9ae585e2b2423c110ca46260e4f",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/AffinePhysicalTimeMeasure.lean": {
+      "file": "AffinePhysicalTimeMeasure.lean",
+      "original_sha256": "9e21565f109d9287afc2a5b0da10922ebb00c0d5e8722689f80d259c677c7ede",
+      "flat_sha256": "82283769cc7621ae726605281b20ae0a55a14ab741811f4caaf04880a83b915e",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/AffineResidualNull.lean": {
+      "file": "AffineResidualNull.lean",
+      "original_sha256": "c9da828dd4f2d03d640649d0b1f4e950951707ec20ee96a1692be6d6c856efbb",
+      "flat_sha256": "6b7e4e03dc847ece1cf0538470fb9dfebdcdd01b8c93f379c6984b060e14d4a8",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/AffineTimeMeasure.lean": {
+      "file": "AffineTimeMeasure.lean",
+      "original_sha256": "cf851c51fefcf314f6318e98811bcc50d13ad6b5750d7744808da45d8a763678",
+      "flat_sha256": "2d990a4e9a954b156a976b55eaff23e3951f5de1d14af7a1238b5f6a1d797f2e",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/CollarTimeMeasures.lean": {
+      "file": "CollarTimeMeasures.lean",
+      "original_sha256": "c42c06050539af9dce428023742bd89baf6da92bf7aacdc2cd7d667e66e32e09",
+      "flat_sha256": "1f3d3bc9d71a0cb024e2ea83bd2f4458adc83ac4ff0fffcf83db105f930a2db7",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/ConcatenatedResidualNull.lean": {
+      "file": "ConcatenatedResidualNull.lean",
+      "original_sha256": "d186306f29f9084aabf6f89201ba76dd5baf8e5ebb9a57c9aef0caed019d478e",
+      "flat_sha256": "7020025305734eaf6c0890ff393266d85e63ffa3b5a2623db156398fa96ce455",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/DomainPhysicalOccupation.lean": {
+      "file": "DomainPhysicalOccupation.lean",
+      "original_sha256": "1cdac8b9830877e4238adc2b5dd6e8a9da95a22519fac049d2a271b6b47b2171",
+      "flat_sha256": "e1b1b5c50b1aae7fbc9ee01b765f3cdbac9cb00a0f72414201140c7ac66c150a",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/DyadicMeasurePartition.lean": {
+      "file": "DyadicMeasurePartition.lean",
+      "original_sha256": "9e94e09d01fdc572f4361b8d79743997bab966ce8773bc333db90047cf6527cf",
+      "flat_sha256": "f6e36a0e7383b6888ea5374204041e253c3ad5fa808c7f958120b95aa0f93cc4",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/DyadicPhysicalOccupation.lean": {
+      "file": "DyadicPhysicalOccupation.lean",
+      "original_sha256": "6f623df1fa915622fcdf4ba37e49da47e7e9e9da3e6da4f5b05bdd1bdbb9a442",
+      "flat_sha256": "c7673167507b6b040b55e939457811bd5c5446f7beee7d812a9041ae31558c27",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/IncreasingMeasureLimit.lean": {
+      "file": "IncreasingMeasureLimit.lean",
+      "original_sha256": "03efd18362674ae56625774e4e8d921502d1738610f206002c41c3d506956f5d",
+      "flat_sha256": "03efd18362674ae56625774e4e8d921502d1738610f206002c41c3d506956f5d",
+      "imports_renamed": 0
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/MomentLawBounds.lean": {
+      "file": "MomentLawBounds.lean",
+      "original_sha256": "8b7865a8eb69df428e5a0d38edcef30ecf2945ffb034b4e839568a4dc8437ab8",
+      "flat_sha256": "e0ca2a1d11d4ae4a6ac4a3b7d6c0038e06d64e92fd58b0dc643f0e3f12238065",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/MonotoneDyadicMass.lean": {
+      "file": "MonotoneDyadicMass.lean",
+      "original_sha256": "ba52c7d5308688eef9f6ca5e899136da02b121644458031d16598033eb6b9d6c",
+      "flat_sha256": "b2bdcb9aa54fda9485f75eeea90c8f9c5da66a30bb61f4d0e1bce1d8885d5bd4",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/PathHitLaws.lean": {
+      "file": "PathHitLaws.lean",
+      "original_sha256": "4a8e0fa0ccf956725ef51e72bc2fb08e6ed8e2b50252e2c627a077e512c07295",
+      "flat_sha256": "dc638c9af4b7c06ec35bec8d2745bbb2f113ce677e24cc129a06a6ea37a41991",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/PathLawMixtures.lean": {
+      "file": "PathLawMixtures.lean",
+      "original_sha256": "b8adc747304ecf993f79f8a5da0dd4fc677e2328d6e23fd0afd1cd7b1d2d57db",
+      "flat_sha256": "f8e75a390b3ebc2a05c43f4b36a0de205a1b01f67d71dd3afc68419d4abe9fd1",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/PathLengthMeasure.lean": {
+      "file": "PathLengthMeasure.lean",
+      "original_sha256": "0ac2ad216ca07a2055d170cb053a2bd99874ad79672cc47293c7e4f8ffdd839a",
+      "flat_sha256": "b3ec4575f02c2cb610a4668d4bac65d11f2c9676d925012ae437e9130daf4fe9",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/PathOccupation.lean": {
+      "file": "PathOccupation.lean",
+      "original_sha256": "1eb5196824a892e9f43dd1bc088576f2f4604bf65f358af43162fb11f42f6d11",
+      "flat_sha256": "81872f4a4528ab5d26ccdfa6fa73725d6929ec98ceff6c1109226bb0fca01696",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/PathPortionMeasure.lean": {
+      "file": "PathPortionMeasure.lean",
+      "original_sha256": "869daa4fc4084022df6b9844403b00b839eddca6fb80dd96e8a9aa3aed0b9907",
+      "flat_sha256": "e2c6f16ce343db36c16141e554b4941134fb1d0646098ec6b0a2f8b0c56e8f9c",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/PhysicalOccupationAdd.lean": {
+      "file": "PhysicalOccupationAdd.lean",
+      "original_sha256": "42ca03afec8a7d1989ab3485fd9fb99be5534ebedd77382556bfcac622ea9c00",
+      "flat_sha256": "cb1746ef5c4b5252da8b0c451dfc50f0e03bcf7f8b84e282ea96517651b9b326",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/PhysicalOccupationPushforward.lean": {
+      "file": "PhysicalOccupationPushforward.lean",
+      "original_sha256": "eae43c8529ae1b2e31352c16f0939237de8153193944644ee68bdd7a9b6621d7",
+      "flat_sha256": "d2c5804a1db398ec2d3b8609a924d05f9e768e523599f92c80abad2a29bc57e4",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/PhysicalPieceTimeMeasure.lean": {
+      "file": "PhysicalPieceTimeMeasure.lean",
+      "original_sha256": "09281ee70fb53a58eb388c316db854fdaeafb8e07b277ad717b39c90a8add2e3",
+      "flat_sha256": "b567da17d1f7b86d7acb08fb31b1756d635993db0cd99efd63dc26db3f936353",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/RectifiableOccupationCode.lean": {
+      "file": "RectifiableOccupationCode.lean",
+      "original_sha256": "a538faf80bc5ddb53865b336fd79f729f2c8deeb856be5451e74b623751fff2c",
+      "flat_sha256": "ea654596ccfbbc8eae23e7392fde572b2645e0e502d5747626f58e1ddc53ec01",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Probability/TagTupleMeasure.lean": {
+      "file": "TagTupleMeasure.lean",
+      "original_sha256": "ba63a837d1f2a8dcd32c970471df12093c70afe21a16208dc76dc94f0ad8316b",
+      "flat_sha256": "68eb1045d65a7399af9be5e1ebbebceaba52cfc1236168eb96386b8d983212b3",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Rigidity/ConductivityAlgebra.lean": {
+      "file": "ConductivityAlgebra.lean",
+      "original_sha256": "9b225d6e6514d58013d6c227cafb2aedf9737aeb6d09f9781e72fb0cedaa5509",
+      "flat_sha256": "08475118ff57652dc86581a432ad9d59cf53e6c0c897a327e4ece98a89b329d2",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Rigidity/ConductivityCoefficient.lean": {
+      "file": "ConductivityCoefficient.lean",
+      "original_sha256": "b1d2edb930951193e229473a9bee85f7c7c32cbfa3de5a9902908bf3743486f9",
+      "flat_sha256": "ddaaea1a4f1ca1d5ea0cdea740fcf8cca18597b7f7f3133c0032c6d0a7855b68",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Rigidity/ConductivityContraction.lean": {
+      "file": "ConductivityContraction.lean",
+      "original_sha256": "e33a093c17914051be028d877f12de921ae199f80402cb38b6dedb9377d0b83c",
+      "flat_sha256": "7c00e591553f96c0d000f4891c09126f25c89370a40ab6202e565595a987b8a9",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Rigidity/PrincipalRealBeltrami.lean": {
+      "file": "PrincipalRealBeltrami.lean",
+      "original_sha256": "11f5930abf15bed93e951a2e363b2e0c9174276f83b88c1e706dcfff092dabd0",
+      "flat_sha256": "05e3d476cb56bced9b72c1ed3c0fb934a6c396bfd756d1d754dca784e88aea66",
+      "imports_renamed": 4
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Rigidity/PriorityPointTrace.lean": {
+      "file": "PriorityPointTrace.lean",
+      "original_sha256": "63f3703b09b380b165683726241a7800e85b1ae4e20479fe7a7368f07ca4213d",
+      "flat_sha256": "8fcf357950c8fe43c242a6038c71cd0c8b8bca99312fc729c178afb31962e03a",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/AffinePhysicalRestriction.lean": {
+      "file": "AffinePhysicalRestriction.lean",
+      "original_sha256": "f0352c981d859f9664455167184fcc9a87b57f3a4cc73cf078c01bfe2d61ce68",
+      "flat_sha256": "4355f52103af5578dbcd11c56d2c552e4f707307b7ff14cb12feec50f353704e",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/AffineResidualBounds.lean": {
+      "file": "AffineResidualBounds.lean",
+      "original_sha256": "32b5dda32796f8e65a9da0886a2b22a5691c4c423392c4889ff57d456310e65f",
+      "flat_sha256": "8b9561e784cb331dc73fc56b816e72b0d678efae2c47df9f7b9e1f9f4c141be3",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/AffineResidualExposure.lean": {
+      "file": "AffineResidualExposure.lean",
+      "original_sha256": "f0c1aff8bc6feef92d85ab98447682ac8799ac400204aa4dec5d36cd6f118ffc",
+      "flat_sha256": "68698c8409229da8503b8785c54190ed4a56c6812539d2cbb31f6af4c905fdff",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/AffineTagRestriction.lean": {
+      "file": "AffineTagRestriction.lean",
+      "original_sha256": "64adddf5738eedc6c90a05fd31a034f2b3c1de1dd75c43d97ec0a590c3de228a",
+      "flat_sha256": "db2d8d1212efad975005c209c75ed7531e8079cc7110fc853f2a3b89e9c6c97a",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/AllowedCountableConcatenation.lean": {
+      "file": "AllowedCountableConcatenation.lean",
+      "original_sha256": "dbc9dff82c2713e6de0ac49772c4e82424d1623b7025e1c712e7020c9eac1365",
+      "flat_sha256": "ce167fee495326eabd4d6cc01f22747665d9f88068d423724cd04cf4f30634d7",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/CollapseRelation.lean": {
+      "file": "CollapseRelation.lean",
+      "original_sha256": "fb6c1c6fcb02321c943cde55017055b0299d6fe319e264d998010db3496179c5",
+      "flat_sha256": "b3c30119e1167e7df79c09620229ecddd57ae8a8f9a14e7ec00d691afee0ea2b",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/ConcatenatedResidualPieces.lean": {
+      "file": "ConcatenatedResidualPieces.lean",
+      "original_sha256": "5c9db1d88dcc0b9e700dbbad37facd2c2fdef91a319d59f0fb138efbcdb08219",
+      "flat_sha256": "d597d05d07ad3f52382aebe144d79614c0cf593cca488dba164e243c0374343c",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/ConcatenatedTags.lean": {
+      "file": "ConcatenatedTags.lean",
+      "original_sha256": "eb2bf520ab1c923cfe93c68d6f0c4bf26b401721081b68f6086b0516deddcf35",
+      "flat_sha256": "0f07d5b8185aabba3657d36ccd2ad3ef97fdc60c9c11d66219db947046f8aff5",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/CountableConcatenationTolls.lean": {
+      "file": "CountableConcatenationTolls.lean",
+      "original_sha256": "e1ff1ffb59ac3079339c2fb15dde4b6a60b2c47fd2cbf26d8cca0fccdfee5cd0",
+      "flat_sha256": "f9eb566f84d949029565942aaaa5789c2ad7d9ee9debc9d712def263dbee3edf",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/CountableTagAssembly.lean": {
+      "file": "CountableTagAssembly.lean",
+      "original_sha256": "8b324d1a9b92005cc7060c3c1c00a616168bd2a3a8c19697ab561fab1db35c2f",
+      "flat_sha256": "eb6524cf10b084a0b148f1485ab2e0b0744c7f21ca0e4b8fca8365a9749e7484",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/DustCover.lean": {
+      "file": "DustCover.lean",
+      "original_sha256": "7b30544dcd8f9daeea003bfef1a8938a8afabd639b0a484ef3eb7bcf1ac10864",
+      "flat_sha256": "7b30544dcd8f9daeea003bfef1a8938a8afabd639b0a484ef3eb7bcf1ac10864",
+      "imports_renamed": 0
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/DyadicPartition.lean": {
+      "file": "DyadicPartition.lean",
+      "original_sha256": "20b5f85ebb0d9f6eb1756748a2ed8d14ec8745298ee9669baf6b1969412730e5",
+      "flat_sha256": "10231c1b68d1b1250813e73e1d6b30df905aa41f203d800c1bc8063b1cc9c6cf",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/DyadicTimes.lean": {
+      "file": "DyadicTimes.lean",
+      "original_sha256": "325a010c342b0d731b52088455b3b308368371b55e92df27c35a76be66c3faa4",
+      "flat_sha256": "05640b61b200181b2491943243d667f571dd5468865a956f1c415f7a7e6320b6",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/FinitelySuslinian.lean": {
+      "file": "FinitelySuslinian.lean",
+      "original_sha256": "8491d3cd2c8c37cfb20f1165f3f1ac1d2199cadd4062ab6545769d3923a18ebb",
+      "flat_sha256": "8b8c69bfed70f112ff23cfdcaca34e181aa29fb2dc7fcbb5abe01b805834cd12",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/HitConfigurations.lean": {
+      "file": "HitConfigurations.lean",
+      "original_sha256": "edcec696d1dd4d3c299bac2725f5e6e28d1f97ea9e6a958c69cc5a10948d853e",
+      "flat_sha256": "87e59d76e6a5e513dba9a133434dc3f38207ba599be90d93e16d1d8ac4653477",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/LevelFlowCoordinate.lean": {
+      "file": "LevelFlowCoordinate.lean",
+      "original_sha256": "d3ef377e52394abf433c47f9630e02ae5dbbbc6de807d414ffdda95ce225ef6e",
+      "flat_sha256": "815b7a4e409b49ee6793834fb1e454e838607712226daf32eb6eadbdd155af32",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/MeanVisits.lean": {
+      "file": "MeanVisits.lean",
+      "original_sha256": "8b70f14fefdabc06893912398199dff3757920c064857bbf665b9bfc7f1a79f7",
+      "flat_sha256": "9f764add4bd6d6a27eaf146923790e4aac0b3e457641fbca92e24cfea07c676c",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/NarrowedResidualBounds.lean": {
+      "file": "NarrowedResidualBounds.lean",
+      "original_sha256": "a84ba0707f8efcf5f57466d2ae4e6e7c939b40007d704c30c9f542d06aa43944",
+      "flat_sha256": "703a587c48a52e138f3f5666de3b9562c2716d467759719016e93d3b345b3fc5",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/NarrowedTagRules.lean": {
+      "file": "NarrowedTagRules.lean",
+      "original_sha256": "31a4125f7806c40c4f16e0d5e427bafbe1a5a455fb936be86457796632709854",
+      "flat_sha256": "537d873f3fcef81d5af77cde4af44d9661b432cce98982c4917cfa2305b9dc12",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/NarrowedTags.lean": {
+      "file": "NarrowedTags.lean",
+      "original_sha256": "34fd5494dac4f1439e5afa34ada4cf8e6dec098fd1e883044caf1814ff690599",
+      "flat_sha256": "a43745f34c3bf0459a13a8b8393a188b368a0aa940e128cd586a96d6e92342d7",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/Nonseparation.lean": {
+      "file": "Nonseparation.lean",
+      "original_sha256": "9ffcefdd76b93aab69b32226a3688ba3c06f4074bd10a33dcb16bae8984d6c90",
+      "flat_sha256": "8486ead1136cc081c9de0a60bfc6b5b71557695028651e22ec3b46aaa15ad8ab",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/OuterContours.lean": {
+      "file": "OuterContours.lean",
+      "original_sha256": "c6d66455923b62e6e3ccaa05d475f4a0ccfb458fdf9a88963273f31d11e1ab3e",
+      "flat_sha256": "ac2efd39838c73915cc148a472befabde4a23b58f08a6ba3f041805ce325a83b",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/PhysicalDyadicMonotone.lean": {
+      "file": "PhysicalDyadicMonotone.lean",
+      "original_sha256": "6c4372f0710bb03570f9d2003af5dbe91abf29cc455f7d3fd90c9eafc378e369",
+      "flat_sha256": "113c0ac065b21d7822b596aa197a5009dabf9c50fa8c3c73234c20703ebcfcfd",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/PhysicalSubpaths.lean": {
+      "file": "PhysicalSubpaths.lean",
+      "original_sha256": "a825d0d7eeefea3593bbc6f44ba3e90411a776c2de38f575f24da63c0dcd8734",
+      "flat_sha256": "27da5acf949270434c3449e61430be477354b9fd34e2470fc96b873dd3f762f7",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/PhysicalTimeSupport.lean": {
+      "file": "PhysicalTimeSupport.lean",
+      "original_sha256": "d6d0961ab1a152e545022803bf9048f834995e4f0d8efe6347a688f3a27056ef",
+      "flat_sha256": "29a19576f273924ab5cd830b49504e1e6e5233220378236eaf523787e15bd847",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/PointFiberConcentration.lean": {
+      "file": "PointFiberConcentration.lean",
+      "original_sha256": "55af0c4a51dc42c01740c2403b93b344f54d867b04d2fca97b1905be33bd5302",
+      "flat_sha256": "2c921c794fe3b3eaa13034c4a0beb19340c43e471e631e33bc3416525be5e278",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/PreterminalTolls.lean": {
+      "file": "PreterminalTolls.lean",
+      "original_sha256": "d4ffe2fffd779357cb167595b7b212f97bad0298cb0ac97195f14c613abc4145",
+      "flat_sha256": "ae4f1c3d97dada221b4d439303700dcd07de6e06d92e1416068c1111427d26ec",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/PreterminalVisits.lean": {
+      "file": "PreterminalVisits.lean",
+      "original_sha256": "525f29f75efe7e74b73ded64a96b28eee13d84249b48a05b4858edf9536fae3b",
+      "flat_sha256": "a48d0a181a9a570298d6f988219decb00d93cc3218e327cb75aa09741b563d8c",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/PriorityInterpolation.lean": {
+      "file": "PriorityInterpolation.lean",
+      "original_sha256": "ca2636c2c4657d8f6522b6cf14fcda3788d98e8ac7605f3127b6424733efe203",
+      "flat_sha256": "4e382500840ea4300b05b0bdcc8a92769a07ead3cfc7f1ae327a52a25fadd94d",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/PriorityStability.lean": {
+      "file": "PriorityStability.lean",
+      "original_sha256": "20f68d24a0bf377322a5329349156069dcf8422bc92f00c636ac987087bb44e0",
+      "flat_sha256": "e8fd9c03e71a781ea9e63fdd97964615338c45969c38ce959525ec08a095caa4",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/PriorityTermination.lean": {
+      "file": "PriorityTermination.lean",
+      "original_sha256": "f63832d28952c8d32cf6a1f810bf208aa73a20890c030b2c65a0e0ed53ee46a2",
+      "flat_sha256": "b544d9445331813ec55dcc2666fb12de0076dd108ab04b8aee5a29c0bb2becb8",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/RegularContours.lean": {
+      "file": "RegularContours.lean",
+      "original_sha256": "f066bbe5b8b63ff483026b9312c5fa5670be41404ac32184b3f78e0a60a64c64",
+      "flat_sha256": "404aee0625b588515c3ef2500209552bb1143aadc642d6bccb0e3684b945c2ec",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/RegularLevelFlow.lean": {
+      "file": "RegularLevelFlow.lean",
+      "original_sha256": "ff3118e63a866d2489b077e9ea29ca818c54eae94ad2ba30375a871eda4f779d",
+      "flat_sha256": "e7cff85bedcb849bea1edb6b64e0b2d82a9ef9e33689bd2a1119ac3d54f4d1dd",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/RegularLevelFlowOrbit.lean": {
+      "file": "RegularLevelFlowOrbit.lean",
+      "original_sha256": "a6a6925c5a45070d4335f37e8e5283a62394f4f6b134b93fd62a0b80fa9da7bd",
+      "flat_sha256": "535a4f612649d51405e7ea2cd5f563041ccb6548b3b5b2c3b8abecacaff336b3",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/RegularLevelLeastPeriod.lean": {
+      "file": "RegularLevelLeastPeriod.lean",
+      "original_sha256": "db37f2107f9daac368abb02d1eb1e5a7418ee1145bf0d04a2982e25886d9559d",
+      "flat_sha256": "122e3653e388eac44b71c8fec0ddab747e18c13cf7822e0f3edfaa788c5e0aa0",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/RegularLevelPeriodicParametrization.lean": {
+      "file": "RegularLevelPeriodicParametrization.lean",
+      "original_sha256": "9a1094c4e12d03c60e001a0154093a22dcee0623af8620d2162afcc16ce73e11",
+      "flat_sha256": "212f7452cd0f9428cdaeddbb2a8c498c601eca3c179be8fb1e0cbf1467830a95",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/RegularLevelReturn.lean": {
+      "file": "RegularLevelReturn.lean",
+      "original_sha256": "3212c12547afa5d493516dd782987edb3d69e3b64ac34d47724c0dfa783de01e",
+      "flat_sha256": "1b89689eb1d0ea045e8eeba0053b41ddb4dd6b6eebc45f1371ec29e67261278c",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/ResidualConstraints.lean": {
+      "file": "ResidualConstraints.lean",
+      "original_sha256": "835d2c972d55f2c4fcda6e0028894f642206c1123e881f9e79716709568250d1",
+      "flat_sha256": "d7d2fe4684078d044c567d5a509cdb3c8e4e9b7d6edff21a03b9437c0ae5360e",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/ResidualPieceAssembly.lean": {
+      "file": "ResidualPieceAssembly.lean",
+      "original_sha256": "025fe4ff61f0c13dce704db53bd7287dbe3df4a7e55769305f4d658d5343b28a",
+      "flat_sha256": "af2c5e60f8c40443b05f5b32457913af180609446b12b8026596a51815c0869b",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/ResidualVisits.lean": {
+      "file": "ResidualVisits.lean",
+      "original_sha256": "ea84e04cea92aa90c797aea7cd60ee97921c6f5ed3da00a2a885d705f9112ec0",
+      "flat_sha256": "1919bec296a4ae0eac5c3063067786212e4d465918743d7c0788ec44589780dc",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/TagCodeSpace.lean": {
+      "file": "TagCodeSpace.lean",
+      "original_sha256": "4b8db7e63a03a3947745d6096fc98bf34ddfbfdf11bc7c28a9db10d81623cf33",
+      "flat_sha256": "221233da75b4ce83aa18ef515a8449cc59f801a3686fd16ea2a3ec2131d8f955",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/TagContainment.lean": {
+      "file": "TagContainment.lean",
+      "original_sha256": "9ab25f902db8a40aed5de195a1c44252f53a552358b2a33865824922daf5a784",
+      "flat_sha256": "1e70395b65ff073eac475e641b5cdfb287eb4e159c5f282e22eab1ee8b745355",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/TagDelay.lean": {
+      "file": "TagDelay.lean",
+      "original_sha256": "3d9fcba8e18f6eba26752afdd4f755262bb22e3a9232d6740ffc7ec508ba9e2f",
+      "flat_sha256": "2860d561aa907f71fcfb6d9dc44d0b8070215a478b94384ad8507c5f45e795fe",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/TagValidity.lean": {
+      "file": "TagValidity.lean",
+      "original_sha256": "d8331dbe2ef006bbd28ae15aae0e9017d22532ab44a0a70b05c1eb652f8a5307",
+      "flat_sha256": "c1ec11560d57996977d2483072b3d7814fda2f8fc05ab0cb40c742364ab10789",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/TaggedPhysicalRestriction.lean": {
+      "file": "TaggedPhysicalRestriction.lean",
+      "original_sha256": "cdfe449749788d1684da3cb6fc8a8eb87edf31a65477868d55e3710678aed319",
+      "flat_sha256": "bafc25706866889d823689c9a10ab2dd00c1d9cfe62faf56ce4cf62cf8aeba38",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/VisitCardinality.lean": {
+      "file": "VisitCardinality.lean",
+      "original_sha256": "95a47fedadda1151ccce9362423a66b4e1528fa0e1a0b205ac7dfe6faed8725d",
+      "flat_sha256": "324d182d37f624fdcecd2b7bae9ce10adbb950e3959f843d47e2a0930446ae22",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Selection/VisitCounts.lean": {
+      "file": "VisitCounts.lean",
+      "original_sha256": "a8dd1d8149042ee4f6dc7a550790654cd6849449ed4ecd38ff80e2120e562551",
+      "flat_sha256": "913a4d0008aa17f33a321a3670ea867a170fbfb8ce90a80cb980e23ad9c60cc5",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/ComplexCovectorWedge.lean": {
+      "file": "ComplexCovectorWedge.lean",
+      "original_sha256": "0864e5aef64627da20c7b93ca25d00f543f00e86a04cf412a5ed98491231efb5",
+      "flat_sha256": "0864e5aef64627da20c7b93ca25d00f543f00e86a04cf412a5ed98491231efb5",
+      "imports_renamed": 0
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/IntegralLineAbsoluteContinuity.lean": {
+      "file": "IntegralLineAbsoluteContinuity.lean",
+      "original_sha256": "dcc27145d4340e0e2514a7ecd608966c98b0e32e19297dcebf033bf01c0032f7",
+      "flat_sha256": "dcc27145d4340e0e2514a7ecd608966c98b0e32e19297dcebf033bf01c0032f7",
+      "imports_renamed": 0
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/LineLIntegralAbsoluteContinuity.lean": {
+      "file": "LineLIntegralAbsoluteContinuity.lean",
+      "original_sha256": "4e13d46183d5a587c6bf387c576f19a0a3cab280d1d264cb2e0d965a05d4aff1",
+      "flat_sha256": "0fc91c468d6a4b29d5057e2422a514d6de2802b74103820de3476985273a56c4",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/LipschitzArclengthBounds.lean": {
+      "file": "LipschitzArclengthBounds.lean",
+      "original_sha256": "2be6ad80bbb915812ebefdf13ebe66af38c320f06d3ed39f3e9a519f25150926",
+      "flat_sha256": "0dc7a9d576b25b1394408f49f18178e02f02364259fde78d73579e87f0cc5f8c",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/LipschitzIntervalPaths.lean": {
+      "file": "LipschitzIntervalPaths.lean",
+      "original_sha256": "bf2ae84d408d9c3bd4c898cf497478d434054fa622c9266c24e462d1ad9354b6",
+      "flat_sha256": "66afdc4a31e27242ecd43aab19df9c3801c373d5f1a1dc87907a83c59ec9f1cf",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/LipschitzMappedArclength.lean": {
+      "file": "LipschitzMappedArclength.lean",
+      "original_sha256": "c3d722a8733487d702f5067e6ddc52ab81eff38c37f38cb4ac167d0e8ff602df",
+      "flat_sha256": "9e8d1dab4ec0f5336612f4fbfe409d9c427d9df88159fdc8c135b6cad411aa58",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/LipschitzMappedCost.lean": {
+      "file": "LipschitzMappedCost.lean",
+      "original_sha256": "77620c488ace6c4597b1f4e18b5f299bef75d9afd92ecb6566ba1e04ddefb3c0",
+      "flat_sha256": "9cb520a5e849fc1859253f43a6bc132531bde5a62d9b188f2325670873e986d2",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/LocalArgumentBranch.lean": {
+      "file": "LocalArgumentBranch.lean",
+      "original_sha256": "8a1252ac184a8d3e2ed77d28326cd66660397d3f181eccf9dbc9353f442ed08b",
+      "flat_sha256": "35d040dcabe42f794f9c919152aeedaaa8ba25832baa76452371116bb0cbacaf",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/LocalComplexWitness.lean": {
+      "file": "LocalComplexWitness.lean",
+      "original_sha256": "bcc48fd534962c02bb861e14b19303b303fc8394863efd60f79b0ff6ca73edd9",
+      "flat_sha256": "98ae5bf3b8723d277e90fd229ca98803aaaac5fcba5bc16e59cd0a8db726e494",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/LocalDensityIntegrability.lean": {
+      "file": "LocalDensityIntegrability.lean",
+      "original_sha256": "3cb3f929a1d7553b0e05c6525d1466b190759bea68fdc84e6000764b2bcc8ee3",
+      "flat_sha256": "0eb59be1ae2aa20e1969788c020f02f934bba0f0a16414be3614b9c08422ceb0",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/PotentialLineRegularity.lean": {
+      "file": "PotentialLineRegularity.lean",
+      "original_sha256": "6969260417c399c24f1f52e0d1533c57818ce38c2d27432fd48b9b79fd165c3c",
+      "flat_sha256": "d54018ee74871ce57c4430c89e39f327a602f166782e1f97a376e37cbce33723",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/PotentialRectangleACL.lean": {
+      "file": "PotentialRectangleACL.lean",
+      "original_sha256": "3d6ae83e0c0e698483fc8a298c608a9c0ad50b6bb407d32d06337ad816cca46c",
+      "flat_sha256": "a1322c9091f9298f730c4056ec825e7a032b9ba1f94366962a681cd04ecf638d",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/SmoothContours.lean": {
+      "file": "SmoothContours.lean",
+      "original_sha256": "ecb408d0686ef94396398f4bd64878c4ce3fbee8dea76a35afbbae2c1dea6842",
+      "flat_sha256": "bf9f713a6aa608ded0c103522ceb20e719ee90043e88da553eeaef649b416f60",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/SmoothJordanNeighborhoods.lean": {
+      "file": "SmoothJordanNeighborhoods.lean",
+      "original_sha256": "baba09df4be340aa5ef7c1e2f2b7ac49d1a69bb7392d5e21b324e3aa9d7d9d97",
+      "flat_sha256": "c005f761c78c2048e39c56f39c4a5d6c894af06416343d9f8393ae2c77885581",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/SmoothPlaneSobolev.lean": {
+      "file": "SmoothPlaneSobolev.lean",
+      "original_sha256": "de8d6294355f124af79453e11f05fccc22e692b343bd21a154b254ccfa65014f",
+      "flat_sha256": "0cfb1b4a7ecb4f47a2148f02015d2bf0b47c6bcf69d4d422207812adf31a9765",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/SobolevRepresentative.lean": {
+      "file": "SobolevRepresentative.lean",
+      "original_sha256": "7883a648ee11a6808c21edb503c20d8afd1e5e565b58c2269d7e86b5523fd129",
+      "flat_sha256": "4cd6fb1c2204b2f842b57d1cbcec6c8a3a2cfa73dc42163091e7f0d863736992",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/SphereChartLipschitz.lean": {
+      "file": "SphereChartLipschitz.lean",
+      "original_sha256": "95b37b0c35adee7c90f3b0504587bdac3e81a396006bd87ed26aedc9bcc9a8b4",
+      "flat_sha256": "f626c01d9f513789d67a2e73782e691f1e1ba48057c5a25a063f5977610ebc8a",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Sobolev/SphericalAreaLocalization.lean": {
+      "file": "SphericalAreaLocalization.lean",
+      "original_sha256": "c78eabe929d3f201332a422e9c8931abab571e39b0f7c2182b0d5cc5082aa94a",
+      "flat_sha256": "ba613faad58f5706c80677bb34ca71ff121cfbbb2c4feaf60a2a53d0f18f6fa9",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/AffineBoundaryTolls.lean": {
+      "file": "AffineBoundaryTolls.lean",
+      "original_sha256": "d05b9d60ac420034b57581e39ec77fbd4f05e614b92eaa78bc56762b7749bd6e",
+      "flat_sha256": "b25622014ab3f2a455b666e30b0b92d2e2dbdc3b2038516c8bed128e83fbcfa7",
+      "imports_renamed": 4
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/AffineClippedIntervals.lean": {
+      "file": "AffineClippedIntervals.lean",
+      "original_sha256": "6d0e8cb3bd3c10805336cf9ec076cde24c0f8ef4b6cae306d3f1c0b1e55cbf66",
+      "flat_sha256": "6bc83cf7e265177aefd496f60eff50bd59f1cfd368710e59874919f49fa91c8e",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/AffineIntervalImages.lean": {
+      "file": "AffineIntervalImages.lean",
+      "original_sha256": "a072dd488fd36ec53ffa0323d89e78885dcbb002277ae731c3fde90efd3e027b",
+      "flat_sha256": "d95fb9ac69307e31eddb493bacc220c4ff2ea7f5d96cce95f4bcc5c0236df8e5",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/AffinePathTime.lean": {
+      "file": "AffinePathTime.lean",
+      "original_sha256": "5f071d0aed01f849feecaaab8581467d05084f928cbfb053bf3a2b8ad1346171",
+      "flat_sha256": "3eb5f95b0965e9726db1d920b43a37dfd0723fc8f8e290683442ff0e866194cf",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/AllowedCollarConcatenation.lean": {
+      "file": "AllowedCollarConcatenation.lean",
+      "original_sha256": "4eaf7f84c347fcec1e82b1ba0f0e1e20421008313cd31cea56514d533fdb5ded",
+      "flat_sha256": "eab91c6920c5dcf3dcc8a7040ea8c58eca50dda22513825b15782dba560dd28b",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/AllowedPathRestriction.lean": {
+      "file": "AllowedPathRestriction.lean",
+      "original_sha256": "62cfaeaaac61da210f33d2a439a0f8f49c5e5338d1fe50277773bcafc1c1bb16",
+      "flat_sha256": "0c809553a7ae0f459969619c698716cd22957eb73cea70bae1486b71404aed15",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/BasePathCodes.lean": {
+      "file": "BasePathCodes.lean",
+      "original_sha256": "659fa8e6a46cb8c74c5927f2a86782d5d5c935552a2d537fb811e0467abdfc36",
+      "flat_sha256": "f3934acb37e3d7d414a300159b8f81152d08efcbd454391f91e1a141f36c693d",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/BoundaryBumping.lean": {
+      "file": "BoundaryBumping.lean",
+      "original_sha256": "8396c7ed8a485b98abe2cf8e77f4e3ec6e6a4914eb8f0748a54ed8eaea487101",
+      "flat_sha256": "529641586ae0f9bc9c150e3f920b00f46dd295f7f3e4e007b16461efd7cb1ae5",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/ClippedPaths.lean": {
+      "file": "ClippedPaths.lean",
+      "original_sha256": "53c653e5fc18389001aebac38c0171af3a2ed8ed48d3439f076cbc1833e1d85f",
+      "flat_sha256": "db69b0e03149292fcc8e9f3934bad17c5c2a4f05a95b524c63c97b6541a796ad",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/ClopenNeighborhood.lean": {
+      "file": "ClopenNeighborhood.lean",
+      "original_sha256": "2c4b7c24a33982b6be1fbf3dd18aa1ffb6b8306a33c6261eb01ce1c3044681c8",
+      "flat_sha256": "293e0d6b494ab6cd8074d2ba1cf5586bfc756c1111c1b9bdee6c31787b645d31",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/ClosedMapDescent.lean": {
+      "file": "ClosedMapDescent.lean",
+      "original_sha256": "fba4c06c60f2349ddbbaa554f53e28bb5b472676d866d11113cd1aecaf2cb947",
+      "flat_sha256": "94b3196eeb9a41696c82757d3fcc5c16a7d894072b28c1e09ed8819718d0761d",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/ClosedTimeCounts.lean": {
+      "file": "ClosedTimeCounts.lean",
+      "original_sha256": "21171bc394adca23f2c5a6d84327ba2714fa3d39fc232e0ac40149c20e0ebc23",
+      "flat_sha256": "6948bbfccaca80576bb8f2cd9915204ad910e24778446333afc1de2bfd16b41c",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/CollarExtension.lean": {
+      "file": "CollarExtension.lean",
+      "original_sha256": "9faf4846e321c31874b5939ab3d6b0f0f8444347f6c3531aa382d21487207b3d",
+      "flat_sha256": "faa4d8b9cdb67ad07e3de96c51a2a958e4021896f69aa7c1789c8caf33b4f806",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/CompactLevelTangent.lean": {
+      "file": "CompactLevelTangent.lean",
+      "original_sha256": "e6eccd1949891acd1b6f3252a9a1acb84ada5be44be405e20bcf027861254c04",
+      "flat_sha256": "37b1bba8d77781e07198ee9d53a903c54dfcbc5c0a870b02c3ebb5ac1f63e2a6",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/CompactRegularLevelContours.lean": {
+      "file": "CompactRegularLevelContours.lean",
+      "original_sha256": "ea1f0cf52f844634c2f80353824869d5d3f802fc2237feff50c50e254c7f2f47",
+      "flat_sha256": "74ef24c49ca4352b72289c1fbf7376165dfe4e81939b1786702a823d5a080600",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/CompactTransverseField.lean": {
+      "file": "CompactTransverseField.lean",
+      "original_sha256": "f17b5e7f166ea094e5bf8dd0d24604f4d3dfb4a6dfaae3c4cf03d43a15832811",
+      "flat_sha256": "f6a73812d93b07c877a151500bf76812fd958470dd47267169c205de60498420",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/CompactVectorFieldFlow.lean": {
+      "file": "CompactVectorFieldFlow.lean",
+      "original_sha256": "6af193d06c8de70bb28321bc00cd583b7d1dc11dc8ce1415ff82d7968f5f3ee6",
+      "flat_sha256": "bccae72820e288d1ed77a5106bdaa60fe3420b8f4b4ebb1e237c7a60319b1fbc",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/ComponentControl.lean": {
+      "file": "ComponentControl.lean",
+      "original_sha256": "c7a3aaa5c61ffbbe40e1f75d0f677b2f7bb46aaf54e2b724fa9875857a79b7b6",
+      "flat_sha256": "192c9d93b8044289671a63dc3fafa8e4f10d24f400df517f3d770309db55b533",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/ComponentLocalization.lean": {
+      "file": "ComponentLocalization.lean",
+      "original_sha256": "a08304c642ebbb10987f86cb27b7173933d5e064f464bf9f703f954718cb909b",
+      "flat_sha256": "ddd15d2d4883eb0096319078b5386b098e1a0ebbdb5f85d1572c3b389d40eb9d",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/ComponentTopology.lean": {
+      "file": "ComponentTopology.lean",
+      "original_sha256": "673028d3867e914eaa04beb37f88b3c641d1bcbe3d73335b048482f73743ae14",
+      "flat_sha256": "7bb63263ef7603562ce91c68cec941942273469422d7ab3a991970d789079a59",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/ConcentratedCutoffs.lean": {
+      "file": "ConcentratedCutoffs.lean",
+      "original_sha256": "b1e1b70ac07a05f50195f67ef1a4ff6bebd98b74b7a405d8b6941fc33f0a118d",
+      "flat_sha256": "3f81b08a33e881776684b980eca1228e48b5eb37616194058c7bab46d6afb29d",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/CountablePathConcatenation.lean": {
+      "file": "CountablePathConcatenation.lean",
+      "original_sha256": "672dd67b22fcc4710aa6aa0b4d84bef7f1a12962b97e5a1507a181157689e7b8",
+      "flat_sha256": "8c4cffd2ed32cbdfa07f18532ccfa5cf53c8f104e5a8da12ec725aef9ba03e0e",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/CountablePathTimes.lean": {
+      "file": "CountablePathTimes.lean",
+      "original_sha256": "327bf6fa49af7edc49065ca24185743cbac42f35d4299a31af776880dbca839f",
+      "flat_sha256": "74f3425046643dc3bf2cd39ad4f6a4314f623c03c2fbee915163f0ba16c77963",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/CutoffStaircase.lean": {
+      "file": "CutoffStaircase.lean",
+      "original_sha256": "b752988f622042b0845ebeab50af0fc9c04ce5b344ad8e367e4814dbf94b348b",
+      "flat_sha256": "08245b9e5428d8462c48e1fcad1bfec1067b71217e80ceb5180a2da5e668a57c",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/DomainPathAdmissibility.lean": {
+      "file": "DomainPathAdmissibility.lean",
+      "original_sha256": "11c6d982d719c699237db87ae3040df9dd9534ed1519e8458f21d264cf663e64",
+      "flat_sha256": "b90441618f0916ea43abaa5b71801ec6952f8a3168f1e76d05fc8d3e477b3316",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/DomainPhysicalPaths.lean": {
+      "file": "DomainPhysicalPaths.lean",
+      "original_sha256": "9b673d1a6013f09ca7e9d2bcf3c261d77c536a602b6f23956b12e0abcf19a8e0",
+      "flat_sha256": "4cae4ed3887c0d3554113f1e9e9daff9d952e1a34609c3c7351d1cd57925a71d",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/DyadicOpenCover.lean": {
+      "file": "DyadicOpenCover.lean",
+      "original_sha256": "303ed07311a095500e2e2ecec2ddd4341ee5ab0bf19638565512fab639d42f1a",
+      "flat_sha256": "7ae62b8b9876b7453032bc1ce624fb6347e49b33fd0b848476f70ccf4fd3dbfd",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/EmbeddedPathTags.lean": {
+      "file": "EmbeddedPathTags.lean",
+      "original_sha256": "7dee178a729207dab60646c5b5785986a4339714018642c62e9e15e7b16c1791",
+      "flat_sha256": "ad2e1b9b3dddd6bd75feda0e42ce9975c0e1624a7c9036521e8140dc63749528",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/EuclideanPlaneCoordinates.lean": {
+      "file": "EuclideanPlaneCoordinates.lean",
+      "original_sha256": "77fc870972dd5d87d6b4e400eb2f08fee5cf63c82987d5c9f9be5e862e83db63",
+      "flat_sha256": "77fc870972dd5d87d6b4e400eb2f08fee5cf63c82987d5c9f9be5e862e83db63",
+      "imports_renamed": 0
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/GenericLevelTopology.lean": {
+      "file": "GenericLevelTopology.lean",
+      "original_sha256": "4f4c40b5b4bd8b1f48961e8a7d26ca58d923bd6251c78b784cbed7ec847be26b",
+      "flat_sha256": "4363267145133fe610a68354977558ce2a4a7f3488f5813158d3b21cf3c245fc",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/InterleavedCollarPieces.lean": {
+      "file": "InterleavedCollarPieces.lean",
+      "original_sha256": "5c234246718887b9dc7e9cf9de3957e173525cb380d903665de8cb3b614ae9cb",
+      "flat_sha256": "fa5442fc353bd15204b37d81fa06ad0f85a6e2ae0e17a238db5edadef4fe1c58",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/JordanContours.lean": {
+      "file": "JordanContours.lean",
+      "original_sha256": "aa3ad6a083f08d4a453f3e1709c0f606e709b48b5b162f11e41252e006db1a62",
+      "flat_sha256": "b52ded0f0449fc76641c04b479e3becfd6ca1f8e4cb4a08d9c5294a2f86b8468",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/JordanExteriors.lean": {
+      "file": "JordanExteriors.lean",
+      "original_sha256": "40fec6678665eefde74505ff05c7af3442fd0c8781ff6ac23539faab0e360f17",
+      "flat_sha256": "3ea9586fbe6d78ec1cb260eb32f3de3c595c894ec5ddcbf476224d059dcf4b33",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/LevelQuotient.lean": {
+      "file": "LevelQuotient.lean",
+      "original_sha256": "ae9ab8bdbe96ff34858f19d8cbe58c9d286ec3a921f44e495b306dc5413023f4",
+      "flat_sha256": "754c4384d66b1ea4a1bd9764d5c43797d9943d01f0d5a28da447897183fab0b0",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/MooreReduction.lean": {
+      "file": "MooreReduction.lean",
+      "original_sha256": "439f238fb4175f1da4a1955908ec95c647a725f5f6ada3c5a6e164521b635275",
+      "flat_sha256": "c1537040665bb291329c25f5dd5ec0de65380850a9c0f763724ccd15b39c6b3a",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/PathEndpoints.lean": {
+      "file": "PathEndpoints.lean",
+      "original_sha256": "dd63e83ee3d77e73f2030c9261b3d392607b3684cb996dcd25e3ff0254054388",
+      "flat_sha256": "9843fbcfe45c442437bfd9f2a19f5489eb0da834b34dd1d203df97a9ce75163b",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/PathGates.lean": {
+      "file": "PathGates.lean",
+      "original_sha256": "fe7d0f907e5f68d00297cc9fd89fc08e3cca98d31b9850b8be4a6ffc4a574382",
+      "flat_sha256": "8a3594dc4db38a1db3a72e7ff24515e40084b51690b4708475c5bee0e024c460",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/PathTags.lean": {
+      "file": "PathTags.lean",
+      "original_sha256": "dd71654fefb3df9e799febaed1f7c7c3232d518706a03ade651c7fe2f9b87f4c",
+      "flat_sha256": "6850d6a8f3e430ffdfb65efe82fe89798eec16ab681587a8f80efa3f66867106",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/PathTolls.lean": {
+      "file": "PathTolls.lean",
+      "original_sha256": "106632777541e386f93ef35eedb2dba60ec6fa1bdbc6002c23446f1fc23e3318",
+      "flat_sha256": "64689eb705c2193582631a8e0aab32a70f603fe392d3a17ec1aa60869ee8d77c",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/PeriodicCircleDescent.lean": {
+      "file": "PeriodicCircleDescent.lean",
+      "original_sha256": "c7455b56cbf03be7aa15c35e879129ac3fed8b0b4c7fa6d2d16acd464050fba1",
+      "flat_sha256": "cf20fa7440cbf284628c54caefc028cfd93b8a6ba3faf827b125c0935d8b76b2",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/PhysicalPlaneCoordinates.lean": {
+      "file": "PhysicalPlaneCoordinates.lean",
+      "original_sha256": "c89adbc92e31dd396264407ad42f5b03735421b8d874b4295db692a8738d3ddb",
+      "flat_sha256": "4eda1febbae6568da6536c5be9d5a904372e31c0fa8b886745bb48ff2bd4bce1",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/PotentialPhysicalPaths.lean": {
+      "file": "PotentialPhysicalPaths.lean",
+      "original_sha256": "22433f2dec9aad5693d5edc739408f2cad1b331684c91d5647aa75ce2a7c9197",
+      "flat_sha256": "934b3111c424d90b3dfdde250764e604b71ec7653e1ad5c68376f5252cbedeb9",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/QuotientTopology.lean": {
+      "file": "QuotientTopology.lean",
+      "original_sha256": "b8473755b32551767290ac2c3528f125c3976c557d1c333cdfaf98d0295d0360",
+      "flat_sha256": "91cada0f9aa97f1b96be076675cf4b3929b94272fe60202311ef44ca4de7b434",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/RationalTimeIntervals.lean": {
+      "file": "RationalTimeIntervals.lean",
+      "original_sha256": "b58093a5820f03e823d14c34feefaa07122701d6a57dd72f89a0d5d84f5c0f42",
+      "flat_sha256": "c6dc786c022c1efa367dffa7c7881524d1bea411563d8ad03413b2809b827361",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/RegularLevelCompactOrbit.lean": {
+      "file": "RegularLevelCompactOrbit.lean",
+      "original_sha256": "dcabe5c2ac72c010b90a427a94b78787392adb4bec727a3318336fd0c69e0870",
+      "flat_sha256": "65b4023e0859d7fec22ba5374fc46cb501011d81a012e2a053452899ed796d22",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/RegularLevelOpenOrbit.lean": {
+      "file": "RegularLevelOpenOrbit.lean",
+      "original_sha256": "4ba1d4d791586e73035b456f4a794670d9ffd10f6d602d843fdcebec457fad4b",
+      "flat_sha256": "3783590a3a72c19c43aefec34427950434523c3ca80f439c6eecfb135c5348d1",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/ResidualClosedIntervals.lean": {
+      "file": "ResidualClosedIntervals.lean",
+      "original_sha256": "3c59d5be59a8cfd4e3d1b60b4d6ba6e044184d8f63081e597e7c78aca140b48e",
+      "flat_sha256": "ee3f2769033088bb9e53228a9cee77feca0df11e631088110496f8e56dfa2ec3",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/ResidualOpenIntervals.lean": {
+      "file": "ResidualOpenIntervals.lean",
+      "original_sha256": "ca68333a83a7525ce779f1f64cd550b035560ca5df74965ae21aef594f8f9ae9",
+      "flat_sha256": "ac18bbf57b84da7dbe4225a6c4b63da6e1d80451e1bccb730a89e148fbcc1e24",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/ScalarQuotientDescent.lean": {
+      "file": "ScalarQuotientDescent.lean",
+      "original_sha256": "f0716ddb4e8c002a31ef8e0dc97e3da2c13d2983ff06c36b0b25edac4e92e3a4",
+      "flat_sha256": "0721b58475f865fc8778b19033e0de060cc06f215225cf91cd4ffc6fffed33b6",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/SmallPhysicalDisks.lean": {
+      "file": "SmallPhysicalDisks.lean",
+      "original_sha256": "1b8abded7d477645abebc3d597c1f2de75a5dcc8c99572569f7f435cb27cb615",
+      "flat_sha256": "6df8d8d1e5e42711263db49d690df4fddab568a86e9680ef0d33da9f4bf89064",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Topology/SphereLevels.lean": {
+      "file": "SphereLevels.lean",
+      "original_sha256": "7bdc15aa5a79055633c1182be8da71ac1e942662969ca7be972a637b1546f538",
+      "flat_sha256": "c3bd038873451009ad75fb146a082cbaf81aa39a9b44f70ea05afa198849e876",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Transfer/CoreCrossing.lean": {
+      "file": "CoreCrossing.lean",
+      "original_sha256": "47059063a1c971baf488667d0795be36aab2d3bd47e5e35d8a551963f0a90fbc",
+      "flat_sha256": "b524cf98d846f93aea72b133425b95696fc0650821772997e3f9ded8b50756c3",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/CircleDomains/Transfer/ResidualImage.lean": {
+      "file": "ResidualImage.lean",
+      "original_sha256": "d9ff6413c58bce04d8b6f2c919a4569dd30c274972fc4c2d522db91b1cef00f5",
+      "flat_sha256": "85feb021da35e2e431ffa9a902806f7f65b8c340fe03362bd8e1709e5b1abade",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/KLS/Sobolev/Common.lean": {
+      "file": "Common.lean",
+      "original_sha256": "8e4cf7be7fd2b3203bfea6d97aed2d3b56ffb3af60f05cfbfee864819b5413d6",
+      "flat_sha256": "8e4cf7be7fd2b3203bfea6d97aed2d3b56ffb3af60f05cfbfee864819b5413d6",
+      "imports_renamed": 0
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/KLS/Sobolev/Foundations.lean": {
+      "file": "Foundations.lean",
+      "original_sha256": "97d720e47394af285ec0d0b4a5a808f9a97e1261e290c525fdad61a9e7a455b9",
+      "flat_sha256": "1047e8d031caf9f1faa9c908b8a1b10a90ae1c85cb34fdf792bda2307a42c088",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/KLS/Sobolev/WeakDerivatives.lean": {
+      "file": "WeakDerivatives.lean",
+      "original_sha256": "b1d99d92375d66627b94a02e6176532bf1a3a80269701667bcc4a31ff0136618",
+      "flat_sha256": "70dfbe50fd25cf2e7dd3a82d29afb8be4aed94b73b35c26d5e9b6c9afd19b060",
+      "imports_renamed": 2
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/KLS/Sobolev/WholeSpace.lean": {
+      "file": "WholeSpace.lean",
+      "original_sha256": "832310e48a523b32e0715f91de8ef803804ed2253c813d5529815cb6d8b3d878",
+      "flat_sha256": "96fbbc0ecec89d2950c9febaf11d92b95030abd1f1553cc798ffbfdb8a0fd62e",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Analysis/KLS/Sobolev/Witnesses.lean": {
+      "file": "Witnesses.lean",
+      "original_sha256": "1cf88f16ac220441959ebdc839ac812cf486227e0b18699f7c1ab0866caff24f",
+      "flat_sha256": "a15a49157fe76070180609e80d3b9e4ab6e9867837f8af57f18fc25c0da64de3",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/Basic.lean": {
+      "file": "EntangledGamesBasic.lean",
+      "original_sha256": "341ba6684473c9a0adad0544adf51de3a03ef5c95638393f9b5d2632d813aba3",
+      "flat_sha256": "b897c33219318872111aabdaf1a294dcf5c89db0aeb2f3707262ef616927d9a2",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/CoherentFilters.lean": {
+      "file": "CoherentFilters.lean",
+      "original_sha256": "ec10fe35b7f41e0c586e934dd71518e997ab331ccf2329b2b89566ae96917242",
+      "flat_sha256": "87facfdffd2538242296cbac5bbdcc97be3322e16bbe5322272132c308725451",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/CorrelatedSampling.lean": {
+      "file": "CorrelatedSampling.lean",
+      "original_sha256": "59a6174eb432ff9944d463d95cd9733eb951ef175a28bfa258febe77a3f1bc22",
+      "flat_sha256": "4caad0ed3f0774e3f7aea07268cbe1f909bd4464dc4f134d0f0f896cbce00618",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/FiniteProbability.lean": {
+      "file": "FiniteProbability.lean",
+      "original_sha256": "aa710e00f334aaacb54cffee750ee1d0505f0da61e37786996b75f01471ffa0c",
+      "flat_sha256": "22faab85782f96522086d3bcfe14e603f3c8de5abda99ec5e199a47046c26422",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/HilbertSchmidt.lean": {
+      "file": "HilbertSchmidt.lean",
+      "original_sha256": "3e5863e2464730873bc37f9568fead75582550ec700291243bd9ebef349e2345",
+      "flat_sha256": "e475b021cc9a0741f58c1b7e6fc4872c1972232e9f7c457d8bd22ea3e064e4f9",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/MeasurementTransport.lean": {
+      "file": "MeasurementTransport.lean",
+      "original_sha256": "9402f7c92ea74107de492b4f7b59d8b4c8880ec5b8f87e6fbeebe068675b366c",
+      "flat_sha256": "f46ab075049a7d44e63d0aa2a76f9841838428aef57d35cc9f581d0edc004b67",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/Model.lean": {
+      "file": "Model.lean",
+      "original_sha256": "a3abb24209f1f71ada35b39d3fbfcf356b6399e84e4da35ca30409dd09a851fb",
+      "flat_sha256": "a3abb24209f1f71ada35b39d3fbfcf356b6399e84e4da35ca30409dd09a851fb",
+      "imports_renamed": 0
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/Purification.lean": {
+      "file": "Purification.lean",
+      "original_sha256": "f501f874db9b7df8b4ca65cb30a1c5218dc5d2998ad26a3577b83a2d978628a4",
+      "flat_sha256": "b7e3e9b499ff355399a3a93a40b739dfc0c856f6c7ff617780424b335ef849ec",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/RelativeEntropy.lean": {
+      "file": "RelativeEntropy.lean",
+      "original_sha256": "57394268a223140549285cf7ca4d2e427ac6d1dc5ab4f8c587d04606643535ad",
+      "flat_sha256": "d8dd7d2802e319b1c1c14a9c22faaa4886473e169bd18384f600bbb17d481407",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/Resolvent.lean": {
+      "file": "Resolvent.lean",
+      "original_sha256": "3dacecdf97f41e406e66c8282260ecaf6ac15c8f3490e063335c8610ae8b3c9f",
+      "flat_sha256": "b8229de7fc139ce283a0577d28e171fbf4e9c1655d8be5ca6908bc8b2262accf",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/SamplingStrategy.lean": {
+      "file": "SamplingStrategy.lean",
+      "original_sha256": "3a5343b00588d9327320d0094b462b0c52386857cfbec0386561856f35708535",
+      "flat_sha256": "8caddcad4692333d4f8954e83ccda48dfea9e97c0f793632215d59282180ff55",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/SpectralBins.lean": {
+      "file": "SpectralBins.lean",
+      "original_sha256": "cd16e54f20f01fe5c496f5f1827482348aeb8ba3686d063dae86b4caf85a414b",
+      "flat_sha256": "3dd9f5f1983a15eabc66b7e37094eee6cd3be4792fae77db46388931e9ebbe32",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Probability/EntangledGames/SpectralEntropy.lean": {
+      "file": "SpectralEntropy.lean",
+      "original_sha256": "27e3bfff2c6c57437e4123d99d4d2fe5e599503afde2601393a1480e9e02417b",
+      "flat_sha256": "bf9ec6614053b9e370a2e2c951c792ade0f0d57e78d9461a48580e1d7cf982c1",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Topology/CoarseAssembly/BlockOperators.lean": {
+      "file": "BlockOperators.lean",
+      "original_sha256": "1eeeaf8623efb16d43dc8d06c5799bd0d3763e2848a64f6e969b96d2bbf3f439",
+      "flat_sha256": "4223262afba0b23fe57da2ef974fa2c665919c0068822a969dbd55e3459785f5",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Topology/CoarseAssembly/Conjugation.lean": {
+      "file": "Conjugation.lean",
+      "original_sha256": "379c25ab55f516cfbe08060c5b595a37d7257459fa324c07cc8c410db95a6f67",
+      "flat_sha256": "2eef8b8c8c5e4ccb2bf2a3bc15e41c088b76ff2abcdfa4bbd994d1520e1ab09f",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Topology/CoarseAssembly/Definitions.lean": {
+      "file": "Definitions.lean",
+      "original_sha256": "88a8726957e5e2c3f8c32184563da67d9269b57c502ade4b8d2afcbb05aad071",
+      "flat_sha256": "88a8726957e5e2c3f8c32184563da67d9269b57c502ade4b8d2afcbb05aad071",
+      "imports_renamed": 0
+    },
+    "spine/sources/external/math-openai/lean/OAI/Topology/CoarseAssembly/FiberConstants.lean": {
+      "file": "FiberConstants.lean",
+      "original_sha256": "bd3071f38fc3e163ddc1f22a8a6aa0d96894cb46a1f29418211b7ec3b96fa6f3",
+      "flat_sha256": "29ac87f2a13cfa7051821052896cade6ebeff95f3b0f3ad41ce10cb2196d171d",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Topology/CoarseAssembly/FiberEmbedding.lean": {
+      "file": "FiberEmbedding.lean",
+      "original_sha256": "ed354560a3672a22337ccfe02768fb06e0a4e8a4eada95a54e1042ce34dc60b8",
+      "flat_sha256": "20d84390c3ba3d2726a2e5462be65a932df263147837c53a40083241f3e1109b",
+      "imports_renamed": 3
+    },
+    "spine/sources/external/math-openai/lean/OAI/Topology/CoarseAssembly/FiniteFiberMaps.lean": {
+      "file": "FiniteFiberMaps.lean",
+      "original_sha256": "822272ef2fe727ee9114354d27e9e0b82aabe5652a67b9c5906a768302fe0322",
+      "flat_sha256": "5b9aab646b053befb91bbcf4e736e3676db116a2158513e895229ac9debe54b5",
+      "imports_renamed": 1
+    },
+    "spine/sources/external/math-openai/lean/OAI/Topology/CoarseAssembly/HilbertSum.lean": {
+      "file": "HilbertSum.lean",
+      "original_sha256": "1e1a6125135c2fe9d84fd62a5eb96290e63a8f882f66aba9b490e4fb32cc08df",
+      "flat_sha256": "8dcce2625bc3c17e475bdf6597b86533de207ebd6334bace6916a1db0fad4efd",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/AdmissionReplay.lean": {
+      "file": "AdmissionReplay.lean",
+      "original_sha256": "f3e967ab5dc07316853f2dc7b2dc05fe8003a279e2e6c4a2e76e5124d7d53010",
+      "flat_sha256": "19d36006da1ed30c24834b73f250abf2c38b4160ec45bb690669b02815cfaed6",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/BlackHoles/HappyMincut.lean": {
+      "file": "HappyMincut.lean",
+      "original_sha256": "1749175ca39ae547bd8ce440a92d2cd159b0c99fa5570248e42a4b4d2384e0ad",
+      "flat_sha256": "1749175ca39ae547bd8ce440a92d2cd159b0c99fa5570248e42a4b4d2384e0ad",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/BornEffectValuation.lean": {
+      "file": "BornEffectValuation.lean",
+      "original_sha256": "c0c6c946120523644c5a8bb8a66bd72ace71c0c16ea3d1871e8f54670ec3395a",
+      "flat_sha256": "c0c6c946120523644c5a8bb8a66bd72ace71c0c16ea3d1871e8f54670ec3395a",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/BornGaussRat.lean": {
+      "file": "BornGaussRat.lean",
+      "original_sha256": "5e44685120e200cf66416fe13f3fe762da0cb072157b62b92454dc9f4089665b",
+      "flat_sha256": "5e44685120e200cf66416fe13f3fe762da0cb072157b62b92454dc9f4089665b",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/BornGaussianFiniteModel.lean": {
+      "file": "BornGaussianFiniteModel.lean",
+      "original_sha256": "da3667699509596e37169bc8c58f57c50e01218db88f2c8e0a748782208f2055",
+      "flat_sha256": "da3667699509596e37169bc8c58f57c50e01218db88f2c8e0a748782208f2055",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/BornGaussianFrameRays.lean": {
+      "file": "BornGaussianFrameRays.lean",
+      "original_sha256": "978b7e33c3accef4513c5d5151ee92bcd2612caf16b5bc084e095b764fadc7e6",
+      "flat_sha256": "978b7e33c3accef4513c5d5151ee92bcd2612caf16b5bc084e095b764fadc7e6",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/BornGaussianParallelogramRigidity.lean": {
+      "file": "BornGaussianParallelogramRigidity.lean",
+      "original_sha256": "58d5caf7a34808fddd8abd67eee6c8ae659f942ccaa7febf1cfdcb0da24be6d2",
+      "flat_sha256": "58d5caf7a34808fddd8abd67eee6c8ae659f942ccaa7febf1cfdcb0da24be6d2",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/BornGaussianRationalFrameObstruction.lean": {
+      "file": "BornGaussianRationalFrameObstruction.lean",
+      "original_sha256": "5564b1a4dd947620281406208466d2df9792aedc5e7eeae3073b7ba52a8134c2",
+      "flat_sha256": "5564b1a4dd947620281406208466d2df9792aedc5e7eeae3073b7ba52a8134c2",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/BornGaussianRationalNoColouring.lean": {
+      "file": "BornGaussianRationalNoColouring.lean",
+      "original_sha256": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778",
+      "flat_sha256": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/BornGaussianTomographyReduction.lean": {
+      "file": "BornGaussianTomographyReduction.lean",
+      "original_sha256": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a",
+      "flat_sha256": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/BornHermitianCarrier.lean": {
+      "file": "BornHermitianCarrier.lean",
+      "original_sha256": "7fdb683ab5515376014639d26f6709f2409bec1d13631f8c3f38dadf4e4017d5",
+      "flat_sha256": "7fdb683ab5515376014639d26f6709f2409bec1d13631f8c3f38dadf4e4017d5",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/BornHermitianPsdDecomposition.lean": {
+      "file": "BornHermitianPsdDecomposition.lean",
+      "original_sha256": "21f92d44fe846b08783f3641a47aec5a9b211a453faf4f4cd5c54d1421a06e5f",
+      "flat_sha256": "21f92d44fe846b08783f3641a47aec5a9b211a453faf4f4cd5c54d1421a06e5f",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/BornHermitianTraceRepresentation.lean": {
+      "file": "BornHermitianTraceRepresentation.lean",
+      "original_sha256": "06463b9a757cf3b567ecdc07cee15df0dde4cad5cf2f214e2b3fcb8b304bad3d",
+      "flat_sha256": "06463b9a757cf3b567ecdc07cee15df0dde4cad5cf2f214e2b3fcb8b304bad3d",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/BornLinearExtension.lean": {
+      "file": "BornLinearExtension.lean",
+      "original_sha256": "9d76112b91323c8481b5a25597337e2922b6987bf34b460f22d5a23019968d17",
+      "flat_sha256": "9d76112b91323c8481b5a25597337e2922b6987bf34b460f22d5a23019968d17",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/BornObserver/DiagonalRetraction.lean": {
+      "file": "DiagonalRetraction.lean",
+      "original_sha256": "b9380ed95399d0aaa336c0c88505950b05a332026eacb6d742c77736f3f513a2",
+      "flat_sha256": "bf3ba77efaf78b3ad9a8ec25994045318951bc95383f6f5f9ab47b6b59e3bd37",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/CHSHNormAdmission.lean": {
+      "file": "CHSHNormAdmission.lean",
+      "original_sha256": "d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700",
+      "flat_sha256": "d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Computation/BinaryCoding.lean": {
+      "file": "BinaryCoding.lean",
+      "original_sha256": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
+      "flat_sha256": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Computation/BooleFromDifference.lean": {
+      "file": "BooleFromDifference.lean",
+      "original_sha256": "11680da14303a3570ea4f3b79786c6d9431186681975f39c12f5055c727aefb7",
+      "flat_sha256": "11680da14303a3570ea4f3b79786c6d9431186681975f39c12f5055c727aefb7",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Computation/CircuitCounting.lean": {
+      "file": "CircuitCounting.lean",
+      "original_sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea",
+      "flat_sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Computation/RationalCircuitError.lean": {
+      "file": "RationalCircuitError.lean",
+      "original_sha256": "86b6a83c8a45777c5640be85294752e67ce8f329643e21159357fe2ed8ded20d",
+      "flat_sha256": "660b8f7a4f51d8732c52759ae2153dfd2c239e30e2d49c54353d9c7652c17915",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/Computation/SourceCoding.lean": {
+      "file": "SourceCoding.lean",
+      "original_sha256": "dec0844f6b214b0e5605dd67d14ba62e99da342a049386ca7a45dbcff1bcdde4",
+      "flat_sha256": "9ad89eaa22e4a06346b7f2032b49d56df6b17a75de7837d1bdd975e2dec0a12b",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/ContinuumDerivationSpine.lean": {
+      "file": "ContinuumDerivationSpine.lean",
+      "original_sha256": "f5321cafd6cd91001247dc586aa5752ba5de12286bcf49596919cc2b76a96068",
+      "flat_sha256": "f5321cafd6cd91001247dc586aa5752ba5de12286bcf49596919cc2b76a96068",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/DerivationDagQMClosure.lean": {
+      "file": "DerivationDagQMClosure.lean",
+      "original_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "flat_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/CoupledRelationalProjectors.lean": {
+      "file": "CoupledRelationalProjectors.lean",
+      "original_sha256": "7e236c1733356c34f65aafd79a47bf78f4a2a4c9eb1b13fb67266063764f8d79",
+      "flat_sha256": "7e236c1733356c34f65aafd79a47bf78f4a2a4c9eb1b13fb67266063764f8d79",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/FiniteQFTAndGravity.lean": {
+      "file": "FiniteQFTAndGravity.lean",
+      "original_sha256": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1",
+      "flat_sha256": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/FiniteQM.lean": {
+      "file": "FiniteQM.lean",
+      "original_sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
+      "flat_sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/FiniteToContinuum/DyadicDualThreads.lean": {
+      "file": "DyadicDualThreads.lean",
+      "original_sha256": "1b139ffd8177a4aaf80dac3ca112f917669b527b95d28e1ecd095db6f3924ef6",
+      "flat_sha256": "4ddf25b0ba9c5b0d51d13ce61d67e4b85694c43a0ebba3f1dc09a8f7ed8ec3f2",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/GleasonBornCompletion.lean": {
+      "file": "GleasonBornCompletion.lean",
+      "original_sha256": "e5cf793ba4626826123d8d8b0207b01dcca765e316e0c602985769c07b971646",
+      "flat_sha256": "e5cf793ba4626826123d8d8b0207b01dcca765e316e0c602985769c07b971646",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/GleasonComplexSphere.lean": {
+      "file": "GleasonComplexSphere.lean",
+      "original_sha256": "72f3eaf6b95f5efaaca94bf90fb639b6849659b869c74ae6df03b3c912743ccc",
+      "flat_sha256": "72f3eaf6b95f5efaaca94bf90fb639b6849659b869c74ae6df03b3c912743ccc",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/GleasonContinuumDevelopment.lean": {
+      "file": "GleasonContinuumDevelopment.lean",
+      "original_sha256": "955e014660586c7f2e4e176bf4360ebfc3b7f0f0ce85589a3a46b30f47888225",
+      "flat_sha256": "955e014660586c7f2e4e176bf4360ebfc3b7f0f0ce85589a3a46b30f47888225",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/GleasonContinuumShadow.lean": {
+      "file": "GleasonContinuumShadow.lean",
+      "original_sha256": "2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24",
+      "flat_sha256": "2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/GleasonGaussianBridge.lean": {
+      "file": "GleasonGaussianBridge.lean",
+      "original_sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f",
+      "flat_sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/GleasonRealSphere.lean": {
+      "file": "GleasonRealSphere.lean",
+      "original_sha256": "ecd7c942cfa705269182348b834edc16e89165c4c4a05aaba7368ae401f85efb",
+      "flat_sha256": "ecd7c942cfa705269182348b834edc16e89165c4c4a05aaba7368ae401f85efb",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/IncidenceIdentity.lean": {
+      "file": "IncidenceIdentity.lean",
+      "original_sha256": "a5c728a468813862e12b37cafb5ee9a4c62c81f256dca0e8a6975e493305ecbd",
+      "flat_sha256": "a5c728a468813862e12b37cafb5ee9a4c62c81f256dca0e8a6975e493305ecbd",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/MinimalSeparation.lean": {
+      "file": "MinimalSeparation.lean",
+      "original_sha256": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
+      "flat_sha256": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/MirrorNonIdentification.lean": {
+      "file": "MirrorNonIdentification.lean",
+      "original_sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+      "flat_sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/OmegaCodex/Presentation.lean": {
+      "file": "Presentation.lean",
+      "original_sha256": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79",
+      "flat_sha256": "d99feee77228ffa281473a4e79180754e543d9c5dded0a13ca205ff0389b741f",
+      "imports_renamed": 3
+    },
+    "spine/sources/lean4/OmegaCodex/ReadoutDescent.lean": {
+      "file": "ReadoutDescent.lean",
+      "original_sha256": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
+      "flat_sha256": "d6b693e144c6a5c101273d018959d2eccbb700c85a1a84e965a86cfe082aacd7",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/OmegaCodexEschaton/ClosureContinuation.lean": {
+      "file": "ClosureContinuation.lean",
+      "original_sha256": "f1bce87d8fee2eeed1275cadce2f38720b6f0f1bb3469f8e24b2b16c452636a6",
+      "flat_sha256": "d882b920f1e16bc146664ccb5b49e29402d0c91afa0d283a025d81ed91f1b969",
+      "imports_renamed": 3
+    },
+    "spine/sources/lean4/OmegaCodexEschaton/FactorDomains.lean": {
+      "file": "FactorDomains.lean",
+      "original_sha256": "308ca5c3a3a31d71ac6b724e2e7d817004bcd75d9d4d345350e8bc1a262acab4",
+      "flat_sha256": "74c174f952236bbd2b632e932ce993de51de24d98e7e45857724ef13e8745934",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/OmegaCodexEschaton/NetworkFidelity.lean": {
+      "file": "NetworkFidelity.lean",
+      "original_sha256": "6d884accf00f046666638f9b3b7149ce393a988706f74f924e7173467d6309e3",
+      "flat_sha256": "8c36d8294b1427ae9dbbe9381427b7b08ddbbbfae90160c8cbf9e49d1ade77ee",
+      "imports_renamed": 4
+    },
+    "spine/sources/lean4/OmegaCodexEschaton/Observation.lean": {
+      "file": "Observation.lean",
+      "original_sha256": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
+      "flat_sha256": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/OmegaCodexEschaton/PassageAttachment.lean": {
+      "file": "PassageAttachment.lean",
+      "original_sha256": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae",
+      "flat_sha256": "46320cda1ddaeea7773e15c8d3f2a5968ba58c128dea6e811c0efbed2fe97bdc",
+      "imports_renamed": 5
+    },
+    "spine/sources/lean4/OmegaCodexEschaton/PointedOccurrence.lean": {
+      "file": "PointedOccurrence.lean",
+      "original_sha256": "79638fafba3e35fad20b13532615e1373d3ffe84cfc50efcf8b19e777467125f",
+      "flat_sha256": "987080e72d34d160342f16c877158fa822e99be5a03e351eecfa3fc7ea221436",
+      "imports_renamed": 4
+    },
+    "spine/sources/lean4/OmegaCodexEschaton/PrimitiveWitness.lean": {
+      "file": "PrimitiveWitness.lean",
+      "original_sha256": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
+      "flat_sha256": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/OmegaCodexEschaton/ReportCollision.lean": {
+      "file": "ReportCollision.lean",
+      "original_sha256": "29a1f8f48f6c6cc25d2d09b2dc871d5f6b85164533057d68fb85d94e281624b3",
+      "flat_sha256": "dc6cfc5542b3128dd6b7cfb3c8d7efcf2ab247a0d426433eeb9022ee8c562eb7",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/OmegaCodexEschaton/ResponsePrices.lean": {
+      "file": "ResponsePrices.lean",
+      "original_sha256": "f2248177f266910e2d2cd474381cc69486e1d4e840aca2980f400d9cfa02ee57",
+      "flat_sha256": "67dd7b387d0734c53a2dffaed24bf15483c4298aaca4b610bf12ba2d95dc4b90",
+      "imports_renamed": 3
+    },
+    "spine/sources/lean4/OmegaCodexEschaton/SuccessionDuration.lean": {
+      "file": "SuccessionDuration.lean",
+      "original_sha256": "5ec455bdefe1fd0d6b587b1848ea90eae7671ab8425daffc1a5e16118f662978",
+      "flat_sha256": "937d15e254738bcf20bfa10e87c40bffc37d075258566a63266afb29c8400efb",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean": {
+      "file": "ThreePointMapInvalidation.lean",
+      "original_sha256": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99",
+      "flat_sha256": "7fa4031b7d0d59a06aee8378119c25ea76079cd4e3876cc07f959f6d676f4d3f",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/PhaseKernels/CayleyStep.lean": {
+      "file": "CayleyStep.lean",
+      "original_sha256": "78db1778e63b492124ccc31a5483eea6b62d167e7c95e939043ac69976e97887",
+      "flat_sha256": "78db1778e63b492124ccc31a5483eea6b62d167e7c95e939043ac69976e97887",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/PhaseKernels/QiMatrixCayley.lean": {
+      "file": "QiMatrixCayley.lean",
+      "original_sha256": "0dd608cc620a4a0c57549ff267263cadf7aa91989c4800ca197f0040567b8604",
+      "flat_sha256": "c7bce28d7c4e3b9678042c7e2c67f530bf6a13bc926b637178f5c2c5262d3a90",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/PrimitiveDifference.lean": {
+      "file": "PrimitiveDifference.lean",
+      "original_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "flat_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/ProfilePreorderAndGenerator.lean": {
+      "file": "ProfilePreorderAndGenerator.lean",
+      "original_sha256": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+      "flat_sha256": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean": {
+      "file": "ProjectionFactor.lean",
+      "original_sha256": "68ee97b010d12238235d2467ac5195a930dd8af65078ea9a10ddbc57ba486aa6",
+      "flat_sha256": "68ee97b010d12238235d2467ac5195a930dd8af65078ea9a10ddbc57ba486aa6",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Reasoning/EncounterClocks.lean": {
+      "file": "EncounterClocks.lean",
+      "original_sha256": "27c6a2ad529ec932354f83e4f5a181aa9da68c3986e973225d44d4d194f1a23a",
+      "flat_sha256": "2e0f9b70580fda6039b0891c32e94342989507e1b2a60bbf3377d0fededfd885",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/Reasoning/EncounterTestimony.lean": {
+      "file": "EncounterTestimony.lean",
+      "original_sha256": "f7a4c0ae8a5874b53efe3659c1bc3b0df2626ea428b99b008dd6be50c92c45f3",
+      "flat_sha256": "538a2773f9e247c76dba15043e25501ade10341b065becc40b6db6164443b218",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean": {
+      "file": "SmallMatrixFixtures.lean",
+      "original_sha256": "8f979a9854c07a597cb01444f7bb0f6f4b0ab482dbdbcb7d8cd167c4a2a1e701",
+      "flat_sha256": "8f979a9854c07a597cb01444f7bb0f6f4b0ab482dbdbcb7d8cd167c4a2a1e701",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Reasoning/GradeTwo/QuantumReadouts.lean": {
+      "file": "QuantumReadouts.lean",
+      "original_sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59",
+      "flat_sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Reasoning/ObservationIdentity.lean": {
+      "file": "ObservationIdentity.lean",
+      "original_sha256": "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc",
+      "flat_sha256": "65cafa54b2cb080586b7f4d43829e35b86f67eaa696dfdce4887676b691b18fc",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Reasoning/ReportClosure.lean": {
+      "file": "ReportClosure.lean",
+      "original_sha256": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+      "flat_sha256": "f8f10dd96fb4ae3e90e39c63c7f02ddc6a91e32839017541280a17db32b79485",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/Reasoning/ReportDescent.lean": {
+      "file": "ReportDescent.lean",
+      "original_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+      "flat_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Reasoning/SummarySufficiency.lean": {
+      "file": "SummarySufficiency.lean",
+      "original_sha256": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e",
+      "flat_sha256": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Reasoning/WalkHolonomy.lean": {
+      "file": "WalkHolonomy.lean",
+      "original_sha256": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
+      "flat_sha256": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Research/UnnamedStructure/C1/Yardstick.lean": {
+      "file": "Yardstick.lean",
+      "original_sha256": "ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08",
+      "flat_sha256": "01c06fc36563a0b373cb4caf894463104c0b3793f9e70d31734de4bf6510460b",
+      "imports_renamed": 3
+    },
+    "spine/sources/lean4/Research/UnnamedStructure/C2/Presentations.lean": {
+      "file": "Presentations.lean",
+      "original_sha256": "e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43",
+      "flat_sha256": "595c217883f4e760f199c95969082e609dac2a9f2aab305bf52bb0634b178aa4",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": {
+      "file": "UnnamedStructure.lean",
+      "original_sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+      "flat_sha256": "684b394232f559c597de10a4abb73c65ee70880a4ebbee750144cafd125d5696",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/Research/UnnamedStructure/C4/LocalDifference.lean": {
+      "file": "LocalDifference.lean",
+      "original_sha256": "08ce6ca0780c77077d4de2d38a1461c61d00dd9cba52320ed2d566c8428426ea",
+      "flat_sha256": "2d7df859199e2a2ed27947a3ddf8566b75474596ab620d3d1d6c9e28c4db9453",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/Research/UnnamedStructure/C4/QuantumFork.lean": {
+      "file": "QuantumFork.lean",
+      "original_sha256": "ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527",
+      "flat_sha256": "20bd2cb5010f2f71c26cf98d18d04e3cbc4a62b8fc6034eba28f7df12003c04e",
+      "imports_renamed": 3
+    },
+    "spine/sources/lean4/Research/UnnamedStructure/C6/Rebuild.lean": {
+      "file": "Rebuild.lean",
+      "original_sha256": "a240ac72cf4f8c633149b3dd507afe0506d6fa770b3d39736156c0c6e975641e",
+      "flat_sha256": "34df46c4e07ee92a798d9f4e7a7158555d0e0abb538d400dcd0268c6611c4f78",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/RetentionAndRefusal.lean": {
+      "file": "RetentionAndRefusal.lean",
+      "original_sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+      "flat_sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/TensorComposition.lean": {
+      "file": "TensorComposition.lean",
+      "original_sha256": "f91adb5ff654e3da899a3b94c1c081433b7338daee17508b2ecc66be49457926",
+      "flat_sha256": "f91adb5ff654e3da899a3b94c1c081433b7338daee17508b2ecc66be49457926",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/TensorConeReconstruction.lean": {
+      "file": "TensorConeReconstruction.lean",
+      "original_sha256": "b95e0257776bed514b2bb0b08504f399650d11c0a8090668c32949ea576722d8",
+      "flat_sha256": "b95e0257776bed514b2bb0b08504f399650d11c0a8090668c32949ea576722d8",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/TensorCoordinates.lean": {
+      "file": "TensorCoordinates.lean",
+      "original_sha256": "9f218b9f0a2898ecf2e8307d63ea986089407afe9ac81944a254db1655b3bcba",
+      "flat_sha256": "9f218b9f0a2898ecf2e8307d63ea986089407afe9ac81944a254db1655b3bcba",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/TensorEffectCone.lean": {
+      "file": "TensorEffectCone.lean",
+      "original_sha256": "e88adf90c3f1f679209df8cb6ecf9a949fc00b1e272f06272c0cd679f1050f70",
+      "flat_sha256": "e88adf90c3f1f679209df8cb6ecf9a949fc00b1e272f06272c0cd679f1050f70",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/TensorEffectOrder.lean": {
+      "file": "TensorEffectOrder.lean",
+      "original_sha256": "7c7bd7e9d1f957a93c378f31e287ea459bc125c83d05a2843348334120372d52",
+      "flat_sha256": "7c7bd7e9d1f957a93c378f31e287ea459bc125c83d05a2843348334120372d52",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/TensorMeasurements.lean": {
+      "file": "TensorMeasurements.lean",
+      "original_sha256": "41154dcd26b10ee87ae04b881c1c8bcc20cbd7fc7e9da12e94381eef67efcfd9",
+      "flat_sha256": "41154dcd26b10ee87ae04b881c1c8bcc20cbd7fc7e9da12e94381eef67efcfd9",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/TensorOperationalCone.lean": {
+      "file": "TensorOperationalCone.lean",
+      "original_sha256": "087b80fa37cb33daa2e357d59e4c1d076feabdd7b8cdc01f5e78686b10c1c7c0",
+      "flat_sha256": "087b80fa37cb33daa2e357d59e4c1d076feabdd7b8cdc01f5e78686b10c1c7c0",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/TensorReachability.lean": {
+      "file": "TensorReachability.lean",
+      "original_sha256": "7c0eedbf908441983f51d2f431b01ca335087b44754b35a9db1ccea1f40bd38e",
+      "flat_sha256": "7c0eedbf908441983f51d2f431b01ca335087b44754b35a9db1ccea1f40bd38e",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/TensorSchmidt.lean": {
+      "file": "TensorSchmidt.lean",
+      "original_sha256": "ef05cc11f534a796a50aa1755b06346ce37213a31cebd0c737fc2d0fe7deb528",
+      "flat_sha256": "ef05cc11f534a796a50aa1755b06346ce37213a31cebd0c737fc2d0fe7deb528",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/TensorTomography.lean": {
+      "file": "TensorTomography.lean",
+      "original_sha256": "eb4c4598cd7763211606bcd097a3bda46e6e0365cf42f7ea8ec97b6aae44b4de",
+      "flat_sha256": "eb4c4598cd7763211606bcd097a3bda46e6e0365cf42f7ea8ec97b6aae44b4de",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Tfqm/CptpChannelsStinespring.lean": {
+      "file": "CptpChannelsStinespring.lean",
+      "original_sha256": "a2cc913c5c8c2bcdf1fc029625b52cebeb2ee1c19913e1f886f287bbcddde62a",
+      "flat_sha256": "a2cc913c5c8c2bcdf1fc029625b52cebeb2ee1c19913e1f886f287bbcddde62a",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Tfqm/EntropyDefs.lean": {
+      "file": "EntropyDefs.lean",
+      "original_sha256": "310236027fb08efbdb86ba44a5a38b42b41d23190d50ba4124d9aa5dbb12997b",
+      "flat_sha256": "310236027fb08efbdb86ba44a5a38b42b41d23190d50ba4124d9aa5dbb12997b",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Tfqm/GleasonRationalPlane.lean": {
+      "file": "GleasonRationalPlane.lean",
+      "original_sha256": "91a4852b4de9cca52e348a22b6cb01a13bb27545c7be8cfef3793c337e2f46fb",
+      "flat_sha256": "91a4852b4de9cca52e348a22b6cb01a13bb27545c7be8cfef3793c337e2f46fb",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/Tfqm/TraceNormCptpMonotone.lean": {
+      "file": "TraceNormCptpMonotone.lean",
+      "original_sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364",
+      "flat_sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/TorsorAndOperations.lean": {
+      "file": "TorsorAndOperations.lean",
+      "original_sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+      "flat_sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/ActivationScore.lean": {
+      "file": "ActivationScore.lean",
+      "original_sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
+      "flat_sha256": "cd904800b90481374c227b9e67bf5581ada65c21e6106eba427dd8cc938074da",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/AdditiveTensorCompletion.lean": {
+      "file": "AdditiveTensorCompletion.lean",
+      "original_sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+      "flat_sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/AmplitudeBridge.lean": {
+      "file": "AmplitudeBridge.lean",
+      "original_sha256": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
+      "flat_sha256": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/ApartnessSchemaPrices.lean": {
+      "file": "ApartnessSchemaPrices.lean",
+      "original_sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+      "flat_sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/Beginning.lean": {
+      "file": "Beginning.lean",
+      "original_sha256": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
+      "flat_sha256": "8c80617b8139aee52d333b8faa0cedcdc720e429a50e14e018491065cc52d22c",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/BehavioralQuotient.lean": {
+      "file": "BehavioralQuotient.lean",
+      "original_sha256": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+      "flat_sha256": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/BornReadoutCharacterization.lean": {
+      "file": "BornReadoutCharacterization.lean",
+      "original_sha256": "c602574983680e7e234d0f1e89d90359194f14d4df2eb8d0f3db0e1372026396",
+      "flat_sha256": "c37ca06fb1d445009f480c83bf0a23512441b08c67aa5b5e3e094c0cab556ee8",
+      "imports_renamed": 5
+    },
+    "spine/sources/lean4/WitnessedDifference/BoundaryReceipt.lean": {
+      "file": "BoundaryReceipt.lean",
+      "original_sha256": "8964b07fbf8dbc316e3544a4dd3ba3468b8499767ced7fda5a20d68b399e4c60",
+      "flat_sha256": "8964b07fbf8dbc316e3544a4dd3ba3468b8499767ced7fda5a20d68b399e4c60",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/BoxReggeAction.lean": {
+      "file": "BoxReggeAction.lean",
+      "original_sha256": "34089a09aa6a06fdc4f24054cf9ed38e8b8ba99963bb3121e10c6d2bfb924d9c",
+      "flat_sha256": "34089a09aa6a06fdc4f24054cf9ed38e8b8ba99963bb3121e10c6d2bfb924d9c",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/BoxSubdivision.lean": {
+      "file": "BoxSubdivision.lean",
+      "original_sha256": "10cc06fa8a0d0c7cdd4e9bc2a4c06e2bfba07bb254ff6ff1572218e3751d5df5",
+      "flat_sha256": "10cc06fa8a0d0c7cdd4e9bc2a4c06e2bfba07bb254ff6ff1572218e3751d5df5",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/CayleyMengerSchlafli.lean": {
+      "file": "CayleyMengerSchlafli.lean",
+      "original_sha256": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
+      "flat_sha256": "1acc0e3a28426b08079038e61dd8be8b228cc7685355d4f37574da6f484ae16f",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/CechContextCohomology.lean": {
+      "file": "CechContextCohomology.lean",
+      "original_sha256": "b3c219bebb6150117099e80d1bb3fed37db7cac286d56b3cc40097e651d352d4",
+      "flat_sha256": "6899604c0dd553fbfe5e4646ed00d86aef365a9a23894a17b3b8634bb82418a3",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/CechToHolonomyBridge.lean": {
+      "file": "CechToHolonomyBridge.lean",
+      "original_sha256": "06d3cb3b0b80a02b9807190167a181c56ab6e4d581bef4342a266149b0eab9d9",
+      "flat_sha256": "7f1580efb6b353b5003b67b72c536f7317a62f23767b176038a0f9220642d6da",
+      "imports_renamed": 6
+    },
+    "spine/sources/lean4/WitnessedDifference/ChalmersCoreBridge.lean": {
+      "file": "ChalmersCoreBridge.lean",
+      "original_sha256": "3e50df39140e04872efbf01b83eb0aecc4b529b5d77973d66ed38ba91d073c48",
+      "flat_sha256": "bc03e030338de63b4873bfc8f79d97f0f444ada8694331d6467a74e60a551bae",
+      "imports_renamed": 3
+    },
+    "spine/sources/lean4/WitnessedDifference/ChshRepairFloor.lean": {
+      "file": "ChshRepairFloor.lean",
+      "original_sha256": "816813f7490a95c85784e10108d60109b4b756d8d5b8650edc3b53de9c3370dc",
+      "flat_sha256": "d0a61f8a3ece47246193b7019e65f8a2c99cd31458229ac92b66976412e7a68e",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/ClassicalCorner.lean": {
+      "file": "ClassicalCorner.lean",
+      "original_sha256": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b",
+      "flat_sha256": "3525a54fb4cc11496510f526696686d399299fe04ac9a55222f2368f46c6cf37",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/ClassicalZeroClassRetract.lean": {
+      "file": "ClassicalZeroClassRetract.lean",
+      "original_sha256": "a283869ac03dabeec569128e93ebf1f43e06064552cecf017ebb898efab7afe4",
+      "flat_sha256": "7b64809e565df5fb07066eae2e30e9382afe3908f1478d25fec66c274c77d65b",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean": {
+      "file": "CoherentPresentation2Groupoid.lean",
+      "original_sha256": "6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27",
+      "flat_sha256": "cd3241abf3488f6c8945967a76a420a1c148869e88633c44384264833df83004",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/ComplexTensorBalancing.lean": {
+      "file": "ComplexTensorBalancing.lean",
+      "original_sha256": "f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb",
+      "flat_sha256": "f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/ComponentHolonomy.lean": {
+      "file": "ComponentHolonomy.lean",
+      "original_sha256": "ada0d70ab05d857539f59aafe4af9efa75afc86f56dcc636ec2605b127041f70",
+      "flat_sha256": "12cebd6ec73180b3661750515a0af9e241ec540b50975df766f991b6c9771d10",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/ComponentQuantum.lean": {
+      "file": "ComponentQuantum.lean",
+      "original_sha256": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f",
+      "flat_sha256": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/ConstructiveOrderedField.lean": {
+      "file": "ConstructiveOrderedField.lean",
+      "original_sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+      "flat_sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/ConstructiveRationalHost.lean": {
+      "file": "ConstructiveRationalHost.lean",
+      "original_sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+      "flat_sha256": "3f7c9d6ba36f2c7001f8f9372683948f3a4a11c2d13a5c9a389e7693114a6925",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/ContextParityCertificates.lean": {
+      "file": "ContextParityCertificates.lean",
+      "original_sha256": "61f34bc10109db9e7475776faa61485613ca0e8bb073d075e9e601d06976e57a",
+      "flat_sha256": "61f34bc10109db9e7475776faa61485613ca0e8bb073d075e9e601d06976e57a",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/Core.lean": {
+      "file": "Core.lean",
+      "original_sha256": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+      "flat_sha256": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/CountingCost.lean": {
+      "file": "CountingCost.lean",
+      "original_sha256": "0e3fbba3e3b2231e8bdf83ac2231f509e9b86f1f6de05fd4e57585bae45d8ecd",
+      "flat_sha256": "0e3fbba3e3b2231e8bdf83ac2231f509e9b86f1f6de05fd4e57585bae45d8ecd",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/CountingFailure.lean": {
+      "file": "CountingFailure.lean",
+      "original_sha256": "2762d26882831501f3c1c3f4ab2cbdfb17a5f441a121be31a801172757ca5c92",
+      "flat_sha256": "4d61b7a5ba45c0859ae0a5e50ba56908a32bda8f47fb60f07f0d21a70e4839d9",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/CurvatureRefinement.lean": {
+      "file": "CurvatureRefinement.lean",
+      "original_sha256": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900",
+      "flat_sha256": "d9ed30b9dda0122acfea59f887e495bd21254a916cf2fb33dd8708f3588bf07d",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/DaggerObserverPairing.lean": {
+      "file": "DaggerObserverPairing.lean",
+      "original_sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+      "flat_sha256": "1e66657577240fefecd524d17cd878211eecb5aaa1993c932b1596bf70ff369f",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean": {
+      "file": "DiscreteSchrodingerRefinement.lean",
+      "original_sha256": "e7d8e3a7b759057049bbaea97a427423810e7c7db6d0d02a4f97d5d6a41e2e8e",
+      "flat_sha256": "260106cc81dd0cf46552428875f914d059a78009d5cf58379f06a941ed486d27",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/DropOneImports.lean": {
+      "file": "DropOneImports.lean",
+      "original_sha256": "fdfde8948855484b8229376f98bca704d95f4428fa20f0b831bdb9b85a3e0476",
+      "flat_sha256": "511d9606ac812a8f4c8adaf9d1680028cf2b420c63472261ae90fe68e22d9f7c",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/DyadicCircleCharacters.lean": {
+      "file": "DyadicCircleCharacters.lean",
+      "original_sha256": "5db5746894795f20d54a2090711c87ecf54610808030052e5a8c3076c7e58790",
+      "flat_sha256": "479311456cffbf793fa4630540714292d924255e050fe48d20670fab23708212",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/DyadicEncounterHandover.lean": {
+      "file": "DyadicEncounterHandover.lean",
+      "original_sha256": "3af2f307f595b4830d69b7660a1451cd9300e53565559adf3fbd371802e9e0ef",
+      "flat_sha256": "387d9498c266a5fef90b8af68ae87f807c09143db68253625e49c13268232c98",
+      "imports_renamed": 5
+    },
+    "spine/sources/lean4/WitnessedDifference/DyadicPresentation.lean": {
+      "file": "DyadicPresentation.lean",
+      "original_sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55",
+      "flat_sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean": {
+      "file": "DyadicThreadTopologyPrices.lean",
+      "original_sha256": "26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7",
+      "flat_sha256": "f48ed76b57f074bc117afb2ac7917390b79c878714eff779045d8822b1ef1a65",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/EdgeWithoutNodes.lean": {
+      "file": "EdgeWithoutNodes.lean",
+      "original_sha256": "465012b4306b211659e898c9d84be20f42e4cad575bd6c976ebb873e3e368f96",
+      "flat_sha256": "465012b4306b211659e898c9d84be20f42e4cad575bd6c976ebb873e3e368f96",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/EmpiricalModel.lean": {
+      "file": "EmpiricalModel.lean",
+      "original_sha256": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4",
+      "flat_sha256": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/EmpiricalRepair.lean": {
+      "file": "EmpiricalRepair.lean",
+      "original_sha256": "88b623ed72fdb3c246cb1da5c8a47f0160a36d59ee1ac12a9da623eeef497f4a",
+      "flat_sha256": "88b623ed72fdb3c246cb1da5c8a47f0160a36d59ee1ac12a9da623eeef497f4a",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/ExternalWitness.lean": {
+      "file": "ExternalWitness.lean",
+      "original_sha256": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781",
+      "flat_sha256": "092e60f591080afbaf27f28d5ebaf5a753ab94eac718ba7f184aaf9da9c18e81",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/F2/DyadicSchedules.lean": {
+      "file": "DyadicSchedules.lean",
+      "original_sha256": "bc8d7f9e3fab34dfa9ef08f138706ec613e7b5764631a7c0dfe84e6e5aafb388",
+      "flat_sha256": "70c254926dc1f546d5af526cea3285ab0d67e4736dbfe470abf86b9fd2900e63",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/F2/FundamentalCalculus.lean": {
+      "file": "FundamentalCalculus.lean",
+      "original_sha256": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb",
+      "flat_sha256": "529b7fc1bc923dc5c019642555a932654bb37b27bfb92c61a58ed2c4684bf5ad",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/F2/IntervalDomain.lean": {
+      "file": "IntervalDomain.lean",
+      "original_sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16",
+      "flat_sha256": "3e02999f563347280ff3b14efc2d5fd1e47cac6779b3320337f29273357ee16f",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/FamilyClosureNaturality.lean": {
+      "file": "FamilyClosureNaturality.lean",
+      "original_sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+      "flat_sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/FamilyKnowledge.lean": {
+      "file": "FamilyKnowledge.lean",
+      "original_sha256": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
+      "flat_sha256": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/FamilyRelations.lean": {
+      "file": "FamilyRelations.lean",
+      "original_sha256": "9882a2fd3db1404d36ed2eb1faf6fbab6f5ae35ce67d485b405b982b903ec766",
+      "flat_sha256": "8036358d8ef62ad9c1f77fc69da0bd4ba2e9026638d5a0b19694270e5e9aefd4",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/FiniteCorrespondenceGate.lean": {
+      "file": "FiniteCorrespondenceGate.lean",
+      "original_sha256": "44c5f1002333dbb269c3a08e7f944f4455a9438258727ef3588ce7c54d1c6ad7",
+      "flat_sha256": "e1418ef0650cd06cfd2c810fa1ec4bff1a7f16f4267ef880908e45f6b9d86578",
+      "imports_renamed": 5
+    },
+    "spine/sources/lean4/WitnessedDifference/FiniteDistinction.lean": {
+      "file": "FiniteDistinction.lean",
+      "original_sha256": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
+      "flat_sha256": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/FiniteGravityObstructions.lean": {
+      "file": "FiniteGravityObstructions.lean",
+      "original_sha256": "7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed",
+      "flat_sha256": "1959e6088c9025296ab3a2bea80e238a38d5c9e5a23280ed7a8166bd18ad5220",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/FiniteHermitianization.lean": {
+      "file": "FiniteHermitianization.lean",
+      "original_sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+      "flat_sha256": "98f5fcee1769c2c4d1534d920a51498ae1f73fa22732ae240bf80162a5fc285a",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/FiniteProcessComposition.lean": {
+      "file": "FiniteProcessComposition.lean",
+      "original_sha256": "380d6c4243690dc49e779b1ee2e0cedf58d50a7732b055fc7d643f0fa7b0ddf0",
+      "flat_sha256": "48014176a1e069286305353551489b93851be00f88aaf2c5f2d3ab4b4ccf4f83",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/FiniteStateEffectReadout.lean": {
+      "file": "FiniteStateEffectReadout.lean",
+      "original_sha256": "19bc0c3f3e165ea1c8d14ec980ce9ac99bac11347a1a9b225a6a1680a0d1f3bd",
+      "flat_sha256": "e36aa729d1a7d128b1d7d7f6c26323c7f2129def5dc835b49e70b1b132e70808",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/FirstThings.lean": {
+      "file": "FirstThings.lean",
+      "original_sha256": "2c9743d6c3998452c15b118f5b9b0e3ff2127535ff116b0214ba745b4f95ed17",
+      "flat_sha256": "2b80d4a029faf461ac8fece7b6e577bb10a20f887830827be37ac9165e97cfd4",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/GaussianIntQuantumReadout.lean": {
+      "file": "GaussianIntQuantumReadout.lean",
+      "original_sha256": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534",
+      "flat_sha256": "2d7c5241bce8f100b71786f04b5736766dc639671e0ad5916ee8c8df47751534",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/GenerativeHistoryCompression.lean": {
+      "file": "GenerativeHistoryCompression.lean",
+      "original_sha256": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4",
+      "flat_sha256": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/GenesisConstruction.lean": {
+      "file": "GenesisConstruction.lean",
+      "original_sha256": "f1d9c3859de7ed4109600bb93ee59fa9cd3e1d1f2d9585183f8b4afa781a2904",
+      "flat_sha256": "7fdb300b1a537d2a46940340b9f1023f5cd5f654f162b933d2981026d889990d",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/GraphTallyCohomology.lean": {
+      "file": "GraphTallyCohomology.lean",
+      "original_sha256": "8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75",
+      "flat_sha256": "056de2a0d8bff0bdfea5a4929bada6abdee1fdaef27ae864e91844def02cbe6f",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/InnerSeparability.lean": {
+      "file": "InnerSeparability.lean",
+      "original_sha256": "ff00d4e5af46263c26c86696ba7e538713d283bc15c014d781bb5b90d9fd31e0",
+      "flat_sha256": "b42e5e31a3857c237e851017414515253abb03525c78867f5c9499f5a23c7963",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean": {
+      "file": "InnerSeparabilityCountermodel.lean",
+      "original_sha256": "b194926645afc22af79c645b70f48e6cf195160288b18669511d802ff11af587",
+      "flat_sha256": "955a7b7bd3bc77ec2ad81c50e11f6c148ce07038649637eda15a00b72f5f768d",
+      "imports_renamed": 3
+    },
+    "spine/sources/lean4/WitnessedDifference/InstrumentAdapter.lean": {
+      "file": "InstrumentAdapter.lean",
+      "original_sha256": "154fb4a156e27a741551e6417dc8d96984b160c232dfd376fbbaa3e3e63361c4",
+      "flat_sha256": "29429eb827c35a9bb34e61a496c749ec831b85dfd2552d6dab4c0df4ea0efd04",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean": {
+      "file": "JointLorentzianCausalSpinor.lean",
+      "original_sha256": "34bd3beb02101abbe0882885fcd55e55273fecb71b99169f17c1d80d5f089ebe",
+      "flat_sha256": "34bd3beb02101abbe0882885fcd55e55273fecb71b99169f17c1d80d5f089ebe",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/LocalCalculus.lean": {
+      "file": "LocalCalculus.lean",
+      "original_sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2",
+      "flat_sha256": "35d7a4aa69a5235958c164a624652ca897dc532bcd4f67696a4e450aa464f431",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/LocalCompatibility.lean": {
+      "file": "LocalCompatibility.lean",
+      "original_sha256": "0bb63f9a93dd4816ef127ccb017161adda0691f93b034f4affebd627a99ce782",
+      "flat_sha256": "0bb63f9a93dd4816ef127ccb017161adda0691f93b034f4affebd627a99ce782",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean": {
+      "file": "LocalGlobalObstructionSchema.lean",
+      "original_sha256": "5b0ffcaf838a83b15ad4710adb3b641767a2bc4bfb92f894f6c1fb418ef06427",
+      "flat_sha256": "d6754bc83cb242243f4d588dab6998ee80d14dd9b9cef359bdcdee6d2f6dc59b",
+      "imports_renamed": 4
+    },
+    "spine/sources/lean4/WitnessedDifference/LocalToGlobalConfluence.lean": {
+      "file": "LocalToGlobalConfluence.lean",
+      "original_sha256": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e",
+      "flat_sha256": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/LocalTomographyTensor.lean": {
+      "file": "LocalTomographyTensor.lean",
+      "original_sha256": "92b5b8bba0f185a065f3db781f1125b7a790fd2916a9375cdbfec5fc106eaeff",
+      "flat_sha256": "08431dce7868945a63d6da4f4198b61a7676dc0510a69006fced5453aa139b6d",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/LocatedCellPrices.lean": {
+      "file": "LocatedCellPrices.lean",
+      "original_sha256": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+      "flat_sha256": "29760019a4a18a462ada3c80d336db9afecf2b47b9581c3271d2621da3f42854",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/MarkBytePositions.lean": {
+      "file": "MarkBytePositions.lean",
+      "original_sha256": "421b5f9714c414949e0b963160bfd189e8c4a8fa467c2a76b8e928e908c2f37c",
+      "flat_sha256": "1071b8f476be7562ffaf136eec3666f31196e6fa2bf97cdafe185e708b6e5ff8",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/McMillanBound.lean": {
+      "file": "McMillanBound.lean",
+      "original_sha256": "809ff389df0db0a52e70b99fb2f2f439c914130c6f2723df8782030ae75d8136",
+      "flat_sha256": "f663fad6cd804fec047c7fc5d858891cc597b07ca2af8903b96e29c747264bcd",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean": {
+      "file": "MetricInducedReggeHolonomy.lean",
+      "original_sha256": "5b23352e5bd2a3569bdc50ebb1a181bdc528c4e4e71b535de08f4fb7b5c72269",
+      "flat_sha256": "b06c7fb9890983fb7bf5fbaa914d56bc4f1f1970f5156e2e980c78662c163e6e",
+      "imports_renamed": 4
+    },
+    "spine/sources/lean4/WitnessedDifference/MixingClassification.lean": {
+      "file": "MixingClassification.lean",
+      "original_sha256": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839",
+      "flat_sha256": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/NaturalSectionHolonomy.lean": {
+      "file": "NaturalSectionHolonomy.lean",
+      "original_sha256": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
+      "flat_sha256": "0b71d1950e83a79ee3cfded83c4e8c92d4686365814ad4a7ea1621948834d0e8",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/NineReadings.lean": {
+      "file": "NineReadings.lean",
+      "original_sha256": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+      "flat_sha256": "1b432ee24021f9a3e31bb12a3fee6ae92be42fcb88048a2a86d657a64268c979",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/NoCloningStorage.lean": {
+      "file": "NoCloningStorage.lean",
+      "original_sha256": "c325b695834f32cad09fc4b1d525702e0679a860fb83365bcc7e91edd9d9341d",
+      "flat_sha256": "f81d2c7e8603f94fad51338d06b4acae53472b7ecf99c60949e34535ee25b680",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/NoSignallingCore.lean": {
+      "file": "NoSignallingCore.lean",
+      "original_sha256": "e9c5714fdd436b13a4a6df472b99a1af4c51ff151669f77e9b8a01f61a6b0e91",
+      "flat_sha256": "e9c5714fdd436b13a4a6df472b99a1af4c51ff151669f77e9b8a01f61a6b0e91",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/NonabelianCurvatureShadow.lean": {
+      "file": "NonabelianCurvatureShadow.lean",
+      "original_sha256": "5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4",
+      "flat_sha256": "0defa0217855b538e7d30564ba4a012d31b6413b47884ee2ac1e04cde0db4935",
+      "imports_renamed": 3
+    },
+    "spine/sources/lean4/WitnessedDifference/OccurrenceChartGluing.lean": {
+      "file": "OccurrenceChartGluing.lean",
+      "original_sha256": "67868639480d5f0b999d9b47b2c916bb3dbb2740baae6c7b97f4cf7813decdf5",
+      "flat_sha256": "26f3c25dc7b8759e30708e79190e89c87574b1de427b2540bdafce12c2a6a21b",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/OccurrenceCoverage.lean": {
+      "file": "OccurrenceCoverage.lean",
+      "original_sha256": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
+      "flat_sha256": "597ce77da036844160d5963d6a52a2f1524ff1cb5677126f344f2a82fa2c7989",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/PathAction.lean": {
+      "file": "PathAction.lean",
+      "original_sha256": "d3ad10104b7fd291e82ede0f2494351109a897ca4670f3c7f24a7a3332a3ded3",
+      "flat_sha256": "bcc43f219eb80559b52844632f5ee09baed5e43e2ce6d383be89858c575e2707",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/PathSum.lean": {
+      "file": "PathSum.lean",
+      "original_sha256": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b",
+      "flat_sha256": "55cac2b7e54c057b7242679554e9f0fbffe2434d86a837a077a50613165a3e53",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/PauliStrings.lean": {
+      "file": "PauliStrings.lean",
+      "original_sha256": "56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c",
+      "flat_sha256": "56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/PointedInitiality.lean": {
+      "file": "PointedInitiality.lean",
+      "original_sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+      "flat_sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/PointingExtraction.lean": {
+      "file": "PointingExtraction.lean",
+      "original_sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
+      "flat_sha256": "7cd7a2c8957e95414887a54ca679f13bc0dcd69b15787cca3c7d95f412b34d55",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/PointingFloor.lean": {
+      "file": "PointingFloor.lean",
+      "original_sha256": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
+      "flat_sha256": "8aed981bd081560ae39b618ef1e81e1db90c018f759ea64b813d523bf5b45cc3",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/PresentationIdentity.lean": {
+      "file": "PresentationIdentity.lean",
+      "original_sha256": "44bec834caf190dcd8543958473bc79966192f68a05be6b87cf6196e99792af8",
+      "flat_sha256": "0183278a6d1874de665b627cc7b854be30407afa3628c125ac327eb898d75467",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/ProbeAcquisition.lean": {
+      "file": "ProbeAcquisition.lean",
+      "original_sha256": "8a9e42f5d5cb02d0fe1534bc6136deb6aadedbd0ae340db5b5252177015fcba7",
+      "flat_sha256": "790501cc9ca37f9b7bb116c624795d3d0be01bc7b2bdd134bcdd5401d63a609c",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/QuadraticPathHolonomy.lean": {
+      "file": "QuadraticPathHolonomy.lean",
+      "original_sha256": "fc0d2ce2eff159ba42a8601f4b24a3abcefa46e60abee6f4e3285c605c27a1a1",
+      "flat_sha256": "f937fd7338d56b04a03fb392f49cb4d8ff1d6d90c65c28eb4bda33022c051668",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/QuadraticPathSum.lean": {
+      "file": "QuadraticPathSum.lean",
+      "original_sha256": "3c4ed411e6281a6247aa92c78f1bef0c2a32dd0549553ae2246f4aacf03ba878",
+      "flat_sha256": "7a07d166461da40420928a066b58569125dc04482aff0ca1a13de4a26007b1ae",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/ReceiptAdmission.lean": {
+      "file": "ReceiptAdmission.lean",
+      "original_sha256": "2ca888248edc0cdae8cc44217002f4659c1738dffbaed5d23e54bbb5d97fc010",
+      "flat_sha256": "1532ad9a179518e27eb148c5956cbde23d2e794e849f09598b23129b14156bf0",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/ReceiptPartnerIncidence.lean": {
+      "file": "ReceiptPartnerIncidence.lean",
+      "original_sha256": "f3bc52582847ae0b70f411b798d256ead8c17473b1cb0511bab5092bc809ca16",
+      "flat_sha256": "36b3e4312373f966e82e7c6b1ea1abda8c1611387c83bd77c2aabfcc2f6fac6c",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/ReggeRenormalizationGate.lean": {
+      "file": "ReggeRenormalizationGate.lean",
+      "original_sha256": "8fb239406006d1688f4199ac95aafd7569ed2f353584f2535f038d702e4d3bd2",
+      "flat_sha256": "56ae4c7900e0799096434949aa396ebc955a50d132c3b183d0453ad2464e45da",
+      "imports_renamed": 6
+    },
+    "spine/sources/lean4/WitnessedDifference/RelatedFamily2Groupoid.lean": {
+      "file": "RelatedFamily2Groupoid.lean",
+      "original_sha256": "19627b8675f1c8c9c414af9847e86c29f0fcd70b3502385ea59bdf7929ad2d36",
+      "flat_sha256": "515c231ae21b6551a9b18e911a5ed91890dc61e8104eaa2652901073aa9eaa07",
+      "imports_renamed": 3
+    },
+    "spine/sources/lean4/WitnessedDifference/ResidueRefinement.lean": {
+      "file": "ResidueRefinement.lean",
+      "original_sha256": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08",
+      "flat_sha256": "2f519291f9e3ee7f1ebdac5c312b5d150e3bfca9a0a3adf32c4172d41115490b",
+      "imports_renamed": 4
+    },
+    "spine/sources/lean4/WitnessedDifference/RulerTransport.lean": {
+      "file": "RulerTransport.lean",
+      "original_sha256": "23b87c5ac89b80ffa3b0a82c3d2700226a56e382607860a428fef3556320f29f",
+      "flat_sha256": "23b87c5ac89b80ffa3b0a82c3d2700226a56e382607860a428fef3556320f29f",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/RungIso.lean": {
+      "file": "RungIso.lean",
+      "original_sha256": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7",
+      "flat_sha256": "f4a8fc5d874db285b6d501a17e71f9563de4833eaccbc4a45c1a5dd24af213c7",
+      "imports_renamed": 3
+    },
+    "spine/sources/lean4/WitnessedDifference/RungRoundCounts.lean": {
+      "file": "RungRoundCounts.lean",
+      "original_sha256": "7b644095f591290f3c94a728363ac4dd8010321969059df42a4e7664ee13f0f8",
+      "flat_sha256": "5dcafceeda8305db009697d9213f1a21ede84e44845735c0d1b81a3edd2b24a5",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/ScalarWalkNoMixing.lean": {
+      "file": "ScalarWalkNoMixing.lean",
+      "original_sha256": "b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264",
+      "flat_sha256": "0f5de38b0a4243104d2634cae3c1aecbd8db76bd04d111037ddb827e2e1fad4b",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/ScalarWalkStepCohomology.lean": {
+      "file": "ScalarWalkStepCohomology.lean",
+      "original_sha256": "16d5e42768bb25ba989cefe83246efa201ba5969b33f6f1bba3e000a4c4e9fb9",
+      "flat_sha256": "468abb68ee0869f76f9be66110df0196aaea9806de4d02c9bb1bb5171eb57f2b",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean": {
+      "file": "ShadowPhaseBlindDescent.lean",
+      "original_sha256": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048",
+      "flat_sha256": "d5e7d7f34f49abdce3115806aa4762033136c04bce7a1ccc5fb822c8a347acf2",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/Succession.lean": {
+      "file": "Succession.lean",
+      "original_sha256": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223",
+      "flat_sha256": "62077ed22012578976ef3d4b8dd233f8d32439efc40ea44d79ae29467b5d1b60",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/SuccessionNaturals.lean": {
+      "file": "SuccessionNaturals.lean",
+      "original_sha256": "502cdbb5d111ebe76f39aeddaedfb0713e1d7c718ee133d05adb26b0a0580fed",
+      "flat_sha256": "f30192392ac4cc4d88ad1779ef7c15dc687a1b9a01cc75a14fd3dbf492f1c082",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/TwoMoves.lean": {
+      "file": "TwoMoves.lean",
+      "original_sha256": "d5c4df5f96984e3f8ddd66a611932100d07c3d69908f11910730e88647936952",
+      "flat_sha256": "0965e9e9f6ff0fba2377b3de4b3d2da6d4102111ae82396d71a553cb24cf76d0",
+      "imports_renamed": 2
+    },
+    "spine/sources/lean4/WitnessedDifference/TwonessSupply.lean": {
+      "file": "TwonessSupply.lean",
+      "original_sha256": "512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57",
+      "flat_sha256": "9383d8793e8766d843fbcf3c93a870ff0a6251dad10ce8bcba3514daf2385568",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/UnitCalibration.lean": {
+      "file": "UnitCalibration.lean",
+      "original_sha256": "e2ecf6924039d89fb09242f40955b2c686693a25bd8c8fc711a12983e1314d33",
+      "flat_sha256": "389e0a3e142e0ae467e34e98d7822008515bc0def01c6ca9a9e1336fe20bee2c",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/ValidTimelikeJunction.lean": {
+      "file": "ValidTimelikeJunction.lean",
+      "original_sha256": "7806055a884259a1da57205ce9ba231fec6925ba8085ec017516ee848dfedeac",
+      "flat_sha256": "46d2151a66a1a427ca1ad39beee0d13618b5b141c7d380b9955363f6e62b7796",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/WdpBatch10.lean": {
+      "file": "WdpBatch10.lean",
+      "original_sha256": "afaa656792b069530930e7291fb5f14c0542a48f6c713a6d45b77326c0808659",
+      "flat_sha256": "1c84996f35804f3698e52445f78de6e5e67e7f99cb97cb838d22e3ffe0f14e10",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/WdpBatch11.lean": {
+      "file": "WdpBatch11.lean",
+      "original_sha256": "3cef30055b7f54f63336d389ceab4fa429a6504aa7cd5e4fb15883581745be7f",
+      "flat_sha256": "bfa9fe95d993093a84e1dbab421deaf05eed334683f5a9f8bde63b426ba3ca9c",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/WitnessedDifference/WdpBatch9.lean": {
+      "file": "WdpBatch9.lean",
+      "original_sha256": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e",
+      "flat_sha256": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e",
+      "imports_renamed": 0
+    },
+    "spine/sources/lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean": {
+      "file": "WitnessedIdentityGroupoid.lean",
+      "original_sha256": "1b3824e8c1c844fe098ecfe847767c72efd7ec9062eab7987e5ad7b6b3b976af",
+      "flat_sha256": "2677f2be68ce29022ee8683d625581cc2c74a6502a56abb3e9cb84997b22f7f2",
+      "imports_renamed": 1
+    },
+    "spine/sources/lean4/ZeroEquivalence.lean": {
+      "file": "ZeroEquivalence.lean",
+      "original_sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+      "flat_sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+      "imports_renamed": 0
+    }
+  },
+  "added": {
+    "Checkpoint.lean": {
+      "flat_sha256": "3167578b2dca5f7a0d78247ff059de8069720f8a4ff18e5341bd6dcaba1ab565",
+      "origin": "Three-pass review and package integration"
+    },
+    "CorrectionCensus.lean": {
+      "flat_sha256": "2d575ac283afcab208fe1f4a39d1c74e1ad08296e812ee4737e1e6832545a370",
+      "origin": "Three-pass review and package integration"
+    },
+    "CorrectionOrigins.lean": {
+      "flat_sha256": "0ffd61bad21d27a61d4824eba972b23f8e0613417012f81287fc856920d6e340",
+      "origin": "Three-pass review and package integration"
+    },
+    "ReportReader.lean": {
+      "flat_sha256": "aebcd1b799191713fa8a5b06221bfc2b3f98d71845c3342388812f36a55cd2df",
+      "origin": "Three-pass review and package integration"
+    },
+    "BinaryCoordinates.lean": {
+      "flat_sha256": "772c04aba11ffc91ce74108dce753ffa20875b6ccd8fc2fd737ee94ceecd043e",
+      "origin": "openai/math@3344da59991ed94f9ba711217b29c1d760badfa6:lean/OAI/Computability/BinPacking/Reductions/BinaryCoordinates.lean"
+    }
+  }
+}

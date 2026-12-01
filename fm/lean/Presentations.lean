@@ -1,4 +1,4 @@
-import Research.UnnamedStructure.C2.UnnamedStructure
+import UnnamedStructure
 
 namespace Unnamed.Presentations
 

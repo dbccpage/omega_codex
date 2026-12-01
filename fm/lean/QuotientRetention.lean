@@ -1,4 +1,4 @@
-import Derivation.PresentationDescent
+import PresentationDescent
 
 /-!
 # Retained multiplicity under failed quotient identification

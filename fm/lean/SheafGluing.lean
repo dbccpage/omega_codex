@@ -1,4 +1,5 @@
-import OAI.AlgebraicTopology.Cohomology.Singular.SheafSections
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import SheafSections
 import Mathlib.Topology.Sheaves.Stalks
 
 /-! # Sheaf Gluing -/

@@ -1,7 +1,8 @@
-import OAI.Analysis.CircleDomains.Topology.AffineIntervalImages
-import OAI.Analysis.CircleDomains.Selection.AffineTagRestriction
-import OAI.Analysis.CircleDomains.Modulus.TimeIncidenceReparametrization
-import OAI.Analysis.CircleDomains.Selection.PreterminalTolls
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import AffineIntervalImages
+import AffineTagRestriction
+import TimeIncidenceReparametrization
+import PreterminalTolls
 
 namespace OAI
 

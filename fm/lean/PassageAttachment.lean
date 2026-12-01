@@ -1,8 +1,8 @@
-import Derivation.PrimitiveContact
-import Derivation.ContactKernel
-import Derivation.StableContent
-import Derivation.GraphGenesis
-import Derivation.Horizon
+import PrimitiveContact
+import ContactKernel
+import StableContent
+import GraphGenesis
+import Horizon
 
 namespace OmegaCodexEschaton.PassageAttachment
 open PrimitivePassage Attachment GraphGenesis

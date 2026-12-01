@@ -1,6 +1,6 @@
-import Derivation.PrimitiveCore
-import Derivation.PrimitiveCats
-import Derivation.ContactBridge
+import PrimitiveCore
+import PrimitiveCats
+import ContactBridge
 
 /-!
 # Primitive contact: the collision protocol and its input status

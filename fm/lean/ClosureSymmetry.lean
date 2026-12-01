@@ -1,4 +1,4 @@
-import Derivation.PresentationRelativity
+import PresentationRelativity
 
 /-!
 # Closure failure is loss of invariance under an internal symmetry

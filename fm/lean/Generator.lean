@@ -1,4 +1,4 @@
-import Derivation.RefusalFrontier
+import RefusalFrontier
 
 /-!
 # F5: the composite generator — reflective growth + pair-separation closure

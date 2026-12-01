@@ -1,5 +1,5 @@
-import Derivation.TransitionTransport
-import Derivation.Counting
+import TransitionTransport
+import Counting
 
 /-!
 # The counting-law hypotheses, discharged for the transition system (R8)

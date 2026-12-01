@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Selection.CollapseRelation
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import CollapseRelation
 
 namespace OAI
 

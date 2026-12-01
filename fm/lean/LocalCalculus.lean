@@ -1,4 +1,4 @@
-import WitnessedDifference.ConstructiveOrderedField
+import ConstructiveOrderedField
 
 /-! Local epsilon-delta calculus over a supplied decidably ordered field.
 No completeness, Archimedean law, real-number construction or extremum existence

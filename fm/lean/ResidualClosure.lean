@@ -1,4 +1,4 @@
-import Derivation.ClosureSymmetry
+import ClosureSymmetry
 
 /-!
 # A current residual closes by losing its generating symmetry

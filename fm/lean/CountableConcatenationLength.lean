@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Topology.CountablePathConcatenation
-import OAI.Analysis.CircleDomains.Modulus.PathVariation
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import CountablePathConcatenation
+import PathVariation
 
 namespace OAI
 

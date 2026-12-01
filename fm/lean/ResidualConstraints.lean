@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Transfer.ResidualImage
-import OAI.Analysis.CircleDomains.Selection.ResidualVisits
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import ResidualImage
+import ResidualVisits
 
 namespace OAI
 

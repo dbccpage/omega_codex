@@ -1,4 +1,4 @@
-import WitnessedDifference.LocatedCellPrices
+import LocatedCellPrices
 
 /-!
 # PointingExtraction: the pointing of a single-edge relation, as data

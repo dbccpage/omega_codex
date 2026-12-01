@@ -1,5 +1,6 @@
-import OAI.Analysis.CircleDomains.Sobolev.SmoothContours
-import OAI.Analysis.CircleDomains.Sobolev.ComplexCovectorWedge
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import SmoothContours
+import ComplexCovectorWedge
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 namespace OAI

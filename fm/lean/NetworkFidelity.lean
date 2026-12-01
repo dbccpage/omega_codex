@@ -1,7 +1,7 @@
-import Derivation.NoOutsideFidelity
-import Derivation.EndogenousFidelityGenerator
-import WitnessedDifference.NaturalSectionHolonomy
-import ProjectionObstruction.Factorization.ProjectionFactor
+import NoOutsideFidelity
+import EndogenousFidelityGenerator
+import NaturalSectionHolonomy
+import ProjectionFactor
 
 /-! Transporting the maintained natural-section walks into the frozen fidelity network. -/
 set_option autoImplicit false

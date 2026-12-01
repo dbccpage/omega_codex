@@ -1,6 +1,7 @@
-import OAI.Analysis.CircleDomains.Selection.CountableTagAssembly
-import OAI.Analysis.CircleDomains.Topology.EmbeddedPathTags
-import OAI.Analysis.CircleDomains.Topology.AffineIntervalImages
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import CountableTagAssembly
+import EmbeddedPathTags
+import AffineIntervalImages
 
 namespace OAI
 

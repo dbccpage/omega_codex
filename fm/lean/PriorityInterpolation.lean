@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Sobolev.LocalComplexWitness
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import LocalComplexWitness
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Tactic.Module
 

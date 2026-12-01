@@ -1,4 +1,5 @@
-import OAI.Analysis.CircleDomains.Selection.TagCodeSpace
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import TagCodeSpace
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

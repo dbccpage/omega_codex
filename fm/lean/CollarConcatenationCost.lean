@@ -1,6 +1,7 @@
-import OAI.Analysis.CircleDomains.Topology.AllowedCollarConcatenation
-import OAI.Analysis.CircleDomains.Selection.CountableConcatenationTolls
-import OAI.Analysis.CircleDomains.Modulus.PositivePhysicalCost
+-- Omega Codex changed the local Lean import names in this file for its flat module layout.
+import AllowedCollarConcatenation
+import CountableConcatenationTolls
+import PositivePhysicalCost
 
 namespace OAI
 

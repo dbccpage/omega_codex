@@ -1,4 +1,4 @@
-import WitnessedDifference.Core
+import Core
 
 /-!
 # Typed succession paths and additive duration

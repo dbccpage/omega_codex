@@ -1,5 +1,5 @@
-import WitnessedDifference.CountingCost
-import WitnessedDifference.CountingFailure
+import CountingCost
+import CountingFailure
 
 /-!
 # The Two Moves and Their Shadows: Reciprocity, Capacity Conservation, and Polar Uniqueness (Slices S7, S8)

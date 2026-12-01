@@ -1,4 +1,4 @@
-import WitnessedDifference.Succession
+import Succession
 
 /-!
 # Path action: pairing, additive action and phase on finite paths
