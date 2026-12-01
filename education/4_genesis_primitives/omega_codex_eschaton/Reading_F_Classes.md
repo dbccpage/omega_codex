@@ -33,7 +33,7 @@ flowchart TD
     D --> G["One class at price (2,1)"]
 ```
 
-To run this as a primitive cosmos you would still have to supply the request, the available repairs and an enacted response. The little DAG follows the consequences once those terms obtain. [Lean proof](../../../lean4/OmegaCodexEschaton/ReadingFClasses.lean) · [Compiler evidence](verification/reading_f_classes.json) · [The earlier price lesson](Response_Prices.md) · [OWE-6191](../../../dag/derivations/integration/owe_6191_reading_f_catalog.md)
+To run this as a primitive cosmos you would still have to supply the request, the available repairs and an enacted response. The little DAG follows the consequences once those terms obtain. [Lean proof text](../../../lean4/OmegaCodexEschaton/ReadingFClasses.lean) · [Compiler evidence](verification/reading_f_classes.json) · [The earlier price lesson](Response_Prices.md) · [OWE-6191](../../../dag/derivations/integration/owe_6191_reading_f_catalog.md). The archived representatives under `atlas/eschaton/sources/` are no longer in the tree, and this proof file is not a Lake target.
 
 ## The eighteen research directories
 

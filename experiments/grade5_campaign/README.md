@@ -2,7 +2,7 @@
 
 This experiment asks which parts of OWE-05, OWE-10, OWE-350, OWE-10601 and OWE-10702 follow from their recorded terms. The coordinator sends a bounded proposal or challenge to a model, preserves the request and reply, and binds a result to an independent host check. All five parent obligations are open. The 32 mathematical task receipts and six PFP stage receipts describe the scoped results. [Campaign evidence](../../dag/derivations/integration/grade5_directed_search/campaign_evidence/README.md)
 
-Ranks 14–18 now have checked results. Ranks 19–28 remain open for the next pass. The OmegaOne experiment tests what a two-party record can establish about a mark, its endpoints and a declared carrier. [Ranks 14–28 and results](next_15_targets.md) · [OmegaOne checker and proof](../../apps/codex_omega_one/README.md)
+Ranks 14–18 now have checked results. The Cosmos Lean proof completes [rank 19](../../dag/derivations/owe_05_occurrence_license/partner_orbit_coverage.md) on a supplied partner orbit. Ranks 20–28 remain open for the next pass. The OmegaOne experiment tests what a two-party record can establish about a mark, its endpoints and a declared carrier. [Ranks 14–28 and results](next_15_targets.md) · [OmegaOne checker and proof](../../apps/codex_omega_one/README.md)
 
 ## Run from the repository root
 
