@@ -60,7 +60,7 @@
       "target": "test:test_wdp_earlier_layers_suites"
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -70,7 +70,7 @@
     {
       "content_sha256": "1e776f382c9fd206fa6bfeab2e2e840106cf0a450cce2d881931fe9ad215f476",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/history_compression.rs",
+      "path": "code/rust/math/information_theory/succession/history_compression.rs",
       "role": "rust_implementation"
     },
     {
@@ -129,7 +129,7 @@
     "N16",
     "N18"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/GenerativeHistoryCompression.lean, establishes the free path category Path over a TransitionSystem (Path.nil_comp, Path.comp_nil, Path.comp_assoc, replay_transitionEvents, transitionEvents_comp), unique functorial catamorphism folding into any CategoryTarget (Path.fold_comp, Path.fold_unique), question-preserving contextual equivalence ContextEq as the greatest congruence preserving Question.ask (contextEq_refl, contextEq_symm, contextEq_trans, contextEq_preserves_question, contextEq_prefix, contextEq_suffix, greatest_question_preserving_congruence), the compressed history quotient CompressedHistory with induced composition and question factorization (compressed_left_identity, compressed_right_identity, compressed_associative, contextEq_iff_equal_compressed_classes, compressedAsk_mk), and vertex-boundary telescoping across composable paths and parallel 2-cells (Path.vertexBoundary_telescopes, parallel_comparison_boundary_zero).",
   "statement_sha256": "2978fab69e7ffbf40f78d795e67c3bd365f77762e0b866770ea8f8cbb28b97b8",

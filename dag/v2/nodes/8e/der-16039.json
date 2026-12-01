@@ -26,7 +26,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -36,7 +36,7 @@
     {
       "content_sha256": "c2373be17414da7b85c979610537e5d2fdcaf293cc4836cbd99040f1c8897cba",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/stake_menu_transport.rs",
+      "path": "code/rust/math/information_theory/succession/stake_menu_transport.rs",
       "role": "rust_implementation"
     },
     {
@@ -84,7 +84,7 @@
     "N30",
     "N32"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair. Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1. A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport. The Rust census decides label agreement for all nine rules and three labels on both orbit bits of the empty observation, separates the observable lists of E3/E4 and E2/E7 by the verdict at that cell, reads a refined count on each of the 144 engine declarations with floor seven at minEngineE1, and reads the directional stake on the pairs (0, 1) and (1, 0); that census does not show profile cardinality or demand transport for every regime isomorphism.",
   "statement_sha256": "9da720cfe9b08f16f24d80752bdea7b92e5fef84d4bb17fc8101a61d5d48fce1",

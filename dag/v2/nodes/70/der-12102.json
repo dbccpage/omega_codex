@@ -37,7 +37,7 @@
     {
       "content_sha256": "f39c6ca3520a00c1a68d5ce681a38c088f1bda071397f521b82805e5880bd00a",
       "kind": "local_disk",
-      "path": "code/rust/spine/floor_dependency_ledger.rs",
+      "path": "code/rust/math/information_theory/floor_dependency_ledger.rs",
       "role": "rust_implementation"
     },
     {
@@ -67,7 +67,7 @@
     "N05",
     "N06"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/FloorDependencyLedger.lean, shows on Fin 3 that a symmetric irreflexive full-support partner relation exists while no endomap is a fixed-point-free involution (three_point_no_free_involution) and no partner selector commutes with all permutations of Fin 3 (no_automorphism_invariant_selector_fin3); also separates proof inhabitants in PLift P (proof_carrier_atMostOne) and propositional extensionality collapse on equivalent propositions (propext_collapses_equivalent) from Prop two-ness.",
   "statement_sha256": "40f91b99b1aac9876b88103f86851bbcbb033244e8cd5b65b6b36040aa106480",

@@ -13,8 +13,8 @@ doctest = false
 default = []
 
 [dependencies]
-engine_combinatorics = { path = "../../combinatorics" }
-engine_number_theory = { path = "../../number_theory" }
+engine_combinatorics = { path = "../combinatorics" }
+engine_number_theory = { path = "../number_theory" }
 linear_algebra = { path = "../linear_algebra" }
 engine_kernel = { path = "../../core/kernel" }
 num-rational = "0.4"

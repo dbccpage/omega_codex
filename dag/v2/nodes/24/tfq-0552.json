@@ -33,7 +33,7 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -43,7 +43,7 @@
     {
       "content_sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/local_observation.rs",
+      "path": "code/rust/math/information_theory/information/local_observation.rs",
       "role": "rust_implementation"
     },
     {
@@ -99,7 +99,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The Lean module uses Int quotients. Under the supplied Core.Fintype class it establishes nonnegativity of each quotient. Its sum-to-one declaration additionally requires a nonzero total and projects the class field sum_div, which has no instance on carriers with two or more elements. At counts 1 and 1 the integer quotients sum to 0. The Rust bridge returns reduced rational pairs and checks numerator conservation at a common denominator. DER-9142 establishes exact rational list normalization separately.",
   "statement_sha256": "a53d2e21ef1b7bf9c5000da38965281faff1052fe8b36963707c760504928df6",

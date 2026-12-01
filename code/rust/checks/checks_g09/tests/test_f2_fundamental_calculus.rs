@@ -81,7 +81,7 @@ const MUTANTS: &[Mutation] = &[
     ),
 ];
 
-const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v2/f2_fundamental_calculus.json";
+const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v3/f2_fundamental_calculus.json";
 const ORACLE_SOURCE: &str = "lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean";
 
 fn oracle_source(root: &std::path::Path) -> Result<String, String> {
@@ -147,6 +147,7 @@ fn source_custody_and_anchors() {
     let mut expected: std::collections::BTreeSet<String> = [
         "lean-toolchain",
         "dag/derivation_layout.tsv",
+        "code/rust/math/directory_moves.tsv",
         ORACLE_SOURCE,
         "code/rust/checks/checks_g09/tests/support/current_custody.rs",
         "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",

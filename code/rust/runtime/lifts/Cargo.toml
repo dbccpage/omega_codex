@@ -17,7 +17,7 @@ doctest = false
 engine_policy = { path = "../../core/policy" }
 serde = { version = "1.0", features = ["derive"] }
 engine_functional = { path = "../../functional" }
-engine_category_theory = { path = "../../category_theory" }
+engine_category_theory = { path = "../../math/category_theory" }
 engine_types = { path = "../../core/types" }
 engine_solvers = { path = "../../solvers" }
 engine_wdp = { path = "../../wdp_engine" }

@@ -4,29 +4,29 @@ members = [
     "cognitive_warfare",
     "code_manipulation",
     "divergence",
-    "combinatorics",
-    "category_theory",
+    "math/combinatorics",
+    "math/category_theory",
     "math/linear_algebra",
-    "number_theory",
+    "math/number_theory",
     "math/homotopy_type_theory",
     "fusion_categories",
     "functional",
     "math/lie_theory",
-    "higher_category_theory",
+    "math/higher_category_theory",
     "math/operad_theory",
     "math/homology",
     "sciences/physics/quantum_physics",
     "sciences/physics/quantum_physics/electrodynamics",
     "sciences/physics/relativity/general_relativity",
     "sciences/physics/relativity/null_cone_replay",
-    "algebraic_fields",
+    "math/algebraic_fields",
     "math/sheaf_theory",
     "genesis_tm",
     "sciences/physics/quantum_physics/verification/gleason_checks",
     "sciences/physics/quantum_physics/foundations/chsh_norm_admission",
     "lggr/evaluation",
     "math/finite_probability",
-    "holonomy",
+    "math/holonomy",
     "sciences/physics/quantum_physics/majorana",
     "solvers",
     "variety_fisher",
@@ -85,7 +85,7 @@ members = [
 ]
 default-members = [
     "core/omega_codex_kernels",
-    "algebraic_fields",
+    "math/algebraic_fields",
     "math/homology",
     "divergence",
     "code_manipulation",
@@ -105,7 +105,7 @@ blake3 = "1.5"
 hex = "0.4"
 nalgebra = "0.33"
 linear_algebra = { path = "math/linear_algebra" }
-algebraic_fields = { path = "algebraic_fields" }
+algebraic_fields = { path = "math/algebraic_fields" }
 engine_homology = { path = "math/homology" }
 engine_policy = { path = "core/policy" }
 engine_measurement = { path = "core/measurement" }
@@ -118,7 +118,7 @@ constants = { path = "core/constants" }
 engine_kernel = { path = "core/kernel" }
 engine_wire_primitives = { path = "core/wire_primitives" }
 engine_prompt_evolution = { package = "omega_prompt_civilization", path = "protocol/prompt_civilization" }
-engine_combinatorics = { path = "combinatorics" }
+engine_combinatorics = { path = "math/combinatorics" }
 engine_lie_theory = { path = "math/lie_theory" }
 omega_general_relativity = { path = "sciences/physics/relativity/general_relativity" }
 engine_general_relativity = { package = "omega_general_relativity", path = "sciences/physics/relativity/general_relativity" }
@@ -129,14 +129,14 @@ engine_state = { path = "runtime/state" }
 engine_symbol_host_runtime = { path = "runtime/symbol_host_runtime" }
 engine_quantum_physics = { path = "sciences/physics/quantum_physics" }
 omega_qed = { path = "sciences/physics/quantum_physics/electrodynamics" }
-engine_number_theory = { path = "number_theory" }
-engine_holonomy = { path = "holonomy" }
+engine_number_theory = { path = "math/number_theory" }
+engine_holonomy = { path = "math/holonomy" }
 engine_types = { path = "core/types" }
-engine_category_theory = { path = "category_theory" }
+engine_category_theory = { path = "math/category_theory" }
 engine_finite_probability = { path = "math/finite_probability" }
 tfqm_fsp = { path = "sciences/physics/quantum_physics/fermion_sign_problem" }
 engine_fusion_categories = { path = "fusion_categories" }
-engine_higher_category_theory = { path = "higher_category_theory" }
+engine_higher_category_theory = { path = "math/higher_category_theory" }
 engine_homotopy_type_theory = { path = "math/homotopy_type_theory" }
 lggr_evaluation = { path = "lggr/evaluation" }
 engine_majorana = { path = "sciences/physics/quantum_physics/majorana" }

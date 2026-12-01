@@ -161,7 +161,7 @@ def _stage_u0_mini_tree_in_scratch(ctx: E2EContext, label: str) -> Path:
         "lean4/Computation/StandardTapeClasses.lean",
         "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
         "lean4/OmegaCodex/WitnessedPackageComposition.lean",
-        "code/rust/spine/signed_tensor_crossing.rs",
+        "code/rust/math/information_theory/signed_tensor_crossing.rs",
         "code/rust/checks/checks_g07/tests/test_signed_tensor_crossing.rs",
         "code/rust/checks/checks_g09/tests/test_signed_tensor_crossing_mutations.rs",
         "dag/derivation_dag.json",

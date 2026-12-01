@@ -60,7 +60,7 @@
     {
       "content_sha256": "3cfb639669e977f2cbdc652d3d07622c658e7ab82d3b00fc19e263b562b09372",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/code_universe_stage2.rs",
+      "path": "code/rust/math/information_theory/information/code_universe_stage2.rs",
       "role": "rust_implementation"
     },
     {
@@ -98,7 +98,7 @@
     "N03",
     "N05"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/CodeUniverse.lean (formal distinction only; imports FormerTwonessBoundary; dependencies within Quot.sound): defines well-founded trees WTree, choice-free two-sided equivalences CodeEquiv, and an indexed Tarski derivation grammar UCode (F : Type) : Type -> Type 1 bundled into U F with decoding El : U F -> Type closed under empty, unit, floor, sigma, pi, subtype, quot, quotient, and wType, plus derived prod and arrow. Every former carries an explicit CodeEquiv (El c) HostCarrier record (former_equivalences_roundtrip, wTreeToW_left_inv, wTreeToW_right_inv), and any decidable Ends F floor carries CodeEquiv (El U.floor) Bool. Structural induction over UCode F embeds FibreNoFloor and NoFloor codes into OneClosed and Formed (ucode_fibreNoFloor_oneClosed, fibreNoFloor_in_oneClosed, ucode_in_formed, el_in_formed), establishing fibreNoFloor_atMostOne, noFloor_atMostOne, noFloor_no_bool_embeds, noFloor_no_ends, and atMostOne_of_floor_atMostOne. Across U F, (exists c : U F, not (AtMostOne (El c))) <-> not (AtMostOne F) (universe_nonSubsingleton_iff_floor), (exists c : U F, Two (El c)) <-> Two F on trichotomous floors (universe_two_iff_floor_two), every Two (El c) code refutes NoFloor and FibreNoFloor (two_code_refutes_noFloor), active floor positions create Two when Ends F holds (floor_creates_twoness, active_floor_positions_create_twoness), and guarded floor positions in pi domains and wType arities remain AtMostOne (inactive_floor_positions_stay_atMostOne), addressing OWE-201 across U F while external metatheoretic quantification over arbitrary multi-constructor user inductives outside U F stays open.",
   "statement_sha256": "5ab529d5cbc775fa837c81ea45d5b084e56ede1f01d036c3b8156c16ff471650",

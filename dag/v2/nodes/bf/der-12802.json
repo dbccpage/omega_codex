@@ -46,7 +46,7 @@
     {
       "content_sha256": "a3e02310c34921f4b3ffc11bcdd66dda0756bafb9c2032daf544b0ee26001ccc",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/fibre_size_invariance.rs",
+      "path": "code/rust/math/information_theory/information/fibre_size_invariance.rs",
       "role": "rust_implementation"
     },
     {
@@ -77,7 +77,7 @@
     "N14",
     "N16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/BlackHoles/FibreSizeInvariance.lean, discharges OWE-10800 on every finite duplicate-free state list: for any reversible step and any report with decidable output equality (plus optional visible relabelling), fibre sizes, collision-pair counts, and maximum fibre multiplicities are preserved at every report value, whereas a non-reversible merge strictly inflates collisions (4 to 28 on the 8-state fixture).",
   "statement_sha256": "ca006b4c2836b1339157b7178ad2f8356b361652bf5613d84da568e174a2bf3f",

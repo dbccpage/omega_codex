@@ -54,7 +54,7 @@
       "target": "test:test_wdp_earlier_layers_suites"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -64,7 +64,7 @@
     {
       "content_sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/local_observation.rs",
+      "path": "code/rust/math/information_theory/information/local_observation.rs",
       "role": "rust_implementation"
     },
     {
@@ -134,7 +134,7 @@
     "RT-08",
     "RT-10"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LocalCompatibility.lean, constructs the Classical.choice-free Lean-core port of local observation completion and multi-window overlap compatibility: establishes constructive section-backed and quotient-level decoding criteria for observation maps obs : E -> R modulo a repair equivalence equiv (decoder_iff, quotient_decoder_iff), concrete 3-bit XOR repair-class recovery vs. blind-observer collision (concrete_binary_decoder, blind_observer_collision), cleared-denominator integer locality, conditioning, and two-state common-report separation bounds (abs_le_iff, abs_triangle, local_readout_bound, conditioning_bound, common_report_error), discrete triangle circulation and exchange-sign identities (triangle_circulation_invariant, corrected_triangle_gradient, actual_exchange_product, six_negative_hops_do_not_exchange), and the necessary agreement of any two restrictions of a supplied global section on their overlap (local_section_compatibility_necessary). The Boolean triangle theorem states that each window is satisfiable and the three constraints have no common assignment (three_window_frustrated_parity_obstruction). The Rust three_window_frustration fixture also checks joint satisfiability for each pair of windows. The all-length cycle, arc-cover, and noncontextual-fraction claims in L035-B11 are separate from this finite triangle result.",
   "statement_sha256": "fe2dadb84112da095470819143de4cd77ffa723a68deddf2d8ea6fc8b2652789",

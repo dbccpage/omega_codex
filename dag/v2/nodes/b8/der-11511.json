@@ -46,7 +46,7 @@
     {
       "content_sha256": "e33367c9200cd0decb2d4dd3c472e2e0c32e0bdd77e57eb0263d39972dc3e820",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/phase_kernels/place_quadratic_calculus.rs",
+      "path": "code/rust/math/information_theory/information/phase_kernels/place_quadratic_calculus.rs",
       "role": "rust_implementation"
     },
     {
@@ -77,7 +77,7 @@
     "N20",
     "N23"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/PhaseKernels/PlaceQuadraticCalculus.lean, classifies mass-keeping for general degree-two place-indexed exponents e(y, x) = alpha(y) x^2 + beta(y) x y + gamma(y) y^2 + delta(y) x + eps(y) y + zeta(y) - v(x) over Z/p at every odd prime p: distinct rows pair to zero iff alpha(y) == alpha(0) mod p and y -> beta(y) y + delta(y) mod p is a bijection of Z/p, admitting non-uniform cross-couplings such as beta = [0, 1, 1] at p = 3. Self-composition iterates and the Lean p = 5 census remain open in OWE-9502.",
   "statement_sha256": "2332ff4b5fe67d7e5297371b5c520510151791563845d43abdc133764362f82b",

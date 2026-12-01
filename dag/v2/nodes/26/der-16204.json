@@ -18,7 +18,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -28,7 +28,7 @@
     {
       "content_sha256": "d6db8eb63dc849857075589ec3b357f3a707af14c65e1ad3b6f69da3a0b6a56f",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/forest_cut_potential.rs",
+      "path": "code/rust/math/information_theory/succession/forest_cut_potential.rs",
       "role": "rust_implementation"
     },
     {
@@ -70,7 +70,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "If each edge occurrence can be cut off from its other endpoint while preserving the sides of all remaining edges, every weighting is a potential difference over the integers and the rationals. The cited no-return-walk handoff also establishes both specializations directly. The Rust census checks edge lists of length 0 through 2 on vertices 0 through 2, with integer weights from -2 through 2 and reduced rational weights whose numerator is from -2 through 2 and whose denominator is 1 or 2: every such list that meets the cut condition has a potential, built by the same recurrence as the Lean proof, whose edge differences recover those weights; that census does not decide the claim for every forest or every weighting.",
   "statement_sha256": "9f44ae777561db476937898e7a8dff990409eb37118afa20f2299980973975cd",

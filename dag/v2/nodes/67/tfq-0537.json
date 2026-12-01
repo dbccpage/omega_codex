@@ -56,7 +56,7 @@
     {
       "content_sha256": "989153b6d0b7ec722cc305f0906b480f4b0f3f0d73d3eba086960dced0d4f5fb",
       "kind": "local_disk",
-      "path": "code/rust/spine/floor.rs",
+      "path": "code/rust/math/information_theory/floor.rs",
       "role": "rust_implementation"
     },
     {
@@ -116,7 +116,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "There exists a relation on Fin 1 with a related pair whose endpoints are equal, and there exists a relation on Fin 2 with distinct marked points that are unrelated. On any type, related endpoints of an irreflexive binary relation are distinct.",
   "statement_sha256": "48a476d70678b2c5d6cf95bd8d93467a64aa07aff9d30748f168a58306cf2638",

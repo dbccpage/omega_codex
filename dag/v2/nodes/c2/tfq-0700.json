@@ -75,7 +75,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/spine/distinction.rs",
+      "path": "code/rust/math/information_theory/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -131,7 +131,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Reflexivity and symmetry of threshold tolerance relations, additive slack composition, and counterexamples to naive transitivity. Constructively formalized in Lean 4.33.0 module WitnessedDifference.ToleranceAdapter across 25 checked declaration(s).",
   "statement_sha256": "dc460b9ee8811535f6369f48e369a2bc24581a3ec3191de020d0bc9ffa082925",

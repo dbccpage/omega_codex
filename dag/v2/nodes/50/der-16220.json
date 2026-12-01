@@ -34,7 +34,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -44,7 +44,7 @@
     {
       "content_sha256": "e7b3790a0be1d67a0cc07b4404dd9b9e37ddb68b7bbd8a617840043b9e698cc8",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/cyclotomic_charts.rs",
+      "path": "code/rust/math/information_theory/succession/cyclotomic_charts.rs",
       "role": "rust_implementation"
     },
     {
@@ -90,7 +90,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Integral polynomial charts are commutative rings. Divisibility and unit-exponent substitution give ring maps with root-lifting and modular-inverse terms. A primitive eighth root in a domain yields an exact square root of two. Rational scalar extension and dyadic inclusions are typed. On the common map the descent, certified-answer transport and equality of finite-word emissions specialize to the Galois automorphisms. The complex realization and root lifts are specified in the derivation. The Rust census checks, on integers x from -3 through 3, that eval of power n equals x^n for n from 0 through 8 (63 rows) and that eval of sub on each such power and on realGenerator equals the evaluation of that target at the evaluated substituent, for each integer constant from -2 through 2 and for var (420 rows); records that at x=1 the value (1 + 1^7)^2 is 4 and not 2; checks that the 17 integer charts of constants from -8 through 8 are pairwise distinct at the one integer point 0 (136 pairs); records that modulo 5 the constants 0 and 5 agree, so that injectivity fails; checks on the 25-element product with parameter 2 that r=(0, 1) satisfies r^k=1 for k from 0 through 16 exactly when 8 divides k, that r^4=-1, and that (r + r^7)^2 equals the ring element 2 with 2 nonzero; checks that none of the 5 residues is a primitive eighth root on those exponents; checks that for a in {1, 3, 5, 7} the element r^a has that same order-8 pattern on exponents 0 through 16 and that applying the power a twice returns r, using a*a=1+8*k; and checks, without scanning the 625 products, that in the 625-element stage with parameter r the root s=(0, 1) satisfies s^k=1 for k from 0 through 16 exactly at k=0 and k=16 and that (s^a)^2=(s^2)^a for those four exponents, while leaving every CommRing, every chart, RationalHost, common_readouts, galois_readouts, and every word in Lean.",
   "statement_sha256": "57cd5d3c11343062f8b0e633aff88f5b6ffade53ee113b0e582c847c01934bcc",

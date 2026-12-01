@@ -12,7 +12,7 @@ path = "lib.rs"
 doctest = false
 
 [dependencies]
-engine_number_theory = { path = "../number_theory" }
+engine_number_theory = { path = "../math/number_theory" }
 linear_algebra = { path = "../math/linear_algebra" }
 # Core mathematical structures
 nalgebra = { version = "0.33", features = ["serde-serialize"] }

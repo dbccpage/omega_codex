@@ -43,7 +43,7 @@
     {
       "content_sha256": "58b91b1733d50f451432ce5d5ef8480741daacf3df9b052720eb35ccfdcbeaad",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/joint_error_lineage.rs",
+      "path": "code/rust/math/information_theory/information/joint_error_lineage.rs",
       "role": "rust_implementation"
     },
     {
@@ -75,7 +75,7 @@
     "N31",
     "N32"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/Reasoning/JointErrorLineage.lean, discharges OWE-11001: characterizes statistical error independence on rational 2 x 2 joint error tables by p00 p11 = p01 p10, computes exact positive error covariance s(1 - s)(1 - a)(1 - b) > 0 under a shared upstream failure rate s (collapsing effective pair witness count from 2 to 1), and checks reported lineages against an append-only custody event log to reject source-dropping relays.",
   "statement_sha256": "09d062dad2fe8fbac495e8c6f7bf0044b5450b1ea0b78ee77ff4418621cbf11a",

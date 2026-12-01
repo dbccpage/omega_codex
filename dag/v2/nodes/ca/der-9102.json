@@ -34,7 +34,7 @@
       ]
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -61,7 +61,7 @@
     {
       "content_sha256": "4ef89c0e954bc0d21b7da2cfde350c2d4ce050cf434e6357d81032216b479e2f",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/lggr_evaluator_residual.rs",
+      "path": "code/rust/math/information_theory/information/lggr_evaluator_residual.rs",
       "role": "rust_implementation"
     },
     {
@@ -122,7 +122,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Given the G1 boundary-slice equivalence, independent complete duplicate-free corpora and G2 multiplicative weights, the evaluated global path sum equals the boundary sum of local kernel products plus the signed weighted evaluator residual. G3 is not assumed. A carrier-general theorem uses an explicitly supplied additive inverse; an integer theorem identifies each residual with (global Boolean indicator minus the conjunction of local indicators) times the product weight. Published grouped-list definitions and four proof terms are retained unchanged under a nested namespace; C1 reindexing and existing Omega finite-sum lemmas provide the independent-corpus bridge. A concrete typed example applies both new theorems with local total 63, global total 53 and residual -10, and explicitly refutes G3. A weighted cancellation witness retains nonzero pointwise defects despite zero total residual. Rust validates G1/G2 before independently computing global sum, product of local sums and residual; all 16384 integer/rational local/global evaluator cases agree exactly with executable Lean. This is finite conditional bookkeeping over supplied data, not a prediction of global verdicts from local reports, a real-exponential realization, an empirical corpus adequacy result or complete publication migration.",
   "statement_sha256": "8a7410c9af0d5694bed4838fec6989aecad6a76f102b61a8f2215229aabe81f4",

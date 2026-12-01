@@ -20,7 +20,7 @@
       ]
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -47,7 +47,7 @@
     {
       "content_sha256": "545274c4f7460d26d704a5deab4a2a4c131c228ebafbe31ce03f9534489413b7",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/lggr_two_rate_dashboard.rs",
+      "path": "code/rust/math/information_theory/information/lggr_two_rate_dashboard.rs",
       "role": "rust_implementation"
     },
     {
@@ -89,7 +89,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The exact published ordered clean and cancelling lists each have length two, local pass count one, global pass count one and signed defect sum zero, while their EGD, NGD, PGD and ZDR counts all differ: the packets are (0,0,0,2) and (2,1,1,0). Thus the equal normalized pass rates at their common positive length do not determine the defect packet. Both source fixture definitions, all five source leaf proofs and the complete eight-conjunct root statement/delegation are retained after LF normalization. Exact maps identify current Omega sampleD and sampleC, and a second derivation reuses all eight conclusions of dashboard_rates_countermodel in the reversed witness orientation through E1/E2/E6 adapters. All nine active Lean declarations are axiom-free. Rust combines independent Boolean class counts and signed nonzero-occurrence counts, comparing all eight actual profile values for 73 ordered lists of lengths zero through two, then all eight conclusion bits for their 5329 ordered pairs. Actual Lean source/Omega execution agrees, finding 72 complete witnesses and 729 equal dashboards in that bounded census. Sixteen corrupted tables and eighteen false Lean variants are rejected, including each root conjunct and both fixture definitions. Empty-list checks concern counts only. No empirical evaluator adequacy, minimality, nonbinary input or complete publication-migration claim is made.",
   "statement_sha256": "767d6c03406283dbe6567412f25aa396f996477ac58406baf10447206bdf458c",

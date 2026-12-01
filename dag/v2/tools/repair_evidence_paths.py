@@ -257,6 +257,11 @@ def relocation_paths(root: Path) -> dict[str, str]:
             row = json.loads(line)
             if row[before] != row[after]:
                 moves[row[before]] = row[after]
+    directory_map = root / "code/rust/math/directory_moves.tsv"
+    if directory_map.is_file():
+        for line in directory_map.read_text(encoding="utf-8").splitlines()[1:]:
+            old, new = line.split("\t")
+            moves[old + "/"] = new + "/"
     # This test was registered after the relocation inventories were sealed.
     moves["code/rust/src/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs"] = (
         "code/rust/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs"
@@ -266,12 +271,22 @@ def relocation_paths(root: Path) -> dict[str, str]:
 
 def current_path(path: str, moves: dict[str, str]) -> str:
     visited = set()
-    while path in moves:
-        if path in visited:
-            raise ValueError(f"Relocation cycle at {path}")
+    while path not in visited:
         visited.add(path)
-        path = moves[path]
-    return path
+        if path in moves:
+            path = moves[path]
+            continue
+        for parent in Path(path).parents:
+            prefix = parent.as_posix() + "/"
+            if prefix in moves:
+                if prefix in visited:
+                    raise ValueError(f"Relocation cycle at {prefix}")
+                visited.add(prefix)
+                path = moves[prefix] + path[len(prefix):]
+                break
+        else:
+            return path
+    raise ValueError(f"Relocation cycle at {path}")
 
 
 def rewrite_artifact_paths(value, moves: dict[str, str]):
@@ -565,29 +580,33 @@ def _receipt_updates(root: Path) -> list[dict]:
 
 def _raw_source_updates(root: Path) -> dict:
     """Index declared legacy Rust source transitions by historical artifact slot."""
-    path = _inside(root.resolve(), SOURCE_UPDATES)
-    if not path.exists():
-        return {}
-    record = load(path)
-    if (record.get("schema_version") != "omega_codex.raw_source_binding_updates/1"
-            or record.get("authority_effect") != "None"
-            or record.get("preserved_gate_status") != "LEGACY_UNATTESTED"
-            or not isinstance(record.get("sources"), list)):
-        raise ValueError("Invalid raw source binding record")
+    first = _inside(root.resolve(), SOURCE_UPDATES)
+    paths = [first] if first.is_file() else []
+    for path in sorted(first.parent.glob("raw_source_binding_updates_v*.json")):
+        if not re.fullmatch(r"raw_source_binding_updates_v[1-9][0-9]*\.json", path.name):
+            raise ValueError(f"Invalid raw source binding edition: {path.name}")
+        paths.append(_inside(root.resolve(), path.relative_to(root).as_posix()))
     updates = {}
-    for source in record["sources"]:
-        file = _inside(root.resolve(), source["file"])
-        if (file.suffix != ".rs" or not isinstance(source.get("bindings"), list)
-                or not source["bindings"]
-                or not all(isinstance(source.get(k), str) and source[k] for k in ("crate", "target"))):
-            raise ValueError(f"Invalid raw source binding: {file}")
-        for binding in source["bindings"]:
-            node_id, index = binding["node_id"], binding["artifact_index"]
-            if not isinstance(node_id, str) or type(index) is not int or index < 0:
-                raise ValueError(f"Invalid raw source artifact slot: {binding}")
-            if (node_id, index) in updates:
-                raise ValueError(f"Duplicate raw source binding: {node_id}[{index}]")
-            updates[node_id, index] = source
+    for path in paths:
+        record = load(path)
+        if (record.get("schema_version") != "omega_codex.raw_source_binding_updates/1"
+                or record.get("authority_effect") != "None"
+                or record.get("preserved_gate_status") != "LEGACY_UNATTESTED"
+                or not isinstance(record.get("sources"), list)):
+            raise ValueError("Invalid raw source binding record")
+        for source in record["sources"]:
+            file = _inside(root.resolve(), source["file"])
+            if (file.suffix != ".rs" or not isinstance(source.get("bindings"), list)
+                    or not source["bindings"]
+                    or not all(isinstance(source.get(k), str) and source[k] for k in ("crate", "target"))):
+                raise ValueError(f"Invalid raw source binding: {file}")
+            for binding in source["bindings"]:
+                node_id, index = binding["node_id"], binding["artifact_index"]
+                if not isinstance(node_id, str) or type(index) is not int or index < 0:
+                    raise ValueError(f"Invalid raw source artifact slot: {binding}")
+                if (node_id, index) in updates:
+                    raise ValueError(f"Duplicate raw source binding: {node_id}[{index}]")
+                updates[node_id, index] = source
     return updates
 
 

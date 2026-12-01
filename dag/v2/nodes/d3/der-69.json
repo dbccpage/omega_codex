@@ -50,7 +50,7 @@
       "target": "test:test_wdp_layer6_suites"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -60,7 +60,7 @@
     {
       "content_sha256": "578dac8544aac4f8636e9b3696c2518ddbf2c155ca5af35c7b8913a4efd08b66",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/functional_classification.rs",
+      "path": "code/rust/math/information_theory/information/functional_classification.rs",
       "role": "rust_implementation"
     },
     {
@@ -115,7 +115,7 @@
     "OQ-06",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.FunctionalClassification (11 theorems, zero sorry, zero Classical.choice): uses DecidableEq conditionals over BehavioralQuotient to show that zero-tolerance observers are faithful and that every single-frame blind spot is resolved by a linked continuation observer.",
   "statement_sha256": "f479bea3d22864727dadd0ca8d0f2c0a98d778bbfe4be35ccb3970a77781d96f",

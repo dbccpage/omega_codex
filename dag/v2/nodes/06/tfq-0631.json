@@ -51,7 +51,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/spine/distinction.rs",
+      "path": "code/rust/math/information_theory/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -106,7 +106,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb06 primitive context floor mask plugging formalizes exact relations verified by Lean theorems mask_plugs_to_tuple, mask_has_hole_of_mentioned over declared finite carriers.",
   "statement_sha256": "68a460337d7e6eb2bc41e9375cefeb20bf51c62fae72cac0685b3d9542ae7a99",

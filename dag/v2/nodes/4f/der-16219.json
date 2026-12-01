@@ -19,7 +19,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -29,7 +29,7 @@
     {
       "content_sha256": "596b7eb7f5a11de2d656bdaf0ff5203424cca3bb10245bd20c8efd74e2b55390",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/terminal_track.rs",
+      "path": "code/rust/math/information_theory/succession/terminal_track.rs",
       "role": "rust_implementation"
     },
     {
@@ -70,7 +70,7 @@
   "research_map_refs": [
     "N21"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In the projected marked track every finite representative of a terminal singleton output, including any padding and the empty binary numeral for zero, decodes to its natural value. The pinned compiler relations in the derivation transfer this representation to the terminal tape of the fixed machine M0. The Rust census checks decode of the reversed word mapped to some, followed by each padding k from 0 through 8, on none and on one positive for each of 1 through 255 (2304 rows), together with markedPrefix on those marks, the interior track some bit1 then none then some cons, decodeStack of each digits-plus-cons stack, the encodable construction on 0 through 255, and the four stacks empty, lone bit0, lone consList, and bit0 followed by consList, while leaving every natural, every padding, every track, and the machine M0 transfer in Lean.",
   "statement_sha256": "779e0a644fb22c32910551db43a3f5734fac35ecff06284a6cf412228da66cb8",

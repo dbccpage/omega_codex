@@ -15,22 +15,43 @@ struct Receipt {
     sources_sha256: BTreeMap<String, String>,
 }
 
+#[derive(Deserialize)]
+struct SourceEdition {
+    previous_receipt_sha256: String,
+    sources: BTreeMap<String, CurrentSource>,
+}
+
+#[derive(Deserialize)]
+struct CurrentSource {
+    path: String,
+    sha256: String,
+}
+
+const HISTORICAL_RECEIPT: &str = include_str!(
+    "../../../../dag/derivations/integration/dita_torus_replay/replay.omega-mub.json"
+);
+
 fn receipt() -> Receipt {
-    serde_json::from_str(include_str!(
-        "../../../../dag/derivations/integration/dita_torus_replay/replay.omega-mub.json"
-    ))
-    .unwrap()
+    serde_json::from_str(HISTORICAL_RECEIPT).unwrap()
 }
 
 #[test]
 fn source_receipt_and_full_gauge_domain() {
-    let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../..");
-    let sources = receipt().sources_sha256;
+    let root = Path::new(env!("CARGO_MANIFEST_DIR")).ancestors()
+        .find(|p| p.join("lakefile.toml").is_file()).expect("repository root");
+    let edition: SourceEdition = serde_json::from_str(include_str!(
+        "../../../../dag/derivations/integration/dita_torus_replay/current_sources.json"
+    )).unwrap();
+    assert_eq!(format!("{:x}", Sha256::digest(HISTORICAL_RECEIPT)), edition.previous_receipt_sha256);
+    let historic = receipt().sources_sha256;
+    assert!(historic.keys().eq(edition.sources.keys()), "every original source must be mapped");
+    let sources: BTreeMap<_, _> = edition.sources.into_values().map(|entry| (entry.path, entry.sha256)).collect();
+    assert_eq!(sources.len(), historic.len(), "each source needs its own current path");
     // Bind the executed arithmetic and basis definitions even when a receipt is shortened.
     for required in [
         "code/rust/Cargo.lock",
-        "code/rust/number_theory/cyclotomic.rs",
-        "code/rust/number_theory/rational.rs",
+        "code/rust/math/number_theory/cyclotomic.rs",
+        "code/rust/math/number_theory/rational.rs",
         "code/rust/core/kernel/interval.rs",
         "code/rust/sciences/physics/quantum_physics/mub/dita_torus_replay.rs",
         "code/rust/sciences/physics/quantum_physics/mub/native/d6_exact_curvature_cochain.rs",

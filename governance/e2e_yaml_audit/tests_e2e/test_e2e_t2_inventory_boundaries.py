@@ -203,7 +203,7 @@ def test_t2_f3_live_ast_python_test_counts_exact_8_files(repo_root: Path) -> Non
 @pytest.mark.tier2
 def test_t2_f3_live_rust_inline_attr_scan_finds_multi_cfg_and_cfg_not_test(repo_root: Path) -> None:
     ent = count_rust_test_attrs(
-        (repo_root / "code/rust/algebraic_fields/entropy_dichotomy.rs").read_text(encoding="utf-8")
+        (repo_root / "code/rust/math/algebraic_fields/entropy_dichotomy.rs").read_text(encoding="utf-8")
     )
     vf = count_rust_test_attrs(
         (repo_root / "code/rust/variety_fisher/lib.rs").read_text(encoding="utf-8")

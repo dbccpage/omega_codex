@@ -51,7 +51,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/spine/distinction.rs",
+      "path": "code/rust/math/information_theory/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -106,7 +106,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Token identity in discrete substrates is maintained by an underlying index rather than behavioral observation profiles. Token identity is an index; distinct tokens can share identical observation profiles.",
   "statement_sha256": "451ee93f6feae4832ea25c94255bc53ee40b347685c9fd65aaa854d6bf8d575e",

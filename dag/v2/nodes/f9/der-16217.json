@@ -31,7 +31,7 @@
     {
       "content_sha256": "0c63d04f4b351ea592089d040af399f31333bd30a0c5360cbff87611da2ab0fe",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/phase_kernels/place_orbits.rs",
+      "path": "code/rust/math/information_theory/information/phase_kernels/place_orbits.rs",
       "role": "rust_implementation"
     },
     {
@@ -62,7 +62,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Kernel reduction counts the full 144 dephased mass tables and 625 profiles per table. Exactly 480 accepted profiles occur on 24 tables. The constructive prime-field orbit parameterization and its equivalence proof give unique representatives at every prime. The Rust implementation enumerates 6 and 12 inequivalent kernels at three and five sites.",
   "statement_sha256": "bc3b391fd11400e574a6e4a84f57f8d2da1ebe7f4c772b1c0191285325546acd",

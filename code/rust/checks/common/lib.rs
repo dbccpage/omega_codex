@@ -147,7 +147,15 @@ pub fn recorded_path(root: &Path, relative: impl AsRef<Path>) -> PathBuf {
             .collect()
     });
     let key = relative.strip_prefix(root).unwrap_or(relative).to_string_lossy().replace('\\', "/");
-    moves.get(key.as_str()).map_or(direct, |target| root.join(target))
+    let recorded = Path::new(moves.get(key.as_str()).copied().unwrap_or(&key));
+    for line in include_str!("../../math/directory_moves.tsv").lines().skip(1) {
+        if let Some((old, new)) = line.split_once('\t') {
+            if let Ok(suffix) = recorded.strip_prefix(old) {
+                return root.join(new).join(suffix);
+            }
+        }
+    }
+    root.join(recorded)
 }
 
 /// Lower-case hex SHA-256 of raw bytes.

@@ -48,7 +48,7 @@
     {
       "content_sha256": "255158127800e3c540d80ebc8295b8e5f9e50fe18655f837cc330982bafdc704",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/phi_one_dichotomy_fixtures.rs",
+      "path": "code/rust/math/information_theory/information/phi_one_dichotomy_fixtures.rs",
       "role": "rust_implementation"
     },
     {
@@ -80,7 +80,7 @@
     "N17",
     "N27"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/PhiOneDichotomyFixtures.lean, checks linear-size primal-dual zero-gap certificate optimality on L1 coboundary residuals over Q, verifies integer-potential attainment on K_4 graphic coboundary fixtures, and exhibits a folded det = 2 basis [2, 0] whose Q-optimal multiplier 1/2 strictly beats every integer multiplier (residual 1 vs >= 2). Provides finite evidence toward OWE-58 while keeping OWE-58 and OWE-51 (P vs NP) open.",
   "statement_sha256": "3339d68a59c786c5183fe27716cd81523851de0356b7744276eae0252c6c596b",

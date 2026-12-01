@@ -34,7 +34,7 @@
       "target": "test:test_chalmers_paths3_to_5_mainline"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -44,7 +44,7 @@
     {
       "content_sha256": "f31bb5c7d94cc85f2ba5487a0d52d01e361a3a25692f2f3789493be33bc1d199",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/regge_renormalization_gate.rs",
+      "path": "code/rust/math/information_theory/information/regge_renormalization_gate.rs",
       "role": "rust_implementation"
     },
     {
@@ -90,7 +90,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Unifies dyadic 4^(-n) discrete Ricci convergence and exact 8-child box volume scaling with shape-regularity negative controls, finite TriSqLinks area/deficit obstructions, F-02 bare-shadow erasure, and exact 4D freudenthal_refine_16 volume conservation on S0_lean_core_host; OWE-10706 remains OWED.",
   "statement_sha256": "a8b0de1430b8e1b53b9394c5132050dfd107abc0d0217a762ff823a3e0275aba",

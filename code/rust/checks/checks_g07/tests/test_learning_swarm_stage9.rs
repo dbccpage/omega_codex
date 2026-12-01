@@ -553,11 +553,11 @@ fn checked_arithmetic_and_domain_refusal_receipts() {
 #[test]
 fn stage9_source_hygiene_zero_banned_words_zero_floats_pure_lf() {
     let root = worktree_root();
-    let lib_path = root.join("code/rust/spine/information/learning_swarm_stage9.rs");
+    let lib_path = root.join("code/rust/math/information_theory/information/learning_swarm_stage9.rs");
     let g07_path = root.join("code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs");
     let g09_path =
         root.join("code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs");
-    let info_rs = root.join("code/rust/spine/information.rs");
+    let info_rs = root.join("code/rust/math/information_theory/information.rs");
     let g07_toml = root.join("code/rust/checks/checks_g07/Cargo.toml");
 
     // 1. LF and no UTF-8 BOM across all 5 Stage 9 deliverables

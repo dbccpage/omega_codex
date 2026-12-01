@@ -19,7 +19,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -29,7 +29,7 @@
     {
       "content_sha256": "9099e2257db50ca2bbfd6b281b96779755d5b113c247267e9388c4b4d12a9807",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/engine_prefix_simulation.rs",
+      "path": "code/rust/math/information_theory/succession/engine_prefix_simulation.rs",
       "role": "rust_implementation"
     },
     {
@@ -74,7 +74,7 @@
     "N30",
     "RT-04"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "At both plain genesis readings the E1/HALT declaration is initial in the run-prefix preorder on all 144 declarations for each supplied stake and responder host. The Rust census finds minEngineE1 among those 144, with continuation neither growth nor switch, and for both separated bits demand at genesis mode false fails, so the only prefix is the empty trace and reflexivity is the identity on those 144; that census does not list every host's event traces and does not check simulation_trans on every triple.",
   "statement_sha256": "5c3273cf2f3633a8a8494f0b50e34ddcfead651d2fe4823672aab7da1d515633",

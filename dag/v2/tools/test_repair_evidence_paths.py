@@ -195,6 +195,14 @@ def test_corrupted_prepared_payload_refuses_before_retry_changes_live_files(tmp_
     assert {path: (tmp_path / path).read_bytes() if (tmp_path / path).is_file() else None for path in live} == live
 
 
+def test_file_relocation_can_end_in_a_moved_directory():
+    from dag.v2.tools.repair_evidence_paths import current_path
+
+    moves = {"old.rs": "code/rust/spine/t.rs", "code/rust/spine/": "code/rust/math/information_theory/"}
+    assert current_path("old.rs", moves) == "code/rust/math/information_theory/t.rs"
+    assert current_path("code/rust/spine_extra/t.rs", moves) == "code/rust/spine_extra/t.rs"
+
+
 def test_relocation_chain_reaches_current_path():
     moves = {"code/rust/old.rs": "code/rust/intermediate.rs", "code/rust/intermediate.rs": "code/rust/current.rs"}
     assert current_path("code/rust/old.rs", moves) == "code/rust/current.rs"
@@ -304,6 +312,8 @@ def test_receipt_replacement_requires_old_bytes_and_clean_complete_execution(tmp
     ("target", "identity or review status differs"),
     ("duplicate", "Duplicate raw source binding"),
     ("extra_slot", "missing historical entries"),
+    ("duplicate_edition", "Duplicate raw source binding"),
+    ("later_edition", None),
     ("missing_record", "Missing unique receipt replacement"),
 ])
 def test_raw_source_binding_transition(tmp_path, change, error):
@@ -354,6 +364,12 @@ def test_raw_source_binding_transition(tmp_path, change, error):
             "authority_effect": "None", "preserved_gate_status": "LEGACY_UNATTESTED",
             "sources": [source],
         })
+    first = tmp_path / repair.SOURCE_UPDATES
+    second = first.with_name("raw_source_binding_updates_v2.json")
+    if change == "duplicate_edition":
+        second.write_bytes(first.read_bytes())
+    elif change == "later_edition":
+        first.rename(second)
     if error:
         with pytest.raises(ValueError, match=error):
             repair.check(tmp_path)

@@ -1219,7 +1219,7 @@ mod tests {
             assert_eq!(try_resolve_runner(&root, &file).unwrap(), Some(expected), "{file}");
         }
         for file in [
-            "code/rust/spine/information/local_observation.rs",
+            "code/rust/math/information_theory/information/local_observation.rs",
             "code/rust/checks/checks_g03/validate.rs",
             "code/rust/tests/spine/unregistered.rs",
         ] {

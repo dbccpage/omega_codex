@@ -22,7 +22,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -32,7 +32,7 @@
     {
       "content_sha256": "7560f4063fa14aa4bffed97ae41b47f517e8416dd58a71c62ebd2a31d8e2453d",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/orbit_edit_clock.rs",
+      "path": "code/rust/math/information_theory/succession/orbit_edit_clock.rs",
       "role": "rust_implementation"
     },
     {
@@ -77,7 +77,7 @@
     "OQ-07",
     "RT-11"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Starting with an empty occurrence inventory, the minimum number of single-coordinate edits is the sum of the target counts. This independent clock prices the two separating cycles at two and three and fixes each positive orbit weight at one in these units. The Rust census checks the thirteen profiles of length 0, 1, or 2 with entries in {0, 1, 2}, where the increment path from the zero list has one edit per added occurrence, ends at the profile, and has length equal to the sum, a same-length search with entries in {0, 1, 2, 3} through depth equal to the sum first meets the profile at that depth, every one-step edit changes the sum by +1 or by -1, one add from [0,0] followed by the matching remove returns in 2 steps and is longer than the zero-length stay, and a = 3 - 2 = 1 with b = 2 - a = 1, together with a path of length 2 from [0,0] to [1,1] and a path of length 3 from [0,0] to [2,1], while a length of 3 is not a row, an entry of 3 is not a target row, an entry of 4 is not a search state, an entry of 2 is a count rather than a second price, and the census does not claim every profile or every integer price outside this arithmetic.",
   "statement_sha256": "19cdcf50ecbdbcc2b4d4e39be6dc15e11c6c791b77093650597052bb58375703",

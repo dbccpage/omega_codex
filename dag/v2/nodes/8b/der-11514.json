@@ -124,7 +124,7 @@
     {
       "content_sha256": "8c7f5512fa50fce973caaee6bd1bf8ac455ca2fdd78918e21ae901ad7efa77cd",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/phase_kernels/classical_branch_residual.rs",
+      "path": "code/rust/math/information_theory/information/phase_kernels/classical_branch_residual.rs",
       "role": "rust_implementation"
     },
     {
@@ -161,7 +161,7 @@
     "N20",
     "N23"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/PhaseKernels/ClassicalBranchResidual.lean, discharges OWE-3012 through OWE-3018 over differential Q(i)-algebras QiDiffAlg R n and inhabited formal power series SeriesQi: establishes the exact coupled Madelung identity without dropped terms, exact single-branch Schrodinger satisfaction under H = 0 and C = 0 iff Delta a = 0, exact Q-modified HJ balance H + Q = 0, plane-wave zero Bohmian curvature, and the formal Gaussian-at-rest series gaussSeries sigma satisfying H = 0 and C = 0 while leaving origin residual ratio -hbar^2 / (4 m sigma^2) != 0 (series_gaussian_rest_origin_ratio). Continuum PDE convergence remains outside scope.",
   "statement_sha256": "816e2add1bc6e8c997b0a4a115aa7163e6217d7b5173758adc91970c8f0b8a01",

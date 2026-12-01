@@ -70,7 +70,7 @@
       "target": "test:test_two_relation_change_cost_mutations"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -80,7 +80,7 @@
     {
       "content_sha256": "bdbe15f00a6bb470deaea845bfde16e39ed4479c5464f839803e9197fe37f2e2",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/change_cost.rs",
+      "path": "code/rust/math/information_theory/information/change_cost.rs",
       "role": "rust_implementation"
     },
     {
@@ -127,7 +127,7 @@
     "N27",
     "N28"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/TwoRelationChangeCost.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Ninth/{State,Step,Cost,Reach}.lean with the additivity shape of lean4/Eighth/{Cost,Reach}.lean; operational specification, built on the PairExcessCost carrier of atom lists with the sum reading of identification): states that a sequence of additions raises the size by its length and a sequence of changes is additions only exactly when it does (addReach_size, addReach_iff_size), that every change flips the parity of the size (step_parity, reach_parity), that the fewest changes (task: reach the well-formed state g itself from the empty state; class: every finite sequence of the four changes; cost: number of changes) is size g, attained by additions only, and every sequence of that length is additions only (fewest_changes_size, shortest_attained_by_additions, shortest_are_additions), that the states reachable from the empty state are exactly the well-formed ones (result_iff), that the fewest changes equals the fewest changes to the q-part in the single-relation system plus the atoms of the other relation while the two single-relation minima add up to the two-relation minimum plus the number of terms (part_fewest_changes, part_minimum_same_with_and_without_restriction, cost_adds_up, cost_not_sum_of_parts), the part minimum being the same with and without the restriction of added atoms to relation q, and that reaching a state from a state is decided by having a term or starting empty, also for the single-relation part (reach_exact_iff, reach_decided_by_part; the hypothesis that every atom of the target satisfies the restriction is needed). Negative fixtures: an atom between absent terms is not reached, the one-term state costs 1 against parts 1 and 1, a length-3 sequence to the one-term state is not additions only, the state with 0r0 and 0s0 added costs 3 to reach itself and 1 to reach its result, an atom of the other relation is not a single-relation change, and the reachability criterion fails without its hypothesis on the target atoms (nonwf_not_a_result, one_term_costs_not_sum, non_shortest_uses_removal, exact_vs_result, restricted_step_class_is_smaller, reach_exact_needs_hp). Differences from the source: list carrier with exact list equality instead of multiplicity functions over a Finset, no well-formedness hypothesis for parity, the seventh seed on a part realised as a restricted change system, additivity stated for minima of sequences. OPEN/OWED: the eighth seed with two given names (costA8_eq, reach8_iff_r) and the relation exchange symmetry are not carried.",
   "statement_sha256": "c7d6faffcbffecd131c258510f1270189ba849006c16ed4e45b8f98aecc77070",

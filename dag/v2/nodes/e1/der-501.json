@@ -63,7 +63,7 @@
       "target": "test:test_check_source_coding"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -73,7 +73,7 @@
     {
       "content_sha256": "7156db211197dec69a7aec810fa9758abaca5c6ae62f83d0da908e0b57717bbd",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/source_coding.rs",
+      "path": "code/rust/math/information_theory/information/source_coding.rs",
       "role": "rust_implementation"
     },
     {
@@ -111,7 +111,7 @@
   "research_map_refs": [
     "N09"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/SourceCoding.lean (core-only new derivation of Kraft 1949; no legacy Lean or Rust is reconstructed, anomalon@cdbd787a9f011d6e3391db12a04d3c9e5436e8a5 omega_finite_probability and TFQM@e45ed2e133920aa3790af8c5e072ee9829898490 finite_probability carry no Kraft sum; layer structural obstruction and operational specification, no physical reading): a code is a list of Bool words, PrefixFree when no codeword is a prefix of a codeword at another position (the singleton [[]] is prefix-free, and by prefixFree_nil_mem it is the only prefix-free code containing the empty word); kraftL L ls is the sum of 2^(L - l) and kraftSum L C that of the codeword lengths. Kraft: a prefix-free code with lengths at most L has kraftSum L C <= 2^L (kraft), by splitting on the first bit (branch, mem_branch, prefixFree_branch, prefixFree_nil_mem, kraftSum_split) and induction on L. Converse: labelled lengths at most L with Kraft sum at most 2^L are, up to the order of the list, the lengths of the prefix-free code kraftCode L, which sorts by length (isort, ins_perm, isort_perm, ins_sorted, isort_sorted) and hands out consecutive blocks as big-endian words built from toBits of Computation.BinaryCoding (canon, canon_spec, kraft_converse; block nesting start_of_prefix from ofBits_append, bval_append, bval_lt, bval_word, word_length); both directions on length vectors in kraft_iff; the Kraft sum is order-independent (lsum_perm, kraftL_perm, kraftL_cons). Lossless: over a prefix-free code without the empty word a concatenation of codewords determines the sequence (prefixFree_eq, prefix_decode_unique); the hypothesis that no codeword is empty is needed for arbitrary-length streams, since over [[]] one and two empty codewords both concatenate to the empty string, and for [[]] only a single-shot reading with an externally known symbol count remains (not a Lean statement). Decided fixture: the code 0, 10, 11 is prefix-free with Kraft sum exactly 2^2 (fixture_code_prefix_free). Comparison class is prefix-free codes over two marks; McMillan's extension to uniquely decodable codes is not derived.",
   "statement_sha256": "e003419c1d8eae66b14e1bdb643e05e529bdf78ff3cef0f84f75bd97a5f02d8a",

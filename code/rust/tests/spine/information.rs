@@ -1,4 +1,4 @@
-//! Kernel test target for spine rung module `src/spine/information/`: compiles each mirror file again
+//! Kernel test target for spine rung module `math/information_theory/information/`: compiles each mirror file again
 //! inside this test crate so its unit tests run as the [[test]] target `spine_information`, which
 //! DAG nodes can name in `artifacts.rust_checks`. Finite checks on bounded instances, not proofs;
 //! each file's own header states its DAG ids, Lean statements and bounds.
@@ -7,9 +7,9 @@
 
 // Crate-root names that some mirror files reach through `crate::`.
 pub use omega_codex_kernels::{gcd_u128, ExactRat};
-pub use omega_codex_kernels::spine;
+pub use omega_codex_kernels::information_theory as spine;
 
-#[path = "../../spine/information"]
+#[path = "../../math/information_theory/information"]
 mod information {
 pub mod probe_acquisition;
 pub mod binary_coding;
@@ -41,82 +41,82 @@ pub mod window_capacity;
 pub mod lggr_five_trace;
 }
 
-#[path = "../../spine/information/lggr_kernel_composition.rs"]
+#[path = "../../math/information_theory/information/lggr_kernel_composition.rs"]
 mod lggr_kernel_composition;
 
-#[path = "../../spine/information/lggr_evaluator_residual.rs"]
+#[path = "../../math/information_theory/information/lggr_evaluator_residual.rs"]
 mod lggr_evaluator_residual;
 
-#[path = "../../spine/information/lggr_full_residual.rs"]
+#[path = "../../math/information_theory/information/lggr_full_residual.rs"]
 mod lggr_full_residual;
 
-#[path = "../../spine/information/lggr_cancellation.rs"]
+#[path = "../../math/information_theory/information/lggr_cancellation.rs"]
 mod lggr_cancellation;
 
-#[path = "../../spine/information/lggr_metric_definitions.rs"]
+#[path = "../../math/information_theory/information/lggr_metric_definitions.rs"]
 mod lggr_metric_definitions;
 
-#[path = "../../spine/information/lggr_count_gap.rs"]
+#[path = "../../math/information_theory/information/lggr_count_gap.rs"]
 mod lggr_count_gap;
 
-#[path = "../../spine/information/lggr_local_dashboard.rs"]
+#[path = "../../math/information_theory/information/lggr_local_dashboard.rs"]
 mod lggr_local_dashboard;
 
-#[path = "../../spine/information/lggr_local_quotient.rs"]
+#[path = "../../math/information_theory/information/lggr_local_quotient.rs"]
 mod lggr_local_quotient;
 
-#[path = "../../spine/information/lggr_normal_forms.rs"]
+#[path = "../../math/information_theory/information/lggr_normal_forms.rs"]
 mod lggr_normal_forms;
 
-#[path = "../../spine/information/lggr_zero_gate.rs"]
+#[path = "../../math/information_theory/information/lggr_zero_gate.rs"]
 mod lggr_zero_gate;
 
-#[path = "../../spine/information/lggr_decomposition.rs"]
+#[path = "../../math/information_theory/information/lggr_decomposition.rs"]
 mod lggr_decomposition;
 
-#[path = "../../spine/information/lggr_signed_balance.rs"]
+#[path = "../../math/information_theory/information/lggr_signed_balance.rs"]
 mod lggr_signed_balance;
 
-#[path = "../../spine/information/lggr_two_rate_dashboard.rs"]
+#[path = "../../math/information_theory/information/lggr_two_rate_dashboard.rs"]
 mod lggr_two_rate_dashboard;
 
-#[path = "../../spine/information/lggr_defect_moments.rs"]
+#[path = "../../math/information_theory/information/lggr_defect_moments.rs"]
 mod lggr_defect_moments;
 
-#[path = "../../spine/information/lggr_ngd_exposure.rs"]
+#[path = "../../math/information_theory/information/lggr_ngd_exposure.rs"]
 mod lggr_ngd_exposure;
 
-#[path = "../../spine/information/lggr_diagnostic_quotient.rs"]
+#[path = "../../math/information_theory/information/lggr_diagnostic_quotient.rs"]
 mod lggr_diagnostic_quotient;
 
-#[path = "../../spine/information/lggr_packet_insufficiency.rs"]
+#[path = "../../math/information_theory/information/lggr_packet_insufficiency.rs"]
 mod lggr_packet_insufficiency;
 
-#[path = "../../spine/information/lggr_one_bit_reconstruction.rs"]
+#[path = "../../math/information_theory/information/lggr_one_bit_reconstruction.rs"]
 mod lggr_one_bit_reconstruction;
 
-#[path = "../../spine/information/lggr_defect_kind.rs"]
+#[path = "../../math/information_theory/information/lggr_defect_kind.rs"]
 mod lggr_defect_kind;
 
-#[path = "../../spine/information/lggr_bool_key.rs"]
+#[path = "../../math/information_theory/information/lggr_bool_key.rs"]
 mod lggr_bool_key;
 
-#[path = "../../spine/information/lggr_carrier_kernel.rs"]
+#[path = "../../math/information_theory/information/lggr_carrier_kernel.rs"]
 mod lggr_carrier_kernel;
 
-#[path = "../../spine/information/lggr_global_failure.rs"]
+#[path = "../../math/information_theory/information/lggr_global_failure.rs"]
 mod lggr_global_failure;
 
-#[path = "../../spine/information/ordered_field_calculus.rs"]
+#[path = "../../math/information_theory/information/ordered_field_calculus.rs"]
 mod ordered_field_calculus;
 
-#[path = "../../spine/information/cech_to_holonomy_bridge.rs"]
+#[path = "../../math/information_theory/information/cech_to_holonomy_bridge.rs"]
 mod cech_to_holonomy_bridge;
 
-#[path = "../../spine/information/dyadic_encounter_handover.rs"]
+#[path = "../../math/information_theory/information/dyadic_encounter_handover.rs"]
 mod dyadic_encounter_handover;
 
-#[path = "../../spine/information/regge_renormalization_gate.rs"]
+#[path = "../../math/information_theory/information/regge_renormalization_gate.rs"]
 mod regge_renormalization_gate;
 
 mod universal_retention;

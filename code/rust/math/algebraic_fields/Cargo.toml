@@ -11,7 +11,7 @@ path = "lib.rs"
 [dependencies]
 blake3 = "1.5"
 engine_number_theory = { path = "../number_theory" }
-linear_algebra = { path = "../math/linear_algebra" }
+linear_algebra = { path = "../linear_algebra" }
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-integer = "0.1"
@@ -22,4 +22,4 @@ serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
 thiserror = "2"
 
 [build-dependencies]
-governance = { path = "../governance" }
+governance = { path = "../../governance" }

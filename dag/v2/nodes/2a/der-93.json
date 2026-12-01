@@ -43,7 +43,7 @@
       "target": "test:test_admission_acyclicity_mutations"
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -53,7 +53,7 @@
     {
       "content_sha256": "ef3892e88f802948391df9d030c07a047a86a393149caa0b6fe5e1f80b953c05",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/regime4_no_return.rs",
+      "path": "code/rust/math/information_theory/succession/regime4_no_return.rs",
       "role": "rust_implementation"
     },
     {
@@ -92,7 +92,7 @@
   "research_map_refs": [
     "N18"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/AdmissionAcyclicity.lean, states that every accepted Omega Item4 (newDatum/newForm/newInst) and every accepted applyDelta4 trace either returns Regime4 unchanged or strictly raises regime4Measure (applyItem4_keep_or_grow, applyDelta4_keep_or_grow); accepted traces r -> s -> r force s = r and every prefix of a returning trace ends at r (applyDelta4_cycle_eq, applyDelta4_return_prefix_fixed); proper admission steps admit no PlusStep return via InternalMetatheory.strict_measure_no_return (properStep4_measure_lt, properStep4_no_return); accepted traces never remove an instance (applyItem4_retains_instance, applyDelta4_retains_instance), so no trace maps U0_4 to U1_4 (no_admission_reversal4); no left-invertible encode a -> Regime4 carries a two-cycle a -> b -> a between distinct points into accepted traces (no_encoded_two_cycle); negative fixture: re-admitting a present instance is the identity (newInst_present_identity, repeated_newInst_fixture). Three-move analogue of the legacy six-event sealed theorem, not a port: Omega Regime4 has no rule store and Item4 no supply event. Source: 19L57G1@217130a (research/g012_typed_translation/lean/NativeAdmission.lean, research/native_bridge/lean/ResearchNativeBridge/Admission.lean, research/local_reuse/lean/LocalReuse.lean).",
   "statement_sha256": "6423a85232d49324b20696768849920f92df193d986725c30de638125a4c0b78",
