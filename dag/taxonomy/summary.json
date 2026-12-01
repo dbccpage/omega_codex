@@ -24,7 +24,7 @@
     "atlas-archive/direct-reference": 35,
     "atlas-archive/no-direct-reference": 8308,
     "derivations/direct-reference": 2225,
-    "derivations/no-direct-reference": 9043,
+    "derivations/no-direct-reference": 9046,
     "education/direct-reference": 60,
     "education/no-direct-reference": 2588,
     "experiments/direct-reference": 11,
@@ -33,7 +33,7 @@
     "lean/no-direct-reference": 2536,
     "normal-forms/no-direct-reference": 369,
     "rust/direct-reference": 1157,
-    "rust/no-direct-reference": 4678
+    "rust/no-direct-reference": 4679
   },
   "embedded_source_stage_context": {
     "tfqm": 609

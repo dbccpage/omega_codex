@@ -85,11 +85,11 @@
       ]
     },
     {
-      "bound_sha256": "22baacdc5cc7860eb9eb6eb623ea28e1b66be4b3959a5338bb0401778607fbb4",
+      "bound_sha256": "b38d3a9d4f557927e99d8669d2cb53a4eea3644cf184c239d6a5e6738a536524",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v5/test_f2_fundamental_calculus.json",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v6/test_f2_fundamental_calculus.json",
       "role": "rust_check",
       "target": "test:test_f2_fundamental_calculus"
     },
@@ -130,7 +130,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/F2/FundamentalCalculus.lean (imports the interval domain of DER-9127; over the supplied decidably linearly ordered field interface). Finite identities without completeness: sums over partitions telescope and are additive under concatenation and refinement (telescope, weighted_telescope, sum_append, sum_increment, sum_sub, sum_width, finite_ftc, refinement_prepend, common_refinement, fine_mono, fine_mesh, fine_append, fine_two, partition_le), and a linear control bounds the gap between a Riemann-type sum and the increment by the mesh (linear_sum_bound, refinement_error, partition_comparison, finite_error_bound, curvature_bound, finite_mesh_error, sum_bound, mag_triangle). With completion and a fine schedule supplied as explicit data, sequence limits are unique and additive (seq_unique, seq_add, seq_closed_bound, sums_cauchy, sum_limit_sequence, sequence_sum_limit), accumulation is independent of the schedule, additive and bounded by its reference (accumulation_sequence, accumulation_limit, accumulation_independent, accumulation_additive, accumulation_reference_bound), and both FTC directions hold: the accumulated derivative is the increment (primitive_sum_limit, integrate_derivative) and the derivative of an accumulation is the integrand at interior points (differentiate_accumulation, interior_extension_derivative, controlled_derivative, quotient_error_bound, primitive_forward, primitive_difference, primitive_control, variation_interval, controlled_variation, ftc_local_linear). Controls and refusals: affine, square, peak and bowl curves have explicit remainders and controls (affine_remainder, affine_control, square_remainder, remainder_sub, peak_remainder, bowl_remainder, square_control, peak_control, bowl_control, peak_and_bowl_at_midpoint); a positive constant is not small (positive_constant_not_small, modulus_small_positive, comparison_small, width_le_one); a jump agrees on coarse cells but has opposite one-sided slopes, no derivative and no vanishing control (jump_aligned_and_coarse, jump_opposite_slopes, jump_no_derivative, jump_no_vanishing_control). Helpers: shared_right_sub, shared_left_sub, sub_mono, exchange_subs, increment_flat, linear_defect, remainder_cancels_defect. No real host is constructed and the real-valued F2 import is not completed (OWE-204).",
   "statement_sha256": "bfd7fc2b997735ed708c8d1ce2e48c9bdbe2861845c018f3d60bfc7549c3a1b6",

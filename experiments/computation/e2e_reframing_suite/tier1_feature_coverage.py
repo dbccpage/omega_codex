@@ -545,12 +545,12 @@ def _t1_fi05_04(ctx: E2EContext) -> dict[str, Any]:
 
 
 def _t1_fi05_05(ctx: E2EContext) -> dict[str, Any]:
-    spine_mod = ctx.repo_root.joinpath("code", "rust", "spine", "mod.rs").read_text(encoding="utf-8")
-    spine_rs = ctx.repo_root.joinpath("code", "rust", "spine", "signed_tensor_crossing.rs")
+    spine_mod = ctx.repo_root.joinpath("code", "rust", "math", "information_theory", "mod.rs").read_text(encoding="utf-8")
+    spine_rs = ctx.repo_root.joinpath("code", "rust", "math", "information_theory", "signed_tensor_crossing.rs")
     test_rs = ctx.repo_root.joinpath(
         "code", "rust", "checks", "checks_g07", "tests", "test_signed_tensor_crossing.rs"
     )
-    require("signed_tensor_crossing" in spine_mod, "spine/mod.rs must expose signed_tensor_crossing")
+    require("signed_tensor_crossing" in spine_mod, "information_theory/mod.rs must expose signed_tensor_crossing")
     require(spine_rs.exists() and test_rs.exists(), "Rust kernel and integration test files exist")
     res = _t1_fi04_05(ctx)
     return {"rust_passed": res["cargo_exit"] == 0}
@@ -857,7 +857,7 @@ def _t1_fi09_05(ctx: E2EContext) -> dict[str, Any]:
     lean_txt = ctx.repo_root.joinpath("lean4", "Computation", "SignedTensorCrossing.lean").read_text(
         encoding="utf-8"
     )
-    rust_txt = ctx.repo_root.joinpath("code", "rust", "spine", "signed_tensor_crossing.rs").read_text(
+    rust_txt = ctx.repo_root.joinpath("code", "rust", "math", "information_theory", "signed_tensor_crossing.rs").read_text(
         encoding="utf-8"
     )
     require(

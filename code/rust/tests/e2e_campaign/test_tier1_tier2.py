@@ -2215,12 +2215,12 @@ class Tier2Tests(unittest.TestCase):
         reasonless = []
         forbidden_areas = (
             "core/kernel",
-            "higher_category_theory",
-            "category_theory",
+            "math/higher_category_theory",
+            "math/category_theory",
             "sciences/physics/quantum_physics/electrodynamics",
-            "holonomy",
+            "math/holonomy",
             "math/finite_probability",
-            "algebraic_fields",
+            "math/algebraic_fields",
         )
         forbidden_hits = []
         for rel, lineno, raw_attr, fn_name in hits:

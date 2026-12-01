@@ -328,7 +328,7 @@ class TestMigrateV1ToV2(unittest.TestCase):
         self.assertEqual(checks, [loc for loc in shard["artifacts"] if loc["kind"] == "rust_check"])
         for loc in checks:
             self.assertEqual(loc["bound_sha256"], mig.sha256_bytes((root / loc["file"]).read_bytes()))
-        module = "code/rust/spine/information/local_observation.rs"
+        module = "code/rust/math/information_theory/information/local_observation.rs"
         self.assertEqual(mig.resolve_rust_crate_target(module, manifest_cache, root), ("workspace", "file:local_observation"))
 
     def test_live_migrated_v2_store_integrity(self) -> None:
