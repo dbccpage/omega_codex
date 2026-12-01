@@ -88,6 +88,11 @@ def check_lake_roots(package: Path, manifest: dict) -> None:
         if len(libs) != 1 or target not in lake["defaultTargets"]:
             raise ValueError(f"Expected one default Lean library named {target}")
         lib = libs[0]
+        facets = lib.get("defaultFacets", ["leanArts"])
+        if isinstance(facets, str):
+            facets = [facets]
+        if "leanArts" not in facets:
+            raise ValueError(f"{target} defaultFacets must include leanArts")
         needed = {Path(name).stem for name in filenames}
         declared = set(lib.get("roots", [target]))
         missing = sorted(needed - declared)
@@ -105,6 +110,8 @@ def check_lake_roots(package: Path, manifest: dict) -> None:
 
 def review_references(value, location="$", field=""):
     """Collect graph citations even when their contents are malformed."""
+    if field == "reviewed_v1_incoming" and (not isinstance(value, dict) or "source" not in value):
+        raise ValueError(f"Missing required review reference at {location}.source")
     citation_lists = {"prior_checks", "finite_controls", "component_evidence", "external_theorems"}
     if field in citation_lists or field == "review_evidence":
         if field == "review_evidence" and isinstance(value, str):

@@ -26,6 +26,33 @@ class CosmosAuditTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, "SpineReplays.*RegimeAndColon"):
                         check_lake_roots(package, self.manifest)
 
+    def test_default_libraries_build_lean_artifacts(self):
+        config = (PACKAGE / "lakefile.toml").read_text(encoding="utf-8")
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp)
+            for target in ("CosmosCheckpoint", "SpineReplays"):
+                name = f'name = "{target}"'
+                for facets in ("[]", '["leanArts"]'):
+                    with self.subTest(target=target, facets=facets):
+                        (package / "lakefile.toml").write_text(
+                            config.replace(name, name + "\ndefaultFacets = " + facets), encoding="utf-8"
+                        )
+                        if facets == "[]":
+                            with self.assertRaisesRegex(ValueError, f"{target}.*leanArts"):
+                                check_lake_roots(package, self.manifest)
+                        else:
+                            check_lake_roots(package, self.manifest)
+
+    def test_incoming_review_requires_its_source_member(self):
+        graph = json.loads(self.graph_path.read_bytes())
+        incoming = graph["nodes"][12]["reviewed_v1_incoming"]
+        source = incoming.pop("source")
+        for malformed in (incoming, {**incoming, "sourc": source}, [source], None):
+            with self.subTest(malformed=malformed):
+                graph["nodes"][12]["reviewed_v1_incoming"] = malformed
+                with self.assertRaisesRegex(ValueError, r"nodes\[12\]\.reviewed_v1_incoming\.source"):
+                    check_review_inputs(self.graph_path.parent, graph)
+
     def test_malformed_citation_reports_its_slot(self):
         graph = json.loads(self.graph_path.read_bytes())
         refs = graph["bridges"]["F2|D4|bridge_owed"]["prior_checks"]
