@@ -48,7 +48,7 @@
     {
       "content_sha256": "749c1ede311af7ebabf5b99c9679540b66b56275aa21d6f560fb371c8c9611f5",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/quantum_stage6.rs",
+      "path": "code/rust/math/information_theory/information/quantum_stage6.rs",
       "role": "rust_implementation"
     },
     {
@@ -83,7 +83,7 @@
     "N28",
     "RT-04"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/ClassicalZeroClassRetract.lean (formal distinction and algebraic cochain decomposition over Bool xor systems; imports WitnessedDifference.CechContextCohomology and WitnessedDifference.LocalGlobalObstructionSchema; dependencies within propext and Quot.sound): defines ClassicalRetraction sys supplying an xor-linear coboundary projector retractTarget R t := sys.d0Mod2 (R.sectionOf t) and residual contextualDefect R t := retractTarget R t ^^ t, establishing retractTarget_xor, retractTarget_zero, retractTarget_idem, retractTarget_glues, classZ2_retractTarget_zero, retractTarget_eq_self_iff_class_zero (retractTarget R t = t <-> classZ2 sys t = zeroClassZ2 sys), classZ2_contextualDefect_eq, contextualDefect_nonzero_iff_contextual, and retractTarget_eq_self_iff_globalExists; and instantiates mpRetraction, ghzRetraction, and speckerRetraction (mpRetraction_defect_and_control, ghzRetraction_defect_and_control, speckerRetraction_single_context_defect). Integer-only F_2 RREF right-inverse replay verifies idempotence, xor-linearity, and retract(t) = t <-> class = 0 across all 64 Mermin-Peres targets (32 classical fixed vs 32 contextual at defect weight 1), 16 GHZ targets (8 classical vs 8 contextual at weight 1), 8 Specker targets (4 classical vs 4 contextual at weight 1), 16 4-cycle targets (8 + 8), and 8 3-path targets (8 + 0).",
   "statement_sha256": "c7be0408ffa8a15fad3c51de2cf7a51a57a2c569fbad4384167afeb700615794",

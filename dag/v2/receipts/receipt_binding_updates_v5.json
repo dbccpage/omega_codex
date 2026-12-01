@@ -1,0 +1,43 @@
+{
+  "schema_version": "omega_codex.receipt_binding_updates/1",
+  "authority_effect": "None",
+  "source_revision": "6220b970b23aea42dbfe83d768084a74b8aed073",
+  "updates": [
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v6/test_f2_fundamental_calculus.json",
+      "current_receipt_sha256": "b38d3a9d4f557927e99d8669d2cb53a4eea3644cf184c239d6a5e6738a536524",
+      "execution_revision": "6220b970b23aea42dbfe83d768084a74b8aed073",
+      "node_id": "DER-9702",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_fundamental_calculus.json",
+      "previous_receipt_sha256": "154711fc0a6175ebcf97902050e09905065a066ba852f7c4bb3c3b33518f133a",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v5/test_f2_fundamental_calculus.json",
+      "superseded_receipt_sha256": "22baacdc5cc7860eb9eb6eb623ea28e1b66be4b3959a5338bb0401778607fbb4",
+      "reason": "Execute the F2 target with the relocated information theory sources and current Cargo inputs."
+    },
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v6/test_f2_dyadic_schedules.json",
+      "current_receipt_sha256": "c6be8b884c05616bf67b7101d4701841d194462f5f9239f7cedcf2edef5119ff",
+      "execution_revision": "6220b970b23aea42dbfe83d768084a74b8aed073",
+      "node_id": "DER-9703",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_dyadic_schedules.json",
+      "previous_receipt_sha256": "8e40ada276c5532aeb7391161b5aba9eebb65e2fd54d50a52057d20ca2e23e50",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v5/test_f2_dyadic_schedules.json",
+      "superseded_receipt_sha256": "1f59f93083db0857d06acb6b361b058ed26fda8fcf87ce73f1324b1c139896e9",
+      "reason": "Execute the F2 target with the relocated information theory sources and current Cargo inputs."
+    },
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v6/test_f2_score_bounds.json",
+      "current_receipt_sha256": "5befc9e8b8a5750bf85b5036d3e89b555143da5ca1d3ada0042c14acca964e5c",
+      "execution_revision": "6220b970b23aea42dbfe83d768084a74b8aed073",
+      "node_id": "DER-9705",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_score_bounds.json",
+      "previous_receipt_sha256": "cafd4ca4822666f196bf32c37173052abe8a89bbcb0cb3edb5e5e071615e2b67",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v5/test_f2_score_bounds.json",
+      "superseded_receipt_sha256": "a6e1e805bfcb0be728fe81218327967533db1c8d0311fb69262996fee5e0be43",
+      "reason": "Execute the F2 target with the relocated information theory sources and current Cargo inputs."
+    }
+  ]
+}

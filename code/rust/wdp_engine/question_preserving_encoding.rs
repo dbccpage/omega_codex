@@ -37,8 +37,8 @@ pub fn compiled_source_sha256() -> BTreeMap<&'static str, String> {
             )),
         ),
         (
-            "code/rust/category_theory/finite_report_query.rs",
-            include_bytes!("../category_theory/finite_report_query.rs"),
+            "code/rust/math/category_theory/finite_report_query.rs",
+            include_bytes!("../math/category_theory/finite_report_query.rs"),
         ),
         (
             "code/rust/functional/gamma2.rs",

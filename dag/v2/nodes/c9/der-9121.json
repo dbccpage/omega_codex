@@ -41,7 +41,7 @@
       ]
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -68,7 +68,7 @@
     {
       "content_sha256": "df8bdfcf0596f3386877bff24c6d4676ac34a8ed16da32cd84857e2be9837bdf",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/lggr_carrier_kernel.rs",
+      "path": "code/rust/math/information_theory/information/lggr_carrier_kernel.rs",
       "role": "rust_implementation"
     },
     {
@@ -119,7 +119,7 @@
     "N32",
     "N33"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "E17: equality of two supplied carrier values is exactly the carrier-kernel zero relation and exactly equality of their quotient classes. The source carrierKernelPD, induced evaluator, two source proof texts and both published root/compatibility declarations are preserved unchanged. Existing Omega classOf_eq_iff_zeroRel, unary factor/uniqueness and quotient-subsingleton results support actual mutually inverse source/Omega quotient maps, faithful realized carrier keys and induced Boolean readout factors. Empty carriers have no quotient elements; a constant carrier has a subsingleton quotient, without assuming its codomain is realized or the projection is surjective. Twenty-six active declarations: thirteen axiom-free, eight with Quot.sound only and five with propext plus Quot.sound. Rust and actual Lean compare all 499 projections for domain/codomain sizes 0..4, 6,694 ordered pairs and 6,559 Boolean evaluators. Rust additionally checks three eight-point boundary maps and 768 evaluators. The exact legacy Python fixture is retained in Rust; noncolliding pairs, malformed maps, invalid classes and non-Boolean tables are refused. The alias E17_carrier_cannot_separate_witness denotes only the collision relation; verdict impossibility belongs to I1. No semantic witness classifier, evaluator adequacy or complete publication migration is inferred. Published papers remain unchanged and LGGR deletion remains disabled.",
   "statement_sha256": "02d8426c2af6461160fbbf76cac21e8c26faa34e637f4f939a9a53bab676f53c",

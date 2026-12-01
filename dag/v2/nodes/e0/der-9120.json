@@ -34,7 +34,7 @@
       ]
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -61,7 +61,7 @@
     {
       "content_sha256": "6fd8736506cae6c605753106515f0b7f035c500d52e664cb6b85c0f25ec54816",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/lggr_bool_key.rs",
+      "path": "code/rust/math/information_theory/information/lggr_bool_key.rs",
       "role": "rust_implementation"
     },
     {
@@ -109,7 +109,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "E16: no Boolean key exactly represents diagnostic equivalence on the eight supplied-verdict traces. All three source leaf statements and the published root are retained; one leaf proof term and the root are reused unchanged after LF normalization, and two leaf proofs are constructively adapted with originals replayed separately. Existing Omega no-Bool, no-Fin-3 and exact-Fin-4 results transfer across the source/target equivalence. Actual diagnostic quotient functions have checked inverse laws with Fin 4, unique on representatives and compatible with the Omega quotient. The published ledger says three-class diagnostic quotient; only the claim that three distinct classes suffice to rule out Bool is valid. The actual quotient has four classes, with fibers 3,3,1,1; this discrepancy is recorded without changing the publication. Nineteen active theorems: eight axiom-free, six using propext and five using propext plus Quot.sound. Rust enumerates all 72,353 two-, three- and four-valued trace keys. Actual Lean checks all 256 Boolean trace keys and 353 quotient readouts, with 33 corrupted tables rejected. The cost is the number of key values for exact diagnostic equality; no physical bit, evaluator adequacy or complete publication migration claim. LGGR deletion remains disabled.",
   "statement_sha256": "91fc5604ef9907024a1272a9477b0286bc84365d070024f2b76ae2bb2777786c",

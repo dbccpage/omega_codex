@@ -42,7 +42,7 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -52,7 +52,7 @@
     {
       "content_sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/local_observation.rs",
+      "path": "code/rust/math/information_theory/information/local_observation.rs",
       "role": "rust_implementation"
     },
     {
@@ -107,7 +107,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "First separation of distinct presentations from the collapsed base exhibits an exact cost-two floor and combinatorial degeneracies. First separation requires cost 2, with exactly 6 $\\mu_1$ ties and 2 $\\mu_2$ unary minima.",
   "statement_sha256": "1f481c451a650b954d27982369fcf92760f3e6821f4c8b737d9fd676ecf99a48",

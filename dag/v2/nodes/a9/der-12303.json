@@ -44,7 +44,7 @@
     {
       "content_sha256": "e7a16178cf42be8347d0802e40f9e586043292266e4ad6f924d5a83dcf572b9c",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/mixing_classification.rs",
+      "path": "code/rust/math/information_theory/information/mixing_classification.rs",
       "role": "rust_implementation"
     },
     {
@@ -78,7 +78,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/SignMatrixMixing.lean (new core-only derivation, imports WitnessedDifference.MixingClassification, axioms within propext and Quot.sound; the N-sector follow-up to DER-12301, from a further external model run (ChatGPT GPT-6 Astra Pro), rewritten here). Under the 4 x 4 Sylvester matrix H4 every common quadratic form keeps weight at scale 4 (h4_keeps), including the anisotropic m^2 + 2n^2 (h4_anisotropic_keeps): more sectors do not force the square of the modulus. A nonnegative, zero-normalised readout kept by H4 and nonzero somewhere has scale 4, from the eight signed singleton states (h4_scale_four). Under the cyclic sum map I + S, a_j to a_j + a_{j+1} (S the cyclic shift, a permutation, which itself keeps a common sector sum at scale 1), the only nonnegative, zero-normalised, separable keeping readout is zero for N = 3 (cyclic3_only_zero) and, for a positive scale, for N = 4 via the alternating kernel state (cyclic4_only_zero). Outside sign matrices unequal weights occur: T = [[1, 2], [1, -1]] keeps q(a) + 2q(b) at scale 3 for every quadratic form (weighted_keeps). The perturbation witness of the source reads 26 at (5, 0, 0, 0) and 101 after H4 (h4_perturbation_witness). Not mechanised here and owed as OWE-10303: the general sign-matrix theorem (a nonzero readout exists iff T^T T = N I, then c = N and all sectors equal one PSD form), the odd-part elimination for H4, and H8.",
   "statement_sha256": "be7634c24e628731aecc0456c34b36e18205c833de92a4d3902fc96e93eba66c",

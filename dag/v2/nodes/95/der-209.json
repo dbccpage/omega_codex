@@ -70,7 +70,7 @@
       "target": "test:test_side_record_minimum_mutations"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -80,7 +80,7 @@
     {
       "content_sha256": "d53dd734d69e25403d947351d06acde9363442d2ad2a42e5b340930e5e45fec5",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/side_record_minimum.rs",
+      "path": "code/rust/math/information_theory/information/side_record_minimum.rs",
       "role": "rust_implementation"
     },
     {
@@ -149,7 +149,7 @@
     "N22",
     "OQ-06"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/SideRecordMinimum.lean (core-only reconstruction of CW@15df75f8c153e30a7f5902447fef7e310ed10b2d:papers/002_institutions_that_can_know/institutions_that_can_know_monograph.md section 3.2.2 Proposition 3 with code/institutional_reasoning.py minimum_fixed_side_bits and side_information_code and the 216-case test test_side_bound_exhaustive_against_assignment_search, and of PFP@8050c66900899771766f33e8f5fdd200b7dd9120:papers/pfp/012_pfp_the_minimum_theorem/paper.md section 3.A consequences; the legacy Proposition 3 is a prose proof with Python checks and its legacy Lean core carries only the separation step; layer structural obstruction and operational specification, no physical reading): on a finite list carrier X with summary C : alpha -> beta and profile s : alpha -> gamma (DecidableEq on beta and gamma), mult X C s y is the number of distinct profiles in the fibre over y and maxMult X C s is their maximum over the attained summaries. Side-record minimum, with task exact recovery of s x for every x in X from C x and a side record, comparison class every side encoder with values below 2^b (equivalently Bool strings of length exactly b) together with any Option-valued decoding table, and cost measure the side length b in bits, the cost of the shared decoding table, of the encoder specification and of C being excluded: a b-bit side record recovers the profile iff maxMult X C s <= 2^b (side_record_iff; floor side_record_lower_bound by the constructive pigeonhole count through length_le_of_cover, attainment side_record_attained by the within-fibre index sideIndex and the table tableDecoder); the bit-string form side_bits_iff transports this along the toBits/ofBits translation of Computation.BinaryCoding, whose exact letter-code width is cited, not stated again; the least b is clog2 (maxMult X C s) (clog2_le_iff, side_record_min), and one bit fewer fails when it is positive (below_min_fails). Code-count minimum, with task decoding the query Q on X, comparison class every encoding e with a total decoder dec (dec (e x) = Q x on X) and cost measure the number of distinct codes attained on X (not bit length, not runtime): every such encoding attains at least codeCount X Q codes and e := Q attains it (code_count_le_of_decoder, code_count_minimum); if Q is constant on the e-fibres of X the same floor holds through the choice-free first-match decoder decodeFin of RetentionAndRefusal (code_count_le_of_fibreConstant). Decided fixtures: the three-bit record under the sum has maxMult 3 and needs exactly 2 side bits (cube_maxMult, cube_minSideBits, cube_two_bits, cube_one_bit_fails), the sum itself needs 0 (cube_sum_zero_bits), eight total profiles are recovered with 2 bits so the bound is per fibre (cube_fibre_not_total); for all 216 summaries and questions on a three-point domain minSideBits equals an independent brute-force search over side assignments (exhaustive_216); the PFP Demo 002 witness is decoded with two codes while byte identity and the added query are not decodable (demo002_query_decoded, demo002_identity_not_decodable, demo002_added_query_not_decodable). Negative fixtures for the hypotheses: unbounded side values recover the three-bit record (cube_unbounded_side_recovers), a constant encoding attains fewer codes than the query and has no decoder (constant_encoding_undercounts), a list with a repeated entry beats the counting floor (cover_needs_ND). Differences from the source: new proof on a list carrier, which may be empty; side values as numbers below 2^b with an Option-valued table so no default profile is admitted; ceil(log2) by a bounded search; the 216 Python cases as one decided fixture; the PFP prose minimum stated as a theorem; no entropy, variable-length side records or codebook cost. Admissions: Lean core host, chosen list carrier, supplied summary and profile, DecidableEq on summary, profile and code types, fixed-length side record, shared codebook unpriced. OPEN/OWED: pricing the codebook; variable-length or probabilistic side records.",
   "statement_sha256": "06358ac04dcc740b07a0337369c9315ff7862ab1d679fe412f31fcf2924c4cd1",

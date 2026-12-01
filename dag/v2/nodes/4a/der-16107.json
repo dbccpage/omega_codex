@@ -18,7 +18,7 @@
       ]
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -28,7 +28,7 @@
     {
       "content_sha256": "c28ab83a54d5b7e5d2ac1bafcf30cfd86f18d957609e49775dc9c1a67de9cc67",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/sequential_retention.rs",
+      "path": "code/rust/math/information_theory/information/sequential_retention.rs",
       "role": "rust_implementation"
     },
     {
@@ -58,7 +58,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Across all jointly determining later reports a summary is adequate exactly when merging distinct records forces equality for every cross-fibre pair of queries. The optimal count is one per mixed fibre plus one per distinct pure query value. For a fixed report the minimum feasible palette is exactly its conflict-graph chromatic number. The Rust oracle enumerates all equality partitions on up to four states.",
   "statement_sha256": "ff7e8a57c4d8c33943ada11af4c1f02b800dd6e8c2beaf5a2cc969112940f19e",

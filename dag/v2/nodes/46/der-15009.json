@@ -80,7 +80,7 @@
     {
       "content_sha256": "95922830aa4fd9ea30a3f7a984c58835b58252b0171e22e3b2aecde05d26580a",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/finite_correspondence_gate.rs",
+      "path": "code/rust/math/information_theory/information/finite_correspondence_gate.rs",
       "role": "rust_implementation"
     },
     {
@@ -122,7 +122,7 @@
     "N30",
     "N31"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/FiniteCorrespondenceGate.lean (Wave 1 Gate 0, claim_version v1; imports Reasoning.ReportDescent, WitnessedDifference.LocalGlobalObstructionSchema, WitnessedDifference.NonabelianCurvatureShadow, WitnessedDifference.FiniteHermitianization, and BlackHoles.HappyMincut; dependencies within propext and Quot.sound): defines TranslationMap, PreservesDistinction, FactorsThrough, TranslationCollision, and SystemTranslation; establishes constructive finite descent equivalence (finite_translation_factors_iff_no_collision, translationCompleteSystem_global_iff_no_collision) and positive coarse binary obstruction transport across reasoning, Z/2 contextuality, and abelian square gauge while exposing domain-tag collisions (shared_schema_positive_and_boundary, binary_status_translation_collides_on_domain_tag); exhibits exact finite collisions refuting abelian Int/Z/2/H1Class shadow descent on curved Fin 5 and SO(4, Z) foldTurn4 commutator plaquettes and the two-generator bouquet (z5_swap_abelian_shadow_collision_refutes_descent, z5_affine_abelian_shadow_collision_refutes_descent, fold4_abelian_shadow_collision_refutes_descent, no_systemTranslation_nonabelian_to_abelian_shadow, bouquet_commutator_shadow_collision); ports the Regge-vs-HaPPY area and subdivision results from TFQM@8938928218 into Lean 4.33.0 core (happy_mincut_value_distribution_380, no_uniform_hinge_to_bond_unit_dictionary, sq_area_subdivision_defect_formula, no_fixed_background_regge_function_matches_all_subregion_cuts); and exhibits W_6 hex-star and K_5 pentatope metric/curvature/holonomy collisions under pure combinatorial graph-cut translation reggeToCutTranslation plus the reverse HaPPY fixed-background collision (regge_to_cut_hex_star_collision_refutes_descent, regge_to_cut_pentatope_collisions_refute_descent, happy_fixed_background_collision_refutes_descent, gate0_correspondence_verdict_summary). Exact integer/CheckedRat Rust replay in code/rust/src/spine/information/finite_correspondence_gate.rs audits all 14,400 S_5 x S_5 pairs (13,560 curved invisible to abelian shadows), 144 foldTurn4 pairs (96 curved invisible), 121 bouquet cochains, W_6/K_5 mincut profiles, and all 380 HaPPY boundary intervals.",
   "statement_sha256": "73e9aa5e4378e16987d0eda9141580f428df822691b84377cbd6f42c8eca2814",

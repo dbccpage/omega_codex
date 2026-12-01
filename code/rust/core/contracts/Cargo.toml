@@ -18,7 +18,7 @@ doctest = false
 [dependencies]
 syn = { version = "2.0.119", features = ["full"] }
 engine_types = { path = "../types" }
-engine_category_theory = { path = "../../category_theory" }
+engine_category_theory = { path = "../../math/category_theory" }
 # NOTE (SG-LAYER-001 / PO-LAYER): engine_contracts MUST NOT depend on
 # engine_replay. Contracts are governance law; replay is verification machinery.
 # Shared trace vocabulary (TraceArtifact, VoidTrace) lives in the foundation

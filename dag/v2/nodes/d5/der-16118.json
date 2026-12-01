@@ -19,7 +19,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -29,7 +29,7 @@
     {
       "content_sha256": "1a33c1fdd4f0db0ece52581b0bf7f54a74a919d752f6de05060985746d0e8f0d",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/anonymous_witness_step.rs",
+      "path": "code/rust/math/information_theory/succession/anonymous_witness_step.rs",
       "role": "rust_implementation"
     },
     {
@@ -72,7 +72,7 @@
     "N21",
     "N22"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "On an equality carrier with a third site for each distinct pair, commuting with transpositions forces every deterministic unary update to be the identity. All later observations are constant. Every two-site orbit repeats by the second update. The Rust census checks swap-twice on every triple of sites for carriers of size 0 through 5, checks that every transposition-commuting step on the sizes in that range which have a third site is the identity, checks that every observation into {0, 1} stays at its initial value along runs of length 0 through 8 for those steps, and checks all four Bool endomaps for the second-iterate alternative. OWE-07 stays priced: a supplied allocator, order, or active update remains a term.",
   "statement_sha256": "1280b56c24a94e47c1ca405ef1c1620aef3bb0f37c554907e1dc03a0fb3418d8",

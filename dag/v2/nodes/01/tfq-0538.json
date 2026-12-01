@@ -45,7 +45,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/spine/distinction.rs",
+      "path": "code/rust/math/information_theory/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -102,7 +102,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Difference parity separates distinct marks and bounds the root quotient defect on the minimal separation boundary.",
   "statement_sha256": "b339386193fcb7bbb17ac02924ac9e56eeeb6a34a4b403ca6e8230b8c51b8940",

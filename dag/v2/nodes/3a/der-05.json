@@ -133,7 +133,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/spine/distinction.rs",
+      "path": "code/rust/math/information_theory/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -338,7 +338,7 @@
     "N32",
     "N33"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "For K : Kernel α β, the supplied zero laws make ZeroRel K an equivalence. Two inputs project to the same class exactly when they are zero-related. The quotient is subsingleton exactly when all pairs are zero-related. A unary question factors uniquely exactly when it is constant on classes. At any supplied class, halted and identity step relations give different successor behavior.",
   "statement_sha256": "29a6e22be03620db6d72fa4a3cc15ed21b0e4506dd4b071ca27f5425ff3fcace",

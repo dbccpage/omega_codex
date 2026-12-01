@@ -56,7 +56,7 @@
       "target": "test:test_carrying_map_obstruction_mutations"
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -66,7 +66,7 @@
     {
       "content_sha256": "6047667afb5b5079f1d775e7c1387d28f421ef3aededdb093ec6a128e63437ea",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/carrying_map.rs",
+      "path": "code/rust/math/information_theory/succession/carrying_map.rs",
       "role": "rust_implementation"
     },
     {
@@ -108,7 +108,7 @@
     "N04",
     "N08"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/CarryingMapObstruction.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Second/Carry.lean, Step.lean, Answers.lean; layer structural obstruction): for the change system without removal (identify, add a term, add an assertion; Step3, Reach) every change and every sequence has a carrying map sending terms to terms, assertions to assertions and names to names (Step3.carries, Reach.carries); a loop is never cleared and legality is preserved both ways along a sequence (no_return_to_legal, Reach.legal_iff); an asserted pair keeps its images related and identifying them stays obstructed, using identification_obstructed_iff (obstruction_persists, identify_images_obstructed); no change is a removal and the outcome of removing a r b then identifying a and b is unreachable from a state asserting a r b (Step3.ne_remove, names_stay_apart, removal_answer_unreachable); a k-split of the later state gives a k-split of the earlier one and least split numbers do not decrease (split_mono, least_split_mono, split_zero_false). Negative fixtures: the split number can rise (fixture_split_rises), a removal lowers it (fixture_removal_lowers_split), and without a r b asserted the removal outcome is reached (fixture_removal_reachable_without_pair); fixture_instance and fixture_least_split show the hypotheses are satisfiable. Minima: task is a split of the colours into classes with no asserted pair inside a class, comparison class is colourings c : Nat -> Fin k of all of Nat, cost measure is k. Admissions without a catalog key, named in the module: term and assertion lists as carrier, DecidableEq Nat inside merge, colouring of all of Nat. Differences from the source: lists instead of finite sets, extensional removal, no step count. OPEN/OWED: names_apart and two_terms of the source, a clique lower bound.",
   "statement_sha256": "f70077d6b9a851ed8f35ab4dc7f202597882e915d55a838f77dea9e57cb02d0d",

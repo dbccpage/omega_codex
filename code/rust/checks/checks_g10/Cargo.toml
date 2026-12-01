@@ -27,4 +27,4 @@ name = "zero_equivalence_models"
 path = "bin/zero_equivalence_models.rs"
 
 [dev-dependencies]
-engine_combinatorics = { path = "../../combinatorics" }
+engine_combinatorics = { path = "../../math/combinatorics" }

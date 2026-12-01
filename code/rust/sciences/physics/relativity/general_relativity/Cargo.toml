@@ -11,10 +11,10 @@ license = "PolyForm-Noncommercial-1.0.0"
 tfqm-errors = ["dep:tfqm_linear_algebra"]
 
 [dependencies]
-tfqm_linear_algebra = { package = "algebraic_fields", path = "../../../../algebraic_fields", optional = true }
+tfqm_linear_algebra = { package = "algebraic_fields", path = "../../../../math/algebraic_fields", optional = true }
 engine_homology = { path = "../../../../math/homology" }
-engine_holonomy = { path = "../../../../holonomy" }
-engine_number_theory = { path = "../../../../number_theory" }
+engine_holonomy = { path = "../../../../math/holonomy" }
+engine_number_theory = { path = "../../../../math/number_theory" }
 linear_algebra = { path = "../../../../math/linear_algebra" }
 engine_lie_theory = { path = "../../../../math/lie_theory" }
 serde = { version = "1.0", features = ["derive"] }

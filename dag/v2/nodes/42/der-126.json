@@ -74,7 +74,7 @@
       "target": "test:test_prefix_threads_mutations"
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -84,7 +84,7 @@
     {
       "content_sha256": "86fe4365d91ca96039601000e0dc5aa6edce273be3c39e6311eda493694b56af",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/prefix_threads.rs",
+      "path": "code/rust/math/information_theory/succession/prefix_threads.rs",
       "role": "rust_implementation"
     },
     {
@@ -136,7 +136,7 @@
     "N25",
     "N26"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/PrefixThreads.lean (core-only reconstruction of 19L57G1@217130a:research/coherent_process_limits/lean/Limits.lean, Periodic.lean, research/target_b_dynamics/lean/Limits.lean, Commute.lean, research/twin_pricing/lean/TwinRelation.lean, QuotientTopology.lean; layer formal distinction; no interval identification and no topology): threads are compatible families of words Fin n -> Fin c under the forget-last-entry bond, and ofSeq and toSeq are mutually inverse (toSeq_ofSeq, ofSeq_toSeq); a family over Fin 2 satisfying the bond from scale 2 on is not a thread (eventual_agrees, eventual_not_compatible); the even-scale subsystem has its own thread/sequence bijection and restriction to even scales equals eofSeq after toSeq, injective and onto (eofSeq_etoSeq, restrictEven_eq, restrictEven_injective, restrictEven_surjective); the shift is not a function of the observed 2-prefix on threads over Fin 2 and on lists, while a 3-prefix suffices (shift_not_local, shift_not_local_list, shift_local_on_three_prefix, shift_local_on_three_prefix_thread); a pointwise step lifts to threads as the sequence composed with F (stepThread_eq_ofSeq, stepThread_comp); elementary twins agree below coordinate p, differ at p, are distinct threads and TwinRel-related (twins_distinct_and_related), are one point of the quotient by TwinRel while their depth p + 1 cylinders are disjoint (twin_collapse_cylinders_disjoint), distinct quotient points have unrelated representatives, one direction only (unrelated_of_quotient_ne), and the integer base-c valuation of the two representations differs by exactly 1 at every depth p + 1 + k (dval_twin_diff); for g mapping [0, n) into itself and x < n the orbit satisfies orbit (i + k + t) = orbit (i + t) for some i, k with 0 < k and i + k <= n, the pigeonhole cited from ObserverResolution (orbit_eventually_periodic), and on the n-cycle every repetition has n <= i + k, so the bound is attained (cycle_period_sum_ge, cycle_period_sum_eq). Negative fixtures: eventual_not_compatible, shift_not_local against shift_local_on_three_prefix_thread, succ_orbit_not_periodic. Minima: task, find a repetition of an orbit; comparison class, every g on [0, n) and x < n; cost measure, i + k. Admissions without a catalog key, named in the module: carrier Fin c, bonding as prefix restriction, TwinRel as a chosen equivalence closure, Quotient of that setoid, base-c integer valuation, hypothesis that g maps [0, n) into itself; axioms propext and Quot.sound from funext, Subtype.ext and Quotient.sound. Differences from the source: the quotient-distinctness statement is one direction only (the legacy name said iff); the valuation is for every base; the stage-level square and toSeq_stepThread are definitional helpers; the 192-run census is replaced by the n-cycle. OPEN/OWED: fork compatibility (needs the legacy Control), every topological claim (OWE-10), general cofinal restriction, relation to the dyadic towers.",
   "statement_sha256": "486fbcca083b3227ce60c369a4ea3e692d91ba3a75f867840dbcf0e1d04d96f9",

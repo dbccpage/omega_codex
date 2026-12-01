@@ -23,7 +23,7 @@ engine_wdp = { path = "../../wdp_engine" }
 engine_functional = { path = "../../functional" }
 engine_quantum_physics = { path = "../../sciences/physics/quantum_physics" }
 engine_homology = { path = "../../math/homology" }
-engine_holonomy = { path = "../../holonomy" }
+engine_holonomy = { path = "../../math/holonomy" }
 engine_runtime = { path = "../runtime" }
 num-bigint = "0.4"
 num-rational = { version = "0.4", features = ["num-bigint"] }

@@ -7,8 +7,8 @@ description = "Best-effort dual-face scaffold for omega_chemistry (AuthorityEffe
 license = "PolyForm-Noncommercial-1.0.0"
 
 [dependencies]
-engine_combinatorics = { path = "../../combinatorics" }
-engine_number_theory = { path = "../../number_theory" }
+engine_combinatorics = { path = "../../math/combinatorics" }
+engine_number_theory = { path = "../../math/number_theory" }
 nalgebra = "0.33"
 engine_homology = { path = "../../math/homology" }
 

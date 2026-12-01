@@ -48,7 +48,7 @@
       "target": "test:test_rung_succession_count_mutations"
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -58,7 +58,7 @@
     {
       "content_sha256": "dda0522bc47e6a9fdc76523256fa54401bc3d99a4fe71c8ea8238ca1f350a8a4",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/rung_counts.rs",
+      "path": "code/rust/math/information_theory/succession/rung_counts.rs",
       "role": "rust_implementation"
     },
     {
@@ -103,7 +103,7 @@
     "N12",
     "N30"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/RungSuccessionCount.lean (core-only reconstruction of 19L57G1@217130a:research/second_succession/lean/SecondSuccession/Count.lean, Readings.lean and research/second_symmetry/lean/SecondSymmetry/Grow.lean; layer formal distinction): for a replayed history the changing count equals the element count of the regime reached minus the base's, in Nat and Option form (changes_eq_size_sub, changingCount_eq_size_diff), is path-free (changes_path_free) and from genesis equals the element count reached (changes_from_genesis); it is at most the admitting count for every base and history, which is at most the every count (changes_le_admitting, changes_le_admitting_le_every); no function of base and regime reached gives the every or admitting count and none of the regime alone gives the changing count (every_not_given_base, admitting_not_given_base, changing_not_of_regime); after a changing first event no history returns to the base and the element count has risen (no_return). The exact law itself is cited from RungRoundCounts.elems_eq_base_add_changes. Negative fixtures: stutter_returns (no_return needs a changing first event), order_fixture (both inequalities strict), law_fixture. Minima: none. Admissions without a catalog key, named in the module: chosen CHANGING reading of a round, chosen carrier RungRegime, DecidableEq RungRegime, non-definability limited to functions of the stated arguments. Differences from the source: law cited, Nat changes tied to Option changingCount, regime no_return derived from the law with no Clean hypothesis. OPEN/OWED: none beyond the cited duplicates.",
   "statement_sha256": "2537e094b8b8d308dfca2736feb4bb4699484f1c1de105a99f19ac1db3b4b8b5",

@@ -103,7 +103,7 @@ const MUTANTS: &[Mutation] = &[
     ),
 ];
 
-const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v2/f2_dyadic_schedules.json";
+const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v4/f2_dyadic_schedules.json";
 const ORACLE_SOURCE: &str = "lean4/DerivationSources/N09Information/F2DyadicSchedules/OracleSuffix.lean";
 
 fn oracle_source(root: &std::path::Path) -> Result<String, String> {
@@ -204,6 +204,7 @@ fn source_custody_and_anchors() {
         "lean4/WitnessedDifference/F2/IntervalDomain.lean",
         "lean-toolchain",
         "dag/derivation_layout.tsv",
+        "code/rust/math/directory_moves.tsv",
         ORACLE_SOURCE,
         "code/rust/checks/checks_g09/tests/support/current_custody.rs",
     ]

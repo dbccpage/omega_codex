@@ -48,7 +48,7 @@
     {
       "content_sha256": "989153b6d0b7ec722cc305f0906b480f4b0f3f0d73d3eba086960dced0d4f5fb",
       "kind": "local_disk",
-      "path": "code/rust/spine/floor.rs",
+      "path": "code/rust/math/information_theory/floor.rs",
       "role": "rust_implementation"
     },
     {
@@ -103,7 +103,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb05 primitive admission floor subsingleton refusal formalizes exact relations verified by Lean theorems endpoints_apart, no_cut_on_subsingleton over declared finite carriers.",
   "statement_sha256": "980e1aee7db363cee5cef04a0d2534b4a6be136dd29f0d70c7bca9b926d7612d",

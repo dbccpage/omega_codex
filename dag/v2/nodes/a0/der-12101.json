@@ -36,7 +36,7 @@
     {
       "content_sha256": "f39c6ca3520a00c1a68d5ce681a38c088f1bda071397f521b82805e5880bd00a",
       "kind": "local_disk",
-      "path": "code/rust/spine/floor_dependency_ledger.rs",
+      "path": "code/rust/math/information_theory/floor_dependency_ledger.rs",
       "role": "rust_implementation"
     },
     {
@@ -73,7 +73,7 @@
     "N03",
     "N05"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/FloorDependencyLedger.lean and dag/derivations/06_wdp/floor_dependency_ledger/elaborated_expr_census.json, extends the type-former closure of DER-401 to the ten-rule ClosedFormer grammar (atom, unit, empty, prod, arrow, subtype, quot, sigma, pi, proofLift: closedFormer_atMostOne, closedFormer_no_twoness, code_in_closedFormer) and inventories the elaborated Lean 4.33 Environment dependencies (Prop Sort 0, Eq, forall/arrow, Quot, inductive families, and imported modules) across DER-401 and DER-800 through DER-804 within propext and Quot.sound. Cross-signature comparison OWE-201 stays open.",
   "statement_sha256": "5ce43f95e621958f51440c9792058885a69218450679a0c1e06e5c976410d6d0",

@@ -59,7 +59,7 @@
     {
       "content_sha256": "680bbd69e8416465814fec19297b8c4bd2f45b20d93bc833fef0403e26fb7ed1",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/finite_gravity_obstructions.rs",
+      "path": "code/rust/math/information_theory/information/finite_gravity_obstructions.rs",
       "role": "rust_implementation"
     },
     {
@@ -99,7 +99,7 @@
     "N28",
     "N30"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/FiniteGravityObstructions.lean, booked on OWE-10700 and OWE-10707: (1) checks 4D integer box-frame fold transport foldTurn4 around four-cell flat hinges vs three-cell quarter-turn hinges; (2) constructs the Gibbons-Hawking-York boundary counterterm -(8n + 4) making every slab zone of the open n x n x n block stationary (addressing OWE-10701 part b while keeping part a Schlafli open); (3) discharges OWE-10704 by showing positive integer length rescaling leaves stationarity invariant and selects no gravitational unit; (4) discharges OWE-10705 by deriving the sourced zone law zoneTotal hs z = J z and the metric-stiffness dichotomy separating fixed-angle box Regge from discrete Einstein equations; (5) discharges OWE-10708 by checking multi-step closed-loop transport conjugacy and onsite-potential invariance.",
   "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548",

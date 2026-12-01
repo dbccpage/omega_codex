@@ -66,7 +66,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/spine/distinction.rs",
+      "path": "code/rust/math/information_theory/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -121,7 +121,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Decidable step checker and replay soundness for finite Horn-clause derivations with explicit premise references. Constructively formalized in Lean 4.33.0 module WitnessedDifference.ExecutableReasoning across 17 checked declaration(s).",
   "statement_sha256": "5af384f91a352d63add5d90b3348f32722719f18807e344fd347b771ee3a3947",

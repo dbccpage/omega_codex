@@ -38,7 +38,7 @@
     {
       "content_sha256": "d0fb4c360e64da52db44bc1e76feb611e2b28290668f2885135429643957ff34",
       "kind": "local_disk",
-      "path": "code/rust/wdp_engine/question_preserving_encoding.rs",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/sources/c5fa96f68e/question_preserving_encoding.rs",
       "role": "document_reference"
     }
   ],
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Quadratic-encoding negative control (125 triples in [-2,2]^3, 225 tasks): edge-difference report alone cannot decide correctness ((0,0,0) and (1,1,1) share edges), nor closure alone; cochain route gives no checker-call advantage over direct reconstruction.",
   "statement_sha256": "5c2bef81da4c5b1d4a5ba2ea4948c256f7277b5b9dfcdaa097e6c45e0dab81c0",

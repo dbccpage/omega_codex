@@ -31,7 +31,7 @@
     {
       "content_sha256": "28761a18ce97d0ff2ce96efbc9c5ad7f4599e8f98cb71372522ba7d5289ae434",
       "kind": "local_disk",
-      "path": "code/rust/category_theory/finite_groupoid.rs",
+      "path": "code/rust/math/category_theory/finite_groupoid.rs",
       "role": "document_reference"
     }
   ],
@@ -54,7 +54,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The two-element commutative idempotent monoid with identity dagger has a noninvertible element. C₃ has identities and inverses and is associative. For arrows chosen from a root, isotropy coordinates and reconstruction are mutual inverses.",
   "statement_sha256": "6c244c8a5c0a213b488a318de60da7e4a52728950913cad8a6aa7ebf11683d95",

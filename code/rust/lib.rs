@@ -530,8 +530,10 @@ pub mod wdp_quantum_supplements;
 pub mod wdp_standalone_calculi;
 pub mod comparison_propagation;
 
-/// The Codex spine, rung by rung (docs/codex_spine.md).
-pub mod spine;
+/// Finite information and succession kernels of the Codex spine.
+#[path = "math/information_theory/mod.rs"]
+pub mod information_theory;
+pub use information_theory as spine;
 
 pub mod presentation;
 

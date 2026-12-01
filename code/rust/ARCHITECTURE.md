@@ -8,7 +8,7 @@ compiled Rust tests (`code/rust/checks/` and `code/rust/governance/`).
 
 Cargo manifests declare their library and binary entry points explicitly.
 Physics lives under [sciences/physics](sciences/physics/). The [math crate index](math/README.md)
-lists the seven packages under `math/` and links to other mathematical providers.
+lists its thirteen packages and the information theory module of `omega_codex_kernels`.
 
 ---
 

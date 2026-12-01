@@ -25,7 +25,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -35,7 +35,7 @@
     {
       "content_sha256": "868be2b4b6d5f3b4f140ce9fb1f4da093ec7b58257cf33833344d9d45b584fa0",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/finite_host_principles.rs",
+      "path": "code/rust/math/information_theory/succession/finite_host_principles.rs",
       "role": "rust_implementation"
     },
     {
@@ -79,7 +79,7 @@
     "N03",
     "N05"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Finite-domain total relations admit sections without choice and finite Boolean comprehension is equivalent to EM. A propositional fork refutes EM and WLEM and has no persistent Boolean reading of its atom. With all classical predicates and computably tracked data functions, a diagonal total single-valued relation has no tracked Boolean section. The intended choice-free Lean 4 calculus still needs a sound interpretation in the relevant separating models. The Rust census builds one least-index section for every total relation on Fin n with n from 0 through 4, exhausts the three-world fork on access, atom monotonicity, root EM failure, root WLEM failure, and the absence of a persistent Boolean reading of the atom, and checks program indices 0 through 7, where no row is a tracked Boolean graph of the diagonal; that census does not show finite Boolean comprehension equivalent to excluded middle for every proposition and does not show the diagonal theorem for every program.",
   "statement_sha256": "0c8418e1baa696171f857e91e632fbffebb1a96ec8123df6b7ba56119e114dec",

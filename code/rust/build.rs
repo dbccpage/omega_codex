@@ -16,7 +16,7 @@ fn main() {
     // and this build script live outside it, alongside the other Rust packages.
     let mut external = Vec::new();
     // These parts of the aggregate are compiled by their owning crates.
-    for directory in ["../algebraic_fields", "../math/homology/tfqm"] {
+    for directory in ["../math/algebraic_fields", "../math/homology/tfqm"] {
         let root = package.join(directory).canonicalize().expect("locate TFQM sources");
         external.extend(governance::repo::package_sources(&root).expect("read TFQM sources"));
     }

@@ -34,7 +34,7 @@ sha2 = "0.10"
 thiserror = "2"
 linear_algebra = { path = "../../../../math/linear_algebra" }
 engine_functional = { path = "../../../../functional" }
-engine_number_theory = { path = "../../../../number_theory" }
+engine_number_theory = { path = "../../../../math/number_theory" }
 engine_wdp = { path = "../../../../wdp_engine" }
 engine_types = { path = "../../../../core/types" }
 engine_contracts = { path = "../../../../core/contracts" }
@@ -68,7 +68,7 @@ name = "grade_two_agent_six"
 path = "examples/grade_two_agent_six/main.rs"
 
 [dev-dependencies]
-engine_category_theory = { path = "../../../../category_theory" }
+engine_category_theory = { path = "../../../../math/category_theory" }
 syn = { version = "2", features = ["full", "visit"] }
 proc-macro2 = { version = "1", features = ["span-locations"] }
 

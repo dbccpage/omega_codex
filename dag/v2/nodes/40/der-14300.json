@@ -61,7 +61,7 @@
     {
       "content_sha256": "49fa3e565e2b6b48eb7b79a159ff9205625654cfc34395d21b983645e429f7c4",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/witnessed_identity_stage3.rs",
+      "path": "code/rust/math/information_theory/information/witnessed_identity_stage3.rs",
       "role": "rust_implementation"
     },
     {
@@ -102,7 +102,7 @@
     "N17",
     "N18"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean (formal distinction only; imports PresentationIdentity; dependencies within Quot.sound): defines witnessed 1-paths WPath A B := PresIso A.obs B.obs and 2-path records WPath2 K L of pointwise forward homotopies (car_htpy, res_htpy) on bundled presentations Pres, deriving backward homotopies bwd_car_htpy and bwd_res_htpy equationally without funext. Establishes vertical 2-path operations (refl2, symm2, trans2) with unit, inverse, involution, and associativity laws (refl2_trans2, trans2_refl2, trans2_symm2, symm2_trans2, symm2_symm2, trans2_assoc), horizontal composition hcomp2 and whiskering (whiskerL, whiskerR) satisfying hcomp2_refl2, whiskerL_eq_hcomp2, whiskerR_eq_hcomp2, hcomp2_eq_whisker_trans, whisker_exchange, and the 2-groupoid interchange law, and lifted 1-path laws (compPath_assoc, idPath_comp, compPath_id, compPath_inv, invPath_comp, invPath_inv). Constructs an explicit two-sided bijection between WPath2 K L and PLift (K = L) via PresIso.ext (wpath2_subsingleton, eq_of_wpath2, eq_of_wpath2_of_eq, wpath2_of_eq_of_wpath2, wpath2_nonempty_iff_eq), showing each hom space WPath A B is 0-truncated while Pres supports distinct parallel 1-paths on xorPres (xorPres_paths_distinct) and offImagePres (offImagePres_same_pairs_no_wpath2), retiring presentation_record_equality_terms on OWE-30 as DISCHARGED_BY DER-14300.",
   "statement_sha256": "92a7ca818597f85c8ee11bcb6ac8263b676e70b1311f2812a5af06d058afd23b",

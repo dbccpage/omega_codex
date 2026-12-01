@@ -64,7 +64,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/spine/distinction.rs",
+      "path": "code/rust/math/information_theory/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -115,7 +115,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Soundness and completeness of forward Horn-clause derivability relative to least fixed-point models on finite atom sets. Constructively formalized in Lean 4.33.0 module WitnessedDifference.WitnessedReasoning across 15 checked declaration(s).",
   "statement_sha256": "0f6df2be39f0ce3a3bfdabb3fecb3684c148e321316b2d275f87b4fb3d5d922c",

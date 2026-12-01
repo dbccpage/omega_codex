@@ -17,7 +17,7 @@ engine_majorana = { path = "../../sciences/physics/quantum_physics/majorana" }
 engine_fusion_categories = { path = "../../fusion_categories" }
 engine_homology = { path = "../../math/homology" }
 engine_lie_theory = { path = "../../math/lie_theory" }
-engine_number_theory = { path = "../../number_theory" }
+engine_number_theory = { path = "../../math/number_theory" }
 linear_algebra = { path = "../../math/linear_algebra" }
 
 [workspace]

@@ -59,7 +59,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/spine/distinction.rs",
+      "path": "code/rust/math/information_theory/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -115,7 +115,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb02 foundational bridges inscription apartness formalizes exact relations verified by Lean theorems inscription_distinct_marks_apart, binary_triangle_coboundary_zero over declared finite carriers.",
   "statement_sha256": "405517e32eb1447a64bee352b764653ee7a4296368b839f57bd0fb194298d14c",

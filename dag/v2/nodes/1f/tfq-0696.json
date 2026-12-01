@@ -69,7 +69,7 @@
       "target": "test:port_standalone_calculi"
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -79,7 +79,7 @@
     {
       "content_sha256": "13d710a216aac6a1dbb9af254d2438242e284a8df056a5bb67e74871c2f542b1",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/rejection_reuse.rs",
+      "path": "code/rust/math/information_theory/succession/rejection_reuse.rs",
       "role": "rust_implementation"
     },
     {
@@ -134,7 +134,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Sound pullback reuse of rejection rules across sectioned coarse-to-fine carrier towers and non-retraction counterexamples. Constructively formalized in Lean 4.33.0 module WitnessedDifference.RejectionReuse across 30 checked declaration(s).",
   "statement_sha256": "c163f050f4fb9b0af246361626363e1a80426ad606f4cfc246c83894a3005c39",

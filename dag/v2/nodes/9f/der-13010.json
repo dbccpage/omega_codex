@@ -41,7 +41,7 @@
     {
       "content_sha256": "8b52b48f2fc14bca8b202421b611dcb06445ba54df8977eba4057957c83a9935",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/summary_sufficiency.rs",
+      "path": "code/rust/math/information_theory/information/summary_sufficiency.rs",
       "role": "rust_implementation"
     },
     {
@@ -75,7 +75,7 @@
     "N16",
     "N32"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "On the supplied finite carrier the readout v after step descends through the summary s exactly when equal summaries imply equal readouts. The Lean construction uses the first matching carrier entry and a supplied fallback for unused summary values. A fibre collision with unequal readouts excludes a decoder on the carrier. The Lean checker characterizes this condition and the Hadamard fixture witnesses failure for the magnitude summary.",
   "statement_sha256": "67358291889d1bf98b1cdabcb5484e6f02eff65a497e1c8365939c9d66d19da1",
