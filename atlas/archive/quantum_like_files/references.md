@@ -54,7 +54,7 @@ Every record of the fermion-sign stage of `dag/derivation_dag.json` (41), with t
 
 | Paper section | Evidence | What it checks |
 | --- | --- | --- |
-| 4.1 | [`lean4/FermionSignOrbits.lean`](lean4/FermionSignOrbits.lean) `involution_sum_zero` | Signed sum over any list that a sign-reversing map permutes is zero |
+| 4.1 | `FermionSignOrbits.lean` `involution_sum_zero` | Signed sum over any list that a sign-reversing map permutes is zero |
 | 4.1 | same file, `unequal_cancellation` | $+2-1-1=0$ |
 | 4.2 | same file, `orbit_sum`, `meron_reduction`, `signed_sum_nonneg` | Per-orbit sum is 0 or $2^k$; summed over a list of graphs with natural weights it equals the meron-free sum and is nonnegative |
 | 2 | [`code/sign_controls.rs`](code/sign_controls.rs) `small.sample_bound` | 10,194 samples at sign 19/27 and 1% error |
@@ -62,6 +62,8 @@ Every record of the fermion-sign stage of `dag/derivation_dag.json` (41), with t
 | 3 | `sign_controls.rs` `small.cycle_rank` | $\lvert E\rvert-\lvert V\rvert+c$ for ring, chain, star, triangle |
 | 4.2 | `sign_controls.rs` `meron.*` | 256 / 1,296 / 192 / 57 / 199 / 384, character law on all configurations, $Z=912$ two ways |
 | 5 | `sign_controls.rs` `aux.*` | $\det T=1$; pairing and nonnegativity on all 256 half-filled ring fields; $d_\uparrow=d_\downarrow$ on all 64 attractive triangle fields; signs of the two negative witnesses recomputed from the model |
+
+The `lean4/` copies in this folder are removed. `FermionSignOrbits.lean` there was the only tracked copy of that file.
 
 The Rust program has no dependencies and uses its own exact big integers; rational inputs are cleared by a known positive scale, so signs and equalities are exact. A sensitivity check made while writing it: with the ring bonds in unsorted order the Suzuki product changes and the mask-15721 witness no longer has a negative spin determinant, so the check depends on the declared bond order (the order the source model uses).
 

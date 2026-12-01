@@ -1436,7 +1436,6 @@ dag_files:
     - atlas/archive/GENESIS.md
     - atlas/archive/quantum_like_files/finite_quantum_mechanics.md
     - atlas/archive/quantum_like_files/fsp/authorization_incompleteness/RECOVERY_NOTES.md
-    - atlas/archive/quantum_like_files/lean4/DerivationDagQMClosure.lean
     - atlas/archive/quantum_like_files/references.md
     - atlas/atlas.md
     - atlas/atlas_change_log.md
