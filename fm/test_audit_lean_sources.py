@@ -1,10 +1,12 @@
-"""Regression controls for the two Cosmos gate escapes reviewed on PR 722."""
+"""Regression controls for audit claims about the Cosmos Lean package."""
+import hashlib
 import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
-from audit_lean_sources import PACKAGE, check_lake_roots, check_research_spine, check_review_inputs, check_source_walk
+from audit_lean_sources import PACKAGE, check_lake_roots, check_research_spine, check_review_inputs, check_source_walk, verify_upstream
 
 
 class CosmosAuditTests(unittest.TestCase):
@@ -69,6 +71,33 @@ class CosmosAuditTests(unittest.TestCase):
         edge["kind"] = "bridge"
         with self.assertRaisesRegex(ValueError, "Bridge lacks a result"):
             check_research_spine(PACKAGE, graph)
+
+    def test_adapted_support_keeps_its_pinned_proof_and_ordered_imports(self):
+        upstream = b"import Legacy.A Legacy.B\ntheorem exampleClaim : True := True.intro\n"
+        revised = upstream.decode().replace("Legacy.A Legacy.B", "A B")
+        blobs = {"pinned:support.lean": upstream, "pinned:README.md": b"readme"}
+        walk = {
+            "revision": "pinned", "roots": [], "root_import_mapping": {"Legacy.A": "A", "Legacy.B": "B"},
+            "readme": {"path": "README.md", "source_sha256": hashlib.sha256(b"readme").hexdigest()},
+            "sources": {"Support": {"file": "Support.lean", "path": "support.lean", "disposition": "adapted",
+                                    "source_sha256": hashlib.sha256(upstream).hexdigest()}},
+        }
+
+        def read_git(args):
+            return b"" if "ls-tree" in args else blobs[args[-1]]
+
+        with tempfile.TemporaryDirectory() as tmp, patch("subprocess.check_output", side_effect=read_git):
+            package = Path(tmp) / "fm" / "lean"
+            package.mkdir(parents=True)
+            support = package / "Support.lean"
+            support.write_text(revised, encoding="utf-8")
+            self.assertEqual(verify_upstream(package, {"source_walk": walk}), 2)
+            for changed, error in [(revised.replace("A B", "B A"), "Ordered import"),
+                                   (revised.replace("True.intro", "by trivial"), "Changed proof")]:
+                with self.subTest(error=error):
+                    support.write_text(changed, encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, error):
+                        verify_upstream(package, {"source_walk": walk})
 
     def test_shared_body_must_be_bound_to_the_original_digest(self):
         graph = json.loads(json.dumps(self.manifest))

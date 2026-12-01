@@ -2896,7 +2896,7 @@
       "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
     },
     "Checkpoint.lean": {
-      "flat_sha256": "6e48ced90d898752342158138e2a72c6a3db5dfc7d79b92763c003d09e7da958",
+      "flat_sha256": "3345a4f4dccde6e0a9a360110a61ce01d76fa92734cac6916a1b10b6fbde3a03",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -3332,6 +3332,10 @@
     "DifferenceVocabulary.lean": {
       "origin": "Extracted from PrimitiveVocabulary, preserving declaration names",
       "flat_sha256": "a91611f6c2056b0853be67a531a3b4eedb3f30c2b88687349a20fa53a414b581"
+    },
+    "PartnerNameWarrant.lean": {
+      "flat_sha256": "54221906fec9def4ff894b9be8a7da05dd083ce1aeadd8bfffc05d452bd10901",
+      "origin": "OWE-05 follow-up to rank 19, local warrant for the named partner"
     }
   },
   "reading_order": [
@@ -5180,6 +5184,7 @@
       "AttestationControls.lean",
       "CorrectionCensus.lean",
       "CorrectionOrigins.lean",
+      "PartnerNameWarrant.lean",
       "PartnerOrbitCoverage.lean",
       "ReaderCorpusReuse.lean",
       "ReportReader.lean",
@@ -6648,6 +6653,9 @@
     ],
     "ZeroGap.lean": [
       "DiscreteLinearSystem.lean"
+    ],
+    "PartnerNameWarrant.lean": [
+      "PartnerOrbitCoverage.lean"
     ]
   },
   "host_imports": {
@@ -7088,11 +7096,11 @@
     ]
   },
   "coverage": {
-    "current_files": 547,
+    "current_files": 548,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 547,
+    "reachable_files": 548,
     "unreached_files": []
   },
   "source_walk": {
@@ -10962,7 +10970,7 @@
     "named_endpoints": 7344,
     "type_renderings_length_capped": 217,
     "source_exporter": "../export_spine_declarations.py",
-    "source_exporter_sha256": "5804a5409a90e60b8b42d8a6c9e820990afd04e7cca884c3a8e03ec699b424e4",
+    "source_exporter_sha256": "f2865c57c0652184e1ad84cfbf8c693f9364ff8d9a5e99ad0042e83761591368",
     "reproduce": "python fm/export_spine_declarations.py after the scoped build in checkpoint_verification.json",
     "coverage": "All kernel constants owned by the 36 migrated entry modules, four shared source modules, twelve repair and control modules, and the two application modules. Generated and private declarations are included. An external reference resolves to an owner and name; declarations outside the selected modules are not recursively catalogued."
   }

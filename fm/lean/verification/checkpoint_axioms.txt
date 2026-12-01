@@ -1,0 +1,72 @@
+'OmegaCodex.Cosmos.PrimitiveVocabulary.sameness_equivalence_of_observer' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.noSameness_ne' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.nothingness_excludes_somethingness' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.not_somethingness_iff' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.somethingness_with_unequal_input' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.nothingness_pairwise_of_symm_trans' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.nothingness_iff_no_somethingness_of_stable' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.empty_range_yields_neither' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.singleton_nonzero_self' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.fixed_input_zero_can_separate_alternatives' depends on axioms: [propext]
+'OmegaCodex.Cosmos.PrimitiveVocabulary.distinct_results_can_count_as_nothing' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.alternatives_change_verdict' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.witness_iff' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.transcript_cannot_witness_both' depends on axioms: [propext]
+'OmegaCodex.Cosmos.PrimitiveVocabulary.not_apart_equivalence' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.inactive_apartness' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.bystander_blocks_apartness' depends on axioms: [propext]
+'OmegaCodex.Cosmos.PrimitiveVocabulary.togetherness_can_leave_encounter_ambiguous' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.inside_and_upside_can_coincide' does not depend on any axioms
+'OmegaCodex.Cosmos.PrimitiveVocabulary.tied_comparisons_have_no_side' does not depend on any axioms
+'OmegaCodex.Cosmos.EncounterPerformance.warrantsAt_pullback' does not depend on any axioms
+'OmegaCodex.Cosmos.EncounterPerformance.warrantsAt_sum_iff' does not depend on any axioms
+'OmegaCodex.Cosmos.EncounterPerformance.warrantsAt_iff_of_identifies' does not depend on any axioms
+'OmegaCodex.Cosmos.EncounterPerformance.warrantsAt_constant_iff' does not depend on any axioms
+'OmegaCodex.Cosmos.EncounterAttestation.witness_on_extension' does not depend on any axioms
+'OmegaCodex.Cosmos.EncounterAttestation.witness_iff_of_injective' does not depend on any axioms
+'OmegaCodex.Cosmos.EncounterAttestation.witnesses_of_local_signal' does not depend on any axioms
+'OmegaCodex.Cosmos.EncounterAttestation.both_warrant_request_of_shared' does not depend on any axioms
+'OmegaCodex.Cosmos.AttestationControls.restriction_changes_warrant' does not depend on any axioms
+'OmegaCodex.Cosmos.AttestationControls.unique_match_can_be_unreadable' does not depend on any axioms
+'OmegaCodex.Cosmos.AttestationControls.target_match_recognized_and_checkable' does not depend on any axioms
+'OmegaCodex.Cosmos.AttestationControls.old_left_witness_iff' does not depend on any axioms
+'OmegaCodex.Cosmos.AttestationControls.original_both_warrant' does not depend on any axioms
+'OmegaCodex.Cosmos.AttestationControls.occurrence_substitution' does not depend on any axioms
+'OmegaCodex.Cosmos.AttestationControls.content_substitution' does not depend on any axioms
+'OmegaCodex.Cosmos.AttestationControls.copied_record' does not depend on any axioms
+'OmegaCodex.Cosmos.AttestationControls.copied_tag_verdicts' does not depend on any axioms
+'OmegaCodex.Cosmos.EncounterPerformance.ReaderWarrantsAt.warrantsAt' does not depend on any axioms
+'OmegaCodex.Cosmos.EncounterPerformance.warrantsAt_iff_current_reader' does not depend on any axioms
+'OmegaCodex.Cosmos.EncounterPerformance.readerWarrantsAt_sum_iff' does not depend on any axioms
+'OmegaCodex.Cosmos.EncounterPerformance.readerWarrantsAt_congr' does not depend on any axioms
+'OmegaCodex.Cosmos.EncounterPerformance.extension_can_defeat_fixed_reader' does not depend on any axioms
+'OmegaCodex.Cosmos.TwoSidedCorrection.alignment_terms' does not depend on any axioms
+'OmegaCodex.Cosmos.TwoSidedCorrection.accepted_iff' depends on axioms: [propext]
+'OmegaCodex.Cosmos.TwoSidedCorrection.both_fixed_readers' depends on axioms: [propext]
+'OmegaCodex.Cosmos.TwoSidedCorrection.fixed_reader_warrants_returns' does not depend on any axioms
+'OmegaCodex.Cosmos.TwoSidedCorrection.replay_limits' does not depend on any axioms
+'OmegaCodex.Cosmos.TwoSidedCorrection.lucky_tape' depends on axioms: [propext]
+'OmegaCodex.Cosmos.TwoSidedCorrection.one_sided_extension' depends on axioms: [propext]
+'OmegaCodex.Cosmos.TwoSidedCorrection.replacements_defeat_both_voices' depends on axioms: [propext]
+'OmegaCodex.Cosmos.TwoSidedCorrection.adaptive_agreement' does not depend on any axioms
+'OmegaCodex.Cosmos.TwoSidedCorrection.adaptive_replacement' does not depend on any axioms
+'OmegaCodex.Cosmos.ReaderCorpusReuse.packed_reader_iff' depends on axioms: [propext, Quot.sound]
+'OmegaCodex.Cosmos.ReaderCorpusReuse.quotient_reader' depends on axioms: [Quot.sound]
+'OmegaCodex.Cosmos.ReaderCorpusReuse.all_warrants_iff_readers_agree' does not depend on any axioms
+'OmegaCodex.Cosmos.ReaderCorpusReuse.first_bit_control' does not depend on any axioms
+'OmegaCodex.Cosmos.ReaderCorpusReuse.reader_factors_iff' does not depend on any axioms
+'OmegaCodex.Cosmos.ReaderCorpusReuse.report_warrants_iff' depends on axioms: [propext]
+'OmegaCodex.Cosmos.CorrectionReview.opposite_pulses_test_stationary' does not depend on any axioms
+'OmegaCodex.Cosmos.CorrectionReview.pooled_accept_iff' depends on axioms: [propext]
+'OmegaCodex.Cosmos.CorrectionReview.split_occasion' depends on axioms: [propext]
+'OmegaCodex.Cosmos.CorrectionOrigins.spliced_attack' depends on axioms: [propext]
+'OmegaCodex.Cosmos.CorrectionOrigins.exchanged_attack' depends on axioms: [propext]
+'OmegaCodex.Cosmos.CorrectionOrigins.pooled_cannot_identify' depends on axioms: [propext]
+'OmegaCodex.Cosmos.CorrectionOrigins.honest_motion_with_servo' depends on axioms: [propext]
+'OmegaCodex.Cosmos.CorrectionOrigins.pooling_motion_cannot_identify_cause' depends on axioms: [propext]
+'OmegaCodex.Cosmos.PartnerNameWarrant.accepted_and_licensed' depends on axioms: [propext, Quot.sound]
+'OmegaCodex.Cosmos.PartnerNameWarrant.handoff_iff' depends on axioms: [propext]
+'OmegaCodex.Cosmos.PartnerNameWarrant.peer_warrant_iff' depends on axioms: [propext]
+'OmegaCodex.Cosmos.PartnerNameWarrant.named_match_suffices' depends on axioms: [propext]
+'OmegaCodex.Cosmos.PartnerNameWarrant.two_name_roster' depends on axioms: [propext]
+'OmegaCodex.Cosmos.PartnerNameWarrant.third_name_control' depends on axioms: [propext]

@@ -123,6 +123,10 @@ def main():
     build = FM / ".lake/build/lib/lean"
     paths = {name: (source, build / (name.replace(".", "/") + ".olean"))
              for name, source in sorted(sources.items())}
+    # An unchanged source and an unchanged olean can still be from different
+    # builds. Ask Lake to rehash the transitive inputs and refuse stale objects.
+    freshness = ["lake", "--rehash", "--no-build", "build", *("+" + name for name in paths)]
+    subprocess.run(freshness, cwd=FM, check=True, stdout=subprocess.DEVNULL)
     before = snapshot(paths)
     modules = {name: {"source": src.relative_to(REPO).as_posix(), **before[name]}
                for name, (src, _) in paths.items()}
@@ -193,8 +197,6 @@ def main():
         row["recursor_rules"] = [[intern(ctor), [intern(k) for k in sorted(uses)]]
                                  for ctor, uses in row["recursor_rules"]]
 
-    if before != snapshot(paths):
-        raise RuntimeError("A source or olean changed during extraction")
     data = {
         "schema": "omega_codex.elaborated_spine.v1", "walk_revision": walk["revision"],
         "lean": lake("lean", "--version"), "modules": modules,
@@ -219,6 +221,9 @@ def main():
             temp.unlink(missing_ok=True)
             raise
     try:
+        subprocess.run(freshness, cwd=FM, check=True, stdout=subprocess.DEVNULL)
+        if before != snapshot(paths):
+            raise RuntimeError("A source or olean changed during extraction")
         os.replace(temp, args.output)
     finally:
         temp.unlink(missing_ok=True)

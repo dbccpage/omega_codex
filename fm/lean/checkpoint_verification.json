@@ -5,16 +5,16 @@
   "source_bytes_commit": "71bfd31da1fc5502cee350fd7ea3906e099fddbd",
   "preceding_flat_layout": "95b0e7495808cd3ae8844a1908a3ac361a0d98f2",
   "spine_v2_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
-  "layout_map_sha256": "5e59b83c865330764eba973ce2425393e1311ccfd02836ab00c54404612c42a4",
+  "layout_map_sha256": "9a390d171e3f1b9c87b2ca3fd240dbc3632900596a9332fffd0b5b04bb54d168",
   "module_inventory": {
-    "current_files": 547,
+    "current_files": 548,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 547,
+    "reachable_files": 548,
     "unreached_files": [],
     "source_files_in_subdirectories": 0,
-    "registered_lake_roots": 547,
+    "registered_lake_roots": 548,
     "original_sources_preserved_at_baseline": 482,
     "retired_import_only_modules": [
       "Common.lean",
@@ -503,6 +503,25 @@
       "propext"
     ],
     "OmegaCodex.Cosmos.CorrectionOrigins.pooling_motion_cannot_identify_cause": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.PartnerNameWarrant.accepted_and_licensed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.PartnerNameWarrant.handoff_iff": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.PartnerNameWarrant.peer_warrant_iff": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.PartnerNameWarrant.named_match_suffices": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.PartnerNameWarrant.two_name_roster": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.PartnerNameWarrant.third_name_control": [
       "propext"
     ]
   },
@@ -1085,7 +1104,6 @@
     "fields": [
       "build",
       "finite_pressure_census",
-      "public_checkpoint_theorem_axioms",
       "duplicate_audit",
       "targeted_mathlib_checks"
     ],
@@ -1148,8 +1166,8 @@
       "+DerivationDagQMClosure"
     ],
     "exit_code": 0,
-    "jobs": 208,
-    "log_sha256": "c1a216ff479d12f6a4f17a83668d7149581a7fec1f0c9580329bf6dc2b833408",
+    "jobs": 209,
+    "log_sha256": "55890bfd41003d013af16c78b9cb863e148c8ffb2199c7e89e68798f75546f0c",
     "scoped_source_paths": [
       "fm/lean/AdditiveTensorCompletion.lean",
       "fm/lean/AdmissionReplay.lean",
@@ -1264,6 +1282,7 @@
       "fm/lean/OccurrenceChartGluing.lean",
       "fm/lean/OccurrenceCoverage.lean",
       "fm/lean/PartialObservation.lean",
+      "fm/lean/PartnerNameWarrant.lean",
       "fm/lean/PartnerOrbitCoverage.lean",
       "fm/lean/PassageAttachment.lean",
       "fm/lean/PatchInterval.lean",
@@ -1357,15 +1376,15 @@
       "lean4/OmegaCodexEschaton/Observation.lean",
       "lean4/OmegaCodexEschaton/PrimitiveWitness.lean"
     ],
-    "source_list_sha256": "dea67d05697cf5035dda84870300e83ba90d58eb4d1424c91f2eafb2309656b9",
+    "source_list_sha256": "5b68e51981613a630a053a6cc6416b8a4a84812eebafd19f34772da946148e24",
     "source_list_algorithm": "UTF-8 sorted repo path, tab, lowercase SHA-256 of raw source, LF, then SHA-256 of the concatenation",
-    "lakefile_sha256": "b3920d6a68163969df1333daba5913fc1720709191201d112f3c32dee8a3d922",
+    "lakefile_sha256": "a94260ac9f4b26d005c03c5eff80cef49d318845d50d966709108bf8b0efb5dd",
     "lake_manifest_sha256": "f9932fa4bbde79e95652098090940d98e20a0d32171186bdad6f507df61f5b2c",
-    "checkpoint_axiom_sets_rechecked": 66,
+    "checkpoint_axiom_sets_rechecked": 72,
     "axiom_sets": "public_checkpoint_theorem_axioms",
     "axiom_check": "lake env lean on an import Checkpoint file with #print axioms for every key; compared all names and sets",
     "flat_audit": {
-      "source_files": 547,
+      "source_files": 548,
       "raw_duplicate_groups": 0,
       "whole_token_duplicate_groups": 0,
       "source_walk_root_count": 36,
@@ -1374,6 +1393,16 @@
       "review_pointers_resolved": 340
     },
     "coverage_scope": "The source list counts the exact project modules in the declared import closures. Lake job counts include build and replay work and are a separate unit.",
-    "compressed_log": "verification/source_walk_build.log.gz"
+    "compressed_log": "verification/source_walk_build.log.gz",
+    "axiom_log": "verification/checkpoint_axioms.txt",
+    "axiom_log_sha256": "00a301ab8ee7d440968dc302299df1bff0fe7de1df87d7f48922fa17ddf9ac59"
+  },
+  "partner_name_warrant_check": {
+    "snapshot_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",
+    "source_sha256": "54221906fec9def4ff894b9be8a7da05dd083ce1aeadd8bfffc05d452bd10901",
+    "command": "lake -d fm/lean build CosmosCheckpoint",
+    "exit_code": 0,
+    "jobs": 54,
+    "note": "../../dag/derivations/owe_05_occurrence_license/partner_name_warrant.md"
   }
 }

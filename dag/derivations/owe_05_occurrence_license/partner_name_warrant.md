@@ -1,0 +1,22 @@
+# OWE-05 · Who occupies the partner end?
+
+**Statement.** Give the parties rank 19's covered Boolean orbit. Keep the frame, receipt, event, scope, offered bits and every step of the anchored report trace fixed. From this shared record either party can warrant exactly the claims true for every assignment of distinct names to the ends. Now give a party its position, its actual name and a reading of the other occupant. It can warrant a property of that occupant exactly when every possible name different from its own that gives the same reading has the property. The theorem applies separately at either end. [Lean proofs](../../../fm/lean/PartnerNameWarrant.lean)
+
+**Holds on (terms).** The endpoint carrier is `Bool`, the partner flips it, the anchor is `false`, and the report reads the endpoint bit relative to the anchor. The name type can be larger than the endpoint carrier. A history assigns distinct names to the two positions. Every such assignment is allowed. The stronger local view gives a party its own true name at its position and a value `readPeer` of the actual opposite occupant. A constant value models receiving no additional information. A warrant here means a sound propositional reader can accept at this view. A usable sensor, an executable reader and the binding of either reading to this encounter would each require terms between the parties. [Rank 19](partner_orbit_coverage.md) · [Local warrant](../../../fm/lean/EncounterPerformance.lean)
+
+**Discharges / extends.** This extends rank 19 with a test for personal identity. Rank 14 held the pair of names fixed and reversed their positions. Here even the unordered pair of names can change while the licensed occurrence on the endpoint carrier stays fixed. With exactly A and B as possible names, the party that can identify itself can name its partner by elimination. With a larger roster, one positive answer to “is the other person B?” suffices if every allowed positive reading at that grip binds the other occupant to B. This settles one named question. Each party needs grounds in its own view. [Rank 14](mark_byte_positions.md)
+
+**Counterexamples / excluded scope.** At live the assignment is (A, B). Compare (A, C) from A's end and (C, B) from B's end. Each comparison preserves the speaker, the speaker's position and all of the structural record. Each changes the partner. A copied name tag that gives the same positive reading for B and C also fails the criterion at A's end. Before supplying the orbit, even coverage is open. OWE-05 still requires the parties to connect this frame and scope to the intended carrier and its occupants. Identifying a name here also leaves open whether the person answered or witnessed the other. [Occurrence dossier](README.md) · [Performance controls](../../../fm/lean/AttestationControls.lean)
+
+**Lean / receipt.** PostgreSQL packet for OWE-05 at `a295bb3d22a709dad391843f05fa8f059b03f6b7`, budget 3,000 estimated tokens, zero omissions. Its source at `dag/derivation_dag.json` line 13663 records OWE-05 as open. DER-9148, DER-9149 and DER-9150 in its dependency cone distinguish frame recognition, the scoped report policy and supplied endpoints. All 27 sources in the imported rank 19 closure match that revision byte for byte. With Lean 4.33.0, `lake -d fm/lean build CosmosCheckpoint` passed (54 jobs). Import `Checkpoint`, open `OmegaCodex.Cosmos.PartnerNameWarrant`, and run `#print axioms` on the six declarations below. Source SHA-256 `54221906fec9def4ff894b9be8a7da05dd083ce1aeadd8bfffc05d452bd10901`.
+
+| Declaration | What was checked | Axioms |
+| --- | --- | --- |
+| `accepted_and_licensed` | Receipt and licence for the fixed covered orbit at any matching scope | `propext`, `Quot.sound` |
+| `handoff_iff` | Shared handoff permits every distinct-name assignment | `propext` |
+| `peer_warrant_iff` | Exact local criterion for every property of the other occupant | `propext` |
+| `named_match_suffices` | A positive reading sound for the target identifies that target | `propext` |
+| `two_name_roster` | With only two possible names, knowing one's own identifies the other | `propext` |
+| `third_name_control` | A third possible name defeats identification at either end with a constant reading | `propext` |
+
+An independent enumeration compared `peer_warrant_iff` with direct evaluation over histories for all six assignments from three names, both positions, all eight binary readings and all eight properties of the partner. All 768 comparisons agreed.

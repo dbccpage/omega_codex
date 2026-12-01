@@ -1,11 +1,11 @@
 # Omega Codex Eschaton
 
 The [dependency spine](SPINE.md) explains the alternative roots, proved
-consequences, counterexamples, and open application bridges. All 547 FM-facing
+consequences, counterexamples, and open application bridges. All 548 FM-facing
 Lean files are immediate children of this folder. Four import shared
 implementations at the original repository paths required by existing
 receipts. Import the flat PascalCase filename without its extension, for
-example `import FixedReader` . The original declaration namespaces are
+example `import FixedReader`. The original declaration namespaces are
 preserved.
 
 Run this command from the repository root.
@@ -14,11 +14,14 @@ Run this command from the repository root.
 lake -d fm/lean build CosmosCheckpoint SpineReplays
 ```
 
-The declared roots of these two libraries have a 66-file local source closure
+The declared roots of these two libraries have a 67-file local source closure
 on Lean 4.33.0. Use `lake -d fm/lean build +ModuleName` for one module. The
-[verification receipt](checkpoint_verification.json) distinguishes the current
-scoped run, 66 checkpoint theorem axiom checks, and historical builds. Some of
-the wider graph still requires an external Mathlib host.
+[verification receipt](checkpoint_verification.json) records the larger scoped
+build and links its inputs to the [Lake transcript](verification/source_walk_build.log.gz).
+The [Lean axiom output](verification/checkpoint_axioms.txt) lists the dependencies
+of all 72 checkpoint theorems. Some of the wider graph requires an external
+Mathlib host. The [OWE-05 partner-name slice](../../dag/derivations/owe_05_occurrence_license/partner_name_warrant.md)
+tests what either party can warrant once the two-end orbit is covered.
 
 ## Three-pass review at B_RECIPROCAL
 
@@ -55,7 +58,9 @@ Run `python fm/audit_lean_sources.py --verify-upstream` from the repository
 root to check file hashes, imports, graph reachability and duplicate sources.
 Add `--json` for matching passages with both filenames and line numbers. A
 shared passage identifies code to review. Two theorem statements may use that
-passage under different hypotheses. [Audit command](../audit_lean_sources.py)
+passage under different hypotheses. Run the audit regression tests with
+`python -m unittest discover -s fm -p "test_*.py"`. They include altered proof
+dependencies, omitted terms and substituted axiom sets. [Audit command](../audit_lean_sources.py)
 · [Verification receipt](checkpoint_verification.json)
 
 ## §1 · Ten working definitions

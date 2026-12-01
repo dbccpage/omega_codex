@@ -13,7 +13,7 @@ terms are supplied. Which, if either, belongs at the beginning remains open.
 | A carrier, a positive relation, two endpoints, a witness on that pair, and irreflexivity | Identifying the endpoints would produce a forbidden self-witness. The endpoints are unequal. Remove irreflexivity and even a one-element carrier can have a positive self-witness. | [Primitive difference](PrimitiveDifference.lean) · [Witness controls](../../lean4/OmegaCodexEschaton/PrimitiveWitness.lean) |
 | Two input places, a value for each comparison, and a predicate on the values | The parties can state which results count as zero. To infer unequal inputs from a nonzero comparison they must also supply diagonal zero. Symmetry and transitivity enter when the argument needs them. | [Difference vocabulary](DifferenceVocabulary.lean) |
 | Two presentation carriers and scoped translations | A missing image can prevent totalization. Given total maps with both round trips, the parties can construct an explicit bijection. This branch needs no observer or contact record. | [Descent](PresentationDescent.lean) · [Inverse maps](InverseMaps.lean) |
-| A carrier with a free partner operation covering it in a single orbit | The resulting two-position model has a partner for each position. The orbit and its coverage are supplied in this reading. Identifying it with a particular encounter is a further question. | [Partner orbit](PartnerOrbitCoverage.lean) · [Existing bridge review](../../dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/B_RECIPROCAL.md) |
+| Choose an anchor. Applying the partner operation twice returns to that anchor, and iteration from it reaches every position. A Boolean report distinguishes the anchor from its partner. | Every position is one of those two, and the report tells them apart. A three-position cycle shows why the two-step return matters. Identifying the pair with a particular encounter is a further question. | [Partner orbit](PartnerOrbitCoverage.lean) · [Existing bridge review](../../dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/B_RECIPROCAL.md) |
 
 A proposition that some witness exists can discard which witness was given.
 Likewise, taking the complement twice gives a double negation
@@ -33,10 +33,11 @@ encounters open.
    constructive implication from A to Bl would decide excluded middle in
    `Prop` for arbitrary propositions. [PrimitiveCore](PrimitiveCore.lean)
 2. **Changing coordinates.** One section equation suffices for the left
-   inverse on the pullback quotient. For example, project a pair of bits
-   onto its first bit and return it paired with false. The missing second bit
-   prevents a pointwise inverse on raw pairs. The two quotient classes still
-   correspond to the two values of the first bit. The older two-law theorem
+   inverse on the pullback quotient. For example, let equality of bits count
+   as zero difference. Project a pair onto its first bit, then pair that bit
+   with false. This sends (true, true) back to (true, false). The two pairs
+   agree under the comparison, so they represent the same quotient class.
+   There are two classes, one for each value of the first bit. The older two-law theorem
    remains callable. [ZeroEquivalence](ZeroEquivalence.lean)
 3. **Testing equality of behavior.** Give two finite presentations, their
    starting states, a list of contexts and decidable readout equality.
