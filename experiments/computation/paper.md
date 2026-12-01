@@ -6,7 +6,45 @@
 
 **AuthorityEffect:** None
 
-This manuscript is the index for the local computation research map. It does not discharge the thirty-two nodes. Checked arguments stay on their cards and in the two companion manuscripts named below.
+This file is the live manuscript for the local computation research map. Chapters 1 and 2 open this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
+
+## 1. How to read
+
+`CMP-G06`. This file is the only live manuscript. [From U0 to Computation](from_u0_to_computation/paper.md) and [Witnessed-Difference Erasure](witnessed_difference_erasure/paper.md) are historical editions. Their claim rows stay on those files. Citing a companion does not discharge a node on this map.
+
+[monograph_disposition.jsonl](monograph_disposition.jsonl) records those three roles and one row for each tracked file under `experiments/computation` and `experiments/z_jhc`. [code/monograph_disposition.py](code/monograph_disposition.py) is the witness for that register. The row count is the tracked-file count at the revision under check. It is not a permanent census.
+
+AuthorityEffect on this manuscript is None. A result here has force only on the terms named by its own row.
+
+[code/check_live_manuscript.py](code/check_live_manuscript.py) checks this file against [paper_claim_ledger.md](paper_claim_ledger.md). The claim ids match one to one. Node rows `CMP-000` through `CMP-031` stay `OPEN`. Edition rows stay `RECORDED`.
+
+## 2. A draft definition
+
+`CMP-G07`. The draft [what_is_computation.md](intake/z_jhc/pfp_classical_computation/what_is_computation.md) is not accepted. Its opening wording is not a theorem. AuthorityEffect on that draft is None. Accepting the opening sentence would settle manuscript wording only. It would not move a CMP node.
+
+The draft withdraws the previous four-slot form. That form said a computation exists only inside the form. The draft calls that a castle. The withdrawal stays. This edition does not restore the four-slot form.
+
+The draft's opening wording, quoted and not accepted, is:
+
+> Computation is foundational. From the two-ended floor upward, the cosmos proceeds by finite local rewrites of witnessed distinctions. That proceeding is a computation. It is not a machine added after the cosmos is already there, and it is not a status granted when a form is filled.
+
+The draft's tape sentence, quoted and not accepted, is:
+
+> A tape and a head are one priced computation, with a grammar and a supply of marks. They are not the foundation, and their absence is not the absence of computation.
+
+A tape is one priced case in the draft. It is not a theorem of this edition.
+
+The draft still names `experiments/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md` and section 1 of `experiments/z_jhc/gemini_carbon_high.md` as the source of the pressure. Those bytes are now at [chatgpt_vs_jeremy_what_is_a_computation.md](intake/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md) and [gemini_carbon_high.md](intake/z_jhc/gemini_carbon_high.md). They are wording pressure. They are not an authority.
+
+Questions 2 through 5 in the draft stay closed until the opening sentence is accepted. This edition does not answer them.
+
+Question 2. What is a quantum computation?
+
+Question 3. What is computational irreducibility?
+
+Question 4. Where does Wolfram overclaim?
+
+Question 5. How do qubits and the QFT meet the Chalmers experiments?
 
 ## Statement
 
@@ -15,6 +53,8 @@ Record the local route from a supplied U0 occurrence and a witnessed irreflexive
 ## Holds On (Terms)
 
 The graph's term catalog supplies these names. A result on this map has force only on the terms named by its own card.
+
+`CMP-G05` records the status marks below. The marks are stored. This edition does not construct a term.
 
 Fifteen terms are marked `SUPPLIED_OR_TO_BE_CONSTRUCTED`: `HOST`, `REL`, `ORBIT`, `REFERENCE`, `RESOURCE`, `RULES`, `COST`, `ALGEBRA`, `PHYSICS`, `RANDOMNESS`, `ENDPOINT_READOUT`, `FORMAL_POLYNOMIAL`, `COUNTING_DOMAIN`, `MACHINE_ENCODING`, `VERIFIER_INPUT`.
 
@@ -26,12 +66,10 @@ Review remains open. This edition records the graph census below and points at e
 
 On this checkout the graph file records:
 
-- 32 nodes, every bucket `OWED`, every `authority_effect` `None`
-- 73 edges
-- 22 terms
-- edge kinds `requires_review_of` and `provides_comparison` only
+- `CMP-G01`. 32 nodes, 73 edges, and 22 terms. Every bucket is `OWED`. Every `authority_effect` is `None`. The file status is `SOURCE_REVIEW_IN_PROGRESS`.
+- `CMP-G02`. The only edge kinds are `requires_review_of` and `provides_comparison`.
+- `CMP-G03`. Review totals are `inventory` 2529, `reviewed_in_full` 1808, `partially_reviewed` 4, and `pending` 717.
 - guide path `dag/derivation_dag.json` at repository revision `25f6b6b2db89bb77b968e6746528e0d95a805cb0`
-- review totals `inventory` 2529, `reviewed_in_full` 1808, `partially_reviewed` 4, `pending` 717
 
 Those review totals are the numbers stored in the graph. This edition did not re-read the inventory row by row.
 
@@ -41,7 +79,7 @@ Those review totals are the numbers stored in the graph. This edition did not re
 
 `obstructs:` treating a `requires_review_of` edge, a `provides_comparison` edge, a source-file hash, or a full reading mark as a proof of the target node. The graph's own edge notes say a prerequisite carries no proof or authority transfer, and a comparison does not become part of the target definition.
 
-Companion manuscripts are separate ledgers. [From U0 to Computation](from_u0_to_computation/paper.md) and [Witnessed-Difference Erasure](witnessed_difference_erasure/paper.md) keep their own claim rows. Citing them here does not move a `CMP-*` node out of `OWED`. `OWE-51` stays open in those manuscripts.
+`CMP-G04`. Companion manuscripts are separate ledgers. [From U0 to Computation](from_u0_to_computation/paper.md) and [Witnessed-Difference Erasure](witnessed_difference_erasure/paper.md) keep their own claim rows. This index does not import their rows as discharges of `CMP-000` through `CMP-031`. Citing them here does not move a node out of `OWED`. `OWE-51` stays open in those manuscripts.
 
 Card prose was not rewritten. Relative links inside [dag/derivations](dag/derivations) that step up to `code/`, `rust/`, or the repository root are one directory short of those targets. A link to `../computation_dag.json` still reaches the graph.
 
@@ -86,6 +124,6 @@ The node table is the receipt index. Each card is the obligation. Local Lean and
 
 The package [README](README.md) keeps the projection examples and the source-inventory reading rule. A full reading of a source file is not a discharge of the node that cites it.
 
-The monograph edition that would carry this index from U0 through quantum readout to an open intelligence question is planned in [comp_merge_epic_plan.md](comp_merge_epic_plan.md). This file remains the index until that edition is reviewed.
+Chapters 1 and 2 are the opening of this edition. The node table remains the index of open obligations. Later chapters stay scheduled in [comp_merge_epic_plan.md](comp_merge_epic_plan.md) and are not written in this edition. No node is discharged.
 
 [Claim ledger](paper_claim_ledger.md) | [Change log](paper_change_log.md)

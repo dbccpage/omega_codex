@@ -7,6 +7,7 @@
 {"path": "experiments/computation/code/check_526.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
 {"path": "experiments/computation/code/check_computation_monograph.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
 {"path": "experiments/computation/code/check_gambit.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/check_live_manuscript.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
 {"path": "experiments/computation/code/check_packet.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
 {"path": "experiments/computation/code/check_sparse_carrier.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
 {"path": "experiments/computation/code/checkout_sources.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
@@ -134,6 +135,7 @@
 {"path": "experiments/computation/code/tests/__init__.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
 {"path": "experiments/computation/code/tests/test_computation_road.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
 {"path": "experiments/computation/code/tests/test_computation_road_suite.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/tests/test_live_manuscript.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
 {"path": "experiments/computation/code/tests/test_monograph_disposition.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
 {"path": "experiments/computation/code/tests/test_monograph_support.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
 {"path": "experiments/computation/code/tests/test_pfp_classical_computation.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
@@ -773,4 +775,3 @@
 {"path": "experiments/computation/witnessed_difference_erasure/sources/fano_retraction_gambit/lean_audit.txt", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
 {"path": "experiments/computation/witnessed_difference_erasure/sources/review_526_witnesses/README.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
 {"path": "experiments/computation/witnessed_difference_erasure/sources/review_526_witnesses/Review526.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
-{"path": "experiments/z_jhc/README.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "pointer to the intake tree", "duplicate_evidence": null}

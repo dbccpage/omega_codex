@@ -30,13 +30,11 @@ TARGETS = {
     "three-point": ("EschatonThreePointMapInvalidation", "ThreePointMapInvalidation", "three_point_map_invalidation.json"),
     "continuation": ("EschatonClosureContinuation", "ClosureContinuation", "closure_continuation.json"),
     "fidelity": ("EschatonNetworkFidelity", "NetworkFidelity", "network_fidelity.json"),
-    "supply": ("EschatonSupplyAndDemand", "SupplyAndDemand", "supply_and_demand.json"),
     "prices": ("EschatonResponsePrices", "ResponsePrices", "response_prices.json"),
     "capacity": ("EschatonWindowCapacity", "WindowCapacity", "window_capacity.json"),
     "passage": ("EschatonPassageAttachment", "PassageAttachment", "passage_attachment.json"),
     "boundary": ("EschatonBoundaryWeights", "BoundaryWeights", "boundary_weights.json"),
     "interpreters": ("EschatonInterpreterLimits", "InterpreterLimits", "interpreter_limits.json"),
-    "f-classes": ("EschatonReadingFClasses", "ReadingFClasses", "reading_f_classes.json"),
     "succession": ("EschatonSuccessionDuration", "SuccessionDuration", "succession_duration.json"),
     "transport": ("EschatonTransportObstruction", "TransportObstruction", "transport_obstruction.json"),
 }
@@ -46,9 +44,6 @@ WINDOW_MODULES = ("Quot", "Pigeonhole", "CapacityBound", "ObserverInventory")
 SUPPLY_DEPENDENCIES = {
     "EschatonFrozenMention": ("Derivation.Mention", "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"),
     "EschatonFrozenTraceAlgebra": ("Derivation.TraceAlgebra", "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"),
-    "EschatonResearchLocalReuse": ("LocalReuse", "atlas/eschaton/sources/f7bc4af9/research/local_reuse/lean"),
-    "EschatonResearchIgnition": ("Ignition", "atlas/eschaton/sources/f7bc4af9/research/ignition/lean"),
-    "EschatonResearchStepping": ("AutonomousStepping", "atlas/eschaton/sources/f7bc4af9/research/g015_autonomous_stepping/lean"),
 }
 NATIVE_SOURCES = {
     "lean4/OmegaCodexEschaton/Observation.lean",
@@ -175,8 +170,6 @@ if __name__ == "__main__":
                     registrations.extend(("EschatonFrozen" + m, "Derivation." + m) for m in BOUNDARY_MODULES)
                 if name == "EschatonInterpreterLimits":
                     registrations.extend(("EschatonFrozen" + m, "Derivation." + m) for m in INTERPRETER_MODULES)
-                if name == "EschatonReadingFClasses":
-                    registrations.append(("EschatonResearchFClass", "FClassDistinctness"))
                 registrations.append((name, "OmegaCodexEschaton." + leaf))
             for i, (name, _) in enumerate(registrations):
                 before, marker, rest = lakefile.partition(f'\n[[lean_lib]]\nname = "{name}"')
@@ -189,8 +182,6 @@ if __name__ == "__main__":
                                    "EschatonFrozenSeparationCapacity", "EschatonFrozenNoOutsideFidelity",
                                    "EschatonFrozenFidelityGenerator", "EschatonFrozenMinimalityF", "EschatonFrozenHorizon"):
                             source_dir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
-                        if lib == "EschatonResearchFClass":
-                            source_dir = "atlas/eschaton/sources/f7bc4af9/research/f_class_distinctness/lean"
                         if lib in SUPPLY_DEPENDENCIES:
                             source_dir = SUPPLY_DEPENDENCIES[lib][1]
                         expected.append({"name": lib, "srcDir": source_dir, "roots": [root]})

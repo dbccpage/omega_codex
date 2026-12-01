@@ -6,31 +6,6 @@
   "source_revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
   "lean_toolchain": "leanprover/lean4:v4.33.0",
   "source_files": {
-    "DiffInterface.lean": {
-      "repo_path": "_ow/oc_eschaton/DiffInterface.lean",
-      "sha256_lf": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
-      "origin": "frozen_19L57G1"
-    },
-    "ObsDescent.lean": {
-      "repo_path": "_ow/oc_eschaton/ObsDescent.lean",
-      "sha256_lf": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
-      "origin": "frozen_19L57G1"
-    },
-    "Compression.lean": {
-      "repo_path": "_ow/oc_eschaton/Compression.lean",
-      "sha256_lf": "61dae37d53399ef40159648dd65d644ecfc666b6c324e72e7386a71377859e95",
-      "origin": "frozen_19L57G1"
-    },
-    "PrimitiveCore.lean": {
-      "repo_path": "_ow/oc_eschaton/PrimitiveCore.lean",
-      "sha256_lf": "013507abbe2be33b5e3049a086d8566a3c0ec615645bcbeec260db08421fcc56",
-      "origin": "frozen_19L57G1"
-    },
-    "ThreePointMapInvalidation.lean": {
-      "repo_path": "_ow/oc_eschaton/ThreePointMapInvalidation.lean",
-      "sha256_lf": "f196e25309e2640001ed245fad79bfaa9558c89dffcec1ea4395206bd01b9687",
-      "origin": "seed_extension_opt_in_reproducible"
-    },
     "ObsDescentBridge.lean": {
       "repo_path": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
       "sha256_lf": "c731fa63aa6da50d5aac8484afd19d7f04a110b6d0aaa2f3eb71d68d95ae41af",
@@ -446,7 +421,7 @@
     {
       "id": "extension_three_point",
       "title": "Worked extension: repair and map continuation on Fin 3",
-      "build_status": "opt_in_reproducible_experiment (replay via python _ow/oc_eschaton/replay_three_point.py; not part of CircleCI root defaultTargets until promoted to lean4/OmegaCodexEschaton/)",
+      "build_status": "classroom_finite_checks (the _ow/oc_eschaton seed copy and replay script are no longer in the tree; the maintained module is lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean)",
       "lean_declarations": [
         "DiffInterface.ClosureStep.PreservesMaps",
         "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps",

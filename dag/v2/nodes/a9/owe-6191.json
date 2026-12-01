@@ -13,13 +13,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "af3a4b34c9cf37c35ca34da8f3fc4c5b39d2c579ef4e3926abd51317e87eb0c3",
+      "content_sha256": "e8585d67d2ceeeedf460e9df4e3cc26c688bba0cecda034c2c45a5c804a243ff",
       "kind": "local_disk",
       "path": "dag/derivations/integration/owe_6191_reading_f_catalog.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "66e489644798f558359e01e9c323f7b8b3d1c5531681585cd6bd8a942169b5f2",
+      "content_sha256": "c404787921c512562385ee6ceff63dcd89e700e051eec932c998b4efff5ad163",
       "kind": "local_disk",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/Reading_F_Classes.md",
       "role": "document_reference"

@@ -25,7 +25,7 @@ To prevent duplicate trees, unreviewed prose drift, or git collisions across `om
 ### Verified Local Model & API Environment Note
 
 Inspection of the workspace `.env` and `fugu/` runner confirms the following environment variable names are present: `OPENAI_API_KEY` (`gpt-6.2-astra`, `gpt-6.2-sol`), `NVIDIA_API_KEY` (`NVIDIA_MODEL_NEMOTRON_3_ULTRA_550B_A55B` and sibling NVIDIA endpoints), `OPENROUTER_API_KEY`, `ANTHROPIC_API_KEY`, `FUGU_API_KEY`, `GROQ_API_KEY`, and `CEREBRAS_API_KEY`. A standalone `XAI_API_KEY` is not presently set in `.env`. Accordingly:
-1. Bounded Grok handoff packets prepared by Codex or Gemini are executed either **directly by Jeremy in Grok DeepSearch / Heavy** (with raw prompt + response archived under `_ow/oc_eschaton/prompt_NNNN/`) or **via Gemini through a verified OpenRouter / xAI route** once Jeremy confirms the exact model identifier.
+1. Bounded Grok handoff packets prepared by Codex or Gemini are executed either **directly by Jeremy in Grok DeepSearch / Heavy** (raw prompt and response kept with that handoff) or **via Gemini through a verified OpenRouter / xAI route** once Jeremy confirms the exact model identifier. The former archive `_ow/oc_eschaton/prompt_NNNN/` is no longer in the tree.
 2. No agent may invent an unverified Grok endpoint or model string.
 
 ---
