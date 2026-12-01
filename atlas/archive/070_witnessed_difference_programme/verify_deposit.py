@@ -130,20 +130,7 @@ IGNORED_SUFFIXES = {
     ".synctex.gz",
 }
 
-PUBLIC_NOTEBOOKS = {
-    "000_primitive_difference.ipynb",
-    "010_cochains_and_vector_obstruction.ipynb",
-    "020_retention_and_reaccess.ipynb",
-    "030_observer_representations.ipynb",
-    "040_observation_to_measurement.ipynb",
-    "050_duration_and_finite_probability.ipynb",
-    "060_bounded_history_sums.ipynb",
-    "070_declared_u1_holonomy.ipynb",
-    "080_claim_status_and_receipts.ipynb",
-    "090_mutation_recovery_and_scope.ipynb",
-    "supplements/100_trotter_cochain_extinction.ipynb",
-    "supplements/110_certified_preservers.ipynb",
-}
+PUBLIC_NOTEBOOKS = set()
 
 REQUIRED_FILES = (
     "README.md",
@@ -197,19 +184,6 @@ REQUIRED_FILES = (
     "scripts/obstruction-preamble.tex",
     "scripts/capture_axiom_report.py",
     "scripts/regen_sha256sums.py",
-    "jupyter_notebooks/README.md",
-    "jupyter_notebooks/000_primitive_difference.ipynb",
-    "jupyter_notebooks/010_cochains_and_vector_obstruction.ipynb",
-    "jupyter_notebooks/020_retention_and_reaccess.ipynb",
-    "jupyter_notebooks/030_observer_representations.ipynb",
-    "jupyter_notebooks/040_observation_to_measurement.ipynb",
-    "jupyter_notebooks/050_duration_and_finite_probability.ipynb",
-    "jupyter_notebooks/060_bounded_history_sums.ipynb",
-    "jupyter_notebooks/070_declared_u1_holonomy.ipynb",
-    "jupyter_notebooks/080_claim_status_and_receipts.ipynb",
-    "jupyter_notebooks/090_mutation_recovery_and_scope.ipynb",
-    "jupyter_notebooks/supplements/100_trotter_cochain_extinction.ipynb",
-    "jupyter_notebooks/supplements/110_certified_preservers.ipynb",
     "verify_deposit.py",
 )
 

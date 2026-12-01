@@ -376,9 +376,6 @@ supporting_material:
   - title: Executable sources
     path: code/
     summary: Python references, Rust adapters, and tests.
-  - title: Notebooks
-    path: jupyter_notebooks/README.md
-    summary: Reader walkthroughs and executable examples.
   - title: Verification receipts
     path: manifests/
     summary: Stored results from selected runs.
