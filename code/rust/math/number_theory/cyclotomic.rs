@@ -802,6 +802,12 @@ impl Cyc24 {
         }
     }
 
+    pub fn mul_rat(&self, factor: &Rational) -> Self {
+        Self {
+            a: std::array::from_fn(|i| &self.a[i] * factor),
+        }
+    }
+
     pub fn mul(&self, other: &Self) -> Self {
         Self {
             a: reduce_dense_24(dense_convolution(&self.a, &other.a)),

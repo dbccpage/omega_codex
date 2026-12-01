@@ -4,6 +4,7 @@ use num_traits::Zero;
 
 use crate::native::exact::d6_exact_curvature_cochain::{canonical_triple_exact, ExactVec, D};
 use crate::native::exact::mub6_cyclotomic_enclosure::{cyc24_real_imag_enclosure, SqrtBox};
+use crate::native::exact::mub6_field::inv_sqrt6;
 use crate::native::exact::mub6_interval_cover::{NoVectorBox, VectorBox};
 use engine_kernel::interval::Interval;
 use engine_number_theory::rational::ri;
@@ -137,15 +138,18 @@ pub fn box_touches_torus(vbox: &VectorBox) -> bool {
     })
 }
 
-fn split_widest(vbox: &VectorBox) -> (VectorBox, VectorBox) {
-    let mut wi = 0;
-    let mut width = vbox[0].hi() - vbox[0].lo();
-    for i in 1..2 * D {
+fn split_widest(vbox: &VectorBox, first_free_coord: usize) -> Option<(VectorBox, VectorBox)> {
+    let mut wi = first_free_coord;
+    let mut width = vbox[wi].hi() - vbox[wi].lo();
+    for i in (first_free_coord + 1)..2 * D {
         let w = vbox[i].hi() - vbox[i].lo();
         if w > width {
             width = w;
             wi = i;
         }
+    }
+    if width.is_zero() {
+        return None;
     }
     let (left, right) = vbox[wi].bisect_closed();
     debug_assert_eq!(left.hi(), right.lo());
@@ -155,7 +159,7 @@ fn split_widest(vbox: &VectorBox) -> (VectorBox, VectorBox) {
     let mut b = vbox.clone();
     a[wi] = left;
     b[wi] = right;
-    (a, b)
+    Some((a, b))
 }
 
 #[derive(Debug)]
@@ -174,6 +178,54 @@ impl CoverReport {
 }
 
 pub fn cover_region(enc: &EnclosedTriple, region: VectorBox, max_depth: u32) -> CoverReport {
+    cover_region_bounded(enc, region, max_depth, u64::MAX, 0).0
+}
+
+#[derive(Debug)]
+pub struct PinnedVectorCover {
+    pub coverage: CoverReport,
+    pub nodes_examined: u64,
+}
+
+/// Replay a gauge-fixed vector cover for the canonical triple. The mask has two
+/// bits per free coordinate. A set bit selects the negative real or imaginary
+/// half-axis. With no mask, all four quadrants are included for each coordinate.
+pub fn cover_pinned_torus(
+    quadrant_mask: Option<u16>,
+    max_depth: u32,
+    max_nodes: u64,
+) -> Result<PinnedVectorCover, &'static str> {
+    if quadrant_mask.is_some_and(|mask| mask >= (1 << 10)) {
+        return Err("quadrant mask must fit the ten free real coordinates");
+    }
+    let (pivot, zero) = cyc24_real_imag_enclosure(&inv_sqrt6(), &SqrtBox::standard());
+    let bound = ri(41) / ri(100);
+    let region = std::array::from_fn(|i| match (i, quadrant_mask) {
+        (0, _) => pivot.clone(),
+        (1, _) => zero.clone(),
+        (_, None) => Interval::new(-bound.clone(), bound.clone()),
+        (_, Some(mask)) if mask & (1 << (i - 2)) != 0 => {
+            Interval::new(-bound.clone(), BigRational::zero())
+        }
+        _ => Interval::new(BigRational::zero(), bound.clone()),
+    });
+    let (coverage, nodes_examined) = cover_region_bounded(
+        &EnclosedTriple::standard(),
+        region,
+        max_depth,
+        max_nodes,
+        2,
+    );
+    Ok(PinnedVectorCover { coverage, nodes_examined })
+}
+
+fn cover_region_bounded(
+    enc: &EnclosedTriple,
+    region: VectorBox,
+    max_depth: u32,
+    max_nodes: u64,
+    first_free_coord: usize,
+) -> (CoverReport, u64) {
     let mut stack = vec![(region, 0u32)];
     let mut report = CoverReport {
         certified: 0,
@@ -182,7 +234,14 @@ pub fn cover_region(enc: &EnclosedTriple, region: VectorBox, max_depth: u32) -> 
         min_gap: None,
         max_depth_used: 0,
     };
+    let mut nodes_examined = 0;
     while let Some((vbox, depth)) = stack.pop() {
+        if nodes_examined == max_nodes {
+            report.uncertified.push(vbox);
+            report.uncertified.extend(stack.into_iter().map(|(remaining, _)| remaining));
+            break;
+        }
+        nodes_examined += 1;
         if depth > report.max_depth_used {
             report.max_depth_used = depth;
         }
@@ -198,13 +257,14 @@ pub fn cover_region(enc: &EnclosedTriple, region: VectorBox, max_depth: u32) -> 
             });
         } else if depth >= max_depth {
             report.uncertified.push(vbox);
-        } else {
-            let (a, b) = split_widest(&vbox);
+        } else if let Some((a, b)) = split_widest(&vbox, first_free_coord) {
             stack.push((a, depth + 1));
             stack.push((b, depth + 1));
+        } else {
+            report.uncertified.push(vbox);
         }
     }
-    report
+    (report, nodes_examined)
 }
 
 #[cfg(test)]
@@ -269,7 +329,7 @@ mod tests {
         let narrow = Interval::new(ri(26) / ri(100), ri(30) / ri(100));
         let mut vbox: VectorBox = std::array::from_fn(|_| narrow.clone());
         vbox[7] = Interval::new(ri(0), ri(1));
-        let (a, b) = split_widest(&vbox);
+        let (a, b) = split_widest(&vbox, 0).expect("test box has a nonzero width");
         assert_eq!(a[7], Interval::new(ri(0), ri(1) / ri(2)));
         assert_eq!(b[7], Interval::new(ri(1) / ri(2), ri(1)));
         for i in 0..2 * D {

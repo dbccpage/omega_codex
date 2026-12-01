@@ -102,6 +102,9 @@ pub fn is_psd_cyc24(m: &[Vec<Cyc24>]) -> bool {
     if m.iter().any(|row| row.len() != n) {
         return false;
     }
+    if (0..n).any(|i| (0..=i).any(|j| m[i][j] != m[j][i].conj())) {
+        return false;
+    }
     let mut a: Vec<Vec<Cyc24>> = m.to_vec();
     for k in 0..n {
         let pivot = a[k][k].clone();
@@ -127,6 +130,16 @@ mod tests {
     use linear_algebra::exact_ldlt::is_psd_rational;
 
     use engine_number_theory::rational::rq;
+
+    #[test]
+    fn cyclotomic_psd_rejects_non_hermitian_inputs() {
+        let triangular = vec![
+            vec![Cyc24::one(), Cyc24::from_int(3)],
+            vec![Cyc24::zero(), Cyc24::one()],
+        ];
+        assert!(!is_psd_cyc24(&triangular));
+        assert!(!is_psd_cyc24(&[vec![Cyc24::one().add(&Cyc24::zeta24(6))]]));
+    }
 
     fn mat(rows: &[&[(i64, i64)]]) -> Vec<Vec<BigRational>> {
         rows.iter()

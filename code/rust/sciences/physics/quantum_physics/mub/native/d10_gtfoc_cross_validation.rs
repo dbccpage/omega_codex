@@ -168,8 +168,15 @@ fn all_flags_true(flags: [bool; 6]) -> bool {
 }
 
 pub fn run_d10_gtfoc_cross_validation() -> D10GtfocCrossValidationReport {
+    evaluate_d10_candidate(&optimize_wall_candidate(&canonical_d10_columns()), 1e-8)
+}
+
+pub(super) fn evaluate_d10_candidate(
+    candidate: &Vector,
+    fixer_tolerance: f64,
+) -> D10GtfocCrossValidationReport {
     let columns = canonical_d10_columns();
-    let maximizer = optimize_wall_candidate(&columns);
+    let maximizer = normalize(candidate);
     let probabilities = probabilities(&columns, &maximizer);
     let wall = MubFeasibilityWallFunctional::evaluate_probabilities(&probabilities, 0.1)
         .expect("finite d=10 MUB wall functional");
@@ -187,7 +194,7 @@ pub fn run_d10_gtfoc_cross_validation() -> D10GtfocCrossValidationReport {
             .expect("finite d=10 MUB wall diagnostic interval attempt");
     let omega: Vec<f64> = probabilities.iter().map(|p| p - 0.1).collect();
     let d1_linf = basis_sum_linf(&omega);
-    let census = full_clifford_census(&maximizer);
+    let census = full_clifford_census(&maximizer, fixer_tolerance);
 
     let phi_match = wall_comparison.obstruction_matches;
     let wall_match = wall_comparison.wall_matches;
@@ -336,7 +343,7 @@ fn terminal_verdict(
     }
 }
 
-fn canonical_d10_columns() -> Vec<Vector> {
+pub(super) fn canonical_d10_columns() -> Vec<Vector> {
     let mut columns = Vec::with_capacity(COLUMN_COUNT);
     for idx in 0..D {
         let mut v = zero_vec(D);
@@ -420,7 +427,7 @@ fn optimize_from_seed(columns: &[Vector], seed: u64) -> (Vector, f64) {
     (v, s)
 }
 
-fn optimize_wall_candidate(columns: &[Vector]) -> Vector {
+pub(super) fn optimize_wall_candidate(columns: &[Vector]) -> Vector {
     let mut best = zero_vec(D);
     let mut best_s = f64::INFINITY;
     for seed in 0..96_u64 {
@@ -501,22 +508,23 @@ fn scan_clifford_element_pair(
     v_conj: &Vector,
     identity: &Matrix,
     targets: &[Matrix],
+    fixer_tolerance: f64,
 ) {
     acc.elements_scanned += 1;
     let u = kron_mat(&q.matrix, 2, &r.matrix, 5);
     if !projectively_close(&u, identity, 1e-8) {
         let uv = mat_vec(&u, D, v);
-        if alignment(v, &uv) > 1.0 - 1e-8 {
+        if alignment(v, &uv) > 1.0 - fixer_tolerance {
             acc.unitary_fixers += 1;
         }
     }
     let ukv = mat_vec(&u, D, v_conj);
-    if alignment(v, &ukv) > 1.0 - 1e-8 {
+    if alignment(v, &ukv) > 1.0 - fixer_tolerance {
         record_antiunitary_fixer(acc, q, r, &u, identity, targets);
     }
 }
 
-fn full_clifford_census(v: &Vector) -> CliffordCensus {
+fn full_clifford_census(v: &Vector, fixer_tolerance: f64) -> CliffordCensus {
     let cl2 = labeled_projective_clifford_group(2);
     let cl5 = labeled_projective_clifford_group(5);
     assert_eq!(cl2.len(), 24);
@@ -537,6 +545,7 @@ fn full_clifford_census(v: &Vector) -> CliffordCensus {
                 &v_conj,
                 &identity,
                 &named_antiunitary_targets,
+                fixer_tolerance,
             );
         }
     }

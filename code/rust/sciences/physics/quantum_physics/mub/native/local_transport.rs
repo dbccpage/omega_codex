@@ -30,8 +30,11 @@ const TRANSPORT_RECEIPT: &str =
     "../mub/public-export/evidence/transport-closure-exact-2026-06-12.json";
 
 pub fn check_pinned_transport_receipt(crate_root: &Path) -> LocalTransportSubcertificate {
-    let path = crate_root.join(TRANSPORT_RECEIPT);
-    let bytes = match std::fs::read(&path) {
+    check_transport_receipt_at(&crate_root.join(TRANSPORT_RECEIPT))
+}
+
+pub fn check_transport_receipt_at(path: &Path) -> LocalTransportSubcertificate {
+    let bytes = match std::fs::read(path) {
         Ok(bytes) => bytes,
         Err(error) if error.kind() == std::io::ErrorKind::NotFound => {
             return failed(LocalTransportStatus::MissingReceipt, format!("{error}"));
