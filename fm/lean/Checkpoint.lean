@@ -3,6 +3,7 @@ import ReaderCorpusReuse
 import TwoSidedCorrectionControls
 import CorrectionOrigins
 import CorrectionCensus
+import PartnerNameWarrant
 import PartnerOrbitCoverage
 import ReportReader
 

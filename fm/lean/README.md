@@ -1,6 +1,6 @@
 # Omega Codex Eschaton
 
-This is the Lean home for the U0-to-Cosmos reconstruction. All 486 Lean sources are immediate children of this folder. Import the PascalCase filename without its extension, for example `import FixedReader`. The declaration namespaces used in the proofs are unchanged.
+This is the Lean home for the U0-to-Cosmos reconstruction. All 488 Lean sources are immediate children of this folder. Import the PascalCase filename without its extension, for example `import FixedReader`. The declaration namespaces used in the proofs are unchanged.
 
 Run the following command from the repository root.
 
@@ -8,7 +8,7 @@ Run the following command from the repository root.
 lake -d fm/lean build CosmosCheckpoint SpineReplays
 ```
 
-The default targets elaborate 40 source modules with Lean 4.33.0. To build a single reference, run `lake build +ModuleName` in this folder. For example, `lake build +Apartness` uses Lean core. The 446 modules outside the default targets support the wider graph. Some use Mathlib in their source projects. The [verification receipt](checkpoint_verification.json) names the targets checked here and lists the dependencies of all 66 checkpoint theorems.
+The default targets declare 42 source roots with Lean 4.33.0. To build a single reference, run `lake build +ModuleName` in this folder. For example, `lake build +Apartness` uses Lean core. The 446 modules outside the default targets support the wider graph. Some use Mathlib in their source projects. The [verification receipt](checkpoint_verification.json) names the targets checked here and lists the dependencies of 72 checkpoint theorems. The [OWE-05 partner-name slice](../../dag/derivations/owe_05_occurrence_license/partner_name_warrant.md) tests what either party can warrant once the two-end orbit is covered.
 
 ## Three-pass review at B_RECIPROCAL
 
