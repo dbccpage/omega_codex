@@ -17,6 +17,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[3]
 REGISTER = "experiments/computation/monograph_disposition.jsonl"
+SUPPORT_MAP = "experiments/computation/monograph_support.jsonl"
+SUPPORT_CODE = "experiments/computation/code/monograph_support.py"
 LIVE = "experiments/computation/paper.md"
 HISTORICAL = (
     "experiments/computation/from_u0_to_computation/paper.md",
@@ -64,6 +66,9 @@ SLICE_PATHS = (
     REGISTER,
     "experiments/computation/code/monograph_disposition.py",
     "experiments/computation/code/tests/test_monograph_disposition.py",
+    SUPPORT_MAP,
+    SUPPORT_CODE,
+    "experiments/computation/code/tests/test_monograph_support.py",
 )
 
 
@@ -103,6 +108,10 @@ def classify(path: str) -> dict:
         return row(path, "FROZEN_EVIDENCE", False, "pointer to the intake tree")
     if path == REGISTER:
         return row(path, "FROZEN_EVIDENCE", False, "this file register")
+    if path == SUPPORT_MAP:
+        return row(path, "FROZEN_EVIDENCE", False, "claim-level support seed, not the whole book")
+    if path == SUPPORT_CODE:
+        return row(path, "CHECK", False, "support-map checker for the vision-ledger seed")
     if path.startswith("experiments/computation/dag/"):
         return row(path, "FROZEN_EVIDENCE", False, "computation graph card or receipt")
     if path in {
