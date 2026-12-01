@@ -11,10 +11,4 @@ This collection brings together Noah Erlwein’s work on mutually unbiased bases
 
 ## Archive provenance
 
-The `mub6/` directory preserves all 220 tracked files from the [atlas archive at revision `a79376865a`](https://github.com/dbccpage/omega_codex/tree/a79376865a1162fbfd836536051e930d7ac974e0/atlas/archive/quantum_like_files/mub6). The original atlas path also serves the Rust fixtures. Both copies have Git tree ID `2a745c855be57a1df732da5345c52181f55e5cd8` at integration.
-
-To compare the files in a checkout, run this from the repository root. An empty diff and exit status zero mean the two directories match.
-
-```sh
-git diff --no-index --exit-code -- atlas/archive/quantum_like_files/mub6 experiments/noah_invariant_systems_mub/mub6
-```
+The `mub6/` directory is the working copy of the 220-file MUB(6) archive. It keeps the bytes of the [atlas archive at revision `a79376865a`](https://github.com/dbccpage/omega_codex/tree/a79376865a1162fbfd836536051e930d7ac974e0/atlas/archive/quantum_like_files/mub6). Git tree ID `2a745c855be57a1df732da5345c52181f55e5cd8`. The Rust fixtures read this copy.

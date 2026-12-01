@@ -371,7 +371,7 @@ fn historical_paths_are_explicit_and_not_guessed() {
     );
     assert_eq!(
         relocate("omega_engine_atlas/coda_atlas/F004_papers/010_mub6/artifacts/a.json"),
-        "atlas/archive/quantum_like_files/mub6/artifacts/a.json"
+        "experiments/noah_invariant_systems_mub/mub6/artifacts/a.json"
     );
     assert_eq!(
         relocate("omega_engine/crates_rs/omega_mub/fixtures/a.json"),
