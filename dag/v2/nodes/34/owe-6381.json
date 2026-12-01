@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -24,7 +24,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): The exact judge does not check certificates: verify_candidate compares the candidate's verdict and code to stored expected_verdict/expected_code. Only independent_checker recomputes. Legacy source: workflows/tasks/certified_challenges/c060_self_verifying_checker_synthesis/judge_packet/exact_checker.py:verify_candidate. Listed in the legacy claim map legacy_2026-11-10/PFP-50.map.json as PFP-50/c060-judge-stored-verdict; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "54c486bd4563509a79433798d1e4570428179c33d7f4df013dd93a00ce4b90d4",

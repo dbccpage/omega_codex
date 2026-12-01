@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Calibrated interval reports: transported radius |gain| * raw_bound + calibration_bound (for example transported_radius(-3, 1/2, 1) = 5/2). A channel separates two candidates when their calibrated intervals are disjoint. Recovery status is Verified, Abstain or Inconsistent from the intersection of interval supports. The finite lift uses support signatures at endpoints and midpoints. Fixed and adaptive robust cost follow. On the PFP fixtures, the separated model has fixed 7 and adaptive 4, and the touching and correlated models are infeasible. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/calibrated-interval-observation; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "466e6ac517dd713097981c9eb39b0a98ed5ebda59cba9361b5eb4affce4a2b74",

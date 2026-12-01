@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Every n x n column-stochastic T over Q is a mixture of deterministic maps f with weights prod_j T[f(j)][j] (product decomposition); T has a stochastic left inverse iff it is a permutation; classical instrument laws; the signed shear [[2,1],[-1,0]] preserves mass but is not stochastic. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-0.map.json as wdp_functional-0/stochastic-mixture-general-n; main carries only a special case or weaker form (TFQ-0686; DER-263 (product weights funWeight_total)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c5537a1eb67885688e0dc626385940a1f3b9e2fd0b7c1802b67234f072ccfc5e",

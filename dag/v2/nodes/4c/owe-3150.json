@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Rational LDL^T: every symmetric rational matrix E gets either a Gram certificate E = sum_k d_k w_k w_k^T with d_k >= 0, or an explicit rational x with x^T E x < 0 (including the zero-pivot case with a nonzero off-diagonal entry). The Q(i) twin gives the Hermitian LDL* version. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_python-0.map.json as qm_python-0/ldlt-psd-or-negative-witness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e1a3167cec4b2ff29d747cde2186c4bee85bb50fd35b808d4dedd4a3194e19c9",

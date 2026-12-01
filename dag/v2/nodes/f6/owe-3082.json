@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Rust result registered at DER-16363. Native Lean discharge remains open. Recovered claim (medium value): Given generators g_1..g_k in Q^E (deterministic global sections pushed to contexts) and a target e, the L1 defect d = min over c in the simplex of ||e - G c||_1 is certified by a primal c with residual r = e - Gc and a dual pair (y,z) with ||y||_inf <= 1, y.g_i + z <= 0 for all i, and y.e + z = ||r||_1. The certificate is valid: for every c in the simplex, y.e + z <= y.(e - Gc) <= ||e - Gc||_1. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/l1-hull-dual-receipt; main carries only a special case or weaker form (DER-201). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c39921643054d21b193923ea79ebeedf091380784a06371aa2a92b828f266e4f",

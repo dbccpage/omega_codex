@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-26115. A uniquely named, correctly shaped call must run a pinned tool and supply the canonical digest of the rerun result. A wrong result digest refuses. Historical obligation: Recovered claim (low value): Tool calls are accepted only for four pinned tools, contract-valid arguments, and a claimed digest equal to the digest of the result rerun here; guessed results refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/rerun_calls/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/rerun-calls; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "41d282616af13ffd6f55feeda7b69eefb331b911714a728aab480c0c73d1626a",

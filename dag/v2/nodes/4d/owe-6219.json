@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): OB-1 stays OPEN outside InClass and I1Class: no admitted program shown to emit a fresh demand-instance meeting E1-E4 plus dynamics. Legacy source: research/instance_demand/CLAIMS.md:CL-ID-08. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/ind-ob1-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e1a7a71dfa0576db78b49fb990b5112c0beca1754ff095c20305982e4a62f50d",

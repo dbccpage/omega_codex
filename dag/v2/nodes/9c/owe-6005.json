@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): The singular-value margin formula holds only for Euclidean source and report norms; l1 or other polyhedral norms need an LP extreme-point search. Legacy source: ops/research_papers/domain/rules/math_claim_rules.py:NormConsistentMarginRule. Listed in the legacy claim map legacy_2026-11-10/PFP-12.map.json as PFP-12/norm-consistent-margin; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "dd5c269b247c706414b82da83d3c9cedd3fe31339c98843677bcced8176d1339",

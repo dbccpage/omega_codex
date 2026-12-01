@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Singleton demand (0,1), arity<=1, <=1 fresh datum/form, <=2 items: mu1 attains 2, mu2 attains (2,1); each measure finds at cost 12 vs check cost 4 (ratio 3:1); two raw ties kept, one secondary iso class. Legacy source: research/described_replay/cost_ledger.py; receipts/python/cost_ledger.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-04.map.json as L57-research-04/stage5-cost-ledger; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3e1c2be59e7ae9cdead196016f3fed2eaaebdc6b1c179644dfd9756aad95c94e",

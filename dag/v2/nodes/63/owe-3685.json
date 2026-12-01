@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33685. The checked closed path of two occupied sites of the square transports the two labels by exchange and forbids any natural section. Two copies with weights +1 and -1 have equal plain and twisted totals for any multiplier on that exchange. Recovered claim (medium value): Countermodel: a declared signed walk list has twisted total equal to plain total at an obstructed member, so equality of totals does not imply a section. Legacy source: research/sign_slice/test_sign_slice.py:test_negative_twisted_equals_total_is_not_sufficient. Listed in the legacy claim map legacy_2026-11-09/L57-research-22.map.json as L57-research-22/ss-sum-blindness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8cf1c34a3a8fdd631d6e7dbe10b1ae4a779357476ef8795da818fc8d14eb1efe",

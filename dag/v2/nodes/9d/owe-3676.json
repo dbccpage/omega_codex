@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33676. On the presented finite setting, E holds exactly when no operation word identifies the designated pair. Cycle shortening bounds the search by the square of the number of states. The bounded NoChain condition is decidable. Recovered claim (medium value): Reading E (no closure member identifies endpoints) iff no op word identifies them iff no word of length <= n*n does; decidable NoChain. Legacy source: research/setting_translation/lean/Chains.lean:E_iff,E_iff_noChain,word_in_clos,clos_word,shorten,cut. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/st-chain-criterion; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "31a1ecb9c5b227b1f8d785b97aeabfa110288fde19ac44f4da6f6c8700e29d21",

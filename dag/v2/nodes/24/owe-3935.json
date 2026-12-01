@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Line sheaf on an n-cycle with nonzero scalar restrictions: dim H0 = dim H1 = 1 if the ratio holonomy h = 1, else 0. Legacy source: c012_cellular_sheaf_h0_h1/CHALLENGE.md:3; participant_packet/examples/ex03_solved_cycle_c3_trivial_holonomy.json, ex04_solved_cycle_c3_frustrated_holonomy.json. Listed in the legacy claim map legacy_2026-11-10/PFP-44.map.json as PFP-44/c012-line-sheaf-cycle-holonomy; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ed8fd39d820b92083e9c29971c3347bed0084051ad161e6244e2644382737431",

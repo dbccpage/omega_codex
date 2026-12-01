@@ -7,7 +7,7 @@
       "role": "secondary_lean_source"
     },
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -55,7 +55,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The archived unrestricted two-item question on R2F has a counterexample. The valid two-item ternary response has a single form of arity 3, which excludes isomorphism with each of the five named unary or binary outputs (ReadingFClasses.catalog_not_exhaustive). The remaining Lean question is whether every valid length-two response whose new forms have arity at most two yields an output isomorphic to one of MarkF, DiagF, LinkF, OutF and InF. The original intake is recorded in research/f_class_distinctness/CLAIMS.md at CL-FCD-CATALOG.",
   "statement_sha256": "681ef244abdf3acb3f9f77b16c2f043525c9ee2361e9049808059dbca28eb750",

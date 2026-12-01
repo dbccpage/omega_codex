@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): QM_020 Theorem 7, QLevelLGGRBridge family named in the paper: not found by identifier in any of the three repositories. The parametric xy != 0 mixing facts are now in BornNormalizationLaws. Source: TFQM qm_020 (Hilbert lift paper), Theorem 7. From the phase-origin report of 2026-11-16. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0c67f9c34302dc49ab3fc599f3578d7d4a0826ac82baab26a8d3f9a8879fe6c2",

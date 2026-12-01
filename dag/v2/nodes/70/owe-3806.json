@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31806 (fibonacci_metric). Recovered claim (low value): Over Q(phi) (pairs a + b phi with phi^2 = phi + 1): the level-3 SU(2)_k Racah-gauge F-matrix on the Fibonacci subcategory (labels 0, 2 with 2 x 2 = 0 + 2) is not Euclidean orthonormal ((F^T F)_00 != 1, (F^T F)_02 != 0, F_02 != F_20) but satisfies F^T G F = G for the diagonal tree-weight metric G, with det F = -1; phi (phi - 1) = 1. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-2.map.json as gauge_field-2/fibonacci-racah-weighted-unitarity; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a079d944751a23ce00d6b5629f0b0463ebd4ae27f6635d8fb784ff4a8eec6cba",

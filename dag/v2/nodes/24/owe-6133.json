@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-26133. Recovered claim (low value): Linear terms: use counts computed from leaves and binders; every consumed name in scope, consumed exactly once, copies/discards only on copyable kinds, type = computed pair type. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/use_once_terms/lean/UseOnceTerms.lean:pos_at_most_once,own_neg_at_most_once. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/use-once-terms; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/use_once_terms/spec.py; pfp/infrastructure/tower_research/level_engine/payload/use_once_terms/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7bd24e1d50b5b3ed51bffb2912a09b4e809aa551ae9d5cb773d514bf4ad71fdd",

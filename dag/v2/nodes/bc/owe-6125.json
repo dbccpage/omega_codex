@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-26125. Chain verification uses the pinned root, issuer certify and leaf release rights, certificate signatures and the final digest/target signature. A missing final mark or different root refuses. Historical obligation: Recovered claim (low value): A body digest must match and its signing chain must start at the pinned root (never a supplied root), with vouch and act rights and verifying signatures; a bare checksum is refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/signed_chains/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/signed-chains; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "abcbc96639bbd1db2eaf9dc7957499d03a7d11edcc0c3d17116e7c510ff0e116",

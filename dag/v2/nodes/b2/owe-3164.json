@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): In Q^4, on the Cabello 18 rays / 9 tetrads (and its 6-basis prefix) and the Peres 24 rays / 24 bases, every function summing to 1 on each declared basis is the restriction of a real symmetric trace-one form (nullity dim F - dim Q = 0). The form is unique when the projectors span Sym4 (all sets except the 3-basis prefix, where the span is 8). Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-0.map.json as qm_rust_dag-0/linear-gleason-nullity-cabello-peres24; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f65c1b907e318800af217cbfde1826d9edb3ff2dd88a19184c36c7a9ad2f5967",

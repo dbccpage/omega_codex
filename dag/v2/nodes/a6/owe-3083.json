@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Rust result registered at DER-16364. Native Lean discharge remains open. Recovered claim (medium value): For an empirical model e on a finite scenario with maximal contexts, the noncontextual fraction NCF(e) = max 1^T b subject to M b <= e and b >= 0, where M is the incidence of deterministic global assignments into context cells. A receipt (b, beta) with b feasible, beta >= 0, M^T beta >= 1 and e.beta = 1^T b certifies NCF exactly. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/ncf-packing-receipt; main carries only a special case or weaker form (DER-201). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "21894a6439cee9e91e5fb9689f539a15eb0a818b679992832336ecaa0366678e",

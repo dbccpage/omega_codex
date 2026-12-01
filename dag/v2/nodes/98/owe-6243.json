@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Q-nullspace decision of W o D returns OV3 unsound; its RREF-generator witness matches the box [-1,1]^12 minimum (support 1, mass 2); agrees with brute on 20 seeded diagrams (seed 20260830). Legacy source: research/observer_visibility/decide.py; receipts/decide.json:patch3_decision,patch3_generator_matches_box_min,seeded_agree. Listed in the legacy claim map legacy_2026-11-09/L57-research-14.map.json as L57-research-14/ov-decide-vs-brute; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0a0288e4c462065792a17d9e13a0e863809cdb0144c041bdb44fc61826355157",

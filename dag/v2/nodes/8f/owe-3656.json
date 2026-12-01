@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): For every k>=1, deltaF k = [newForm k, newInst (replicate k 1)] is a valid two-item response on R2F, and markF j, markF k are non-isomorphic for j != k (Iso preserves the sole form's arity). Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g01/execution_machinery_theorem_v3_native_v2/ResearchG01.lean:F_K (deltaF_valid, markF_pairwise_noniso, state_arity_invariant). Listed in the legacy claim map legacy_2026-11-10/PFP-20.map.json as PFP-20/g01-readingF-unbounded-family; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "00f0d144f82e236e5478c8385dc7df920141eb0de26c419cbce01661ff1a5c0d",

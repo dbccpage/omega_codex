@@ -23,7 +23,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -45,7 +45,7 @@
   "claim_role": "verification",
   "code": "INTAKE-RESULT-6122",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "NEEDS_RE_REVIEW",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The first list must regenerate from the seed. Every one-entry step must still fail and all neighbors of the final list must pass. Seed 36 replays [4,9,8] to [4,8,8]; omitting the seed refuses.",
   "statement_sha256": "3fa292ef343846965a8e051cafb953ed55bc63804d56b6dfe26d3634931b7bb7",

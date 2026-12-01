@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16369. Recovered claim (medium value): Let a finite family of contexts over rays have degree coefficients deg(r) (the number of contexts containing ray r), let d = gcd of the degrees, and let N be the number of contexts. If d does not divide N, there is no {0,1} (or Nat) valuation assigning exactly one ray per context. The proof counts sum_C sum_{r in C} v(r) = sum_r deg(r) v(r) = N, while the middle sum is divisible by d. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/gcd-context-obstruction; main carries only a special case or weaker form (DER-116). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0b10ffa9930e967d108eb237ee335a5521d1e5e881ca25c439de4c38251cc71d",

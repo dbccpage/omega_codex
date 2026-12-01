@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-10504. Recovered claim (medium value): On Bool x Bool with actions id/swap, the reversed-pair encoder commutes with swap and decoding its 2nd slot gives the 1st world bit after every word; storing only the 1st bit fails after one swap. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:pair_memory_commutes, pair_memory_preserves_all_words, first_bit_memory_fails_after_swap. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/pair-swap-memory-fixture; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "be83a3011b79f0b22f555ee8b6597befbf9ad8521c33631897bdfc215df6c73b",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Section 4 case: all seven guards passed on hard-coded search_exhaustive=True while the answer was wrong; replayability does not supply detector adequacy. Legacy source: papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/authority_firewall_claim_ledger.md:AF-22. Listed in the legacy claim map legacy_2026-11-10/LGGR-01.map.json as LGGR-01/af-replay-not-adequacy; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c6e50dadeeaa815d498e012a27350d4e4f488e94f3ff2f9a5eefec7d930cedb0",

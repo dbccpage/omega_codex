@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Former 455-pair G4 computation withdrawn: loop never passed chain pair to the engine; G4 remains conjecture. Legacy source: research/g1_local_class/CLAIM_LEDGER.md:G1-LC-G4. Listed in the legacy claim map legacy_2026-11-09/L57-research-08.map.json as L57-research-08/g4-455-pair-withdrawn; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "57c5b7bb0552c26bcf5d9a1ac8e7ba16838da9ff3678c06f8582a3afce68e1a0",

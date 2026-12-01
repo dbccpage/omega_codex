@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36000. Recovered claim (low value): Guard transfer break-even (WDP App. Q.4): T_bare=N v, T_guard=C0+N g+(N-h) v, saving=h v-N g-C0; strict benefit iff saving>0. Legacy source: ops/applications/wdp_products/p3_guard_transfer/contracts.py. Listed in the legacy claim map legacy_2026-11-10/PFP-11.map.json as PFP-11/guard-break-even; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "695565c57f8d6104ffd9419e6fb8ddf3ee82ce4bbdaef6e5bc060f1939ae2e76",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): At q = exp(i pi/4), labels 0, 1/2, 1, the transcribed normalized F-table isingF over Q(sqrt2) (values 0, +-1, +-sqrt2/2): quantum dimensions (1, sqrt2, 1) with d1^2 - d0 = d2; 36 nonzero entries of 729; orthogonality for all admissible labels; pentagon identity on all 3^9 = 19683 label assignments. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-2.map.json as gauge_field-2/tv-level2-ising-pentagon; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "9ba342cd8d85d084860506f5422b039d8d63ac09fc2326ba67346e72f70b7b3a",

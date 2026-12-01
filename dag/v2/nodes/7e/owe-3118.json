@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): In Q^4 (and Q^3), with face bivector phi[a,b,c] = (x_b - x_a) ^ (x_c - x_a)/2: (i) for every tetrahedron the alternating sum of its four face bivectors is 0 (closure / Gauss constraint, the cross-product form in Q^3); (ii) for a 4-simplex with arbitrary rational weights w_h on its 10 triangles, sum_{tets t} (-1)^t sum_{faces f of t} (-1)^f w_f phi(f) = 0. Both follow from boundary-of-boundary = 0: phi = psi o boundary with psi(ij) = x_i ^ x_j / 2, and in (ii) each weighted face occurs twice with opposite signs. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-1.map.json as gauge_field-1/bivector-closure-and-weighted-boundary-nilpotency; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ebbaf53ceba5725c3a404aaf310af47de02163fe32c346ce68818576e241ee69",

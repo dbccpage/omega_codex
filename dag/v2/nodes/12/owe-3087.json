@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16368. Recovered claim (medium value): The wide Axis 3 ('V(sigma H) = V(H) for any verdict that is a function of internal receipts and conserved charges') is false. Countermodel: states a and b; sigma swaps them; the only transition swaps them; the only conserved charge is constant 0; V(H) = 'first token is a'. Then V((a)) = true and V((b)) = false. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/axis3-wide-refuted; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "11cc2bfeb7f6954547751b53c8bcb58282393947aec442218b5d28e41f83a363",

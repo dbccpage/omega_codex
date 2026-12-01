@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): A never-selects reader of admitted instances (I1) returns pair (0,1) while reqs stays empty; it lies outside C_reqs and stays OPEN. Legacy source: research/endogenous_demand/reader.py; research/endogenous_demand/candidates.py:witness_i1; CLAIMS.md:CL-ED-OPEN. Listed in the legacy claim map legacy_2026-11-09/L57-research-05.map.json as L57-research-05/instance-channel-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "fae86e22fb5f78c7cf9d3cdb99cc83cc87ba57d21b9d96253873702b8195bfc5",

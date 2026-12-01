@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For a connected multigraph with positive rational edge weights: U_G(alpha) = sum over spanning trees of prod_{e not in T} alpha_e equals the scaled principal minor of the weighted Laplacian (diamond: 8 trees, U(1,...,1) = 8, U(1,2,3,5,7) = 101; triangle U = a1+a2+a3); with conserved external momenta, the 2-forest sum F0 equals U_G times the Kirchhoff-Schur complement q^T L^{-1} q (bubble, triangle with 3 two-forests, diamond with 10), and det of the loop-intersection matrix equals U_G. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-1.map.json as gauge_field-1/weighted-matrix-tree-and-two-forest; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "515b62877dfe53e147e90136cd921972727801f7f7f2b601f2bff00bdde1e83e",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Matrix-valued cochains on strict chains of a finite poset (value at chain x0 < ... < xn is a dim(x0) x dim(xn) rational matrix) with cup (f cup g)(s) = f(s[0..p]) g(s[p..]) and internal differential deleting interior vertices: cup is associative with unit, b^2 = 0, b is a graded derivation; for a 1-cochain A the covariant differential d_A f = A cup f + b f -+ f cup A satisfies d_A^2 f = K cup f - f cup K with curvature K = b A + A cup A, d_A K = 0 (Bianchi), d_A is a graded derivation, and the graded bracket satisfies graded Jacobi; for a flat part F and residual r, K(F + r) = F cup r + r cup F + r cup r + b r. Listed in the legacy claim map tfqm_pfprust_2026-11-11/linalg_homology-1.map.json as linalg_homology-1/curved-cochain-dga; main carries only a special case or weaker form (TFQ-0608). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "dd1f912ae498642b01480ab28e4dca467e7e3242999f832be395e500dc37b1da",

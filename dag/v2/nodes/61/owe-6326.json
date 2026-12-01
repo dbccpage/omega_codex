@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36326. Recovered claim (low value): For flagObserver P, ZeroRel false true iff P; so a decider for the zero relation decides P: observer specification is not a decision procedure (cross_zero_iff, deciderForP). Legacy source: textbook/checks/u44_observer_spec_lean.py:cross_zero_iff. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-01.map.json as L57-textbook-01/observer-spec-vs-decider; main carries only a special case or weaker form (DER-05). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "eee778f6a8a2421922fd019e82c4847c594e1a46b7059789dd665477c0e19120",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): In a group: run x (u ++ v) = run (run x u) v; reachable elements (words over generators from 1) are closed under multiplication; a set S containing 1, closed under right multiplication by generators and consisting of reachable elements equals the reachable set (closed exploration is exact); a finite submonoid of a group is closed under inverses. Listed in the legacy claim map tfqm_pfprust_2026-11-11/linalg_homology-1.map.json as linalg_homology-1/word-reachability-closure; main carries only a special case or weaker form (DER-702). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "14096263d62c7fb47cde3b16b0626d6cc38e4ae02434d6767b676f586cfc1889",

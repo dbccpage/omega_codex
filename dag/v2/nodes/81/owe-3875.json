@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): The 'general exact sequence' 0 -> C^0 -> C^1 -> C^2 -> Obs -> 0 of QM_206 is a complex but never exact: constants lie in ker d0; the open triangle has H^1 != 0 (unit circulation, loop sum 3); on the tetrahedron boundary coker d1 != 0 (all-ones face functional). A pointer basis is not a function of the carrier complex: two dephasing environments on one edge fix different pointer states, and dim ker d1 (2) differs from the pointer-basis size (3) on a path of three vertices and on the filled triangle. Listed in the legacy claim map tfqm_pfprust_2026-11-11/pfp_quantum-1.map.json as pfp_quantum-1/qm206-exact-sequence-correction; main carries only a special case or weaker form (DER-55 (hollow tetrahedron H^2); TFQ-0546). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5e884de2a7a6efc4c365276aaa672118e7f64dfbe289c977f06b63c16775cc7d",

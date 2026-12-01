@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged natively in core Lean 4.33.0 by DER-11518 (constructive cyclotomic quadratic radical alpha^2 = d when quadConductor(d) divides n, Q(zeta_6) necessity countermodel, first_missing_quadratic_prime(120) = 7, and 14 x 120 = 1680 Rust census: PhaseKernels.CyclotomicQuadraticSqrt and test_cyclotomic_sqrt_conductor.rs). Recovered claim (low value): For squarefree d, sqrt(d) lies in Q(zeta_n) when the conductor of Q(sqrt d) (|d| if d = 1 mod 4, else 4|d|) divides n. The construction uses Gauss sums g_p^2 = (-1)^{(p-1)/2} p. Census: for 14 values of d and all n <= 120, sqrt_of_integer succeeds exactly when the conductor divides n. first_missing_quadratic_prime(120) = 7. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-0.map.json as mub_numbertheory-0/cyclotomic-sqrt-conductor; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "1b4da62f9a7aeb72c038e42d11974639e181706c06f8425e42d71a4d2bcbd2bd",

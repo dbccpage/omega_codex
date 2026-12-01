@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Boundary matrices alone do not determine a cup product; without a supplied cellular diagonal the Pontryagin pairing is UNSUPPORTED_MISSING_CUP_PRODUCT_CARRIER and stays absent. Legacy source: workflows/wf18_dossier_replay_campaign/pilots/pilot_0000191/misc/source/notes/demo_9/9_demo.md. Listed in the legacy claim map legacy_2026-11-10/PFP-54.map.json as PFP-54/cup-product-not-determined; main carries only a special case or weaker form (code/rust/src/checks/checks_g06/src/dossier_homology.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "629eaa087a6e63d79d94cd686f26507ceb0b1d184cff9fb3cba5fa6c46295995",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): A root claimed with no table is refused: root 2 of x^2+1 has nothing to be a root of; with a table, the polynomial must be det(xI-A) and roots must vanish. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/table_roots/lean/TableRoots.lean:pos_polynomial,mut_roots_vanish. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/table-roots-need-table; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/table_roots/spec.py; pfp/infrastructure/tower_research/level_engine/payload/table_roots/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e3bf1267b29a392703427c7eb49fd5ef582d466aaf60ec12c82b960ee0b3b9f0",

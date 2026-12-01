@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-33017. Historical intake. Recovered claim (low value): Spec promises Bouchet/Van den Nest F2 linear-system certificates; code has only cut-rank, BFS orbit exhaustion (<=25000 states) or UNKNOWN. All 14 hidden non-equivalent cases are cut-rank separated. Legacy source: workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/CHALLENGE.md:26,63; reference_solver/orbit_search.py:decide_local_equivalence; judge_packet/checkers/independent_checker.py. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c024-bouchet-certificate-missing; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a5c0422c99f478847164eed2b12c9ed1c4bafe6b30718d6570b92e2a5805025a",

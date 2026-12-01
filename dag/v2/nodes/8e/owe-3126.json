@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): If a report q : Nat -> Q decides legality at every depth r, then q is injective (sufficient_report_injective, all_depths_force_injective). Also: no fixed depth is stable under the transitions (fixed_depth_is_not_stable), and no unrestricted safe native state exists (no_unrestricted_safe_native_state). NG3: the inverse-limit saturated profile has no native representative (saturated_profile_has_no_native_representative). Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-1.map.json as mub_numbertheory-1/ng2-unrestricted-forces-injective; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8ab2d4a742fa0ba3ed34ca517038d4536e3c41637853322b265a777f22ce2970",

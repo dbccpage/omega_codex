@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): In odd dimension d with tau = omega^((d+1)/2) and omega = e^(2 pi i/d), D(a,b) = tau^(ab) X^a Z^b satisfies D(a,b)* = D(-a,-b), D(a,b) D(c,e) = tau^(bc - ae) D(a+c, b+e), Tr(D(a,b)* D(c,e)) = d delta, and the d^2 displacements span M_d (exact reconstruct_operator); in even d the labels must be taken mod 2d (in d = 6, D(7,1) = -D(1,1)), and the displaced-parity contraction agrees with dense conjugation. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/weyl-heisenberg-displacement-laws; main carries only a special case or weaker form (DER-62). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "097f1e42e0235f168ab4fe703d600d2e25cb6cbc08828af43a4bd462556b3251",

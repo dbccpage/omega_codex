@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31662 (fair_bit_information). Recovered claim (medium value): Proposer-selected panel need not give I(verdict; improvement)=0: fair bit X encoded as |X>, proposer chooses Z measurement, verdict V=X, I=1 bit. Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R07. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/zero-mi-counterexample; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5b10e7c47e535592a34e7fe835173ca189cf5175c6cb9c508c7f3da9cc4ec3b7",

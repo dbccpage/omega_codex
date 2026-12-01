@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36007. Recovered claim (low value): PAPER_CONDITIONS asks for z in ker(d1)\\im(d0) with <tau,z>!=0; the witness must be a 1-cycle (z perpendicular to im d0). Hollow triangle: exact tau=(1,-1,0), z=(1,0,0) meets the stated test. Legacy source: ops/research_papers/use_cases/paper_iteration/duration_profile.py:PAPER_CONDITIONS[CLOSED_NON_EXACT] and module docstring. Listed in the legacy claim map legacy_2026-11-10/PFP-12.map.json as PFP-12/closednonexact-condition-misstated; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "86088e70fedc0c065433f2dab1f9fa4e73e8b538a6750ec9d14571093ffd6a82",

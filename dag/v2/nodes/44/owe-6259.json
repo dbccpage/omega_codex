@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Whether the four invariants (rule-free, wf, answered, forms used) characterize the reachable states exactly is open; responses of >=3 items are not covered. Legacy source: research/reachable/CLAIMS.md:What is not claimed. Listed in the legacy claim map legacy_2026-11-09/L57-research-17.map.json as L57-research-17/reach-sufficiency-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "27278659b7f53192eabf7fd79f803a58ad8f5d78e9a6d73f812d661b40ddd0aa",

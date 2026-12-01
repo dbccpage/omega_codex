@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): A guess (unknown report) has a witness pair; the guessing actor never locates its own guess; the family locates it iff another member splits the pair; witness: half and parity on 4 points. Legacy source: research/two_theorems/lean/ResearchTwoTheorems/Reading.lean:guess_iff_witness, own_guess_invisible, guess_visible_iff, guess_witness. Listed in the legacy claim map legacy_2026-11-09/L57-research-24.map.json as L57-research-24/guess-visibility; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8290c6920bbd53cc5dbfec0a623db8e14d6ebd2ae9b45d1865b7cd59e8cca677",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): ActiveObstruction_r(p) iff p is a retained pre-observer difference, the observer profiles of p agree (ZeroRel_r: empty symmetric difference), and p is protected by policy (explicit pairs, or all pairs). Collapse alone never creates a demand. Legacy source: pfp/infrastructure/adapters/retained_profile_cec_bridge.py:active_obstruction_of_components,declared_protected_pairs,zero_rel_r. Listed in the legacy claim map legacy_2026-11-10/PFP-39.map.json as PFP-39/cec-active-obstruction; main carries only a special case or weaker form (DER-05). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b29cde2735e0a3351cb8edaf350d90da30fc78d53ccf34f69785a7f47dba28a7",

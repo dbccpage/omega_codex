@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): At C3 with Bounds(2,2): L/mu1 6 raw minima in 3 classes (Tie), F/mu1 10 in 5 (Tie), L and F mu2 2 raw minima in 1 class (UniqueClass); no UniqueDelta. Legacy source: research/partial_decide/partial_decide_c3.json; CLAIM_LEDGER.md:PD-GRADE-2. Listed in the legacy claim map legacy_2026-11-09/L57-research-15.map.json as L57-research-15/c3-grades; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "914bd21d047931b6a41dcfc0e870d45f0d5426403b66955d9555ae111d7a5fe6",

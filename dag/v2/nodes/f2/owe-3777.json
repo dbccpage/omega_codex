@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For odd d, using tau = omega^{(d+1)/2}: ZX = omega XZ and X^d = Z^d = I. The d^2 displacements form a trace-orthogonal basis, and reconstruct_operator recovers every matrix unit (d=5). An intertwiner is built from shift powers of a clock eigenvector and verified exactly. The finite Heisenberg group mod p with its cocycle product satisfies the representation law exhaustively for p <= 7. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-1.map.json as fermion_lie-1/weyl-heisenberg-odd-d; main carries only a special case or weaker form (DER-62). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b21ae8633c023a0c9b98bbbd197141b05d1b4a432b673a65121ec2b49b147691",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -42,7 +42,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Before 2026-09-28 the judge accepted UNKNOWN/BOUND_NOT_MET unchecked for N>12, so a constant refusal passed 28 of 46 cases; now refusal needs DP proof (N<=12) or open-leg witness. Legacy source: workflows/tasks/certified_challenges/c030_tensor_network_contraction_order/tests/test_trivial_responders.py. Listed in the legacy claim map legacy_2026-11-10/PFP-47.map.json as PFP-47/tn-trivial-responder-audit; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5b943af34c05d08c95f529dd9b3e325fca900127ebf37b2c96e12df893c223dd",

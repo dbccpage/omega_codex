@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33663. Unrestricted cochain potentials and normalized nonnegative assignment weights have distinct feasible domains. Overlap disagreement compares local sections. Recovered claim (medium value): Cochain repair min ||delta - D eta||_1 (unrestricted eta) is not the contextuality LP min ||e - M d||_1 with d >= 0, sum d = 1; Phi_glue must range over families of local sections. Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R09. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/contextuality-lp-vs-cochain-lp; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b80771a9ba99586257ac93f509e5a1d7f2a00dbc556184001452575459ec5290",

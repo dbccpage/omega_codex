@@ -15,7 +15,7 @@
       ]
     },
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -51,7 +51,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): LEVIN-002: actions classed Excluded (all compatible models rule out), Established (admissible in all), Unresolved (models disagree); Unresolved must not be collapsed into Excluded. Legacy source: LEVIN-002_wcgr_constraint_aware_tree_search_control_2026-10-30.md:3. Listed in the legacy claim map legacy_2026-11-10/CW-05.map.json as CW-05/excluded-established-unresolved; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8929d0b2758d8cb6ffb90438a1fc8039b66e9544098a68b8f6d24652e28efa4f",

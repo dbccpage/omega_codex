@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged natively in core Lean 4.33.0 by DER-11517 (odd prime-power trace character psi(x) = zeta_p^{Tr(x)}, uniform p^(k-1) trace fibers, linear dichotomy, quadratic Gauss norm q, and prime Gauss norm/sign laws: PhaseKernels.TraceCharacterGauss and test_trace_character_gauss.rs). Recovered claim (low value): Let F = GF(q), q = p^k with p an odd prime, and psi(x) = zeta_p^{Tr(x)}. Then (i) the sum of psi(bx) over x in F is q if b = 0 and 0 otherwise; (ii) for every a != 0 and every b, |sum_x psi(a x^2 + b x)|^2 = q; (iii) for prime p, g_p = sum_x zeta_p^{x^2} satisfies g_p^2 = (-1)^{(p-1)/2} p, so |g_p|^2 = p. The absolute trace GF(p^k) -> GF(p) has uniform fibres of size p^{k-1}. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-0.map.json as mub_numbertheory-0/gauss-sum-norm-odd-q; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "97da7e9bafe3b5b3d459f1016a6811131a99db0253e53c4d95bc7f360e08ce30",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): SU(2)_k for k = 1..6: q-Racah F symbols in an algebraic (non-unitary) gauge, with weighted unitarity F^dagger G_left F = G_right. R^{ab}_c = +-zeta_{8(k+2)}^{c(c+2)-a(a+2)-b(b+2)}. The source checks the pentagon, both hexagons, Verlinde, c = 3k/(k+2) mod 4 and the twists. Level 3 contains a Fibonacci subcategory (label 2). Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-0.map.json as gauge_field-0/su2-level-k-racah; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "23fb40ca4b9f257ce4280ea3254fcfdbfab1f61dab1b260f5a7f531731708dcc",

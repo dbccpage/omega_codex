@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For a structure-constant table with antisymmetric bracket, the Jacobi identity, ad being a representation, and d^2 = 0 for the Chevalley-Eilenberg differential are equivalent (checked on 200 random tables); the table [e0, e1] = e1, [e1, e2] = e2 fails all three; sl2 has Killing form [[8,0,0],[0,0,4],[0,4,0]], so3 has -2I, the Heisenberg algebra 0; CE Betti numbers are sl2 (1,0,0,1), Heisenberg (1,2,2,1), abelian(4) binomial, affine (1,1,0), so(4) (1,0,0,2,0,0,1). Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/lie-algebra-jacobi-tables; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7014d4ba092e3d0db0dc5fee27410e8788302589ae949a004970bc5a29c0896f",

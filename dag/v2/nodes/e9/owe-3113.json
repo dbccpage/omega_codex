@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Kitaev chain at t=Delta=1, mu=0 on the 2-mode Fock carrier: H is Hermitian, [H,P]=0, [H,gamma_1]=0 and [H,gamma_4]=0. The sparse bilinear generator [H,gamma] agrees with the dense Fock operator for 2 and 3 sites under 3 parameter sets, including generic rationals. The PFP test adds the exact sweet-spot spectra, computed by ranks: 2 modes {-1 (x2), 1 (x2)}; 3 modes {-2 (x2), 0 (x4), 2 (x2)}. The ground space holds one state of each parity. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-1.map.json as fermion_lie-1/kitaev-sweet-spot-edge-modes; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c89b81acaee93547ee460b75bec210618a3c24b3ffd3b5f4090eb00040d42df6",

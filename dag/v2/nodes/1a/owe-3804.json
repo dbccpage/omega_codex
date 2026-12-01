@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Discretised unordered 2-point configuration complex UD_2(G) (vertices: 2-subsets, edges: one-token hops, squares: disjoint edge pairs): P3 b1 = 0; K_{1,3} b1 = 1; C4 (6,8,2) b1_Q = 1; K4 (6,12,3) b1_Q = 4; K5 (10,30,15) with rank_Q d2 = 15, rank_F2 d2 = 14, so b1_Q = 6, b1_F2 = 7 and H1 has a Z/2 summand (UD_2(K5) is a closed non-orientable surface, chi = -5). Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-1.map.json as gauge_field-1/conf2-exchange-torsion; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "27489a02b29846a02a8b3802d4eb526dde4bd3d71123cbf8f45883f6dfaa4c46",

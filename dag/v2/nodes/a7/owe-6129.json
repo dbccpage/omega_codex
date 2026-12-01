@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36129. Recovered claim (low value): A step table is a Markov kernel iff weights are nonnegative and each row sums to exactly 1; a row summing to 3/2 is refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/step_weights/lean/StepWeights.lean:pos_rows_sum_to_one,own_neg_rows_sum_to_one. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/step-weights-stochastic; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/step_weights/spec.py; pfp/infrastructure/tower_research/level_engine/payload/step_weights/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6d808bf912764c7ce776def069539f068eb217ed74b35ad066271b4c12b9d0a5",

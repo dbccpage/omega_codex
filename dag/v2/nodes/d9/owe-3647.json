@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Triangle Hubbard t=1,U=2,beta=1/4: the 3-hop path weight -e^{-1}/384 has no positive equal-magnitude partner among rooted integrated paths (192 3-hop paths, 96/96; bounds for n>=4). Legacy source: papers/pfp/002_pfp_signed_presentations_and_search_frontier/code/exact_fock_gap.py; code/tests/test_exact_fock_gap.py::test_exact_gap_covers_every_length_class. Listed in the legacy claim map legacy_2026-11-10/PFP-16.map.json as PFP-16/fock-path-gap; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "860d4bd197c2595c6250bf7be1933ab686b5c4227a8011e2de2926b7c76b47e9",

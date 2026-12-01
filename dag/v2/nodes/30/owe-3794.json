@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Cyclic pointed modular categories Z_n with theta_a = zeta^{k a^2}. p+ equals the quadratic Gauss sum, and c mod 8 follows the Legendre symbol: Z5 gives c = 0 for k = 1, 4 and c = 4 for k = 2, 3; Z7 gives c = 2 for k = 1, 2 and c = 6 for k = 3. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-0.map.json as gauge_field-0/cyclic-pointed-gauss-sums; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6a44d23542b65384df322c38bc3a8c691262e152554ea840b67d42f16825c9b4",

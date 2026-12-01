@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Finite computation registered at DER-16361. Native Lean discharge remains open. Recovered claim (high value): Enlarged bound n_data<=3, n_forms<=1, arity<=3, |insts|<=4: 338650 regimes, 57266 classes on both sides, 0 falsifiers; plus 10000-sample sweep at n_forms<=2 (4218 classes) agreeing. Legacy source: research/iso_sound/hunt_cl_iso.py; evidence/hunt_deep.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-10.map.json as L57-research-10/iso-hunt-deep; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d94411279fc07b2da8554ad3daae86105245956c590ea388297193ef7fa94f92",

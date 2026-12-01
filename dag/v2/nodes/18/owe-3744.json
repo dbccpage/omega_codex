@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): On the Bell scenario let e_lam = (1-lam) PR + lam U, where U puts 1/4 on every local outcome pair. Then NCF(e_lam) = 1/2 at lam = 1/4 and NCF = 1 at lam = 1/2 (2*lam at both points). The L1 defect to conv(A) is positive at lam = 1/4 and 0 at lam = 1/2, and the global support has all 16 deterministic assignments at both points. The node explicitly does not claim the closed form 2*lam for all lam < 1/2. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/noisy-pr-ncf; main carries only a special case or weaker form (DER-200). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e6dee532045f1e1333841283c146d1ba6df845d59c02d8a931e05f10de03da6b",

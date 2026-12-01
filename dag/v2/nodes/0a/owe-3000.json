@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -2431,7 +2431,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Every human-readable file under dag/derivations was read in full on 2026-11-16 at main 59a70538 (data files, receipts and logs were hashed and checked mechanically), and every legacy claim-map entry that main does not match by name was checked against main. Each claim found there that no node states is registered as one OWED node in the ranges 3001 to 4999 and 6000 onward of the OWE ids (5000 to 5999 belong to another import), off the main line. 2,186 of them have a motivates_bridge from the node the claim belongs next to, and 134 have a motivates_bridge to an imagined node they bear on. The other 80 have no such arrow yet. An intake node records where the claim was read, the file hash, and what is known about it. It is an obligation to state the claim in Lean or Rust and register it, or to record why the graph does not need it; registering it here establishes nothing. Claims from H3V7N5QF are logged in dag/derivations/FILE_RECEIPTS.tsv only, because that repository is being imported separately. The per-file receipts are in dag/derivations/FILE_RECEIPTS.tsv.",
   "statement_sha256": "a5298a5fcbb8e01b7a0f55ab140ce4943a40e47524974826543144830f613453",

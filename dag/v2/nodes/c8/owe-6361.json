@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "DER-26361. The charges (1,5,−7,−8,9) have sum and cube sum zero, gcd one and no opposite pair. The exclusion up to four charges gives minimality at five. Recovered claim (low value): (1,5,-7,-8,9) is a primitive chiral solution: sums 0 and 1+125-343-512+729 = 0; so n=5 is the least n with chiral solutions. Legacy source: workflows/tasks/certified_challenges/c031_anomaly_free_u1_charges/CHALLENGE.md:3. Listed in the legacy claim map legacy_2026-11-10/PFP-47.map.json as PFP-47/u1-n5-witness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c4237f95f097d7b46a7844180e7960499de19f334da7eb456bb8a847583c74e8",

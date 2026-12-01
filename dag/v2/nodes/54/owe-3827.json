@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Over Q, let G be a symmetric n x n matrix whose quadratic readout q_G is sector-additive (q_G(u+v) = q_G(u)+q_G(v) for disjointly supported u, v) and invariant under every permutation in a set S whose generated group acts transitively on Fin n. Then G = G_00 * I. Invariance is closed under products and inverses; without transitivity the diagonal is only constant on orbits (diag_const_on_orbit); countermodels diag(1,2) on two sectors (S empty) and diag(1,1,2) on three sectors (orbits {0,1},{2}) are sector-additive, symmetric, S-invariant and not scalar; the uniform matrix [[1,1],[1,1]] is not sector-additive. Listed in the legacy claim map tfqm_pfprust_2026-11-11/genesis_computation-1.map.json as genesis_computation-1/sector-symmetry-scalar-form; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ba03bac744c120ed9454911758b4c0cab479541b6cf8954bf71bd5f9ebb8390f",

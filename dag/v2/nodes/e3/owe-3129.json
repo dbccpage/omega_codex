@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Let {P_{b,j}} be the rank-one projectors of d+1 MUBs in C^d (tr(P_{b,j}P_{c,k}) = delta_bc delta_jk + (1-delta_bc)/d), and let rho be trace-one Hermitian with p_{b,j} = tr(rho P_{b,j}). Then rho = sum_{b,j} p_{b,j} P_{b,j} - I. Proof: Q_{b,j} = P_{b,j} - I/d span the traceless Hermitian matrices, with dimension (d+1)(d-1) = d^2-1, and tr(A P_{c,k}) = p_{c,k} + d*(1/d) - 1 = p_{c,k}. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-2.map.json as mub_numbertheory-2/mub-tomography-inversion; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f953c6f040add0a26d8df615b669537225e3c66067a504b48b3c666a78245fe8",

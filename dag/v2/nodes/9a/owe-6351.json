@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For uncolourable d=3 sets the answer carries kind \"refutation\" with no proof object; the exact checker re-decides by running the reference KSBacktracker. LRAT is not implemented. Legacy source: workflows/tasks/certified_challenges/c027_kochen_specker_contextuality/judge_packet/checkers/exact_checker.py:184-190; reference_solver/ks_solver.py:223. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c027-refutation-not-certificate; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e3ad89026a38008e3a2eb2186614709a6b82e2e343a93a39b8b3c90699e9d3c2",

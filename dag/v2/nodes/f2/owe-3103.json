@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): For L = 3, t = Delta = 1, mu = 0, the BdG Majorana matrix A is skew (A^T = -A) and Pf(A)^2 = det(A) for open, periodic and antiperiodic boundaries; the open-chain Pfaffian is 0, the periodic Pfaffian is nonzero and equals minus the antiperiodic one; each boundary Hamiltonian is Hermitian and parity-conserving. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/kitaev-pfaffian-boundary-twist; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e7757ef8c518ddcd00ed51f21c2439a436c1ddc14ff53ffc233e8a2a90d5d1cf",

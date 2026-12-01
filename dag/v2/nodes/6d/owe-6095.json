@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Square 0-1-2-3 with chord 0-2 and face 012 (K0): omega=(-1,0,0,1,-1) is d0(1,0,0,0); (0,0,1,1,0) closed, Phi1=2 via dual y=(1,1,1,1,0); (0,0,0,0,1) has Phi1=1, Gamma2=1. Legacy source: pfp/fixtures/gate11_residual_dual.py:frozen_fixtures. Listed in the legacy claim map legacy_2026-11-10/PFP-41.map.json as PFP-41/gate11-k0-three-class-fixtures; main carries only a special case or weaker form (code/rust/src/checks/checks_g05/src/cycle_balance_phi1.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "806404e8b95ef06bba66521962a5e713e3dbba156fe24ea019b644c7f704503b",

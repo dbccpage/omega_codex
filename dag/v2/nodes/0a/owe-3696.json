@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33695. On each of four frozen commitments and seven horizons, peak generation equals the least constant budget clearing the final queue. Recovered claim (medium value): On 4 frozen commitments x 7 run lengths (8..48), least clearing discharge budget = peak per-round generation in all 28 cases (total 23, shared_parity 11, adjacent 1, empty 0 at 24 rounds). Legacy source: research/standing_commitment/standing.py; receipts/standing_commitment.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sc-peak-budget-regularity; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a17173a5a34038447f8ef4b7aab23a053944caf18eecc3e3b4dac96b678af96a",

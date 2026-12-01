@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33677. For the declared finite presentation, W, A, Bs, Bc, Bl, C, D and F are equivalent to the eight respective decidable conditions on derivable encoded instances. Bl and A share the same condition. Recovered claim (medium value): Readings W,A,Bs,Bc,Bl,C,D,F of the presented setting are each equivalent to a decidable statement about derivable instances of encode F at the designated pair; Bl = A by located_of_decidable. Legacy source: research/setting_translation/lean/Translation.lean:W_iff,A_iff,Bs_iff,Bc_iff,Bl_iff,C_iff,D_iff,F_iff. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/st-readings-on-encoding; main carries only a special case or weaker form (DER-103). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "93868bf030e7c743ee926fce7bfce24608acc457e2999e11e5cf546c4c3903a9",

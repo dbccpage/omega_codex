@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): The retracted tetron carrier with T = 1..4 tetrons (6 modes and 4 bonds per tetron, 2 bonds between neighbours, one face per neighbour pair) has 6T - 2 edges, d1 d0 = 0 over F2, cycle rank T - 1, and dim H^1 = 0, so it carries no logical class. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/tetron-legacy-carrier-trivial-h1; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ec8054ffebb1b5ca7fc904996aed996458c80ea684579987d4242f3eb9df41aa",

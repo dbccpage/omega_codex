@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): (a) Soundness criterion with a witness: for a difference operator D (m x n) and an observer quotient Q (p x m) over Q, All-Green forces zero defect on im D iff im D meets ker Q only in 0, iff rank(QD) = rank(D). When rank(QD) < rank(D), a kernel basis vector v of QD with Dv != 0 is an unsoundness witness, rechecked by verify_unsoundness_witness. This is checked exhaustively on all D in {-1,0,1}^{2x3} and Q in {-1,0,1}^{1x2} against integer minors. (b) Coupled carrier 7.4.7-B: every edge has a nontrivial joint watcher kernel, yet All-Green forces I = 0 because ker(O o D) is contained in ker D. So trivial joint kernels are sufficient but not necessary. (c) Quotient witness: d0 = [[0,0,-1],[0,0,-1]], omega = (1,-1) is not in im d0, and min_alpha ||omega - d0 alpha||_1 = 2, attained at alpha = 0. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/observer-soundness-criterion; main carries only a special case or weaker form (DER-110:allGreen_iff_joint_kernel). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "de1919561d47a5f7838f3bef4a41034805989fd14bcff308647065527d2b6a9f",

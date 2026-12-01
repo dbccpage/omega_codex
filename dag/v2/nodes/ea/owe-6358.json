@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "DER-26358. For dimensions 2,64,64,2 either adjacent first pair costs 8,192+256=8,448. Starting with the outer pair costs 32,768. These exhaust all first pairs and agree with the subset DP. Recovered claim (low value): Chain A(i,j)B(j,k)C(k,l), dims 2,64,64,2: order ((A,B),C) costs 8192+256=8448 and is optimal by subset DP; ((B,C),A) costs 8192+256 too, (A,C) outer product worse. Legacy source: workflows/tasks/certified_challenges/c030_tensor_network_contraction_order/tests/test_exact_dp_solver.py. Listed in the legacy claim map legacy_2026-11-10/PFP-47.map.json as PFP-47/tn-three-chain-8448; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7e46b08b261ddea4d17711696d494d367358b95820b514ae59d7e7d6f1b5fd06",

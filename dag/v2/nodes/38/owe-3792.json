@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Pinned F and R data satisfy the pentagon and both hexagons exactly.\n- Ising over Q(zeta16): F^{sss}_s = (1/sqrt2)[[1,1],[1,-1]], R^{ss}_1 = zeta16^-1, R^{ss}_psi = zeta16^3, R^{s psi}_s = -i, R^{psi psi}_1 = -1.\n- Fibonacci over Q(zeta10), in the algebraic gauge F^{ttt}_t = [[phi^-1, 1], [phi^-1, -phi^-1]]: R^{tt}_1 = zeta10^-4, R^{tt}_t = zeta10^3.\n- Semion: F = -1, R = i.\n- Pointed braided from a bicharacter: toric code c = (-1)^{x1y2}, three-fermion (-1)^{x1y1+x2y2+x1y2}, D(Z3), and cyclic Z_n. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-0.map.json as gauge_field-0/pinned-fibonacci-ising-toric-semion-pentagon-hexagon; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "dfdd95b65968cd93de1189b475f6c6bd1a38d704dd4d0698752816e7bd87dbb7",

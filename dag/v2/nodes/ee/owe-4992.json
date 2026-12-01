@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-34992. Recovered claim (low value): Doc: a CUT move c'=c-d0 phi is admissible iff Phi1(c')<Phi1(c), Phi1=min over gauges. Since Phi1 is gauge invariant, Phi1(c')=Phi1(c) always, so no CUT move is ever admissible. Legacy source: operads/skills/governance-pfp/references/simplicial_geometry_and_cochains.md:3.2 The CUT Move. Listed in the legacy claim map legacy_2026-11-10/PFP-09.map.json as PFP-09/cut-move-strict-descent-vacuous; main carries only a special case or weaker form (DER-114 CycleL1Minimum:cut_not_minimal). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "aabe5c906aa868baf1da06331657d5d639b23b687929d261d19226a539e7ac92",

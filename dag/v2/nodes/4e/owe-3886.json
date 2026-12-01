@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): On 2x2 Q(i)-Hermitian effects, w(E) = t/2 + z^3/(2t^2), with t = tr E and z = E00 - E11, sums to 1 on every projector pair {P, I-P}. It is not effect-additive: e1 = P0/2 gives 1/2 and e2 = P+/2 gives 1/4, but w(e1+e2) = 9/16, not 3/4. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-0.map.json as qm_rust_dag-0/d2-cubic-projective-countermodel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "2eb1104b4b24477a02dcd60e9b5feba288e2e15391a21d6b57eae5538c671bf1",

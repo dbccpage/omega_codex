@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31701 (functional2_of_functional1, twist_not_functional1, twist_functional2, twist2_not_functional2). Recovered claim (medium value): functional1 l -> functional2 l; twistTape [0,1,0,0] is functional2 but not functional1; twist2Tape [0,1,2,0,1,0] is not functional2. Legacy source: research/target_a_execution/lean/Memory.lean:functional2_of_functional1, twist_not_functional1, twist_functional2, twist2_not_functional2. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/ta-memory-ladder; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a73f8233f66bc95fec398ed258e2989e1679863529e5aea8f912a00bfccddafd",
