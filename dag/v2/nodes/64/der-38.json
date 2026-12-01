@@ -52,7 +52,7 @@
     {
       "content_sha256": "009b9076d1fe666834483ef2b4e3ec759d12ec7ed58018559974adc53f0b83d7",
       "kind": "local_disk",
-      "path": "code/rust/wdp/linalg.rs",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/sources/2c4a3c98ef/linalg.rs",
       "role": "rust_implementation"
     },
     {
@@ -175,7 +175,7 @@
     "N27",
     "N28"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/CochainTransport.lean, Repairs add d x y means there exists r with y = add x (d r). For arbitrary Type carriers and supplied binary operations, repair_transport sends repairs across maps preserving the operation and commuting with d; composed_square composes two commuting squares; retraction_reflects_repair pulls a target repair back when the backward map preserves the operation, commutes with d, and is a left inverse of the forward cochain map; homotopy_agrees_on_closed_classes gives a repair between two maps under the explicitly supplied filler, zero and right-unit laws on a closed input. These four declarations are the actual module inventory; no standalone pullback, coboundary_pullback or coboundary_diff_transport declaration is claimed. The LGGR C19/C20 package at dag/derivations/06_wdp/lggr_transport_recovery/recovery.json applies the retraction theorem to exact-image repair with right-projection operations, reuses the original generic collision lemma and DER-208 chord-drop results, and retains all source conjuncts. Noninjectivity excludes a left inverse but alone does not exclude reflection of exactness; the chord-drop fixture supplies that failure. Native Lean and exact rational Rust checks cover this transport slice, including the distinct original zero-projection JSON fixture. The Rust matrix checker requires both commuting squares and both degreewise left inverses, a stronger contract than the generic Lean reflection theorem. This is no claim of a full LGGR CLI migration, rational rank theorem, physical interpretation or LGGR retirement.",
   "statement_sha256": "bfa43734e6634553c6f668b43ec88d4545fed2f42ab8d266ac3e8dc992f483fa",

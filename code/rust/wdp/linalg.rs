@@ -1,84 +1,102 @@
-//! Exact row reduction over Q: RREF with pivot columns, nullspace basis, and rank.
+//! WDP row-vector interface for shared exact rational matrix operations.
 //!
-//! Port of the private helpers `_rref`, `_nullspace`, `_matrix_rank` in
-//! `code/python/src/wdp/observer_completion.py` (reconstructed from the Python).
-//! Rows are assumed rectangular; callers check this. AuthorityEffect: None.
+//! Callers supply rectangular matrices. AuthorityEffect: None.
 
-use num_traits::{One, Zero};
+use linear_algebra::backend::basic_matrix::BasicMatrix;
+use linear_algebra::exact_field::{elimination, matrix as exact_matrix};
+use linear_algebra::semiring_matrix::to_rows;
 
 use super::core_types::{Matrix, Rat};
 
+fn dense(rows: &[Vec<Rat>]) -> BasicMatrix<Rat> {
+    let cols = rows.first().map_or(0, Vec::len);
+    assert!(rows.iter().all(|row| row.len() == cols), "matrix must be rectangular");
+    BasicMatrix::from_row_major(rows.len(), cols, rows.iter().flatten().cloned().collect())
+        .expect("rectangular matrix fits in dense storage")
+}
+
 /// Reduced row echelon form and pivot columns.
 pub fn rref(matrix: &[Vec<Rat>]) -> (Matrix, Vec<usize>) {
-    if matrix.is_empty() || matrix[0].is_empty() {
+    if matrix.first().is_none_or(Vec::is_empty) {
         return (Vec::new(), Vec::new());
     }
-    let m = matrix.len();
-    let n = matrix[0].len();
-    let mut mat: Matrix = matrix.to_vec();
-    let mut pivot_cols = Vec::new();
-    let mut r = 0usize;
-    for c in 0..n {
-        let Some(p) = (r..m).find(|&i| !mat[i][c].is_zero()) else {
-            continue;
-        };
-        mat.swap(r, p);
-        let pv = mat[r][c].clone();
-        for v in mat[r].iter_mut() {
-            *v = &*v / &pv;
-        }
-        let pivot_row = mat[r].clone();
-        for i in 0..m {
-            if i != r && !mat[i][c].is_zero() {
-                let factor = mat[i][c].clone();
-                for (v, pr) in mat[i].iter_mut().zip(&pivot_row) {
-                    *v = &*v - &factor * pr;
-                }
-            }
-        }
-        pivot_cols.push(c);
-        r += 1;
-        if r == m {
-            break;
-        }
-    }
-    (mat, pivot_cols)
+    let (reduced, pivots) = elimination::rref(&dense(matrix))
+        .expect("exact row reduction over Q")
+        .into_parts();
+    (to_rows(&reduced).expect("valid reduced matrix"), pivots)
 }
 
 /// Basis of the nullspace {x : M x = 0}, one vector per free column.
 pub fn nullspace(matrix: &[Vec<Rat>]) -> Matrix {
-    if matrix.is_empty() || matrix[0].is_empty() {
+    if matrix.first().is_none_or(Vec::is_empty) {
         return Vec::new();
     }
-    let n = matrix[0].len();
-    let (r, pivots) = rref(matrix);
-    let free: Vec<usize> = (0..n).filter(|c| !pivots.contains(c)).collect();
-    free.iter()
-        .map(|&fc| {
-            let mut v = vec![Rat::zero(); n];
-            v[fc] = Rat::one();
-            for (ri, &pc) in pivots.iter().enumerate() {
-                v[pc] = -r[ri][fc].clone();
-            }
-            v
-        })
-        .collect()
+    elimination::kernel_basis(&dense(matrix)).expect("exact nullspace over Q")
 }
 
 /// Exact rank over Q.
 pub fn rank(matrix: &[Vec<Rat>]) -> usize {
-    rref(matrix).1.len()
+    elimination::rank(&dense(matrix)).expect("exact rank over Q")
 }
 
-/// Product `a * b` of rectangular matrices with matching inner dimension.
+/// Product of rectangular matrices with matching inner dimension.
+///
+/// An empty slice of rows has no stored column count. Preserve the WDP
+/// convention that an empty left matrix yields no rows and a right matrix
+/// with no columns yields one empty row per left row.
 pub fn matmul(a: &[Vec<Rat>], b: &[Vec<Rat>]) -> Matrix {
-    let inner = b.len();
-    let cols = b.first().map_or(0, |r| r.len());
-    a.iter()
-        .map(|row| {
-            (0..cols)
-                .map(|j| (0..inner).fold(Rat::zero(), |acc, k| acc + &row[k] * &b[k][j]))
-                .collect()
-        })
-        .collect()
+    if a.is_empty() || b.first().is_none_or(Vec::is_empty) {
+        return vec![Vec::new(); a.len()];
+    }
+    let product = exact_matrix::multiply(&dense(a), &dense(b))
+        .expect("exact product of matrices with matching dimensions");
+    to_rows(&product).expect("valid product matrix")
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::wdp::core_types::{rat, rint};
+
+    #[test]
+    fn elimination_preserves_pivot_and_free_column_order() {
+        let rows = vec![
+            vec![rint(0), rint(2), rint(4), rint(0)],
+            vec![rint(0), rint(1), rint(2), rint(1)],
+            vec![rint(0), rint(0), rint(0), rint(0)],
+        ];
+        let (reduced, pivots) = rref(&rows);
+        assert_eq!(pivots, [1, 3]);
+        assert_eq!(
+            reduced,
+            [
+                [rint(0), rint(1), rint(2), rint(0)],
+                [rint(0), rint(0), rint(0), rint(1)],
+                [rint(0), rint(0), rint(0), rint(0)],
+            ]
+        );
+        assert_eq!(rank(&rows), 2);
+        assert_eq!(
+            nullspace(&rows),
+            [
+                [rint(1), rint(0), rint(0), rint(0)],
+                [rint(0), rint(-2), rint(1), rint(0)],
+            ]
+        );
+        let right = vec![vec![rat(1, 3)], vec![rint(0)], vec![rat(1, 2)], vec![rint(-1)]];
+        assert_eq!(matmul(&rows, &right), [[rint(2)], [rint(0)], [rint(0)]]);
+    }
+
+    #[test]
+    fn empty_matrix_conventions_stay_at_the_wdp_boundary() {
+        for rows in [Vec::new(), vec![Vec::new(), Vec::new()]] {
+            assert_eq!(rref(&rows), (Vec::new(), Vec::new()));
+            assert!(nullspace(&rows).is_empty());
+            assert_eq!(rank(&rows), 0);
+        }
+        let rows = vec![vec![rint(1)], vec![rint(2)]];
+        assert_eq!(matmul(&rows, &[Vec::new()]), vec![Vec::<Rat>::new(); 2]);
+        assert_eq!(matmul(&rows, &[]), vec![Vec::<Rat>::new(); 2]);
+        assert!(matmul(&[], &rows).is_empty());
+    }
 }

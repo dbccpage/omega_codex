@@ -12864,7 +12864,7 @@
           "dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json"
         ],
         "rust_modules": [
-          "code/rust/wdp/linalg.rs",
+          "dag/derivations/integration/rust_source_review_2026-11-12/sources/2c4a3c98ef/linalg.rs",
           "code/rust/math/information_theory/succession/prefix_endpoint.rs"
         ]
       },
