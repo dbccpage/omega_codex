@@ -16,8 +16,7 @@ appears exactly when a third occurrence exists.
 Metatheory used (declared): structures, functions, propositional
 logic, finite case analysis, function extensionality, and definitional
 proof irrelevance.  No quotient machinery, no choice or
-preimage-selection principle anywhere (one scoped obstruction is
-recorded as an explicit OPEN cell instead).
+preimage-selection principle is used.
 
 Distinctions maintained: presentation identity (`two_initials_not_identical`),
 internal identity of morphisms (`hom_ext`), and isomorphism
@@ -338,11 +337,9 @@ theorem bigHomA_ne_bigHomB (n : Nat) : bigHomA n ≠ bigHomB n := by
   have h3 : (false : Bool) = true := h2
   exact Bool.noConfusion h3
 
-/-- No carrier with a third point is initial: the third point can be
-sent to either value of `d2Obj`, producing two distinct morphisms to
-the same target, against uniqueness.  Initiality and minimum
-cardinality are therefore distinct properties: `wideObj`/`bigObj` are
-objects of every size, but only the two-point pointings are initial. -/
+/-- Each single-edge object `bigObj n` has a third point that either of two
+morphisms to `d2Obj` can send to a different endpoint. This rules out
+initiality for this family. -/
 theorem larger_not_initial (n : Nat) : ¬ Initial (bigObj n) := by
   intro hinit
   obtain ⟨u, huniq⟩ := hinit d2Obj
@@ -557,16 +554,12 @@ theorem no_terminal_pres :
 
 /-! ## The faithful-presentation category of the two-point source
 
-Here the source is the two-point carrier (`false`, `true`) itself.  The
-branching obstruction of the three-point source cannot arise (there is
-no third occurrence to cut either way), but full terminality of the
-identity-like presentation is NOT provable without a
-preimage-selection principle: what is proved is uniqueness against
-surjective presentations plus existence for the two concrete
-presentations below, and the remainder is recorded as an explicit OPEN
-closure `no_terminal_pres2`: unrestricted terminality fails
-constructively at the free point; the positive fragment is scoped to
-surjective presentations. -/
+Here the source consists of two points. Surjectivity gives uniqueness of
+commuting maps into the identity presentation. The identity and swapped
+presentations each have such a map. Over unrestricted presentations,
+`no_terminal_pres2` refutes every proposed terminal target by varying a
+map at a third point in the *presentation carrier* outside the source image.
+-/
 
 /-- A faithful presentation of the two-point source. -/
 structure Pres2 where
@@ -640,19 +633,11 @@ theorem phom2_unique_exists_swap :
    fun v => phom2_unique_of_epi swapPres2 swapPres2_epi v
      ⟨Bool.not, fun x => Bool.not_not x⟩⟩
 
-/-! Former OPEN cell, closed below by `no_terminal_pres2`.  The
-selection observation stands as scope context: unrestricted
-terminality of `idPres2` over ALL two-point presentations `P` requires
-producing `h : P.Q → Bool` with `h (P.q x) = x`, i.e. a retraction of
-the injective map `P.q` out of an arbitrary carrier `P.Q`.  Without
-decidable equality on `P.Q` or a preimage-selection principle no such
-retraction is constructible, and off the image of a non-surjective
-`P.q` a commuting map is not even determined, so uniqueness fails
-there too.  Finding: even two-point observer-terminality is
-selection-relative constructively; the proved fragment is
-`phom2_unique_of_epi` + `phom2_unique_exists_id` +
-`phom2_unique_exists_swap`.  No classical choice is smuggled to close
-the gap. -/
+/-! The two source points determine a commuting map only on their image.
+An extra point of the presenting carrier supplies two explicit maps to
+any candidate terminal target. Its two distinguished images are distinct
+by faithfulness. -/
+
 /-- The three-point presentation of the two-point source with one
 free point: `0` and `1` present the two occurrences; `2` is outside
 the image of the presenting map. -/

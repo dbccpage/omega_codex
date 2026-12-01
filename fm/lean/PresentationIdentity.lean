@@ -138,6 +138,41 @@ theorem offImage_records_differ : offImageSwap ≠ PresIso.refl offImageObs := b
   have h2 := congrArg (fun K : PresIso offImageObs offImageObs => K.res.fwd (true, false)) h
   exact absurd h2 (by decide)
 
+/-- An active observer whose readout always has second coordinate `none`. -/
+def activeOffImageObs : DiffObs Bool (Bool × Option Bool) where
+  delta x y := (xor x y, none)
+  Zero v := v.1 = false
+  zero_refl := by decide
+  zero_symm := by decide
+  zero_trans := by decide
+
+def flipUnused (v : Bool × Option Bool) : Bool × Option Bool :=
+  (v.1, v.2.map Bool.not)
+
+theorem flipUnused_twice (v : Bool × Option Bool) : flipUnused (flipUnused v) = v := by
+  obtain ⟨b, _ | c⟩ := v
+  · rfl
+  · cases c <;> rfl
+
+def activeOffImageSwap : PresIso activeOffImageObs activeOffImageObs where
+  car := Bij.rfl' Bool
+  res := ⟨flipUnused, flipUnused, flipUnused_twice, flipUnused_twice⟩
+  delta_transport _ _ := rfl
+  zero_transport _ := Iff.rfl
+
+/-- An explicit admissible pair rules out vacuity. Every admissible pair has
+the same image under the two automorphisms, although their residual maps differ. -/
+theorem active_off_image_separation :
+    Nonempty (NonZeroPair activeOffImageObs) ∧
+    (∀ p : NonZeroPair activeOffImageObs,
+      activeOffImageSwap.mapPair p = (PresIso.refl activeOffImageObs).mapPair p) ∧
+    activeOffImageSwap ≠ PresIso.refl activeOffImageObs := by
+  refine ⟨⟨⟨(false, true), by change (true : Bool) ≠ false; decide⟩⟩, fun _ => Subtype.ext rfl, ?_⟩
+  intro h
+  have eq := congrArg (fun F : PresIso activeOffImageObs activeOffImageObs =>
+    F.res.fwd (true, some false)) h
+  exact (by decide : (true, some true) ≠ (true, some false)) eq
+
 /-! ## 2. Univalence relative to the host's identity type (DER-701) -/
 
 /-- An equality of observers on the same types gives an isomorphism. -/

@@ -1,4 +1,5 @@
 import ContactKernel
+import InverseMaps
 
 /-!
 # Natural selection of an admissible pair, across presentations
@@ -48,14 +49,11 @@ The construction is:
 * The obstruction is relative to the DECLARED family.  `autoFamily O F`
   contains exactly one object and one isomorphism, the exhibited `F`.
   Nothing is claimed about families this module does not construct.
-* Everything proved here is over ONE-OBJECT families.  `Family` itself
-  is general, and it deliberately requires neither composition nor
-  inverses — naturality is with respect to exactly the arrows listed.
-  Multi-object families, naturality under a generating set, and
-  coherence of `mapPair` with `trans` and `symm` beyond the one-object
-  case are FUTURE WORK, not results of this module.  Both fixtures
-  below, negative and positive, are one-object; they separate two
-  one-object situations, not two presentation theories.
+* Sections 6–9 use a one-object family. Section 11 proves the pointwise
+  identity, composition, and inverse laws for the pair maps. Section 12
+  proves the endomorphism obstruction in a heterogeneous indexed family.
+  Section 13 supplies two-object examples whose arrows stay at each object.
+  Families carry exactly the arrows supplied by their users.
 * No claim that selection is impossible.  A raw section exists in the
   very case where no natural one does; the obstruction concerns natural
   selection only.
@@ -72,43 +70,7 @@ namespace PresentationNaturality
 
 open DiffInterface ContactKernel
 
-variable {A B C X R X' R' X'' R'' : Type}
-
-/-! ## 1. Explicit bijections
-
-Both round trips are data, so nothing here needs a choice principle to
-invert a function. -/
-
-structure Bij (A B : Type) where
-  fwd : A → B
-  bwd : B → A
-  fwd_bwd : ∀ b, fwd (bwd b) = b
-  bwd_fwd : ∀ a, bwd (fwd a) = a
-
-def Bij.rfl' (A : Type) : Bij A A where
-  fwd a := a
-  bwd a := a
-  fwd_bwd _ := rfl
-  bwd_fwd _ := rfl
-
-def Bij.symm (f : Bij A B) : Bij B A where
-  fwd := f.bwd
-  bwd := f.fwd
-  fwd_bwd := f.bwd_fwd
-  bwd_fwd := f.fwd_bwd
-
-def Bij.trans (f : Bij A B) (g : Bij B C) : Bij A C where
-  fwd a := g.fwd (f.fwd a)
-  bwd c := f.bwd (g.bwd c)
-  fwd_bwd c := by rw [f.fwd_bwd, g.fwd_bwd]
-  bwd_fwd a := by rw [g.bwd_fwd, f.bwd_fwd]
-
-/-- A bijection separates what it distinguishes: the forward map is
-injective, with no appeal to a choice principle. -/
-theorem Bij.fwd_injective (f : Bij A B) {a a' : A} (h : f.fwd a = f.fwd a') :
-    a = a' := by
-  have := congrArg f.bwd h
-  rwa [f.bwd_fwd, f.bwd_fwd] at this
+variable {X R X' R' X'' R'' : Type}
 
 /-! ## 2. Presentation isomorphisms -/
 
@@ -645,6 +607,75 @@ theorem heterogeneous_naturality_separates :
     ¬ ∃ s : HSec twoFamilyNeg, HIsNatural twoFamilyNeg s :=
   ⟨twoFamilyPos_has_section, twoFamilyNeg_no_section⟩
 
+/-! ## A declared arrow between different carriers
+
+The target wraps each bit in a one-field structure. The only arrow goes
+from Boolean inputs to wrapped inputs. Its action on a separated pair
+determines what a natural section must choose at the target. -/
+
+namespace CrossObject
+
+structure WrappedBit where
+  bit : Bool
+
+def wrappedObs : DiffObs WrappedBit Bool where
+  delta x y := boolEqObs.delta x.bit y.bit
+  Zero := boolEqObs.Zero
+  zero_refl x := boolEqObs.zero_refl x.bit
+  zero_symm h := boolEqObs.zero_symm h
+  zero_trans := fun h k => boolEqObs.zero_trans h k
+
+def wrapIso : PresIso boolEqObs wrappedObs where
+  car := ⟨WrappedBit.mk, WrappedBit.bit, fun _ => rfl, fun _ => rfl⟩
+  res := Bij.rfl' Bool
+  delta_transport _ _ := rfl
+  zero_transport _ := Iff.rfl
+
+inductive Arrow : Bool → Bool → Type where
+  | wrap : Arrow false true
+
+def carrier : Bool → Type
+  | false => Bool
+  | true => WrappedBit
+
+def observer : (i : Bool) → DiffObs (carrier i) Bool
+  | false => boolEqObs
+  | true => wrappedObs
+
+def family : HFamily where
+  Obj := Bool
+  car := carrier
+  res _ := Bool
+  obs := observer
+  Hom := Arrow
+  iso _ _ arrow := by cases arrow; exact wrapIso
+
+theorem natural_iff_transport (s : HSec family) :
+    HIsNatural family s ↔ wrapIso.mapPair (s false) = s true := by
+  constructor
+  · intro h
+    exact h false true Arrow.wrap
+  · intro h i j arrow
+    cases arrow
+    exact h
+
+def sectionAt (target : NonZeroPair wrappedObs) : HSec family
+  | false => boolEqPair
+  | true => target
+
+/-- The forward image gives a natural section. Choosing the reverse pair
+at the target violates the same nonempty arrow condition. -/
+theorem wrap_detects_reversed_target :
+    HIsNatural family (sectionAt (wrapIso.mapPair boolEqPair)) ∧
+    ¬ HIsNatural family (sectionAt (wrapIso.mapPair (negIso.mapPair boolEqPair))) := by
+  refine ⟨(natural_iff_transport _).mpr rfl, ?_⟩
+  intro h
+  have e := congrArg (fun p : NonZeroPair wrappedObs => p.val.1.bit)
+    ((natural_iff_transport _).mp h)
+  exact Bool.noConfusion (e : false = true)
+
+end CrossObject
+
 /-! ## 14. Non-claims for §11-§13
 
 * `HFamily` still declares its arrows and assumes NOTHING about
@@ -655,9 +686,9 @@ theorem heterogeneous_naturality_separates :
 * The flat `Family` of §5 is RETAINED and is not superseded.
   `hAuto_iff_auto` bridges the two only at ONE object.  A general
   embedding of `Family` into `HFamily` is NOT proved and is OPEN.
-* §13 exhibits two objects with no arrow between them.  Naturality
-  under arrows that genuinely CROSS objects with different carriers is
-  therefore not exercised by these fixtures, and remains OPEN.
+* The two-object fixtures in §13 vary the arrows at one object.
+  `CrossObject.natural_iff_transport` treats a separate family with
+  one arrow between different carriers.
 * Nothing here derives `ContactKernel.no_equivariant_pair_valued_map`.
   That derivation is still OPEN, exactly as recorded in §10.
 -/

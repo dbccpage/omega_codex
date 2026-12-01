@@ -503,14 +503,26 @@ def relabelQuotientInverse (K : Kernel α β) (f : γ → α) (g : α → γ)
     rw [hfg x, hfg y]
     exact h)
 
-theorem relabel_quotient_left_inverse (K : Kernel α β) (f : γ → α) (g : α → γ)
-    (hfg : ∀ x, f (g x) = x) (hgf : ∀ x, g (f x) = x)
+/-- A section suffices because the pullback quotient compares the images under `f`. -/
+theorem relabel_quotient_left_inverse_of_section (K : Kernel α β) (f : γ → α) (g : α → γ)
+    (hfg : ∀ x, f (g x) = x)
     (q : ResidualQuotient (relabel K f)) :
     relabelQuotientInverse K f g hfg (relabelQuotientMap K f q) = q := by
   refine Quotient.inductionOn q ?_
   intro x
   change classOf (relabel K f) (g (f x)) = classOf (relabel K f) x
-  rw [hgf x]
+  apply Quotient.sound
+  change ZeroRel K (f (g (f x))) (f x)
+  rw [hfg (f x)]
+  exact K.zero_refl (f x)
+
+set_option linter.unusedVariables false in
+/-- Compatibility signature for callers supplying both raw inverse laws. -/
+theorem relabel_quotient_left_inverse (K : Kernel α β) (f : γ → α) (g : α → γ)
+    (hfg : ∀ x, f (g x) = x) (hgf : ∀ x, g (f x) = x)
+    (q : ResidualQuotient (relabel K f)) :
+    relabelQuotientInverse K f g hfg (relabelQuotientMap K f q) = q :=
+  relabel_quotient_left_inverse_of_section K f g hfg q
 
 theorem relabel_quotient_right_inverse (K : Kernel α β) (f : γ → α) (g : α → γ)
     (hfg : ∀ x, f (g x) = x) (q : ResidualQuotient K) :

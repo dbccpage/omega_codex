@@ -69,7 +69,7 @@ namespace PrimitivePassage
 /-! ## State and events
 
 Every notion the passage separates is a separate field.  Positions in
-`occ` are occurrence identities (0-cells); `wit` is the retained
+`occ` label the simulator’s occurrence positions (0-cells); `wit` is the retained
 positive witness store (1-cells); `prot` is the protected-demand
 store; `obs` is the declared observation, `none` before any observer
 is admitted. -/
@@ -583,7 +583,7 @@ theorem gate_retention_independent :
 /-! ## The step function
 
 Guards mirror the sealed kernel's discipline: dedup admission,
-well-formedness at protection, certificate-bearing refusal, budget
+protection of retained pairs, certificate-bearing refusal, budget
 and license gates on structure creation, absorbing terminal. -/
 
 def wfPair (s : PState) (i j : Nat) : Bool :=
@@ -1291,5 +1291,116 @@ theorem nextFamilyP_complete_ext (s : PState) (i j : Nat)
   apply List.mem_append.mpr
   right
   exact List.mem_map.mpr ⟨c, hc, rfl⟩
+
+/-! ## Reachable stores and execution of a proposed response -/
+
+/-- The protection guard reads the retained store. Retention can only grow. -/
+theorem protected_sub_retained_step (s : PState)
+    (inv : ∀ p ∈ s.prot, p ∈ s.wit) (e : PEvent) :
+    ∀ p ∈ (step s e).prot, p ∈ (step s e).wit := by
+  cases e <;> simp only [step] <;> repeat' split
+  all_goals first
+    | exact inv
+    | (intro p hp; exact List.mem_append_left _ (inv p hp))
+    | (rename_i i j _ hg
+       intro p hp
+       rcases List.mem_append.mp hp with old | fresh
+       · exact inv p old
+       · cases List.mem_singleton.mp fresh
+         simp only [Bool.and_eq_true, decide_eq_true_eq] at hg
+         exact hg.1)
+
+/-- Appending an occurrence preserves previous bounds. Each new assertion
+passes the same bounds check at the moment it enters the asserted store. -/
+theorem asserted_bounds_step (s : PState)
+    (inv : ∀ p ∈ s.asserted, p.1 < s.occ.length ∧ p.2 < s.occ.length) (e : PEvent) :
+    ∀ p ∈ (step s e).asserted,
+      p.1 < (step s e).occ.length ∧ p.2 < (step s e).occ.length := by
+  cases e <;> simp only [step] <;> repeat' split
+  all_goals first
+    | exact inv
+    | (intro p hp
+       obtain ⟨h₁, h₂⟩ := inv p hp
+       simpa using And.intro (Nat.lt_succ_of_lt h₁) (Nat.lt_succ_of_lt h₂))
+    | (rename_i i j _ hg
+       intro p hp
+       rcases List.mem_append.mp hp with old | fresh
+       · exact inv p old
+       · cases List.mem_singleton.mp fresh
+         simp only [Bool.and_eq_true] at hg
+         have guard := hg.1
+         simp only [wfPair, Bool.and_eq_true, decide_eq_true_eq] at guard
+         exact ⟨guard.1.2, guard.2⟩)
+
+theorem reachable_store_bounds (h : List PEvent) :
+    let s := replayP h genesisP
+    (∀ p ∈ s.prot, p ∈ s.wit) ∧
+    (∀ p ∈ s.asserted, p.1 < s.occ.length ∧ p.2 < s.occ.length) := by
+  let I := fun s : PState =>
+    (∀ p ∈ s.prot, p ∈ s.wit) ∧
+    (∀ p ∈ s.asserted, p.1 < s.occ.length ∧ p.2 < s.occ.length)
+  suffices all : ∀ s, I s → I (replayP h s) from
+    all genesisP (by constructor <;> intro p hp <;> cases hp)
+  induction h with
+  | nil => exact fun _ hs => hs
+  | cons e rest ih =>
+    intro s hs
+    exact ih (step s e) ⟨protected_sub_retained_step s hs.1 e, asserted_bounds_step s hs.2 e⟩
+
+theorem reachable_protected_pair (h : List PEvent) (i j : Nat)
+    (protectedPair : (i, j) ∈ (replayP h genesisP).prot) :
+    let s := replayP h genesisP
+    (i, j) ∈ s.wit ∧ (i, j) ∈ s.asserted ∧ i ≠ j ∧
+      i < s.occ.length ∧ j < s.occ.length := by
+  have inv := reachable_store_bounds h
+  have retained := inv.1 _ protectedPair
+  have asserted := retained_sub_asserted h _ retained
+  exact ⟨retained, asserted, asserted_offdiag h _ asserted, inv.2 _ asserted⟩
+
+/-- The generated extension block supplies its own unit budget. A live,
+licensed state executes any proposed separating extension for the pair. -/
+theorem funded_extension_resolves (s : PState) (i j : Nat) (c : List Nat)
+    (active : obstP s i j = true) (proposal : c ∈ extensionProposals s i j)
+    (live : s.halted = false) (license : s.licensed = true) :
+    obstP (replayP [.setBudget 1, .addCol c] s) i j = false := by
+  obtain ⟨cols, obs⟩ : ∃ cols, s.obs = some cols := by
+    cases h : s.obs with
+    | none => exact False.elim (Bool.noConfusion ((obst_requires_observation s i j h).symm.trans active))
+    | some cols => exact ⟨cols, rfl⟩
+  have ok := (List.mem_filter.mp proposal).2
+  simp only [Bool.and_eq_true] at ok
+  change obstP (step (step s (.setBudget 1)) (.addCol c)) i j = false
+  have fund : step s (.setBudget 1) = {s with budget := 1} := by simp [step, live]
+  rw [fund]
+  exact extension_resolves _ c i j cols obs ok.1 ok.2 license (by change 0 < 1; decide) live
+
+/-- An active obstruction in a replay from genesis has a particular proposed
+block. Its ability to resolve the obstruction still depends on live execution
+and the license. -/
+theorem reachable_extension_progress (h : List PEvent) (i j : Nat)
+    (active : obstP (replayP h genesisP) i j = true) :
+    let s := replayP h genesisP
+    let block := [PEvent.setBudget 1, PEvent.addCol [i]]
+    block ∈ nextFamilyP s ∧
+      (s.halted = false → s.licensed = true → obstP (replayP block s) i j = false) := by
+  have prot := of_decide_eq_true (gates_of_obst _ i j active).2.1
+  have pair := reachable_protected_pair h i j prot
+  have proposal := extension_always_available _ i j active pair.2.2.1 pair.2.2.2.1 prot
+  exact ⟨nextFamilyP_complete_ext _ _ _ _ active prot proposal,
+    funded_extension_resolves _ _ _ _ active proposal⟩
+
+/-- Two reachable controls. A halt can freeze a funded extension. A live
+zero-budget state can list a useful same-level repair and leave it inert. -/
+theorem halted_and_unfunded_proposals :
+    let base : List PEvent := [.admitOcc 0, .admitOcc 1, .assertWit 0 1,
+      .admitWit 0 1, .protect 0 1, .declareObs]
+    let halted := replayP (base ++ [.halt]) genesisP
+    let block := [PEvent.setBudget 1, PEvent.addCol [0]]
+    let unfunded := replayP (base ++ [.admitOcc 2, .assertWit 0 2,
+      .admitWit 0 2, .protect 0 2, .setBudget 1, .addCol [2]]) genesisP
+    let repair := [PEvent.refineCol [2] 1]
+    (obstP halted 0 1 = true ∧ block ∈ nextFamilyP halted ∧ replayP block halted = halted) ∧
+    (obstP unfunded 0 1 = true ∧ unfunded.budget = 0 ∧ unfunded.halted = false ∧
+      repair ∈ nextFamilyP unfunded ∧ replayP repair unfunded = unfunded) := by decide
 
 end PrimitivePassage

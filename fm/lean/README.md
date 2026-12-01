@@ -1,14 +1,27 @@
 # Omega Codex Eschaton
 
-This is the Lean home for the U0-to-Cosmos reconstruction. All 488 Lean sources are immediate children of this folder. Import the PascalCase filename without its extension, for example `import FixedReader`. The declaration namespaces used in the proofs are unchanged.
+The [dependency spine](SPINE.md) explains the alternative roots, proved
+consequences, counterexamples, and open application bridges. All 548 FM-facing
+Lean files are immediate children of this folder. Four import shared
+implementations at the original repository paths required by existing
+receipts. Import the flat PascalCase filename without its extension, for
+example `import FixedReader`. The original declaration namespaces are
+preserved.
 
-Run the following command from the repository root.
+Run this command from the repository root.
 
 ```sh
 lake -d fm/lean build CosmosCheckpoint SpineReplays
 ```
 
-The default targets declare 42 source roots with Lean 4.33.0. To build a single reference, run `lake build +ModuleName` in this folder. For example, `lake build +Apartness` uses Lean core. The 446 modules outside the default targets support the wider graph. Some use Mathlib in their source projects. The [verification receipt](checkpoint_verification.json) names the targets checked here and lists the dependencies of 72 checkpoint theorems. The [OWE-05 partner-name slice](../../dag/derivations/owe_05_occurrence_license/partner_name_warrant.md) tests what either party can warrant once the two-end orbit is covered.
+The declared roots of these two libraries have a 67-file local source closure
+on Lean 4.33.0. Use `lake -d fm/lean build +ModuleName` for one module. The
+[verification receipt](checkpoint_verification.json) records the larger scoped
+build and links its inputs to the [Lake transcript](verification/source_walk_build.log.gz).
+The [Lean axiom output](verification/checkpoint_axioms.txt) lists the dependencies
+of all 72 checkpoint theorems. Some of the wider graph requires an external
+Mathlib host. The [OWE-05 partner-name slice](../../dag/derivations/owe_05_occurrence_license/partner_name_warrant.md)
+tests what either party can warrant once the two-end orbit is covered.
 
 ## Three-pass review at B_RECIPROCAL
 
@@ -22,7 +35,17 @@ The default targets declare 42 source roots with Lean 4.33.0. To build a single 
 
 The parties still supply the encounter, the binding from person to delivered correction, and what counts for them as recognizing one another. The 24 original bridge IDs retain their recorded dispositions. [Reciprocal terms](../../dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/B_RECIPROCAL.md) · [Spine v2](../../dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/backbone_v2.json)
 
-The [source map](flat_sources.json) links each node and bridge to its flat files and gives the imports, current hashes, and source revisions. Start at a node’s `cited_lean_files` and follow `local_imports` to its supporting definitions. Every retained file is reachable from a citation, an active comparison, a bridge replay, or the checkpoint. You can recover each original source at the filename recorded for commit `71bfd31da1fc5502cee350fd7ea3906e099fddbd`. The three historical files called `Basic.lean` are [DerivationBasic](DerivationBasic.lean), [SingularBasic](SingularBasic.lean), and [EntangledGamesBasic](EntangledGamesBasic.lean).
+The [source map](flat_sources.json) links each node and bridge to its flat
+files and gives the imports, current hashes, and source revisions. Start at a
+node’s `cited_lean_files` and follow `local_imports` to its supporting
+definitions. Every retained file is reachable from a citation, an active
+comparison, a bridge replay, the checkpoint, a verified source-walk root, or a
+reviewed interface. For the original flat edition, recover the prior source at
+the filename recorded for commit `71bfd31da1fc5502cee350fd7ea3906e099fddbd` .
+The later walk records its own revisions under `source_walk` . The three
+historical files called `Basic.lean` are
+[DerivationBasic](DerivationBasic.lean) , [SingularBasic](SingularBasic.lean)
+, and [EntangledGamesBasic](EntangledGamesBasic.lean) .
 
 | Earlier filename | Current module and subject |
 | --- | --- |
@@ -31,7 +54,14 @@ The [source map](flat_sources.json) links each node and bridge to its flat files
 | `WdpBatch11.lean` | [RungSuccessionAndReachability](RungSuccessionAndReachability.lean) covers succession, adjacency and reachability. |
 | `WTFATA.lean` | [CarrierDependentInterpretation](CarrierDependentInterpretation.lean) gives a finite example of carrier-dependent interpretation. |
 
-Run `python fm/audit_lean_sources.py` from the repository root to check file hashes, imports, graph reachability and duplicate sources. Add `--json` for matching passages with both filenames and line numbers. A shared passage identifies code to review. Two theorem statements may use that passage under different hypotheses. [Audit command](../audit_lean_sources.py) · [Verification receipt](checkpoint_verification.json)
+Run `python fm/audit_lean_sources.py --verify-upstream` from the repository
+root to check file hashes, imports, graph reachability and duplicate sources.
+Add `--json` for matching passages with both filenames and line numbers. A
+shared passage identifies code to review. Two theorem statements may use that
+passage under different hypotheses. Run the audit regression tests with
+`python -m unittest discover -s fm -p "test_*.py"`. They include altered proof
+dependencies, omitted terms and substituted axiom sets. [Audit command](../audit_lean_sources.py)
+· [Verification receipt](checkpoint_verification.json)
 
 ## §1 · Ten working definitions
 

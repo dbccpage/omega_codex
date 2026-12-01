@@ -1,0 +1,105 @@
+"""Controls for the native build and checkpoint transcripts published with the spine."""
+import copy
+import gzip
+import hashlib
+import json
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from audit_lean_sources import PACKAGE, check_scoped_build, inspect
+
+
+class SpineBuildReceiptTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.original = json.loads((PACKAGE / "checkpoint_verification.json").read_bytes())
+        cls.manifest = json.loads((PACKAGE / "flat_sources.json").read_bytes())
+        run = cls.original["source_walk_verification"]
+        cls.build_bytes = gzip.decompress((PACKAGE / run["compressed_log"]).read_bytes())
+        cls.axioms = (PACKAGE / run["axiom_log"]).read_text(encoding="utf-8")
+        directory = tempfile.TemporaryDirectory()
+        cls.addClassCleanup(directory.cleanup)
+        root = Path(directory.name)
+        cls.package = root / "fm/lean"
+        for relative in run["scoped_source_paths"]:
+            destination = root / relative
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(PACKAGE.parent.parent / relative, destination)
+        for name in ("lakefile.toml", "lake-manifest.json", "lean-toolchain"):
+            shutil.copyfile(PACKAGE / name, cls.package / name)
+        (cls.package / "verification").mkdir()
+
+    def setUp(self):
+        self.receipt = copy.deepcopy(self.original)
+        self.run = self.receipt["source_walk_verification"]
+        (self.package / self.run["compressed_log"]).write_bytes(gzip.compress(self.build_bytes))
+        (self.package / self.run["axiom_log"]).write_bytes(self.axioms.encode("utf-8"))
+
+    def check(self):
+        check_scoped_build(self.package, self.manifest, self.receipt)
+
+    def replace_build(self, raw):
+        self.run["log_sha256"] = hashlib.sha256(raw).hexdigest()
+        (self.package / self.run["compressed_log"]).write_bytes(gzip.compress(raw))
+
+    def test_committed_evidence(self):
+        self.check()
+
+    def test_build_digest_and_job_count(self):
+        self.run["log_sha256"] = "0" * 64
+        with self.assertRaisesRegex(ValueError, "transcript digest"):
+            self.check()
+        self.run["log_sha256"] = hashlib.sha256(self.build_bytes).hexdigest()
+        self.run["jobs"] += 1
+        with self.assertRaisesRegex(ValueError, "successful job count"):
+            self.check()
+
+    def test_rehashed_failed_build(self):
+        lines = self.build_bytes.splitlines()
+        lines[-1] = b"Build failed."
+        self.replace_build(b"\n".join(lines) + b"\n")
+        with self.assertRaisesRegex(ValueError, "successful job count"):
+            self.check()
+        self.replace_build(b"\n".join([*lines, self.build_bytes.splitlines()[-1]]))
+        with self.assertRaisesRegex(ValueError, "failed or additional build"):
+            self.check()
+
+    def test_rehashed_command_still_requires_the_repair_target(self):
+        self.run["command"].remove("+InverseMaps")
+        with self.assertRaisesRegex(ValueError, "transcript command"):
+            self.check()
+        # InverseMaps is also imported transitively. Dropping its explicit check
+        # can leave the very same source closure and a self-consistent transcript.
+        lines = self.build_bytes.splitlines()
+        lines[0] = " ".join(self.run["command"]).encode()
+        self.replace_build(b"\n".join(lines) + b"\n")
+        with self.assertRaisesRegex(ValueError, r"omitted required targets.*\+InverseMaps"):
+            self.check()
+
+    def test_rehashed_axiom_substitution(self):
+        phrase = "does not depend on any axioms"
+        self.assertIn(phrase, self.axioms)
+        changed = self.axioms.replace(phrase, "depends on axioms: [propext]", 1).encode()
+        (self.package / self.run["axiom_log"]).write_bytes(changed)
+        self.run["axiom_log_sha256"] = hashlib.sha256(changed).hexdigest()
+        with self.assertRaisesRegex(ValueError, "axiom names, sets, or count"):
+            self.check()
+
+    def test_false_census_disagrees_with_actual_corpus(self):
+        self.run["flat_audit"]["source_files"] -= 1
+        original_read = Path.read_bytes
+
+        def read(path):
+            if path == PACKAGE / "checkpoint_verification.json":
+                return json.dumps(self.receipt).encode()
+            return original_read(path)
+
+        with patch.object(Path, "read_bytes", read), self.assertRaisesRegex(ValueError, "receipt census differs"):
+            inspect(PACKAGE)
+
+
+if __name__ == "__main__":
+    unittest.main()

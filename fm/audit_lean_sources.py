@@ -175,6 +175,431 @@ def check_review_inputs(directory: Path, graph: dict) -> int:
     return count
 
 
+
+def check_source_walk(package: Path, manifest: dict) -> dict[str, list[str]]:
+    """Validate the two directory walks and the four proofs shared with root Lake."""
+    walk = manifest["source_walk"]
+    sources = walk["sources"]
+    roots = walk["roots"]
+    prefixes = ("OmegaCodex.", "OmegaCodexEschaton.")
+    if len(set(roots)) != len(roots) or set(roots) != {n for n in sources if n.startswith(prefixes)}:
+        raise ValueError("Source-walk roots do not match their two package directories")
+    lake = tomllib.loads((package / "lakefile.toml").read_text(encoding="utf-8"))
+    shared = {n for n, row in sources.items() if row["disposition"] == "shared implementation"}
+    lib, = [lib for lib in lake["lean_lib"] if lib["name"] == "SourceWalkShared"]
+    if set(lib["roots"]) != shared or lib["srcDir"] != "../../lean4":
+        raise ValueError("The shared-source Lake roots do not match the source walk")
+    result = {}
+    for name, row in sources.items():
+        file = row["file"]
+        if Path(file).name != file or not (package / file).is_file():
+            raise ValueError(f"Unresolved flat module: {name} -> {file}")
+        if not re.fullmatch(r"[a-f0-9]{64}", row["source_sha256"]):
+            raise ValueError(f"Invalid upstream digest: {name}")
+        if name not in shared:
+            continue
+        rel = "lean4/" + name.replace(".", "/") + ".lean"
+        if row["path"] != rel:
+            raise ValueError(f"Unexpected shared source path: {name}")
+        raw = (package.parent.parent / rel).read_bytes()
+        if hashlib.sha256(raw).hexdigest() != row["source_sha256"]:
+            raise ValueError(f"Shared source hash mismatch: {name}")
+        if (package / file).read_text(encoding="utf-8").strip() != "import " + name:
+            raise ValueError(f"Shared wrapper must import precisely {name}")
+        deps = []
+        for line in without_comments(raw.decode("utf-8-sig")).splitlines():
+            m = IMPORT.match(line)
+            if m:
+                deps.extend(m[1].split())
+        if any(not (package / (n + ".lean")).is_file() for n in deps):
+            raise ValueError(f"Cannot resolve a shared module dependency: {name}")
+        result[name] = deps
+    return result
+
+
+def verify_upstream(package: Path, manifest: dict) -> int:
+    """Verify name, revision and bytes against the local Git object database."""
+    import subprocess
+    walk = manifest["source_walk"]
+    git = ["git", "-C", str(package.parent.parent)]
+    def read(*args: str) -> bytes:
+        return subprocess.check_output([*git, *args])
+    directories = ["lean4/OmegaCodex", "lean4/OmegaCodexEschaton"]
+    paths = read("ls-tree", "-r", "--name-only", walk["revision"], "--", *directories).decode().splitlines()
+    expected = {p for p in paths if p.endswith(".lean")}
+    if expected != {walk["sources"][n]["path"] for n in walk["roots"]}:
+        raise ValueError("Walk does not cover the pinned upstream directories")
+    roots = set(walk["roots"])
+    translations = {name: Path(row["file"]).stem for name, row in walk["sources"].items()}
+    translations.update(walk["root_import_mapping"])
+    def imports(text: str) -> list[str]:
+        return [dep for line in without_comments(text).splitlines()
+                if (match := IMPORT.match(line)) for dep in match[1].split()]
+    def body(text: str) -> list[str]:
+        return [line for line in text.splitlines() if not IMPORT.match(line)]
+    for name, row in [*walk["sources"].items(), ("README", walk["readme"])]:
+        ref = row.get("revision", walk["revision"]) + ":" + row["path"]
+        raw = read("show", ref)
+        if hashlib.sha256(raw).hexdigest() != row["source_sha256"]:
+            raise ValueError(f"Upstream bytes differ: {ref}")
+        if name not in roots and row.get("disposition") != "adapted":
+            continue
+        original = raw.decode("utf-8-sig")
+        if row["disposition"] == "shared implementation":
+            local = (package.parent.parent / row["path"]).read_text(encoding="utf-8-sig")
+        else:
+            local = (package / row["file"]).read_text(encoding="utf-8-sig")
+        adapted_imports = ([walk["root_import_mapping"][dep] for dep in imports(original)] if name in roots
+                           else [translations.get(dep, dep) for dep in imports(original)])
+        if adapted_imports != imports(local):
+            raise ValueError(f"Ordered import mismatch: {name}")
+        if name != "OmegaCodex.Presentation" and body(original) != body(local):
+            raise ValueError(f"Changed proof or prose in an import-only adaptation: {name}")
+    return len(walk["sources"]) + 1
+
+
+def check_reviewed_inferences(spine: dict) -> None:
+    """Bind the reviewed relationships to both endpoints and their required terms.
+
+    Existence of the target declaration alone cannot establish an inference
+    from an arbitrary source. New checked links require review of this table.
+    """
+    reviewed = {
+        ("bridge", "rel", "apart"): (
+            "OmegaCodexEschaton.PrimitiveWitness.WitnessedIrrefl",
+            "OmegaCodexEschaton.PrimitiveWitness.irrefl_witness_ne",
+        ),
+        ("bridge", "difference", "nonzero"): (
+            "OmegaCodex.Cosmos.PrimitiveVocabulary.Difference",
+            "OmegaCodex.Cosmos.PrimitiveVocabulary.noSameness_ne",
+        ),
+        ("bridge", "maps", "bij"): (
+            "PresentationDescent.RoundTripCoherent", "PresentationDescent.coherent_to_bij",
+        ),
+        ("instance", "standardRay", "sphere"): (
+            "FiniteQM.unit_sphere_standard_ray_witness", "FiniteQM.degree4_unit_sphere_basis_identity",
+        ),
+        ("counterexample_to", "inert", "universalProgress"): (
+            "PrimitivePassage.halted_and_unfunded_proposals",
+            "Any listed response changes the state and resolves the obstruction.",
+        ),
+        ("counterexample_to", "cmp", "noOffImageFreedom"): (
+            "WitnessedDifference.PresentationIdentity.active_off_image_separation",
+            "Fixing images of observed values determines an automorphism on every residual value.",
+        ),
+    }
+    required_terms = {
+        "rel": {"relation"}, "apart": {"relation"}, "difference": {"comparison"},
+        "nonzero": {"comparison", "diagonal", "chosenNonzero"},
+        "maps": {"inverse"}, "bij": {"inverse"}, "classified": {"classical"},
+        "classifier": {"pointwiseDecision"}, "inv": {"section"},
+        "shortword": {"decision"}, "wordcheck": {"decision"},
+        "progress": {"passage", "live"}, "sphere": {"sphere"}, "reading": {"integerModel"},
+    }
+    seen = set()
+    observed_terms = defaultdict(set)
+    nodes = spine["nodes"]
+    for edge in spine["edges"]:
+        kind, src, dst = edge["kind"], edge["from"], edge["to"]
+        if kind == "proposed_open":
+            continue
+        if kind == "holds_on_terms":
+            observed_terms[src].add(dst.removeprefix("terms/"))
+            continue
+        key = kind, src, dst
+        target_field = "question" if kind == "counterexample_to" else "declaration"
+        endpoints = nodes[src].get("declaration"), nodes[dst].get(target_field)
+        if key in seen or reviewed.get(key) != endpoints:
+            raise ValueError(f"Unreviewed inference or declaration endpoints: {key}")
+        seen.add(key)
+        if kind == "instance":
+            # The first conjunct proves the unit-sphere premise at (1, 0, 0).
+            application = f"{endpoints[1]} 1 0 0 {endpoints[0]}.1"
+            if edge.get("arguments") != ["1", "0", "0"] or edge.get("checked_application") != application:
+                raise ValueError(f"Incorrect reviewed instance arguments or application: {key}")
+    if seen != reviewed.keys():
+        raise ValueError(f"Missing reviewed inferences: {reviewed.keys() - seen}")
+    for node, terms in required_terms.items():
+        if observed_terms[node] != terms:
+            raise ValueError(f"Incorrect reviewed terms for {node}: {observed_terms[node]} (expected {terms})")
+
+
+def check_research_spine(package: Path, manifest: dict) -> None:
+    """Resolve the edited evidence and keep open references out of the derived graph."""
+    spine = manifest["research_spine"]
+    nodes = spine["nodes"]
+    kernel = manifest["kernel_spine"]
+    lines = {}
+    for owner, location in kernel["declaring_sources"].items():
+        source = (package.parent.parent / location["file"]).resolve()
+        if not source.is_relative_to(package.parent.parent.resolve()):
+            raise ValueError(f"Declaring source is outside the checkout: {owner}")
+        raw = source.read_bytes()
+        if hashlib.sha256(raw).hexdigest() != location["sha256"]:
+            raise ValueError(f"Changed kernel declaring source: {owner}")
+        lines[owner] = raw.decode("utf-8-sig").splitlines()
+    for row in kernel["rows"]:
+        start, end = row["lines"]
+        source = lines[row["owner"]]
+        if not 1 <= start <= end <= len(source):
+            raise ValueError(f"Invalid declaration range: {row['name']}")
+        if not set(row["body_uses"] + row["type_uses"]) <= kernel["used_constant_owners"].keys():
+            raise ValueError(f"Unresolved kernel dependency: {row['name']}")
+    supported = {}
+    for key, row in nodes.items():
+        if "declaration" not in row:
+            continue
+        # A flat entry point may contain just an import of a shared proof body.
+        source = (package.parent.parent / row["source"]) if "source" in row else package / row["file"]
+        code = without_comments(source.read_text(encoding="utf-8-sig"))
+        leaf = row["declaration"].rsplit(".", 1)[-1]
+        pattern = r"(?m)^\s*(?:def|theorem|abbrev|structure|inductive)\s+" + re.escape(leaf) + r"(?=\s|\{|:|\()"
+        if not re.search(pattern, code) or not (package / row["file"]).is_file():
+            raise ValueError(f"Unresolved research source: {key}")
+        supported[key] = row["declaration"]
+    graph = {n: [] for n in nodes}
+    for edge in spine["edges"]:
+        src, dst, kind = edge["from"], edge["to"], edge["kind"]
+        if src not in nodes:
+            raise ValueError(f"Unknown research source: {src}")
+        if kind == "holds_on_terms":
+            if not dst.startswith("terms/") or dst[6:] not in spine["terms"]:
+                raise ValueError(f"Unknown terms: {dst}")
+        elif dst not in nodes:
+            raise ValueError(f"Unknown research target: {dst}")
+        elif kind == "bridge":
+            if src not in supported or dst not in supported or edge.get("witness") != supported[dst]:
+                raise ValueError(f"Bridge lacks a result at its target: {src} -> {dst}")
+            graph[src].append(dst)
+        elif kind == "instance":
+            if edge.get("witness") != supported.get(src) or dst not in supported or not edge.get("arguments"):
+                raise ValueError(f"Unresolved model instance: {src} -> {dst}")
+        elif kind == "counterexample_to":
+            if nodes[dst]["status"] != "refuted universal claim" or edge.get("witness") != supported.get(src):
+                raise ValueError(f"Counterexample missing its declared control: {src} -> {dst}")
+        elif kind != "proposed_open":
+            raise ValueError(f"Unknown research edge kind: {kind}")
+
+    check_reviewed_inferences(spine)
+    visited, active = set(), set()
+    def visit(node: str) -> None:
+        if node in active:
+            raise ValueError(f"Cycle of derived research edges at {node}")
+        if node in visited:
+            return
+        active.add(node)
+        for child in graph[node]:
+            visit(child)
+        active.remove(node)
+        visited.add(node)
+    for n in graph:
+        visit(n)
+
+
+def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
+    """Bind the last successful scoped run to the project sources that it built."""
+    import gzip
+
+    run = receipt["source_walk_verification"]
+    cmd = run["command"]
+    if run["cwd"] != "fm/lean" or run["exit_code"] != 0 or cmd[:2] != ["lake", "build"]:
+        raise ValueError("Missing successful scoped Lake build")
+    if run["compressed_log"] != "verification/source_walk_build.log.gz":
+        raise ValueError("Unexpected scoped build transcript path")
+    log = gzip.decompress((package / run["compressed_log"]).read_bytes())
+    if hashlib.sha256(log).hexdigest() != run["log_sha256"]:
+        raise ValueError("Scoped build transcript digest differs")
+    lines = log.decode("utf-8").splitlines()
+    if not lines or lines[0] != " ".join(cmd):
+        raise ValueError("Scoped build transcript command differs")
+    jobs = run["jobs"]
+    if type(jobs) is not int or jobs < 1 or lines[-1] != f"Build completed successfully ({jobs} jobs).":
+        raise ValueError("Scoped build transcript lacks the recorded successful job count")
+    if any(line.startswith(("error:", "✖ ", "Some required targets logged failures:", "Build failed",
+                            "Build completed successfully (")) for line in lines[1:-1]):
+        raise ValueError("Scoped build transcript contains a failed or additional build")
+    for filename, field in [("lakefile.toml", "lakefile_sha256"), ("lake-manifest.json", "lake_manifest_sha256")]:
+        if hashlib.sha256((package / filename).read_bytes()).hexdigest() != run[field]:
+            raise ValueError(f"Build configuration changed: {filename}")
+    if (package / "lean-toolchain").read_text().strip() != run["toolchain"]:
+        raise ValueError("Build toolchain changed")
+    walk = manifest["source_walk"]
+    required = {"+" + Path(walk["sources"][n]["file"]).stem for n in walk["roots"]}
+    required.update({
+        "CosmosCheckpoint", "SpineReplays", "+InverseMaps", "+PresentationDescent",
+        "+PresentationNaturality", "+PresentationIdentity", "+PrimitiveVocabulary",
+        "+PrimitiveCore", "+PrimitiveCats", "+PrimitivePassage", "+FiniteQM", "+DerivationDagQMClosure",
+    })
+    if missing := required.difference(cmd[2:]):
+        raise ValueError(f"Scoped run omitted required targets: {sorted(missing)}")
+    libs = tomllib.loads((package / "lakefile.toml").read_text(encoding="utf-8"))["lean_lib"]
+    by_name = {lib["name"]: lib.get("roots", [lib["name"]]) for lib in libs}
+    todo = [n + ".lean" for target in cmd[2:] for n in ([target[1:]] if target.startswith("+") else by_name[target])]
+    seen = set()
+    while todo:
+        name = todo.pop()
+        if name not in seen:
+            seen.add(name)
+            todo.extend(manifest["local_imports"].get(name, []))
+    paths = {"fm/lean/" + file for file in seen}
+    paths.update(row["path"] for row in walk["sources"].values()
+                 if row["disposition"] == "shared implementation" and row["file"] in seen)
+    if sorted(paths) != run["scoped_source_paths"]:
+        raise ValueError("Scoped source closure differs from the recorded build")
+    root = package.parent.parent
+    digest = hashlib.sha256()
+    for path in sorted(paths):
+        source_hash = hashlib.sha256((root / path).read_bytes()).hexdigest()
+        digest.update(f"{path}\t{source_hash}\n".encode())
+    if digest.hexdigest() != run["source_list_sha256"]:
+        raise ValueError("Scoped build source digest differs")
+
+    if run["axiom_sets"] != "public_checkpoint_theorem_axioms" or run["axiom_log"] != "verification/checkpoint_axioms.txt":
+        raise ValueError("Unexpected checkpoint axiom evidence")
+    axiom_text = (package / run["axiom_log"]).read_text(encoding="utf-8")
+    if hashlib.sha256(axiom_text.encode("utf-8")).hexdigest() != run["axiom_log_sha256"]:
+        raise ValueError("Checkpoint axiom transcript digest differs")
+    pattern = re.compile(r"'([^'\s]+)' (?:does not depend on any axioms|depends on axioms:\s*\[([^\]]+)\])")
+    actual = {}
+    # Lean wraps long lists across lines. Consume each full answer, including the continuation.
+    rest = axiom_text.strip()
+    while rest:
+        match = pattern.match(rest)
+        if not match or match[1] in actual:
+            raise ValueError("Unexpected or duplicate checkpoint axiom output")
+        actual[match[1]] = sorted(a.strip() for a in match[2].split(",")) if match[2] else []
+        rest = rest[match.end():].lstrip()
+    expected = {name: sorted(deps) for name, deps in receipt["public_checkpoint_theorem_axioms"].items()}
+    if not actual or actual != expected or run["checkpoint_axiom_sets_rechecked"] != len(actual):
+        raise ValueError("Checkpoint axiom names, sets, or count differ from Lean output")
+
+
+def check_selected_declarations(kernel: dict, declared: dict, endpoints: list) -> None:
+    """Compare the selected kernel extraction with the compact index by owned name."""
+    owners = kernel["used_constant_owners"]
+    for selected in kernel["rows"]:
+        identity = (selected["owner"], selected["name"])
+        row = declared.get(identity)
+        if row is None or row["kind"] != selected["kind"] or not row["range"] or (
+            row["range"][::2] != selected["lines"]
+        ):
+            raise ValueError(f"Selected kernel declaration differs: {identity}")
+        for field in ("type_uses", "body_uses"):
+            expected = {(owners[name], name) for name in selected[field]}
+            if {endpoints[i] for i in row[field] or []} != expected:
+                raise ValueError(f"Selected kernel {field} differ: {identity}")
+        if {endpoints[i][1] for i in row["axioms"]} != set(selected["axioms"]):
+            raise ValueError(f"Selected kernel axioms differ: {identity}")
+
+
+def check_declaration_view(package: Path, manifest: dict) -> None:
+    """Validate the artifact, its declared scope, and its overlapping kernel evidence."""
+    import gzip
+
+    record = manifest["declaration_view"]
+    path = package / "spine_declarations.json.gz"
+    compressed = path.read_bytes()
+    if (record["file"] != path.name or len(compressed) != record["compressed_bytes"]
+            or hashlib.sha256(compressed).hexdigest() != record["sha256"]):
+        raise ValueError("Declaration export differs from its source-map digest or size")
+    raw = gzip.decompress(compressed)
+    if len(raw) != record["uncompressed_bytes"] or hashlib.sha256(raw).hexdigest() != record["uncompressed_sha256"]:
+        raise ValueError("Uncompressed declaration export differs from its receipt")
+    exporter = package.parent / "export_spine_declarations.py"
+    if (record["source_exporter"] != "../" + exporter.name
+            or hashlib.sha256(exporter.read_bytes()).hexdigest() != record["source_exporter_sha256"]):
+        raise ValueError("Declaration exporter differs from its recorded source")
+    data = json.loads(raw)
+    walk = manifest["source_walk"]
+    if data["schema"] != "omega_codex.elaborated_spine.v1" or data["walk_revision"] != walk["revision"]:
+        raise ValueError("Declaration export schema or source walk differs")
+
+    toolchain = (package / "lean-toolchain").read_text(encoding="utf-8").strip()
+    version = toolchain.removeprefix("leanprover/lean4:v")
+    if not data["lean"].startswith(f"Lean (version {version},"):
+        raise ValueError("Declaration export Lean version differs from the pinned toolchain")
+
+    root = package.parent.parent
+    kernel = manifest["kernel_spine"]
+    # The selected kernel modules and these three additional modules supplement the source walk.
+    extras = set(kernel["modules"]) | {"PrimitiveDifference", "FiniteQM", "DerivationDagQMClosure"}
+    sources = {owner: package / f"{owner}.lean" for owner in extras}
+    shims = set()
+    for owner in walk["roots"]:
+        entry = walk["sources"][owner]
+        local = Path(entry["file"]).stem
+        sources[local] = package / entry["file"]
+        if entry["disposition"] == "shared implementation":
+            sources[owner] = root / entry["path"]
+            shims.add(local)
+    if data["modules"].keys() != sources.keys():
+        raise ValueError("Declaration export module coverage differs from the scoped source walk")
+    for owner, source in sources.items():
+        module = data["modules"][owner]
+        if (source.relative_to(root).as_posix() != module["source"]
+                or hashlib.sha256(source.read_bytes()).hexdigest() != module["source_sha256"]
+                or not re.fullmatch(r"[0-9a-f]{64}", module["olean_sha256"])):
+            raise ValueError(f"Declaration export source or object identity differs: {owner}")
+
+    endpoints = []
+    for endpoint in data["endpoints"]:
+        if not (isinstance(endpoint, list) and len(endpoint) == 2 and all(isinstance(s, str) and s for s in endpoint)):
+            raise ValueError(f"Malformed elaborated declaration endpoint: {endpoint}")
+        endpoints.append(tuple(endpoint))
+    if len(set(endpoints)) != len(endpoints):
+        raise ValueError("Duplicate elaborated declaration endpoint")
+    used = set()
+
+    def resolve(i):
+        if type(i) is not int or not 0 <= i < len(endpoints):
+            raise ValueError(f"Invalid declaration endpoint ID: {i}")
+        used.add(i)
+        return endpoints[i]
+
+    def resolve_list(ids):
+        if not isinstance(ids, list):
+            raise ValueError("Expected a list of declaration endpoint IDs")
+        for i in ids:
+            resolve(i)
+        if len(ids) != len(set(ids)):
+            raise ValueError("Duplicate declaration endpoint in dependency set")
+
+    declared = {}
+    for row in data["declarations"]:
+        identity = resolve(row["id"])
+        if identity in declared or identity[0] not in sources:
+            raise ValueError(f"Duplicate or out-of-scope owned declaration: {identity}")
+        declared[identity] = row
+        if (type(row["type_capped"]) is not bool or len(row["type"]) > 8192
+                or (row["type_capped"] and len(row["type"]) != 8192)):
+            raise ValueError(f"Inconsistent declaration type rendering: {identity}")
+        if (row["kind"] in {"theorem", "definition"} and row["body_uses"] is None
+                or row["kind"] in {"inductive", "constructor", "recursor"} and row["body_uses"] is not None):
+            raise ValueError(f"Inconsistent declaration body visibility: {identity}")
+        for field in ("type_uses", "axioms", "constructors"):
+            resolve_list(row[field])
+        if row["body_uses"] is not None:
+            resolve_list(row["body_uses"])
+        for ctor, refs in row["recursor_rules"]:
+            resolve(ctor)
+            resolve_list(refs)
+    if (len(declared) != record["declarations"] or len(sources) != record["modules"]
+            or len(endpoints) != record["named_endpoints"]
+            or sum(row["type_capped"] for row in declared.values()) != record["type_renderings_length_capped"]):
+        raise ValueError("Declaration export count mismatch")
+    if len(used) != len(endpoints) or {owner for owner, _ in declared} != sources.keys() - shims:
+        raise ValueError("Declaration export contains unused endpoints or incomplete module ownership")
+    for owner, name in endpoints:
+        if owner in sources and (owner, name) not in declared:
+            raise ValueError(f"Unresolved local declaration: {owner}.{name}")
+    check_selected_declarations(kernel, declared, endpoints)
+    for row in manifest["research_spine"]["nodes"].values():
+        if "declaration" not in row:
+            continue
+        owner = row.get("owner", Path(row["file"]).stem)
+        if (owner, row["declaration"]) not in declared:
+            raise ValueError(f"Research declaration absent from elaborated index: {row['declaration']}")
+
 def inspect(package: Path, transcript: Path | None = None) -> dict:
     raw_map = (package / "flat_sources.json").read_bytes()
     receipt = json.loads((package / "checkpoint_verification.json").read_bytes())
@@ -182,6 +607,10 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
         raise ValueError("Source map differs from the checkpoint receipt")
     manifest = json.loads(raw_map)
     check_lake_roots(package, manifest)
+    shared = check_source_walk(package, manifest)
+    check_research_spine(package, manifest)
+    check_scoped_build(package, manifest, receipt)
+    check_declaration_view(package, manifest)
     expected = {row["file"]: row["flat_sha256"] for row in manifest["files"].values()}
     if len(expected) != len(manifest["files"]) or expected.keys() & manifest["added"].keys():
         raise ValueError("More than one manifest entry identifies the same current module")
@@ -210,7 +639,9 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
                 for term in match[1].split():
                     if term in {"all", "private", "public", "meta"}:
                         continue
-                    if term + ".lean" in sources:
+                    if term in shared:
+                        local.update(n + ".lean" for n in shared[term])
+                    elif term + ".lean" in sources:
                         local.add(term + ".lean")
                     else:
                         host.add(term)
@@ -251,13 +682,28 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
         visiting.remove(name)
         seen.add(name)
 
+    roots.update(manifest["source_walk"]["sources"][n]["file"] for n in manifest["source_walk"]["roots"])
+    for file in manifest["roots"]["reviewed_interfaces"]:
+        if Path(file).stem not in manifest["kernel_spine"]["modules"]:
+            raise ValueError(f"Missing kernel review source for {file}")
+        roots.add(file)
     for root in roots:
         visit(root)
     if seen != sources.keys():
         raise ValueError(f"Sources unreachable from the graph or package roots: {sources.keys() - seen}")
+    raw_duplicates = [v for v in hashes.values() if len(v) > 1]
+    token_duplicates = [v for v in token_hashes.values() if len(v) > 1]
+    walk = manifest["source_walk"]
+    measured = {
+        "source_files": len(sources), "raw_duplicate_groups": len(raw_duplicates),
+        "whole_token_duplicate_groups": len(token_duplicates), "source_walk_root_count": len(walk["roots"]),
+        "upstream_source_records": len(walk["sources"]), "additional_readme_records": int(bool(walk["readme"])),
+        "review_pointers_resolved": pointer_count,
+    }
+    if receipt["source_walk_verification"]["flat_audit"] != measured:
+        raise ValueError(f"Scoped receipt census differs from the source audit: {measured}")
     return {"review_pointers": pointer_count, "files": len(sources), "roots": len(roots), "reachable": len(seen),
-            "duplicate_files": [v for v in hashes.values() if len(v) > 1],
-            "duplicate_token_streams": [v for v in token_hashes.values() if len(v) > 1],
+            "duplicate_files": raw_duplicates, "duplicate_token_streams": token_duplicates,
             "repeated_blocks": repeated_blocks(lines)}
 
 
@@ -265,7 +711,12 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--json", action="store_true", help="Print every matched pair with its source lines")
     parser.add_argument("--transcript", type=Path, help="Verify a separately supplied discussion transcript")
+    parser.add_argument("--verify-upstream", action="store_true", help="Compare pinned source paths and bytes with Git")
     args = parser.parse_args()
+    if args.verify_upstream:
+        import sys
+        count = verify_upstream(PACKAGE, json.loads((PACKAGE / "flat_sources.json").read_bytes()))
+        print(f"Verified {count} pinned source records", file=sys.stderr)
     audit = inspect(PACKAGE, args.transcript)
     if args.json:
         print(json.dumps(audit, indent=2))
