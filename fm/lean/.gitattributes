@@ -1,0 +1,18 @@
+* text=auto eol=lf
+*.lean -text whitespace=cr-at-eol
+spine/*.json -text
+
+# Keep the pinned source bytes, including their original line endings and spacing.
+/AdditiveTensorCompletion.lean whitespace=cr-at-eol,-blank-at-eof
+/AmplitudeBridge.lean whitespace=cr-at-eol,-blank-at-eof
+/BornGaussianTomographyReduction.lean whitespace=cr-at-eol,-blank-at-eof
+/CHSHNormAdmission.lean whitespace=cr-at-eol,-blank-at-eof
+/ComplexTensorBalancing.lean whitespace=cr-at-eol,-blank-at-eof
+/ContinuumDerivationSpine.lean whitespace=cr-at-eol,-blank-at-eof
+/CoupledRelationalProjectors.lean whitespace=cr-at-eol,-blank-at-eof
+/DaggerObserverPairing.lean whitespace=cr-at-eol,-blank-at-eof
+/FiniteDistinction.lean whitespace=cr-at-eol,-blank-at-eof
+/FiniteQM.lean whitespace=cr-at-eol,-blank-at-eof
+/HigherStructure.lean whitespace=cr-at-eol,-blank-at-eof
+/MinimalSeparation.lean whitespace=cr-at-eol,-blank-at-eof
+/Succession.lean whitespace=cr-at-eol,-blank-at-eof
