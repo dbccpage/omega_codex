@@ -61,7 +61,7 @@ def classify_source_file(rel_path: str, owners: list[str], nodes_by_id: dict[str
     top = parts[2] if (rel_path.startswith("dag/derivations/") and len(parts) > 3) else (parts[0] if parts else "<root>")
     name_low = p.name.lower()
 
-    if rel_path.startswith(("lean4/", "code/rust/", "agda/")):
+    if rel_path.startswith(("lean4/", "code/rust/", "agda/", "fm/agda/")):
         if "/recovered_sources/" in rel_path:
             edition = "recovered_source"
             source_category = "historical_and_superseded"

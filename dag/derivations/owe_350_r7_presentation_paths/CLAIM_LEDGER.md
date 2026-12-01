@@ -48,6 +48,6 @@ Every claim assigned primarily to `dag/derivations/owe_350_r7_presentation_paths
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/08_finite_to_continuum/cubical_agda_track.md`, `dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md`, `agda/README.md`, `agda/ObserverIdentity.agda`
+  - **Dossier / source references**: `dag/derivations/08_finite_to_continuum/cubical_agda_track.md`, `dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md`, `fm/agda/README.md`, `fm/agda/ObserverIdentity.agda`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`univalent_identity_host_terms`) plus a source-bound verification receipt.
