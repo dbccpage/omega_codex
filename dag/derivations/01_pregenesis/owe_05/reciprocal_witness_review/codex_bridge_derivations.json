@@ -1,0 +1,2195 @@
+{
+  "title": "Independent bridge derivations for the U0-to-cosmos spine",
+  "source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
+  "reviewed_graph": "dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/backbone.json",
+  "reviewed_graph_sha256": "69578dbaac3340cda04b2686cf4d8d256b2240d8e107f1076e0f8f310f11e3a6",
+  "scope": "One comparison record per original bridge_owed edge. The edge endpoints identify a construction or attempted inference. A finite countermodel applies to the precise stronger claim in its obstructs field. Physical correspondence, first-person testimony and mathematical representation have distinct terms.",
+  "verdict_legend": {
+    "kernel_adapter": "Exact adapter requested by this edge, freshly checked in Lean.",
+    "paper_bridge": "Requested mathematical construction established on the stated carrier and terms. Consult kernel_checks to see which components were checked.",
+    "conditional_repair": "A corrected theorem is derived under explicit added terms or on a narrower domain. The original wider inference remains open or has the indicated obstruction.",
+    "open_physical": "A bounded mathematical comparison or obstruction is available. The proposed physical correspondence requires additional terms and observations."
+  },
+  "coverage": {
+    "input_open_edges": 24,
+    "reviewed": 24,
+    "missing": [],
+    "extra": [],
+    "duplicate_keys": [],
+    "verdict_counts": {
+      "conditional_repair": 10,
+      "kernel_adapter": 1,
+      "paper_bridge": 6,
+      "open_physical": 7
+    }
+  },
+  "edge_reviews": {
+    "F2|D4|bridge_owed": {
+      "edge": {
+        "from": "F2",
+        "to": "D4",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Specify a syntax or transition algebra that supplies regimes, contexts and demands from stated terms. U0 supplies a local distinction.",
+      "holds_on": [
+        "T-partner",
+        "T-regime",
+        "T-price"
+      ],
+      "verdict": "conditional_repair",
+      "tested_claim": "Can the free two-ended orbit itself decide a contextual demand? Can it at least support a role-equivariant separating test?",
+      "derivation": "For every supplied end h, test e_h(x)=[x=h]. At h the answer holds; at swap h it fails by freeness. Under any orbit isomorphism g, e_{g h}(g x)=e_h(x). This gives a family of tests with no globally selected end. For an explicit Basic regime choose a numbering of the ends, data=2, forms=[1], insts=[(0,[0])], rules=[], reqs=[(0,1)]. The context (0,[none]) yields derivable at 0 only. Swapping the numbering and the singleton instance transports the test.",
+      "countermodel": {
+        "obstructs": "One unpointed orbit forces a separating unary regime or a response cost.",
+        "argument": "On exactly the same numbered orbit use forms=[1], insts=[], rules=[], reqs=[(0,1)]. Every well-formed plugged unary judgment fails at both ends; the same demand is collapsed. An invariant unary predicate on a transitive orbit is constant. The separating example changes the regime."
+      },
+      "repair": "Add a family of contexts with reference h, transport of tests, and a designated demand. Price actions only after specifying edits, their costs and the challenge grammar.",
+      "remaining_terms": [
+        "Numbering or a coordinate-free syntax plus its transport to Basic.Regime",
+        "Which test each participant can perform and what counts as its result",
+        "A task, legal edits and a cost rule for the priced part"
+      ],
+      "source_evidence": [
+        "UnnamedStructure#no_invariant_selection",
+        "Basic#Regime",
+        "Basic#derivable",
+        "Basic#separable",
+        "SituatedInquiry#no_static_decoder_recovers_enacted_step"
+      ],
+      "kernel_checks": [
+        "regime_and_colon"
+      ],
+      "finite_checks": []
+    },
+    "C2|C3|bridge_owed": {
+      "edge": {
+        "from": "C2",
+        "to": "C3",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Supply a fresh, injective step and induction. The finite Boolean swap is a cycle and has no fresh origin within its orbit.",
+      "holds_on": [
+        "T-C2",
+        "T-C3"
+      ],
+      "verdict": "conditional_repair",
+      "tested_claim": "Recover succession from iterating the Boolean operation or from retaining one tick per use.",
+      "derivation": "There is a forgetful map from histories of ticks, List Unit, to the visible end: after choosing an initial Boolean b send a list of length n to swap^n b. Consing a tick lifts swap. History length is bijective to Nat by recursion on the list; nil is fresh, cons injective and list induction gives reachability. Erasing the initial end still leaves the count on tick lists.",
+      "countermodel": {
+        "obstructs": "Iteration of NOT on its visible states already contains a fresh successor and unrestricted count.",
+        "argument": "NOT is injective with one orbit but its square is identity. The histories [] and [(),()] have the same visible Boolean. Any proposed successor numbering c(swap b)=c(b)+1 would imply c(b)=c(b)+2."
+      },
+      "repair": "Use retained finite histories as the new carrier; show which projection forgets duration. The pinned bijection criterion prices freshness, injectivity and induction on a pointed carrier.",
+      "remaining_terms": [
+        "Supplied repeatable tick, empty history and retention under extension",
+        "A map from an actual occurrence to a recorded tick, if duration is interpreted operationally"
+      ],
+      "source_evidence": [
+        "BooleFromDifference#revEmbed_involutive",
+        "SuccessionNaturals#iter_bijective_iff",
+        "SuccessionNaturals#OriginFresh",
+        "SuccessionNaturals#Minimal"
+      ],
+      "kernel_checks": [],
+      "finite_checks": []
+    },
+    "I2|Q1|bridge_owed": {
+      "edge": {
+        "from": "I2",
+        "to": "Q1",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Define which count on reports is meant to induce the mixing readout. The integer coding theorem does not force the quadratic form.",
+      "holds_on": [
+        "T-I2",
+        "T-Q1"
+      ],
+      "verdict": "conditional_repair",
+      "tested_claim": "Which readout can extend integer report counts to a quadratic amplitude law?",
+      "derivation": "Assign (m,n) a list of m²+n² distinct origin tags and count distinct tags. This realizes the desired norm by construction. Unit-calibrated independent slot squares give q(m,n)=m²+n², and expanding q(x+y)+q(x−y)=2q(x)+2q(y) verifies the mix law. I2 constrains code lengths for frequencies; it places no such constraint on the assignment of origin tags.",
+      "countermodel": {
+        "obstructs": "Kraft bounds, deduplication or outer addition force this weight.",
+        "argument": "Same code with two equiprobable symbols of length one. Keep the reports and code fixed. On the amplitude labels choose the usual norm or q_c(m,n)=m²−mn+2n². Both give 1 on (1,0); at (0,1) they give 1 and 2. The pinned coupled form satisfies its displayed mixing and counting conditions but fails inner splitting. Counting repeated copies of one origin is also idempotent while a nonzero quadratic weight quadruples under doubling."
+      },
+      "repair": "Join coding to a declared synthesis of report lists or to the Q3 mixing, splitting and calibration laws. For an empirical count identify the recorded origins and verify the synthesis between the parties.",
+      "remaining_terms": [
+        "Amplitude labels, mixing operation and correspondence to reports",
+        "Inner splitting and unit calibration, or an operational derivation of them"
+      ],
+      "source_evidence": [
+        "SourceCoding#source_coding_bound",
+        "InnerSeparabilityCountermodel#owe10304_coupled_countermodel",
+        "InnerSeparabilityCountermodel#countOnce_incompatible_with_mixLaw",
+        "InnerSeparabilityCountermodel#witnessCount_distinctOriginList"
+      ],
+      "kernel_checks": [],
+      "finite_checks": []
+    },
+    "Q2|Q4|bridge_owed": {
+      "edge": {
+        "from": "Q2",
+        "to": "Q4",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Give an explicit 2×2 correspondence between the two Gaussian-rational matrix presentations, preserving adjoint and the trace readout.",
+      "holds_on": [
+        "T-Q2",
+        "T-Q4"
+      ],
+      "verdict": "kernel_adapter",
+      "tested_claim": "At dimension two, do the indexed and four-field Gaussian-rational matrices give exactly the same addition, unit, product, adjoint and trace?",
+      "derivation": "Both definitions use WitnessedDifference.FiniteHermitianization.GaussianRat. Read the four indexed entries in row order to pack a matrix. Unpack by cases on the two finite indices. The round trips are exhaustive. Evaluating the two-term product removes the leading Gaussian zero, and conjugate transpose interchanges the two off-diagonal entries. Trace reads the two diagonal entries in either presentation.",
+      "countermodel": {
+        "obstructs": "A coordinate permutation that forgets to transpose or conjugate is also a valid adapter.",
+        "argument": "Let A have i in entry (0,1) and zero elsewhere. A† has −i in (1,0); plain transpose has +i. With B=E10, AB=i E00 and BA=i E11, detecting a reversed product even though their traces agree."
+      },
+      "repair": "Adopt pack/unpack and the operation lemmas in kernel_checks. Apply the bridge to a supplied state or effect factor using its mass or complement terms.",
+      "remaining_terms": [
+        "A chosen positive-mass matrix to inhabit StateFactor and a complete pair to inhabit BinaryEffectFactor, when an instance is requested"
+      ],
+      "source_evidence": [
+        "QiMatrixCayley#QiMat",
+        "QiMatrixCayley#mmul",
+        "FiniteStateEffectReadout#GMatrix2",
+        "FiniteStateEffectReadout#probability"
+      ],
+      "kernel_checks": [
+        "matrix_adapter"
+      ],
+      "finite_checks": []
+    },
+    "Q3|Q4|bridge_owed": {
+      "edge": {
+        "from": "Q3",
+        "to": "Q4",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Relate the integer readout characterization to the rational Gram-factor state and effect. Prove the extension preserves the ruled readouts.",
+      "holds_on": [
+        "T-Q3",
+        "T-Q4"
+      ],
+      "verdict": "conditional_repair",
+      "tested_claim": "Extend the characterized integer readout to rational amplitudes and calculate each declared Q4 factor probability.",
+      "derivation": "For z=(a+ib)/d, d>0, set qℚ(z)=(a²+b²)/d². Equality of two representations gives ad′=a′d and bd′=b′d, hence the same quotient. It is the unique degree-two rationally homogeneous extension of the pinned integer norm. Add entrywise to get ||B||²_F. Apply the same extension to the entries of CB†. For B of positive mass and C†C+D†D=I, the accept and reject numerators sum to ||B||²_F by trace_gram, cyclicity and completeness. Their quotients reproduce probability and its complement.",
+      "countermodel": {
+        "obstructs": "The unmeasured integer norm singles out an effect, or determines a phase-sensitive probability from masses alone.",
+        "argument": "Amplitudes (1,1) and (1,−1) have identical slot weights and total 2. Project onto (1,1) using P=(1/2)[[1,1],[1,1]], with I−P its complementary projection. The normalized probabilities are 1 and 0. Retaining phase and the supplied effect determines both."
+      },
+      "repair": "Use Q3 for the extension of the readout and Q4 for the factor composition rule. Mark selection of a binary effect as an independent input.",
+      "remaining_terms": [
+        "Rational scaling of amplitudes, factor product CB†, a positive denominator and a supplied complete effect pair",
+        "A source-level Lean adapter for the integer and rational scalar implementations"
+      ],
+      "source_evidence": [
+        "BornReadoutCharacterization#born_readout_characterization_iff",
+        "FiniteStateEffectReadout#born_numerator_identity",
+        "FiniteStateEffectReadout#frame_partition",
+        "FiniteStateEffectReadout#probability_normalized"
+      ],
+      "kernel_checks": [],
+      "finite_checks": [
+        "phase-sensitive-readout"
+      ]
+    },
+    "Q7|Q8|bridge_owed": {
+      "edge": {
+        "from": "Q7",
+        "to": "Q8",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Extend or identify the ray/frame data with the normalized additive effect valuation on the precise host and domain.",
+      "holds_on": [
+        "T-Q7",
+        "T-Q8"
+      ],
+      "verdict": "conditional_repair",
+      "tested_claim": "On which ray domains does the rational effect theorem also give a frame reconstruction?",
+      "derivation": "Restrict a Q7 valuation to the rational ray projector vv†/(v†v) for v≠0. Projectors of a full orthogonal frame sum to I, giving unit frame sum. In dimension three the pinned BornCompletion theorem recovers a unique Hermitian PSD trace-one matrix from a nonnegative rational frame function uniformly continuous on rays. Its rational Hermitian tomography form yields the same ray values; rational polarization on e_j,e_j+e_k,e_j+i e_k identifies its entries. Use Q7 bornValuation on this rational density for the extension. For general dimension starting from an effect valuation, Q7 already supplies the forward restriction. On the separately supplied full real or complex Hilbert-space projection domain in dimension ≥3, Gleason’s theorem supplies the density for a nonnegative normalized orthogonally additive measure. Its use here would require extending the rational data to that full domain; the classical theorem alone does not construct the extension.",
+      "countermodel": {
+        "obstructs": "The d≥3 theorem follows for bare rational frames in every dimension by reversing restriction, or by checking d=2.",
+        "argument": "The pinned rational real plane has a scale-invariant binaryRay with sum one on each orthogonal pair and no quadratic representation. Values on (1,0),(0,1),(1,1) force coefficients a=1,c=0,b=1/2; on (1,2) the polynomial is 3 but the required numerator is 5. This attacks a dimension-free reversal. It is no counterexample at d≥3."
+      },
+      "repair": "Record effect-to-ray restriction generally and a separate d=3, uniformly ray-continuous reconstruction. Keep the exact field, regularity and dimension on each direction.",
+      "remaining_terms": [
+        "For the bare rational d≥3 route, a proof supplying the required regularity or a direct reconstruction in its place",
+        "An arbitrary-dimension transfer, and the code-level identifications between the two rational Hermitian carriers"
+      ],
+      "source_evidence": [
+        "BornHermitianTraceRepresentation#born_rule",
+        "BornHermitianTraceRepresentation#state_valuation_correspondence",
+        "GleasonBornCompletion#born_density_matrix_of_uniformlyRayContinuous",
+        "GleasonRationalPlane#orthogonal_frame_sum",
+        "GleasonRationalPlane#no_quadratic_representation"
+      ],
+      "kernel_checks": [],
+      "finite_checks": []
+    },
+    "Q10|Q12|bridge_owed": {
+      "edge": {
+        "from": "Q10",
+        "to": "Q12",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Define the operational measurement map from product effects to marginal tables and show it lands in the declared behavior class.",
+      "holds_on": [
+        "T-Q10",
+        "T-Q12"
+      ],
+      "verdict": "paper_bridge",
+      "tested_claim": "Map finite rational product measurements to the actual integer table in Q12 and establish its marginal equations.",
+      "derivation": "For a bipartite Hermitian PSD trace-one ρ and local positive effects summing to identity at each setting, p_abxy=Re tr(ρ(E_ax⊗F_by)) ≥0 by positivity of the tensor effect and trace pairing. Summing b gives Re tr(ρ(E_ax⊗I)); summing a gives Re tr(ρ(I⊗F_by)). Total mass is 1. Take one positive common denominator L over the entire finite table and define P x y a b = L p_abxy on valid indices, 0 elsewhere. This is integer-valued, has mass L on every valid context and satisfies both quantified NoSignalling fields by multiplying the marginal equations by L. Tomographic injectivity plays no role in this forward implication.",
+      "countermodel": {
+        "obstructs": "Every choice of context-dependent denominator or every integer NoSignalling table represents a probability measurement.",
+        "argument": "One outcome each, Alice one setting, Bob two, p=1 throughout. Storing it as 1/1 and 2/2 and dropping denominators gives Alice marginal 1 vs 2. Also the all-zero integer table satisfies the two marginal equalities and has zero mass."
+      },
+      "repair": "Split the operational measurement leg from tomography and attach a common L, nonnegativity and positive constant mass. For arbitrary complex probabilities keep a real-valued table or prove an explicit rationality condition.",
+      "remaining_terms": [
+        "Finite setting and outcome sets, rational probabilities, positive normalized ρ and complete local effects",
+        "Lean packaging of the scaled table with its common mass and Q12 fields"
+      ],
+      "source_evidence": [
+        "LocalTomographyTensor#dimension_identity",
+        "NoSignallingCore#NoSignalling",
+        "NoSignallingCore#checkNoSignalling_sound",
+        "BornHermitianPsdDecomposition#trace_mul_nonneg"
+      ],
+      "kernel_checks": [],
+      "finite_checks": [
+        "bell-table-integer-and-positive",
+        "bell-table-masses",
+        "bell-alice-margins",
+        "bell-bob-margins"
+      ],
+      "external_lean": [
+        "OAI/CoherentFilters#prob_nonneg",
+        "OAI/SamplingStrategy#prob_sum_left",
+        "OAI/SamplingStrategy#prob_sum_right"
+      ]
+    },
+    "Q4|Q16|bridge_owed": {
+      "edge": {
+        "from": "Q4",
+        "to": "Q16",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Translate Gram-factor states/effects and define general completely positive transitions with the stated ambient matrices.",
+      "holds_on": [
+        "T-Q4",
+        "T-Q16"
+      ],
+      "verdict": "conditional_repair",
+      "tested_claim": "Do weighted channels act on Q4 single-square factors? Which carrier is closed?",
+      "derivation": "Send B to B†B/tr(B†B). Perform a weighted Kraus sum on the resulting density. The result is Hermitian and positive by congruence, and trace one by completeness. On Q7 it is again a state with a valuation. At every dimension the pinned gram_of_psd supplies a finite weighted rank-one decomposition. Rational weights may be split into repeated rational squares as on Q16→Q18; vertical stacking then gives a rectangular rational factor. For the displayed output the three rows (1/2,0), (0,(1+i)/2), (0,1/2) give exactly that Gram matrix. Three is the minimum number of rows among unweighted rectangular rational Gram factors with two columns for this state: one row has rank at most one, and the determinant obstruction rules out two. In fact three is the sharp worst-case row bound for representing every normalized rational qubit density by a single unweighted Gaussian-rational Gram factor with two columns. If a=ρ00>0, z=ρ01, b=ρ11, choose Gaussian d,e with |d|²+|e|²=ab−|z|² by rational four squares (both zero at determinant zero). Stack rows (a,z),(0,d),(0,e). Their Gram is aρ, whose trace a normalizes it. If a=0 the pure second basis state works. The displayed countermodel proves the worst-case lower bound under that exact factor convention; dimensions beyond two have different bounds.",
+      "countermodel": {
+        "obstructs": "All output densities have a single rational 2×2 factor as in Q4.",
+        "argument": "Start with |0⟩⟨0| and mix I with weight 1/4 and X with weight 3/4. Output diag(1/4,3/4) has determinant 3/16. For a normalized square factor the determinant is |det B|²/(tr B†B)², a sum of two rational squares. But 3 is not one: clearing denominators in a²+b²=3c² forces 3|a,b by reduction mod 3, then 3|c, contradicting a primitive triple. Multiplication by 16 does not change this obstruction."
+      },
+      "repair": "Replace the closed state carrier by rational PSD trace-one matrices, weighted Gram decompositions or rectangular factors modulo equality of normalized Gram matrices. Keep single Q4 factors as inputs.",
+      "remaining_terms": [
+        "A finite compatible complete Kraus family",
+        "The wider output carrier and its equivalence on representatives",
+        "An explicit Lean transport for the widened carrier and the Q4 embedding"
+      ],
+      "source_evidence": [
+        "FiniteStateEffectReadout#StateFactor",
+        "BornHermitianPsdDecomposition#gram_of_psd",
+        "BornHermitianTraceRepresentation#density_hasGram",
+        "FiniteProcessComposition#postFactor"
+      ],
+      "kernel_checks": [
+        "three_is_not_a_rational_norm",
+        "weight_splitting",
+        "triangle_factor"
+      ],
+      "finite_checks": [
+        "square-factor-output",
+        "mod-nine-obstruction"
+      ],
+      "external_lean": [
+        "OAI/QuaternionNormSymmetry#rational_four_squares"
+      ]
+    },
+    "Q5|Q16|bridge_owed": {
+      "edge": {
+        "from": "Q5",
+        "to": "Q16",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Add an outcome-indexed complete family and prove closure and normalization on its common input and output carriers.",
+      "holds_on": [
+        "T-Q5",
+        "T-Q16"
+      ],
+      "verdict": "paper_bridge",
+      "tested_claim": "Assemble single postselected factors into a normalized finite instrument, including arbitrary finite ancillas, composition and tensor products.",
+      "derivation": "For finite (w_i≥0,K_i:H→H′) with Σw_i K_i†K_i=I and outcome labels o(i), set N_o(ρ)=Σ_{o(i)=o} w_i K_iρK_i†. Its trace is the outcome probability; divide only for positive trace. Each term on an ancilla is congruence by K_i⊗I, hence positive also on joint inputs. Cyclicity gives Σ_o tr N_o(ρ)=tr ρ. For composition use operators L_j K_i and weights v_j w_i. For tensor use K_i⊗L_j and w_i v_j. Substituting either pair in completeness yields I. postFactor B K=B K† realizes an individual branch on Gram matrices. For the stronger canonical Choi clause, form J with blocks N(E_ab). Column-vectorizing each K in input-first order gives J=Σw_i vec(K_i)vec(K_i)†; tracing output gives I (up to transpose of the completeness expression, still I). Conversely pivot on any nonzero diagonal of a Hermitian rational PSD J. It is strictly positive; subtract its column outer product divided by the pivot. The Schur complement is rational PSD, has rank one less, and terminates. Unvectorizing the resulting positive weighted columns realizes J with rank(J) nonzero terms, minimal among positive weighted rank-one decompositions by rank subadditivity. Equality of Choi blocks determines the map on matrix units. This is a paper derivation on that carrier; OWE-3137 still needs its native registration.",
+      "countermodel": {
+        "obstructs": "Individually normalized successful branches can be summed as a channel or chosen as an instrument without completeness.",
+        "argument": "Choose K=diag(1,0), weight 1. On |1⟩ its output is 0, has probability zero and cannot be normalized. Duplicating the identity with unit weights gives total output trace 2. An effect does not fix a post-state: the unlabelled identity effect is compatible with both I and X as updates."
+      },
+      "repair": "Use subnormalized outputs until the final sum. Record outcome grouping, compatible spaces, weights and completeness together. Restrict to instruments supplied in Kraus form.",
+      "remaining_terms": [
+        "Rational Hermitian PSD states of compatible dimensions, labelled complete family",
+        "A general Lean interface including ancilla action, composition and tensor; a converse representation of every abstract CP map would be an additional claim"
+      ],
+      "source_evidence": [
+        "FiniteProcessComposition#postFactor",
+        "FiniteProcessComposition#postFactor_compose",
+        "FiniteStateEffectReadout#probability_normalized",
+        "QuantumReadouts#split_weight_outer"
+      ],
+      "kernel_checks": [],
+      "finite_checks": [
+        "rational-isometry",
+        "partial-trace"
+      ]
+    },
+    "Q7|Q16|bridge_owed": {
+      "edge": {
+        "from": "Q7",
+        "to": "Q16",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Show the effect trace representation pairs with the proposed weighted Kraus action on the same state carrier.",
+      "holds_on": [
+        "T-Q7",
+        "T-Q16"
+      ],
+      "verdict": "paper_bridge",
+      "tested_claim": "Construct the Heisenberg action on Q7 valuations and identify its density for a supplied normalized channel.",
+      "derivation": "Let N*(E)=Σw_i K_i† E K_i. If 0≤E≤I, positivity of congruence gives N*(E)≥0 and I−N*(E)=N*(I−E)≥0. It is additive on supported effect sums and unital. Thus W′(E)=W(N*E) is a Q7 valuation. Cyclic trace over compatible rectangular matrices gives W′(E)=Re tr((Σw_i K_i ρ K_i†)E). The output matrix is Hermitian PSD trace-one, so uniqueness in Q7 identifies ρ′ exactly. This can be applied without a factorization of the input into a single square. This argument also covers Q7 effects with a skew component: comparison uses hf (the real quadratic form), and pulling back by K replaces its test vector x by Kx.",
+      "countermodel": {
+        "obstructs": "One normalized valuation fixes the channel or its post-state.",
+        "argument": "For input ρ=|0⟩⟨0| both the identity and bit flip are complete single-operator channels on the same state space. The output valuations on E=|0⟩⟨0| are 1 and 0. Both agree at E=I."
+      },
+      "repair": "Supply the instrument jointly with the input valuation. Use unitality, positivity and the trace pairing to transport the valuation.",
+      "remaining_terms": [
+        "Supplied weighted family and common rational scalar/adjoint conventions",
+        "Lean transport of the rectangular trace identities into Q7"
+      ],
+      "source_evidence": [
+        "BornHermitianTraceRepresentation#born_representation",
+        "BornHermitianTraceRepresentation#density_unique",
+        "BornHermitianTraceRepresentation#bornValuation",
+        "BornHermitianPsdDecomposition#psd_add"
+      ],
+      "kernel_checks": [],
+      "finite_checks": [
+        "dual-trace"
+      ]
+    },
+    "Q16|Q18|bridge_owed": {
+      "edge": {
+        "from": "Q16",
+        "to": "Q18",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Promote the selected splitting identities to a uniform dilation and prove its normalization and output recovery.",
+      "holds_on": [
+        "T-Q16",
+        "T-Q18"
+      ],
+      "verdict": "paper_bridge",
+      "tested_claim": "Realize every supplied finite rational weighted Kraus family by a rational isometry with an explicit finite environment and partial-trace recovery.",
+      "derivation": "Write w_i=a_i/b_i≥0 in integers with b_i>0. Make a_i b_i copies L_it=K_i/b_i. Summing these copies gives Σ_t L_it†L_it=w_i K_i†K_i and the same identity for L_it ρ L_it†. Define Vx=Σ_it L_it x⊗|i,t⟩. Orthogonality gives V†V=I. In VρV† the environment trace retains precisely blocks with identical labels, giving N(ρ). Group labels by the outcome to recover the instrument. The dimension bound is Σ_i a_i b_i; alternatively write a_i b_i as four integer squares and use (s_it/b_i)K_i for at most four blocks per positive weight. The elementary copy proof already works without the four-square theorem. A requirement that the specific real coefficient √w lie in ℚ concerns a fixed one-block expression. A Gaussian scalar of the same norm, when available, or a larger environment gives other exact rational realizations.",
+      "countermodel": {
+        "obstructs": "A single scalar rational square root per weight is necessary, or fixture ranks bound every rational dilation.",
+        "argument": "For weight 3/4 no rational scalar has square 3/4. Three copies of K/2 give precisely its contribution. With another Kraus term of weight 1/4 the full isometry for a mixture of X and I has four distinguishable environment labels and produces diag(1/4,3/4) on input |0⟩. The bound is constructive; it makes no optimality claim."
+      },
+      "repair": "Adopt an isometry into output ⊗ environment with a tracked finite basis and partial trace. A square reversible completion with specified environment dimension would be a further construction.",
+      "remaining_terms": [
+        "Finite complete family with rational nonnegative weights, environment and rational tensor ordering",
+        "Generic Lean normalization, block trace and optional four-square dimension bound"
+      ],
+      "source_evidence": [
+        "QuantumReadouts#eight_kraus_censuses",
+        "QuantumReadouts#split_weight_outer",
+        "CptpChannelsStinespring#redundant_rational_weight"
+      ],
+      "kernel_checks": [
+        "weight_splitting"
+      ],
+      "finite_checks": [
+        "rational-isometry",
+        "partial-trace"
+      ],
+      "external_lean": [
+        "OAI/QuaternionNormSymmetry#rational_four_squares"
+      ]
+    },
+    "Q16|Q21|bridge_owed": {
+      "edge": {
+        "from": "Q16",
+        "to": "Q21",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Supply the density, tensor, morphisms and partial trace for a uniform information-loss inequality.",
+      "holds_on": [
+        "T-Q16",
+        "T-Q21"
+      ],
+      "verdict": "paper_bridge",
+      "tested_claim": "For rational finite-dimensional weighted channels in the complex host, does quantum relative entropy contract?",
+      "derivation": "Embed entries by a+ib↦a+ib in ℂ. Rational PSD gives complex PSD by the weighted Gram decomposition. Rational completeness gives a complex CPTP map. Define D(ρ||σ)=tr ρ(logρ−logσ) on supp ρ⊆supp σ and +∞ otherwise, using the support calculus. Use the isometry of Q16→Q18. D is invariant under isometries on the embedded supports. Averaging a full Weyl unitary basis on its environment produces Tr_env(A)⊗I/d for each input A. Joint convexity and unitary invariance bound the divergence of the averaged pair by the input divergence; the identical maximally mixed tensor factor cancels. Hence D(Nρ||Nσ)≤D(ρ||σ). Support inclusion is preserved, e.g. ρ≤cσ implies Nρ≤cNσ. The finite-complex analytic input (joint convexity) is identified in external_theorems. For base-two entropy divide both sides by log 2. For analytic details see Watrous, The Theory of Quantum Information, Theorem 5.35.",
+      "countermodel": {
+        "obstructs": "Every CPTP map increases entropy of each state, or each state loses a fixed positive amount of information.",
+        "argument": "Reset with K0=|0⟩⟨0| and K1=|0⟩⟨1|. Completeness holds; N(I/2)=|0⟩⟨0|, reducing single-state entropy from log 2 to 0. The identity channel preserves each pairwise divergence exactly. Neither example violates relative-entropy contraction."
+      },
+      "repair": "Make relative entropy of a pair the target, over the complex embedding. Derive mutual-information data processing by applying it to ρ_AB and ρ_A⊗ρ_B under local channels. Declare the imported analytic theorem.",
+      "remaining_terms": [
+        "Finite complex spectral/log calculus including zero and support, joint convexity of quantum relative entropy",
+        "Local Lean embedding and connection to the analytic host. A closed rational-log codomain fails for general inputs."
+      ],
+      "source_evidence": [
+        "BornHermitianPsdDecomposition#gram_of_psd",
+        "QuantumReadouts#split_weight_outer",
+        "EntropyDefs#RationalDensity"
+      ],
+      "kernel_checks": [],
+      "finite_checks": [],
+      "external_lean": [
+        "OAI/RelativeEntropy#functional_entropy_lower"
+      ]
+    },
+    "Q20|Q21|bridge_owed": {
+      "edge": {
+        "from": "Q20",
+        "to": "Q21",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Connect the finite formal log data to the chosen entropy functional and prove the required domain properties.",
+      "holds_on": [
+        "T-Q20",
+        "T-Q21"
+      ],
+      "verdict": "conditional_repair",
+      "tested_claim": "Interpret rational spectra and formal logarithms as entropy; derive data processing on the classical diagonal branch.",
+      "derivation": "For d>0 and Σ n_i=d set p_i=n_i/d. Interpret only positive arguments of real logs and set 0 log 0=0. H(p)=log d−(1/d)Σ_{n_i>0} n_i log n_i, a genuine evaluation of a formal log expression. For column-stochastic T and distributions p,q apply log-sum for each y to a_i=T_yi p_i and b_i=T_yi q_i. Sum over y and use Σ_y T_yi=1 to obtain D(Tp||Tq)≤D(p||q), with the infinite support case handled separately. For given rational spectra this equals the von Neumann entropy of the diagonal embedding. For general density matrices use the spectral host of Q16→Q21.",
+      "countermodel": {
+        "obstructs": "Source coefficient nonvanishing implies an evaluated log is nonzero, or each rational density matrix has a rational spectrum.",
+        "argument": "On formal basis [4,2], coefficients [1,−2] meet the source coefficient predicate while log 4−2 log 2=0. The rational Hermitian trace-one matrix [[3/4,1/8],[1/8,1/4]] has determinant 11/64 and eigenvalues 1/2±√5/8. Both are positive and irrational, so no list of integer weights over one denominator supplies its spectrum."
+      },
+      "repair": "Add evaluation modulo true logarithm identities, or normalize positive integer bases to primes for this rational-log slice. Branch classical distributions from arbitrary matrix spectra.",
+      "remaining_terms": [
+        "Positive bases, analytic logarithm and its zero convention, channel and second state for relative entropy",
+        "Complex PSD eigenspaces and spectral values for full quantum entropy"
+      ],
+      "source_evidence": [
+        "EntropyDefs#RationalDensity",
+        "EntropyDefs#LinearFormInLogarithms",
+        "EntropyDefs#is_nonvanishing",
+        "EntropyDefs#removable_singularity_zero"
+      ],
+      "kernel_checks": [],
+      "finite_checks": [
+        "irrational-spectrum-discriminant"
+      ],
+      "external_lean": [
+        "OAI/RelativeEntropy#avg_entropy_jensen"
+      ]
+    },
+    "P3|P5|bridge_owed": {
+      "edge": {
+        "from": "P3",
+        "to": "P5",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Strengthen the finite enclosures to bounds on compatible families in a common topology or operator norm.",
+      "holds_on": [
+        "T-P3",
+        "T-P5"
+      ],
+      "verdict": "conditional_repair",
+      "tested_claim": "Obtain a continuum evolution and bounded-observable convergence for the free periodic one-particle Laplacian on a specified circle.",
+      "derivation": "Fix circumference L>0, H=−∂²/2 on periodic L² with Fourier domain Σ k⁴|c_k|²<∞. Identify the N discrete Fourier modes isometrically with a consecutive Nyquist window in L²; initialize by Fourier projection, not arbitrary point sampling. At fixed k, κ=2πk/L, λ=κ²/2 and λ_h=(1−cos(κh))/h² for h=L/N. Taylor gives |λ_h−λ|≤κ⁴h²/24. At grid time t=Mτ≤T the Cayley phase error is ≤Tτ²λ_h³/12 by integrating the derivative of x−2atan(x/2). Thus each fixed finite band converges uniformly at grid times as h,τ→0. Arbitrary L² input follows by finite-band approximation and the unitary norm bound; outside any chosen band the two terms cost at most twice its tail norm. For ||ψ||≤1 and bounded A, expectation error ≤2||A|| times the state error. In complexifying the finite matrices the source rational identities persist. This is strong convergence for fixed states; the rate displayed is band-dependent.",
+      "countermodel": {
+        "obstructs": "Unrestricted sampled states have a uniform prediction error tending to zero, or this free circle theorem yields an interacting field.",
+        "argument": "The pinned out-of-band theorem gives, at each odd N≥3, two input polynomials with identical grid coefficients and post-half-turn readouts 1/50 and 49/50. Any predictor from those samples has error at least 12/25 on one. This concerns sample-only, N-dependent inputs. It coexists with the fixed-state Fourier projection theorem."
+      },
+      "repair": "Add a free periodic one-particle node with the stated embeddings, projected initial data, units, domains and topology. Treat interacting or relativistic continuum fields as distinct obligations.",
+      "remaining_terms": [
+        "Construction and verification of Fourier embedding, complex scalar extension and analytic estimates in the pinned Lean environment",
+        "For fields, a chosen interaction, regulators, operator domains and a common state/observable limit"
+      ],
+      "source_evidence": [
+        "DiscreteSchrodingerRefinement#der15000_time_doubling_bound",
+        "DiscreteSchrodingerRefinement#der15000_spatial_doubling_bound",
+        "DiscreteSchrodingerRefinement#der15000_one_mode_taylor_enclosure",
+        "DiscreteSchrodingerRefinement#der15001_out_of_band_sampling_negative"
+      ],
+      "kernel_checks": [],
+      "finite_checks": [
+        "alias-worst-case"
+      ]
+    },
+    "P4|P5|bridge_owed": {
+      "edge": {
+        "from": "P4",
+        "to": "P5",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Select and justify the topology and a faithful comparison of the generator and observables along refinement.",
+      "holds_on": [
+        "T-P4",
+        "T-P5"
+      ],
+      "verdict": "conditional_repair",
+      "tested_claim": "Can dyadic characters select a continuum space and a generator? Construct a faithful free-circle branch.",
+      "derivation": "Realize cyclic level 2^n as the equally spaced points on the chosen circle. An integer Fourier label k restricts to k mod 2^n. Every two distinct integer labels separate at some level, since a nonzero difference cannot be divisible by arbitrarily high powers of two. The pinned eventual-arc condition singles out the integer threads among compatible residues. Embed any finite band below Nyquist and complete the trigonometric polynomials in Haar L². The characters are an orthonormal basis; a supplied real diagonal multiplier λ_k defines U(t)e_k=e^(−itλ_k)e_k. Strong continuity follows by density and unitarity. Choose λ_k=(2πk/L)²/2 and the P3 comparison to recover the free group.",
+      "countermodel": {
+        "obstructs": "Character compatibility or faithful character sampling determines the time evolution.",
+        "argument": "The same L² space, all characters and all restriction data admit λ_k=0 and λ_k=(2πk/L)²/2. For k=1 the relative phase against the constant mode differs. A state (e0+e1)/√2 tested against the same superposition has expectation 1 vs (1+cos(t λ_1))/2. At one finite level k and k+2^n also give identical samples."
+      },
+      "repair": "Use P4 for labels and topology under the stated terms, and P3 jointly for a particular generator. The inverse limit of residue labels and the circle of input points play different roles.",
+      "remaining_terms": [
+        "Circle with circumference, Haar norm and identification of sampled characters",
+        "Generator/dispersion and its correspondence with finite dynamics"
+      ],
+      "source_evidence": [
+        "DyadicCircleCharacters#restrict_eq",
+        "DyadicCircleCharacters#eventuallyInArc_iff_integer",
+        "DiscreteSchrodingerRefinement#der15000_spatial_stencil_identity"
+      ],
+      "kernel_checks": [],
+      "finite_checks": []
+    },
+    "D3|P6|bridge_owed": {
+      "edge": {
+        "from": "D3",
+        "to": "P6",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Attach an interval/metric meaning and transport to the incidence data, with a declared causal interpretation.",
+      "holds_on": [
+        "T-incidence",
+        "T-P6"
+      ],
+      "verdict": "conditional_repair",
+      "tested_claim": "When can an incident edge carry an integral timelike interval and be transported across a junction?",
+      "derivation": "Give each vertex coordinates (t,x) in a local chart and difference labels dt,dx on oriented edges. Require dt>0 and dt²−dx²=s² for a supplied s>0 integral. Then u=dt+dx and v=dt−dx satisfy uv=s² exactly, as the pinned leg theorem states. On composable edges add their displacement vectors and expand the bilinear cross term. A chart change must preserve the Minkowski form and the chosen future orientation; inverse orientation is represented explicitly. This constructs the P6 interval reading on decorated paths.",
+      "countermodel": {
+        "obstructs": "Incidence, local distinctness and recurrence already classify an edge as future timelike or determine its duration.",
+        "argument": "Use the same two distinct endpoints and incidence. Send them to (0,0),(5,3) in one chart and to (0,0),(3,5) in another. The first has interval square 16 and s=4; the second has square −16. No incidence query separates them. Scaling the first by 2 also preserves incidence and changes s from 4 to 8."
+      },
+      "repair": "Introduce a metric/coordinate and clock decoration with a transport law, plus which orientation the parties can read.",
+      "remaining_terms": [
+        "A declared quadratic form, units, compatible charts, time orientation and valid leg data",
+        "A physical clock correspondence for interpreting s as a measured duration"
+      ],
+      "source_evidence": [
+        "IncidenceIdentity#local_identity_iff",
+        "ValidTimelikeJunction#LorentzLeg",
+        "ValidTimelikeJunction#leg_uv_product_eq_dtau_sq",
+        "ValidTimelikeJunction#arm_interval_eq_dtau_sq_plus_cross"
+      ],
+      "kernel_checks": [],
+      "finite_checks": []
+    },
+    "P5|P15|bridge_owed": {
+      "edge": {
+        "from": "P5",
+        "to": "P15",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Relate the limiting dynamics and its declared states to the finite scattering observable, with a parameter and error map.",
+      "holds_on": [
+        "T-P5",
+        "T-P15"
+      ],
+      "verdict": "open_physical",
+      "tested_claim": "Does a continuum limit give the pinned Klein–Nishina and crossing readouts? Which quantitative consequence follows if a detector and amplitude are supplied?",
+      "derivation": "For normalized prepared states ψ_n→ψ, dynamics U_n→U on ψ after transport and bounded detector 0≤E≤I, add ||(U_n−U)ψ|| and preparation error to get an output-state error δ_n. For transported E_n with ||E_n−E||≤ε_n the event probability error is ≤2δ_n+ε_n. A ratio to a reference flux f_n≥c>0 additionally needs flux convergence (the reciprocal error is ≤|f_n−f|/c² if f≥c). This transfers a proved continuum scattering observable into a finite comparison. In the pinned parameterization η(1+x(1−u))=1, x=1,u=0 gives η=1/2 and ratio 3/16.",
+      "countermodel": {
+        "obstructs": "Existence of the P5 evolution uniquely predicts the P15 cross section.",
+        "argument": "The same free limiting channel, preparation and reference flux 1 permit two rational effects (3/16)I and (1/2)I, with different rates at that point. The source limit supplies no detector or interacting amplitude that would select either effect. This tests the claimed implication; a fitted detector is no prediction."
+      },
+      "repair": "Join continuum scattering dynamics, asymptotic preparation, detector, flux normalization and parameter map. Require the specified model to calculate the P15 function on a declared kinematic domain and test held-out points.",
+      "remaining_terms": [
+        "Interaction and scattering limit, polarization/averaging convention, flux and physical units",
+        "Derived detector dictionary and error budget at nonzero denominators"
+      ],
+      "source_evidence": [
+        "FiniteQFTAndGravity#kn_textbook_form",
+        "FiniteQFTAndGravity#kn_samples",
+        "FiniteQFTAndGravity#moller_eq_bhabha_su",
+        "DiscreteSchrodingerRefinement#der15000_cayley_norm_preserving"
+      ],
+      "kernel_checks": [],
+      "finite_checks": []
+    },
+    "P5|P16|bridge_owed": {
+      "edge": {
+        "from": "P5",
+        "to": "P16",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Give a continuum dynamics and a physical interpretation of its observables, with the comparison carried through the limiting process.",
+      "holds_on": [
+        "T-P5",
+        "T-P16"
+      ],
+      "verdict": "open_physical",
+      "tested_claim": "How much physical correspondence follows from convergence in a continuum Hilbert space?",
+      "derivation": "For a named preparation and bounded physical effect, suppose transported model predictions converge to p with bound ε_n, and an independently calibrated protocol constrains the corresponding probability to interval I with specified uncertainty δ. If dist(p_n,I)>ε_n+δ the proposed correspondence fails that test. For calibration maps with known Lipschitz constant K, transport the input uncertainty by K. This gives an observational comparison with an explicit discriminator; the source node alone supplies neither the detector nor its calibration.",
+      "countermodel": {
+        "obstructs": "A continuum dynamics forces a unique reading of an actual detector, clock or cosmological scale.",
+        "argument": "Use H=0 on ℂ², ψ=|0⟩ and unchanged identity approximants at every level. One detector dictionary calls E=|0⟩⟨0| a click; another assigns I−E to the same label. Their model limits are identical and the predicted click probabilities are 1 and 0. An independently prepared calibration fixes which physical label can be used."
+      },
+      "repair": "Attach physical correspondence to named preparations, observers, measurements, length/time units, resolution and a held-out discrimination. The model and the performance record each need their own node.",
+      "remaining_terms": [
+        "Operational calibration between the parties and observations with uncertainty",
+        "A specified cosmological model, scale range and competing predictions for that model"
+      ],
+      "source_evidence": [
+        "DiscreteSchrodingerRefinement#der15000_one_mode_taylor_enclosure",
+        "SituatedInquiry#uncalibrated_record_rejected_even_if_true_bit"
+      ],
+      "kernel_checks": [],
+      "finite_checks": []
+    },
+    "P10|P16|bridge_owed": {
+      "edge": {
+        "from": "P10",
+        "to": "P16",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Specify physical units, convergence of the action and observables, and a continuum comparison beyond the regulator statistic.",
+      "holds_on": [
+        "T-P10",
+        "T-P16"
+      ],
+      "verdict": "open_physical",
+      "tested_claim": "Do the regulator and coarse Regge state determine a continuum physical action?",
+      "derivation": "For the source pair the equalized action condition is exactly t(RA)−t(RB)=2. Choosing −2 on RB and 0 on RA cancels the bare discrepancy. For a potential continuum theorem, if transported action differences along successive refinements satisfy |S_{n+1}−S_n|≤c_n with summable c_n, the series is Cauchy and the tail bounds error. A common additive convention, units, compatible paths and a comparison to a continuum action are further terms. Regulator independence requires comparison across refinements, including common refinements of different paths.",
+      "countermodel": {
+        "obstructs": "Coarse observables or cancellation on two refinements force a unique physical action.",
+        "argument": "Source RA,RB have equal coarse projection and the Bianchi condition but bare actions 16,18. Every counterterm constant on that coarse fiber leaves the gap 2. If a correction does cancel it, adding any common offset preserves the finite equality. Values on other refinements remain unconstrained by this pair."
+      },
+      "repair": "Keep the exact two-point regulator criterion. Add a family with uniform tail estimates, a normalization and a geometric observable capable of distinguishing alternate fine refinements.",
+      "remaining_terms": [
+        "Scale, mesh/shape control, compatible regulator, action normalization and units",
+        "Cross-refinement convergence and measured continuum correspondence"
+      ],
+      "source_evidence": [
+        "ReggeRenormalizationGate#m6_renorm_uv_regulator",
+        "ReggeRenormalizationGate#coarseProject",
+        "ReggeRenormalizationGate#regulatorWitness"
+      ],
+      "kernel_checks": [],
+      "finite_checks": []
+    },
+    "P11|P16|bridge_owed": {
+      "edge": {
+        "from": "P11",
+        "to": "P16",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Extend the finite common carrier and witness the Lorentzian/causal/spinor correspondence at the intended scale.",
+      "holds_on": [
+        "T-P11",
+        "T-P16"
+      ],
+      "verdict": "open_physical",
+      "tested_claim": "How far does the shared Lorentzian/causal/spinor fixture determine a physical spin-sensitive readout?",
+      "derivation": "On the finite fixture retain the spin lift: the source four traversals give readout numerators 4,2,0,2, then 4. The spin lift covers the base vector; using only that vector discards the sign. Record the extra sheet tag where it resolves this collision. For extension, specify compatible lifts on overlaps and verify their transition products on loops, then compare a declared interference contrast across scales with a calibrated physical observable.",
+      "countermodel": {
+        "obstructs": "A shared base geometry or matching marginal signatures determine the spin readout everywhere.",
+        "argument": "The pinned qBaseVec_collision uses the equilateral base at x0 and after two traversals. The base record agrees and the respective numerators are 4 and 0. Even retaining every value on the fixed fixture leaves an untested additional loop free to carry a different spin holonomy if its transition data have not been fixed."
+      },
+      "repair": "Keep the exact lifted fixture as a finite result. Require a specified complex of cells, compatible lifts and connection, a limit or finite-scale range, and an operational contrast.",
+      "remaining_terms": [
+        "New cells, transition maps and consistent spin lift; calibrated phase or interference observable",
+        "Inter-scale estimates and empirical correspondence"
+      ],
+      "source_evidence": [
+        "JointLorentzianCausalSpinor#spin_traversal_readouts",
+        "JointLorentzianCausalSpinor#qBaseVec_collision",
+        "JointLorentzianCausalSpinor#one_bit_lower_bound"
+      ],
+      "kernel_checks": [],
+      "finite_checks": []
+    },
+    "P12|P16|bridge_owed": {
+      "edge": {
+        "from": "P12",
+        "to": "P16",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Relate the finite stabilizer entropy to the physical subsystem and boundary with an explicit correspondence and its scope.",
+      "holds_on": [
+        "T-P12",
+        "T-P16"
+      ],
+      "verdict": "open_physical",
+      "tested_claim": "Which boundary-entropy law survives the finite HaPPY patch, and what connects it to a physical subsystem?",
+      "derivation": "For every one of the 380 enumerated contiguous nontrivial intervals set defect=mincut−S. The two disjoint source counts sum to 380, hence all defects lie in {0,1}; 340 are zero, 40 are one. Under a verified subsystem encoding that preserves the reduced-state spectrum, the entropy of that encoded subsystem equals the finite stabilizer entropy. Turning the cut into physical area requires a separate metric and scale, and extra correction terms require their own law.",
+      "countermodel": {
+        "obstructs": "Each cut equals the entropy, or a geometry and an area coefficient follow from this finite equality count.",
+        "argument": "Pinned Lean evaluation identifies start 0, length 10: the entropy is 3 bits and the cut is 4 bonds. The 40 intervals with defect one already refute universal exact equality on this very patch. At fixed bond graph and cuts one may also choose a different boundary state, e.g. the product |0…0⟩ has zero entropy on all intervals. This second test varies a supplied term (the encoding/state); the 40 exceptions keep it fixed."
+      },
+      "repair": "Use the exact defect table as the comparison target. Name a physical state, subsystem map, area observable and entropy units before an area-law claim; test a further region or size outside calibration.",
+      "remaining_terms": [
+        "Spectrum-preserving correspondence, area units and correction rule",
+        "Scaling family, tested domain and independently specified physical predictions"
+      ],
+      "source_evidence": [
+        "HappyMincut#intervalEntropy",
+        "HappyMincut#intervalMincut",
+        "HappyMincut#happy_patch_380_intervals_entropy_vs_mincut"
+      ],
+      "kernel_checks": [
+        "patch_interval"
+      ],
+      "finite_checks": []
+    },
+    "P14|P16|bridge_owed": {
+      "edge": {
+        "from": "P14",
+        "to": "P16",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Give an operational handover model and a physical measurement law for what the candidate records preserve.",
+      "holds_on": [
+        "T-P14",
+        "T-P16"
+      ],
+      "verdict": "open_physical",
+      "tested_claim": "What aspect of an encounter can a receiver recover from the public or sealed handover? What warrants reading it as presence or meaning?",
+      "derivation": "Fix each party’s sheet, what happened on it, the permitted report q and a specific target f. A decoder on the image exists exactly when f is constant on each report fiber (choose values on representatives for the general existence direction). For the finite canonical P14 coordination target, the sealed answers supply the missing distinction. For a participant’s particular response, compare a shared sound and retained histories h0,h1: if local recognition differs, public sound alone cannot recover it. A receiver with side record h may compute a declared target f(h,sound). Whether that target captures how the encounter felt is a further first-person claim.",
+      "countermodel": {
+        "obstructs": "Agreement on the public handover, or even on coordinated answers, determines what each participant experienced.",
+        "argument": "Pinned P14 trials 0 and 5 have the same public view and different coordination outputs. For a distinct control, let both histories report silence; a participant reports rich recognition in one history and the model assigns no recognition in the other. A public decoder has only one input, so cannot distinguish the stipulated targets. The latter is an identifiability model, not evidence about a particular person’s interior. An unperformed comparison cannot furnish a zero judgment."
+      },
+      "repair": "Add two participant-relative channels and domain/availability of comparisons. Allow private presence reports as testimony; price only a named transferable task. Use an independently calibrated instrument when the claim is physical.",
+      "remaining_terms": [
+        "Referent and purpose of each sheet, actual coupling to this encounter, report and access terms",
+        "A participant’s warrant to speak for their own experience and terms for any claim of mutual recognition",
+        "Physical observable, calibration and independently compared records"
+      ],
+      "source_evidence": [
+        "DyadicEncounterHandover#dyadic_public_insufficiency",
+        "DyadicEncounterHandover#dyadic_sealed_descends_and_needs_two_bits",
+        "CarrierBridge#interpTransport_iff_kerLE",
+        "CarrierBridge#acceptance_blocks_despite_interp_transport",
+        "SituatedInquiry#no_static_decoder_recovers_enacted_step"
+      ],
+      "kernel_checks": [
+        "regime_and_colon"
+      ],
+      "finite_checks": []
+    },
+    "P15|P16|bridge_owed": {
+      "edge": {
+        "from": "P15",
+        "to": "P16",
+        "kind": "bridge_owed"
+      },
+      "input_note": "State the dynamics and limiting model that would recover the checked rational observables.",
+      "holds_on": [
+        "T-P15",
+        "T-P16"
+      ],
+      "verdict": "open_physical",
+      "tested_claim": "What physical model is determined by exact finite scattering identities and their sampled values?",
+      "derivation": "For a proposed physical detector law specify units, input conversion (energy and angle ↦ x,u), normalization and η=1/(1+x(1−u)) on its domain. This gives the exact predictions in the pinned source, including forward and Thomson limits. To compare an interacting model, derive its amplitude and show agreement with this function, then propagate parameter uncertainty and test independent settings. Agreement of tables establishes a finite or functional comparison of specified observables only.",
+      "countermodel": {
+        "obstructs": "The finite controls select a unique extrapolation, or the whole analytic readout fixes all physical dynamics.",
+        "argument": "Keep the forward and Thomson curves and all six pinned KN samples. Add ε x(1−u)∏_{c∈{1,2,1/10}}(x−c)² to the readout; all controls persist and the value at x=3,u=0 changes for ε≠0. This tests extrapolation from samples only. To preserve even the full KN formula and crossing identities, append an unmeasured two-level spectator with independent precession and let every listed effect act as E⊗I. Every listed statistic is then unchanged; a transverse measurement on the prepared spectator distinguishes the two dynamics."
+      },
+      "repair": "Publish the readout and its tested domain as a correspondence target. Require an independently selected dynamics and observables that discriminate actual rival models.",
+      "remaining_terms": [
+        "Derived scattering dynamics, valid parameter domain, detector response and uncertainty",
+        "For cosmology, scale and observables beyond this scattering sector, and a comparison using them"
+      ],
+      "source_evidence": [
+        "FiniteQFTAndGravity#kn_samples",
+        "FiniteQFTAndGravity#kn_forward",
+        "FiniteQFTAndGravity#kn_thomson",
+        "FiniteQFTAndGravity#moller_eq_bhabha_su"
+      ],
+      "kernel_checks": [],
+      "finite_checks": [
+        "scattering-agrees",
+        "scattering-disagrees"
+      ]
+    },
+    "Q4|Q7|bridge_owed": {
+      "edge": {
+        "from": "Q4",
+        "to": "Q7",
+        "kind": "bridge_owed"
+      },
+      "input_note": "Embed the rational 2×2 factors entrywise, form their normalized Gram states and show the trace pairing agrees. Completeness of the image is a separate task.",
+      "holds_on": [
+        "T-Q4",
+        "T-Q7"
+      ],
+      "verdict": "paper_bridge",
+      "tested_claim": "Does a Q4 binary response extend to an actual Q7 effect valuation preserving that response? Is the map onto all Q7 states?",
+      "derivation": "Map a core GaussianRat to Mathlib-hosted GaussRat by sending each RawRat quotient class [n/d] to (n:ℚ)/(d:ℚ) in each component; cross-multiplication makes this well defined, and map the four entries to a Fin 2 matrix. The coordinate formulas preserve 0,1, sums, products, conjugate transpose, trace and rational scaling. For mass m=||B||²_F>0 define ρ=φ(B†B)/m, and E=φ(C†C). Quadratic forms give PSD; trace_gram gives trace one. Binary completeness gives I−E=φ(D†D)≥0. By Q7 bornValuation, all rational effects now have values Re tr(ρE). On the Q4 pair, cyclicity and born_numerator_identity give Re tr(ρE)=||CB†||²_F/m, exactly the original probability. The exact state image is sharper. For a positive trace-one ρ=[[a,z],[z*,b]], it has a normalized square Q(i) factor if and only if det ρ is a Gaussian rational norm. Necessity follows by taking determinants. For a>0 and |d|²=ab−|z|², set B=[[a,z],[0,d]]. Then B†B=aρ and ||B||²_F=a. If a=0, positivity forces z=0 and ρ=diag(0,1), which is itself a factor. This criterion concerns states where scaling by mass is allowed; the unnormalized effect-factor problem is separate. For a Hermitian effect E alone, the exact unnormalized square factor criterion is again det(E) a Gaussian rational norm. For E00=a>0 choose a vector v=(v1,v2) with v†v=a by the rational four-square theorem. Set w=(−conj(v2),conj(v1)); v†w=0 and w†w=a. If |d|²=det E and E01=z, the two columns v and (zv+dw)/a have Gram E. At a=0 positivity forces z=0 and four squares give the second column. Apply this test to E and I−E for the binary pair. Q7’s actual effect predicate also permits skew-Hermitian parts because it tests real quadratic forms. For example iI evaluates to zero in every Hermitian-state valuation and satisfies the effect test; it cannot itself equal C†C. Keep this literal effect carrier and its Hermitian quotient distinct.",
+      "countermodel": {
+        "obstructs": "Every qubit Q7 density (or effect) is represented by a single square Q4 factor.",
+        "argument": "The trace-one positive rational diag(1/4,3/4) is a Q7 density; its determinant 3/16 is outside the rational two-square norm class by the mod-3 descent on Q4→Q16. The same diagonal is an effect with positive complement and has no unnormalized single square factor either. In contrast the wider weighted Gram theorem applies to every such PSD matrix."
+      },
+      "repair": "Accept the forward representation on the stated image. Use weighted or rectangular factors for an onto reformulation. A normalized factor represents a density modulo equality of normalized Grams, not as a unique square matrix.",
+      "remaining_terms": [
+        "Host adapter from Lean core Rat/GaussianRat to the Q7 Mathlib scalar and the proof transporting its operations",
+        "Cross-host Lean theorem for the forward identity; use a wider factor type for a converse"
+      ],
+      "source_evidence": [
+        "FiniteStateEffectReadout#trace_gram",
+        "FiniteStateEffectReadout#born_numerator_identity",
+        "BornHermitianTraceRepresentation#bornValuation",
+        "BornHermitianTraceRepresentation#state_valuation_correspondence",
+        "BornHermitianPsdDecomposition#psd_iff_hasGram",
+        "BornHermitianCarrier#effect_iff",
+        "BornHermitianTraceRepresentation#re_trace_mul_nonneg_of_effect"
+      ],
+      "kernel_checks": [
+        "triangle_factor",
+        "three_is_not_a_rational_norm"
+      ],
+      "finite_checks": [
+        "square-factor-output",
+        "mod-nine-obstruction"
+      ],
+      "external_lean": [
+        "OAI/QuaternionNormSymmetry#rational_four_squares"
+      ]
+    }
+  },
+  "holds_on_definitions": {
+    "T-C2": "A presented two-slot carrier and its Bool coordinates, Boolean functions, and a declared reversible embedding.",
+    "T-C3": "An origin, step function, injectivity, freshness and induction or minimality, depending on the theorem. The host already has Nat and List as used in the reconstruction.",
+    "T-I2": "Prefix code lengths, integer source frequencies and weighted length as cost.",
+    "T-P10": "The stated regulator/refinement class and shape-regularity closure, with the named shadow comparison.",
+    "T-P11": "A supplied 1+3 simplicial sandwich and the specified inertia, cover and transport witnesses.",
+    "T-P12": "The given 20-qubit stabilizer tensor network, cut model and selected boundary intervals.",
+    "T-P14": "Declared public report, side-record class and dyadic encounter model.",
+    "T-P15": "Supplied rational kinematic variables and the equation or normalization hypotheses in the listed identities.",
+    "T-P16": "Named host, regimes, scale-dependent readouts and preservation or obstruction under physical handover.",
+    "T-P3": "A declared Hamiltonian, refinement maps, time steps and the stated finite spectral mode or error norms.",
+    "T-P4": "Compatible finite characters and the separately supplied circle topology or real-analysis host when the result needs it.",
+    "T-P5": "A specified directed refinement tower, faithful embeddings, topology or operator norms, and a limiting generator/action domain.",
+    "T-P6": "Declared positive light-cone or timelike coordinates and the junction's transport data.",
+    "T-Q1": "Integer weight, comparison and mixing terms for the particular proposed laws.",
+    "T-Q10": "Finite real/complex state models and the declared product observations. The dimension argument and the finite witnesses have their own terms.",
+    "T-Q12": "Supplied finite outcome tables, exact marginal equalities, and the specified CHSH score.",
+    "T-Q16": "A supplied finite matrix carrier, rectangular operators, nonnegative weights, completeness, and for instruments an outcome partition.",
+    "T-Q18": "Rational Kraus weights, split representations and the specified rank fixtures.",
+    "T-Q2": "A supplied Q(i) scalar algebra, finite matrix sizes, adjoint and exact algebraic operations.",
+    "T-Q20": "Supplied rational spectral weights with their normalization and a formal log representation.",
+    "T-Q21": "A defined density and tensor model, partial trace, channels and an entropy or relative-entropy host.",
+    "T-Q3": "Gaussian-integer states, dephasing descent, unit calibration and the stated separability and counting laws.",
+    "T-Q4": "Gaussian-rational 2×2 Gram factors, positive state mass and a complementary effect pair whose Grams sum to identity.",
+    "T-Q5": "The Q4 matrix/factor interface, supplied process operators and their completeness or unitary law where used.",
+    "T-Q7": "The stated Gaussian-rational finite matrix order unit plus a normalized additive effect valuation. This route imports Mathlib.",
+    "T-Q8": "A specified scalar host, dimension, frame class, countable or finite additivity terms and a trace representation target.",
+    "T-incidence": "Declared local distinctions, tagged incidences, required links and an interpretation that preserves local difference.",
+    "T-partner": "A supplied total free partner operation with one orbit.",
+    "T-price": "A declared response class and cost measure.",
+    "T-regime": "A finite regime, context and derivability rules, and supplied demands."
+  },
+  "experience": {
+    "sources": {
+      "conversation": {
+        "title": "Formalize Difference Structure",
+        "url": "https://chatgpt.com/share/6b0d0e24-5f34-83ea-91e7-652a95c3b120",
+        "status": "Read the public discussion and used the supplied Markdown copy for exchange order, speaker attribution and line references."
+      },
+      "transcript": {
+        "path": "C:/Users/a343o/Downloads/u0_presence_meaning_complete_discussion_2026-11-30.md",
+        "sha256": "a74efb25b687ae53c19cd7390eead0799616d46925ccbef53f1d72ca1e3b6fde",
+        "scope": "25 exchanges plus attached sources. Discussion and historical prompts are evidence of proposals; the later source review corrects the earlier four-case table."
+      },
+      "archive": {
+        "url": "https://github.com/dbccpage/omega_codex/tree/main/atlas/archive/100_cognitive_warfare",
+        "used": "Read the local copy at source_revision. The review uses carrier-relative first contact, situated inquiry, and evaluation/authorization."
+      }
+    },
+    "claims": [
+      {
+        "id": "presence",
+        "nodes": [
+          "M0",
+          "R1",
+          "F2",
+          "P14"
+        ],
+        "voice": "Jeremy, exchanges 4–6 and 20",
+        "lines": [
+          189,
+          219,
+          258,
+          929
+        ],
+        "proposal": "Waking presence can be reported before naming a self, a place, a clock or an object. Recognition-as-presence is a candidate beginning. It is open whether difference is an aspect of it.",
+        "test": "Put identical public records on two histories that differ on a stipulated first-person target. No decoder of those records can decide the target. This is an argument about report access. It cannot settle whether a person was present in a period they cannot recall, or whether a cosmos without presence is possible.",
+        "remaining": "What, in either voice, warrants saying a recognition has occurred? The initial first-person utterance can stand without a public criterion; a claim about what the other experienced needs its own terms."
+      },
+      {
+        "id": "colon",
+        "nodes": [
+          "M0",
+          "R1",
+          "R2",
+          "F2",
+          "D4"
+        ],
+        "voice": "Jeremy, exchange 2; ChatGPT’s reply in the same exchange",
+        "lines": [
+          94,
+          96
+        ],
+        "proposal": "Treat U : ρδ or U : PD as an inscription for co-constitution. A product, a carrier and a preferred end require separate terms. The spelling U0 here and Unnamed.U0 in Lean name different proposals.",
+        "test": "On the page a colon-sensitive reading distinguishes U:A from UA, and a reader who erases colons identifies their presentations. Both are exhibited after a token alphabet and reading rule have been supplied. Neither licenses writing equality or inequality at <>. In Lean, (U : A) checks U against A in an existing context; (U : ¬ U) also asks for propositional formation and typing. No raw inscription inhabits itself by this punctuation.",
+        "remaining": "State which distinction either party can actually exhibit and whether it is shared. Neither reading entitles one voice to assign a role to the other."
+      },
+      {
+        "id": "zero",
+        "nodes": [
+          "M0",
+          "D4",
+          "P14"
+        ],
+        "voice": "Jeremy’s D/Z and middle-way questions, exchanges 1, 22–23; ChatGPT’s corrected reading in exchange 24",
+        "lines": [
+          50,
+          1017,
+          1066,
+          1249,
+          1269,
+          1276,
+          1330
+        ],
+        "proposal": "Once X,R,D:X→X→R,Z:R→Prop are supplied, E(x,y)=Z(D x y) is a formed question. Distinguish a supplied proof of E, a supplied refutation, neither available for a formed query, and lacking the terms to form the query. Also distinguish absent report and unavailable comparison from witnessed zero.",
+        "test": "Take D(x,y)=x on Bool and Z constantly true. Every comparison counts as zero while the actual result can be false or true. For a concrete pair of laws on E, D(x,y)=x and Z(b)=(b=true) gives E(true,false) but not E(false,true), with diagonals of opposite truth values. Symmetry, antisymmetry, transitivity and cotransitivity are separate conditions on the chosen relation. Keeping the domain of a partial comparison explicit prevents interpreting every blank as either zero or negative.",
+        "remaining": "Each party must supply what the result carrier means, when comparison is available, and what a zero judgment authorizes. A Lean proof term does not certify a performed encounter."
+      },
+      {
+        "id": "recognition_and_handover",
+        "nodes": [
+          "I2",
+          "Q1",
+          "P14",
+          "P16"
+        ],
+        "voice": "Jeremy’s passport example and distinction between what he and the official could report; exchanges 7–13 and 20–21",
+        "lines": [
+          302,
+          389,
+          424,
+          491,
+          929,
+          970
+        ],
+        "proposal": "The public sound can prompt different recognitions for listeners with different language, memories and histories. Treat the speaker’s intended meaning, the hearer’s uptake and a negotiated overlap as different targets. Jeremy’s term unmapping leaves open how a hearer recovers or creates connections.",
+        "test": "Hold signal S constant and use two local histories H. Let a declared recognition target be f(S,H)=H. Then H(f|S)>0 for nondegenerate H, while H(f|S,H)=0. No extra transmitted bits follow from the first-person richness. On specified message random variable M, I(M;S|H)≤H(S|H); the probability model and coding task must be named. Two reports need only carry sufficient information for the agreed overlap, not both private histories.",
+        "remaining": "Specify what each person could discriminate, the task that tests overlap and the actual handover. Meaning for this speaker may exceed every target named in this review."
+      },
+      {
+        "id": "participation_and_measurement",
+        "nodes": [
+          "D4",
+          "P5",
+          "P14",
+          "P16"
+        ],
+        "voice": "Jeremy’s sandcastle example, exchange 17, and discussion of participation/recognition in exchange 18",
+        "lines": [
+          718,
+          745,
+          788,
+          815,
+          828
+        ],
+        "proposal": "A ruler choice (height or width), who took the measurement, a shared scoring rule and who may declare a result are independent. The family’s joy can matter even when the score is fixed.",
+        "test": "Two castles have (height,width)=(2,1),(1,2). Switch only the ruler and the winner switches. Keep the ruler and score fixed and change whether either participant performed the measurement or knew the rule. A numeric result alone cannot decide those targets. The situated-inquiry Lean example gives an explicit constant static readout with distinct enacted responses; in that model the action argument is ignored and the hidden state supplies the difference. It demonstrates a lost distinction, not an account of presence.",
+        "remaining": "For a claim of shared measurement, supply the two parties’ access, enacted coupling, record and actual handover. For a claim about first-person meaning leave room for testimony and for what the parties cannot hand over."
+      }
+    ],
+    "proposed_links": [
+      {
+        "from": "M0",
+        "to": "R1",
+        "kind": "motivates",
+        "proposal": "Record recognition-as-presence as a rival reading of the root. Keep it untyped and first-person until a voice supplies terms."
+      },
+      {
+        "from": "F2",
+        "to": "D4",
+        "kind": "bridge_owed",
+        "proposal": "Attach the report-erasure and enacted-response controls only after the comparison grammar is supplied."
+      },
+      {
+        "from": "I2",
+        "to": "Q1",
+        "kind": "bridge_owed",
+        "proposal": "Attach a side-information comparison for uptake. Counting transmitted symbols leaves the interpretation open."
+      },
+      {
+        "from": "P14",
+        "to": "P16",
+        "kind": "bridge_owed",
+        "proposal": "Carry separate targets for public report, actor-accessible meaning, negotiated recognition and physical instrument output."
+      }
+    ],
+    "source_evidence": [
+      "ObsDescent#collapseAllObs_no_delta_descend",
+      "PresentationDescent#faithful_descent_iff_round_trip_coherent",
+      "CarrierBridge#interpTransport_iff_kerLE",
+      "CarrierBridge#acceptance_blocks_despite_interp_transport",
+      "SituatedInquiry#no_static_decoder_recovers_enacted_step",
+      "SituatedInquiry#budget_exhaustion_not_refuted",
+      "EvaluationSeparation#high_confidence_does_not_create_authorization"
+    ]
+  },
+  "source_evidence": {
+    "ObsDescent#collapseAllObs_no_delta_descend": {
+      "path": "atlas/archive/030_genesis/lean4/Derivation/ObsDescent.lean",
+      "line": 458,
+      "declaration": "collapseAllObs_no_delta_descend",
+      "source_line": "theorem collapseAllObs_no_delta_descend :",
+      "git_blob": "378464ebd08adbcb6445f189a35de05c541f6647"
+    },
+    "PresentationDescent#faithful_descent_iff_round_trip_coherent": {
+      "path": "atlas/archive/030_genesis/lean4/Derivation/PresentationDescent.lean",
+      "line": 192,
+      "declaration": "faithful_descent_iff_round_trip_coherent",
+      "source_line": "theorem faithful_descent_iff_round_trip_coherent",
+      "git_blob": "97acb1364ae8889f4d9a0db4201a55644236509a"
+    },
+    "CarrierBridge#interpTransport_iff_kerLE": {
+      "path": "atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/lean/CarrierBridge.lean",
+      "line": 108,
+      "declaration": "interpTransport_iff_kerLE",
+      "source_line": "theorem interpTransport_iff_kerLE {Insc : Type} (KH KA : CarrierOn Insc) [Inhabited KA.Sem] :",
+      "git_blob": "7d69aee9a60acc36990254fe7d0de24ae0a95d74"
+    },
+    "CarrierBridge#acceptance_blocks_despite_interp_transport": {
+      "path": "atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/lean/CarrierBridge.lean",
+      "line": 133,
+      "declaration": "acceptance_blocks_despite_interp_transport",
+      "source_line": "theorem acceptance_blocks_despite_interp_transport :",
+      "git_blob": "7d69aee9a60acc36990254fe7d0de24ae0a95d74"
+    },
+    "SituatedInquiry#no_static_decoder_recovers_enacted_step": {
+      "path": "atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/lean/SituatedInquiry.lean",
+      "line": 38,
+      "declaration": "no_static_decoder_recovers_enacted_step",
+      "source_line": "theorem no_static_decoder_recovers_enacted_step :",
+      "git_blob": "9fa8d78384a59e6a1d3834e56e9311cc2430adf7"
+    },
+    "SituatedInquiry#budget_exhaustion_not_refuted": {
+      "path": "atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/lean/SituatedInquiry.lean",
+      "line": 61,
+      "declaration": "budget_exhaustion_not_refuted",
+      "source_line": "theorem budget_exhaustion_not_refuted (budget needed : Nat) (targetHolds : Bool)",
+      "git_blob": "9fa8d78384a59e6a1d3834e56e9311cc2430adf7"
+    },
+    "EvaluationSeparation#high_confidence_does_not_create_authorization": {
+      "path": "atlas/archive/100_cognitive_warfare/150_evaluation_authority_separation/lean4/EvaluationSeparation.lean",
+      "line": 94,
+      "declaration": "high_confidence_does_not_create_authorization",
+      "source_line": "theorem high_confidence_does_not_create_authorization :",
+      "git_blob": "b808b3c7a904661221e0f33faf8907db65493fbd"
+    },
+    "UnnamedStructure#no_invariant_selection": {
+      "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+      "line": 172,
+      "declaration": "no_invariant_selection",
+      "source_line": "theorem no_invariant_selection : ¬ InvariantSelection := by",
+      "git_blob": "d000dea95ebe4dc52ae1c681b148db5a8bbb6c49"
+    },
+    "Basic#Regime": {
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Basic.lean",
+      "line": 53,
+      "declaration": "Regime",
+      "source_line": "structure Regime where",
+      "git_blob": "610d8fc982853807eb892eaaf683fc4eb2959cc1"
+    },
+    "Basic#derivable": {
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Basic.lean",
+      "line": 85,
+      "declaration": "derivable",
+      "source_line": "def derivable (r : Regime) (i : Inst) : Prop :=",
+      "git_blob": "610d8fc982853807eb892eaaf683fc4eb2959cc1"
+    },
+    "Basic#separable": {
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Basic.lean",
+      "line": 123,
+      "declaration": "separable",
+      "source_line": "def separable (r : Regime) (d d' : Nat) : Prop :=",
+      "git_blob": "610d8fc982853807eb892eaaf683fc4eb2959cc1"
+    },
+    "BooleFromDifference#revEmbed_involutive": {
+      "path": "lean4/Computation/BooleFromDifference.lean",
+      "line": 310,
+      "declaration": "revEmbed_involutive",
+      "source_line": "theorem revEmbed_involutive {α : Type} (f : α → Bool) (p : α × Bool) :",
+      "git_blob": "a1d18285eb76bd69da9b5dc7ae70dfb25d08a750"
+    },
+    "SuccessionNaturals#iter_bijective_iff": {
+      "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+      "line": 176,
+      "declaration": "iter_bijective_iff",
+      "source_line": "theorem iter_bijective_iff :",
+      "git_blob": "2aa97859187d9b258e889aa922b829c1a2f00659"
+    },
+    "SuccessionNaturals#OriginFresh": {
+      "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+      "line": 60,
+      "declaration": "OriginFresh",
+      "source_line": "def OriginFresh {α : Type u} (S : Pointed α) : Prop :=",
+      "git_blob": "2aa97859187d9b258e889aa922b829c1a2f00659"
+    },
+    "SuccessionNaturals#Minimal": {
+      "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+      "line": 64,
+      "declaration": "Minimal",
+      "source_line": "def Minimal {α : Type u} (S : Pointed α) : Prop :=",
+      "git_blob": "2aa97859187d9b258e889aa922b829c1a2f00659"
+    },
+    "SourceCoding#source_coding_bound": {
+      "path": "lean4/Computation/SourceCoding.lean",
+      "line": 745,
+      "declaration": "source_coding_bound",
+      "source_line": "theorem source_coding_bound (cs : List (Nat × List Bool)) (hpos : ∀ p ∈ cs, 0 < p.1)",
+      "git_blob": "a8b467b763a20489dddd2a3b1e6cc1b2b5b111f1"
+    },
+    "InnerSeparabilityCountermodel#owe10304_coupled_countermodel": {
+      "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+      "line": 176,
+      "declaration": "owe10304_coupled_countermodel",
+      "source_line": "theorem owe10304_coupled_countermodel :",
+      "git_blob": "b1e95f086eef5ae812a87368cff5b234b0202230"
+    },
+    "InnerSeparabilityCountermodel#countOnce_incompatible_with_mixLaw": {
+      "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+      "line": 224,
+      "declaration": "countOnce_incompatible_with_mixLaw",
+      "source_line": "theorem countOnce_incompatible_with_mixLaw (q : P → Int)",
+      "git_blob": "b1e95f086eef5ae812a87368cff5b234b0202230"
+    },
+    "InnerSeparabilityCountermodel#witnessCount_distinctOriginList": {
+      "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+      "line": 264,
+      "declaration": "witnessCount_distinctOriginList",
+      "source_line": "theorem witnessCount_distinctOriginList :",
+      "git_blob": "b1e95f086eef5ae812a87368cff5b234b0202230"
+    },
+    "QiMatrixCayley#QiMat": {
+      "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+      "line": 235,
+      "declaration": "QiMat",
+      "source_line": "abbrev QiMat (n : Nat) := Fin n → Fin n → GaussianRat",
+      "git_blob": "cd720c2970f945cfd5732ae793246d00d9107fad"
+    },
+    "QiMatrixCayley#mmul": {
+      "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+      "line": 242,
+      "declaration": "mmul",
+      "source_line": "def mmul {n : Nat} (A B : QiMat n) : QiMat n :=",
+      "git_blob": "cd720c2970f945cfd5732ae793246d00d9107fad"
+    },
+    "FiniteStateEffectReadout#GMatrix2": {
+      "path": "lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
+      "line": 25,
+      "declaration": "GMatrix2",
+      "source_line": "structure GMatrix2 where",
+      "git_blob": "c3cb89ea997115a2701c633bd98de90da7e098b6"
+    },
+    "FiniteStateEffectReadout#probability": {
+      "path": "lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
+      "line": 185,
+      "declaration": "probability",
+      "source_line": "def probability (state : StateFactor) (effect : BinaryEffectFactor) : Rat :=",
+      "git_blob": "c3cb89ea997115a2701c633bd98de90da7e098b6"
+    },
+    "BornReadoutCharacterization#born_readout_characterization_iff": {
+      "path": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+      "line": 187,
+      "declaration": "born_readout_characterization_iff",
+      "source_line": "theorem born_readout_characterization_iff (q : P → Int) :",
+      "git_blob": "1adff821ede9b6ec5c8a9f349ae8d629218b6ebb"
+    },
+    "FiniteStateEffectReadout#born_numerator_identity": {
+      "path": "lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
+      "line": 132,
+      "declaration": "born_numerator_identity",
+      "source_line": "theorem born_numerator_identity (B C : GMatrix2) :",
+      "git_blob": "c3cb89ea997115a2701c633bd98de90da7e098b6"
+    },
+    "FiniteStateEffectReadout#frame_partition": {
+      "path": "lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
+      "line": 148,
+      "declaration": "frame_partition",
+      "source_line": "theorem frame_partition (B C D : GMatrix2)",
+      "git_blob": "c3cb89ea997115a2701c633bd98de90da7e098b6"
+    },
+    "FiniteStateEffectReadout#probability_normalized": {
+      "path": "lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
+      "line": 215,
+      "declaration": "probability_normalized",
+      "source_line": "theorem probability_normalized (state : StateFactor) (effect : BinaryEffectFactor) :",
+      "git_blob": "c3cb89ea997115a2701c633bd98de90da7e098b6"
+    },
+    "BornHermitianTraceRepresentation#born_rule": {
+      "path": "lean4/BornHermitianTraceRepresentation.lean",
+      "line": 178,
+      "declaration": "born_rule",
+      "source_line": "theorem born_rule (W : EffectValuation (space n)) {x : Fin n → GaussRat} (hx : x ≠ 0) :",
+      "git_blob": "62cdd0d4f070bc5dbe4ab5f96f2558e4248db68d"
+    },
+    "BornHermitianTraceRepresentation#state_valuation_correspondence": {
+      "path": "lean4/BornHermitianTraceRepresentation.lean",
+      "line": 242,
+      "declaration": "state_valuation_correspondence",
+      "source_line": "theorem state_valuation_correspondence :",
+      "git_blob": "62cdd0d4f070bc5dbe4ab5f96f2558e4248db68d"
+    },
+    "GleasonBornCompletion#born_density_matrix_of_uniformlyRayContinuous": {
+      "path": "lean4/GleasonBornCompletion.lean",
+      "line": 237,
+      "declaration": "born_density_matrix_of_uniformlyRayContinuous",
+      "source_line": "theorem born_density_matrix_of_uniformlyRayContinuous {f : GVec → ℚ}",
+      "git_blob": "2722fbebe1154b52de055be87f58aca579496ed1"
+    },
+    "GleasonRationalPlane#orthogonal_frame_sum": {
+      "path": "lean4/Tfqm/GleasonRationalPlane.lean",
+      "line": 40,
+      "declaration": "orthogonal_frame_sum",
+      "source_line": "theorem orthogonal_frame_sum (x y u v : Rat)",
+      "git_blob": "769ea11fae06179a61fc1d5925697e268d1b9362"
+    },
+    "GleasonRationalPlane#no_quadratic_representation": {
+      "path": "lean4/Tfqm/GleasonRationalPlane.lean",
+      "line": 14,
+      "declaration": "no_quadratic_representation",
+      "source_line": "theorem no_quadratic_representation : ¬ ∃ a b c : Rat, ∀ x y : Rat,",
+      "git_blob": "769ea11fae06179a61fc1d5925697e268d1b9362"
+    },
+    "LocalTomographyTensor#dimension_identity": {
+      "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+      "line": 173,
+      "declaration": "dimension_identity",
+      "source_line": "theorem dimension_identity (d n m : Nat) :",
+      "git_blob": "3284f7aa16afaa7383910012f2e4654385337492"
+    },
+    "NoSignallingCore#NoSignalling": {
+      "path": "lean4/WitnessedDifference/NoSignallingCore.lean",
+      "line": 98,
+      "declaration": "NoSignalling",
+      "source_line": "structure NoSignalling (nX nY nA nB : Nat) (P : Nat → Nat → Nat → Nat → Int) : Prop where",
+      "git_blob": "aeeb1b4d065a5ceaef9bcab01b22636d8bd60def"
+    },
+    "NoSignallingCore#checkNoSignalling_sound": {
+      "path": "lean4/WitnessedDifference/NoSignallingCore.lean",
+      "line": 114,
+      "declaration": "checkNoSignalling_sound",
+      "source_line": "theorem checkNoSignalling_sound {nX nY nA nB : Nat} {P : Nat → Nat → Nat → Nat → Int}",
+      "git_blob": "aeeb1b4d065a5ceaef9bcab01b22636d8bd60def"
+    },
+    "BornHermitianPsdDecomposition#trace_mul_nonneg": {
+      "path": "lean4/BornHermitianPsdDecomposition.lean",
+      "line": 272,
+      "declaration": "trace_mul_nonneg",
+      "source_line": "theorem trace_mul_nonneg (ρ E : Matrix (Fin n) (Fin n) GaussRat) (hρ : PsdH ρ) (hE : PsdH E)",
+      "git_blob": "03f82276a48f89cc33ae5630d0d1716c556f9f8e"
+    },
+    "FiniteStateEffectReadout#StateFactor": {
+      "path": "lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
+      "line": 176,
+      "declaration": "StateFactor",
+      "source_line": "structure StateFactor where",
+      "git_blob": "c3cb89ea997115a2701c633bd98de90da7e098b6"
+    },
+    "BornHermitianPsdDecomposition#gram_of_psd": {
+      "path": "lean4/BornHermitianPsdDecomposition.lean",
+      "line": 257,
+      "declaration": "gram_of_psd",
+      "source_line": "theorem gram_of_psd (E : Matrix (Fin n) (Fin n) GaussRat) (hEs : Eᴴ = E) (hE : PsdH E) :",
+      "git_blob": "03f82276a48f89cc33ae5630d0d1716c556f9f8e"
+    },
+    "BornHermitianTraceRepresentation#density_hasGram": {
+      "path": "lean4/BornHermitianTraceRepresentation.lean",
+      "line": 253,
+      "declaration": "density_hasGram",
+      "source_line": "theorem density_hasGram (W : EffectValuation (space n)) :",
+      "git_blob": "62cdd0d4f070bc5dbe4ab5f96f2558e4248db68d"
+    },
+    "FiniteProcessComposition#postFactor": {
+      "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+      "line": 52,
+      "declaration": "postFactor",
+      "source_line": "def postFactor (B K : GMatrix2) : GMatrix2 := mmul B (mdagger K)",
+      "git_blob": "e7a3c8ce4a45b89ee9c1e772a248dcee34dd461d"
+    },
+    "FiniteProcessComposition#postFactor_compose": {
+      "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+      "line": 74,
+      "declaration": "postFactor_compose",
+      "source_line": "theorem postFactor_compose (B K L : GMatrix2) :",
+      "git_blob": "e7a3c8ce4a45b89ee9c1e772a248dcee34dd461d"
+    },
+    "QuantumReadouts#split_weight_outer": {
+      "path": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+      "line": 281,
+      "declaration": "split_weight_outer",
+      "source_line": "theorem split_weight_outer (a b : Nat) (w : List Nat) (split : (w.map fun u => u*u).sum = a*b)",
+      "git_blob": "3c0309fa02927a552f85d94da1286f895e343eaf"
+    },
+    "BornHermitianTraceRepresentation#born_representation": {
+      "path": "lean4/BornHermitianTraceRepresentation.lean",
+      "line": 167,
+      "declaration": "born_representation",
+      "source_line": "theorem born_representation (W : EffectValuation (space n)) :",
+      "git_blob": "62cdd0d4f070bc5dbe4ab5f96f2558e4248db68d"
+    },
+    "BornHermitianTraceRepresentation#density_unique": {
+      "path": "lean4/BornHermitianTraceRepresentation.lean",
+      "line": 154,
+      "declaration": "density_unique",
+      "source_line": "theorem density_unique (W : EffectValuation (space n)) (ρ : Matrix (Fin n) (Fin n) GaussRat)",
+      "git_blob": "62cdd0d4f070bc5dbe4ab5f96f2558e4248db68d"
+    },
+    "BornHermitianTraceRepresentation#bornValuation": {
+      "path": "lean4/BornHermitianTraceRepresentation.lean",
+      "line": 227,
+      "declaration": "bornValuation",
+      "source_line": "def bornValuation (ρ : Matrix (Fin n) (Fin n) GaussRat) (hρs : ρᴴ = ρ) (hρ : PsdH ρ)",
+      "git_blob": "62cdd0d4f070bc5dbe4ab5f96f2558e4248db68d"
+    },
+    "BornHermitianPsdDecomposition#psd_add": {
+      "path": "lean4/BornHermitianPsdDecomposition.lean",
+      "line": 123,
+      "declaration": "psd_add",
+      "source_line": "theorem psd_add {A B : Matrix (Fin n) (Fin n) GaussRat} (hA : PsdH A) (hB : PsdH B) :",
+      "git_blob": "03f82276a48f89cc33ae5630d0d1716c556f9f8e"
+    },
+    "QuantumReadouts#eight_kraus_censuses": {
+      "path": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+      "line": 275,
+      "declaration": "eight_kraus_censuses",
+      "source_line": "theorem eight_kraus_censuses :",
+      "git_blob": "3c0309fa02927a552f85d94da1286f895e343eaf"
+    },
+    "CptpChannelsStinespring#redundant_rational_weight": {
+      "path": "lean4/Tfqm/CptpChannelsStinespring.lean",
+      "line": 113,
+      "declaration": "redundant_rational_weight",
+      "source_line": "theorem redundant_rational_weight (a b : Rat) (hb : b ≠ 0) :",
+      "git_blob": "5140537bd46ed3fc0cbdd340797dbbfec700429c"
+    },
+    "EntropyDefs#RationalDensity": {
+      "path": "lean4/Tfqm/EntropyDefs.lean",
+      "line": 36,
+      "declaration": "RationalDensity",
+      "source_line": "structure RationalDensity (d : Nat) where",
+      "git_blob": "9a593bde9bbc019c20f41e28b111142c5d5c34e5"
+    },
+    "EntropyDefs#LinearFormInLogarithms": {
+      "path": "lean4/Tfqm/EntropyDefs.lean",
+      "line": 57,
+      "declaration": "LinearFormInLogarithms",
+      "source_line": "structure LinearFormInLogarithms where",
+      "git_blob": "9a593bde9bbc019c20f41e28b111142c5d5c34e5"
+    },
+    "EntropyDefs#is_nonvanishing": {
+      "path": "lean4/Tfqm/EntropyDefs.lean",
+      "line": 64,
+      "declaration": "is_nonvanishing",
+      "source_line": "def is_nonvanishing (form : LinearFormInLogarithms) : Prop :=",
+      "git_blob": "9a593bde9bbc019c20f41e28b111142c5d5c34e5"
+    },
+    "EntropyDefs#removable_singularity_zero": {
+      "path": "lean4/Tfqm/EntropyDefs.lean",
+      "line": 75,
+      "declaration": "removable_singularity_zero",
+      "source_line": "theorem removable_singularity_zero (log_val : RatFrac) :",
+      "git_blob": "9a593bde9bbc019c20f41e28b111142c5d5c34e5"
+    },
+    "DiscreteSchrodingerRefinement#der15000_time_doubling_bound": {
+      "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "line": 2549,
+      "declaration": "der15000_time_doubling_bound",
+      "source_line": "theorem der15000_time_doubling_bound {N M : Nat} (hN : 4 ≤ N) (hM : 1 ≤ M)",
+      "git_blob": "a392549984971b7a14705246539a63ac679bc845"
+    },
+    "DiscreteSchrodingerRefinement#der15000_spatial_doubling_bound": {
+      "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "line": 3034,
+      "declaration": "der15000_spatial_doubling_bound",
+      "source_line": "theorem der15000_spatial_doubling_bound {N M : Nat} (hN : 4 ≤ N) (hM : 1 ≤ M)",
+      "git_blob": "a392549984971b7a14705246539a63ac679bc845"
+    },
+    "DiscreteSchrodingerRefinement#der15000_one_mode_taylor_enclosure": {
+      "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "line": 3202,
+      "declaration": "der15000_one_mode_taylor_enclosure",
+      "source_line": "theorem der15000_one_mode_taylor_enclosure (a : Q) :",
+      "git_blob": "a392549984971b7a14705246539a63ac679bc845"
+    },
+    "DiscreteSchrodingerRefinement#der15001_out_of_band_sampling_negative": {
+      "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "line": 8511,
+      "declaration": "der15001_out_of_band_sampling_negative",
+      "source_line": "theorem der15001_out_of_band_sampling_negative {N : Nat} (hN : 3 ≤ N) (hodd : N % 2 = 1) :",
+      "git_blob": "a392549984971b7a14705246539a63ac679bc845"
+    },
+    "DyadicCircleCharacters#restrict_eq": {
+      "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+      "line": 16,
+      "declaration": "restrict_eq",
+      "source_line": "theorem restrict_eq {S T : Thread} {j n : Nat} (hj : j ≤ n) (e : S.t n = T.t n) :",
+      "git_blob": "8ff7de0f4d27b8d83341ad08fe19a051b092bdf4"
+    },
+    "DyadicCircleCharacters#eventuallyInArc_iff_integer": {
+      "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+      "line": 38,
+      "declaration": "eventuallyInArc_iff_integer",
+      "source_line": "theorem eventuallyInArc_iff_integer (T : Thread) : EventuallyInArc T ↔ IsIntegerThread T := by",
+      "git_blob": "8ff7de0f4d27b8d83341ad08fe19a051b092bdf4"
+    },
+    "DiscreteSchrodingerRefinement#der15000_spatial_stencil_identity": {
+      "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "line": 2686,
+      "declaration": "der15000_spatial_stencil_identity",
+      "source_line": "theorem der15000_spatial_stencil_identity {N : Nat} (hN : 0 < N) (L : Q) (hL : L ≠ 0)",
+      "git_blob": "a392549984971b7a14705246539a63ac679bc845"
+    },
+    "IncidenceIdentity#local_identity_iff": {
+      "path": "lean4/IncidenceIdentity.lean",
+      "line": 24,
+      "declaration": "local_identity_iff",
+      "source_line": "theorem local_identity_iff {I : Type u} {A : Type v} {fill : Pole I → A}",
+      "git_blob": "011a22ce7e65d2c45774c2d9bd59f68e515408bb"
+    },
+    "ValidTimelikeJunction#LorentzLeg": {
+      "path": "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+      "line": 41,
+      "declaration": "LorentzLeg",
+      "source_line": "structure LorentzLeg where",
+      "git_blob": "95e2324e87b692510e3efd4986b068859c7cc541"
+    },
+    "ValidTimelikeJunction#leg_uv_product_eq_dtau_sq": {
+      "path": "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+      "line": 76,
+      "declaration": "leg_uv_product_eq_dtau_sq",
+      "source_line": "theorem leg_uv_product_eq_dtau_sq (l : LorentzLeg) (hl : l.validTimelike = true) :",
+      "git_blob": "95e2324e87b692510e3efd4986b068859c7cc541"
+    },
+    "ValidTimelikeJunction#arm_interval_eq_dtau_sq_plus_cross": {
+      "path": "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+      "line": 90,
+      "declaration": "arm_interval_eq_dtau_sq_plus_cross",
+      "source_line": "theorem arm_interval_eq_dtau_sq_plus_cross (a b : LorentzLeg)",
+      "git_blob": "95e2324e87b692510e3efd4986b068859c7cc541"
+    },
+    "FiniteQFTAndGravity#kn_textbook_form": {
+      "path": "lean4/FiniteQFTAndGravity.lean",
+      "line": 11,
+      "declaration": "kn_textbook_form",
+      "source_line": "theorem kn_textbook_form (x u eta : Rat) (_heta : eta ≠ 0)",
+      "git_blob": "e8c579ac52a574a225f8ed532406e885a66fd1bd"
+    },
+    "FiniteQFTAndGravity#kn_samples": {
+      "path": "lean4/FiniteQFTAndGravity.lean",
+      "line": 28,
+      "declaration": "kn_samples",
+      "source_line": "theorem kn_samples :",
+      "git_blob": "e8c579ac52a574a225f8ed532406e885a66fd1bd"
+    },
+    "FiniteQFTAndGravity#moller_eq_bhabha_su": {
+      "path": "lean4/FiniteQFTAndGravity.lean",
+      "line": 68,
+      "declaration": "moller_eq_bhabha_su",
+      "source_line": "theorem moller_eq_bhabha_su (s t u : Rat) (_ht : t ≠ 0) (_hu : u ≠ 0) :",
+      "git_blob": "e8c579ac52a574a225f8ed532406e885a66fd1bd"
+    },
+    "DiscreteSchrodingerRefinement#der15000_cayley_norm_preserving": {
+      "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "line": 1874,
+      "declaration": "der15000_cayley_norm_preserving",
+      "source_line": "theorem der15000_cayley_norm_preserving {N : Nat} (hN : 0 < N) (L tau : Q) (psi : VecN N) :",
+      "git_blob": "a392549984971b7a14705246539a63ac679bc845"
+    },
+    "SituatedInquiry#uncalibrated_record_rejected_even_if_true_bit": {
+      "path": "atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/lean/SituatedInquiry.lean",
+      "line": 84,
+      "declaration": "uncalibrated_record_rejected_even_if_true_bit",
+      "source_line": "theorem uncalibrated_record_rejected_even_if_true_bit :",
+      "git_blob": "9fa8d78384a59e6a1d3834e56e9311cc2430adf7"
+    },
+    "ReggeRenormalizationGate#m6_renorm_uv_regulator": {
+      "path": "lean4/WitnessedDifference/ReggeRenormalizationGate.lean",
+      "line": 184,
+      "declaration": "m6_renorm_uv_regulator",
+      "source_line": "theorem m6_renorm_uv_regulator :",
+      "git_blob": "532159f8cf694f24c880f9462cd0b44d1d680a0e"
+    },
+    "ReggeRenormalizationGate#coarseProject": {
+      "path": "lean4/WitnessedDifference/ReggeRenormalizationGate.lean",
+      "line": 147,
+      "declaration": "coarseProject",
+      "source_line": "def coarseProject (R : ReggeRefinementState) : CoarseState :=",
+      "git_blob": "532159f8cf694f24c880f9462cd0b44d1d680a0e"
+    },
+    "ReggeRenormalizationGate#regulatorWitness": {
+      "path": "lean4/WitnessedDifference/ReggeRenormalizationGate.lean",
+      "line": 168,
+      "declaration": "regulatorWitness",
+      "source_line": "def regulatorWitness : RegulatorTerms :=",
+      "git_blob": "532159f8cf694f24c880f9462cd0b44d1d680a0e"
+    },
+    "JointLorentzianCausalSpinor#spin_traversal_readouts": {
+      "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "line": 942,
+      "declaration": "spin_traversal_readouts",
+      "source_line": "theorem spin_traversal_readouts :",
+      "git_blob": "6900db871ce21515a46cb18b1f81acce7e1c679f"
+    },
+    "JointLorentzianCausalSpinor#qBaseVec_collision": {
+      "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "line": 972,
+      "declaration": "qBaseVec_collision",
+      "source_line": "theorem qBaseVec_collision :",
+      "git_blob": "6900db871ce21515a46cb18b1f81acce7e1c679f"
+    },
+    "JointLorentzianCausalSpinor#one_bit_lower_bound": {
+      "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "line": 982,
+      "declaration": "one_bit_lower_bound",
+      "source_line": "theorem one_bit_lower_bound {n : Nat} (tag : Spin2LiftState → Fin n → Bool)",
+      "git_blob": "6900db871ce21515a46cb18b1f81acce7e1c679f"
+    },
+    "HappyMincut#intervalEntropy": {
+      "path": "lean4/BlackHoles/HappyMincut.lean",
+      "line": 121,
+      "declaration": "intervalEntropy",
+      "source_line": "def intervalEntropy (start len : Nat) : Nat :=",
+      "git_blob": "e22a314f13f3f16d2b27e8e00373397e3a2e9fa9"
+    },
+    "HappyMincut#intervalMincut": {
+      "path": "lean4/BlackHoles/HappyMincut.lean",
+      "line": 128,
+      "declaration": "intervalMincut",
+      "source_line": "def intervalMincut (start len : Nat) : Nat :=",
+      "git_blob": "e22a314f13f3f16d2b27e8e00373397e3a2e9fa9"
+    },
+    "HappyMincut#happy_patch_380_intervals_entropy_vs_mincut": {
+      "path": "lean4/BlackHoles/HappyMincut.lean",
+      "line": 157,
+      "declaration": "happy_patch_380_intervals_entropy_vs_mincut",
+      "source_line": "theorem happy_patch_380_intervals_entropy_vs_mincut :",
+      "git_blob": "e22a314f13f3f16d2b27e8e00373397e3a2e9fa9"
+    },
+    "DyadicEncounterHandover#dyadic_public_insufficiency": {
+      "path": "lean4/WitnessedDifference/DyadicEncounterHandover.lean",
+      "line": 160,
+      "declaration": "dyadic_public_insufficiency",
+      "source_line": "theorem dyadic_public_insufficiency",
+      "git_blob": "3a88421d4a79614075ddc430f5eb5f363f3643aa"
+    },
+    "DyadicEncounterHandover#dyadic_sealed_descends_and_needs_two_bits": {
+      "path": "lean4/WitnessedDifference/DyadicEncounterHandover.lean",
+      "line": 188,
+      "declaration": "dyadic_sealed_descends_and_needs_two_bits",
+      "source_line": "theorem dyadic_sealed_descends_and_needs_two_bits",
+      "git_blob": "3a88421d4a79614075ddc430f5eb5f363f3643aa"
+    },
+    "FiniteQFTAndGravity#kn_forward": {
+      "path": "lean4/FiniteQFTAndGravity.lean",
+      "line": 19,
+      "declaration": "kn_forward",
+      "source_line": "theorem kn_forward (x : Rat) : knRatio x 1 1 = 1 := by",
+      "git_blob": "e8c579ac52a574a225f8ed532406e885a66fd1bd"
+    },
+    "FiniteQFTAndGravity#kn_thomson": {
+      "path": "lean4/FiniteQFTAndGravity.lean",
+      "line": 25,
+      "declaration": "kn_thomson",
+      "source_line": "theorem kn_thomson (u : Rat) : knRatio 0 u 1 = (1 + u * u) / 2 := by",
+      "git_blob": "e8c579ac52a574a225f8ed532406e885a66fd1bd"
+    },
+    "FiniteStateEffectReadout#trace_gram": {
+      "path": "lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
+      "line": 117,
+      "declaration": "trace_gram",
+      "source_line": "theorem trace_gram (A : GMatrix2) :",
+      "git_blob": "c3cb89ea997115a2701c633bd98de90da7e098b6"
+    },
+    "BornHermitianPsdDecomposition#psd_iff_hasGram": {
+      "path": "lean4/BornHermitianPsdDecomposition.lean",
+      "line": 261,
+      "declaration": "psd_iff_hasGram",
+      "source_line": "theorem psd_iff_hasGram {E : Matrix (Fin n) (Fin n) GaussRat} (hEs : Eᴴ = E) :",
+      "git_blob": "03f82276a48f89cc33ae5630d0d1716c556f9f8e"
+    },
+    "BornHermitianCarrier#effect_iff": {
+      "path": "lean4/BornHermitianCarrier.lean",
+      "line": 162,
+      "declaration": "effect_iff",
+      "source_line": "theorem effect_iff (E : Matrix (Fin n) (Fin n) GaussRat) :",
+      "git_blob": "b46610907c21eba363cc8553ef5db284b6940316"
+    },
+    "BornHermitianTraceRepresentation#re_trace_mul_nonneg_of_effect": {
+      "path": "lean4/BornHermitianTraceRepresentation.lean",
+      "line": 205,
+      "declaration": "re_trace_mul_nonneg_of_effect",
+      "source_line": "theorem re_trace_mul_nonneg_of_effect {ρ : Matrix (Fin n) (Fin n) GaussRat} (hρs : ρᴴ = ρ)",
+      "git_blob": "62cdd0d4f070bc5dbe4ab5f96f2558e4248db68d"
+    }
+  },
+  "external_lean_evidence": {
+    "OAI/CoherentFilters#prob_nonneg": {
+      "path": "C:/Users/a343o/source/repos/_genesis_lean/_genesis_lean_files/external/math-openai/lean/OAI/Probability/EntangledGames/CoherentFilters.lean",
+      "line": 359,
+      "declaration": "prob_nonneg",
+      "source_line": "lemma prob_nonneg {C : Matrix m n ℂ} {A : Matrix m m ℂ} {B : Matrix n n ℂ}",
+      "sha256": "ec10fe35b7f41e0c586e934dd71518e997ab331ccf2329b2b89566ae96917242",
+      "status": "Local source inspection. Complex-matrix probability lemmas use their own C-matrix presentation; the entropy lemmas are Jensen bounds, not the full channel DPI."
+    },
+    "OAI/SamplingStrategy#prob_sum_left": {
+      "path": "C:/Users/a343o/source/repos/_genesis_lean/_genesis_lean_files/external/math-openai/lean/OAI/Probability/EntangledGames/SamplingStrategy.lean",
+      "line": 183,
+      "declaration": "prob_sum_left",
+      "source_line": "lemma prob_sum_left {m : Type u_m} {n : Type u_n} {ι : Type u_ι} [Fintype m] [Fintype n] [Fintype ι]",
+      "sha256": "3a5343b00588d9327320d0094b462b0c52386857cfbec0386561856f35708535",
+      "status": "Local source inspection. Complex-matrix probability lemmas use their own C-matrix presentation; the entropy lemmas are Jensen bounds, not the full channel DPI."
+    },
+    "OAI/SamplingStrategy#prob_sum_right": {
+      "path": "C:/Users/a343o/source/repos/_genesis_lean/_genesis_lean_files/external/math-openai/lean/OAI/Probability/EntangledGames/SamplingStrategy.lean",
+      "line": 187,
+      "declaration": "prob_sum_right",
+      "source_line": "lemma prob_sum_right {m : Type u_m} {n : Type u_n} {ι : Type u_ι} [Fintype m] [Fintype n] [Fintype ι]",
+      "sha256": "3a5343b00588d9327320d0094b462b0c52386857cfbec0386561856f35708535",
+      "status": "Local source inspection. Complex-matrix probability lemmas use their own C-matrix presentation; the entropy lemmas are Jensen bounds, not the full channel DPI."
+    },
+    "OAI/RelativeEntropy#avg_entropy_jensen": {
+      "path": "C:/Users/a343o/source/repos/_genesis_lean/_genesis_lean_files/external/math-openai/lean/OAI/Probability/EntangledGames/RelativeEntropy.lean",
+      "line": 73,
+      "declaration": "avg_entropy_jensen",
+      "source_line": "lemma avg_entropy_jensen (p : Law α) (f : α → ℝ) (hf : ∀ x, 0 ≤ f x) :",
+      "sha256": "57394268a223140549285cf7ca4d2e427ac6d1dc5ab4f8c587d04606643535ad",
+      "status": "Local source inspection. Complex-matrix probability lemmas use their own C-matrix presentation; the entropy lemmas are Jensen bounds, not the full channel DPI."
+    },
+    "OAI/RelativeEntropy#functional_entropy_lower": {
+      "path": "C:/Users/a343o/source/repos/_genesis_lean/_genesis_lean_files/external/math-openai/lean/OAI/Probability/EntangledGames/RelativeEntropy.lean",
+      "line": 159,
+      "declaration": "functional_entropy_lower",
+      "source_line": "lemma functional_entropy_lower (Φ : Matrix n n ℂ →ₗ[ℝ] ℝ)",
+      "sha256": "57394268a223140549285cf7ca4d2e427ac6d1dc5ab4f8c587d04606643535ad",
+      "status": "Local source inspection. Complex-matrix probability lemmas use their own C-matrix presentation; the entropy lemmas are Jensen bounds, not the full channel DPI."
+    },
+    "OAI/QuaternionNormSymmetry#rational_four_squares": {
+      "path": "C:/Users/a343o/source/repos/_genesis_lean/_genesis_lean_files/external/math-openai/lean/OAI/AlgebraicGeometry/AbelianModuli/ReferenceFamily/QuaternionNormSymmetry.lean",
+      "line": 109,
+      "declaration": "rational_four_squares",
+      "source_line": "theorem rational_four_squares (a : ℚ) (ha : 0 < a) : Represents 1 a := by",
+      "sha256": "b14740db6b4e5e4bfec70115a7b5257a6b953dc48e8ea789efd043f6f903b7db",
+      "status": "Source-inspected Mathlib-hosted proof of representation of any positive rational by four rational squares. Zero is handled by four zeros."
+    }
+  },
+  "external_theorems": {
+    "quantum_relative_entropy": {
+      "source": "John Watrous, The Theory of Quantum Information, Theorem 5.35",
+      "url": "https://cs.uwaterloo.ca/~watrous/TQI/TQI.double.pdf",
+      "used_for": "Q16|Q21|bridge_owed",
+      "input": "Joint convexity of finite-dimensional complex quantum relative entropy and isometric invariance, with support convention. This is an external analytic theorem."
+    },
+    "hilbert_space_measure": {
+      "source": "A. M. Gleason, Measures on the Closed Subspaces of a Hilbert Space (1957)",
+      "url": "https://mathweb.ucsd.edu/~nwallach/gleasonq.pdf",
+      "used_for": "Q7|Q8|bridge_owed",
+      "input": "Nonnegative orthogonally additive measure on the full projection domain of a real or complex Hilbert space of dimension at least three; the rational-ray extension requires an additional argument."
+    },
+    "four_squares": {
+      "source": "Mathlib, Nat.sum_four_squares",
+      "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/SumFourSquares.html",
+      "used_for": [
+        "Q4|Q7|bridge_owed",
+        "Q4|Q16|bridge_owed",
+        "Q16|Q18|bridge_owed"
+      ],
+      "input": "Integer four-square representation; the local OAI rational_four_squares lemma implements the positive-rational transfer."
+    }
+  },
+  "kernel_checks": {
+    "matrix_adapter": {
+      "toolchain": "Lean 4.33.0, d8b18978322de05a8f3dba51ef03cf5461676c17",
+      "exit_code": 0,
+      "replay": "Compile the six listed modules from source_revision in dependency order into one temporary LEAN_PATH, then pass lean_input to lean --stdin.",
+      "lean_input": "import PhaseKernels.QiMatrixCayley\nimport WitnessedDifference.FiniteStateEffectReadout\nnamespace SpineBridge24\nopen WitnessedDifference.FiniteHermitianization\ndef pack (A : PhaseKernels.QiMatrixCayley.QiMat 2) : WitnessedDifference.FiniteStateEffectReadout.GMatrix2 := ⟨A 0 0, A 0 1, A 1 0, A 1 1⟩\ndef unpack (B : WitnessedDifference.FiniteStateEffectReadout.GMatrix2) : PhaseKernels.QiMatrixCayley.QiMat 2 :=\n  fun i j => if i.val = 0 then (if j.val = 0 then B.a00 else B.a01)\n             else (if j.val = 0 then B.a10 else B.a11)\ntheorem pack_unpack (B : WitnessedDifference.FiniteStateEffectReadout.GMatrix2) : pack (unpack B) = B := by cases B; rfl\ntheorem unpack_pack (A : PhaseKernels.QiMatrixCayley.QiMat 2) : unpack (pack A) = A := by\n  funext i j\n  have hi : i = 0 ∨ i = 1 := by omega\n  have hj : j = 0 ∨ j = 1 := by omega\n  rcases hi with rfl|rfl <;> rcases hj with rfl|rfl <;> rfl\ntheorem pack_add (A B : PhaseKernels.QiMatrixCayley.QiMat 2) : pack (PhaseKernels.QiMatrixCayley.madd A B) = WitnessedDifference.FiniteStateEffectReadout.madd (pack A) (pack B) := rfl\ntheorem pack_one : pack (PhaseKernels.QiMatrixCayley.mone 2) = WitnessedDifference.FiniteStateEffectReadout.midentity := rfl\ntheorem pack_star (A : PhaseKernels.QiMatrixCayley.QiMat 2) : pack (PhaseKernels.QiMatrixCayley.mstar A) = WitnessedDifference.FiniteStateEffectReadout.mdagger (pack A) := rfl\ntheorem pack_mul (A B : PhaseKernels.QiMatrixCayley.QiMat 2) : pack (PhaseKernels.QiMatrixCayley.mmul A B) = WitnessedDifference.FiniteStateEffectReadout.mmul (pack A) (pack B) := by\n  apply WitnessedDifference.FiniteStateEffectReadout.matrix_ext <;> simp [pack, PhaseKernels.QiMatrixCayley.mmul, PhaseKernels.QiMatrixCayley.sumFin, WitnessedDifference.FiniteStateEffectReadout.mmul, PhaseKernels.QiMatrixCayley.gzero_add]\ntheorem pack_trace (A : PhaseKernels.QiMatrixCayley.QiMat 2) : WitnessedDifference.FiniteStateEffectReadout.mtrace (pack A) = gadd (A 0 0) (A 1 1) := rfl\n#print axioms pack_unpack\n#print axioms unpack_pack\n#print axioms pack_add\n#print axioms pack_one\n#print axioms pack_star\n#print axioms pack_mul\n#print axioms pack_trace\nend SpineBridge24",
+      "output": [
+        "'SpineBridge24.pack_unpack' depends on axioms: [propext, Quot.sound]",
+        "'SpineBridge24.unpack_pack' depends on axioms: [propext, Quot.sound]",
+        "'SpineBridge24.pack_add' depends on axioms: [propext, Quot.sound]",
+        "'SpineBridge24.pack_one' depends on axioms: [propext, Quot.sound]",
+        "'SpineBridge24.pack_star' depends on axioms: [propext, Quot.sound]",
+        "'SpineBridge24.pack_mul' depends on axioms: [propext, Quot.sound]",
+        "'SpineBridge24.pack_trace' depends on axioms: [propext, Quot.sound]"
+      ],
+      "verified_scope": "Seven universal equations on actual Q2/Q4 carriers. Nothing in this test constructs a specified input state.",
+      "modules": [
+        "WitnessedDifference.AdditiveTensorCompletion",
+        "WitnessedDifference.DaggerObserverPairing",
+        "WitnessedDifference.FiniteHermitianization",
+        "PhaseKernels.CayleyStep",
+        "PhaseKernels.QiMatrixCayley",
+        "WitnessedDifference.FiniteStateEffectReadout"
+      ]
+    },
+    "regime_and_colon": {
+      "toolchain": "Lean 4.33.0, d8b18978322de05a8f3dba51ef03cf5461676c17",
+      "exit_code": 0,
+      "replay": "Append lean_input to the pinned atlas/archive/030_genesis/lean4/Derivation/Basic.lean and check with lean --stdin.",
+      "lean_input": "namespace SpineBridgeWitness\nopen Derivation\ndef selective : Regime := ⟨2,[1],[(0,[0])],[],[(0,1)]⟩\ndef blank : Regime := ⟨2,[1],[],[],[(0,1)]⟩\ntheorem selective_wf : selective.wf := by simp [Regime.wf, selective]\ntheorem blank_wf : blank.wf := by simp [Regime.wf, blank]\ntheorem selective_separates : separable selective 0 1 := by\n  refine ⟨⟨0,[none]⟩, by decide, ?_⟩\n  decide\ntheorem blank_collapses : collapsed blank 0 1 := by\n  intro c _\n  simp [derivable, blank]\ninductive Token where | u | colon | a deriving DecidableEq\ndef withColon := [Token.u, Token.colon, Token.a]\ndef plain := [Token.u, Token.a]\ndef eraseColon (s : List Token) := s.filter (fun t => t != Token.colon)\ntheorem two_readings : eraseColon withColon = eraseColon plain ∧ withColon ≠ plain := by decide\ntheorem no_report_decoder : ¬ ∃ f : Unit → Bool, ∀ b : Bool, f () = b := by\n  rintro ⟨f,h⟩\n  have e := (h false).symm.trans (h true)\n  exact Bool.noConfusion e\n#print axioms selective_wf\n#print axioms blank_wf\n#print axioms selective_separates\n#print axioms blank_collapses\n#print axioms two_readings\n#print axioms no_report_decoder\nend SpineBridgeWitness",
+      "output": [
+        "'SpineBridgeWitness.selective_wf' depends on axioms: [propext, Quot.sound]",
+        "'SpineBridgeWitness.blank_wf' depends on axioms: [propext, Quot.sound]",
+        "'SpineBridgeWitness.selective_separates' depends on axioms: [propext, Quot.sound]",
+        "'SpineBridgeWitness.blank_collapses' depends on axioms: [propext]",
+        "'SpineBridgeWitness.two_readings' does not depend on any axioms",
+        "'SpineBridgeWitness.no_report_decoder' does not depend on any axioms"
+      ],
+      "verified_scope": "Two well-formed Basic regimes, one concrete separation, collapse of the blank regime, two token readings, and the impossibility of a decoder of a private Boolean from Unit."
+    },
+    "weight_splitting": {
+      "toolchain": "Lean 4.33.0, d8b18978322de05a8f3dba51ef03cf5461676c17",
+      "exit_code": 0,
+      "replay": "Pass lean_input to lean --stdin with no imports.",
+      "lean_input": "namespace SpineRational\ntheorem splitEntry (a b entry : Rat) (hb : b ≠ 0) :\n    (a*b)*((1/b)*entry*(1/b)) = (a/b)*entry := by grind\ntheorem sameGramDetControl : ((1/4:Rat)*(3/4)) = 3/16 := by grind\n#print axioms splitEntry\n#print axioms sameGramDetControl\nend SpineRational",
+      "output": [
+        "'SpineRational.splitEntry' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SpineRational.sameGramDetControl' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "verified_scope": "Scalar rational copy identity for any nonzero denominator, and the exact 3/16 arithmetic control on built-in Rat.",
+      "limit": "The block-isometry and channel laws are proved on paper; this snippet uses built-in Rat."
+    },
+    "three_is_not_a_rational_norm": {
+      "toolchain": "Lean 4.33.0, d8b18978322de05a8f3dba51ef03cf5461676c17",
+      "exit_code": 0,
+      "replay": "Pass lean_input to lean --stdin with no imports.",
+      "lean_input": "namespace SpineGram\nset_option maxRecDepth 8192 in\nprivate theorem residue_table : ∀ a b c : Fin 9,\n    (a.val*a.val + b.val*b.val)%9 = (3*(c.val*c.val))%9 →\n    a.val%3=0 ∧ b.val%3=0 ∧ c.val%3=0 := by decide\ntheorem triple_divisible (a b c : Nat) (h : a*a+b*b = 3*(c*c)) :\n    a%3=0 ∧ b%3=0 ∧ c%3=0 := by\n  have l : ((a%9)*(a%9) + (b%9)*(b%9))%9 = (a*a+b*b)%9 := by\n    rw [Nat.add_mod ((a%9)*(a%9)) ((b%9)*(b%9)), ←Nat.mul_mod a a, ←Nat.mul_mod b b, ←Nat.add_mod]\n  have r : (3*((c%9)*(c%9)))%9 = (3*(c*c))%9 := by\n    rw [Nat.mul_mod 3 ((c%9)*(c%9)), ←Nat.mul_mod c c, ←Nat.mul_mod]\n  have e := residue_table ⟨a%9, by omega⟩ ⟨b%9, by omega⟩ ⟨c%9, by omega⟩ (l.trans ((congrArg (fun n => n%9) h).trans r.symm))\n  change (a%9)%3=0 ∧ (b%9)%3=0 ∧ (c%9)%3=0 at e\n  omega\ntheorem no_positive_denominator (c : Nat) : ∀ a b : Nat, 0 < c → a*a+b*b ≠ 3*(c*c) := by\n  induction c using Nat.strongRecOn with\n  | ind c ih =>\n    intro a b hc eqn\n    obtain ⟨ha,hb,hd⟩ := triple_divisible a b c eqn\n    have divcase (x : Nat) (e : x%3=0) : x=3*(x/3) := by omega\n    have small : c/3<c := by omega\n    have pos : 0<c/3 := by omega\n    apply ih (c/3) small (a/3) (b/3) pos\n    have mul3 (x y z : Nat) (h : (3*x)*(3*x)+(3*y)*(3*y)=3*((3*z)*(3*z))) :\n        x*x+y*y=3*(z*z) := by grind\n    apply mul3\n    rwa [←divcase a ha, ←divcase b hb, ←divcase c hd]\n#print axioms no_positive_denominator\n#print axioms triple_divisible\nend SpineGram",
+      "output": [
+        "'SpineGram.no_positive_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SpineGram.triple_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "verified_scope": "Complete infinite descent: a²+b²=3c² has no natural solutions with positive c. Clearing common denominators and taking absolute values transfers this obstruction to two rational squares on paper."
+    },
+    "triangle_factor": {
+      "toolchain": "Lean 4.33.0, d8b18978322de05a8f3dba51ef03cf5461676c17",
+      "exit_code": 0,
+      "replay": "Use the matrix_adapter LEAN_PATH and pass lean_input to lean --stdin.",
+      "lean_input": "import WitnessedDifference.FiniteStateEffectReadout\nnamespace SpineSquare\nopen WitnessedDifference.FiniteHermitianization WitnessedDifference.FiniteStateEffectReadout\ndef herm (a b : Rat) (z : GaussianRat) : GMatrix2 := ⟨⟨a,0⟩,z,gconj z,⟨b,0⟩⟩\ndef tri (a : Rat) (z d : GaussianRat) : GMatrix2 := ⟨⟨a,0⟩,z,gzero,d⟩\ntheorem gram_tri (a b : Rat) (z d : GaussianRat) (h : gnorm d = a*b-gnorm z) :\n    gram (tri a z d) = mscale a (herm a b z) := by\n  have diag : z.re*z.re + z.im*z.im + (d.re*d.re + d.im*d.im) = a*b := by\n    change gnorm z + gnorm d = a*b\n    rw [h]\n    rat_ring\n  apply matrix_ext <;> apply gaussian_ext <;>\n    dsimp [tri, herm, gram, mdagger, mmul, mscale, gadd, gmul, gconj, gzero] <;> first | (rat_ring; done) | (simp only [Q.neg_mul, Q.sub_eq_add_neg, Q.neg_neg]; exact diag)\ntheorem mass_tri (a b : Rat) (z d : GaussianRat) (h : gnorm d = a*b-gnorm z)\n    (trace_one : a+b=1) : frobeniusSquare (tri a z d) = a := by\n  calc\n    _ = a*a + gnorm z + gnorm d := by dsimp [frobeniusSquare, tri, gnorm, gzero]; rat_ring\n    _ = a*(a+b) := by rw [h]; rat_ring\n    _ = a := by rw [trace_one, Q.mul_one]\ndef rectGram (a : Rat) (z d e : GaussianRat) : GMatrix2 :=\n  madd (gram (tri a z d)) (gram (tri 0 gzero e))\ntheorem three_row_gram (a b : Rat) (z d e : GaussianRat)\n    (h : gnorm d + gnorm e = a*b-gnorm z) : rectGram a z d e = mscale a (herm a b z) := by\n  have diag : (gnorm z + gnorm d) + gnorm e = a*b := by\n    rw [Q.add_assoc, h]\n    rat_ring\n  apply matrix_ext <;> apply gaussian_ext <;>\n    dsimp [rectGram, madd, gram, tri, herm, mdagger, mmul, mscale, gadd, gmul, gconj, gzero] <;>\n    first | (rat_ring; done) | (simp only [Q.mul_zero, Q.neg_zero, Q.zero_add, Q.add_zero, Q.neg_mul, Q.sub_eq_add_neg, Q.neg_neg]; exact diag)\n#print axioms three_row_gram\n#print axioms gram_tri\n#print axioms mass_tri\nend SpineSquare",
+      "output": [
+        "'SpineSquare.three_row_gram' depends on axioms: [propext, Quot.sound]",
+        "'SpineSquare.gram_tri' depends on axioms: [propext, Quot.sound]",
+        "'SpineSquare.mass_tri' depends on axioms: [propext, Quot.sound]"
+      ],
+      "verified_scope": "On the actual Q4 quotient rationals and Gaussian matrices, a supplied norm witness for the determinant gives the triangular Gram identity and the exact mass. A separate exact three-row Gram identity covers a determinant given as a sum of two Gaussian norms.",
+      "limit": "The necessity direction uses the determinant product identity on paper. Direct simp normalization of that identity exhausted its local heartbeat limit; it is excluded from the successful replay."
+    },
+    "patch_interval": {
+      "toolchain": "Lean 4.33.0, d8b18978322de05a8f3dba51ef03cf5461676c17",
+      "exit_code": 0,
+      "replay": "Append lean_input to the full pinned lean4/BlackHoles/HappyMincut.lean and check with lean --stdin.",
+      "lean_input": "open BlackHoles.HappyMincut\n#eval allIntervals380.find? (fun p => intervalEntropy p.1 p.2 != intervalMincut p.1 p.2)\n#eval (allIntervals380.find? (fun p => intervalEntropy p.1 p.2 != intervalMincut p.1 p.2)).map fun p => (intervalEntropy p.1 p.2, intervalMincut p.1 p.2)",
+      "output": [
+        "some (0, 10)",
+        "some (3, 4)"
+      ],
+      "verified_scope": "Fresh evaluation of the first failing interval and its two counts; the original file was checked as part of this invocation."
+    }
+  },
+  "finite_replay": {
+    "method": "Python 3.12 standard library with exact rationals and integers. Run the source below as a Python script. Only the explicitly enumerated controls are claimed.",
+    "source": "from fractions import Fraction as F\nfrom itertools import product\nimport json\n\nout = {}\ndef eq(name, value, expected):\n    if value != expected:\n        raise ValueError(f\"{name}: {value!r} != {expected!r}\")\n    out[name] = str(value)\n\ndef transpose(a):\n    return [list(row) for row in zip(*a)]\n\ndef mul(a, b):\n    return [[sum(x*y for x,y in zip(row,col)) for col in zip(*b)] for row in a]\n\ndef scale(c, a):\n    return [[c*x for x in row] for row in a]\n\ndef add(a,b):\n    return [[x+y for x,y in zip(u,v)] for u,v in zip(a,b)]\n\ndef tr(a):\n    return sum(a[i][i] for i in range(len(a)))\n\ndef kron(a,b):\n    return [[x*y for x in row for y in subrow] for row in a for subrow in b]\n\nI = [[1,0],[0,1]]\nX = [[0,1],[1,0]]\nZ0 = [[1,0],[0,0]]\nZ1 = [[0,0],[0,1]]\nplus = scale(F(1,2),[[1,1],[1,1]])\nminus = add(I,scale(-1,plus))\ndef channel(a):\n    return add(scale(F(1,4),a),scale(F(3,4),mul(X,mul(a,X))))\nsigma = channel(Z0)\neq('square-factor-output',(sigma[0][0],sigma[1][1],sigma[0][0]*sigma[1][1]),(F(1,4),F(3,4),F(3,16)))\neq('mod-nine-obstruction',all((a*a+b*b-3*c*c)%9 or a%3==b%3==c%3==0 for a,b,c in product(range(9),repeat=3)),True)\neq('phase-sensitive-readout',(tr(mul(plus,plus)),tr(mul(minus,plus))),(1,0))\n# Environment label is the outside block index; all entries are rational.\nblocks = [scale(F(1,2),K) for K in (I,X,X,X)]\nV = [row for block in blocks for row in block]\neq('rational-isometry',mul(transpose(V),V),I)\nA = [[F(2,3),F(1,6)],[F(1,6),F(1,3)]]\nfull = mul(V,mul(A,transpose(V)))\neq('partial-trace',[[sum(full[2*k+i][2*k+j] for k in range(4)) for j in range(2)] for i in range(2)],channel(A))\nE = [[F(1,2),F(1,4)],[F(1,4),F(1,4)]]\neq('dual-trace',tr(mul(channel(A),E)),tr(mul(A,channel(E))))\nbell = scale(F(1,2),[[1,0,0,1],[0,0,0,0],[0,0,0,0],[1,0,0,1]])\ntests = [[Z0,Z1],[plus,minus]]\ntables = [[[ [4*tr(mul(bell,kron(a,b))) for b in test_b] for a in test_a] for test_b in tests] for test_a in tests]\neq('bell-table-integer-and-positive', all(p.denominator==1 and p>=0 for x in tables for y in x for a in y for p in a),True)\neq('bell-table-masses',[sum(map(sum,tables[x][y])) for x,y in product(range(2),repeat=2)],[4]*4)\neq('bell-alice-margins',[sum(tables[x][y][a]) for x,y,a in product(range(2),repeat=3)],[2]*8)\neq('bell-bob-margins',[sum(tables[x][y][a][b] for a in range(2)) for x,y,b in product(range(2),repeat=3)],[2]*8)\neq('irrational-spectrum-discriminant',1-4*(F(3,4)*F(1,4)-F(1,8)**2),F(5,16))\neq('alias-worst-case',(F(49,50)-F(1,50))/2,F(12,25))\ndef bump(x,u):\n    return x*(1-u)*(x-1)**2*(x-2)**2*(x-F(1,10))**2\neq('scattering-agrees',all(bump(x,u)==0 for x in (1,2,F(1,10)) for u in (0,-1)),True)\neq('scattering-disagrees',bump(3,0),F(2523,25))\nprint(json.dumps(out,sort_keys=True))",
+    "results": {
+      "alias-worst-case": "12/25",
+      "bell-alice-margins": "[Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1)]",
+      "bell-bob-margins": "[Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1)]",
+      "bell-table-integer-and-positive": "True",
+      "bell-table-masses": "[Fraction(4, 1), Fraction(4, 1), Fraction(4, 1), Fraction(4, 1)]",
+      "dual-trace": "7/16",
+      "irrational-spectrum-discriminant": "5/16",
+      "mod-nine-obstruction": "True",
+      "partial-trace": "[[Fraction(5, 12), Fraction(1, 6)], [Fraction(1, 6), Fraction(7, 12)]]",
+      "phase-sensitive-readout": "(Fraction(1, 1), Fraction(0, 1))",
+      "rational-isometry": "[[Fraction(1, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(1, 1)]]",
+      "scattering-agrees": "True",
+      "scattering-disagrees": "2523/25",
+      "square-factor-output": "(Fraction(1, 4), Fraction(3, 4), Fraction(3, 16))"
+    }
+  },
+  "atlas_packets": {
+    "source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
+    "estimated_token_budget_per_packet": 3000,
+    "scope": "Official local atlas build-packet result for each edge. The actual pinned declarations and their narrower terms take precedence over card titles and proximity matches.",
+    "packets": {
+      "F2|D4|bridge_owed": {
+        "query": "DER-800",
+        "selected_result_ids": [
+          "DER-800"
+        ],
+        "missing_evidence_warnings": [
+          "DER-800 (U0-UNNAMED-STRUCTURE): Lean 4 proof verified (Research.UnnamedStructure.C2.UnnamedStructure), but no native Rust check is registered."
+        ],
+        "omitted_by_budget_count": 0
+      },
+      "C2|C3|bridge_owed": {
+        "query": "DER-183 DER-500",
+        "selected_result_ids": [
+          "DER-183",
+          "DER-24374"
+        ],
+        "missing_evidence_warnings": [
+          "DER-183 (COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE): Lean 4 proof verified (Computation.BooleFromDifference); Rust check registered but lacks a current execution receipt.",
+          "DER-183 (COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g09/tests/test_boole_from_difference_mutations.rs'].",
+          "DER-500 (SPINE-R3-NATURALS-FROM-SUCCESSION-PRICED-COMPOSITION): Lean 4 proof verified (WitnessedDifference.SuccessionNaturals); Rust check registered but lacks a current execution receipt.",
+          "DER-500 (SPINE-R3-NATURALS-FROM-SUCCESSION-PRICED-COMPOSITION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/src/bin/check_succession_naturals.rs', 'code/rust/src/checks/checks_g07/tests/test_check_succession_naturals.rs'].",
+          "DER-24374 (INTAKE-RESULT-4374): Lean 4 proof verified (Reasoning.FiniteNormalFormObligations), but no native Rust check is registered.",
+          "DER-24399 (INTAKE-RESULT-4399): Lean 4 proof verified (Reasoning.GradeOne.TowerReadouts), but no native Rust check is registered."
+        ],
+        "omitted_by_budget_count": 10
+      },
+      "I2|Q1|bridge_owed": {
+        "query": "DER-502 DER-14600",
+        "selected_result_ids": [
+          "DER-502"
+        ],
+        "missing_evidence_warnings": [
+          "DER-502 (INFO-INTEGER-SOURCE-CODING-BOUND): Lean 4 proof verified (Computation.SourceCoding); Rust check registered but lacks a current execution receipt.",
+          "DER-502 (INFO-INTEGER-SOURCE-CODING-BOUND): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/src/bin/check_source_coding.rs', 'code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs'].",
+          "DER-14600 (QUANTUM-STAGE6-INNER-SEPARABILITY-AND-R4-COUNTERMODELS): Lean 4 proof verified (WitnessedDifference.InnerSeparabilityCountermodel), but no native Rust check is registered.",
+          "DER-14600 (QUANTUM-STAGE6-INNER-SEPARABILITY-AND-R4-COUNTERMODELS): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g07/tests/test_quantum_stage6.rs', 'code/rust/src/checks/checks_g09/tests/test_quantum_stage6_mutations.rs'].",
+          "DER-24375 (INTAKE-RESULT-4375): Lean 4 proof verified (Reasoning.FiniteNormalFormObligations), but no native Rust check is registered."
+        ],
+        "omitted_by_budget_count": 10
+      },
+      "Q2|Q4|bridge_owed": {
+        "query": "DER-11513 TFQ-0619",
+        "selected_result_ids": [
+          "DER-11513",
+          "TFQ-0619"
+        ],
+        "missing_evidence_warnings": [
+          "DER-11513 (PHASE-KERNELS-QI-MATRIX-STARALG-AND-CAYLEY-INVERSE): Lean 4 proof verified (PhaseKernels.QiMatrixCayley), but no native Rust check is registered.",
+          "DER-11513 (PHASE-KERNELS-QI-MATRIX-STARALG-AND-CAYLEY-INVERSE): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs'].",
+          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): Lean 4 proof verified (WitnessedDifference.FiniteStateEffectReadout), but no native Rust check is registered.",
+          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs']."
+        ],
+        "omitted_by_budget_count": 1
+      },
+      "Q3|Q4|bridge_owed": {
+        "query": "DER-14601 TFQ-0619",
+        "selected_result_ids": [
+          "DER-14601",
+          "TFQ-0619"
+        ],
+        "missing_evidence_warnings": [
+          "DER-14601 (QUANTUM-STAGE6-BORN-READOUT-CHARACTERIZATION): Lean 4 proof verified (WitnessedDifference.BornReadoutCharacterization), but no native Rust check is registered.",
+          "DER-14601 (QUANTUM-STAGE6-BORN-READOUT-CHARACTERIZATION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g07/tests/test_quantum_stage6.rs', 'code/rust/src/checks/checks_g09/tests/test_quantum_stage6_mutations.rs'].",
+          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): Lean 4 proof verified (WitnessedDifference.FiniteStateEffectReadout), but no native Rust check is registered.",
+          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs']."
+        ],
+        "omitted_by_budget_count": 7
+      },
+      "Q7|Q8|bridge_owed": {
+        "query": "OWE-3008",
+        "selected_result_ids": [
+          "OWE-3008"
+        ],
+        "missing_evidence_warnings": [
+          "OWE-3008 (INTAKE-3008): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists."
+        ],
+        "omitted_by_budget_count": 0
+      },
+      "Q10|Q12|bridge_owed": {
+        "query": "DER-259 DER-12611",
+        "selected_result_ids": [
+          "DER-259"
+        ],
+        "missing_evidence_warnings": [
+          "DER-259 (WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION): Lean 4 proof verified (WitnessedDifference.LocalTomographyTensor), but no native Rust check is registered.",
+          "DER-259 (WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_local_tomography_tensor_mutations.rs', 'code/rust/src/checks/checks_g04/src/bin/check_local_tomography.rs', 'code/rust/src/checks/checks_g04/tests/test_local_tomography.rs'].",
+          "DER-12611 (SR-BIPARTITE-NO-SIGNALLING-CORE-AND-PR-BOX-SEPARATION): Lean 4 proof verified (WitnessedDifference.NoSignallingCore), but no native Rust check is registered.",
+          "DER-12611 (SR-BIPARTITE-NO-SIGNALLING-CORE-AND-PR-BOX-SEPARATION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_relativity_m6_m7.rs'].",
+          "DER-24804 (INTAKE-RESULT-4804): Lean 4 proof verified (Reasoning.GradeOne.SmallMatrixFixtures), but no native Rust check is registered.",
+          "DER-31806 (GRADE1-AGENT2-3806): Lean 4 proof verified (Reasoning.ExactMatrixControls), but no native Rust check is registered."
+        ],
+        "omitted_by_budget_count": 7
+      },
+      "Q4|Q16|bridge_owed": {
+        "query": "TFQ-0619 OWE-3137",
+        "selected_result_ids": [
+          "TFQ-0619",
+          "OWE-3137"
+        ],
+        "missing_evidence_warnings": [
+          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): Lean 4 proof verified (WitnessedDifference.FiniteStateEffectReadout), but no native Rust check is registered.",
+          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs'].",
+          "OWE-3137 (INTAKE-3137): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists.",
+          "DER-31918 (GRADE1-AGENT2-3918): Lean 4 proof verified (Reasoning.ExactRationalReplays), but no native Rust check is registered."
+        ],
+        "omitted_by_budget_count": 2
+      },
+      "Q5|Q16|bridge_owed": {
+        "query": "TFQ-0650 OWE-3137",
+        "selected_result_ids": [
+          "TFQ-0650",
+          "OWE-3137"
+        ],
+        "missing_evidence_warnings": [
+          "TFQ-0650 (PGW-WDP-SC03-PROCESS-COMP): Lean 4 proof verified (WitnessedDifference.FiniteProcessComposition); Rust check registered but lacks a current execution receipt.",
+          "TFQ-0650 (PGW-WDP-SC03-PROCESS-COMP): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs'].",
+          "OWE-3137 (INTAKE-3137): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists.",
+          "DER-31918 (GRADE1-AGENT2-3918): Lean 4 proof verified (Reasoning.ExactRationalReplays), but no native Rust check is registered."
+        ],
+        "omitted_by_budget_count": 2
+      },
+      "Q7|Q16|bridge_owed": {
+        "query": "OWE-3137",
+        "selected_result_ids": [
+          "OWE-3137"
+        ],
+        "missing_evidence_warnings": [
+          "OWE-3137 (INTAKE-3137): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists."
+        ],
+        "omitted_by_budget_count": 0
+      },
+      "Q16|Q18|bridge_owed": {
+        "query": "OWE-3137 DER-24767",
+        "selected_result_ids": [
+          "OWE-3137",
+          "DER-24767"
+        ],
+        "missing_evidence_warnings": [
+          "OWE-3137 (INTAKE-3137): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists.",
+          "DER-24767 (INTAKE-RESULT-4767): Lean 4 proof verified (Reasoning.GradeTwo.QuantumReadouts), but no native Rust check is registered.",
+          "DER-24767 (INTAKE-RESULT-4767): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs'].",
+          "DER-16112 (ACTION-PHASE-REFINEMENT): Lean 4 proof verified (WitnessedDifference.ActionPhaseRefinement), but no native Rust check is registered."
+        ],
+        "omitted_by_budget_count": 2
+      },
+      "Q16|Q21|bridge_owed": {
+        "query": "OWE-3137",
+        "selected_result_ids": [
+          "OWE-3137"
+        ],
+        "missing_evidence_warnings": [
+          "OWE-3137 (INTAKE-3137): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists."
+        ],
+        "omitted_by_budget_count": 0
+      },
+      "Q20|Q21|bridge_owed": {
+        "query": "Entropy and data processing on a common channel carrier",
+        "selected_result_ids": [
+          "OWE-3508",
+          "OWE-3752"
+        ],
+        "missing_evidence_warnings": [
+          "OWE-3508 (INTAKE-3508): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists.",
+          "OWE-3752 (INTAKE-3752): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists.",
+          "OWE-3869 (INTAKE-3869): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists.",
+          "DER-158 (CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT): Lean 4 proof verified (WitnessedDifference.KernelJoin), but no native Rust check is registered.",
+          "DER-158 (CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g10/tests/test_kernel_join_mutations.rs'].",
+          "DER-16111 (MC-MILLAN-BOUND): Lean 4 proof verified (WitnessedDifference.McMillanBound), but no native Rust check is registered.",
+          "OWE-3893 (INTAKE-3893): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists."
+        ],
+        "omitted_by_budget_count": 13
+      },
+      "P3|P5|bridge_owed": {
+        "query": "DER-15000",
+        "selected_result_ids": [
+          "DER-15000"
+        ],
+        "missing_evidence_warnings": [
+          "DER-15000 (HYPOTHESIS-H-T1A-CAYLEY-REFINEMENT): Lean 4 proof verified (WitnessedDifference.DiscreteSchrodingerRefinement), but no native Rust check is registered.",
+          "DER-15000 (HYPOTHESIS-H-T1A-CAYLEY-REFINEMENT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs', 'code/rust/src/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs'].",
+          "DER-16112 (ACTION-PHASE-REFINEMENT): Lean 4 proof verified (WitnessedDifference.ActionPhaseRefinement), but no native Rust check is registered."
+        ],
+        "omitted_by_budget_count": 6
+      },
+      "P4|P5|bridge_owed": {
+        "query": "DER-16110",
+        "selected_result_ids": [
+          "DER-16110"
+        ],
+        "missing_evidence_warnings": [
+          "DER-16110 (DYADIC-CIRCLE-CHARACTERS): Lean 4 proof verified (WitnessedDifference.DyadicCircleCharacters), but no native Rust check is registered."
+        ],
+        "omitted_by_budget_count": 0
+      },
+      "D3|P6|bridge_owed": {
+        "query": "DER-9140 DER-16573",
+        "selected_result_ids": [
+          "DER-9140",
+          "DER-16573"
+        ],
+        "missing_evidence_warnings": [
+          "DER-9140 (INCIDENCE-IDENTITY-COMPLETION): Lean 4 proof verified (IncidenceIdentity); Rust check registered but lacks a current execution receipt.",
+          "DER-16573 (CHALMERS-PATH2-JUNCTION): Lean 4 proof verified (WitnessedDifference.ValidTimelikeJunction), but no native Rust check is registered.",
+          "DER-16573 (CHALMERS-PATH2-JUNCTION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs']."
+        ],
+        "omitted_by_budget_count": 8
+      },
+      "P5|P15|bridge_owed": {
+        "query": "Finite kinematic and scattering controls",
+        "selected_result_ids": [
+          "OWE-3476",
+          "DER-24467"
+        ],
+        "missing_evidence_warnings": [
+          "OWE-3476 (INTAKE-3476): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists.",
+          "DER-24467 (INTAKE-RESULT-4467): Lean 4 proof verified (Reasoning.GradeOne.FiniteQuantumModels), but no native Rust check is registered.",
+          "DER-10582 (CW-M31-REPLAY-INS): Lean 4 proof verified (CognitiveWarfare.Source.ReplayInstitution), but no native Rust check is registered.",
+          "DER-10582 (CW-M31-REPLAY-INS): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/cognitive_warfare/tests/m31_replay_institution.rs'].",
+          "DER-16444 (QUEUE-PROOF-3359): Lean 4 proof verified (Reasoning.FiniteGaugeIdentities), but no native Rust check is registered.",
+          "DER-31730 (GRADE1-AGENT2-3730): Lean 4 proof verified (Reasoning.BudgetAndCountEvidence), but no native Rust check is registered."
+        ],
+        "omitted_by_budget_count": 12
+      },
+      "P5|P16|bridge_owed": {
+        "query": "Physical cosmos and crossover correspondence",
+        "selected_result_ids": [
+          "IMG-10"
+        ],
+        "missing_evidence_warnings": [
+          "DER-9119 (LGGR-I-E15-DEFECT-KIND-NORMAL-FORM): Lean 4 proof verified (WitnessedDifference.LggrIDefectKindNormalForm); Rust check registered but lacks a current execution receipt.",
+          "DER-9119 (LGGR-I-E15-DEFECT-KIND-NORMAL-FORM): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs', 'code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs'].",
+          "DER-9120 (LGGR-I-E16-BOOL-KEY-MINIMALITY): Lean 4 proof verified (WitnessedDifference.LggrIBoolKeyMinimality); Rust check registered but lacks a current execution receipt.",
+          "DER-9120 (LGGR-I-E16-BOOL-KEY-MINIMALITY): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs', 'code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs'].",
+          "DER-9118 (LGGR-I-E14-ONE-BIT-RECONSTRUCTION): Lean 4 proof verified (WitnessedDifference.LggrIOneBitReconstruction); Rust check registered but lacks a current execution receipt.",
+          "DER-9118 (LGGR-I-E14-ONE-BIT-RECONSTRUCTION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs', 'code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs'].",
+          "OWE-3940 (INTAKE-3940): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists."
+        ],
+        "omitted_by_budget_count": 14
+      },
+      "P10|P16|bridge_owed": {
+        "query": "DER-16578",
+        "selected_result_ids": [
+          "DER-16578"
+        ],
+        "missing_evidence_warnings": [
+          "DER-16578 (CHALMERS-PATH5-REGGE-RENORM): Lean 4 proof verified (WitnessedDifference.ReggeRenormalizationGate); Rust check registered but lacks a current execution receipt.",
+          "DER-16578 (CHALMERS-PATH5-REGGE-RENORM): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs']."
+        ],
+        "omitted_by_budget_count": 6
+      },
+      "P11|P16|bridge_owed": {
+        "query": "DER-16579",
+        "selected_result_ids": [
+          "DER-16579"
+        ],
+        "missing_evidence_warnings": [
+          "DER-16579 (CHALMERS-S3-SHARED-1P3-SPINOR): Lean 4 proof verified (WitnessedDifference.JointLorentzianCausalSpinor), but no native Rust check is registered.",
+          "DER-16579 (CHALMERS-S3-SHARED-1P3-SPINOR): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs']."
+        ],
+        "omitted_by_budget_count": 1
+      },
+      "P12|P16|bridge_owed": {
+        "query": "DER-12801",
+        "selected_result_ids": [
+          "DER-12801"
+        ],
+        "missing_evidence_warnings": [
+          "DER-12801 (HAPPY-PATCH-ENTROPY-VS-MINCUT): Lean 4 proof verified (BlackHoles.HappyMincut), but no native Rust check is registered.",
+          "DER-12801 (HAPPY-PATCH-ENTROPY-VS-MINCUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g07/tests/test_happy_mincut.rs', 'code/rust/src/checks/checks_g09/tests/test_happy_mincut_mutations.rs']."
+        ],
+        "omitted_by_budget_count": 1
+      },
+      "P14|P16|bridge_owed": {
+        "query": "DER-16577",
+        "selected_result_ids": [
+          "DER-16577"
+        ],
+        "missing_evidence_warnings": [
+          "DER-16577 (CHALMERS-PATH4-DYADIC-HANDOVER): Lean 4 proof verified (WitnessedDifference.DyadicEncounterHandover); Rust check registered but lacks a current execution receipt.",
+          "DER-16577 (CHALMERS-PATH4-DYADIC-HANDOVER): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs']."
+        ],
+        "omitted_by_budget_count": 1
+      },
+      "P15|P16|bridge_owed": {
+        "query": "Physical cosmos and crossover correspondence",
+        "selected_result_ids": [
+          "IMG-10"
+        ],
+        "missing_evidence_warnings": [
+          "DER-9119 (LGGR-I-E15-DEFECT-KIND-NORMAL-FORM): Lean 4 proof verified (WitnessedDifference.LggrIDefectKindNormalForm); Rust check registered but lacks a current execution receipt.",
+          "DER-9119 (LGGR-I-E15-DEFECT-KIND-NORMAL-FORM): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs', 'code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs'].",
+          "DER-9120 (LGGR-I-E16-BOOL-KEY-MINIMALITY): Lean 4 proof verified (WitnessedDifference.LggrIBoolKeyMinimality); Rust check registered but lacks a current execution receipt.",
+          "DER-9120 (LGGR-I-E16-BOOL-KEY-MINIMALITY): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs', 'code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs'].",
+          "DER-9118 (LGGR-I-E14-ONE-BIT-RECONSTRUCTION): Lean 4 proof verified (WitnessedDifference.LggrIOneBitReconstruction); Rust check registered but lacks a current execution receipt.",
+          "DER-9118 (LGGR-I-E14-ONE-BIT-RECONSTRUCTION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs', 'code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs'].",
+          "OWE-3940 (INTAKE-3940): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists."
+        ],
+        "omitted_by_budget_count": 14
+      },
+      "Q4|Q7|bridge_owed": {
+        "query": "TFQ-0619",
+        "selected_result_ids": [
+          "TFQ-0619"
+        ],
+        "missing_evidence_warnings": [
+          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): Lean 4 proof verified (WitnessedDifference.FiniteStateEffectReadout), but no native Rust check is registered.",
+          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs'].",
+          "DER-31918 (GRADE1-AGENT2-3918): Lean 4 proof verified (Reasoning.ExactRationalReplays), but no native Rust check is registered."
+        ],
+        "omitted_by_budget_count": 1
+      }
+    }
+  },
+  "comparison_notes": {
+    "independence": "This analysis used the original backbone, pinned source declarations, the supplied experience discussion and independently checked controls. No findings from the other review were used.",
+    "joint_dependencies": [
+      {
+        "target": "Q16",
+        "suppliers": [
+          "Q4",
+          "Q5",
+          "Q7"
+        ],
+        "claim": "Q4 supplies some input states. Q5 supplies individual operations. Q7 supplies the closed rational state/effect pairing. A labelled complete Kraus family connects them; none of the three predecessors selects the family."
+      },
+      {
+        "target": "Q21",
+        "suppliers": [
+          "Q16",
+          "Q20"
+        ],
+        "claim": "Supply a channel and a pair of states together. Classical log-sum and quantum relative-entropy contraction have different analytic terms."
+      },
+      {
+        "target": "P5",
+        "suppliers": [
+          "P3",
+          "P4"
+        ],
+        "claim": "Dyadic labels and a supplied Haar L² topology provide the host; the periodic Laplacian and finite-step rule supply one particular free generator."
+      },
+      {
+        "target": "P16",
+        "suppliers": [
+          "P5",
+          "P10",
+          "P11",
+          "P12",
+          "P14",
+          "P15"
+        ],
+        "claim": "Even given a jointly realized family, one can extend it by a spectator while keeping every supplied readout independent of that spectator. Adding an actual detector for the new observable can distinguish extensions. This conditional argument neither proves joint realizability of the six packages nor identifies the physical world."
+      }
+    ],
+    "strongest_repair": "For normalized rational qubit states represented as unweighted Gaussian-rational Gram factors with two columns, three rows always suffice and two sometimes fail. See Q4|Q16|bridge_owed. The formal ingredients and the remaining cross-host proof are identified separately.",
+    "questions_for_comparison": [
+      "Does the other review give the same determinant criterion and sharp three-row bound?",
+      "Does its product-measurement map land in the integer no-signalling carrier with one scale for all settings?",
+      "Does its rational dilation require forbidden square roots or enlarge the environment?",
+      "Which physical comparison survives the 40 HaPPY defects and the spin-lift collision?",
+      "Where, between the two voices, do terms enter for recognition or performing a measurement?"
+    ]
+  }
+}

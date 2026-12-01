@@ -10,6 +10,8 @@ reads `operations/cicd/gates.toml`. It runs natively on this machine, with no Do
 | `rust_build` | REQUIRED | `code/rust/**` changes | `cargo build --offline --manifest-path code/rust/Cargo.toml --workspace` |
 | `rust_fisher_check_tests_build` | REQUIRED | Fisher and shared check paths declared in `operations/cicd/gates.toml` | Compile the two Fisher integration test targets offline with `--no-run` |
 | `lean_build` | REQUIRED | `lean4/**`, `lakefile.toml`, `lean-toolchain` or `lake-manifest.json` changes | `lake build` (pinned toolchain, incremental) |
+| `cosmos_lean_build` | REQUIRED | Flat Lean package changes | Build CosmosCheckpoint and SpineReplays. The Mathlib reference projects have separate hosts. |
+| `cosmos_source_audit` | REQUIRED | Flat package, audit script or reciprocal-witness review changes | Verify module reachability, hashes and review pointers. |
 | `autop_s1` | REQUIRED | AutoP S1, its Lean dependencies, or circuit artifacts declared in `operations/cicd/gates.toml` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored` |
 | `autop_s2` | REQUIRED | AutoP S2 and its S1/workspace dependencies | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2` |
 | `autop_s3` | REQUIRED | AutoP S1/S2, selected core, proof receipt and dependencies declared in `operations/cicd/gates.toml` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1` |

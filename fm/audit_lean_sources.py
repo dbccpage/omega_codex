@@ -8,6 +8,7 @@ import re
 from collections import defaultdict
 from itertools import combinations
 from pathlib import Path
+from urllib.parse import unquote
 
 PACKAGE = Path(__file__).resolve().parent / "lean"
 IMPORT = re.compile(r"^\s*(?:(?:public|private|protected|meta|all)\s+)*import\s+(.+)$")
@@ -72,8 +73,62 @@ def repeated_blocks(lines: dict[str, list[tuple[str, int]]]) -> dict:
             for k, v in matches.items()}
 
 
-def inspect(package: Path) -> dict:
-    manifest = json.loads((package / "flat_sources.json").read_bytes())
+def review_references(value):
+    if isinstance(value, dict):
+        for key, item in value.items():
+            yield from review_references(key)
+            yield from review_references(item)
+    elif isinstance(value, list):
+        for item in value:
+            yield from review_references(item)
+    elif isinstance(value, str) and ".json#" in value:
+        yield value
+
+
+def check_review_inputs(directory: Path, graph: dict) -> int:
+    documents = {}
+    for name, record in graph["review_inputs"].items():
+        if Path(name).name != name:
+            raise ValueError(f"Expected a sibling review input: {name}")
+        raw = (directory / name).read_bytes()
+        if hashlib.sha256(raw).hexdigest() != record["sha256"]:
+            raise ValueError(f"Review input hash mismatch: {name}")
+        documents[name] = json.loads(raw)
+
+    for name, digest in documents["bridge_reconciliation.json"]["input_files_sha256"].items():
+        if digest != graph["review_inputs"][name]["sha256"]:
+            raise ValueError(f"Reconciliation pin differs from graph: {name}")
+
+    count = 0
+    for reference in review_references(graph):
+        name, _, fragment = reference.partition("#")
+        pointer = unquote(fragment)
+        try:
+            current = documents[name]
+            if pointer and not pointer.startswith("/"):
+                raise ValueError("expected a JSON pointer")
+            for part in pointer.split("/")[1:]:
+                if re.search(r"~(?![01])", part):
+                    raise ValueError("invalid pointer escape")
+                key = part.replace("~1", "/").replace("~0", "~")
+                if isinstance(current, dict):
+                    current = current[key]
+                elif isinstance(current, list) and re.fullmatch(r"0|[1-9][0-9]*", key):
+                    current = current[int(key)]
+                else:
+                    raise ValueError("invalid pointer traversal")
+        except (KeyError, IndexError, ValueError) as exc:
+            raise ValueError(f"Unresolved review reference: {reference}") from exc
+        count += 1
+    return count
+
+
+def inspect(package: Path, transcript: Path | None = None) -> dict:
+    raw_map = (package / "flat_sources.json").read_bytes()
+    receipt = json.loads((package / "checkpoint_verification.json").read_bytes())
+    if hashlib.sha256(raw_map).hexdigest() != receipt["layout_map_sha256"]:
+        raise ValueError("Source map differs from the checkpoint receipt")
+    manifest = json.loads(raw_map)
     expected = {row["file"]: row["flat_sha256"] for row in manifest["files"].values()}
     if len(expected) != len(manifest["files"]) or expected.keys() & manifest["added"].keys():
         raise ValueError("More than one manifest entry identifies the same current module")
@@ -117,6 +172,11 @@ def inspect(package: Path) -> dict:
     if hashlib.sha256(graph_bytes).hexdigest() != manifest["graph_sha256"]:
         raise ValueError("Graph bytes differ from the source map")
     graph = json.loads(graph_bytes)
+    pointer_count = check_review_inputs((package / manifest["graph"]).parent, graph)
+    if transcript is not None and (
+        hashlib.sha256(transcript.read_bytes()).hexdigest() != graph["supplied_transcript"]["sha256"]
+    ):
+        raise ValueError("Supplied discussion transcript hash mismatch")
     ids = [node["id"] for node in graph["nodes"]]
     if (len(set(ids)) != len(ids) or set(ids) != set(manifest["nodes"])
             or set(graph["bridges"]) != set(manifest["bridges"])):
@@ -142,7 +202,7 @@ def inspect(package: Path) -> dict:
         visit(root)
     if seen != sources.keys():
         raise ValueError(f"Sources unreachable from the graph or package roots: {sources.keys() - seen}")
-    return {"files": len(sources), "roots": len(roots), "reachable": len(seen),
+    return {"review_pointers": pointer_count, "files": len(sources), "roots": len(roots), "reachable": len(seen),
             "duplicate_files": [v for v in hashes.values() if len(v) > 1],
             "duplicate_token_streams": [v for v in token_hashes.values() if len(v) > 1],
             "repeated_blocks": repeated_blocks(lines)}
@@ -151,11 +211,13 @@ def inspect(package: Path) -> dict:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--json", action="store_true", help="Print every matched pair with its source lines")
+    parser.add_argument("--transcript", type=Path, help="Verify a separately supplied discussion transcript")
     args = parser.parse_args()
-    audit = inspect(PACKAGE)
+    audit = inspect(PACKAGE, args.transcript)
     if args.json:
         print(json.dumps(audit, indent=2))
     else:
+        print(f"Review references resolved: {audit['review_pointers']}")
         print(f"{audit['reachable']}/{audit['files']} sources reachable from {audit['roots']} roots")
         print(f"Duplicate files: {len(audit['duplicate_files'])} raw, {len(audit['duplicate_token_streams'])} token-identical")
         for kind, groups in audit["repeated_blocks"].items():

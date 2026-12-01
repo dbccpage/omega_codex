@@ -29,6 +29,22 @@ timeout = 3600
 why = "Every default Lean target builds with the pinned toolchain (lean-toolchain); incremental via .lake."
 
 [[gate]]
+id = "cosmos_lean_build"
+disposition = "REQUIRED"
+run = ["lake", "-d", "fm/lean", "build", "CosmosCheckpoint", "SpineReplays"]
+paths = ["fm/lean/**"]
+timeout = 1200
+why = "Build the reciprocal checkpoint and six bridge replays on the pinned package toolchain."
+
+[[gate]]
+id = "cosmos_source_audit"
+disposition = "REQUIRED"
+run = ["python", "fm/audit_lean_sources.py"]
+paths = ["fm/lean/**", "fm/audit_lean_sources.py", "dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/**"]
+timeout = 120
+why = "Verify source and evidence hashes, review pointers, imports and reachability."
+
+[[gate]]
 id = "autop_s1"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s1", "--", "--include-ignored"]

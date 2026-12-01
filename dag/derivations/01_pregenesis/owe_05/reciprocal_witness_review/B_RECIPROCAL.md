@@ -40,3 +40,9 @@ A finite check enumerated the five possible partitions of the three histories fo
 **Lean / Rust / Receipt Pointers**
 
 The local-view criterion and the sufficient shared-act theorem have no axiom dependencies in the recorded Lean check. The three replay theorems use `propext`. The pencil example and the union formulation above are a proposed interpretation and a paper deduction. The graph status of `B_RECIPROCAL` is open. [EncounterPerformance](../../../../../fm/lean/EncounterPerformance.lean) · [Original replay receipt](https://github.com/dbccpage/omega_codex/blob/95b0e7495808cd3ae8844a1908a3ac361a0d98f2/fm/lean/spine/verification.json) · [Graph and terms](backbone_v2.json) · [Flat pressure model](../../../../../fm/lean/TwoSidedCorrection.lean) · [Tests of causal authorship and common occasion](../../../../../fm/lean/CorrectionOrigins.lean)
+
+## Original review evidence
+
+The frozen graph names its sibling evidence files and pins their bytes by SHA-256. The derivations include the Lean inputs and kernel outputs. The red-team review gives the independent computations. [Original backbone](backbone.json) · [Bridge derivations](codex_bridge_derivations.json) · [Red-team review](spine_red_team.json) · [Reconciliation](bridge_reconciliation.json)
+
+Run `python fm/audit_lean_sources.py` at the repository root to verify the hashes and follow the graph’s JSON pointers. The discussion transcript is separately supplied context for the proposals. A holder of the original Markdown can verify it from any location with `python fm/audit_lean_sources.py --transcript PATH`.
