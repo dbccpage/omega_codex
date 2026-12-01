@@ -2891,8 +2891,12 @@
     }
   },
   "added": {
+    "PartnerOrbitCoverage.lean": {
+      "flat_sha256": "e2c2281e75a0f576478a5fcb9a467f44e3524c7cb0b8d163f5c74060a29441ab",
+      "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
+    },
     "Checkpoint.lean": {
-      "flat_sha256": "3167578b2dca5f7a0d78247ff059de8069720f8a4ff18e5341bd6dcaba1ab565",
+      "flat_sha256": "6e48ced90d898752342158138e2a72c6a3db5dfc7d79b92763c003d09e7da958",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -4558,6 +4562,10 @@
     ]
   },
   "local_imports": {
+    "PartnerOrbitCoverage.lean": [
+      "EncounterPerformance.lean",
+      "MarkBytePositions.lean"
+    ],
     "ActivationScore.lean": [
       "ConstructiveRationalHost.lean",
       "LocalCalculus.lean"
@@ -4743,6 +4751,7 @@
       "AttestationControls.lean",
       "CorrectionCensus.lean",
       "CorrectionOrigins.lean",
+      "PartnerOrbitCoverage.lean",
       "ReaderCorpusReuse.lean",
       "ReportReader.lean",
       "TwoSidedCorrectionControls.lean"
@@ -6461,11 +6470,11 @@
     ]
   },
   "coverage": {
-    "current_files": 486,
+    "current_files": 487,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 110,
-    "reachable_files": 486,
+    "reachable_files": 487,
     "unreached_files": []
   }
 }
