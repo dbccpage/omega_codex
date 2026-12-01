@@ -1,0 +1,122 @@
+{
+  "format": 1,
+  "files": {
+    "LICENSE-CODE.txt": {
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "bytes": 10174
+    },
+    "LICENSE.md": {
+      "sha256": "0fe9b904c7ef0ec7939c62629409a069534d41115d5d001f28ccfa9ed6e54a69",
+      "bytes": 959
+    },
+    "README.md": {
+      "sha256": "8901e9de087986eeb1f8f0d4a631163a7dbe48e1ae098b677d47b5ba65033919",
+      "bytes": 7741
+    },
+    "REVIEWER-CHECKLIST.md": {
+      "sha256": "98ea8e872ad213655d773ca80abafee2dc5f6c30b2bd528ea69324940f092d06",
+      "bytes": 2495
+    },
+    "circle-pairs/CIRCLE-PAIRS.md": {
+      "sha256": "8e005670bad2edd73971850f06efaf661e33ac1016a518cdcbf3598e31163cdb",
+      "bytes": 5566
+    },
+    "circle-pairs/CIRCLE_FAMILY_PROOF.md": {
+      "sha256": "b2db1316bb267dd3acd9b932621d02621a27193f2ebee9d0fb6a2fe84439b530",
+      "bytes": 4080
+    },
+    "circle-pairs/MIXED_PROOF.md": {
+      "sha256": "7c0d34534a03bd3de42faa1ba9f58bc6b7b6367f76e22ee725422bd47c8bc757",
+      "bytes": 3815
+    },
+    "circle-pairs/circle-pair-receipt.json": {
+      "sha256": "9164048c00d5cacb1a88733a8685c009392084d32cabc9e8a70e1f255b748d6b",
+      "bytes": 20229
+    },
+    "circle-pairs/circle-trace-24-receipt.json": {
+      "sha256": "1042b6c1072fcc7e9a845f3bd61b00f87bef78fe209391841e308350410df30e",
+      "bytes": 17997
+    },
+    "circle-pairs/circle-trace-receipt.json": {
+      "sha256": "8ef86a34617622e8382ce5a1ad0e546a3da4472b78e4f12f37c56e52fdb1dc44",
+      "bytes": 1233
+    },
+    "circle-pairs/verify_circle_pluecker.py": {
+      "sha256": "03fb928ed0f4e8729c011712fad2b8feaa1d94be064d61d59337e42b9b25e178",
+      "bytes": 4976
+    },
+    "circle-pairs/verify_circle_trace.py": {
+      "sha256": "38af77ca4b3529c3f714bde12ae6590ffaa093d34245f60cc3da25c953e13213",
+      "bytes": 3500
+    },
+    "cross-checks/QUATERNIONIC-TRACE.md": {
+      "sha256": "9ce41be50078457cae4f6c395f4ffe79b2b485d219b8c36d2bf6de034fa7ac90",
+      "bytes": 5645
+    },
+    "cross-checks/audit_pair_coverage.py": {
+      "sha256": "0afe3986c26c730033b3ee694351bca8d8495a70b57ba8e8cefb0a7cc5e266fc",
+      "bytes": 2180
+    },
+    "cross-checks/pair-coverage-audit.json": {
+      "sha256": "6563c94705eda4757319594e84416947637a586d3a4295c87912ca9fc43a29bf",
+      "bytes": 757
+    },
+    "cross-checks/pluecker-selected-diagnostic.json": {
+      "sha256": "4e860126743a8985a1ad0e77aa95c92db093a3b6001c4b3b123aa0bf5e5e20d0",
+      "bytes": 3005
+    },
+    "cross-checks/trace-cubic-receipt.json": {
+      "sha256": "1f34b0d4e5810ed5e211aaedb4ff07530afe268ebc482e915fbde6b2462ed616",
+      "bytes": 95542
+    },
+    "cross-checks/verify_trace_cubic.py": {
+      "sha256": "1ea182e13ca201718b9b0ed9744efa18665d2a615575df8ff9babfc0c37b750e",
+      "bytes": 5275
+    },
+    "kits/boundary.zip": {
+      "sha256": "f8167939e79e96da96de623852c1d130c2968e2db0ca80b265741f36217790c1",
+      "bytes": 1171376
+    },
+    "kits/family-maximum.zip": {
+      "sha256": "3545b012444dc6c207538abeb871ed0441ef51db0f26e46e259e193939bea878",
+      "bytes": 260355
+    },
+    "kits/family-minimum.zip": {
+      "sha256": "85d24b5de08aa4c99a109659e1104de1cebec942f87d9affc5815a2cc1fe26d8",
+      "bytes": 184784045
+    },
+    "kits/fixed-pair-v1.4.zip": {
+      "sha256": "db84ead4d53be6867e2b725dc0299603284c4c599d522ce5f932d4839d50d7c5",
+      "bytes": 30941
+    },
+    "kits/isolated-equality.zip": {
+      "sha256": "5376c8dbcbe4a5b63d32628d8a97bd47b37b4b604eda179173fe81cb329e71f4",
+      "bytes": 11678
+    },
+    "kits/quaternionic-pairs.zip": {
+      "sha256": "09073eb32fcbcdacbdfbf60386683729026805992253a377de265d76a8401ac1",
+      "bytes": 103573
+    },
+    "kits/quaternionic-regular.zip": {
+      "sha256": "d8b78485bfc3a8efa5c6e973f2bdb71fdae9e51912fefdc2e382aa6a3949144f",
+      "bytes": 57999
+    },
+    "proofs/T1-center-proof.zip": {
+      "sha256": "80ed1c7b0aea532d55e0ab50f52de0ff821c9da9d69ce1fe89cbbcd9c3f8f72f",
+      "bytes": 27869443
+    },
+    "provenance/component-checksums.json": {
+      "sha256": "bdd83d2d2100ef4945c6edd5f5b94e17b25bb865d9a658a18629b1b063f0e24e",
+      "bytes": 2041
+    },
+    "verify.py": {
+      "sha256": "c36f1995e9f89bc4a1a6036ce11383a02e127ad90d72ded49831fd31989e7d04",
+      "bytes": 12702
+    }
+  },
+  "external_input": {
+    "name": "mub6-wall-artifacts-v1.3.zip",
+    "sha256": "57fe9a425ce49ac5519b7f460a0dbfd533e40d50541ec15561bfc3e38d177e63",
+    "doi": "10.5281/zenodo.24637309"
+  }
+}

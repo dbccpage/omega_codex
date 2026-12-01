@@ -1,0 +1,251 @@
+\section{Which pairs can belong to an orthogonal triple?}\label{sec:quat-extensions}
+
+Think of two different messages that a suitable measurement can tell
+apart perfectly. Prepare either one and use any of our four
+quaternionic settings instead. All six answers come up equally often
+for either message. Could three distinguishable messages do the same?
+For pure preparations this asks for three mutually orthogonal rays, each
+unbiased to the quartet of Proposition~\ref{prop:h6}.
+Proposition~\ref{prop:no-third} rules out extending the pair constructed above.
+We can now rule out every pair drawn from a much larger set, even when
+the proposed third ray is free to lie anywhere in \(\mathbb H^6\).
+
+Let \(\mathcal I\) consist of the roots in the 384 disjoint rational
+boxes supplied with the pair-extension certificate. A numerical search
+with seed \(493267\), followed by symmetry images, supplied their
+centres. In the coordinates
+\(v=(1,y)/\sqrt6\) of Proposition~\ref{prop:pair}, the contraction
+test proves existence and uniqueness of a zero of the twenty
+unbiasedness equations in each box. Right phase has already been
+fixed, so these give 384 distinct isolated rays. The catalogue
+covers these boxes only.
+
+\begin{theorem}\label{thm:quat-isolated-pairs}
+An orthogonal triple of rays unbiased to the quartet contains at most
+one member of \(\mathcal I\).
+\end{theorem}
+\begin{proof}
+For each of the \(\binom{384}{2}=73\,536\) pairs, enclose the
+quaternionic inner product over its two boxes. If any component
+excludes zero, the pair cannot be orthogonal. This leaves 816 candidate
+pairs. We exclude an arbitrary third ray for every one.
+
+The complex representation sends a unit quaternionic vector \(a+bj\),
+with \(a,b\in\mathbb C^6\), to the plane spanned by
+\(u=(a,\bar b)\) and \(u'=(-b,\bar a)\). The determinant of the
+\(2\times2\) overlap matrix between two such frames is the squared
+quaternionic overlap. It follows that each measurement probability
+is a linear functional of the bivector \(P=u\wedge u'\).
+Its normalization is
+\[
+             \tau(P)=\sum_{r=1}^{6}P_{r,6+r}
+                    =\sum_{r=1}^{6}(|a_r|^2+|b_r|^2)=1.
+\]
+A third ray orthogonal to a candidate pair would give a plane in their
+complex eight-dimensional common complement. In coordinates on this
+complement there are 28 bivector coordinates \(p_{ij}\). Unbiasedness
+gives five linear constraints per basis. A plane also satisfies the
+70 quadratic identities
+\[
+ p_{ij}p_{kl}-p_{ik}p_{jl}+p_{il}p_{jk}=0
+                   \qquad (1\le i<j<k<l\le8).
+\]
+
+For 528 pairs we retain twenty independent linear constraints, leaving
+eight coordinates \(z\). For another 96 pairs, nineteen leave nine.
+After substitution, the quadratics span all 36 or 45 degree-two
+monomials, respectively. In particular, each \(z_i^2\) must vanish.
+This contradicts \(\tau(P)=1\). The rank checks enclose the exact rays
+in their boxes. For a rational proposed left inverse \(L\), an
+approximate coefficient matrix \(Q\) and a certified error \(\delta\)
+in operator norm, the verifier checks
+\(\|I-LQ\|+\|L\|\delta<1\). Thus the true matrix has full column rank.
+
+For the other 192 pairs, seventeen independent constraints leave eleven
+coordinates and 66 quadratic monomials. Here we use the normalization
+of a physical ray as well as the quadratic identities.
+Lemma~\ref{lem:quat-physical-trace} shows that the two requirements give
+contradictory bounds on the same cubic. The checker collects coefficients of
+all \(\binom{13}{3}=286\) cubic monomials in eleven variables.
+It checks that the indices in this list and the 624 rank exclusions
+are disjoint and together account for all 816 candidates.
+\end{proof}
+
+The fixed pair of Proposition~\ref{prop:no-third} occurs in this
+theorem. In the zero-based ordering of \texttt{expanded-centers.json},
+all twenty integers in row 106 equal the centre in Appendix~\ref{app:pair}.
+Changing signs at the three \(k=1\) coordinates gives row 95
+entry for entry. This sign change preserves the equations and the
+box radius \(10^{-9}\). Uniqueness in each box identifies the two
+rays exactly.
+
+\begin{lemma}[Exclusion by the physical trace]\label{lem:quat-physical-trace}
+Write \(m_d(z)\) for the vector containing each monomial of degree \(d\)
+once, without weights. Suppose a normalized candidate has trace
+\(T'z=1\), coordinates \(\|z\|_2<2\), and satisfies
+\(Q'm_2(z)=0\). Let \(T,Q\) be rational approximations with
+\(\|T-T'\|_2\le d_T\) and \(\|Q-Q'\|_2\le d_Q\).
+For a matrix of multipliers \(L=(L_{hr})\), let \(e\) bound the
+Euclidean norm of the coefficient vector of
+\[
+       (Tz)^3-\sum_{h,r}L_{hr}z_h\bigl(Qm_2(z)\bigr)_r .
+\]
+If \(2d_T<1/2\) and \(8(e+\|L\|_{\mathrm F}d_Q)<1/8\), the
+candidate cannot exist. Matrix \(2\)-norms are induced Euclidean
+norms, and \(\|\cdot\|_{\mathrm F}\) is the Frobenius norm.
+\end{lemma}
+\begin{proof}
+The trace gives \(|Tz|\ge 1-d_T\|z\|_2>1/2\).
+The multinomial theorem gives \(\|m_d(z)\|_2\le\|z\|_2^d\).
+Consequently \(\|Qm_2(z)\|_2\le d_Q\|z\|_2^2\).
+Applying Cauchy--Schwarz to the residual polynomial and the multiplier
+sum gives
+\[
+        |Tz|^3\le(e+\|L\|_{\mathrm F}d_Q)\|z\|_2^3<1/8 .
+\]
+The trace gives the opposite strict inequality.
+\end{proof}
+
+Here is how the 192 checks supply the lemma's hypotheses.
+Let \(W'\) be a basis matrix for the eight-dimensional complex
+complement of the pair and \(V'\) a basis matrix for the kernel of the
+seventeen selected measurement constraints in its bivector coordinates.
+Then \(P=(\bigwedge^2W')V'z\) and \(\|P\|_2=1\).
+Residuals of rational right inverses bound the distances of \(W',V'\)
+from proposed matrices \(W,V\) by \(e_W,e_V<0.1\), respectively.
+The Gram matrices of the proposals differ from identity by less than
+\(0.01\) in operator norm. Each corrected least singular value therefore
+exceeds \(\sqrt{0.99}-0.1>0.89\). Taking the exterior square uses two
+singular values of \(W'\), so \(\|z\|_2\le0.89^{-3}<2\).
+
+The exact row is \(T'=\tau(\bigwedge^2W')V'\).
+If \(w,v\) bound \(\|W\|_2,\|V\|_2\), the trace error is at most
+\[
+ 3\{e_W(2w+e_W)(v+e_V)+w^2e_V\}+100/10^{14}.
+\]
+The factor 3 bounds \(\|\tau\|_2=\sqrt6\), and the last term covers
+rounding to the checker's rational grid. For \(S=10^{14}\) and \(p\)
+quadratic monomials the checker uses
+\[
+ d_Q=\frac{2}{S}
+      \left(3\left\lceil S e_V(2v+e_V)\right\rceil+2\max(70,p)\right).
+\]
+Here the coefficients are those of twice the 70 quadratic identities.
+The change in \(V\otimes V\) has norm at most \(e_V(2v+e_V)\).
+The map taking the tensor to the identities has norm at most
+\(\sqrt6\), since each row uses six signed entries with disjoint
+supports across rows. The outer factor 2 accounts for the convention
+for off-diagonal monomials. The checker multiplies rational coefficient
+matrices to bound \(e\). The archived run gives \(0.00149517928632\)
+as the largest upper bound on \(8(e+\|L\|_{\mathrm F}d_Q)\).
+The comparison required of every replay is \(8(e+\|L\|_{\mathrm F}d_Q)<1/8\).
+Different choices of certified multipliers can give different upper bounds.
+
+There are also eight circles of exact unbiased rays. To specify them,
+choose \(m,\ell\in\{0,1\}\), \(s\in\{-1,1\}\), and a complex phase
+\(u\). Put \(f=i^m\), set \(w=-\omega^2 f^2\) for \(\ell=0\) and
+\(w=-f^2\) for \(\ell=1\), and write \(h=(f,u,w\bar u)\).
+With componentwise multiplication denoted by \(\odot\), set
+\[
+\begin{aligned}
+ A&=h\odot(0,si,si)/\sqrt2,\\
+ B&=i^{-\ell}h\odot(1,i/\sqrt2,-i/\sqrt2),\\
+ C&=i^{\ell}h\odot(1,-i/\sqrt2,i/\sqrt2).
+\end{aligned}
+\]
+The two quaternionic entries in row \(r\) are
+\((A_r+B_rj,C_r-A_rj)/\sqrt6\). In each of the four bases every
+squared overlap is a Laurent polynomial in \(u\) of orders
+\(-2,\ldots,2\). Checking five distinct phases therefore proves
+unbiasedness on the whole circle.
+
+The overlap can be checked for every phase. Give the second ray labels
+\(m',\ell',t\) and phase \(v\). Set
+\((g,r,q)=\bar h\odot h'\), \(D=i^{\ell'-\ell}\),
+\(x=\Re(r+q)\), and \(y=\Im(r-q)\). Write the overlap as \(a+bj\).
+The displayed coordinates give
+\[
+  6a=2D\Re(g)+(D+st)x,\qquad
+  6b=i(s i^{-\ell'}+t i^{-\ell})y .
+\]
+If \(m=m'\), then \(g=1\). For distinct \(\ell,\ell'\),
+\(36|a|^2=x^2+(2+x)^2\ge2\).
+For equal \(\ell,\ell'\) we have \(q=\bar r\). The squared overlap
+is \(1/9\) for opposite signs and \((20+16\Re r)/36\ge1/9\) for
+equal signs. Thus no choice of phases makes a same-\(m\) pair orthogonal.
+
+If \(m\ne m'\), then \(\Re(g)=0\). Equal \(\ell,\ell'\) give
+\(q=-\bar r\), hence \(x=y=0\) for all phases. For distinct
+\(\ell,\ell'\) both coefficients of \(x,y\) are nonzero, so vanishing
+would again require \(q=-\bar r\). But \(q/\bar r\) is then
+\(-\omega\) or \(-\omega^2\). Orthogonality therefore occurs precisely
+for different \(m\)'s and equal \(\ell\)'s, giving eight
+two-parameter families of orthogonal pairs.
+
+\begin{corollary}\label{cor:circle-max}
+Let \(\mathcal C\) be the union of the eight displayed circles.
+The largest number of mutually orthogonal rays in \(\mathcal C\) is two.
+It is still two in \(\mathcal I\cup\mathcal C\).
+\end{corollary}
+\begin{proof}
+Among three rays of \(\mathcal C\), two have the same \(m\) and hence
+nonzero overlap. For an attaining pair take \(m=0,1\) with
+\(\ell=0\), \(s=1\) and phase \(1\) on both circles.
+For the enlarged set, Theorem~\ref{thm:quat-isolated-pairs} excludes
+a triple in \(\mathcal I\). It remains to separate the two sets.
+For each of the 384 boxes and eight circles, \texttt{certify\_mixed.py}
+checks an overlap modulus greater than \(3/40\) on a rational mesh of
+192 phases. Each phase is within \(1/48\) radians of the mesh. The
+normalized circle vector moves by at most the angular displacement,
+and the combined error from the box and the rounded circle entries is
+less than \(3\cdot10^{-9}\). Thus every such overlap has modulus
+greater than \(3/40-1/48-3\cdot10^{-9}>1/20\).
+No orthogonal pair can have one ray in each set.
+\end{proof}
+
+\begin{proposition}\label{prop:quat-circle-pairs}
+On each of these eight families, the phase pairs permitting a third
+orthogonal unbiased ray lie in a real algebraic set of dimension at
+most one. In particular they have area zero in the two phase angles.
+\end{proposition}
+\begin{proof}
+At the phase pair \((1,1)\), the linear constraints leave eight
+coordinates and the restricted quadratics span all 36 quadratic
+monomials. For each family the certificate exhibits nonzero pivot
+minors by reduction modulo 241, sending
+\(\exp(2\pi i/24)\) to \(2\). Conjugate phases are replaced by their
+inverses on the unit circles. The same pivots are rational functions
+of the two phases. Their numerators and denominators are therefore
+simultaneously nonzero outside the zero set of a Laurent polynomial
+which is nonzero at \((1,1)\). Wherever those pivots persist, the
+quadratics again force the bivector to vanish. A nonzero Laurent
+polynomial on the real two-torus has a zero set of dimension at most one.
+\end{proof}
+
+One explicit question concerns pairs of the form \((x,ix)\), where
+\(i\) multiplies each coordinate on the left. On the circles labelled
+\((0,\ell,s)\) and \((1,\ell,s)\), take the respective phases \(u\)
+and \(v=iu\). The change from \(m=0\) to \(m=1\) negates \(w\),
+so the second row-phase vector \(h'\) equals \(ih\). The displayed
+formula for the rays then gives the second ray as \(ix\).
+For these four curves the separate trace check takes
+\[
+       u=\exp(2\pi i h/24),\quad v=iu,\qquad 0\le h<24.
+\]
+This gives 24 points on each curve, 96 in all. At every point the checker selects sixteen independent
+linear constraints and applies Lemma~\ref{lem:quat-physical-trace} in
+the twelve remaining coordinates. The supplement's
+\texttt{circle-trace-24-receipt.json} records the circle labels,
+phase exponent, selected rows, trace and quadratic errors, and cubic
+upper bound for each point. Running \texttt{verify\_circle\_trace.py}
+with \texttt{--all24} reconstructs the witnesses.
+
+Can \((x,ix)\) at any other phase on these curves admit a third
+orthogonal unbiased ray? The finite trace check leaves that question
+open. Proposition~\ref{prop:quat-circle-pairs} bounds the dimension of the
+possible exceptional set on each phase torus. Its exact locus is also
+open. More generally, every triple would need a ray outside
+\(\mathcal I\cup\mathcal C\). If the triple contained a member of
+\(\mathcal I\), both other rays would have to lie outside this union.
+A fifth unbiased basis would require six mutually orthogonal rays
+unbiased to the quartet.

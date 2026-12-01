@@ -1,0 +1,14 @@
+# The reproduction bundle under public-export/ is Noah Erlwein's Apache-2.0 /
+# Zenodo artifact (record 20682233), hashed byte-for-byte by its own SHA256SUMS
+# and by src/artifact_manifest.rs. Pin LF so those hashes stay valid regardless
+# of the checkout's core.autocrlf (otherwise Windows CRLF checkouts break the
+# manifest hash test and `sha256sum -c`).
+public-export/** -text
+
+# Our committed d=10 Clifford-census receipt is likewise pinned by hash in the
+# manifest, so it must stay byte-stable too.
+mub_d10_wall/evidence/d10_clifford_census_20260728.json -text
+
+# Exact finite-cover certificates are byte-reproducible mathematical artifacts
+# and are hash-pinned in the manifest; keep them free of CRLF translation.
+cover_certificates/** -text

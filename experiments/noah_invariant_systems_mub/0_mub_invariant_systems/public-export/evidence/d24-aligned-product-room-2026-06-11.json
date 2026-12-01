@@ -1,0 +1,188 @@
+{
+  "schema": "invariant_systems.mub6_d24_aligned_product_room.v1",
+  "created_at": "2026-06-11T14:41:07Z",
+  "room": {
+    "d": 24,
+    "a": 3,
+    "b": 8,
+    "k": 4,
+    "a_chain": "complete qutrit chain (_odd_prime_chain(3), 4 bases)",
+    "b_chain": "_gf8_chain() bases 0..3 of 9 (5 unused remain)",
+    "construction": "chain_i = kron(A_i, B_i), i = 0..3; verify_chain(24, chain) passed",
+    "ambient_dim_herm0": 575,
+    "span_dim": 92,
+    "expected_span_dim": 92,
+    "residual_dim": 483
+  },
+  "law": "PRODUCT_CEILING_LAW.md: f_prod = (d - a)/(d - 1) for k = a+1 aligned product bases with complete A-chain and pairwise-MU B_i; out-of-sample test #3 (after d=21: 9/10, d=22: 20/21); first characteristic-2 (GF(8)) B-side test",
+  "law_test": {
+    "predicted_ceiling": 0.913043478261,
+    "predicted_ceiling_exact": "21/23",
+    "attainment_combos": 40,
+    "attainment_max_error": 9.992007221626409e-16,
+    "product_restarts": 128,
+    "sampled_product_max": 0.913043478261,
+    "sampled_minus_predicted": 1.2212453270876722e-15,
+    "lemma1_identity_checks": 20,
+    "lemma1_identity_max_error": 7.771561172376096e-16,
+    "equality_condition_note": "unit beta unbiased to the 4 used GF(8) bases exists: any column of bases 4..8 (the GF(8) chain is pairwise MU)",
+    "pass": true
+  },
+  "entangled_wall": {
+    "restarts": 1024,
+    "iters_per_restart": 300,
+    "raw_stage1": {
+      "sampled_max_feasibility": 0.98934561,
+      "plateau_hits_within_1e6": 1,
+      "plateau_fraction": 0.001,
+      "second_plateau": 0.989343373,
+      "note": "300-iter values are UNDER-CONVERGED in this room (smear ~1e-3); kept for protocol comparability"
+    },
+    "polish": {
+      "subset": "top 32 by stage-1 value + every 32nd of rank order",
+      "count": 63,
+      "iters": 20000,
+      "converged_plateaus": [
+        {
+          "value": 0.989346276,
+          "polished_hits": 12
+        },
+        {
+          "value": 0.987846634,
+          "polished_hits": 22
+        },
+        {
+          "value": 0.987622255,
+          "polished_hits": 3
+        },
+        {
+          "value": 0.98736804,
+          "polished_hits": 3
+        },
+        {
+          "value": 0.987226826,
+          "polished_hits": 4
+        },
+        {
+          "value": 0.98687659,
+          "polished_hits": 3
+        },
+        {
+          "value": 0.986708395,
+          "polished_hits": 1
+        },
+        {
+          "value": 0.986614457,
+          "polished_hits": 3
+        },
+        {
+          "value": 0.986407684,
+          "polished_hits": 1
+        },
+        {
+          "value": 0.986216987,
+          "polished_hits": 3
+        },
+        {
+          "value": 0.985351478,
+          "polished_hits": 2
+        },
+        {
+          "value": 0.985041451,
+          "polished_hits": 1
+        },
+        {
+          "value": 0.984907881,
+          "polished_hits": 1
+        },
+        {
+          "value": 0.984903396,
+          "polished_hits": 1
+        },
+        {
+          "value": 0.984844183,
+          "polished_hits": 1
+        },
+        {
+          "value": 0.984721617,
+          "polished_hits": 1
+        },
+        {
+          "value": 0.98389512,
+          "polished_hits": 1
+        }
+      ]
+    },
+    "sampled_max_feasibility": 0.989346276,
+    "wall_defect_upper_bound": 0.010653724,
+    "second_plateau_converged": 0.987846634,
+    "product_ceiling": 0.913043478261,
+    "entangled_advantage_over_product_ceiling": 0.076302798,
+    "maximizer_schmidt_3x8": [
+      0.629657,
+      0.629655,
+      0.455045
+    ],
+    "ladder_defects_sorted_desc": [
+      [
+        "d=6 k=3",
+        0.046515
+      ],
+      [
+        "d=15 k=4",
+        0.028222
+      ],
+      [
+        "d=10 k=3",
+        0.022446
+      ],
+      [
+        "d=12 k=4",
+        0.022276
+      ],
+      [
+        "d=24 k=4 (this room)",
+        0.010653724
+      ],
+      [
+        "d=14 k=3",
+        0.00594
+      ]
+    ],
+    "ladder_placement": "5 of 6 walls, descending by defect"
+  },
+  "prefix_doors": [
+    {
+      "k": 1,
+      "next_basis_min_column_feasibility": 1.0,
+      "next_basis_max_error": 1.7763568394002505e-15,
+      "sampled_max_feasibility_16_restarts": 1.0,
+      "door": "open"
+    },
+    {
+      "k": 2,
+      "next_basis_min_column_feasibility": 1.0,
+      "next_basis_max_error": 4.440892098500626e-16,
+      "sampled_max_feasibility_16_restarts": 0.999976004,
+      "door": "open"
+    },
+    {
+      "k": 3,
+      "next_basis_min_column_feasibility": 1.0,
+      "next_basis_max_error": 6.661338147750939e-16,
+      "sampled_max_feasibility_16_restarts": 0.996748338,
+      "door": "open"
+    }
+  ],
+  "seeds": {
+    "module_rng": 24230611,
+    "wall_study_rng_for_ascend_product": 15061126
+  },
+  "non_claims": [
+    "sampled_maxima_are_lower_bounds_on_true_maxima",
+    "law_test_is_machine_precision_attainment_plus_no_exceed_sampling_not_a_new_proof",
+    "plateau_clustering_is_evidence_not_a_global_optimality_proof",
+    "polish_subset_is_rank_biased_plateau_hit_counts_are_not_basin_mass_estimates",
+    "walls_remain_for_the_certificate_lanes_interval_sos_lean"
+  ]
+}

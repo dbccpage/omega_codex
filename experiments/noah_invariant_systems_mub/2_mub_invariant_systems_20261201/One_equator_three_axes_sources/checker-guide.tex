@@ -1,0 +1,78 @@
+\clearpage
+\begingroup
+\footnotesize
+\newcommand{\checkrow}[2]{\parbox[t]{.285\linewidth}{\raggedright #1\strut\par}&%
+\parbox[t]{.665\linewidth}{\raggedright #2\strut\par}\\[.4em]}
+\noindent\captionof{table}{From a claim to its verification. Bold monospace
+names are jobs of \texttt{verify.py}. Filenames refer to the archive opened
+by that job. Each job can be run on its own.}\label{tab:evidence}
+\noindent\begin{tabular}{@{}l@{\hspace{.9em}}l@{}}
+\toprule
+\checkrow{\textbf{Claim and replay job}}{\textbf{Inputs, mathematical test and recorded result}}
+\midrule
+\checkrow{Lower endpoint and 12 rays (Theorem~\ref{family:spectrum})\par
+\textbf{\texttt{boundary}, \texttt{minimum}}}{The rational box in
+\nolinkurl{strict-local-minimum.json} specifies the stationary state.
+The first job checks all states and the 12 minimizers at
+\(\alpha=1\). The second runs \nolinkurl{verify_family.py}. Its 190 disk
+certificates, 2,518 strict cells and a local comparison exclude
+every lower floor.}
+\checkrow{Center floor and all 36 rays (Theorem~\ref{thm:center})\par
+\textbf{\texttt{center}}}{\nolinkurl{check_t1_local.py} verifies the witness
+and orbit. \nolinkurl{verify_bridge.py} bounds the residual and
+\nolinkurl{verify_condition.py} bounds the 916th singular value.
+\nolinkurl{check_cubic_locus.py} proves the orbit exhausts equality.}
+\checkrow{Upper endpoint and 24 rays (Theorem~\ref{family:spectrum})\par
+\textbf{\texttt{maximum}}}{In \nolinkurl{family-maximum.zip}, \nolinkurl{verify_newton_tip.py}
+tests the 24 neighborhoods. The height enclosure is in
+\nolinkurl{tip-height-receipt.json}. The 787-square cover bounds the
+exterior. Locally \nolinkurl{moving_caps.py} checks the four trial scores
+using \nolinkurl{slopes.json} (Sec.~\ref{family:maximum}).}
+\checkrow{Isolated floor, agreement bounds and margin (Theorem~\ref{j:wall},
+Corollary~\ref{j:agreement}, Appendix~\ref{app:certificate})\par
+\textbf{\texttt{published}}}{The v1.3 \(Q\) and its witness give 10,860 occupied coefficient positions,
+71 kernel columns and 370 positive, strictly dominant rows.
+\nolinkurl{check_margin_exact.py} locates the least row ratio at row 23.
+The explicit state attains the floor. A basis vector attains the cited
+Wu--Yu--M{\o}lmer upper bound.}
+\checkrow{All 72 isolated equality rays (Theorem~\ref{thm:isolated-orbit})\par
+\textbf{\texttt{isolated}}}{\nolinkurl{isolated-equality.zip} uses \(Q\) and the attaining state's
+projector. \nolinkurl{replay.py} and \nolinkurl{audit.py} check the orbit and
+the two rank bounds (1,104 and 1,470). See \nolinkurl{receipt.json} and
+\nolinkurl{audit-receipt.json}.}
+\checkrow{Exhaustion of complex floors (Corollary~\ref{family:all})}{The endpoints and continuity give the interval. The Gram bound and orbit check give
+the isolated case. Exhaustion uses the external classification
+\cite[Theorem~3(3)]{CardenesTindall2026} or
+\cite[Theorem~9.8, Appendix~A.1]{JaswalFamily}.}
+\addlinespace[.1em]
+\checkrow{Uniform qutrit readings (Proposition~\ref{prop:qutrit-agreement})}{The analytic proof sums the second moments of the three equally spaced
+needles over perpendicular axes to obtain \(\bar C=2/9\).}
+\checkrow{Quaternionic quartet, fixed pair and nonextension
+(Propositions~\ref{prop:h6}, \ref{prop:pair}, \ref{prop:no-third})\par
+\textbf{\texttt{published}, \texttt{fixed-pair}}}{\nolinkurl{check_quaternionic.py} checks the four bases. In
+\nolinkurl{fixed-pair-v1.4.zip}, \nolinkurl{replay.py} runs both
+implementations for the displayed pair and both for the nonextension
+test of Appendix~\ref{app:no-third}.}
+\checkrow{Two isolated rays in a triple (Theorem~\ref{thm:quat-isolated-pairs},
+Lemma~\ref{lem:quat-physical-trace})\par
+\textbf{\texttt{regular}, \texttt{pairs}}}{Of 73,536 screened pairs, 816 require extension checks.
+Quadratic witnesses exclude 624. For the other 192,
+\nolinkurl{trace-cubic-receipt.json} records the largest certified upper
+bound as \nolinkurl{max_cube_upper_scaled} divided by \nolinkurl{scale}.
+Each bound must be strictly below \(1/8\).
+\nolinkurl{audit_pair_coverage.py} checks the case sets against the
+graph and requires an empty uncovered set.}
+\checkrow{Maximum on the 384 rays and eight circles (Corollary~\ref{cor:circle-max})\par
+\textbf{\texttt{regular}}}{\nolinkurl{certify_circles.py} checks every relative phase on the circles. Same-label rays have
+nonzero overlap. \nolinkurl{certify_mixed.py} separates every isolated ray
+from every circle. The pair theorem covers two isolated rays. A circle pair attains two.}
+\checkrow{Third ray anywhere for a circle pair
+(Proposition~\ref{prop:quat-circle-pairs})\par
+\textbf{\texttt{circles}}}{\nolinkurl{verify_circle_pluecker.py} tests nonzero pivot minors for
+eight families. \nolinkurl{verify_circle_trace.py} tests the 96
+specified phase pairs. See \nolinkurl{circle-pair-receipt.json} and
+\nolinkurl{circle-trace-24-receipt.json}.}
+\bottomrule
+\end{tabular}
+\par\endgroup
+\clearpage
