@@ -9095,6 +9095,7 @@ code/rust/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs	rust	sna
 code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs	rust	snake-case	direct-reference	DER-16575,DER-16576,DER-16577,DER-16578	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,information-theory,numerical-analysis,philosophy-of-mind,quantum-entanglement,quantum-gravity,sets-and-relations
 code/rust/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs	rust	snake-case	direct-reference	DER-16579	clifford-algebra,combinatorial-geometry,general-relativity
 code/rust/checks/checks_g07/tests/test_chalmers_s4b_coupled_capstone.rs	rust	snake-case	no-direct-reference		
+code/rust/checks/checks_g07/tests/test_chalmers_s4b_inlet_solve.rs	rust	snake-case	no-direct-reference		
 code/rust/checks/checks_g07/tests/test_cheap_phases.rs	rust	snake-case	direct-reference	DER-9820,DER-9821,DER-9822,DER-9823,DER-9824	clifford-algebra,enumeration,group-theory,linear-algebra,number-theory,quantum-circuits,quantum-formalism
 code/rust/checks/checks_g07/tests/test_check_cayley_menger_volume.rs	rust	snake-case	no-direct-reference		
 code/rust/checks/checks_g07/tests/test_check_certificate_refusal.rs	rust	snake-case	direct-reference	DER-129,DER-16807	elementary-number-theory,enumeration,formal-verification
@@ -11576,6 +11577,7 @@ code/rust/linear_algebra/vector/row_vector.rs	rust	snake-case	no-direct-referenc
 code/rust/linear_algebra/vector/vector.rs	rust	snake-case	no-direct-reference		
 code/rust/linear_algebra/vector/view.rs	rust	snake-case	no-direct-reference		
 code/rust/linear_algebra/vector/view_mut.rs	rust	snake-case	no-direct-reference		
+code/rust/math/README.md	rust		no-direct-reference		
 code/rust/number_theory/Cargo.toml	rust		no-direct-reference		
 code/rust/number_theory/LICENSE	rust		no-direct-reference		
 code/rust/number_theory/algebraic_real.rs	rust	snake-case	no-direct-reference		
@@ -13191,6 +13193,49 @@ code/rust/sciences/physics/relativity/general_relativity/spin_connection.rs	rust
 code/rust/sciences/physics/relativity/general_relativity/spin_foam.rs	rust	snake-case	direct-reference	DER-16357	monoidal-categories,quantum-theory
 code/rust/sciences/physics/relativity/general_relativity/spinor_field.rs	rust	snake-case	no-direct-reference		
 code/rust/sciences/physics/relativity/general_relativity/tetrad_formalism.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/Cargo.lock	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/Cargo.toml	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/LICENSE	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/NATIVE_CALCULATIONS.md	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/README.md	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/examples/characteristic_cut.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/examples/null_cone.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/fixtures/gram_example.json	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/fixtures/native_cone.json	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/lean/8_proofs.lean	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/lean/lean-toolchain	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/ads.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/amplitudes.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/analytic.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/analytic_tests.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/characteristic.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/clock.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/diamond.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/finite.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/focusing.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/geometry.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/gluing.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/gram.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/jt.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/lib.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/main.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/plane_wave.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/quantum.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/schwarzschild.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/shear.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/source.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/tests/native_calculations.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/tests/physical_controls.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/tests/replay.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/tests/rosen_wave.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/compare.py	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/lean-axioms.txt	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/mutation-results.txt	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/mutations.py	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/native-results.json	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/reference_hashes.json	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/requirements.txt	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/rust-results.json	rust		no-direct-reference		
 code/rust/sciences/physics/verification/least_action_replay/Cargo.toml	rust		no-direct-reference		
 code/rust/sciences/physics/verification/least_action_replay/bin.rs	rust	snake-case	no-direct-reference		
 code/rust/sciences/physics/verification/least_action_replay/lib.rs	rust	snake-case	no-direct-reference		
@@ -13269,12 +13314,16 @@ code/rust/solvers/solver_lp_phi1_quotient.rs	rust	snake-case	no-direct-reference
 code/rust/solvers/solver_lp_standard_form.rs	rust	snake-case	no-direct-reference		
 code/rust/solvers/solver_neville_aitken_enclosure.rs	rust	snake-case	no-direct-reference		
 code/rust/solvers/solver_quantum_lefschetz_thimble.rs	rust	snake-case	no-direct-reference		
-code/rust/solvers/solver_sat_dpll.rs	rust	snake-case	direct-reference	DER-24843	automata-and-languages,graph-theory,logic
+code/rust/solvers/solver_sat_dpll.rs	rust	snake-case	no-direct-reference		
 code/rust/solvers/solver_sat_multiscale_repair.rs	rust	snake-case	no-direct-reference		
 code/rust/solvers/solver_sat_unsat_core.rs	rust	snake-case	no-direct-reference		
 code/rust/solvers/solver_spectrum_laplacian.rs	rust	snake-case	no-direct-reference		
 code/rust/solvers/solver_spectrum_periodic.rs	rust	snake-case	no-direct-reference		
 code/rust/solvers/solver_weighted_set_cover.rs	rust	snake-case	no-direct-reference		
+code/rust/solvers/zed/Cargo.lock	rust		no-direct-reference		
+code/rust/solvers/zed/Cargo.toml	rust		no-direct-reference		
+code/rust/solvers/zed/README.md	rust		no-direct-reference		
+code/rust/solvers/zed/lib.rs	rust	snake-case	no-direct-reference		
 code/rust/spine/certificate_verifier.rs	rust	snake-case	direct-reference	DER-12902	computational-complexity,formal-verification,rewriting
 code/rust/spine/check_search_cost.rs	rust	snake-case	direct-reference	DER-12900	computational-complexity,formal-verification,rewriting
 code/rust/spine/distinction.rs	rust	snake-case	direct-reference	DER-02,DER-04,DER-05,DER-21,DER-46,DER-90,DER-103,DER-104,DER-112,DER-124,DER-138,DER-140,DER-166,DER-183,DER-330,TFQ-0452,TFQ-0536,TFQ-0538,TFQ-0627,TFQ-0631,TFQ-0691,TFQ-0700,TFQ-0702	chain-complexes,circuit-complexity,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,inequalities,logic,mechanized-proof,model-theory,order-theory,probability,proof-theory,quantum-theory,relational-structures,sets-and-relations,type-theory,universal-algebra
@@ -20180,6 +20229,7 @@ dag/derivations/integration/rust_source_review_2026-11-12/slice_10_contracts_typ
 dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md	derivations		direct-reference	DER-24844,DER-24845,DER-24846,DER-24848,DER-24849,DER-24852,OWE-4844,OWE-4845,OWE-4846,OWE-4847,OWE-4848,OWE-4849,OWE-4850,OWE-4851,OWE-4852	chain-complexes,computability,contextuality,discrete-optimization,enumeration,formal-verification,graph-theory,information-theory,linear-algebra,number-theory,numerical-analysis,optimization,order-theory,quantum-theory,real-analysis,sets-and-relations
 dag/derivations/integration/rust_source_review_2026-11-12/slice_12_functional_gr_lggr_majorana.md	derivations		direct-reference	DER-17101,OWE-3069,OWE-3070,OWE-3071,OWE-3072,OWE-3532,OWE-3533,OWE-3534,OWE-3535,OWE-3536,OWE-3537,OWE-3538,OWE-3539,OWE-4853,OWE-4854,OWE-4855,OWE-4856,OWE-4857	algebraic-topology,chain-complexes,clifford-algebra,codes,discrete-optimization,enumeration,graph-theory,group-theory,information-theory,linear-algebra,numerical-analysis,operator-theory,optimization,quantum-channels,quantum-measurement,quantum-theory,statistical-mechanics
 dag/derivations/integration/rust_source_review_2026-11-12/slice_13_everything_else.md	derivations		direct-reference	OWE-4858,OWE-4859	inequalities,numerical-analysis,real-analysis
+dag/derivations/integration/rust_source_review_2026-11-12/sources/5be7bdf550/solver_sat_dpll.rs	derivations		direct-reference	DER-24843	automata-and-languages,graph-theory,logic
 dag/derivations/integration/shortlist_44/README.md	derivations		direct-reference	DER-16380,DER-16381,DER-16382,DER-16383,DER-16384,DER-16385,DER-16386,DER-16387,DER-16388,DER-16389,DER-16390,DER-16391,DER-16392,DER-16393,DER-16394,DER-16395,DER-16396,DER-16397,DER-16398,DER-16399,DER-16400,DER-16401,DER-16402,DER-16403,DER-16404,DER-16405,DER-16406,DER-16407,DER-16408,DER-16409,DER-16410,DER-16411,DER-16412,DER-16413,DER-16414,DER-16415,DER-16416,DER-16417,DER-16418,DER-16419,DER-16420,DER-16421,OWE-3257,OWE-3258,OWE-3262,OWE-3271,OWE-3272,OWE-3273,OWE-3274,OWE-3275,OWE-3276,OWE-3277,OWE-3278,OWE-3279,OWE-3286,OWE-3287,OWE-3288,OWE-3306,OWE-3307,OWE-3311,OWE-3312,OWE-3313,OWE-3314,OWE-3318,OWE-3319,OWE-3320,OWE-3321,OWE-3323,OWE-3326,OWE-3327,OWE-3328,OWE-3329,OWE-3330,OWE-3566,OWE-3567,OWE-3570,OWE-3571,OWE-3572,OWE-3575,OWE-3576,OWE-3577,OWE-3578,OWE-3579,OWE-3580,OWE-3581,OWE-3583	algebraic-topology,category-theory,chain-complexes,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,graph-theory,graph-trees,group-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,numerical-analysis,optimization,order-theory,relational-structures,rewriting,rings-and-algebras,sets-and-relations,special-relativity,topology,type-theory,universal-algebra,variational-calculus
 dag/derivations/integration/shortlist_44/der_16400_observer_descent.md	derivations		direct-reference	DER-16400	sets-and-relations,universal-algebra
 dag/derivations/integration/shortlist_44/der_16405_common_refinement.md	derivations		direct-reference	DER-16405	group-theory,order-theory,relational-structures
@@ -20430,6 +20480,13 @@ dag/derivations/integration/verification/evidence/gated_execution_receipts/curre
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_f2_score_bounds.json	derivations		direct-reference	DER-9705	inequalities,ordered-fields,real-analysis
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_lggr_cochain_recovery.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_lggr_collision_recovery.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/attempts/test_f2_score_bounds_windows_lock.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_dyadic_schedules.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_fundamental_calculus.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_score_bounds.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v4/test_f2_dyadic_schedules.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v4/test_f2_fundamental_calculus.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v4/test_f2_score_bounds.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/historical/README.md	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/historical/test_discrete_fisher_mutations.schema1.fb0c432.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/priced_observation_digests.json	derivations		no-direct-reference		
@@ -28046,10 +28103,14 @@ experiments/chalmers/code/python/qualia_three_way_verdict_audit.py	experiments		
 experiments/chalmers/code/python/run_chalmers_derivation_swarm.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/run_prop2_dark_copy_swarm.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/s4b_coupled_capstone.py	experiments		no-direct-reference		
+experiments/chalmers/code/python/s4b_participation_record.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/self_awareness_revision_audit.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/sustained_difference_calculus.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/test_review_524_preflight.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/test_s4b_coupled_capstone.py	experiments		no-direct-reference		
+experiments/chalmers/code/python/test_s4b_inlet_solve.py	experiments		no-direct-reference		
+experiments/chalmers/code/python/test_s4b_participation_record.py	experiments		no-direct-reference		
+experiments/chalmers/code/python/test_s4b_update_check.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/unified_ghz_bell_probe.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/verify_capstone_recertification.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/verify_paper.py	experiments		no-direct-reference		
@@ -28072,6 +28133,7 @@ experiments/chalmers/docs/prop2_dark_copy_resolution.md	experiments		no-direct-r
 experiments/chalmers/docs/qualia_three_way_verdict.md	experiments		no-direct-reference		
 experiments/chalmers/docs/s4b_coupled_capstone.md	experiments		no-direct-reference		
 experiments/chalmers/docs/s4b_coupled_capstone_claim.md	experiments		no-direct-reference		
+experiments/chalmers/docs/s4b_participation_record.md	experiments		no-direct-reference		
 experiments/chalmers/docs/sustained_witnessed_difference_program.md	experiments		no-direct-reference		
 experiments/chalmers/docs/ultimate_mystery_synthesis.md	experiments		no-direct-reference		
 experiments/chalmers/docs/unified_experiment_protocol.md	experiments		no-direct-reference		
@@ -28094,6 +28156,7 @@ experiments/chalmers/evidence/prop2_dark_copy_audit_receipt.json	experiments		no
 experiments/chalmers/evidence/prop2_dark_copy_swarm_receipt.json	experiments		no-direct-reference		
 experiments/chalmers/evidence/qualia_three_way_verdict_receipt.json	experiments		no-direct-reference		
 experiments/chalmers/evidence/s4b_fixture.json	experiments		no-direct-reference		
+experiments/chalmers/evidence/s4b_inlet_solve_fixture.json	experiments		no-direct-reference		
 experiments/chalmers/evidence/s4b_review_receipt.json	experiments		no-direct-reference		
 experiments/chalmers/evidence/self_awareness_revision_audit_receipt.json	experiments		no-direct-reference		
 experiments/chalmers/evidence/survival_lean4_compilation_receipt.json	experiments		no-direct-reference		
@@ -28259,6 +28322,7 @@ experiments/computation/README.md	experiments		no-direct-reference
 experiments/computation/code/bytecode.py	experiments		no-direct-reference		
 experiments/computation/code/ca_shortcut_and_hierarchy.py	experiments		no-direct-reference		
 experiments/computation/code/check_526.py	experiments		no-direct-reference		
+experiments/computation/code/check_computation_monograph.py	experiments		no-direct-reference		
 experiments/computation/code/check_gambit.py	experiments		no-direct-reference		
 experiments/computation/code/check_packet.py	experiments		no-direct-reference		
 experiments/computation/code/check_sparse_carrier.py	experiments		no-direct-reference		
@@ -28363,6 +28427,7 @@ experiments/computation/code/registry.py	experiments		no-direct-reference
 experiments/computation/code/review_bridges_check.py	experiments		no-direct-reference		
 experiments/computation/code/review_corpus.py	experiments		no-direct-reference		
 experiments/computation/code/run_campaign.py	experiments		no-direct-reference		
+experiments/computation/code/signed_tensor_reframing_replay.py	experiments		no-direct-reference		
 experiments/computation/code/support/__init__.py	experiments		no-direct-reference		
 experiments/computation/code/support/circuit_lengths.py	experiments		no-direct-reference		
 experiments/computation/code/support/eth_statements.py	experiments		no-direct-reference		
@@ -28387,6 +28452,7 @@ experiments/computation/code/tests/test_computation_road_suite.py	experiments		n
 experiments/computation/code/tests/test_pfp_classical_computation.py	experiments		no-direct-reference		
 experiments/computation/code/tests/test_pr587_review_regressions.py	experiments		no-direct-reference		
 experiments/computation/code/tests/test_registry.py	experiments		no-direct-reference		
+experiments/computation/code/tests/test_signed_tensor_reframing.py	experiments		no-direct-reference		
 experiments/computation/code/tier1_lean_spec_spotcheck.py	experiments		no-direct-reference		
 experiments/computation/code/tier1_lean_spec_spotcheck_snapshot.py	experiments		no-direct-reference		
 experiments/computation/code/toffoli_and_ski_check.py	experiments		no-direct-reference		
@@ -28858,6 +28924,10 @@ experiments/computation/rust/src/witness_payload.rs	experiments		no-direct-refer
 experiments/computation/rust/src/witness_queries.rs	experiments		no-direct-reference		
 experiments/computation/rust/src/witnessed_latch.rs	experiments		no-direct-reference		
 experiments/computation/rust/src/word_code.rs	experiments		no-direct-reference		
+experiments/computation/sat_solver/README.md	experiments		no-direct-reference		
+experiments/computation/sat_solver/zed_witnessed_pairs/Cargo.toml	experiments		no-direct-reference		
+experiments/computation/sat_solver/zed_witnessed_pairs/difference.zed	experiments		no-direct-reference		
+experiments/computation/sat_solver/zed_witnessed_pairs/src/main.rs	experiments		no-direct-reference		
 experiments/computation/source_inventory.jsonl	experiments		no-direct-reference		
 experiments/computation/sources/2026-11-27-supplement.json	experiments		no-direct-reference		
 experiments/computation/sources/2026-11-28-checkouts.jsonl	experiments		no-direct-reference		
@@ -28961,6 +29031,8 @@ experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_c
 experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/scripts/build_paper_edition.py	experiments		no-direct-reference		
 experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/scripts/build_records.py	experiments		no-direct-reference		
 experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/scripts/gram_audit.py	experiments		no-direct-reference		
+experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/scripts/package_rust_replay.py	experiments		no-direct-reference		
+experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/scripts/test_package_rust_replay.py	experiments		no-direct-reference		
 experiments/general_relativity/big_bang_and_the_gtoc_universe.md	experiments		no-direct-reference		
 experiments/general_relativity/big_bang_and_the_gtoc_universe_claim_ledger.md	experiments		no-direct-reference		
 experiments/general_relativity/code/README.md	experiments		no-direct-reference		
@@ -28979,16 +29051,20 @@ experiments/general_relativity/code/tests/e2e/test_e2e_prose_and_ledgers.py	expe
 experiments/general_relativity/code/tests/e2e/test_e2e_relational_milestones.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/e2e/test_e2e_tier3_cross_feature.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/e2e/test_e2e_tier4_workflows.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_boundary_filling.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_cauchy_sandwich_dual_witness.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_causal_regge_cdt_fence.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_computational_remediations.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_curved_hinge_dirac.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_dfm_horizon_lggr_coupling.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_discrete_descent_engine.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_dual_cell_word.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_exact_basic_matrix_and_density.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_f5_bianchi_returns_lorentz.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_f6_relative_kasner_wall.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_fermion_and_cosmological_constant_derivations.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_gauge_higgs_susy_derivation.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_gluing_detection.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_gr_l1_phase1_foundation.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_gr_l1_phase2_core.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_gr_l1_phase3_to_5_suite.py	experiments		no-direct-reference		
@@ -28997,6 +29073,7 @@ experiments/general_relativity/code/tests/test_gram_audit.py	experiments		no-dir
 experiments/general_relativity/code/tests/test_hodge_dirac_susy.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_hodge_split_c3.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_imported_omega_solvers.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_kasner_refinement.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_l1_sm_susy_proximity.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_lorentzian_regge_adaptive_subdivision.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_m1_intrinsic_regge_and_duality.py	experiments		no-direct-reference		
@@ -29004,6 +29081,7 @@ experiments/general_relativity/code/tests/test_m1_observer_covariant_pairing.py	
 experiments/general_relativity/code/tests/test_m2_horizon_patch_gluing.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_m3_conformal_scale_descent.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_nonlinear_regge_certificate.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_null_cone_clock.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_omega_engine_ddc.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_path_kernel_lift.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_pr591_and_redteam_07_to_14_regressions.py	experiments		no-direct-reference		
@@ -29015,9 +29093,12 @@ experiments/general_relativity/code/tests/test_regge_climb.py	experiments		no-di
 experiments/general_relativity/code/tests/test_regge_deficit_and_6j.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_regge_immirzi_monte_carlo.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_regge_susy_tev_derivation.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_regge_update_checker.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_regge_walk.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_review_boundary_regressions.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_rust_physics_bridge.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_s4b_branch_certificate.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_signed_triangular_overlap.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_sm_proximity_and_linear_energy.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_soviet_gr_invariants.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_track_b_fences.py	experiments		no-direct-reference		
@@ -29110,6 +29191,7 @@ experiments/general_relativity/src/gr_l1/application/solvers/phi_l1_lp.py	experi
 experiments/general_relativity/src/gr_l1/domain/__init__.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/cochain/__init__.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/cochain/dual_certificate.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/cochain/gluing_detection.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/cochain/holonomy.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/cochain/l1_functor.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/cochain/l1_seminorm.py	experiments		no-direct-reference		
@@ -29134,15 +29216,18 @@ experiments/general_relativity/src/gr_l1/domain/geometry/finite_cochain_complex.
 experiments/general_relativity/src/gr_l1/domain/geometry/higher_simplex_assembly.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/geometry/poset.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/geometry/simplex.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/geometry/two_patch_carrier.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/ports.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/__init__.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/basic_matrix.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/presheaf/boundary_filling.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/causal_set.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/decoherence.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/density.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/density_matrix.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/horizon_gluing.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/horizon_report_fibre.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/presheaf/null_cone_clock.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/quantum_presheaf.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/__init__.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/alpha_wall.py	experiments		no-direct-reference		
@@ -29150,9 +29235,12 @@ experiments/general_relativity/src/gr_l1/domain/regge/bianchi.py	experiments		no
 experiments/general_relativity/src/gr_l1/domain/regge/cauchy_sandwich.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/climb.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/conformal_descent.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/regge/curved_hinge_dirac.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/deficit_hexwall.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/regge/dual_cell_word.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/freudenthal_bianchi.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/kasner.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/regge/kasner_refinement.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/lorentz_norm.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/lorentzian_regge.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/metric_returns.py	experiments		no-direct-reference		
@@ -29161,6 +29249,8 @@ experiments/general_relativity/src/gr_l1/domain/regge/path_kernel_lift.py	experi
 experiments/general_relativity/src/gr_l1/domain/regge/ponzano_regge.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/ponzano_regge_6j.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/regge_residual.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/regge/regge_update_checker.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/regge/s4b_branch_certificate.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/walk.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/result.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/solvers/__init__.py	experiments		no-direct-reference		
@@ -29440,6 +29530,11 @@ experiments/institutional_program_review/lean_verification.json	experiments		no-
 experiments/institutional_program_review/verification.json	experiments		no-direct-reference		
 experiments/institutional_program_review/verify_claim_links.py	experiments		no-direct-reference		
 experiments/institutional_program_review/verify_lean.py	experiments		no-direct-reference		
+experiments/known_unknowns_survey_2026-11-29/.markdownlint.json	experiments		no-direct-reference		
+experiments/known_unknowns_survey_2026-11-29/FINDINGS.md	experiments		no-direct-reference		
+experiments/known_unknowns_survey_2026-11-29/README.md	experiments		no-direct-reference		
+experiments/known_unknowns_survey_2026-11-29/REPORT.md	experiments		no-direct-reference		
+experiments/known_unknowns_survey_2026-11-29/findings.json	experiments		no-direct-reference		
 experiments/omega_simplex_autop/autop_defined.md	experiments		no-direct-reference		
 experiments/omega_simplex_autop/backlog.md	experiments		no-direct-reference		
 experiments/omega_simplex_autop/examples/autop_examples.contract.yaml	experiments		no-direct-reference		

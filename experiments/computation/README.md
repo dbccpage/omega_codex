@@ -40,6 +40,8 @@ Checking for a mark among all eight three-bit oracle addresses costs at least 32
 
 ## Reading and evidence
 
+The Frobenius SAT solver note checks the arithmetic behind a reported 1,005× benchmark score and verifies one released SAT instance. [Frobenius claim and evidence](sat_solver/README.md)
+
 Look up a local computation node in the frozen master DAG with the [typed source links](dag/derivations/guide_routes.md). The [counting and phase derivation](dag/derivations/phase_count.md) follows one of those links through its actual Lean statements. The [witness-mark derivation](dag/derivations/witness_marks.md) follows a clocked reduction and counts exactly what happens when the compiler repeats a report.
 
 For a direct Lean import, the [guide comparison](dag/derivations/native_guide_edges.md) identifies its registered supplier and the corresponding incoming edge. The [lookup-gate derivation](dag/derivations/lookup_gate.md) gives the exact description width for a gate on the operand pairs a program can reach.

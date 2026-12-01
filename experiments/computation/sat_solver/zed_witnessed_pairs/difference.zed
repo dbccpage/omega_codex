@@ -1,0 +1,5 @@
+// A recorded pair counts as a witness exactly when its poles differ.
+named_pair(a: bool, b: bool) -> bool = a != b;
+
+// After erasure a triple reports that both pole values occur.
+erased_triple(a: bool, b: bool, c: bool) -> bool = (a != b) || (b != c);

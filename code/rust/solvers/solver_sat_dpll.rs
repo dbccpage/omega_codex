@@ -158,6 +158,19 @@ impl BooleanProblem {
         })
     }
 
+    /// Number of Boolean variables in the validated problem.
+    pub fn variable_count(&self) -> usize {
+        self.variables
+    }
+
+    /// Original source ID and generated disjunction. A literal `(v, b)` holds
+    /// when `assignment[v] == b`. A source context can generate several clauses.
+    pub fn clauses(&self) -> impl Iterator<Item = (ConstraintId, &[(usize, bool)])> {
+        self.clauses
+            .iter()
+            .map(|(id, clause)| (*id, clause.as_slice()))
+    }
+
     pub fn verify_assignment(&self, assignment: &[bool]) -> bool {
         assignment.len() == self.variables
             && self

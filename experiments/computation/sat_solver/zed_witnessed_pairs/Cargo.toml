@@ -1,0 +1,14 @@
+[package]
+name = "zed-witnessed-pairs"
+version = "0.1.0"
+edition = "2024"
+publish = false
+workspace = "../../../../code/rust/solvers/zed"
+
+[dependencies]
+engine_solvers.workspace = true
+omega_zed_solver = { path = "../../../../code/rust/solvers/zed" }
+zed-check = { git = "https://github.com/zedlanguage/zed", rev = "d6d5d044d63629aa0ecc4795536b8d0aa196f0dc" }
+zed-intern = { git = "https://github.com/zedlanguage/zed", rev = "d6d5d044d63629aa0ecc4795536b8d0aa196f0dc" }
+zed-kernel = { git = "https://github.com/zedlanguage/zed", rev = "d6d5d044d63629aa0ecc4795536b8d0aa196f0dc" }
+zed-span = { git = "https://github.com/zedlanguage/zed", rev = "d6d5d044d63629aa0ecc4795536b8d0aa196f0dc" }

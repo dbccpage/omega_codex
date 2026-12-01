@@ -1,0 +1,22 @@
+[package]
+name = "omega_zed_solver"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "PolyForm-Noncommercial-1.0.0"
+
+[lib]
+path = "lib.rs"
+
+# Keep the external Git dependency outside the core workspace's offline resolution.
+[workspace]
+members = ["../../../../experiments/computation/sat_solver/zed_witnessed_pairs"]
+resolver = "2"
+
+[workspace.dependencies]
+engine_solvers = { path = ".." }
+
+[dependencies]
+engine_solvers.workspace = true
+zed-domains = { git = "https://github.com/zedlanguage/zed", rev = "d6d5d044d63629aa0ecc4795536b8d0aa196f0dc" }
+thiserror = "2"
