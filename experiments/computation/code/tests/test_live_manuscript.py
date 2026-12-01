@@ -21,7 +21,7 @@ TAPE = (
     "A tape and a head are one priced computation, with a grammar and a supply of marks. "
     "They are not the foundation, and their absence is not the absence of computation."
 )
-EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 11)} | {f"CMP-{index:03d}" for index in range(32)}
+EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 13)} | {f"CMP-{index:03d}" for index in range(32)}
 
 
 def _read(name: str) -> str:
@@ -54,9 +54,16 @@ class LiveManuscript(unittest.TestCase):
         self.assertEqual(rows["CMP-G10"]["status"], "RECORDED")
         self.assertIn("ordinary binary-tape question, stays open", rows["CMP-G10"]["claim"])
         self.assertIn("External comparisons do not decide it", rows["CMP-G10"]["claim"])
+        self.assertEqual(rows["CMP-G11"]["section"], "6. What is being summed?")
+        self.assertEqual(rows["CMP-G11"]["status"], "RECORDED")
+        self.assertIn("yields 2 on the schedules and 1 on the class", rows["CMP-G11"]["claim"])
+        self.assertEqual(rows["CMP-G12"]["section"], "7. Qubits as further terms")
+        self.assertEqual(rows["CMP-G12"]["status"], "RECORDED")
+        self.assertIn("CMP-024 and CMP-025 stay open", rows["CMP-G12"]["claim"])
+        self.assertIn("quantum question stays open", rows["CMP-G12"]["claim"])
         for index in range(32):
             self.assertEqual(rows[f"CMP-{index:03d}"]["status"], "OPEN")
-        for index in range(1, 11):
+        for index in range(1, 13):
             self.assertEqual(rows[f"CMP-G{index:02d}"]["status"], "RECORDED")
         self.assertIn(OPENING, paper)
         self.assertIn(TAPE, paper)
@@ -71,6 +78,10 @@ class LiveManuscript(unittest.TestCase):
         self.assertIn("does not close P versus NP", paper)
         self.assertIn("ordinary binary-tape question, stays open", paper)
         self.assertIn("erasing a polynomially bounded second end", paper)
+        self.assertIn("swap2_schedule_vs_history_class_counts", paper)
+        self.assertIn("signed_and_gi_cancellation_break_support", paper)
+        self.assertIn("does not answer what a quantum computation is", paper)
+        self.assertIn("cmp-025.md) stay open", paper)
         self.assertNotIn("P = NP", paper)
         self.assertNotIn("P ≠ NP", paper)
         checker = Path(live.__file__).read_text(encoding="utf-8")
@@ -84,7 +95,7 @@ class LiveManuscript(unittest.TestCase):
         with contextlib.redirect_stdout(buf):
             code = live.main([])
         self.assertEqual(code, 0)
-        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=42))
+        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=44))
 
     def test_open_node_marked_recorded_fails(self) -> None:
         paper = _read(live.PAPER)
