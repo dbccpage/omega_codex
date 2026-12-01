@@ -112,14 +112,6 @@
       "repo_path": "_ow/oc_eschaton/verification/AuditThreePoint.lean",
       "sha256_lf": "3ba9ff00ad7120ae8b58bafdeae152b8e27289a9966f9a4544a4fc43375f42df"
     },
-    "replay_lakefile": {
-      "repo_path": "_ow/oc_eschaton/replay/lakefile.toml",
-      "sha256_lf": "d6647240f25962bd5ea4fb17c13604530896f3d2bc2eccc15d075c17047bf2ac"
-    },
-    "replay_toolchain": {
-      "repo_path": "_ow/oc_eschaton/replay/lean-toolchain",
-      "sha256_lf": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
-    },
     "historical_lean_receipt": {
       "repo_path": "_ow/oc_eschaton/verification/lean_verification_receipt.json",
       "sha256_lf": "ee9468d8ad45c2daa343909709c6f0f196c8ef31b02b30d62cd3d0ee29cb0426"
