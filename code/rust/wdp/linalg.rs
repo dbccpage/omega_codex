@@ -10,7 +10,10 @@ use super::core_types::{Matrix, Rat};
 
 fn dense(rows: &[Vec<Rat>]) -> BasicMatrix<Rat> {
     let cols = rows.first().map_or(0, Vec::len);
-    assert!(rows.iter().all(|row| row.len() == cols), "matrix must be rectangular");
+    assert!(
+        rows.iter().all(|row| row.len() == cols),
+        "matrix must be rectangular"
+    );
     BasicMatrix::from_row_major(rows.len(), cols, rows.iter().flatten().cloned().collect())
         .expect("rectangular matrix fits in dense storage")
 }
@@ -83,7 +86,12 @@ mod tests {
                 [rint(0), rint(-2), rint(1), rint(0)],
             ]
         );
-        let right = vec![vec![rat(1, 3)], vec![rint(0)], vec![rat(1, 2)], vec![rint(-1)]];
+        let right = vec![
+            vec![rat(1, 3)],
+            vec![rint(0)],
+            vec![rat(1, 2)],
+            vec![rint(-1)],
+        ];
         assert_eq!(matmul(&rows, &right), [[rint(2)], [rint(0)], [rint(0)]]);
     }
 
