@@ -185,7 +185,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "041280f18ecddcdc97d61c03516f28d126539076efd93957daee99c399dc15cc",
+      "content_sha256": "f0a13c06f4b5af349fdb39bfddef84a380a090c35172b365e89a671c2509b8ec",
       "kind": "local_disk",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md",
       "role": "document_reference"
