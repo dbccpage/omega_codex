@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from audit_lean_sources import PACKAGE, check_lake_roots, check_review_inputs
+from audit_lean_sources import PACKAGE, check_lake_roots, check_research_spine, check_review_inputs, check_source_walk
 
 
 class CosmosAuditTests(unittest.TestCase):
@@ -62,6 +62,19 @@ class CosmosAuditTests(unittest.TestCase):
                 refs[0] = bad
                 with self.assertRaisesRegex(ValueError, r"prior_checks\[0\]"):
                     check_review_inputs(self.graph_path.parent, graph)
+
+    def test_counterexample_cannot_become_a_derived_progress_edge(self):
+        graph = json.loads(json.dumps(self.manifest))
+        edge = next(e for e in graph["research_spine"]["edges"] if e["from"] == "inert")
+        edge["kind"] = "bridge"
+        with self.assertRaisesRegex(ValueError, "Bridge lacks a result"):
+            check_research_spine(PACKAGE, graph)
+
+    def test_shared_body_must_be_bound_to_the_original_digest(self):
+        graph = json.loads(json.dumps(self.manifest))
+        graph["source_walk"]["sources"]["OmegaCodex.Core"]["source_sha256"] = "0" * 64
+        with self.assertRaisesRegex(ValueError, "Shared source hash mismatch"):
+            check_source_walk(PACKAGE, graph)
 
 
 if __name__ == "__main__":

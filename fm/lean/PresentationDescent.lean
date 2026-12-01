@@ -1,4 +1,4 @@
-import PresentationNaturality
+import InverseMaps
 
 /-!
 # Premetric presentation descent

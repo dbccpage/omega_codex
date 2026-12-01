@@ -580,31 +580,51 @@ theorem rel_true_iff (k : Nat) (x : Fin n) (y : Fin m) :
       | inl e => rw [e]; exact hc
       | inr e => exact hover d e
 
-/-- Obstruction: a false entry at round `k` yields a distinguishing word over
-`cs` of length at most `k`. Uses DER-34's `exists_of_list_all_eq_false`. -/
+/-- Select a failing letter by inspecting Boolean results along the list. -/
+private def firstFailingLetter {α : Type} (test : α → Bool) :
+    (xs : List α) → xs.all test = false → {c // c ∈ xs ∧ test c = false}
+  | [], h => by contradiction
+  | x :: xs, h =>
+    if hx : test x = false then ⟨x, List.mem_cons_self, hx⟩
+    else
+      have tail : xs.all test = false := by
+        simpa [List.all_cons, (Bool.not_eq_false _).mp hx] using h
+      let c := firstFailingLetter test xs tail
+      ⟨c.val, List.mem_cons_of_mem _ c.property.1, c.property.2⟩
+
+/-- Reconstruct data from a failed refinement round. Each recursive step
+uses a smaller round. A successor step selects a letter from the supplied
+list, so no equality decision on contexts or classical selection is needed. -/
+private def certificateAt (k : Nat) (x : Fin n) (y : Fin m)
+    (failure : rel A B cs k x y = false) :
+    {word // WordOver cs word ∧ word.length ≤ k ∧
+      emit A.toPresentation x word ≠ emit B.toPresentation y word} :=
+  match k with
+  | 0 => ⟨[], by simp [WordOver], Nat.le_refl 0, of_decide_eq_false failure⟩
+  | k + 1 =>
+    if previous : rel A B cs k x y = false then
+      let w := certificateAt k x y previous
+      ⟨w.val, w.property.1, Nat.le_succ_of_le w.property.2.1, w.property.2.2⟩
+    else
+      have bad : cs.all (fun c => rel A B cs k (A.act c x) (B.act c y)) = false := by
+        change (rel A B cs k x y && _) = false at failure
+        simpa [(Bool.not_eq_false _).mp previous] using failure
+      let c := firstFailingLetter _ cs bad
+      let w := certificateAt k (A.act c.val x) (B.act c.val y) c.property.2
+      ⟨c.val :: w.val, by
+        intro d hd
+        rcases List.mem_cons.mp hd with rfl | hm
+        · exact c.property.1
+        · exact w.property.1 d hm,
+       Nat.succ_le_succ w.property.2.1, w.property.2.2⟩
+
+/-- A failed refinement has a distinguishing word over the supplied alphabet. -/
 theorem exists_word_of_rel_false (k : Nat) (x : Fin n) (y : Fin m)
     (h : rel A B cs k x y = false) :
     ∃ word, WordOver cs word ∧ word.length ≤ k ∧
       emit A.toPresentation x word ≠ emit B.toPresentation y word := by
-  induction k generalizing x y with
-  | zero =>
-    exact ⟨[], by intro c hc; simp at hc, Nat.le_refl 0, of_decide_eq_false h⟩
-  | succ k ih =>
-    have h' : (rel A B cs k x y &&
-        cs.all (fun c => rel A B cs k (A.act c x) (B.act c y))) = false := h
-    cases h0 : rel A B cs k x y with
-    | false =>
-      obtain ⟨word, hover, hlen, hne⟩ := ih x y h0
-      exact ⟨word, hover, Nat.le_succ_of_le hlen, hne⟩
-    | true =>
-      rw [h0, Bool.true_and] at h'
-      obtain ⟨c, hc, hcf⟩ := Wd2.exists_of_list_all_eq_false _ cs h'
-      obtain ⟨word, hover, hlen, hne⟩ := ih _ _ hcf
-      refine ⟨c :: word, ?_, Nat.succ_le_succ hlen, hne⟩
-      intro d hd
-      cases List.mem_cons.mp hd with
-      | inl e => rw [e]; exact hc
-      | inr e => exact hover d e
+  let w := certificateAt A B cs k x y h
+  exact ⟨w.val, w.property⟩
 
 /-- Round `k` is stable: one more round changes no entry. -/
 def Stable (k : Nat) : Prop := ∀ (x : Fin n) (y : Fin m), rel A B cs (k + 1) x y = rel A B cs k x y
@@ -845,6 +865,24 @@ theorem distinguishing_word_lt (x : Fin n) (y : Fin m)
   obtain ⟨word, hover, hlen, hne⟩ := exists_word_of_rel_false A B cs _ x y h
   exact ⟨word, hover, Nat.lt_of_le_of_lt hlen (rounds_lt x y), hne⟩
 
+/-- A false result returns a word, its alphabet membership and strict bound,
+and a proof that replay gives different readouts. The original Boolean API
+and its lookup budget concern the decision alone. -/
+def distinguishingWord? (x : Fin n) (y : Fin m) :
+    Option {word // WordOver cs word ∧ word.length < n * m ∧
+      emit A.toPresentation x word ≠ emit B.toPresentation y word} :=
+  if h : decideSame A B cs x y = false then
+    let w := certificateAt A B cs (rounds n m) x y ((decideSame_eq_rel A B cs x y).symm.trans h)
+    some ⟨w.val, w.property.1, Nat.lt_of_le_of_lt w.property.2.1 (rounds_lt x y), w.property.2.2⟩
+  else none
+
+theorem distinguishingWord_isSome (x : Fin n) (y : Fin m) :
+    (distinguishingWord? A B cs x y).isSome = !(decideSame A B cs x y) := by
+  unfold distinguishingWord?
+  split <;> rename_i h
+  · rw [h]; rfl
+  · rw [(Bool.not_eq_false _).mp h]; rfl
+
 /-- Two pointed finite presentations differ on words over `cs` exactly when a
 word over `cs` of length `< n * m` distinguishes them. -/
 theorem not_sameOn_iff_short_word (x : Fin n) (y : Fin m) :
@@ -941,6 +979,11 @@ theorem parity2_isThree4_word :
     emit parity2.toPresentation (0 : Fin 2) [()] = true ∧
       emit isThree4.toPresentation (0 : Fin 4) [()] = false := by
   decide
+
+/-- The certificate returns a one-tick counterexample and declines the equal parity pair. -/
+theorem finite_certificate_examples :
+    (distinguishingWord? parity2 isThree4 [()] 0 0).map Subtype.val = some [()] ∧
+    (distinguishingWord? parity2 parity4 [()] 0 0).isNone = true := by decide
 
 /-- Parity and "is 3 mod 4" are not the same thing. -/
 theorem parity2_not_same_isThree4 :

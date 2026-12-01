@@ -9,16 +9,15 @@ asserted difference relation, two designated endpoints, a retention
 store, a protected-demand store, and an admitted operation family.
 Nine predicates on `Setting` formalize the candidate readings
 (W, A, Bs, Bc, Bl, C, D, E, F).  Each of the 72 ordered cells (P, Q)
-with P ≠ Q is settled by a named theorem — `imp_<src>_<tgt>`
-(implication for every `Setting`) or `nimp_<src>_<tgt>` (a concrete
-finite countermodel) — except four cells targeting the located axis
-`Bl`, which are recorded OPEN with the reason (`open_cell_<src>_bl`).
-Tally: 17 implications, 51 countermodels, 4 OPEN cells; the literal
-table is exported as `matrixCells` for mechanical cross-checking.
+with P ≠ Q has a status recorded in `matrixCells`. Without invoking
+classical choice, this module has 17 implications, 51 countermodels, and
+four implications into Bl depending on the logical budget. Classically
+those four are also theorems, giving 21 implications and 51 countermodels.
 
 Metatheory used (declared): types, functions, relations, propositional
 logic, finite case analysis, and the decidability apparatus of the
-metalanguage (`Decidable`, `decide`).  No quotients, no state.
+metalanguage (`Decidable`, `decide`). The four explicitly classical
+implications use Lean’s classical decision instance.
 -/
 
 namespace PrimitiveCore
@@ -49,22 +48,32 @@ point. -/
 def Cotrans {X : Type} (r : X → X → Prop) : Prop :=
   ∀ x y, r x y → ∀ z, r x z ∨ r z y
 
-/-- Locatedness: the relation is realized by a boolean-valued function.
-Locatedness is admitted as separate data; none of the propositional
-candidate laws below yields it. -/
+/-- Propositional existence of a Boolean realization of a relation. -/
 def Located {X : Type} (r : X → X → Prop) : Prop :=
   ∃ f : X → X → Bool, ∀ x y, r x y ↔ f x y = true
 
-/-- Every pointwise-decidable relation is located: `decide` realizes
-it.  Consequence for the matrix: every concrete countermodel in this
-file uses a decidable relation, so no countermodel here can separate an
-irreflexive-witness candidate from `Bl` on the locatedness conjunct;
-those four cells are recorded OPEN (`open_cell_a_bl`,
-`open_cell_bs_bl`, `open_cell_bc_bl`, `open_cell_f_bl`). -/
+/-- Data carrying a Boolean classifier together with its specification. -/
+structure Classifier {X : Type} (r : X → X → Prop) where
+  test : X → X → Bool
+  correct : ∀ x y, r x y ↔ test x y = true
+
+def classifierOfDecidable {X : Type} (r : X → X → Prop)
+    [∀ x y, Decidable (r x y)] : Classifier r where
+  test x y := decide (r x y)
+  correct _ _ := ⟨fun h => decide_eq_true h, fun h => of_decide_eq_true h⟩
+
+theorem Classifier.located {X : Type} {r : X → X → Prop} (c : Classifier r) :
+    Located r := ⟨c.test, c.correct⟩
+
+/-- This function computes when its pointwise decisions compute. -/
 theorem located_of_decidable {X : Type} (r : X → X → Prop)
     [inst : ∀ x y, Decidable (r x y)] : Located r :=
-  ⟨fun x y => decide (r x y), fun _x _y =>
-    ⟨fun h => decide_eq_true h, fun h => of_decide_eq_true h⟩⟩
+  (classifierOfDecidable r).located
+
+/-- Classical decisions give existence in Prop for every relation. -/
+theorem located_classical {X : Type} (r : X → X → Prop) : Located r := by
+  classical
+  exact located_of_decidable r
 
 /-! ## The nine candidate predicates -/
 
@@ -532,9 +541,29 @@ two-element (or smaller) countermodel cannot exist. -/
 theorem nimp_a_bc : ∃ S : Setting, A S ∧ ¬ Bc S :=
   ⟨tri, tri_a, tri_not_bc⟩
 
-/-- OPEN cell A → Bl. -/
+/-- Any uniform proof of the A-to-Bl implication decides every proposition
+at proposition level. The reverse Boolean edge encodes `p`. -/
+theorem em_of_uniform_a_bl (all : ∀ S : Setting, A S → Bl S) (p : Prop) :
+    p ∨ ¬ p := by
+  let r : Bool → Bool → Prop
+    | false, true => True
+    | true, false => p
+    | _, _ => False
+  let S : Setting := ⟨Bool, r, false, true, fun _ _ => False,
+    fun _ _ => False, fun _ => False⟩
+  have a : A S := ⟨True.intro, by intro x; cases x <;> exact id⟩
+  obtain ⟨f, hf⟩ := (all S a).2
+  have spec : p ↔ f true false = true := hf true false
+  cases h : f true false with
+  | false => exact Or.inr (fun hp => Bool.noConfusion (h.symm.trans (spec.mp hp)))
+  | true => exact Or.inl (spec.mpr h)
+
+theorem imp_a_bl_classical (S : Setting) (h : A S) : Bl S :=
+  ⟨h, located_classical S.r⟩
+
+/-- Legacy status name retained for clients of the original matrix. -/
 def open_cell_a_bl : String :=
-  "OPEN: no internal countermodel exists (every decidable relation is located, located_of_decidable); underivability of Located from the candidate laws is metatheoretic; Located is admitted as separate data"
+  "imp_a_bl_classical proves the implication with classical choice; the choice-free implication requires a separate proof"
 
 theorem nimp_a_c : ∃ S : Setting, A S ∧ ¬ C S :=
   ⟨d2Bare, d2Bare_a, d2Bare_not_c⟩
@@ -565,9 +594,12 @@ symmetric and irreflexive but not cotransitive at the third point. -/
 theorem nimp_bs_bc : ∃ S : Setting, Bs S ∧ ¬ Bc S :=
   ⟨triSym, triSym_bs, triSym_not_bc⟩
 
-/-- OPEN cell Bs → Bl. -/
+theorem imp_bs_bl_classical (S : Setting) (h : Bs S) : Bl S :=
+  ⟨h.1, located_classical S.r⟩
+
+/-- Legacy status name retained for clients of the original matrix. -/
 def open_cell_bs_bl : String :=
-  "OPEN: no internal countermodel exists (every decidable relation is located, located_of_decidable); underivability of Located from the candidate laws is metatheoretic; Located is admitted as separate data"
+  "imp_bs_bl_classical proves the implication with classical choice; the choice-free implication requires a separate proof"
 
 theorem nimp_bs_c : ∃ S : Setting, Bs S ∧ ¬ C S :=
   ⟨s2Bare, s2Bare_bs, s2Bare_not_c⟩
@@ -592,9 +624,12 @@ theorem imp_bc_a : ∀ S : Setting, Bc S → A S := fun _ h => h.1
 theorem nimp_bc_bs : ∃ S : Setting, Bc S ∧ ¬ Bs S :=
   ⟨d2Bare, d2Bare_bc, d2Bare_not_bs⟩
 
-/-- OPEN cell Bc → Bl. -/
+theorem imp_bc_bl_classical (S : Setting) (h : Bc S) : Bl S :=
+  ⟨h.1, located_classical S.r⟩
+
+/-- Legacy status name retained for clients of the original matrix. -/
 def open_cell_bc_bl : String :=
-  "OPEN: no internal countermodel exists (every decidable relation is located, located_of_decidable); underivability of Located from the candidate laws is metatheoretic; Located is admitted as separate data"
+  "imp_bc_bl_classical proves the implication with classical choice; the choice-free implication requires a separate proof"
 
 theorem nimp_bc_c : ∃ S : Setting, Bc S ∧ ¬ C S :=
   ⟨d2Bare, d2Bare_bc, d2Bare_not_c⟩
@@ -757,9 +792,12 @@ carrier size three (see `cotrans_auto_on_two`). -/
 theorem nimp_f_bc : ∃ S : Setting, F S ∧ ¬ Bc S :=
   ⟨triProtected, triProtected_f, triProtected_not_bc⟩
 
-/-- OPEN cell F → Bl. -/
+theorem imp_f_bl_classical (S : Setting) (h : F S) : Bl S :=
+  ⟨h.1, located_classical S.r⟩
+
+/-- Legacy status name retained for clients of the original matrix. -/
 def open_cell_f_bl : String :=
-  "OPEN: no internal countermodel exists (every decidable relation is located, located_of_decidable); underivability of Located from the candidate laws is metatheoretic; Located is admitted as separate data"
+  "imp_f_bl_classical proves the implication with classical choice; the choice-free implication requires a separate proof"
 
 theorem imp_f_c : ∀ S : Setting, F S → C S := fun _ h =>
   ⟨h.1.1, h.2.2⟩
@@ -828,7 +866,8 @@ theorem bool_class (r : Bool → Bool → Prop)
 /-- The 72 ordered cells with status tags, literal, for mechanical
 cross-checking against the theorem names in this file:
 "IMPLIES" ↔ `imp_<src>_<tgt>`, "COUNTERMODEL" ↔ `nimp_<src>_<tgt>`,
-"OPEN_LOCATED" ↔ `open_cell_<src>_bl`. -/
+"OPEN_LOCATED" marks the four choice-free obligations. The classical
+view resolves each by `imp_<src>_bl_classical`. -/
 def matrixCells : List (String × String × String) := [
   ("W", "A", "COUNTERMODEL"),
   ("W", "Bs", "COUNTERMODEL"),
@@ -903,6 +942,17 @@ def matrixCells : List (String × String × String) := [
   ("F", "D", "IMPLIES"),
   ("F", "E", "COUNTERMODEL")
 ]
+
+/-- Same cells and countermodels, with the four classical proof obligations resolved. -/
+def classicalMatrixCells : List (String × String × String) :=
+  matrixCells.map fun (src, tgt, kind) =>
+    (src, tgt, if kind == "OPEN_LOCATED" then "IMPLIES_CLASSICAL" else kind)
+
+theorem classical_matrix_tally :
+    (classicalMatrixCells.filter (fun cell => cell.2.2 == "IMPLIES")).length = 17 ∧
+    (classicalMatrixCells.filter (fun cell => cell.2.2 == "IMPLIES_CLASSICAL")).length = 4 ∧
+    (classicalMatrixCells.filter (fun cell => cell.2.2 == "COUNTERMODEL")).length = 51 := by
+  decide
 
 theorem matrixCells_length : matrixCells.length = 72 := rfl
 

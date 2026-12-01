@@ -67,8 +67,8 @@ theorem meta_diff_without_assertion :
 
 /-- A3 stated as non-factorization: the selection of `a` and `b` factors
 through the one-point carrier exactly when they are metatheoretically
-equal.  Non-factorization is therefore *definitionally* metatheoretic
-inequality once function composition is admitted. -/
+equal.  Negating this equivalence identifies failure to factor with
+inequality of the two endpoints in the host. -/
 theorem factors_through_point_iff {α : Type} (a b : α) :
     (∃ p : Unit → α, p () = a ∧ p () = b) ↔ a = b := by
   constructor
@@ -306,12 +306,12 @@ theorem D2_S2_collapse_equiv {β : Type} (c : Bool → β) :
     | inl h => exact ⟨u, v, h, hc⟩
     | inr h => exact ⟨v, u, h, hc.symm⟩
 
-/-! ## What an observer adds: the orientation gap -/
+/-! ## Classifiers under the endpoint swap -/
 
-/-- On the symmetric two-element difference, every classifier that is
-equivariant under the swap automorphism is constant: symmetric primitive
-difference admits no definable observer.  The observer's content is
-exactly an orientation-breaking choice. -/
+/-- With trivial action on the Boolean output, invariance under exchanging
+the two inputs forces the classifier to agree at both inputs. For an output
+that also swaps, the identity is equivariant and separates the inputs
+(`OmegaCodex.PrimitiveDifference.nontrivial_output_action`). -/
 theorem symmetric_no_equivariant_classifier :
     ∀ f : Bool → Bool, (∀ x, f (Bool.not x) = f x) → f false = f true := by
   intro f h
@@ -323,8 +323,7 @@ theorem swap_is_S2_automorphism :
     ∀ x y, S2 x y ↔ S2 (Bool.not x) (Bool.not y) := by decide
 
 /-- The oriented two-element difference is rigid: any endomap preserving
-and reflecting the oriented edge is the identity.  In particular the
-orientation itself already plays the observer's role. -/
+and reflecting the oriented edge fixes both endpoints. -/
 theorem oriented_rigid (f : Bool → Bool)
     (hiff : ∀ x y, D2 x y ↔ D2 (f x) (f y)) : ∀ x, f x = x := by
   have h := (hiff false true).mp (by decide)
@@ -334,7 +333,7 @@ theorem oriented_rigid (f : Bool → Bool)
   | true => exact h.2
 
 /-- The oriented structure carries a separating classifier compatible with
-its (trivial) automorphisms: oriented difference is self-observing. -/
+the oriented edge in both directions. The identity supplies the example. -/
 theorem oriented_classifier_exists :
     ∃ f : Bool → Bool,
       (∀ x y, D2 x y ↔ D2 (f x) (f y)) ∧ f false ≠ f true :=
