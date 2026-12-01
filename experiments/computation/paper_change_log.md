@@ -25,3 +25,7 @@ Added chapters 1 and 2 to [paper.md](paper.md). `CMP-G06` records the live manus
 Added chapters 3 and 4 to [paper.md](paper.md). `CMP-G08` binds `CMP-001` through `CMP-006` and records that `OWE-05` stays open. `CMP-G09` binds `CMP-007` through `CMP-012`, keeps halting separate from the reading of an output, and records that this edition does not close P versus NP.
 
 No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None.
+
+## v0.3.1 - 2026-12-01
+
+The `CMP-008` paragraph now names the card's terms in the live text: deterministic partial updates, with disabled actions observable. The criterion and the counterexample are unchanged. The node stays `OPEN`.
