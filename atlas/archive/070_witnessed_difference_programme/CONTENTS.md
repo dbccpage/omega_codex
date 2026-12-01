@@ -139,6 +139,5 @@ Rejection-rule reuse, authority, certified progress, sharp row counts, finite to
 - [Genesis bridge register](docs/04_roadmap_and_gaps/genesis_bridge_register.md) — Terms, scope, and obligations at the Genesis-to-WDP interface.
 - [Lean 4 sources](lean4/README.md) — Formal definitions, theorem modules, and toolchain instructions.
 - [Executable sources](code/) — Python references, Rust adapters, and tests.
-- [Notebooks](jupyter_notebooks/README.md) — Reader walkthroughs and executable examples.
 - [Verification receipts](manifests/) — Stored results from selected runs.
 - [Change log](witnessed_difference_programme_change_log.md) — Edition history and corrections.
