@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "247cb6e0f109537fb66b8e68aa3d4a3a18b3df455358475f42e2f8697a8cb3c2",
+      "bound_sha256": "bc292e9530b2d97159a0a0a35b200dcd0ce275797775c7f12377305960979b75",
       "crate": "tfqm_engine_integration_tests",
       "file": "code/rust/tests/ready_followup.rs",
       "kind": "rust_check",
@@ -11,7 +11,7 @@
     {
       "content_sha256": "f40ef198cc3dcd5812a01c63a84035ad9d446a8dbac4409dcaacf6ce54882b09",
       "kind": "local_disk",
-      "path": "code/rust/finite_probability/entropy_exact.rs",
+      "path": "code/rust/math/finite_probability/entropy_exact.rs",
       "role": "rust_implementation"
     },
     {
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "For each positive probability x put z=(x−1)/(x+1). The first M≥1 terms of 2Σ z^(2j+1)/(2j+1) give s. All omitted terms are nonpositive and their absolute sum is bounded by T=2|z|^(2M+1)/((2M+1)(1−z²)). Hence −Σxs ≤ S ≤ −Σxs+ΣxT. A zero mass contributes zero. Exact power sums give purity Σx², equal to one exactly for a point mass of a normalized nonnegative spectrum.",
   "statement_sha256": "a1938ed996a5fc338c0c1d511b0b46494d897df34aeb0e5ae4a44cb190d78fb0",

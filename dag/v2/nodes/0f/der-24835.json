@@ -36,7 +36,7 @@
     {
       "content_sha256": "348748b8bc1fd7335e39286cee1af618bfa2af3088cb1cb227ec42a34b92d2d7",
       "kind": "local_disk",
-      "path": "code/rust/homotopy_type_theory/pi_type.rs",
+      "path": "code/rust/math/homotopy_type_theory/pi_type.rs",
       "role": "document_reference"
     }
   ],
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "For all 341 ordered families with zero through four fibres of size 0–3, independent Cartesian enumeration agrees with mixed-radix rank and unrank at every index. The empty product has one section and an empty fibre gives zero. The replay uses least-significant coordinate first.",
   "statement_sha256": "1ad312dd31acfe3ea0c71085e04e0b8922c6553cebe5d803c8cbfc4934a5d77a",

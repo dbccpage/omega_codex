@@ -32,13 +32,13 @@ serde_json = { version = "1", features = ["raw_value"] }
 flate2 = "1"
 sha2 = "0.10"
 thiserror = "2"
-linear_algebra = { path = "../../../../linear_algebra" }
+linear_algebra = { path = "../../../../math/linear_algebra" }
 engine_functional = { path = "../../../../functional" }
 engine_number_theory = { path = "../../../../number_theory" }
 engine_wdp = { path = "../../../../wdp_engine" }
 engine_types = { path = "../../../../core/types" }
 engine_contracts = { path = "../../../../core/contracts" }
-engine_homotopy_type_theory = { path = "../../../../homotopy_type_theory" }
+engine_homotopy_type_theory = { path = "../../../../math/homotopy_type_theory" }
 engine_pipelines = { path = "../../../../runtime/pipelines" }
 engine_state = { path = "../../../../runtime/state" }
 engine_quantum_physics = { path = ".." }

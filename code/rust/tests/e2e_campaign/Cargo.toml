@@ -19,11 +19,11 @@ workspace = true
 
 [dependencies]
 engine_kernel = { path = "../../core/kernel" }
-linear_algebra = { path = "../../linear_algebra" }
+linear_algebra = { path = "../../math/linear_algebra" }
 engine_category_theory = { path = "../../category_theory" }
 engine_higher_category_theory = { path = "../../higher_category_theory" }
 engine_holonomy = { path = "../../holonomy" }
-engine_finite_probability = { path = "../../finite_probability" }
+engine_finite_probability = { path = "../../math/finite_probability" }
 algebraic_fields = { path = "../../algebraic_fields" }
 omega_general_relativity = { path = "../../sciences/physics/relativity/general_relativity" }
 lggr_evaluation = { path = "../../lggr/evaluation" }

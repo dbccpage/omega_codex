@@ -6,10 +6,9 @@ protocol/` Consolidation)
 operational enforcement lives in `Cargo.toml`, compiler/Clippy lints, and
 compiled Rust tests (`code/rust/checks/` and `code/rust/governance/`).
 
-Filesystem layout update, 2026-11-27: authored Rust source folders are
-directly visible under code/rust. Cargo manifests declare their library and
-binary entry points explicitly. Physics lives under sciences/physics, and
-general mathematics stays with the mathematical crates.
+Cargo manifests declare their library and binary entry points explicitly.
+Physics lives under [sciences/physics](sciences/physics/). The [math crate index](math/README.md)
+lists the seven packages under `math/` and links to other mathematical providers.
 
 ---
 

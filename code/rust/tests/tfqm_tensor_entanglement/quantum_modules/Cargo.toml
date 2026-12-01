@@ -11,12 +11,12 @@ test = false
 doctest = false
 
 [dependencies]
-engine_finite_probability = { path = "../../../finite_probability" }
+engine_finite_probability = { path = "../../../math/finite_probability" }
 engine_functional = { path = "../../../functional" }
 engine_kernel = { path = "../../../core/kernel" }
-engine_lie_theory = { path = "../../../lie_theory" }
+engine_lie_theory = { path = "../../../math/lie_theory" }
 engine_number_theory = { path = "../../../number_theory" }
-linear_algebra = { path = "../../../linear_algebra" }
+linear_algebra = { path = "../../../math/linear_algebra" }
 num-bigint = "0.4"
 num-complex = { version = "0.4", features = ["serde"] }
 num-rational = "0.4"

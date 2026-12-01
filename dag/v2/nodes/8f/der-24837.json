@@ -30,7 +30,7 @@
     {
       "content_sha256": "93d0c35fd6245e823bdb4029a059466b485bf52dbea0a5c8dcb186f768824478",
       "kind": "local_disk",
-      "path": "code/rust/homology/tfqm/l5a_challenges.rs",
+      "path": "code/rust/math/homology/tfqm/l5a_challenges.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "All 64 graphs on four vertices have dim H^1 = E - V + components, checked against an independent label-merging oracle.",
   "statement_sha256": "f38de40a336abe250820521a72434d00a4a1bf3d3b4ce0654bfefa355e46b4ec",

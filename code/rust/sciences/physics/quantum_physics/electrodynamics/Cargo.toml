@@ -18,10 +18,10 @@ workspace = true
 [dependencies]
 engine_combinatorics = { path = "../../../../combinatorics" }
 engine_kernel = { path = "../../../../core/kernel" }
-engine_lie_theory = { path = "../../../../lie_theory" }
+engine_lie_theory = { path = "../../../../math/lie_theory" }
 engine_number_theory = { path = "../../../../number_theory" }
 engine_quantum_physics = { path = ".." }
-linear_algebra = { path = "../../../../linear_algebra" }
+linear_algebra = { path = "../../../../math/linear_algebra" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-integer = "0.1"
 num-rational = { version = "0.4", features = ["serde"] }

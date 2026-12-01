@@ -8,12 +8,12 @@ description = "Exact finite groups, Lie groups and Lie algebras over number fiel
 license = "PolyForm-Noncommercial-1.0.0"
 
 [dependencies]
-algebraic_fields = { path = "../algebraic_fields" }
-engine_category_theory = { path = "../category_theory" }
+algebraic_fields = { path = "../../algebraic_fields" }
+engine_category_theory = { path = "../../category_theory" }
 # Exact scalars (rationals, cyclotomic and quadratic fields, GF(2)) are owned by number theory;
 # exact matrices and elimination are owned by linear algebra. This crate builds group and
 # Lie-algebra structure on top of them and carries no private copy of either.
-engine_number_theory = { path = "../number_theory" }
+engine_number_theory = { path = "../../number_theory" }
 linear_algebra = { path = "../linear_algebra" }
 num-rational = "0.4"
 num-bigint = "0.4"

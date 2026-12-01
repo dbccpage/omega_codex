@@ -4,12 +4,12 @@ use serde_json::Value;
 use std::collections::{BTreeMap, BTreeSet};
 
 #[allow(dead_code)]
-#[path = "../../../finite_probability/pfp_chain_retraction.rs"]
+#[path = "../../../math/finite_probability/pfp_chain_retraction.rs"]
 mod retraction;
 
 fn inputs() -> Value {
     serde_json::from_str(include_str!(
-        "../../../../dag/derivations/integration/grade_two_agent_5/finite_inputs.json"
+        "../../../../../dag/derivations/integration/grade_two_agent_5/finite_inputs.json"
     ))
     .unwrap()
 }

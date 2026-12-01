@@ -12,18 +12,18 @@ autotests = false
 engine_contracts = { path = "../../core/contracts" }
 engine_functional = { path = "../../functional" }
 engine_fusion_categories = { path = "../../fusion_categories" }
-engine_homology = { path = "../../homology" }
+engine_homology = { path = "../../math/homology" }
 engine_kernel = { path = "../../core/kernel" }
 engine_majorana = { path = "../../sciences/physics/quantum_physics/majorana" }
 engine_number_theory = { path = "../../number_theory" }
 engine_policy = { path = "../../core/policy" }
-engine_sheaf_theory = { path = "../../sheaf_theory" }
-linear_algebra = { path = "../../linear_algebra" }
+engine_sheaf_theory = { path = "../../math/sheaf_theory" }
+linear_algebra = { path = "../../math/linear_algebra" }
 num-bigint = "0.4"
 num-integer = "0.1"
 num-rational = "0.4"
 num-traits = "0.2"
-omega_finite_probability = { package = "engine_finite_probability", path = "../../finite_probability" }
+omega_finite_probability = { package = "engine_finite_probability", path = "../../math/finite_probability" }
 omega_general_relativity = { path = "../../sciences/physics/relativity/general_relativity" }
 omega_qed = { path = "../../sciences/physics/quantum_physics/electrodynamics" }
 omega_quantum_physics = { package = "engine_quantum_physics", path = "../../sciences/physics/quantum_physics" }

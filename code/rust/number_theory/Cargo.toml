@@ -16,7 +16,7 @@ doctest = false
 # The scalar tower (`Semiring`/`Ring`/`Field`/`ExactRing`) is owned by linear algebra;
 # every exact scalar here implements it so `BasicMatrix<T>` and the generic exact
 # algorithms apply to it.
-linear_algebra = { path = "../linear_algebra" }
+linear_algebra = { path = "../math/linear_algebra" }
 # Tier 0: the exact rational `Interval` used for isolating intervals and enclosures.
 engine_kernel = { path = "../core/kernel" }
 engine_combinatorics = { path = "../combinatorics" }

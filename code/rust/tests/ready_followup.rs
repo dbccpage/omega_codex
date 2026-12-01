@@ -50,20 +50,20 @@ fn cabello_vertex_census() {
 #[path = "../core/measurement/affine_calibration.rs"]
 mod calibration;
 #[allow(dead_code)]
-#[path = "../finite_probability/entropy_exact.rs"]
+#[path = "../math/finite_probability/entropy_exact.rs"]
 mod entropy;
 #[allow(dead_code)]
-#[path = "../finite_probability/pfp_realification_j.rs"]
+#[path = "../math/finite_probability/pfp_realification_j.rs"]
 mod realification;
 #[allow(dead_code)]
-#[path = "../finite_probability/bell_separator_extension.rs"]
+#[path = "../math/finite_probability/bell_separator_extension.rs"]
 mod separator;
 pub use omega_finite_probability::{error, joint_table, simplex, stochastic_map};
 #[allow(dead_code)]
-#[path = "../finite_probability/log_form.rs"]
+#[path = "../math/finite_probability/log_form.rs"]
 mod logs;
 #[allow(dead_code)]
-#[path = "../finite_probability/test_support.rs"]
+#[path = "../math/finite_probability/test_support.rs"]
 mod test_support;
 
 #[test]

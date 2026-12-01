@@ -12,11 +12,11 @@ tfqm-errors = ["dep:tfqm_linear_algebra"]
 
 [dependencies]
 tfqm_linear_algebra = { package = "algebraic_fields", path = "../../../../algebraic_fields", optional = true }
-engine_homology = { path = "../../../../homology" }
+engine_homology = { path = "../../../../math/homology" }
 engine_holonomy = { path = "../../../../holonomy" }
 engine_number_theory = { path = "../../../../number_theory" }
-linear_algebra = { path = "../../../../linear_algebra" }
-engine_lie_theory = { path = "../../../../lie_theory" }
+linear_algebra = { path = "../../../../math/linear_algebra" }
+engine_lie_theory = { path = "../../../../math/lie_theory" }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 num-bigint = "0.4"

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "247cb6e0f109537fb66b8e68aa3d4a3a18b3df455358475f42e2f8697a8cb3c2",
+      "bound_sha256": "bc292e9530b2d97159a0a0a35b200dcd0ce275797775c7f12377305960979b75",
       "crate": "tfqm_engine_integration_tests",
       "file": "code/rust/tests/ready_followup.rs",
       "kind": "rust_check",
@@ -11,7 +11,7 @@
     {
       "content_sha256": "99ec66d935d6884211a08b118033f136e4df530985b66890ac7d07dc5322adba",
       "kind": "local_disk",
-      "path": "code/rust/sheaf_theory/empirical_presheaf/lp.rs",
+      "path": "code/rust/math/sheaf_theory/empirical_presheaf/lp.rs",
       "role": "rust_implementation"
     },
     {
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Take c ≥ 0 with Σcᵢ=1, generators gᵢ, target e and residual r=e−Gc. If ‖y‖∞≤1 and y·gᵢ+z≤0 for all i, weighting by any simplex vector c′ gives y·e+z ≤ y·(e−Gc′) ≤ ‖e−Gc′‖₁. Equality at c certifies the minimum. The Rust test verifies a positive-defect receipt and rejects a changed dual offset.",
   "statement_sha256": "32897b244aae98a4b92e97b50d60bd790da45df7f93f2d204b87fd830d8862d6",

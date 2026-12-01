@@ -13,7 +13,7 @@ name = "omega_codex_kernels"
 path = "../../lib.rs"
 
 [dependencies]
-engine_finite_probability = { path = "../../finite_probability" }
+engine_finite_probability = { path = "../../math/finite_probability" }
 engine_number_theory = { path = "../../number_theory" }
 num-bigint = { workspace = true }
 num-rational = { workspace = true }

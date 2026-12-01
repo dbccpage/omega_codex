@@ -26,9 +26,9 @@ doctest = false
 [dependencies]
 engine_functional = { path = "../../functional" }
 constants = { path = "../../core/constants" }
-linear_algebra = { path = "../../linear_algebra" }
+linear_algebra = { path = "../../math/linear_algebra" }
 engine_types = { path = "../../core/types", features = ["linalg"] }
-engine_homology = { path = "../../homology" }
+engine_homology = { path = "../../math/homology" }
 engine_wdp = { path = "../../wdp_engine" }
 engine_policy = { path = "../../core/policy" }
 engine_quantum_physics = { path = "../../sciences/physics/quantum_physics" }

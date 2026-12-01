@@ -292,3 +292,70 @@ def test_receipt_replacement_requires_old_bytes_and_clean_complete_execution(tmp
     (tmp_path / "previous.json").write_bytes(b"historical drift\n")
     with pytest.raises(ValueError, match="Historical receipt bytes differ"):
         validate(candidate)
+
+
+@pytest.mark.parametrize(("change", "error"), [
+    ("none", None),
+    ("predecessor", "Raw source predecessor differs"),
+    ("successor", "Raw source successor differs"),
+    ("file_bytes", "Evidence binding differs"),
+    ("promote", "review status differs"),
+    ("receipt", "identity or review status differs"),
+    ("target", "identity or review status differs"),
+    ("duplicate", "Duplicate raw source binding"),
+    ("extra_slot", "missing historical entries"),
+    ("missing_record", "Missing unique receipt replacement"),
+])
+def test_raw_source_binding_transition(tmp_path, change, error):
+    import hashlib
+
+    from dag.v2.tools import repair_evidence_paths as repair
+
+    file = "wrapper.rs"
+    wrapper = tmp_path / file
+    wrapper.write_bytes(b"// moved module path\n")
+    old = hashlib.sha256(b"// original module path\n").hexdigest()
+    new = hashlib.sha256(wrapper.read_bytes()).hexdigest()
+    slot = {"node_id": "DER-T", "artifact_index": 0}
+    artifact = {"kind": "rust_check", "role": "rust_check", "file": file,
+                "crate": "integration_tests", "target": "test:wrapper", "bound_sha256": new}
+    node = {"id": "DER-T", "gate_status": "LEGACY_UNATTESTED", "statement": "",
+            "statement_sha256": hashlib.sha256(b"").hexdigest(), "artifacts": [artifact]}
+    entry = {**slot, "kind": "rust_check", "current_path": file, "hash_path": file,
+             "hash_field": "bound_sha256", "current_sha256": old,
+             "review_status": "SOURCE_CHANGED_RE_REVIEW_REQUIRED"}
+    source = {"file": file, "crate": artifact["crate"], "target": artifact["target"],
+              "previous_sha256": old, "current_sha256": new, "bindings": [slot]}
+    if change == "predecessor":
+        source["previous_sha256"] = "0" * 64
+    elif change == "successor":
+        source["current_sha256"] = "0" * 64
+    elif change == "file_bytes":
+        wrapper.write_bytes(b"unrecorded change")
+    elif change == "promote":
+        node["gate_status"] = "APPROVED"
+    elif change == "receipt":
+        artifact["receipt_path"] = file
+    elif change == "target":
+        artifact["target"] = "test:other"
+    elif change == "duplicate":
+        source["bindings"].append(slot.copy())
+    elif change == "extra_slot":
+        source["bindings"].append({"node_id": "DER-OTHER", "artifact_index": 0})
+
+    node_path = tmp_path / "dag/v2/nodes/01/der-t.json"
+    node_path.parent.mkdir(parents=True)
+    repair.write(node_path, node)
+    (tmp_path / repair.RECORD).parent.mkdir()
+    repair.write(tmp_path / repair.RECORD, {"entries": [entry]})
+    if change != "missing_record":
+        repair.write(tmp_path / repair.SOURCE_UPDATES, {
+            "schema_version": "omega_codex.raw_source_binding_updates/1",
+            "authority_effect": "None", "preserved_gate_status": "LEGACY_UNATTESTED",
+            "sources": [source],
+        })
+    if error:
+        with pytest.raises(ValueError, match=error):
+            repair.check(tmp_path)
+    else:
+        assert repair.check(tmp_path)["entries"] == [entry]

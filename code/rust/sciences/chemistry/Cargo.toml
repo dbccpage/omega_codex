@@ -10,7 +10,7 @@ license = "PolyForm-Noncommercial-1.0.0"
 engine_combinatorics = { path = "../../combinatorics" }
 engine_number_theory = { path = "../../number_theory" }
 nalgebra = "0.33"
-engine_homology = { path = "../../homology" }
+engine_homology = { path = "../../math/homology" }
 
 [[test]]
 name = "scaffold_not_certified"

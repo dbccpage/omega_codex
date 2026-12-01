@@ -13,7 +13,7 @@ doctest = false
 
 [dependencies]
 engine_number_theory = { path = "../number_theory" }
-linear_algebra = { path = "../linear_algebra" }
+linear_algebra = { path = "../math/linear_algebra" }
 # Core mathematical structures
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
 num-complex = "0.4"
