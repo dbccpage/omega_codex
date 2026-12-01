@@ -32,7 +32,7 @@
   "claim_role": "verification",
   "code": "INTAKE-RESULT-6151",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -47,7 +47,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "On the supplied rational-polynomial fixtures the source computes a Sturm sequence, filters zero signs at endpoints, verifies squarefreeness and endpoint values, and checks a variation drop of one. The positive, negative and mutation verdicts replay.",
   "statement_sha256": "c3006a9dffe988ccb047e18a628a4f27c2b71c8c6c52cc106e913a8c0946df89",

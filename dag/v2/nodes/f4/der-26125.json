@@ -45,7 +45,7 @@
   "claim_role": "verification",
   "code": "INTAKE-RESULT-6125",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Chain verification uses the pinned root, issuer certify and leaf release rights, certificate signatures and the final digest/target signature. A missing final mark or different root refuses.",
   "statement_sha256": "1eadb4fe2020cda3e0299d9191f9a4d9348d1840a2f6a79e84c2c4be65b1d51a",

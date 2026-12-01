@@ -46,7 +46,7 @@
   "claim_role": "characterization",
   "code": "INTAKE-RESULT-6115",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "A uniquely named, correctly shaped call must run a pinned tool and supply the canonical digest of the rerun result. A wrong result digest refuses.",
   "statement_sha256": "d1ea2486cb40398ea6a8352db8db96ae338b9b0733ae388a5eeeaea198a140b7",

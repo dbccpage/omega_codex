@@ -45,7 +45,7 @@
   "claim_role": "characterization",
   "code": "INTAKE-RESULT-6099",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Given validated controller and orbit replays, surviving repair IDs take priority. A child proposal requires accepted independent replay and complete same-level search. The other branches produce the three source refusal codes.",
   "statement_sha256": "39ab4f494e88720bb4486bb886e2e94deba888481c5a071d681328b2dedecddc",
