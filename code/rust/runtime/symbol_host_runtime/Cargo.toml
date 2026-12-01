@@ -15,14 +15,14 @@ path = "lib.rs"
 doctest = false
 
 [dependencies]
-linear_algebra = { path = "../../linear_algebra" }
+linear_algebra = { path = "../../math/linear_algebra" }
 engine_kernel = { path = "../../core/kernel" }
-engine_operad_theory = { path = "../../operad_theory" }
+engine_operad_theory = { path = "../../math/operad_theory" }
 engine_prompt_evolution = { package = "omega_prompt_civilization", path = "../../protocol/prompt_civilization" }
 engine_wdp = { path = "../../wdp_engine" }
 engine_functional = { path = "../../functional" }
 engine_quantum_physics = { path = "../../sciences/physics/quantum_physics" }
-engine_homology = { path = "../../homology" }
+engine_homology = { path = "../../math/homology" }
 engine_holonomy = { path = "../../holonomy" }
 engine_runtime = { path = "../runtime" }
 num-bigint = "0.4"

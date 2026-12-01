@@ -42,7 +42,7 @@
     {
       "content_sha256": "635860b0bec82ccf4ede3e39111f6b54c5e6b585a4333ee0a9b8c4c46aeefb71",
       "kind": "local_disk",
-      "path": "code/rust/finite_probability/pfp_old_image_injective.rs",
+      "path": "code/rust/math/finite_probability/pfp_old_image_injective.rs",
       "role": "document_reference"
     }
   ],
@@ -65,7 +65,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The recovery law forces the lift to be injective. For labelled sets of sizes a and b the number of pairs is falling(b,a)·(a+1)^(b−a), using truncated natural subtraction and falling(b,a)=0 when a>b.",
   "statement_sha256": "33442b0fe3b59c6aad3816a8c567bbc41e551e3efddc4644cdf83496f8e7c532",

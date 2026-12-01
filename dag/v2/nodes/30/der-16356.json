@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "247cb6e0f109537fb66b8e68aa3d4a3a18b3df455358475f42e2f8697a8cb3c2",
+      "bound_sha256": "bc292e9530b2d97159a0a0a35b200dcd0ce275797775c7f12377305960979b75",
       "crate": "tfqm_engine_integration_tests",
       "file": "code/rust/tests/ready_followup.rs",
       "kind": "rust_check",
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The written all-n derivation and finite Rust control have different scopes. For n ≥ 2, cover the schedule complex and the allowed task-permutohedron faces by the subcomplexes indexed by admissible partial orders. Their intersections exist precisely for acyclic unions and the source contracts each such intersection. The finite nerve theorem therefore identifies their homotopy types. At capacity n − 1 only the one-block ordered partition is forbidden. The allowed faces form the boundary of an (n − 1)-dimensional convex polytope, hence K(n,n − 1) ≃ S^(n − 2). The Rust control checks all block-size compositions for n = 2 through 12. The all-n proof uses the cited cover lemmas.",
   "statement_sha256": "f7ed69ae15d054b179ac239ac26553d6b151977bfa35a2f35cbdf57cc4115b16",

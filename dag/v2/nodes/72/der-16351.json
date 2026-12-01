@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "247cb6e0f109537fb66b8e68aa3d4a3a18b3df455358475f42e2f8697a8cb3c2",
+      "bound_sha256": "bc292e9530b2d97159a0a0a35b200dcd0ce275797775c7f12377305960979b75",
       "crate": "tfqm_engine_integration_tests",
       "file": "code/rust/tests/ready_followup.rs",
       "kind": "rust_check",
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Conjugation by an adjacent braid sends its two Clifford generators to a signed transposition and fixes every other generator. Multiplication composes these signed permutations. The two three-letter words act identically on the three affected generators, and generators with disjoint supports commute. The exact checker compares every generator and inverse with Fock conjugation on 1–3 sites and checks the braid relations on 3–10 modes.",
   "statement_sha256": "f0f845b97d4ab4a277e81d9130cdda9608c182f774b5827983270eaf5e342bbe",

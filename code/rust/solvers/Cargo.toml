@@ -18,14 +18,14 @@ engine_category_theory = { path = "../category_theory" }
 engine_policy = { path = "../core/policy" }
 
 engine_types = { path = "../core/types" }
-linear_algebra = { path = "../linear_algebra" }
-engine_homology = { path = "../homology" }
+linear_algebra = { path = "../math/linear_algebra" }
+engine_homology = { path = "../math/homology" }
 engine_functional = { path = "../functional" }
 engine_kernel = { path = "../core/kernel" }
 engine_combinatorics = { path = "../combinatorics" }
 engine_holonomy = { path = "../holonomy" }
 engine_number_theory = { path = "../number_theory" }
-engine_homotopy_type_theory = { path = "../homotopy_type_theory" }
+engine_homotopy_type_theory = { path = "../math/homotopy_type_theory" }
 # hodge_global_evaluator implements lggr_evaluation::v2::GlobalEvaluatorReplay in the lib
 # target. lggr_evaluation must never depend on engine_solvers (that WOULD cycle).
 lggr_evaluation = { path = "../lggr/evaluation" }

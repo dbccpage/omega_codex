@@ -30,7 +30,7 @@
     {
       "content_sha256": "e945cc1b3da1883f7281611ce4785560eb199c0c710328dfe5762389a9106faa",
       "kind": "local_disk",
-      "path": "code/rust/linear_algebra/semiring_matrix.rs",
+      "path": "code/rust/math/linear_algebra/semiring_matrix.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Boolean 2x2 swap matrix has no Boolean square root.",
   "statement_sha256": "914eb3c4afa4d84dd8ba388ce71905fb59d12d329c9c7f1f89c25f8c8f4146ca",

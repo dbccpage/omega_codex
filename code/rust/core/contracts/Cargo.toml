@@ -44,7 +44,7 @@ sha2 = "0.10"
 thiserror = "2"
 
 [dev-dependencies]
-linear_algebra = { path = "../../linear_algebra" }
+linear_algebra = { path = "../../math/linear_algebra" }
 engine_policy = { path = "../policy" }
 engine_kernel = { path = "../kernel" }
 engine_functional = { path = "../../functional" }

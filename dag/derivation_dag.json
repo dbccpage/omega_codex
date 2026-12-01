@@ -142914,7 +142914,7 @@
           "code/rust/tests/ready_intake.rs"
         ],
         "rust_modules": [
-          "code/rust/linear_algebra/gauge_pair_transport.rs"
+          "code/rust/math/linear_algebra/gauge_pair_transport.rs"
         ]
       }
     },
@@ -143386,7 +143386,7 @@
           "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/finite_probability/bell_separator_extension.rs"
+          "code/rust/math/finite_probability/bell_separator_extension.rs"
         ]
       }
     },
@@ -143414,7 +143414,7 @@
           "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/sheaf_theory/empirical_presheaf/lp.rs"
+          "code/rust/math/sheaf_theory/empirical_presheaf/lp.rs"
         ]
       }
     },
@@ -143442,7 +143442,7 @@
           "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/sheaf_theory/empirical_presheaf/model.rs"
+          "code/rust/math/sheaf_theory/empirical_presheaf/model.rs"
         ]
       }
     },
@@ -143470,7 +143470,7 @@
           "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/sheaf_theory/empirical_presheaf/model.rs"
+          "code/rust/math/sheaf_theory/empirical_presheaf/model.rs"
         ]
       }
     },
@@ -143498,7 +143498,7 @@
           "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/sheaf_theory/empirical_presheaf/parity.rs"
+          "code/rust/math/sheaf_theory/empirical_presheaf/parity.rs"
         ]
       }
     },
@@ -143526,7 +143526,7 @@
           "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/sheaf_theory/empirical_presheaf/model.rs"
+          "code/rust/math/sheaf_theory/empirical_presheaf/model.rs"
         ]
       }
     },
@@ -143617,7 +143617,7 @@
           "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/finite_probability/cabello_certificates.rs"
+          "code/rust/math/finite_probability/cabello_certificates.rs"
         ]
       }
     },
@@ -143645,7 +143645,7 @@
           "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/finite_probability/entropy_exact.rs"
+          "code/rust/math/finite_probability/entropy_exact.rs"
         ]
       }
     },
@@ -143673,7 +143673,7 @@
           "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/finite_probability/log_form.rs"
+          "code/rust/math/finite_probability/log_form.rs"
         ]
       }
     },
@@ -143701,7 +143701,7 @@
           "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/finite_probability/pfp_realification_j.rs"
+          "code/rust/math/finite_probability/pfp_realification_j.rs"
         ]
       }
     },
@@ -143729,7 +143729,7 @@
           "code/rust/tests/ready_followup.rs"
         ],
         "rust_modules": [
-          "code/rust/finite_probability/signed_representation.rs"
+          "code/rust/math/finite_probability/signed_representation.rs"
         ]
       }
     },
@@ -163671,7 +163671,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
-          "code/rust/finite_probability/pfp_old_image_injective.rs"
+          "code/rust/math/finite_probability/pfp_old_image_injective.rs"
         ]
       }
     },
@@ -163820,7 +163820,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_09_qm_homology_linalg.md",
-          "code/rust/homology/tfqm/l5a_challenges.rs"
+          "code/rust/math/homology/tfqm/l5a_challenges.rs"
         ]
       }
     },
@@ -164881,7 +164881,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_04.md",
-          "code/rust/homology/maurer_cartan.rs"
+          "code/rust/math/homology/maurer_cartan.rs"
         ]
       }
     },
@@ -164941,7 +164941,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_09.md",
-          "code/rust/linear_algebra/semiring_matrix.rs"
+          "code/rust/math/linear_algebra/semiring_matrix.rs"
         ]
       }
     },
@@ -165094,7 +165094,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_09_qm_homology_linalg.md",
-          "code/rust/homology/tfqm/l5a_challenges.rs"
+          "code/rust/math/homology/tfqm/l5a_challenges.rs"
         ]
       }
     },
@@ -165793,7 +165793,7 @@
         "doc_refs": [
           "dag/derivations/integration/grade_two_agent_5/README.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_03.md",
-          "code/rust/homology/integral_chain_equivalence.rs"
+          "code/rust/math/homology/integral_chain_equivalence.rs"
         ]
       }
     },
@@ -165826,7 +165826,7 @@
         "doc_refs": [
           "dag/derivations/integration/grade_two_agent_5/README.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
-          "code/rust/finite_probability/pfp_chain_retraction.rs"
+          "code/rust/math/finite_probability/pfp_chain_retraction.rs"
         ]
       }
     },
@@ -166635,7 +166635,7 @@
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
-          "code/rust/finite_probability/entropy_exact.rs",
+          "code/rust/math/finite_probability/entropy_exact.rs",
           "lean4/Reasoning/GradeTwo/RationalEntropy.lean",
           "dag/derivations/integration/grade2_agent4/RationalEntropy.json"
         ]
@@ -171438,7 +171438,7 @@
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
           "code/rust/sciences/physics/quantum_physics/mub/examples/grade_one_remaining.rs",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md",
-          "code/rust/homotopy_type_theory/pi_type.rs"
+          "code/rust/math/homotopy_type_theory/pi_type.rs"
         ]
       }
     },
@@ -171468,7 +171468,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
-          "code/rust/finite_probability/pfp_demand_accounting.rs"
+          "code/rust/math/finite_probability/pfp_demand_accounting.rs"
         ]
       }
     },
@@ -171498,7 +171498,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
-          "code/rust/finite_probability/pfp_refine_separates.rs"
+          "code/rust/math/finite_probability/pfp_refine_separates.rs"
         ]
       }
     },

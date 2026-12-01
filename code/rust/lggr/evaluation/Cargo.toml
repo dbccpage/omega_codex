@@ -15,7 +15,7 @@ default = []
 blake3 = "1.8"
 engine_policy = { path = "../../core/policy" }
 engine_holonomy = { path = "../../holonomy" }
-engine_homology = { path = "../../homology" }
+engine_homology = { path = "../../math/homology" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
@@ -26,7 +26,7 @@ thiserror = "2"
 engine_types = { path = "../../core/types" }
 engine_functional = { path = "../../functional" }
 engine_replay = { path = "../../core/replay" }
-linear_algebra = { path = "../../linear_algebra" }
+linear_algebra = { path = "../../math/linear_algebra" }
 engine_kernel = { path = "../../core/kernel" }
 
 # Contract governance hook (build.rs); see governance/README.md.

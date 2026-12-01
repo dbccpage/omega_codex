@@ -21,6 +21,7 @@ from dag.v2.tools.migrate_v1_to_v2 import resolve_rust_crate_target
 
 ROOT = Path(__file__).resolve().parents[3]
 RECORD = "dag/v2/receipts/evidence_path_repair.json"
+SOURCE_UPDATES = "dag/v2/receipts/raw_source_binding_updates.json"
 JOURNAL_DIRECTORY = ".dag-repair-local/evidence-path-repair"
 JOURNAL_SCHEMA = "omega_codex.evidence_path_repair_pending/1"
 MAX_FILE_BYTES = 32 * 1024 * 1024
@@ -562,10 +563,56 @@ def _receipt_updates(root: Path) -> list[dict]:
     return updates
 
 
+def _raw_source_updates(root: Path) -> dict:
+    """Index declared legacy Rust source transitions by historical artifact slot."""
+    path = _inside(root.resolve(), SOURCE_UPDATES)
+    if not path.exists():
+        return {}
+    record = load(path)
+    if (record.get("schema_version") != "omega_codex.raw_source_binding_updates/1"
+            or record.get("authority_effect") != "None"
+            or record.get("preserved_gate_status") != "LEGACY_UNATTESTED"
+            or not isinstance(record.get("sources"), list)):
+        raise ValueError("Invalid raw source binding record")
+    updates = {}
+    for source in record["sources"]:
+        file = _inside(root.resolve(), source["file"])
+        if (file.suffix != ".rs" or not isinstance(source.get("bindings"), list)
+                or not source["bindings"]
+                or not all(isinstance(source.get(k), str) and source[k] for k in ("crate", "target"))):
+            raise ValueError(f"Invalid raw source binding: {file}")
+        for binding in source["bindings"]:
+            node_id, index = binding["node_id"], binding["artifact_index"]
+            if not isinstance(node_id, str) or type(index) is not int or index < 0:
+                raise ValueError(f"Invalid raw source artifact slot: {binding}")
+            if (node_id, index) in updates:
+                raise ValueError(f"Duplicate raw source binding: {node_id}[{index}]")
+            updates[node_id, index] = source
+    return updates
+
+
+def _verify_raw_source_update(root: Path, node: dict, artifact: dict, entry: dict, source: dict) -> None:
+    """A raw source successor carries no execution or review authority."""
+    identity = f"{node['id']}[{entry['artifact_index']}]"
+    if (node["gate_status"] != "LEGACY_UNATTESTED" or entry["kind"] != "rust_check"
+            or entry["hash_field"] != "bound_sha256" or artifact.get("kind") != "rust_check"
+            or artifact.get("role") != "rust_check" or "receipt_path" in artifact
+            or entry["hash_path"] != entry["current_path"] or entry["current_path"] != source["file"]
+            or any(artifact.get(key) != source[key] for key in ("file", "crate", "target"))):
+        raise ValueError(f"Raw source identity or review status differs for {identity}")
+    if source["previous_sha256"] != entry["current_sha256"]:
+        raise ValueError(f"Raw source predecessor differs for {identity}")
+    current = source["current_sha256"]
+    if (current == source["previous_sha256"] or current != artifact["bound_sha256"]
+            or current != _physical_digest(_inside(root.resolve(), source["file"]))):
+        raise ValueError(f"Raw source successor differs for {identity}")
+
+
 def check(root: Path) -> dict:
     digest.cache_clear()
     record = load(root / RECORD)
     updates = _receipt_updates(root)
+    raw_sources = _raw_source_updates(root)
     nodes = {node["id"]: node for path in (root / "dag/v2/nodes").glob("*/*.json") for node in [load(path)]}
     for node in nodes.values():
         expected = hashlib.sha256(node["statement"].encode("utf-8")).hexdigest()
@@ -585,10 +632,15 @@ def check(root: Path) -> dict:
             continue
         node = nodes[entry["node_id"]]
         artifact = node["artifacts"][entry["artifact_index"]]
-        if artifact[entry["hash_field"]] != entry["current_sha256"]:
+        source = raw_sources.pop((node["id"], entry["artifact_index"]), None)
+        if source is not None:
+            _verify_raw_source_update(root, node, artifact, entry, source)
+        elif artifact[entry["hash_field"]] != entry["current_sha256"]:
             verify_receipt_update(root, node, artifact, entry, updates)
         if entry["review_status"] == "SOURCE_CHANGED_RE_REVIEW_REQUIRED" and node["gate_status"] == "APPROVED":
             raise ValueError(f"Changed evidence needs re-review for {entry['node_id']}")
+    if raw_sources:
+        raise ValueError(f"Raw source bindings missing historical entries: {sorted(raw_sources)}")
     return record
 
 

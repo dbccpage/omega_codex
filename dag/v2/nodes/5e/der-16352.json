@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "247cb6e0f109537fb66b8e68aa3d4a3a18b3df455358475f42e2f8697a8cb3c2",
+      "bound_sha256": "bc292e9530b2d97159a0a0a35b200dcd0ce275797775c7f12377305960979b75",
       "crate": "tfqm_engine_integration_tests",
       "file": "code/rust/tests/ready_followup.rs",
       "kind": "rust_check",
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "For cellular coboundaries over GF(2), start with independent columns spanning im(d₀) and extend them by independent vectors from ker(d₁). The added vectors descend to a basis of H¹. Eliminating a closed cochain in that combined basis gives unique quotient coordinates. Adding a coboundary changes only the first coordinates. The checks cover closed representatives, additivity, an open cochain and exhaustive small cosets.",
   "statement_sha256": "2a3ace3fa214aaf971afc119bcfd525faaa2d56a087c1457712ea261a1f60a75",

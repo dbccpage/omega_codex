@@ -38,7 +38,7 @@
     {
       "content_sha256": "29d3dcd3203c487ad6a7629ab87e0c6fafa23d1d65a14d0f44d81ad435be63c7",
       "kind": "local_disk",
-      "path": "code/rust/homology/maurer_cartan.rs",
+      "path": "code/rust/math/homology/maurer_cartan.rs",
       "role": "document_reference"
     }
   ],
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Exact structure-constant bracket admitted only after antisymmetry and Jacobi are verified in BigRational (so(3) accepted, non-Jacobi tables refused).",
   "statement_sha256": "7b44780acf48fa235ea27b5164aa5625ede191f81c073106c61113f045bf0da5",

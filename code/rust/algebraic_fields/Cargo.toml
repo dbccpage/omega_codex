@@ -11,7 +11,7 @@ path = "lib.rs"
 [dependencies]
 blake3 = "1.5"
 engine_number_theory = { path = "../number_theory" }
-linear_algebra = { path = "../linear_algebra" }
+linear_algebra = { path = "../math/linear_algebra" }
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-integer = "0.1"

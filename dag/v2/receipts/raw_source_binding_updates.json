@@ -1,0 +1,117 @@
+{
+  "schema_version": "omega_codex.raw_source_binding_updates/1",
+  "authority_effect": "None",
+  "preserved_gate_status": "LEGACY_UNATTESTED",
+  "sources": [
+    {
+      "file": "code/rust/checks/checks_g04/tests/grade_two_agent_5.rs",
+      "crate": "checks_g04",
+      "target": "test:grade_two_agent_5",
+      "previous_sha256": "8c3474dba4d96738b9f662aff49ab691be45ffc324ba8afa367ab14c1d46c8fa",
+      "current_sha256": "79278cdd851ff820968783b797849b915083d9ce178cf078c69f485668753993",
+      "bindings": [
+        {
+          "node_id": "DER-24844",
+          "artifact_index": 1
+        },
+        {
+          "node_id": "DER-24881",
+          "artifact_index": 1
+        },
+        {
+          "node_id": "DER-24886",
+          "artifact_index": 1
+        },
+        {
+          "node_id": "DER-26136",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-26366",
+          "artifact_index": 1
+        }
+      ]
+    },
+    {
+      "file": "code/rust/tests/ready_followup.rs",
+      "crate": "tfqm_engine_integration_tests",
+      "target": "test:ready_followup",
+      "previous_sha256": "247cb6e0f109537fb66b8e68aa3d4a3a18b3df455358475f42e2f8697a8cb3c2",
+      "current_sha256": "bc292e9530b2d97159a0a0a35b200dcd0ce275797775c7f12377305960979b75",
+      "bindings": [
+        {
+          "node_id": "DER-16351",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16352",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16353",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16354",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16356",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16357",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16362",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16363",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16364",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16365",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16366",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16367",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16370",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16371",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16372",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16373",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16374",
+          "artifact_index": 0
+        },
+        {
+          "node_id": "DER-16375",
+          "artifact_index": 0
+        }
+      ]
+    }
+  ]
+}

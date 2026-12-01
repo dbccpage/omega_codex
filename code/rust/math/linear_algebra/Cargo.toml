@@ -13,7 +13,7 @@ doctest = false
 
 [dependencies]
 
-engine_combinatorics = { path = "../combinatorics" }
+engine_combinatorics = { path = "../../combinatorics" }
 
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
 num-rational = { version = "0.4.2", features = ["serde"] }
