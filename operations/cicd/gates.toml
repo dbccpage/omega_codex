@@ -13,6 +13,22 @@ timeout = 1200
 why = "The Rust kernels and every check crate (code/rust/src/checks/*) must compile. --workspace includes the check crates alongside the default packages."
 
 [[gate]]
+id = "zed_adapter_tests"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/solvers/zed/Cargo.toml", "-p", "omega_zed_solver"]
+paths = ["code/rust/solvers/zed/**", "code/rust/solvers/solver_sat_dpll.rs", "code/rust/solvers/lib.rs", "code/rust/solvers/Cargo.toml", "experiments/computation/sat_solver/zed_witnessed_pairs/Cargo.toml"]
+timeout = 1200
+why = "Compare the standalone Zed adapter with enumeration and DPLL and exercise its refusal of wider contexts."
+
+[[gate]]
+id = "zed_witnessed_pairs_replay"
+disposition = "REQUIRED"
+run = ["cargo", "run", "--offline", "--locked", "--manifest-path", "experiments/computation/sat_solver/zed_witnessed_pairs/Cargo.toml"]
+paths = ["experiments/computation/sat_solver/zed_witnessed_pairs/**", "code/rust/solvers/zed/**", "code/rust/solvers/solver_sat_dpll.rs", "code/rust/solvers/lib.rs", "code/rust/solvers/Cargo.toml"]
+timeout = 1200
+why = "Replay the Zed predicates and check the feasibility verdicts and returned assignments on all 1,024 labelled five-vertex graphs."
+
+[[gate]]
 id = "rust_fisher_check_tests_build"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "checks_g07", "-p", "checks_g09", "--test", "test_check_discrete_fisher", "--test", "test_discrete_fisher_mutations", "--no-run"]
