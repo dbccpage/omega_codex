@@ -213,13 +213,23 @@ def audit(tree_file, emit, research_root=None):
     require(all(genesis[p]["sha"] == r["git_blob"] for p, r in source_index.items()), "Index blob drift")
     recovery_files, lake_roots = audit_recovery_target(ledger, genesis, inventory)
     reviews = audit_content_reviews(ledger, genesis, research_root)
-    # A research module can keep its upstream import name and original bytes.
-    research_root = ROOT / ledger["research_source_root"]
+    # The working tree no longer carries atlas/eschaton/sources. These bytes are
+    # the mirror recorded on the Omega family revision.
     research_paths = set()
+
+    def pinned_mirror(path):
+        folder = path.rsplit("/", 1)[0] + "/"
+        for family in ledger["reviewed_declaration_families"]:
+            recorded = family.get("path", "")
+            if family.get("repository") == "omega_codex" and "/" + folder in recorded:
+                root = recorded[:recorded.index("/" + folder)]
+                return git("show", family["revision"] + ":" + root + "/" + path)
+        raise ValueError(f"No pinned mirror for {path}")
+
     for row in ledger["reviewed_research_sources"]:
         path = row["path"]
         require(path.startswith("research/") and path not in research_paths, path)
-        data = (research_root / path).read_bytes()
+        data = pinned_mirror(path)
         blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
         require(blob == row["git_blob"] == genesis[path]["sha"], f"Research source drift: {path}")
         require(row["revision"] == revisions["19L57G1"] and row["decision"].strip(), path)
@@ -262,7 +272,7 @@ def audit(tree_file, emit, research_root=None):
             obj = genesis[path]["sha"]
             if path.startswith("research/"):
                 require(path in research_paths, f"Unregistered research source: {path}")
-                data = (research_root / path).read_bytes()
+                data = pinned_mirror(path)
             else:
                 data = (recovered / path.removeprefix("lean4/")).read_bytes()
         else:
