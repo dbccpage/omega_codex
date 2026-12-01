@@ -11882,34 +11882,8 @@ code/rust/math/sheaf_theory/stack.rs	rust	snake-case	no-direct-reference
 code/rust/math/sheaf_theory/stalk.rs	rust	snake-case	no-direct-reference		
 code/rust/math/sheaf_theory/structure_sheaf.rs	rust	snake-case	no-direct-reference		
 code/rust/math/sheaf_theory/torsor.rs	rust	snake-case	no-direct-reference		
-code/rust/physics_inventory/.gitignore	rust		no-direct-reference		
-code/rust/physics_inventory/HISTORICAL_SCAN.md	rust		no-direct-reference		
-code/rust/physics_inventory/README.md	rust		no-direct-reference		
-code/rust/physics_inventory/REORGANIZATION.md	rust		no-direct-reference		
-code/rust/physics_inventory/build_inventory.py	rust		no-direct-reference		
-code/rust/physics_inventory/cargo_check_status.json	rust		no-direct-reference		
-code/rust/physics_inventory/flatten_rust_layout.py	rust		no-direct-reference		
 code/rust/physics_inventory/flattening_map.jsonl	rust		no-direct-reference		
-code/rust/physics_inventory/flattening_plan.json	rust		no-direct-reference		
-code/rust/physics_inventory/flattening_preflight.json	rust		no-direct-reference		
-code/rust/physics_inventory/flattening_validation.json	rust		no-direct-reference		
-code/rust/physics_inventory/lockfile_resolution.json	rust		no-direct-reference		
-code/rust/physics_inventory/migration_plan.json	rust		no-direct-reference		
-code/rust/physics_inventory/physics_files.jsonl	rust		no-direct-reference		
-code/rust/physics_inventory/post_flatten_repairs.jsonl	rust		no-direct-reference		
-code/rust/physics_inventory/post_move_repairs.jsonl	rust		no-direct-reference		
-code/rust/physics_inventory/publication_files.jsonl	rust		no-direct-reference		
-code/rust/physics_inventory/publication_manifest.json	rust		no-direct-reference		
 code/rust/physics_inventory/relocation_map.jsonl	rust		no-direct-reference		
-code/rust/physics_inventory/reorganization_validation.json	rust		no-direct-reference		
-code/rust/physics_inventory/reorganize_physics.py	rust		no-direct-reference		
-code/rust/physics_inventory/retarget_governance_paths.py	rust		no-direct-reference		
-code/rust/physics_inventory/review_notes.jsonl	rust		no-direct-reference		
-code/rust/physics_inventory/scan_coverage.jsonl	rust		no-direct-reference		
-code/rust/physics_inventory/scan_summary.json	rust		no-direct-reference		
-code/rust/physics_inventory/target_manifest.json	rust		no-direct-reference		
-code/rust/physics_inventory/validation.json	rust		no-direct-reference		
-code/rust/physics_inventory/verify_publication.py	rust		no-direct-reference		
 code/rust/po/caqd.rs	rust	snake-case	no-direct-reference		
 code/rust/po/core_types.rs	rust	snake-case	no-direct-reference		
 code/rust/po/covering_edge.rs	rust	snake-case	no-direct-reference		
@@ -14416,6 +14390,13 @@ dag/derivations/01_pregenesis/owe_05/extension_review_prompt.md	derivations		no-
 dag/derivations/01_pregenesis/owe_05/first_things_fable_scenario.md	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/owe_05/first_things_scenario.md	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/owe_05/floor_review_prompt.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/.gitattributes	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/B_RECIPROCAL.md	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/backbone.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/backbone_v2.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/bridge_reconciliation.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/codex_bridge_derivations.json	derivations		no-direct-reference		
+dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/spine_red_team.json	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/owe_05/review.md	derivations		direct-reference	DER-9143,OWE-3224,OWE-3991	enumeration,formal-verification,group-theory,relational-structures
 dag/derivations/01_pregenesis/owe_200/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
 dag/derivations/01_pregenesis/owe_200/checked_environment/README.md	derivations		direct-reference	OWE-200	model-theory,proof-theory,type-theory
@@ -28421,6 +28402,7 @@ experiments/computation/code/exact_qi_circuit_replay.py	experiments		no-direct-r
 experiments/computation/code/external_imports.py	experiments		no-direct-reference		
 experiments/computation/code/graph_checks.py	experiments		no-direct-reference		
 experiments/computation/code/guide_routes.py	experiments		no-direct-reference		
+experiments/computation/code/monograph_disposition.py	experiments		no-direct-reference		
 experiments/computation/code/multiway_causal_check.py	experiments		no-direct-reference		
 experiments/computation/code/native_imports.py	experiments		no-direct-reference		
 experiments/computation/code/native_replay.py	experiments		no-direct-reference		
@@ -28463,6 +28445,7 @@ experiments/computation/code/support/stage_and_relabeling.py	experiments		no-dir
 experiments/computation/code/tests/__init__.py	experiments		no-direct-reference		
 experiments/computation/code/tests/test_computation_road.py	experiments		no-direct-reference		
 experiments/computation/code/tests/test_computation_road_suite.py	experiments		no-direct-reference		
+experiments/computation/code/tests/test_monograph_disposition.py	experiments		no-direct-reference		
 experiments/computation/code/tests/test_pfp_classical_computation.py	experiments		no-direct-reference		
 experiments/computation/code/tests/test_pr587_review_regressions.py	experiments		no-direct-reference		
 experiments/computation/code/tests/test_registry.py	experiments		no-direct-reference		
@@ -28842,6 +28825,7 @@ experiments/computation/lean/external/WindowWords.lean	experiments		no-direct-re
 experiments/computation/lean/lake-manifest.json	experiments		no-direct-reference		
 experiments/computation/lean/lakefile.toml	experiments		no-direct-reference		
 experiments/computation/lean/lean-toolchain	experiments		no-direct-reference		
+experiments/computation/monograph_disposition.jsonl	experiments		no-direct-reference		
 experiments/computation/p_vs_np_and_eth_from_genesis.md	experiments		no-direct-reference		
 experiments/computation/paper.md	experiments		no-direct-reference		
 experiments/computation/paper_change_log.md	experiments		no-direct-reference		
@@ -30744,6 +30728,46 @@ experiments/product_paper_ripper/threads_simulation_and_consciousness/8_checks.p
 experiments/product_paper_ripper/threads_simulation_and_consciousness/8_proofs.lean	experiments		no-direct-reference		
 experiments/product_paper_ripper/threads_simulation_and_consciousness/9_pictures.cjs	experiments		no-direct-reference		
 experiments/product_paper_ripper/threads_simulation_and_consciousness/go.pl	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/Industrial Society and Its Future-Ted K.pdf	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/README.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/circulation_audit/source_manifest.json	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/circulation_audit/support_map.json	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/circulation_audit/verification.json	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/cited_links.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/codegolf_audit/astra_life.py2.txt	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/codegolf_audit/cells_96.csv	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/codegolf_audit/life_cases.jsonl	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/codegolf_audit/reproduce.py	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/codegolf_audit/results.json	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/codegolf_audit/source_manifest.json	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/codegolf_audit/verification.json	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/first_draft.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/htc_circulation_and_purpose.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/htc_circulation_supplied_notes.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/htc_codegolf_collector.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/htc_codegolf_supplied_notes.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/htc_rubric.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/htc_scope_and_receipts.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/htc_scope_supplied_notes.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/htc_singularity_collector.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/htc_supplied_notes.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/htc_urban_collector.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/htc_urban_supplied_notes.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/readme.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/scope_audit/search_log.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/scope_audit/source_manifest.json	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/scope_audit/verification.json	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/urban_audit/coordinate_transforms.png	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/urban_audit/coordinate_transforms.svg	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/urban_audit/illustrate.py	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/urban_audit/math_checks.json	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/urban_audit/source_manifest.json	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/docs/urban_audit/verification.json	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/import_manifest.json	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/paper.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/paper_change_log.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/paper_claim_ledger.md	experiments		no-direct-reference		
+experiments/singularity_simulation_unabomber/simulation-bostrom.pdf	experiments		no-direct-reference		
 experiments/z_jhc/_encyclopedia_intake/editor_collation.md	experiments		no-direct-reference		
 experiments/z_jhc/_encyclopedia_intake/editor_verdict.md	experiments		no-direct-reference		
 experiments/z_jhc/_encyclopedia_intake/reader_A.md	experiments		no-direct-reference		
