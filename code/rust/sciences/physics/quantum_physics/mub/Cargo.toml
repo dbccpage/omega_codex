@@ -75,3 +75,11 @@ proc-macro2 = { version = "1", features = ["span-locations"] }
 # Contract governance hook (build.rs); see governance/README.md.
 [build-dependencies]
 governance = { path = "../../../../governance" }
+
+[[test]]
+name = "invariant_systems_replay"
+path = "tests/invariant_systems_replay.rs"
+
+[[bin]]
+name = "mub_invariant_systems"
+path = "bin/mub_invariant_systems.rs"

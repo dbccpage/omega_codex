@@ -111,6 +111,8 @@ pub mod mub6_haagerup_cover;
 pub mod mub6_hyper_gramian;
 #[path = "../mub6_interval_cover.rs"]
 pub mod mub6_interval_cover;
+#[path = "../mub6_indirect_attainment.rs"]
+pub mod mub6_indirect_attainment;
 #[path = "../mub6_karlsson_volume_cover.rs"]
 pub mod mub6_karlsson_volume_cover;
 #[path = "../mub6_manifold_integration.rs"]
@@ -163,6 +165,10 @@ pub mod mub6_tao_cover;
 pub mod mub6_tao_obstruction_solver;
 #[path = "../mub6_zerorel_variety.rs"]
 pub mod mub6_zerorel_variety;
+#[path = "../mub6_wall_attainment.rs"]
+pub mod mub6_wall_attainment;
+#[path = "../mub6_wall_certificate.rs"]
+pub mod mub6_wall_certificate;
 #[path = "../operator_ladder.rs"]
 pub mod operator_ladder;
 #[path = "../szollosi_triad_solver.rs"]

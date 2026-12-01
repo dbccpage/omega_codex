@@ -66,6 +66,8 @@ pub struct D10WallStatusReport {
 
 const RECORDED_WALL_VALUE_PREFIX: &str =
     "0.977554318518754902764547046932516478532498129172001960635014";
+pub(crate) const HIGH_PRECISION_REPLAY_OBLIGATION: &str =
+    "in-repository reproduction of the dps=460 critical value and the Noah 50-digit anchor";
 
 pub fn current_d10_wall_status() -> D10WallStatusReport {
     d10_wall_status_from(d10_gtfoc_cross_validation_report())
@@ -163,7 +165,7 @@ fn build_d10_obligations(
         "agreement between the recorded dps=460 wall prefix and the f64 wall value".to_string(),
     );
     for extra in [
-        "in-repository reproduction of the dps=460 critical value and the Noah 50-digit anchor",
+        HIGH_PRECISION_REPLAY_OBLIGATION,
         "exact upper-bound certificate proving the d=10 critical value is the global wall",
         "closed-form derivation or exact elimination inside the Z/2 real fixed locus",
         "proof that low-degree PSLQ failure implies no closed form is forbidden; PSLQ remains evidence only",
