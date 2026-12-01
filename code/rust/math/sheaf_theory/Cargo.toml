@@ -14,7 +14,7 @@ doctest = false
 
 [dependencies]
 engine_homology = { path = "../homology" }
-engine_category_theory = { path = "../../category_theory" }
+engine_category_theory = { path = "../category_theory" }
 linear_algebra = { path = "../linear_algebra" }
 engine_solvers = { path = "../../solvers" }
 engine_functional = { path = "../../functional" }

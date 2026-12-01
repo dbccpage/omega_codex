@@ -12,7 +12,7 @@ default = ["eis"]
 eis = ["dep:omega_epistemic_immune_system"]
 
 [dependencies]
-engine_number_theory = { path = "../../number_theory" }
+engine_number_theory = { path = "../../math/number_theory" }
 engine_types = { path = "../../core/types" }
 omega_epistemic_immune_system = { path = "../epistemic_immune_system", optional = true }
 regex = "1.10"

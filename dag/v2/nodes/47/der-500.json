@@ -118,7 +118,7 @@
       "target": "test:test_check_succession_naturals"
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -128,7 +128,7 @@
     {
       "content_sha256": "da95947539c354682f7ed06ff8f0c79b040bb5fd01e298dc24f2e9f17e4108fb",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/naturals.rs",
+      "path": "code/rust/math/information_theory/succession/naturals.rs",
       "role": "rust_implementation"
     },
     {
@@ -173,7 +173,7 @@
     "N14",
     "N30"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/SuccessionNaturals.lean (new derivation, no legacy source; layer formal distinction with countermodels as structural obstructions): a pointed step structure is a carrier with an origin and a step, with three separate clauses, step injective (I), origin not a step image (O) and minimality as induction (M). The iterate map iter S : Nat -> carrier commutes with origin and step and is the only such map (iter_unique, no clause), is injective under I and O (iter_injective), surjective under M (iter_surjective), and is a bijection exactly when the three clauses hold (iter_bijective_iff); Nat with zero and successor is one such structure with identity iterate map (natSucc_isSuccession, iter_natSucc) and any two correspond by a relation total and single-valued both ways that respects origin and step (corr_bijective). The bijection is stated as injective plus surjective; no inverse function is built. Each clause is priced by a model where the other two hold and the iterate map is not a bijection: boolRho drops I (boolRho_not_bijective), cycle n drops O (cycle_not_bijective), twoChain on Nat + Nat drops M (twoChain_not_bijective). Composition law Plus S a b c (c is reached from a by as many steps as reach b from the origin; a relation): identity, step law and associativity in existence form use no clause (plus_origin_right, plus_origin_left_eq, plus_step_right, plus_assoc_exists); totality and commutativity use M (plus_total, plus_comm); single-valuedness uses Coherent, which follows from M alone and from I with O (plus_functional, coherent_of_minimal, coherent_of_inj_fresh); right cancellation uses I with Coherent and left cancellation I with M (plus_cancel_right, plus_cancel_left); that only the origin has an inverse uses O (plus_conical). The law is forced by the step (plus_unique_law), is Nat addition on Nat (nat_plus_iff) and addition of step counts under I and O (plus_iter_iff). Negative fixtures: boolRho_cancel_fails, cycle_conical_fails, twoChain_plus_not_total, twoChain_comm_fails, loopSwap_not_functional, loopSwap_not_coherent. Occurrences: extending a history (a finite list of occurrences of any type) by one occurrence is a step with I and O (history_injective, history_fresh); length sends it to the successor whatever the occurrence (length_step, length_class_step, history_length_iter); histories of one kind of occurrence satisfy I, O and M (unitHistory_isSuccession); forgetting occurrences gives the iterate of the length (forget_eq_iter); append is the law on lengths (count_append, count_append_plus); length is the only map to Nat additive over append that sends each single occurrence to 1 (count_unique). The step count of a FinitePath is additive and equals the TFQ-0550 duration with unit weight (steps_append, steps_eq_duration). Minima: none in Lean; a Rust-only finite check (code/rust/src/spine/succession/naturals.rs) gives carrier size 2 as least for O and M without I among carriers of 1 to 4 elements. The step is a hypothesis of every theorem, supplied and not generated; OWE-07 stays open and is not assumed. Host Nat indexes iteration and host List carries histories (S0), so this characterises the naturals and does not construct them without the host. OPEN/OWED: OWE-250 (host-free index and histories), OWE-251 (recursion and sum as functions rather than relations).",
   "statement_sha256": "bf71b07912df577c40b81ac024e45fc632dc9b0157d63b84bc980d176e5d7f55",

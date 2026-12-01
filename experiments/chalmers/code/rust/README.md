@@ -9,7 +9,7 @@ Indexes the mainline and byte-preserved Rust suites referenced by [`../../paper.
 ## 1. Mainline Report-Closure Regression (`checks_g03`)
 
 - **Test target:** [`../../../../code/rust/checks/checks_g03/tests/test_report_closure.rs`](../../../../code/rust/checks/checks_g03/tests/test_report_closure.rs)
-- **Spine:** [`../../../../code/rust/spine/information/report_closure.rs`](../../../../code/rust/spine/information/report_closure.rs)
+- **Spine:** [`../../../../code/rust/math/information_theory/information/report_closure.rs`](../../../../code/rust/math/information_theory/information/report_closure.rs)
 - **Scope (`GR-01`):** `4` finite report-closure and fiber-collision contract checks on agreed `Terms`.
 
 Check active builds (`Get-Process cargo, rustc, lake -ErrorAction SilentlyContinue`), reuse matching receipts, or run from repository root when explicit availability is confirmed:

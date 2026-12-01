@@ -26,7 +26,7 @@
       ]
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -53,7 +53,7 @@
     {
       "content_sha256": "48538b9892ede740b6e2166ba19722e19eb151dda2a1db2c1fcc8f171af7d475",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/lggr_five_trace.rs",
+      "path": "code/rust/math/information_theory/information/lggr_five_trace.rs",
       "role": "rust_implementation"
     },
     {
@@ -99,7 +99,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "For exactly the ordered Boolean triples (1,1,1), (1,1,0), (1,1,0), (1,0,0), (0,1,0), retaining both occurrences of (1,1,0), the length is 5, local passes are 3, global passes are 1, the signed defect sum is -2, and the negative-defect count is 2. With local verdict e1 && e2 and defect eg - e1*e2, global count minus local count equals the defect sum. Dividing the four counts by the nonzero length 5 gives the exact Rat values LPR=3/5, GPR=1/5, mean defect=-2/5 and NGD=2/5. The standalone source leaf from LGGR commit 5a132051a6ca5f44eed0d3e72c964d524b04208f is copied byte for byte and its five count proofs are applied through checked definitional adapters to the DER-162 counters. Independent Rust computes the four local/global contingency cells and exact rational values, preserves the duplicate, refuses an empty denominator and checks explicit sign/denominator/NGD counterexamples. Formal distinction on one supplied fixture; no population estimate, performed benchmark, weighted path-composition claim or full Volume I import. Admissions: S0_lean_core_host, supplied Bool/List/Int/Rat data and verdicts; rates are explicit reduced Rat records with the sample length as denominator and certified coprimality. All source and adapter declarations have empty axiom sets. All LGGR sources remain in place.",
   "statement_sha256": "60c4d7fc124a0edd14ace0294e323865af4a204bd15b7cde6c9083f3d06797a2",

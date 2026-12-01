@@ -34,7 +34,7 @@
       "target": "test:test_check_probe_acquisition_census"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -44,7 +44,7 @@
     {
       "content_sha256": "a48a4e3010c3a7751f8b9b09d99182a2855d81891641394aebd60c07385f189c",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/probe_acquisition.rs",
+      "path": "code/rust/math/information_theory/information/probe_acquisition.rs",
       "role": "rust_implementation"
     },
     {
@@ -88,7 +88,7 @@
     "N15",
     "N16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "FINITE_COMPUTATION. Exhaustive minimax, partitions of n <= 6 points; task: determine the partition; comparison class: adaptive pair-equality probe strategies; cost: probes, worst case. Script cost: 320200 consistent-family states visited by the bitmask minimax (plus 95571 states of a second transcript recursion, sharing the partition generator, for n <= 5; 35 families, 0 disagreements). Family of all partitions: values 0,1,3,6,10,15 for n = 1..6, equal to n(n-1)/2 at every n <= 6. Family exactly N classes: value 0 at n = N for each N from 2 to 6 (one partition in the family), which differs from the promised count N(N-1)/2; the Lean module decides n = N = 2 only and the other cells are finite observations of this script; for N < n <= 6 it equals N(N-1)/2 + (n-N)(N-1). Family at most N classes: values for all 1 <= N <= n <= 6; the table equals N(N-1)/2 + (n-N)(N-1) in all 21 cells with n <= 6, an observation at this bound, no closed form asserted. Negative cases refused: a complete table one probe short leaves two partitions; every fixed probe order of fewer than 3 probes at n = 3 leaves a pair the merge partition separates; the two-member family needs one probe. Object difference: here acquisition is a partition-fixing criterion (actor = its partition, at most one consistent partition); the module states Sharp evaluators computed by a rule from a transcript and records the converse from fixing to an evaluator as open. These tables are finite computation, not conclusions of the three shared DER-122 theorems; the counts instantiate uncovered_pair, lower_bound and empty_transcript_fixes_nothing of node DER-122; the other seven module theorems, about Sharp evaluators or information, are related, not instantiated. A pass does not show any value for n >= 7, any closed form for the at-most or exactly-N families, or the statement for every n. Source: 19L57G1@217130a (research/actor_institution/model.py, verify.py, CLAIMS.md, RECEIPT.md, input.json, tests/test_model.py), as recorded in the docstring of the historical Python census script check_probe_acquisition_census.py at omega_codex c4247148381623c7006717dd558b4b81ae74f9e1 (its Rust port is code/rust/src/checks/checks_g07/src/bin/check_probe_acquisition_census.rs).",
   "statement_sha256": "02836b7c22e1ffb210b4544369b0c8513473702495a99af41f8d8e6c1aa817f0",

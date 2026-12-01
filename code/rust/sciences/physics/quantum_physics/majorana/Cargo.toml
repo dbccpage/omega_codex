@@ -11,7 +11,7 @@ authors = ["Engine contributors"]
 
 [dependencies]
 linear_algebra = { path = "../../../../math/linear_algebra" }
-engine_number_theory = { path = "../../../../number_theory" }
+engine_number_theory = { path = "../../../../math/number_theory" }
 engine_lie_theory = { path = "../../../../math/lie_theory" }
 engine_functional = { path = "../../../../functional" }
 num-traits = "0.2"

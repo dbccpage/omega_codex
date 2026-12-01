@@ -134,6 +134,16 @@ pub fn recorded_path(root: &Path, relative: impl AsRef<Path>) -> PathBuf {
 
     let relative = relative.as_ref();
     let direct = root.join(relative);
+    let key = relative.strip_prefix(root).unwrap_or(relative).to_string_lossy().replace('\\', "/");
+    // Some historical document links still have forwarding files at the old name.
+    // Receipt readers need the bytes of the implementation in its declared directory.
+    for line in include_str!("../../math/directory_moves.tsv").lines().skip(1) {
+        if let Some((old, new)) = line.split_once('\t') {
+            if let Ok(suffix) = Path::new(&key).strip_prefix(old) {
+                return root.join(new).join(suffix);
+            }
+        }
+    }
     if direct.exists() {
         return direct;
     }
@@ -146,7 +156,6 @@ pub fn recorded_path(root: &Path, relative: impl AsRef<Path>) -> PathBuf {
             })
             .collect()
     });
-    let key = relative.strip_prefix(root).unwrap_or(relative).to_string_lossy().replace('\\', "/");
     moves.get(key.as_str()).map_or(direct, |target| root.join(target))
 }
 
@@ -175,6 +184,15 @@ pub fn dag_nodes(dag: &Value) -> &[Value] {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn historical_signed_tensor_link_resolves_to_the_implementation() {
+        let root = repo_root();
+        let old = "code/rust/spine/signed_tensor_crossing.rs";
+        let current = root.join("code/rust/math/information_theory/signed_tensor_crossing.rs");
+        assert!(root.join(old).is_file());
+        assert!(current.is_file());
+        assert_eq!(recorded_path(&root, old), current);
+    }
     #[test]
     fn sha256_known_vector() {
         assert_eq!(sha256_hex(b"abc"), "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad");

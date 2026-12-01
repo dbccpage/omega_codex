@@ -46,13 +46,13 @@
     {
       "content_sha256": "886904c4e24b8ad5f93932b53fa4f2f3101d449cd4d62e57649cb2bb2a041533",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/phase_kernels/place_cost_p5.rs",
+      "path": "code/rust/math/information_theory/information/phase_kernels/place_cost_p5.rs",
       "role": "rust_implementation"
     },
     {
       "content_sha256": "aa18e3962d20f94ac8d2aa0c76259d7fbc49aeed09c6aa02c9b7e7e9e7fef68d",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/phase_kernels/ring.rs",
+      "path": "code/rust/math/information_theory/information/phase_kernels/ring.rs",
       "role": "rust_implementation"
     },
     {
@@ -93,7 +93,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/PhaseKernels/PlaceCostP5.lean (moved from the review of PR #293; standalone, core only, axioms within propext and Quot.sound). At p = 5 the kernel W(x, y) = x sigma(y), with sigma exchanging 1 and 2, keeps mass: every pair of rows hits each difference residue once (rows_flat). Its mixed differences (2, 4, 2, 1, 1) are not constant (mixed_W, second_c), while every member a (y - x)^2 + b (y - x) + f(y) - f(x) + g(x) of the fixed-coordinate family has constant mixed difference -2a (rep_mixed), so W is outside the family already on six points (Wz_eq_W, not_rep). The site-permuted quadratic (sigma(y) - sigma(x))^2 keeps mass (conjugated_rows_flat), squares to G(2) times a phase kernel as an exact count identity (conjugated_square_count_identity, with G(2) not zero: gauss_two_counts_not_flat), and is also outside the family (conjugated_mixed_differences, conjugatedQuadraticZ_eq, conjugated_not_rep); it does not refute equivalence classes that allow an arbitrary simultaneous site relabelling. Rust: p = 3 has no permutation kernel outside the family and p = 5 has 100 of 120; no sigma kernel self-composes; at p = 3, of all 3^9 place-dependent tables 486 keep mass, 324 of those self-compose and 18 are translation invariant; the complete p = 5 census modulo diagonal conjugacy and global phase has 144 dephased tables, 90,000 profiles and 480 accepted, matching a finite classification. Controls: onsite phases change the spectrum, the finite field F_11 breaks the histogram converse, and at p = 7 W = x y + 2 y^2 self-composes once while its factor K' squares to 7 J, so self-composition is not closed under repeated squaring. The p = 5 census is Rust only; the classification beyond p = 5 and the class that contains all iterates stay owed as OWE-9502. Five statement mutations fail to compile.",
   "statement_sha256": "f27027803ebc636c0679803a3ff2fc80fcac2542d71f38d0dfe2dbaf7de8b996",

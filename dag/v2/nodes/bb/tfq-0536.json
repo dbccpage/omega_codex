@@ -77,7 +77,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/spine/distinction.rs",
+      "path": "code/rust/math/information_theory/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -134,7 +134,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "For a type P of presentations, a supplied Boolean comparison SameK on P is reflexive when SameK x x = true for every x. If SameK p q = false, then p and q are not interchangeable under SameK and p is distinct from q. Interchangeability means equality of both left and right comparison profiles against every presentation.",
   "statement_sha256": "409e2c50947b495a1214b25a6492f27ae38c0371a914cb68e3d149c33030a9d8",

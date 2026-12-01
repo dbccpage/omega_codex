@@ -649,7 +649,7 @@ if args and args[0] == "test":
             gtoml_p = rust_dir.joinpath("checks", "checks_g07", "Cargo.toml")
             if not gtoml_p.is_file() or "test_signed_tensor_crossing" not in gtoml_p.read_text(encoding="utf-8"):
                 raise SystemExit(1)
-            if not rust_dir.joinpath("spine", "signed_tensor_crossing.rs").is_file():
+            if not rust_dir.joinpath("math", "information_theory", "signed_tensor_crossing.rs").is_file():
                 raise SystemExit(1)
         raise SystemExit(0)
     if pkg == "checks_g09" and tname == "test_signed_tensor_crossing_mutations":
@@ -942,7 +942,7 @@ def _stage_mock_pass_repo(
         encoding="utf-8",
         newline="\n",
     )
-    spine_dir = mock_repo.joinpath("code", "rust", "spine")
+    spine_dir = mock_repo.joinpath("code", "rust", "math", "information_theory")
     spine_dir.mkdir(parents=True, exist_ok=True)
     spine_dir.joinpath("mod.rs").write_text(
         "pub mod signed_tensor_crossing;\n", encoding="utf-8", newline="\n"

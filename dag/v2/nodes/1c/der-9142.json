@@ -21,7 +21,7 @@
     {
       "content_sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/local_observation.rs",
+      "path": "code/rust/math/information_theory/information/local_observation.rs",
       "role": "rust_implementation"
     },
     {
@@ -56,7 +56,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "For a supplied finite list in the constructed rational field Q, summation commutes with division by a common denominator. Dividing each entry by the nonzero sum of the list gives total one. The two-unit fixture gives two halves; the integer-quotient counterexample gives total zero. Rust checks exact reduced fractions on finite nonnegative count lists and refuses zero or overflowing totals and invalid indices. The Lean result establishes the rational sum identity under its stated premise.",
   "statement_sha256": "8ae008795e03daac307db74905306eab80e9f3d61c763e62d36c82a669d79f73",

@@ -17,7 +17,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -27,7 +27,7 @@
     {
       "content_sha256": "e44099c70b7519a0851380e605eb6f76cf560fce98e8bfe985dc9acf573f2d4e",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/shift_minimum_bounds.rs",
+      "path": "code/rust/math/information_theory/succession/shift_minimum_bounds.rs",
       "role": "rust_implementation"
     },
     {
@@ -70,7 +70,7 @@
     "N27",
     "N28"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The least integer shift sum lies between the loop cost plus the pair disagreement and that same lower bound plus twice the oriented complete-graph objective at any comparison potential. The Rust census checks the 81 ordered atom lists with term count 0 through 2 and length 0 through 2 whose endpoints lie below that count, against the potentials in {-1, 0, 1} on those terms (679 pairs): each pair meets the reverse residual bound and the loop-plus-disagreement floor, and on each list the least shift sum inside that box meets the upper bound at every potential in the box; that census does not claim the box contains the global integer minimizer and does not claim every state.",
   "statement_sha256": "ba402429777233f9a8dbd7438401bc462e1b58b262c55586a3da1ea53bcca55d",

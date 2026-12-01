@@ -19,7 +19,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -29,7 +29,7 @@
     {
       "content_sha256": "ca38ef026192aaec24f8845e01b0ef2dcdf1fcad98f6a602d9b0adb1418b1501",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/orbit_calibration.rs",
+      "path": "code/rust/math/information_theory/succession/orbit_calibration.rs",
       "role": "rust_implementation"
     },
     {
@@ -75,7 +75,7 @@
     "OQ-07",
     "RT-11"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "An integer incidence panel identifies all positive integer weights exactly when it has no nonzero invisible direction. If a common price per occurrence supplies the target, every separating panel recovers that common weight. Independent prices remain supplied data. The Rust census checks each of the 107 matrices with cycle count and orbit count from 0 through 2 and entries in {-1, 0, 1}, and each direction with coordinates in {-1, 0, 1}: 61 matrices separate on that box, all 217 invisible box directions build strictly positive profiles that share an applyM image and differ by that direction, those profiles agree on each of the 61, and each of the 1395 box residuals against a unit in {-1, 0, 1} on those 61 matrices recovers the unit whenever it fits that constant unit's applyM column (183 do); the row (1, -1) hides the nonzero direction (1, 1); the census does not decide Separates for every integer direction and does not claim every integer panel, every integer direction, or every price.",
   "statement_sha256": "e14df3d0ffc55c7296864776a4ec62b9e38245e06aa4ec90a9bac44e025ed1ef",

@@ -57,7 +57,7 @@
     {
       "content_sha256": "d01d4299edc2462915b15311880f9cf3c8d61417c87251b29adc09794c4c3af4",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/reasoning_gates_stage8.rs",
+      "path": "code/rust/math/information_theory/information/reasoning_gates_stage8.rs",
       "role": "rust_implementation"
     },
     {
@@ -93,7 +93,7 @@
     "N30",
     "N32"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/UnaryCheckConverse.lean (formal distinction on WdpBatch9.RungRegime and RungIso; imports WitnessedDifference.RungIso; dependencies within propext and Quot.sound): establishes wfCtx_allUnary_slots_eq_singleton_none showing every well-formed context of an AllUnaryForms RungRegime has singleton hole slots [none], yielding separable_implies_unarySeparatedBool_of_allUnary, unarySeparatedBool_iff_separable, unarySeparatedBool_false_iff_collapsed, not_unarySeparatedBool_iff_collapsed, honoursLabelBool_iff_honour, orderedHasDemandBool_iff_hasDemand, hasDemandBool_iff_hasDemand_of_symmetric, and firstDemandIndexOpt_eq_some_iff_isFirstDemandIndex along arity-one event histories (discharging OWE-22 unary_check_converse_terms on R7 as DISCHARGED_BY DER-14802), alongside arity_two_breaks_converse, ill_formed_breaks_soundness, asymmetric_stake_separates_unordered_hasDemandBool, unary_vs_binary_regime_censuses, and binary_form_data3_census_512, replayed across 272 data = 3 unary regimes (2,448 pairs, 0 discrepancies) and 512 binary tables (1,488 unordered / 2,976 ordered discrepancies) in code/rust/src/spine/information/reasoning_gates_stage8.rs.",
   "statement_sha256": "3f86c1882eca85be078da666b899f155e931f2842b084648a65a3c874dcb0dc3",

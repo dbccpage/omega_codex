@@ -92,7 +92,7 @@
     {
       "content_sha256": "19a36bb9e7e518c8b39fe1e9ea8a11a5e1270291c88a767ed5109d8901ac5b5c",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/gaussian_quadratic_selector.rs",
+      "path": "code/rust/math/information_theory/information/gaussian_quadratic_selector.rs",
       "role": "rust_implementation"
     },
     {
@@ -127,7 +127,7 @@
     "N20",
     "N21"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/GaussianQuadraticSelector.lean, establishes for every k >= 1 (covering N = 2, 4, 8) that an anchored nonnegative nontrivial separable readout sum_j u_j(z_j) on Z[i]^(2^k) keeps total weight under recursive Sylvester Hadamard mixing iff the multiplier is c = 2^k and every sector map u_j equals one nonzero rational positive-semidefinite binary quadratic form A m^2 + 2 B m n + C n^2 (separable_sylvester_iff_psd, anisotropic_witnesses_keep_weight). Quarter-turn invariance q(i z) = q(z) (OWE-10301) selects A = C and B = 0 (quarter_turn_iff_isotropic), and for every finite list of test pairs an explicit anisotropic PSD form keeps weight everywhere while agreeing with an isotropic multiple on axis inputs (no_finite_pair_list_forces_square).",
   "statement_sha256": "549572bf5fbb57aba86ff98ef3f9408ce185258fa666381fc5354e45ba67c045",

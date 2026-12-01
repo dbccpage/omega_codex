@@ -12,6 +12,8 @@ reads `operations/cicd/gates.toml`. It runs natively on this machine, with no Do
 | `zed_adapter_tests` | REQUIRED | Zed adapter, DPLL interface, or witnessed-pair manifest | Run the standalone adapter tests offline against their lockfile. |
 | `zed_witnessed_pairs_replay` | REQUIRED | Zed adapter, DPLL interface, or witnessed-pair experiment | Run the predicate and five-vertex graph replay offline. |
 | `lean_build` | REQUIRED | `lean4/**`, `lakefile.toml`, `lean-toolchain` or `lake-manifest.json` changes | `lake build` (pinned toolchain, incremental) |
+| `cosmos_lean_build` | REQUIRED | Flat Lean package changes | Build CosmosCheckpoint and SpineReplays. The Mathlib reference projects have separate hosts. |
+| `cosmos_source_audit` | REQUIRED | Flat package, audit script or reciprocal-witness review changes | Verify module reachability, hashes and review pointers. |
 | `autop_s1` | REQUIRED | AutoP S1, its Lean dependencies, or circuit artifacts declared in `operations/cicd/gates.toml` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s1 -- --include-ignored` |
 | `autop_s2` | REQUIRED | AutoP S2 and its S1/workspace dependencies | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2` |
 | `autop_s3` | REQUIRED | AutoP S1/S2, selected core, proof receipt and dependencies declared in `operations/cicd/gates.toml` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1` |

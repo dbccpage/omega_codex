@@ -48,7 +48,7 @@
       "target": "test:test_adaptive_query_budget_mutations"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -58,7 +58,7 @@
     {
       "content_sha256": "09e6a87d6413e8ed2b64713a865bf2cd1a473768b3ad215ae2d09ef229223c08",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/adaptive_query_budget.rs",
+      "path": "code/rust/math/information_theory/information/adaptive_query_budget.rs",
       "role": "rust_implementation"
     },
     {
@@ -115,7 +115,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/AdaptiveQueryBudget.lean (core-only reconstruction of CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean possible_iff_bounded_plan, rejected_budget_excludes_plan, actual_world_retained, valid_reaches_checked_leaf and the fixture_* theorems, with papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_finite_limits.py test_adaptive_two_queries_versus_fixed_three; layer operational specification; no agent or institutional reading): beliefs are lists of worlds, queries are Boolean, a plan is a binary tree with a depth and a validity predicate against an allowed query list and a supplied done predicate; possible n s, defined by recursion on the budget, holds iff some valid plan on s has depth at most n (possible_iff_bounded_plan), so a rejected budget excludes every plan of that depth (rejected_budget_excludes_plan); following a valid plan on the answers of a world w in s, the leaf belief contains w and satisfies done (actual_world_retained, valid_reaches_leaf, leaf_sound), and with done = at most one world every world in the leaf equals w (leaf_identifies). Decided fixture on worlds 0..3 with query rows (0,0,1,1), (0,1,0,0), (0,0,0,1): depth 2 suffices adaptively (fixture_two_queries_suffice), depth 1 does not (fixture_one_query_insufficient), together the minimum adaptive depth is 2 (adaptive_minimum_two); every fixed panel of at most two declared queries leaves two worlds with equal answers (fixture_every_fixed_pair_collides, fixed_panel_minimum_three), the panel of all three identifies (fixture_fixed_three_identify, panel_three_identifies). Minima: TASK identify the world exactly (at most one world left); COST MEASURE worst-case number of queries; COMPARISON CLASS A adaptive plans over the three declared queries, minimum 2; COMPARISON CLASS B fixed panels of declared queries, minimum 3; both for this fixture only. Negative fixtures: depth 1 (fixture_one_query_insufficient), fixed pairs (fixture_every_fixed_pair_collides), the empty allowed list refuses even budget 4 (fixture_empty_allowed_refuses; the legacy name says no allowed query, the statement is the empty list), allowed list without query 0 refuses at every budget up to 4 (fixture_restricted_allowed_refuses). Differences from the source: lists instead of Mathlib Finset and no decidable equality on worlds; the real-valued checked_leaf_error and informative_branch_card_lt are not carried (leaf_sound is the supplied-property version); the fixed-panel minimum is quantified over every list of at most two declared queries. Admissions: Lean core host, fixtureObserve default-else (query numbers at least 2 give the row of query 2, so the a < 3 bounds only scope the panel statements), chosen carrier (Nat worlds 0..3, queries 0..2 in the fixture), Boolean deterministic non-destructive queries, done supplied (length at most 1 in the fixture), beliefs as lists. OPEN/OWED: tolerance and the Python optimal_queries optimizer, other query tables or carriers, non-Boolean queries.",
   "statement_sha256": "bd414b260ef39b786f7286f9f278bb6c18270df3ce1e98a5782830d6c80586e8",

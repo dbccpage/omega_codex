@@ -37,7 +37,7 @@
       "target": "bin:check_one_way_of_seeing"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -47,7 +47,7 @@
     {
       "content_sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/counting_account.rs",
+      "path": "code/rust/math/information_theory/information/counting_account.rs",
       "role": "rust_implementation"
     },
     {
@@ -93,7 +93,7 @@
     "N20",
     "RT-11"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingFailure (Slice S2, 6 theorems, zero placeholders, zero Classical.choice): exhibits an explicit two-setting integer table over declared denominator 4 with nonnegative entries, normalised totals, and even marginals that reaches four-probe total 16/4 = 4, alongside the +4 two-sector counting capacity defect (tbl_nonneg, tbl_normalised, marginal_first, marginal_second, readout_reaches_four, counting_defect_two_sector).",
   "statement_sha256": "7a2f593eded9009eb23ef470cdad172cf4a0aa3c0ab4854ac92ef410ee460a76",

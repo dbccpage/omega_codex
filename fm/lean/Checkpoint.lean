@@ -1,0 +1,8 @@
+import AttestationControls
+import ReaderCorpusReuse
+import TwoSidedCorrectionControls
+import CorrectionOrigins
+import CorrectionCensus
+import ReportReader
+
+/-! Import the three-pass reciprocal-witness checkpoint and its falsifying cases. -/

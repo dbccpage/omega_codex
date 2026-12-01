@@ -27,7 +27,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -37,7 +37,7 @@
     {
       "content_sha256": "b2ce937e860c62915a1076177cd2209b4f94fbcec2ca95bd081693a237947a6a",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/bloch_decay.rs",
+      "path": "code/rust/math/information_theory/succession/bloch_decay.rs",
       "role": "rust_implementation"
     },
     {
@@ -80,7 +80,7 @@
     "N22",
     "N23"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "For rational orthogonal frames the squared Bloch distance scales by the square of the product of the per-step attenuation factors, and the traceless Bloch matrix squares to the squared vector length times the identity. Under 0 <= p <= p_i <= 1, attenuation is bounded by (1-p)^t and by the reciprocal of 1+t*p. The Rust census checks the identity and the three single-axis sign flips, entries in {-1, 0, 1}, every vector with coordinates in {-1, 0, 1}, factors in {0, 1/2, 1}, and histories of length 0 through 2 drawn from those frames and factors (108 turn rows, 8748 one-step rows, and 114453 history rows), the Pauli square on those 27 vectors, and for each p in {0, 1/2, 1} and each t from 0 through 8 the bound (1-p)^t <= 1/(1+t*p) together with the attenuation bound on the 251 histories whose factors lie between that p and 1; that census does not claim every rational frame or every attenuation.",
   "statement_sha256": "86a1ae94b7c707d7dc260d951a605c7617fbcb4388ac52452274b11709fdecb7",

@@ -41,7 +41,7 @@
       "target": "bin:check_one_way_of_seeing"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -51,7 +51,7 @@
     {
       "content_sha256": "c8a8565ab57afa63db17449571ef8266fd7e4a2c87f65ddf67ceed663d17b1fa",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/pair_scalars.rs",
+      "path": "code/rust/math/information_theory/information/pair_scalars.rs",
       "role": "rust_implementation"
     },
     {
@@ -100,7 +100,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.ReadoutPlurality (Slice S5, 10 theorems, zero placeholders, zero Classical.choice): shows that two-sector comparison on [3,4,0] conserves the quadratic total (50 = 50) but breaks the quartic total (1348 != 2402), while over QS2 (Z[sqrt(2)]) both the standard quadratic readout and its Galois conjugate are nonnegative, conserve two-sector totals, and normalise to 289/289 = 1 on 17*c = (-(3+8*sqrt(2)), 12-2*sqrt(2)) yet diverge with reversed sector ordering, and the equal-weight average g_half(a+b*sqrt(2)) = a^2 + 2*b^2 fails multiplicativity (17 != 9).",
   "statement_sha256": "f2ca52671291613aff89acc36130007435b9b6fdafe9d8e6ddfe32cce45cda4b",

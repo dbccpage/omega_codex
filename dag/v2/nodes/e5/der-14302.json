@@ -55,7 +55,7 @@
     {
       "content_sha256": "49fa3e565e2b6b48eb7b79a159ff9205625654cfc34395d21b983645e429f7c4",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/witnessed_identity_stage3.rs",
+      "path": "code/rust/math/information_theory/information/witnessed_identity_stage3.rs",
       "role": "rust_implementation"
     },
     {
@@ -92,7 +92,7 @@
     "N17",
     "N18"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/WitnessedUnivalencePrice.lean (formal distinction and structural obstruction; imports WitnessedIdentityGroupoid; dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 census and univalence cross-checks): defines witnessed h-levels IsPropPath A B and IsSetPres A := IsPropPath A A, establishing isPropPath_iff_subsingleton, isSetPres_iff_aut_trivial (IsSetPres A <-> forall K : PresIso A.obs A.obs, K = PresIso.refl A.obs), isPropPath_of_isSetPres_left, isSetPres_iff_of_wpath, bij_fwd_injective, rigid witnesses isSetPres_unitPres and isSetPres_asymTwoPres, and non-set witnesses not_isSetPres_xorPres and not_isSetPres_offImagePres. Establishes witnessed-identity untruncated univalence via two-sided Bij (WPath A B) (PresIso A.obs B.obs) preserving identity, composition, and inverse (wpathUnivalence_id, wpathUnivalence_comp, wpathUnivalence_inv) and retaining both automorphisms on xorPres (xorPres_wpath_two_elements) at zero extra host-term cost inside S0_lean_core_host. Establishes that bundledOfEq : (A = B) -> WPath A B satisfies bundledOfEq_rfl, bundledOfEq_injective, and bundledOfEq_surjective_self_iff_isSetPres (HostEqUnivalentAt A A <-> IsSetPres A), refuting host-Eq univalence at xorPres (not_hostEqUnivalentAt_xorPres), at offImagePres (not_hostEqUnivalentAt_offImagePres), and globally (not_global_hostEqUnivalence), and equating diagonal HostEqUnivalenceOnClass with rigidity (hostEqUnivalent_diag_iff_all_isSetPres, hostEqUnivalenceOnClass_iff_rigid_discrete), retiring univalent_identity_host_terms on OWE-350 as NEEDED DER-14302 specifically when host Eq rather than witnessed WPath is demanded to carry untruncated PresIso loops. Exhaustive integer-only Rust censuses in code/rust/src/spine/information/witnessed_identity_stage3.rs enumerate: (A) 334,349 lawful DiffObs presentations across 12 cells ((1,1)..(3,3), (4,1), (4,2) all-masks, and proper-zero (4,3)), giving 292,107 sets (|Aut|=1), 42,242 non-sets (|Aut|>1), 4,309 isomorphism classes, and max |Aut|=48 (including (3,3): 21,870 total, 19,872 sets, 1,998 non-sets, 673 classes, max |Aut|=12; (4,1): 1 total, 0 sets, 1 non-set, 1 class, max |Aut|=24; (4,2): 65,566 total, 58,464 sets, 7,102 non-sets, 1,545 classes, max |Aut|=24; proper-zero (4,3): 246,195 total, 213,264 sets, 32,931 non-sets, 1,998 classes, max |Aut|=48); and (B) all 26,122 unary OmegaCodex.Presentation instances across 1 <= n <= 4, 1 <= m <= 3, giving 20,299 sets (|Aut|=1), 5,823 non-sets (|Aut|>1), 399 isomorphism classes, and max |Aut|=48 under joint (car, res) automorphisms, and 22,304 sets (|Aut|=1), 3,818 non-sets (|Aut|>1), 1,471 isomorphism classes, and max |Aut|=24 under carrier-only observe-fixing automorphisms.",
   "statement_sha256": "891d9ff8d5163ed788185c1bc9ee05eff2d313b89ed8acd6c43d9c3e02a25b01",

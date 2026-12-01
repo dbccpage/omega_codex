@@ -1,0 +1,1082 @@
+{
+  "scope": "Flat U0-to-Cosmos Lean package, the three-pass reciprocal-witness review, six bridge examples and source-reuse audit.",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_commit": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+  "source_bytes_commit": "71bfd31da1fc5502cee350fd7ea3906e099fddbd",
+  "preceding_flat_layout": "95b0e7495808cd3ae8844a1908a3ac361a0d98f2",
+  "spine_v2_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
+  "layout_map_sha256": "4c8c9d59f48c97efe2e53455b5310263509fb1d28f1c7d8713a1ac56c4aaaa89",
+  "module_inventory": {
+    "current_files": 486,
+    "direct_graph_citations": 96,
+    "current_closure_of_citations": 460,
+    "distinct_development_roots": 110,
+    "reachable_files": 486,
+    "unreached_files": [],
+    "source_files_in_subdirectories": 0,
+    "registered_lake_roots": 486,
+    "original_sources_preserved_at_baseline": 482,
+    "retired_import_only_modules": [
+      "Common.lean",
+      "Foundations.lean"
+    ],
+    "sources_requiring_an_external_mathlib_host": 245,
+    "graph_nodes": 106,
+    "bridge_ids": 24,
+    "bridge_comparisons": 24
+  },
+  "build": {
+    "command": "lake -d fm/lean build CosmosCheckpoint SpineReplays +Apartness +BinaryCoding +BornReadoutCharacterization +CarrierBridge +CechToHolonomyBridge +ChalmersCoreBridge +ClosureContinuation +ContactKernel +CountingFailure +CurvatureRefinement +DiscreteSchrodingerRefinement +DyadicEncounterHandover +FiniteProcessComposition +GaussianIntQuantumReadout +GraphGenesis +Initiality +JointLorentzianCausalSpinor +LocalDifference +LocalTomographyTensor +MarkBytePositions +McMillanBound +MetricInducedReggeHolonomy +MinimalSeparation +NetworkFidelity +NineReadings +NoCloningStorage +PassageAttachment +PointedInitiality +PointedOccurrence +Presentations +QuantumFork +RationalCircuitError +Rebuild +ReggeRenormalizationGate +ResidueRefinement +RungIso +RungRoundCounts +ScalarWalkStepCohomology +SuccessionDuration +ValidTimelikeJunction",
+    "exit_code": 0,
+    "jobs": 194,
+    "source_modules_including_dependencies": 191,
+    "default_target_modules": 40,
+    "core_modules_in_changed_import_cones": 116,
+    "sources_compiled": [
+      "ActivationScore",
+      "AdditiveTensorCompletion",
+      "AdmissionReplay",
+      "AmplitudeBridge",
+      "Apartness",
+      "ApartnessSchemaPrices",
+      "Attachment",
+      "AttestationControls",
+      "Beginning",
+      "BinaryCoding",
+      "BinaryCoordinates",
+      "BornReadoutCharacterization",
+      "BoundaryReceipt",
+      "BoxReggeAction",
+      "BoxSubdivision",
+      "Bridge",
+      "CarrierBridge",
+      "CarrierDependentInterpretation",
+      "CayleyMengerSchlafli",
+      "CayleyStep",
+      "CechContextCohomology",
+      "CechToHolonomyBridge",
+      "ChalmersCoreBridge",
+      "Checkpoint",
+      "CircuitCounting",
+      "ClassicalCorner",
+      "ClassicalZeroClassRetract",
+      "ClosureContinuation",
+      "ClosureSymmetry",
+      "CoherentPresentation2Groupoid",
+      "Completion",
+      "ComplexDimensionAndRungSymmetry",
+      "ComponentHolonomy",
+      "ComponentQuantum",
+      "Compression",
+      "ComputationDescent",
+      "Constitution",
+      "ConstructiveOrderedField",
+      "ConstructiveRationalHost",
+      "ContactBridge",
+      "ContactKernel",
+      "ContextParityCertificates",
+      "CorrectionCensus",
+      "CorrectionOrigins",
+      "CountingCost",
+      "CountingFailure",
+      "CurvatureRefinement",
+      "DaggerObserverPairing",
+      "DerivationBasic",
+      "DiagonalRetraction",
+      "DiffInterface",
+      "DiscreteSchrodingerRefinement",
+      "DropOneImports",
+      "DyadicEncounterHandover",
+      "DyadicPresentation",
+      "DyadicSchedules",
+      "EdgeWithoutNodes",
+      "EncounterAlignment",
+      "EncounterAttestation",
+      "EncounterClocks",
+      "EncounterCollision",
+      "EncounterPerformance",
+      "EncounterTestimony",
+      "EndogenousFidelityGenerator",
+      "Erasure",
+      "Eschaton",
+      "ExternalWitness",
+      "FamilyClosureNaturality",
+      "FamilyRelations",
+      "FidelityClosure",
+      "FiniteCorrespondenceGate",
+      "FiniteGravityObstructions",
+      "FiniteHermitianization",
+      "FiniteProcessComposition",
+      "FiniteStateEffectReadout",
+      "FirstThings",
+      "FixedReader",
+      "FundamentalCalculus",
+      "GaussianIntQuantumReadout",
+      "GenerativeHistoryCompression",
+      "Generator",
+      "GenesisConstruction",
+      "GraphGenesis",
+      "GraphTallyCohomology",
+      "HappyMincut",
+      "HigherStructure",
+      "Horizon",
+      "IncidenceIdentity",
+      "Inertia",
+      "Initiality",
+      "InnerSeparability",
+      "InnerSeparabilityCountermodel",
+      "IntervalDomain",
+      "JointLorentzianCausalSpinor",
+      "LocalCalculus",
+      "LocalCompatibility",
+      "LocalDifference",
+      "LocalGlobalObstructionSchema",
+      "LocalTomographyTensor",
+      "LocatedCellPrices",
+      "MarkBytePositions",
+      "MatrixAdapter",
+      "McMillanBound",
+      "MetricInducedReggeHolonomy",
+      "MinimalSeparation",
+      "MirrorNonIdentification",
+      "MixingClassification",
+      "NaturalSectionHolonomy",
+      "NetworkFidelity",
+      "NineReadings",
+      "NoCloningStorage",
+      "NoOutside",
+      "NoOutsideFidelity",
+      "NoSignallingCore",
+      "NonabelianCurvatureShadow",
+      "ObsDescent",
+      "ObservationIdentity",
+      "ObserverBridge",
+      "OccurrenceChartGluing",
+      "OccurrenceCoverage",
+      "PartialObservation",
+      "PassageAttachment",
+      "PatchInterval",
+      "PointedInitiality",
+      "PointedOccurrence",
+      "PointingExtraction",
+      "PointingFloor",
+      "PresentationDescent",
+      "PresentationIdentity",
+      "PresentationNaturality",
+      "PresentationRelativity",
+      "Presentations",
+      "PrimDiff",
+      "PrimitiveCats",
+      "PrimitiveContact",
+      "PrimitiveCore",
+      "PrimitiveDifference",
+      "PrimitivePassage",
+      "PrimitiveVocabulary",
+      "ProfilePreorderAndGenerator",
+      "ProjectionFactor",
+      "QiMatrixCayley",
+      "QuantumFork",
+      "QuotientRetention",
+      "RationalCircuitError",
+      "RawFractionArithmetic",
+      "ReaderCorpusReuse",
+      "Rebuild",
+      "ReceiptAdmission",
+      "ReceiptPartnerIncidence",
+      "ReciprocalHandoff",
+      "Refusal",
+      "RefusalFrontier",
+      "ReggeRenormalizationGate",
+      "RegimeAndColon",
+      "RelatedFamily2Groupoid",
+      "ReportClosure",
+      "ReportDescent",
+      "ReportReader",
+      "Represented",
+      "ResidualClosure",
+      "ResidueRefinement",
+      "RulerTransport",
+      "RungIso",
+      "RungRegimesAndSectorWeights",
+      "RungRoundCounts",
+      "RungSuccessionAndReachability",
+      "ScalarWalkNoMixing",
+      "ScalarWalkStepCohomology",
+      "ShadowPhaseBlindDescent",
+      "SourceCoding",
+      "StableContent",
+      "SuccessionDuration",
+      "SummarySufficiency",
+      "ThreeIsNotARationalNorm",
+      "ThreePointMapInvalidation",
+      "TorsorAndOperations",
+      "TriangleFactor",
+      "TwoMoves",
+      "TwoSidedCorrection",
+      "TwoSidedCorrectionControls",
+      "TwonessSupply",
+      "UnitCalibration",
+      "UnnamedStructure",
+      "ValidTimelikeJunction",
+      "WalkHolonomy",
+      "WarrantHistories",
+      "WeightSplitting",
+      "WitnessedIdentityGroupoid",
+      "Yardstick",
+      "ZeroEquivalence"
+    ],
+    "affected_mathlib_modules_outside_this_build": [
+      "AffineBoundaryTolls",
+      "AffineClippedIntervals",
+      "AffineIntervalImages",
+      "AffinePathTime",
+      "AffinePhysicalArclength",
+      "AffinePhysicalOccupation",
+      "AffinePhysicalRestriction",
+      "AffinePhysicalTimeMeasure",
+      "AffineRectifiableLength",
+      "AffineResidualBounds",
+      "AffineResidualExposure",
+      "AffineResidualNull",
+      "AffineTagRestriction",
+      "AffineTimeMeasure",
+      "AllowedCollarConcatenation",
+      "AllowedCountableConcatenation",
+      "AllowedPathRestriction",
+      "BasePathCodes",
+      "BilipschitzPathCost",
+      "BlockOperators",
+      "BornGaussianFiniteModel",
+      "BoundaryBumping",
+      "ClippedPaths",
+      "ClopenNeighborhood",
+      "ClosedMapDescent",
+      "ClosedTimeCounts",
+      "CollapseRelation",
+      "CollarConcatenationCost",
+      "CollarTimeMeasures",
+      "ComponentLocalization",
+      "ComponentTopology",
+      "ConcatenatedIncidenceBounds",
+      "ConcatenatedResidualNull",
+      "ConcatenatedResidualPieces",
+      "ConcatenatedTags",
+      "ConcentratedCutoffs",
+      "ConfigurationNorm",
+      "Conjugation",
+      "ContinuumDerivationSpine",
+      "CoreCrossing",
+      "CountableConcatenationLength",
+      "CountableConcatenationTolls",
+      "CountableImageIncidence",
+      "CountablePathConcatenation",
+      "CountablePathTimes",
+      "CountablePhysicalCost",
+      "CountablePhysicalLength",
+      "CountableTagAssembly",
+      "Definitions",
+      "DomainPathAdmissibility",
+      "DomainPhysicalOccupation",
+      "DomainPhysicalPaths",
+      "DyadicMeasurePartition",
+      "DyadicOpenCover",
+      "DyadicPartition",
+      "DyadicPhysicalOccupation",
+      "DyadicTimeLength",
+      "DyadicTimes",
+      "EmbeddedPathTags",
+      "FiberConstants",
+      "FiberEmbedding",
+      "FiniteCostChartPaths",
+      "FiniteFiberMaps",
+      "FinitelySuslinian",
+      "GenericLevelTopology",
+      "GleasonBornCompletion",
+      "GleasonContinuumDevelopment",
+      "GleasonContinuumShadow",
+      "GleasonGaussianBridge",
+      "HausdorffPayment",
+      "HilbertSum",
+      "HitConfigurations",
+      "HitNormTopology",
+      "InterleavedCollarCost",
+      "InterleavedCollarPieces",
+      "IntervalChartCost",
+      "LevelQuotient",
+      "LipschitzArclengthBounds",
+      "LipschitzIntervalPaths",
+      "LipschitzMappedArclength",
+      "LipschitzMappedCost",
+      "LocalComplexWitness",
+      "LocalDensityIntegrability",
+      "MeanVisits",
+      "MomentLawBounds",
+      "MonotoneDyadicMass",
+      "MooreReduction",
+      "NarrowedResidualBounds",
+      "NarrowedTagRules",
+      "NarrowedTags",
+      "Nonseparation",
+      "PathEndpoints",
+      "PathGates",
+      "PathHitLaws",
+      "PathLawMixtures",
+      "PathLengthKernel",
+      "PathLengthLocality",
+      "PathLengthMeasure",
+      "PathOccupation",
+      "PathPortionMeasure",
+      "PathTags",
+      "PathTolls",
+      "PathVariation",
+      "PhysicalCompactLength",
+      "PhysicalDyadicLength",
+      "PhysicalDyadicMonotone",
+      "PhysicalLengthCharacterization",
+      "PhysicalLengthRestriction",
+      "PhysicalOccupationAdd",
+      "PhysicalOccupationPushforward",
+      "PhysicalPieceLength",
+      "PhysicalPieceTimeMeasure",
+      "PhysicalPlaneCoordinates",
+      "PhysicalSubpaths",
+      "PhysicalTimeLength",
+      "PhysicalTimeSupport",
+      "PointFiberConcentration",
+      "PositivePhysicalCost",
+      "PotentialLineRegularity",
+      "PotentialPhysicalPaths",
+      "PotentialRectangleACL",
+      "PreterminalTolls",
+      "PreterminalVisits",
+      "PrincipalRealBeltrami",
+      "PriorityInterpolation",
+      "PriorityPointTrace",
+      "PriorityStability",
+      "PriorityTermination",
+      "PriorityWeights",
+      "QuotientTopology",
+      "RationalTimeIntervals",
+      "RectifiableOccupationCode",
+      "ResidualClosedIntervals",
+      "ResidualConstraints",
+      "ResidualImage",
+      "ResidualIncidence",
+      "ResidualOpenIntervals",
+      "ResidualPieceAssembly",
+      "ResidualVisits",
+      "RestrictedFragmentCosts",
+      "ScalarQuotientDescent",
+      "SmallPhysicalDisks",
+      "SmoothPlaneSobolev",
+      "SobolevRepresentative",
+      "SphereChartLipschitz",
+      "SphereLevels",
+      "SphericalAreaLocalization",
+      "TagCodeSpace",
+      "TagContainment",
+      "TagDelay",
+      "TagTupleMeasure",
+      "TagValidity",
+      "TaggedPhysicalRestriction",
+      "TimeIncidenceReparametrization",
+      "VisitCardinality",
+      "VisitCounts",
+      "WeakDerivatives",
+      "WholeSpace",
+      "Witnesses"
+    ],
+    "warnings": [
+      "Apartness.lean:172 (unused x and y)",
+      "Erasure.lean:96 (unused simp argument)"
+    ]
+  },
+  "finite_pressure_census": {
+    "restricted_sessions": 144,
+    "full_sessions": 576,
+    "both_answered": 4,
+    "restricted_accepted_per_party": 4,
+    "full_accepted_per_party": 12,
+    "full_both_accept": 4,
+    "full_false_acceptances_per_party": 8
+  },
+  "public_checkpoint_theorem_axioms": {
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.sameness_equivalence_of_observer": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.noSameness_ne": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.nothingness_excludes_somethingness": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.not_somethingness_iff": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.somethingness_with_unequal_input": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.nothingness_pairwise_of_symm_trans": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.nothingness_iff_no_somethingness_of_stable": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.empty_range_yields_neither": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.singleton_nonzero_self": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.fixed_input_zero_can_separate_alternatives": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.distinct_results_can_count_as_nothing": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.alternatives_change_verdict": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.witness_iff": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.transcript_cannot_witness_both": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.not_apart_equivalence": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.inactive_apartness": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.bystander_blocks_apartness": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.togetherness_can_leave_encounter_ambiguous": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.inside_and_upside_can_coincide": [],
+    "OmegaCodex.Cosmos.PrimitiveVocabulary.tied_comparisons_have_no_side": [],
+    "OmegaCodex.Cosmos.EncounterPerformance.warrantsAt_pullback": [],
+    "OmegaCodex.Cosmos.EncounterPerformance.warrantsAt_sum_iff": [],
+    "OmegaCodex.Cosmos.EncounterPerformance.warrantsAt_iff_of_identifies": [],
+    "OmegaCodex.Cosmos.EncounterPerformance.warrantsAt_constant_iff": [],
+    "OmegaCodex.Cosmos.EncounterAttestation.witness_on_extension": [],
+    "OmegaCodex.Cosmos.EncounterAttestation.witness_iff_of_injective": [],
+    "OmegaCodex.Cosmos.EncounterAttestation.witnesses_of_local_signal": [],
+    "OmegaCodex.Cosmos.EncounterAttestation.both_warrant_request_of_shared": [],
+    "OmegaCodex.Cosmos.AttestationControls.restriction_changes_warrant": [],
+    "OmegaCodex.Cosmos.AttestationControls.unique_match_can_be_unreadable": [],
+    "OmegaCodex.Cosmos.AttestationControls.target_match_recognized_and_checkable": [],
+    "OmegaCodex.Cosmos.AttestationControls.old_left_witness_iff": [],
+    "OmegaCodex.Cosmos.AttestationControls.original_both_warrant": [],
+    "OmegaCodex.Cosmos.AttestationControls.occurrence_substitution": [],
+    "OmegaCodex.Cosmos.AttestationControls.content_substitution": [],
+    "OmegaCodex.Cosmos.AttestationControls.copied_record": [],
+    "OmegaCodex.Cosmos.AttestationControls.copied_tag_verdicts": [],
+    "OmegaCodex.Cosmos.EncounterPerformance.ReaderWarrantsAt.warrantsAt": [],
+    "OmegaCodex.Cosmos.EncounterPerformance.warrantsAt_iff_current_reader": [],
+    "OmegaCodex.Cosmos.EncounterPerformance.readerWarrantsAt_sum_iff": [],
+    "OmegaCodex.Cosmos.EncounterPerformance.readerWarrantsAt_congr": [],
+    "OmegaCodex.Cosmos.EncounterPerformance.extension_can_defeat_fixed_reader": [],
+    "OmegaCodex.Cosmos.TwoSidedCorrection.alignment_terms": [],
+    "OmegaCodex.Cosmos.TwoSidedCorrection.accepted_iff": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.TwoSidedCorrection.both_fixed_readers": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.TwoSidedCorrection.fixed_reader_warrants_returns": [],
+    "OmegaCodex.Cosmos.TwoSidedCorrection.replay_limits": [],
+    "OmegaCodex.Cosmos.TwoSidedCorrection.lucky_tape": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.TwoSidedCorrection.one_sided_extension": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.TwoSidedCorrection.replacements_defeat_both_voices": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.TwoSidedCorrection.adaptive_agreement": [],
+    "OmegaCodex.Cosmos.TwoSidedCorrection.adaptive_replacement": [],
+    "OmegaCodex.Cosmos.ReaderCorpusReuse.packed_reader_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.ReaderCorpusReuse.quotient_reader": [
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.ReaderCorpusReuse.all_warrants_iff_readers_agree": [],
+    "OmegaCodex.Cosmos.ReaderCorpusReuse.first_bit_control": [],
+    "OmegaCodex.Cosmos.ReaderCorpusReuse.reader_factors_iff": [],
+    "OmegaCodex.Cosmos.ReaderCorpusReuse.report_warrants_iff": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.CorrectionReview.opposite_pulses_test_stationary": [],
+    "OmegaCodex.Cosmos.CorrectionReview.pooled_accept_iff": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.CorrectionReview.split_occasion": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.CorrectionOrigins.spliced_attack": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.CorrectionOrigins.exchanged_attack": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.CorrectionOrigins.pooled_cannot_identify": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.CorrectionOrigins.honest_motion_with_servo": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.CorrectionOrigins.pooling_motion_cannot_identify_cause": [
+      "propext"
+    ]
+  },
+  "remaining_terms": [
+    "T-encounter-alignment",
+    "T-own-verdict",
+    "T-act-binding",
+    "T-voice-exchange"
+  ],
+  "duplicate_audit": {
+    "command": "python fm/audit_lean_sources.py --json",
+    "meaning": "Raw file and whole-token matches check identical modules. Overlapping code passages and unnamed declaration matches are lexical candidates and can compare mathematics on different terms.",
+    "declaration_scan": "Strip nested Lean comments, tokenize, normalize the declared name and group identical declarations or right-hand sides with at least 48 tokens. This source-text count is separate from Lean definitional equality.",
+    "prior_counts": {
+      "files": 487,
+      "parsed_declarations": 15799,
+      "duplicate_file_groups": 0,
+      "duplicate_full_token_streams": 0,
+      "duplicate_declaration_groups_48_tokens_or_more": 68,
+      "duplicate_rhs_groups_48_tokens_or_more": 46
+    },
+    "current_counts": {
+      "files": 486,
+      "parsed_declarations": 15804,
+      "duplicate_file_groups": 0,
+      "duplicate_full_token_streams": 0,
+      "duplicate_declaration_groups_48_tokens_or_more": 29,
+      "duplicate_rhs_groups_48_tokens_or_more": 16
+    },
+    "window_method": "Compare up to 24 occurrences of each eight-line window after removing comments, whitespace differences and navigation commands. Extend a matching pair to its maximal length. Within-file pairs do not overlap.",
+    "maximal_passages": {
+      "within_file": {
+        "8": 212,
+        "12": 73,
+        "20": 24,
+        "40": 8,
+        "80": 3
+      },
+      "between_files": {
+        "8": 57,
+        "12": 37,
+        "20": 11,
+        "40": 6,
+        "80": 2
+      }
+    },
+    "current_shared_rhs_candidates": [
+      {
+        "tokens": 154,
+        "declarations": [
+          [
+            "DerivationBasic.lean",
+            145,
+            "stepE"
+          ],
+          [
+            "RungRegimesAndSectorWeights.lean",
+            154,
+            "stepRung"
+          ]
+        ]
+      },
+      {
+        "tokens": 118,
+        "declarations": [
+          [
+            "BornGaussianTomographyReduction.lean",
+            7739,
+            "archimedeanContinuousAt_add"
+          ],
+          [
+            "BornGaussianTomographyReduction.lean",
+            7752,
+            "archimedeanContinuousAt_sub"
+          ]
+        ]
+      },
+      {
+        "tokens": 102,
+        "declarations": [
+          [
+            "DerivationBasic.lean",
+            64,
+            "Regime.wf"
+          ],
+          [
+            "RungIso.lean",
+            210,
+            "wf"
+          ]
+        ]
+      },
+      {
+        "tokens": 82,
+        "declarations": [
+          [
+            "BornGaussianFiniteModel.lean",
+            3089,
+            "witness111_raySinSq_nineAnchors_le_two_thirds"
+          ],
+          [
+            "BornGaussianFiniteModel.lean",
+            5588,
+            "witness111_raySinSq_nineAnchors_ge_one_third"
+          ]
+        ]
+      },
+      {
+        "tokens": 81,
+        "declarations": [
+          [
+            "FiniteStateEffectReadout.lean",
+            52,
+            "mmul"
+          ],
+          [
+            "GaussianIntQuantumReadout.lean",
+            92,
+            "mmul"
+          ]
+        ]
+      },
+      {
+        "tokens": 71,
+        "declarations": [
+          [
+            "Generator.lean",
+            277,
+            "profile2"
+          ],
+          [
+            "ProfilePreorderAndGenerator.lean",
+            843,
+            "profile2"
+          ]
+        ]
+      },
+      {
+        "tokens": 69,
+        "declarations": [
+          [
+            "ChalmersCoreBridge.lean",
+            372,
+            "PlaquetteConnection.regauge"
+          ],
+          [
+            "ValidTimelikeJunction.lean",
+            185,
+            "PlaquetteConnection.regauge"
+          ]
+        ]
+      },
+      {
+        "tokens": 67,
+        "declarations": [
+          [
+            "MetricInducedReggeHolonomy.lean",
+            495,
+            "planeRot_mul_01"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            503,
+            "planeRot_mul_12"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            511,
+            "planeRot_mul_23"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            519,
+            "planeRot_mul_02"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            527,
+            "planeRot_mul_03"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            535,
+            "planeRot_mul_13"
+          ]
+        ]
+      },
+      {
+        "tokens": 63,
+        "declarations": [
+          [
+            "MetricInducedReggeHolonomy.lean",
+            357,
+            "planeRotMat_orthogLeft_01"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            364,
+            "planeRotMat_orthogLeft_12"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            371,
+            "planeRotMat_orthogLeft_23"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            378,
+            "planeRotMat_orthogLeft_02"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            385,
+            "planeRotMat_orthogLeft_03"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            392,
+            "planeRotMat_orthogLeft_13"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            410,
+            "planeRotMat_orthogRight_01"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            417,
+            "planeRotMat_orthogRight_12"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            424,
+            "planeRotMat_orthogRight_23"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            431,
+            "planeRotMat_orthogRight_02"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            438,
+            "planeRotMat_orthogRight_03"
+          ],
+          [
+            "MetricInducedReggeHolonomy.lean",
+            445,
+            "planeRotMat_orthogRight_13"
+          ]
+        ]
+      },
+      {
+        "tokens": 63,
+        "declarations": [
+          [
+            "PointedInitiality.lean",
+            124,
+            "comp"
+          ],
+          [
+            "PrimitiveCats.lean",
+            69,
+            "comp"
+          ]
+        ]
+      },
+      {
+        "tokens": 57,
+        "declarations": [
+          [
+            "PointedInitiality.lean",
+            356,
+            "wideObj_irrefl"
+          ],
+          [
+            "PrimitiveCats.lean",
+            300,
+            "wideObj_irrefl"
+          ]
+        ]
+      },
+      {
+        "tokens": 55,
+        "declarations": [
+          [
+            "AdmissionReplay.lean",
+            244,
+            "markOkB"
+          ],
+          [
+            "Represented.lean",
+            117,
+            "markOkB"
+          ]
+        ]
+      },
+      {
+        "tokens": 54,
+        "declarations": [
+          [
+            "RungIso.lean",
+            1164,
+            "swapIso"
+          ],
+          [
+            "RungIso.lean",
+            1960,
+            "lateIso"
+          ]
+        ]
+      },
+      {
+        "tokens": 52,
+        "declarations": [
+          [
+            "AdmissionReplay.lean",
+            256,
+            "increaseB"
+          ],
+          [
+            "Represented.lean",
+            128,
+            "increaseB"
+          ]
+        ]
+      },
+      {
+        "tokens": 51,
+        "declarations": [
+          [
+            "AdmissionReplay.lean",
+            276,
+            "reqOkB"
+          ],
+          [
+            "Represented.lean",
+            175,
+            "reqOkB"
+          ]
+        ]
+      },
+      {
+        "tokens": 50,
+        "declarations": [
+          [
+            "PointedInitiality.lean",
+            151,
+            "wideObj"
+          ],
+          [
+            "PrimitiveCats.lean",
+            295,
+            "wideObj"
+          ]
+        ]
+      }
+    ],
+    "largest_passages_by_kind": {
+      "within_file": [
+        {
+          "lines": 102,
+          "first": [
+            "Definitions.lean",
+            2599
+          ],
+          "second": [
+            "Definitions.lean",
+            5483
+          ]
+        },
+        {
+          "lines": 84,
+          "first": [
+            "Definitions.lean",
+            2484
+          ],
+          "second": [
+            "Definitions.lean",
+            2599
+          ]
+        },
+        {
+          "lines": 84,
+          "first": [
+            "Definitions.lean",
+            2484
+          ],
+          "second": [
+            "Definitions.lean",
+            5483
+          ]
+        },
+        {
+          "lines": 79,
+          "first": [
+            "Definitions.lean",
+            3008
+          ],
+          "second": [
+            "Definitions.lean",
+            4122
+          ]
+        },
+        {
+          "lines": 75,
+          "first": [
+            "Definitions.lean",
+            4311
+          ],
+          "second": [
+            "Definitions.lean",
+            4617
+          ]
+        },
+        {
+          "lines": 57,
+          "first": [
+            "Definitions.lean",
+            3008
+          ],
+          "second": [
+            "Definitions.lean",
+            4455
+          ]
+        },
+        {
+          "lines": 57,
+          "first": [
+            "Definitions.lean",
+            4122
+          ],
+          "second": [
+            "Definitions.lean",
+            4455
+          ]
+        },
+        {
+          "lines": 41,
+          "first": [
+            "Definitions.lean",
+            4398
+          ],
+          "second": [
+            "Definitions.lean",
+            4761
+          ]
+        }
+      ],
+      "between_files": [
+        {
+          "lines": 160,
+          "first": [
+            "BornGaussianFiniteModel.lean",
+            4470
+          ],
+          "second": [
+            "BornGaussianRationalNoColouring.lean",
+            318
+          ]
+        },
+        {
+          "lines": 87,
+          "first": [
+            "GleasonContinuumDevelopment.lean",
+            1744
+          ],
+          "second": [
+            "GleasonRealSphere.lean",
+            1407
+          ]
+        },
+        {
+          "lines": 71,
+          "first": [
+            "BornGaussianFiniteModel.lean",
+            4631
+          ],
+          "second": [
+            "BornGaussianRationalNoColouring.lean",
+            479
+          ]
+        },
+        {
+          "lines": 44,
+          "first": [
+            "Minimality.lean",
+            432
+          ],
+          "second": [
+            "MinimalityF.lean",
+            143
+          ]
+        },
+        {
+          "lines": 43,
+          "first": [
+            "FiniteHermitianization.lean",
+            98
+          ],
+          "second": [
+            "JointLorentzianCausalSpinor.lean",
+            230
+          ]
+        },
+        {
+          "lines": 42,
+          "first": [
+            "NineReadings.lean",
+            731
+          ],
+          "second": [
+            "PrimitiveCore.lean",
+            651
+          ]
+        },
+        {
+          "lines": 37,
+          "first": [
+            "FiniteHermitianization.lean",
+            39
+          ],
+          "second": [
+            "JointLorentzianCausalSpinor.lean",
+            173
+          ]
+        },
+        {
+          "lines": 31,
+          "first": [
+            "DyadicTimeLength.lean",
+            30
+          ],
+          "second": [
+            "PhysicalDyadicMonotone.lean",
+            56
+          ]
+        }
+      ]
+    },
+    "reviewed_controls": [
+      {
+        "files": [
+          "BornGaussianFiniteModel.lean",
+          "BornGaussianRationalNoColouring.lean"
+        ],
+        "finding": "The finite list of rays and frames and the global frame-function law yield the inputs separately. The final binary arithmetic contradiction repeats in 160-line and 71-line runs. A common lemma and both callers still need validation in their historical project."
+      },
+      {
+        "files": [
+          "GleasonContinuumDevelopment.lean",
+          "GleasonRealSphere.lean"
+        ],
+        "finding": "The proofs obtain the quadratic-on-circles result from attained extrema and continuity respectively. The ensuing zero-counting argument contains 87 repeated normalized lines."
+      },
+      {
+        "files": [
+          "FiniteStateEffectReadout.lean",
+          "GaussianIntQuantumReadout.lean"
+        ],
+        "finding": "The same 2-by-2 product formula specializes separately declared Gaussian rational and Gaussian integer matrix types."
+      },
+      {
+        "files": [
+          "ChalmersCoreBridge.lean",
+          "ValidTimelikeJunction.lean"
+        ],
+        "finding": "The permutation decoders disagree on an invalid triple. The gauge formulas operate on separate S3 and connection types. Each holonomy proof now uses associativity and its cancellation lemma."
+      }
+    ]
+  },
+  "targeted_mathlib_checks": {
+    "flat_package_import_mathlib": "Lean 4.33.0 reports unknown module prefix Mathlib in this package.",
+    "common_analysis_proofs": "The upstream ContinuousStar instance proof and connected-component closure proof were independently checked in an existing Lean 4.35 Mathlib cache, commit 56a005855ea17e0b0958f73ec801ae140b0a1679. Both local instance registrations and both component call patterns were checked.",
+    "first_party_gaussian_and_continuum": "On the existing Lean 4.35 Mathlib cache the Gaussian checks used the rational-complex scalar, three-coordinate vectors and the complex embedding. Both cross-product definitional equalities, the old and new embedding proofs, and both ray-family nonzero arguments passed. The norm-subtraction forwarding lemma was checked against its original statement and existing import path. The complete historical projects were not rebuilt.",
+    "import_relays": "WholeSpace and WeakDerivatives preserve their declaration bodies. The retired relay chain reduces to import Mathlib."
+  }
+}

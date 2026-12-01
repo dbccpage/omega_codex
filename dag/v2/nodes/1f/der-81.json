@@ -35,7 +35,7 @@
       "target": "bin:check_one_way_of_seeing"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -45,7 +45,7 @@
     {
       "content_sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/counting_account.rs",
+      "path": "code/rust/math/information_theory/information/counting_account.rs",
       "role": "rust_implementation"
     },
     {
@@ -92,7 +92,7 @@
     "N20",
     "RT-11"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.BookkeepingObstruction (Slice S6, 4 theorems, zero placeholders, zero Classical.choice): shows that the two-sector nonnegative cone is self-dual (nonneg_pairs_self_dual), decomposes into single-sector components with zero cross-pairing (nonneg_splits_with_zero_pairing), and admits only 8 cost-preserving integer linear automorphisms (cost_preserving_is_signed_permutation).",
   "statement_sha256": "f94a922df1c4ce6b4eacdfed3d98724164c99a5b18bf0bfad6358b24ea2ff8f8",

@@ -43,7 +43,7 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -53,7 +53,7 @@
     {
       "content_sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/local_observation.rs",
+      "path": "code/rust/math/information_theory/information/local_observation.rs",
       "role": "rust_implementation"
     },
     {
@@ -108,7 +108,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb21 local observation completion blind collision formalizes exact relations verified by Lean theorems decoder_iff, blind_observer_collision over declared finite carriers.",
   "statement_sha256": "ac9d3751bb66b1611e57615520c35d6b358c39f08675461d4a30b679ea2f7025",

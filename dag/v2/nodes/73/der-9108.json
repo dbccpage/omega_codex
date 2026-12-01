@@ -46,7 +46,7 @@
       ]
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -73,7 +73,7 @@
     {
       "content_sha256": "4badc0fb96f87f6d342af60b109cc2a847c93c82e49735c0956a693f3ddc2751",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/lggr_local_quotient.rs",
+      "path": "code/rust/math/information_theory/information/lggr_local_quotient.rs",
       "role": "rust_implementation"
     },
     {
@@ -278,7 +278,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The exact published Boolean local-dashboard kernel identifies the all-green and local-green/global-red triples. Its global verdict and signed evaluator defect are not invariant on that relation and do not factor through its residual quotient. The complete source leaf, its five proof declarations, the required primitive-kernel definitions and six supporting proof declarations, and the complete E4 root declaration are retained unchanged after LF normalization. An explicit bijective carrier adapter induces maps in both directions between the legacy quotient and the current Omega local-verdict setoid quotient; both round trips, relation correspondence and readout descent correspondence are established. Existing Omega unary_no_factor_of_witness is instantiated for both failed readouts. The local verdict itself descends and the quotient has exactly two classes, with explicit inverse class/readout maps. Thirty-one Lean declarations are checked: fifteen axiom-free, the rest within propext and Quot.sound. Rust reuses the existing finite-kernel and unary-factor implementations, keeps source and target enumeration distinct, and checks all eight carriers, 64 relation pairs, 256 Boolean readouts and 6561 ternary readouts against actual Lean quotient maps and readouts. Four Boolean and nine ternary readouts descend; global verdict and signed defect do not. Nine corrupted comparison tables and nine false Lean variants are rejected. This concerns supplied Boolean verdicts and this specified quotient; richer observations, empirical evaluator adequacy and complete publication migration remain separate.",
   "statement_sha256": "65c412ef8167f17380fdb15170ec0433787f6db9a1e821066399cf423984c46b",

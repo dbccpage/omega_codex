@@ -47,7 +47,7 @@
     {
       "content_sha256": "291ac3a1632884430d634f42eb37a92acce7dccdde01b149689793848a5d68c3",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/no_signalling_core.rs",
+      "path": "code/rust/math/information_theory/information/no_signalling_core.rs",
       "role": "rust_implementation"
     },
     {
@@ -77,7 +77,7 @@
     "N22",
     "N25"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/NoSignallingCore.lean, formalizes unnormalized integer bipartite correlation boxes with uniform setting total D > 0, checks that local product strategies satisfy Alice and Bob marginal no-signalling and obey CHSH <= 2 D across all 16 deterministic tables, checks that the Popescu-Rohrlich box satisfies no-signalling while attaining CHSH = 4 D, and exhibits an explicit signalling box violating Alice marginal independence.",
   "statement_sha256": "897f3bede6d69580e5a0b3d659e3298c4e89d52688d0d07ec875a5d78db12785",

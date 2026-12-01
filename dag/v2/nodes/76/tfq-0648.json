@@ -85,7 +85,7 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -95,7 +95,7 @@
     {
       "content_sha256": "7abc1b36d47c891c586d39ae608b6c8b215bd47956dab55ca3840816fda406e4",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/additive_tensor_completion.rs",
+      "path": "code/rust/math/information_theory/succession/additive_tensor_completion.rs",
       "role": "rust_implementation"
     },
     {
@@ -143,7 +143,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc01 additive tensor completion grothendieck formalizes exact relations verified by Lean theorems interchange, evalList_append over declared finite carriers.",
   "statement_sha256": "d0e7398b10b2d92a764ee531774881b494ee461e890c7607c3aeadd41b5514e3",

@@ -48,7 +48,7 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -58,7 +58,7 @@
     {
       "content_sha256": "fe1d86c3319ec874a47d46e2f7819a107a5fa6d41ea461107c5d9b9f7b9994f7",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/succession_paths.rs",
+      "path": "code/rust/math/information_theory/succession/succession_paths.rs",
       "role": "rust_implementation"
     },
     {
@@ -115,7 +115,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Exact path duration is path-independent under a 0-cochain clock potential d0 t.",
   "statement_sha256": "8ee3fd5b7e2aa92b8689fa7f055393f0e2d79f893a49623b71467bac07324e8a",

@@ -15,7 +15,7 @@ name = "lggr_derive"
 path = "bin/lggr_derive.rs"
 
 [dependencies]
-engine_number_theory = { path = "../number_theory" }
+engine_number_theory = { path = "../math/number_theory" }
 omega_codex_kernels = { path = "../core/omega_codex_kernels" }
 engine_functional = { path = "../functional" }
 linear_algebra = { path = "../math/linear_algebra" }

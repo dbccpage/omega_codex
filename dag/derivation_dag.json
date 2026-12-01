@@ -10296,7 +10296,7 @@
           "dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/local_observation.rs"
+          "code/rust/math/information_theory/information/local_observation.rs"
         ]
       },
       "defines_terms": []
@@ -10853,7 +10853,7 @@
         ],
         "lean_module": "TorsorAndOperations",
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       },
       "holds_on": [
@@ -10906,7 +10906,7 @@
         ],
         "lean_module": "TorsorAndOperations",
         "rust_modules": [
-          "code/rust/spine/floor.rs"
+          "code/rust/math/information_theory/floor.rs"
         ]
       },
       "holds_on": [
@@ -10971,7 +10971,7 @@
         ],
         "lean_module": "MirrorNonIdentification",
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ],
         "lean_files": [
           "lean4/OmegaCodexEschaton/ReportCollision.lean",
@@ -11100,7 +11100,7 @@
         ],
         "lean_module": "ZeroEquivalence",
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ],
         "lean_files": [
           "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
@@ -11722,7 +11722,7 @@
         ],
         "lean_module": "InternalMetatheory",
         "rust_modules": [
-          "code/rust/spine/succession/regime4_no_return.rs"
+          "code/rust/math/information_theory/succession/regime4_no_return.rs"
         ]
       },
       "holds_on": [
@@ -11885,7 +11885,7 @@
           "dag/derivations/01_pregenesis/der_21_slice_ix_profile_preorder_equivalence_bridge.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       },
       "defines_terms": []
@@ -12007,7 +12007,7 @@
           "dag/derivations/01_pregenesis/der_23_slice_ix_supplied_generator_trace_and_radius_profile_collision.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/generator_trace.rs"
+          "code/rust/math/information_theory/succession/generator_trace.rs"
         ]
       },
       "defines_terms": []
@@ -12173,7 +12173,7 @@
           "dag/derivations/01_pregenesis/der_26_slice_xi_multi_round_capacity_scaling_and_adaptive_horizon.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/window_capacity.rs"
+          "code/rust/math/information_theory/information/window_capacity.rs"
         ]
       },
       "defines_terms": []
@@ -12317,7 +12317,7 @@
           "dag/derivations/01_pregenesis/der_29_slice_xiv_pair_quotient_multiplicity_and_symmetry_floor_bridge.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/pair_quotient.rs"
+          "code/rust/math/information_theory/succession/pair_quotient.rs"
         ]
       },
       "defines_terms": []
@@ -12429,7 +12429,7 @@
           "dag/derivations/06_wdp/der_31_wdp_generative_history_compression.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/history_compression.rs"
+          "code/rust/math/information_theory/succession/history_compression.rs"
         ]
       },
       "defines_terms": []
@@ -12638,7 +12638,7 @@
           "dag/derivations/06_wdp/der_34_wdp_finite_distinction_horizon_and_minimal_quotient.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/finite_distinction.rs"
+          "code/rust/math/information_theory/succession/finite_distinction.rs"
         ]
       },
       "defines_terms": []
@@ -12699,7 +12699,7 @@
           "dag/derivations/06_wdp/der_35_wdp_relational_retention_bisimulation_and_acyclic_reachability.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/relational_retention.rs"
+          "code/rust/math/information_theory/succession/relational_retention.rs"
         ]
       },
       "defines_terms": []
@@ -12758,7 +12758,7 @@
           "dag/derivations/06_wdp/der_36_wdp_retention_choices_and_nontransitive_tolerance.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/retention_choices.rs"
+          "code/rust/math/information_theory/succession/retention_choices.rs"
         ]
       },
       "defines_terms": []
@@ -12865,7 +12865,7 @@
         ],
         "rust_modules": [
           "code/rust/wdp/linalg.rs",
-          "code/rust/spine/succession/prefix_endpoint.rs"
+          "code/rust/math/information_theory/succession/prefix_endpoint.rs"
         ]
       },
       "defines_terms": []
@@ -13240,7 +13240,7 @@
           "dag/derivations/06_wdp/der_45_wdp_primitive_terms_floor_no_phantom_reduction.md"
         ],
         "rust_modules": [
-          "code/rust/spine/floor.rs"
+          "code/rust/math/information_theory/floor.rs"
         ]
       },
       "defines_terms": []
@@ -13292,7 +13292,7 @@
           "dag/derivations/06_wdp/der_46_wdp_primitive_context_floor_separation.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       },
       "defines_terms": []
@@ -14464,7 +14464,7 @@
           "dag/derivations/06_wdp/der_60_wdp_additive_tensor_completion_and_grothendieck_factorization.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/additive_tensor_completion.rs"
+          "code/rust/math/information_theory/succession/additive_tensor_completion.rs"
         ]
       },
       "defines_terms": []
@@ -14972,7 +14972,7 @@
           "dag/derivations/06_wdp/der_69_wdp_functional_classification_and_blind_spot_linkage.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/functional_classification.rs"
+          "code/rust/math/information_theory/information/functional_classification.rs"
         ]
       },
       "defines_terms": []
@@ -15398,7 +15398,7 @@
           "dag/derivations/06_wdp/der_83_ows_core_counting_cost_account_independence_bookkeeping.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/counting_account.rs"
+          "code/rust/math/information_theory/information/counting_account.rs"
         ]
       },
       "holds_on": [
@@ -15473,7 +15473,7 @@
           "dag/derivations/06_wdp/der_84_ows_recovery_capacity_bound_and_two_moves.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/recovery_two_moves.rs"
+          "code/rust/math/information_theory/information/recovery_two_moves.rs"
         ]
       },
       "holds_on": [
@@ -15556,7 +15556,7 @@
           "dag/derivations/06_wdp/der_85_ows_bridge_pair_scalars_readout_nonselection_and_one_mechanism.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/pair_scalars.rs"
+          "code/rust/math/information_theory/information/pair_scalars.rs"
         ]
       },
       "holds_on": [
@@ -15801,7 +15801,7 @@
           "dag/derivations/06_wdp/der_77_wdp_counting_account_ceiling_four_and_defect.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/counting_account.rs"
+          "code/rust/math/information_theory/information/counting_account.rs"
         ]
       }
     },
@@ -15841,7 +15841,7 @@
           "dag/derivations/06_wdp/der_78_wdp_counting_cost_one_way_independence.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/counting_account.rs"
+          "code/rust/math/information_theory/information/counting_account.rs"
         ]
       }
     },
@@ -15885,7 +15885,7 @@
           "dag/derivations/06_wdp/der_79_wdp_witness_capacity_violation_and_bound.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/counting_account.rs"
+          "code/rust/math/information_theory/information/counting_account.rs"
         ]
       }
     },
@@ -15934,7 +15934,7 @@
           "dag/derivations/06_wdp/der_80_wdp_readout_plurality_quartic_and_qs2_conjugate.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/pair_scalars.rs"
+          "code/rust/math/information_theory/information/pair_scalars.rs"
         ]
       }
     },
@@ -15976,7 +15976,7 @@
           "dag/derivations/06_wdp/der_81_wdp_reducible_bookkeeping_and_finite_symmetry_obstruction.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/counting_account.rs"
+          "code/rust/math/information_theory/information/counting_account.rs"
         ]
       }
     },
@@ -16042,7 +16042,7 @@
           "dag/derivations/06_wdp/der_82_wdp_two_moves_polar_pairing_and_uniqueness.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/recovery_two_moves.rs"
+          "code/rust/math/information_theory/information/recovery_two_moves.rs"
         ]
       }
     },
@@ -16106,7 +16106,7 @@
           "dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md"
         ],
         "rust_modules": [
-          "code/rust/spine/floor.rs"
+          "code/rust/math/information_theory/floor.rs"
         ]
       }
     },
@@ -16163,7 +16163,7 @@
           "dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -16404,7 +16404,7 @@
         ],
         "rust_modules": [
           "code/rust/presentation/observers/behavioral.rs",
-          "code/rust/spine/succession/finite_distinction.rs"
+          "code/rust/math/information_theory/succession/finite_distinction.rs"
         ]
       }
     },
@@ -16931,7 +16931,7 @@
           "dag/derivations/06_wdp/tfq_0550_wdp_succession_strict_order.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/succession_paths.rs"
+          "code/rust/math/information_theory/succession/succession_paths.rs"
         ]
       }
     },
@@ -17014,7 +17014,7 @@
           "dag/derivations/06_wdp/tfq_0551_wdp_duration_exactness_period_witness.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/succession_paths.rs"
+          "code/rust/math/information_theory/succession/succession_paths.rs"
         ]
       }
     },
@@ -17067,7 +17067,7 @@
           "dag/derivations/06_wdp/tfq_0552_wdp_finite_valuations.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/local_observation.rs"
+          "code/rust/math/information_theory/information/local_observation.rs"
         ]
       }
     },
@@ -17150,7 +17150,7 @@
           "dag/derivations/06_wdp/tfq_0553_wdp_observer_quotient_passivity.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/local_observation.rs"
+          "code/rust/math/information_theory/information/local_observation.rs"
         ]
       }
     },
@@ -17609,7 +17609,7 @@
           "dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/semiring_lumpability.rs"
+          "code/rust/math/information_theory/succession/semiring_lumpability.rs"
         ]
       }
     },
@@ -18143,7 +18143,7 @@
           "dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -18787,7 +18787,7 @@
           "dag/derivations/06_wdp/tfq_0574_wdp_out_4_rejection_rule_reuse.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/rejection_reuse.rs"
+          "code/rust/math/information_theory/succession/rejection_reuse.rs"
         ]
       }
     },
@@ -20685,7 +20685,7 @@
           "dag/derivations/06_wdp/tfq_0451_no_endogenous_demand_generator.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/demand_closure.rs"
+          "code/rust/math/information_theory/succession/demand_closure.rs"
         ]
       }
     },
@@ -20754,7 +20754,7 @@
           "dag/derivations/06_wdp/tfq_0452_identity_is_index_not_profile.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -20823,7 +20823,7 @@
           "dag/derivations/06_wdp/tfq_0453_minimal_or_initial_refused.md"
         ],
         "rust_modules": [
-          "code/rust/spine/floor.rs"
+          "code/rust/math/information_theory/floor.rs"
         ]
       }
     },
@@ -21091,7 +21091,7 @@
           "dag/derivations/06_wdp/tfq_0381_cost_two_first_separation.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/local_observation.rs"
+          "code/rust/math/information_theory/information/local_observation.rs"
         ]
       }
     },
@@ -21294,7 +21294,7 @@
           "dag/derivations/06_wdp/tfq_0449_closed_baseline_terminates.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/demand_closure.rs"
+          "code/rust/math/information_theory/succession/demand_closure.rs"
         ]
       }
     },
@@ -24213,7 +24213,7 @@
           "dag/derivations/06_wdp/tfq_0627_wdp_gb02_foundational_bridges_inscription_apartness.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -24415,7 +24415,7 @@
           "dag/derivations/06_wdp/tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md"
         ],
         "rust_modules": [
-          "code/rust/spine/floor.rs"
+          "code/rust/math/information_theory/floor.rs"
         ]
       }
     },
@@ -24486,7 +24486,7 @@
           "dag/derivations/06_wdp/tfq_0631_wdp_gb06_primitive_context_floor_mask_plugging.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -25626,7 +25626,7 @@
           "dag/derivations/06_wdp/tfq_0646_wdp_gb21_local_observation_completion_blind_collision.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/local_observation.rs"
+          "code/rust/math/information_theory/information/local_observation.rs"
         ]
       }
     },
@@ -25847,7 +25847,7 @@
           "dag/derivations/06_wdp/tfq_0648_wdp_sc01_additive_tensor_completion_grothendieck.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/additive_tensor_completion.rs"
+          "code/rust/math/information_theory/succession/additive_tensor_completion.rs"
         ]
       }
     },
@@ -26015,7 +26015,7 @@
           "dag/derivations/06_wdp/tfq_0650_wdp_sc03_finite_process_composition_unitary_reversal.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/finite_process_composition.rs"
+          "code/rust/math/information_theory/succession/finite_process_composition.rs"
         ]
       }
     },
@@ -26221,7 +26221,7 @@
           "dag/derivations/06_wdp/tfq_0652_wdp_sc05_certified_progress_ranked_termination.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/certified_progress.rs"
+          "code/rust/math/information_theory/succession/certified_progress.rs"
         ]
       }
     },
@@ -26360,7 +26360,7 @@
           "dag/derivations/06_wdp/tfq_0654_wdp_sc07_exact_progress_quotient_fiber_laws.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/certified_progress.rs"
+          "code/rust/math/information_theory/succession/certified_progress.rs"
         ]
       }
     },
@@ -27649,7 +27649,7 @@
           "dag/derivations/06_wdp/tfq_0668_wdp_sc21_relational_retention_strong_bisimulation.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/relational_retention.rs"
+          "code/rust/math/information_theory/succession/relational_retention.rs"
         ]
       }
     },
@@ -27731,7 +27731,7 @@
           "dag/derivations/06_wdp/tfq_0669_wdp_sc22_retention_choices_word_forward_compatibility.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/retention_choices.rs"
+          "code/rust/math/information_theory/succession/retention_choices.rs"
         ]
       }
     },
@@ -29062,7 +29062,7 @@
           "dag/derivations/06_wdp/tfq_0689_wdp_core_finite_carrier_swap_and_summation_primitives.md"
         ],
         "rust_diagnostics": [
-          "code/rust/spine/succession/finite_carrier_core.rs#sum_div_field_holds_only_on_small_carriers (counterexample to the sum_div field, not a mirror of an established law)"
+          "code/rust/math/information_theory/succession/finite_carrier_core.rs#sum_div_field_holds_only_on_small_carriers (counterexample to the sum_div field, not a mirror of an established law)"
         ]
       }
     },
@@ -29237,7 +29237,7 @@
           "dag/derivations/06_wdp/tfq_0691_executable_reasoning_boolean_horn_derivations_and_soundness.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -29384,7 +29384,7 @@
           "dag/derivations/06_wdp/tfq_0693_history_prefix_suffix_decomposition_and_weight_additivity.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/finite_carrier_core.rs"
+          "code/rust/math/information_theory/succession/finite_carrier_core.rs"
         ]
       }
     },
@@ -29649,7 +29649,7 @@
           "dag/derivations/06_wdp/tfq_0696_rejection_reuse_retraction_chain_and_pullback_soundness.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/rejection_reuse.rs"
+          "code/rust/math/information_theory/succession/rejection_reuse.rs"
         ]
       }
     },
@@ -29709,7 +29709,7 @@
           "dag/derivations/06_wdp/tfq_0697_relation_laws_coordinate_retention_and_destructive_overwrite.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/relation_laws.rs"
+          "code/rust/math/information_theory/succession/relation_laws.rs"
         ]
       }
     },
@@ -29919,7 +29919,7 @@
           "dag/derivations/06_wdp/tfq_0700_tolerance_adapter_pseudometric_laws_and_non_transitivity.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -30058,7 +30058,7 @@
           "dag/derivations/06_wdp/tfq_0702_witnessed_reasoning_horn_closure_completeness_and_soundness.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -30156,7 +30156,7 @@
           "dag/derivations/01_pregenesis/der_86_occurrence_ladder_possible_occurred_witnessed_retained.md"
         ],
         "rust_modules": [
-          "code/rust/spine/floor.rs"
+          "code/rust/math/information_theory/floor.rs"
         ]
       }
     },
@@ -30204,7 +30204,7 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
-          "code/rust/spine/floor.rs"
+          "code/rust/math/information_theory/floor.rs"
         ]
       }
     },
@@ -30341,7 +30341,7 @@
           "dag/derivations/09_information/der_88_pair_excess_exact_change_minimum.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/change_cost.rs"
+          "code/rust/math/information_theory/information/change_cost.rs"
         ]
       },
       "defines_terms": []
@@ -30438,7 +30438,7 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -30594,7 +30594,7 @@
           "dag/derivations/08_succession/der_93_regime4_admission_acyclicity.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/regime4_no_return.rs"
+          "code/rust/math/information_theory/succession/regime4_no_return.rs"
         ]
       },
       "defines_terms": []
@@ -31046,7 +31046,7 @@
           "dag/derivations/09_information/der_97_gauge_cost_n_plus_least_shift_sum.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/change_cost.rs"
+          "code/rust/math/information_theory/information/change_cost.rs"
         ]
       }
     },
@@ -31101,7 +31101,7 @@
           "dag/derivations/09_information/der_98_triangle_blindness_and_cone_deciding_sets.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/triangle_blindness.rs"
+          "code/rust/math/information_theory/information/triangle_blindness.rs"
         ]
       }
     },
@@ -31179,7 +31179,7 @@
           "dag/derivations/09_information/der_99_two_relation_change_cost_equals_size.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/change_cost.rs"
+          "code/rust/math/information_theory/information/change_cost.rs"
         ]
       }
     },
@@ -31262,7 +31262,7 @@
           "dag/derivations/09_information/der_100_coloured_window_capacity_local_strategy_class.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/window_capacity.rs"
+          "code/rust/math/information_theory/information/window_capacity.rs"
         ]
       }
     },
@@ -31358,7 +31358,7 @@
           "dag/derivations/09_information/der_101_family_knowledge_exceeds_correspondence_ballot.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/family_knowledge.rs"
+          "code/rust/math/information_theory/information/family_knowledge.rs"
         ]
       }
     },
@@ -31421,7 +31421,7 @@
           "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json"
         ],
         "rust_modules": [
-          "code/rust/spine/floor.rs"
+          "code/rust/math/information_theory/floor.rs"
         ],
         "lean_files": [
           "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
@@ -31606,7 +31606,7 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -31660,7 +31660,7 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -32086,7 +32086,7 @@
           "dag/derivations/09_information/der_109_seat_redundancy_robustness_threshold.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/family_knowledge.rs"
+          "code/rust/math/information_theory/information/family_knowledge.rs"
         ]
       }
     },
@@ -32151,7 +32151,7 @@
           "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_4_support.json"
         ],
         "rust_modules": [
-          "code/rust/spine/information/observer_coverage.rs"
+          "code/rust/math/information_theory/information/observer_coverage.rs"
         ]
       }
     },
@@ -32214,7 +32214,7 @@
           "dag/derivations/09_information/der_111_phase_multiplicity_reversal_orbit_count.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/phase_multiplicity.rs"
+          "code/rust/math/information_theory/information/phase_multiplicity.rs"
         ]
       }
     },
@@ -32273,7 +32273,7 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -32591,7 +32591,7 @@
           "dag/derivations/09_information/der_117_action_sufficiency_helly2_act1_id11.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/action_and_path_cost.rs"
+          "code/rust/math/information_theory/information/action_and_path_cost.rs"
         ]
       }
     },
@@ -32704,7 +32704,7 @@
           "dag/derivations/09_information/der_119_representative_calibration_minimum_probes.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/representative_calibration.rs"
+          "code/rust/math/information_theory/information/representative_calibration.rs"
         ]
       }
     },
@@ -32877,7 +32877,7 @@
           "dag/derivations/09_information/der_122_probe_acquisition_cost_exact.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/probe_acquisition.rs"
+          "code/rust/math/information_theory/information/probe_acquisition.rs"
         ]
       }
     },
@@ -33029,7 +33029,7 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -33101,7 +33101,7 @@
           "dag/derivations/09_information/der_125_path_dependent_cost_additive_vs_exact.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/action_and_path_cost.rs"
+          "code/rust/math/information_theory/information/action_and_path_cost.rs"
         ]
       }
     },
@@ -33182,7 +33182,7 @@
           "dag/derivations/08_succession/der_126_prefix_threads_twin_quotient_orbit_periodicity.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/prefix_threads.rs"
+          "code/rust/math/information_theory/succession/prefix_threads.rs"
         ]
       }
     },
@@ -33260,7 +33260,7 @@
           "dag/derivations/08_succession/der_127_simulation_cycle_collapse_counter_encoding.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/simulation_cycle.rs"
+          "code/rust/math/information_theory/succession/simulation_cycle.rs"
         ]
       }
     },
@@ -33410,7 +33410,7 @@
           "dag/derivations/08_succession/der_129_cancellation_certificate_domination.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/cancellation.rs"
+          "code/rust/math/information_theory/succession/cancellation.rs"
         ]
       }
     },
@@ -33788,7 +33788,7 @@
           "education/4_genesis_primitives/omega_codex_eschaton/verification/succession_duration.json"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/rung_counts.rs"
+          "code/rust/math/information_theory/succession/rung_counts.rs"
         ],
         "lean_files": [
           "lean4/OmegaCodexEschaton/SuccessionDuration.lean"
@@ -33996,7 +33996,7 @@
           "dag/derivations/08_succession/der_137_two_ness_floor_and_step_keep.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/two_ness_floor.rs"
+          "code/rust/math/information_theory/succession/two_ness_floor.rs"
         ]
       }
     },
@@ -34051,7 +34051,7 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -34106,7 +34106,7 @@
           "dag/derivations/08_succession/der_139_rung_succession_count_exact_changing.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/rung_counts.rs"
+          "code/rust/math/information_theory/succession/rung_counts.rs"
         ]
       }
     },
@@ -34167,7 +34167,7 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -34484,7 +34484,7 @@
           "dag/derivations/09_information/der_144_feedback_record_cost.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/record_and_fill_cost.rs"
+          "code/rust/math/information_theory/information/record_and_fill_cost.rs"
         ]
       }
     },
@@ -34676,7 +34676,7 @@
           "dag/derivations/08_succession/der_147_carrying_map_obstruction_split_mono.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/carrying_map.rs"
+          "code/rust/math/information_theory/succession/carrying_map.rs"
         ]
       }
     },
@@ -34818,7 +34818,7 @@
           "dag/derivations/09_information/der_148_filled_mark_cost.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/record_and_fill_cost.rs"
+          "code/rust/math/information_theory/information/record_and_fill_cost.rs"
         ]
       }
     },
@@ -34941,7 +34941,7 @@
           "dag/derivations/08_succession/der_149_additive_reach_containment.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/additive_reach_containment.rs"
+          "code/rust/math/information_theory/succession/additive_reach_containment.rs"
         ]
       }
     },
@@ -35058,7 +35058,7 @@
           "dag/derivations/09_information/der_151_observer_coverage_bound_blind_mode_countermodels.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/observer_coverage.rs"
+          "code/rust/math/information_theory/information/observer_coverage.rs"
         ]
       }
     },
@@ -35111,7 +35111,7 @@
           "dag/derivations/09_information/der_152_adaptive_query_budget_depth_2_versus_fixed_3.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/adaptive_query_budget.rs"
+          "code/rust/math/information_theory/information/adaptive_query_budget.rs"
         ]
       }
     },
@@ -35193,7 +35193,7 @@
           "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Oracle.lean"
         ],
         "rust_modules": [
-          "code/rust/spine/information/decoder_minimax.rs"
+          "code/rust/math/information_theory/information/decoder_minimax.rs"
         ]
       }
     },
@@ -35242,7 +35242,7 @@
           "dag/derivations/09_information/der_154_report_grounded_improvement_charged_horizon.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/report_grounded_improvement.rs"
+          "code/rust/math/information_theory/information/report_grounded_improvement.rs"
         ]
       }
     },
@@ -35383,7 +35383,7 @@
           "dag/derivations/08_succession/der_156_involution_cancellation_survivors.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/cancellation.rs"
+          "code/rust/math/information_theory/succession/cancellation.rs"
         ]
       }
     },
@@ -35462,7 +35462,7 @@
           "dag/derivations/09_information/der_157_detector_admission_lemmas_a_b_c.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/detector_and_determination.rs"
+          "code/rust/math/information_theory/information/detector_and_determination.rs"
         ]
       }
     },
@@ -35623,7 +35623,7 @@
           "dag/derivations/09_information/der_160_record_relative_determination_operator.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/detector_and_determination.rs"
+          "code/rust/math/information_theory/information/detector_and_determination.rs"
         ]
       }
     },
@@ -35988,7 +35988,7 @@
           "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -36034,7 +36034,7 @@
           "dag/derivations/09_information/der_167_sharp_observer_knowledge_window_capacity_census.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/family_knowledge.rs"
+          "code/rust/math/information_theory/information/family_knowledge.rs"
         ]
       }
     },
@@ -36076,7 +36076,7 @@
           "dag/derivations/08_succession/der_168_orbit_periodicity_census.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/prefix_threads.rs"
+          "code/rust/math/information_theory/succession/prefix_threads.rs"
         ]
       }
     },
@@ -36200,7 +36200,7 @@
           "dag/derivations/09_information/der_171_probe_acquisition_census.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/probe_acquisition.rs"
+          "code/rust/math/information_theory/information/probe_acquisition.rs"
         ]
       }
     },
@@ -37789,7 +37789,7 @@
           "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -37845,7 +37845,7 @@
           "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/binary_coding.rs"
+          "code/rust/math/information_theory/information/binary_coding.rs"
         ]
       }
     },
@@ -37924,7 +37924,7 @@
           "dag/derivations/integration/computation_2026-11-11/REPORT.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/circuit_counting.rs"
+          "code/rust/math/information_theory/information/circuit_counting.rs"
         ]
       }
     },
@@ -39382,7 +39382,7 @@
           "dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md"
         ],
         "rust_modules": [
-          "code/rust/spine/distinction.rs"
+          "code/rust/math/information_theory/distinction.rs"
         ]
       }
     },
@@ -40395,8 +40395,8 @@
           "dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/prefix_endpoint.rs",
-          "code/rust/spine/succession/lggr_history.rs"
+          "code/rust/math/information_theory/succession/prefix_endpoint.rs",
+          "code/rust/math/information_theory/succession/lggr_history.rs"
         ]
       }
     },
@@ -40471,7 +40471,7 @@
           "dag/derivations/09_information/der_209_side_record_minimum_and_code_count_minimum.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/side_record_minimum.rs"
+          "code/rust/math/information_theory/information/side_record_minimum.rs"
         ]
       }
     },
@@ -40781,7 +40781,7 @@
           "dag/derivations/09_information/der_213_exact_adjoint_probing_gram_kernel_sign_cube.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/adjoint_probing.rs"
+          "code/rust/math/information_theory/information/adjoint_probing.rs"
         ]
       }
     },
@@ -41253,8 +41253,8 @@
           "dag/derivations/09_information/lggr_minimax_recovery/inputs.json"
         ],
         "rust_modules": [
-          "code/rust/spine/information/decoder_minimax.rs",
-          "code/rust/spine/information/lggr_minimax.rs"
+          "code/rust/math/information_theory/information/decoder_minimax.rs",
+          "code/rust/math/information_theory/information/lggr_minimax.rs"
         ]
       }
     },
@@ -41362,7 +41362,7 @@
         "receipt_checker_after_registration": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
         "rust_correspondence": "The recorded post-registration procedure runs once the MODULES/RECEIPTS entries land. It checks the receipt without recomputing the result.",
         "rust_modules": [
-          "code/rust/spine/succession/primitive_passage.rs"
+          "code/rust/math/information_theory/succession/primitive_passage.rs"
         ]
       }
     },
@@ -41470,7 +41470,7 @@
           "dag/derivations/08_succession/der_251_sink_totalised_partial_dynamics.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/sink_totalised.rs"
+          "code/rust/math/information_theory/succession/sink_totalised.rs"
         ]
       }
     },
@@ -41538,7 +41538,7 @@
           "dag/derivations/09_information/der_252_retention_and_functional_signature_census.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/functional_classification.rs"
+          "code/rust/math/information_theory/information/functional_classification.rs"
         ]
       }
     },
@@ -42016,7 +42016,7 @@
           "dag/derivations/06_wdp/notes/wdp_pointing_floor.md"
         ],
         "rust_modules": [
-          "code/rust/spine/floor.rs"
+          "code/rust/math/information_theory/floor.rs"
         ]
       }
     },
@@ -42307,7 +42307,7 @@
           "dag/derivations/06_wdp/notes/wdp_morphism_classes.md"
         ],
         "rust_modules": [
-          "code/rust/spine/floor.rs"
+          "code/rust/math/information_theory/floor.rs"
         ]
       }
     },
@@ -42381,7 +42381,7 @@
           "dag/derivations/06_wdp/notes/wdp_beginning.md"
         ],
         "rust_modules": [
-          "code/rust/spine/floor.rs"
+          "code/rust/math/information_theory/floor.rs"
         ]
       }
     },
@@ -43220,7 +43220,7 @@
           "dag/derivations/09_information/der_336_discrete_fisher_exact_step_and_three_forms.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/discrete_fisher.rs"
+          "code/rust/math/information_theory/information/discrete_fisher.rs"
         ]
       }
     },
@@ -43464,7 +43464,7 @@
           "dag/derivations/08_succession/der_500_naturals_from_succession.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/naturals.rs"
+          "code/rust/math/information_theory/succession/naturals.rs"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
@@ -43524,7 +43524,7 @@
           "dag/derivations/09_information/der_501_kraft_inequality.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/source_coding.rs"
+          "code/rust/math/information_theory/information/source_coding.rs"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
@@ -43598,7 +43598,7 @@
           "dag/derivations/09_information/der_502_integer_source_coding_bound.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/source_coding.rs"
+          "code/rust/math/information_theory/information/source_coding.rs"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
@@ -43867,7 +43867,7 @@
           "negBoolComp_of_boolComp"
         ],
         "rust_modules": [
-          "code/rust/spine/supply.rs"
+          "code/rust/math/information_theory/supply.rs"
         ],
         "doc_refs": [
           "dag/derivations/08_spine/codex_spine.md",
@@ -43938,7 +43938,7 @@
           "bool_separates_of_decidableEq"
         ],
         "rust_modules": [
-          "code/rust/spine/supply.rs"
+          "code/rust/math/information_theory/supply.rs"
         ],
         "doc_refs": [
           "dag/derivations/08_spine/codex_spine.md",
@@ -43988,7 +43988,7 @@
           "firstEdge_is_pointing"
         ],
         "rust_modules": [
-          "code/rust/spine/supply.rs"
+          "code/rust/math/information_theory/supply.rs"
         ],
         "doc_refs": [
           "dag/derivations/08_spine/codex_spine.md",
@@ -44038,7 +44038,7 @@
           "predicate_carrier_instance"
         ],
         "rust_modules": [
-          "code/rust/spine/supply.rs"
+          "code/rust/math/information_theory/supply.rs"
         ],
         "doc_refs": [
           "dag/derivations/08_spine/codex_spine.md",
@@ -44227,7 +44227,7 @@
           "dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md"
         ],
         "rust_modules": [
-          "code/rust/spine/identity.rs"
+          "code/rust/math/information_theory/identity.rs"
         ]
       }
     },
@@ -44275,7 +44275,7 @@
           "dag/derivations/08_spine/der_701_univalence_for_finite_presentations.md"
         ],
         "rust_modules": [
-          "code/rust/spine/identity.rs"
+          "code/rust/math/information_theory/identity.rs"
         ]
       }
     },
@@ -44359,7 +44359,7 @@
           "dag/derivations/08_spine/der_702_reach_certificate_checker.md"
         ],
         "rust_modules": [
-          "code/rust/spine/own_language.rs"
+          "code/rust/math/information_theory/own_language.rs"
         ]
       }
     },
@@ -44407,7 +44407,7 @@
           "dag/derivations/08_spine/der_703_checker_inputs_are_words.md"
         ],
         "rust_modules": [
-          "code/rust/spine/own_language.rs"
+          "code/rust/math/information_theory/own_language.rs"
         ]
       }
     },
@@ -44794,7 +44794,7 @@
           "dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/path_action.rs"
+          "code/rust/math/information_theory/succession/path_action.rs"
         ]
       }
     },
@@ -44853,7 +44853,7 @@
           "lean4/DerivationSources/N09Information/LggrProposalRecovery/Oracle.lean"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/path_sum.rs"
+          "code/rust/math/information_theory/succession/path_sum.rs"
         ]
       }
     },
@@ -44940,7 +44940,7 @@
           "dag/derivations/08_succession/der_347_quadratic_middle_sum.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/quadratic_path_sum.rs"
+          "code/rust/math/information_theory/succession/quadratic_path_sum.rs"
         ]
       }
     },
@@ -45190,7 +45190,7 @@
           "dag/derivations/08_succession/der_348_relabel_noether.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/relabel_noether.rs"
+          "code/rust/math/information_theory/succession/relabel_noether.rs"
         ]
       }
     },
@@ -45329,7 +45329,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_five_trace.rs"
+          "code/rust/math/information_theory/information/lggr_five_trace.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_364_lggr_i_b2_five_trace.md",
@@ -45474,7 +45474,7 @@
           "code/rust/tests/spine/information.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/accountability.rs"
+          "code/rust/math/information_theory/information/accountability.rs"
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
@@ -45668,7 +45668,7 @@
           "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_kernel_composition.rs"
+          "code/rust/math/information_theory/information/lggr_kernel_composition.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9101_lggr_i_c1_kernel_composition.md",
@@ -45729,7 +45729,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_evaluator_residual.rs"
+          "code/rust/math/information_theory/information/lggr_evaluator_residual.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9102_lggr_i_d2_evaluator_residual.md",
@@ -45783,7 +45783,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_full_residual.rs"
+          "code/rust/math/information_theory/information/lggr_full_residual.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9103_lggr_i_d3_full_residual.md",
@@ -45824,7 +45824,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_cancellation.rs"
+          "code/rust/math/information_theory/information/lggr_cancellation.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9104_lggr_i_d4_cancellation.md",
@@ -45888,7 +45888,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_metric_definitions.rs"
+          "code/rust/math/information_theory/information/lggr_metric_definitions.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9105_lggr_i_e1_metric_definitions.md",
@@ -45934,7 +45934,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_count_gap.rs"
+          "code/rust/math/information_theory/information/lggr_count_gap.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9106_lggr_i_e2_count_gap.md",
@@ -45982,7 +45982,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_local_dashboard.rs"
+          "code/rust/math/information_theory/information/lggr_local_dashboard.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9107_lggr_i_e3_local_dashboard.md",
@@ -46050,7 +46050,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_local_quotient.rs"
+          "code/rust/math/information_theory/information/lggr_local_quotient.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9108_lggr_i_e4_local_quotient.md",
@@ -46098,7 +46098,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_normal_forms.rs"
+          "code/rust/math/information_theory/information/lggr_normal_forms.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9109_lggr_i_e5_normal_forms.md",
@@ -46148,7 +46148,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_zero_gate.rs"
+          "code/rust/math/information_theory/information/lggr_zero_gate.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md",
@@ -46196,7 +46196,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_decomposition.rs"
+          "code/rust/math/information_theory/information/lggr_decomposition.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9111_lggr_i_e7_decomposition.md",
@@ -46246,7 +46246,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_signed_balance.rs"
+          "code/rust/math/information_theory/information/lggr_signed_balance.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9112_lggr_i_e8_signed_balance.md",
@@ -46292,7 +46292,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_two_rate_dashboard.rs"
+          "code/rust/math/information_theory/information/lggr_two_rate_dashboard.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9113_lggr_i_e9_two_rate_dashboard.md",
@@ -46338,7 +46338,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_defect_moments.rs"
+          "code/rust/math/information_theory/information/lggr_defect_moments.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9114_lggr_i_e10_defect_moments.md",
@@ -46384,7 +46384,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_ngd_exposure.rs"
+          "code/rust/math/information_theory/information/lggr_ngd_exposure.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9115_lggr_i_e11_ngd_exposure.md",
@@ -46442,7 +46442,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_diagnostic_quotient.rs"
+          "code/rust/math/information_theory/information/lggr_diagnostic_quotient.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9116_lggr_i_e12_diagnostic_quotient.md",
@@ -46495,7 +46495,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_packet_insufficiency.rs"
+          "code/rust/math/information_theory/information/lggr_packet_insufficiency.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9117_lggr_i_e13_packet_insufficiency.md",
@@ -46555,7 +46555,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_one_bit_reconstruction.rs"
+          "code/rust/math/information_theory/information/lggr_one_bit_reconstruction.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md",
@@ -46621,7 +46621,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_defect_kind.rs"
+          "code/rust/math/information_theory/information/lggr_defect_kind.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9119_lggr_i_e15_defect_kind.md",
@@ -46677,7 +46677,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_bool_key.rs"
+          "code/rust/math/information_theory/information/lggr_bool_key.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9120_lggr_i_e16_bool_key.md",
@@ -46745,7 +46745,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_carrier_kernel.rs"
+          "code/rust/math/information_theory/information/lggr_carrier_kernel.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9121_lggr_i_e17_carrier_kernel.md",
@@ -46801,7 +46801,7 @@
           "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/lggr_global_failure.rs"
+          "code/rust/math/information_theory/information/lggr_global_failure.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9122_lggr_i_e18_global_failure.md",
@@ -48519,7 +48519,7 @@
           "code/rust/checks/checks_g07/tests/test_f2_minimum_polynomial.rs"
         ],
         "rust_modules": [
-          "code/rust/spine/information/ordered_field_calculus.rs"
+          "code/rust/math/information_theory/information/ordered_field_calculus.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/f2_minimum_polynomial/README.md"
@@ -48738,7 +48738,7 @@
         ],
         "rust_checks": [],
         "rust_modules": [
-          "code/rust/spine/information/local_observation.rs"
+          "code/rust/math/information_theory/information/local_observation.rs"
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_9142_rational_multiplicity_normalization.md"
@@ -127038,7 +127038,7 @@
         ],
         "rust_correspondence": "The Rust module stores the form as bit rows over F2^n, n at most 64, and searches by radical, trial points, contraction rank and restriction to the zero set of one row. The test compares it with truth tables of the cubic, with the permanent formula, and with exhaustive search over all subspaces of the stated codimension; each returned subspace is checked null by evaluation.",
         "rust_modules": [
-          "code/rust/spine/information/peel_one_form.rs"
+          "code/rust/math/information_theory/information/peel_one_form.rs"
         ]
       }
     },
@@ -127120,7 +127120,7 @@
         ],
         "rust_correspondence": "The Rust module stores a carrier as a list of states (record, later, query) and mirrors Adequate, Conflict, Proper and the lookup decoder. The test compares adequacy with properness for every summary into at most three values, joint determination with the absence of a self-conflict, and the least adequate summary size found by search over every summary with the chromatic number of the conflict graph found by search over every colouring.",
         "rust_modules": [
-          "code/rust/spine/information/sequential_retention.rs"
+          "code/rust/math/information_theory/information/sequential_retention.rs"
         ]
       }
     },
@@ -127406,7 +127406,7 @@
         ],
         "rust_correspondence": "The Rust module stores a graph as an edge list and mirrors the residual, the balance condition and the cost. The test compares, for every scale from -3 to 3, the least cost found by search over a box of potentials with the Lean values, the cost of the balanced residual with the Lean values, and the set of balanced residuals in the box with the single residual named in Lean.",
         "rust_modules": [
-          "code/rust/spine/information/harmonic_residual_l1.rs"
+          "code/rust/math/information_theory/information/harmonic_residual_l1.rs"
         ]
       }
     },
@@ -127504,7 +127504,7 @@
         ],
         "rust_correspondence": "The Rust module enumerates the conserved labellings with acyclic zero set for any edge list, deciding the cycle condition by merging endpoints where Lean uses a listed set of cycles. The test compares its counts with the five Lean counts, compares the least cost found by search over potentials with the largest piece value on small loads, checks that each piece is alone at the top on its own load, and compares the sum of absolute values with the largest sign piece for lengths up to 6.",
         "rust_modules": [
-          "code/rust/spine/information/repair_pieces.rs"
+          "code/rust/math/information_theory/information/repair_pieces.rs"
         ]
       }
     },
@@ -127537,7 +127537,7 @@
           "dag/derivations/08_spine/obligation_derivations/repair.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/forest_repair.rs"
+          "code/rust/math/information_theory/information/forest_repair.rs"
         ]
       }
     },
@@ -127589,7 +127589,7 @@
         ],
         "rust_correspondence": "The Rust module decides the two properties on every vector of a box and reads the weights off the unit vectors. The test runs five gauges on vectors of length 2 and 3 with entries from -3 to 3 and compares, for each, the two properties with equality to its own weighted L1.",
         "rust_modules": [
-          "code/rust/spine/information/disjoint_additive_gauge.rs"
+          "code/rust/math/information_theory/information/disjoint_additive_gauge.rs"
         ]
       }
     },
@@ -127869,8 +127869,8 @@
         ],
         "rust_correspondence": "The Rust module decides mass keeping of a cost table on Z/p by row-pairing count vectors (zero read as all counts equal, and separately as divisibility by Phi_n), enumerates the quadratic tables, and evaluates both sides of the plane-wave law as count vectors; the test compares them exhaustively at the stated primes and runs the controls.",
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/quadratic_mass_keeping.rs",
-          "code/rust/spine/information/phase_kernels/ring.rs"
+          "code/rust/math/information_theory/information/phase_kernels/quadratic_mass_keeping.rs",
+          "code/rust/math/information_theory/information/phase_kernels/ring.rs"
         ]
       }
     },
@@ -127912,8 +127912,8 @@
         ],
         "rust_correspondence": "The Rust module forms G and G- as count vectors and their cyclic product; the test reduces the product minus p modulo the cyclotomic polynomial, for every odd prime to 31 and every coefficient pair, and runs one control per term plus the sign law.",
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/gauss_norm.rs",
-          "code/rust/spine/information/phase_kernels/ring.rs"
+          "code/rust/math/information_theory/information/phase_kernels/gauss_norm.rs",
+          "code/rust/math/information_theory/information/phase_kernels/ring.rs"
         ]
       }
     },
@@ -127971,8 +127971,8 @@
         ],
         "rust_correspondence": "The Rust module composes circulant rows with entries in Z[z] as p by p count arrays, finds the least scalar power, and evaluates eigenvalues and eigenphases; the test compares them with p, with z^e G(a), and with the census of p-th roots of unity, and runs the controls.",
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/quadratic_cycle.rs",
-          "code/rust/spine/information/phase_kernels/ring.rs"
+          "code/rust/math/information_theory/information/phase_kernels/quadratic_cycle.rs",
+          "code/rust/math/information_theory/information/phase_kernels/ring.rs"
         ]
       }
     },
@@ -128015,8 +128015,8 @@
         ],
         "rust_correspondence": "The Rust module computes cyclotomic polynomials by exact division, decides mass keeping and self-composition of each cost table by reduction modulo Phi_M, and counts the keepers; the test compares the counts with the Lean censuses on their ranges and runs the larger ranges.",
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/root_order_forced.rs",
-          "code/rust/spine/information/phase_kernels/ring.rs"
+          "code/rust/math/information_theory/information/phase_kernels/root_order_forced.rs",
+          "code/rust/math/information_theory/information/phase_kernels/ring.rs"
         ]
       }
     },
@@ -128061,8 +128061,8 @@
         ],
         "rust_correspondence": "The Rust module decides WD and Orth arithmetically and mass keeping exactly by reduction modulo Phi_M; the test compares the two on every well-defined triple to N = 8, M = 24, checks the forced denominator and the relabelled readouts, and runs the coefficient-phase control.",
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/hbar_turn_quantum.rs",
-          "code/rust/spine/information/phase_kernels/ring.rs"
+          "code/rust/math/information_theory/information/phase_kernels/hbar_turn_quantum.rs",
+          "code/rust/math/information_theory/information/phase_kernels/ring.rs"
         ]
       }
     },
@@ -128110,8 +128110,8 @@
         ],
         "rust_correspondence": "The Rust module decides mass keeping, mixed differences and self-composition of a place-dependent table by exact count vectors, enumerates permutations and the dephased p = 5 tables; the test runs the censuses, compares the p = 5 census with the finite classification, and runs the controls.",
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/place_cost_p5.rs",
-          "code/rust/spine/information/phase_kernels/ring.rs"
+          "code/rust/math/information_theory/information/phase_kernels/place_cost_p5.rs",
+          "code/rust/math/information_theory/information/phase_kernels/ring.rs"
         ]
       }
     },
@@ -128247,8 +128247,8 @@
         ],
         "rust_correspondence": "The Rust module builds the site table e[y][x] = alpha(y)(x - y)^2 + beta(y)(x - y) + gamma(y) - V(x) mod p, decides mass keeping by exact count vectors (a count vector is zero in Z[z] exactly when it is constant), and evaluates the Lean criterion (alpha constant, drift injective); the test compares the two on every stated table, runs the censuses and the controls (a one-site bump in alpha, a constant drift).",
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/site_cost.rs",
-          "code/rust/spine/information/phase_kernels/ring.rs"
+          "code/rust/math/information_theory/information/phase_kernels/site_cost.rs",
+          "code/rust/math/information_theory/information/phase_kernels/ring.rs"
         ]
       }
     },
@@ -128353,7 +128353,7 @@
         ],
         "rust_correspondence": "The Rust module works in exact 2 x 2 matrices over Z[i] with h = H/d: the Euler step is W = d I - i H, the Cayley step is adj(b) a / det(b) with a = d I - i H and b = d I + i H, the S-matrix is (d I + i K) adj(c) / det(c); unitarity, conservation and T - T* = 2i T* T are checked with the denominators carried by hand, against the Lean statements and the GI2 fixture.",
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/cayley_step.rs"
+          "code/rust/math/information_theory/information/phase_kernels/cayley_step.rs"
         ]
       }
     },
@@ -128405,7 +128405,7 @@
         ],
         "rust_correspondence": "The Rust module computes Tr T^m and Tr |T|^m by integer matrix products and lists every closed path of length m with its weight; the tests compare the census with the products, the bound and the equality case on full boxes of matrices, and the triangle fixture of the Lean module.",
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/transfer_sums.rs"
+          "code/rust/math/information_theory/information/phase_kernels/transfer_sums.rs"
         ]
       }
     },
@@ -128590,7 +128590,7 @@
         "doc_refs": [
           "dag/derivations/06_wdp/maps_test/README.md",
           "dag/derivations/06_wdp/maps_test/evidence/histogram_run_003.json",
-          "code/rust/spine/information/phase_kernels/place_cost_p5.rs"
+          "code/rust/math/information_theory/information/phase_kernels/place_cost_p5.rs"
         ],
         "rust_correspondence": "The Rust checker builds every histogram for (p, k) = (3, 4), (5, 3), (7, 2), the normal-form report, and ev_z mod l for every prime l < 50 and z in 2..l, and decides each descent claim from the tables; the test re-derives every claim by direct all-pairs evaluation without the packet's tables, checks ev_factors_iff_root against Phi_p(z) mod l on every (p, l, z), verifies every refuting pair, checks PR #293's pair directly, binds each claim to a theorem of the module and compares the receipt with a fresh run byte for byte. Eight statement mutations of the Lean module fail to compile."
       }
@@ -129020,7 +129020,7 @@
         ],
         "rust_correspondence": "The Rust module codes maps on 0..n as image vectors and checks read-back by construction, fibre sizes by counting, mass keeping and injectivity of count matrices on a box of count vectors, and integer invertibility of 2 x 2 matrices by the determinant; the test compares these with independently computed counts (falling factorials, unit columns, permutation matrices).",
         "rust_modules": [
-          "code/rust/spine/information/report_fibre.rs"
+          "code/rust/math/information_theory/information/report_fibre.rs"
         ]
       }
     },
@@ -129083,7 +129083,7 @@
         ],
         "rust_correspondence": "The Rust module writes Paulis as words over I, X, Z, Y instead of 40-bit masks, generates the pentagon group from the five-qubit code, computes entropy from both sides of each interval, and finds the min cut by exhaustive search over the 64 side assignments of the six tensors rather than by the closed formula of the Lean file.",
         "rust_modules": [
-          "code/rust/spine/information/happy_mincut.rs"
+          "code/rust/math/information_theory/information/happy_mincut.rs"
         ]
       }
     },
@@ -129437,7 +129437,7 @@
           "dag/derivations/12_reasoning/der_13001_observation_identity.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/observation_identity.rs"
+          "code/rust/math/information_theory/information/observation_identity.rs"
         ]
       }
     },
@@ -129627,7 +129627,7 @@
         ],
         "rust_correspondence": "The Rust module stores Gaussian integers as i64 pairs and matrices as row-major vectors, and implements dephase, incl, cexp, sandwich, dconj, quadRe, the matrix product and the Hadamard conjugation as in the Lean module. The test checks the retraction, idempotence, additivity, the fixed-point set, the bimodule law against explicit products, invariance under every mu4 diagonal unitary, the phase sum enumerated term by term against the count times cexp, and positivity on Gram matrices; the empty list and a single phase are checked as the cases that do not dephase.",
         "rust_modules": [
-          "code/rust/spine/information/diagonal_retraction.rs"
+          "code/rust/math/information_theory/information/diagonal_retraction.rs"
         ]
       }
     },
@@ -129699,7 +129699,7 @@
         ],
         "rust_correspondence": "The Rust kernel restates the counted checker and blind search over u32 marks and repeats the Lean fixture counts (29, 83, 7, 64, 62, 311). The independent check over u64 marks runs every one-rule system with sides of length at most 2 over marks 1 and 2, every start word of length at most 3 and every certificate length up to 2: blind search at offset bound 7 accepts exactly the targets breadth-first search reaches in that many steps, every counted check stays within the Lean budget, and every refusal tries exactly 8^n candidates.",
         "rust_modules": [
-          "code/rust/spine/check_search_cost.rs"
+          "code/rust/math/information_theory/check_search_cost.rs"
         ]
       }
     },
@@ -129751,7 +129751,7 @@
         ],
         "rust_correspondence": "The Rust kernel checks the three hypotheses on a carrier 0..n and returns the fixed sum, repeating the Lean cubic fixture (6, and refusal of the flip of x0). The independent check runs the cubic x0 x1 x2 on Bool vectors of length 3 to 12 (signed sum 2^n - 2^(n-2), equal to the fixed-point count) and every involution of up to 7 points (1, 1, 2, 4, 10, 26, 76, 232 of them) with every weight in {-1, 0, 1}^n: the identity holds whenever the weight is reversed, and fails on some unreversed case at every n >= 2.",
         "rust_modules": [
-          "code/rust/spine/sign_cancellation.rs"
+          "code/rust/math/information_theory/sign_cancellation.rs"
         ]
       }
     },
@@ -129813,7 +129813,7 @@
         ],
         "rust_correspondence": "The Rust module decides weight keeping on every state of a box. The test runs every weight pair in 1..=4 squared and exponent in 1..=5 over the scales -12..=12 on the box -3..=3 squared, and finds a keeping scale exactly for equal weights with exponent 2, at scale 2 only; it checks the edges of the class (exponent 0, zero weights, the swap) and the four-point Gaussian transform on all 6561 states with parts in -1..=1.",
         "rust_modules": [
-          "code/rust/spine/information/power_chart_selector.rs"
+          "code/rust/math/information_theory/information/power_chart_selector.rs"
         ]
       }
     },
@@ -129921,7 +129921,7 @@
         ],
         "rust_correspondence": "The Rust module replays the classification with exact integers: the six forms of the source (the rational one times 6) keep weight at scale 2 on all 14,406 pairs with parts in -3..=3; for every integer triple in -3..=3 cubed, nonnegativity on the box -6..=6 matches A >= 0, C >= 0, D^2 <= 4AC and quarter-turn invariance matches A = C, D = 0; m^2 + 2n^2 keeps weight and is not the norm; the seventeen tests, the zero extension failing at ((1,0),(1,0)), the forced value -1 at 1 - 2i, and the perturbation at z* = 3 (R(3,0) = 10, R(M(3,0)) = 19).",
         "rust_modules": [
-          "code/rust/spine/information/mixing_classification.rs"
+          "code/rust/math/information_theory/information/mixing_classification.rs"
         ]
       }
     },
@@ -129974,7 +129974,7 @@
         ],
         "rust_correspondence": "The Rust module replays M and I on C n and D n for n in 0..=6 (each side (2n+1)^2 words, inverse both ways), checks that (1, 0) has no preimage, that R1 adds over every sign-compatible pair in C 2, the full nine-row C 1 table of the source, and that the scales R1(M s)/R1(s) on C 1 are exactly {1, 2}.",
         "rust_modules": [
-          "code/rust/spine/information/mixing_classification.rs"
+          "code/rust/math/information_theory/information/mixing_classification.rs"
         ]
       }
     },
@@ -130019,7 +130019,7 @@
         ],
         "rust_correspondence": "The Rust module replays the N-sector statements with exact integers: H4^T H4 = H4^2 = 4I and H8^T H8 = H8^2 = 8I; the six forms keep weight at scale N on all 81 states of {0,1,i}^4 (486 checks) and all 6,561 states of {0,1,i}^8 (39,366 checks); of all 65,536 sign matrices of order 4 exactly 768 have T^T T = 4I and the common |z|^2 keeps weight on the six states e_j + e_l for exactly those; for cyclic N = 3 and 4 only the zero assignment of the sampled values passes at each of six scales; T^T D T = 3D for the weighted example; the H4 perturbation at z* = 5 passes all 81 states and reads 26 to 101; and the source's four-row table.",
         "rust_modules": [
-          "code/rust/spine/information/mixing_classification.rs"
+          "code/rust/math/information_theory/information/mixing_classification.rs"
         ]
       }
     },
@@ -130152,7 +130152,7 @@
         ],
         "rust_correspondence": "The Rust module checks that w(m^2 + n^2) is split and doubles under M for w in 0..=3 on the box -4..=4; for every integer triple in -3..=3 cubed on the box -3..=3 that the M law holds iff C = A - D, the M' law iff A = C and D = 0 (the same set as quarter-turn invariance), and the two-equality certificate picks exactly A = C, D = 0; the five-row table of 3m^2 + 2mn + n^2 under M and M'; the mod-3 function; and that the block form I tensor Q* keeps the M law on every state with entries in -1..=1 at depths 1, 2, 3.",
         "rust_modules": [
-          "code/rust/spine/information/mixing_classification.rs"
+          "code/rust/math/information_theory/information/mixing_classification.rs"
         ]
       }
     },
@@ -130263,7 +130263,7 @@
         ],
         "rust_correspondence": "The Rust module checks that w(m^2 + n^2) is split, doubles under M and reads w at (1, 0) for w in 1..=4 on the box -4..=4; that the gcd of the values on the box -3..=3 is w for w in 0..=4; that E - L = |m|(|m| - 1) + |n|(|n| - 1) and E = L iff both entries lie in -1..=1 on the box -4..=4; the coprime weights 1, 1/2, 2 on Z^2, M Z^2, M^-1 Z^2; the total 4 of E on (1,0), (0,1), (1,1); and cross ratios and q(1,0) = w L(1,0) for w in 1..=3.",
         "rust_modules": [
-          "code/rust/spine/information/mixing_classification.rs"
+          "code/rust/math/information_theory/information/mixing_classification.rs"
         ]
       }
     },
@@ -130432,7 +130432,7 @@
           "dag/derivations/12_reasoning/der_13002_report_descent.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/report_descent.rs"
+          "code/rust/math/information_theory/information/report_descent.rs"
         ]
       }
     },
@@ -130506,7 +130506,7 @@
           "dag/derivations/12_reasoning/der_13002_report_descent.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/report_descent.rs"
+          "code/rust/math/information_theory/information/report_descent.rs"
         ]
       }
     },
@@ -130641,7 +130641,7 @@
           "dag/derivations/12_reasoning/der_13004_report_closure.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/report_closure.rs"
+          "code/rust/math/information_theory/information/report_closure.rs"
         ]
       }
     },
@@ -130882,7 +130882,7 @@
         ],
         "rust_correspondence": "The Rust module checks unique M-ray decomposition, 2-adic valuation v_2(s), n(s) = v_2(s) + v_2(M s), and D_4 root-class cardinalities across [-2, 2]^4, 4-variable polarization and exact rational Lagrange 4-square peeling, separable binary PSD axis sums under Mix + Swap + Par, and bounded decidable cutNorm counterexamples exReIm and exReal.",
         "rust_modules": [
-          "code/rust/spine/information/gaussian_readout.rs"
+          "code/rust/math/information_theory/information/gaussian_readout.rs"
         ]
       }
     },
@@ -130958,7 +130958,7 @@
         ],
         "rust_correspondence": "The Rust module checks all 255 half-integer PSD triples on [0, 3] x [-3, 3] x [0, 3] against single-M, single-M', quarter-turn, 3-value certificate, label equality, and 4-slot exchange predicates, verifies the integral quarter-turn walk and forward monoid determinant growth 2^L for L in 1..=4, constructs explicit rational strictly PD anisotropic counterexamples to single linear probes, and checks qMod3 and axisSum 1 0 2.",
         "rust_modules": [
-          "code/rust/spine/information/inner_bookkeeping.rs"
+          "code/rust/math/information_theory/information/inner_bookkeeping.rs"
         ]
       }
     },
@@ -131018,7 +131018,7 @@
         ],
         "rust_correspondence": "The Rust module checks the five-way operational equivalence (49 of 255 half-integer PSD triples have B = 0, 7 are isotropic via InnerDisjointAdditive + InnerSwap), explicit Archimedean escape witnesses when B != 0, Reciprocal satisfaction across all 255 PSD triples on the box, the qStar upstream countermodel against OWE-10300/OWE-14/OWE-15, DER-11040 weighted-L1 scale conflict, and M_J vs M_{-J} vs real M sector norms.",
         "rust_modules": [
-          "code/rust/spine/information/operational_inner_splitting.rs"
+          "code/rust/math/information_theory/information/operational_inner_splitting.rs"
         ]
       }
     },
@@ -131128,7 +131128,7 @@
         ],
         "rust_correspondence": "The Rust kernel restates the unary encoding and the counted verifier and repeats the Lean swap fixture (accepted at cost 29, the wrong target refused). The independent check does not call the kernel. It runs every natural below 20, every word of length at most 2 over marks below 4, and every one-rule input with sides of length at most 1, words of length at most 2 and a certificate of length at most 2: the encoding round-trips, and every counted check stays within 5(|bits|+1)^3.",
         "rust_modules": [
-          "code/rust/spine/certificate_verifier.rs"
+          "code/rust/math/information_theory/certificate_verifier.rs"
         ]
       }
     },
@@ -131195,7 +131195,7 @@
           "dag/derivations/06_wdp/floor_dependency_ledger/elaborated_expr_census.json"
         ],
         "rust_modules": [
-          "code/rust/spine/floor_dependency_ledger.rs"
+          "code/rust/math/information_theory/floor_dependency_ledger.rs"
         ]
       }
     },
@@ -131234,7 +131234,7 @@
           "dag/derivations/08_spine/der_12101_floor_dependency_ledger.md"
         ],
         "rust_modules": [
-          "code/rust/spine/floor_dependency_ledger.rs"
+          "code/rust/math/information_theory/floor_dependency_ledger.rs"
         ]
       }
     },
@@ -131327,7 +131327,7 @@
           "dag/derivations/08_l1_to_l2/der_12310_gaussian_quadratic_selector.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/gaussian_quadratic_selector.rs"
+          "code/rust/math/information_theory/information/gaussian_quadratic_selector.rs"
         ]
       }
     },
@@ -131365,7 +131365,7 @@
           "dag/derivations/08_l1_to_l2/der_12310_gaussian_quadratic_selector.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/gaussian_quadratic_selector.rs"
+          "code/rust/math/information_theory/information/gaussian_quadratic_selector.rs"
         ]
       }
     },
@@ -131422,7 +131422,7 @@
           "dag/derivations/08_l1_to_l2/der_12310_gaussian_quadratic_selector.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/gaussian_quadratic_selector.rs"
+          "code/rust/math/information_theory/information/gaussian_quadratic_selector.rs"
         ]
       }
     },
@@ -131472,7 +131472,7 @@
           "dag/derivations/integration/grade_one_agent_1/paired/README.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/born_presentation_bridge.rs"
+          "code/rust/math/information_theory/information/born_presentation_bridge.rs"
         ]
       }
     },
@@ -131545,7 +131545,7 @@
           "dag/derivations/03_finite_obstruction/tally_ladder/der_11101_four_run_gluing.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/tally_ladder_four_run.rs"
+          "code/rust/math/information_theory/information/tally_ladder_four_run.rs"
         ]
       }
     },
@@ -131621,7 +131621,7 @@
           "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/root_order_all_moduli.rs"
+          "code/rust/math/information_theory/information/phase_kernels/root_order_all_moduli.rs"
         ]
       }
     },
@@ -131668,7 +131668,7 @@
           "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/place_quadratic_calculus.rs"
+          "code/rust/math/information_theory/information/phase_kernels/place_quadratic_calculus.rs"
         ]
       }
     },
@@ -131727,7 +131727,7 @@
           "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/destination_cost.rs"
+          "code/rust/math/information_theory/information/phase_kernels/destination_cost.rs"
         ]
       }
     },
@@ -131817,7 +131817,7 @@
           "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/qi_matrix_cayley.rs"
+          "code/rust/math/information_theory/information/phase_kernels/qi_matrix_cayley.rs"
         ]
       }
     },
@@ -131942,7 +131942,7 @@
           "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/classical_branch_residual.rs"
+          "code/rust/math/information_theory/information/phase_kernels/classical_branch_residual.rs"
         ]
       }
     },
@@ -131997,7 +131997,7 @@
           "dag/derivations/09_information/der_12610_special_relativity_slices.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/causal_order.rs"
+          "code/rust/math/information_theory/information/causal_order.rs"
         ]
       }
     },
@@ -132045,7 +132045,7 @@
           "dag/derivations/09_information/der_12610_special_relativity_slices.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/no_signalling_core.rs"
+          "code/rust/math/information_theory/information/no_signalling_core.rs"
         ]
       }
     },
@@ -132096,7 +132096,7 @@
           "dag/derivations/09_information/der_12610_special_relativity_slices.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/myrheim_meyer.rs"
+          "code/rust/math/information_theory/information/myrheim_meyer.rs"
         ]
       }
     },
@@ -132158,7 +132158,7 @@
           "dag/derivations/03_finite_obstruction/gravity/der_12710_finite_gravity_obstructions.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/finite_gravity_obstructions.rs"
+          "code/rust/math/information_theory/information/finite_gravity_obstructions.rs"
         ]
       }
     },
@@ -132205,7 +132205,7 @@
           "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/fibre_size_invariance.rs"
+          "code/rust/math/information_theory/information/fibre_size_invariance.rs"
         ]
       }
     },
@@ -132254,7 +132254,7 @@
           "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/phi_one_dichotomy_fixtures.rs"
+          "code/rust/math/information_theory/information/phi_one_dichotomy_fixtures.rs"
         ]
       }
     },
@@ -132296,7 +132296,7 @@
           "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/summary_sufficiency.rs"
+          "code/rust/math/information_theory/information/summary_sufficiency.rs"
         ]
       }
     },
@@ -132337,7 +132337,7 @@
           "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/contextual_inconsistency.rs"
+          "code/rust/math/information_theory/information/contextual_inconsistency.rs"
         ]
       }
     },
@@ -132381,7 +132381,7 @@
           "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/joint_error_lineage.rs"
+          "code/rust/math/information_theory/information/joint_error_lineage.rs"
         ]
       }
     },
@@ -132417,7 +132417,7 @@
           "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/omega_solvers_terms_gate_bench.rs"
+          "code/rust/math/information_theory/information/omega_solvers_terms_gate_bench.rs"
         ]
       }
     },
@@ -132487,7 +132487,7 @@
         ],
         "rust_correspondence": "The integer-only Rust module replays Candidate 1 (apart, swap) pairs on n = 0..=4 ([1, 1, 8, 216, 16384], confirming Ends and W0Prop+Tight at n = 2 only and non-tight W0Type tables [0, 0, 1, 3, 7]), Candidate 2 binary relations on n = 0..=4 ([1, 2, 16, 512, 65536], confirming K_{2,2} at n = 4), Candidate 3 link-flip holonomy assignments on C_2, C_3, C_4, Candidate 4 unary word rewrite systems up to length 3 with bounded reach cap 6 (79 rule sets), and the C_left_tail (twonessRank, extraPriceCount) bill audit.",
         "rust_modules": [
-          "code/rust/spine/information/left_tail_stage1.rs"
+          "code/rust/math/information_theory/information/left_tail_stage1.rs"
         ]
       }
     },
@@ -132551,7 +132551,7 @@
         ],
         "rust_correspondence": "The Rust module evaluates more than 1000 carrier-former ASTs to depth 3 across Empty, Unit, PliftProp, Prod, Sigma, Pi, Subtype, Quot, SingleFieldWrapper, PairWitness, Bool, SumUnit, and OptionUnit using checked integer cardinalities, confirming zero OneClosed ASTs exceed cardinality 1 while every cardinality >= 2 AST uses an explicit two-ness entry former.",
         "rust_modules": [
-          "code/rust/spine/information/left_tail_stage1.rs"
+          "code/rust/math/information_theory/information/left_tail_stage1.rs"
         ]
       }
     },
@@ -132618,7 +132618,7 @@
         ],
         "rust_correspondence": "The Rust module exhaustively checks all 48 Z/2-equivariant contexts (|I| in 1..=2, |Y| in 2..=4, 1122 invariant relations), confirming 136/136 total single-valued relations admit a unique equivariant selector while 50 unordered two-per-row relations have zero global equivariant selectors (minimal obstruction at |I|=1, |Y|=2 with triv and flip), alongside orbit-unique non-selectable instances on |Y|=3.",
         "rust_modules": [
-          "code/rust/spine/information/left_tail_stage1.rs"
+          "code/rust/math/information_theory/information/left_tail_stage1.rs"
         ]
       }
     },
@@ -132680,7 +132680,7 @@
         ],
         "rust_correspondence": "The integer-only Rust module evaluates more than 1000 UCode trees up to depth 3 across Empty, Unit, Floor(k), Sigma, Pi, Subtype, Quot, and bounded-depth W in both cardinality and witness-table modes with explicit two-sided host bijections and exact n! bijection counts, confirming zero NoFloor or |F| <= 1 codes exceed cardinality 1 while Floor(2) codes reach cardinalities 2, 3, and 4.",
         "rust_modules": [
-          "code/rust/spine/information/code_universe_stage2.rs"
+          "code/rust/math/information_theory/information/code_universe_stage2.rs"
         ]
       }
     },
@@ -132761,7 +132761,7 @@
         ],
         "rust_correspondence": "The Rust module builds pure tree-represented naturals WTree (ZeroLeaf, SuccNode) with zero integer arithmetic inside zero_w, succ_w, step_rec, or add_w, checking Peano laws, step_rec equations, commutativity, associativity, identity, and cancellation across all 9 trees, 81 pairs, and 729 triples up to depth 8 against checked integer conversion, plus all 1114 pointed target algebras (m in 1..=4) on the cyclic 2-state (Bool, false, !) countermodel.",
         "rust_modules": [
-          "code/rust/spine/information/code_universe_stage2.rs"
+          "code/rust/math/information_theory/information/code_universe_stage2.rs"
         ]
       }
     },
@@ -132828,7 +132828,7 @@
         ],
         "rust_correspondence": "The Rust module replays endpoint agreement across 62 histories, the 5-state MonotoneHost fixed-enc trace/core divergence, and unique tr selection on occStep across 31 candidate lists for OWE-34, and checks 4986 bounded RSt16 states and over 40000 Step16 transitions (including over 20000 Identify transitions with multi-atom glue collision and non-lifting aggregate Step boundaries) for OWE-35.",
         "rust_modules": [
-          "code/rust/spine/information/code_universe_stage2.rs"
+          "code/rust/math/information_theory/information/code_universe_stage2.rs"
         ]
       }
     },
@@ -132891,7 +132891,7 @@
         ],
         "rust_correspondence": "The integer-only Rust module replays 1-path composition, inversion, identity, derived backward homotopies, vertical and horizontal 2-path operations, whiskering, interchange, and WPath2 collapse to record equality across xor_obs (2 self-paths), off_image_obs (2 self-paths sharing NonZeroPair action with empty WPath2), and 24 composable isomorphism triples on (2, 3).",
         "rust_modules": [
-          "code/rust/spine/information/witnessed_identity_stage3.rs"
+          "code/rust/math/information_theory/information/witnessed_identity_stage3.rs"
         ]
       }
     },
@@ -132953,7 +132953,7 @@
         ],
         "rust_correspondence": "The Rust module checks three-way agreement among Aut(P) self-path invariance, FibreConstant, and report_descent::descent_check across all 26 lawful DiffObs on 1 <= n <= 2, 1 <= m <= 2 (94 readout pairs: 68 descending, 26 non-descending) and all 522 lawful DiffObs on (3, 2) (4,176 pairs, 0 mismatches), PresClass quotient factorization on (2, 2), and typed BoolCarrier <-> TwoSlotCarrier crossing transport.",
         "rust_modules": [
-          "code/rust/spine/information/witnessed_identity_stage3.rs"
+          "code/rust/math/information_theory/information/witnessed_identity_stage3.rs"
         ]
       }
     },
@@ -133010,7 +133010,7 @@
         ],
         "rust_correspondence": "The Rust module verifies list-for-list parity with brute-force table scanning on (1,1)..(3,2) and live spine::identity::census, enumerates all 334,349 lawful DiffObs presentations across 12 cells (292,107 sets, 42,242 non-sets, 4,309 classes, max |Aut|=48) and all 26,122 unary OmegaCodex.Presentation instances on 1<=n<=4, 1<=m<=3 (joint: 20,299 sets, 5,823 non-sets, 399 classes, max |Aut|=48; observe-fixed: 22,304 sets, 3,818 non-sets, 1,471 classes, max |Aut|=24), and checks explicit overflow, domain-bound, and invalid-model refusals.",
         "rust_modules": [
-          "code/rust/spine/information/witnessed_identity_stage3.rs"
+          "code/rust/math/information_theory/information/witnessed_identity_stage3.rs"
         ]
       }
     },
@@ -133065,7 +133065,7 @@
         ],
         "rust_correspondence": "The integer-only Rust module checks 1,782,871 pentagon 4-tuples and 8,635 triangle/whiskering/interchange pairs on 88,154 DiffObs presentations, 6,135,094 joint and 2,066,521 carrier-only pentagon 4-tuples on 26,122 unary presentations, 16 multi-object pentagon 4-tuples, Z/2..=Z/6 and Int [-3, 3] Eckmann-Hilton bigroupoids (0 failures), and the S_3 non-abelian negative control (648/1,296 interchange failures).",
         "rust_modules": [
-          "code/rust/spine/information/higher_categories_stage4.rs"
+          "code/rust/math/information_theory/information/higher_categories_stage4.rs"
         ]
       }
     },
@@ -133127,7 +133127,7 @@
         ],
         "rust_correspondence": "The Rust module replays a consistent 4-object Bool/Fin 2 diamond (28 bounded walks collapsing to 18 RelatedWalk classes, preserving 2 natural sections and closed-walk NonZeroPair actions), the sound xor_obs double-flip loop (15 walks -> 2 classes), explicit CarrierWitnessMismatch and ReadoutWitnessMismatch refusals on frustrated parallel arrows, and all 58 two-object Bool -> Fin 2 crossing equations of walk length <= 2 (30 sound + 28 refused).",
         "rust_modules": [
-          "code/rust/spine/information/higher_categories_stage4.rs"
+          "code/rust/math/information_theory/information/higher_categories_stage4.rs"
         ]
       }
     },
@@ -133196,7 +133196,7 @@
         ],
         "rust_correspondence": "The Rust module enumerates all 256 3-tables Bool^3 -> Bool and all 16 rebracketings Bool^2 -> Bool across 4,096 pairs (0 failures), confirming 8 PentagonXor tables (4 coboundaries {0, 90, 170, 240} with readout false and 4 non-coboundaries {42, 112, 128, 218} with readout true), 16 TriangleXor tables, 2 coherent normalized tables {strictAssociator = 0, xyzAssociator = 128}, 2 cohomology classes under both b(0,0)=0 and unit-normalized rebracketings, and 16/16 pentagon + 4/4 triangle checks on xyz.",
         "rust_modules": [
-          "code/rust/spine/information/higher_categories_stage4.rs"
+          "code/rust/math/information_theory/information/higher_categories_stage4.rs"
         ]
       }
     },
@@ -133291,7 +133291,7 @@
         ],
         "rust_correspondence": "The integer-only Rust module checks BFS/union-find component counts, spanning-forest chord-cycle classes, exactness potentials, and i128 Bareiss/Smith d0 ranks across 8 graph fixtures (reunion, chain, K_4, Q_3, C_3 + C_2, twoCompGraph, disconnected_4_3, Petersen) with 0 failures.",
         "rust_modules": [
-          "code/rust/spine/information/cohomology_stage5.rs"
+          "code/rust/math/information_theory/information/cohomology_stage5.rs"
         ]
       }
     },
@@ -133375,7 +133375,7 @@
         ],
         "rust_correspondence": "The integer-only F_2 RREF solver computes rank(d0), dim H^0, dim H^1, global valuation witnesses, and dual parity certificates y (d0^T y = 0, <y, target> = 1) on Mermin-Peres, GHZ, 3-window Specker, 4-cycle even control, and 3-path odd-degree control.",
         "rust_modules": [
-          "code/rust/spine/information/cohomology_stage5.rs"
+          "code/rust/math/information_theory/information/cohomology_stage5.rs"
         ]
       }
     },
@@ -133438,7 +133438,7 @@
         ],
         "rust_correspondence": "The integer-only Rust module replays all 3 LocalGlobalSystem instances (including an exhaustive 512-system report-closure census and a 6-point Klein-4 multi-loop guard), OWE-33 closure invariance across D/freeClosure/relatedClosure, and Heyting Kripke sign-family gluing across 3-chain, 4-chain, 4-diamond, and 5-element Fork5.",
         "rust_modules": [
-          "code/rust/spine/information/cohomology_stage5.rs"
+          "code/rust/math/information_theory/information/cohomology_stage5.rs"
         ]
       }
     },
@@ -133534,7 +133534,7 @@
         ],
         "rust_correspondence": "The integer-only i128 Bareiss and Smith Normal Form solver verifies d_{k+1} o d_k = 0, cone homotopies, exact integer Betti numbers across hollow and solid simplices dDelta^2..=Delta^6 (up to 127 simplices), [2] torsion in H^2(RP^2; Z), and adapters to DER-13003, DER-55, and DER-206.",
         "rust_modules": [
-          "code/rust/spine/information/cohomology_stage5.rs"
+          "code/rust/math/information_theory/information/cohomology_stage5.rs"
         ]
       }
     },
@@ -133606,7 +133606,7 @@
         ],
         "rust_correspondence": "Exhaustively scans all 729 binary quadratic forms A m^2 + D m n + C n^2 on {-4..4}^3 (137 PSD, 120 PD, 61 MixLaw, 107 PSD+CoprimeCount, 11 PD+MixLaw+CoprimeCount, 1 unique PSD+Split+MixLaw+CoprimeCount survivor E), checks DER-13001 Guards A and B, and replays l1PairComparison across 625 vector pairs and 136 probe pairs.",
         "rust_modules": [
-          "code/rust/spine/information/quantum_stage6.rs"
+          "code/rust/math/information_theory/information/quantum_stage6.rs"
         ]
       }
     },
@@ -133657,7 +133657,7 @@
         ],
         "rust_correspondence": "Evaluates Gaussian-integer pure_density, dephase, cexp, 16-term Mat 2 and 64-term Mat 3 phase-conjugation sums 4^n * cexp(rho), and the 5-candidate non-redundancy table (Born, QuadReAllOnes, QCoupled, TwoBorn, L1Tally).",
         "rust_modules": [
-          "code/rust/spine/information/quantum_stage6.rs"
+          "code/rust/math/information_theory/information/quantum_stage6.rs"
         ]
       }
     },
@@ -133705,7 +133705,7 @@
         ],
         "rust_correspondence": "Builds quadDiamondGraph(a), quadMiddleGraph(m, a, x0, x2), and time-sliced Z/n lattice step graphs (n = 3, 4, 5, T = 2, 3), verifying Stage 5 H^1 cycle ranks, chord holonomy classes, and cyclotomic middle sums (Z/2, Eisenstein Z[omega], Z[i] period-4 endpoint-dependent magnitude vs a = 2 and a = 0, and Z[zeta_5]).",
         "rust_modules": [
-          "code/rust/spine/information/quantum_stage6.rs"
+          "code/rust/math/information_theory/information/quantum_stage6.rs"
         ]
       }
     },
@@ -133754,7 +133754,7 @@
         ],
         "rust_correspondence": "Constructs F_2 RREF coboundary right-inverses and verifies retract(retract(t)) == retract(t), xor-linearity across all target pairs, and retract(t) == t <=> class == 0 across all 64 Mermin-Peres, 16 GHZ, 8 3-window Specker, 16 4-cycle, and 8 3-path targets.",
         "rust_modules": [
-          "code/rust/spine/information/quantum_stage6.rs"
+          "code/rust/math/information_theory/information/quantum_stage6.rs"
         ]
       }
     },
@@ -133817,7 +133817,7 @@
         ],
         "rust_correspondence": "Exhaustively scans all 6,561 integer 2x2 matrices on {-4..4}^4 over 361 reduced rational displacements, all 729 binary quadratic forms quad11 on {-4..4}^3, and the dilate(2) and t^4 - x^4 cone-only countermodels.",
         "rust_modules": [
-          "code/rust/spine/information/relativity_stage7.rs"
+          "code/rust/math/information_theory/information/relativity_stage7.rs"
         ]
       }
     },
@@ -133889,7 +133889,7 @@
         ],
         "rust_correspondence": "Exhaustively scans all 14,400 S_5 x S_5 commutator pairs (840 flat + 13,560 curved, image A_5 of size 60, zero parity and Stage 5 H1Class shadows), Aff(5)\\S_5/Aff(5) double cosets [20, 100] with 0/120 shared vs collapsed independent relabellings, and 12/24/48 SO(4, Z) foldTurn4 plaquette censuses.",
         "rust_modules": [
-          "code/rust/spine/information/relativity_stage7.rs"
+          "code/rust/math/information_theory/information/relativity_stage7.rs"
         ]
       }
     },
@@ -133965,7 +133965,7 @@
         ],
         "rust_correspondence": "Computes Stage 5 H^1(G; Z) ranks on scalar 1-branch vs 2-component spinor full-lattice and forward-cone step graphs over Z/p (p in {5, 7, 11}, T = 1..=4), Hadamard interference profiles (2^T), cleared-denominator Pythagorean (3, 4) norm conservation (25^T), and spinorDiamondGraph H1Class.",
         "rust_modules": [
-          "code/rust/spine/information/relativity_stage7.rs"
+          "code/rust/math/information_theory/information/relativity_stage7.rs"
         ]
       }
     },
@@ -134030,7 +134030,7 @@
         ],
         "rust_correspondence": "Evaluates DyadicThreadPrefix group operations and third(n) prefixes up to n = 16 (2^16 = 65,536, 1,089 integer pairs) and enumerates all modular characters across M = 1..=16 (136 discrete, 48 2-adic, 88 discrete-only).",
         "rust_modules": [
-          "code/rust/spine/information/relativity_stage7.rs"
+          "code/rust/math/information_theory/information/relativity_stage7.rs"
         ]
       }
     },
@@ -134114,7 +134114,7 @@
         ],
         "rust_correspondence": "Replays all four Stage 8 reasoning gates, exhaustive 64/256 descent, 512 closure, 125/25 holonomy, and 192 determination censuses, all five adversarial attack classes (0 false passes, 10/10 SHA-256 refusal receipts), Woland cross-check, and 25 arithmetic/domain overflow refusals.",
         "rust_modules": [
-          "code/rust/spine/information/reasoning_gates_stage8.rs"
+          "code/rust/math/information_theory/information/reasoning_gates_stage8.rs"
         ]
       }
     },
@@ -134171,7 +134171,7 @@
         ],
         "rust_correspondence": "Exhaustively replays partial probe transcripts for n = 1..4 (1, 3, 27, and 729 transcripts, 100% Fixes <-> closureEval sharp agreement, 6 raw vs 3 consistent sameT nontransitive chains at n = 3, 16/20 spanning trees at n = 4) and chain/bridge/false-probe witnesses.",
         "rust_modules": [
-          "code/rust/spine/information/reasoning_gates_stage8.rs"
+          "code/rust/math/information_theory/information/reasoning_gates_stage8.rs"
         ]
       }
     },
@@ -134230,7 +134230,7 @@
         ],
         "rust_correspondence": "Exhaustively replays 8 and 64 data = 2 unary regimes, 272 data = 3 unary regimes (2,448 pairs, 0 discrepancies), arity-one firstDemandIndexOpt histories, asymmetric stake separation, malformed regime control, and 32 (data = 2) plus 512 (data = 3) binary countermodels.",
         "rust_modules": [
-          "code/rust/spine/information/reasoning_gates_stage8.rs"
+          "code/rust/math/information_theory/information/reasoning_gates_stage8.rs"
         ]
       }
     },
@@ -134328,7 +134328,7 @@
         ],
         "rust_correspondence": "Replays cappedProbeProto + cappedEval across all 503 canonical partitions in the 18 cells N = 1..=4, n = N..=6, verifies promise-blind closureEval insufficiency at (N=1,n=2) and (N=2,n=3), runs Chartrand-Geller adaptive adversaries at budget bound - 1, and checks minimax depth for n <= 4.",
         "rust_modules": [
-          "code/rust/spine/information/learning_swarm_stage9.rs"
+          "code/rust/math/information_theory/information/learning_swarm_stage9.rs"
         ]
       }
     },
@@ -134402,7 +134402,7 @@
         ],
         "rust_correspondence": "Exhaustively replays the 512-regime data = 3 binary census (16 collapsed / 496 separated), 256-regime data = 2 mixed-arity [1, 2] census (148 holdsTwo, 108 apartDemand, 148 sameDemand, 84 unary divergences), 272 arity-1 general-vs-unary parity checks, and representative-list length invariance across 256 mixed-arity regimes plus repPairRegime.",
         "rust_modules": [
-          "code/rust/spine/information/learning_swarm_stage9.rs"
+          "code/rust/math/information_theory/information/learning_swarm_stage9.rs"
         ]
       }
     },
@@ -134462,7 +134462,7 @@
         ],
         "rust_correspondence": "Replays the frozen 32-obligation ready manifest (16 adaptive + 16 held-out), SHA-256 digest binding, Hella prompt routing with 13 do_not_stake isolations at 0 calls, 6 closed + 26 abstained (4 verified refutations + 22 exhaustion), Woland PFP audit (4 = 2 + 2), all contract refusal receipts, and checked integer arithmetic.",
         "rust_modules": [
-          "code/rust/spine/information/learning_swarm_stage9.rs"
+          "code/rust/math/information_theory/information/learning_swarm_stage9.rs"
         ]
       }
     },
@@ -134522,7 +134522,7 @@
         ],
         "rust_correspondence": "Replays held-out adoption gate chains, contract bridge, all five single-fault SHA-256 refusal receipts, 16-table Fin 2 diagonal census (0/16 self-certifying), and 256-pair update grid (3 accepted, 253 refused) with checked integer arithmetic and zero floats.",
         "rust_modules": [
-          "code/rust/spine/own_language_stage10.rs"
+          "code/rust/math/information_theory/own_language_stage10.rs"
         ]
       }
     },
@@ -134714,7 +134714,7 @@
         ],
         "rust_correspondence": "Constructs the exact 57-mark, 278-rule checkerRules table and encode_checker_word tape encoder, verifies step-by-step full-word Step traces and O(1) zipper parity on swapRules, negative controls, and malformed tapes, and checks 178,850 1-rule and 2,916 2-rule parity tuples against own_language::check.",
         "rust_modules": [
-          "code/rust/spine/own_language_stage10.rs"
+          "code/rust/math/information_theory/own_language_stage10.rs"
         ]
       }
     },
@@ -134797,7 +134797,7 @@
         ],
         "rust_correspondence": "Replays finite translation descent, all 14,400 S_5 x S_5 and 144 foldTurn4 nonabelian shadow collisions, 121 two-generator bouquet cochains, W_6 and K_5 combinatorial mincut profiles with colliding admissible Regge presentations, and all 380 HaPPY boundary interval cuts with zero floats and typed Refused paths.",
         "rust_modules": [
-          "code/rust/spine/information/finite_correspondence_gate.rs"
+          "code/rust/math/information_theory/information/finite_correspondence_gate.rs"
         ]
       }
     },
@@ -135075,7 +135075,7 @@
         ],
         "rust_correspondence": "Replays exact BigRational Cayley resolvent inversion, norm keeping, midpoint stationarity, one-step remainder, dyadic time doubling (N in {4, 6}, M in {1, 2, 4}), spatial doubling (N in {4, 8}), 1-mode substep enclosure, and restriction-factor mutation with zero floats.",
         "rust_modules": [
-          "code/rust/spine/information/discrete_schrodinger_refinement.rs"
+          "code/rust/math/information_theory/information/discrete_schrodinger_refinement.rs"
         ]
       }
     },
@@ -135330,7 +135330,7 @@
         ],
         "rust_correspondence": "Replays N = 4 degeneracy, private-validated GaussMat and Cyclo4p arithmetic, Gauss-sum norm G conj(G) = p, Fourier eigenvalues, V^p = I, rough 113/160 gap, smooth one-slice 18432/(625 p^2) and fixed-time 0 vs 9/640000 Sturm-interval checks across p in {5, 7, 11, 13, 17}, odd-grid 12/25 sampling obstruction, malformed-dimension refusals, and two semantic mutations.",
         "rust_modules": [
-          "code/rust/spine/information/discrete_schrodinger_refinement.rs"
+          "code/rust/math/information_theory/information/discrete_schrodinger_refinement.rs"
         ]
       }
     },
@@ -135373,7 +135373,7 @@
         ],
         "rust_correspondence": "Replays geometric telescoping, parallelogram identity, sufficient-gap 4/(g K^2) decay for K in {1, 2, 4, 8, 16}, Q(i) shrinking-gap decay positive control (m in {1, 2, 3, 4, 5, 8}), first-quadrant |D/K|^2 >= 1/2 countermodels for K in {1..=16} via <= 2^(-20) Sturm intervals, and typed NonPositiveGap / NonPositiveParameter(K=0) refusals.",
         "rust_modules": [
-          "code/rust/spine/information/discrete_schrodinger_refinement.rs"
+          "code/rust/math/information_theory/information/discrete_schrodinger_refinement.rs"
         ]
       }
     },
@@ -135512,7 +135512,7 @@
         ],
         "rust_correspondence": "Replays QuadExt norm multiplicativity, D = 1 split zero-divisor refusal, mixed-radical scan across D in -20..=20, Gauss-vs-Leibniz Cayley-Menger/Gram determinant identity in d = 2, 3, 4, Heron 16 A^2, and typed GeoRefused paths.",
         "rust_modules": [
-          "code/rust/spine/information/cayley_menger_schlafli.rs"
+          "code/rust/math/information_theory/information/cayley_menger_schlafli.rs"
         ]
       }
     },
@@ -135583,7 +135583,7 @@
         ],
         "rust_correspondence": "Replays radical-free rational Schlafli cancellation and Jacobi hinge-content identities on asymmetric d = 3 and d = 4 simplices, rejects the s = 3/2 regular-tetrahedron fake-normalization fixture via verify_schlafli_bridge_geometric_laws, breaks normal-sign-flip mutation, and certifies all 16 entries of K = (1/4) 1 1^T, its 3D translation null space, and quotient rank 1.",
         "rust_modules": [
-          "code/rust/spine/information/cayley_menger_schlafli.rs"
+          "code/rust/math/information_theory/information/cayley_menger_schlafli.rs"
         ]
       }
     },
@@ -135680,7 +135680,7 @@
         ],
         "rust_correspondence": "Replays zero-float outward-dyadic interval Gauss-Bonnet on tetrahedron and octahedron (refusing duplicate-face 4-face input and unused vertices), flat-torus cap blowup + BFS distortion at N in {3, 4, 6}, 365-site 680-face N = 12 Delaunay hemisphere net full-weight discrepancy in [1/48, 1/2], N = 64 Schwarz lantern divergence vs convergent m = N control, and semantic mutations.",
         "rust_modules": [
-          "code/rust/spine/information/cayley_menger_schlafli.rs"
+          "code/rust/math/information_theory/information/cayley_menger_schlafli.rs"
         ]
       }
     },
@@ -135822,7 +135822,7 @@
         ],
         "rust_correspondence": "Replays exact rational boost orbit distinctness on nonzero (t, x) events under normalized boosts (5/4, 3/4) and (5/4, -3/4), checks the identity-boost (1, 0) nonzero closed semantic counterexample [(1, 0)], and verifies typed refusal of invalid boosts.",
         "rust_modules": [
-          "code/rust/spine/information/lorentz_sprinkling_obstruction.rs"
+          "code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs"
         ]
       }
     },
@@ -135870,7 +135870,7 @@
         ],
         "rust_correspondence": "Replays exact CheckedRat box-escape thresholds, contracting null-ray iterates (1/2^m, 1/2^m), inverse escape, exact reduced 2^(m+1) denominators on (1, 0) for m = 1..=12, and kills the contracting-ray forward-escape mutation.",
         "rust_modules": [
-          "code/rust/spine/information/lorentz_sprinkling_obstruction.rs"
+          "code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs"
         ]
       }
     },
@@ -135942,7 +135942,7 @@
         ],
         "rust_correspondence": "Exhaustively enumerates all 64 tuples on (2,2,3) and 1,296 tuples on (2,3,4) confirming p, gamma, V, and Chebyshev tail fractions, enforces MAX_GRID_SAMPLE_N = 32 and MAX_GRID_PAIR_WORK = 5_000_000 (refusing A = 1, B = 1, N = 1_000_000 before exponentiation), checks boosted-grid B = 1 collapse, and tests identical-site tie, strict-both tie, and dropped-covariance mutations.",
         "rust_modules": [
-          "code/rust/spine/information/lorentz_sprinkling_obstruction.rs"
+          "code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs"
         ]
       }
     },
@@ -136021,7 +136021,7 @@
         ],
         "rust_correspondence": "Exhaustively enumerates all (N!)^2 permutation pairs in S_N x S_N for N = 2, 3, 4, 5 (4, 36, 576, 14,400 pairs) confirming exact E[C_N] = N(N-1)/4, Var(C_N) = N(N-1)(2N+5)/72, relabelling bijection invariance, and rank-pair boost invariance, plus checks exact C(A,N)*C(B,N) no-tie grid-to-rank fibres on small (A, B, N) tables.",
         "rust_modules": [
-          "code/rust/spine/information/lorentz_sprinkling_obstruction.rs"
+          "code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs"
         ]
       }
     },
@@ -136157,7 +136157,7 @@
         ],
         "rust_correspondence": "Replays Regime A monotonicity, strict separating progress, sharp n-1 singleton prefix, decreasing-multiplicity alternatingBit schedule, and the n = 20 multiplicity-imbalance countercheck (R0=332, naive=204, alternating=132, R3=0) using checked integer and BigRational arithmetic with zero floats and typed Refused paths.",
         "rust_modules": [
-          "code/rust/spine/information/residue_refinement.rs"
+          "code/rust/math/information_theory/information/residue_refinement.rs"
         ]
       }
     },
@@ -136221,7 +136221,7 @@
         ],
         "rust_correspondence": "Replays Option<i128> sample decoding, n - w_min + 1 sharpness, exact rational Bernoulli/coverage bounds across three separated miss measures, 818 without-replacement binomial grid points, duplicate-channel stalls, quadratic drift non-decay, and modulo collisions with zero floats.",
         "rust_modules": [
-          "code/rust/spine/information/residue_refinement.rs"
+          "code/rust/math/information_theory/information/residue_refinement.rs"
         ]
       }
     },
@@ -136261,7 +136261,7 @@
         ],
         "rust_correspondence": "Replays finite operational continuation recovery on n = 2 (m_min = 2), n = 3 (m_min = 3 with exhaustive 8-channel binary falsification), and multi-fibre n = 5 (max fibre profile count 3) tables with zero floats and typed Refused paths.",
         "rust_modules": [
-          "code/rust/spine/information/residue_refinement.rs"
+          "code/rust/math/information_theory/information/residue_refinement.rs"
         ]
       }
     },
@@ -136422,7 +136422,7 @@
         ],
         "rust_correspondence": "Replays 16 single-qubit signed Pauli matrix products, 6-pentagon Bell sewing with Y^T = -Y verification at (0, 10, 6), zero-contraction CutRefused refusal, unfiltered Bell Controls c = 1..5, Control 2 symplectic separation (S_QM = 1 vs M_partner = 0), and Control 3 200/200 odd-interval disagreement with zero floats.",
         "rust_modules": [
-          "code/rust/spine/information/happy_three_readings.rs"
+          "code/rust/math/information_theory/information/happy_three_readings.rs"
         ]
       }
     },
@@ -136595,7 +136595,7 @@
         ],
         "rust_correspondence": "Exhaustively audits all 380 boundary intervals and all 410/410 minimizing surface masks, re-sewing every pair to canonicalSignedGens20 and verifying c_grav = m_partner + (c_grav - dim_e) + dim_ker_f, c_grav = s_qm + u + v - h - t, z_x0_feasible = true, and all 30 tied intervals with zero floats.",
         "rust_modules": [
-          "code/rust/spine/information/happy_three_readings.rs"
+          "code/rust/math/information_theory/information/happy_three_readings.rs"
         ]
       }
     },
@@ -136675,7 +136675,7 @@
         ],
         "rust_correspondence": "Replays 70/70 deficit mechanism classification with explicit feasible collision vectors, star_6 vs C_3 / twoLoopOneFace cohomology gate, 410-pair D_5 covariance and D_5 x Z_2 orbits [10, 20, 10], and CheckedRat Renyi defect / W_6 Heron area checks with zero floats.",
         "rust_modules": [
-          "code/rust/spine/information/happy_three_readings.rs"
+          "code/rust/math/information_theory/information/happy_three_readings.rs"
         ]
       }
     },
@@ -136746,7 +136746,7 @@
         ],
         "rust_correspondence": "Replays image-scoped Factor/MinResidue decision, Stage A/B precedence, F_2 parity dual-mask and conjunction soundness, pinned 17dab78b:dag/derivation_dag.json git blob SHA-256 verification, and anomalon#1715 provenance binding with zero floats and typed Refused paths.",
         "rust_modules": [
-          "code/rust/spine/information/engine_obstruction_gate.rs"
+          "code/rust/math/information_theory/information/engine_obstruction_gate.rs"
         ]
       }
     },
@@ -136791,7 +136791,7 @@
         ],
         "rust_correspondence": "Bounded independent certificate verification, over-capacity refusal regressions, 341 finite Lean/Rust table comparisons and capacity-guard mutations. Capacity is a resource policy, and foreign metadata comparisons are not independent execution evidence.",
         "rust_modules": [
-          "code/rust/spine/information/engine_obstruction_gate.rs"
+          "code/rust/math/information_theory/information/engine_obstruction_gate.rs"
         ]
       }
     },
@@ -139173,7 +139173,7 @@
           "dag/derivations/08_spine/ready_obligations_2026_11_20.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/sequential_retention.rs"
+          "code/rust/math/information_theory/information/sequential_retention.rs"
         ]
       }
     },
@@ -139604,7 +139604,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16117_binary_window_cost.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/binary_window_cost.rs"
+          "code/rust/math/information_theory/succession/binary_window_cost.rs"
         ]
       }
     },
@@ -139643,7 +139643,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16118_anonymous_witness_step.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/anonymous_witness_step.rs"
+          "code/rust/math/information_theory/succession/anonymous_witness_step.rs"
         ]
       }
     },
@@ -139681,7 +139681,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16119_symmetric_repair_memory.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/symmetric_repair_memory.rs"
+          "code/rust/math/information_theory/succession/symmetric_repair_memory.rs"
         ]
       }
     },
@@ -139726,7 +139726,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16120_finite_host_principles.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/finite_host_principles.rs"
+          "code/rust/math/information_theory/succession/finite_host_principles.rs"
         ]
       }
     },
@@ -139773,7 +139773,7 @@
           "dag/derivations/06_wdp/atlas_summaries/der_16039_stake_menu_transport.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/stake_menu_transport.rs"
+          "code/rust/math/information_theory/succession/stake_menu_transport.rs"
         ]
       }
     },
@@ -139821,7 +139821,7 @@
           "dag/derivations/06_wdp/atlas_summaries/der_16040_trace_and_gluing.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/trace_and_gluing.rs"
+          "code/rust/math/information_theory/succession/trace_and_gluing.rs"
         ]
       }
     },
@@ -139894,7 +139894,7 @@
           "dag/derivations/06_wdp/atlas_summaries/der_16041_marked_graph_bounds.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/marked_graph_bounds.rs",
+          "code/rust/math/information_theory/succession/marked_graph_bounds.rs",
           "code/rust/checks/checks_g07/bin/check_obligation_models.rs"
         ],
         "rust_correspondence": "Finite control implementation. No execution receipt is claimed for this binary."
@@ -139940,7 +139940,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16200_local_tableau.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/local_tableau.rs"
+          "code/rust/math/information_theory/succession/local_tableau.rs"
         ]
       }
     },
@@ -139981,7 +139981,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16201_engine_prefix_simulation.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/engine_prefix_simulation.rs"
+          "code/rust/math/information_theory/succession/engine_prefix_simulation.rs"
         ]
       }
     },
@@ -140019,7 +140019,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16202_erasing_reach.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/erasing_reach.rs"
+          "code/rust/math/information_theory/succession/erasing_reach.rs"
         ]
       }
     },
@@ -140058,7 +140058,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16203_contract_correspondence.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/contract_correspondence.rs"
+          "code/rust/math/information_theory/succession/contract_correspondence.rs"
         ]
       }
     },
@@ -140095,7 +140095,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16204_forest_cut_potential.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/forest_cut_potential.rs"
+          "code/rust/math/information_theory/succession/forest_cut_potential.rs"
         ]
       }
     },
@@ -140139,7 +140139,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16205_fibre_radius.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/fibre_radius.rs"
+          "code/rust/math/information_theory/succession/fibre_radius.rs"
         ]
       }
     },
@@ -140176,7 +140176,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16206_shift_minimum_bounds.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/shift_minimum_bounds.rs"
+          "code/rust/math/information_theory/succession/shift_minimum_bounds.rs"
         ]
       }
     },
@@ -140214,7 +140214,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16207_box_subdivision.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/box_subdivision.rs"
+          "code/rust/math/information_theory/succession/box_subdivision.rs"
         ]
       }
     },
@@ -140256,7 +140256,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16208_modular_digons.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/modular_digons.rs"
+          "code/rust/math/information_theory/succession/modular_digons.rs"
         ]
       }
     },
@@ -140303,7 +140303,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16209_bloch_decay.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/bloch_decay.rs"
+          "code/rust/math/information_theory/succession/bloch_decay.rs"
         ]
       }
     },
@@ -140358,7 +140358,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16210_sat_graph_gadgets.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/sat_graph_gadgets.rs"
+          "code/rust/math/information_theory/succession/sat_graph_gadgets.rs"
         ]
       }
     },
@@ -140396,7 +140396,7 @@
           "dag/derivations/08_spine/obligation_derivations/computation.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/rational_circuit.rs"
+          "code/rust/math/information_theory/information/rational_circuit.rs"
         ]
       }
     },
@@ -140437,7 +140437,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16212_binary_tm_clock.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/binary_tm_clock.rs"
+          "code/rust/math/information_theory/succession/binary_tm_clock.rs"
         ]
       }
     },
@@ -140484,7 +140484,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16213_disjoint_matrix.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/disjoint_matrix.rs"
+          "code/rust/math/information_theory/succession/disjoint_matrix.rs"
         ]
       }
     },
@@ -140532,7 +140532,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16214_peel_candidate_bounds.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/peel_candidate_bounds.rs"
+          "code/rust/math/information_theory/succession/peel_candidate_bounds.rs"
         ]
       }
     },
@@ -140573,7 +140573,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16215_orbit_calibration.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/orbit_calibration.rs"
+          "code/rust/math/information_theory/succession/orbit_calibration.rs"
         ]
       }
     },
@@ -140655,7 +140655,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16216_dyadic_tower.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/dyadic_tower.rs"
+          "code/rust/math/information_theory/succession/dyadic_tower.rs"
         ]
       }
     },
@@ -140694,7 +140694,7 @@
           "dag/derivations/08_spine/obligation_derivations/geometry.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/place_orbits.rs"
+          "code/rust/math/information_theory/information/phase_kernels/place_orbits.rs"
         ]
       }
     },
@@ -140765,7 +140765,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16218_sign_matrix_classification.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/sign_matrix_classification.rs"
+          "code/rust/math/information_theory/succession/sign_matrix_classification.rs"
         ]
       }
     },
@@ -140803,7 +140803,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16219_terminal_track.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/terminal_track.rs"
+          "code/rust/math/information_theory/succession/terminal_track.rs"
         ]
       }
     },
@@ -140856,7 +140856,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16220_cyclotomic_charts.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/cyclotomic_charts.rs"
+          "code/rust/math/information_theory/succession/cyclotomic_charts.rs"
         ]
       }
     },
@@ -140898,7 +140898,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16221_refined_mark_pairs.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/refined_mark_pairs.rs"
+          "code/rust/math/information_theory/succession/refined_mark_pairs.rs"
         ]
       }
     },
@@ -140938,7 +140938,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16222_tm_projection.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/tm_projection.rs"
+          "code/rust/math/information_theory/succession/tm_projection.rs"
         ]
       }
     },
@@ -141017,7 +141017,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16224_tm_class_correspondence.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/tm_class_correspondence.rs"
+          "code/rust/math/information_theory/succession/tm_class_correspondence.rs"
         ]
       }
     },
@@ -141061,7 +141061,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16225_orbit_edit_clock.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/orbit_edit_clock.rs"
+          "code/rust/math/information_theory/succession/orbit_edit_clock.rs"
         ]
       }
     },
@@ -141110,7 +141110,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16226_kleene_deciders.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/kleene_deciders.rs"
+          "code/rust/math/information_theory/succession/kleene_deciders.rs"
         ]
       }
     },
@@ -141166,7 +141166,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16227_kleene_arithmetic.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/kleene_arithmetic.rs"
+          "code/rust/math/information_theory/succession/kleene_arithmetic.rs"
         ]
       }
     },
@@ -141216,7 +141216,7 @@
           "dag/derivations/08_spine/atlas_summaries/der_16228_canonical_start_word.md"
         ],
         "rust_modules": [
-          "code/rust/spine/succession/canonical_start_word.rs"
+          "code/rust/math/information_theory/succession/canonical_start_word.rs"
         ]
       }
     },
@@ -163512,7 +163512,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_09_qm_homology_linalg.md",
-          "code/rust/algebraic_fields/second_jet.rs"
+          "code/rust/math/algebraic_fields/second_jet.rs"
         ]
       }
     },
@@ -163574,7 +163574,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md",
-          "code/rust/wdp_engine/question_preserving_encoding.rs"
+          "dag/derivations/integration/rust_source_review_2026-11-12/sources/c5fa96f68e/question_preserving_encoding.rs"
         ]
       }
     },
@@ -163605,7 +163605,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g3_top_a_2.md",
-          "code/rust/category_theory/finite_groupoid.rs"
+          "code/rust/math/category_theory/finite_groupoid.rs"
         ]
       }
     },
@@ -164098,7 +164098,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_19.md",
-          "code/rust/algebraic_fields/u1_phase_completion.rs"
+          "code/rust/math/algebraic_fields/u1_phase_completion.rs"
         ]
       }
     },
@@ -164911,7 +164911,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_06.md",
-          "code/rust/algebraic_fields/commutant.rs"
+          "code/rust/math/algebraic_fields/commutant.rs"
         ]
       }
     },
@@ -164971,7 +164971,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_10.md",
-          "code/rust/algebraic_fields/commutant.rs"
+          "code/rust/math/algebraic_fields/commutant.rs"
         ]
       }
     },
@@ -165034,7 +165034,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_13.md",
-          "code/rust/algebraic_fields/smith_form.rs"
+          "code/rust/math/algebraic_fields/smith_form.rs"
         ]
       }
     },
@@ -165856,7 +165856,7 @@
         "doc_refs": [
           "dag/derivations/integration/grade_two_agent_5/README.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
-          "code/rust/number_theory/rational.rs"
+          "code/rust/math/number_theory/rational.rs"
         ]
       }
     },
@@ -171407,7 +171407,7 @@
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
           "code/rust/sciences/physics/quantum_physics/mub/examples/grade_one_remaining.rs",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md",
-          "code/rust/category_theory/adjunction/galois_connection.rs"
+          "code/rust/math/category_theory/adjunction/galois_connection.rs"
         ]
       }
     },
@@ -174263,7 +174263,7 @@
           "dag/derivations/10_finite_qm_core/phase_kernels/finite_field_gauss_norm/README.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/finite_field_gauss_norm.rs"
+          "code/rust/math/information_theory/information/phase_kernels/finite_field_gauss_norm.rs"
         ]
       }
     },
@@ -174358,8 +174358,8 @@
           "dag/derivations/10_finite_qm_core/phase_kernels/prime_gauss_sign_law/README.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/gauss_norm.rs",
-          "code/rust/spine/information/phase_kernels/ring.rs"
+          "code/rust/math/information_theory/information/phase_kernels/gauss_norm.rs",
+          "code/rust/math/information_theory/information/phase_kernels/ring.rs"
         ]
       }
     },
@@ -175435,9 +175435,9 @@
           "dag/derivations/10_finite_qm_core/phase_kernels/trace_character_gauss/README.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/phase_kernels/finite_field_gauss_norm.rs",
-          "code/rust/number_theory/finite_field.rs",
-          "code/rust/number_theory/character_sums.rs"
+          "code/rust/math/information_theory/information/phase_kernels/finite_field_gauss_norm.rs",
+          "code/rust/math/number_theory/finite_field.rs",
+          "code/rust/math/number_theory/character_sums.rs"
         ]
       }
     },
@@ -175526,7 +175526,7 @@
           "dag/derivations/10_finite_qm_core/phase_kernels/cyclotomic_sqrt_conductor/README.md"
         ],
         "rust_modules": [
-          "code/rust/number_theory/cyclotomic_field.rs"
+          "code/rust/math/number_theory/cyclotomic_field.rs"
         ]
       }
     },
@@ -176008,7 +176008,7 @@
           "experiments/chalmers/docs/five_omega_codex_unification_paths.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/cech_to_holonomy_bridge.rs"
+          "code/rust/math/information_theory/information/cech_to_holonomy_bridge.rs"
         ]
       }
     },
@@ -176051,7 +176051,7 @@
           "experiments/chalmers/docs/five_omega_codex_unification_paths.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/dyadic_encounter_handover.rs"
+          "code/rust/math/information_theory/information/dyadic_encounter_handover.rs"
         ]
       }
     },
@@ -176089,7 +176089,7 @@
           "experiments/chalmers/docs/five_omega_codex_unification_paths.md"
         ],
         "rust_modules": [
-          "code/rust/spine/information/regge_renormalization_gate.rs",
+          "code/rust/math/information_theory/information/regge_renormalization_gate.rs",
           "code/rust/sciences/physics/relativity/general_relativity/exact_regge/refinement.rs"
         ]
       }
