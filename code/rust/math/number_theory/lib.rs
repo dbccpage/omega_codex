@@ -53,6 +53,7 @@ pub mod cyclotomic_integer;
 pub mod cyclotomic_ordered;
 pub mod dyadic_presentation;
 pub mod finite_field;
+pub mod fixed_precision;
 pub mod four_squares;
 pub mod gaussian_norm;
 pub mod gaussian_regular;

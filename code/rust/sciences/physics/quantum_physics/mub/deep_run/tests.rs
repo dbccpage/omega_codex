@@ -33,19 +33,15 @@ use engine_quantum_physics::mub::spectral_lift::SpectralLiftStatus;
     }
 
     #[test]
-    fn deep_run_replays_are_missing_obligations_without_apache_crate() {
-        let report = deep_run_report();
-        for (name, terminal) in [
-            ("manifest", report.manifest.terminal),
-            ("d6_lower_bound", report.d6_lower_bound.terminal),
-            ("d6_upper_bound", report.d6_upper_bound.terminal),
-        ] {
-            assert_eq!(
-                terminal,
-                ReplayTerminal::MissingProofObligation,
-                "{name} must be a missing proof obligation, not a claimed replay"
-            );
-        }
+    fn deep_run_replays_attainment_with_external_inputs_optional() {
+        let manifest = manifest_replay(None);
+        let lower = lower_bound_replay();
+        let upper = upper_bound_replay(None, &manifest);
+        assert_eq!(lower.terminal, ReplayTerminal::Replayed);
+        assert_eq!(lower.overlaps_checked, Some(18));
+        assert_eq!(manifest.terminal, ReplayTerminal::MissingProofObligation);
+        assert_eq!(upper.terminal, ReplayTerminal::MissingProofObligation);
+        assert_eq!(upper.missing_artifacts.len(), 2);
     }
 
     #[test]

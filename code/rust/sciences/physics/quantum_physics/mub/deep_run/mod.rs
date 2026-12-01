@@ -3,6 +3,11 @@ use std::{collections::BTreeSet, path::Path};
 
 use serde::Serialize;
 
+use crate::invariant_systems::check_invariant_systems_inputs;
+use crate::native::exact::mub6_wall_attainment::replay_pinned_wall_attainment;
+use crate::native::exact::mub6_wall_certificate::{
+    replay_pinned_wall_certificate, Q_FILE, WITNESS_FILE,
+};
 use crate::native::exact::basis_gluing_gate::{
     verify_basis_gluing_gate, BasisGluingGateReport, BasisGluingInputs,
 };
@@ -49,7 +54,8 @@ use engine_quantum_physics::mub::hilbert_transport::{
     verify_current_hilbert_transport_schemas, HilbertTransportReport,
 };
 use crate::native::exact::local_transport::{
-    check_pinned_transport_receipt, LocalTransportStatus, LocalTransportSubcertificate,
+    check_pinned_transport_receipt, check_transport_receipt_at,
+    LocalTransportStatus, LocalTransportSubcertificate,
 };
 use engine_quantum_physics::mub::odd_prime_gauss_certificate_gate::{
     verify_current_odd_prime_gauss_certificate_gate, OddPrimeGaussCertificateReport,
@@ -132,6 +138,7 @@ pub struct UpperBoundReplay {
     pub target: &'static str,
     pub theorem: &'static str,
     pub missing_artifacts: Vec<MissingArtifact>,
+    pub error: Option<String>,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize)]
@@ -286,11 +293,21 @@ fn compute_gtor_gttc_gates(
 }
 
 pub fn run_deep_mub(crate_root: &Path) -> DeepRunReport {
+    run_deep_mub_with_experiment(crate_root, None)
+}
+
+/// Replay the published fixed-triple evidence when an experiment root is supplied.
+pub fn run_deep_mub_with_experiment(crate_root: &Path, experiment: Option<&Path>) -> DeepRunReport {
     let primitive_map = first_run_primitive_map();
-    let manifest = manifest_replay(crate_root);
+    let manifest = manifest_replay(experiment);
     let d6_lower_bound = lower_bound_replay();
-    let d6_upper_bound = upper_bound_replay(crate_root);
-    let pinned_transport = check_pinned_transport_receipt(crate_root);
+    let d6_upper_bound = upper_bound_replay(experiment, &manifest);
+    let pinned_transport = match experiment {
+        Some(root) if manifest.terminal == ReplayTerminal::Replayed => check_transport_receipt_at(
+            &root.join("public-export/evidence/transport-closure-exact-2026-06-12.json"),
+        ),
+        _ => check_pinned_transport_receipt(crate_root),
+    };
     let global_atlas = assess_current_global_atlas(crate_root);
     let composite_lower_controls = verify_composite_lower_controls();
     let prime_controls = verify_prime_controls();
@@ -442,38 +459,82 @@ pub fn run_deep_mub(crate_root: &Path) -> DeepRunReport {
         gtor_gttc_gates,
         general_mub_n_assessment: assess_general_mub_n(),
         terminal,
-        final_boundary: "The current run reproduces the d=6 pinned lower-bound witness, gates the upper-bound replay on missing exact artifacts, and refuses full MUB(6), MUB(10), and MUB(n) theorem promotion.",
+        final_boundary: "The d=6 replay concerns the wall for the fixed canonical triple T0. Extension verdicts report their own outstanding obligations.",
     }
 }
 
-fn manifest_replay(_crate_root: &Path) -> ManifestReplay {
-    ManifestReplay {
-        terminal: ReplayTerminal::MissingProofObligation,
-        detail: "manifest replay unavailable (Apache compare crate removed 2026-08-04)",
-        error: None,
+fn manifest_replay(experiment: Option<&Path>) -> ManifestReplay {
+    match experiment.map(check_invariant_systems_inputs) {
+        Some(Ok(_)) => ManifestReplay {
+            terminal: ReplayTerminal::Replayed,
+            detail: "Published export and extension input digests match",
+            error: None,
+        },
+        Some(Err(error)) => ManifestReplay {
+            terminal: if error.is_missing() {
+                ReplayTerminal::MissingProofObligation
+            } else {
+                ReplayTerminal::VerificationFailed
+            },
+            detail: "Published export and extension input digest check",
+            error: Some(error.to_string()),
+        },
+        None => ManifestReplay {
+            terminal: ReplayTerminal::MissingProofObligation,
+            detail: "Supply the experiment root with the published export and extension inputs",
+            error: None,
+        },
     }
 }
 
 fn lower_bound_replay() -> LowerBoundReplay {
-    LowerBoundReplay {
-        terminal: ReplayTerminal::MissingProofObligation,
+    let mut replay = LowerBoundReplay {
+        terminal: ReplayTerminal::VerificationFailed,
         target: "d=6 canonical pinned triple T0 lower bound",
         theorem: "f(v*) = W = (88 + 3*sqrt6)/100 for the declared pinned carrier",
         overlaps_checked: None,
         democratic_counts: vec![],
-        error: Some(
-            "lower-bound replay unavailable (Apache compare crate removed 2026-08-04)".to_string(),
-        ),
+        error: None,
+    };
+    match replay_pinned_wall_attainment() {
+        Ok(attainment) => {
+            replay.terminal = ReplayTerminal::Replayed;
+            replay.overlaps_checked = Some(attainment.overlaps_checked);
+            replay.democratic_counts = attainment.democratic_counts.to_vec();
+        }
+        Err(error) => replay.error = Some(error.to_string()),
     }
+    replay
 }
 
-fn upper_bound_replay(_crate_root: &Path) -> UpperBoundReplay {
-    UpperBoundReplay {
-        terminal: ReplayTerminal::MissingProofObligation,
+fn upper_bound_replay(experiment: Option<&Path>, manifest: &ManifestReplay) -> UpperBoundReplay {
+    let mut replay = UpperBoundReplay {
+        terminal: manifest.terminal,
         target: "d=6 canonical pinned triple T0 upper bound",
-        theorem: "upper-bound replay unavailable (Apache compare crate removed 2026-08-04)",
+        theorem: "f(v) <= (88 + 3*sqrt6)/100 for every unit v on the fixed canonical T0 triple",
         missing_artifacts: vec![],
+        error: manifest.error.clone(),
+    };
+    if let Some(root) = experiment.filter(|_| manifest.terminal == ReplayTerminal::Replayed) {
+        if let Err(error) = replay_pinned_wall_certificate(&root.join("public-export/evidence")) {
+            replay.terminal = ReplayTerminal::VerificationFailed;
+            replay.error = Some(error);
+        }
+    } else if manifest.terminal == ReplayTerminal::MissingProofObligation {
+        for (file, obligation) in [
+            (format!("{Q_FILE}.gz"), "published exact polynomial Gram matrix"),
+            (WITNESS_FILE.to_string(), "published kernel and positive complement witness"),
+        ] {
+            let relative_path = format!("public-export/evidence/{file}");
+            if experiment.is_none_or(|root| !root.join(&relative_path).is_file()) {
+                replay.missing_artifacts.push(MissingArtifact {
+                    relative_path,
+                    obligation: obligation.to_string(),
+                });
+            }
+        }
     }
+    replay
 }
 
 #[cfg(test)]
