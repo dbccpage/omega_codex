@@ -2,6 +2,7 @@ import ReportClosure
 import ReportDescent
 import SummarySufficiency
 import FiniteHermitianization
+import ConstructiveRationalHost
 
 /-!
 # ResidueRefinement: Test 1c (`H_refinement` Reasoning leg + exploratory `H_participation`, `DER-15020..15022`)
@@ -2311,59 +2312,37 @@ def sumQ : List Q → Q
 
 def minQ (a b : Q) : Q := if a ≤ b then a else b
 
-private theorem q_le_refl (a : Q) : a ≤ a := by
-  induction a using Quotient.ind with
-  | _ a => change a.num * a.den ≤ a.num * a.den; exact Int.le_refl _
+private theorem q_le_refl (a : Q) : a ≤ a :=
+  ConstructiveRationalHost.le_refl a
 
-private theorem q_le_trans {a b c : Q} (h1 : a ≤ b) (h2 : b ≤ c) : a ≤ c := by
-  rw [Q.le_iff_sub_nonneg] at h1 h2 ⊢
-  have hid : c - a = (b - a) + (c - b) := by rat_ring
-  rw [hid]
-  exact Q.add_nonneg h1 h2
+private theorem q_le_trans {a b c : Q} (h1 : a ≤ b) (h2 : b ≤ c) : a ≤ c :=
+  ConstructiveRationalHost.le_trans h1 h2
 
-private theorem q_add_le_add {a b c d : Q} (h1 : a ≤ b) (h2 : c ≤ d) : a + c ≤ b + d := by
-  rw [Q.le_iff_sub_nonneg] at h1 h2 ⊢
-  have hid : (b + d) - (a + c) = (b - a) + (d - c) := by rat_ring
-  rw [hid]
-  exact Q.add_nonneg h1 h2
+private theorem q_add_le_add {a b c d : Q} (h1 : a ≤ b) (h2 : c ≤ d) : a + c ≤ b + d :=
+  Lean.Grind.OrderedAdd.add_le_add h1 h2
 
 private theorem q_mul_le_mul_of_nonneg_left {a b c : Q} (h : a ≤ b) (hc : 0 ≤ c) : c * a ≤ c * b := by
-  rw [Q.le_iff_sub_nonneg] at h ⊢
-  have hid : c * b - c * a = c * (b - a) := by rat_ring
-  rw [hid]
-  exact Q.mul_nonneg hc h
+  rw [Q.le_iff_sub_nonneg, ← Q.mul_sub]
+  exact Q.mul_nonneg hc ((Q.le_iff_sub_nonneg _ _).1 h)
 
 private theorem q_mul_le_mul_of_nonneg_right {a b c : Q} (h : a ≤ b) (hc : 0 ≤ c) : a * c ≤ b * c := by
   rw [Q.mul_comm a c, Q.mul_comm b c]
   exact q_mul_le_mul_of_nonneg_left h hc
 
-private theorem natToQ_nonneg (k : Nat) : 0 ≤ natToQ k := by
-  change (0 : Int) * 1 ≤ (Int.ofNat k) * 1
-  simp only [Int.ofNat_eq_natCast]
-  omega
+private theorem natToQ_nonneg (k : Nat) : 0 ≤ natToQ k :=
+  Lean.Grind.OrderedRing.natCast_nonneg (a := k)
 
-private theorem natToQ_pos {k : Nat} (hk : 0 < k) : 0 < natToQ k := by
-  change (0 : Int) * 1 < (Int.ofNat k) * 1
-  simp only [Int.ofNat_eq_natCast]
-  omega
+private theorem natToQ_pos {k : Nat} (hk : 0 < k) : 0 < natToQ k :=
+  Lean.Grind.OrderedRing.natCast_lt_natCast_of_lt 0 k hk
 
-private theorem natToQ_add (a b : Nat) : natToQ (a + b) = natToQ a + natToQ b := by
-  unfold natToQ Q.ofInt
-  apply Quotient.sound
-  change Int.ofNat (a + b) * (1 * 1) = (Int.ofNat a * 1 + Int.ofNat b * 1) * 1
-  simp only [Int.ofNat_eq_natCast]
-  omega
+private theorem natToQ_add (a b : Nat) : natToQ (a + b) = natToQ a + natToQ b :=
+  Lean.Grind.Semiring.natCast_add a b
 
-private theorem natToQ_mul (a b : Nat) : natToQ (a * b) = natToQ a * natToQ b := by
-  unfold natToQ Q.ofInt
-  apply Quotient.sound
-  change Int.ofNat (a * b) * (1 * 1) = (Int.ofNat a * Int.ofNat b) * 1
-  simp only [Int.ofNat_eq_natCast, Int.natCast_mul, Int.mul_one]
+private theorem natToQ_mul (a b : Nat) : natToQ (a * b) = natToQ a * natToQ b :=
+  Lean.Grind.Semiring.natCast_mul a b
 
-private theorem natToQ_le {a b : Nat} (h : a ≤ b) : natToQ a ≤ natToQ b := by
-  change (Int.ofNat a) * 1 ≤ (Int.ofNat b) * 1
-  simp only [Int.ofNat_eq_natCast]
-  omega
+private theorem natToQ_le {a b : Nat} (h : a ≤ b) : natToQ a ≤ natToQ b :=
+  Lean.Grind.OrderedRing.natCast_le_natCast_of_le a b h
 
 /-- Upper bound `residueCount F a ≤ n * n` (at most `n^2` ordered pairs). -/
 theorem residueCount_le_sq {f n r : Nat} (F : Fam f n r) (a : Fin n → Int) :

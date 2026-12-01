@@ -1,4 +1,5 @@
 -- Omega Codex changed the local Lean import names in this file for its flat module layout.
+-- Omega Codex reuses the closed-component theorem from ComponentTopology.
 import ComponentTopology
 import Mathlib.Topology.Connected.LocallyConnected
 
@@ -15,14 +16,6 @@ open Set Topology
 
 namespace CircleDomainRigidity
 
-private theorem isClosed_componentIn {X : Type*} [TopologicalSpace X]
-    {F : Set X} (hF : IsClosed F) (x : X) : IsClosed (connectedComponentIn F x) := by
-  by_cases hx : x ∈ F
-  · rw [connectedComponentIn_eq_image hx]
-    exact hF.isClosedMap_subtype_val _ isClosed_connectedComponent
-  · rw [connectedComponentIn_eq_empty hx]
-    exact isClosed_empty
-
 /-- In a connected locally connected space, every complementary component of
 a nonempty connected open set is nonseparating. -/
 theorem nonseparating_complementaryComponent
@@ -31,7 +24,7 @@ theorem nonseparating_complementaryComponent
     IsConnected (connectedComponentIn Gᶜ p)ᶜ := by
   let Q := connectedComponentIn Gᶜ p
   have hQF : Q ⊆ Gᶜ := connectedComponentIn_subset _ _
-  have hQclosed : IsClosed Q := isClosed_componentIn hopen.isClosed_compl p
+  have hQclosed : IsClosed Q := isClosed_connectedComponentIn hopen.isClosed_compl p
   have hQconn : IsConnected Q := isConnected_connectedComponentIn_iff.mpr hp
   obtain ⟨a, ha⟩ := hconn.nonempty
   have haQ : a ∈ Qᶜ := fun ha' => hQF ha' ha

@@ -1,6 +1,6 @@
 # Omega Codex Eschaton
 
-This is the Lean home for the U0-to-Cosmos reconstruction. All 487 Lean sources are immediate children of this folder. Import the PascalCase filename without its extension, for example `import FixedReader`. The declaration namespaces used in the proofs are unchanged.
+This is the Lean home for the U0-to-Cosmos reconstruction. All 486 Lean sources are immediate children of this folder. Import the PascalCase filename without its extension, for example `import FixedReader`. The declaration namespaces used in the proofs are unchanged.
 
 Run the following command from the repository root.
 
@@ -8,7 +8,7 @@ Run the following command from the repository root.
 lake -d fm/lean build CosmosCheckpoint SpineReplays
 ```
 
-The two default targets elaborate 39 source modules on Lean 4.33.0. The [checkpoint receipt](spine/checkpoint_verification.json) lists the axiom dependencies of all 66 named checkpoint theorems and the scope of the finite checks. The package has no remote dependencies. The 448 remaining named modules are available individually through `lake build +ModuleName` from this folder. Some of those sources require their original Mathlib host or Lean edition. For a core-only example, try `lake build +Apartness`.
+The default targets elaborate 40 source modules with Lean 4.33.0. To build a single reference, run `lake build +ModuleName` in this folder. For example, `lake build +Apartness` uses Lean core. The 446 modules outside the default targets support the wider graph. Some use Mathlib in their source projects. The [verification receipt](checkpoint_verification.json) names the targets checked here and lists the dependencies of all 66 checkpoint theorems.
 
 ## Three-pass review at B_RECIPROCAL
 
@@ -20,9 +20,18 @@ The two default targets elaborate 39 source modules on Lean 4.33.0. The [checkpo
 | [TwoSidedCorrection.lean](TwoSidedCorrection.lean) and [CorrectionCensus.lean](CorrectionCensus.lean) | Among 144 restricted sessions each reader accepts the four intended cases. Over all 576 sessions each accepts those four plus four lucky tapes and four responsive substitutes. |
 | [TwoSidedCorrectionControls.lean](TwoSidedCorrectionControls.lean) and [CorrectionOrigins.lean](CorrectionOrigins.lean) | Pooling settles the two-driver claim in the stated table. Splice two occasions, exchange the named occupants, or let both people move while a servo supplies one return. Even the pooled record can agree while the stronger claim fails. |
 
-The parties still supply the encounter, the binding from person to delivered correction, and what counts for them as recognizing one another. The 24 original bridge IDs retain their recorded dispositions. [Reciprocal terms](spine/B_RECIPROCAL.md) · [Spine v2](spine/backbone_v2.json)
+The parties still supply the encounter, the binding from person to delivered correction, and what counts for them as recognizing one another. The 24 original bridge IDs retain their recorded dispositions. [Reciprocal terms](../../dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/B_RECIPROCAL.md) · [Spine v2](../../dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/backbone_v2.json)
 
-The [path and hash map](spine/flat_sources.json) resolves every retired Lean path to its current file. The [source list](spine/SOURCES.md) links each of the 461 frozen inputs to both its flat file and its upstream revision. The three former `Basic.lean` files are [DerivationBasic](DerivationBasic.lean), [SingularBasic](SingularBasic.lean), and [EntangledGamesBasic](EntangledGamesBasic.lean). The original bytes of all 482 pre-migration files are in commit `71bfd31da1fc5502cee350fd7ea3906e099fddbd`.
+The [source map](flat_sources.json) links each node and bridge to its flat files and gives the imports, current hashes, and source revisions. Start at a node’s `cited_lean_files` and follow `local_imports` to its supporting definitions. Every retained file is reachable from a citation, an active comparison, a bridge replay, or the checkpoint. You can recover each original source at the filename recorded for commit `71bfd31da1fc5502cee350fd7ea3906e099fddbd`. The three historical files called `Basic.lean` are [DerivationBasic](DerivationBasic.lean), [SingularBasic](SingularBasic.lean), and [EntangledGamesBasic](EntangledGamesBasic.lean).
+
+| Earlier filename | Current module and subject |
+| --- | --- |
+| `WdpBatch9.lean` | [RungRegimesAndSectorWeights](RungRegimesAndSectorWeights.lean) covers regime transitions, their census and sector weights. |
+| `WdpBatch10.lean` | [ComplexDimensionAndRungSymmetry](ComplexDimensionAndRungSymmetry.lean) covers the dimension count and relabeling symmetries. |
+| `WdpBatch11.lean` | [RungSuccessionAndReachability](RungSuccessionAndReachability.lean) covers succession, adjacency and reachability. |
+| `WTFATA.lean` | [CarrierDependentInterpretation](CarrierDependentInterpretation.lean) gives a finite example of carrier-dependent interpretation. |
+
+Run `python fm/audit_lean_sources.py` from the repository root to check file hashes, imports, graph reachability and duplicate sources. Add `--json` for matching passages with both filenames and line numbers. A shared passage identifies code to review. Two theorem statements may use that passage under different hypotheses. [Audit command](../audit_lean_sources.py) · [Verification receipt](checkpoint_verification.json)
 
 ## §1 · Ten working definitions
 
@@ -97,12 +106,12 @@ The original `EncounterPerformance.lean` module contains five theorems checked b
 
 ## Reviewing the v2 spine
 
-Open the [v2 graph](spine/backbone_v2.json) for its 106 nodes and all 24 original bridge IDs. The [reconciliation](spine/bridge_reconciliation.json) records where the two reviews agreed or differed. Read historical path keys from the [frozen index](spine/index.json) through the [flat file map](spine/flat_sources.json).
+Open the [v2 graph](../../dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/backbone_v2.json) for its 106 nodes and 24 original bridge IDs. The [reconciliation](../../dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/bridge_reconciliation.json) records the two reviews edge by edge. The [source map](flat_sources.json) gives the present filenames for the graph’s historical citations and identifies the replay for each applicable bridge.
 
-From this directory, `lake build SpineReplays` rechecks the six historical bridge examples. The [earlier verification receipt](spine/verification.json) records their original paths, source hashes and axiom checks. The [source list](spine/SOURCES.md) links the current files to those originals.
+From this directory, `lake build SpineReplays` rechecks the six bridge examples. The [current verification receipt](checkpoint_verification.json) records compilation and duplication checks. The [original replay receipt](https://github.com/dbccpage/omega_codex/blob/95b0e7495808cd3ae8844a1908a3ac361a0d98f2/fm/lean/spine/verification.json) preserves the historical paths, input hashes and axiom reports.
 
 ### Opening question for the debate
 
 Start at `B_PERFORMANCE`. Give each party the same view in a live exchange and in an exchange with one replayed answer. [EncounterPerformance](EncounterPerformance.lean) characterizes exactly which claims each can warrant from that view. [EncounterAlignment](EncounterAlignment.lean) asks what identifies the encounter the local entries refer to. At `B_RECIPROCAL`, the parties still have to say what binds an act they can both recognize to what each did here. `F2` supplies the separate mathematical comparison with a free, single-orbit partner.
 
-The [opening argument at B_RECIPROCAL](spine/B_RECIPROCAL.md) gives the shared-pencil example, the separate test for each voice, and the two one-sided replays.
+The [opening argument at B_RECIPROCAL](../../dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/B_RECIPROCAL.md) gives the shared-pencil example, the separate test for each voice, and the two one-sided replays.

@@ -76,13 +76,7 @@ theorem all_agree_table_respects_capacity :
     eI allAgree * eI allAgree + eII allAgree * eII allAgree = 4 := by decide
 
 theorem int_sq_nonneg (x : Int) : 0 ≤ x * x := by
-  if h : 0 ≤ x then
-    exact Int.mul_nonneg h h
-  else
-    have hn : 0 ≤ -x := by omega
-    have hp : 0 ≤ (-x) * (-x) := Int.mul_nonneg hn hn
-    rw [Int.neg_mul, Int.mul_neg, Int.neg_neg] at hp
-    exact hp
+  simpa only [Int.pow_succ, Int.pow_zero, Int.one_mul] using Int.sq_nonneg x
 
 theorem two_point_sq_identity (a b : Int) :
     (a + b) * (a + b) + (a - b) * (a - b) = 2 * (a * a + b * b) := by

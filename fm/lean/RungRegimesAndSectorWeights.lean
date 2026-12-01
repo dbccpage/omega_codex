@@ -1,5 +1,8 @@
+import DerivationBasic
+
 /-
-  WitnessedDifference/WdpBatch9.lean
+  Rung regimes, stake menus, and residual sector weights
+  Upstream module: WitnessedDifference/WdpBatch9.lean
 
   Constructive mechanization of Batch 9 derivations (5 nodes):
   1. PGW-GENESIS-THREE-AXIS-VERDICT (GENESIS, TFQ-0461)
@@ -84,7 +87,7 @@ def freshLabelMaxPlusOne (admitted : List Nat) : Nat :=
 
 /-- Deduplicating token admission into an admitted datum token list. -/
 def admitTokenDeduplicated (admitted : List Nat) (tok : Nat) : List Nat :=
-  if tok ∈ admitted then admitted else admitted ++ [tok]
+  Derivation.insertNew admitted tok
 
 /-- When the sole admitted token is `w1` (`admitted = [1]`), `deltaEventsFreshLabel [1] = 1`
     collides with `w1` and deduplication leaves the state unchanged (`[1]`), whereas
@@ -120,7 +123,7 @@ theorem genesis_three_axis_verdict_and_w1_collision_certificate :
 
 /-- Deduplicating insertion into a list. -/
 def insertNew {α : Type} [DecidableEq α] (l : List α) (a : α) : List α :=
-  if a ∈ l then l else l ++ [a]
+  Derivation.insertNew l a
 
 /-- Sealed kernel regime for Rung 0 and Continuation 2. -/
 structure RungRegime where
@@ -431,7 +434,7 @@ def rungElems (r : RungRegime) : Nat :=
 
 theorem insertNew_length_le {α : Type} [DecidableEq α] (l : List α) (a : α) :
     l.length ≤ (insertNew l a).length := by
-  unfold insertNew
+  unfold insertNew Derivation.insertNew
   cases Decidable.em (a ∈ l) with
   | inl h =>
     rw [if_pos h]
@@ -442,7 +445,7 @@ theorem insertNew_length_le {α : Type} [DecidableEq α] (l : List α) (a : α) 
 
 theorem insertNew_eq_or_succ {α : Type} [DecidableEq α] (l : List α) (a : α) :
     insertNew l a = l ∨ (insertNew l a).length = l.length + 1 := by
-  unfold insertNew
+  unfold insertNew Derivation.insertNew
   cases Decidable.em (a ∈ l) with
   | inl h =>
     rw [if_pos h]

@@ -33,7 +33,7 @@ Sections
      definition carries the "all evidence fields present" clause, and the
      theorem that a raw inscription alone never terminalizes to Contact.
 -/
-import WTFATA
+import CarrierDependentInterpretation
 import ObserverBridge
 
 set_option autoImplicit false

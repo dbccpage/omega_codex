@@ -1,3 +1,5 @@
+import PrimDiff
+
 import ApartnessSchemaPrices
 
 /-!
@@ -123,7 +125,8 @@ structure Setting where
   Ops : (X → X) → Prop
 
 /-- Irreflexivity of a relation. -/
-def Irrefl {α : Type} (r : α → α → Prop) : Prop := ∀ x, ¬ r x x
+def Irrefl {α : Type} (r : α → α → Prop) : Prop :=
+  PrimDiff.Irrefl r
 
 /-- Closure of an operation family under identity and composition. -/
 inductive Clos {α : Type} (F : (α → α) → Prop) : (α → α) → Prop where
@@ -172,12 +175,8 @@ def F (S : Setting) : Prop := A S ∧ S.ret S.a S.b ∧ S.prot S.a S.b
 /-- A selection of `a`, `b` factors through the one-point carrier iff `a = b`.
 Hence non-factorization is metatheoretic inequality. -/
 theorem factors_through_point_iff {α : Type} (a b : α) :
-    (∃ p : Unit → α, p () = a ∧ p () = b) ↔ a = b := by
-  constructor
-  · intro ⟨p, h1, h2⟩
-    exact h1.symm.trans h2
-  · intro he
-    exact ⟨fun _ => a, rfl, he ▸ rfl⟩
+    (∃ p : Unit → α, p () = a ∧ p () = b) ↔ a = b :=
+  PrimDiff.factors_through_point_iff a b
 
 /-- Reading D is exactly endpoint inequality. -/
 theorem D_iff_ne : ∀ S : Setting, D S ↔ S.a ≠ S.b := fun S =>
@@ -187,12 +186,12 @@ theorem D_iff_ne : ∀ S : Setting, D S ↔ S.a ≠ S.b := fun S =>
 /-- An asserted pair of an irreflexive relation has distinct endpoints. -/
 theorem irrefl_witness_ne {α : Type} {r : α → α → Prop} (hi : Irrefl r)
     {a b : α} (h : r a b) : a ≠ b :=
-  fun he => hi b (he ▸ h)
+  PrimDiff.irrefl_witness_ne hi h
 
 /-- No witnessed pair of an irreflexive relation lives on a subsingleton carrier. -/
 theorem no_witness_on_subsingleton {α : Type} [Subsingleton α]
     {r : α → α → Prop} (hi : Irrefl r) (a b : α) : ¬ r a b :=
-  fun h => irrefl_witness_ne hi h (Subsingleton.elim a b)
+  PrimDiff.no_witness_on_subsingleton hi a b
 
 /-- On the two-point carrier `Fin 2` every irreflexive relation is cotransitive:
 the endpoints of an asserted pair are distinct, and any third point equals one of
@@ -313,25 +312,25 @@ instance (x y : Fin 3) : Decidable (triSymR x y) := by
 
 theorem d2_edge : d2r 0 1 := by decide
 
-theorem d2_irrefl : Irrefl d2r := by unfold Irrefl; decide
+theorem d2_irrefl : Irrefl d2r := by unfold Irrefl PrimDiff.Irrefl; decide
 
 /-- The oriented two-point edge is not symmetric. -/
 theorem d2_not_symm : ¬ (∀ x y, d2r x y → d2r y x) := by decide
 
-theorem s2_irrefl : Irrefl s2r := by unfold Irrefl; decide
+theorem s2_irrefl : Irrefl s2r := by unfold Irrefl PrimDiff.Irrefl; decide
 
 theorem s2_symm : ∀ x y, s2r x y → s2r y x := by decide
 
 theorem triR_edge : triR 0 1 := by decide
 
-theorem triR_irrefl : Irrefl triR := by unfold Irrefl; decide
+theorem triR_irrefl : Irrefl triR := by unfold Irrefl PrimDiff.Irrefl; decide
 
 /-- Cotransitivity fails on the oriented three-point edge at the third point. -/
 theorem tri_not_cotrans : ¬ Cotrans triR := by unfold Cotrans; decide
 
 theorem triSym_edge : triSymR 0 1 := by decide
 
-theorem triSym_irrefl : Irrefl triSymR := by unfold Irrefl; decide
+theorem triSym_irrefl : Irrefl triSymR := by unfold Irrefl PrimDiff.Irrefl; decide
 
 theorem triSym_symm : ∀ x y, triSymR x y → triSymR y x := by decide
 

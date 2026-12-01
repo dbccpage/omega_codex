@@ -38,43 +38,26 @@ theorem support_replay (h : List Event) :
       intro w w' hs
       exact ih (support_determines w w' hs e)
 
+/-- Reconstruct a world with this support and an empty notes field. -/
+private def worldOfSupport (s : Supp) : World :=
+  ⟨s.data, s.views, s.reqs, s.refusals, s.budget, s.augLicensed, []⟩
+
 /-- The successor family factors through the support: the notes field
 never enters the internally determined family. -/
 theorem support_repairFamily (w w' : World) (h : supp w = supp w')
-    (r : Req) : repairFamily w r = repairFamily w' r := by
-  cases w with
-  | mk d v rq f b a nt =>
-    cases w' with
-    | mk d' v' rq' f' b' a' nt' =>
-      simp only [supp, Supp.mk.injEq] at h
-      obtain ⟨h1, h2, h3, h4, h5, h6⟩ := h
-      subst h1; subst h2; subst h3; subst h4; subst h5; subst h6
-      rfl
+    (r : Req) : repairFamily w r = repairFamily w' r :=
+  congrArg (fun s => repairFamily (worldOfSupport s) r) h
 
 /-- Verdicts factor through the support: quiescence never reads the
 notes field. -/
 theorem support_quiescent (w w' : World) (h : supp w = supp w') :
-    quiescentB w = quiescentB w' := by
-  cases w with
-  | mk d v rq f b a nt =>
-    cases w' with
-    | mk d' v' rq' f' b' a' nt' =>
-      simp only [supp, Supp.mk.injEq] at h
-      obtain ⟨h1, h2, h3, h4, h5, h6⟩ := h
-      subst h1; subst h2; subst h3; subst h4; subst h5; subst h6
-      rfl
+    quiescentB w = quiescentB w' :=
+  congrArg (fun s => quiescentB (worldOfSupport s)) h
 
 /-- Obstruction certificates factor through the support. -/
 theorem support_obstructed (w w' : World) (h : supp w = supp w')
-    (r : Req) : obstructedB w r = obstructedB w' r := by
-  cases w with
-  | mk d v rq f b a nt =>
-    cases w' with
-    | mk d' v' rq' f' b' a' nt' =>
-      simp only [supp, Supp.mk.injEq] at h
-      obtain ⟨h1, h2, h3, h4, h5, h6⟩ := h
-      subst h1; subst h2; subst h3; subst h4; subst h5; subst h6
-      rfl
+    (r : Req) : obstructedB w r = obstructedB w' r :=
+  congrArg (fun s => obstructedB (worldOfSupport s) r) h
 
 /-! ## 7.2 — the effectual-outside dichotomy -/
 

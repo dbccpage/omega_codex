@@ -526,21 +526,10 @@ theorem hol_regauge_conjugation (g0 g1 g2 g3 a b c d : S3) :
       (mulS3 (mulS3 (mulS3 g3 c) (invS3 g2))
         (mulS3 (mulS3 (mulS3 g2 b) (invS3 g1)) (mulS3 (mulS3 g1 a) (invS3 g0)))) =
       mulS3 g0 (mulS3 (mulS3 d (mulS3 c (mulS3 b a))) (invS3 g0)) := by
-  have assoc : ∀ x y z : S3, mulS3 (mulS3 x y) z = mulS3 x (mulS3 y z) := by
-    intro x y z; cases x <;> cases y <;> cases z <;> rfl
-  have inv_l : ∀ x y : S3, mulS3 (invS3 x) (mulS3 x y) = y := by
-    intro x y; cases x <;> cases y <;> rfl
-  have cancel1 : ∀ x y z w : S3,
-      mulS3 (mulS3 (mulS3 x y) (invS3 z)) (mulS3 z w) = mulS3 x (mulS3 y w) := by
-    intro x y z w
-    rw [assoc (mulS3 x y) (invS3 z) (mulS3 z w), inv_l z w, assoc x y w]
-  rw [assoc g1 a (invS3 g0),
-      cancel1 g2 b g1 (mulS3 a (invS3 g0)),
-      cancel1 g3 c g2 (mulS3 b (mulS3 a (invS3 g0))),
-      cancel1 g0 d g3 (mulS3 c (mulS3 b (mulS3 a (invS3 g0)))),
-      assoc d (mulS3 c (mulS3 b a)) (invS3 g0),
-      assoc c (mulS3 b a) (invS3 g0),
-      assoc b a (invS3 g0)]
+  have assoc := s3_group_and_conjugacy_laws.1
+  have inv_l (x y : S3) : mulS3 (invS3 x) (mulS3 x y) = y := by
+    rw [← assoc, (s3_group_and_conjugacy_laws.2.2.1 x).1, (s3_group_and_conjugacy_laws.2.1 y).1]
+  simp only [assoc, inv_l]
 
 theorem evalS3_conj_fixed_eq (g k : S3) (p : Fin 3) :
     (evalS3 (mulS3 g (mulS3 k (invS3 g))) (evalS3 g p) == evalS3 g p) =

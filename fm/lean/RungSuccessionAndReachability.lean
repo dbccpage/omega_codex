@@ -1,5 +1,6 @@
 /-
-  WitnessedDifference/WdpBatch11.lean
+  Rung succession, duration, and responder reachability
+  Upstream module: WitnessedDifference/WdpBatch11.lean
 
   Constructive mechanization of Batch 11 derivations (5 nodes):
   1. PGW-RUNG6-SUCCESSION-ELEMENT-COUNT (GENESIS, TFQ-0469)
@@ -10,7 +11,7 @@
 
   All proofs are constructive (zero `placeholders`, zero `Classical.choice`).
 -/
-import WdpBatch10
+import ComplexDimensionAndRungSymmetry
 
 namespace WitnessedDifference.WdpBatch11
 

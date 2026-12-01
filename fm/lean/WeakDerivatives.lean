@@ -1,5 +1,5 @@
--- Omega Codex changed the local Lean import names in this file for its flat module layout.
-import Foundations
+-- Omega Codex flattened the local imports and replaced the import-only Sobolev relay with Mathlib.
+import Mathlib
 import WholeSpace
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.Analysis.Calculus.BumpFunction.Normed

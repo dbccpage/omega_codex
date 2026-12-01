@@ -1263,8 +1263,7 @@ def overwriteFirst (w : World) (c : View) : World :=
   { w with views := c :: w.views.drop 1 }
 
 def owWorld : World :=
-  { data := [10, 20], views := [[0]], reqs := [(0, 1)],
-    refusals := [], budget := 9, augLicensed := true, notes := [] }
+  oracleWorld
 
 /-- Overwriting destroys a previously satisfied requirement; the
 kernel's augmentation is append-only and provably conservative

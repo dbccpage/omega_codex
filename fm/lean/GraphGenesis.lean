@@ -664,9 +664,7 @@ theorem family_never_grows_carrier (s : PState) :
 retained, protected difference, an observation declared but empty —
 so all four obstruction conditions hold at the pair `(0, 1)`. -/
 def blindPair : PState :=
-  { occ := [0, 1], asserted := [(0, 1)], wit := [(0, 1)],
-    prot := [(0, 1)], obs := some [], budget := 0, licensed := true,
-    refusals := [], halted := false }
+  PrimitivePassage.gateWitnessAll
 
 /-- **Part 3 verdict — growth is not entailed by the represented
 response semantics.**  Decided witness plus general theorem:

@@ -1,6 +1,7 @@
 * text=auto eol=lf
 *.lean -text whitespace=cr-at-eol
-spine/*.json -text
+/flat_sources.json -text
+/checkpoint_verification.json -text
 
 # Keep the pinned source bytes, including their original line endings and spacing.
 /AdditiveTensorCompletion.lean whitespace=cr-at-eol,-blank-at-eof

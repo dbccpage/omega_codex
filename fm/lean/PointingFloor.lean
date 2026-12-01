@@ -177,7 +177,7 @@ instance (x y : Fin 3) : Decidable (pathR x y) := by
   unfold pathR
   exact inferInstance
 
-theorem path_irrefl : Irrefl pathR := by unfold Irrefl; decide
+theorem path_irrefl : Irrefl pathR := by unfold Irrefl PrimDiff.Irrefl; decide
 
 /-- The path pointed at its first edge. -/
 def path01 : PtdRel := ⟨Fin 3, pathR, 0, 1, by decide⟩

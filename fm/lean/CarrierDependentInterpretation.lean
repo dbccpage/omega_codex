@@ -1,5 +1,6 @@
 /-
-WTFATA Lean kernel (v001)
+Carrier-dependent interpretation of inscriptions
+Historical source: WTFATA Lean kernel (v001)
 Module: OmegaCore.WTFATA
 
 Proves the toy-model version of the Carrier-Selection Lemma

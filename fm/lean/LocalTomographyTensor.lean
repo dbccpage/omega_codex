@@ -1,4 +1,4 @@
-import WdpBatch10
+import ComplexDimensionAndRungSymmetry
 
 /-!
 # Local tomography and tensor composition

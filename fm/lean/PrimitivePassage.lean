@@ -431,10 +431,7 @@ def gateWitnessNoZero : PState :=
 /-- Retained, protected, vacuously zero — and no observation is
 declared, so gate 3 fails. -/
 def gateWitnessNoDeclaration : PState :=
-  { occ := [0, 1], asserted := [(0, 1)], wit := [(0, 1)],
-    prot := [(0, 1)],
-    obs := none, budget := 0, licensed := true,
-    refusals := [], halted := false }
+  preRetainedObstructed
 
 /-- Retained, declared, zero — and the pair carries no protected
 demand, so gate 2 fails. -/

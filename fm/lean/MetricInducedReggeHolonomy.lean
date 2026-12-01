@@ -95,12 +95,8 @@ theorem det_mat4 (M : Mat 4) :
   exact hcomb _ _ _ _ _ _ _ _
 
 private theorem fin4_all {P : Fin 4 → Prop} (h0 : P 0) (h1 : P 1) (h2 : P 2) (h3 : P 3) :
-    ∀ i : Fin 4, P i
-  | ⟨0, _⟩ => h0
-  | ⟨1, _⟩ => h1
-  | ⟨2, _⟩ => h2
-  | ⟨3, _⟩ => h3
-  | ⟨_ + 4, hv⟩ => False.elim (Nat.not_lt_zero _ (Nat.lt_of_add_lt_add_right hv))
+    ∀ i : Fin 4, P i :=
+  Fin.cases h0 (Fin.cases h1 (Fin.cases h2 (Fin.cases h3 fun i => Fin.elim0 i)))
 
 private theorem sumFin4_expand (f : Fin 4 → Q) :
     sumFin 4 f = f 0 + f 1 + f 2 + f 3 := by

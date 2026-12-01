@@ -1,5 +1,6 @@
 import FiniteHermitianization
 import CayleyMengerSchlafli
+import ConstructiveRationalHost
 
 /-!
 # CurvatureRefinement: Three Distinct Refinement Readouts — Closed-Surface Gauss-Bonnet, Shape-Regular Hemisphere vs Flat-Torus Cap, and Extrinsic Schwarz Lantern (`DER-15012`)
@@ -77,96 +78,23 @@ abbrev FullTurn := Q
 
 /-! ## 1. Constructive order lemmas over `Q` -/
 
-theorem q_le_refl (a : Q) : a ≤ a := by
-  induction a using Quotient.ind with
-  | _ x =>
-    change x.num * x.den ≤ x.num * x.den
-    omega
+theorem q_le_refl (a : Q) : a ≤ a :=
+  ConstructiveRationalHost.le_refl a
 
-theorem q_le_trans {a b c : Q} (hab : a ≤ b) (hbc : b ≤ c) : a ≤ c := by
-  rw [Q.le_iff_sub_nonneg] at hab hbc ⊢
-  have hid : c - a = (b - a) + (c - b) := by rat_ring
-  rw [hid]
-  exact Q.add_nonneg hab hbc
+theorem q_le_trans {a b c : Q} (hab : a ≤ b) (hbc : b ≤ c) : a ≤ c :=
+  ConstructiveRationalHost.le_trans hab hbc
 
-theorem q_le_of_lt {a b : Q} (h : a < b) : a ≤ b := by
-  induction a using Quotient.ind with
-  | _ x =>
-    induction b using Quotient.ind with
-    | _ y =>
-      change x.num * y.den < y.num * x.den at h
-      change x.num * y.den ≤ y.num * x.den
-      omega
+theorem q_le_of_lt {a b : Q} (h : a < b) : a ≤ b :=
+  Lean.Grind.Preorder.le_of_lt h
 
-theorem q_lt_of_le_of_lt {a b c : Q} (hab : a ≤ b) (hbc : b < c) : a < c := by
-  induction a using Quotient.ind with
-  | _ x =>
-    induction b using Quotient.ind with
-    | _ y =>
-      induction c using Quotient.ind with
-      | _ z =>
-        change x.num * y.den ≤ y.num * x.den at hab
-        change y.num * z.den < z.num * y.den at hbc
-        change x.num * z.den < z.num * x.den
-        have hpos : 0 < y.den := y.den_pos
-        have hxpos : 0 < x.den := x.den_pos
-        have hzpos : 0 < z.den := z.den_pos
-        have h1 : (x.num * y.den) * z.den ≤ (y.num * x.den) * z.den :=
-          Int.mul_le_mul_of_nonneg_right hab (Int.le_of_lt hzpos)
-        have h2 : (y.num * z.den) * x.den < (z.num * y.den) * x.den := by
-          have hd : 1 ≤ z.num * y.den - y.num * z.den := by omega
-          have hm : 1 * 1 ≤ (z.num * y.den - y.num * z.den) * x.den :=
-            Int.mul_le_mul hd hxpos (by decide) (by omega)
-          have hexp : (z.num * y.den - y.num * z.den) * x.den =
-              (z.num * y.den) * x.den - (y.num * z.den) * x.den := by int_ring
-          omega
-        have hL : y.den * (x.num * z.den) = (x.num * y.den) * z.den := by int_ring
-        have hM : (y.num * x.den) * z.den = (y.num * z.den) * x.den := by int_ring
-        have hR : y.den * (z.num * x.den) = (z.num * y.den) * x.den := by int_ring
-        have hlt : y.den * (x.num * z.den) < y.den * (z.num * x.den) := by omega
-        if hle : z.num * x.den ≤ x.num * z.den then
-          have := Int.mul_le_mul_of_nonneg_left hle (Int.le_of_lt hpos)
-          omega
-        else
-          omega
+theorem q_lt_of_le_of_lt {a b c : Q} (hab : a ≤ b) (hbc : b < c) : a < c :=
+  Lean.Grind.Preorder.lt_of_le_of_lt hab hbc
 
-theorem q_lt_of_lt_of_le {a b c : Q} (hab : a < b) (hbc : b ≤ c) : a < c := by
-  induction a using Quotient.ind with
-  | _ x =>
-    induction b using Quotient.ind with
-    | _ y =>
-      induction c using Quotient.ind with
-      | _ z =>
-        change x.num * y.den < y.num * x.den at hab
-        change y.num * z.den ≤ z.num * y.den at hbc
-        change x.num * z.den < z.num * x.den
-        have hpos : 0 < y.den := y.den_pos
-        have hxpos : 0 < x.den := x.den_pos
-        have hzpos : 0 < z.den := z.den_pos
-        have h1 : (x.num * y.den) * z.den < (y.num * x.den) * z.den := by
-          have hd : 1 ≤ y.num * x.den - x.num * y.den := by omega
-          have hm : 1 * 1 ≤ (y.num * x.den - x.num * y.den) * z.den :=
-            Int.mul_le_mul hd hzpos (by decide) (by omega)
-          have hexp : (y.num * x.den - x.num * y.den) * z.den =
-              (y.num * x.den) * z.den - (x.num * y.den) * z.den := by int_ring
-          omega
-        have h2 : (y.num * z.den) * x.den ≤ (z.num * y.den) * x.den :=
-          Int.mul_le_mul_of_nonneg_right hbc (Int.le_of_lt hxpos)
-        have hL : y.den * (x.num * z.den) = (x.num * y.den) * z.den := by int_ring
-        have hM : (y.num * x.den) * z.den = (y.num * z.den) * x.den := by int_ring
-        have hR : y.den * (z.num * x.den) = (z.num * y.den) * x.den := by int_ring
-        have hlt : y.den * (x.num * z.den) < y.den * (z.num * x.den) := by omega
-        if hle : z.num * x.den ≤ x.num * z.den then
-          have := Int.mul_le_mul_of_nonneg_left hle (Int.le_of_lt hpos)
-          omega
-        else
-          omega
+theorem q_lt_of_lt_of_le {a b c : Q} (hab : a < b) (hbc : b ≤ c) : a < c :=
+  Lean.Grind.Preorder.lt_of_lt_of_le hab hbc
 
-theorem q_add_le_add {a b c d : Q} (h1 : a ≤ b) (h2 : c ≤ d) : a + c ≤ b + d := by
-  rw [Q.le_iff_sub_nonneg] at h1 h2 ⊢
-  have hid : (b + d) - (a + c) = (b - a) + (d - c) := by rat_ring
-  rw [hid]
-  exact Q.add_nonneg h1 h2
+theorem q_add_le_add {a b c d : Q} (h1 : a ≤ b) (h2 : c ≤ d) : a + c ≤ b + d :=
+  Lean.Grind.OrderedAdd.add_le_add h1 h2
 
 theorem q_sub_le_sub_right {a b c : Q} (h : a ≤ b) : a - c ≤ b - c := by
   rw [Q.le_iff_sub_nonneg] at h ⊢
@@ -181,10 +109,8 @@ theorem q_sub_le_sub_left {a b c : Q} (h : a ≤ b) : c - b ≤ c - a := by
   exact h
 
 theorem q_mul_le_mul_of_nonneg_left {a b c : Q} (h : a ≤ b) (hc : 0 ≤ c) : c * a ≤ c * b := by
-  rw [Q.le_iff_sub_nonneg] at h ⊢
-  have hid : c * b - c * a = c * (b - a) := by rat_ring
-  rw [hid]
-  exact Q.mul_nonneg hc h
+  rw [Q.le_iff_sub_nonneg, ← Q.mul_sub]
+  exact Q.mul_nonneg hc ((Q.le_iff_sub_nonneg _ _).1 h)
 
 theorem q_mul_le_mul_of_nonneg_right {a b c : Q} (h : a ≤ b) (hc : 0 ≤ c) : a * c ≤ b * c := by
   rw [Q.mul_comm a c, Q.mul_comm b c]
@@ -244,25 +170,20 @@ theorem q_div_lt_iff {a b c : Q} (hb : 0 < b) : a / b < c ↔ a < c * b := by
         exact ⟨fun h hle => by omega, fun h => by omega⟩
   rw [hnot, hnot, q_le_div_iff hb]
 
-theorem q_natToQ_pos {n : Nat} (hn : 0 < n) : (0 : Q) < natToQ n := by
-  change (0 : Int) * 1 < (n : Int) * 1
-  omega
+theorem q_natToQ_pos {n : Nat} (hn : 0 < n) : (0 : Q) < natToQ n :=
+  Lean.Grind.OrderedRing.natCast_lt_natCast_of_lt 0 n hn
 
-theorem q_natToQ_nonneg (n : Nat) : (0 : Q) ≤ natToQ n := by
-  change (0 : Int) * 1 ≤ (n : Int) * 1
-  omega
+theorem q_natToQ_nonneg (n : Nat) : (0 : Q) ≤ natToQ n :=
+  Lean.Grind.OrderedRing.natCast_nonneg (a := n)
 
-theorem q_natToQ_le {m n : Nat} (h : m ≤ n) : natToQ m ≤ natToQ n := by
-  change (m : Int) * 1 ≤ (n : Int) * 1
-  omega
+theorem q_natToQ_le {m n : Nat} (h : m ≤ n) : natToQ m ≤ natToQ n :=
+  Lean.Grind.OrderedRing.natCast_le_natCast_of_le m n h
 
-theorem q_natToQ_add (m n : Nat) : natToQ (m + n) = natToQ m + natToQ n := by
-  dsimp [natToQ]
-  exact q_ofInt_add (m : Int) (n : Int)
+theorem q_natToQ_add (m n : Nat) : natToQ (m + n) = natToQ m + natToQ n :=
+  Lean.Grind.Semiring.natCast_add m n
 
-theorem q_natToQ_mul (m n : Nat) : natToQ (m * n) = natToQ m * natToQ n := by
-  dsimp [natToQ]
-  exact q_ofInt_mul (m : Int) (n : Int)
+theorem q_natToQ_mul (m n : Nat) : natToQ (m * n) = natToQ m * natToQ n :=
+  Lean.Grind.Semiring.natCast_mul m n
 
 theorem q_intToQ_le {a b : Int} (h : a ≤ b) : intToQ a ≤ intToQ b := by
   change a * 1 ≤ b * 1

@@ -1,3 +1,4 @@
+-- Omega Codex unfolds the shared Hermitian cross product in the ray-family positivity proof.
 import BornGaussianRationalNoColouring
 import BornHermitianTraceRepresentation
 import GleasonBornCompletion
@@ -470,7 +471,7 @@ theorem rayFamily_raySinSq_pos {j k : ℕ} (hjk : j ≠ k) :
     right; right
     intro hz
     have hre := congrArg GaussRat.re hz
-    simp only [cross, rayFamily, GaussRat.re_star, GaussRat.re_sub, GaussRat.re_mul,
+    simp only [cross, BornFinite.GaussianTomography.hermCross, rayFamily, GaussRat.re_star, GaussRat.re_sub, GaussRat.re_mul,
       GaussRat.re_one, GaussRat.im_one, GaussRat.re_natCast,
       GaussRat.im_natCast, GaussRat.re_zero] at hre
     have hjkQ : (j : ℚ) ≠ (k : ℚ) := by exact_mod_cast hjk

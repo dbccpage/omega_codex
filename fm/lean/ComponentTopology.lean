@@ -1,4 +1,5 @@
 -- Omega Codex changed the local Lean import names in this file for its flat module layout.
+-- Omega Codex shares the closed-component theorem with FinitelySuslinian and Nonseparation.
 import ComponentControl
 import Mathlib.Topology.Connected.TotallyDisconnected
 import Mathlib.Topology.Bases
@@ -17,6 +18,15 @@ input is not assumed to provide the dust conclusion for free.
 open Set Topology
 
 namespace CircleDomainRigidity
+
+/-- Each connected component of a closed set is closed in the ambient space. -/
+theorem isClosed_connectedComponentIn {X : Type*} [TopologicalSpace X]
+    {F : Set X} (hF : IsClosed F) (x : X) : IsClosed (connectedComponentIn F x) := by
+  by_cases hx : x ∈ F
+  · rw [connectedComponentIn_eq_image hx]
+    exact hF.isClosedMap_subtype_val _ isClosed_connectedComponent
+  · rw [connectedComponentIn_eq_empty hx]
+    exact isClosed_empty
 
 theorem IsComplementaryComponent.disjoint_of_ne {G K L : Set Sphere}
     (hK : IsComplementaryComponent G K) (hL : IsComplementaryComponent G L)

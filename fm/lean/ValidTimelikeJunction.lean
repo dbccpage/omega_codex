@@ -207,26 +207,12 @@ private theorem mulS3_assoc (a b c : S3) : mulS3 (mulS3 a b) c = mulS3 a (mulS3 
 private theorem invS3_mul_cancel_left (a b : S3) : mulS3 (invS3 a) (mulS3 a b) = b := by
   cases a <;> cases b <;> decide
 
-private theorem cancelMidS3 (x y z w : S3) :
-    mulS3 (mulS3 (mulS3 x y) (invS3 z)) (mulS3 z w) = mulS3 x (mulS3 y w) := by
-  rw [mulS3_assoc (mulS3 x y) (invS3 z) (mulS3 z w), invS3_mul_cancel_left z w, mulS3_assoc x y w]
-
-private theorem cancelMid2S3 (x y z u v : S3) :
-    mulS3 (mulS3 (mulS3 x y) (invS3 z)) (mulS3 (mulS3 z u) v) =
-      mulS3 x (mulS3 y (mulS3 u v)) := by
-  rw [mulS3_assoc z u v, cancelMidS3 x y z (mulS3 u v)]
-
 private theorem hol_regauge_raw (g0 g1 g2 g3 a b c d : S3) :
     mulS3 (mulS3 (mulS3 g0 d) (invS3 g3))
       (mulS3 (mulS3 (mulS3 g3 c) (invS3 g2))
         (mulS3 (mulS3 (mulS3 g2 b) (invS3 g1)) (mulS3 (mulS3 g1 a) (invS3 g0)))) =
       mulS3 g0 (mulS3 (mulS3 d (mulS3 c (mulS3 b a))) (invS3 g0)) := by
-  rw [cancelMid2S3 g2 b g1 a (invS3 g0),
-      cancelMidS3 g3 c g2 (mulS3 b (mulS3 a (invS3 g0))),
-      cancelMidS3 g0 d g3 (mulS3 c (mulS3 b (mulS3 a (invS3 g0)))),
-      mulS3_assoc d (mulS3 c (mulS3 b a)) (invS3 g0),
-      mulS3_assoc c (mulS3 b a) (invS3 g0),
-      mulS3_assoc b a (invS3 g0)]
+  simp only [mulS3_assoc, invS3_mul_cancel_left]
 
 theorem plaquette_holonomy_regauge_conjugation (A : PlaquetteConnection) (g : VertexGauge) :
     (A.regauge g).holonomy = mulS3 g.g0 (mulS3 A.holonomy (invS3 g.g0)) := by

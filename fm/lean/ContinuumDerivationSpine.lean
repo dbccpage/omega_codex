@@ -119,10 +119,8 @@ theorem gaussRat_im_from_normSq (z w : GaussRat) :
 noncomputable section
 
 private lemma nsq_sub_eq_local (x y : Fin 3 → ℂ) :
-    nsq (x - y) = nsq x - 2 * (dotC x y).re + nsq y := by
-  simp only [nsq, dotC, Pi.sub_apply, Complex.normSq_apply, Complex.sub_re, Complex.sub_im,
-    Complex.add_re, Complex.mul_re, Complex.conj_re, Complex.conj_im]
-  ring
+    nsq (x - y) = nsq x - 2 * (dotC x y).re + nsq y :=
+  BornFinite.BornCompletion.nsq_sub_eq x y
 
 /-- Jordan–von Neumann parallelogram law on `ℂ³`:
 `nsq (u + v) + nsq (u - v) = 2 * (nsq u + nsq v)`. -/

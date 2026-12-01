@@ -1,5 +1,6 @@
 /-
-  WitnessedDifference/WdpBatch10.lean
+  Complex dimension, demand indices, and rung symmetry
+  Upstream module: WitnessedDifference/WdpBatch10.lean
 
   Constructive mechanization of Batch 10 derivations (5 nodes):
   1. L1-IMP-COMPLEX-FIELD (L1_TO_L2, TFQ-0293)
@@ -10,7 +11,8 @@
 
   All proofs are constructive (zero `placeholders`, zero `Classical.choice`).
 -/
-import WdpBatch9
+import RulerTransport
+import RungRegimesAndSectorWeights
 
 namespace WitnessedDifference.WdpBatch10
 
@@ -437,7 +439,7 @@ def permPreservesInstsBool (r : RungRegime) (π : List Nat) : Bool :=
 
 /-- All 6 permutations of `3` data `{0, 1, 2}`. -/
 def permsS3 : List (List Nat) :=
-  [[0, 1, 2], [0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1], [2, 1, 0]]
+  RulerTransport.z3Perms
 
 /-- Count of `S_3` datum automorphisms preserving `r.insts`. -/
 def autCountS3 (r : RungRegime) : Nat :=

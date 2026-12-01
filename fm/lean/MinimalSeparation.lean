@@ -702,26 +702,33 @@ def R3_round1 : Regime4 := ⟨3, [1], [(0, [0])], [(0, 1)]⟩
 def R3_round2_recollapse : Regime4 := ⟨3, [1], [(0, [0]), (0, [2])], [(0, 1)]⟩
 def ctxUnary0_4 : Ctx4 := ⟨0, [none]⟩
 
+private theorem collapsed_single_unary_form {r : Regime4} {d e : Nat}
+    (forms : r.forms = [1])
+    (same : derivable4 r (plug4 ctxUnary0_4 d) ↔ derivable4 r (plug4 ctxUnary0_4 e)) :
+    collapsed4 r d e := by
+  intro c valid
+  rcases c with ⟨f, slots⟩
+  rcases valid with ⟨hf, hlen, hole, _⟩
+  rw [forms] at hf hlen
+  have first : f = 0 := by change f < 1 at hf; omega
+  subst f
+  have one : slots.length = 1 := hlen
+  match slots, one with
+  | [s], _ =>
+    have onlyHole : s = none := by
+      cases hole with
+      | head => rfl
+      | tail _ impossible => cases impossible
+    subst s
+    exact same
+
 theorem n3_unary_splits_two_pairs :
     wfCtx4 R3_round1 ctxUnary0_4 ∧
     separable4 R3_round1 0 1 ∧
     separable4 R3_round1 0 2 ∧
-    collapsed4 R3_round1 1 2 := by
-  refine ⟨by decide, ⟨ctxUnary0_4, by decide, by decide⟩, ⟨ctxUnary0_4, by decide, by decide⟩, ?_⟩
-  intro c hwf
-  rcases c with ⟨f, slots⟩
-  rcases hwf with ⟨hf, hlen, hnone, _⟩
-  have hf0 : f = 0 := by change f < 1 at hf; omega
-  subst hf0
-  have hlen1 : slots.length = 1 := hlen
-  match slots, hlen1 with
-  | [s], _ =>
-    have hs : s = none := by
-      cases hnone with
-      | head => rfl
-      | tail _ h => cases h
-    subst hs
-    decide
+    collapsed4 R3_round1 1 2 :=
+  ⟨by decide, ⟨ctxUnary0_4, by decide, by decide⟩,
+    ⟨ctxUnary0_4, by decide, by decide⟩, collapsed_single_unary_form rfl (by decide)⟩
 
 /-- RT-09 witness: on `n = 3`, appending `.newInst 0 [2]` to `R3_round1` is a
 valid separating response for collapsed pair `(1, 2)` that preserves `(0, 1) ∈ reqs`,
@@ -732,22 +739,9 @@ theorem rt09_unrequested_pair_recollapse_witness :
     applyDelta4 R3_round1 [.newInst 0 [2]] = some R3_round2_recollapse ∧
     separable4 R3_round2_recollapse 1 2 ∧
     separable4 R3_round2_recollapse 0 1 ∧
-    collapsed4 R3_round2_recollapse 0 2 := by
-  refine ⟨by decide, ⟨ctxUnary0_4, by decide, by decide⟩, ⟨ctxUnary0_4, by decide, by decide⟩, ?_⟩
-  intro c hwf
-  rcases c with ⟨f, slots⟩
-  rcases hwf with ⟨hf, hlen, hnone, _⟩
-  have hf0 : f = 0 := by change f < 1 at hf; omega
-  subst hf0
-  have hlen1 : slots.length = 1 := hlen
-  match slots, hlen1 with
-  | [s], _ =>
-    have hs : s = none := by
-      cases hnone with
-      | head => rfl
-      | tail _ h => cases h
-    subst hs
-    decide
+    collapsed4 R3_round2_recollapse 0 2 :=
+  ⟨by decide, ⟨ctxUnary0_4, by decide, by decide⟩,
+    ⟨ctxUnary0_4, by decide, by decide⟩, collapsed_single_unary_form rfl (by decide)⟩
 
 def R3_round2_fresh : Regime4 := ⟨3, [1, 1], [(0, [0]), (1, [1])], [(0, 1)]⟩
 def ctxUnary1_4 : Ctx4 := ⟨1, [none]⟩

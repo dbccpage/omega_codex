@@ -1,3 +1,4 @@
+-- Omega Codex reuses GaussianTomography.hermCross in the Gaussian-to-complex bridge.
 import GleasonComplexSphere
 import BornGaussianParallelogramRigidity
 
@@ -120,10 +121,10 @@ lemma ι_sub (u v : GVec) : ι (GVec.sub u v) = ι u - ι v := by
 
 /-- The conjugated cross product on `ℚ(i)³`, matching `GleasonComplex.ccross`. -/
 def cross (u v : GVec) : GVec :=
-  ⟨star (u.y * v.z - u.z * v.y), star (u.z * v.x - u.x * v.z), star (u.x * v.y - u.y * v.x)⟩
+  BornFinite.GaussianTomography.hermCross u v
 
 lemma ι_cross (u v : GVec) : ι (cross u v) = ccross (ι u) (ι v) := by
-  ext i; fin_cases i <;> simp [ι, cross, ccross, toC_star, toC_sub, toC_mul]
+  ext i; fin_cases i <;> simp [ι, cross, BornFinite.GaussianTomography.hermCross, ccross, toC_star, toC_sub, toC_mul]
 
 lemma inner_cross_left (u v : GVec) : GVec.inner u (cross u v) = 0 := by
   apply toC_injective

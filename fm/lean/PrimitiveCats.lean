@@ -155,18 +155,11 @@ separate, independent reason for preferring candidate A is
 be merged. -/
 theorem d2_initial : Initial d2Obj := by
   intro T
-  refine ⟨⟨fun t => cond t T.b T.a, rfl, rfl, ?_⟩, ?_⟩
-  · intro x y hxy
-    have hx : x = false := hxy.1
-    have hy : y = true := hxy.2
-    subst hx; subst hy
-    exact T.w
-  · intro h'
-    apply hom_ext
-    funext t
-    cases t with
-    | false => exact h'.ha
-    | true => exact h'.hb
+  obtain ⟨f, ⟨atA, atB, edges⟩, unique⟩ :=
+    PrimDiff.D2_initial_pointed T.r T.a T.b T.w
+  refine ⟨⟨f, atA, atB, edges⟩, ?_⟩
+  intro k
+  exact hom_ext (funext (unique k.f k.ha k.hb))
 
 /-- The same statement restricted to irreflexive targets: `d2Obj` is
 initial in the irreflexive full subcategory.  Immediate corollary of

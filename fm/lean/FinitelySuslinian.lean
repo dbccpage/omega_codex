@@ -1,4 +1,5 @@
 -- Omega Codex changed the local Lean import names in this file for its flat module layout.
+-- Omega Codex reuses the closed-component theorem from ComponentTopology.
 import BoundaryBumping
 import Mathlib.Topology.Connected.LocallyConnected
 import Mathlib.Topology.MetricSpace.Bounded
@@ -71,14 +72,6 @@ private theorem finite_large_continuum_family {X : Type*} [MetricSpace X]
     (fun C hC D hD hne => hdisj (hTS hC) (hTS hD) hne)
   omega
 
-private theorem closed_componentIn {X : Type*} [TopologicalSpace X]
-    {F : Set X} (hF : IsClosed F) (x : X) : IsClosed (connectedComponentIn F x) := by
-  by_cases hx : x ∈ F
-  · rw [connectedComponentIn_eq_image hx]
-    exact hF.isClosedMap_subtype_val _ isClosed_connectedComponent
-  · rw [connectedComponentIn_eq_empty hx]
-    exact isClosed_empty
-
 /-- A disjoint family of nondegenerate subcontinua is countable: for each
 positive reciprocal diameter threshold only finitely many can occur. -/
 theorem countable_disjoint_nontrivial_subcontinua {X : Type*} [MetricSpace X]
@@ -130,7 +123,7 @@ theorem closedBall_component_mem_nhds {X : Type*} [MetricSpace X]
     linarith
   have hS : ∀ C ∈ S, IsCompact C ∧ IsConnected C ∧ r / 2 ≤ diam C := by
     rintro C ⟨y, hy, rfl⟩
-    have hc : IsCompact (connectedComponentIn F y) := (closed_componentIn hF y).isCompact
+    have hc : IsCompact (connectedComponentIn F y) := (isClosed_connectedComponentIn hF y).isCompact
     have hconn : IsConnected (connectedComponentIn F y) :=
       isConnected_connectedComponentIn_iff.mpr (hyF hy)
     obtain ⟨z, hzC, hzfront⟩ := component_meets_frontier hF hproper (hyF hy)

@@ -1,5 +1,6 @@
 import TorsorAndOperations
 import ZeroEquivalence
+import Generator
 
 /-!
 # Profile-Preorder Bridge, Quotient Retention, Reflection Lift, and Supplied-Rule Reflective Chain (Slice 6)
@@ -714,55 +715,44 @@ def reflState : Nat → PState
   | 0     => ⟨[0], [], []⟩
   | n + 1 => stepRefl (reflState n)
 
+private def fromFrontier (s : RefusalFrontier.PState) : PState :=
+  ⟨s.data, s.tags, s.rel⟩
+
+private theorem reflState_fromFrontier (n : Nat) :
+    reflState n = fromFrontier (RefusalFrontier.reflState n) := by
+  induction n with
+  | zero => rfl
+  | succ n ih => exact congrArg stepRefl ih
+
 theorem reflective_chain_growth :
     ∀ n, (reflState n).data.length = n + 1 := by
   intro n
-  induction n with
-  | zero => rfl
-  | succ m ih =>
-    show ((reflState m).data ++ [(reflState m).data.length]).length = m + 2
-    rw [List.length_append, ih]
-    rfl
+  rw [reflState_fromFrontier n]
+  exact RefusalFrontier.reflective_chain_growth n
 
 theorem reflective_chain_is_initial_segment :
     ∀ n, (reflState n).data = List.range (n + 1) := by
   intro n
-  induction n with
-  | zero => rfl
-  | succ m ih =>
-    show (reflState m).data ++ [(reflState m).data.length] = List.range (m + 2)
-    rw [ih, List.length_range, ← List.range_succ]
+  rw [reflState_fromFrontier n]
+  exact RefusalFrontier.reflective_chain_is_initial_segment n
 
 theorem reflective_chain_successor_relation :
     ∀ n, (reflState n).rel = (List.range n).map (fun k => (k, k + 1)) := by
   intro n
-  induction n with
-  | zero => rfl
-  | succ m ih =>
-    show (stepRefl (reflState m)).rel = _
-    have hr : List.range (m + 1) = List.range m ++ [m] := List.range_succ
-    simp only [stepRefl]
-    rw [reflective_chain_growth m, ih, hr, List.map_append]
-    rfl
+  rw [reflState_fromFrontier n]
+  exact RefusalFrontier.reflective_chain_successor_relation n
 
 theorem reflective_chain_irreflexive_facts :
     ∀ n p, p ∈ (reflState n).rel → p.1 ≠ p.2 := by
-  intro n p hp
-  rw [reflective_chain_successor_relation] at hp
-  rcases List.mem_map.mp hp with ⟨k, _, rfl⟩
-  omega
+  intro n
+  rw [reflState_fromFrontier n]
+  exact RefusalFrontier.reflective_chain_irreflexive_facts n
 
 theorem reflective_chain_tags :
     ∀ n, (reflState n).tags = (List.range n).map (· + 1) := by
   intro n
-  induction n with
-  | zero => rfl
-  | succ m ih =>
-    show (stepRefl (reflState m)).tags = _
-    have hr : List.range (m + 1) = List.range m ++ [m] := List.range_succ
-    simp only [stepRefl]
-    rw [reflective_chain_growth m, ih, hr, List.map_append]
-    simp
+  rw [reflState_fromFrontier n]
+  exact Generator.reflective_chain_tags n
 
 /-- Depth-1 observation profile: `(isTagged, hasIncomingEdge, hasOutgoingEdge)`. -/
 def profile1 (s : PState) (i : Nat) : Bool × Bool × Bool :=
@@ -772,163 +762,83 @@ def profile1 (s : PState) (i : Nat) : Bool × Bool × Bool :=
 
 theorem chain_tagged_iff (n i : Nat) :
     i ∈ (reflState n).tags ↔ (1 ≤ i ∧ i ≤ n) := by
-  rw [reflective_chain_tags]
-  simp only [List.mem_map, List.mem_range]
-  constructor
-  · rintro ⟨k, hk, rfl⟩
-    exact ⟨by omega, by omega⟩
-  · intro ⟨h1, h2⟩
-    exact ⟨i - 1, by omega, by omega⟩
+  rw [reflState_fromFrontier n]
+  exact Generator.chain_tagged_iff n i
 
 theorem chain_hasIn_iff (n i : Nat) :
     (∃ p ∈ (reflState n).rel, p.2 = i) ↔ (1 ≤ i ∧ i ≤ n) := by
-  rw [reflective_chain_successor_relation]
-  simp only [List.mem_map, List.mem_range]
-  constructor
-  · rintro ⟨p, ⟨k, hk, rfl⟩, h2⟩
-    have hki : k + 1 = i := h2
-    exact ⟨by omega, by omega⟩
-  · intro ⟨h1, h2⟩
-    refine ⟨(i - 1, i), ⟨i - 1, by omega, ?_⟩, rfl⟩
-    rw [Nat.sub_add_cancel h1]
+  rw [reflState_fromFrontier n]
+  exact Generator.chain_hasIn_iff n i
 
 theorem chain_hasOut_iff (n i : Nat) :
     (∃ p ∈ (reflState n).rel, p.1 = i) ↔ i < n := by
-  rw [reflective_chain_successor_relation]
-  simp only [List.mem_map, List.mem_range]
-  constructor
-  · rintro ⟨p, ⟨k, hk, rfl⟩, h1⟩
-    have hki : k = i := h1
-    omega
-  · intro h
-    exact ⟨(i, i + 1), ⟨i, h, rfl⟩, rfl⟩
+  rw [reflState_fromFrontier n]
+  exact Generator.chain_hasOut_iff n i
 
 theorem middle_profile (n i : Nat) (h1 : 1 ≤ i) (h2 : i < n) :
     profile1 (reflState n) i = (true, true, true) := by
-  have ht := (chain_tagged_iff n i).mpr ⟨h1, by omega⟩
-  have hin := (chain_hasIn_iff n i).mpr ⟨h1, by omega⟩
-  have hout := (chain_hasOut_iff n i).mpr h2
-  simp only [profile1, decide_eq_true ht, decide_eq_true hin, decide_eq_true hout]
+  rw [reflState_fromFrontier n]
+  exact Generator.middle_profile n i h1 h2
 
 theorem endpoint0_profile (n : Nat) (h : 1 ≤ n) :
     profile1 (reflState n) 0 = (false, false, true) := by
-  have ht : ¬ (0 ∈ (reflState n).tags) := by
-    rw [chain_tagged_iff]; omega
-  have hin : ¬ (∃ p ∈ (reflState n).rel, p.2 = 0) := by
-    rw [chain_hasIn_iff]; omega
-  have hout := (chain_hasOut_iff n 0).mpr (by omega)
-  simp only [profile1, decide_eq_false ht, decide_eq_false hin, decide_eq_true hout]
+  rw [reflState_fromFrontier n]
+  exact Generator.endpoint0_profile n h
 
 theorem endpointN_profile (n : Nat) (h : 1 ≤ n) :
     profile1 (reflState n) n = (true, true, false) := by
-  have ht := (chain_tagged_iff n n).mpr ⟨h, Nat.le_refl n⟩
-  have hin := (chain_hasIn_iff n n).mpr ⟨h, Nat.le_refl n⟩
-  have hout : ¬ (∃ p ∈ (reflState n).rel, p.1 = n) := fun hex =>
-    absurd ((chain_hasOut_iff n n).mp hex) (Nat.lt_irrefl n)
-  simp only [profile1, decide_eq_true ht, decide_eq_true hin, decide_eq_false hout]
+  rw [reflState_fromFrontier n]
+  exact Generator.endpointN_profile n h
 
 theorem depth1_obstructions_are_exactly_middle_pairs
     (n i j : Nat) (hn : 1 ≤ n) (hi : i ≤ n) (hj : j ≤ n) (hne : i ≠ j) :
     (profile1 (reflState n) i = profile1 (reflState n) j) ↔
       (1 ≤ i ∧ i < n ∧ 1 ≤ j ∧ j < n) := by
-  constructor
-  · intro heq
-    have tri : ∀ m : Nat, m ≤ n → m = 0 ∨ m = n ∨ (1 ≤ m ∧ m < n) := by
-      intro m hm
-      rcases Nat.eq_zero_or_pos m with h0 | h1
-      · exact Or.inl h0
-      · rcases Nat.lt_or_ge m n with hlt | hge
-        · exact Or.inr (Or.inr ⟨h1, hlt⟩)
-        · exact Or.inr (Or.inl (Nat.le_antisymm hm hge))
-    have hI := tri i hi
-    have hJ := tri j hj
-    rcases hI with hi0 | hiN | hiM
-    · rcases hJ with hj0 | hjN | hjM
-      · exact absurd (by omega) hne
-      · rw [hi0, hjN, endpoint0_profile n hn, endpointN_profile n hn] at heq
-        exact absurd heq (by decide)
-      · rw [hi0, endpoint0_profile n hn, middle_profile n j hjM.1 hjM.2] at heq
-        exact absurd heq (by decide)
-    · rcases hJ with hj0 | hjN | hjM
-      · rw [hiN, hj0, endpointN_profile n hn, endpoint0_profile n hn] at heq
-        exact absurd heq (by decide)
-      · exact absurd (by omega) hne
-      · rw [hiN, endpointN_profile n hn, middle_profile n j hjM.1 hjM.2] at heq
-        exact absurd heq (by decide)
-    · rcases hJ with hj0 | hjN | hjM
-      · rw [hj0, middle_profile n i hiM.1 hiM.2, endpoint0_profile n hn] at heq
-        exact absurd heq (by decide)
-      · rw [hjN, middle_profile n i hiM.1 hiM.2, endpointN_profile n hn] at heq
-        exact absurd heq (by decide)
-      · exact ⟨hiM.1, hiM.2, hjM.1, hjM.2⟩
-  · intro ⟨h1, h2, h3, h4⟩
-    rw [middle_profile n i h1 h2, middle_profile n j h3 h4]
+  rw [reflState_fromFrontier n]
+  exact Generator.depth1_obstructions_are_exactly_middle_pairs n i j hn hi hj hne
 
 /-- Endogenous challenge generation: for every `n ≥ 3`, carrier elements `1` and `2`
     are distinct yet share identical depth-1 profiles. -/
 theorem generation_never_dries (n : Nat) (h : 3 ≤ n) :
     (1 : Nat) ≠ 2 ∧
       profile1 (reflState n) 1 = profile1 (reflState n) 2 := by
-  refine ⟨by omega, ?_⟩
-  rw [middle_profile n 1 (by omega) (by omega),
-      middle_profile n 2 (by omega) (by omega)]
+  rw [reflState_fromFrontier n]
+  exact Generator.generation_never_dries n h
 
 theorem automark_presence_vacuous (n : Nat) (h : 3 ≤ n) :
     (∀ i, 1 ≤ i → i ≤ n → i ∈ (reflState n).tags) ∧
-      profile1 (reflState n) 1 = profile1 (reflState n) 2 :=
-  ⟨fun i h1 h2 => (chain_tagged_iff n i).mpr ⟨h1, h2⟩,
-   (generation_never_dries n h).2⟩
+      profile1 (reflState n) 1 = profile1 (reflState n) 2 := by
+  rw [reflState_fromFrontier n]
+  exact Generator.automark_presence_vacuous n h
 
 theorem le_foldr_max (marks : List Nat) :
-    ∀ x ∈ marks, x ≤ marks.foldr max 0 := by
-  induction marks with
-  | nil => intro x hx; cases hx
-  | cons a rest ih =>
-    intro x hx
-    rcases List.mem_cons.mp hx with rfl | hmem
-    · simp only [List.foldr]
-      omega
-    · have := ih x hmem
-      simp only [List.foldr]
-      omega
+    ∀ x ∈ marks, x ≤ marks.foldr max 0 :=
+  Generator.le_foldr_max marks
 
 theorem finite_marks_outrun (marks : List Nat) :
     ∃ n i j, 1 ≤ i ∧ i < n ∧ 1 ≤ j ∧ j < n ∧ i ≠ j ∧
       i ∉ marks ∧ j ∉ marks ∧
       profile1 (reflState n) i = profile1 (reflState n) j := by
-  refine ⟨marks.foldr max 0 + 3, marks.foldr max 0 + 1,
-          marks.foldr max 0 + 2,
-          by omega, by omega, by omega, by omega, by omega, ?_, ?_, ?_⟩
-  · intro hmem
-    have := le_foldr_max marks _ hmem
-    omega
-  · intro hmem
-    have := le_foldr_max marks _ hmem
-    omega
-  · rw [middle_profile _ _ (by omega) (by omega),
-        middle_profile _ _ (by omega) (by omega)]
+  obtain ⟨n, i, j, hi, hin, hj, hjn, hne, hmi, hmj, same⟩ := Generator.finite_marks_outrun marks
+  refine ⟨n, i, j, hi, hin, hj, hjn, hne, hmi, hmj, ?_⟩
+  rw [reflState_fromFrontier n]
+  exact same
 
 def profileV (s : PState) (i : Nat) : (Bool × Bool × Bool) × Nat :=
   (profile1 s i, i)
 
 theorem valued_marks_collapse_generation (n i j : Nat) (h : i ≠ j) :
     profileV (reflState n) i ≠ profileV (reflState n) j := by
-  intro he
-  exact h (congrArg Prod.snd he)
+  rw [reflState_fromFrontier n]
+  exact Generator.valued_marks_collapse_generation n i j h
 
 def swap12 (k : Nat) : Nat := if k = 1 then 2 else if k = 2 then 1 else k
 
 theorem middle_swap_not_relation_preserving (n : Nat) (h : 2 ≤ n) :
     (0, 1) ∈ (reflState n).rel ∧
       ((swap12 0, swap12 1) ∉ (reflState n).rel) := by
-  constructor
-  · rw [reflective_chain_successor_relation]
-    exact List.mem_map.mpr ⟨0, List.mem_range.mpr (by omega), rfl⟩
-  · rw [reflective_chain_successor_relation]
-    intro hmem
-    have ⟨k, _, hk⟩ := List.mem_map.mp hmem
-    simp [swap12, Prod.mk.injEq] at hk
-    omega
+  rw [reflState_fromFrontier n]
+  exact Generator.middle_swap_not_relation_preserving n h
 
 def profile2 (s : PState) (i : Nat) :
     (Bool × Bool × Bool) × List (Bool × Bool × Bool) ×
@@ -938,11 +848,15 @@ def profile2 (s : PState) (i : Nat) :
    (s.rel.filter (fun p => decide (p.1 = i))).map (fun p => profile1 s p.2))
 
 theorem depth2_separates_near_ends_n4 :
-    profile2 (reflState 4) 1 ≠ profile2 (reflState 4) 3 := by decide
+    profile2 (reflState 4) 1 ≠ profile2 (reflState 4) 3 := by
+  rw [reflState_fromFrontier 4]
+  exact Generator.depth2_separates_near_ends_n4
 
 theorem depth2_obstruction_n5 :
     profile2 (reflState 5) 2 = profile2 (reflState 5) 3 ∧
-      (2 : Nat) ≠ 3 := by decide
+      (2 : Nat) ≠ 3 := by
+  rw [reflState_fromFrontier 5]
+  exact Generator.depth2_obstruction_n5
 
 theorem filter_range_decide_eq (n i : Nat) :
     (List.range n).filter (fun k => decide (k = i)) =

@@ -416,17 +416,8 @@ theorem tri_not_bc : ¬ Bc tri := by
 theorem triProtected_f : F triProtected :=
   ⟨⟨triR_edge, triR_irrefl⟩, True.intro, True.intro⟩
 
-theorem triProtected_not_bc : ¬ Bc triProtected := by
-  intro hbc
-  have hsplit : triR 0 2 ∨ triR 2 1 :=
-    hbc.2 (0 : Fin 3) (1 : Fin 3) triR_edge (2 : Fin 3)
-  cases hsplit with
-  | inl hl =>
-      have hl' : (0 : Fin 3) = 0 ∧ (2 : Fin 3) = 1 := hl
-      exact absurd hl'.2 (by decide)
-  | inr hr =>
-      have hr' : (2 : Fin 3) = 0 ∧ (1 : Fin 3) = 1 := hr
-      exact absurd hr'.1 (by decide)
+theorem triProtected_not_bc : ¬ Bc triProtected :=
+  tri_not_bc
 
 theorem triSymR_edge : triSymR 0 1 := Or.inl triR_edge
 

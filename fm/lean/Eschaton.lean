@@ -1,36 +1,17 @@
-/-
-Omega Codex Eschaton, first slice.
+import PrimDiff
+import PrimitiveCore
+import DerivationBasic
+import DiffInterface
 
-The order below is the import order in `yaml/derivations.yaml` for the
-75 files under `derivations/`. Seven of those files import nothing:
-`Basic`, `Breaking`, `Composing`, `DiffInterface`, `Pigeonhole`,
-`PrimDiff`, and `Represented`.
+/-!
+# First formal slice of the Cosmos
 
-Of the four files opened here:
-- `PrimDiff`, `Basic`, and `DiffInterface` are import roots.
-- `PrimitiveCore` imports only `PrimDiff`.
-
-`PrimDiff` says its subject is before contexts, profiles, observers,
-and quotients. `Basic` is a regime of contexts. `DiffInterface` proves
-a zero-equivalence and then builds a quotient. The import lists do not
-order those three roots. This file follows that header for the first
-mathematics, then the cotransitivity split from `PrimitiveCore`, then
-deduplicating insertion from `Basic`, then the zero-equivalence from
-`DiffInterface`. The quotient is not constructed.
-
-Immediate children in the same catalog, not opened here:
-- `Basic`: `Counting`, `CountTransport`, `Erasure`, `Ext`, `Inertia`, `Mention`.
-- `PrimDiff`: `PrimitiveCats`, `ObserverInventory`, and `PrimitiveCore`.
-- `PrimitiveCore`: `Apartness`, `Compression`.
-- `DiffInterface`: `ObsDescent`, which also imports `Compression`.
-
-A build of this file does not interpret `U`, `U₀ : ρδ`, or `U₀ : Dρ W Dδ`.
-
-Local sources for the statements that are rechecked:
-- `derivations/PrimDiff.lean`, `Irrefl` through `no_witness_on_subsingleton`.
-- `derivations/PrimitiveCore.lean`, `Cotrans`, `cotrans_auto_on_two`, and `tri_not_bc`.
-- `derivations/Basic.lean`, `insertNew` through `mem_insertNew`.
-- `derivations/DiffInterface.lean`, `DiffObs` through `kernel_zeroRel`.
+The import-depth examples refer to the historical derivation catalog. This module
+uses its witnessed relation, cotransitivity law and deduplicating list insertion
+directly. Its observer record keeps the original Cosmos constructor and fields.
+The zero relation and kernel examples use the archived observer laws through a
+field-by-field conversion. The terms of the formal results begin at a supplied
+carrier and relation.
 -/
 
 namespace Eschaton
@@ -66,25 +47,26 @@ theorem diffInterface_same_depth_as_primDiff :
 A witnessed pair and inequality of its endpoints are separate.
 Irreflexivity is what joins them. -/
 
-def Irrefl {α : Type} (r : α → α → Prop) : Prop := ∀ x, ¬ r x x
+def Irrefl {α : Type} (r : α → α → Prop) : Prop :=
+  PrimDiff.Irrefl r
 
 theorem irrefl_witness_ne {α : Type} {r : α → α → Prop} (hi : Irrefl r)
     {a b : α} (h : r a b) : a ≠ b :=
-  fun he => hi b (he ▸ h)
+  PrimDiff.irrefl_witness_ne hi h
 
 /-- A one-point carrier can carry a self-relation. Irreflexivity is not supplied. -/
 theorem selfdiff_consistent :
     ∃ r : Unit → Unit → Prop, r () () :=
-  ⟨fun _ _ => True, trivial⟩
+  PrimDiff.selfdiff_consistent
 
 /-- Inequality in the metatheory can hold while the relation asserts nothing. -/
 theorem meta_diff_without_assertion :
     ∃ r : Bool → Bool → Prop, ¬ r false true ∧ false ≠ true :=
-  ⟨fun _ _ => False, id, Bool.noConfusion⟩
+  PrimDiff.meta_diff_without_assertion
 
 theorem no_witness_on_subsingleton {α : Type} [Subsingleton α]
     {r : α → α → Prop} (hi : Irrefl r) (a b : α) : ¬ r a b :=
-  fun h => irrefl_witness_ne hi h (Subsingleton.elim a b)
+  PrimDiff.no_witness_on_subsingleton hi a b
 
 /-! ## From PrimitiveCore
 
@@ -92,23 +74,13 @@ Cotransitivity is a further law. On a two-point carrier, irreflexivity
 already yields it. On three points, one edge does not. -/
 
 def Cotrans {α : Type} (r : α → α → Prop) : Prop :=
-  ∀ x y, r x y → ∀ z, r x z ∨ r z y
+  PrimitiveCore.Cotrans r
 
 def Sym {α : Type} (r : α → α → Prop) : α → α → Prop :=
-  fun x y => r x y ∨ r y x
+  PrimDiff.Sym r
 
-theorem cotrans_on_bool {r : Bool → Bool → Prop} (hi : Irrefl r) : Cotrans r := by
-  intro x y hxy z
-  have hne : x ≠ y := irrefl_witness_ne hi hxy
-  cases x <;> cases y <;> cases z
-  · exact absurd rfl hne
-  · exact absurd rfl hne
-  · exact Or.inr hxy
-  · exact Or.inl hxy
-  · exact Or.inl hxy
-  · exact Or.inr hxy
-  · exact absurd rfl hne
-  · exact absurd rfl hne
+theorem cotrans_on_bool {r : Bool → Bool → Prop} (hi : Irrefl r) : Cotrans r :=
+  PrimitiveCore.cotrans_auto_on_two r hi
 
 /-- One directed edge on `{0,1,2}`, with `2` unused. -/
 def edge3 : Fin 3 → Fin 3 → Prop := fun x y => x = 0 ∧ y = 1
@@ -168,28 +140,19 @@ Re-recording an element that is already present leaves the list fixed.
 The regime, contexts, and collapse relation are the next piece of `Basic`. -/
 
 def insertNew {α : Type} [DecidableEq α] (l : List α) (a : α) : List α :=
-  if a ∈ l then l else l ++ [a]
+  Derivation.insertNew l a
 
 theorem insertNew_of_mem {α : Type} [DecidableEq α] {l : List α} {a : α}
-    (h : a ∈ l) : insertNew l a = l := by
-  simp [insertNew, h]
+    (h : a ∈ l) : insertNew l a = l :=
+  Derivation.insertNew_of_mem h
 
 theorem insertNew_of_not_mem {α : Type} [DecidableEq α] {l : List α} {a : α}
-    (h : a ∉ l) : insertNew l a = l ++ [a] := by
-  simp [insertNew, h]
+    (h : a ∉ l) : insertNew l a = l ++ [a] :=
+  Derivation.insertNew_of_not_mem h
 
 theorem mem_insertNew {α : Type} [DecidableEq α] {l : List α} {a x : α} :
-    x ∈ insertNew l a ↔ x ∈ l ∨ x = a := by
-  by_cases h : a ∈ l
-  · rw [insertNew_of_mem h]
-    constructor
-    · exact Or.inl
-    · intro hx
-      cases hx with
-      | inl hx => exact hx
-      | inr hx => exact hx ▸ h
-  · rw [insertNew_of_not_mem h]
-    simp [List.mem_append]
+    x ∈ insertNew l a ↔ x ∈ l ∨ x = a :=
+  Derivation.mem_insertNew
 
 theorem insertNew_idempotent {α : Type} [DecidableEq α] (l : List α) (a : α) :
     insertNew (insertNew l a) a = insertNew l a := by
@@ -210,22 +173,23 @@ structure DiffObs (X R : Type) where
   zero_trans : ∀ {x y z},
     Zero (delta x y) → Zero (delta y z) → Zero (delta x z)
 
+private def archivedObserver {X R : Type} (O : DiffObs X R) : DiffInterface.DiffObs X R :=
+  ⟨O.delta, O.Zero, O.zero_refl, O.zero_symm, O.zero_trans⟩
+
 def ZeroRel {X R : Type} (O : DiffObs X R) (x y : X) : Prop :=
-  O.Zero (O.delta x y)
+  DiffInterface.ZeroRel (archivedObserver O) x y
 
 theorem zeroRel_equivalence {X R : Type} (O : DiffObs X R) :
     Equivalence (ZeroRel O) :=
-  ⟨fun x => O.zero_refl x, fun h => O.zero_symm h, fun h1 h2 => O.zero_trans h1 h2⟩
+  DiffInterface.zeroRel_equivalence (archivedObserver O)
 
-def kernelObs {X V : Type} (view : X → V) : DiffObs X (V × V) where
-  delta x y := (view x, view y)
-  Zero p := p.1 = p.2
-  zero_refl _ := rfl
-  zero_symm h := h.symm
-  zero_trans h1 h2 := h1.trans h2
+def kernelObs {X V : Type} (view : X → V) : DiffObs X (V × V) :=
+  let O := DiffInterface.kernelObs view
+  ⟨O.delta, O.Zero, O.zero_refl, O.zero_symm, O.zero_trans⟩
 
 theorem kernel_zeroRel {X V : Type} (view : X → V) (x y : X) :
-    ZeroRel (kernelObs view) x y ↔ view x = view y := Iff.rfl
+    ZeroRel (kernelObs view) x y ↔ view x = view y :=
+  DiffInterface.kernel_zeroRel view x y
 
 /-! ## Boundary
 

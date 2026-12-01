@@ -1,5 +1,5 @@
--- Omega Codex changed the local Lean import names in this file for its flat module layout.
-import Common
+-- Omega Codex flattened the local imports and replaced the import-only Sobolev relay with Mathlib.
+import Mathlib
 
 namespace OAI
 

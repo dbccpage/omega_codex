@@ -1,3 +1,5 @@
 # Upstream OpenAI Lean sources
 
-The spine retains 216 sources from OpenAI’s Lean collection. The checkpoint also uses [BinaryCoordinates.lean](../../BinaryCoordinates.lean), whose pack/unpack round trip feeds the fixed-reader proof. All 217 correspond to upstream revision `3344da59991ed94f9ba711217b29c1d760badfa6`. The original license is included here. Every changed upstream file carries a note about its adapted import names. [Upstream Lean tree](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean) · [License](lean/LICENSE) · [Source map](../../spine/SOURCES.md)
+The graph draws on 216 OpenAI sources. The flat package keeps 214 of them. The two import-only relays, `Common.lean` and `Foundations.lean`, are recorded under `retired` in the source map. Their former consumers now import Mathlib directly. The checkpoint also uses [BinaryCoordinates.lean](../../BinaryCoordinates.lean) for its pack/unpack round trip.
+
+The 217 originals come from revision `3344da59991ed94f9ba711217b29c1d760badfa6`. The source map gives the current filename, original and current SHA-256, and upstream location. [Upstream Lean tree](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean) · [License](lean/LICENSE) · [Source map](../../flat_sources.json)

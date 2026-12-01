@@ -54,8 +54,7 @@ def dupWorld : World :=
     budget := 9, augLicensed := true, notes := [] }
 
 def satWorld : World :=
-  { data := [10, 20], views := [[0]], reqs := [(0, 1)],
-    refusals := [], budget := 9, augLicensed := true, notes := [] }
+  Represented.oracleWorld
 
 def brokeWorld : World :=
   { data := [10, 20], views := [[]], reqs := [(0, 1)],

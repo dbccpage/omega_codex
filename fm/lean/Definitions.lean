@@ -1,3 +1,4 @@
+-- Omega Codex shares the adjoint-continuity proof between the two local ContinuousStar instances.
 import Mathlib
 
 open scoped Topology
@@ -2857,19 +2858,16 @@ noncomputable section
 
 namespace CoarseAssembly.DiscreteRoe
 
+private theorem operatorContinuousStar {X H : Type*}
+    [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] :
+    ContinuousStar (Operator X H) :=
+  ⟨(ContinuousLinearMap.adjoint : Operator X H ≃ₗᵢ⋆[ℂ] Operator X H).continuous⟩
+
 variable {X H : Type*} [DecidableEq X] [PseudoMetricSpace X]
   [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
 
-local instance : ContinuousStar (OAI.CoarseAssembly.DiscreteRoe.Operator X H) := by
-  classical
-
-  exact ⟨(
-    let local_proof {X : Type _} {H : Type _} [inst_local_2 : NormedAddCommGroup H] [inst_local_3 : InnerProductSpace ℂ H] [inst_local_4 : CompleteSpace H] : Continuous (fun T : OAI.CoarseAssembly.DiscreteRoe.Operator X H => star T) :=
-      open OAI OAI.CoarseAssembly OAI.CoarseAssembly.DiscreteRoe in
-        open scoped ZeroAtInfty CStarAlgebra in
-        by
-          exact (ContinuousLinearMap.adjoint : OAI.CoarseAssembly.DiscreteRoe.Operator X H ≃ₗᵢ⋆[ℂ] OAI.CoarseAssembly.DiscreteRoe.Operator X H).continuous
-    local_proof)⟩
+local instance : ContinuousStar (OAI.CoarseAssembly.DiscreteRoe.Operator X H) :=
+  operatorContinuousStar (X := X) (H := H)
 
 def algebraicRoe (finiteBalls : ∀ x : X, ∀ r : ℝ, (Metric.closedBall x r).Finite) :
     NonUnitalStarSubalgebra ℂ (OAI.CoarseAssembly.DiscreteRoe.Operator X H) := by
@@ -3134,16 +3132,8 @@ variable {X H : Type*} [DecidableEq X] [PseudoMetricSpace X]
   [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
 
 
-local instance : ContinuousStar (OAI.CoarseAssembly.DiscreteRoe.Operator X H) := by
-  classical
-
-  exact ⟨(
-    let local_proof {X : Type _} {H : Type _} [inst_local_2 : NormedAddCommGroup H] [inst_local_3 : InnerProductSpace ℂ H] [inst_local_4 : CompleteSpace H] : Continuous (fun T : OAI.CoarseAssembly.DiscreteRoe.Operator X H => star T) :=
-      open OAI OAI.CoarseAssembly OAI.CoarseAssembly.DiscreteRoe in
-        open scoped ZeroAtInfty CStarAlgebra in
-        by
-          exact (ContinuousLinearMap.adjoint : OAI.CoarseAssembly.DiscreteRoe.Operator X H ≃ₗᵢ⋆[ℂ] OAI.CoarseAssembly.DiscreteRoe.Operator X H).continuous
-    local_proof)⟩
+local instance : ContinuousStar (OAI.CoarseAssembly.DiscreteRoe.Operator X H) :=
+  operatorContinuousStar (X := X) (H := H)
 
 local instance : IsScalarTower ℂ (Operator X H) (Operator X H) where
   smul_assoc c T S := by ext v; simp

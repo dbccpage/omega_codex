@@ -1,6 +1,6 @@
-import WdpBatch9
-import WdpBatch10
-import WdpBatch11
+import RungRegimesAndSectorWeights
+import ComplexDimensionAndRungSymmetry
+import RungSuccessionAndReachability
 
 /-!
 # Regime isomorphism on `RungRegime`: well-formedness, counts and transport
@@ -1598,24 +1598,13 @@ theorem step_cases {r r' : RungRegime} {e : RungEvent} (h : stepRung r e = some 
 
 /-- Membership after WdpBatch9's deduplicating insertion. -/
 theorem mem_insertNew {α : Type} [DecidableEq α] {l : List α} {a x : α} :
-    x ∈ insertNew l a ↔ x ∈ l ∨ x = a := by
-  unfold insertNew
-  cases Decidable.em (a ∈ l) with
-  | inl h =>
-    rw [if_pos h]
-    constructor
-    · exact Or.inl
-    · intro hx
-      cases hx with
-      | inl hx => exact hx
-      | inr hx => exact hx ▸ h
-  | inr h =>
-    rw [if_neg h, List.mem_append, List.mem_singleton]
+    x ∈ insertNew l a ↔ x ∈ l ∨ x = a :=
+  Derivation.mem_insertNew
 
 /-- Deduplicating insertion keeps a list free of repeated entries. -/
 theorem nodup_insertNew {α : Type} [DecidableEq α] {l : List α} (a : α) (h : l.Nodup) :
     (insertNew l a).Nodup := by
-  unfold insertNew
+  unfold insertNew Derivation.insertNew
   cases Decidable.em (a ∈ l) with
   | inl ha => rw [if_pos ha]; exact h
   | inr ha =>
