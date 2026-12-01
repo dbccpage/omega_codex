@@ -1,0 +1,215 @@
+{
+  "review_date": "2026-12-01",
+  "reviewer": "Codex",
+  "authorization": "User authorized approval of these eight reviewed nodes for their existing statements.",
+  "reviewed_git_revision": "a59dcac023119dac02f14177618e533d7f21563c",
+  "previous_approved_git_revision": "7329ea0c68caa75c0476d2e1e77a63ba5cd750b6",
+  "transition": {
+    "from": "NEEDS_RE_REVIEW",
+    "to": "APPROVED"
+  },
+  "method": "Compared node records, recomputed committed source and document digests, reconstructed both local import closures from the scoped Lake roots, and checked the named claims against source, retained Lean 4.33.0 receipts and recorded fixtures. The existing Lean kernel results were reused.",
+  "ledger": {
+    "path": "dag/derivations/FILE_RECEIPTS.tsv",
+    "previous_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+    "reviewed_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
+    "changed_rows": [
+      "dag/derivations/08_finite_to_continuum/cubical_agda_track.md",
+      "dag/derivations/owe_350_r7_presentation_paths/CLAIM_LEDGER.md",
+      "dag/derivations/owe_350_r7_presentation_paths/campaign.md",
+      "dag/derivations/owe_350_r7_presentation_paths/native_boundary.md"
+    ]
+  },
+  "evidence_sha256": {
+    "lean4/GradeTwo/RecoveredContracts.lean": "5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61",
+    "dag/derivations/integration/grade2_agent2/RecoveredContracts.json": "bdf3f40e1e7a27f09ea25dddf2372a55c9e2c270d107bdbf7ea7e803d5e4c278",
+    "dag/derivations/integration/grade2_agent2/README.md": "25233ca43c350b1fe0b0c8b7c1407d71e78ca67ec46ca4779c96dc8d5cb9767a",
+    "dag/derivations/integration/grade2_agent2/contracts.md": "d461b927661a331002b2a959844b196e79d8eafcbd726208452f0b778d8e7578",
+    "dag/derivations/integration/grade2_agent2/controller-fixtures.json": "6d29467c50a7a08231fc606ab1c2227df978bf1d2d92be28423c122f8c28100a",
+    "dag/derivations/integration/grade2_agent2/legacy-fixtures.json": "4de52909ab68f9286cd4b2e35c0106657d50a1c6d14d0d4bfcf31ccb764e4983",
+    "lean4/Reasoning/GradeTwo/SourceResults.lean": "d67e374f84104e7c31ed7ce76dcbdc8c434aefa1896da73e47fea7520a4ac843",
+    "dag/derivations/integration/grade_two_agent_5/SourceResults.replay-2026-11-24.json": "b6930b2992ebccad06f97184145b8135846d29c3f8bb10fb0a92011d2e014c6c",
+    "dag/derivations/integration/grade_two_agent_5/README.md": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218"
+  },
+  "proof_modules": {
+    "GradeTwo.RecoveredContracts": {
+      "source": "lean4/GradeTwo/RecoveredContracts.lean",
+      "receipt": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
+      "local_import_closure_size": 0,
+      "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+    },
+    "Reasoning.GradeTwo.SourceResults": {
+      "source": "lean4/Reasoning/GradeTwo/SourceResults.lean",
+      "receipt": "dag/derivations/integration/grade_two_agent_5/SourceResults.replay-2026-11-24.json",
+      "local_import_closure_size": 14,
+      "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+    }
+  },
+  "entries": [
+    {
+      "node_id": "DER-26099",
+      "statement_sha256": "39ab4f494e88720bb4486bb886e2e94deba888481c5a071d681328b2dedecddc",
+      "from_revision": 2,
+      "to_revision": 3,
+      "module": "GradeTwo.RecoveredContracts",
+      "theorem_axioms": {
+        "proposal_iff": [
+          "propext"
+        ],
+        "controller_priority": []
+      },
+      "supporting_documents": [
+        "dag/derivations/integration/grade2_agent2/README.md",
+        "dag/derivations/integration/grade2_agent2/contracts.md",
+        "dag/derivations/integration/grade2_agent2/controller-fixtures.json"
+      ],
+      "finding": "After validation, repair IDs take priority. The proposal equivalence requires a replay-accepted child and complete same-level search. Exact binding of that child to the caller belongs to DER-36099."
+    },
+    {
+      "node_id": "DER-26115",
+      "statement_sha256": "d1ea2486cb40398ea6a8352db8db96ae338b9b0733ae388a5eeeaea198a140b7",
+      "from_revision": 2,
+      "to_revision": 3,
+      "module": "GradeTwo.RecoveredContracts",
+      "theorem_axioms": {
+        "call_replay_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "guesses_refused": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pinned_tool_controls": []
+      },
+      "supporting_documents": [
+        "dag/derivations/integration/grade2_agent2/README.md",
+        "dag/derivations/integration/grade2_agent2/contracts.md",
+        "dag/derivations/integration/grade2_agent2/legacy-fixtures.json"
+      ],
+      "finding": "For a well-shaped parsed call the result must be recomputed and its supplied digest must match. The formal contract takes the parser output and canonical digest function as inputs."
+    },
+    {
+      "node_id": "DER-26122",
+      "statement_sha256": "3fa292ef343846965a8e051cafb953ed55bc63804d56b6dfe26d3634931b7bb7",
+      "from_revision": 2,
+      "to_revision": 3,
+      "module": "GradeTwo.RecoveredContracts",
+      "theorem_axioms": {
+        "seedless_refused": [
+          "propext"
+        ],
+        "seeded_minimum": [
+          "propext"
+        ]
+      },
+      "supporting_documents": [
+        "dag/derivations/integration/grade2_agent2/README.md",
+        "dag/derivations/integration/grade2_agent2/contracts.md",
+        "dag/derivations/integration/grade2_agent2/legacy-fixtures.json"
+      ],
+      "finding": "Seed 36 regenerates [4,9,8]. Its one-step shrink [4,8,8] still fails, and all six terminal neighbors pass. This establishes a local minimum in the stated neighborhood."
+    },
+    {
+      "node_id": "DER-26123",
+      "statement_sha256": "27f080eeaa0e46f585a0fbe81c4fa84e0238b0ca05e035bddc1469a0fad7f723",
+      "from_revision": 2,
+      "to_revision": 3,
+      "module": "GradeTwo.RecoveredContracts",
+      "theorem_axioms": {
+        "receipt_order_excludes_cycles": [],
+        "wrong_parent_refuses": [
+          "propext"
+        ],
+        "open_writer_blocks": [
+          "propext",
+          "Quot.sound"
+        ],
+        "receipt_replay_example": [
+          "propext"
+        ]
+      },
+      "supporting_documents": [
+        "dag/derivations/integration/grade2_agent2/README.md",
+        "dag/derivations/integration/grade2_agent2/contracts.md",
+        "dag/derivations/integration/grade2_agent2/legacy-fixtures.json"
+      ],
+      "finding": "The schedule check rejects foreign access against an open last writer. The receipt order covers committed transactions, checks state digests, and a strict position increase along each conflict edge excludes a cycle."
+    },
+    {
+      "node_id": "DER-26125",
+      "statement_sha256": "1eadb4fe2020cda3e0299d9191f9a4d9348d1840a2f6a79e84c2c4be65b1d51a",
+      "from_revision": 2,
+      "to_revision": 3,
+      "module": "GradeTwo.RecoveredContracts",
+      "theorem_axioms": {
+        "checksum_alone_refused": [
+          "propext",
+          "Quot.sound"
+        ],
+        "supplied_root_refused": [
+          "propext"
+        ]
+      },
+      "supporting_documents": [
+        "dag/derivations/integration/grade2_agent2/README.md",
+        "dag/derivations/integration/grade2_agent2/contracts.md",
+        "dag/derivations/integration/grade2_agent2/legacy-fixtures.json"
+      ],
+      "finding": "Under the pinned root and supplied hashing and encoding terms, issuer and leaf permissions and the final signature are checked. Both a missing final mark and a different root refuse."
+    },
+    {
+      "node_id": "DER-26131",
+      "statement_sha256": "7c57b77de5bd127c40c48dc15b627389694bab289965fa5f27c3521e2f06949c",
+      "from_revision": 2,
+      "to_revision": 3,
+      "module": "GradeTwo.RecoveredContracts",
+      "theorem_axioms": {
+        "query_type_counterexample": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "supporting_documents": [
+        "dag/derivations/integration/grade2_agent2/README.md",
+        "dag/derivations/integration/grade2_agent2/contracts.md",
+        "dag/derivations/integration/grade2_agent2/legacy-fixtures.json"
+      ],
+      "finding": "The empty typing relation satisfies the at-most-one and compatibility clauses. The recorded join fixture still accepts after all column types are removed. Exactly one type requires total typing."
+    },
+    {
+      "node_id": "DER-26133",
+      "statement_sha256": "69b2b38ea9fc646460e17df1828bb513eaa83e4b3b977052cb6536fb8ac80439",
+      "from_revision": 2,
+      "to_revision": 3,
+      "module": "Reasoning.GradeTwo.SourceResults",
+      "theorem_axioms": {
+        "linear_term_verdicts": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "supporting_documents": [
+        "dag/derivations/integration/grade_two_agent_5/README.md"
+      ],
+      "finding": "For the recovered use-once terms, the traversal checks scope, lower and upper use bounds, copy kinds and the inferred type. The receipt covers the positive, negative and mutation fixture verdicts."
+    },
+    {
+      "node_id": "DER-26151",
+      "statement_sha256": "c3006a9dffe988ccb047e18a628a4f27c2b71c8c6c52cc106e913a8c0946df89",
+      "from_revision": 2,
+      "to_revision": 3,
+      "module": "Reasoning.GradeTwo.SourceResults",
+      "theorem_axioms": {
+        "sturm_verdicts": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "supporting_documents": [
+        "dag/derivations/integration/grade_two_agent_5/README.md"
+      ],
+      "finding": "The recovered polynomial fixtures check the Sturm sequence, squarefreeness test, endpoint values and a variation drop of one. The registered claim covers the supplied fixture verdicts."
+    }
+  ]
+}

@@ -44,7 +44,7 @@
   "claim_role": "countermodel",
   "code": "INTAKE-RESULT-6131",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The typed-column relation can be empty while all functional and compatibility clauses hold and the claimed join replays. Exactly one type per bound variable requires a total column-typing term.",
   "statement_sha256": "7c57b77de5bd127c40c48dc15b627389694bab289965fa5f27c3521e2f06949c",

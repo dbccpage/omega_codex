@@ -45,7 +45,7 @@
   "claim_role": "verification",
   "code": "INTAKE-RESULT-6122",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The first list must regenerate from the seed. Every one-entry step must still fail and all neighbors of the final list must pass. Seed 36 replays [4,9,8] to [4,8,8]; omitting the seed refuses.",
   "statement_sha256": "3fa292ef343846965a8e051cafb953ed55bc63804d56b6dfe26d3634931b7bb7",

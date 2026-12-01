@@ -47,7 +47,7 @@
   "claim_role": "theorem",
   "code": "INTAKE-RESULT-6123",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Schedule replay excludes foreign reads and writes against an open last writer. The receipt order covers committed transactions, respects conflicts and binds both state digests. A strict receipt order excludes cycles.",
   "statement_sha256": "27f080eeaa0e46f585a0fbe81c4fa84e0238b0ca05e035bddc1469a0fad7f723",
