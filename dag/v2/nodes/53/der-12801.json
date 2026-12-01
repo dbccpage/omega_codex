@@ -36,7 +36,7 @@
     {
       "content_sha256": "d3ed34715e450ae6ec3b23944704cf15f42fc3eab5b8ea6d2642c8bfe8973a1b",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/happy_mincut.rs",
+      "path": "code/rust/math/information_theory/information/happy_mincut.rs",
       "role": "rust_implementation"
     },
     {
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "N31"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/BlackHoles/HappyMincut.lean (core only, no imports, axiom propext only; moved unchanged from TFQM lean4/FrontierHappyMincut.lean at theory_of_finite_quantum_mechanics@d289fd1, node ADS-HAPPY-ENTROPY-MINCUT-TARGET; Milestone 8 sub-derivation 8.3). Terms: one central pentagon joined along its 5 edges to five outer pentagons, each a copy of the five-qubit code with its bulk leg in |0_L>; entropy of a boundary interval A as rank(G restricted to A) - |A| over GF(2), a formula for stabilizer states taken from the literature and not derived here; min cut as the least number of bonds separating A from its complement in the six-node star graph. By decide: the 20 boundary generators commute and have rank 20; of the 380 contiguous intervals, 340 have entropy equal to min cut, 40 have entropy one below min cut, and none is above. Rust rebuilds the patch from Pauli words, checks every operator of the patch against the 32-element group of one pentagon, checks entropy against the entropy of the complement, finds the min cut by search over all 64 side assignments, and reproduces 340 and 40; the deficits have lengths 8 to 12 and fall 8 per outer block. Five statement mutations fail to compile. The deficits are kept as controls: this is not an equality for every interval. The continuum RT formula stays imported and the toy-to-duality bridge stays open; nothing is claimed for larger patches.",
   "statement_sha256": "d6e2a5a474e776b29a0812985b0d643eec1fa82a86fa263dd44c016c9f0c987f",

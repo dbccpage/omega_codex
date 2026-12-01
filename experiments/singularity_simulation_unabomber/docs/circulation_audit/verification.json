@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30",
+  "collector_entries": 5,
+  "fields_per_entry": 7,
+  "markdownlint": "PASS",
+  "local_links": "PASS",
+  "captured_source_hashes_checked": 4,
+  "note_transcription_hash": "PASS",
+  "support_graph_acyclic": "PASS",
+  "dangling_publications": 0,
+  "selected_publication_count": 3,
+  "selected_primary_document_ancestors": 1,
+  "new_matched_replication_artifacts_located": 0,
+  "underlying_experiment_count": "UNKNOWN; not inferred",
+  "missing_trend": "UNRESOLVED",
+  "new_performance_or_generation_run": false,
+  "production_DAG_or_database_update": false
+}

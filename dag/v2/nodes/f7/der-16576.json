@@ -45,7 +45,7 @@
       "target": "test:test_chalmers_paths3_to_5_mainline"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -55,7 +55,7 @@
     {
       "content_sha256": "e2e40b3135858a1bad83cf879b265fabe1fe84a143813a44365424fc5e59e952",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/cech_to_holonomy_bridge.rs",
+      "path": "code/rust/math/information_theory/information/cech_to_holonomy_bridge.rs",
       "role": "rust_implementation"
     },
     {
@@ -94,7 +94,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Bridges C5 5-qubit cycle-graph vs maximally mixed 180-entry 2-marginal report equality and 5-context stabilizer separation (unnormalized 32 vs 0; normalized 1 vs 0) with nonzero H1Z2 class, CH-07 19-sector 12-qubit triangle cocycle bounds ((9+3*sqrt(2))/16 > 5/8 > 1/2), and S3 tidal loop invariance across 1,296 vertex regaugings with zero Z2 homomorphism detectors on S0_lean_core_host and ruler_presentation_terms.",
   "statement_sha256": "81632c535d286c976b0f07ba22e9422b1d2ca14fe9404a2e99152a0e5f8c293f",

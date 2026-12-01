@@ -50,7 +50,7 @@
       "target": "test:test_triangle_blindness_mutations"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -60,7 +60,7 @@
     {
       "content_sha256": "cce56cc3c910bdf9c07a3ed64309b7650aee704acceb9dea89aa8012e1a55f70",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/triangle_blindness.rs",
+      "path": "code/rust/math/information_theory/information/triangle_blindness.rs",
       "role": "rust_implementation"
     },
     {
@@ -96,7 +96,7 @@
     "N26",
     "OQ-02"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/TriangleBlindness.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4_core/Twentyfifth/Blind.lean and Balance.lean; structural obstruction over the class of integer tables on n terms, finite and formal only): a table is blind when every sum around three different terms, both orientations, is zero, and is nothing when every loop, two-way sum and sum around a triple is zero. For three terms, blind holds exactly when the sum around (0,1,2) is zero and the three two-way sums total zero (blind_three_iff, via blind_triangle); for four terms a blind table has equal two-way sums on the two pairs of each split, the three values totalling zero (blind_four, forward only, converse not carried); for five or more terms a blind table with zero loops is nothing (blind_five, three_others); with zero loops and zero two-way sums, vanishing sums around all oriented triples through one term c force nothing (cone_decides, gradient_is_nothing; the legacy hypothesis c < n is dropped, a strengthening). Negative fixtures, decided: blind_three_not_nothing, arc_not_blind, one_way_not_blind (each conjunct of blind_three_iff is needed), blind_four_not_nothing (five terms are needed), blind_four_conclusion_not_blind (the blind_four conclusion alone does not give blindness), blind_loops_not_nothing (zero loops are needed), cone_needs_two_way, cone_needs_loops, two_triples_do_not_decide (two of the three triples through one term at four terms do not decide). Differences from the source: states are integer tables, nothing is defined by the criterion all loops, two-way sums and sums around triples zero, and carried as equivalent to being an exact gradient on the n terms (nothing_iff_gradient), the source notion being sameness with the empty assertion list; blind_three_iff is stated for all ordered triples. OPEN/OWED: the state-change sameness and filled-triple machinery, the four-term converse, the root-normalization reading of cone_decides.",
   "statement_sha256": "5925784d905ac9f699b683f1417846333631688da4bc64b55a7dc4b8734b7530",

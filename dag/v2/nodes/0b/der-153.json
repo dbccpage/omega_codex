@@ -66,7 +66,7 @@
       "target": "test:test_fiber_minimax_acceptor_mutations"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -92,7 +92,7 @@
     {
       "content_sha256": "c3bc366fc8faeebb9e7e5bbdf2f584659fbadf5c999873df46393d0a6ac0d1c3",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/decoder_minimax.rs",
+      "path": "code/rust/math/information_theory/information/decoder_minimax.rs",
       "role": "rust_implementation"
     },
     {
@@ -374,7 +374,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/FiberMinimaxAcceptor.lean (core-only reconstruction of CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/{MindContracts,EmbeddedQuantitative}.lean, CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Observer.lean, CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean (consulted for fiber_soundness_is_maximal) and LGGR@0b026fa:lean4/{LggrVII,LggrVIII}.lean; layer structural obstruction with one formal distinction; no reading beyond the mathematics): whole-fiber acceptance (accept y iff every x with p x = y is correct) is sound and contains every sound report-only acceptance set (wholeFiber_sound, sound_iff_le_wholeFiber), with a decided fixture where a pointwise correct state is rejected by every sound report-only acceptor (pointwise_correct_strictly_larger); a report-only evaluator is wrong at one point of every colliding pair, also for E' o f o p (verdict_ceiling, verdict_ceiling_postprocessed); for any list of colliding pairs the number of listed pairs hit is the full list length with no disjointness hypothesis (hitCount_eq_length), the count of distinct erroneous states is at least k for pairwise disjoint pairs (distinct_error_states), and a decided countermodel with two pairs sharing a state shows that count fails without disjointness (shared_state_countermodel); on a doubled Int scale, with supplied fibre bounds and given an attaining pair (no minimum over all decoders is computed), the midpoint decoder lo + hi has doubled error at most hi - lo and every report-only evaluator has doubled error at least hi - lo at one of the two states, derived by applying ComponentReports.fiber_diameter_le to absMetric (pair_floor, attained_fiber_minimax); a supplied factoring map lets every coarse decoder profile be realised on the finer report (refinement_decoder_transfer, refinement_strictly_helps), and an iteration of a report-reading update obeys the same ceiling and floor (recursion_verdict_ceiling, recursion_pair_floor); online, adding an observation widens the bounds and does not decrease the spread, and a trace collision persists in every extension (addObs_spread_mono, trace_collision_mono). Task, comparison class and cost measure of each bound are stated in the module docstring. Differences from the sources: Int and scale 2 in place of Real; the unused disjointness hypothesis of the legacy two-pair theorem is dropped from the hit count; k pairs in place of two; deterministic recursion only. Admissions: Lean core host, DecidableEq on the verdict type, a Decidable (Collision p q) instance in collision_of_not_fiber_constant, report-only evaluator as agreement on equal reports, correctness predicate supplied, fibre bounds supplied, attaining pair supplied, factoring map supplied, Int scaling of rational data, finite lists. OPEN/OWED: randomized decoders and recursion, the infimum over all decoders on a finite history set, the Python 31/2 fixture.",
   "statement_sha256": "ebefed1d52b4eb712465069e178702edf0ffe35dadac617dff88180c2959180a",

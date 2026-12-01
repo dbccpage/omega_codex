@@ -35,7 +35,7 @@
     {
       "content_sha256": "a9e1ff06928aad62eb379d65d7fcce3dc7aaf5889dd745c4fce4ac56569ae7be",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/omega_solvers_terms_gate_bench.rs",
+      "path": "code/rust/math/information_theory/information/omega_solvers_terms_gate_bench.rs",
       "role": "rust_implementation"
     },
     {
@@ -69,7 +69,7 @@
     "N32",
     "N33"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Ports DER-13000 through DER-13012 into anomalon omega_engine/crates_rs/omega_solvers/src/cert_claim_terms_gate.rs (mirrored in omega_codex_kernels::spine::information::omega_solvers_terms_gate_bench) with custody-lineage theorems honest_relay_matches_custody and source_dropping_relay_caught, benchmarking honest claims against seven dishonest/lossy failure modes with zero false accepts and zero floating point. Live end-to-end Woland bout transcripts remain scoped in OWE-11000.",
   "statement_sha256": "55c16b6a856d5007ff58a0021d8663e7b559db9f6e646bbc2d1c0119ad15e906",

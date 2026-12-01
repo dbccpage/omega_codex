@@ -39,7 +39,7 @@
       "target": "test:test_chalmers_paths3_to_5_mainline"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -49,7 +49,7 @@
     {
       "content_sha256": "21d406e04adf6901899dfa3e66647be51a5f5d68dfb0644794f8bcb251181c74",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/dyadic_encounter_handover.rs",
+      "path": "code/rust/math/information_theory/information/dyadic_encounter_handover.rs",
       "role": "rust_implementation"
     },
     {
@@ -89,7 +89,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Separates intersubjective O_coord from public packets (0/16), establishes 16/16 descent on sealed testimony with a k >= 4 (2-bit) extra-symbol lower bound on deterministic q_pub x Fin k decoders, preserves dark-copy non-factoring across 64 Prop. 2 states, and isolates 5 hostile mimics on S0_lean_core_host.",
   "statement_sha256": "6f70b5a02118e9d89873d8ebdfd1b1bda416486bc5dcd0a910a1b1243745d227",

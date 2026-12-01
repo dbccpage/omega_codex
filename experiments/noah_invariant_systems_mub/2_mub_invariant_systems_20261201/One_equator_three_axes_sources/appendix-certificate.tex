@@ -1,0 +1,102 @@
+\section{The global certificate}\label{app:certificate}
+
+Let \(w_j\) run over the eighteen basis vectors, and let
+\[
+ G(v)=\sum_{j=1}^{18}
+ \bigl(|\langle w_j,v\rangle|^2-\|v\|^2/6\bigr)^2
+       -\tfrac{4-\sqrt6}{40}\|v\|^4 .
+\]
+The deposited certificate consists of a \(441\times441\) symmetric
+matrix \(Q\) over \(\QQ(\sqrt2,\sqrt3)\) and a choice of real
+coordinates \(\tilde z\) for the Hermitian matrix \(\sigma(v)\sigma(v)^*\),
+where \(\sigma(v)\) is the coordinate vector of \(v\otimes v\) in
+\(\operatorname{Sym}^2(\CC^6)\).
+Order the pairs \(0\le i\le j<6\) lexicographically and set
+\(\sigma_{ii}=v_i^2\) and \(\sigma_{ij}=\sqrt2\,v_i v_j\) for \(i<j\).
+With \(H=\sigma\sigma^*\), the vector \(\tilde z\) lists the 21 diagonal
+entries first, then \(\sqrt2\,\operatorname{Re}H_{ab}\), then
+\(\sqrt2\,\operatorname{Im}H_{ab}\). Both 210-entry blocks use
+lexicographic order on \(0\le a<b<21\).
+The upper bound requires both a polynomial identity and positive
+semidefiniteness.
+
+\paragraph{Files and replay.}
+To check the attaining state and the global bound, run the following
+command from the root of the extracted v1.3 kit.
+\begin{quote}\small\ttfamily
+python proofs/replay.py complex
+\end{quote}
+The kit reads its inputs from \nolinkurl{baseline/mub6-wall-artifacts-v1.zip}.
+Inside that archive, the directory \nolinkurl{public-export/evidence/} holds
+both matrix files.
+\begin{quote}\small\raggedright
+\nolinkurl{global-wall-certificate-Q-exact.json.gz} stores \(Q\).\par
+\nolinkurl{global-wall-certificate-psd-witness.json} stores the kernel
+columns \(U\) in \texttt{kernel} and the complement \(C\) in \texttt{W}.
+\end{quote}
+
+\paragraph{The polynomial identity.}
+The independent checker rebuilds the isolated triple, expands
+\(\tilde z^{\mathsf T}Q\tilde z\) and \(G(v)\|v\|^4\) independently,
+and compares coefficients. There are \(126=\binom94\) monomials
+of degree four in six variables. In the resulting \(126\times126\)
+coefficient array, \(10{,}860\) positions occur in the union of the
+two sparse expansions. Exact comparison agrees at all of them. The
+remaining \(5{,}016\) positions vanish on both sides. Equality of
+these polynomials gives equality for every \(v\).
+
+\paragraph{Positivity.}
+Let \(U\) contain the \(71\) proposed kernel columns over
+\(\QQ(\sqrt2,\sqrt3,\sqrt5)\) and \(C\) the \(370\) integer complement
+columns. The global checker verifies \(QU=0\). For the prime
+\(p=67{,}108{,}439\), it maps \(\sqrt2,\sqrt3,\sqrt5\) to square
+roots of \(2,3,5\) in \(\mathbb F_p\) and inverts the column
+denominators modulo \(p\). The resulting matrix \([C\mid U]\) has
+full rank modulo \(p\), so its determinant is nonzero over the reals.
+For \(S=C^{\mathsf T}QC\), all \(370\) diagonal entries are positive.
+Define
+\[
+ m_i=\frac{S_{ii}-\sum_{j\ne i}|S_{ij}|}{S_{ii}} .
+\]
+Every \(m_i\) exceeds \(0.99999\). The exact comparison locates the
+smallest ratio at row 23 in the verifier's indexing and gives
+\(0.9999985<m_{23}<0.9999987\). Thus \(S\) is positive definite
+by strict diagonal dominance. Since \(QU=0\) and \(Q\) is symmetric,
+\[
+ [C\mid U]^{\mathsf T}Q[C\mid U]=
+ \begin{pmatrix}S&0\\0&0\end{pmatrix}.
+\]
+Congruence gives \(Q\succeq0\) and \(\ker Q=\operatorname{span} U\).
+For a unit vector \(v\), \eqref{j:certificate-id} now gives
+\(\tfrac56(W-f(v))=\tilde z(v)^{\mathsf T}Q\tilde z(v)\ge0\).
+For the quantitative margin, the checker orders the exact ratios
+by multiplying across their positive diagonal denominators and tests
+both rational endpoints the same way. The positivity proof above needs
+only \(S_{ii}>0\) and \(S_{ii}-\sum_{j\ne i}|S_{ij}|>0\) on each row.
+The separate exact comparison is recorded in the v1.3 file
+\nolinkurl{receipts/margin-exact.txt}.
+
+\paragraph{A second check of the identity.}
+Independently of the coefficient comparison, the construction checks
+\(D(v)=\tilde z^{\mathsf T}Q\tilde z-G(v)\|v\|^4\) by symmetry. The
+calculation uses a group of \(432\) projective unitary and
+antiunitary symmetries of the triple.
+For three generators, transport in the \(441\) coordinates is
+certified on a rational determining set of rank \(441\).
+For each generator the Gram form is unchanged modulo \(270\) primes
+in all four embeddings of \(\QQ(\sqrt2,\sqrt3)\). Their product exceeds
+the bound on the cleared integer differences, proving exact equality.
+The generators also permute the eighteen projectors and preserve the
+norm, so both terms of \(D\) are invariant. The space
+of invariant real forms of bidegree \((4,4)\) has dimension \(56\).
+An evaluation matrix at \(82\) rational points has rank \(56\)
+modulo a prime, and \(D\) vanishes exactly at each point. The
+evaluation map is injective on that space, which gives \(D=0\)
+everywhere.
+
+\paragraph{What equality determines.}
+The matrix has a 71-dimensional kernel. A unit vector attains the
+bound exactly when its lifted coordinates lie in that kernel.
+Theorem~\ref{thm:isolated-orbit} imposes the additional polynomial
+relations satisfied by a lift of a pure state and identifies
+all 72 minimizing rays.

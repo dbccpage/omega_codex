@@ -58,7 +58,7 @@
     {
       "content_sha256": "a0321b0412c8dd9f727facaf8aa21e78d4d23b0e249ae2c59397e678aabe4378",
       "kind": "local_disk",
-      "path": "code/rust/spine/own_language_stage10.rs",
+      "path": "code/rust/math/information_theory/own_language_stage10.rs",
       "role": "rust_implementation"
     },
     {
@@ -95,7 +95,7 @@
     "N24",
     "N28"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/SelfUpdateAdoptionGate.lean (operational specification and structural obstruction on R7; imports InternalMetatheory, Reasoning.ClaimTerms, and WitnessedDifference.SwarmClaimLedgerContract; dependencies within propext and Quot.sound): defines EvalSnapshot, HeldOutEvalRecord, ValidSnapshot, AdoptUpdate, evaluateSelfUpdateGate, and AdoptChain anchored to a fixed external digest heldOutHash, establishing adoptUpdateBool_iff, evaluateSelfUpdateGate_accepted_iff, adoptUpdate_refl, adoptUpdate_trans, adoptChain_monotone_closed, adoptChain_zero_false_claims, record_toEvalSnapshot_valid_of_contracts, and five single-fault refusal theorems (hash mismatch, adaptive leakage, closed-count drop, nonzero false claims, nonzero unverified elevations), paired with unanchored diagonal self-certification negatives (diagonal_unanchored_self_cert_obstruction, unanchored_partial_certifier_unsound_or_refuses, unanchored_self_cert_rejected_by_gate) and executable finite censuses across all 16 Fin 2 -> Fin 2 -> Bool tables (0/16 self-certifying rows) and 256 snapshot pairs (3 accepted, 253 refused), replayed with checked integer arithmetic and SHA-256 refusal receipts in code/rust/src/spine/own_language_stage10.rs. Scope note: OWE-63, OWE-24, and OWE-25 stay open.",
   "statement_sha256": "073997190b48c43964710fc9ed5a3962fe21ea5b647456bd87e6b8616dc02abb",

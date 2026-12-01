@@ -1,0 +1,26 @@
+{
+  "schema": "invariant_systems.mub6_d6_w_prime_galois_shadow.v1",
+  "created_at": "2026-06-12T14:27:15Z",
+  "results": {
+    "sigma_action": "zeta -> zeta^7 fixes omega, sqrt2; flips sqrt3, sqrt6, i; stabilizes every basis ray-wise (exact permutations recorded)",
+    "w_prime_critical_point": "exact stationary v' with democratic profile sigma{a,b,c} and f(v') = (88-3*sqrt6)/100, strictly above the product ceiling 4/5",
+    "full_stationarity_upgrade": "||(A-mu)v||^2 = 0 verified exactly for the round-2 witness (mu=(4-sqrt6)/40) and the shadow (mu'=(4+sqrt6)/40)"
+  },
+  "verification": {
+    "arithmetic": "exact Fractions in Q(zeta_24)(sqrt5)",
+    "identities": [
+      "sigma field action",
+      "sigma/conjugation commutation",
+      "18 ray-stabilization identities with unimodular phases",
+      "transported Gram: Hermitian + exact positivity + rank-1",
+      "18 transported overlaps in sigma{a,b,c}, counts 2/2/2",
+      "f(v') = W' closed form",
+      "W' - 4/5 > 0 (exact)",
+      "full stationarity residuals zero for v* and v'"
+    ]
+  },
+  "non_claims": [
+    "the_index_of_v_prime_saddle_vs_max_is_measured_numerically_in_core_3_not_here",
+    "no_claim_that_W_prime_is_the_second_largest_critical_value"
+  ]
+}

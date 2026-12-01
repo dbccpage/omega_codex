@@ -1,0 +1,43 @@
+{
+  "schema_version": "omega_codex.receipt_binding_updates/1",
+  "authority_effect": "None",
+  "source_revision": "2c60d8317627ed80aa37b4fe96e91cec41205ccb",
+  "updates": [
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v8/test_f2_fundamental_calculus.json",
+      "current_receipt_sha256": "1c731c1f8ec842e98de3a3334920fa6309432d420f00153e9200f1ba909210cd",
+      "execution_revision": "2c60d8317627ed80aa37b4fe96e91cec41205ccb",
+      "node_id": "DER-9702",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_fundamental_calculus.json",
+      "previous_receipt_sha256": "154711fc0a6175ebcf97902050e09905065a066ba852f7c4bb3c3b33518f133a",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v7/test_f2_fundamental_calculus.json",
+      "superseded_receipt_sha256": "6cae33bc60f2b016aaa28fa98d4a5a8d3ad1b82d3c96efab22b3f4e22ef1a0ef",
+      "reason": "Execute the F2 target against the workspace lockfile after WDP adopts the existing exact linear algebra provider."
+    },
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v8/test_f2_dyadic_schedules.json",
+      "current_receipt_sha256": "bf045ebe2083f58228b40f5960484dc049979da9aa1ce02e2fac796a094db074",
+      "execution_revision": "2c60d8317627ed80aa37b4fe96e91cec41205ccb",
+      "node_id": "DER-9703",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_dyadic_schedules.json",
+      "previous_receipt_sha256": "8e40ada276c5532aeb7391161b5aba9eebb65e2fd54d50a52057d20ca2e23e50",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v7/test_f2_dyadic_schedules.json",
+      "superseded_receipt_sha256": "681b57dbd42299e48b8f9a2eb93c5d9b96afeb873114d13173c43d3aba1712c2",
+      "reason": "Execute the F2 target against the workspace lockfile after WDP adopts the existing exact linear algebra provider."
+    },
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v8/test_f2_score_bounds.json",
+      "current_receipt_sha256": "f69392bece0987af49ecda0b9df24ef003ef8127bae5c148e5353971947b8dc3",
+      "execution_revision": "2c60d8317627ed80aa37b4fe96e91cec41205ccb",
+      "node_id": "DER-9705",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_score_bounds.json",
+      "previous_receipt_sha256": "cafd4ca4822666f196bf32c37173052abe8a89bbcb0cb3edb5e5e071615e2b67",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v7/test_f2_score_bounds.json",
+      "superseded_receipt_sha256": "3a0864dc2e53f15073c2bf7852589fff972e5be8e0d38370b10a7cd1eaa0a727",
+      "reason": "Execute the F2 target against the workspace lockfile after WDP adopts the existing exact linear algebra provider."
+    }
+  ]
+}

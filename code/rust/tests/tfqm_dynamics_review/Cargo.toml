@@ -7,7 +7,7 @@ publish = false
 [workspace]
 
 [lib]
-path = "../../spine/information/phase_kernels/qi_matrix_cayley.rs"
+path = "../../math/information_theory/information/phase_kernels/qi_matrix_cayley.rs"
 
 [dependencies]
 num-bigint = "0.4"

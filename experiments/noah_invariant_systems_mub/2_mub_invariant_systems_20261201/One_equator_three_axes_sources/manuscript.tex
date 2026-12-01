@@ -1,0 +1,526 @@
+\documentclass[12pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathpazo}
+\linespread{1.05}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[labelfont=bf,font=small,margin=1em]{caption}
+\usepackage[margin=1.15in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+\usepackage{xcolor}
+
+% ----- theorem environments --------------------------------------------------
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{evidence}[theorem]{Evidence}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+% ----- verification-level tags ------------------------------------------------
+% Convention (used after every formal statement in this paper):
+%   [proven; paper proof + exact checks]   -- ordinary mathematical proof,
+%                                             hypotheses and conclusions
+%                                             additionally machine-checked
+%   [machine-verified; exact arithmetic]   -- computer proof in exact rational
+%                                             field arithmetic (no floats)
+%   [kernel-checked; Lean 4]               -- formalized, axioms audited
+%   [certified; exact interval arithmetic] -- rigorous interval certificate
+%   [evidence; high-precision numerics]    -- numerical support, NOT a proof
+%   [proven; paper proof]                  -- ordinary proof, no machine re-check
+%   [conjecture]                           -- conjecture
+\newcommand{\vtag}[1]{{\unskip\nobreak\hfil\penalty50\hskip1em\null\nobreak\hfil
+  \mbox{\textup{\textsf{\footnotesize[#1]}}}\parfillskip=0pt
+  \finalhyphendemerits=0\par}}
+
+% ----- macros ----------------------------------------------------------------
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\FF}{\mathbb{F}}
+\newcommand{\Herm}{\mathrm{Herm}_0}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\GL}{GL}
+\newcommand{\ip}[2]{\langle #1,\,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\Wall}{W}
+\newcommand{\zt}{\zeta_{24}}
+\newcommand{\Qc}{\mathsf{Q}}
+\newcommand{\zv}{\tilde{z}}
+\newcommand{\Ghom}{G_{\mathrm{hom}}}
+
+\makeatletter
+\renewcommand{\maketitle}{\begin{center}
+  {\LARGE \@title\par}\vspace{.6em}{\large \@author\par}
+  \vspace{.4em}{\small \@date\par}\end{center}\vspace{.25em}}
+\makeatother
+\setlength{\emergencystretch}{2.4em}
+\geometry{margin=1.05in}
+\newcommand{\papersubtitle}{How close can one state come to uniform odds in three measurements in dimension six?}
+\hypersetup{pdftitle={One equator, three axes: \papersubtitle},pdfauthor={Noah Erlwein}}
+\title{One equator, three axes\\[0.3em]
+\large \papersubtitle}
+
+\author{Noah Erlwein\\[-1pt]\small Invariant Systems\quad\href{mailto:noah@invariantsystems.io}{noah@invariantsystems.io}\\
+\small\href{https://orcid.org/0009-0008-7142-5475}{ORCID 0009-0008-7142-5475}}
+\date{30 November 2026}
+
+\begin{document}
+\maketitle
+% Keep the complete dice comparison on the opening page.
+\vspace{-1.65\baselineskip}
+\enlargethispage{.8\baselineskip}
+
+\begin{abstract}
+Prepare two independent copies of a pure state. Choose uniformly from three
+mutually unbiased measurements and measure both copies in that setting.
+How rarely can the answers match? In complex dimension six the least
+match rate for a triple is its floor. In the continuous family the floors
+fill the interval from approximately \(17.07911\%\) to \(17.75586\%\).
+We identify both endpoint triples up to equivalence and all their
+minimizing rays, 12 and 24 respectively. At the family center the floor
+is \((861-38\sqrt3)/4554\), about \(17.46118\%\), with exactly 36 minimizing
+rays. The isolated triple has floor \((24-\sqrt6)/120\), about
+\(17.95876\%\), with 72 minimizing rays. The classifications of
+C\'ardenes Wuttig and Tindall and of Jaswal exhaust the complex triples.
+Over the quaternions the isolated triple extends to four bases.
+Among the 384 certified isolated rays and eight circles of rays unbiased
+to all four, the largest orthogonal set has two members. Any orthogonal triple of unbiased
+rays in the full space would contain at most one of the 384.
+Whether such a triple exists remains open.
+\end{abstract}
+
+\input{opening}
+\input{context}
+\input{family}
+
+\section{The isolated triple and its agreement score}\label{j:settings}
+
+Write \(\CC^6=\CC^2\otimes\CC^3\). On the qubit use the Pauli
+eigenbases \(Z_2,X_2,Y_2\). On the qutrit use the standard basis
+\(Z_3\) and the three bases
+\[
+  Q_t[r,c]=\omega^{tr^2+rc}/\sqrt3,\qquad
+  \omega=e^{2\pi i/3},\qquad r,c,t\in\ZZ/3 .
+\]
+The three settings are
+\[
+  \mathcal T=\{Z_2\otimes Z_3,\quad X_2\otimes Q_0,\quad
+                         Y_2\otimes Q_1\}.
+\]
+The unused qutrit basis \(Q_2\) is unbiased to all three qutrit
+readings. These conventions give the triple \(T_0\) of McNulty and
+Weigert \cite{McNultyWeigert2012all}. Up to order and phases of
+columns, \((X_2\otimes Q_0)^\dagger\) exchanges the first two bases
+and sends the third to \(Y_2\otimes Q_2\). This identifies \(\mathcal
+T\) with the isolated triple of \cite[Eq.~(30)]{CardenesTindall2026}.
+
+For a unit vector \(v\), let \(p^{(i)}_j=|\langle w^{(i)}_j,v\rangle|^2\)
+be the probability of outcome \(j\) in setting \(i\). Define the score
+\begin{equation}\label{j:score}
+ f(v)=1-\frac65\sum_{i=1}^3\sum_{j=1}^6(p^{(i)}_j-1/6)^2 .
+\end{equation}
+Perfect fairness gives \(f=1\). The factor \(6/5\) comes from the
+squared Hilbert--Schmidt norm \(5/6\) of \(vv^*-I_6/6\). In this
+normalization \(f\) is the fraction of that squared norm left after
+orthogonal projection away from the three spaces of diagonal
+traceless observables. Within a basis its six centered projectors
+have Gram matrix \(I-J/6\), the identity on zero-sum coefficients.
+Across two unbiased bases their inner products vanish. The three
+squared projections therefore add to the sum in \eqref{j:score}, and
+\(0\le f\le1\).
+
+\begin{theorem}[sharp bound for the isolated triple]\label{j:wall}
+For pure states in \(\CC^6\),
+\[
+ \max_{\|v\|=1} f(v)=W=\frac{88+3\sqrt6}{100}\simeq0.95348.
+\]
+An entangled state attains the maximum and gives the same six
+probabilities, up to order, in all three settings.
+\end{theorem}
+
+Section~\ref{j:witness} gives the state. Section~\ref{j:certificate}
+proves the upper bound. The operational form of the theorem follows
+from the definition of \(f\).
+
+\begin{corollary}[two-copy agreement]\label{j:agreement}
+Prepare two independent copies of the same pure state. Choose a
+setting uniformly from \(\mathcal T\) and measure both copies in that
+setting. Their probability of agreement \(\bar C\) satisfies
+\[
+  \frac{24-\sqrt6}{120}\ \le\ \bar C\ \le\ \frac49 .
+\]
+Both endpoints are attained.
+\end{corollary}
+\begin{proof}
+In setting \(i\) the agreement probability is \(C_i=\sum_j(p^{(i)}_j)^2\).
+Thus \(\bar C=(C_1+C_2+C_3)/3\) and
+\(f=(8-18\bar C)/5\). Our certificate bounds \(f\) above by \(W\),
+and the state in \eqref{j:vector} attains the resulting lower endpoint.
+For the upper endpoint, Theorem~1, Eq.~(4) of Wu, Yu and M{\o}lmer
+\cite{WuYuMolmer2009} gives \(3\bar C\le 1+(3-1)/6=4/3\).
+A basis vector has \(C_i=1\) in its own setting and \(1/6\) in the
+other two, attaining \(4/9\).
+\end{proof}
+The lower endpoint gives a sharp upper bound, or certainty relation,
+for the mean linear entropy \(1-\bar C\) \cite{Sanchez1993,Puchala2015}.
+For \(L\) equally likely settings, Pucha{\l}a et al.\ assign each
+setting--outcome pair probability \(p_j^{(i)}/L\), so their purity is
+\(\mathcal P=\bar C/L\) \cite[Eqs.~(18)--(19)]{Puchala2015}.
+Their spectral bound uses a positive semidefinite matrix on the
+\(6^2-1=35\) traceless coordinates. The six centered projectors in
+each basis sum to zero, so the three bases span at most \(3(6-1)=15\)
+directions. The matrix therefore has least eigenvalue zero, giving
+\(\bar C\ge 1/6\) \cite[Theorem~1, Eqs.~(20)--(22)]{Puchala2015}.
+Canturk and Gedik proposed a Shannon-entropy test for extending
+a triple in dimension six \cite{CanturkGedik2021}.
+
+The choice of triple matters. For the second product triple \(T_1\),
+keep the first two settings and pair the two \(Y_2\) outcomes with
+\(Q_1,Q_2\), respectively \cite[Eq.~(40)]{McNultyWeigert2012all}. A
+state in the June preprint attains \(f=(1163+38\sqrt3)/1265\)
+\cite[Secs.~9.3--9.4]{ErlweinJune2026}.
+Theorem~\ref{thm:center} proves this score is optimal for \(T_1\)
+and identifies all 36 attaining rays. Its agreement floor \(0.17461\)
+is below the isolated minimum \(0.17959\).
+Purity matters too. For \(e\) a
+column of \(Q_2\), the rank-two state \(I_2/2\otimes ee^*\) gives probability
+\((1/2)(1/3)=1/6\) for every outcome of the isolated triple.
+
+\section{Why two restrictions give the same score}\label{j:geometry}
+
+For a pure product state, write \(A_i=\sum q_j^2\) and \(B_i=\sum r_l^2\)
+for the qubit and qutrit collision probabilities in setting \(i\).
+Then \(C_i=A_iB_i\). If \(n_i\) are the \(X,Y,Z\) axes and \(u\) is
+the needle, the unit Bloch vector of the qubit,
+\(A_i=(1+(n_i\cdot u)^2)/2\). The three axes give \(\sum_i(n_i\cdot u)^2=1\), so \(\sum_i A_i=2\). Since
+\(B_i\ge1/3\), we have
+\(\bar C\ge2/9\), or \(f\le4/5\). Equality is attained by any
+pure qubit paired with a vector from \(Q_2\).
+
+\begin{proposition}[uniform qutrit readings]\label{prop:qutrit-agreement}
+Let \(v\) be a pure state in \(\CC^2\otimes\CC^3\). If its qutrit
+marginal gives each outcome probability \(1/3\) in each of
+\(Z_3,Q_0,Q_1\), then its mean two-copy agreement over \(\mathcal T\)
+is \(\bar C=2/9\), for every Schmidt weight.
+\end{proposition}
+\begin{proof}
+The qubit needle now describes the state conditioned on the qutrit
+outcome. The four qutrit
+bases give four perpendicular two-dimensional spaces of traceless
+diagonal observables. They fill the eight-dimensional space. The
+reduced qutrit state is therefore diagonal in \(Q_2\), with rank at
+most two. For two vectors \(e_0,e_1\) of \(Q_2\) and orthonormal
+qubit states \(\chi_0,\chi_1\), Schmidt decomposition gives
+\[
+  v=\sqrt{\lambda}\,\chi_0\otimes e_0+
+    \sqrt{1-\lambda}\,\chi_1\otimes e_1 .
+\]
+For a fixed qutrit reading \(b_j\), the ratio
+\(\langle b_j,e_1\rangle/\langle b_j,e_0\rangle\) has modulus one.
+The three ratios sum to zero by orthogonality of \(e_0,e_1\), so
+their phases are one third of a turn apart. The three conditional
+qubit directions form a triangle at height \(h=2\lambda-1\) around
+the pole \(k\) of \(\chi_0\). All three settings share this pole.
+
+Figure~\ref{j:compass} shows these directions at the equator.
+
+Perfect fairness of the joint outcomes would also make the qubit
+marginal uniform along \(X,Y,Z\), forcing \(h=0\).
+McNulty and Weigert used the reduced states and the three equally
+spaced phases to prove the obstruction
+\cite[Eqs.~(8)--(28)]{McNultyWeigert2012impossibility}.
+Sun gave the four-space decomposition and the conditional-qubit
+form drawn in Figure~\ref{j:compass} \cite[Lemma~8.1]{Sun2026}.
+
+The same geometry yields an exact identity at every latitude. Let
+\(u_{ij}\) be the conditional Bloch direction and \(n_i\) the
+measurement axis. Each of the three triangles has the same second
+moment
+\[
+ M=\sum_j u_{ij}u_{ij}^{\mathsf T}
+ =3h^2kk^{\mathsf T}+\tfrac32(1-h^2)(I-kk^{\mathsf T}).
+\]
+Consequently \(\sum_{ij}(n_i\cdot u_{ij})^2=\Tr M=3\).
+The two joint probabilities at qutrit outcome \(j\) are
+\((1\pm n_i\cdot u_{ij})/6\). Their squared deviations from
+\(1/6\) sum to \((n_i\cdot u_{ij})^2/18\).
+Equation~\eqref{j:score} now gives \(f=4/5\), hence
+\(\bar C=2/9\).
+\end{proof}
+A pure state with mean agreement below \(2/9\) must therefore be entangled and must have unequal
+qutrit probabilities in at least one setting.
+
+\section{The state that attains the bound}\label{j:witness}
+
+Here is one such state in the computational basis, ordered by qubit
+index first. Write \(\xi=e^{i\pi/6}\) and \(\eta=e^{i\pi/3}\). The
+matrix with columns \(w_0,w_1,w_2\) is
+\[
+ \begin{pmatrix}
+ 1-\eta-i & \eta-i     & \xi+\eta\\
+ 1-\eta-i & 1-\xi-\eta+i & -1-\xi+i\\
+ \xi+\eta   & 1-\xi-\eta+i & \xi+\eta\\
+ -\eta    & -1+\eta    & 1\\
+ -\eta    & 1       & -1+\eta\\
+ 1     & 1       & 1
+ \end{pmatrix}.
+\]
+They are mutually orthogonal. Their squared norms are
+\(N_0=N_2=3(3+\sqrt3)\) and \(N_1=3(3-\sqrt3)\).
+Put \(\hat w_j=w_j/\sqrt{N_j}\) and set
+\[
+ \begin{aligned}
+ n_a&=(13+2\sqrt{30}-3\sqrt5-2\sqrt6)/40,\\
+ n_b&=(13-2\sqrt{30}+3\sqrt5-2\sqrt6)/40,\\
+ n_c&=(7+2\sqrt6)/20 .
+ \end{aligned}
+\]
+These positive weights sum to one. The attaining state is
+\begin{equation}\label{j:vector}
+ v_*=\sqrt{n_b}\,e^{-i\pi/3}\hat w_0+
+     \sqrt{n_c}\,e^{i\pi/3}\hat w_1+\sqrt{n_a}\,\hat w_2 .
+\end{equation}
+In every setting its six outcomes have probabilities
+\(\{a,a,b,b,c,c\}\), where
+\[
+ a,b=\frac{21+\sqrt6\ \pm(6\sqrt2-3\sqrt3)}{120},
+ \qquad c=\frac{9-\sqrt6}{60}.
+\]
+These are approximately \(22.28\%\), \(16.80\%\), and \(10.92\%\),
+against \(16.67\%\) for each fair outcome.
+Appendix~\ref{app:witness} checks the probability of each labeled outcome. Substitution into \eqref{j:score} gives
+\[
+ f(v_*)=1-\tfrac{36}{5}\big[(a-\tfrac16)^2+
+                        (b-\tfrac16)^2+(c-\tfrac16)^2\big]=W.
+\]
+The qubit probabilities of this state are approximately \(55.48\%\)
+and \(44.52\%\) in every setting, up to order. The qutrit gives two
+outcomes probability \((21+\sqrt6)/60\) and the third
+\((9-\sqrt6)/30\). The Schmidt weights of the exhibited state are
+\((7+2\sqrt6)/20\) and \((13-2\sqrt6)/20\).
+
+\section{Why no pure state can do better}\label{j:certificate}
+
+For any \(v\in\CC^6\) write \(\delta_j(v)=|\langle w_j,v\rangle|^2-
+\|v\|^2/6\), with \(w_j\) now running over the eighteen columns of
+\(\mathcal T\). It suffices to prove
+\[
+ G(v)=\sum_{j=1}^{18} \delta_j(v)^2-\frac{4-\sqrt6}{40}\|v\|^4
+ \ \ge\ 0 .
+\]
+Indeed, on unit vectors \(G=\tfrac56(W-f)\).
+Let \(\sigma(v)\in\CC^{21}\) be the symmetric degree-two coordinates of
+\(v\otimes v\), and let \(\tilde z(v)\in\RR^{441}\) give the real
+coordinates of the Hermitian matrix \(\sigma(v)\sigma(v)^*\).
+The exact certificate supplies a real symmetric matrix \(Q\) over
+\(\QQ(\sqrt2,\sqrt3)\) such that
+\begin{equation}\label{j:certificate-id}
+ \tilde z(v)^{\mathsf T}Q\tilde z(v)=G(v)\|v\|^4,\qquad Q\succeq0 .
+\end{equation}
+
+The independent Python program \nolinkurl{verify_global_certificate.py}
+reads the stored \(Q\) and its positivity witness. It verifies both
+assertions in \eqref{j:certificate-id} using only the standard library.
+One run on an AMD Ryzen~7~7730U laptop took 297 seconds
+(Python 3.12.14). The archived kit gives the replay commands~\cite{ErlweinZenodoV13}.
+For the identity, expand both sides in the \(126\) degree-four
+monomials in \(v\) and their conjugates. The two coefficient matrices
+agree exactly. For positivity, \(Q\) kills \(71\) specified columns.
+In a complementary basis its remaining \(370\)-dimensional block
+has positive diagonal and is strictly diagonally dominant. The
+change of basis is invertible, so \(Q\) is positive semidefinite.
+Appendix~\ref{app:certificate} specifies the coordinates, archive files,
+replay command and exact checks.
+Thus \(G(v)\ge0\) for every nonzero \(v\). Together with
+\eqref{j:vector}, this proves Theorem~\ref{j:wall}.
+
+\input{isolated-orbit}
+\AllComplexAgreementCorollary
+
+\section{Four quaternionic bases and an unextendible pair}\label{j:quartet}
+
+Use right quaternionic columns with
+\(\langle x,y\rangle=\sum_r\overline{x_r}y_r\). Choose \(i,j\) with
+\(i^2=j^2=-1\), \(ij=-ji\), and use \(\RR+\RR i\) as the complex plane.
+A two-level quaternionic system has five perpendicular measurement axes
+\cite[Theorem~5.3]{ChterentalDjokovic}. A needle along either of the
+two extra axes is perpendicular to all three Pauli axes. We pair one
+extra axis with the unused qutrit basis. Order-six quaternionic
+Hadamard matrices give pairs of unbiased bases, and doubling
+constructions for individual matrices are known
+\cite{FarkasKaniewskiNayak2023,BarreraDietrichLionis2024}. Here the
+four bases must be unbiased for all six pairs simultaneously.
+
+\begin{proposition}[the quartet]\label{prop:h6}
+There are four mutually unbiased bases of \(\mathbb H^6\) whose
+first three are the isolated complex triple.
+\end{proposition}
+\begin{proof}
+Take \(B_0\) to be the coordinate basis. Index the coordinates by
+\((r,k)\), with \(r=0,1,2\) and \(k=0,1\). For \(t=0,1,2\) the six
+columns of \(B_{t+1}\) have entries \(x_r g_k\), where
+\[
+  x_r=\omega^{tr^2+rc}/\sqrt3,\qquad
+  g=(1,\epsilon a_t)/\sqrt2,\qquad
+  (a_0,a_1,a_2)=(1,i,j),\quad c\in\ZZ/3,\quad\epsilon=\pm1 .
+\]
+Take a second column \(y_rg'_k\), with sign \(\epsilon'\) and axis
+\(a_{t'}\), and put \(z=\sum_r\bar x_r y_r\in\CC\).
+Their inner product is \(\sum_k\bar g_k z g'_k\). Within one setting,
+distinct qutrit columns give \(z=0\). Equal columns give \(z=1\) and
+the inner product is \((1+\epsilon\epsilon')/2\).
+Across settings the qutrit bases are mutually unbiased, so
+\(|z|^2=1/3\). At least one of \(g,g'\) has complex entries and
+commutes entrywise with \(z\). Since
+\(\operatorname{Re}(\bar a_t a_{t'})=0\),
+\(|\langle g,g'\rangle|^2=|1+\epsilon\epsilon'\bar a_t a_{t'}|^2/4=1/2\).
+The quaternion norm is multiplicative, so the squared overlap is
+\(1/6\). Every entry also has squared norm \(1/6\), giving the comparison
+with \(B_0\). Reordering to \((k,r)\) identifies the first three
+bases with \(\mathcal T\).
+\end{proof}
+For any four mutually unbiased bases of \(\CC^d\), take coordinates
+in the first basis and use the other three as the \(x\)-columns above,
+always multiplying in the order \(x_rg_k\). The qutrit factor \(1/3\)
+becomes \(1/d\), giving four bases in \(\mathbb H^{2d}\) with squared
+overlap \(1/(2d)\).
+
+\begingroup
+\renewcommand{\vtag}[1]{}
+\begin{proposition}[two further unbiased vectors]\label{prop:pair}
+There are two orthogonal unit vectors of \(\mathbb H^6\), each
+unbiased to all four bases of Proposition~\ref{prop:h6}.
+\vtag{machine-verified; exact arithmetic}
+\end{proposition}
+\begin{proof}
+Write a candidate as \(v=(1,y)/\sqrt6\) with \(y\in\mathbb H^5\), which
+fixes the right scalar. Unbiasedness to \(B_0\) says that the five
+coordinates of \(y\) have norm one. Unbiasedness to each \(B_{t+1}\)
+is five equations, the sixth following from Parseval. Together these
+are twenty real quadratic equations \(F(y)=0\) in twenty real unknowns,
+with coefficients in \(\QQ(\sqrt3)\). The program
+\nolinkurl{proofs/verify_mub6_unbiased_pair.py} takes a rational point
+\(y_0\) and a rational matrix \(A\) close to the Jacobian of \(F\) at
+\(y_0\). It verifies with rational bounds that the map
+\(y\mapsto y-A^{-1}F(y)\) sends the box of radius \(10^{-9}\) about
+\(y_0\) into itself and contracts it. Its fixed point is a zero of
+\(F\), which gives a unit vector \(v\) unbiased to all four bases.
+
+Let \(v'\) be \(v\) with the sign of its three \(k=1\) coordinates
+reversed. This leaves the norms of the coordinates unchanged and
+exchanges the columns \(\epsilon=\pm1\) of every \(B_{t+1}\), so \(v'\)
+is unbiased as well. Finally
+\(\langle v,v'\rangle=\sum_r\bigl(|v_{r0}|^2-|v_{r1}|^2\bigr)=0\),
+because all six coordinates of \(v\) have squared norm \(1/6\).
+\end{proof}
+\endgroup
+
+Appendix~\ref{app:pair} gives the contraction bounds and explains how the
+second checker verifies the same center using a different matrix.
+
+\begin{proposition}[nonextension of the exhibited pair]\label{prop:no-third}
+Let \(v\) be the vector certified in Proposition~\ref{prop:pair} and
+let \(Dv\) be its partner, where \((Dv)_{rk}=(-1)^k v_{rk}\).
+No unit vector in \(\mathbb H^6\) unbiased to \(B_0,B_1,B_2,B_3\) is
+orthogonal to both \(v\) and \(Dv\). In particular, no fifth basis
+unbiased to these four can contain both rays.
+\end{proposition}
+\begin{proof}
+Orthogonality to the pair, together with equal coordinate norms, fixes
+the form of the relative phases in each coordinate parity. Adding the
+unbiasedness equations for the two signs leaves at most two choices for
+the phase axes. Subtracting those equations gives a real linear system
+for a unit quaternion. In both cases the system has full column rank.
+Appendix~\ref{app:no-third} gives the reduction and exact rank bounds.
+\end{proof}
+
+\input{quaternion-extension}
+\input{interpretation}
+
+\section*{Methods and availability of the checks}
+AI-assisted numerical searches proposed states, neighborhoods and
+matrices. Floating-point computations sometimes generate rational
+trial matrices. The program tests the resulting inequalities in
+exact or outward-bounded arithmetic. This use of approximations and
+certified residuals follows the distinction surveyed by Rump
+\cite[Secs.~10, 13]{RumpVerification2010}.
+The proofs use exact field arithmetic, modular rank certificates or
+outward-rounded intervals as specified in the corresponding sections.
+The public version~1.3 deposit contains the original complex Gram matrix,
+its positivity witness and the June archive \cite{ErlweinZenodoV13}.
+The public version~1.4 deposit supplies the two constructions of the
+quaternionic pair and the two implementations of its nonextension check
+\cite{ErlweinV14}. Both deposits have version-specific identifiers.
+The accompanying verification archive contains the certificates for the
+family extrema, the center floor and its 36 equality rays, the isolated
+equality orbit and the larger quaternionic exclusions.
+Table~\ref{tab:evidence} gives the job names, inputs and acceptance
+conditions. To check the center alone, run \texttt{python -B verify.py center}
+in the extracted archive. For the full replay, place the original v1.3
+verification ZIP, still compressed, beside \texttt{verify.py}. With
+Python 3.11 or later and NumPy, run
+\begin{quote}\small\ttfamily\raggedright
+python -B verify.py full -{}-receipt full.json
+\end{quote}
+The generated receipt records the jobs that passed.
+Archived inputs are identified by digest. Where a run regenerates a
+rational proposal, its own certified inequalities and case coverage
+determine acceptance. The digest identifies which proposal that run used.
+The earlier Lean checks cover the claims specified in the v1.3 kit.
+The author licenses the manuscript text under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} and the new
+verification programs under the
+\href{https://www.apache.org/licenses/LICENSE-2.0}{Apache License 2.0}.
+Earlier and third-party materials retain their respective notices.
+
+\input{checker-guide}
+
+\section*{Acknowledgments}
+\paragraph{Funding.} This research received no funding.
+\paragraph{Competing interests.} The author runs Invariant Systems, a
+for-profit company, and is an inventor on patent applications concerning
+quantum computing and hardware verification.
+
+\paragraph{AI disclosure.}
+The earlier version used primarily Anthropic Claude (Opus~5.5 and Fable~5.2)
+and OpenAI ChatGPT~5.5, as well as Codex and locally hosted open-weight
+models, for exploration, code, proof drafting and editorial review.
+The local environment included the Qwen, gpt-oss and DeepSeek families.
+The records do not identify individual local model runs. For the present
+revision, Codex assisted with conjectures, proof reductions, writing and
+checking certificate programs, and manuscript drafting. The author reviewed the earlier version's
+derivations, code, outputs, citations and prose, and chose the two-copy
+and compass presentation used here. For the expanded results, the
+supplement identifies the separate implementations, the verified
+inequalities and the scope of each replay. The author directs the
+work and takes responsibility for the manuscript.
+
+\appendix
+\input{appendix-witness}
+\input{appendix-certificate}
+\input{appendix-pair}
+\input{appendix-no-third}
+
+\begingroup
+\fontsize{10.5pt}{12.2pt}\selectfont
+\let\journalbibliography\thebibliography
+\renewcommand{\thebibliography}[1]{\journalbibliography{#1}\setlength{\itemsep}{0pt}}
+\raggedright
+\bibliographystyle{unsrt}
+\bibliography{refs}
+\endgroup
+\end{document}

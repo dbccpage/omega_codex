@@ -1,0 +1,87 @@
+\section{A compass with six possible answers}\label{sec:intuition}
+
+Imagine a six-outcome box with a little compass inside. It has three
+buttons. Press one and a number from one to six lights up.
+Can you arrange for every button to give all six numbers equal odds?
+The buttons stand for three quantum measurements. They have a special
+relationship. If you prepare a state that gives a particular number
+for certain on one button, each of the other buttons gives six equal odds.
+Physicists call such measurements \emph{mutually unbiased}.
+
+Here is a way to test the odds without picking a favourite number.
+Prepare two independent copies of the same state. Pick one button at
+random and press that same button on both boxes. Do the numbers match?
+Two fair six-sided dice match one time in six on average. If some
+numbers are more likely, the two boxes will land on those numbers
+together more often. We are looking for the smallest match rate
+possible when both copies are in the same pure state. A pure state has no extra
+randomness from mixing different quantum states. We call
+that minimum the \emph{floor} for the three buttons.
+
+Over 10,000 pairs, expect about 1,667 matches with fair dice and 1,708
+with the boxes when you choose the three mutually unbiased measurements
+and the pure state that make matches as rare as possible.
+
+Suppose setting \(B\) gives answer \(j\) with probability \(p_{Bj}\).
+The chance both copies give that answer is \(p_{Bj}^2\). Adding over the
+six answers and averaging over the three buttons gives the match rate.
+If \(T\) denotes the three settings, their floor is
+\[
+ m(T)=\min_{\|\psi\|=1}\frac13\sum_{B\in T}\sum_{j=1}^{6} p_{Bj}(\psi)^2 .
+\]
+Now change the buttons and choose the best preparation again. In one
+continuous family the floor takes every value from about \(17.08\%\)
+to \(17.76\%\). At the center of the family, even the best preparation
+gives about \(17.46\%\) matches. Exactly 36 preparations tie there.
+At the low and high ends, 12 and 24 tie. One separate choice of buttons
+has a higher floor, about \(17.96\%\), with 72 best preparations.
+In these counts, states differing only by an overall phase count once. The cited classifications place every complex triple in the family or in the
+isolated class (Corollary~\ref{family:all}).
+So \(17.85\%\), for example, can be the match rate of a preparation,
+but it cannot be the floor of any triple.
+
+\paragraph{A compass inside the six-outcome box.}
+For one important choice of buttons you can read each number as a
+pair of labels, one of three colours and a plus or a minus. Think of
+the colour as choosing which small compass needle you get to read.
+The part with two answers is a qubit. Its pure states are directions
+on a sphere, called the Bloch sphere. Read the needle along the
+vertical axis. Straight up gives plus every time, straight down gives
+minus every time, and anywhere on the equator gives a fair coin flip.
+Turn the reading axis sideways and the equator turns with it.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=.76\linewidth]{figures/compass.pdf}
+\caption{Look straight down the pole of the qubit sphere (left), then
+tilt the same sphere (right). The dots show three possible needle
+directions for three equally likely colours when the qubit also reads
+fairly in all three settings. Changing the setting can turn the
+triangle within this same equatorial plane. Only its pole gives a
+fair reading at every vertex. Three perpendicular axes cannot all be
+that pole. Section~\ref{j:geometry} derives the picture.}
+\label{j:compass}
+\end{figure}
+
+The three buttons read along three perpendicular axes: left--right,
+front--back and up--down. No single needle can be perpendicular to
+all three. Entanglement gives the box more freedom. Once you see
+the colour, the needle can point a different way. That helps, but a
+fair needle alone can hide an unfair colour. In the best preparation
+for these particular buttons, one colour occurs only about $21.84\%$
+of the time in the first setting. Given that colour, plus and minus
+are exactly fifty--fifty. Each of those two joint answers therefore
+occurs only about $10.92\%$ of the time, well below one in six
+(Appendix~\ref{app:witness}). The sphere pictures the two-answer
+part of this six-outcome measurement.
+
+
+Four questions organize the proofs. How low can the floor go? How high
+can it rise as the settings change? Which preparations attain these
+floors? Finally, what happens if the numbers used for quantum
+amplitudes are enlarged from complex numbers to quaternions? In that
+last experiment the compass settings extend to four. Two preparations
+can be told apart with certainty by a suitable measurement, yet both
+give even odds in all four settings. Could three preparations be told
+apart with certainty while all three still give even odds? Table~\ref{tab:evidence}
+links each result to its proof and checker.

@@ -33,7 +33,7 @@
       "target": "bin:check_one_way_of_seeing"
     },
     {
-      "bound_sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
@@ -43,7 +43,7 @@
     {
       "content_sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/counting_account.rs",
+      "path": "code/rust/math/information_theory/information/counting_account.rs",
       "role": "rust_implementation"
     },
     {
@@ -88,7 +88,7 @@
     "N20",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingFailure (Slice S3, 2 theorems, zero placeholders, zero Classical.choice): shows that under the two-sector counting cost, presentation [1,0] is independent of probe [1,-1] across all rational scalings p/q with q > 0 (independent_of_probe), whereas [1,-1] fails reverse independence at t = -1 (independence_not_symmetric).",
   "statement_sha256": "bb2929337a57fd83238dafbfc28dadaa2476d8ad380aec16a37d3a8cc9b4839d",

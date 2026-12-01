@@ -61,7 +61,7 @@
     {
       "content_sha256": "3cfb639669e977f2cbdc652d3d07622c658e7ab82d3b00fc19e263b562b09372",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/code_universe_stage2.rs",
+      "path": "code/rust/math/information_theory/information/code_universe_stage2.rs",
       "role": "rust_implementation"
     },
     {
@@ -104,7 +104,7 @@
     "N27",
     "N28"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/SuccessionTranslationTotals.lean (structural obstruction and operational specification homomorphism; imports SimulationCycleCollapse, FeedbackRecordCost, and AdmissionCount; dependencies within propext and Quot.sound): Part A (OWE-34) establishes endpoint state readout agreement for fixed encoding enc across all source histories (sim_endpoints_agree), constructs a 5-state MonotoneHost branchHost where two commuting translations sharing enc diverge on tr, step count, intermediate core values, and off-image core values (owe34_fixed_enc_branchHost_nonunique, alongside owe34_regHost_fixed_enc_stutter and owe34_unfixed_enc_occHost_diverges, showing selection data is needed in the unrestricted class and retiring translation_event_list_selection_terms as NEEDED DER-14202), and establishes that run-injectivity on the encoded image is one sufficient condition for unique tr determination (sim_tr_unique_of_runInjective, occStep_sim_tr_unique). Part B (OWE-35) defines totals : RSt -> Totals across all RSt states with zero well-formedness precondition, establishing totals_empty16, totals_potential, totals_mass, totals_swap, step16_to_totals_step across all five Step16 constructors including identify, reach16_to_totals_run, owe35_totals_homomorphism, and rst_lower_and_mass_via_totals (discharging OWE-35 as DISCHARGED_BY DER-14202), while totals_step_oneTerm_identify_gap and totals_step_pair_fibre_gap show that aggregate Step does not lift back to Step16 on reachable well-formed states.",
   "statement_sha256": "b56b761d93306c60d83a374bfe2e20184bc1fe927f66cc0962e0f320c0a8a646",

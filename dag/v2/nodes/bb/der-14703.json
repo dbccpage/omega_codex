@@ -61,7 +61,7 @@
     {
       "content_sha256": "487458feff1961081d8fed3dc97d5ca5ea321487052b4e30f163a3d8f12d1cc7",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/relativity_stage7.rs",
+      "path": "code/rust/math/information_theory/information/relativity_stage7.rs",
       "role": "rust_implementation"
     },
     {
@@ -97,7 +97,7 @@
     "N26",
     "OQ-05"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean (formal abelian-group and modular-character separations on the dyadic dual tower; imports FiniteToContinuum.DyadicDualThreads; dependencies within propext and Quot.sound): equips compatible character threads Thread with levelwise abelian group laws (Thread.ext, addThread_assoc, addThread_comm, zeroThread_add, add_zeroThread, add_negThread, negThread_add), establishes intThread : Int -> Thread as an injective group homomorphism (intThread_zero, intThread_add, intThread_neg, intThread_injective) whose image subgroup IsIntegerThread excludes thirdThread while matching every finite prefix 0..N (not_isIntegerThread_thirdThread, thirdThread_prefix_indistinguishable), and compares TwoAdicContinuous vs DiscreteContinuous modular additive characters ModChar M, showing every dyadic character ModChar (2^k) is TwoAdicContinuous (dyadicModChar_twoAdicContinuous), every TwoAdicContinuous character in ModChar 3 vanishes (twoAdicContinuous_mod3_trivial), and mod3Generator : ModChar 3 is a nontrivial discrete character failing TwoAdicContinuous (mod3Generator_one, not_twoAdicContinuous_mod3Generator, owe47_two_terms_prices_summary), retiring both dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms on OWE-47 as NEEDED DER-14703. Integer-only Rust replay checks dyadic prefixes up to n = 16 (2^16 = 65,536) and enumerates Hom_2adic(Z, Z/M) vs Hom_discrete(Z, Z/M) across M = 1..=16 (48 2-adic vs 136 discrete, 88 discrete-only).",
   "statement_sha256": "f8b675dbfb2b4e7be4efad87c68c451c5676dd9c45178893529b2b6b286cbdc7",

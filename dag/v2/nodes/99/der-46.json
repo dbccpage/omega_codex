@@ -59,7 +59,7 @@
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
       "kind": "local_disk",
-      "path": "code/rust/spine/distinction.rs",
+      "path": "code/rust/math/information_theory/distinction.rs",
       "role": "rust_implementation"
     },
     {
@@ -106,7 +106,7 @@
     "N14",
     "N16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/PrimitiveContextFloor.lean, establishes the primitive context floor showing that without an admitted context family a static readout cannot separate states within an observation fiber, whereas admitting a separating context step refines the observation kernel and preserves guarded non-collapse.",
   "statement_sha256": "f7f7dad831353e0e844e69fa5c956b989acf290c975a41b211fc600a9628710a",

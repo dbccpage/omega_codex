@@ -56,7 +56,7 @@
       "target": "test:test_wdp_earlier_layers_suites"
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -66,7 +66,7 @@
     {
       "content_sha256": "b1b3383e89d3d3c76e26b0b1eb0736ba39ed903c6c0f07e0194eb12cf9e8350f",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/retention_choices.rs",
+      "path": "code/rust/math/information_theory/succession/retention_choices.rs",
       "role": "rust_implementation"
     },
     {
@@ -116,7 +116,7 @@
     "N16",
     "OQ-03"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/RetentionChoices.lean, establishes Cartesian independence of retention packet fields (every_packet_reassembles, independently_combined_projections), all-word forward compatibility as the greatest forward-compatible relation (word_compatible_is_forward_compatible, greatest_forward_relation, word_compatible_reflexive, word_compatible_symmetric, comparison_transitive_implies_word_compatible_transitive), the exact transitivity criterion for equivalence quotient formation (word_compatible_equivalence_iff_transitive), necessary and sufficient constant-on-classes condition for raw readout descent (raw_readout_descends_iff), fixed-point-free output symmetry refutation of invariant readouts (fixed_point_free_output_symmetry_refutes_readout), forward approximation stabilization (word_compatible_below_every_approximation, approximation_respects_reports, stabilized_approximation_iff_word_compatible), and the 3-report nontransitive tolerance countermodel under identity updates (run_identity, identity_updates_word_compatible_iff, declared_tolerance_reflexive_symmetric, static_tolerance_nontransitive_countermodel).",
   "statement_sha256": "a8cd8afbb3449cb9c006b74caa5e8d93fbe054e92cc486997b6936a062469f3d",

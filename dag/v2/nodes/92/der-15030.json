@@ -139,7 +139,7 @@
     {
       "content_sha256": "5e845181084d74060242971a4240274aa92c375c1edb5527aa010f062e23044e",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/lorentz_sprinkling_obstruction.rs",
+      "path": "code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs",
       "role": "rust_implementation"
     },
     {
@@ -175,7 +175,7 @@
     "N25",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LorentzSprinklingObstruction.lean (Wave 1 Test 2, claim_version v1; imports WitnessedDifference.CausalOrder and WitnessedDifference.MyrheimMeyer; explicit (t, x) coordinate convention boost a b (t, x) = (a*t - b*x, a*x - b*t) with u = t - x scaling by k = a + b and v = t + x scaling by k^(-1) = a - b; dependencies within propext and Quot.sound): establishes finite_boost_closed_subset_origin showing that for any normalized boost (a^2 - b^2 = 1) with positive nontrivial Doppler factor k = a + b > 0, k != 1, every finite list S : List Event closed under forward boost application (forall e in S, boostEvent a b e in S) satisfies forall e in S, e = (0, 0), via S.length + 1 distinct iterates along whichever null coordinate u = t - x or v = t + x is nonzero. Replayed exactly in Rust with zero floats and verified by killed Lean statement mutation M01.",
   "statement_sha256": "b40601bfb3c258f457edbc377d0ef0f0e86034db589e6051002cab10351114d4",

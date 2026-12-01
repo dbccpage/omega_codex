@@ -45,7 +45,7 @@ under `.lake/` before invoking the checker. See
 - Dependencies: Lean core only; no Mathlib or other Lake packages.
 - The main build and executable checks use Rust and Lean. The former Python checks were ported to Rust on 2026-11-12 (`code/rust/src/` for the kernels, `code/rust/src/checks/` for the repository checks). The historical scripts under `audit/` are kept as records.
 - [Paper operations](apps/codex_papers/README.md) use Python 3.12 for authoring, rebuild, review, and local publication preparation. This tooling has its own entry point and dependencies.
-- [Cubical Agda](agda/README.md) has a standalone checker for the XOR presentation under OWE-350, with its own pinned tool and library.
+- [Cubical Agda](fm/agda/README.md) has a standalone checker for the XOR presentation under OWE-350, with its own pinned tool and library.
 - Rust: one Cargo workspace in `code/rust` (the kernel crate `omega_codex_kernels` and the check crates `code/rust/src/checks/checks_g01` ... `checks_g10` plus `common`). Each former `scripts/X.py` is the bin `X` of one check crate, each former `tests/X.py` the test target `X`. Exact arithmetic (`num-bigint`, `num-rational`); dependencies are fetched by Cargo, so `--offline` needs a filled Cargo cache.
 - Local environment: no project dependency on PFP's environment.
 - CI: per-PR gates run through local-gate (`operations/cicd/gates.toml`); hosted Actions are not used.

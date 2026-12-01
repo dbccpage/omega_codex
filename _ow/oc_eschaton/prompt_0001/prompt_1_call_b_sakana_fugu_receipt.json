@@ -1,7 +1,0 @@
-{
-  "provider": "sakana",
-  "requested_model": "fugu-ultra-v2.0",
-  "reasoning_effort": "xhigh",
-  "status": "RATE_LIMITED",
-  "error": "Error code: 429 - {'error': {'message': 'Subscription weekly limit is exhausted. Switch to pay as you go at https://console.sakana.ai/billing?tab=payAsYouGo. Try again after 2026-11-30T00:00:00+00:00', 'type': 'usage_limit_reached', 'param': None, 'code': None, 'resets_at': 1795996800}}"
-}

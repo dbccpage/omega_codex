@@ -64,7 +64,7 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -74,7 +74,7 @@
     {
       "content_sha256": "13d710a216aac6a1dbb9af254d2438242e284a8df056a5bb67e74871c2f542b1",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/rejection_reuse.rs",
+      "path": "code/rust/math/information_theory/succession/rejection_reuse.rs",
       "role": "rust_implementation"
     },
     {
@@ -129,7 +129,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Rejection rules learned under one computational task can be reused only when representation transport preserves acceptance boundaries. Filter reuse is sound if and only if transport image is covered by target acceptance filter.",
   "statement_sha256": "814cdf2013fb700edc85cdc83d23851605aa8755dab8deb1c16fd4620aff2621",

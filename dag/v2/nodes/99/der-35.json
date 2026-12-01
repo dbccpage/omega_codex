@@ -58,7 +58,7 @@
       "target": "test:test_wdp_earlier_layers_suites"
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -68,7 +68,7 @@
     {
       "content_sha256": "ec6b0abf7dd7c75f3223487c558ddccd52881d0e2a487b0443017677e7774fe8",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/relational_retention.rs",
+      "path": "code/rust/math/information_theory/succession/relational_retention.rs",
       "role": "rust_implementation"
     },
     {
@@ -122,7 +122,7 @@
     "N18",
     "N19"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/RelationalRetention.lean, establishes report-respecting strong bisimulation closure under identity, converse, and relational composition (identity_bisimulation, converse_bisimulation, composite_bisimulation, bisimilar_refl, bisimilar_symm, bisimilar_trans, greatest_bisimulation), quotient transition representative independence and unique comparison factorization from any equivalence bisimulation (quotient_successor_representative_independence, quotient_step_from_representative, comparison_unique), descending approximation refinement and stabilization to Bisimilar (refinement_fixed_point_is_bisimulation, refinement_fixed_point_below_bisimilar, refinement_preserves_equivalence, approximation_equivalence, bisimilar_below_approximation, stabilized_approximation_iff_bisimilar), and generated reachability acyclicity vs. swapping-symmetry orientation obstruction (reachability_strict_iff_acyclic, cycle_refutes_any_strict_extension, swapping_symmetry_forbids_asymmetric_pair).",
   "statement_sha256": "29bb2c420e600e78e441b32e371fb32183d341ff434754d53ea8b7eb095decc0",

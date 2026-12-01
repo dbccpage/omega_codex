@@ -53,7 +53,7 @@
     {
       "content_sha256": "1bb4979e4bc61aba8bc4e42c1f063dbbfab18b3a07681ba6167250c141b0a1df",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/causal_order.rs",
+      "path": "code/rust/math/information_theory/information/causal_order.rs",
       "role": "rust_implementation"
     },
     {
@@ -89,7 +89,7 @@
     "N24",
     "N25"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/CausalOrder.lean, establishes bounded walk transitivity and rank-increasing acyclicity vs three-step cyclic self-loops on finite step graphs, and on the supplied (1+1) rational Lorentzian terms OWE-10600 checks lightcone interval factorization, strict partial order laws and orthochronous rational boost invariance of timelikeLt, spacelike non-transitivity ((0,0) to (1,2) to (2,0)), and coordinate-time order reversal on spacelike pairs under the (5/4, 3/4) boost.",
   "statement_sha256": "e609bcc23c1b3d8787df3208242e2c48c8e90bd5a59eaf6c27e9952b590e2acf",

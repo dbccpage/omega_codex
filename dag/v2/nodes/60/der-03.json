@@ -33,7 +33,7 @@
     {
       "content_sha256": "989153b6d0b7ec722cc305f0906b480f4b0f3f0d73d3eba086960dced0d4f5fb",
       "kind": "local_disk",
-      "path": "code/rust/spine/floor.rs",
+      "path": "code/rust/math/information_theory/floor.rs",
       "role": "rust_implementation"
     },
     {
@@ -103,7 +103,7 @@
     "OQ-01",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "No subsingleton image admits an irreflexive witness; indexed pair admission requires distinct indices i != j; any list-expansion step [t] ++ next with [t].length = 1 requires next != [] to reach length >= 2 (OQ-01 / RT-03); under swap-equivariance on Bool, any non-empty irreflexive relation equals S2Bool, no single off-diagonal pair is swap-fixed, and on Fin 3 deterministic equivariant choice collapses to the fixed point 0 whereas invariant multi-element offers retain the 2-orbit {1, 2} (N16).",
   "statement_sha256": "51d2d578b55e68223f69e09d793bd5b11667209eec5c5363185062a9db062dbc",

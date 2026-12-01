@@ -68,7 +68,7 @@
     {
       "content_sha256": "c210c717413d20f061d437131d3ee8f7d935469a6ff849031fc0789a91be7138",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch19_unpaid_interfaces.rs",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/sources/2c4a3c98ef/ch19_unpaid_interfaces.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -110,7 +110,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Global table marginalization, no-signaling compatibility, and algebraic CHSH separation between deterministic local models and PR-box tables. Constructively formalized in Lean 4.33.0 module WitnessedDifference.EmpiricalModel across 23 checked declaration(s).",
   "statement_sha256": "21a03cf989800b32de07ad4120efb24ac5fca0d1a93af2825f1d5361dcd3a9d2",

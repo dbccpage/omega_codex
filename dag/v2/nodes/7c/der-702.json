@@ -46,7 +46,7 @@
     {
       "content_sha256": "a6acccf0990d0c5fcfba1e44a31f581f85f1c08e8810d33a5df667ba14442c79",
       "kind": "local_disk",
-      "path": "code/rust/spine/own_language.rs",
+      "path": "code/rust/math/information_theory/own_language.rs",
       "role": "rust_implementation"
     },
     {
@@ -85,7 +85,7 @@
     "N02",
     "N12"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/ReachCertificate.lean (new statements for spine rung 7, Own language; model Step, Reach, inRules of DER-182 over marks Nat; layer operational specification; nothing copied from a legacy repository): a certificate for 's reaches t under the rule list RL' is a list of moves (rule index, offset). stripPrefix l w = some v exactly when w = l ++ v (stripPrefix_eq_some_iff); applyMove looks up the rule, matches its left side at the offset and replaces it, and is sound and complete for one Step (applyMove_sound, applyMove_complete); run makes a list of moves, splits over concatenation (run_append) and its result is a Reach (run_sound); the Boolean checker check RL s t c (check_true_iff) is sound, an accepted certificate gives Reach (check_sound), and complete, every Reach has an accepted certificate (check_complete). Fixtures: under 1 2 -> 2 1 the certificate (0,0), (0,1) takes 1 2 2 to 2 2 1 (swap_certificate_accepted, swap_reach); refused: a rule index past the end (move_past_rules_refused), an offset where the left side does not occur (move_wrong_offset_refused), a certificate ending at another word (wrong_target_refused). The same checker runs outside Lean in code/rust/src/spine/own_language.rs; its bounded census (119 rule systems with one or two rules, sides of length at most 2 over marks {0, 1}; 15 start words of length at most 3; search depth 3) finds an accepted certificate for every word reached (10893 pairs) and no accepted one-move certificate outside the reached set, at those bounds only; the 49 one-rule systems are exhaustive at those bounds, the 70 two-rule systems are a sample (every fifth single rule paired with every seventh), not all two-rule systems. The checker is sound and complete for the supplied rule system and certificate language; it is not the Omega engine. Not here: a checker for any other judgement, a checker of the checker, the Omega engine's build.",
   "statement_sha256": "f5337f0e6a3806c7eb9713f668ea229d512e989fc11f15888ec171a59af58cd3",

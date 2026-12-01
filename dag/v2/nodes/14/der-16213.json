@@ -27,7 +27,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -37,7 +37,7 @@
     {
       "content_sha256": "5e640a143788f8de70dcfbf07792c1cffa9adb2bd84a3efbef3aac596d1ff3dc",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/disjoint_matrix.rs",
+      "path": "code/rust/math/information_theory/succession/disjoint_matrix.rs",
       "role": "rust_implementation"
     },
     {
@@ -80,7 +80,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "A finite integer matrix preserves disjointness exactly when its rows have at most one nonzero entry. Such a map is lossless exactly when each column is nonzero. Common weighted singleton calibration suffices for a common scale on all inputs. Eight fixed pairs obstruct the ordinary ordered-pair mixing bijection. The Rust census checks each of the 107 matrices with row count and column count from 0 through 2 and entries in {-1, 0, 1}: preservation holds on the 47 sparse matrices and fails on the other 60 by two standard basis vectors, and on each sparse matrix losslessness on entries in {-1, 0, 1} holds exactly when every column is nonzero (21 hold, 26 fail); each fixed count from 0 through 8 has square different from 8; the census does not claim every integer matrix or every natural number, and calibrated_scale stays in Lean.",
   "statement_sha256": "7ccdee11397818e68b6468fdc40b62eb5b67c5594dfb4bebf7c146d53e62b60a",

@@ -17,7 +17,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -27,7 +27,7 @@
     {
       "content_sha256": "10223a47dd9d94afdb241eaabb004ebddaa3b0b16aa8a1b7f58564e061fb9bef",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/binary_window_cost.rs",
+      "path": "code/rust/math/information_theory/succession/binary_window_cost.rs",
       "role": "rust_implementation"
     },
     {
@@ -71,7 +71,7 @@
     "N10",
     "N12"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Exactly the positive widths of at least two binary fields admit a surjective three-way reading. The two-field construction uses the carried pair quotient. Any integer alternating triangle coefficient invariant under reflection vanishes. The Rust census lists every reading at widths 0 and 1, checks the pair-quotient padding for widths 2 through 16, and checks that identity on integers from -256 through 256. OWE-06 stays priced: pair-formation and the oriented face sign remain owed terms.",
   "statement_sha256": "42d2e60d35523d4aeb947242b603ff1a9b0507a93d2b969730c3f4c3faf56364",

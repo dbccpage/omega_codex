@@ -1,0 +1,55 @@
+{
+  "collection": "Certificates for two-copy agreement and quaternionic nonextension in dimension six",
+  "author": "Noah Erlwein",
+  "included_components": {
+    "kits/boundary.zip": {
+      "sha256": "f8167939e79e96da96de623852c1d130c2968e2db0ca80b265741f36217790c1",
+      "bytes": 1171376
+    },
+    "kits/family-minimum.zip": {
+      "sha256": "85d24b5de08aa4c99a109659e1104de1cebec942f87d9affc5815a2cc1fe26d8",
+      "bytes": 184784045
+    },
+    "kits/family-maximum.zip": {
+      "sha256": "3545b012444dc6c207538abeb871ed0441ef51db0f26e46e259e193939bea878",
+      "bytes": 260355
+    },
+    "kits/isolated-equality.zip": {
+      "sha256": "5376c8dbcbe4a5b63d32628d8a97bd47b37b4b604eda179173fe81cb329e71f4",
+      "bytes": 11678
+    },
+    "kits/quaternionic-regular.zip": {
+      "sha256": "d8b78485bfc3a8efa5c6e973f2bdb71fdae9e51912fefdc2e382aa6a3949144f",
+      "bytes": 57999
+    },
+    "kits/quaternionic-pairs.zip": {
+      "sha256": "09073eb32fcbcdacbdfbf60386683729026805992253a377de265d76a8401ac1",
+      "bytes": 103573
+    },
+    "kits/fixed-pair-v1.4.zip": {
+      "sha256": "db84ead4d53be6867e2b725dc0299603284c4c599d522ce5f932d4839d50d7c5",
+      "bytes": 30941
+    },
+    "proofs/T1-center-proof.zip": {
+      "sha256": "80ed1c7b0aea532d55e0ab50f52de0ff821c9da9d69ce1fe89cbbcd9c3f8f72f",
+      "bytes": 27869443
+    }
+  },
+  "published_fixed_pair": {
+    "doi": "10.5281/zenodo.24640236",
+    "filename": "MUB6_fixed_pair_supplement_rev1.zip",
+    "included_as": "kits/fixed-pair-v1.4.zip",
+    "sha256": "db84ead4d53be6867e2b725dc0299603284c4c599d522ce5f932d4839d50d7c5"
+  },
+  "published_complex_input": {
+    "filename": "mub6-wall-artifacts-v1.3.zip",
+    "sha256": "57fe9a425ce49ac5519b7f460a0dbfd533e40d50541ec15561bfc3e38d177e63",
+    "doi": "10.5281/zenodo.24637309"
+  },
+  "central_product_triple": {
+    "component": "proofs/T1-center-proof.zip",
+    "manifest_sha256": "e1c600048f225d8549cdb9b0319ea8cea94d51a306f1f659f55de3710fc349a9",
+    "result": "(861-38*sqrt(3))/4554",
+    "minimizing_rays": 36
+  }
+}

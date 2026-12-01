@@ -1,0 +1,100 @@
+\section{Why the certified pair cannot be extended}\label{app:no-third}
+
+Write \(v=x/\sqrt6\) for the vector of Appendix~\ref{app:pair}.
+The twenty variable real components of \(x\) lie in the box of radius
+\(10^{-9}\) about the center given there, and \(x_{00}=1\). Suppose
+\(z/\sqrt6\) is any unit vector unbiased to all four bases and
+orthogonal to \(v,Dv\). Only \(x\) is enclosed in the certified box.
+The argument ranges over every possible \(z\in\mathbb H^6\).
+
+\paragraph{Relative phases.}
+Unbiasedness to the coordinate basis gives
+\(\lvert x_{rk}\rvert=\lvert z_{rk}\rvert=1\). Adding and subtracting the
+two orthogonality equations gives \(\sum_r\bar x_{rk}z_{rk}=0\) for
+each \(k=0,1\). Put \(d_k=\bar x_{0k}z_{0k}\). The three units
+\(\bar x_{rk}z_{rk}\bar d_k\) sum to zero, and the first is 1. If the
+second is \(b\), the third is \(-1-b\). Thus \(|1+b|=1\), forcing
+\(\operatorname{Re} b=-1/2\). Define the polynomial phase factors
+\[
+  L_0(n)=1,\qquad L_1(n)=-\tfrac12+\tfrac{\sqrt3}{2}n,\qquad
+  L_2(n)=-\tfrac12-\tfrac{\sqrt3}{2}n .
+\]
+For unit imaginary \(n\), \(L_r(n)=\exp(2\pi r n/3)\).
+It follows that \(z_{rk}=x_{rk}L_r(n_k)d_k\) for two unit imaginary
+quaternions \(n_0,n_1\). A common right phase lets us set \(d_0=1\)
+and \(d_1=q\), with \(|q|=1\).
+
+\paragraph{Adding the signs.}
+Write \(P(h)=h_0+i h_1\) for projection onto the complex slice.
+For \(y=x,z\), add the squared overlaps with the \(+\) and \(-\)
+columns for fixed \(t,c\) in Appendix~\ref{app:pair}. The cross term
+cancels, and the extra left factor \(\bar a_t\) on the \(k=1\) term
+has norm one. With unnormalized columns and coordinates this gives
+\[
+ \sum_{k=0}^1\left|\sum_{r=0}^2\omega^{-(tr^2+cr)}y_{rk}\right|^2=6 .
+\]
+The diagonal terms sum to 6. For \(s\in\ZZ/3\), put
+\(u_s=P(\sum_k y_{s+1,k}\bar y_{sk})\). Pairing off-diagonal terms
+with their conjugates leaves
+\(\operatorname{Re}(\omega^{-c}\sum_s\omega^{-t(2s+1)}u_s)=0\).
+For each \(t\), the three choices of \(c\) force the complex sum to
+vanish. Inverting the three-point Fourier transform in \(t\) gives
+\(u_0=u_1=u_2=0\).
+
+For cyclic neighbors \(r=s+1\bmod 3\), the phase product
+\(L_r(n_k)\overline{L_s(n_k)}\) of a genuine candidate equals
+\(-1/2+(\sqrt3/2)n_k\). Insert the relative phases of \(z\) above.
+The constant term vanishes by the identity for \(x\), leaving
+\[
+ P\!\left(x_{r0}n_0\bar x_{s0}+x_{r1}n_1\bar x_{s1}\right)=0 .
+\]
+This is a real \(6\times6\) homogeneous system. Order the pairs as
+\((1,0),(2,1),(0,2)\), taking the real component then the
+\(i\)-component for each. The columns are the \(i,j,ij\) components
+of \(n_0\), followed by those of \(n_1\). Discard the first row.
+Let \(h_j=(-1)^{j-1}\det M_{\widehat j}\), where \(M_{\widehat j}\)
+removes column \(j\) from the retained five rows (\(1\le j\le6\)).
+By cofactor expansion \(h\) lies in their nullspace. The first interval
+below proves that these rows have rank five. Since \(|n_0|=1\),
+the only possible axis pairs are \(\pm h/\|(h_1,h_2,h_3)\|_2\).
+Dropping the first row and the second unit-norm condition preserves
+every genuine candidate.
+
+\paragraph{Subtracting the signs.}
+For each of the two choices form \(Y_{rk}=x_{rk}L_r(n_k)\) with the
+polynomials above, which are defined even for a relaxed axis of
+nonunit norm. Set
+\[
+ A_{tc}=\sum_r\omega^{-(tr^2+cr)}Y_{r0},\qquad
+ B_{tc}=\bar a_t\sum_r\omega^{-(tr^2+cr)}Y_{r1}.
+\]
+The two squared sign overlaps are proportional to
+\(\lvert A_{tc}\pm B_{tc}q\rvert^2\) with the same scale.
+Their equality requires
+\(\operatorname{Re}(\overline{A_{tc}}B_{tc}q)=0\). These nine real
+linear equations on the four components of \(q\) have coefficient rows
+given by the components of \(\overline{\overline{A_{tc}}B_{tc}}\).
+Index these rows by \(3t+c\) starting at zero. The following
+enclosures hold throughout the box of Appendix~\ref{app:pair}.
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Quantity & Certified interval\\
+\midrule
+\(h_1^2+h_2^2+h_3^2\) & \((7.60769,\,7.60770)\)\\
+Positive axis choice, determinant on rows \(4,5,7,8\) &
+  \((38.9175,\,38.9178)\)\\
+Negative axis choice, determinant on rows \(1,6,7,8\) &
+  \((-46.6371,\,-46.6368)\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Both \(4\times4\) determinants exclude zero. Thus both systems force
+\(q=0\), contrary to \(|q|=1\). This proves Proposition~\ref{prop:no-third}.
+
+The accompanying verification supplement supplies two implementations of
+this certificate. They use the same input box, reduction and minors.
+One represents quaternions by four real components and rounds interval
+endpoints outward on a \(10^{-24}\) grid. The other uses pairs of
+complex numbers and rational interval endpoints. The receipt gives the
+exact endpoints underlying the displayed bounds.

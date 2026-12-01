@@ -38,7 +38,7 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -48,7 +48,7 @@
     {
       "content_sha256": "632b8a9c40043a901006f7047f4ffcd70d9d1355476519f23b82fef95911ce40",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/certified_progress.rs",
+      "path": "code/rust/math/information_theory/succession/certified_progress.rs",
       "role": "rust_implementation"
     },
     {
@@ -96,7 +96,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc07 exact progress quotient fiber laws formalizes exact relations verified by Lean theorems fiber_laws_construct_exact, exact_quotient_exists_iff over declared finite carriers.",
   "statement_sha256": "b31edbfc2230a07dd63979beac18e282863ef6b02f3d94706ff7d44c5bb3d4e5",

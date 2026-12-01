@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "58ace728ac50b9523fb3cd280edcaea6a3acdc7f9ae66973f538342e716d760a",
+      "content_sha256": "21923f104e218cf4e518a02c44e94d46008c7576f5a3b72240cdeadac4a4ab21",
       "kind": "local_disk",
       "path": "dag/derivations/08_finite_to_continuum/cubical_agda_track.md",
       "role": "document_reference"
@@ -13,27 +13,27 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4b3afe3dd00ae0454415860ea6f3ffd074f6e986bffe24b9a614563ccf21ce28",
+      "content_sha256": "99ed2b0f3b208a46adcaa4cf44be3e9c1b8aeae266e6f5be3913cb2b8ea3239e",
       "kind": "local_disk",
-      "path": "agda/README.md",
+      "path": "fm/agda/README.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "72ab1977f5518e4a6281a97c07aee438247ae96adf27ddd0d0e68889d13cc87d",
       "kind": "local_disk",
-      "path": "agda/ObserverIdentity.agda",
+      "path": "fm/agda/ObserverIdentity.agda",
       "role": "document_reference"
     },
     {
       "content_sha256": "72ab1977f5518e4a6281a97c07aee438247ae96adf27ddd0d0e68889d13cc87d",
       "kind": "local_disk",
-      "path": "agda/ObserverIdentity.agda",
+      "path": "fm/agda/ObserverIdentity.agda",
       "role": "agda_formalization"
     },
     {
       "content_sha256": "ac923535023583feabbf68df89a007b5da7786994bb3f748af675534776c601f",
       "kind": "local_disk",
-      "path": "agda/XorPresentation.agda",
+      "path": "fm/agda/XorPresentation.agda",
       "role": "agda_formalization"
     }
   ],

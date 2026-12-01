@@ -1,0 +1,623 @@
+{
+  "input_revision": "b22e001fd996014edbd541f32450516130f83bb3",
+  "input_files_sha256": {
+    "backbone.json": "69578dbaac3340cda04b2686cf4d8d256b2240d8e107f1076e0f8f310f11e3a6",
+    "codex_bridge_derivations.json": "71b031ece773e98e76a096afe841661ddc38b2d3804bc3b7de32c01aa93c9810",
+    "spine_red_team.json": "6add28a6e9a83de6f5592a6b144a219ab0c9bd9649d1299f7cc48dece9ef9e7c"
+  },
+  "purpose": "Adjudicate the two reviews of the same 24 original bridges. Read decisions and remaining work by the original typed edge. This comparison is a draft for the DAG.",
+  "edge_comparisons": {
+    "F2|D4|bridge_owed": {
+      "original_edge": [
+        "F2",
+        "D4",
+        "bridge_owed"
+      ],
+      "review_comparison": "combine",
+      "codex_verdict": "conditional_repair",
+      "red_team_verdict": "underdetermined; a conditional example is constructible",
+      "graph_terms": [
+        "T-partner",
+        "T-regime",
+        "T-price"
+      ],
+      "joint_finding": "U0 supports an equivariant family of separating predicates indexed by an end. Either supplied end can serve. Holding the orbit fixed, a blank unary regime collapses it and a selective unary regime separates it.",
+      "dag_decision": "Use the two well-formed Basic regimes and the re-labeling argument. Keep the demand, performance and cost outside the orbit theorem.",
+      "remaining_work": "Give the interpretation and transport of contexts actually available to the two parties. Match derivability and the task/cost rule on both sheets.",
+      "red_team_candidate_node": "RT_CONTEXT",
+      "prior_kernel_checks": [
+        "regime_and_colon"
+      ]
+    },
+    "C2|C3|bridge_owed": {
+      "original_edge": [
+        "C2",
+        "C3",
+        "bridge_owed"
+      ],
+      "review_comparison": "agree",
+      "codex_verdict": "conditional_repair",
+      "red_team_verdict": "internal implication refuted; free history construction available",
+      "graph_terms": [
+        "T-C2",
+        "T-C3"
+      ],
+      "joint_finding": "NOT cycles after two steps. Lists of retained ticks with empty origin and prepend give a fresh successor and induction; erasing the history identifies different counts.",
+      "dag_decision": "Carry the history construction and finite-cycle countermodel together.",
+      "remaining_work": "Identify the repeatable event, retention rule and, for a duration claim, a clock.",
+      "red_team_candidate_node": "RT_HISTORY",
+      "prior_kernel_checks": []
+    },
+    "I2|Q1|bridge_owed": {
+      "original_edge": [
+        "I2",
+        "Q1",
+        "bridge_owed"
+      ],
+      "review_comparison": "agree",
+      "codex_verdict": "conditional_repair",
+      "red_team_verdict": "underdetermined on coding terms",
+      "graph_terms": [
+        "T-I2",
+        "T-Q1"
+      ],
+      "joint_finding": "The same codewords and frequencies support the usual square norm and the coupled quadratic readout. The coding bound selects neither slot rule.",
+      "dag_decision": "Carry the coupled control and keep inner splitting and calibration on the target.",
+      "remaining_work": "Connect observed origin counts to the chosen amplitude synthesis and verify the slot laws on that account.",
+      "red_team_candidate_node": "RT_SLOT",
+      "prior_kernel_checks": []
+    },
+    "Q2|Q4|bridge_owed": {
+      "original_edge": [
+        "Q2",
+        "Q4",
+        "bridge_owed"
+      ],
+      "review_comparison": "codex_advances",
+      "codex_verdict": "kernel_adapter",
+      "red_team_verdict": "coordinate algebra closed on paper; state and effect choices independent",
+      "graph_terms": [
+        "T-Q2",
+        "T-Q4"
+      ],
+      "joint_finding": "The dimension-two indexed and four-entry presentations are isomorphic, with addition, unit, product, adjoint and trace transported. The experiment still needs a state and a complete effect pair.",
+      "dag_decision": "Use the seven checked adapter declarations in codex_bridge_derivations.json; packing/unpacking need no re-derivation. Norm transport follows on paper by trace of the Gram matrix. The red-team request to check coordinates in Lean has already been met for those seven statements.",
+      "remaining_work": "For a tracked module, package the checked input. Add a named norm-correspondence lemma if a downstream caller needs it.",
+      "red_team_candidate_node": "RT_MATRIX2",
+      "prior_kernel_checks": [
+        "matrix_adapter"
+      ]
+    },
+    "Q3|Q4|bridge_owed": {
+      "original_edge": [
+        "Q3",
+        "Q4",
+        "bridge_owed"
+      ],
+      "review_comparison": "combine",
+      "codex_verdict": "conditional_repair",
+      "red_team_verdict": "partial extension on pure inputs; full target underdetermined",
+      "graph_terms": [
+        "T-Q3",
+        "T-Q4"
+      ],
+      "joint_finding": "Homogeneous extension of the characterized integer readout gives the rational norm. For supplied factors and effect compositional law it calculates the Q4 probability. Pure total mass alone leaves choice of effect and mixed-state interpretation open.",
+      "dag_decision": "Codex computes the conditional formula; the red team correctly limits uniqueness to the extension of the norm.",
+      "remaining_work": "Prove the cross-scalar transport and state which operational terms would single out the state/effect pairing.",
+      "red_team_candidate_node": "RT_PURE",
+      "prior_kernel_checks": []
+    },
+    "Q7|Q8|bridge_owed": {
+      "original_edge": [
+        "Q7",
+        "Q8",
+        "bridge_owed"
+      ],
+      "review_comparison": "agree",
+      "codex_verdict": "conditional_repair",
+      "red_team_verdict": "forward restriction survives; a stronger independent three-dimensional case is pinned",
+      "graph_terms": [
+        "T-Q7",
+        "T-Q8"
+      ],
+      "joint_finding": "All effect valuations restrict to frame values on their ray projectors. Uniformly ray-continuous nonnegative Gaussian-rational frames in dimension three have a separate pinned reconstruction.",
+      "dag_decision": "Use the pinned d=3 result on its exact domain. The distinct d=2 real and complex controls in the reviews both defeat a dimension-free reversal.",
+      "remaining_work": "For bare rational frames specify the dimension and prove the required extension or regularity; for other domains state their own hypotheses.",
+      "red_team_candidate_node": "RT_FRAME3",
+      "prior_kernel_checks": []
+    },
+    "Q10|Q12|bridge_owed": {
+      "original_edge": [
+        "Q10",
+        "Q12",
+        "bridge_owed"
+      ],
+      "review_comparison": "agree",
+      "codex_verdict": "paper_bridge",
+      "red_team_verdict": "marginal implication proved on paper; fixed integer adapter required",
+      "graph_terms": [
+        "T-Q10",
+        "T-Q12"
+      ],
+      "joint_finding": "Complete local effects and a positive normalized bipartite state give independent marginals. One common denominator converts a finite rational table to the integer NoSignalling carrier.",
+      "dag_decision": "Keep integer marginal identities, positive constant mass and nonnegative entries as distinct claims. The PR control targets the converse.",
+      "remaining_work": "Formalize the joint trace measurement and table adapter. Use a real table when exact integer scaling is impossible.",
+      "red_team_candidate_node": "RT_MARG",
+      "prior_kernel_checks": []
+    },
+    "Q4|Q16|bridge_owed": {
+      "original_edge": [
+        "Q4",
+        "Q16",
+        "bridge_owed"
+      ],
+      "review_comparison": "codex_advances",
+      "codex_verdict": "conditional_repair",
+      "red_team_verdict": "single-factor closure refuted; density-level closure repaired",
+      "graph_terms": [
+        "T-Q4",
+        "T-Q16"
+      ],
+      "joint_finding": "The mixture with weights 1/4 and 3/4 leaves the normalized single-square factor image. All rational qubit densities admit a normalized three-row Gram presentation; this output precludes a smaller worst-case row bound.",
+      "dag_decision": "Use densities for channel closure, or rational rectangular factors modulo equality of normalized Grams when a factor witness matters. This row bound counts rows of an unweighted matrix with two columns, independently of the environment used in a dilation.",
+      "remaining_work": "Assemble the pinned/local four-square result, determinant identity, positive and zero pivot cases, and Q4 constructor in a single cross-host theorem.",
+      "red_team_candidate_node": "RT_FACTOR_IMAGE",
+      "prior_kernel_checks": [
+        "three_is_not_a_rational_norm",
+        "weight_splitting",
+        "triangle_factor"
+      ]
+    },
+    "Q5|Q16|bridge_owed": {
+      "original_edge": [
+        "Q5",
+        "Q16",
+        "bridge_owed"
+      ],
+      "review_comparison": "red_advances",
+      "codex_verdict": "paper_bridge",
+      "red_team_verdict": "pinned for complex rectangular Kraus channels at every finite ancilla; rational weighted transport and instruments derived on paper",
+      "graph_terms": [
+        "T-Q5",
+        "T-Q16"
+      ],
+      "joint_finding": "A complete finite family of rectangular complex Kraus operators already preserves trace and is positive at every finite ancilla. The two reviews supply compatible paper constructions of the rational weighted instrument.",
+      "dag_decision": "Reuse the exact-byte complex result. To pass rational weights into its unweighted syntax, embed coefficients and multiply each operator by its real square root in the complex host, or split the weight into rational squares first. Preserve outcome labels.",
+      "remaining_work": "Prove the scalar, PSD, action and summation transport for the native rational carrier, branch partition and zero-probability cases. The complex source does not supply a converse Choi theorem.",
+      "red_team_candidate_node": "RT_CHANNEL",
+      "prior_kernel_checks": []
+    },
+    "Q7|Q16|bridge_owed": {
+      "original_edge": [
+        "Q7",
+        "Q16",
+        "bridge_owed"
+      ],
+      "review_comparison": "combine",
+      "codex_verdict": "paper_bridge",
+      "red_team_verdict": "trace dual survives; choice of process independent",
+      "graph_terms": [
+        "T-Q7",
+        "T-Q16"
+      ],
+      "joint_finding": "A given complete family pulls Q7 valuations back along its unital Heisenberg action. Q7 determines the output density by trace pairing. A state or an effect does not select a process.",
+      "dag_decision": "Use the red-team equal-effect/different-post-state control and the Codex pullback on Q7’s full real-quadratic-form preorder.",
+      "remaining_work": "Prove the rectangular trace pairing, preservation of both bounds of that exact effect interval, and uniqueness on the common host.",
+      "red_team_candidate_node": "RT_DUAL",
+      "prior_kernel_checks": []
+    },
+    "Q16|Q18|bridge_owed": {
+      "original_edge": [
+        "Q16",
+        "Q18",
+        "bridge_owed"
+      ],
+      "review_comparison": "agree",
+      "codex_verdict": "paper_bridge",
+      "red_team_verdict": "general rational isometry repaired on paper; minimal dimension open",
+      "graph_terms": [
+        "T-Q16",
+        "T-Q18"
+      ],
+      "joint_finding": "Splitting w=a/b into ab copies of (1/b)² gives an exact rational flagged isometry. Environment trace recovers the channel, outcome grouping recovers the instrument.",
+      "dag_decision": "Keep the elementary construction and the optional four-squares bound. The one-flag obstruction must hold outcome labels fixed; identical Kraus terms can be merged if that label is forgotten.",
+      "remaining_work": "Check the general isometry and partial trace for all finite dimensions and zero weights. State the class of flags and allowed relabelings before an optimal dimension claim.",
+      "red_team_candidate_node": "RT_ISOMETRY",
+      "prior_kernel_checks": [
+        "weight_splitting"
+      ]
+    },
+    "Q16|Q21|bridge_owed": {
+      "original_edge": [
+        "Q16",
+        "Q21",
+        "bridge_owed"
+      ],
+      "review_comparison": "codex_advances",
+      "codex_verdict": "paper_bridge",
+      "red_team_verdict": "classical contraction repaired; ordinary entropy monotonicity refuted",
+      "graph_terms": [
+        "T-Q16",
+        "T-Q21"
+      ],
+      "joint_finding": "Classical KL contracts by log-sum. Quantum relative entropy contracts after embedding the rational data in finite complex matrices, using isometric invariance and joint convexity. The reset example refutes monotonic increase of entropy of a single state.",
+      "dag_decision": "Retain the published analytic theorem as a visible dependency of the quantum paper route. The existing Kraus result supplies the complex channel side.",
+      "remaining_work": "Formalize the embedding, spectral support convention and quantum relative-entropy theorem or a verified import on the chosen Lean host.",
+      "red_team_candidate_node": "RT_CLASSICAL_DPI",
+      "prior_kernel_checks": []
+    },
+    "Q20|Q21|bridge_owed": {
+      "original_edge": [
+        "Q20",
+        "Q21",
+        "bridge_owed"
+      ],
+      "review_comparison": "combine",
+      "codex_verdict": "conditional_repair",
+      "red_team_verdict": "formal logs insufficient; classical entropy has an explicit interpretation",
+      "graph_terms": [
+        "T-Q20",
+        "T-Q21"
+      ],
+      "joint_finding": "Evaluating rational weights with a chosen log gives classical entropy. Rational matrices can have irrational spectra. Separate eigenvalue lists of two matrices cannot recover their relative entropy.",
+      "dag_decision": "The red team isolates the relative-basis loss. Codex gives a formally nonzero coefficient list whose evaluated logs cancel. Keep both controls.",
+      "remaining_work": "Define evaluated logs with zero/support conventions and supply the joint operator data used by quantum relative entropy.",
+      "red_team_candidate_node": "RT_LOG",
+      "prior_kernel_checks": []
+    },
+    "P3|P5|bridge_owed": {
+      "original_edge": [
+        "P3",
+        "P5",
+        "bridge_owed"
+      ],
+      "review_comparison": "combine",
+      "codex_verdict": "conditional_repair",
+      "red_team_verdict": "two paper limits from pinned estimates: fixed-grid time evolution and each fixed coarse readout of a compatible joint tower; physical continuum open",
+      "graph_terms": [
+        "T-P3",
+        "T-P5"
+      ],
+      "joint_finding": "The red team proves a fixed-grid dyadic time limit and a compatible family of fixed-coarse readout limits. Codex identifies free Schrödinger evolution on a periodic circle for Fourier-projected initial data. These use different comparison maps.",
+      "dag_decision": "Keep three distinguishable limit claims and record their finite-Fourier overlap below. The inequality for a fixed coarse grid pays for restriction amplification.",
+      "remaining_work": "For a common limit identify the sampling/interpolation map and convergence topology on the actual data class. Interacting fields require another dynamics and new observable control.",
+      "red_team_candidate_node": "RT_TIME_LIMIT",
+      "prior_kernel_checks": []
+    },
+    "P4|P5|bridge_owed": {
+      "original_edge": [
+        "P4",
+        "P5",
+        "bridge_owed"
+      ],
+      "review_comparison": "agree",
+      "codex_verdict": "conditional_repair",
+      "red_team_verdict": "character classification survives; evolution undetermined",
+      "graph_terms": [
+        "T-P4",
+        "T-P5"
+      ],
+      "joint_finding": "Compatible character labels and a chosen topology allow a Fourier host. Even on that same host two different generators produce different interference readouts.",
+      "dag_decision": "Use the character classification for labels and P3 jointly for a specific free dispersion.",
+      "remaining_work": "Supply the generator, embeddings, state domain and unit of time.",
+      "red_team_candidate_node": "RT_THREAD",
+      "prior_kernel_checks": []
+    },
+    "D3|P6|bridge_owed": {
+      "original_edge": [
+        "D3",
+        "P6",
+        "bridge_owed"
+      ],
+      "review_comparison": "agree",
+      "codex_verdict": "conditional_repair",
+      "red_team_verdict": "causal interval undetermined by incidence",
+      "graph_terms": [
+        "T-incidence",
+        "T-P6"
+      ],
+      "joint_finding": "Equal incidence can support timelike legs with different proper times, or a spacelike leg. A decorated leg satisfying the declared quadratic relation has the advertised light-cone product.",
+      "dag_decision": "Use both clock-duration and causal-sign controls.",
+      "remaining_work": "Supply a metric, compatible charts, orientation and an actual clock or signal correspondence.",
+      "red_team_candidate_node": "RT_INTERVAL",
+      "prior_kernel_checks": []
+    },
+    "P5|P15|bridge_owed": {
+      "original_edge": [
+        "P5",
+        "P15",
+        "bridge_owed"
+      ],
+      "review_comparison": "combine",
+      "codex_verdict": "open_physical",
+      "red_team_verdict": "limiting evolution alone insufficient for a cross section",
+      "graph_terms": [
+        "T-P5",
+        "T-P15"
+      ],
+      "joint_finding": "A bounded detector, converging states and controlled nonzero flux give an error bound on a specified normalized rate. A limiting evolution alone leaves the detector and the predicted cross section open.",
+      "dag_decision": "Carry the conditional 2δ+ε detector bound together with the red-team detector-angle countermodel.",
+      "remaining_work": "Select the interacting scattering model, incoming preparation, normalization and detector independently of fitted rates; compare held-out settings.",
+      "red_team_candidate_node": "RT_SCATTER",
+      "prior_kernel_checks": []
+    },
+    "P5|P16|bridge_owed": {
+      "original_edge": [
+        "P5",
+        "P16",
+        "bridge_owed"
+      ],
+      "review_comparison": "agree",
+      "codex_verdict": "open_physical",
+      "red_team_verdict": "continuum formalism does not identify a physical observable",
+      "graph_terms": [
+        "T-P5",
+        "T-P16"
+      ],
+      "joint_finding": "The same continuum dynamics allows different time calibrations or detector dictionaries with different predictions for one recorded reading.",
+      "dag_decision": "Retain a discriminator involving an independently calibrated clock or detector and its uncertainty.",
+      "remaining_work": "Supply the shared calibration, tested population, scale range and actual observations.",
+      "red_team_candidate_node": "RT_CLOCK",
+      "prior_kernel_checks": []
+    },
+    "P10|P16|bridge_owed": {
+      "original_edge": [
+        "P10",
+        "P16",
+        "bridge_owed"
+      ],
+      "review_comparison": "agree",
+      "codex_verdict": "open_physical",
+      "red_team_verdict": "regulated finite statistic insufficient for physical gravity",
+      "graph_terms": [
+        "T-P10",
+        "T-P16"
+      ],
+      "joint_finding": "Bare regulator values 16 and 18 have the same coarse projection. Counterterm difference 2 equalizes the pair. A common additive offset is invisible to phase differences.",
+      "dag_decision": "Use the relative-coupling discriminator and require tail bounds for further refinements.",
+      "remaining_work": "Normalize the action, specify physical units, compare regulator paths and measure a held-out observable.",
+      "red_team_candidate_node": "RT_ACTION",
+      "prior_kernel_checks": []
+    },
+    "P11|P16|bridge_owed": {
+      "original_edge": [
+        "P11",
+        "P16",
+        "bridge_owed"
+      ],
+      "review_comparison": "agree",
+      "codex_verdict": "open_physical",
+      "red_team_verdict": "shared finite geometry and spin data insufficient for a physical law",
+      "graph_terms": [
+        "T-P11",
+        "T-P16"
+      ],
+      "joint_finding": "The finite lifted spin loop carries a phase-sensitive readout that its base record loses. A relative sign on one arm can be distinguished in the supplied interference model.",
+      "dag_decision": "Use the pinned base collision and a coherent reference arm. A shared overall sign has no effect on this readout.",
+      "remaining_work": "Specify compatible physical lifts, transport and an inter-scale interference comparison.",
+      "red_team_candidate_node": "RT_LIFT",
+      "prior_kernel_checks": []
+    },
+    "P12|P16|bridge_owed": {
+      "original_edge": [
+        "P12",
+        "P16",
+        "bridge_owed"
+      ],
+      "review_comparison": "independent_checks",
+      "codex_verdict": "open_physical",
+      "red_team_verdict": "universal entropy equals cut refuted on the given patch; physical assignment open",
+      "graph_terms": [
+        "T-P12",
+        "T-P16"
+      ],
+      "joint_finding": "Both methods recover S=3 bits and cut=4 at (start,length)=(0,10). The 380 intervals divide into 340 equalities and 40 deficits of one.",
+      "dag_decision": "Preserve the individual interval and the census. Codex previously ran pinned Lean; the red team independently enumerated ranks and cut assignments.",
+      "remaining_work": "Supply a subsystem dictionary, physical area units, a correction rule and a scaling or held-out-region comparison.",
+      "red_team_candidate_node": "RT_CUT",
+      "prior_kernel_checks": [
+        "patch_interval"
+      ]
+    },
+    "P14|P16|bridge_owed": {
+      "original_edge": [
+        "P14",
+        "P16",
+        "bridge_owed"
+      ],
+      "review_comparison": "combine",
+      "codex_verdict": "open_physical",
+      "red_team_verdict": "code cost determined; provenance of performed witnessing unidentified",
+      "graph_terms": [
+        "T-P14",
+        "T-P16"
+      ],
+      "joint_finding": "Public and sealed coordination records can support a target readout. Holding both fixed while switching from performance to replay leaves provenance underdetermined. The same public signal can support different participant-relative meanings.",
+      "dag_decision": "Keep separate tests for coordination, occurrence of an act, private uptake and negotiated overlap.",
+      "remaining_work": "Identify what each participant can observe or attest, how records are tied to this event, and how an actual instrument is calibrated.",
+      "red_team_candidate_node": "RT_ACT",
+      "prior_kernel_checks": [
+        "regime_and_colon"
+      ]
+    },
+    "P15|P16|bridge_owed": {
+      "original_edge": [
+        "P15",
+        "P16",
+        "bridge_owed"
+      ],
+      "review_comparison": "combine",
+      "codex_verdict": "open_physical",
+      "red_team_verdict": "finite benchmark identities underdetermine dynamics",
+      "graph_terms": [
+        "T-P15",
+        "T-P16"
+      ],
+      "joint_finding": "Finite scattering checks can agree while extrapolations disagree; the entire formal function still admits different detector assignments or an unobserved spectator.",
+      "dag_decision": "For an attack that keeps every pinned KN sample use the Codex polynomial bump. The red-team bump holds the forward and Thomson curves fixed but changes a pinned sample; its separate detector-calibration example preserves the full formal function.",
+      "remaining_work": "Supply the rate from independent dynamics, calibrate the domain and compare a measured discriminating observable.",
+      "red_team_candidate_node": "RT_RATES",
+      "prior_kernel_checks": []
+    },
+    "Q4|Q7|bridge_owed": {
+      "original_edge": [
+        "Q4",
+        "Q7",
+        "bridge_owed"
+      ],
+      "review_comparison": "codex_advances",
+      "codex_verdict": "paper_bridge",
+      "red_team_verdict": "forward bridge proved on paper on a proper image; onto claim refuted",
+      "graph_terms": [
+        "T-Q4",
+        "T-Q7"
+      ],
+      "joint_finding": "For normalized rational PSD qubits the square-factor image is exactly the states whose determinant is a Gaussian-rational norm. The trace rule extends each presented Q4 effect probability.",
+      "dag_decision": "The determinant condition is sufficient: for a positive diagonal pivot a and |d|²=detρ, the rows (a,z),(0,d) give Gram aρ. For zero pivot use the other basis state. Hermitian unnormalized effects have their own criterion; Q7 also contains skew directions.",
+      "remaining_work": "Complete the scalar-host transport and package the full necessity/sufficiency proof. The triangular identities have previous Lean checks; the whole cross-host equivalence is a paper statement.",
+      "red_team_candidate_node": "RT_GRAM_TRACE",
+      "prior_kernel_checks": [
+        "triangle_factor",
+        "three_is_not_a_rational_norm"
+      ]
+    }
+  },
+  "focus_findings": {
+    "foundation": {
+      "status": "The reciprocal utterance precedes F2 as a proposal about what counts between the parties.",
+      "source_nodes": [
+        "M0",
+        "R1",
+        "R2",
+        "F3",
+        "F2"
+      ],
+      "actual_route": [
+        [
+          "R2",
+          "F3",
+          "candidate_interpretation"
+        ],
+        [
+          "F3",
+          "F2",
+          "supplies_terms"
+        ]
+      ],
+      "finding": "F2 gives a carrier, free swap and a single covering orbit. Involutivity is derivable from freeness and coverage in this grammar. A relabeling can exchange occupants while fixing all recorded bits. For a second test hold both parties’ records fixed and vary a performed-act flag unconstrained by those records. Neither test discredits first-person testimony. Each identifies what a public decoding rule can recover.",
+      "residual": "For each voice identify what was witnessed, how these two local reports are aligned, and what binds them to this performance. Forming an inscription, experiencing presence, computing an orbit and proving receipt alignment are separate claims.",
+      "pinned_evidence": [
+        {
+          "path": "lean4/Research/UnnamedStructure/C2/Presentations.lean",
+          "declaration": "free_single_orbit_is_involutive",
+          "line": 16
+        },
+        {
+          "path": "lean4/WitnessedDifference/MarkBytePositions.lean",
+          "declaration": "handoff_cannot_name_first",
+          "line": 88
+        }
+      ]
+    },
+    "continuum": {
+      "edge": "P3|P5|bridge_owed",
+      "fixed_grid": "For fixed N,L,T, M_j=2^j M₀ and B₃≥||H_N³ψ||², taking square roots of the pinned estimate gives adjacent norm error ≤T³√B₃/(16M_j²). Summing ratio 1/4 gives the tail ≤T³√B₃/(12M_j²) in the completed mean norm.",
+      "fixed_coarse": "Let N_j=2^j N₀ and M_j=2^j M₀ with compatible input restrictions and uniform B₂,B₃. With R the even restriction, ||R||≤√2. The local error ||Ru_{j+1}−u_j||≤C4^(−j), where C=√2 T³√B₃/(16M₀²)+T L²√B₂/(√32 N₀²). At fixed level k, summing the propagated errors from level j≥k gives a tail bound C·2^((j−k)/2)·4^(−j)/(1−√2/4). The coarse limits are compatible by continuity of R. A bounded coarse readout therefore converges.",
+      "specified_generator": "On the supplied periodic L² circle, take a consecutive Nyquist window and Fourier-projected initial data. For a fixed mode m with κ=2πm/L, the discrete eigenvalue (1−cos(κh))/h² tends to κ²/2 and its Cayley phase tends to exp(−itκ²/2) at grid times. Finite-band density and unitarity give strong convergence for each fixed L² state. This describes one specified free generator on a complex host.",
+      "overlap": "On any fixed trigonometric polynomial, fine-grid restriction samples each character exactly on the coarser grid. As its finite-mode phases converge, the fixed coarse limit is the sampled free evolution of that polynomial. This paper comparison uses complex sampling and the same normalization and time on both sides.",
+      "countermodel": "For direct sampling on arbitrary L² representatives, the zero function and the indicator of the countable union of all dyadic sampling grids agree almost everywhere. Direct sampling gives respectively the all-zero tower and the all-one tower. Both are compatible rational grid data and have B₂=B₃=0; their coarse means are 0 and 1 forever. Thus even perfect regularity bounds on the sampled towers cannot make evaluation on arbitrary L² representatives well-defined. For normalized examples after complexification, keep 1 off the grids and put the first Fourier character on the grids. This representative equals 1 in L² but its coarse constant-mode probability is 0 instead of 1. Both sampled towers have unit norm and uniformly bounded discrete Laplacian powers.",
+      "decision": "Use explicit Fourier projection on arbitrary L² data, or an evaluation map defined on a regular representative class. Keep the completed coarse-limit result distinct from this identification and from a physical field theory.",
+      "evidence": "The tail and overlap arguments and the representative countermodel are paper calculations. The finite arithmetic control checks constant towers at selected levels.",
+      "pinned_source": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "pinned_lines": [
+        2549,
+        2629,
+        3034,
+        8511
+      ]
+    },
+    "channel": {
+      "edge": "Q5|Q16|bridge_owed",
+      "decision": "Build the native rational adapter and outcome restriction around the existing complex theorem. Keep the complex result accessible from its own terms in the DAG.",
+      "finite_ancilla": "The pinned definition quantifies over k : Nat and every PSD Y on Fin k × Fin n. amplify_apply writes the block map as a sum of congruences by I_k ⊗ K_i. The finite index k can be chosen arbitrarily.",
+      "residual": "Map custom rationals to the complex host, handle nonnegative weights, establish preservation of positivity and action, carry the outcome partition, and prove the Heisenberg/Q7 pairing. A Choi converse has separate terms.",
+      "recorded_verification": {
+        "receipt": "dag/derivations/tfqm/derivations/evidence/lean_receipts/campaign_fq-trace-norm-from-cptp-monotonicity_lean_replay.json",
+        "current_pinned_source": "lean4/Tfqm/TraceNormCptpMonotone.lean",
+        "source_sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364",
+        "module_build": [
+          "lake",
+          "build",
+          "TraceNormCptpMonotone"
+        ],
+        "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+        "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "theorems": [
+          {
+            "name": "TraceNormCptpMonotone.KrausChannel.trace_apply",
+            "line": 77,
+            "printed_axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "name": "TraceNormCptpMonotone.KrausChannel.completelyPositive",
+            "line": 119,
+            "printed_axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        ]
+      }
+    },
+    "geometry": {
+      "edge": "P12|P16|bridge_owed",
+      "decision": "Carry the finite entropy defect as a physical correspondence test. On the fixed start-0 length-10 interval S=3 and cut=4. All 380 cases satisfy S≤cut, with 40 one-bit deficits.",
+      "residual": "Define which physical subsystem and area the encoded interval represents, how units are fixed, and which observations distinguish proposed correction laws."
+    }
+  },
+  "graph_edit_audit": {
+    "original_nodes": 69,
+    "original_typed_edges": 104,
+    "reviewed_multiple_input_targets": 26,
+    "red_team_edits_applied_in_memory": {
+      "nodes": 94,
+      "typed_edges": 154,
+      "acyclic": true,
+      "edges_still_named_bridge_owed": 8,
+      "original_edges_retyped": 17,
+      "new_nodes_unreachable_from_F2": [
+        "RT_COMPLEX_CP",
+        "RT_FRAME3"
+      ],
+      "original_bridge_owed_edges_retyped": 16,
+      "other_edges_retyped": [
+        "Q1|Q3|conditional_construction"
+      ]
+    },
+    "route_jumps": [
+      {
+        "route": "Before any mathematical route",
+        "from": "R2",
+        "to": "F2"
+      }
+    ],
+    "decision": "Keep every original edge key as an obligation reference with a separately visible mathematical and implementation status. Replacing an edge kind may be appropriate; a change to requires_additional_terms or comparison is insufficient evidence to close the prior obligation. RT_FRAME3 and RT_COMPLEX_CP are independent sources. Preserve their external entry points. R2 to F2 is an explicitly signposted conceptual jump in the review and must not be serialized as a single dependency."
+  },
+  "verification": {
+    "coverage": {
+      "reviewed": 24,
+      "missing": [],
+      "extra": []
+    },
+    "red_team_unique_source_anchors": 238,
+    "red_team_prose_anchors": 2,
+    "codex_pinned_declaration_anchors": 85,
+    "performed": "Recomputed hashes, graph key sets, all joint incoming lists, edit projection and acyclicity. Checked pinned anchor locations; matched archived Kraus replay to current pinned source bytes. Verified dyadic geometric-sum arithmetic and the two constant sampling towers at sizes 4, 8, 16 and 32.",
+    "prior_runs": "The codex review contains executable Lean inputs and recorded kernel outputs from the previous turn. The red team reports source inspection, hand proofs and an independent HaPPY computation. This reconciliation did not rerun a Lean build or re-enumerate the patch."
+  }
+}

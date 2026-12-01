@@ -53,7 +53,7 @@
     {
       "content_sha256": "989153b6d0b7ec722cc305f0906b480f4b0f3f0d73d3eba086960dced0d4f5fb",
       "kind": "local_disk",
-      "path": "code/rust/spine/floor.rs",
+      "path": "code/rust/math/information_theory/floor.rs",
       "role": "rust_implementation"
     },
     {
@@ -87,7 +87,7 @@
     "N04",
     "N08"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/IdentificationObstruction.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/H3V7N5QF/Basic.lean; formal distinction only): the image of a relation under a replacement q has a loop iff q merges the two ends of an asserted pair (image_loop_iff, legal_image_iff); for a legal (irreflexive) relation, merging v into u creates a loop iff R u v or R v u, and stays legal iff neither holds (identification_obstructed_iff, identification_legal_iff, with DecidableEq T admitted for merge); a loop survives every replacement and every addition (loop_survives_replacement, loop_survives_additions); from a loop witness a legal target misses an assertion of the source, while from not-Legal alone only the double negation of that is carried (only_removal_restores, only_removal_restores_not_not). Negative fixtures on Fin 3 Bool tables are decided (fixtureA, fixtureB).",
   "statement_sha256": "3c9551c039895f3531a7fa404b95e11f98a6b5e74544b8160640e73cc8d3e994",

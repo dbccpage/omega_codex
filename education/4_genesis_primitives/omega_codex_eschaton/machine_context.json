@@ -108,33 +108,9 @@
     }
   },
   "verification_artifacts": {
-    "audit_lean": {
-      "repo_path": "_ow/oc_eschaton/verification/AuditThreePoint.lean",
-      "sha256_lf": "3ba9ff00ad7120ae8b58bafdeae152b8e27289a9966f9a4544a4fc43375f42df"
-    },
-    "replay_lakefile": {
-      "repo_path": "_ow/oc_eschaton/replay/lakefile.toml",
-      "sha256_lf": "d6647240f25962bd5ea4fb17c13604530896f3d2bc2eccc15d075c17047bf2ac"
-    },
-    "replay_toolchain": {
-      "repo_path": "_ow/oc_eschaton/replay/lean-toolchain",
-      "sha256_lf": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
-    },
-    "historical_lean_receipt": {
-      "repo_path": "_ow/oc_eschaton/verification/lean_verification_receipt.json",
-      "sha256_lf": "ee9468d8ad45c2daa343909709c6f0f196c8ef31b02b30d62cd3d0ee29cb0426"
-    },
-    "reproducible_lean_replay_receipt": {
-      "repo_path": "_ow/oc_eschaton/verification/lean_replay_receipt.json",
-      "sha256_lf": "b09a32de2bf2c74883e14c870e0d54bb9b650ed6bb19d69d6eaa1f5dd487460a"
-    },
     "handout_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/handout_receipt.json",
       "sha256_lf": "102842bbe63f0893233c301cf128ae3859e68c26f33433e648b4aa29407994f0"
-    },
-    "lean_replay_execution_evidence": {
-      "repo_path": "_ow/oc_eschaton/verification/lean_replay_execution_evidence.json",
-      "sha256_lf": "baf2f8c5a1237fb5f1c4fa75e4db5145a236a5faeb6e5a7a7c73256aa1fd4183"
     },
     "obs_descent_bridge_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/obs_descent_bridge.json",

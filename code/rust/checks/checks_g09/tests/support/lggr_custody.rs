@@ -18,7 +18,7 @@ pub fn input_path(root: &Path, recorded: &str) -> PathBuf {
         return root.join("code/rust/checks").join(file);
     }
     if let Some(file) = recorded.strip_prefix("code/rust/src/information/") {
-        return root.join("code/rust/spine/information").join(file);
+        return root.join("code/rust/math/information_theory/information").join(file);
     }
     recorded_path(root, recorded)
 }

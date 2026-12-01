@@ -1,0 +1,37 @@
+{
+  "schema": "invariant_systems.mub6_d6_wall_local_certificate.v2",
+  "created_at": "2026-06-12T14:27:15Z",
+  "theorem": "f(u) < W = (88+3*sqrt6)/100 for every unit u with 0 < arccos|<u, v*>| <= 111/12640 (= 111/12640 rad; closed ball via strictly positive LDL pivots => B - eps*I positive DEFINITE => strict Hessian inequality at the endpoint)",
+  "widening_vs_v1": {
+    "old_r0": "37/13440",
+    "new_r0": "111/12640",
+    "factor": 3.189873417721519,
+    "what_changed": "cubic lemma only: quadrature p'=2Ru, p''=4Rw, u^2+w^2=1 => |6t't''| <= 24R^2 (was 48R^2); plus Sigma-structure Sum R_j^2 <= 3/2 (from Sum_j A_j = 3, R <= min(A,1-A) => R^2 <= A/2) and Cauchy-Schwarz Sum R_j <= 3*sqrt3"
+  },
+  "ingredients": {
+    "stationarity": "exact (round 3, ||(A-mu)v*||^2 = 0)",
+    "hessian_gap": "certified STRICTLY < -37/100: exact rational interval LDL, 12 strictly positive pivots => positive definite",
+    "cubic_bound": "analytic lemma |f'''| <= (6/5)(24*SumR^2 + (40/3)*SumR) <= (6/5)(36 + 40*sqrt3) < 632/5 along all unit geodesics (quadrature + Sigma-structure + sqrt3 < 26/15); per-column form |(t^2)'''| <= 24R^2 + (40/3)R <= 38/3",
+    "taylor": "f(s) - W < s^2(-37/200 + (632/30) s) <= 0 on (0, r0] (strict Hessian carries the endpoint)"
+  },
+  "rigor": "certificate path uses Python Fractions only; interval arithmetic over Q is exact; irrational inputs enclosed by bisection to ~1e-30; outward dyadic tightening preserves enclosure",
+  "pivot_lower_bounds": [
+    1.0642743187891694,
+    1.2400758989612408,
+    1.8823139707977743,
+    0.6156276401201097,
+    1.0789049421253358,
+    0.7618793661034889,
+    0.21719220069101872,
+    0.9257934605441029,
+    0.5845027508562073,
+    0.210621908132677,
+    0.2056761918621302,
+    0.3855563430809679
+  ],
+  "f_witness_enclosure_width": 9.939647405784749e-29,
+  "non_claims": [
+    "no_global_upper_bound_statement_outside_the_ball",
+    "r0_is_deliberately_conservative_sharpness_is_not_the_point"
+  ]
+}

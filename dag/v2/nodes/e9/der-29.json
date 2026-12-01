@@ -28,7 +28,7 @@
       "target": "test:test_orbit_decomposed_l1_weights"
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -38,7 +38,7 @@
     {
       "content_sha256": "21ed44b7052b676b1044bb3f65dafdec049bfba679d57bc96a1c14bdba98f9a6",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/pair_quotient.rs",
+      "path": "code/rust/math/information_theory/succession/pair_quotient.rs",
       "role": "rust_implementation"
     },
     {
@@ -97,7 +97,7 @@
     "N12",
     "N16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Constructs the 4-element pair space Bool x Bool with diagonal S2Bool action diagSwap and coordinate exchange transposePair (diagSwap_involutive_and_free, transposePair_fixed_iff_diagonal) and exhibits two canonical surjective 3-class quotients pairToFin3 and pairToFin3Dual onto Fin 3 (pairToFin3_surjective, pairToFin3_kernel_iff) that collapse the diagonal or off-diagonal orbit to the fixed point 0 of swap3 and intertwine diagSwap / transposePair with swap3 and offer12 (pairToFin3_intertwines_swap3_and_offer12, pairToFin3Dual_intertwines_swap3), narrowing OWE-06 to non-quotient single-copy carrier extension beyond 2 elements without product formation.",
   "statement_sha256": "30aadae4b9ba6139109ee28df74acbb25908b75da36eb9a90860e7ca9ec91389",

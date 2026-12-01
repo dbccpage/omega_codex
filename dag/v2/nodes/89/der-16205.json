@@ -24,7 +24,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -34,7 +34,7 @@
     {
       "content_sha256": "06ed526e52ab58879dd4afba937b1b157e648aae02aacd97fabcfedd97760033",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/fibre_radius.rs",
+      "path": "code/rust/math/information_theory/succession/fibre_radius.rs",
       "role": "rust_implementation"
     },
     {
@@ -78,7 +78,7 @@
     "LGGR",
     "LGGR-O02"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The sharp uniform error budget on a finite report table is the largest half-width, attained by fibre midpoints. A positive feasible dual value rules out an exact repair for all finite rational input matrices. The Rust census checks report tables of length 0 through 3 whose entries are the seven reduced weights with numerator from -2 through 2 and denominator 1 or 2 (400 tables): the empty table has radius 0, and on each table the centre is the midpoint of the least and greatest entry, the radius is half that width, the centre fits, and when the width is positive no smaller nonnegative budget fits; that census does not decide the claim for every report table and does not instantiate the positive dual obstruction.",
   "statement_sha256": "8e601caa8e9ebc9d45832e1144608c8a23e5c4d539eee88bc231815eab466a7c",

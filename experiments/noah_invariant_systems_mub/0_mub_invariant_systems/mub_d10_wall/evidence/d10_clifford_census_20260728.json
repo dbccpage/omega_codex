@@ -1,0 +1,41 @@
+{
+  "schema": "invariant_systems_extension.d10_clifford_census.v1",
+  "created_at": "2026-07-28T10:00:37Z",
+  "description": "Full single-qudit Cl(2)xCl(5) Clifford census of the d=10 wall maximizer v*, decided with a high-precision v*.",
+  "dimension": 10,
+  "vstar_dps": 60,
+  "vstar_feasibility_f": 0.9775543185187549,
+  "vstar_stationarity_residual": "3.96651e-62",
+  "tolerance": 1e-09,
+  "group_orders": {
+    "Cl2": 24,
+    "Cl5": 3000,
+    "total": 72000
+  },
+  "nontrivial_unitary_fixers": 0,
+  "antiunitary_fixers": 1,
+  "survivors": [
+    {
+      "cl2_index": 17,
+      "cl5_index": 2966,
+      "antiunitary_alignment": 0.9999999999999993,
+      "U_is_scalar_times_I": false,
+      "K_squared_residual_from_I": 4.506637819900083e-15,
+      "K_squared_is_identity": true,
+      "real_fixed_locus_dim": 10,
+      "ambient_real_dim": 20
+    }
+  ],
+  "stabilizer": "Z/2 = {I, K}",
+  "claim_id": "MUB-F-E2",
+  "authority_effect": "None",
+  "nonclaims": [
+    "Evidence only; not a closed-form proof.",
+    "A Clifford stabilizer census is not ZeroRel and not a MUB(10) existence or nonexistence theorem."
+  ],
+  "inputs": {
+    "d10_census_verify.py": "9c962f93fc343ce9bd4cd14f2339fc78c90dd7580fdaf1d9b3247d77e41fc5ae",
+    "d10_phase_a.py": "df768828ab818b5e58ae5924be3fb1f524abcc339bb203506854f1d484f14e97",
+    "d10_full_clifford_census.py": "80555923e1acc9fb091f3257cd1dc1339e298bae5ed3d008c0b42cb69107963d"
+  }
+}

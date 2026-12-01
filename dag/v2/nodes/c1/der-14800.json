@@ -83,7 +83,7 @@
     {
       "content_sha256": "d01d4299edc2462915b15311880f9cf3c8d61417c87251b29adc09794c4c3af4",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/reasoning_gates_stage8.rs",
+      "path": "code/rust/math/information_theory/information/reasoning_gates_stage8.rs",
       "role": "rust_implementation"
     },
     {
@@ -124,7 +124,7 @@
     "N09",
     "N28"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/EngineReasoningGates.lean (formal operational specification of decidable finite checks with bidirectional soundness and completeness bridges; imports Reasoning.ClaimTerms, Reasoning.ObservationIdentity, Reasoning.ReportDescent, Reasoning.WalkHolonomy, Reasoning.ReportClosure, and WitnessedDifference.RecordDetermination; dependencies within propext and Quot.sound): constructs typed GateVerdict Cert GateRefusalReceipt checks deciding ReportDescent.Descends over Fin n -> Fin m (evalDescentGate_sound, evalDescentGate_complete, evalDescentGate_iff_descends, descentGate_reunion_fixtures, descentGate_binary_censuses: 28/64 on Fin 3 -> Fin 2 and 60/256 on Fin 4 -> Fin 2), ReportClosure.Recoverable for finite report families (evalClosureGate_sound, evalClosureGate_complete, evalClosureGate_iff_closes, closureGate_copy_protocol_and_r12_fixtures, closureGate_binary3_census: 344/512 accepted), rooted WalkHolonomy.Exact and ClosedZero on comparison graphs (evalHolonomyGate_sound, evalHolonomyGate_complete, evalHolonomyGate_iff_exact, evalHolonomyGate_iff_closedZero, holonomyGate_reunion_scream_fixtures: scream tally 38 refused and balanced +40/-40 accepted, holonomyGate_weight_censuses: 19/125 triangles and 5/25 parallel loops), and pointwise RecordDetermination.Determined, with evalDeterminationGate_iff_determined (acceptance of evalDeterminationGate is exactly Determined on the Boolean reading of the record predicate, before claim-receipt and custody checks; documented as forall-along-the-record fiber determination relative to a supplied record map, not an agent mental state) paired with ClaimTerms receipt digest and context binding, ObservationIdentity origin-deduplicated witness counting (witnessCount_single_origin_le_one), unbroken relay custody, distinct-checker Woland cross-verification (evalWolandCrossGate_refuses_shared_id), and refusal soundness across all five adversarial attack classes (adversarial_same_obs_refused, adversarial_changed_claim_refused, adversarial_missing_receipt_refused, adversarial_transplanted_evidence_refused, adversarial_interrupted_custody_refused, adversarial_all_classes_refused, adversarial_suite_zero_false_passes). Integer-only Rust replay in code/rust/src/spine/information/reasoning_gates_stage8.rs (with cross-repo engine gate omega_solvers::cert_reasoning_gates in anomalon) checks all finite censuses, NIST SHA-256 vectors, 10/10 adversarial refusal receipts, and 25 overflow/domain boundary refusals.",
   "statement_sha256": "e63bc01ef689a34277983f0b48a49d213060eb461d9571aff198e400856c2e81",

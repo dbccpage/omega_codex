@@ -32,7 +32,7 @@ engine_homology = { path = "../../math/homology" }
 engine_wdp = { path = "../../wdp_engine" }
 engine_policy = { path = "../../core/policy" }
 engine_quantum_physics = { path = "../../sciences/physics/quantum_physics" }
-engine_number_theory = { path = "../../number_theory" }
+engine_number_theory = { path = "../../math/number_theory" }
 sha2 = "0.10"
 
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
@@ -54,7 +54,7 @@ path = "examples/replays.rs"
 
 [dev-dependencies]
 tfqm_fsp = { path = "../../sciences/physics/quantum_physics/fermion_sign_problem" }
-algebraic_fields = { path = "../../algebraic_fields" }
+algebraic_fields = { path = "../../math/algebraic_fields" }
 num-rational = "0.4"
 
 [[test]]

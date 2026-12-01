@@ -29,7 +29,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -69,7 +69,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Seven Lean results for DER-344. Permutations preserve the sum with multiplicities. A mapped list with its transported kernel preserves amplitude. A gauge change with the supplied interior inverse transports the amplitude by endpoint factors in order. Middle configurations with zero incoming weights can be removed. For every odd period there is a unique stationary midpoint residue. With a full-turn phase and the full residue list, the quadratic two-step amplitude factors into the phase at that midpoint and an endpoint-independent sum. At period four over the Gaussian integers, the amplitudes at (0,0) and (0,1) are zero and 4i, and no endpoint-independent scalar times the direct kernel matches both.",
   "statement_sha256": "1af940bccfa21dbab96d3539b3fcdb88c3f29a4c11e0bed33beeaad6a53fc605",

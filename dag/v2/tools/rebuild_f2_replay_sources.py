@@ -49,11 +49,12 @@ def build(family: str, baseline: str) -> dict:
             "previous_path": entry["path"],
             "previous_sha256": entry["sha256"],
         })
-    for extra in (SUPPORT, "dag/derivation_layout.tsv"):
+    for extra in (SUPPORT, "dag/derivation_layout.tsv", "code/rust/math/directory_moves.tsv"):
         inputs.append({"path": extra, "sha256": sha256(ROOT / extra)})
     names = [entry["path"] for entry in inputs]
     if len(names) != len(set(names)):
         raise ValueError(f"Duplicate replay inputs for {family}")
+    prior = f"dag/v2/receipts/f2_replay_sources/v3/{family}.json"
     return {
         **original,
         "inputs": sorted(inputs, key=lambda entry: entry["path"]),
@@ -61,8 +62,10 @@ def build(family: str, baseline: str) -> dict:
             "baseline_revision": baseline,
             "canonical_manifest_path": canonical,
             "canonical_manifest_sha256": sha256(ROOT / canonical),
-            "basis": "Current tracked sources resolved through the Rust relocation and flattening maps",
+            "basis": "Current physical inputs after the math directory moves, including the shared directory map.",
             "execution_status": "Execution is recorded separately by the gated Rust replay receipt",
+            "previous_manifest_path": prior,
+            "previous_manifest_sha256": sha256(ROOT / prior),
         },
     }
 
@@ -71,7 +74,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    out = ROOT / "dag/v2/receipts/f2_replay_sources"
+    out = ROOT / "dag/v2/receipts/f2_replay_sources/v4"
     out.mkdir(parents=True, exist_ok=True)
     current = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip()
     for family in FAMILIES:

@@ -51,7 +51,7 @@
       ]
     },
     {
-      "bound_sha256": "7634675d792addd8c72e8afdeff80bc21cea8d73f06e432610809564d3c36f51",
+      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
       "crate": "omega_codex_kernels",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
@@ -61,7 +61,7 @@
     {
       "content_sha256": "10163e048b67d9d3dd1bf6720547a334a8972653144d485fd93bcdbd5d7ffb9c",
       "kind": "local_disk",
-      "path": "code/rust/spine/succession/sign_matrix_classification.rs",
+      "path": "code/rust/math/information_theory/succession/sign_matrix_classification.rs",
       "role": "rust_implementation"
     },
     {
@@ -104,7 +104,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "A nonzero, nonnegative zero-normalized integer readout with rational multiplier p/q exists exactly at sign-orthogonal matrices. For every keeping readout p=Nq and the sectors agree on one positive semidefinite quadratic form. The two Sylvester examples also pass direct kernel reduction. The Rust census checks every column dot of all 16 sign matrices of order 2 and all 512 of order 3, finding 8 and 0 orthogonal, checks on each orthogonal matrix that the image dot equals n times the dot for every pair of vectors with coordinates in {-1, 0, 1} and that the squared first coordinate keeps weight at multiplier (n, 1) on every state with coordinates in {-1, 0, 1} times {-1, 0, 1}, exhibits one non-orthogonal sign matrix with a wrong column dot and one state in that box where this readout fails without ruling out every other readout, checks the inequalities 0 ≤ a, 0 ≤ c, and d*d ≤ 4*a*c together with the quadratic form at (1, 0), (0, 1), and (d, -2*a) for each of the 125 coefficient triples in {-2, -1, 0, 1, 2}, and recomputes every column dot of lowThreeSigns 4 and lowThreeSigns 8, both orthogonal, while leaving every readout, every n ≥ 2, and every integer state in Lean.",
   "statement_sha256": "1b2fe5acf7feb0af1f2893fc3024780801426e31ba3fcef88f8c75a727939458",

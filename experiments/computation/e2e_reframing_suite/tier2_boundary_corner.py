@@ -161,6 +161,7 @@ def _stage_u0_mini_tree_in_scratch(ctx: E2EContext, label: str) -> Path:
         "lean4/Computation/StandardTapeClasses.lean",
         "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
         "lean4/OmegaCodex/WitnessedPackageComposition.lean",
+        "code/rust/math/information_theory/signed_tensor_crossing.rs",
         "code/rust/spine/signed_tensor_crossing.rs",
         "code/rust/checks/checks_g07/tests/test_signed_tensor_crossing.rs",
         "code/rust/checks/checks_g09/tests/test_signed_tensor_crossing_mutations.rs",
@@ -846,7 +847,7 @@ def _t2_fi05_03(ctx: E2EContext) -> dict[str, Any]:
     payload, _ = load_replay_json(ctx)
     ranks = extract_ranks_over_q(payload)
     require_eq((ranks["row"][2], ranks["col"][1]), (64, 64), "Full rank 64 on C_row and R_col")
-    require(ctx.repo_root.joinpath("code", "rust", "spine", "signed_tensor_crossing.rs").is_file(), "Rust spine")
+    require(ctx.repo_root.joinpath("code", "rust", "math", "information_theory", "signed_tensor_crossing.rs").is_file(), "Rust spine")
     probe = run_lean_collect_axioms_probe(
         ctx,
         ctx.repo_root,
@@ -890,7 +891,7 @@ def _t2_fi05_05(ctx: E2EContext) -> dict[str, Any]:
     require_eq(checked, zero_entries + 64 + abs_fail, "4096 == 3584 parity-nonzero + 64 diag + 448 off-diag")
     ranks = extract_ranks_over_q(payload)
     require_eq((ranks["row"][1], ranks["col"][2]), (8, 8), "8 rank-1 cosets yield Q-rank 8")
-    require(ctx.repo_root.joinpath("code", "rust", "spine", "signed_tensor_crossing.rs").is_file(), "Rust spine")
+    require(ctx.repo_root.joinpath("code", "rust", "math", "information_theory", "signed_tensor_crossing.rs").is_file(), "Rust spine")
     return {"parity_zero_zeros": zero_entries}
 
 
@@ -1306,7 +1307,7 @@ def _t2_fi10_01(ctx: E2EContext) -> dict[str, Any]:
     payload, _ = load_replay_json(ctx)
     lg64 = verify_fi10_benchmarks(payload)["fc_64_2_4"]
     require_eq(lg64["unsplit_min_ops"], 2751496192, "Replay FC8(64,2,4) matches global 135,135-tree minimum")
-    require(ctx.repo_root.joinpath("code", "rust", "spine", "signed_tensor_crossing.rs").is_file(), "Rust spine")
+    require(ctx.repo_root.joinpath("code", "rust", "math", "information_theory", "signed_tensor_crossing.rs").is_file(), "Rust spine")
     return {"tree_count": 135135}
 
 

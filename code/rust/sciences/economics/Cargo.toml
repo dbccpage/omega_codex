@@ -8,7 +8,7 @@ license = "PolyForm-Noncommercial-1.0.0"
 
 [dependencies]
 engine_solvers = { path = "../../solvers" }
-engine_number_theory = { path = "../../number_theory" }
+engine_number_theory = { path = "../../math/number_theory" }
 
 [[test]]
 name = "scaffold_not_certified"

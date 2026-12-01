@@ -16,7 +16,7 @@ doctest = false
 # The exact scalar tower (`Field`, `ExactRing`) and the dense matrix storage.
 linear_algebra = { path = "../math/linear_algebra" }
 # Exact number fields (`Q`, `Q(i)`, `Q(zeta_n)`, ...) the symbols take values in.
-engine_number_theory = { path = "../number_theory" }
+engine_number_theory = { path = "../math/number_theory" }
 # Tier 0: the exact rational `Interval` used for Frobenius-Perron enclosures.
 num-bigint = "0.4"
 num-integer = "0.1"

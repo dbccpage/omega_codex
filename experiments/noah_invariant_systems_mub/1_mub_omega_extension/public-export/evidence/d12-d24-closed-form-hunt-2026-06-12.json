@@ -1,0 +1,2633 @@
+{
+  "schema": "invariant_systems.mub6_d12_d24_closed_form_hunt.v1",
+  "created_at": "2026-06-11T21:51:21Z",
+  "seed": 12240612,
+  "prior_reference": {
+    "d12_wall_study_sampled_max": 0.977724,
+    "d24_aligned_room_polished_max": 0.989346276,
+    "note": "ascent samples smeared below the true stationary values by soft Hessian modes; this module's 60-digit Newton values supersede them as the sampled walls"
+  },
+  "pipeline": {
+    "dps": 60,
+    "float64": "frozen-seed fixed-point ascent + long re-ascent + float64 stationarity Newton polish (soft-mode lesson: polish hard before trusting digits)",
+    "mp_bases": "exact Pauli-class joint-eigenprojector reconstruction (Galois sides) + exact expjpi qutrit; gates: ON<1e-54, MU<1e-54, float64 ray-set match >1-1e-9",
+    "newton": "A_v v = mu v + norm + gauge, central FD Jacobian 1e-20, normal equations, residual < 1e-52",
+    "pslq": "tol 1e-44, plug-back < 1e-38, x-coefficients not all zero, significance reported"
+  },
+  "rooms": {
+    "d12_k4": {
+      "room": {
+        "d": 12,
+        "k": 4,
+        "label": "d=12 after k=4 aligned GF(4)x3 product",
+        "bipartition": [
+          4,
+          3
+        ],
+        "entangled_basis_note": "GF(4) class 3 = (XY,YZ) is entangled on the 2-qubit side \u2014 watch whether its basis profile leaves the others' class"
+      },
+      "prior_sampled_wall": 0.977724,
+      "mp_basis_verification": {
+        "orthonormality_max_abs_err": "3.1115e-61",
+        "mutual_unbiasedness_max_abs_err": "5.8341e-62"
+      },
+      "float64_rayset_min_best_overlap": 0.9999999999999996,
+      "float64_stage": {
+        "restarts": 512,
+        "iters_per_restart": 600,
+        "quick_best": 0.9777240322090264,
+        "plateau_hits_within_1e6": 512,
+        "plateau_fraction": 1.0,
+        "crawl_note": "short ascents smear below the wall (soft Hessian modes); plateau census mixes crawl with genuine lower maxima \u2014 see polished levels",
+        "polish": {
+          "long_reascent_iters": 8000,
+          "newton_polish_iters": 25,
+          "representatives": 19
+        },
+        "polished_stationary_levels": [
+          {
+            "value": 0.977724032209,
+            "representatives": 19
+          }
+        ],
+        "top_value": 0.9777240322090397,
+        "second_stationary_value": null,
+        "lemma1_vs_room_max_abs_err": 6.661338147750939e-16
+      },
+      "newton": {
+        "system": "A_v v = mu v + unit norm + phase gauge; 26 eqs, 24 unknowns; central FD Jacobian eps 1e-20; normal equations",
+        "iterates": 3,
+        "residual_history": [
+          "3.7107e-16",
+          "5.2555e-31",
+          "2.9216e-60"
+        ],
+        "final_residual": "2.9216e-60",
+        "converged_below_1e-52": true,
+        "value_stability_digits": 57,
+        "float64_consistency_abs_err": 0.0
+      },
+      "wall_value_50": "0.97772403220903905410572920961841876430108709798499",
+      "one_minus_wall_50": "0.022275967790960945894270790381581235698912902015006",
+      "mu_50": "0.020419637141714200403081557849782799390670160180422",
+      "mu_identity_gap": "3.89e-62",
+      "defect_times_dminus1_50": "0.24503564570057040483697869419739359268804192216506",
+      "profile": {
+        "multiplicities_per_basis": [
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        ],
+        "pairwise_max_gaps": {
+          "01": "2.94e-60",
+          "02": "3.06e-60",
+          "03": "4.33e-61",
+          "12": "7.78e-61",
+          "13": "3.37e-60",
+          "23": "3.39e-60"
+        },
+        "basis_profile_classes": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "democratic": true,
+        "structure_note": "fully democratic \u2014 all bases share one profile",
+        "values_50_per_class": {
+          "class0_basis0": [
+            "0.048724143981220823972357621154848241502739056149946",
+            "0.069623428810839610565019111683751799116908657437618",
+            "0.076463999641201151914717548197282924170794214055113",
+            "0.093491053301796226228590274807396387638464349770516",
+            "0.10474237809885145751804684442863518013304821976026",
+            "0.10695499616609072980126859972808546743804550282655"
+          ]
+        }
+      },
+      "schmidt": {
+        "eigenvalues_50": [
+          "0.39646686280129536749327423847206313554302513906155",
+          "0.39646686280129536749327423847206313554302513906155",
+          "0.20706627439740926501345152305587372891394972187691"
+        ],
+        "multiplicities": [
+          1,
+          2
+        ]
+      },
+      "pslq": {
+        "targets": [
+          {
+            "target": "W",
+            "value_50": "0.97772403220903905410572920961841876430108709798499",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt11]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "one_minus_W",
+            "value_50": "0.022275967790960945894270790381581235698912902015006",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt11]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "mu",
+            "value_50": "0.020419637141714200403081557849782799390670160180422",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt11]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "defect_times_dminus1",
+            "value_50": "0.24503564570057040483697869419739359268804192216506",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt11]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "schmidt_lambda_0",
+            "value_50": "0.39646686280129536749327423847206313554302513906155",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt11]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "schmidt_lambda_1",
+            "value_50": "0.20706627439740926501345152305587372891394972187691",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt11]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "profile_class0_basis0_0",
+            "value_50": "0.048724143981220823972357621154848241502739056149946",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt11]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "profile_class0_basis0_1",
+            "value_50": "0.069623428810839610565019111683751799116908657437618",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt11]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "profile_class0_basis0_2",
+            "value_50": "0.076463999641201151914717548197282924170794214055113",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt11]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "profile_class0_basis0_3",
+            "value_50": "0.093491053301796226228590274807396387638464349770516",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt11]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "profile_class0_basis0_4",
+            "value_50": "0.10474237809885145751804684442863518013304821976026",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt11]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "profile_class0_basis0_5",
+            "value_50": "0.10695499616609072980126859972808546743804550282655",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt11]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          }
+        ],
+        "hits": []
+      },
+      "rational_equality_probes": {
+        "W": {
+          "pslq_rational": null,
+          "named_guesses": {
+            "(d-1)/(d-1)": {
+              "value": "1/1",
+              "abs_gap": "0.022276",
+              "equal_at_1e-50": false
+            },
+            "(d-2)/(d-1)": {
+              "value": "10/11",
+              "abs_gap": "0.068633",
+              "equal_at_1e-50": false
+            },
+            "(d-3)/(d-1)": {
+              "value": "9/11",
+              "abs_gap": "0.15954",
+              "equal_at_1e-50": false
+            },
+            "(d-4)/(d-1)": {
+              "value": "8/11",
+              "abs_gap": "0.25045",
+              "equal_at_1e-50": false
+            },
+            "(d-5)/(d-1)": {
+              "value": "7/11",
+              "abs_gap": "0.34136",
+              "equal_at_1e-50": false
+            },
+            "(d-6)/(d-1)": {
+              "value": "6/11",
+              "abs_gap": "0.43227",
+              "equal_at_1e-50": false
+            },
+            "1 - 1/(2(d-1))": {
+              "value": "21/22",
+              "abs_gap": "0.023179",
+              "equal_at_1e-50": false
+            },
+            "1 - 1/(4(d-1))": {
+              "value": "43/44",
+              "abs_gap": "0.0004513",
+              "equal_at_1e-50": false
+            },
+            "1 - (49/200)/(d-1)": {
+              "value": "2151/2200",
+              "abs_gap": "3.2405e-6",
+              "equal_at_1e-50": false
+            }
+          },
+          "any_exact": false
+        },
+        "one_minus_W": {
+          "pslq_rational": null,
+          "named_guesses": {
+            "(d-1)/(d-1)": {
+              "value": "1/1",
+              "abs_gap": "0.97772",
+              "equal_at_1e-50": false
+            },
+            "(d-2)/(d-1)": {
+              "value": "10/11",
+              "abs_gap": "0.88681",
+              "equal_at_1e-50": false
+            },
+            "(d-3)/(d-1)": {
+              "value": "9/11",
+              "abs_gap": "0.79591",
+              "equal_at_1e-50": false
+            },
+            "(d-4)/(d-1)": {
+              "value": "8/11",
+              "abs_gap": "0.705",
+              "equal_at_1e-50": false
+            },
+            "(d-5)/(d-1)": {
+              "value": "7/11",
+              "abs_gap": "0.61409",
+              "equal_at_1e-50": false
+            },
+            "(d-6)/(d-1)": {
+              "value": "6/11",
+              "abs_gap": "0.52318",
+              "equal_at_1e-50": false
+            },
+            "1 - 1/(2(d-1))": {
+              "value": "21/22",
+              "abs_gap": "0.93227",
+              "equal_at_1e-50": false
+            },
+            "1 - 1/(4(d-1))": {
+              "value": "43/44",
+              "abs_gap": "0.955",
+              "equal_at_1e-50": false
+            },
+            "1 - (49/200)/(d-1)": {
+              "value": "2151/2200",
+              "abs_gap": "0.95545",
+              "equal_at_1e-50": false
+            }
+          },
+          "any_exact": false
+        }
+      },
+      "closed_form_found": false
+    },
+    "d24_k4": {
+      "room": {
+        "d": 24,
+        "k": 4,
+        "label": "d=24 after k=4 aligned 3x8 product (qutrit chain complete)",
+        "bipartition": [
+          3,
+          8
+        ],
+        "entangled_basis_note": "GF(8) spread bases 1..3 are entangled across the three qubits; the A(qutrit) side is the complete chain"
+      },
+      "prior_sampled_wall": 0.989346276,
+      "mp_basis_verification": {
+        "orthonormality_max_abs_err": "5.4451e-61",
+        "mutual_unbiasedness_max_abs_err": "6.8064e-62"
+      },
+      "float64_rayset_min_best_overlap": 0.9999999999999991,
+      "float64_stage": {
+        "restarts": 384,
+        "iters_per_restart": 400,
+        "quick_best": 0.9893458514034603,
+        "plateau_hits_within_1e6": 1,
+        "plateau_fraction": 0.0026,
+        "crawl_note": "short ascents smear below the wall (soft Hessian modes); plateau census mixes crawl with genuine lower maxima \u2014 see polished levels",
+        "polish": {
+          "long_reascent_iters": 20000,
+          "newton_polish_iters": 30,
+          "representatives": 19
+        },
+        "polished_stationary_levels": [
+          {
+            "value": 0.989346276274,
+            "representatives": 1
+          },
+          {
+            "value": 0.987846634422,
+            "representatives": 11
+          },
+          {
+            "value": 0.987368039741,
+            "representatives": 1
+          },
+          {
+            "value": 0.986876590344,
+            "representatives": 2
+          },
+          {
+            "value": 0.986708395073,
+            "representatives": 1
+          },
+          {
+            "value": 0.98661445673,
+            "representatives": 1
+          },
+          {
+            "value": 0.986243314304,
+            "representatives": 1
+          },
+          {
+            "value": 0.983598861673,
+            "representatives": 1
+          }
+        ],
+        "top_value": 0.9893462762738879,
+        "second_stationary_value": 0.987846634422,
+        "lemma1_vs_room_max_abs_err": 5.551115123125783e-16
+      },
+      "newton": {
+        "system": "A_v v = mu v + unit norm + phase gauge; 50 eqs, 48 unknowns; central FD Jacobian eps 1e-20; normal equations",
+        "iterates": 3,
+        "residual_history": [
+          "8.0638e-17",
+          "5.6233e-31",
+          "1.2563e-60"
+        ],
+        "final_residual": "1.2563e-60",
+        "converged_below_1e-52": true,
+        "value_stability_digits": 57,
+        "float64_consistency_abs_err": 1.1102230246251565e-16
+      },
+      "wall_value_50": "0.98934627627388824326795744807837419162225904686239",
+      "one_minus_wall_50": "0.010653723726111756732042551921625808377740953137611",
+      "mu_50": "0.010209818570857100201540778924891399695335080090211",
+      "mu_identity_gap": "1.46e-62",
+      "defect_times_dminus1_50": "0.24503564570057040483697869419739359268804192216506",
+      "profile": {
+        "multiplicities_per_basis": [
+          [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        ],
+        "pairwise_max_gaps": {
+          "01": "7.39e-61",
+          "02": "1.26e-61",
+          "03": "7.22e-61",
+          "12": "7.49e-61",
+          "13": "1.12e-61",
+          "23": "7.78e-61"
+        },
+        "basis_profile_classes": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "democratic": true,
+        "structure_note": "fully democratic \u2014 all bases share one profile",
+        "values_50_per_class": {
+          "class0_basis0": [
+            "0.024362071990610411986178810577424120751369528074973",
+            "0.034811714405419805282509555841875899558454328718809",
+            "0.038231999820600575957358774098641462085397107027556",
+            "0.046745526650898113114295137403698193819232174885258",
+            "0.052371189049425728759023422214317590066524109880129",
+            "0.053477498083045364900634299864042733719022751413275"
+          ]
+        }
+      },
+      "schmidt": {
+        "eigenvalues_50": [
+          "0.39646686280129536749327423847206313554302513906155",
+          "0.39646686280129536749327423847206313554302513906155",
+          "0.20706627439740926501345152305587372891394972187691"
+        ],
+        "multiplicities": [
+          1,
+          2
+        ]
+      },
+      "pslq": {
+        "targets": [
+          {
+            "target": "W",
+            "value_50": "0.98934627627388824326795744807837419162225904686239",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt23]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "one_minus_W",
+            "value_50": "0.010653723726111756732042551921625808377740953137611",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt23]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "mu",
+            "value_50": "0.010209818570857100201540778924891399695335080090211",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt23]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "defect_times_dminus1",
+            "value_50": "0.24503564570057040483697869419739359268804192216506",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt23]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "schmidt_lambda_0",
+            "value_50": "0.39646686280129536749327423847206313554302513906155",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt23]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "schmidt_lambda_1",
+            "value_50": "0.20706627439740926501345152305587372891394972187691",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt23]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "profile_class0_basis0_0",
+            "value_50": "0.024362071990610411986178810577424120751369528074973",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt23]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "profile_class0_basis0_1",
+            "value_50": "0.034811714405419805282509555841875899558454328718809",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt23]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "profile_class0_basis0_2",
+            "value_50": "0.038231999820600575957358774098641462085397107027556",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt23]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "profile_class0_basis0_3",
+            "value_50": "0.046745526650898113114295137403698193819232174885258",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt23]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "profile_class0_basis0_4",
+            "value_50": "0.052371189049425728759023422214317590066524109880129",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt23]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          },
+          {
+            "target": "profile_class0_basis0_5",
+            "value_50": "0.053477498083045364900634299864042733719022751413275",
+            "attempts": [
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2,sqrt3,sqrt5,sqrt6,sqrt10]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt23]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt2]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt3]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "linear[x,1,sqrt6]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg2[x^2,x,1]",
+                "maxcoeff": 100000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg3[x^3,...,1]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "minpoly_deg4[x^4,...,1]",
+                "maxcoeff": 100000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              },
+              {
+                "basis": "quad_over_Q(sqrt6)[x^2,x,1,s*x^2,s*x,s]",
+                "maxcoeff": 1000000,
+                "hit": false,
+                "coefficients": null,
+                "residual": null,
+                "note": "pslq found no relation"
+              }
+            ]
+          }
+        ],
+        "hits": []
+      },
+      "rational_equality_probes": {
+        "W": {
+          "pslq_rational": null,
+          "named_guesses": {
+            "(d-1)/(d-1)": {
+              "value": "1/1",
+              "abs_gap": "0.010654",
+              "equal_at_1e-50": false
+            },
+            "(d-2)/(d-1)": {
+              "value": "22/23",
+              "abs_gap": "0.032825",
+              "equal_at_1e-50": false
+            },
+            "(d-3)/(d-1)": {
+              "value": "21/23",
+              "abs_gap": "0.076303",
+              "equal_at_1e-50": false
+            },
+            "(d-4)/(d-1)": {
+              "value": "20/23",
+              "abs_gap": "0.11978",
+              "equal_at_1e-50": false
+            },
+            "(d-5)/(d-1)": {
+              "value": "19/23",
+              "abs_gap": "0.16326",
+              "equal_at_1e-50": false
+            },
+            "(d-6)/(d-1)": {
+              "value": "18/23",
+              "abs_gap": "0.20674",
+              "equal_at_1e-50": false
+            },
+            "1 - 1/(2(d-1))": {
+              "value": "45/46",
+              "abs_gap": "0.011085",
+              "equal_at_1e-50": false
+            },
+            "1 - 1/(4(d-1))": {
+              "value": "91/92",
+              "abs_gap": "0.00021584",
+              "equal_at_1e-50": false
+            },
+            "1 - (49/200)/(d-1)": {
+              "value": "4551/4600",
+              "abs_gap": "1.5498e-6",
+              "equal_at_1e-50": false
+            }
+          },
+          "any_exact": false
+        },
+        "one_minus_W": {
+          "pslq_rational": null,
+          "named_guesses": {
+            "(d-1)/(d-1)": {
+              "value": "1/1",
+              "abs_gap": "0.98935",
+              "equal_at_1e-50": false
+            },
+            "(d-2)/(d-1)": {
+              "value": "22/23",
+              "abs_gap": "0.94587",
+              "equal_at_1e-50": false
+            },
+            "(d-3)/(d-1)": {
+              "value": "21/23",
+              "abs_gap": "0.90239",
+              "equal_at_1e-50": false
+            },
+            "(d-4)/(d-1)": {
+              "value": "20/23",
+              "abs_gap": "0.85891",
+              "equal_at_1e-50": false
+            },
+            "(d-5)/(d-1)": {
+              "value": "19/23",
+              "abs_gap": "0.81543",
+              "equal_at_1e-50": false
+            },
+            "(d-6)/(d-1)": {
+              "value": "18/23",
+              "abs_gap": "0.77195",
+              "equal_at_1e-50": false
+            },
+            "1 - 1/(2(d-1))": {
+              "value": "45/46",
+              "abs_gap": "0.96761",
+              "equal_at_1e-50": false
+            },
+            "1 - 1/(4(d-1))": {
+              "value": "91/92",
+              "abs_gap": "0.97848",
+              "equal_at_1e-50": false
+            },
+            "1 - (49/200)/(d-1)": {
+              "value": "4551/4600",
+              "abs_gap": "0.97869",
+              "equal_at_1e-50": false
+            }
+          },
+          "any_exact": false
+        }
+      },
+      "closed_form_found": false
+    }
+  },
+  "cross_room": {
+    "question": "both rooms are k=4=a+1 aligned products with the complete qutrit chain (a=3); wall-study samples hinted defect*(d-1) ~ 0.2450 for BOTH",
+    "defect12_times_11_50": "0.24503564570057040483697869419739359268804192216506",
+    "defect24_times_23_50": "0.24503564570057040483697869419739359268804192216506",
+    "abs_difference": "7.7788e-62",
+    "equal_at_1e-50": true,
+    "defect_ratio_pslq": {
+      "coefficients": [
+        -11,
+        23
+      ],
+      "residual": "7.7788e-62"
+    },
+    "profile_lift": {
+      "question": "does the d=24 democratic profile lift the d=12 profile by halving values and doubling multiplicities?",
+      "d12_profile_key": "class0_basis0",
+      "d24_profile_key": "class0_basis0",
+      "profile_value_relation": "d12_value = 2*d24_value",
+      "profile_max_abs_error": "2.0e-51",
+      "profile_relation_at_1e-50": true,
+      "multiplicities_double": true,
+      "schmidt_max_abs_error": "0.0",
+      "schmidt_relation_at_1e-50": true
+    }
+  },
+  "closed_form_found": {
+    "d12_k4": false,
+    "d24_k4": false
+  },
+  "non_claims": [
+    "sampled_and_polished_values_are_lower_bounds_not_the_proven_max",
+    "newton_certifies_a_stationary_point_not_global_optimality",
+    "pslq_fits_are_high_precision_numerics_not_algebraic_proofs",
+    "a_miss_on_this_menu_does_not_exclude_higher_degree_or_other_fields",
+    "profile_and_cross_room_structure_are_observations_not_theorems"
+  ]
+}

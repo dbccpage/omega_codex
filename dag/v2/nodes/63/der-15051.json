@@ -43,7 +43,7 @@
     {
       "content_sha256": "a4def0979d0824a59a267d3a1da4f900402b2b38b25d67a0b28dce60a1e204a1",
       "kind": "local_disk",
-      "path": "code/rust/spine/information/engine_obstruction_gate.rs",
+      "path": "code/rust/math/information_theory/information/engine_obstruction_gate.rs",
       "role": "rust_implementation"
     },
     {
@@ -81,7 +81,7 @@
     "N18",
     "N28"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "On a supplied finite table with decidable equality and an explicit resource capacity, checkFactorRows accepts exactly bounded rows realizing an image-scoped Factor; checkMinResidue soundly and completely checks the lex-first MinResidue within capacity. Both reject over-capacity tables, and the factor checker also rejects over-capacity certificates. Accepted positive and negative certificates are mutually exclusive. The Rust independent verifiers enforce the same 4096-record policy as decide_table. This does not authenticate external provenance counters, validate Stage A inputs, establish runtime activation, or close any OWE node. See the separate Hypothesis H review for source pins, finite comparison and remaining questions.",
   "statement_sha256": "e2d7dd255b82dcb8c02988bdf27081ed894ed584db58b6cb6f3ee9cd9efcd329",

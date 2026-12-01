@@ -16,20 +16,20 @@ doctest = false
 omega_general_relativity = { path = "../relativity/general_relativity" }
 engine_policy = { path = "../../../core/policy" }
 engine_certifiers = { path = "../../../core/certifiers" }
-engine_holonomy = { path = "../../../holonomy" }
+engine_holonomy = { path = "../../../math/holonomy" }
 linear_algebra = { path = "../../../math/linear_algebra" }
 engine_homology = { path = "../../../math/homology" }
 engine_functional = { path = "../../../functional" }
 engine_solvers = { path = "../../../solvers" }
-engine_number_theory = { path = "../../../number_theory" }
+engine_number_theory = { path = "../../../math/number_theory" }
 engine_finite_probability = { path = "../../../math/finite_probability" }
 engine_fusion_categories = { path = "../../../fusion_categories" }
 engine_kernel = { path = "../../../core/kernel" }
-engine_combinatorics = { path = "../../../combinatorics" }
-engine_category_theory = { path = "../../../category_theory" }
+engine_combinatorics = { path = "../../../math/combinatorics" }
+engine_category_theory = { path = "../../../math/category_theory" }
 engine_lie_theory = { path = "../../../math/lie_theory" }
 engine_majorana = { path = "majorana" }
-algebraic_fields = { path = "../../../algebraic_fields" }
+algebraic_fields = { path = "../../../math/algebraic_fields" }
 constants = { path = "../../../core/constants" }
 num-rational = { version = "0.4", features = ["serde"] }
 num-bigint = { version = "0.4", features = ["serde"] }

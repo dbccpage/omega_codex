@@ -126,7 +126,7 @@ M1_M4_EXPECTED_EXCLUDES = frozenset({
     "src/tfqm_import/wdp",
 })
 M1_M4_BASELINE_CFG_ANY_FINDINGS = frozenset({
-    ("category_theory/natural_trans_composition.rs", 1, "#![cfg(any())]"),
+    ("math/category_theory/natural_trans_composition.rs", 1, "#![cfg(any())]"),
     ("math/homology/dgla.rs", 1, "#![cfg(any())]"),
     ("math/homology/l_infinity_operad.rs", 1, "#![cfg(any())]"),
     ("math/homology/lefschetz.rs", 1, "#![cfg(any())]"),
@@ -1690,7 +1690,7 @@ class Tier1Tests(unittest.TestCase):
         self.assertEqual(upward, [], f"Upward tier edges (tier(dep) > tier(pkg)): {upward}")
 
     def test_f2_06_dev_01_to_06_cycle_breaks(self) -> None:
-        hcat = load_toml_strict(self.rust_root / "." / "higher_category_theory" / "Cargo.toml")
+        hcat = load_toml_strict(self.rust_root / "math" / "higher_category_theory" / "Cargo.toml")
         hcat_dev = hcat.get("dev-dependencies", {})
         self.assertIn("linear_algebra", hcat_dev, "DEV-01 missing from higher_category_theory")
         self.assertIn("engine_number_theory", hcat_dev, "DEV-02 missing from higher_category_theory")
@@ -1721,22 +1721,22 @@ class Tier1Tests(unittest.TestCase):
     def test_f3_01_cons01_vec_category_monoidal_lifted(self) -> None:
         for fn in ("vec_category.rs", "vec_monoidal.rs"):
             self.assertFalse((self.rust_root / "math" / "linear_algebra" / "." / "linear_algebra" / fn).exists())
-            self.assertTrue((self.rust_root / "." / "category_theory" / "." / fn).is_file())
+            self.assertTrue((self.rust_root / "math" / "category_theory" / "." / fn).is_file())
         la_toml = load_toml_strict(self.rust_root / "math" / "linear_algebra" / "Cargo.toml")
         self.assertNotIn("engine_category_theory", la_toml.get("dependencies", {}))
-        cat_toml = load_toml_strict(self.rust_root / "." / "category_theory" / "Cargo.toml")
+        cat_toml = load_toml_strict(self.rust_root / "math" / "category_theory" / "Cargo.toml")
         self.assertIn("linear_algebra", cat_toml.get("dependencies", {}))
 
     def test_f3_02_cons02_hott_higher_cat_split(self) -> None:
         for fn in ("a_infinity.rs", "quasi_category.rs"):
             self.assertFalse((self.rust_root / "math" / "homotopy_type_theory" / "." / fn).exists())
-            dst = self.rust_root / "." / "higher_category_theory" / "." / fn
+            dst = self.rust_root / "math" / "higher_category_theory" / "." / fn
             self.assertTrue(dst.is_file(), f"Missing {dst}")
             self.assertEqual(scan_cfg_any([dst], self.rust_root), [], f"#![cfg(any())] remains in {fn}")
-        hcat_lib = (self.rust_root / "." / "higher_category_theory" / "." / "lib.rs").read_text(encoding="utf-8")
+        hcat_lib = (self.rust_root / "math" / "higher_category_theory" / "." / "lib.rs").read_text(encoding="utf-8")
         self.assertIn("pub mod a_infinity;", hcat_lib)
         self.assertIn("pub mod quasi_category;", hcat_lib)
-        hcat_deps = load_toml_strict(self.rust_root / "." / "higher_category_theory" / "Cargo.toml").get("dependencies", {})
+        hcat_deps = load_toml_strict(self.rust_root / "math" / "higher_category_theory" / "Cargo.toml").get("dependencies", {})
         self.assertIn("engine_kernel", hcat_deps)
         hott_deps = load_toml_strict(self.rust_root / "math" / "homotopy_type_theory" / "Cargo.toml").get("dependencies", {})
         self.assertNotIn("engine_higher_category_theory", hott_deps)
@@ -1761,7 +1761,7 @@ class Tier1Tests(unittest.TestCase):
 
     def test_f3_04_cons04_cons05_holonomy_and_prob_unified(self) -> None:
         self.assertFalse((self.rust_root / "." / "discrete_holonomy").exists())
-        hol_toml = load_toml_strict(self.rust_root / "." / "holonomy" / "Cargo.toml")
+        hol_toml = load_toml_strict(self.rust_root / "math" / "holonomy" / "Cargo.toml")
         self.assertEqual(hol_toml.get("package", {}).get("name"), "engine_holonomy")
         profile = get_profile()
         for mf in collect_cargo_manifests(self.rust_root):
@@ -1797,11 +1797,11 @@ class Tier1Tests(unittest.TestCase):
             for rs in (self.rust_root / "." / "lggr" / "evaluation").rglob("*.rs"):
                 self.assertNotIn("crate::epk_engine", rs.read_text(encoding="utf-8"), f"Unresolved crate::epk_engine in {rs}")
 
-        ainf = (self.rust_root / "." / "higher_category_theory" / "." / "a_infinity.rs").read_text(encoding="utf-8")
+        ainf = (self.rust_root / "math" / "higher_category_theory" / "." / "a_infinity.rs").read_text(encoding="utf-8")
         self.assertIn("engine_kernel::parity::Parity", ainf)
         self.assertNotIn("crate::ascent::lambdas::", ainf)
 
-        qcat = (self.rust_root / "." / "higher_category_theory" / "." / "quasi_category.rs").read_text(encoding="utf-8")
+        qcat = (self.rust_root / "math" / "higher_category_theory" / "." / "quasi_category.rs").read_text(encoding="utf-8")
         self.assertTrue("crate::simplicial_compat" in qcat or "crate::simplicial_set" in qcat)
         self.assertNotIn("crate::ascent::lambdas::", qcat)
 
@@ -1887,9 +1887,9 @@ class Tier1Tests(unittest.TestCase):
             self.assertIn(token, txt, f"STUB-01 missing required item {token}")
 
     def test_f4_02_stub02_quasi_category_simplicial_wiring(self) -> None:
-        qcat = self.rust_root / "." / "higher_category_theory" / "." / "quasi_category.rs"
-        compat = self.rust_root / "." / "higher_category_theory" / "." / "simplicial_compat.rs"
-        lib_rs = self.rust_root / "." / "higher_category_theory" / "." / "lib.rs"
+        qcat = self.rust_root / "math" / "higher_category_theory" / "." / "quasi_category.rs"
+        compat = self.rust_root / "math" / "higher_category_theory" / "." / "simplicial_compat.rs"
+        lib_rs = self.rust_root / "math" / "higher_category_theory" / "." / "lib.rs"
         self.assertTrue(qcat.is_file(), "STUB-02 quasi_category.rs missing from higher_category_theory")
         self.assertEqual(scan_cfg_any([qcat], self.rust_root), [], "quasi_category.rs still gated with #![cfg(any())]")
         qtxt = qcat.read_text(encoding="utf-8")
@@ -1944,13 +1944,13 @@ class Tier1Tests(unittest.TestCase):
         self.assertGreaterEqual(hops, 4, "repo_root() must ascend at least 4 levels from src/runtime/state")
 
     def test_f4_06_stub06_stub07_algebraic_fields_path_attrs(self) -> None:
-        comp = self.rust_root / "." / "algebraic_fields" / "." / "compositum_deg.rs"
-        cyclo = self.rust_root / "." / "algebraic_fields" / "." / "cyclo_density.rs"
+        comp = self.rust_root / "math" / "algebraic_fields" / "." / "compositum_deg.rs"
+        cyclo = self.rust_root / "math" / "algebraic_fields" / "." / "cyclo_density.rs"
         self.assertTrue(comp.is_file(), "STUB-06 compositum_deg.rs missing")
         self.assertTrue(cyclo.is_file(), "STUB-07 cyclo_density.rs missing")
         self.assertEqual(scan_broken_path_attributes([comp, cyclo], self.rust_root), [])
-        self.assertTrue((self.rust_root / "." / "algebraic_fields" / "." / "splitting_deg.rs").is_file())
-        self.assertTrue((self.rust_root / "." / "algebraic_fields" / "." / "spectral_factors.rs").is_file())
+        self.assertTrue((self.rust_root / "math" / "algebraic_fields" / "." / "splitting_deg.rs").is_file())
+        self.assertTrue((self.rust_root / "math" / "algebraic_fields" / "." / "spectral_factors.rs").is_file())
 
     def test_f4_07_zero_broken_path_attributes_repo_wide(self) -> None:
         files = collect_rs_files(self.rust_root)
@@ -2013,7 +2013,7 @@ class Tier1Tests(unittest.TestCase):
         self.assertEqual(load_toml_strict(mf).get("package", {}).get("name"), "omega_mub")
 
     def test_f5_04_algebraic_fields_19_modules_and_no_overlaps(self) -> None:
-        af_dir = self.rust_root / "." / "algebraic_fields"
+        af_dir = self.rust_root / "math" / "algebraic_fields"
         mf = af_dir / "Cargo.toml"
         self.assertTrue(mf.is_file(), "src/algebraic_fields/Cargo.toml missing")
         self.assertEqual(load_toml_strict(mf).get("package", {}).get("name"), "algebraic_fields")
@@ -2215,12 +2215,12 @@ class Tier2Tests(unittest.TestCase):
         reasonless = []
         forbidden_areas = (
             "core/kernel",
-            "higher_category_theory",
-            "category_theory",
+            "math/higher_category_theory",
+            "math/category_theory",
             "sciences/physics/quantum_physics/electrodynamics",
-            "holonomy",
+            "math/holonomy",
             "math/finite_probability",
-            "algebraic_fields",
+            "math/algebraic_fields",
         )
         forbidden_hits = []
         for rel, lineno, raw_attr, fn_name in hits:
@@ -2461,8 +2461,8 @@ class Tier2Tests(unittest.TestCase):
     def test_t2_f3_05_rew_01_to_05_zero_legacy_crate_paths(self) -> None:
         profile = get_profile()
         checks = [
-            (self.rust_root / "." / "higher_category_theory" / "." / "a_infinity.rs", "crate::ascent::lambdas::"),
-            (self.rust_root / "." / "higher_category_theory" / "." / "quasi_category.rs", "crate::ascent::lambdas::"),
+            (self.rust_root / "math" / "higher_category_theory" / "." / "a_infinity.rs", "crate::ascent::lambdas::"),
+            (self.rust_root / "math" / "higher_category_theory" / "." / "quasi_category.rs", "crate::ascent::lambdas::"),
         ]
         if profile == "full":
             checks.extend([
@@ -2506,8 +2506,8 @@ class Tier2Tests(unittest.TestCase):
 
     def test_t2_f4_02_stub02_a_infinity_and_quasi_category_no_empty_or_true_tests(self) -> None:
         files = [
-            self.rust_root / "." / "higher_category_theory" / "." / "a_infinity.rs",
-            self.rust_root / "." / "higher_category_theory" / "." / "quasi_category.rs",
+            self.rust_root / "math" / "higher_category_theory" / "." / "a_infinity.rs",
+            self.rust_root / "math" / "higher_category_theory" / "." / "quasi_category.rs",
         ]
         for f in files:
             self.assertTrue(f.is_file(), f"Missing {f}")
@@ -2543,7 +2543,7 @@ class Tier2Tests(unittest.TestCase):
         self.assertEqual(scan_todo_unimplemented([psa, upstream], self.rust_root), [])
 
     def test_t2_f4_06_stub06_07_no_dummy_files_shadowing_path_attr(self) -> None:
-        af_src = self.rust_root / "." / "algebraic_fields" / "."
+        af_src = self.rust_root / "math" / "algebraic_fields" / "."
         self.assertTrue((af_src / "splitting_deg.rs").is_file())
         self.assertTrue((af_src / "spectral_factors.rs").is_file())
         # Ensure stub_specs fallback files did NOT get created to shadow the real #[path] targets.
@@ -2595,7 +2595,7 @@ class Tier2Tests(unittest.TestCase):
         self.assertNotIn("tfqm_import", mub_toml.read_text(encoding="utf-8"))
 
     def test_t2_f5_04_algebraic_fields_16_overlaps_not_duplicated(self) -> None:
-        af_src = self.rust_root / "." / "algebraic_fields" / "."
+        af_src = self.rust_root / "math" / "algebraic_fields" / "."
         self.assertTrue(af_src.is_dir())
         if get_profile() == "full":
             non_lib_overlaps = (

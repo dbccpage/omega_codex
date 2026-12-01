@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30",
+  "collector_entries": 6,
+  "fields_per_entry": 7,
+  "local_links": "PASS",
+  "supplied_note_exact_bytes": "PASS",
+  "captured_source_count": 11,
+  "capture_hashes": "PASS",
+  "pinned_gist_match": "PASS",
+  "markdownlint": "PASS",
+  "original_comparison_replayed": false,
+  "formal_or_economic_replication_performed": false
+}

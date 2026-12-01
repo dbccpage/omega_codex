@@ -1,4 +1,4 @@
-//! Kernel test target for spine rung module `src/spine/succession/`: compiles each mirror file again
+//! Kernel test target for spine rung module `math/information_theory/succession/`: compiles each mirror file again
 //! inside this test crate so its unit tests run as the [[test]] target `spine_succession`, which
 //! DAG nodes can name in `artifacts.rust_checks`. DER-34 uses `spine::succession::finite_distinction`.
 //! Finite checks on bounded instances, not proofs;
@@ -9,7 +9,7 @@
 // Crate-root names that some mirror files reach through `crate::`.
 pub use omega_codex_kernels::{gcd_u128, ExactRat};
 
-#[path = "../../spine/succession"]
+#[path = "../../math/information_theory/succession"]
 mod succession {
 use omega_codex_kernels::spine::certificate_verifier;
 use omega_codex_kernels::spine::information::change_cost;

@@ -1,0 +1,78 @@
+{
+  "schema": "invariant_systems.mub6_round7_profile_lift_algebra.v1",
+  "created_at": "2026-06-12T14:08:30Z",
+  "inputs": {
+    "round6_evidence": "evidence/d12-d24-closed-form-hunt-2026-06-12.json",
+    "d10_negative_control": "evidence/d10-wall-closed-form-hunt-2026-06-11.json"
+  },
+  "profile_lift": {
+    "source_round6_profile_lift": {
+      "question": "does the d=24 democratic profile lift the d=12 profile by halving values and doubling multiplicities?",
+      "d12_profile_key": "class0_basis0",
+      "d24_profile_key": "class0_basis0",
+      "profile_value_relation": "d12_value = 2*d24_value",
+      "profile_max_abs_error": "2.0e-51",
+      "profile_relation_at_1e-50": true,
+      "multiplicities_double": true,
+      "schmidt_max_abs_error": "0.0",
+      "schmidt_relation_at_1e-50": true
+    },
+    "max_abs_error_d12_minus_2d24": "0.000000000000000000000000000000000000000000000000002",
+    "profile_relation_at_1e_50": true,
+    "multiplicities_double": true,
+    "profile_second_moment_relation": "S24 = S12/2"
+  },
+  "profile_defects": {
+    "d12_k4": {
+      "profile_key": "class0_basis0",
+      "dimension": 12,
+      "basis_count": 4,
+      "per_basis_centered_l2": "0.0051049092854285501007703894624456998476675400451057064410132249868277674289131",
+      "total_centered_l2": "0.0204196371417142004030815578497827993906701601804228257640528999473110697156524",
+      "defect_from_profile": "0.0222759677909609458942707903815812356989129020150067190153304363061575305988935",
+      "recorded_defect": "0.022275967790960945894270790381581235698912902015006",
+      "abs_error_vs_recorded_defect": "0.0000000000000000000000000000000000000000000000000007190153304363061575305988935",
+      "matches_recorded_defect_at_1e_50": true
+    },
+    "d24_k4": {
+      "profile_key": "class0_basis0",
+      "dimension": 24,
+      "basis_count": 4,
+      "per_basis_centered_l2": "0.0025524546427142750503851947312228499238337700225527813229949346852799820919824",
+      "total_centered_l2": "0.0102098185708571002015407789248913996953350800902111252919797387411199283679297",
+      "defect_from_profile": "0.0106537237261117567320425519216258083777409531376116090003266839037773165578397",
+      "recorded_defect": "0.010653723726111756732042551921625808377740953137611",
+      "abs_error_vs_recorded_defect": "0.0000000000000000000000000000000000000000000000000006090003266839037773165578397",
+      "matches_recorded_defect_at_1e_50": true
+    }
+  },
+  "defect_algebra": {
+    "lemma1_defect_formula": "1-W_d = Sum_j (p_j-1/d)^2 / (1-1/d)",
+    "basis_count": 4,
+    "lift_implication": "if p24=p12/2 and multiplicities double, then centered_l2_24 = centered_l2_12/2",
+    "defect_ratio_from_lift": "11/23",
+    "scaled_defect_identity": "11*(1-W12) = 23*(1-W24)",
+    "scaled_d12_defect": "0.245035645700570404836978694197393592688041922165066",
+    "scaled_d24_defect": "0.245035645700570404836978694197393592688041922165053",
+    "scaled_defect_abs_gap": "0.000000000000000000000000000000000000000000000000013",
+    "rounded_defect_identity_at_2e_50": true,
+    "round6_newton_cross_room_identity_at_1e_50": true,
+    "rounding_note": "the rounded one_minus_wall_50 strings recompute the scaled identity to about 1.3e-50; the source cross_room field keeps the 60-digit Newton residual"
+  },
+  "negative_control": {
+    "room": "d10_k3",
+    "scaled_d10_defect_9_times": "0.202011133331205875119076577607351693207516837451982",
+    "qutrit_chain_constant": "0.24503564570057040483697869419739359268804192216506",
+    "abs_gap_vs_qutrit_chain_constant": "0.043024512369364529717902116590041899480525084713078",
+    "not_same_constant_at_1e_2": true
+  },
+  "proof_obligation_next": {
+    "statement": "replace the rounded-profile receipt with a constructive map between the d12 and d24 stationary witnesses",
+    "why": "the algebra explains the scalar defect identity once profile lift is known; it does not prove the lift itself"
+  },
+  "non_claims": [
+    "profile_lift_is_read_from_rounded_round6_evidence_not_proven_symbolically",
+    "receipt_does_not_certify_global_optimality_of_either_room",
+    "negative_control_only_rules_out_the_d10_scaled_constant_for_this_menu"
+  ]
+}
