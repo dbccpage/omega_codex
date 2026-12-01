@@ -1,8 +1,8 @@
 path	artifact_role	resolution	current_path	id_count	dag_ids
-agda/ObserverIdentity.agda	agda_source	tracked	agda/ObserverIdentity.agda	1	OWE-350
-agda/ObserverIdentity.agda	document_reference	tracked	agda/ObserverIdentity.agda	1	OWE-350
-agda/README.md	document_reference	tracked	agda/README.md	1	OWE-350
-agda/XorPresentation.agda	agda_source	tracked	agda/XorPresentation.agda	1	OWE-350
+fm/agda/ObserverIdentity.agda	agda_source	tracked	fm/agda/ObserverIdentity.agda	1	OWE-350
+fm/agda/ObserverIdentity.agda	document_reference	tracked	fm/agda/ObserverIdentity.agda	1	OWE-350
+fm/agda/README.md	document_reference	tracked	fm/agda/README.md	1	OWE-350
+fm/agda/XorPresentation.agda	agda_source	tracked	fm/agda/XorPresentation.agda	1	OWE-350
 atlas/archive/070_pea/090_representation_abundance_is_not_physical_authority/README.md	document_reference	tracked	atlas/archive/070_pea/090_representation_abundance_is_not_physical_authority/README.md	1	OWE-8122
 atlas/archive/070_pea/100_role_non_impersonation_and_authority_preservation/README.md	document_reference	tracked	atlas/archive/070_pea/100_role_non_impersonation_and_authority_preservation/README.md	1	OWE-8123
 atlas/archive/070_pea/110_conditional_density_lift_and_dual_witness_xi_functional/README.md	document_reference	tracked	atlas/archive/070_pea/110_conditional_density_lift_and_dual_witness_xi_functional/README.md	1	OWE-8124

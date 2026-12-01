@@ -1,10 +1,10 @@
 # Cubical identity for observer presentations
 
-At OWE-350 the host comparison is complete for set-valued carriers and readouts, including finite presentations. [ObserverIdentity.agda](../../../agda/ObserverIdentity.agda) was checked with Agda 2.8.0.1-001a4ed and Cubical v0.9 at `b150186d2544e7efeddd31e5d14a8b9ecbb100f7`. Its verified source SHA-256 is `72ab1977f5518e4a6281a97c07aee438247ae96adf27ddd0d0e68889d13cc87d`.
+At OWE-350 the host comparison is complete for set-valued carriers and readouts, including finite presentations. [ObserverIdentity.agda](../../../fm/agda/ObserverIdentity.agda) was checked with Agda 2.8.0.1-001a4ed and Cubical v0.9 at `b150186d2544e7efeddd31e5d14a8b9ecbb100f7`. Its verified source SHA-256 is `72ab1977f5518e4a6281a97c07aee438247ae96adf27ddd0d0e68889d13cc87d`.
 
 The record carries a binary difference map, a proposition-valued zero predicate, and reflexivity, symmetry and transitivity of the induced zero relation. The two set conditions make preservation laws propositional and explicit inverses equivalent to equivalence data. `presentationIdentity` identifies paths of the entire record with pairs of equivalences that preserve difference and zero. `explicitIdentity` gives the corresponding formulation with explicit isomorphisms. Varying carrier and readout uses univalence. Extensionality and proof irrelevance for proposition-valued fields give the preservation and groupoid laws. The identity and carrier-negating XOR isomorphisms yield different paths, witnessed by their images of false.
 
-Run the [two Agda checks](../../../agda/README.md#check) against the pinned library. OWE-350 still asks whether the internal R7 syntax and checker supply this identity. The checked theorem lives in the Cubical host.
+Run the [two Agda checks](../../../fm/agda/README.md#check) against the pinned library. OWE-350 still asks whether the internal R7 syntax and checker supply this identity. The checked theorem lives in the Cubical host.
 
 ## Original comparison target
 
