@@ -8339,9 +8339,6 @@ atlas/archive/quantum_like_files/mub6/theory_of_finite_mub6.jsonl	atlas-archive	
 atlas/archive/quantum_like_files/mub6/theory_of_finite_mub6.md	atlas-archive		no-direct-reference		
 atlas/archive/quantum_like_files/mub6/zenodo/preprint/mub6.md	atlas-archive		no-direct-reference		
 atlas/archive/quantum_like_files/references.md	atlas-archive		no-direct-reference		
-atlas/archive/tfqm/atlas.md	atlas-archive		no-direct-reference		
-atlas/archive/tfqm/atlas_change_log.md	atlas-archive		no-direct-reference		
-atlas/archive/tfqm/atlas_claim_ledger.md	atlas-archive		no-direct-reference		
 code/rust/.gitkeep	rust		no-direct-reference		
 code/rust/ARCHITECTURE.md	rust		no-direct-reference		
 code/rust/Cargo.lock	rust		no-direct-reference		
