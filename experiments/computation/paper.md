@@ -6,7 +6,7 @@
 
 **AuthorityEffect:** None
 
-This file is the live manuscript for the local computation research map. Chapters 1 and 2 open this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
+This file is the live manuscript for the local computation research map. Chapters 1 through 4 are in this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
 
 ## 1. How to read
 
@@ -45,6 +45,44 @@ Question 3. What is computational irreducibility?
 Question 4. Where does Wolfram overclaim?
 
 Question 5. How do qubits and the QFT meet the Chalmers experiments?
+
+## 3. Supplied U0, the witnessed step, naming, and a bit
+
+`CMP-G08`. This chapter binds [CMP-001](dag/derivations/cmp-001.md) through [CMP-006](dag/derivations/cmp-006.md) to their open cards. Each of those nodes stays an open review obligation. A result here has force only on the terms named by the card it cites. Citing the card does not discharge the node.
+
+`CMP-001`. The card states that recognizing the inscription `<>` records an event in a supplied frame, and that assigning an inhabited free two-ended orbit to that event is a further demand. The same two bytes can be paired with a one-point carrier or a two-point carrier. Their spelling does not decide two-ended coverage. `OWE-05` stays open: the mark does not by itself license the carrier or the orbit. The card also records that a Rust check covering this full obligation remains open.
+
+`CMP-002`. The card states that, given a relation `R`, irreflexivity and an actual edge `R a b` give `a ≠ b` on the terms `HOST` and `REL`. The work remaining on the card asks what supplies the relation and the witness in each intended reading. A loop can sit beside a witnessed off-diagonal edge. Extending irreflexivity across a whole carrier needs further terms. This edition does not supply those terms.
+
+`CMP-003`. The card states that a witnessed irreflexive edge and a connected free involution are different structures. Relating their presentations needs explicit coverage, symmetry, and extraction terms. A free involution that pairs 0 with 1 and 2 with 3 has two orbits. The one-edge pointed Boolean object is initial only among the relations and maps that preserve both designated endpoints. Which translations keep witnesses as data, and which give only an existential proposition, stays open on the card.
+
+`CMP-004`. The card states that, on a single free orbit, the readout sends `x` to the decision that `x` differs from a chosen endpoint `a`, using decidable equality. Changing `a` to its partner complements the answer. The terms include `REFERENCE` and `ENDPOINT_READOUT`. Self-swap has no fixed endpoint. What supplies and transports the endpoint, or the path data used in the Agda construction, stays open on the card.
+
+`CMP-005`. The card states that formula evaluation and rewriting use supplied resources. A repeated occurrence of a variable, and an available tape cell, each need a resource account before they model a computation in this program. A static list of marks supplies no transition rule. How repeated variables, blank cells, copying, erasure, and invocation are charged stays open on the card. The card also records that a Rust check covering this full obligation remains open.
+
+`CMP-006`. The card states that, on the stated truth-function semantics, formulas made from variables, constants, and XOR do not express conjunction, and that a true constant together with binary NAND suffices for every finite-arity Boolean function on those semantics. The two-input XOR closure omits AND. The NAND closure contains all sixteen functions on two bits. How the gate, the shared reference, the constant, and the repeated inputs are realized and charged stays open on the card.
+
+The bit in this chapter is that relative name. It is not a tape, and it is not a sentence about P versus NP. Cost and the comparison of P with NP stay in the index.
+
+## 4. Rewrites and one interpreter
+
+`CMP-G09`. This chapter binds [CMP-007](dag/derivations/cmp-007.md) through [CMP-012](dag/derivations/cmp-012.md) to their open cards. The relative name on [CMP-004](dag/derivations/cmp-004.md) is a term those rewrites may hold on. That card stays open. Halting and the reading of an output stay separate. This edition does not close P versus NP.
+
+`CMP-007`. The card states that, for a supplied relation between finite words, one step replaces an occurrence in context, and that reach is the reflexive-transitive closure of those steps. Every word reaches itself. An empty rule list has no successor step. An identity rule gives a self-step with the same visible word. What chooses the next match, provides storage, and charges the match and the replacement stays open on the card.
+
+`CMP-008`. For deterministic partial updates, with disabled actions observable, the card states that a retained report determines the outcome of every finite continuation exactly when equal current reports agree on enabledness and, after each enabled action, on the next report. In the card's counterexample every state reports false, the action takes 0 to 1 and 1 to 2, and the action is disabled at 2. The starts at 0 and at 1 agree on the current report and on one step. A second action separates them. Which states, observable failures, and actions a program exposes stays open on the card.
+
+`CMP-009`. The card states a minimum. The task is to reconstruct a task answer from a report. The comparison class is the exact encoders and decoders for a finite list of allowed states. The cost is the number of tag symbols. On those terms the least extra alphabet is the largest number of distinct answers at one report. The empty list requires zero symbols. Further code-sharing rules can raise that count. The card leaves the general execution-loop reachability, the decoder cost beyond this tag count, and the physical cost open.
+
+`CMP-010`. A tape and a head are the simulation obligation on this card, and chapter 2 already records that, in the unaccepted draft, they are one priced case. The card states that fixed-width coding represents finite alphabets in binary, and that machine simulation also needs a blank convention, a head and state correspondence, transitions, and a cost relation. It records that a width-`w` injective letter code exists exactly when the alphabet size `N` satisfies `N ≤ 2^w`. The Lean decoder accepts a short zero block as letter zero. The Rust decoder rejects that block. Which bit streams may enter, who checks framing, and how each source step corresponds to target steps and tape growth stay open on the card.
+
+`CMP-011`. The card states that one fixed machine in the pinned external host halts on the canonical encoding of a pair `(e, n)` exactly when the Kleene program `e` has a value at `n`. The local interpreter recovers each numerical value at a sufficient evaluation height. Reading that value from the compiled tape, and pricing the simulation, remain open on the card. The card also records two writers that share a halting domain and a one-transition clock and still write different bits on a common starting word.
+
+`CMP-012`. The card states that the core Kleene language has no total Boolean program deciding self-halting, on the terms the card names. In the pinned external host, the card states that no Mathlib partial-recursive Boolean program decides normal-form reach for every word of the fixed machine in its faithful numbering. For one looping rewrite on a one-letter alphabet, the card states that normal-form reach is decided by testing whether the word is empty. That special case does not decide self-halting for the core language. How the faithful numbering and the supplied external evaluator enter the reconstruction from U0 stays open on the card.
+
+Halting on `CMP-012` asks whether a run in the named class stops. The output reading left open on `CMP-011` asks whether the halted tape presents the value the local interpreter recovered. A halted run can still fail to present that value. This edition keeps those questions apart.
+
+`CMP-013` through `CMP-017` stay open in the index. This edition does not close P versus NP.
 
 ## Statement
 
@@ -124,6 +162,6 @@ The node table is the receipt index. Each card is the obligation. Local Lean and
 
 The package [README](README.md) keeps the projection examples and the source-inventory reading rule. A full reading of a source file is not a discharge of the node that cites it.
 
-Chapters 1 and 2 are the opening of this edition. The node table remains the index of open obligations. Later chapters stay scheduled in [comp_merge_epic_plan.md](comp_merge_epic_plan.md) and are not written in this edition. No node is discharged.
+Chapters 1 through 4 carry this edition from the register and the unaccepted draft through one interpreter. The node table remains the index of open obligations. Later chapters stay scheduled in [comp_merge_epic_plan.md](comp_merge_epic_plan.md) and are not written in this edition. No node is discharged.
 
 [Claim ledger](paper_claim_ledger.md) | [Change log](paper_change_log.md)

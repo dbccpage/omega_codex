@@ -19,3 +19,13 @@ Added [comp_merge_epic_plan.md](comp_merge_epic_plan.md) beside [comp_merge.json
 Added chapters 1 and 2 to [paper.md](paper.md). `CMP-G06` records the live manuscript, the two historical companions, and the file register. `CMP-G07` records that the definition draft is not accepted, that the four-slot castle stays withdrawn, and that questions 2 through 5 stay closed. `CMP-G01` through `CMP-G05` now stand beside the index sentences they already recorded.
 
 [code/check_live_manuscript.py](code/check_live_manuscript.py) checks the live ledger against the root manuscript. Regenerating the register added the two new checker files and dropped the stale row for `experiments/z_jhc/README.md`. That path is not in this tree. No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None.
+
+## v0.3 - 2026-12-01
+
+Added chapters 3 and 4 to [paper.md](paper.md). `CMP-G08` binds `CMP-001` through `CMP-006` and records that `OWE-05` stays open. `CMP-G09` binds `CMP-007` through `CMP-012`, keeps halting separate from the reading of an output, and records that this edition does not close P versus NP.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None.
+
+## v0.3.1 - 2026-12-01
+
+The `CMP-008` paragraph now names the card's terms in the live text: deterministic partial updates, with disabled actions observable. The criterion and the counterexample are unchanged. The node stays `OPEN`.

@@ -21,7 +21,7 @@ TAPE = (
     "A tape and a head are one priced computation, with a grammar and a supply of marks. "
     "They are not the foundation, and their absence is not the absence of computation."
 )
-EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 8)} | {f"CMP-{index:03d}" for index in range(32)}
+EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 10)} | {f"CMP-{index:03d}" for index in range(32)}
 
 
 def _read(name: str) -> str:
@@ -43,9 +43,16 @@ class LiveManuscript(unittest.TestCase):
         self.assertEqual(rows["CMP-G07"]["section"], "2. A draft definition")
         self.assertEqual(rows["CMP-G07"]["status"], "RECORDED")
         self.assertIn("would not move a CMP node", rows["CMP-G07"]["limit"])
+        self.assertEqual(rows["CMP-G08"]["section"], "3. Supplied U0, the witnessed step, naming, and a bit")
+        self.assertEqual(rows["CMP-G08"]["status"], "RECORDED")
+        self.assertIn("OWE-05 stays open", rows["CMP-G08"]["claim"])
+        self.assertEqual(rows["CMP-G09"]["section"], "4. Rewrites and one interpreter")
+        self.assertEqual(rows["CMP-G09"]["status"], "RECORDED")
+        self.assertIn("does not close P versus NP", rows["CMP-G09"]["claim"])
+        self.assertIn("stay separate", rows["CMP-G09"]["claim"])
         for index in range(32):
             self.assertEqual(rows[f"CMP-{index:03d}"]["status"], "OPEN")
-        for index in range(1, 8):
+        for index in range(1, 10):
             self.assertEqual(rows[f"CMP-G{index:02d}"]["status"], "RECORDED")
         self.assertIn(OPENING, paper)
         self.assertIn(TAPE, paper)
@@ -56,6 +63,10 @@ class LiveManuscript(unittest.TestCase):
         self.assertNotIn("string theory", paper.lower())
         self.assertNotIn("m-theory", paper.lower())
         self.assertNotIn("no system measured", paper.lower())
+        self.assertIn("OWE-05` stays open", paper)
+        self.assertIn("does not close P versus NP", paper)
+        self.assertNotIn("P = NP", paper)
+        self.assertNotIn("P ≠ NP", paper)
         checker = Path(live.__file__).read_text(encoding="utf-8")
         self.assertNotIn("from_u0_to_computation/paper.md", checker)
         self.assertNotIn("witnessed_difference_erasure/paper.md", checker)
@@ -67,7 +78,7 @@ class LiveManuscript(unittest.TestCase):
         with contextlib.redirect_stdout(buf):
             code = live.main([])
         self.assertEqual(code, 0)
-        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=39))
+        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=41))
 
     def test_open_node_marked_recorded_fails(self) -> None:
         paper = _read(live.PAPER)
