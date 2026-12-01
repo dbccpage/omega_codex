@@ -20,3 +20,5 @@ cargo run --offline --locked --manifest-path experiments/computation/sat_solver/
 ```
 
 The differential test checks every combination of three singletons, three exclusions and three two-member exact-one contexts on three variables against both enumeration and DPLL. The experiment checks all 1,024 simple labelled graphs on five vertices. These are correctness checks. A speed comparison needs a separate workload and measurements.
+
+DER-24843 cites the DPLL source reviewed before the adapter added its two read-only accessors. The document reference pins the bytes from Omega commit `5be7bdf55094ce6c355c1988e4b601c560adf261`, SHA-256 `7e5dab5da4852e0903d79ab10e15717a85651fdc2525c2162306a833310e4946`. [Reviewed DPLL source](../../../../dag/derivations/integration/rust_source_review_2026-11-12/sources/5be7bdf550/solver_sat_dpll.rs)
