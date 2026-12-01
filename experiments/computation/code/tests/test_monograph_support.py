@@ -97,6 +97,59 @@ class MonographSupport(unittest.TestCase):
         self.assertEqual(rows["leftover_with_still_picture"]["path"], support.VERIFICATION)
         self.assertEqual(rows["residual_does_not_entail_authorization"]["path"], support.VERIFICATION)
 
+    def test_evidence_names_the_module_with_the_declaration(self) -> None:
+        rows = {row["declaration_or_test"]: row for row in support.seed_rows()}
+        for name in (
+            "backlog_bounded_iff",
+            "threshold_trichotomy",
+            "syntactic_halt_does_not_select_terminal_policy",
+            "syntactic_halt_does_not_select_direct_machine_policy",
+            "inspect",
+        ):
+            self.assertEqual(rows[name]["path"], support.VERIFICATION)
+            self.assertNotIn("computation_proofs.md", rows[name]["path"])
+        self.assertEqual(rows["p_iff"]["path"], "experiments/computation/dag/derivations/tape_classes.md")
+        self.assertEqual(rows["telescope"]["path"], "experiments/computation/from_u0_to_computation/paper.md")
+        wrong = "Lean: `lean4/QcRepairQueue.lean::backlog_bounded_iff`,"
+        host = "lean4/Computation/FaultToleranceRecurrences.lean"
+        module = "Computation.FaultToleranceRecurrences"
+        self.assertFalse(support.line_identifies(wrong, module, "backlog_bounded_iff", host))
+        self.assertFalse(
+            support.line_identifies(
+                "`lean4/QcConcatenation.lean::threshold_trichotomy`",
+                module,
+                "threshold_trichotomy",
+                host,
+            )
+        )
+        self.assertTrue(
+            support.line_identifies(
+                "`Computation.FaultToleranceRecurrences.backlog_bounded_iff`",
+                module,
+                "backlog_bounded_iff",
+                host,
+            )
+        )
+        english = "A clean decider can inspect its output. This establishes `StandardTapeClasses.p_iff`."
+        tape_host = "lean4/Computation/StandardTapeClasses.lean"
+        tape_module = "Computation.StandardTapeClasses"
+        self.assertFalse(support.line_identifies(english, tape_module, "inspect", tape_host))
+        self.assertTrue(support.line_identifies(english, tape_module, "p_iff", tape_host))
+
+    def test_two_slot_counterexample_is_not_the_positive_theorem(self) -> None:
+        rows = {row["declaration_or_test"]: row for row in support.seed_rows()}
+        positive = rows["toBool_counterpart"]["limit"]
+        counter = rows["toBool_counterpart_needs_two_slot"]["limit"]
+        self.assertIn("two-slot coverage", positive)
+        self.assertIn("fixed-point-free involution", positive)
+        self.assertNotIn("fixed-point-free involution", counter)
+        self.assertIn("Successor on Nat", counter)
+        self.assertIn("not an involution", counter)
+        self.assertIn("no two-slot coverage", counter)
+        self.assertIn("reference 0", counter)
+        self.assertIn("readings of 1 and 2 coincide", counter)
+        self.assertNotEqual(positive, counter)
+
     def test_control_axioms_must_equal_the_verification_cell(self) -> None:
         text = (support.REPO / support.VERIFICATION).read_text(encoding="utf-8")
         needle = "[Classical.choice, Quot.sound, propext]"

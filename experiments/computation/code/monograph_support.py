@@ -3,8 +3,9 @@
 Each row names a section, a declaration, a limit, and a path in the file
 register. Rows are seeded from the accepted vision ledger and the declaration
 table in the vision verification note. A host outside the register uses a
-registered evidence file only when that file names the declaration; otherwise
-the row uses the verification note. A file class and a chapter number do
+registered evidence file only when one line identifies the verification-table
+module and the declaration together. Otherwise the row uses the verification
+note, which holds the pinned link. A file class and a chapter number do
 not make a row. The seed is not the whole book. Dropped ledger ids are absent.
 No new proof is stated here.
 
@@ -35,7 +36,15 @@ OF_MAP_LIMIT = (
     "so their images are reachable by reflexivity, while [true] and [false] are distinct "
     "and [true] does not reach [false]."
 )
+TWO_SLOT = "toBool_counterpart_needs_two_slot"
+TWO_SLOT_LIMIT = (
+    "Counterexample. Successor on Nat sends n to n + 1. "
+    "It is fixed-point-free, it is not an involution, and it has no two-slot coverage. "
+    "With reference 0, the readings of 1 and 2 coincide, so the reading of successor 1 "
+    "is not the negation of the reading of 1."
+)
 _AXIOM_NAME = re.compile(r"[A-Za-z_][A-Za-z0-9_.]*")
+_QUAL_CHAR = re.compile(r"[A-Za-z0-9_./\\:-]")
 _DECL = re.compile(
     r"\[`([^`]+)`\]\(https://github\.com/dbccpage/omega_codex/blob/[0-9a-f]+/([^)#]+)[^)]*\)"
 )
@@ -93,10 +102,12 @@ def declaration_rows(text: str) -> list[dict]:
         if not links:
             raise ValueError(f"declaration row has no link: {cells[0]}")
         axioms = cells[3].strip().strip("`")
+        module = cells[1].strip().strip("`")
         for link in links:
             found.append(
                 {
                     "section": cells[0],
+                    "module": module,
                     "declaration_or_test": link.group(1),
                     "host": link.group(2),
                     "axioms": axioms,
@@ -163,12 +174,65 @@ def _misstates_letter_map(term: str) -> bool:
     return "letter map" in term and "injective" in term
 
 
-def _names_declaration(text: str, declaration: str) -> bool:
-    return re.search(_NAME.format(name=re.escape(declaration)), text) is not None
+def _has_marker(line: str, marker: str) -> bool:
+    if not marker:
+        return False
+    return re.search(_NAME.format(name=re.escape(marker)), line) is not None
+
+
+def _qualifier_before(line: str, start: int) -> str | None:
+    if start >= 2 and line[start - 2 : start] == "::":
+        end = start - 2
+    elif start >= 1 and line[start - 1] == ".":
+        end = start - 1
+    else:
+        return None
+    begin = end
+    while begin > 0 and _QUAL_CHAR.fullmatch(line[begin - 1]):
+        begin -= 1
+    qualifier = line[begin:end]
+    return qualifier or None
+
+
+def _stem(qualifier: str) -> str:
+    tail = qualifier.replace("\\", "/").rstrip("/").split("/")[-1]
+    if tail.endswith(".lean"):
+        tail = tail[: -len(".lean")]
+    return tail.split(".")[-1]
+
+
+def _in_backticks(line: str, start: int, end: int) -> bool:
+    return start > 0 and end < len(line) and line[start - 1] == "`" and line[end] == "`"
+
+
+def line_identifies(line: str, module: str, declaration: str, host: str) -> bool:
+    """True when this line cites the verification module's declaration, not a same short name."""
+    module = module.strip().strip("`")
+    last = module.split(".")[-1] if module else ""
+    host_norm = host.replace("\\", "/")
+    bare_ok = (
+        _has_marker(line, module)
+        or _has_marker(line, last)
+        or bool(host_norm and host_norm in line.replace("\\", "/"))
+    )
+    for hit in re.finditer(_NAME.format(name=re.escape(declaration)), line):
+        qualifier = _qualifier_before(line, hit.start())
+        if qualifier is not None:
+            if _stem(qualifier) == last or (host_norm and host_norm in qualifier.replace("\\", "/")):
+                return True
+            continue
+        if bare_ok and _in_backticks(line, hit.start(), hit.end()):
+            return True
+    return False
+
+
+def _file_identifies(text: str, module: str, declaration: str, host: str) -> bool:
+    return any(line_identifies(line, module, declaration, host) for line in text.splitlines())
 
 
 def choose_path(
     host: str,
+    module: str,
     declaration: str,
     entries: list[dict],
     register_paths: set[str],
@@ -184,7 +248,7 @@ def choose_path(
             if evidence not in cache:
                 file_path = repo / evidence
                 cache[evidence] = file_path.read_text(encoding="utf-8") if file_path.is_file() else ""
-            if _names_declaration(cache[evidence], declaration):
+            if _file_identifies(cache[evidence], module, declaration, host):
                 return evidence
     if VERIFICATION in register_paths:
         return VERIFICATION
@@ -196,6 +260,8 @@ def limit_text(entries: list[dict], declaration: str, axioms: str) -> str:
         return control_limit(axioms)
     if declaration == OF_MAP:
         return OF_MAP_LIMIT
+    if declaration == TWO_SLOT:
+        return TWO_SLOT_LIMIT
     terms: list[str] = []
     for entry in entries:
         for term in entry["terms"]:
@@ -236,6 +302,7 @@ def seed_rows(
         entries = [by_id[ledger_id] for ledger_id in ids]
         path = choose_path(
             record["host"],
+            record["module"],
             record["declaration_or_test"],
             entries,
             register_paths,
