@@ -5,16 +5,16 @@
   "source_bytes_commit": "71bfd31da1fc5502cee350fd7ea3906e099fddbd",
   "preceding_flat_layout": "95b0e7495808cd3ae8844a1908a3ac361a0d98f2",
   "spine_v2_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
-  "layout_map_sha256": "a6e75cfa5fffabdaaa6e29b71eba4215fde1896054d908d67a437b18ae110d99",
+  "layout_map_sha256": "e2906cc54e56d3b7be8b0370616b1b6d4b573a494ca92386bbe7b5a69c84887a",
   "module_inventory": {
-    "current_files": 487,
+    "current_files": 488,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 110,
-    "reachable_files": 487,
+    "reachable_files": 488,
     "unreached_files": [],
     "source_files_in_subdirectories": 0,
-    "registered_lake_roots": 487,
+    "registered_lake_roots": 488,
     "original_sources_preserved_at_baseline": 482,
     "retired_import_only_modules": [
       "Common.lean",
@@ -502,6 +502,25 @@
       "propext"
     ],
     "OmegaCodex.Cosmos.CorrectionOrigins.pooling_motion_cannot_identify_cause": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.PartnerNameWarrant.accepted_and_licensed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.PartnerNameWarrant.handoff_iff": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.PartnerNameWarrant.peer_warrant_iff": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.PartnerNameWarrant.named_match_suffices": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.PartnerNameWarrant.two_name_roster": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.PartnerNameWarrant.third_name_control": [
       "propext"
     ]
   },
@@ -1078,5 +1097,13 @@
     "common_analysis_proofs": "The upstream ContinuousStar instance proof and connected-component closure proof were independently checked in an existing Lean 4.35 Mathlib cache, commit 56a005855ea17e0b0958f73ec801ae140b0a1679. Both local instance registrations and both component call patterns were checked.",
     "first_party_gaussian_and_continuum": "On the existing Lean 4.35 Mathlib cache the Gaussian checks used the rational-complex scalar, three-coordinate vectors and the complex embedding. Both cross-product definitional equalities, the old and new embedding proofs, and both ray-family nonzero arguments passed. The norm-subtraction forwarding lemma was checked against its original statement and existing import path. The complete historical projects were not rebuilt.",
     "import_relays": "WholeSpace and WeakDerivatives preserve their declaration bodies. The retired relay chain reduces to import Mathlib."
+  },
+  "partner_name_warrant_check": {
+    "snapshot_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",
+    "source_sha256": "54221906fec9def4ff894b9be8a7da05dd083ce1aeadd8bfffc05d452bd10901",
+    "command": "lake -d fm/lean build CosmosCheckpoint",
+    "exit_code": 0,
+    "jobs": 54,
+    "note": "../../dag/derivations/owe_05_occurrence_license/partner_name_warrant.md"
   }
 }

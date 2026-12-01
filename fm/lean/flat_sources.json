@@ -2896,7 +2896,7 @@
       "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
     },
     "Checkpoint.lean": {
-      "flat_sha256": "6e48ced90d898752342158138e2a72c6a3db5dfc7d79b92763c003d09e7da958",
+      "flat_sha256": "3345a4f4dccde6e0a9a360110a61ce01d76fa92734cac6916a1b10b6fbde3a03",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -2918,6 +2918,10 @@
     "RawFractionArithmetic.lean": {
       "flat_sha256": "543750690524cb2f43ebc73f4d268a3edc6a43e374ef8ff67642ef3093afff13",
       "origin": "Common integer and fraction proofs extracted from FiniteHermitianization.lean; the spinor quotient uses the same integer identities."
+    },
+    "PartnerNameWarrant.lean": {
+      "flat_sha256": "54221906fec9def4ff894b9be8a7da05dd083ce1aeadd8bfffc05d452bd10901",
+      "origin": "OWE-05 follow-up to rank 19, local warrant for the named partner"
     }
   },
   "reading_order": [
@@ -4751,6 +4755,7 @@
       "AttestationControls.lean",
       "CorrectionCensus.lean",
       "CorrectionOrigins.lean",
+      "PartnerNameWarrant.lean",
       "PartnerOrbitCoverage.lean",
       "ReaderCorpusReuse.lean",
       "ReportReader.lean",
@@ -6030,6 +6035,9 @@
     ],
     "ZeroEquivalence.lean": [
       "PrimitiveDifference.lean"
+    ],
+    "PartnerNameWarrant.lean": [
+      "PartnerOrbitCoverage.lean"
     ]
   },
   "host_imports": {
@@ -6470,11 +6478,11 @@
     ]
   },
   "coverage": {
-    "current_files": 487,
+    "current_files": 488,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 110,
-    "reachable_files": 487,
+    "reachable_files": 488,
     "unreached_files": []
   }
 }
