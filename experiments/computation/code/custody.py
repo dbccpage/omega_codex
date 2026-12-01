@@ -137,7 +137,18 @@ def restore_group(repo, entries):
 
 
 # Inventory rows keep their recorded path. These working-tree copies moved under code/.
+# A recorded experiments/z_jhc/ path also resolves under the intake tree when the bytes match.
 # valid() still requires the recorded size and sha256, so an edited copy is not accepted.
+Z_JHC_RECORDED = "experiments/z_jhc/"
+Z_JHC_INTAKE = "experiments/computation/intake/z_jhc/"
+
+
+def intake_alias(recorded):
+    if not isinstance(recorded, str) or not recorded.startswith(Z_JHC_RECORDED):
+        return None
+    return Z_JHC_INTAKE + recorded[len(Z_JHC_RECORDED):]
+
+
 PYTHON_MOVED = {
     "experiments/computation/from_u0_to_computation/code/ca_shortcut_and_hierarchy.py": "experiments/computation/code/ca_shortcut_and_hierarchy.py",
     "experiments/computation/from_u0_to_computation/code/dag_computation_census.py": "experiments/computation/code/dag_computation_census.py",
@@ -194,7 +205,13 @@ def resolve_sources(rows, root=ROOT):
                     blob_at(repos[snap["repository"]], snap["revision"], snap["path"]) == snap["blob"],
                     f"unbound revision, path or blob for {row['id']}")
         moved = PYTHON_MOVED.get(rel.as_posix())
-        candidates = ([repo / relative(moved)] if moved else []) + ([root.parents[1] / rel] if owner == "omega_codex" else []) + [repo / rel, dest]
+        aliased = intake_alias(rel.as_posix()) if owner == "omega_codex" else None
+        candidates = ([repo / relative(moved)] if moved else [])
+        if aliased:
+            candidates.append(repo / relative(aliased))
+        if owner == "omega_codex":
+            candidates.append(root.parents[1] / rel)
+        candidates.extend((repo / rel, dest))
         found = next((p for p in dict.fromkeys(candidates) if valid(p, row)), None)
         if found is None and owner == "openai-math" and (repo / rel).is_file():
             public = (repo / rel).read_bytes().replace(b"\r\n", b"\n")
