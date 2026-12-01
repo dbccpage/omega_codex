@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "boxes": 384,
+  "tested_unordered_pairs": 73536,
+  "candidate_edges": 816,
+  "quadratic": 624,
+  "physical_trace_cubed": 192,
+  "sign_flip_subset_of_quadratic": 192,
+  "uncovered_candidate_edges": 0,
+  "sha256": {
+    "expanded-centers.json": "f367fb16f7907cf0e5b6f79bc3e4e1f842f7ba81732b220e6a6744b678a67d3a",
+    "expanded-graph-receipt.json": "48d7cb6d68091f5f0c9fba5965c5b05824865947e2d5ea4a7bd245f620fb7885",
+    "pluecker-certified.json": "89c63c0d9173b3e23e70cc5f96b0ff5e6618df3c8ae528892cc47e0dd562a0c3",
+    "trace-cubic-receipt.json": "1f34b0d4e5810ed5e211aaedb4ff07530afe268ebc482e915fbde6b2462ed616",
+    "sign-flip-receipt.json": "74390ea59b9ba93f65e97c04d28f200f1d29b2937ce0dda1bd473300469ce4f3"
+  }
+}

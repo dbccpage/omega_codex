@@ -1,0 +1,110 @@
+{
+  "status": "NUMERICAL DIAGNOSTIC",
+  "results": [
+    {
+      "pair": [
+        0,
+        225
+      ],
+      "degrees": [
+        {
+          "degree": 2,
+          "rows": 55,
+          "columns": 66,
+          "numeric_rank": 55,
+          "residual_space": 11,
+          "first_positive_gram_eigenvalue": 0.9999999999999961,
+          "normalized_trace_power_residual": 0.6768854728403122
+        },
+        {
+          "degree": 3,
+          "rows": 605,
+          "columns": 286,
+          "numeric_rank": 272,
+          "residual_space": 14,
+          "first_positive_gram_eigenvalue": 0.4637200992908967,
+          "normalized_trace_power_residual": 2.7847266859467164e-16
+        },
+        {
+          "degree": 4,
+          "rows": 3630,
+          "columns": 1001,
+          "numeric_rank": 983,
+          "residual_space": 18,
+          "first_positive_gram_eigenvalue": 0.5594423415174676,
+          "normalized_trace_power_residual": 2.271186546265766e-16
+        }
+      ]
+    },
+    {
+      "pair": [
+        123,
+        180
+      ],
+      "degrees": [
+        {
+          "degree": 2,
+          "rows": 55,
+          "columns": 66,
+          "numeric_rank": 55,
+          "residual_space": 11,
+          "first_positive_gram_eigenvalue": 0.9999999999999964,
+          "normalized_trace_power_residual": 0.6802523914008746
+        },
+        {
+          "degree": 3,
+          "rows": 605,
+          "columns": 286,
+          "numeric_rank": 272,
+          "residual_space": 14,
+          "first_positive_gram_eigenvalue": 0.5519701178911257,
+          "normalized_trace_power_residual": 3.0090540595539874e-16
+        },
+        {
+          "degree": 4,
+          "rows": 3630,
+          "columns": 1001,
+          "numeric_rank": 983,
+          "residual_space": 18,
+          "first_positive_gram_eigenvalue": 0.5381742445230524,
+          "normalized_trace_power_residual": 3.479376290261203e-16
+        }
+      ]
+    },
+    {
+      "pair": [
+        378,
+        379
+      ],
+      "degrees": [
+        {
+          "degree": 2,
+          "rows": 55,
+          "columns": 66,
+          "numeric_rank": 55,
+          "residual_space": 11,
+          "first_positive_gram_eigenvalue": 0.9999999999999962,
+          "normalized_trace_power_residual": 0.6349484933538011
+        },
+        {
+          "degree": 3,
+          "rows": 605,
+          "columns": 286,
+          "numeric_rank": 272,
+          "residual_space": 14,
+          "first_positive_gram_eigenvalue": 0.5785783673525401,
+          "normalized_trace_power_residual": 1.3195970349882875e-15
+        },
+        {
+          "degree": 4,
+          "rows": 3630,
+          "columns": 1001,
+          "numeric_rank": 983,
+          "residual_space": 18,
+          "first_positive_gram_eigenvalue": 0.5471470541941875,
+          "normalized_trace_power_residual": 6.498515123857026e-16
+        }
+      ]
+    }
+  ]
+}

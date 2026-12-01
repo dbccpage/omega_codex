@@ -1,0 +1,189 @@
+\begin{thebibliography}{10}
+
+\bibitem{Schwinger1960}
+Julian Schwinger.
+\newblock Unitary operator bases.
+\newblock {\em Proceedings of the National Academy of Sciences}, 46:570--579,
+  1960.
+
+\bibitem{Ivanovic1981}
+I.~D. Ivanovi{\'c}.
+\newblock Geometrical description of quantal state determination.
+\newblock {\em Journal of Physics A: Mathematical and General}, 14:3241--3245,
+  1981.
+
+\bibitem{WoottersFields1989}
+William~K. Wootters and Brian~D. Fields.
+\newblock Optimal state-determination by mutually unbiased measurements.
+\newblock {\em Annals of Physics}, 191:363--381, 1989.
+
+\bibitem{McNultyWeigert2026review}
+Daniel McNulty and Stefan Weigert.
+\newblock Mutually unbiased bases in composite dimensions --- a review.
+\newblock {\em Quantum}, 10:2051, 2026.
+\newblock arXiv:2410.23997.
+
+\bibitem{BengtssonSix}
+Ingemar Bengtsson, Wojciech Bruzda, {\AA}sa Ericsson, Jan-{\AA}ke Larsson,
+  Wojciech Tadej, and Karol {\.Z}yczkowski.
+\newblock Mutually unbiased bases and {Hadamard} matrices of order six.
+\newblock {\em Journal of Mathematical Physics}, 48:052106, 2007.
+\newblock \href{https://doi.org/10.1063/1.2716990}{doi:10.1063/1.2716990}.
+
+\bibitem{RaynalLuEnglert2011}
+Philippe Raynal, Xin L{\"u}, and Berthold-Georg Englert.
+\newblock Mutually unbiased bases in six dimensions: the four most distant
+  bases.
+\newblock {\em Physical Review A}, 83:062303, 2011.
+\newblock arXiv:1103.1025.
+
+\bibitem{McNultyWeigert2012all}
+Daniel McNulty and Stefan Weigert.
+\newblock All mutually unbiased product bases in dimension six.
+\newblock {\em Journal of Physics A: Mathematical and Theoretical}, 45:135307,
+  2012.
+\newblock arXiv:1111.3632.
+
+\bibitem{McNultyWeigert2012impossibility}
+Daniel McNulty and Stefan Weigert.
+\newblock On the impossibility to extend triples of mutually unbiased product
+  bases in dimension six.
+\newblock {\em International Journal of Quantum Information}, 10:1250056, 2012.
+\newblock arXiv:1203.6887.
+
+\bibitem{Grassl2004}
+Markus Grassl.
+\newblock On {SIC-POVMs} and {MUBs} in dimension 6.
+\newblock In {\em Proceedings of the ERATO Conference on Quantum Information
+  Science (EQIS 2004), Tokyo}, pages 60--61, 2004.
+\newblock arXiv:quant-ph/0406175.
+
+\bibitem{OpenAIMUB2026}
+{OpenAI}.
+\newblock The maximum number of mutually unbiased bases in dimension six.
+\newblock OpenAI Math Release, 24 September, preprint 266,
+  \href{https://github.com/openai/math/tree/main/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026}{\nolinkurl{github.com/openai/math}},
+  2026.
+
+\bibitem{MatolcsiTriplets2026}
+M{\'a}t{\'e} Matolcsi, {\'A}kos~K. Matszangosz, D{\'a}niel Varga, and
+  Mih{\'a}ly Weiner.
+\newblock Triplets of mutually unbiased bases.
+\newblock {\em Journal of Algebraic Combinatorics}, 63:26, 2026.
+\newblock
+  \href{https://doi.org/10.1007/s10801-026-01506-x}{doi:10.1007/s10801-026-01506-x}.
+
+\bibitem{CardenesTindall2026}
+Mateo C{\'a}rdenes~Wuttig and Joseph Tindall.
+\newblock Using topology to reveal all mutually unbiased bases in dimension
+  six.
+\newblock arXiv:2611.06917v1, \url{https://arxiv.org/abs/2611.06917v1}, 2026.
+
+\bibitem{JaswalFamily}
+Manvir Jaswal.
+\newblock Triplets of mutually unbiased bases in dimension six, 2026.
+\newblock Preprint, 6 November.
+  \href{https://doi.org/10.5281/zenodo.23991330}{doi:10.5281/zenodo.23991330}.
+
+\bibitem{Sun2026}
+Hao-Yu Sun.
+\newblock Mutually unbiased bases: common states, completion, and extension
+  obstructions.
+\newblock arXiv:2610.12180, \url{https://arxiv.org/abs/2610.12180}, 2026.
+
+\bibitem{Zauner1999}
+Gerhard Zauner.
+\newblock {\em Quantendesigns: {G}rundz\"uge einer nichtkommutativen
+  {D}esigntheorie}.
+\newblock PhD thesis, Universit\"at Wien, 1999.
+\newblock English translation: \emph{Quantum designs: foundations of a
+  noncommutative design theory}, International Journal of Quantum Information
+  \textbf{9}, 445--507 (2011).
+
+\bibitem{SzollosiFamily}
+Ferenc Sz{\"o}ll{\H o}si.
+\newblock A two-parameter family of complex {Hadamard} matrices of order 6
+  induced by hypocycloids.
+\newblock {\em Proceedings of the American Mathematical Society}, 138:921--928,
+  2010.
+
+\bibitem{WuYuMolmer2009}
+Shengjun Wu, Sixia Yu, and Klaus M{\o}lmer.
+\newblock Entropic uncertainty relation for mutually unbiased bases.
+\newblock {\em Physical Review A}, 79:022104, 2009.
+
+\bibitem{Puchala2015}
+Zbigniew Pucha{\l}a, {\L}ukasz Rudnicki, Krzysztof Chabuda, Miko{\l}aj
+  Paraniak, and Karol {\.Z}yczkowski.
+\newblock Certainty relations, mutual entanglement, and nondisplaceable
+  manifolds.
+\newblock {\em Physical Review A}, 92:032109, 2015.
+
+\bibitem{GriblingPolak2024}
+Sander Gribling and Sven Polak.
+\newblock Mutually unbiased bases: polynomial optimization and symmetry.
+\newblock {\em Quantum}, 8:1318, 2024.
+\newblock arXiv:2111.05698.
+
+\bibitem{ErlweinV14}
+Noah Erlwein.
+\newblock One equator, three axes: How close can one state come to uniform odds
+  in three measurements in dimension six?, 2026.
+\newblock Version 1.4, Zenodo.
+  \href{https://doi.org/10.5281/zenodo.24640236}{doi:10.5281/zenodo.24640236}.
+
+\bibitem{ErlweinJune2026}
+Noah Erlwein.
+\newblock The exact fourth-vector feasibility wall of the canonical {MUB}
+  triple in dimension six.
+\newblock Zenodo, 12 June, 2026.
+\newblock
+  \href{https://doi.org/10.5281/zenodo.20670934}{doi:10.5281/zenodo.20670934}.
+
+\bibitem{ErlweinZenodoV13}
+Noah Erlwein.
+\newblock {One equator, three axes}: How close can one state come to uniform
+  odds in three measurements in dimension six?
+\newblock Zenodo, version 1.3, 2026.
+\newblock
+  \href{https://doi.org/10.5281/zenodo.24637309}{doi:10.5281/zenodo.24637309}.
+
+\bibitem{Sanchez1993}
+J.~S{\'a}nchez.
+\newblock Entropic uncertainty and certainty relations for complementary
+  observables.
+\newblock {\em Physics Letters A}, 173:233--239, 1993.
+
+\bibitem{CanturkGedik2021}
+Bilal Canturk and Zafer Gedik.
+\newblock Optimal upper bound of entropic uncertainty relation for mutually
+  unbiased bases.
+\newblock {\em Physica A}, 582:126275, 2021.
+
+\bibitem{ChterentalDjokovic}
+Oleg Chterental and Dragomir~Z. {\DJ}okovi{\'c}.
+\newblock On orthostochastic, unistochastic and qustochastic matrices.
+\newblock {\em Linear Algebra and its Applications}, 428:1178--1201, 2008.
+\newblock \url{https://arxiv.org/abs/0708.4051}.
+
+\bibitem{FarkasKaniewskiNayak2023}
+M{\'a}t{\'e} Farkas, J{\k{e}}drzej Kaniewski, and Ashwin Nayak.
+\newblock Mutually unbiased measurements, {Hadamard} matrices, and superdense
+  coding.
+\newblock {\em IEEE Transactions on Information Theory}, 69:3814--3824, 2023.
+
+\bibitem{BarreraDietrichLionis2024}
+Santiago {Barrera Acevedo}, Heiko Dietrich, and Corey Lionis.
+\newblock New families of quaternionic {Hadamard} matrices.
+\newblock {\em Designs, Codes and Cryptography}, 92:2511--2525, 2024.
+\newblock \url{https://doi.org/10.1007/s10623-024-01401-1}.
+
+\bibitem{RumpVerification2010}
+Siegfried~M. Rump.
+\newblock Verification methods: Rigorous results using floating-point
+  arithmetic.
+\newblock {\em Acta Numerica}, 19:287--449, 2010.
+\newblock
+  \href{https://doi.org/10.1017/S096249291000005X}{doi:10.1017/S096249291000005X}.
+
+\end{thebibliography}

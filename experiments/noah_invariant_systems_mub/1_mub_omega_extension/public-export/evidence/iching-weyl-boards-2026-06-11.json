@@ -1,0 +1,55 @@
+{
+  "schema": "invariant_systems.mub6_iching_weyl_boards.v1",
+  "created_at": "2026-06-12T14:27:21Z",
+  "board_a": {
+    "self_dual_basis": [
+      3,
+      5,
+      7
+    ],
+    "partition": "63 nonidentity hexagrams = 9 isotropic subgroup classes x 7",
+    "spectral_side": "round-3 _gf8_chain: 9 MUBs tiling Herm0(8) exactly"
+  },
+  "board_b_combinatorial": {
+    "lines_count": 12,
+    "seam_incidence": {
+      "order2": 4,
+      "order3": 3,
+      "order6": 1
+    },
+    "cap": "max pairwise almost-disjoint lines = 3 (no 4-clique; 24 triples)",
+    "maximal_triples": 24,
+    "crt_adjacency": "almost-disjoint \u27fa both CRT projections differ"
+  },
+  "board_b_spectral": {
+    "pairs_mu": 36,
+    "pairs_captured": 30,
+    "dichotomy": "disjoint lines \u27fa MU (all 36 cross-traces = 1/6); seam-sharing lines \u27fa captured (traces \u2208 {0, m/6})",
+    "arithmetic": "exact Q(zeta_24) Fractions; projectors as group averages"
+  },
+  "crt_bridge": {
+    "good_thomas_perm": [
+      0,
+      4,
+      2,
+      3,
+      1,
+      5
+    ],
+    "canonical_triple_lines": [
+      0,
+      6,
+      7
+    ],
+    "orbits_SL2Z6": 1,
+    "orbits_GL2Z6": 1
+  },
+  "go_reading": {
+    "board_8": "solved game: 9 territories, no contested point",
+    "board_6": "Weyl territory caps at 3 living groups (CRT pigeonhole); the 4th group must leave monomial territory \u2014 its best life anywhere is W = (88+3*sqrt6)/100 (rounds 1-4), at exactly 72 placements, locally certified unbeatable"
+  },
+  "non_claims": [
+    "no_claim_that_non_weyl_bases_cannot_exceed_three_total_that_is_MUB6_itself",
+    "lean_companion_owns_the_kernel_checked_combinatorial_layer"
+  ]
+}

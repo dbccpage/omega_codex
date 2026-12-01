@@ -1,0 +1,124 @@
+{
+  "schema": "invariant_systems.mub6_d6_stabilizer_orbit_census.v1",
+  "created_at": "2026-06-11T14:44:23Z",
+  "seed": 47,
+  "wall": {
+    "closed_form": "(88 + 3*sqrt(6))/100",
+    "value": 0.9534846922834953
+  },
+  "group": {
+    "qubit_clifford_order_mod_phase": 24,
+    "qutrit_clifford_order_mod_phase": 216,
+    "qutrit_triple_permuting_cliffords": 54,
+    "qutrit_triple_perm_counts": {
+      "id": 18,
+      "(0 2 1)": 18,
+      "(0 1 2)": 18
+    },
+    "stabilizer_order_mod_phase": 216,
+    "closure_verified": true,
+    "s3_image": [
+      "(0 1 2)",
+      "(0 2 1)",
+      "id"
+    ],
+    "s3_image_subgroup": "A3 (cyclic, order 3)",
+    "inertia_order": 72,
+    "fixes_basis_counts": [
+      72,
+      72,
+      72
+    ],
+    "cycler_word": "C=(SH)\u2297V=(dF)",
+    "u_projective_order": 3,
+    "prescribed_generator_closure_order": 108,
+    "prescribed_kept_pauli_candidates": [
+      "X\u2297I3",
+      "Y\u2297I3",
+      "Z\u2297I3"
+    ],
+    "prescribed_subset_of_S": true,
+    "gap_element": {
+      "name": "I2 \u2297 P3 (qutrit parity |j> -> |-j>, symplectic -I)",
+      "basis_perm": [
+        0,
+        1,
+        2
+      ],
+      "in_S": true,
+      "in_prescribed_closure": false,
+      "closure_order_with_parity_added": 216
+    }
+  },
+  "antiunitary": {
+    "bare_conjugation_preserves_triple": false,
+    "bare_conjugation_note": "K fixes Z2\u2297Z3 and X2\u2297Q0 ray-sets; conj(Q1) is a Q2-type ray-set, so K alone is NOT a symmetry",
+    "qubit_antiunitary_factors": 24,
+    "qutrit_antiunitary_factors": 54,
+    "qutrit_antiunitary_perm_counts": {
+      "(0 1)": 18,
+      "(1 2)": 18,
+      "(0 2)": 18
+    },
+    "coset_size_mod_phase": 216,
+    "coset_s3_image": [
+      "(0 1)",
+      "(0 2)",
+      "(1 2)"
+    ],
+    "coset_is_S_times_theta0": true,
+    "anti_times_anti_lands_in_S": true,
+    "full_group_order_mod_phase": 432,
+    "witness_fixed_by_some_antiunitary": true,
+    "witness_unitary_stabilizer_order": 3,
+    "witness_antiunitary_stabilizer_order": 3
+  },
+  "orbit": {
+    "f_witness": 0.9534846922834955,
+    "unitary_orbit_size": 72,
+    "full_orbit_size": 72,
+    "max_abs_f_minus_W_over_orbit": 8.881784197001252e-16,
+    "orbit_times_stabilizer_equals_group": true
+  },
+  "completeness": {
+    "restarts": 2048,
+    "ascend_iters": 900,
+    "sweep_best_f": 0.9534846922834945,
+    "maximizers_found": 2048,
+    "matched_to_orbit": 2048,
+    "match_threshold": 0.0001,
+    "fraction_matched": 1.0,
+    "worst_matched_distance": 2.4646951146678475e-14,
+    "distinct_maximizer_rays_in_sweep": 72,
+    "orbit_points_hit_by_sweep": 72,
+    "unmatched_maximizers": []
+  },
+  "structure": {
+    "orbit_rays_in_U_eigenspace_E": 6,
+    "witness_moduli_pattern_nb_nc_na": [
+      0.096369,
+      0.594949,
+      0.308682
+    ],
+    "sigma5_twin_pattern_na_nc_nb": [
+      0.308682,
+      0.594949,
+      0.096369
+    ],
+    "witness_pattern_count": 3,
+    "sigma5_twin_pattern_count": 3,
+    "all_in_E_pattern_counts": {
+      "(0.096369, 0.594949, 0.308682)": 3,
+      "(0.308682, 0.594949, 0.096369)": 3
+    },
+    "schmidt_vector_counts": {
+      "(0.771329, 0.636436)": 72
+    }
+  },
+  "non_claims": [
+    "S_is_the_product_clifford_stabilizer_not_proven_to_be_the_full_unitary_stabilizer_of_the_18_rays",
+    "orbit_equals_maximizer_set_is_seeded_sweep_evidence_not_a_theorem",
+    "group_elements_canonicalized_mod_phase_in_floating_point_at_9_decimals_not_exact_arithmetic",
+    "the_upper_bound_max_f_le_W_remains_with_the_certificate_lanes"
+  ]
+}

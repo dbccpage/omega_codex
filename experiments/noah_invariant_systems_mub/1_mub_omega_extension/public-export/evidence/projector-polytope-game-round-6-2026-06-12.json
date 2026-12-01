@@ -1,0 +1,64 @@
+{
+  "status_note": "STATUS UPDATE (2026-06-12, post-dating this run): the degree-4 SOS question recorded as open below was subsequently RESOLVED (no degree-4 or degree-6 certificate exists: mub6_degree6_refutation_exact.py), and the global upper bound itself was proven at the level-2 lift (mub6_global_wall_exact_certificate.py, checked by verify_global_certificate.py).",
+  "schema": "invariant_systems.mub6_projector_polytope_game_round.v2_k4_loop",
+  "created_at": "2026-06-12T20:00:00Z",
+  "round": 6,
+  "loop_shape": "4 cores + parity collapse; cores 2-4 ran as agents, two died on session limit with work salvaged from disk",
+  "cores": [
+    {
+      "core": 1,
+      "title": "THE T1 WALL \u2014 second closed form",
+      "module": "mub6_t1_wall_study.py",
+      "found": [
+        "W(T1) = (1163 + 38*sqrt3)/1265 = 0.971397573666... (60-digit Newton residual 1.9e-61; minpoly 6325x^2 - 11630x + 5329); PSLQ 76 validated hits, closed_form_found TRUE",
+        "W(T1) != W(T0): the two only product triples of C^6 (McNulty-Weigert classification) have DIFFERENT walls in DIFFERENT fields \u2014 T1 in Q(sqrt3), T0 in Q(sqrt6); the indirect triple is closer to feasibility (defect 0.0286 vs 0.0465)",
+        "democracy breaks 2+1 (bases 0,1 share a [2,2,1,1] profile over Q(sqrt2,sqrt3,sqrt6); the indirect basis sees [2,4] over Q(sqrt3)); single plateau 2048/2048; Schmidt (263+31sqrt3)/506, (243-31sqrt3)/506",
+        "the 4/5 product-constrained ceiling EMPIRICALLY SURVIVES without the alignment hypothesis (T1 is indirect, the law does not apply; sampled 0.799999999865) \u2014 lemma extension begging"
+      ],
+      "evidence": "t1-wall-study-2026-06-12.json"
+    },
+    {
+      "core": 2,
+      "title": "SOS global scout \u2014 LOST to session limit",
+      "found": [
+        "agent died before writing deliverables; the degree-4 SOS feasibility question for W(T0) - f remains open; re-run next session"
+      ],
+      "evidence": "none"
+    },
+    {
+      "core": 3,
+      "title": "certified ball widened x3.2 (salvaged)",
+      "module": "mub6_d6_wall_local_certificate.py (updated)",
+      "found": [
+        "cubic bound sharpened to |f'''| <= 632/5 (quadrature + further improvement); r0 = 111/12640 ~ 0.00878 rad (was 37/13440 ~ 0.00275)",
+        "module reruns green (exact stage + interval LDL unchanged); round-4 test updated and passing"
+      ],
+      "evidence": "d6-wall-local-certificate-2026-06-11.json (regenerated)"
+    },
+    {
+      "core": 4,
+      "title": "d12/d24 hunts: honest miss + A NEW LAW (salvaged)",
+      "module": "mub6_d12_d24_closed_form_hunt.py + mub6_round7_profile_lift_algebra.py",
+      "found": [
+        "W12 = 0.97772403220903905410... and W24 = 0.98934627627388824326... to 50 digits; PSLQ closed forms: NOT FOUND (honest misses)",
+        "STRUCTURAL LIFT LAW (numerical, receipt-checked): the d=24 k=4 democratic profile equals the d=12 k=4 profile HALVED with multiplicities DOUBLED, forcing 11*(1-W12) = 23*(1-W24) exactly at working precision \u2014 the two aligned k=4 walls are linked by (d-1)-weighted defect equality",
+        "tests staged and passing (round6 ladders + round7 lift algebra)"
+      ],
+      "evidence": "d12-d24-closed-form-hunt-2026-06-12.json + round7-profile-lift-algebra-2026-06-11.json"
+    }
+  ],
+  "collapse": {
+    "session_note": "two agents hit the provider session limit (resets 20:10 ET); work salvaged from disk and verified green; SOS scout is the only loss",
+    "emits": [
+      "this receipt",
+      "frontier entry",
+      "memory",
+      "commit+push"
+    ]
+  },
+  "non_claims": [
+    "W(T1) closed form is 60-digit PSLQ evidence pending an exact attainment witness (round 7 target)",
+    "the lift law and 4/5-without-alignment are numerical observations pending lemmas",
+    "sampled walls remain lower bounds"
+  ]
+}

@@ -1,0 +1,81 @@
+\subsection{All states attaining equality for the isolated triple}\label{sec:isolated-orbit}
+
+The exhibited state is one of 72 ways to attain the isolated triple's
+floor.  Each can be obtained by separate operations on the qubit and the
+qutrit.  States that differ only by an overall phase count as one ray.
+
+\begin{theorem}\label{thm:isolated-orbit}
+Exactly 72 pure-state rays attain
+\(\bar C=(24-\sqrt{6})/120\) for the isolated triple.
+They form a single orbit under the local unitaries
+\[
+  |i,j\rangle\longmapsto(-1)^{bi}\omega^{dj}|i+a,sj+c\rangle ,
+  \qquad \omega=e^{2\pi\mathrm{i}/3},
+\]
+where \(a,b,i\) are taken modulo two, \(c,d,j\) modulo three, and
+\(s\in\{-1,1\}\).
+\end{theorem}
+
+\begin{proof}
+Each displayed unitary preserves the three measurements up to outcome
+permutations.  On the qubit it acts by a Pauli displacement.  On the
+qutrit it permutes the computational basis and takes a Fourier column
+with entries \(\omega^{kj^2+mj}/\sqrt{3}\) to the column in the same
+basis \(k\) with label \(s(m+d)-2kc\), up to a phase.
+The order of probabilities does not affect their sum of squares.
+Applying these unitaries to the exhibited state therefore gives only
+minimizers.  To count them, the checker applies all 72 operations to its
+exact rank-one projector, with entries in
+\(\mathbb Q(e^{2\pi\mathrm{i}/24},\sqrt{5})\).
+Reduction at the split prime 241 gives 72 distinct matrices, as does a
+second reduction at 1201.  Equal projectors in characteristic zero would
+have equal reductions.  This proves the lower count.
+
+For an upper count, use the positive semidefinite Gram matrix \(Q\) of
+the isolated-triple bound.  At equality the quadratic form vanishes,
+so \(Q\widetilde z=0\).  Replace the coordinates of the state and
+their conjugates in the Gram coordinate vector \(\widetilde z\) by
+independent lists \(x=(x_0,\ldots,x_5)\) and \(y=(y_0,\ldots,y_5)\).
+Each of the 441 row equations then has degree two in each list.  Let
+\(I\) be their ideal and \(M=\mathbb C[x,y]/I\); write \(M_{d,e}\) for
+its part of degree \(d\) in \(x\) and \(e\) in \(y\).
+Every physical equality ray yields a zero \(([x],[\bar x])\).
+
+The first rank calculation multiplies the row equations by the six
+coordinates \(x_i\).  Their products span at least 1,104 of the 1,176
+dimensions in degree \((3,2)\), so \(\dim M_{3,2}\leq72\).
+The second sets \(x_0=0\) and multiplies by all quadratic monomials in
+the five remaining \(x\) variables.  The products span all 1,470 dimensions
+in degree \((4,2)\).  Both ranks are certified by nonzero minors modulo
+241 and 1201, where the denominators are invertible.  A nonzero reduced
+minor certifies the same minor is nonzero over \(\mathbb C\).
+To see why the second calculation controls higher degrees, take a
+monomial of bidegree \((d,2)\) after setting \(x_0=0\), for \(d\ge4\).
+It factors into a monomial in \(x\) of degree \(d-4\) times a monomial
+of bidegree \((4,2)\). The latter vanishes in \(M/x_0M\) by the full
+rank just proved. Thus every such monomial vanishes in the quotient.
+The cokernel of the multiplication map
+\[
+   M_{d-1,2}\ \xrightarrow{\ \cdot x_0\ }\ M_{d,2}
+\]
+is precisely \((M/x_0M)_{d,2}\), so this map is onto for all \(d\ge4\).
+Its source in the first step has dimension at most 72. Induction gives
+the same bound in every higher degree. No injectivity assumption on
+multiplication by \(x_0\) is needed.
+
+Finally, take any \(n\) distinct physical equality rays.  At each ray
+one can choose a product of \(n-1\) linear forms in \(x\) that
+vanishes at every other ray and is nonzero at the chosen one.  Increase
+the \(x\)-degrees to a common \(d\geq\max(3,n-1)\) with a form
+nonzero at every ray, and multiply each product by the square of a
+linear form nonzero on all their conjugates.  These polynomials give
+\(n\) independent evaluations in degree \((d,2)\).  Evaluation
+factors through \(M_{d,2}\), so \(n\leq72\).
+\end{proof}
+
+All 72 states therefore have the same two Schmidt weights as the
+exhibited state and the same six probabilities, up to relabeling, in
+each individual setting.  The independent rank implementation also
+checks the polynomial expansion by direct substitution before
+recomputing the two decisive ranks at 241.
+

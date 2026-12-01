@@ -1,0 +1,138 @@
+{
+  "schema": "invariant_systems.mub6_d6_wall_attainment_exact.v1",
+  "created_at": "2026-06-12T17:05:02Z",
+  "theorem": "attainment: max feasibility after the d=6 triple {Z2xZ3, X2xQ0, Y2xQ1} is >= (88+3*sqrt(6))/100, witnessed by an explicit algebraic vector. This module proves the lower-bound (attainment) half only; the matching global upper bound max f <= W is certified separately by mub6_global_wall_exact_certificate.py + mub6_transport_closure_exact.py and independently checked by verify_global_certificate.py, making max f = W a two-sided exact theorem",
+  "witness": {
+    "eigenspace": "dim-3 e^{-i pi/12}-eigenspace of U = (HS)x(F diag(1,w\u0304,w\u0304))",
+    "joint_basis_g": "I2 x X3Z3 eigenvalues 1, w, w^2",
+    "coefficients": "sqrt(n_b/N0) e^{-i pi/3}, sqrt(n_c/N1) e^{+i pi/3}, sqrt(n_a/N2)",
+    "n_a": "(13 + 2*sqrt(30) - 3*sqrt(5) - 2*sqrt(6))/40",
+    "n_b": "(13 - 2*sqrt(30) + 3*sqrt(5) - 2*sqrt(6))/40",
+    "n_c": "(7 + 2*sqrt(6))/20",
+    "norms": "N0 = N2 = 3(3+sqrt(3)), N1 = 3(3-sqrt(3))"
+  },
+  "profile": {
+    "a": "(21 + 6*sqrt(2) - 3*sqrt(3) + sqrt(6))/120",
+    "b": "(21 - 6*sqrt(2) + 3*sqrt(3) + sqrt(6))/120",
+    "c": "(9 - sqrt(6))/60",
+    "e1": "1/2",
+    "e2": "(36 + sqrt(6))/480",
+    "e3": "(444 + 59*sqrt(6))/144000",
+    "field": "Q(sqrt(2), sqrt(3)); a,b conjugate, c fixed",
+    "democratic": "every basis sees {a,a,b,b,c,c}"
+  },
+  "verification": {
+    "arithmetic": "exact Fractions in Q(zeta_24)(sqrt5), degree 16",
+    "identities_checked": [
+      "triple orthonormality (exact)",
+      "triple mutual unbiasedness (exact 1/6)",
+      "3 eigenvector norms",
+      "3 orthogonality",
+      "sum n_k = 1",
+      "4 radical denestings",
+      "Lambda Hermitian + positive diagonal (exact ordered-field) + vanishing 2x2 minors + phase coherence + nonzero off-diagonals",
+      "18 overlap identities",
+      "3 per-basis democratic counts",
+      "Lemma-1 sum = W",
+      "e1, e2, e3",
+      "joint eigenvectors at exactly 4/5"
+    ],
+    "overlap_assignments": [
+      {
+        "basis": 0,
+        "column": 0,
+        "value": "c"
+      },
+      {
+        "basis": 0,
+        "column": 1,
+        "value": "b"
+      },
+      {
+        "basis": 0,
+        "column": 2,
+        "value": "b"
+      },
+      {
+        "basis": 0,
+        "column": 3,
+        "value": "c"
+      },
+      {
+        "basis": 0,
+        "column": 4,
+        "value": "a"
+      },
+      {
+        "basis": 0,
+        "column": 5,
+        "value": "a"
+      },
+      {
+        "basis": 1,
+        "column": 0,
+        "value": "c"
+      },
+      {
+        "basis": 1,
+        "column": 1,
+        "value": "b"
+      },
+      {
+        "basis": 1,
+        "column": 2,
+        "value": "b"
+      },
+      {
+        "basis": 1,
+        "column": 3,
+        "value": "c"
+      },
+      {
+        "basis": 1,
+        "column": 4,
+        "value": "a"
+      },
+      {
+        "basis": 1,
+        "column": 5,
+        "value": "a"
+      },
+      {
+        "basis": 2,
+        "column": 0,
+        "value": "c"
+      },
+      {
+        "basis": 2,
+        "column": 1,
+        "value": "a"
+      },
+      {
+        "basis": 2,
+        "column": 2,
+        "value": "a"
+      },
+      {
+        "basis": 2,
+        "column": 3,
+        "value": "c"
+      },
+      {
+        "basis": 2,
+        "column": 4,
+        "value": "b"
+      },
+      {
+        "basis": 2,
+        "column": 5,
+        "value": "b"
+      }
+    ],
+    "numeric_cross_check_abs_err": 2.220446049250313e-16
+  },
+  "non_claims": [
+    "the_upper_bound_max_f_le_W_is_not_proven_here_certificate_lanes_own_it",
+    "lemma_1_is_proved_in_PRODUCT_CEILING_LAW_md_not_re_derived_here"
+  ]
+}

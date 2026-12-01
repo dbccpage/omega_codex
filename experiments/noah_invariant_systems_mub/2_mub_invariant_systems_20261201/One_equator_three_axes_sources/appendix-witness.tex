@@ -1,0 +1,72 @@
+\section{Checking the attaining state}\label{app:witness}
+
+Use the computational order \((0,0),(0,1),(0,2),(1,0),(1,1),(1,2)\),
+with qubit index first. In Section~\ref{j:witness} the three
+unnormalized columns \(w_0,w_1,w_2\) have entries in
+\(\ZZ[\zeta]\), where \(\zeta=e^{i\pi/12}\) satisfies
+\(\zeta^8-\zeta^4+1=0\). Write \(v_*=\sum_k\lambda_k w_k\).
+In the order of those columns the coefficient magnitudes squared are
+\(n_b/N_0,n_c/N_1,n_a/N_2\) and the phases are
+\(-\pi/3,\pi/3,0\). The factor \(N_k\) is the squared norm of \(w_k\).
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lccc@{\hspace{1.4em}}ccc@{}}
+\toprule
+ & \multicolumn{3}{c}{First qubit outcome} &
+   \multicolumn{3}{c}{Second qubit outcome}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Setting & \(0\) & \(1\) & \(2\) & \(0\) & \(1\) & \(2\)\\
+\midrule
+\(Z_2\otimes Z_3\) & \(c\)&\(b\)&\(b\)&\(c\)&\(a\)&\(a\)\\
+\(X_2\otimes Q_0\) & \(c\)&\(b\)&\(b\)&\(c\)&\(a\)&\(a\)\\
+\(Y_2\otimes Q_1\) & \(c\)&\(a\)&\(a\)&\(c\)&\(b\)&\(b\)\\
+\bottomrule
+\end{tabular}
+\caption{The eighteen exact probabilities of the exhibited state,
+in qubit eigenvalue order \(+1,-1\) for \(Z_2,X_2,Y_2\).
+Qutrit outcomes are columns \(0,1,2\) in each of the bases \(Z_3,Q_0,Q_1\). Here
+\(a=(21+\sqrt6+6\sqrt2-3\sqrt3)/120\),
+\(b=(21+\sqrt6-6\sqrt2+3\sqrt3)/120\), and \(c=(9-\sqrt6)/60\).}
+\label{app:profile}
+\end{table}
+
+The check can be made in the degree-sixteen field
+\(K=\QQ(\zeta)(\sqrt5)\). For any basis column \(b\), put
+\(s_k=\langle b,w_k\rangle\) and
+\(\Lambda_{kl}=\bar\lambda_k\lambda_l\). Then
+\[
+  |\langle b,v_*\rangle|^2
+       =\sum_{k,l}\Lambda_{kl}\bar s_k s_l .
+\]
+Only pairwise products of the coefficients enter. The positive square
+roots needed for the off-diagonal entries are
+\[
+\begin{aligned}
+ \sqrt{n_an_b}&=(1+\sqrt6)/20,\\
+ \sqrt{n_an_c}&=(-\sqrt2+3\sqrt3+3\sqrt{10}+\sqrt{15})/40,\\
+ \sqrt{n_bn_c}&=( \sqrt2-3\sqrt3+3\sqrt{10}+\sqrt{15})/40 .
+\end{aligned}
+\]
+The three expressions are positive, and the attainment program checks
+their squares and product in \(K\). To assemble the coefficient Gram matrix
+of \(v_*\), it uses the phases above and
+\(\sqrt{N_0N_1}=\sqrt{N_1N_2}=3\sqrt6,\ \sqrt{N_0N_2}=N_0\).
+It also checks Hermitian symmetry, positive diagonal entries, vanishing
+\(2\times2\) principal minors, and
+\(\Lambda_{01}\Lambda_{12}=\Lambda_{02}\Lambda_{11}\) with
+\(\Lambda_{01},\Lambda_{02}\ne0\). Orthogonality of the \(w_k\) and
+\(n_a+n_b+n_c=1\) then give \(\|v_*\|=1\).
+
+Each entry of Table~\ref{app:profile} is an exact equality in \(K\).
+Summing the two qubit outcomes for a fixed qutrit outcome gives the
+three probabilities \(2c,a+b,a+b\). Summing over qutrit outcomes
+instead gives \(c+2b,c+2a\) for the first two settings,
+in reverse order for the third. The three Bloch components of the reduced qubit have
+absolute value \((2\sqrt2-\sqrt3)/10\), so its Bloch vector has
+length \((2\sqrt6-3)/10\). Its eigenvalues, the Schmidt weights of
+this particular state, are therefore
+\((7+2\sqrt6)/20\) and \((13-2\sqrt6)/20\).
+In each setting the agreement probability for two independent copies
+is \(2(a^2+b^2+c^2)=(24-\sqrt6)/120\). For a general pure state it
+is the uniform average over the settings that has this lower bound.
