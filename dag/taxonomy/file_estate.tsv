@@ -20498,6 +20498,9 @@ dag/derivations/integration/verification/evidence/gated_execution_receipts/curre
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v6/test_f2_dyadic_schedules.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v6/test_f2_fundamental_calculus.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v6/test_f2_score_bounds.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v7/test_f2_dyadic_schedules.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v7/test_f2_fundamental_calculus.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v7/test_f2_score_bounds.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/historical/README.md	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/historical/test_discrete_fisher_mutations.schema1.fb0c432.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/priced_observation_digests.json	derivations		no-direct-reference		
