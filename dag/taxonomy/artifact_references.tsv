@@ -1193,7 +1193,6 @@ code/rust/tools/first_things_review/bin/check_floor.rs	rust_source	tracked	code/
 code/rust/variety_graph/lib.rs	rust_source	tracked	code/rust/variety_graph/lib.rs	1	DER-15100
 code/rust/wdp/chapters/ch02_residuals_witness.rs	rust_source	tracked	code/rust/wdp/chapters/ch02_residuals_witness.rs	1	DER-341
 code/rust/wdp/clock_comparison.rs	rust_source	tracked	code/rust/wdp/clock_comparison.rs	1	DER-384
-code/rust/wdp/linalg.rs	rust_source	tracked	code/rust/wdp/linalg.rs	1	DER-38
 code/rust/wdp_engine/amplitude_bridge.rs	document_reference	tracked	code/rust/wdp_engine/amplitude_bridge.rs	1	DER-24813
 code/rust/wdp_engine/coda/q/finite_shadow_exact.rs	document_reference	tracked	code/rust/wdp_engine/coda/q/finite_shadow_exact.rs	1	DER-24711
 code/rust/wdp_engine/observation_cost.rs	document_reference	tracked	code/rust/wdp_engine/observation_cost.rs	1	DER-24712
@@ -3384,6 +3383,7 @@ dag/derivations/integration/rust_source_review_2026-11-12/slice_10_contracts_typ
 dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md	document_reference	tracked	dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md	15	DER-24844,DER-24845,DER-24846,DER-24848,DER-24849,DER-24852,OWE-4844,OWE-4845,OWE-4846,OWE-4847,OWE-4848,OWE-4849,OWE-4850,OWE-4851,OWE-4852
 dag/derivations/integration/rust_source_review_2026-11-12/slice_12_functional_gr_lggr_majorana.md	document_reference	tracked	dag/derivations/integration/rust_source_review_2026-11-12/slice_12_functional_gr_lggr_majorana.md	18	DER-17101,OWE-3069,OWE-3070,OWE-3071,OWE-3072,OWE-3532,OWE-3533,OWE-3534,OWE-3535,OWE-3536,OWE-3537,OWE-3538,OWE-3539,OWE-4853,OWE-4854,OWE-4855,OWE-4856,OWE-4857
 dag/derivations/integration/rust_source_review_2026-11-12/slice_13_everything_else.md	document_reference	tracked	dag/derivations/integration/rust_source_review_2026-11-12/slice_13_everything_else.md	2	OWE-4858,OWE-4859
+dag/derivations/integration/rust_source_review_2026-11-12/sources/2c4a3c98ef/linalg.rs	rust_source	tracked	dag/derivations/integration/rust_source_review_2026-11-12/sources/2c4a3c98ef/linalg.rs	1	DER-38
 dag/derivations/integration/rust_source_review_2026-11-12/sources/5be7bdf550/solver_sat_dpll.rs	document_reference	tracked	dag/derivations/integration/rust_source_review_2026-11-12/sources/5be7bdf550/solver_sat_dpll.rs	1	DER-24843
 dag/derivations/integration/rust_source_review_2026-11-12/sources/c5fa96f68e/question_preserving_encoding.rs	document_reference	tracked	dag/derivations/integration/rust_source_review_2026-11-12/sources/c5fa96f68e/question_preserving_encoding.rs	1	DER-24714
 dag/derivations/integration/rust_source_review_2026-11-12/sources/ed8d09d6e5/atpu_c5/tests/lean.rs	document_reference	tracked	dag/derivations/integration/rust_source_review_2026-11-12/sources/ed8d09d6e5/atpu_c5/tests/lean.rs	2	DER-24254,DER-24260
