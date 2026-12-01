@@ -656,12 +656,32 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     let required: Vec<&Vec<(String, Toml)>> = gates.iter().filter(|g| text_of(g, "disposition") == "REQUIRED").collect();
     let mut ids: Vec<String> = required.iter().map(|g| text_of(g, "id")).collect();
     ids.sort();
-    assert_eq!(ids, ["atpu_s4", "atpu_s4_firmware", "autop_s1", "autop_s2", "autop_s3", "cw_identity_across_presentations", "cw_witness_independence", "lean_build", "lggr_lean", "lggr_rust", "rust_build", "rust_fisher_check_tests_build"]);
+    assert_eq!(ids, [
+        "atpu_s4", "atpu_s4_firmware", "autop_s1", "autop_s2", "autop_s3",
+        "cw_identity_across_presentations", "cw_migration_sources", "cw_witness_independence",
+        "lean_build", "lggr_lean", "lggr_rust", "rust_build", "rust_fisher_check_tests_build",
+        "tfqm_ravera_dfm", "zed_adapter_tests", "zed_witnessed_pairs_replay",
+    ]);
     let by_id = |id: &str| *required.iter().find(|g| text_of(g, "id") == id).unwrap();
     assert_eq!(
         list_of(by_id("rust_build"), "run").join(" "),
         "cargo build --offline --manifest-path code/rust/Cargo.toml --workspace"
     );
+    let adapter = by_id("zed_adapter_tests");
+    let replay = by_id("zed_witnessed_pairs_replay");
+    assert_eq!(list_of(adapter, "run").join(" "),
+        "cargo test --offline --locked --manifest-path code/rust/solvers/zed/Cargo.toml -p omega_zed_solver");
+    assert_eq!(list_of(replay, "run").join(" "),
+        "cargo run --offline --locked --manifest-path experiments/computation/sat_solver/zed_witnessed_pairs/Cargo.toml");
+    for gate in [adapter, replay] {
+        let paths = list_of(gate, "paths");
+        for input in ["code/rust/solvers/zed/**", "code/rust/solvers/solver_sat_dpll.rs",
+                      "code/rust/solvers/lib.rs", "code/rust/solvers/Cargo.toml"] {
+            assert!(paths.iter().any(|path| path == input), "unwatched Zed input: {input}");
+        }
+    }
+    assert!(list_of(adapter, "paths").contains(&"experiments/computation/sat_solver/zed_witnessed_pairs/Cargo.toml".to_string()));
+    assert!(list_of(replay, "paths").contains(&"experiments/computation/sat_solver/zed_witnessed_pairs/**".to_string()));
     let fisher = by_id("rust_fisher_check_tests_build");
     assert_eq!(
         list_of(fisher, "run").join(" "),
@@ -692,8 +712,7 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     for path in ["code/rust/src/autop/autop_s2/**", "code/rust/src/autop/autop_s1/**", "operations/cicd/gates.toml", "lakefile.toml", "lean-toolchain", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/s3/**"] {
         assert!(list_of(s3, "paths").contains(&path.to_string()), "unwatched S3 dependency: {path}");
     }
-    assert!(list_of(by_id("lean_build"), "paths").contains(&"lean4/AutoP/**".to_string()));
-    assert!(list_of(by_id("lean_build"), "paths").contains(&"lean4/Atpu/**".to_string()));
+    assert!(list_of(by_id("lean_build"), "paths").contains(&"lean4/**".to_string()));
     assert_eq!(list_of(by_id("atpu_s4"), "run").join(" "), "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1");
     assert_eq!(list_of(by_id("atpu_s4_firmware"), "run").join(" "), "cargo build --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5_firmware --features device --target thumbv8m.main-none-eabihf --release");
 }
