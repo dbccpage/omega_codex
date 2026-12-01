@@ -127,11 +127,11 @@ M1_M4_EXPECTED_EXCLUDES = frozenset({
 })
 M1_M4_BASELINE_CFG_ANY_FINDINGS = frozenset({
     ("category_theory/natural_trans_composition.rs", 1, "#![cfg(any())]"),
-    ("homology/dgla.rs", 1, "#![cfg(any())]"),
-    ("homology/l_infinity_operad.rs", 1, "#![cfg(any())]"),
-    ("homology/lefschetz.rs", 1, "#![cfg(any())]"),
-    ("homology/transition_scorer.rs", 1, "#![cfg(any())]"),
-    ("homotopy_type_theory/substitution.rs", 1, "#![cfg(any())]"),
+    ("math/homology/dgla.rs", 1, "#![cfg(any())]"),
+    ("math/homology/l_infinity_operad.rs", 1, "#![cfg(any())]"),
+    ("math/homology/lefschetz.rs", 1, "#![cfg(any())]"),
+    ("math/homology/transition_scorer.rs", 1, "#![cfg(any())]"),
+    ("math/homotopy_type_theory/substitution.rs", 1, "#![cfg(any())]"),
 })
 M1_M4_AP_RS_006_BASELINE_FINDINGS: collections.Counter[tuple[str, str]] = collections.Counter({
     ("code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs", 'writeln!(out, "def {name} : List (List Nat) := [").unwrap();'): 1,
@@ -1695,7 +1695,7 @@ class Tier1Tests(unittest.TestCase):
         self.assertIn("linear_algebra", hcat_dev, "DEV-01 missing from higher_category_theory")
         self.assertIn("engine_number_theory", hcat_dev, "DEV-02 missing from higher_category_theory")
 
-        hom = load_toml_strict(self.rust_root / "." / "homology" / "Cargo.toml").get("dev-dependencies", {})
+        hom = load_toml_strict(self.rust_root / "math" / "homology" / "Cargo.toml").get("dev-dependencies", {})
         self.assertNotIn("engine_contracts", hom, "DEV-03 upward dev-dep still in homology")
         self.assertNotIn("engine_majorana", hom, "DEV-04 upward dev-dep still in homology")
 
@@ -1720,16 +1720,16 @@ class Tier1Tests(unittest.TestCase):
 
     def test_f3_01_cons01_vec_category_monoidal_lifted(self) -> None:
         for fn in ("vec_category.rs", "vec_monoidal.rs"):
-            self.assertFalse((self.rust_root / "." / "linear_algebra" / "." / "linear_algebra" / fn).exists())
+            self.assertFalse((self.rust_root / "math" / "linear_algebra" / "." / "linear_algebra" / fn).exists())
             self.assertTrue((self.rust_root / "." / "category_theory" / "." / fn).is_file())
-        la_toml = load_toml_strict(self.rust_root / "." / "linear_algebra" / "Cargo.toml")
+        la_toml = load_toml_strict(self.rust_root / "math" / "linear_algebra" / "Cargo.toml")
         self.assertNotIn("engine_category_theory", la_toml.get("dependencies", {}))
         cat_toml = load_toml_strict(self.rust_root / "." / "category_theory" / "Cargo.toml")
         self.assertIn("linear_algebra", cat_toml.get("dependencies", {}))
 
     def test_f3_02_cons02_hott_higher_cat_split(self) -> None:
         for fn in ("a_infinity.rs", "quasi_category.rs"):
-            self.assertFalse((self.rust_root / "." / "homotopy_type_theory" / "." / fn).exists())
+            self.assertFalse((self.rust_root / "math" / "homotopy_type_theory" / "." / fn).exists())
             dst = self.rust_root / "." / "higher_category_theory" / "." / fn
             self.assertTrue(dst.is_file(), f"Missing {dst}")
             self.assertEqual(scan_cfg_any([dst], self.rust_root), [], f"#![cfg(any())] remains in {fn}")
@@ -1738,7 +1738,7 @@ class Tier1Tests(unittest.TestCase):
         self.assertIn("pub mod quasi_category;", hcat_lib)
         hcat_deps = load_toml_strict(self.rust_root / "." / "higher_category_theory" / "Cargo.toml").get("dependencies", {})
         self.assertIn("engine_kernel", hcat_deps)
-        hott_deps = load_toml_strict(self.rust_root / "." / "homotopy_type_theory" / "Cargo.toml").get("dependencies", {})
+        hott_deps = load_toml_strict(self.rust_root / "math" / "homotopy_type_theory" / "Cargo.toml").get("dependencies", {})
         self.assertNotIn("engine_higher_category_theory", hott_deps)
 
     def test_f3_03_cons03_omega_qed_extracted(self) -> None:
@@ -1770,8 +1770,8 @@ class Tier1Tests(unittest.TestCase):
                 continue
             txt = mf.read_text(encoding="utf-8")
             self.assertNotIn("tfqm_holonomy", txt, f"tfqm_holonomy ref remains in {mf}")
-        self.assertFalse((self.rust_root / "." / "finite_probability" / "foundations").exists())
-        fp_toml = load_toml_strict(self.rust_root / "." / "finite_probability" / "Cargo.toml")
+        self.assertFalse((self.rust_root / "math" / "finite_probability" / "foundations").exists())
+        fp_toml = load_toml_strict(self.rust_root / "math" / "finite_probability" / "Cargo.toml")
         self.assertEqual(fp_toml.get("package", {}).get("name"), "engine_finite_probability")
 
     def test_f3_05_rew01_to_05_imports_rewired(self) -> None:
@@ -2219,7 +2219,7 @@ class Tier2Tests(unittest.TestCase):
             "category_theory",
             "sciences/physics/quantum_physics/electrodynamics",
             "holonomy",
-            "finite_probability",
+            "math/finite_probability",
             "algebraic_fields",
         )
         forbidden_hits = []
@@ -2431,13 +2431,13 @@ class Tier2Tests(unittest.TestCase):
     # --- F3 Boundary & Negative Controls (6 tests) ---
 
     def test_t2_f3_01_cons01_no_circular_import_in_linear_algebra(self) -> None:
-        la_files = collect_rs_files(self.rust_root, subdirs=("linear_algebra",), exclude_e2e_campaign=False)
+        la_files = collect_rs_files(self.rust_root, subdirs=("math/linear_algebra",), exclude_e2e_campaign=False)
         for p in la_files:
             _, masked = read_and_mask_cached(p)
             self.assertNotIn("engine_category_theory", masked, f"CONS-01 cycle ref remains in {p}")
 
     def test_t2_f3_02_cons02_no_hott_to_higher_cat_dep(self) -> None:
-        hott_files = collect_rs_files(self.rust_root, subdirs=("homotopy_type_theory",), exclude_e2e_campaign=False)
+        hott_files = collect_rs_files(self.rust_root, subdirs=("math/homotopy_type_theory",), exclude_e2e_campaign=False)
         for p in hott_files:
             _, masked = read_and_mask_cached(p)
             self.assertNotIn("engine_higher_category_theory", masked)
@@ -3013,8 +3013,8 @@ def run_self_tests() -> tuple[bool, list[str]]:
         ring_root = root / "ring_rust"
         ring_root.mkdir()
         (ring_root / "Cargo.toml").write_text('[workspace]\nresolver = "2"\n', encoding="utf-8")
-        (ring_root / "." / "linear_algebra").mkdir(parents=True)
-        (ring_root / "." / "homotopy_type_theory").mkdir(parents=True)
+        (ring_root / "math" / "linear_algebra").mkdir(parents=True)
+        (ring_root / "math" / "homotopy_type_theory").mkdir(parents=True)
         (ring_root / "." / "dummy.rs").write_text("pub fn ok() {}\n", encoding="utf-8")
         ring_layers = []
         for i in range(87):
@@ -3098,7 +3098,7 @@ def run_self_tests() -> tuple[bool, list[str]]:
             "CFG_ANY baseline filter rejects frozen tuples under full profile",
         )
         _expect(
-            len(filter_unexpected_cfg_any_hits(exact_cfg_hits + [("homology/dgla.rs", 3, "#[cfg(false)]")], profile="m1_m4")) == 1,
+            len(filter_unexpected_cfg_any_hits(exact_cfg_hits + [("math/homology/dgla.rs", 3, "#[cfg(false)]")], profile="m1_m4")) == 1,
             "CFG_ANY baseline filter rejects extra #[cfg(false)] inside baseline file src/homology/src/dgla.rs",
         )
 
@@ -3194,7 +3194,7 @@ def run_self_tests() -> tuple[bool, list[str]]:
         # Fixture 5: Custom Cargo [lib] path target root owns directory -> src/inline/other.rs.
         fx5 = root / "rustc_fx5"
         (fx5 / "." / "inline").mkdir(parents=True)
-        (fx5 / "Cargo.toml").write_text('[package]\nname = "fx5"\nversion = "0.1.0"\nedition = "2021"\n[lib]\npath = "src/custom_root.rs"\n', encoding="utf-8")
+        (fx5 / "Cargo.toml").write_text('[package]\nname = "fx5"\nversion = "0.1.0"\nedition = "2021"\n[lib]\npath = "custom_root.rs"\n', encoding="utf-8")
         (fx5 / "." / "custom_root.rs").write_text('pub mod inline {\n    #[path = "other.rs"]\n    pub mod inner;\n}\n', encoding="utf-8")
         (fx5 / "." / "inline" / "other.rs").write_text("pub fn ok() {}\n", encoding="utf-8")
         _expect(scan_broken_path_attributes([fx5 / "." / "custom_root.rs"], fx5) == [], "Fixture 5: custom [lib] target root owns directory")
@@ -3217,40 +3217,40 @@ def run_self_tests() -> tuple[bool, list[str]]:
 
         # 14. Graph completeness (discover_workspace_model): e2e_campaign cycle + unknown local path dep + unclassified member.
         gdir = root / "graph_ws"
-        (gdir / "." / "leaf").mkdir(parents=True)
+        (gdir / "math" / "leaf").mkdir(parents=True)
         (gdir / "tests" / "e2e_campaign").mkdir(parents=True)
         (gdir / "Cargo.toml").write_text(
-            '[workspace]\nresolver = "2"\nmembers = ["src/leaf", "tests/e2e_campaign"]\n',
+            '[workspace]\nresolver = "2"\nmembers = ["math/leaf", "tests/e2e_campaign"]\n',
             encoding="utf-8",
         )
-        (gdir / "." / "leaf" / "Cargo.toml").write_text(
-            '[package]\nname = "leaf"\nversion = "0.1.0"\n[dev-dependencies]\ne2e_campaign = { path = "." }\n',
+        (gdir / "math" / "leaf" / "Cargo.toml").write_text(
+            '[package]\nname = "leaf"\nversion = "0.1.0"\n[dev-dependencies]\ne2e_campaign = { path = "../../tests/e2e_campaign" }\n',
             encoding="utf-8",
         )
         (gdir / "tests" / "e2e_campaign" / "Cargo.toml").write_text(
-            '[package]\nname = "e2e_campaign"\nversion = "0.1.0"\n[dependencies]\nleaf = { path = "../../src/leaf" }\n',
+            '[package]\nname = "e2e_campaign"\nversion = "0.1.0"\n[dependencies]\nleaf = { path = "../../math/leaf" }\n',
             encoding="utf-8",
         )
-        gplan = {"workspace_layers": [{"tier": "L0_core_utils", "kahn_depth": 0, "package": "leaf", "target_path": "src/leaf"}]}
+        gplan = {"workspace_layers": [{"tier": "L0_core_utils", "kahn_depth": 0, "package": "leaf", "target_path": "math/leaf"}]}
         gmodel = discover_workspace_model(gdir, gplan, profile="m1_m4")
         _, g_cyc, g_up = run_kahn_dag(gmodel.active_tiers, gmodel.edges)
         _expect(len(g_cyc) == 2 and len(g_up) == 1, "discover_workspace_model catches synthetic cycle & upward edge through e2e_campaign")
 
-        (gdir / "." / "leaf" / "Cargo.toml").write_text(
+        (gdir / "math" / "leaf" / "Cargo.toml").write_text(
             '[package]\nname = "leaf"\nversion = "0.1.0"\n[dependencies]\nghost = { path = "../ghost_missing" }\n',
             encoding="utf-8",
         )
         gmodel_unk = discover_workspace_model(gdir, gplan, profile="m1_m4")
         _expect(len(gmodel_unk.unknown_local_path_deps) == 1, "discover_workspace_model flags unknown local path dependency")
 
-        (gdir / "." / "stray").mkdir(parents=True)
-        (gdir / "." / "stray" / "Cargo.toml").write_text('[package]\nname = "stray"\nversion = "0.1.0"\n', encoding="utf-8")
+        (gdir / "stray").mkdir(parents=True)
+        (gdir / "stray" / "Cargo.toml").write_text('[package]\nname = "stray"\nversion = "0.1.0"\n', encoding="utf-8")
         (gdir / "Cargo.toml").write_text(
-            '[workspace]\nresolver = "2"\nmembers = ["src/leaf", "src/stray", "tests/e2e_campaign"]\n',
+            '[workspace]\nresolver = "2"\nmembers = ["math/leaf", "stray", "tests/e2e_campaign"]\n',
             encoding="utf-8",
         )
         gmodel_unc = discover_workspace_model(gdir, gplan, profile="m1_m4")
-        _expect("src/stray" in gmodel_unc.unclassified_members, "discover_workspace_model flags unclassified workspace member")
+        _expect("stray" in gmodel_unc.unclassified_members, "discover_workspace_model flags unclassified workspace member")
 
     return True, notes
 

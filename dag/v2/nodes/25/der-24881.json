@@ -16,7 +16,7 @@
       ]
     },
     {
-      "bound_sha256": "8c3474dba4d96738b9f662aff49ab691be45ffc324ba8afa367ab14c1d46c8fa",
+      "bound_sha256": "79278cdd851ff820968783b797849b915083d9ce178cf078c69f485668753993",
       "crate": "checks_g04",
       "file": "code/rust/checks/checks_g04/tests/grade_two_agent_5.rs",
       "kind": "rust_check",
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "For reading R on 19 sealed genesis states, each state has minimum RequireSame response size one among its separated-pair probes. For each of μ1 and μ2 the histogram of first cost coordinates is 43 ones and 8 twos.",
   "statement_sha256": "a3ea5a1316b455ef2eeeaec98b07d3fb2e2527a1b9b02541380b9daf0b204e51",

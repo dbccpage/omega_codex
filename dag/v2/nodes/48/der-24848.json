@@ -30,7 +30,7 @@
     {
       "content_sha256": "77962f1c54cd8cbe1f32611f093ed0d1fe3d36a6d64d6229e1899168297df209",
       "kind": "local_disk",
-      "path": "code/rust/finite_probability/pfp_refine_separates.rs",
+      "path": "code/rust/math/finite_probability/pfp_refine_separates.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Exhaustive two-colouring of labelled simple graphs on 1,2,3,4,5 vertices counts 1,2,7,41,376 bipartite graphs respectively.",
   "statement_sha256": "07b18edf1386f61b2f4d61b88e036469eaac25ca38cf159245b27a22ebe3c842",

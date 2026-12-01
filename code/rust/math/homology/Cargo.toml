@@ -9,12 +9,12 @@ license = "PolyForm-Noncommercial-1.0.0 AND Apache-2.0"
 edition = "2021"
 
 [dependencies]
-tfqm_linear_algebra = { package = "algebraic_fields", path = "../algebraic_fields" }
+tfqm_linear_algebra = { package = "algebraic_fields", path = "../../algebraic_fields" }
 num-integer = "0.1"
-engine_number_theory = { path = "../number_theory" }
+engine_number_theory = { path = "../../number_theory" }
 linear_algebra = { path = "../linear_algebra" }
 engine_homotopy_type_theory = { path = "../homotopy_type_theory" }
-engine_functional = { path = "../functional" }
+engine_functional = { path = "../../functional" }
 
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }
@@ -28,7 +28,7 @@ nalgebra = "0.33"
 sha2 = "0.10"
 
 [build-dependencies]
-governance = { path = "../governance" }
+governance = { path = "../../governance" }
 
 
 [lib]

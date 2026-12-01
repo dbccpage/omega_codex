@@ -26,7 +26,7 @@ cuda = ["dep:cudarc"]
 [dev-dependencies]
 # Independent exact oracles the ATPU is compared with. Test-only: the ATPU itself
 # does not depend on omega_homology.
-omega_homology = { package = "engine_homology", path = "../../homology" }
+omega_homology = { package = "engine_homology", path = "../../math/homology" }
 
 [[bin]]
 name = "atpu_bench"

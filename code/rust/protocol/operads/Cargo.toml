@@ -8,7 +8,7 @@ description = "Validated workflow and skill domain slices over sovereign operad 
 
 [dependencies]
 engine_types = { path = "../../core/types" }
-engine_operad_theory = { path = "../../operad_theory" }
+engine_operad_theory = { path = "../../math/operad_theory" }
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
 num-bigint = "0.4"

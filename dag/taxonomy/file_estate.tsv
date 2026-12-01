@@ -9095,6 +9095,7 @@ code/rust/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs	rust	sna
 code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs	rust	snake-case	direct-reference	DER-16575,DER-16576,DER-16577,DER-16578	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,information-theory,numerical-analysis,philosophy-of-mind,quantum-entanglement,quantum-gravity,sets-and-relations
 code/rust/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs	rust	snake-case	direct-reference	DER-16579	clifford-algebra,combinatorial-geometry,general-relativity
 code/rust/checks/checks_g07/tests/test_chalmers_s4b_coupled_capstone.rs	rust	snake-case	no-direct-reference		
+code/rust/checks/checks_g07/tests/test_chalmers_s4b_inlet_solve.rs	rust	snake-case	no-direct-reference		
 code/rust/checks/checks_g07/tests/test_cheap_phases.rs	rust	snake-case	direct-reference	DER-9820,DER-9821,DER-9822,DER-9823,DER-9824	clifford-algebra,enumeration,group-theory,linear-algebra,number-theory,quantum-circuits,quantum-formalism
 code/rust/checks/checks_g07/tests/test_check_cayley_menger_volume.rs	rust	snake-case	no-direct-reference		
 code/rust/checks/checks_g07/tests/test_check_certificate_refusal.rs	rust	snake-case	direct-reference	DER-129,DER-16807	elementary-number-theory,enumeration,formal-verification
@@ -10980,126 +10981,6 @@ code/rust/divergence/challenger.rs	rust	snake-case	no-direct-reference
 code/rust/divergence/kuran.rs	rust	snake-case	no-direct-reference		
 code/rust/divergence/lib.rs	rust	snake-case	no-direct-reference		
 code/rust/divergence/tests/challenger.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/Cargo.toml	rust		no-direct-reference		
-code/rust/finite_probability/bell_joint_extension.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/bell_separator_extension.rs	rust	snake-case	direct-reference	DER-16362	contextuality,probability
-code/rust/finite_probability/born_boundary_exact.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/born_gap.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/born_ray.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/boundaries_exact.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/build.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/c500_ledger.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/cabello_certificates.rs	rust	snake-case	direct-reference	DER-16370	contextuality,discrete-optimization,linear-algebra
-code/rust/finite_probability/cabello_obstruction.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/carrier_contract.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/cech_f2.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/classical_instrument.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/complex_selection.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/declared_interface.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/dynamics_exact.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/entropy_exact.rs	rust	snake-case	direct-reference	DER-16371,DER-24849	information-theory,numerical-analysis,real-analysis
-code/rust/finite_probability/error.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/bell_operad_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/bell_separator_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/born_boundary_exact_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/born_gap_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/born_ray_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/boundaries_exact_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/c500_ledger_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/cabello_obstruction_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/cabello_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/carrier_contract_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/cech_f2_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/declared_interface_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/dynamics_exact_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/entropy_exact_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/genesis_impl_exact_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/l1_import_exact_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_admission_floor_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_chain_retraction_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_collapse_barrier_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_demand_accounting_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_free_monoid_noniso_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_history_report_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_inert_diamond_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_obligation_monoid_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_old_image_injective_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_phase_blind_fiber_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_pregen_constructive_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_primdiff_axioms_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_realification_j_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_refine_separates_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_residual_sector_weights_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_root_diff_structure_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_six_operations_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_sn_carrier_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_sn_off_image_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_u1_selector_segment_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_wdp_bridge_obligations_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_wdp_degree1_window_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_wdp_diagnostic_routing_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_wdp_protected_questions_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/pfp_wdp_quotient_sequence_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/phase_scope_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/rational_bell_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/resources_exact_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/examples/structure_exact_replay.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/finite_mass.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/finite_set.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/finite_valuation.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/frame_polytope.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/genesis_impl_exact.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/joint_table.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/l1_import_exact.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/lib.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/local_deterministic.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/log_form.rs	rust	snake-case	direct-reference	DER-16372	information-theory,number-theory,numerical-analysis
-code/rust/finite_probability/majorization.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/marginal_compatibility.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/markov_chain.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/normalization_witness.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/operational_filters.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/operational_independence.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/operational_tomography.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/paired_tests.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_admission_floor.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_chain_retraction.rs	rust	snake-case	direct-reference	DER-24844	chain-complexes,linear-algebra
-code/rust/finite_probability/pfp_collapse_barrier.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_demand_accounting.rs	rust	snake-case	direct-reference	DER-24845	enumeration,sets-and-relations
-code/rust/finite_probability/pfp_exact.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_free_monoid_noniso.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_history_report.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_inert_diamond.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_obligation_monoid.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_old_image_injective.rs	rust	snake-case	direct-reference	DER-24846	enumeration,sets-and-relations
-code/rust/finite_probability/pfp_phase_blind_fiber.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_pregen_constructive.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_primdiff_axioms.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_realification_j.rs	rust	snake-case	direct-reference	DER-16373	linear-algebra,rings-and-algebras
-code/rust/finite_probability/pfp_refine_separates.rs	rust	snake-case	direct-reference	DER-24848	enumeration,graph-theory
-code/rust/finite_probability/pfp_residual_sector_weights.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_root_diff_structure.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_six_operations.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_sn_carrier.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_sn_off_image.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_u1_selector_segment.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_wdp_bridge_obligations.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_wdp_degree1_window.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_wdp_diagnostic_routing.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_wdp_growth_no_repair.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_wdp_protected_questions.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/pfp_wdp_quotient_sequence.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/phase_scope.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/rational_bell.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/rational_spectrum_entropy.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/resources_exact.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/signed_representation.rs	rust	snake-case	direct-reference	DER-16374	finite-state-behavior,inequalities,probability
-code/rust/finite_probability/simplex.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/spectral_majorization.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/stochastic_map.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/structure_exact.rs	rust	snake-case	no-direct-reference		
-code/rust/finite_probability/test_support.rs	rust	snake-case	no-direct-reference		
 code/rust/functional/Cargo.toml	rust		no-direct-reference		
 code/rust/functional/LICENSE	rust		no-direct-reference		
 code/rust/functional/aggregation.rs	rust	snake-case	direct-reference	DER-17100	graph-theory,linear-algebra,numerical-analysis
@@ -11221,180 +11102,6 @@ code/rust/holonomy/matrix2.rs	rust	snake-case	no-direct-reference
 code/rust/holonomy/signed_transport.rs	rust	snake-case	no-direct-reference		
 code/rust/holonomy/tests/curvature_contracts.rs	rust	snake-case	no-direct-reference		
 code/rust/holonomy/tests/matrix_contracts.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/Cargo.toml	rust		no-direct-reference		
-code/rust/homology/LICENSE	rust		no-direct-reference		
-code/rust/homology/a_infinity_algebra.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/alpha_complex.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/barcode.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/block_embedding.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/bockstein_homomorphism.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/bottleneck_distance.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/boundary.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/boundary_map.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/boundary_trace.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/build.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cap_product.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/carrier.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/carrier_manifest.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cech_gate.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cell_grammar.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/certificates.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/chain.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/chain_complex.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/chain_map.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/clearing_optimization.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/clique_complex.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/coboundary.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/coboundary_matrix.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cochain.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cochain_complex.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cochain_primitive_difference.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cochain_realization.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cocycle.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/coefficient_domain.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cohomology.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cohomology_algebra.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/contract_property_witnesses.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cup_product.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cycle.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cycle_aware.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cycle_basis.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cycle_space_projector.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/cyclic_phase.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/declared_incidence.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/deformation_complex.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/dgla.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/diagram_plotting.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/dipha_io.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/directed_multigraph.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/discrete_morse_complex.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/discrete_morse_function.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/dowker_complex.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/e_infinity_operad.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/error.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/errors.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/exact_betti.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/exact_carrier.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/f2_cohomology.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/filtered_complex.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/filtration.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/finite_cliques.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/finite_directed_graph.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/finite_poset.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/finite_rational_homology.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/gradient_path.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/graph_carrier.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/graph_coloring.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/graph_f2.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/gudhi_io.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/hash.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/hashing.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/homological_contract_alignment.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/homological_perturbation.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/homology.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/homology_class.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/homology_computer.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/ids.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/integral_chain_complex.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/integral_chain_equivalence.rs	rust	snake-case	direct-reference	DER-24739	chain-complexes
-code/rust/homology/interleaving_distance.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/join_complex.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/l_infinity_operad.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/lambda_graph.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/lefschetz.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/lib.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/link_star.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/mapping_cone.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/mapping_cylinder.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/matrix.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/matrix_reduction.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/maurer_cartan.rs	rust	snake-case	direct-reference	DER-24742	formal-verification,rings-and-algebras
-code/rust/homology/mayervietoris_ss.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/morse_smale.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/numerical_dual_witness.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/observed_2category.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/permutohedral.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/perseus_io.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/persistence_diagram.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/persistence_pairing.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/persistent_homology.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/ph_matrix_reduction.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/phat_io.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/poset_census.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/presentation_symmetry.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/primal_residual.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/primitive_decomposition.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/quotient.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/relative_chain_map.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/relative_complex.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/relative_homology.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/representative_cycle.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/restriction_dga.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/scalar.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/serialization.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/serre_spectral_sequence.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/simplicial.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/smith_normal_form.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/sparse_filtration.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/spectral_sequence.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/square_lattice.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/subdivision.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/suspension.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tests/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/LICENSE	rust		no-direct-reference		
-code/rust/homology/tfqm/boundary.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/carrier.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/carrier_manifest.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/chain.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/chain_complex.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/coboundary.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/cochain.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/cochain_complex.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/errors.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/exact_carrier.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/exact_scalar.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/graded_vector.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/hashing.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/ids.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/l5a_challenges.rs	rust	snake-case	direct-reference	DER-24836,DER-24837	algebraic-topology,chain-complexes,enumeration,graph-theory,linear-algebra
-code/rust/homology/tfqm/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/rank_certificate.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/simplicial.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tfqm/witness.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/transition_scorer.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tree_cochain.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tree_cochain_loop.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/tree_cochain_wire.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/trichotomy_witness.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/twist_algorithm.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/upper_triangular_pairs.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/vietoris_rips.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/wasserstein_distance.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/witness.rs	rust	snake-case	no-direct-reference		
-code/rust/homology/witness_complex.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/Cargo.toml	rust		no-direct-reference		
-code/rust/homotopy_type_theory/LICENSE	rust		no-direct-reference		
-code/rust/homotopy_type_theory/contractible_type.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/difference.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/empty_type.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/higher_inductive_type.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/hott_contract_alignment.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/identity.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/lib.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/path.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/path_transport.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/pi_type.rs	rust	snake-case	direct-reference	DER-24835	enumeration,type-theory
-code/rust/homotopy_type_theory/presentation_difference.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/primitive_difference.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/sigma_type.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/substitution.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/sum_type.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/tower.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/truncation.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/type_formation.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/type_universe.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/unit_type.rs	rust	snake-case	no-direct-reference		
-code/rust/homotopy_type_theory/univalence_witness.rs	rust	snake-case	no-direct-reference		
 code/rust/inventory.jsonl	rust		no-direct-reference		
 code/rust/lggr/Cargo.toml	rust		no-direct-reference		
 code/rust/lggr/README.md	rust		no-direct-reference		
@@ -11455,127 +11162,484 @@ code/rust/lggr/transport.rs	rust	snake-case	no-direct-reference
 code/rust/lggr/volume_i.rs	rust	snake-case	no-direct-reference		
 code/rust/lggr_recovery.rs	rust	snake-case	no-direct-reference		
 code/rust/lib.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/Cargo.lock	rust		no-direct-reference		
-code/rust/lie_theory/Cargo.toml	rust		no-direct-reference		
-code/rust/lie_theory/LICENSE	rust		no-direct-reference		
-code/rust/lie_theory/cayley.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/cayley_unitary.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/clifford.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/finite_group.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/finite_groupoid_algebra.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/finite_order.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/finite_path_algebra.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/heisenberg.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/lib.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/lie_algebra.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/lorentz.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/pauli_symplectic.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/rotation.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/scalar.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/su2.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/su2_matrix.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/su_n.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/boost_composition_tests.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/cayley.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/clifford_regression.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/finite_group.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/finite_groupoid_algebra.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/finite_path_algebra.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/heisenberg.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/lie_algebra.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/lorentz.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/lorentz_boost_tests.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/rotation.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/rotation_groups_tests.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/su2.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/su_n.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/twisted_abelian_algebra.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/unitary_generator_admission.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/tests/weyl_intertwiner.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/twisted_abelian_algebra.rs	rust	snake-case	no-direct-reference		
-code/rust/lie_theory/weyl_operators.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/Cargo.toml	rust		no-direct-reference		
-code/rust/linear_algebra/LICENSE	rust		no-direct-reference		
-code/rust/linear_algebra/backend/basic_matrix.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/backend/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/basic_matrix_serde.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/basis.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/change_basis.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/choice.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/contract_property_witnesses.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/determinant.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/characteristic_polynomial.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/commutant.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/complex_tensor.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/complex_tensor/tests.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/congruence.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/elimination.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/involution.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/laws.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/matrix.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/neville_aitken.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/ordered.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/pseudoinverse.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/rational_bareiss.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/second_order_jet.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/tensor_projector.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_field/test_support.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_ldlt.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_pfaffian.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/exact_repair.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/finite_cochain_map.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/gauge_pair_table.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/gauge_pair_transport.rs	rust	snake-case	direct-reference	DER-16344	chain-complexes,graph-theory
-code/rust/linear_algebra/hermitian_eigen.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/image_kernel.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/lib.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/complex_matrix.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/density.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/eigen.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/gram_schmidt.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/graph_laplacian.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/hermitian_mul.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/hermitian_mul_blocked.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/homology_basis.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/image_kernel.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/incidence_matrix.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/l1_additivity.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/module.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/norm.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/projector.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/rank.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/sparse_operator.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/support_operations.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/vec_types.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_algebra/vector_space.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_map.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/linear_observer_presentation.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/packed_hermitian.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/pair_table_canonical.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/proof.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/regge_exact/bivector.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/regge_exact/cayley_menger.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/regge_exact/gaussian.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/regge_exact/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/regge_exact/so4.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/row_constraint_implication.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/scalars.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/self_adjoint.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/semiring_lumpability.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/semiring_matrix.rs	rust	snake-case	direct-reference	DER-24754	linear-algebra,rings-and-algebras
-code/rust/linear_algebra/similarity.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/smith_normal_form.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/tensor/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/tensor/partial_transpose.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/tensor/tensor.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/tensor/tensor_view.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/vector/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/vector/row_vector.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/vector/vector.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/vector/view.rs	rust	snake-case	no-direct-reference		
-code/rust/linear_algebra/vector/view_mut.rs	rust	snake-case	no-direct-reference		
+code/rust/math/README.md	rust		no-direct-reference		
+code/rust/math/finite_probability/Cargo.toml	rust		no-direct-reference		
+code/rust/math/finite_probability/bell_joint_extension.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/bell_separator_extension.rs	rust	snake-case	direct-reference	DER-16362	contextuality,probability
+code/rust/math/finite_probability/born_boundary_exact.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/born_gap.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/born_ray.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/boundaries_exact.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/build.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/c500_ledger.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/cabello_certificates.rs	rust	snake-case	direct-reference	DER-16370	contextuality,discrete-optimization,linear-algebra
+code/rust/math/finite_probability/cabello_obstruction.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/carrier_contract.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/cech_f2.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/classical_instrument.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/complex_selection.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/declared_interface.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/dynamics_exact.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/entropy_exact.rs	rust	snake-case	direct-reference	DER-16371,DER-24849	information-theory,numerical-analysis,real-analysis
+code/rust/math/finite_probability/error.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/bell_operad_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/bell_separator_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/born_boundary_exact_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/born_gap_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/born_ray_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/boundaries_exact_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/c500_ledger_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/cabello_obstruction_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/cabello_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/carrier_contract_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/cech_f2_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/declared_interface_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/dynamics_exact_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/entropy_exact_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/genesis_impl_exact_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/l1_import_exact_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_admission_floor_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_chain_retraction_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_collapse_barrier_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_demand_accounting_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_free_monoid_noniso_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_history_report_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_inert_diamond_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_obligation_monoid_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_old_image_injective_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_phase_blind_fiber_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_pregen_constructive_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_primdiff_axioms_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_realification_j_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_refine_separates_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_residual_sector_weights_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_root_diff_structure_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_six_operations_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_sn_carrier_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_sn_off_image_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_u1_selector_segment_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_wdp_bridge_obligations_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_wdp_degree1_window_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_wdp_diagnostic_routing_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_wdp_protected_questions_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/pfp_wdp_quotient_sequence_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/phase_scope_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/rational_bell_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/resources_exact_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/examples/structure_exact_replay.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/finite_mass.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/finite_set.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/finite_valuation.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/frame_polytope.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/genesis_impl_exact.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/joint_table.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/l1_import_exact.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/lib.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/local_deterministic.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/log_form.rs	rust	snake-case	direct-reference	DER-16372	information-theory,number-theory,numerical-analysis
+code/rust/math/finite_probability/majorization.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/marginal_compatibility.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/markov_chain.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/normalization_witness.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/operational_filters.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/operational_independence.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/operational_tomography.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/paired_tests.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_admission_floor.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_chain_retraction.rs	rust	snake-case	direct-reference	DER-24844	chain-complexes,linear-algebra
+code/rust/math/finite_probability/pfp_collapse_barrier.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_demand_accounting.rs	rust	snake-case	direct-reference	DER-24845	enumeration,sets-and-relations
+code/rust/math/finite_probability/pfp_exact.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_free_monoid_noniso.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_history_report.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_inert_diamond.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_obligation_monoid.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_old_image_injective.rs	rust	snake-case	direct-reference	DER-24846	enumeration,sets-and-relations
+code/rust/math/finite_probability/pfp_phase_blind_fiber.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_pregen_constructive.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_primdiff_axioms.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_realification_j.rs	rust	snake-case	direct-reference	DER-16373	linear-algebra,rings-and-algebras
+code/rust/math/finite_probability/pfp_refine_separates.rs	rust	snake-case	direct-reference	DER-24848	enumeration,graph-theory
+code/rust/math/finite_probability/pfp_residual_sector_weights.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_root_diff_structure.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_six_operations.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_sn_carrier.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_sn_off_image.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_u1_selector_segment.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_wdp_bridge_obligations.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_wdp_degree1_window.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_wdp_diagnostic_routing.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_wdp_growth_no_repair.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_wdp_protected_questions.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/pfp_wdp_quotient_sequence.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/phase_scope.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/rational_bell.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/rational_spectrum_entropy.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/resources_exact.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/signed_representation.rs	rust	snake-case	direct-reference	DER-16374	finite-state-behavior,inequalities,probability
+code/rust/math/finite_probability/simplex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/spectral_majorization.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/stochastic_map.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/structure_exact.rs	rust	snake-case	no-direct-reference		
+code/rust/math/finite_probability/test_support.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/Cargo.toml	rust		no-direct-reference		
+code/rust/math/homology/LICENSE	rust		no-direct-reference		
+code/rust/math/homology/a_infinity_algebra.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/alpha_complex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/barcode.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/block_embedding.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/bockstein_homomorphism.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/bottleneck_distance.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/boundary.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/boundary_map.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/boundary_trace.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/build.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cap_product.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/carrier.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/carrier_manifest.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cech_gate.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cell_grammar.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/certificates.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/chain.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/chain_complex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/chain_map.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/clearing_optimization.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/clique_complex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/coboundary.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/coboundary_matrix.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cochain.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cochain_complex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cochain_primitive_difference.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cochain_realization.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cocycle.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/coefficient_domain.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cohomology.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cohomology_algebra.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/contract_property_witnesses.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cup_product.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cycle.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cycle_aware.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cycle_basis.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cycle_space_projector.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/cyclic_phase.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/declared_incidence.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/deformation_complex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/dgla.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/diagram_plotting.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/dipha_io.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/directed_multigraph.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/discrete_morse_complex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/discrete_morse_function.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/dowker_complex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/e_infinity_operad.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/error.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/errors.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/exact_betti.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/exact_carrier.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/f2_cohomology.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/filtered_complex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/filtration.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/finite_cliques.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/finite_directed_graph.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/finite_poset.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/finite_rational_homology.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/gradient_path.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/graph_carrier.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/graph_coloring.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/graph_f2.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/gudhi_io.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/hash.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/hashing.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/homological_contract_alignment.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/homological_perturbation.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/homology.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/homology_class.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/homology_computer.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/ids.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/integral_chain_complex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/integral_chain_equivalence.rs	rust	snake-case	direct-reference	DER-24739	chain-complexes
+code/rust/math/homology/interleaving_distance.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/join_complex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/l_infinity_operad.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/lambda_graph.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/lefschetz.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/lib.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/link_star.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/mapping_cone.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/mapping_cylinder.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/matrix.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/matrix_reduction.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/maurer_cartan.rs	rust	snake-case	direct-reference	DER-24742	formal-verification,rings-and-algebras
+code/rust/math/homology/mayervietoris_ss.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/morse_smale.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/numerical_dual_witness.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/observed_2category.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/permutohedral.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/perseus_io.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/persistence_diagram.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/persistence_pairing.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/persistent_homology.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/ph_matrix_reduction.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/phat_io.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/poset_census.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/presentation_symmetry.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/primal_residual.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/primitive_decomposition.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/quotient.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/relative_chain_map.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/relative_complex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/relative_homology.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/representative_cycle.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/restriction_dga.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/scalar.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/serialization.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/serre_spectral_sequence.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/simplicial.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/smith_normal_form.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/sparse_filtration.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/spectral_sequence.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/square_lattice.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/subdivision.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/suspension.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tests/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/LICENSE	rust		no-direct-reference		
+code/rust/math/homology/tfqm/boundary.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/carrier.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/carrier_manifest.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/chain.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/chain_complex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/coboundary.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/cochain.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/cochain_complex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/errors.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/exact_carrier.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/exact_scalar.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/graded_vector.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/hashing.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/ids.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/l5a_challenges.rs	rust	snake-case	direct-reference	DER-24836,DER-24837	algebraic-topology,chain-complexes,enumeration,graph-theory,linear-algebra
+code/rust/math/homology/tfqm/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/rank_certificate.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/simplicial.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tfqm/witness.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/transition_scorer.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tree_cochain.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tree_cochain_loop.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/tree_cochain_wire.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/trichotomy_witness.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/twist_algorithm.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/upper_triangular_pairs.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/vietoris_rips.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/wasserstein_distance.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/witness.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homology/witness_complex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/Cargo.toml	rust		no-direct-reference		
+code/rust/math/homotopy_type_theory/LICENSE	rust		no-direct-reference		
+code/rust/math/homotopy_type_theory/contractible_type.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/difference.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/empty_type.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/higher_inductive_type.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/hott_contract_alignment.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/identity.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/lib.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/path.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/path_transport.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/pi_type.rs	rust	snake-case	direct-reference	DER-24835	enumeration,type-theory
+code/rust/math/homotopy_type_theory/presentation_difference.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/primitive_difference.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/sigma_type.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/substitution.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/sum_type.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/tower.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/truncation.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/type_formation.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/type_universe.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/unit_type.rs	rust	snake-case	no-direct-reference		
+code/rust/math/homotopy_type_theory/univalence_witness.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/Cargo.lock	rust		no-direct-reference		
+code/rust/math/lie_theory/Cargo.toml	rust		no-direct-reference		
+code/rust/math/lie_theory/LICENSE	rust		no-direct-reference		
+code/rust/math/lie_theory/cayley.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/cayley_unitary.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/clifford.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/finite_group.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/finite_groupoid_algebra.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/finite_order.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/finite_path_algebra.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/heisenberg.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/lib.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/lie_algebra.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/lorentz.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/pauli_symplectic.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/rotation.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/scalar.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/su2.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/su2_matrix.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/su_n.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/boost_composition_tests.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/cayley.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/clifford_regression.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/finite_group.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/finite_groupoid_algebra.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/finite_path_algebra.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/heisenberg.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/lie_algebra.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/lorentz.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/lorentz_boost_tests.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/rotation.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/rotation_groups_tests.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/su2.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/su_n.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/twisted_abelian_algebra.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/unitary_generator_admission.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/tests/weyl_intertwiner.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/twisted_abelian_algebra.rs	rust	snake-case	no-direct-reference		
+code/rust/math/lie_theory/weyl_operators.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/Cargo.toml	rust		no-direct-reference		
+code/rust/math/linear_algebra/LICENSE	rust		no-direct-reference		
+code/rust/math/linear_algebra/backend/basic_matrix.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/backend/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/basic_matrix_serde.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/basis.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/change_basis.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/choice.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/contract_property_witnesses.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/determinant.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/characteristic_polynomial.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/commutant.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/complex_tensor.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/complex_tensor/tests.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/congruence.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/elimination.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/involution.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/laws.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/matrix.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/neville_aitken.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/ordered.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/pseudoinverse.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/rational_bareiss.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/second_order_jet.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/tensor_projector.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_field/test_support.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_ldlt.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_pfaffian.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/exact_repair.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/finite_cochain_map.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/gauge_pair_table.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/gauge_pair_transport.rs	rust	snake-case	direct-reference	DER-16344	chain-complexes,graph-theory
+code/rust/math/linear_algebra/hermitian_eigen.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/image_kernel.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/lib.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/complex_matrix.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/density.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/eigen.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/gram_schmidt.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/graph_laplacian.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/hermitian_mul.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/hermitian_mul_blocked.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/homology_basis.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/image_kernel.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/incidence_matrix.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/l1_additivity.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/module.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/norm.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/projector.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/rank.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/sparse_operator.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/support_operations.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/vec_types.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_algebra/vector_space.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_map.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/linear_observer_presentation.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/packed_hermitian.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/pair_table_canonical.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/proof.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/regge_exact/bivector.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/regge_exact/cayley_menger.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/regge_exact/gaussian.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/regge_exact/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/regge_exact/so4.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/row_constraint_implication.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/scalars.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/self_adjoint.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/semiring_lumpability.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/semiring_matrix.rs	rust	snake-case	direct-reference	DER-24754	linear-algebra,rings-and-algebras
+code/rust/math/linear_algebra/similarity.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/smith_normal_form.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/tensor/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/tensor/partial_transpose.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/tensor/tensor.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/tensor/tensor_view.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/vector/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/vector/row_vector.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/vector/vector.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/vector/view.rs	rust	snake-case	no-direct-reference		
+code/rust/math/linear_algebra/vector/view_mut.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/Cargo.toml	rust		no-direct-reference		
+code/rust/math/operad_theory/LICENSE	rust		no-direct-reference		
+code/rust/math/operad_theory/applications/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/applications/oeas_workflow_operad.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/catalog/operad_colours.v1.json	rust		no-direct-reference		
+code/rust/math/operad_theory/deformation/bar_cobar.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/deformation/cooperad.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/deformation/koszul_duality.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/deformation/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/deformation/quadratic_operad.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/foundation/colored_operad.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/foundation/colour.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/foundation/colour_catalog.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/foundation/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/foundation/monoidal_operad.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/foundation/operation.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/foundation/planar_tree.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/foundation/span_operand.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/geometric/en_algebra.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/geometric/little_disks.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/geometric/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/kernel/canonical.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/kernel/capability.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/kernel/cells.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/kernel/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/kernel/model.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/kernel/obligations.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/kernel/observer.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/kernel/reindex.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/kernel/result.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/kernel/terms.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/kernel/trace.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/lib.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/python.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/realization/algebra_over_operad.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/realization/associativity_witness.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/realization/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/operad_theory/realization/module_over_operad.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/Cargo.toml	rust		no-direct-reference		
+code/rust/math/sheaf_theory/LICENSE	rust		no-direct-reference		
+code/rust/math/sheaf_theory/cech.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/empirical_presheaf/descent.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/empirical_presheaf/lp.rs	rust	snake-case	direct-reference	DER-16363	contextuality,optimization
+code/rust/math/sheaf_theory/empirical_presheaf/mod.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/empirical_presheaf/model.rs	rust	snake-case	direct-reference	DER-16364,DER-16365,DER-16367	chain-complexes,contextuality,information-theory,optimization
+code/rust/math/sheaf_theory/empirical_presheaf/observer.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/empirical_presheaf/parity.rs	rust	snake-case	direct-reference	DER-16366	contextuality,enumeration,graph-theory
+code/rust/math/sheaf_theory/empirical_presheaf/presheaf.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/epistemic_observer.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/exact_sequence.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/finite_report_gluing.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/functors.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/lib.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/open_set.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/presheaf.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/sheaf.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/sheafification.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/site.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/stack.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/stalk.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/structure_sheaf.rs	rust	snake-case	no-direct-reference		
+code/rust/math/sheaf_theory/torsor.rs	rust	snake-case	no-direct-reference		
 code/rust/number_theory/Cargo.toml	rust		no-direct-reference		
 code/rust/number_theory/LICENSE	rust		no-direct-reference		
 code/rust/number_theory/algebraic_real.rs	rust	snake-case	no-direct-reference		
@@ -11618,44 +11682,6 @@ code/rust/number_theory/scalar.rs	rust	snake-case	no-direct-reference
 code/rust/number_theory/sums_of_squares.rs	rust	snake-case	no-direct-reference		
 code/rust/number_theory/test_support.rs	rust	snake-case	no-direct-reference		
 code/rust/number_theory/vanishing_sums.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/Cargo.toml	rust		no-direct-reference		
-code/rust/operad_theory/LICENSE	rust		no-direct-reference		
-code/rust/operad_theory/applications/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/applications/oeas_workflow_operad.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/catalog/operad_colours.v1.json	rust		no-direct-reference		
-code/rust/operad_theory/deformation/bar_cobar.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/deformation/cooperad.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/deformation/koszul_duality.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/deformation/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/deformation/quadratic_operad.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/foundation/colored_operad.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/foundation/colour.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/foundation/colour_catalog.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/foundation/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/foundation/monoidal_operad.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/foundation/operation.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/foundation/planar_tree.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/foundation/span_operand.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/geometric/en_algebra.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/geometric/little_disks.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/geometric/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/kernel/canonical.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/kernel/capability.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/kernel/cells.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/kernel/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/kernel/model.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/kernel/obligations.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/kernel/observer.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/kernel/reindex.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/kernel/result.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/kernel/terms.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/kernel/trace.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/lib.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/python.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/realization/algebra_over_operad.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/realization/associativity_witness.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/realization/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/operad_theory/realization/module_over_operad.rs	rust	snake-case	no-direct-reference		
 code/rust/physics_inventory/.gitignore	rust		no-direct-reference		
 code/rust/physics_inventory/HISTORICAL_SCAN.md	rust		no-direct-reference		
 code/rust/physics_inventory/README.md	rust		no-direct-reference		
@@ -13191,33 +13217,52 @@ code/rust/sciences/physics/relativity/general_relativity/spin_connection.rs	rust
 code/rust/sciences/physics/relativity/general_relativity/spin_foam.rs	rust	snake-case	direct-reference	DER-16357	monoidal-categories,quantum-theory
 code/rust/sciences/physics/relativity/general_relativity/spinor_field.rs	rust	snake-case	no-direct-reference		
 code/rust/sciences/physics/relativity/general_relativity/tetrad_formalism.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/Cargo.lock	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/Cargo.toml	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/LICENSE	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/NATIVE_CALCULATIONS.md	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/README.md	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/examples/characteristic_cut.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/examples/null_cone.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/fixtures/gram_example.json	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/fixtures/native_cone.json	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/lean/8_proofs.lean	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/lean/lean-toolchain	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/ads.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/amplitudes.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/analytic.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/analytic_tests.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/characteristic.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/clock.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/diamond.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/finite.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/focusing.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/geometry.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/gluing.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/gram.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/jt.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/lib.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/main.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/plane_wave.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/quantum.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/schwarzschild.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/shear.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/src/source.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/tests/native_calculations.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/tests/physical_controls.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/tests/replay.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/tests/rosen_wave.rs	rust	snake-case	no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/compare.py	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/lean-axioms.txt	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/mutation-results.txt	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/mutations.py	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/native-results.json	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/reference_hashes.json	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/requirements.txt	rust		no-direct-reference		
+code/rust/sciences/physics/relativity/null_cone_replay/verification/rust-results.json	rust		no-direct-reference		
 code/rust/sciences/physics/verification/least_action_replay/Cargo.toml	rust		no-direct-reference		
 code/rust/sciences/physics/verification/least_action_replay/bin.rs	rust	snake-case	no-direct-reference		
 code/rust/sciences/physics/verification/least_action_replay/lib.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/Cargo.toml	rust		no-direct-reference		
-code/rust/sheaf_theory/LICENSE	rust		no-direct-reference		
-code/rust/sheaf_theory/cech.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/empirical_presheaf/descent.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/empirical_presheaf/lp.rs	rust	snake-case	direct-reference	DER-16363	contextuality,optimization
-code/rust/sheaf_theory/empirical_presheaf/mod.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/empirical_presheaf/model.rs	rust	snake-case	direct-reference	DER-16364,DER-16365,DER-16367	chain-complexes,contextuality,information-theory,optimization
-code/rust/sheaf_theory/empirical_presheaf/observer.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/empirical_presheaf/parity.rs	rust	snake-case	direct-reference	DER-16366	contextuality,enumeration,graph-theory
-code/rust/sheaf_theory/empirical_presheaf/presheaf.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/epistemic_observer.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/exact_sequence.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/finite_report_gluing.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/functors.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/lib.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/open_set.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/presheaf.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/sheaf.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/sheafification.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/site.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/stack.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/stalk.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/structure_sheaf.rs	rust	snake-case	no-direct-reference		
-code/rust/sheaf_theory/torsor.rs	rust	snake-case	no-direct-reference		
 code/rust/solvers/Cargo.toml	rust		no-direct-reference		
 code/rust/solvers/bin/solve_graph_phi1.rs	rust	snake-case	no-direct-reference		
 code/rust/solvers/cert_channel_capacity.rs	rust	snake-case	no-direct-reference		
@@ -13275,6 +13320,10 @@ code/rust/solvers/solver_sat_unsat_core.rs	rust	snake-case	no-direct-reference
 code/rust/solvers/solver_spectrum_laplacian.rs	rust	snake-case	no-direct-reference		
 code/rust/solvers/solver_spectrum_periodic.rs	rust	snake-case	no-direct-reference		
 code/rust/solvers/solver_weighted_set_cover.rs	rust	snake-case	no-direct-reference		
+code/rust/solvers/zed/Cargo.lock	rust		no-direct-reference		
+code/rust/solvers/zed/Cargo.toml	rust		no-direct-reference		
+code/rust/solvers/zed/README.md	rust		no-direct-reference		
+code/rust/solvers/zed/lib.rs	rust	snake-case	no-direct-reference		
 code/rust/spine/certificate_verifier.rs	rust	snake-case	direct-reference	DER-12902	computational-complexity,formal-verification,rewriting
 code/rust/spine/check_search_cost.rs	rust	snake-case	direct-reference	DER-12900	computational-complexity,formal-verification,rewriting
 code/rust/spine/distinction.rs	rust	snake-case	direct-reference	DER-02,DER-04,DER-05,DER-21,DER-46,DER-90,DER-103,DER-104,DER-112,DER-124,DER-138,DER-140,DER-166,DER-183,DER-330,TFQ-0452,TFQ-0536,TFQ-0538,TFQ-0627,TFQ-0631,TFQ-0691,TFQ-0700,TFQ-0702	chain-complexes,circuit-complexity,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,inequalities,logic,mechanized-proof,model-theory,order-theory,probability,proof-theory,quantum-theory,relational-structures,sets-and-relations,type-theory,universal-algebra
@@ -20430,6 +20479,13 @@ dag/derivations/integration/verification/evidence/gated_execution_receipts/curre
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_f2_score_bounds.json	derivations		direct-reference	DER-9705	inequalities,ordered-fields,real-analysis
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_lggr_cochain_recovery.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_lggr_collision_recovery.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/attempts/test_f2_score_bounds_windows_lock.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_dyadic_schedules.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_fundamental_calculus.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v3/test_f2_score_bounds.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v4/test_f2_dyadic_schedules.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v4/test_f2_fundamental_calculus.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v4/test_f2_score_bounds.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/historical/README.md	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/historical/test_discrete_fisher_mutations.schema1.fb0c432.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/priced_observation_digests.json	derivations		no-direct-reference		
@@ -28046,10 +28102,14 @@ experiments/chalmers/code/python/qualia_three_way_verdict_audit.py	experiments		
 experiments/chalmers/code/python/run_chalmers_derivation_swarm.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/run_prop2_dark_copy_swarm.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/s4b_coupled_capstone.py	experiments		no-direct-reference		
+experiments/chalmers/code/python/s4b_participation_record.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/self_awareness_revision_audit.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/sustained_difference_calculus.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/test_review_524_preflight.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/test_s4b_coupled_capstone.py	experiments		no-direct-reference		
+experiments/chalmers/code/python/test_s4b_inlet_solve.py	experiments		no-direct-reference		
+experiments/chalmers/code/python/test_s4b_participation_record.py	experiments		no-direct-reference		
+experiments/chalmers/code/python/test_s4b_update_check.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/unified_ghz_bell_probe.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/verify_capstone_recertification.py	experiments		no-direct-reference		
 experiments/chalmers/code/python/verify_paper.py	experiments		no-direct-reference		
@@ -28072,6 +28132,7 @@ experiments/chalmers/docs/prop2_dark_copy_resolution.md	experiments		no-direct-r
 experiments/chalmers/docs/qualia_three_way_verdict.md	experiments		no-direct-reference		
 experiments/chalmers/docs/s4b_coupled_capstone.md	experiments		no-direct-reference		
 experiments/chalmers/docs/s4b_coupled_capstone_claim.md	experiments		no-direct-reference		
+experiments/chalmers/docs/s4b_participation_record.md	experiments		no-direct-reference		
 experiments/chalmers/docs/sustained_witnessed_difference_program.md	experiments		no-direct-reference		
 experiments/chalmers/docs/ultimate_mystery_synthesis.md	experiments		no-direct-reference		
 experiments/chalmers/docs/unified_experiment_protocol.md	experiments		no-direct-reference		
@@ -28094,6 +28155,7 @@ experiments/chalmers/evidence/prop2_dark_copy_audit_receipt.json	experiments		no
 experiments/chalmers/evidence/prop2_dark_copy_swarm_receipt.json	experiments		no-direct-reference		
 experiments/chalmers/evidence/qualia_three_way_verdict_receipt.json	experiments		no-direct-reference		
 experiments/chalmers/evidence/s4b_fixture.json	experiments		no-direct-reference		
+experiments/chalmers/evidence/s4b_inlet_solve_fixture.json	experiments		no-direct-reference		
 experiments/chalmers/evidence/s4b_review_receipt.json	experiments		no-direct-reference		
 experiments/chalmers/evidence/self_awareness_revision_audit_receipt.json	experiments		no-direct-reference		
 experiments/chalmers/evidence/survival_lean4_compilation_receipt.json	experiments		no-direct-reference		
@@ -28259,6 +28321,7 @@ experiments/computation/README.md	experiments		no-direct-reference
 experiments/computation/code/bytecode.py	experiments		no-direct-reference		
 experiments/computation/code/ca_shortcut_and_hierarchy.py	experiments		no-direct-reference		
 experiments/computation/code/check_526.py	experiments		no-direct-reference		
+experiments/computation/code/check_computation_monograph.py	experiments		no-direct-reference		
 experiments/computation/code/check_gambit.py	experiments		no-direct-reference		
 experiments/computation/code/check_packet.py	experiments		no-direct-reference		
 experiments/computation/code/check_sparse_carrier.py	experiments		no-direct-reference		
@@ -28363,6 +28426,7 @@ experiments/computation/code/registry.py	experiments		no-direct-reference
 experiments/computation/code/review_bridges_check.py	experiments		no-direct-reference		
 experiments/computation/code/review_corpus.py	experiments		no-direct-reference		
 experiments/computation/code/run_campaign.py	experiments		no-direct-reference		
+experiments/computation/code/signed_tensor_reframing_replay.py	experiments		no-direct-reference		
 experiments/computation/code/support/__init__.py	experiments		no-direct-reference		
 experiments/computation/code/support/circuit_lengths.py	experiments		no-direct-reference		
 experiments/computation/code/support/eth_statements.py	experiments		no-direct-reference		
@@ -28387,6 +28451,7 @@ experiments/computation/code/tests/test_computation_road_suite.py	experiments		n
 experiments/computation/code/tests/test_pfp_classical_computation.py	experiments		no-direct-reference		
 experiments/computation/code/tests/test_pr587_review_regressions.py	experiments		no-direct-reference		
 experiments/computation/code/tests/test_registry.py	experiments		no-direct-reference		
+experiments/computation/code/tests/test_signed_tensor_reframing.py	experiments		no-direct-reference		
 experiments/computation/code/tier1_lean_spec_spotcheck.py	experiments		no-direct-reference		
 experiments/computation/code/tier1_lean_spec_spotcheck_snapshot.py	experiments		no-direct-reference		
 experiments/computation/code/toffoli_and_ski_check.py	experiments		no-direct-reference		
@@ -28858,6 +28923,10 @@ experiments/computation/rust/src/witness_payload.rs	experiments		no-direct-refer
 experiments/computation/rust/src/witness_queries.rs	experiments		no-direct-reference		
 experiments/computation/rust/src/witnessed_latch.rs	experiments		no-direct-reference		
 experiments/computation/rust/src/word_code.rs	experiments		no-direct-reference		
+experiments/computation/sat_solver/README.md	experiments		no-direct-reference		
+experiments/computation/sat_solver/zed_witnessed_pairs/Cargo.toml	experiments		no-direct-reference		
+experiments/computation/sat_solver/zed_witnessed_pairs/difference.zed	experiments		no-direct-reference		
+experiments/computation/sat_solver/zed_witnessed_pairs/src/main.rs	experiments		no-direct-reference		
 experiments/computation/source_inventory.jsonl	experiments		no-direct-reference		
 experiments/computation/sources/2026-11-27-supplement.json	experiments		no-direct-reference		
 experiments/computation/sources/2026-11-28-checkouts.jsonl	experiments		no-direct-reference		
@@ -28961,6 +29030,8 @@ experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_c
 experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/scripts/build_paper_edition.py	experiments		no-direct-reference		
 experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/scripts/build_records.py	experiments		no-direct-reference		
 experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/scripts/gram_audit.py	experiments		no-direct-reference		
+experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/scripts/package_rust_replay.py	experiments		no-direct-reference		
+experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/scripts/test_package_rust_replay.py	experiments		no-direct-reference		
 experiments/general_relativity/big_bang_and_the_gtoc_universe.md	experiments		no-direct-reference		
 experiments/general_relativity/big_bang_and_the_gtoc_universe_claim_ledger.md	experiments		no-direct-reference		
 experiments/general_relativity/code/README.md	experiments		no-direct-reference		
@@ -28979,16 +29050,20 @@ experiments/general_relativity/code/tests/e2e/test_e2e_prose_and_ledgers.py	expe
 experiments/general_relativity/code/tests/e2e/test_e2e_relational_milestones.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/e2e/test_e2e_tier3_cross_feature.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/e2e/test_e2e_tier4_workflows.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_boundary_filling.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_cauchy_sandwich_dual_witness.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_causal_regge_cdt_fence.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_computational_remediations.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_curved_hinge_dirac.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_dfm_horizon_lggr_coupling.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_discrete_descent_engine.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_dual_cell_word.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_exact_basic_matrix_and_density.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_f5_bianchi_returns_lorentz.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_f6_relative_kasner_wall.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_fermion_and_cosmological_constant_derivations.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_gauge_higgs_susy_derivation.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_gluing_detection.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_gr_l1_phase1_foundation.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_gr_l1_phase2_core.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_gr_l1_phase3_to_5_suite.py	experiments		no-direct-reference		
@@ -28997,6 +29072,7 @@ experiments/general_relativity/code/tests/test_gram_audit.py	experiments		no-dir
 experiments/general_relativity/code/tests/test_hodge_dirac_susy.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_hodge_split_c3.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_imported_omega_solvers.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_kasner_refinement.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_l1_sm_susy_proximity.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_lorentzian_regge_adaptive_subdivision.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_m1_intrinsic_regge_and_duality.py	experiments		no-direct-reference		
@@ -29004,6 +29080,7 @@ experiments/general_relativity/code/tests/test_m1_observer_covariant_pairing.py	
 experiments/general_relativity/code/tests/test_m2_horizon_patch_gluing.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_m3_conformal_scale_descent.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_nonlinear_regge_certificate.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_null_cone_clock.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_omega_engine_ddc.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_path_kernel_lift.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_pr591_and_redteam_07_to_14_regressions.py	experiments		no-direct-reference		
@@ -29015,9 +29092,12 @@ experiments/general_relativity/code/tests/test_regge_climb.py	experiments		no-di
 experiments/general_relativity/code/tests/test_regge_deficit_and_6j.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_regge_immirzi_monte_carlo.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_regge_susy_tev_derivation.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_regge_update_checker.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_regge_walk.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_review_boundary_regressions.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_rust_physics_bridge.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_s4b_branch_certificate.py	experiments		no-direct-reference		
+experiments/general_relativity/code/tests/test_signed_triangular_overlap.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_sm_proximity_and_linear_energy.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_soviet_gr_invariants.py	experiments		no-direct-reference		
 experiments/general_relativity/code/tests/test_track_b_fences.py	experiments		no-direct-reference		
@@ -29110,6 +29190,7 @@ experiments/general_relativity/src/gr_l1/application/solvers/phi_l1_lp.py	experi
 experiments/general_relativity/src/gr_l1/domain/__init__.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/cochain/__init__.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/cochain/dual_certificate.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/cochain/gluing_detection.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/cochain/holonomy.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/cochain/l1_functor.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/cochain/l1_seminorm.py	experiments		no-direct-reference		
@@ -29134,15 +29215,18 @@ experiments/general_relativity/src/gr_l1/domain/geometry/finite_cochain_complex.
 experiments/general_relativity/src/gr_l1/domain/geometry/higher_simplex_assembly.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/geometry/poset.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/geometry/simplex.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/geometry/two_patch_carrier.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/ports.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/__init__.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/basic_matrix.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/presheaf/boundary_filling.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/causal_set.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/decoherence.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/density.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/density_matrix.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/horizon_gluing.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/horizon_report_fibre.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/presheaf/null_cone_clock.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/presheaf/quantum_presheaf.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/__init__.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/alpha_wall.py	experiments		no-direct-reference		
@@ -29150,9 +29234,12 @@ experiments/general_relativity/src/gr_l1/domain/regge/bianchi.py	experiments		no
 experiments/general_relativity/src/gr_l1/domain/regge/cauchy_sandwich.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/climb.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/conformal_descent.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/regge/curved_hinge_dirac.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/deficit_hexwall.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/regge/dual_cell_word.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/freudenthal_bianchi.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/kasner.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/regge/kasner_refinement.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/lorentz_norm.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/lorentzian_regge.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/metric_returns.py	experiments		no-direct-reference		
@@ -29161,6 +29248,8 @@ experiments/general_relativity/src/gr_l1/domain/regge/path_kernel_lift.py	experi
 experiments/general_relativity/src/gr_l1/domain/regge/ponzano_regge.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/ponzano_regge_6j.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/regge_residual.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/regge/regge_update_checker.py	experiments		no-direct-reference		
+experiments/general_relativity/src/gr_l1/domain/regge/s4b_branch_certificate.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/regge/walk.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/result.py	experiments		no-direct-reference		
 experiments/general_relativity/src/gr_l1/domain/solvers/__init__.py	experiments		no-direct-reference		
@@ -29440,6 +29529,11 @@ experiments/institutional_program_review/lean_verification.json	experiments		no-
 experiments/institutional_program_review/verification.json	experiments		no-direct-reference		
 experiments/institutional_program_review/verify_claim_links.py	experiments		no-direct-reference		
 experiments/institutional_program_review/verify_lean.py	experiments		no-direct-reference		
+experiments/known_unknowns_survey_2026-11-29/.markdownlint.json	experiments		no-direct-reference		
+experiments/known_unknowns_survey_2026-11-29/FINDINGS.md	experiments		no-direct-reference		
+experiments/known_unknowns_survey_2026-11-29/README.md	experiments		no-direct-reference		
+experiments/known_unknowns_survey_2026-11-29/REPORT.md	experiments		no-direct-reference		
+experiments/known_unknowns_survey_2026-11-29/findings.json	experiments		no-direct-reference		
 experiments/omega_simplex_autop/autop_defined.md	experiments		no-direct-reference		
 experiments/omega_simplex_autop/backlog.md	experiments		no-direct-reference		
 experiments/omega_simplex_autop/examples/autop_examples.contract.yaml	experiments		no-direct-reference		

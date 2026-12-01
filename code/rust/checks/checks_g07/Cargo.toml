@@ -30,7 +30,7 @@ omega_codex_kernels = { path = "../../core/omega_codex_kernels" }
 
 [dev-dependencies]
 engine_number_theory = { path = "../../number_theory" }
-linear_algebra = { path = "../../linear_algebra" }
+linear_algebra = { path = "../../math/linear_algebra" }
 omega_general_relativity = { path = "../../sciences/physics/relativity/general_relativity" }
 
 [[bin]]
