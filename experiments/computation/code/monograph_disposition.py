@@ -1,6 +1,8 @@
 """File register for the one live computation monograph.
 
 One row per tracked file under ``experiments/computation`` and ``experiments/z_jhc``.
+The z_jhc bytes live at ``experiments/computation/intake/z_jhc``.
+``experiments/z_jhc/README.md`` points there.
 ``DUPLICATE`` is allowed only with byte-identity evidence or a supersession record.
 AuthorityEffect: None.
 """
@@ -20,20 +22,22 @@ HISTORICAL = (
     "experiments/computation/from_u0_to_computation/paper.md",
     "experiments/computation/witnessed_difference_erasure/paper.md",
 )
+INTAKE = "experiments/computation/intake/z_jhc/"
+POINTER = "experiments/z_jhc/README.md"
 CHAPTER_SOURCE = {
     "experiments/computation/COMPUTATION_REVIEW.md",
     "experiments/computation/from_u0_to_computation/sources/u0_to_a_bit.md",
     "experiments/computation/from_u0_to_computation/sources/what_is_a_classical_computation.md",
     "experiments/computation/from_u0_to_computation/sources/what_is_classical_computation.md",
-    "experiments/z_jhc/fugu.md",
-    "experiments/z_jhc/pfp_classical_computation/what_is_computation.md",
-    "experiments/z_jhc/witnessed_internal_transition.md",
+    INTAKE + "fugu.md",
+    INTAKE + "pfp_classical_computation/what_is_computation.md",
+    INTAKE + "witnessed_internal_transition.md",
 }
 WORDING_PRESSURE = {
-    "experiments/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md",
-    "experiments/z_jhc/classical_computation_definitions.md",
-    "experiments/z_jhc/deepseek.md",
-    "experiments/z_jhc/gemini_carbon_high.md",
+    INTAKE + "chatgpt_vs_jeremy_what_is_a_computation.md",
+    INTAKE + "classical_computation_definitions.md",
+    INTAKE + "deepseek.md",
+    INTAKE + "gemini_carbon_high.md",
 }
 EXTERNAL_NOTES = {
     "experiments/computation/from_u0_to_computation/sources/p_vs_np_and_eth_from_genesis.md",
@@ -43,7 +47,7 @@ EXTERNAL_NOTES = {
 AXIOM_AUDITS = {
     "experiments/computation/from_u0_to_computation/evidence/lean_axiom_audit.json",
     "experiments/computation/witnessed_difference_erasure/evidence/lean_axiom_audit.json",
-    "experiments/z_jhc/pfp_classical_computation/evidence/lean_axiom_audit.json",
+    INTAKE + "pfp_classical_computation/evidence/lean_axiom_audit.json",
 }
 CLASSES = {
     "LIVE_MANUSCRIPT",
@@ -95,6 +99,8 @@ def classify(path: str) -> dict:
         return row(path, "EXTERNAL_COMPARISON", False, "external paper kept as a comparison")
     if path in EXTERNAL_NOTES:
         return row(path, "EXTERNAL_COMPARISON", False, "ETH or release note kept as a comparison")
+    if path == POINTER:
+        return row(path, "FROZEN_EVIDENCE", False, "pointer to the intake tree")
     if path == REGISTER:
         return row(path, "FROZEN_EVIDENCE", False, "this file register")
     if path.startswith("experiments/computation/dag/"):
@@ -104,7 +110,7 @@ def classify(path: str) -> dict:
         "experiments/computation/comp_merge.jsonl",
     }:
         return row(path, "FROZEN_EVIDENCE", False, "frozen inventory")
-    if path.startswith("experiments/z_jhc/_encyclopedia_intake/"):
+    if path.startswith(INTAKE + "_encyclopedia_intake/"):
         return row(path, "FROZEN_EVIDENCE", False, "encyclopedia intake")
     if name.endswith(".yaml"):
         return row(path, "FROZEN_EVIDENCE", False, "PFP packet yaml")

@@ -1,0 +1,21 @@
+[package]
+name = "mub"
+version = "0.1.0"
+edition = "2021"
+description = "Quarantined Apache-derived MUB(6) verifier plus shareable d=10 extension receipts"
+license = "Apache-2.0"
+
+[dependencies]
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["raw_value"] }
+flate2 = "1"
+sha2 = "0.10"
+thiserror = "2"
+
+[lib]
+name = "mub"
+path = "src/lib.rs"

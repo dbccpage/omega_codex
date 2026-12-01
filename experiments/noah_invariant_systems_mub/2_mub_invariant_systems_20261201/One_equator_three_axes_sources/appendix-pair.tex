@@ -1,0 +1,78 @@
+\section{Certifying the quaternionic orthogonal pair}\label{app:pair}
+
+Use the four bases of Proposition~\ref{prop:h6}. In \(B_{t+1}\),
+where \(t=0,1,2\), the column indexed by \((c,\epsilon)\) has entry
+\[
+ \omega^{tr^2+rc}(1,\epsilon a_t)_k/\sqrt6
+\]
+at coordinate \((r,k)\), with \(r,c\in\ZZ/3\), \(k=0,1\),
+\(\epsilon=\pm1\), and \((a_0,a_1,a_2)=(1,i,j)\).
+The displayed order of the complex and quaternionic factors fixes
+the multiplication convention.
+
+\paragraph{The polynomial system.}
+An unbiased vector has all six coordinate norms \(1/\sqrt6\).
+Fix its right scalar so that the first coordinate is positive.
+Writing \(v=(1,y)/\sqrt6\) leaves twenty real variables. Five
+norm equations and five column equations from each of the other
+three bases give a square system \(F(y)=0\) over \(\QQ(\sqrt3)\).
+The sixth column equation in a basis follows by Parseval.
+More explicitly, scaling a nonstandard column by \(2\sqrt6\) gives
+a column \(b\) for which the constraint is
+\(\lvert\langle b,(1,y)\rangle\rvert^2=24\). Both checkers order
+each quaternion by its components along \(1,i,j,ij\).
+The paths below use the \nolinkurl{proofs/} directory of the v1.3 kit.
+Both scripts are also at the top level of the accompanying fixed-pair supplement.
+
+\paragraph{The contraction.}
+The table gives the components of \(10^{14}y_0\) at each coordinate.
+\begin{center}
+\small
+\(\begin{array}{@{}crrrr@{}}
+\toprule
+(r,k) & 1 & i & j & ij \\
+\midrule
+(0,1) & 0 & 0 & 73205080756888 & -68125003863321 \\
+(1,0) & 68955126507147 & -15658560865651 & -51047542151126 & 48930036177475 \\
+(1,1) & -26849832194731 & 65414727020104 & -39811260850906 & 58438544724018 \\
+(2,0) & -20916851757215 & 67546171709185 & 16850883262223 & 68673486392369 \\
+(2,1) & 43225899283669 & 55960000278039 & -30703633865740 & -63696835615583 \\
+\bottomrule
+\end{array}\)
+\end{center}
+The first checker, \nolinkurl{proofs/verify_mub6_unbiased_pair.py},
+encloses the Jacobian \(DF(y_0)\) entrywise and rounds each interval
+midpoint to six decimal places to form a rational matrix \(A\).
+It inverts \(A\) exactly and puts \(T(y)=y-A^{-1}F(y)\).
+On the closed box of sup-norm radius
+\(r=10^{-9}\) about \(y_0\), the rational bounds give
+\[
+ \|A^{-1}\|_\infty<5,\qquad
+ \sup_y\|DT(y)\|_\infty<10^{-4},\qquad
+ \|T(y_0)-y_0\|_\infty<10^{-11}.
+\]
+Since \(10^{-11}+10^{-4}r<r\), the map contracts the box into
+itself. The contraction mapping theorem gives a fixed point.
+Invertibility of \(A\) implies \(F(y)=0\) there.
+
+A second checker, \nolinkurl{proofs/check_pair.py}, takes only the
+center coordinates from the first program. It reconstructs the
+quartet, verifies its \(144\) within-basis and \(216\) cross-basis
+identities, and evaluates \(DF(y_0)\) exactly in \(\QQ(\sqrt3)\).
+Substituting \(4330127/2500000\) for \(\sqrt3\) in this Jacobian
+gives a different rational matrix \(\widehat A\). The checker verifies its
+inverse by multiplication. Since \(F\) is quadratic, its constant
+Hessians bound the variation of \(DF\) throughout the box. For
+\(\widehat T(y)=y-\widehat A^{-1}F(y)\) it bounds the Lipschitz constant by
+\(7.140\times10^{-6}\) and the center displacement by
+\(4.879\times10^{-15}\), rounded upward. Thus this map also sends the
+box strictly into itself. Either calculation proves that \(F\) has
+a root in this box.
+
+\paragraph{The orthogonal partner.}
+At the certified root, \(v\) is a unit vector unbiased to all four
+bases. Changing the signs of its three \(k=1\) coordinates interchanges
+the two signs \(\epsilon\) in each nonstandard setting. The partner
+therefore has the same unbiasedness property. Their inner product
+is \(3/6-3/6=0\), since each quaternionic coordinate has squared norm
+\(1/6\). This proves Proposition~\ref{prop:pair}.

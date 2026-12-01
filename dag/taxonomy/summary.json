@@ -28,12 +28,12 @@
     "education/direct-reference": 60,
     "education/no-direct-reference": 2588,
     "experiments/direct-reference": 11,
-    "experiments/no-direct-reference": 2770,
+    "experiments/no-direct-reference": 3159,
     "lean/direct-reference": 1259,
     "lean/no-direct-reference": 2536,
     "normal-forms/no-direct-reference": 369,
     "rust/direct-reference": 1156,
-    "rust/no-direct-reference": 4680
+    "rust/no-direct-reference": 4654
   },
   "embedded_source_stage_context": {
     "tfqm": 609

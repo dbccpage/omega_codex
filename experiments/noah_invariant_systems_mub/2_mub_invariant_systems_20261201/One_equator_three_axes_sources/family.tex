@@ -1,0 +1,485 @@
+\section{The range over complex measurement triples}\label{family:range}
+
+Fix three mutually unbiased bases \(T\) in \(\mathbb C^6\). For \(x\in\mathbb C^6\), write
+\[
+ F_T(x)=\frac{1}{3}\sum_{B\in T}\sum_{b\in B}|\langle b,x\rangle|^4,
+ \qquad m(T)=\min_{\|x\|=1}F_T(x).
+\]
+For a unit vector \(x\), the first quantity is the agreement of two independent copies. Its homogeneous extension has degree four.
+The second is the best that a choice of state can do for the specified
+measurements. Changing all three bases by a common unitary or by complex
+conjugation preserves \(m(T)\). So do phases, permutations within a basis,
+and permutations of the three settings. Equality states are counted as
+rays, so a common phase counts once.
+
+\begin{theorem}[Agreement floors of the circulant-block family]\label{family:spectrum}
+For the family \(T(\alpha)\) constructed below, the set
+\(\{m(T(\alpha)):\alpha\in D\}\) is the closed interval \([E_-,E_+]\).
+Its endpoints satisfy
+\[
+  \begin{aligned}
+    0.17079113398914560 &< E_- < 0.17079113398914562,\\
+    0.17755863007573567 &< E_+ < 0.17755863007573569 .
+  \end{aligned}
+\]
+In the closed fundamental sector of the continuous family, \(E_-\)
+occurs only at \(\alpha=1\) and \(E_+\) only at
+\(\alpha_* = e^{i\pi/6}\sqrt{-9+6\sqrt{3}}\). These two triples have
+respectively twelve and twenty-four minimizing rays.
+\end{theorem}
+
+For example, some member of this family has a floor of exactly
+\(17.5\%\). The classification supplies one additional equivalence
+class, the \emph{isolated (Fourier) triple}. Corollary~\ref{family:all}
+combines its floor with the continuous interval.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.94\linewidth]{figures/floor-range.pdf}
+\caption{Each point in the filled segment is the minimum match rate of
+some complex triple. The diamond marks the floor at the family center
+\(\alpha=0\). The separate dot is the floor of the isolated triple, and
+the open circle marks the one-in-six reference.}
+\label{fig:floor-range}
+\end{figure}
+
+\subsection{Coordinates and coverage}
+
+The circulant-block construction and its root-ordering equivalences
+\cite[Lemmas~9.4, 9.6 and 9.7]{JaswalFamily} give a parameter domain
+\[
+ D=\{\alpha\in\mathbb C:\ |\alpha|^4+18|\alpha|^2+
+                          8|\operatorname{Re}(\alpha^3)|\le27\}.
+\]
+To construct a representative, take the triples of unit roots of
+\(f_\beta(z)=z^3-\beta z^2+\bar\beta z-1\), for
+\(\beta=\alpha\) and \(-\alpha\). An ordered triple \(r_0,r_1,r_2\)
+gives the first circulant row \((1,\bar r_0,r_2)\). If \(A,C\)
+are the two resulting circulants, the first two bases are the identity
+and the columns of
+\(
+ 6^{-1/2}\left(\begin{smallmatrix}A&C\\C^*&-A^*\end{smallmatrix}\right).
+\)
+To specify the third basis, let \(\omega=(-1+i\sqrt3)/2\),
+\(f_k=(1,\omega^k,\omega^{2k})^{\mathsf T}\), and let \(A_k,C_k\)
+be the dot products of the corresponding first rows with \(f_k\)
+(without conjugating the rows). Its six columns are
+\[
+       \frac1{\sqrt6}\begin{pmatrix}f_k\\ \pm\lambda_k f_k\end{pmatrix},\qquad
+       \lambda_k=i\,\frac{A_k^* C_k^*}{|A_k C_k|},\quad 0\le k<3 ,
+\]
+where the stars on the two Fourier coefficients mean scalar complex
+conjugation. In particular \(\lambda_k A_k C_k=i|A_k C_k|\), so the
+cross term in \(\lvert A_k\pm\bar\lambda_k\bar C_k\rvert^2\) vanishes.
+Reordering the roots
+gives equivalent triples. Swapping
+the blocks, applying the diagonal cube-root phases, and conjugating
+reduce the calculation of the floor to \(0\le\arg\alpha\le\pi/6\),
+together with \(\alpha=0\).
+
+At the boundary, roots can coincide. The computation covers such points
+by marking one root from each cubic. Write these as \(z^{-2},w^{-2}\),
+with \(z=e^{is}\), \(w=e^{it}\), and solve \(zX+wY=-(z^{-2}+w^{-2})/2\)
+for real \(X,Y\). The other roots of the first cubic are
+\(z(X\pm i\sqrt{1-X^2})\), and likewise for \(w,Y\). The coordinates
+\(u=\tan(s/2)\), \(v=\tan((t-\pi/2)/2)\) admit a marked representative
+of every point in the sector in
+\[
+ [-65/256,30/256]\ \times\ [-69/256,30/256].
+\]
+One marks the root of the first cubic closest to \(e^{i\arg\alpha}\)
+and the root of the second closest to its negative, allowing ties.
+On the displayed rectangle \(\sin(t-s)>0.71\) and
+\(\max(|X|,|Y|)<0.98\). This keeps the basis construction smooth
+on the rectangles used to bound derivatives. The accompanying
+verification includes the angle bounds for the marking rule.
+
+\paragraph{The second product triple is the center.}\label{family:center}
+At \(\alpha=0\) both cubics are \(z^3-1\). Order their roots so that
+the first rows of \(A,C\) are \((1,\bar\omega,\bar\omega)\) and
+\((1,\omega,\omega)\), respectively. Then \(C=A^*\),
+\(C_k=\bar A_k\) and \(\lambda_k=i\). Thus the third basis is
+\(Y_2\otimes Q_0\), using the Pauli and qutrit bases of
+Section~\ref{j:settings}. The second basis pairs the positive
+\(X_2\) outcome with the columns of \(A/\sqrt3\) and the negative
+one with those of \(C/\sqrt3\). Their entries are
+\(\omega^{-(r-c)^2}/\sqrt3\) and \(\omega^{(r-c)^2}/\sqrt3\),
+so the qutrit bases are \(Q_2,Q_1\) up to column phases and order.
+Act on the qubit by \(\operatorname{diag}(1,-i)\). It preserves the
+standard basis as rays, takes \(Y_2\) to \(X_2\), and takes the
+positive and negative \(X_2\) rays to the negative and positive
+\(Y_2\) rays. Interchanging the last two settings now gives precisely
+the second product triple of McNulty and Weigert
+\cite[Eq.~(40)]{McNultyWeigert2012all}. Jaswal also identifies this
+product triple as a family member \cite[discussion following
+Proposition~9.9]{JaswalFamily}.
+
+\begin{theorem}[The central product triple]\label{thm:center}
+At the family center \(\alpha=0\), the indirect product triple \(T_1\)
+has agreement floor
+\[
+                m(T_1)=E_0=\frac{861-38\sqrt3}{4554}
+                        \simeq 0.1746117851 .
+\]
+Exactly 36 pure-state rays attain it, all related by symmetries of the
+three measurements.
+\end{theorem}
+
+The June preprint exhibits a state attaining \(E_0\) and conjectures
+the matching all-state bound \cite[Secs.~9.3--9.4]{ErlweinJune2026}.
+Theorem~\ref{thm:center} proves that conjecture and classifies equality.
+The center lies strictly between the two boundary extrema in
+Theorem~\ref{family:spectrum}. Section~\ref{family:center-proof} gives the proof.
+
+\subsection{The weakest triple}\label{family:minimum}
+
+At \(\alpha=1\) the root lists are \(\{1,i,-i\}\) and
+\(\{1,-1,-1\}\). Use first circulant rows \((1,1,-i)\) and
+\((1,1,-1)\) in the preceding formula. The coefficients belong to
+\(\mathbb Q(i,\sqrt2,\sqrt3,\sqrt5)\) with positive real square
+roots. Indeed \(|A_kC_k|\) is \(\sqrt5\) for \(k=0\) and \(2\sqrt2\)
+for \(k=1,2\). Put \(b=(z_0,z_1,1,z_3,z_4,z_5)\) and let \(q\)
+list the real and imaginary parts of the five free entries in that
+order, alternating real and imaginary. Write \(N(q)=F_{T(1)}(b)\)
+using the homogeneous quartic, and \(D_0(q)=1+\|q\|^2\). The ten
+real polynomial equations for stationarity are
+\[
+             D_0\,\partial_jN-4q_jN=0,\qquad 1\le j\le10.
+\]
+Let \(q_-\) be their unique real zero within \(10^{-6}\) in each
+coordinate of the following rational vector (the two rows are consecutive):
+\[
+10^{-6}\left(\begin{array}{rrrrr}
+ 511869&848422&-444067&749423&-654776\\
+ -343342&997540&-56318&-498659&-836317
+\end{array}\right).
+\]
+Then \(w_-\) is the ray of \(b(q_-)\) and \(E_-=N(q_-)/D_0(q_-)^2\).
+This defines the endpoint independently of its decimal enclosure.
+
+\begin{proof}[Proof of the lower endpoint]
+There are two minimizations, first over states and then over the
+parameter. For the fixed triple, the verifier applies
+\(q\mapsto q-Y\nabla(N/D_0^2)(q)\), with \(Y\) the rational inverse of
+a midpoint Hessian. For each of two concentric boxes of radii
+\(10^{-4}\) and \(10^{-41}\) it bounds the displacement at the center
+plus the Lipschitz constant times the radius strictly below the radius.
+The Lipschitz constant is below one on both boxes. Banach's theorem
+therefore gives a stationary point in the smaller box and uniqueness
+throughout the larger. The rational box printed above lies between
+these two boxes. Evaluation on the smallest box gives the enclosure
+of \(E_-\). At \(\alpha=1\), symmetries of the eighteen measurement rays
+give twelve distinct images of \(w_-\). Around each image, in an
+orthogonal tangent chart of radius \(a\le0.0415\), the checked local
+growth bound is \(F_{T(1)}(x)-E_-\ge a^2/6000\), where \(a\) is
+the norm of the tangent displacement. To cover the other states, use
+twelve normalized centers \(c_j\) within projective distance
+\(10^{-7}\) of those rays and the caps
+\(1-|\langle c_j,x\rangle|^2<0.001\). Outside the caps, all the
+factors \(0.999-|\langle c_j,x\rangle|^2\) are nonnegative.
+Subtract from \(F_{T(1)}\) a sum of these factors with nonnegative
+weights \(10^{-6}|q_j(x)|^2\), with \(q_j\) the cubics given in the
+certificate. A positive Gram representation, with its coefficient
+error bounded, puts the resulting polynomial strictly above an upper
+bound for \(E_-\). Every possible equality ray therefore lies inside
+a cap, and local growth leaves exactly the twelve rays.
+
+For parameters away from \(\alpha=1\), the certificate first proves
+\(m(T(\alpha))>0.1709265\) on \(|\alpha|\le7/8\), using 190
+vertex certificates and derivative bounds between vertices.
+In the remaining part of the sector, consider a marked square of side
+\(h\) and an arbitrary fixed state. If \(M_{uu},M_{vv}\) bound the
+absolute coordinate second derivatives of its agreement throughout the
+square, the error of bilinear interpolation of its four corner scores
+is at most
+\[
+             h^2(M_{uu}+M_{vv})/8 .
+\]
+This follows by applying the one-dimensional interpolation remainder
+in each coordinate. The bounds used here hold uniformly in the state.
+Subtracting this error from the smallest all-state corner bound
+therefore gives an all-state lower bound on the whole square. The
+certificate subdivides until 2,518 terminal squares have lower bounds
+strictly above \(E_-\). The remaining 88 lie inside
+\(\max(|u|,|v|)\le7/65536\).
+
+The marked origin represents \(\alpha=1\). On the larger square
+\(\max(|u|,|v|)\le1/5000\), the twelve local state estimates are
+made jointly in the state and both parameters. The linear terms
+vanish at each minimizing ray. The interval Hessian bound, with
+the cubic and quartic remainders included, gives a strictly positive
+gap for every nonzero joint displacement in these caps. Sixteen
+signed Gram certificates give strictness on their complement. The
+rational caps left over by the exterior check are contained in the
+corresponding local neighborhoods of the twelve exact rays. This covers every state and
+every parameter on the remaining squares, including the edges.
+\end{proof}
+
+\subsection{The strongest triple in the continuous family}\label{family:maximum}
+
+The outer estimate now has the opposite quantifier. To show that
+\(m(T(\alpha))\) is small enough on a square, it suffices to exhibit
+one state with small enough agreement there. At the proposed maximizing
+parameter, a lower bound must still hold for every state.
+
+To specify \(E_+\) algebraically put \(r=\sqrt{-9+6\sqrt3}\) and
+\(\alpha_*=r(\sqrt3+i)/2\), with positive real square roots.
+For \(t=\alpha_*,-\alpha_*\) use the ordered root list
+\((a,a,\bar a^2)\), where
+\[
+                 a=\frac{9-|t|^2}{2(3\bar t-t^2)} .
+\]
+Substitution gives \(f_t(a)=f'_t(a)=0\). Apply the normalized
+three-point Fourier transform with entries \(\omega^{-jk}/\sqrt3\)
+to both three-coordinate blocks of every basis vector. In these
+coordinates take the unit vector \(c\) in the direction of
+\[
+\begin{pmatrix}
+591383678384\\ -172141162279\\ 392046876602\\
+-94926110915-164416847070i\\ 627715006598\\ 95997416755-166272403214i
+\end{pmatrix}.
+\]
+With \(e\) the fifth standard unit vector, form the Householder matrix
+\(I-(c+e)(c+e)^*/(1+e^*c)\). Let \(U\) consist of its columns other
+than the fifth, in order, followed by \(i\) times those five columns.
+For \(s\in\mathbb R^{10}\) put \(N(s)=F_{T(\alpha_*)}(c+Us)\) and
+\[
+              g(s)=(1+\|s\|^2)\nabla N(s)-4sN(s).
+\]
+These ten real polynomials have algebraic coefficients. The formulas
+use \(\mathbb Q(i,\sqrt3,r)\) and the positive real square roots in
+the basis and vector normalizations. Define \(s_+\) as the unique
+real zero of \(g\) in \(|s_j|\le3\cdot10^{-7}\), \(1\le j\le10\).
+Then \(E_+=N(s_+)/(1+\|s_+\|^2)^2\).
+
+\begin{proof}[Proof of the upper endpoint]
+A coefficient-checked Gram form gives
+\(F_{T(\alpha_*)}(x)\ge L+G(x)\) on the unit sphere,
+where \(G\ge0\). The certified constant \(L\) is
+\(4438965751882187/(25\cdot10^{15})\).
+An explicit trial-state upper bound shows
+\(G(x)<4.6\cdot10^{-13}\) at any minimizer. To localize all such
+rays, multiply the Gram representation by \(\|x\|^2\) and use the
+336 monomials \(x^a\bar x_j\) with \(|a|=3\). Their three cyclic
+symmetry classes have dimension 112 each. Three certified positive
+matrix factorizations force \(G(x)>4.6\cdot10^{-13}\) outside caps of
+projective radius \(1/1500\) around 24 rational centers and their
+cyclic translates. Here projective distance between unit rays means
+\(\sqrt{1-|\langle x,y\rangle|^2}\).
+
+For each of the 24 centers use the same tangent chart, making its
+designated pivot positive. The stationary equations are \(g=0\).
+For each cap the verifier supplies a rational matrix \(Y\) and checks
+\(\|I-Yg'(0)\|<10^{-6}\), so \(Y\) is invertible. For the map
+\(s\mapsto s-Yg(s)\) on the ball of radius \(t\), the following
+polynomial majorizes the norm of the image, and its derivative
+majorizes the Lipschitz constant:
+\[
+       B(t)=2\cdot10^{-7}+10^{-6}t+315t^2+
+                        260(40t^3+28t^4+8t^5).
+\]
+At \(t=1/1499\), \(B(t)<t\) and \(B'(t)<1/2\). Banach's theorem
+gives existence and uniqueness on each closed ball. Five iterations
+of the radius bound place its zero within \(2.01\cdot10^{-7}\) of the
+center. The printed box contains the zero and lies inside the
+uniqueness ball. Three unitary
+symmetries of the exact triple, verified over
+\(\mathbb Q(\sqrt3,\sqrt{-9+6\sqrt3},i)\), transport a minimizing
+ray into every one of the 24 disjoint uniqueness neighborhoods.
+The cyclic translates also land inside these neighborhoods. Compactness
+supplies the initial minimizer. Thus each neighborhood contains one
+minimizer and these exhaust the equality states.
+
+Over the parameter sector, a cover by 787 terminal squares assigns a
+trial state to each square. Corner scores and the same interpolation
+estimate give upper bounds for that state throughout its square.
+A local comparison with two moving trial states further confines
+every possible maximizer to within \(6.70\cdot10^{-7}\) in marked
+coordinates of the exact tip.
+
+For the last neighborhood the trial states must agree with a
+\emph{true} tip minimizer at their starting point. Choose one of the
+minimizers just localized. The two double roots give four equivalent
+orderings of the nearby triple by independent swaps. Write \(p_*\)
+for the tip in marked coordinates, \(d=(d_1,d_2)=(\Delta u,\Delta v)\),
+and \(T_{\epsilon\eta}\) for the ordering that swaps the two colliding
+roots of the first cubic if \(\epsilon=-1\), and those of the second
+if \(\eta=-1\). Align the unit minimizer \(x\) in phase with its cap
+center. For that cap take the two fixed slopes \(y,z\in\mathbb C^6\)
+from the supplement's \texttt{hessian-audit/slopes.json}, dividing its
+integer real and imaginary components by \(10^{10}\). Use the trial vectors
+and their mean agreement
+\[
+\begin{aligned}
+ v_{\epsilon\eta}(d)&=x+\epsilon d_1y+\eta d_2z,\\
+ H_x(d)&=\frac14\sum_{\epsilon,\eta\in\{-1,1\}}
+   \frac{F_{T_{\epsilon\eta}(p_*+d)}(v_{\epsilon\eta}(d))}
+        {\|v_{\epsilon\eta}(d)\|^4}.
+\end{aligned}
+\]
+Each normalized trial score bounds the floor of an equivalent triple
+from above. Thus \(m(T(\alpha))\le H_x(d)\) and \(H_x(0)=E_+\).
+Its first derivative at zero vanishes. Indeed,
+differentiating the two cubics at their distinct double roots \(a,b\)
+gives \(\overline{d\alpha}=a\,d\alpha=b\,d\alpha\), hence
+\(d\alpha=0\). The two roots in each colliding pair have opposite
+derivatives. The swaps cancel their linear contributions, and the
+signed state slopes cancel in the same average. For starting rays in
+all 24 certified caps of radius \(3\cdot10^{-7}\), interval
+differentiation verifies \(\nabla^2H_x\preceq-1.22 I\) throughout the
+marked square of halfwidth \(7\cdot10^{-7}\). Taylor's theorem yields
+\[
+                m(T(\alpha))\le E_+-0.61\|d\|^2 .
+\]
+This strict inequality for \(d\ne0\), together with the outer cover,
+proves uniqueness in the sector. For a refined rational coordinate
+\(\hat s\) in the uniqueness ball the contraction gives
+\(\|\hat s-s_+\|\le2\|Yg(\hat s)\|\). The chart has Lipschitz
+constant one and agreement on unit vectors has Lipschitz constant
+four. Enlarging the trial-score enclosure by \(8\|Yg(\hat s)\|\)
+therefore gives the stated enclosure of \(E_+\).
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{family:spectrum}]
+The domain \(D\) is star-shaped about zero by its defining inequality.
+The family gives a continuous map from \(D\) to triples modulo
+equivalence \cite[Lemmas~9.6--9.7]{JaswalFamily}.
+In a continuous choice of representatives, a change \(T\to T'\)
+alters the minimum by at most
+\(\sup_{\|x\|=1}|F_T(x)-F_{T'}(x)|\). Compactness of the unit sphere
+makes this bound tend to zero. Invariance under changes of
+representative gives continuity on the quotient.
+The image of \(D\) under \(m\) is therefore the entire closed
+interval \([E_-,E_+]\).
+\end{proof}
+
+\subsection{The floor at the family center}\label{family:center-proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:center}]
+Write \(F=F_{T_1}\). We give the state in the product coordinates of
+Section~\ref{j:settings}. Let \(S e_r=e_{r+1\bmod3}\) and
+\(D e_r=\omega^r e_r\) on the qutrit. Put \(\zeta=e^{i\pi/12}\), and let
+\(V\) be the \(\zeta^4\)-eigenspace of the unitary
+\[
+ U=\frac1{\sqrt2}\begin{pmatrix}-1&1\\1&1\end{pmatrix}
+                \otimes (Q_0 S^2).
+\]
+Here \(Q_0[r,c]=\omega^{rc}/\sqrt3\).
+Row reduction gives \(\dim V=2\). Choose \(w_0\in V\) with last two coordinates \(1,0\). Choose
+\(w_1\in V\) with last coordinate \(1\) and \(w_0^*w_1=0\).
+These conditions determine both vectors uniquely. Set
+\[
+\begin{aligned}
+ l&=(3192-633\sqrt2-326\sqrt3+87\sqrt6)/50600,\\
+ d&=(-46+94\sqrt2-92\sqrt3+89\sqrt6)/5060,\qquad
+ \delta=(24797-3558\sqrt3)/128018,\\
+ z&=l w_0+\bigl(d+\tfrac14\zeta^2(\sqrt\delta-2\sqrt3\,d)\bigr)w_1 .
+\end{aligned}
+\]
+Take the positive real roots. This is the June witness
+\cite[Secs.~9.3--9.4]{ErlweinJune2026}. Its exact data also appear in
+the v1.3 kit \cite{ErlweinZenodoV13}.
+Its unit representative is \(u=z/\sqrt l\). For each of the 18
+measurement columns \(b\) put \(p_b=|b^*u|^2\). Direct calculation in
+\(\mathbb Q(\zeta,\sqrt\delta)\), using \(zz^*/l\), gives
+\[
+ \|z\|^2=l,\qquad \sum_b p_b^2=3E_0,\qquad
+ \sum_b p_b\,bb^*z=3E_0 z .
+\]
+The last equation is stationarity in the full projective state space.
+The 36 transformations
+\((Y^e\otimes S^aD^b)K^k\), with \(0\le a,b<3\) and
+\(0\le e,k<2\), send \(u\) to 36 distinct rays. Here \(Y\) is
+the Pauli matrix and \(K\) is complex conjugation in the standard
+basis. Each generator permutes the rays of each measurement basis.
+Equality of rays is checked on their rank-one projectors.
+
+\smallskip\noindent\emph{Lower bound for every state.}
+It suffices to show that the degree-six polynomial
+\[
+      H(x)=\|x\|^2 F(x)-E_0\|x\|^6
+\]
+is nonnegative. We express it as a sum of Hermitian quadratic forms
+in degree-three monomials. Group \(x^p\bar x^q\), where
+\((|p|,|q|)=(2,1)\) or \((3,0)\), by their character under the
+qutrit clock \(D\). Its three characters give six blocks in all,
+of sizes \(42,42,42,20,18,18\). In each block take linear combinations
+that vanish on the 36 rays. Clock symmetry reduces evaluation to
+12 representatives. The 12 constraints are independent in each block,
+leaving spaces of dimensions \(30,30,30,8,6,6\).
+
+Let \(A\) map the six reduced Gram matrices to the coefficients of the
+resulting polynomial, allowing arbitrary complex entries for this linear
+algebra step. Every product of two vanishing forms has zero value
+and zero first derivatives at each witness. The clock-invariant
+polynomials of bidegree \((3,3)\) have \(20^2+18^2+18^2=1048\)
+coefficients. At the 12 representatives, fix one nonzero projective
+coordinate. Vanishing of the value and the ten remaining derivatives
+in \(x,\bar x\) gives 132 independent conditions. Exact modular
+checks find nonsingular minors at 1009 and 1033. The space satisfying
+them therefore has dimension 916. The value and stationarity equations
+above put \(H\) in this space.
+
+For completeness, these dimensions allow a small coefficient residual
+to be corrected \emph{exactly}. The verifier encloses the witness
+coordinates to construct frames for the exact vanishing spaces. For a
+rational approximation \(\widehat A\) it proves
+\(\|A-\widehat A\|<1/32\) and checks rational matrices \(L,R\) with
+\(\|L\|\le2,\ \|R\|\le4,\ \|L\widehat A R-I_{916}\|<1/2\).
+Thus the 916th singular value of \(\widehat A\) exceeds \(1/16\),
+and that of \(A\) exceeds \(1/32\). Its image is the entire
+916-dimensional space. The proposed Hermitian Gram blocks have
+coefficient residual less than \(9\cdot10^{-10}\) in Euclidean norm.
+An exact correction has combined Frobenius norm less than
+\(3\cdot10^{-8}\). Taking its Hermitian part preserves the identity
+and this bound. The initial blocks have least eigenvalue greater than
+\(1/512\) by exact principal minors. All corrected blocks are therefore
+positive definite on their respective vanishing spaces. This proves
+\(H(x)\ge0\) and hence \(m(T_1)=E_0\).
+
+\smallskip\noindent\emph{Why there are exactly 36 rays.}
+Equality forces every vanishing holomorphic cubic in the last three
+blocks to vanish at \(x\). Cubic evaluation at the 36 known rays has
+rank 36, leaving \(56-36=20\) such cubics. Their products with the
+six coordinate functions span a 90-dimensional space, certified by
+nonzero minors at the same two primes. The cubic evaluation pivots
+are units at those primes, so the reduced kernel basis lifts to an
+exact one. Quartic evaluation is surjective since the first coordinate
+is nonzero on all the rays and cubic evaluation is surjective.
+Thus the products span \emph{all} \(126-36=90\) quartics vanishing
+on the orbit.
+
+Suppose a further ray \(y\) annihilates the cubics and hence those
+quartics. Choose representatives with \(h=1\) for one linear form
+\(h\) nonzero on the orbit and on \(y\). Choose cubic interpolants
+\(L_i\) with \(L_i(u_j)=\delta_{ij}\) on the 36 orbit points.
+A linear form separating \(y\) from \(u_i\), multiplied by \(L_i\),
+is a quartic vanishing on the orbit when the form is zero at \(u_i\)
+and nonzero at \(y\). Then each \(L_i(y)=0\). But
+\(h^3-\sum_iL_i\) vanishes on the orbit, forcing
+\(\sum_iL_i(y)=1\), a contradiction. Table~\ref{tab:evidence} identifies
+the replay for the algebraic data and certificate checks.
+\end{proof}
+
+\newcommand{\AllComplexAgreementCorollary}{%
+\begin{corollary}[Range over all complex triples]\label{family:all}
+Assume the classification of complex triples in dimension six
+\cite[Theorem~3(3)]{CardenesTindall2026}, also obtained in
+\cite[Theorems~1.2 and 9.8, under the hypotheses of Appendix~A.1]{JaswalFamily}.
+The floors of triples of mutually unbiased bases in \(\mathbb C^6\)
+form precisely
+\[
+   [E_-,E_+]\ \cup\ \left\{(24-\sqrt6)/120\right\}.
+\]
+The isolated triple has the largest floor and has
+72 minimizing rays.
+\end{corollary}
+\begin{proof}
+The classification places each triple either in the family of
+Theorem~\ref{family:spectrum} or in the class of the isolated triple.
+The settings in Section~\ref{j:settings} represent that class. Their
+sharp floor is \((24-\sqrt6)/120>E_+\), and
+Theorem~\ref{thm:isolated-orbit} counts its equality rays. Agreement is
+invariant under all the equivalences in the classification.
+\end{proof}}
+

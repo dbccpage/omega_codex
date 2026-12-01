@@ -11,7 +11,7 @@ import unittest
 
 _HERE = Path(__file__).resolve()
 REPO_ROOT = _HERE.parents[4]
-PKG_ROOT = REPO_ROOT / "experiments" / "z_jhc" / "pfp_classical_computation"
+PKG_ROOT = REPO_ROOT / "experiments" / "computation" / "intake" / "z_jhc" / "pfp_classical_computation"
 CODE_ROOT = REPO_ROOT / "experiments" / "computation" / "code"
 if str(CODE_ROOT) not in sys.path:
     sys.path.insert(0, str(CODE_ROOT))

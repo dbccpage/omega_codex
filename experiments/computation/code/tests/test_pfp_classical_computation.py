@@ -14,7 +14,7 @@ from pathlib import Path
 
 _HERE = Path(__file__).resolve()
 REPO_ROOT = _HERE.parents[4]
-PKG_ROOT = REPO_ROOT / "experiments" / "z_jhc" / "pfp_classical_computation"
+PKG_ROOT = REPO_ROOT / "experiments" / "computation" / "intake" / "z_jhc" / "pfp_classical_computation"
 CODE_ROOT = REPO_ROOT / "experiments" / "computation" / "code"
 if str(CODE_ROOT) not in sys.path:
     sys.path.insert(0, str(CODE_ROOT))
@@ -1234,7 +1234,7 @@ class TestPfpClassicalComputation(unittest.TestCase):
             self.assertIn("diamond_1212_revSwap_witness", p_br.stdout)
 
             # Use Lake's pinned C2 module and the standalone object just compiled in this test.
-            repo_root = PKG_ROOT.parents[2]
+            repo_root = REPO_ROOT
             lake = Path(lean_bin).with_name("lake" + Path(lean_bin).suffix)
             c2 = subprocess.run(
                 [str(lake), "build", "+Research.UnnamedStructure.C2.UnnamedStructure:olean"],
@@ -1268,15 +1268,14 @@ class TestPfpClassicalComputation(unittest.TestCase):
     def test_claim_hygiene_new_authored_docs_and_code(self) -> None:
         """Newly authored README / synthesis docs contain zero forbidden hype words outside verbatim quotes."""
         targets = [
-            PKG_ROOT.parent.parent / "computation" / "from_u0_to_computation" / "sources" / "what_is_a_classical_computation.md",
+            REPO_ROOT / "experiments/computation/from_u0_to_computation/sources/what_is_a_classical_computation.md",
             PKG_ROOT.parent / "witnessed_internal_transition.md",
             PKG_ROOT / "README.md",
             CODE_ROOT / "pfp_cc" / "transition_verifier.py",
             PKG_ROOT / "yaml" / "workflow_classical_computation.yaml",
         ]
         for t in targets:
-            if not t.is_file():
-                continue
+            self.assertTrue(t.is_file(), t)
             filtered = "\n".join(ln for ln in t.read_text(encoding="utf-8").splitlines() if not ln.lstrip().startswith(">"))
             hits = find_hype_words(filtered)
             self.assertEqual(hits, [], f"Forbidden hype words in {t.name}: {hits}")
@@ -1642,13 +1641,13 @@ class TestPfpClassicalComputation(unittest.TestCase):
                 "gemini_carbon_high.md",
             },
         )
-        repo_root = PKG_ROOT.parents[2]
         pin_sha = data["reader_e_supplemental_pin_commit"]
         for entry in supp:
             self.assertEqual(entry["pin_commit"], pin_sha)
             rel = entry["canonical_path"]
+            self.assertTrue(rel.startswith("experiments/z_jhc/"), rel)
             self.assertIn(f"/blob/{pin_sha}/{rel}", entry["blob"])
-            p = repo_root / rel
+            p = REPO_ROOT / "experiments/computation/intake/z_jhc" / rel.removeprefix("experiments/z_jhc/")
             self.assertTrue(p.is_file(), f"Missing pinned file {rel}")
             raw = p.read_bytes()
             self.assertEqual(entry["byte_length"], len(raw))
