@@ -17,6 +17,13 @@ reviews cover DER-16579, OWE-10709 through OWE-10712, and OWE-11005. OWE-3300's
 path edit and OWE-6191's arity-three counterexample required renewed subject
 classification. Classification describes the claim's subject and scope.
 
+The [raw source transitions](../../dag/v2/receipts/raw_source_binding_updates.json)
+identify 18 ready-followup bindings and five Grade Two bindings whose Rust
+module paths changed in the math crate move. The checker requires the original
+ledger digest, the same node, artifact slot and Cargo target, and the digest of
+the current wrapper bytes. Each node retains `LEGACY_UNATTESTED`. Execution
+receipt replacements continue to require their own recorded runs.
+
 Run the recorded-binding check and taxonomy checks from the repository root.
 
 ```powershell
