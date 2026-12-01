@@ -28,7 +28,7 @@ from .canonical import (
 from .transition_verifier import grade_witnessed_transition_reply
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
-PKG_ROOT = REPO_ROOT / "experiments" / "z_jhc" / "pfp_classical_computation"
+PKG_ROOT = REPO_ROOT / "experiments" / "computation" / "intake" / "z_jhc" / "pfp_classical_computation"
 YAML_PACKETS_DIR = PKG_ROOT / "yaml" / "packets"
 
 _TASK_PACKET_CACHE: dict[str, dict[str, Any]] | None = None
@@ -614,7 +614,7 @@ def scan_repo_lean_index() -> dict[str, dict[str, set[str]]]:
     if _LEAN_INDEX_CACHE is not None:
         return _LEAN_INDEX_CACHE
     index: dict[str, dict[str, set[str]]] = {}
-    for sub in ("lean4", "experiments/computation", "experiments/z_jhc/pfp_classical_computation"):
+    for sub in ("lean4", "experiments/computation", "experiments/computation/intake/z_jhc/pfp_classical_computation"):
         base = REPO_ROOT / sub
         if not base.exists():
             continue
@@ -636,7 +636,7 @@ def scan_repo_doc_index() -> set[str]:
     if _DOC_INDEX_CACHE is not None:
         return _DOC_INDEX_CACHE
     names: set[str] = set()
-    for sub in ("dag", "atlas", "experiments/computation", "experiments/grade5_campaign", "experiments/z_jhc"):
+    for sub in ("dag", "atlas", "experiments/computation", "experiments/grade5_campaign", "experiments/computation/intake/z_jhc"):
         base = REPO_ROOT / sub
         if not base.exists():
             continue
@@ -648,7 +648,7 @@ def scan_repo_doc_index() -> set[str]:
             if p.suffix in (".md", ".lean", ".yaml", ".json"):
                 names.add(p.name)
                 names.add(p.relative_to(REPO_ROOT).as_posix())
-    sfi = REPO_ROOT / "experiments" / "z_jhc" / "source_file_index.jsonl"
+    sfi = REPO_ROOT / "experiments" / "computation" / "intake" / "z_jhc" / "source_file_index.jsonl"
     if sfi.is_file():
         for line in sfi.read_text(encoding="utf-8", errors="replace").splitlines():
             line = line.strip()
