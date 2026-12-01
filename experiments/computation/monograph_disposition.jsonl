@@ -1,0 +1,771 @@
+{"path": "experiments/computation/.gitattributes", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/COMPUTATION_EVIDENCE_INDEX.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/COMPUTATION_REVIEW.md", "class": "CHAPTER_SOURCE", "needs_review": false, "reason": "named source for a later chapter, authority none", "duplicate_evidence": null}
+{"path": "experiments/computation/README.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/bytecode.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/ca_shortcut_and_hierarchy.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/check_526.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/check_computation_monograph.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/check_gambit.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/check_packet.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/check_sparse_carrier.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/checkout_sources.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/__init__.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/alphabet_readouts.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/archived_machines.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/boundary_counts.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/catalog_limits.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/catalog_projection.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/circuit_lengths.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/classical_campaign.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/coefficient_counter.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/cogentic_projections.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/collections.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/compiled_objects.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/compiler_readout.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/complexity.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/computation_versions.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/cut_words.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/edge_reports.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/erased_line_boundary.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/eth_statements.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/external_paper_routes.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/factor_and_fourier.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/fano_section.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/foundation.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/gate_cost.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/grid_patterns.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/guide_routes.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/kleene_interpreter.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/leaf_multiplicity.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/named_budget.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/network_encodings.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/openai_documents.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/openai_overview.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/oracle_costs.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/ordered_search.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/orientation_readout.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/paper_routing.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/phase_count.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/prediction_history.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/program_length.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/projection_examples.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/qft_encoding.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/quantum_package.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/query_and_sat.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/reach_witnesses.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/reader_claims.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/reader_sources.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/recomposition.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/report_verdicts.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/reversal_costs.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/rooted_tours.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/round_prediction.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/sat_input_fibers.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/sorting_thresholds.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/stack_projection.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/stage_and_relabeling.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/suffix_memory.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/support_calibration.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/support_readout.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/symmetric_gates.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/table_sum.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/task_completion.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/tensor_placement.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/transition_coverage.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/vp_clause_sum.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/weight_profiles.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/width_regime.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/width_weights.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/witness_marks.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/witness_payload.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/witness_queries.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/witnessed_latch.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/claims/word_code.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/custody.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/dag_computation_census.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/erasure_census.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/exact_qi_circuit_replay.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/external_imports.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/graph_checks.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/guide_routes.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/monograph_disposition.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/multiway_causal_check.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/native_imports.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/native_replay.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/native_sources.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/pfp_cc/__init__.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/pfp_cc/canonical.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/pfp_cc/immune.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/pfp_cc/operad_runner.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/pfp_cc/oracles.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/pfp_cc/prompt_family.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/pfp_cc/providers.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/pfp_cc/transition_verifier.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/pfp_cc/workflow.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/prefix_complexity_census.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/prepare_native.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/published.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/registry.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/review_bridges_check.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/review_corpus.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/run_campaign.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/signed_tensor_reframing_replay.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/__init__.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/circuit_lengths.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/eth_statements.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/external_imports.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/gate_cost.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/grid_patterns.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/guide_routes.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/lean_package.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/oracle_library.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/phase_count.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/prediction_history.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/query_and_sat.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/reader_sources.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/review_classical_campaign.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/round_prediction.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/sorting_thresholds.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/stack_projection.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/support/stage_and_relabeling.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/tests/__init__.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/tests/test_computation_road.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/tests/test_computation_road_suite.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/tests/test_monograph_disposition.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/tests/test_pfp_classical_computation.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/tests/test_pr587_review_regressions.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/tests/test_registry.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/tests/test_signed_tensor_reframing.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/code/tier1_lean_spec_spotcheck.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/tier1_lean_spec_spotcheck_snapshot.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/code/toffoli_and_ski_check.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/comp_merge.jsonl", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "frozen inventory", "duplicate_evidence": null}
+{"path": "experiments/computation/comp_merge_epic_plan.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/computation_program_valuable_papers.jsonl", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/computation_proofs.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/computation_vision_draft.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/computation_vision_ledger.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/computation_vision_verification.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/computation_dag.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/algebraic_queries.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/alphabet_readouts.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/alphabet_readouts.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/boundary_counts.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/boundary_counts.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/catalog_limits.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/catalog_limits_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/catalog_projection.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/catalog_projection_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/channel_agreement.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/checkout_sources.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/choice_reports.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/circuit_lengths.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/circuit_lengths.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/classical_campaign.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/classical_campaign_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cluster_tests.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-000.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-001.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-002.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-003.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-004.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-005.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-006.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-007.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-008.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-009.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-010.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-011.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-012.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-013.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-014.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-015.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-016.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-017.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-018.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-019.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-020.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-021.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-022.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-023.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-024.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-025.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-026.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-027.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-028.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp-029.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp_030.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cmp_031.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/coefficient_counter.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/coefficient_counter_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cogentic_projections.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cogentic_projections.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/compiled_objects.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/compiled_objects.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/compiler_readout.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/compiler_readout.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/computation_package_versions.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/computation_package_versions.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/counted_k_sat.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cut_threshold.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cut_words.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/cut_words.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/edge_reports.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/edge_reports.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/equality_readouts.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/erased_line_boundary.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/erased_line_boundary.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/eth_free_code.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/eth_index_terms.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/eth_statement_terms.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/eth_statement_terms.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/expander_field_terms.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/external_complexity.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/external_complexity_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/external_package_imports.jsonl", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/external_paper_routes.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/external_paper_routes.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/factor_and_fourier_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/fano_section.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/fano_section.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/field_words.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/five_computation_accounts.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/foundation_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/foundation_terms.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/fourier_windows.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/gate_cost.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/gate_cost.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/google_cogentic_review.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/google_factorization_intake.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/grid_patterns.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/grid_patterns.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/guide_routes.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/kleene_interpreter.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/kleene_interpreter_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/laurent_precision.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/leaf_multiplicity.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/leaf_multiplicity.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/lookup_gate.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/machine_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/machine_interpreter.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/matched_tape_clock.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/named_budget.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/named_budget_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/native_guide_edges.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/native_replay.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/network_encodings.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/network_encodings.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/network_label_costs.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/occupation_cutoff.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/openai_math_documents.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/openai_math_documents.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/openai_overview.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/openai_overview.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/openai_overview.tsv", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/oracle_costs.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/oracle_costs.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/ordered_search.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/ordered_search.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/orientation_readout.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/orientation_readout.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/package_claim_ledger.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/pair_marginals.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/pair_marginals_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/paper_routing.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/paper_routing.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/phase_count.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/phase_count.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/point_observations.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/pointer_read.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/prediction_history.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/prediction_history_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/primitive_and_pointing_read.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/program_length.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/program_length_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/projection_examples.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/projection_obstruction.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/qft_encoding.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/qft_encoding_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/quantum_package_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/quantum_readout.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/query_and_sat_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/reach_witness_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/reach_witnesses.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/reader_a_realification.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/reader_claims.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/reader_claims.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/reader_source_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/reader_sources.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/readout_terms_read.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/recomposition.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/recomposition.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/report_verdicts.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/report_verdicts.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/reversal_costs.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/reversal_costs.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/rooted_tours.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/rooted_tours.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/round_prediction.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/round_prediction.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/sat_input_fibers.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/sat_input_fibers.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/sorting_thresholds.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/sorting_thresholds.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/sparse_counting_carrier.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/stack_projection.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/stack_projection_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/stage_29_review.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/stage_and_relabeling_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/suffix_memory.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/suffix_memory.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/support_readout.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/support_readout_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/symmetric_gates.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/symmetric_gates.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/table_sum.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/table_sum.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/tape_class_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/tape_classes.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/task_completion.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/task_completion_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/tensor_placement.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/tensor_placement.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/transition_coverage.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/transition_coverage.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/two_pulse_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/u0_first_read.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/unary_tape_cost.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/uniform_width_sparsification.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/vp_clause_sum.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/vp_clause_sum_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/weight_profile_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/weight_profiles.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/width_regime.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/width_regime.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/width_weights.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/width_weights.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/window_words.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/witness_marks.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/witness_marks.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/witness_payload.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/witness_payload.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/witness_queries.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/witness_queries.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/witnessed_latch_evidence.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/word_code.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/dag/derivations/word_code.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "computation graph card or receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/e2e_reframing_suite/README.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/e2e_reframing_suite/__init__.py", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/e2e_reframing_suite/e2e_common.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/e2e_reframing_suite/e2e_oracles.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/e2e_reframing_suite/e2e_selftest_mocks.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/e2e_reframing_suite/run_e2e.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/e2e_reframing_suite/tier1_feature_coverage.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/e2e_reframing_suite/tier2_boundary_corner.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/e2e_reframing_suite/tier3_cross_feature.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/e2e_reframing_suite/tier4_real_world_scenarios.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/e2e_reframing_suite/tier5_adversarial_hardening.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/from_first_mark_to_quantum_computing.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/README.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/code/check_computation_monograph.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/code/signed_tensor_reframing_replay.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/code/tests/test_signed_tensor_reframing.py", "class": "CHECK", "needs_review": false, "reason": "finite-witness Python check", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/evidence/ait_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/evidence/atlas_packet_der193_reframing.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/evidence/atlas_packet_der193_reframing.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/evidence/cleanup_ledger.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/evidence/cleanup_ledger.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/evidence/combinator_reversible_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/evidence/dag_computation_census.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/evidence/irreducibility_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/evidence/lean_axiom_audit.json", "class": "CHECK", "needs_review": false, "reason": "axiom audit for one Lean package", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/evidence/multiway_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/evidence/python_suite_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/evidence/quantum_bridge_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/evidence/signed_tensor_reframing_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgorithmicComplexity.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/MultiwayCausalInvariance.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/lean4/lake-manifest.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/lean4/lakefile.toml", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/lean4/lean-toolchain", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/packets/from_u0_to_computation_packet.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/packets/owe_51_packet.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/paper.md", "class": "HISTORICAL_MANUSCRIPT", "needs_review": false, "reason": "companion manuscript kept for evidence bindings", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/paper_change_log.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/paper_claim_ledger.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/sources/ADDENDUM_SHA256_MANIFEST.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/sources/SHA256_MANIFEST.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/sources/computation_proofs.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/sources/from_first_mark_to_quantum_computing.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/sources/p_vs_np_and_eth_from_genesis.md", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "ETH or release note kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/sources/pequalnp_and_external_lean_2026_11_24_receipt.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/sources/perplexity_p_np_2026_11_23_receipt.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/sources/u0_to_a_bit.md", "class": "CHAPTER_SOURCE", "needs_review": false, "reason": "named source for a later chapter, authority none", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/sources/what_is_a_classical_computation.md", "class": "CHAPTER_SOURCE", "needs_review": false, "reason": "named source for a later chapter, authority none", "duplicate_evidence": null}
+{"path": "experiments/computation/from_u0_to_computation/sources/what_is_classical_computation.md", "class": "CHAPTER_SOURCE", "needs_review": false, "reason": "named source for a later chapter, authority none", "duplicate_evidence": null}
+{"path": "experiments/computation/import_ledger.jsonl", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/.gitignore", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/Audit.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/AffineRotation.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/AlgebraicQueries.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/AlphabetReadouts.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/BinaryDecoderCases.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/BlindSquare.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/BoundaryCounts.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/BoundaryLabels.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/BundleValues.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/CatalogLimits.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/CatalogProjection.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/ChannelAgreement.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/CircuitLengths.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/ClauseSum.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/ClusterTests.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/CoefficientCounter.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/CogenticOracleCost.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/CogenticProjections.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/ColouringWitnesses.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/Continuation.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/CountingBridges.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/CrossingReports.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/CutThreshold.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/CutWords.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/EdgeReports.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/EqualityReadouts.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/ErasedLineBoundary.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/FactorOutput.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/FanoSection.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/FictitiousPlay.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/FourierWindows.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/GateCost.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/GridPatterns.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/InhabitedClasses.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/InspectCompiledObjects.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/IsingCycle.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/KleeneInterpreter.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/LaurentPrecision.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/LeafMultiplicity.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/LiveQuotientContinuation.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/LookupGate.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/MatchedTapeClock.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/NamedBudget.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/OccupationCutoff.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/OpenTwins.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/OracleCosts.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/OrderedSearch.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/PairMarginals.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/PhaseCount.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/PhaseEncoding.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/PredictionAndHistory.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/PrefixBudget.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/QuadraticWords.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/ReachWitness.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/Relabeling.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/RelativeNandComparison.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/ReportVerdicts.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/ReversalCosts.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/ReviewTerms.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/RootedTours.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/RunnerPrediction.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/SatDecoderComparison.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/SatInputFibers.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/SharedEdges.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/SortingThresholds.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/SplitInputNand.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/StackProjection.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/SubgroupCertificates.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/SuffixMemory.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/SupportReadout.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/SymmetricGates.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/TableSum.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/TapeProjectionCases.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/TaskCompletion.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/TensorPlacement.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/TransitionCoverage.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/TwoIndexDecoder.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/TwoPulseProjection.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/UnaryTapeCost.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/WeightProfile.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/WidthRegime.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/WidthWeights.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/WindowWords.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/WitnessMarks.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/WitnessPayload.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/WitnessQueries.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/ComputationReview/WordCode.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/external/ChannelAgreement.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/external/ChoiceReports.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/external/ExpansionOrders.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/external/LookupGate.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/external/MatchedTapeClock.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/external/PartitionTable.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/external/PointerRead.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/external/WindowWords.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/lake-manifest.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/lakefile.toml", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/lean/lean-toolchain", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/monograph_disposition.jsonl", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "this file register", "duplicate_evidence": null}
+{"path": "experiments/computation/p_vs_np_and_eth_from_genesis.md", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "ETH or release note kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/paper.md", "class": "LIVE_MANUSCRIPT", "needs_review": false, "reason": "root live manuscript", "duplicate_evidence": null}
+{"path": "experiments/computation/paper_change_log.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/paper_claim_ledger.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/.gitignore", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/Cargo.lock", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/Cargo.toml", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/acceptance_reports.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/affine_rotation.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/algebraic_queries.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/alphabet_readouts.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/binary_decoder_cases.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/binary_operations.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/blind_square.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/boundary_counts.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/boundary_labels.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/bundle_values.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/catalog_limits.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/catalog_projection.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/channel_agreement.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/choice_reports.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/circuit_lengths.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/cluster_tests.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/coefficient_counter.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/cogentic_controls.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/cogentic_projections.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/colouring_witnesses.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/continuation.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/counting_bridges.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/crossing_reports.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/cut_threshold.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/cut_words.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/edge_reports.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/equality_readouts.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/erased_line_boundary.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/eth_free_code.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/factor_output.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/fano_section.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/fictitious_play.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/fourier_windows.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/gate_cost.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/grid_patterns.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/ising_cycle.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/kleene_interpreter.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/laurent_precision.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/leaf_multiplicity.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/lib.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/lookup_gate.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/machine_boundary.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/matched_tape_clock.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/named_budget.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/occupation_cutoff.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/open_twins.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/oracle_costs.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/ordered_search.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/pair_marginals.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/phase_count.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/pointer_read.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/prediction_and_history.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/prefix_budget.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/primitive_controls.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/qft_gates.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/quadratic_words.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/quantum_readout.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/reach_witness.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/relabeling.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/report_verdicts.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/reversal_costs.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/review_terms.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/rooted_tours.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/runner_prediction.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/sat_input_fibers.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/shared_edges.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/sorting_thresholds.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/stack_projection.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/subgroup_certificates.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/suffix_memory.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/support_readout.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/symmetric_gates.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/table_sum.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/tape_projection_cases.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/task_completion.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/tensor_placement.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/transition_coverage.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/two_pulse_projection.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/unary_tape_cost.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/vp_clause_sum.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/weight_profile.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/width_regime.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/width_weights.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/window_words.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/witness_marks.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/witness_payload.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/witness_queries.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/witnessed_latch.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/rust/src/word_code.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/sat_solver/README.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/sat_solver/zed_witnessed_pairs/Cargo.toml", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/sat_solver/zed_witnessed_pairs/difference.zed", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/sat_solver/zed_witnessed_pairs/src/main.rs", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/source_inventory.jsonl", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "frozen inventory", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/2026-11-27-supplement.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/2026-11-28-checkouts.jsonl", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/2026-11-28-visible-paths.jsonl", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/LICENSE", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/README.md", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/bimatrix_nash_equilibrium/README.md", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/bimatrix_nash_equilibrium/paper.pdf", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/ce_convex_games/CE_in_Convex_Games.pdf", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/ce_convex_games/README.md", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/deterministic_factoring_l34/README.md", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/deterministic_factoring_l34/paper.pdf", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/discrete_logarithm/README.md", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/discrete_logarithm/paper.pdf", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/edge_reconstruction/README.md", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/edge_reconstruction/paper.pdf", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/fictitious_play_convergence/Fictitious_Play_Convergence.pdf", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/fictitious_play_convergence/README.md", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/integer_factorization/README.md", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/integer_factorization/paper.pdf", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/logrank_conjecture/README.md", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/logrank_conjecture/paper.pdf", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/subadditive_prophet_inequalities/README.md", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/subadditive_prophet_inequalities/Subadditive_Prophet_Inequalities.pdf", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/vc_sample_compression/Near_Quadratic_Sample_Compression.pdf", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic/vc_sample_compression/README.md", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_cogentic_release.json", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "ETH or release note kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_integer_factorization/README.md", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_integer_factorization/paper.pdf", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_integer_factorization/paper_pages.jsonl", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/google_integer_factorization/provenance.json", "class": "EXTERNAL_COMPARISON", "needs_review": false, "reason": "external paper kept as a comparison", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/native_guide_edges.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/native_lean_imports.jsonl", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/openai_math_documents.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/snapshot_recovery/computation_program_valuable_papers.jsonl", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "snapshot copy with its own bytes", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/snapshot_recovery/dag_computation_census.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "snapshot copy with its own bytes", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/snapshot_recovery/native_replay_pre_relocation.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "snapshot copy with its own bytes", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/snapshot_recovery/tier1_lean_spec_spotcheck_2026-11-26.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "snapshot copy with its own bytes", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/snapshot_recovery/u0_to_a_bit.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "snapshot copy with its own bytes", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/snapshot_recovery/what_is_a_classical_computation.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "snapshot copy with its own bytes", "duplicate_evidence": null}
+{"path": "experiments/computation/sources/snapshot_recovery/what_is_classical_computation.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "snapshot copy with its own bytes", "duplicate_evidence": null}
+{"path": "experiments/computation/tier1_lean_spec_spotcheck_2026-11-26.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/tier1_lean_spec_spotcheck_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/README.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_audit.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/evidence/erasure_census.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/evidence/lean_axiom_audit.json", "class": "CHECK", "needs_review": false, "reason": "axiom audit for one Lean package", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/evidence/review_bridges_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/packets/owe_4264_auth_packet.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/packets/owe_51_packet.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/paper.md", "class": "HISTORICAL_MANUSCRIPT", "needs_review": false, "reason": "companion manuscript kept for evidence bindings", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/paper_change_log.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/paper_claim_ledger.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/sources/WitnessedDifferenceErasure_seed.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/sources/fano_retraction_gambit/FanoRetractionProbe.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/sources/fano_retraction_gambit/README.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/sources/fano_retraction_gambit/expected.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/sources/fano_retraction_gambit/lean_audit.txt", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/sources/review_526_witnesses/README.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/computation/witnessed_difference_erasure/sources/review_526_witnesses/Review526.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/_encyclopedia_intake/editor_collation.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "encyclopedia intake", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/_encyclopedia_intake/editor_verdict.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "encyclopedia intake", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/_encyclopedia_intake/reader_A.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "encyclopedia intake", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/_encyclopedia_intake/reader_B.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "encyclopedia intake", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/_encyclopedia_intake/reader_C.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "encyclopedia intake", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/_encyclopedia_intake/reader_D.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "encyclopedia intake", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/_encyclopedia_intake/reader_E.md", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "encyclopedia intake", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/_encyclopedia_intake/source_pin_manifest.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "encyclopedia intake", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md", "class": "WORDING_PRESSURE", "needs_review": false, "reason": "model or textbook wording, not an authority", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/classical_computation_definitions.md", "class": "WORDING_PRESSURE", "needs_review": false, "reason": "model or textbook wording, not an authority", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/deepseek.md", "class": "WORDING_PRESSURE", "needs_review": false, "reason": "model or textbook wording, not an authority", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/fugu.md", "class": "CHAPTER_SOURCE", "needs_review": false, "reason": "named source for a later chapter, authority none", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/gemini_carbon_high.md", "class": "WORDING_PRESSURE", "needs_review": false, "reason": "model or textbook wording, not an authority", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/README.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/config/source_provenance.json", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/budget_ledger.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/campaign_summary_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/lean_axiom_audit.json", "class": "CHECK", "needs_review": false, "reason": "axiom audit for one Lean package", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/operad_catalog_audit.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/pr587_fixture_revalidation.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/prompt_family_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/provider_preflight_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_cal01_valid/host_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_cal01_valid/provider_meta.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_cal01_valid/raw_output.txt", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_cal01_valid/rendered_prompt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_cal01_valid/replay_manifest.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_prob_accepted/Candidate.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_prob_accepted/host_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_prob_accepted/lean_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_prob_accepted/provider_meta.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_prob_accepted/raw_output.txt", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_prob_accepted/rendered_prompt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_prob_accepted/replay_manifest.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_sorry_rejected/Candidate.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_sorry_rejected/host_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_sorry_rejected/lean_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_sorry_rejected/provider_meta.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_sorry_rejected/raw_output.txt", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_sorry_rejected/rendered_prompt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_sorry_rejected/replay_manifest.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_wit_fugu_construction/host_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_wit_fugu_construction/provider_meta.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_wit_fugu_construction/raw_output.txt", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_wit_fugu_construction/rendered_prompt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_wit_fugu_construction/replay_manifest.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/seam2_logit_probe_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/textbook_definition_audit.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/thymus_screening_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/vector_store_manifest.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/wave1_mining_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/wave2_paired_trial_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/wave3_frontier_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/wave4_vector_store_receipt.json", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/evidence/wf55_failure_rule_ledger.jsonl", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "evidence receipt", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/host/checker.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/host/lift_decision.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/lean4/CanonicalU0Bridge.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/lean4/ClassicalComputationDefinitive.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/lean4/WitnessedInternalTransition.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/lean4/WitnessedTransitionSupportBridge.lean", "class": "CHECK", "needs_review": false, "reason": "Lean or Rust witness source", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/packet.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/rewriting/lineage.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/seed.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/stages/stage_01_admit.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/stages/stage_02_ideation.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/stages/stage_03_audit.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/stages/stage_04_l2_extraction.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/stages/stage_05_evaluation.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/stages/stage_06_adversarial.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/stages/stage_07_challenge_replay.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/stages/stage_08_selection.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/stages/stage_09_receipt.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/stages/stage_10_hand_off.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/stages/stage_11_evidence_plan.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/system_prompt.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/what_is_classical_computation.md", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/what_is_computation.md", "class": "CHAPTER_SOURCE", "needs_review": false, "reason": "named source for a later chapter, authority none", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/yaml/operad_catalog.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/yaml/packets/adversarial_challenge_astra.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/yaml/packets/adversarial_refusal.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/yaml/packets/calibration_public.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/yaml/packets/frontier_definitive_synthesis.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/yaml/packets/frontier_definitive_synthesis_v2.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/yaml/packets/heldout_eval.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/yaml/packets/lean_soundness_candidate.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/yaml/packets/vector_store_grounded.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/yaml/packets/witnessed_internal_transition.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/yaml/templates/g0_baseline_spk001.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/yaml/templates/g1_operad_wireframe_copp.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/yaml/templates/g2_immunized_operad_scratchpad.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/pfp_classical_computation/yaml/workflow_classical_computation.yaml", "class": "FROZEN_EVIDENCE", "needs_review": false, "reason": "PFP packet yaml", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/source_file_index.jsonl", "class": "FROZEN_EVIDENCE", "needs_review": true, "reason": "not named by the slice-1 rules", "duplicate_evidence": null}
+{"path": "experiments/z_jhc/witnessed_internal_transition.md", "class": "CHAPTER_SOURCE", "needs_review": false, "reason": "named source for a later chapter, authority none", "duplicate_evidence": null}
