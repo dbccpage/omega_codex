@@ -2,7 +2,7 @@
 
 ## Source comparison
 
-In the ABC interview Penrose uses the loss of mass-bearing clocks and rulers to motivate why the remote future might be described without a metric scale. The Jaimungal captions give a similar explanation. The two ABC files come from the same interview, and the Substack item is the host's companion. The interview passages give the intuition. [Pinned corpus and transcript provenance](../../../_ow/penrose/README.md)
+In the ABC interview Penrose uses the loss of mass-bearing clocks and rulers to motivate why the remote future might be described without a metric scale. The Jaimungal captions give a similar explanation. The two ABC files come from the same interview, and the Substack item is the host's companion. The interview passages give the intuition. The repository copies of those interviews are no longer in the tree.
 
 Meissner and Penrose propose a much richer claim in §§ I–II. The earlier aeon's future conformal infinity and the next aeon's conformally stretched Big Bang share a spacelike three-surface. Their model supplies geometry and proposed physics near that surface, with a smooth conformal structure away from the proposed Hawking points. Markwell and Stevens study an additional choice within a specified CCC framework. Their abstract and § 7 identify conditions on the conformal factor and give a class of solutions that fit Penrose's requirements subject to an additional relation. The joining of the two sides, the field equations across the join, and recovery of metric scale are distinct questions. [Meissner and Penrose (2025)](https://arxiv.org/abs/2503.24263v1) · [Markwell and Stevens (2023)](https://doi.org/10.1007/s10714-023-03142-3)
 

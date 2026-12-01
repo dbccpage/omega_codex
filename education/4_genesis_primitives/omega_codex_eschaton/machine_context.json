@@ -85,7 +85,7 @@
   "verification_artifacts": {
     "handout_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/handout_receipt.json",
-      "sha256_lf": "102842bbe63f0893233c301cf128ae3859e68c26f33433e648b4aa29407994f0"
+      "sha256_lf": "b96152a69518e2999e24dfd1c70bda5aca8b0defa11619bca4ba9d70843d3675"
     },
     "obs_descent_bridge_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/obs_descent_bridge.json",
