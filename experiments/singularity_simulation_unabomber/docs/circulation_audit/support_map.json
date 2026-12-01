@@ -1,0 +1,82 @@
+{
+  "schema": "htc.support_map/1",
+  "date": "2026-11-30",
+  "status": "LOCAL_REVIEW_PROTOTYPE",
+  "scope": "Selected Hotz -> attributed reaction -> Techmeme circulation chain only; not every claim or reaction in the source pages.",
+  "relation_semantics": "Citation/quotation flow, not logical entailment or automatic confidence propagation.",
+  "selected_assertion": {
+    "id": "C_HOTZ_BOUNDED_REPORT",
+    "summary": "Hotz reports models surpassing his work on specified kinds of programming tasks.",
+    "scope": "First-person technical reports, not a universal architecture performance result."
+  },
+  "publications": [
+    {
+      "id": "hotz",
+      "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "access": "FULL_CAPTURE",
+      "contribution": [
+        "first_person_testimony"
+      ],
+      "lineage_parents": []
+    },
+    {
+      "id": "shafu_reaction",
+      "url": "https://x.com/shafu0x/status/2127440698261819520",
+      "access": "AGGREGATOR_EXCERPT_ONLY; direct X 403",
+      "contribution": [
+        "endorsement",
+        "reputation_argument",
+        "proposed_scope_extension"
+      ],
+      "lineage_parents": [
+        "hotz"
+      ],
+      "edge_basis": "As represented by Techmeme; original post/context not authenticated"
+    },
+    {
+      "id": "techmeme",
+      "url": "https://www.techmeme.com/261130/p39",
+      "access": "FULL_CAPTURE",
+      "contribution": [
+        "editorial_summary",
+        "reaction_quotation"
+      ],
+      "lineage_parents": [
+        "hotz",
+        "shafu_reaction"
+      ]
+    }
+  ],
+  "selected_chain_counts": {
+    "publication_nodes": 3,
+    "fully_retrieved_documents": 2,
+    "primary_document_ancestors": 1,
+    "new_matched_replication_artifacts_located": 0,
+    "underlying_experiment_count": null,
+    "experiment_count_note": "Not inferred from document count. One source document can describe multiple activities."
+  },
+  "additional_contributions": [
+    {
+      "id": "keith_testimonial_assertion",
+      "url": "https://x.com/gnukeith/status/2127399112534351992",
+      "access": "AGGREGATOR_EXCERPT_ONLY",
+      "contribution": "Claim of own experience with models",
+      "included_in_selected_chain_count": false,
+      "data_independence": "UNKNOWN",
+      "matched_replication_of_hotz": "NOT_ESTABLISHED"
+    }
+  ],
+  "independence_dimensions": [
+    "source_document",
+    "raw_data_or_run",
+    "judge_and_procedure",
+    "reasoning",
+    "institution_and_person"
+  ],
+  "confidence_aggregation": "NONE; distinct document hashes and author names do not establish independent runs.",
+  "missing_item": {
+    "trend_url_or_identifier": null,
+    "identity": "UNRESOLVED",
+    "note": "No trend link/card/identifier supplied in the current chat note."
+  }
+}
