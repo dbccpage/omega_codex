@@ -2896,7 +2896,7 @@
       "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
     },
     "Checkpoint.lean": {
-      "flat_sha256": "c8dd96ec51168fc0d2405a00439a3c27cb9338223fc44e330191571e24be1091",
+      "flat_sha256": "ea21ed68d73c4df65ed7e74c59d25c2a8bc5750aa25e2b43dd1400a2924421d9",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -3388,6 +3388,10 @@
     "DiagonalErasure.lean": {
       "origin": "Uses the complete binary TV result and the full rational weighted channel together with the two supplied coherent states.",
       "flat_sha256": "47ff4bd67f51015081b6b567a34805b77a91d7e82ab4eb17e68e786009c4160d"
+    },
+    "SquareGramRepair.lean": {
+      "origin": "Combines the original Gaussian-rational Q4 state factor, positive-denominator descent, weighted density channel and explicit rectangular Gram.",
+      "flat_sha256": "ce816a5fde7ea78329a0295a78d5730424c13d3e77ea47e4ce179cef18844d42"
     }
   },
   "reading_order": [
@@ -5250,6 +5254,7 @@
       "RationalQubitCarrier.lean",
       "ReaderCorpusReuse.lean",
       "ReportReader.lean",
+      "SquareGramRepair.lean",
       "TwoSidedCorrectionControls.lean",
       "VerdictMinimum.lean",
       "WeightedFlipChannel.lean",
@@ -6766,6 +6771,12 @@
       "BinaryVariation.lean",
       "CoherentPreparations.lean",
       "WeightedFlipChannel.lean"
+    ],
+    "SquareGramRepair.lean": [
+      "AcceptanceLawCollision.lean",
+      "RationalQubitCarrier.lean",
+      "ThreeIsNotARationalNorm.lean",
+      "WeightedFlipChannel.lean"
     ]
   },
   "host_imports": {
@@ -7216,11 +7227,11 @@
     ]
   },
   "coverage": {
-    "current_files": 561,
+    "current_files": 562,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 561,
+    "reachable_files": 562,
     "unreached_files": []
   },
   "source_walk": {

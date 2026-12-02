@@ -1,5 +1,16 @@
 # From a local verdict to a quantum readout
 
+## OWE-05: A local warrant, its reported law, and a supplied quantum readout
+
+**Statement** For the supplied histories, a speaker’s local view can confirm the displayed name, refute it, or leave it unresolved. Reporting acceptance alone maps two different verdict laws to the same binary law. Every common construction that uses only the resulting law preserves that equality.
+**Holds On (Terms)** The root obligation retains `pg_r_gap_diamond_to_root_terms`. The checks below add the roster, trial family, local view, occasion, weights, and specified report. The quantum checks add rational preparations, effects and a fixed channel.
+**Discharges / Extends** The twelve slices supply conditional proofs and countermodels. The original occurrence licence from the received mark and the parties’ reciprocal performance remain open.
+**Counterexamples / Excluded Scope** A copied sighting can separate the tag from its bearer. A compatible false history of weight zero defeats warrant. Newly supplied coherent states can have identical diagonals and different probabilities on a further effect.
+**Lean / Rust / Receipt Pointers** The [checked FM receipt](../../../fm/lean/checkpoint_verification.json) lists all twelve modules. The [bridge comparison](warrant_to_quantum_bridges.json) keys the checked subclaims to the original 24 edge IDs.
+
+countermodel: Two equal acceptance laws remain equal after any common law-only encoding. The separately prepared plus and minus states can be distinguished perfectly by the plus effect.
+obstructs: A distinction discarded by the acceptance report cannot reappear in a fixed downstream readout without an additional preparation input.
+
 ## 1. Which names can the speaker rule out?
 
 **Statement.** Fix a speaker and scope. Ask whether the name on this trial's tag belongs to the arriving person. On a realized view, the speaker can refute this claim exactly when the display shows the speaker's own name, or a clear crossing shows a mismatch. A blind crossing with either possible arrival name leaves both the claim and its negation unwarranted.
@@ -172,3 +183,17 @@ obstructs: Transposing the diagonal entries while leaving the imaginary part unc
 obstructs: Extending the diagonal contraction factor to every qubit pair, or crediting the originally discarded verdict with that surviving distinction.
 
 **Lean / Rust / Receipt Pointers.** [DiagonalErasure](../../../fm/lean/DiagonalErasure.lean) proves the all-effects bound, its attainment, equality of half-mixed diagonal states, and fixedness of the coherent pair. The [registered receipt](../../../fm/lean/checkpoint_verification.json) lists its public axiom reports.
+
+## 12. Where a normalized square factor fails, and a three-row repair
+
+**Statement.** The existing Q4 basis state has normalized Gram matrix `diag(1,0)`. Giving bit flip weight ¾ and identity weight ¼ sends it to `diag(¼,¾)`. No normalized square Gaussian-rational Q4 state factor gives this output. A three-row matrix with rows `(1,0)`, `(0,1+i)` and `(0,1)` does give it after division by its actual trace.
+
+**Holds On (Terms).** The square-factor obstruction quantifies over every original Q4 `StateFactor` with positive Frobenius square. The denominator is that factor's own trace. The channel uses external nonnegative rational weights summing to one. The repaired row Gram conjugates its first entry in every inner product and uses all three rows.
+
+**Discharges / Extends.** The determinant of a normalized two-row square Gram is the norm of a Gaussian rational. The output determinant is 3/16. Clearing denominators reduces a proposed norm representation to the existing positive-denominator descent for three. The three-row Gram is `diag(1,3)` with trace four. These results check the individual closure counterexample and its repair under `Q4|Q16|bridge_owed`. The [comparison of the 24 original bridge IDs](warrant_to_quantum_bridges.json) records the new theorem evidence and residual scope.
+
+**Counterexamples / Excluded Scope.** countermodel: Removing the final row of the repaired factor gives trace three and normalized diagonal `(⅓,⅔)`. The two equal acceptance laws give the same probability for every common density encoder, weighted flip and arbitrary admissible effect by `fixed_encoder_channel_effect_collision`.
+
+obstructs: A trace-preserving rational mixture can leave the normalized square-factor image. This one example supplies no uniform three-row factorization of every rational density, general instrument interface, or physical occurrence licence.
+
+**Lean / Rust / Receipt Pointers.** [SquareGramRepair](../../../fm/lean/SquareGramRepair.lean) joins the original basis factor, the weighted channel, the universal obstruction and the normalized rectangular witness in one theorem. [ThreeIsNotARationalNorm](../../../fm/lean/ThreeIsNotARationalNorm.lean) supplies the natural-number descent. The [scoped FM receipt](../../../fm/lean/checkpoint_verification.json) pins the declarations and their actual axiom reports.

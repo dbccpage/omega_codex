@@ -47,6 +47,7 @@ roots = [
   "CoherentPreparations",
   "WeightedFlipChannel",
   "DiagonalErasure",
+  "SquareGramRepair",
 ]
 
 [[lean_lib]]

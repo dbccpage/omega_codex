@@ -5,16 +5,16 @@
   "source_bytes_commit": "71bfd31da1fc5502cee350fd7ea3906e099fddbd",
   "preceding_flat_layout": "95b0e7495808cd3ae8844a1908a3ac361a0d98f2",
   "spine_v2_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
-  "layout_map_sha256": "6397126ba8b30c68813fe184d5d9f7c9cc9fdd4a5e2feb12286ad74792017848",
+  "layout_map_sha256": "8f9e3319d865bc8bb01523d3e631249183ff66518167e195c51790c90fa4ce97",
   "module_inventory": {
-    "current_files": 561,
+    "current_files": 562,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 561,
+    "reachable_files": 562,
     "unreached_files": [],
     "source_files_in_subdirectories": 0,
-    "registered_lake_roots": 561,
+    "registered_lake_roots": 562,
     "original_sources_preserved_at_baseline": 482,
     "retired_import_only_modules": [
       "Common.lean",
@@ -987,6 +987,87 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.rat_num_times_den": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.no_rational_squares_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.gram_det_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.output_determinant_not_a_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.det_divided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.no_square_at_output": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.repair_gram": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.repair_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.channel_basis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.divided_eq_scaled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.repair_normalized_divided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.repair_trace": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.input_basis": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.repair_normalized_by_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.channel_basis_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.square_factor_channel_obstruction_and_repair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.SquareGramRepair.fixed_encoder_channel_effect_collision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "remaining_terms": [
@@ -1630,8 +1711,8 @@
       "+DerivationDagQMClosure"
     ],
     "exit_code": 0,
-    "jobs": 223,
-    "log_sha256": "79d19404f94effb612559aefff8733d892820d887fca2677d874ddc4381c7961",
+    "jobs": 224,
+    "log_sha256": "248116b49a727ae07d9067b42058778d9b6689edccd6e0293bfc36b6c5c1c6f9",
     "scoped_source_paths": [
       "fm/lean/AcceptanceLawCollision.lean",
       "fm/lean/AdditiveTensorCompletion.lean",
@@ -1818,6 +1899,7 @@
       "fm/lean/RungRoundCounts.lean",
       "fm/lean/RungSuccessionAndReachability.lean",
       "fm/lean/SeparationCapacity.lean",
+      "fm/lean/SquareGramRepair.lean",
       "fm/lean/StableContent.lean",
       "fm/lean/StageRefinement.lean",
       "fm/lean/StageRefinementCompat.lean",
@@ -1854,15 +1936,15 @@
       "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
       "lean4/Tfqm/LggrFiniteResults.lean"
     ],
-    "source_list_sha256": "7f90508799e02f78f7a10bfb9b6990b11215512b88157bb1e133b1450ac735a9",
+    "source_list_sha256": "986f804773c91bc226e07a5219c19d19707a775d8d4fd5f774dbfcaf4ba8b46a",
     "source_list_algorithm": "UTF-8 sorted repo path, tab, lowercase SHA-256 of raw source, LF, then SHA-256 of the concatenation",
-    "lakefile_sha256": "68b3ac177aaf642d439867fc0f44c61df04f64491b9a495c0ff9fe0becef523c",
+    "lakefile_sha256": "b22782c1862bca08813c8d5910911880d3a6524af4166f0995ceb733f7e1ce08",
     "lake_manifest_sha256": "f9932fa4bbde79e95652098090940d98e20a0d32171186bdad6f507df61f5b2c",
-    "checkpoint_axiom_sets_rechecked": 178,
+    "checkpoint_axiom_sets_rechecked": 195,
     "axiom_sets": "public_checkpoint_theorem_axioms",
     "axiom_check": "lake env lean on an import Checkpoint file with #print axioms for every key; compared all names and sets",
     "flat_audit": {
-      "source_files": 561,
+      "source_files": 562,
       "raw_duplicate_groups": 0,
       "whole_token_duplicate_groups": 0,
       "source_walk_root_count": 36,
@@ -1873,7 +1955,7 @@
     "coverage_scope": "The source list counts the exact project modules in the declared import closures. Lake job counts include build and replay work and are a separate unit.",
     "compressed_log": "verification/source_walk_build.log.gz",
     "axiom_log": "verification/checkpoint_axioms.txt",
-    "axiom_log_sha256": "d9fb8dd903e73622b6617da819e8498f74d773dcb7e28879bf7220ca2773bd04"
+    "axiom_log_sha256": "613389e7f6da9fe68dc91cb7fc1202adb46c28902e5430a30b9f6f6d5aa9dc0b"
   },
   "partner_name_warrant_check": {
     "snapshot_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",
@@ -1925,7 +2007,7 @@
       "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
       "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
       "parent_commit": "2d86605c97371b5972fdbcc76d683c3dcaedb5ca",
-      "reviewed_source_revision": "57bca053ba1f9b8963423442c1970de45f868202"
+      "reviewed_source_revision": "d7ac6d124ec04009bcb5f0a4aae033330011f829"
     },
     "3": {
       "module": "AcceptanceLawCollision",
@@ -1998,7 +2080,7 @@
       "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
       "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
       "parent_commit": "48f1f21690c815c7cb014e49c2ef166548afc178",
-      "reviewed_source_revision": "57bca053ba1f9b8963423442c1970de45f868202"
+      "reviewed_source_revision": "d7ac6d124ec04009bcb5f0a4aae033330011f829"
     },
     "7": {
       "module": "RationalQubitCarrier",
@@ -2038,7 +2120,7 @@
       "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
       "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
       "parent_commit": "fe7caeb87efe4983c4f89d8f36ded106687dabe7",
-      "reviewed_source_revision": "57bca053ba1f9b8963423442c1970de45f868202"
+      "reviewed_source_revision": "d7ac6d124ec04009bcb5f0a4aae033330011f829"
     },
     "9": {
       "module": "CoherentPreparations",
@@ -2098,6 +2180,34 @@
       "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
       "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
       "parent_commit": "aed04b7874156d2bd72bfd84368cb757d13fd38a"
+    },
+    "12": {
+      "module": "SquareGramRepair",
+      "source_sha256": "ce816a5fde7ea78329a0295a78d5730424c13d3e77ea47e4ce179cef18844d42",
+      "theorems": [
+        "OmegaCodex.Cosmos.SquareGramRepair.rat_num_times_den",
+        "OmegaCodex.Cosmos.SquareGramRepair.no_rational_squares_three",
+        "OmegaCodex.Cosmos.SquareGramRepair.gram_det_norm",
+        "OmegaCodex.Cosmos.SquareGramRepair.output_determinant_not_a_norm",
+        "OmegaCodex.Cosmos.SquareGramRepair.det_divided",
+        "OmegaCodex.Cosmos.SquareGramRepair.no_square_at_output",
+        "OmegaCodex.Cosmos.SquareGramRepair.repair_gram",
+        "OmegaCodex.Cosmos.SquareGramRepair.repair_normalized",
+        "OmegaCodex.Cosmos.SquareGramRepair.channel_basis",
+        "OmegaCodex.Cosmos.SquareGramRepair.divided_eq_scaled",
+        "OmegaCodex.Cosmos.SquareGramRepair.repair_normalized_divided",
+        "OmegaCodex.Cosmos.SquareGramRepair.repair_trace",
+        "OmegaCodex.Cosmos.SquareGramRepair.input_basis",
+        "OmegaCodex.Cosmos.SquareGramRepair.repair_normalized_by_trace",
+        "OmegaCodex.Cosmos.SquareGramRepair.channel_basis_density",
+        "OmegaCodex.Cosmos.SquareGramRepair.square_factor_channel_obstruction_and_repair",
+        "OmegaCodex.Cosmos.SquareGramRepair.fixed_encoder_channel_effect_collision"
+      ],
+      "atlas_packet_revision": "53ca07233ba8578f10cada9a4e5ba94722e5c10e",
+      "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
+      "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
+      "parent_commit": "57bca053ba1f9b8963423442c1970de45f868202",
+      "reviewed_source_revision": "d7ac6d124ec04009bcb5f0a4aae033330011f829"
     }
   }
 }

@@ -19,5 +19,6 @@ import DiagonalTrace
 import CoherentPreparations
 import WeightedFlipChannel
 import DiagonalErasure
+import SquareGramRepair
 
 /-! Import the three-pass reciprocal-witness checkpoint and its falsifying cases. -/
