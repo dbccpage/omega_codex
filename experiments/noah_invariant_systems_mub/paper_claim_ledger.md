@@ -144,7 +144,7 @@ obstructs: Identifying Fourier from a single zero or ruling out Tao from a singl
 
 **Counterexamples / Excluded Scope** Dropping the neighborhood constraint and taking both matrices to be the identity makes every squared overlap of a standard-flat vector equal to 1/6. This example concerns arbitrary replacement columns. Global conclusions over arbitrary MUB triples require the separate classification and coverage premises.
 
-**Lean / Rust / Receipt Pointers** The seventeen source digests match the Lean receipt. `six_seed_neighborhood_gap`, `six_seed_no_common_vector` and `six_seed_centers` depend on `propext` and `Quot.sound`. Two historical Rust input files have changed since their recorded interval replays. [Lean theorem](../../lean4/DitaTorus.lean) · [Lean receipt](../../dag/derivations/integration/dita_torus_replay/DitaTorus.json) · [Recorded Rust runs](../../dag/derivations/integration/dita_torus_replay/replay.omega-mub.json) · [Source mapping](../../dag/derivations/integration/dita_torus_replay/current_sources.json)
+**Lean / Rust / Receipt Pointers** The seventeen source digests match the Lean receipt. `six_seed_neighborhood_gap`, `six_seed_no_common_vector` and `six_seed_centers` depend on `propext` and `Quot.sound`. Two historical Rust input files have changed since their recorded interval replays. [Lean theorem](../../fm/lean/mub/DitaTorus.lean) · [Lean receipt](../../dag/derivations/integration/dita_torus_replay/DitaTorus.relocated.json) · [Recorded Rust runs](../../dag/derivations/integration/dita_torus_replay/replay.omega-mub.json) · [Source mapping](../../dag/derivations/integration/dita_torus_replay/current_sources.json)
 
 ## MUB-11 · Sixth-root cube fibers
 

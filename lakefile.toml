@@ -74,7 +74,7 @@ defaultTargets = [
 
 [[lean_lib]]
 name = "DitaTorus"
-srcDir = "lean4"
+srcDir = "fm/lean/mub"
 
 [[lean_lib]]
 name = "PrimitiveDifference"
@@ -1000,7 +1000,7 @@ roots = [
 
 [[lean_lib]]
 name = "MUBPairingSource"
-srcDir = "lean4"
+srcDir = "fm/lean/mub"
 roots = ["Tfqm.SzollosiLaurentPairing"]
 
 [[lean_lib]]

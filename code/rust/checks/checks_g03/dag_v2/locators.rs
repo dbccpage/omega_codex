@@ -589,11 +589,21 @@ fn compute_lean_closure(
     root_module: &str,
     root_file: &str,
 ) -> Vec<String> {
+    let module_path = format!("{}.lean", root_module.replace('.', "/"));
+    let package_dir = root_file.strip_suffix(&module_path);
     let mut seen = BTreeSet::from([root_module.to_string()]);
     let mut stack = vec![(root_module.to_string(), Some(root_file.to_string()))];
     let mut out = Vec::new();
     while let Some((m, explicit_rel)) = stack.pop() {
-        let rel = explicit_rel.unwrap_or_else(|| codex_check_common::lean_module_source(&m));
+        let rel = explicit_rel.unwrap_or_else(|| {
+            if let Some(dir) = package_dir {
+                let local = format!("{dir}{}.lean", m.replace('.', "/"));
+                if reader.repo_file_exists(&local) {
+                    return local;
+                }
+            }
+            codex_check_common::lean_module_source(&m)
+        });
         if !reader.repo_file_exists(&rel) {
             continue;
         }

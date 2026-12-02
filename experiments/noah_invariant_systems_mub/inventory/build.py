@@ -241,6 +241,9 @@ def rust_and_dag(revision):
 
 
 def lean_map(revision):
+    # The input list names the approved intake. source_map.tsv is purely an output.
+    intake_file = ROOT / PROJECT / "inventory" / "lean_intake.txt"
+    intake = set(intake_file.read_text(encoding="utf-8").splitlines())
     form = ROOT / "fm/lean/mub"
     rows = []
     receipt = json.loads(git("show", revision + ":dag/derivations/integration/dita_torus_replay/DitaTorus.json"))
@@ -259,7 +262,25 @@ def lean_map(revision):
                 status = "TFQM source; inspect legacy imports and contracts"
             else:
                 status = "inspect owning target, callers and MUB declaration"
-            rows.append((path, path, digest, role, status))
+            # Locate historical sources by their original module path, independently
+            # of the generated TSV. Every relocated byte must match the survey pin.
+            current = path
+            original = ROOT / path
+            if path in intake:
+                intake.remove(path)
+                candidate = form / Path(path).relative_to("lean4")
+                current = candidate.relative_to(ROOT).as_posix()
+                if not candidate.is_file() or hashlib.sha256(candidate.read_bytes()).hexdigest() != digest:
+                    raise ValueError(f"Relocated MUB source missing or changed: {current}")
+                if path in signed:
+                    status = "registered at central path; historical receipt path retained; " + status
+                else:
+                    status = "historical package path retained; " + status
+            if not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest:
+                raise ValueError(f"MUB source missing or changed: {path}")
+            rows.append((path, current, digest, role, status))
+    if intake:
+        raise ValueError(f"MUB intake absent from survey: {sorted(intake)}")
     relocated = {
         "AgreementMargin.lean",
         "CubeFibers.lean",
