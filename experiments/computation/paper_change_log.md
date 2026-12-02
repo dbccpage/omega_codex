@@ -65,3 +65,9 @@ No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion m
 Added chapter 14 to [paper.md](paper.md). `CMP-G19` records the path column of the support map. A register row absent from that column stays outside the map. A file class and a chapter number do not make a support row. This chapter adds no support row. Adding a declaration to the verification table is a later change.
 
 No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The register and the support map were read and were not regenerated.
+
+## v0.10 - 2026-12-02
+
+Added chapter 15 to [paper.md](paper.md). `CMP-G20` records `swap2_schedule_vs_history_class_counts` in a later section of the verification note, on ledger `p32`. The stored mark is obstructed. The support map was regenerated from that table. The file register was not. No new theorem was stated.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. `OWE-51` stays open.

@@ -177,3 +177,15 @@ All eight source hashes in the [From-U0 audit](from_u0_to_computation/evidence/l
 | 22 | `Computation.FaultToleranceRecurrences` | [`bounded_iff`](https://github.com/dbccpage/omega_codex/blob/6b0d0ba25745aafa5cd92efe00fb1c2c05ee26fc/lean4/Computation/FaultToleranceRecurrences.lean#L138), [`backlog_bounded_iff`](https://github.com/dbccpage/omega_codex/blob/6b0d0ba25745aafa5cd92efe00fb1c2c05ee26fc/lean4/Computation/FaultToleranceRecurrences.lean#L171-L172), [`tendsToZero_iff_below_threshold`](https://github.com/dbccpage/omega_codex/blob/6b0d0ba25745aafa5cd92efe00fb1c2c05ee26fc/lean4/Computation/FaultToleranceRecurrences.lean#L502-L503), [`threshold_trichotomy`](https://github.com/dbccpage/omega_codex/blob/6b0d0ba25745aafa5cd92efe00fb1c2c05ee26fc/lean4/Computation/FaultToleranceRecurrences.lean#L519-L525), [`conditional_viability`](https://github.com/dbccpage/omega_codex/blob/6b0d0ba25745aafa5cd92efe00fb1c2c05ee26fc/lean4/Computation/FaultToleranceRecurrences.lean#L966-L973), [`conditional_viability_instance`](https://github.com/dbccpage/omega_codex/blob/6b0d0ba25745aafa5cd92efe00fb1c2c05ee26fc/lean4/Computation/FaultToleranceRecurrences.lean#L991-L993) | `[Quot.sound, propext]` |
 | 23 | `FromU0ToComputation.BoundaryProjectionBridge` | [`signed_and_gi_cancellation_break_support`](https://github.com/dbccpage/omega_codex/blob/6b0d0ba25745aafa5cd92efe00fb1c2c05ee26fc/experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean#L264-L265) | `[Quot.sound, propext]` |
 | 23 | `ProjectionObstruction.Factorization.ProjectionFactor` | [`leftover_with_still_picture`](https://github.com/dbccpage/omega_codex/blob/6b0d0ba25745aafa5cd92efe00fb1c2c05ee26fc/lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean#L41-L42), [`residual_does_not_entail_authorization`](https://github.com/dbccpage/omega_codex/blob/6b0d0ba25745aafa5cd92efe00fb1c2c05ee26fc/lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean#L53-L54) | `[]` |
+
+## Later declaration
+
+The first program table and the first declaration table stay the record of the check named above. This section adds one declaration that table omitted. The dependency list is copied from the From-U0 audit. No new query was run for this row.
+
+| Item | Ledger | Terms | Checked result |
+| --- | --- | --- | --- |
+| 24 | p32 | Two distinct schedules on `swap2Sys` are one history class. | The dependency list is the stored audit list for this declaration. |
+
+| Item | Imported module | Source declarations | Axioms |
+| --- | --- | --- | --- |
+| 24 | `FromU0ToComputation.BoundaryProjectionBridge` | [`swap2_schedule_vs_history_class_counts`](https://github.com/dbccpage/omega_codex/blob/6b0d0ba25745aafa5cd92efe00fb1c2c05ee26fc/experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean#L321) | `[Quot.sound, propext]` |
