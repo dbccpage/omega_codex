@@ -30,31 +30,35 @@ private theorem rat_abs_mul (a b : _root_.Rat) : (a*b).abs = a.abs*b.abs := by
 
 
 open OmegaCodex.Cosmos.BinaryChannel
+open OmegaCodex.Cosmos.AcceptanceLawCollision (binaryTV)
 
-def binaryTV (p q : _root_.Rat) : Rat :=
-  ((p-q).abs+((1-p)-(1-q)).abs)/2
+def bernoulli (p : _root_.Rat) : Bool → _root_.Rat :=
+  fun b => if b then p else 1-p
 
-theorem binaryTV_eq (p q : _root_.Rat) : binaryTV p q = (p-q).abs := by
-  unfold binaryTV
+def bernoulliVariation (p q : _root_.Rat) : Rat :=
+  binaryTV (bernoulli p) (bernoulli q)
+
+theorem binaryTV_eq (p q : _root_.Rat) : bernoulliVariation p q = (p-q).abs := by
+  unfold bernoulliVariation binaryTV bernoulli
+  simp only [Bool.false_eq_true, if_false, if_true]
   have hx : (1-p)-(1-q) = -(p-q) := by grind
   rw [hx, Rat.abs_neg]
   grind
 
 theorem variation_factor (r s p q : _root_.Rat) :
-    binaryTV (output r s p) (output r s q) = (s-r).abs * (p-q).abs := by
-  rw [binaryTV_eq]
-  have he := OmegaCodex.Cosmos.BinaryLawDistinction.output_difference r s p q
-  rw [he, rat_abs_mul]
+    bernoulliVariation (output r s p) (output r s q) = (s-r).abs * (p-q).abs := by
+  rw [binaryTV_eq, OmegaCodex.Cosmos.BinaryLawDistinction.output_difference, rat_abs_mul]
 
-
-theorem no_one_observation (d : Bool → Bool) :
-    ¬ ((∀ b, (if b then (0:_root_.Rat)<1/4 else (1/4:_root_.Rat)<1) → d b = false) ∧
-       (∀ b, (if b then (0:_root_.Rat)<3/4 else (3/4:_root_.Rat)<1) → d b = true)) := by
-  intro h
-  have h1 := h.1 false (by grind)
-  have h2 := h.2 false (by grind)
-  rw [h1] at h2
-  contradiction
+/-- A decoder of the observed bit would have to recover either input on
+every outcome in that input's positive support. -/
+theorem no_one_observation (decode : Bool → Bool) :
+    ¬ ∀ input observed : Bool,
+      0 < bernoulli (output (1/4) (3/4) (if input then 1 else 0)) observed →
+        decode observed = input := by
+  intro correct
+  have low := correct false false (by decide +kernel)
+  have high := correct true false (by decide +kernel)
+  exact Bool.false_ne_true (low.symm.trans high)
 
 theorem overlap_channel_injective (p q : _root_.Rat)
     (h : output (1/4) (3/4) p = output (1/4) (3/4) q) : p = q := by
@@ -80,17 +84,6 @@ theorem no_stochastic_inverse_for_interior_false
   have hu0 : u = 0 := (Rat.mul_eq_zero.mp hy).resolve_left hr0'
   simp [output, ht0, hu0] at h1
   grind
-
-
-def bernoulli (p : _root_.Rat) : Bool → _root_.Rat :=
-  fun b => if b then p else 1-p
-
-theorem acceptance_binaryTV_agrees (p q : _root_.Rat) :
-    OmegaCodex.Cosmos.AcceptanceLawCollision.binaryTV (bernoulli p) (bernoulli q) =
-      binaryTV p q := by
-  unfold OmegaCodex.Cosmos.AcceptanceLawCollision.binaryTV binaryTV bernoulli
-  simp only [Bool.false_eq_true, if_false, if_true]
-  rw [Rat.add_comm]
 
 theorem stochastic_inverse_only (r s t u : _root_.Rat)
     (hr0 : 0 ≤ r) (hr1 : r ≤ 1) (hs0 : 0 ≤ s) (hs1 : s ≤ 1)
