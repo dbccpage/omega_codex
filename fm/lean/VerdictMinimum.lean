@@ -8,7 +8,7 @@ open OmegaCodex.Cosmos.OccasionNameBinding OmegaCodex.Cosmos.OccasionNameVerdict
 The cost is the number of values realized by the report. The lower bound
 requires confirmed, refuted, and unresolved histories. Both warrants are
 recomputed on the report and agree with the full view at every history.
-The Bool example checks why all three realized states are needed.
+The three exemplars rule out every report with Boolean values.
 -/
 
 namespace OmegaCodex.Cosmos.VerdictMinimum
@@ -52,37 +52,6 @@ theorem three_report_values {H : Type u} {V : Type v} {R : Type w}
     exact (preserveNotP unclear).1
       ((same_report_same_warrant report (fun k => ¬ P k) no unclear same).1
         ((preserveNotP no).2 noP))
-
-
-
-namespace TwoValues
-def truth (b : Bool) : Prop := b = true
-theorem positive :
-    WarrantsAt id truth true := by
-  apply (warrantsAt_iff id truth true).2
-  intro k same
-  exact same
-theorem negative :
-    WarrantsAt id (fun k => ¬ truth k) false := by
-  apply (warrantsAt_iff id (fun k => ¬ truth k) false).2
-  intro k same
-  change k = false at same
-  subst k
-  intro h
-  exact Bool.noConfusion h
-theorem preserves_both :
-    (∀ h : Bool, WarrantsAt id truth h ↔ WarrantsAt id truth h) ∧
-    (∀ h : Bool, WarrantsAt id (fun k => ¬ truth k) h ↔
-      WarrantsAt id (fun k => ¬ truth k) h) :=
-  ⟨fun _ => Iff.rfl, fun _ => Iff.rfl⟩
-theorem only_two_reports (h : Bool) : id h = false ∨ id h = true := by
-  cases h <;> simp
-
-
-
-
-end TwoValues
-
 
 def localReport {A : Type} (side : Bool) (v : A × Bool × Fin 3 × Fin 3 × Option Bool) : Verdict :=
   readVerdict side v.2.2.2.1 v.2.2.2.2
@@ -147,5 +116,18 @@ theorem minimum_on_exemplars (scope : Nat) (side : Bool) {R : Type w}
   · exact (refuted_iff_warrants scope side _).1 (verdict_exemplar side .refuted)
   · exact ((unresolved_iff_neither_warrant scope side _).1 (verdict_exemplar side .unresolved)).1
   · exact ((unresolved_iff_neither_warrant scope side _).1 (verdict_exemplar side .unresolved)).2
+
+theorem bool_report_cannot_preserve_both (scope : Nat) (side : Bool) (f : View → Bool)
+    (pos : ∀ h, WarrantsAt (fun k => f (view scope side k)) (tagFits side) h ↔
+      WarrantsAt (view scope side) (tagFits side) h)
+    (neg : ∀ h, WarrantsAt (fun k => f (view scope side k)) (fun k => ¬ tagFits side k) h ↔
+      WarrantsAt (view scope side) (fun k => ¬ tagFits side k) h) : False := by
+  have distinct := minimum_on_exemplars scope side f pos neg
+  dsimp only at distinct
+  generalize f (view scope side (exemplar side .confirmed)) = yes at distinct
+  generalize f (view scope side (exemplar side .refuted)) = no at distinct
+  generalize f (view scope side (exemplar side .unresolved)) = unclear at distinct
+  obtain ⟨yesNo, yesUnclear, noUnclear⟩ := distinct
+  cases yes <;> cases no <;> cases unclear <;> contradiction
 
 end OmegaCodex.Cosmos.VerdictMinimum
