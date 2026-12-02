@@ -17,7 +17,7 @@ export function allowGitHubBlob(location) {
     return null;
   }
   if (!target.pathname.startsWith(GITHUB_BLOB_PREFIX)) return null;
-  return target.pathname + target.search + target.hash;
+  return target.href;
 }
 
 export default function middleware(request) {
@@ -28,14 +28,10 @@ export default function middleware(request) {
   } catch {
     return new Response("Not found", { status: 404 });
   }
-  const blobPath = allowGitHubBlob(
+  const location = allowGitHubBlob(
     pinnedSourceLocation(process.env.VERCEL_GIT_COMMIT_SHA || "", repoPath),
   );
-  if (!blobPath || !blobPath.startsWith(GITHUB_BLOB_PREFIX)) {
-    return new Response("Not found", { status: 404 });
-  }
-  const location = "https://github.com" + blobPath;
-  if (!location.startsWith("https://github.com/dbccpage/omega_codex/blob/")) {
+  if (location === null) {
     return new Response("Not found", { status: 404 });
   }
   return Response.redirect(location, 302);

@@ -88,19 +88,6 @@ def _load_temp_table(
 
 
 def _sync_temporal_relvar(
-    sa_conn: Connection,
-    spec: _RelvarSyncSpec,
-    rev_seq: int,
-    ts_iso: str,
-) -> tuple[int, int]:
-    raw_conn = sa_conn.connection.dbapi_connection
-    if raw_conn is None:
-        raise RuntimeError("No DBAPI connection available for relvar sync")
-    with raw_conn.cursor() as raw_cur:
-        return _sync_temporal_relvar_on_cursor(raw_cur, spec, rev_seq, ts_iso)
-
-
-def _sync_temporal_relvar_on_cursor(
     raw_cur: psycopg.Cursor,
     spec: _RelvarSyncSpec,
     rev_seq: int,
@@ -409,97 +396,93 @@ class PostgresCorpusIngestRepository:
                     ],
                 )
 
-            total_inserted = 0
-            total_closed = 0
+                total_inserted = 0
+                total_closed = 0
 
-            node_ins = sa_conn.execute(
-                text(
+                raw_cur.execute(
                     """
                     INSERT INTO codex_studio.dag_node (dag_id, created_at)
-                    SELECT dag_id, CAST(:ts AS TIMESTAMPTZ) FROM tmp_dag_node
+                    SELECT dag_id, CAST(%s AS TIMESTAMPTZ) FROM tmp_dag_node
                     ON CONFLICT (dag_id) DO NOTHING
-                    """
-                ),
-                {"ts": recorded_at_iso},
-            )
-            total_inserted += int(node_ins.rowcount or 0)
+                    """,
+                    (recorded_at_iso,),
+                )
+                total_inserted += int(raw_cur.rowcount or 0)
 
-            term_ins = sa_conn.execute(
-                text(
+                raw_cur.execute(
                     """
                     INSERT INTO codex_studio.term (term_id, statement, source_rev_seq, created_at)
-                    SELECT term_id, term_id, :rev_seq, CAST(:ts AS TIMESTAMPTZ) FROM tmp_term
+                    SELECT term_id, term_id, %s, CAST(%s AS TIMESTAMPTZ) FROM tmp_term
                     ON CONFLICT (term_id) DO NOTHING
-                    """
-                ),
-                {"rev_seq": rev_seq, "ts": recorded_at_iso},
-            )
-            total_inserted += int(term_ins.rowcount or 0)
+                    """,
+                    (rev_seq, recorded_at_iso),
+                )
+                total_inserted += int(raw_cur.rowcount or 0)
 
-            specs = (
-                _RelvarSyncSpec("node_presence", "tmp_dag_node", ("dag_id",), ()),
-                _RelvarSyncSpec("term_definer", "tmp_term", ("term_id",), ("defining_dag_id",)),
-                _RelvarSyncSpec("node_stage", "tmp_node_stage", ("dag_id",), ("stage_key",)),
-                _RelvarSyncSpec("node_statement", "tmp_node_statement", ("dag_id",), ("statement",)),
-                _RelvarSyncSpec("node_bucket", "tmp_node_bucket", ("dag_id",), ("bucket_code",)),
-                _RelvarSyncSpec(
-                    "node_readiness",
-                    "tmp_node_readiness",
-                    ("dag_id",),
-                    ("readiness_color", "rationale"),
-                ),
-                _RelvarSyncSpec("node_title", "tmp_node_title", ("dag_id",), ("title",)),
-                _RelvarSyncSpec("node_code", "tmp_node_code", ("dag_id",), ("node_code",)),
-                _RelvarSyncSpec(
-                    "node_source_layer", "tmp_node_source_layer", ("dag_id",), ("source_layer",)
-                ),
-                _RelvarSyncSpec(
-                    "node_status_detail", "tmp_node_status_detail", ("dag_id",), ("status_detail",)
-                ),
-                _RelvarSyncSpec(
-                    "node_source_bucket", "tmp_node_source_bucket", ("dag_id",), ("source_bucket",)
-                ),
-                _RelvarSyncSpec(
-                    "dag_edge",
-                    "tmp_dag_edge",
-                    ("parent_dag_id", "child_dag_id", "edge_kind"),
-                    (),
-                ),
-                _RelvarSyncSpec(
-                    "node_term_link",
-                    "tmp_node_term_link",
-                    ("dag_id", "term_id", "role_kind"),
-                    (),
-                ),
-                _RelvarSyncSpec(
-                    "node_obligation",
-                    "tmp_node_obligation",
-                    ("obligation_id",),
-                    ("dag_id", "deficit_kind", "blocking_reason", "priority_rank"),
-                ),
-                _RelvarSyncSpec(
-                    "proof_anchor",
-                    "tmp_proof_anchor",
-                    ("anchor_id",),
-                    ("dag_id", "anchor_kind", "target_ref", "locator_sha256"),
-                ),
-                _RelvarSyncSpec(
-                    "artifact",
-                    "tmp_artifact",
-                    ("artifact_id",),
-                    ("dag_id", "artifact_kind", "content_sha256", "closure_sha256", "toolchain_sha256"),
-                ),
-                _RelvarSyncSpec(
-                    "atlas_document",
-                    "tmp_atlas_document",
-                    ("rel_path",),
-                    ("media_kind", "byte_size", "content_sha256"),
-                ),
-            )
-            for spec in specs:
-                ins_n, cls_n = _sync_temporal_relvar(sa_conn, spec, rev_seq, recorded_at_iso)
-                total_inserted += ins_n
-                total_closed += cls_n
+                specs = (
+                    _RelvarSyncSpec("node_presence", "tmp_dag_node", ("dag_id",), ()),
+                    _RelvarSyncSpec("term_definer", "tmp_term", ("term_id",), ("defining_dag_id",)),
+                    _RelvarSyncSpec("node_stage", "tmp_node_stage", ("dag_id",), ("stage_key",)),
+                    _RelvarSyncSpec("node_statement", "tmp_node_statement", ("dag_id",), ("statement",)),
+                    _RelvarSyncSpec("node_bucket", "tmp_node_bucket", ("dag_id",), ("bucket_code",)),
+                    _RelvarSyncSpec(
+                        "node_readiness",
+                        "tmp_node_readiness",
+                        ("dag_id",),
+                        ("readiness_color", "rationale"),
+                    ),
+                    _RelvarSyncSpec("node_title", "tmp_node_title", ("dag_id",), ("title",)),
+                    _RelvarSyncSpec("node_code", "tmp_node_code", ("dag_id",), ("node_code",)),
+                    _RelvarSyncSpec(
+                        "node_source_layer", "tmp_node_source_layer", ("dag_id",), ("source_layer",)
+                    ),
+                    _RelvarSyncSpec(
+                        "node_status_detail", "tmp_node_status_detail", ("dag_id",), ("status_detail",)
+                    ),
+                    _RelvarSyncSpec(
+                        "node_source_bucket", "tmp_node_source_bucket", ("dag_id",), ("source_bucket",)
+                    ),
+                    _RelvarSyncSpec(
+                        "dag_edge",
+                        "tmp_dag_edge",
+                        ("parent_dag_id", "child_dag_id", "edge_kind"),
+                        (),
+                    ),
+                    _RelvarSyncSpec(
+                        "node_term_link",
+                        "tmp_node_term_link",
+                        ("dag_id", "term_id", "role_kind"),
+                        (),
+                    ),
+                    _RelvarSyncSpec(
+                        "node_obligation",
+                        "tmp_node_obligation",
+                        ("obligation_id",),
+                        ("dag_id", "deficit_kind", "blocking_reason", "priority_rank"),
+                    ),
+                    _RelvarSyncSpec(
+                        "proof_anchor",
+                        "tmp_proof_anchor",
+                        ("anchor_id",),
+                        ("dag_id", "anchor_kind", "target_ref", "locator_sha256"),
+                    ),
+                    _RelvarSyncSpec(
+                        "artifact",
+                        "tmp_artifact",
+                        ("artifact_id",),
+                        ("dag_id", "artifact_kind", "content_sha256", "closure_sha256", "toolchain_sha256"),
+                    ),
+                    _RelvarSyncSpec(
+                        "atlas_document",
+                        "tmp_atlas_document",
+                        ("rel_path",),
+                        ("media_kind", "byte_size", "content_sha256"),
+                    ),
+                )
+                for spec in specs:
+                    ins_n, cls_n = _sync_temporal_relvar(raw_cur, spec, rev_seq, recorded_at_iso)
+                    total_inserted += ins_n
+                    total_closed += cls_n
 
             return Ok(
                 IngestReceipt(

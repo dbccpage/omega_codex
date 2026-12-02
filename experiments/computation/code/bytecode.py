@@ -41,18 +41,22 @@ def same_code(old, new):
 
 def _reviewed_pyc(record):
     module = record["module"]
-    if type(module) is not str or not module.isidentifier():
+    if type(module) is not str or not module or not ("_" + module).isidentifier():
         raise ValueError("invalid module name")
+    level = record["optimization"]
+    if type(level) is not int or level not in (0, 1, 2):
+        raise ValueError("invalid cache optimization level")
     cache = Path(record["cache"])
     source = Path(record["source"])
     if cache.is_symlink() or source.is_symlink():
         raise ValueError("source or cache path is a symlink")
     cache = cache.resolve(strict=True)
     source = source.resolve(strict=True)
-    expected = f"{module}.cpython-{sys.version_info[0]}{sys.version_info[1]}.pyc"
+    optimization = "" if level == 0 else str(level)
+    expected = Path(importlib.util.cache_from_source(f"{module}.py", optimization=optimization)).name
     if cache.parent.name != "__pycache__" or cache.name != expected or source.suffix != ".py":
         raise ValueError("cache must be the module pyc inside __pycache__")
-    return cache, source
+    return cache, source, level
 
 
 def _code_from_reviewed_pyc(cache, raw):
@@ -63,7 +67,7 @@ def _code_from_reviewed_pyc(cache, raw):
 
 
 def inspect(record):
-    cache, source_path = _reviewed_pyc(record)
+    cache, source_path, level = _reviewed_pyc(record)
     raw = cache.read_bytes()
     source = source_path.read_bytes()
     if hashlib.sha256(raw).hexdigest() != record["cache_sha256"] or hashlib.sha256(source).hexdigest() != record["source_sha256"]:
@@ -79,7 +83,6 @@ def inspect(record):
         raise ValueError("cache contains extra or invalid payload") from exc
     if not old.co_filename.replace("\\", "/").endswith("/" + record["module"] + ".py"):
         raise ValueError("wrong embedded module filename")
-    level = record["optimization"]
     new = compile(source, old.co_filename, "exec", dont_inherit=True, optimize=level)
     return {"code_objects": same_code(old, new), "optimization": level, "header_source_size": size,
             "header_timestamp": stamp, "embedded_filename": old.co_filename}
