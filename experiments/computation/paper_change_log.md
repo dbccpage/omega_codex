@@ -71,3 +71,9 @@ No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion m
 Added chapter 15 to [paper.md](paper.md). `CMP-G20` records `swap2_schedule_vs_history_class_counts` in a later section of the verification note, on ledger `p32`. The stored mark is obstructed. The support map was regenerated from that table. The file register was not. No new theorem was stated.
 
 No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. `OWE-51` stays open.
+
+## v0.11 - 2026-12-02
+
+Added chapter 16 to [paper.md](paper.md). `CMP-G21` records `fibre_descent_vs_fibre_aggregation` in a later section of the verification note, on ledger `p33`. The stored mark is obstructed. The support map was regenerated from that table. The file register was not. No new theorem was stated.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. `OWE-51` stays open.

@@ -100,3 +100,4 @@
 {"ledger_id": "p31", "section": "23", "declaration_or_test": "leftover_with_still_picture", "limit": "HOST; ALGEBRA; COUNTING_DOMAIN; ENDPOINT_READOUT", "path": "experiments/computation/computation_vision_verification.md"}
 {"ledger_id": "p31", "section": "23", "declaration_or_test": "residual_does_not_entail_authorization", "limit": "HOST; ALGEBRA; COUNTING_DOMAIN; ENDPOINT_READOUT", "path": "experiments/computation/computation_vision_verification.md"}
 {"ledger_id": "p32", "section": "24", "declaration_or_test": "swap2_schedule_vs_history_class_counts", "limit": "HOST; RULES; COST", "path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean"}
+{"ledger_id": "p33", "section": "25", "declaration_or_test": "fibre_descent_vs_fibre_aggregation", "limit": "HOST; ALGEBRA", "path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean"}

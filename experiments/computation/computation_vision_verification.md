@@ -189,3 +189,15 @@ The first program table and the first declaration table stay the record of the c
 | Item | Imported module | Source declarations | Axioms |
 | --- | --- | --- | --- |
 | 24 | `FromU0ToComputation.BoundaryProjectionBridge` | [`swap2_schedule_vs_history_class_counts`](https://github.com/dbccpage/omega_codex/blob/6b0d0ba25745aafa5cd92efe00fb1c2c05ee26fc/experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean#L321) | `[Quot.sound, propext]` |
+
+## One more later declaration
+
+The sections above stay the record of the checks named there. This section adds one declaration those tables omitted. The dependency list is copied from the From-U0 audit. No new query was run for this row.
+
+| Item | Ledger | Terms | Checked result |
+| --- | --- | --- | --- |
+| 25 | p33 | Unequal weights on one fibre do not descend. | The dependency list is the stored audit list for this declaration. |
+
+| Item | Imported module | Source declarations | Axioms |
+| --- | --- | --- | --- |
+| 25 | `FromU0ToComputation.BoundaryProjectionBridge` | [`fibre_descent_vs_fibre_aggregation`](https://github.com/dbccpage/omega_codex/blob/6b0d0ba25745aafa5cd92efe00fb1c2c05ee26fc/experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean#L344) | `[Quot.sound, propext]` |

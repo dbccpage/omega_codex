@@ -6,7 +6,7 @@
 
 **AuthorityEffect:** None
 
-This file is the live manuscript for the local computation research map. Chapters 1 through 15 are in this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
+This file is the live manuscript for the local computation research map. Chapters 1 through 16 are in this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
 
 ## 1. How to read
 
@@ -273,6 +273,16 @@ The row's terms are `HOST`, `RULES`, and `COST`, the graph terms on [cmp-020.md]
 
 The dependency list is the one stored for this declaration in [lean_axiom_audit.json](from_u0_to_computation/evidence/lean_axiom_audit.json): `Quot.sound` and `propext`. This edition did not re-elaborate the Lean file. [monograph_support.jsonl](monograph_support.jsonl) was regenerated from the verification tables, including this row. [monograph_disposition.jsonl](monograph_disposition.jsonl) was not regenerated. A file class and a chapter number do not make a support row.
 
+Chapter 16 records one more declaration that same audit already stored. This chapter does not add it. This chapter states no new theorem. Open vision-ledger entries stay open.
+
+## 16. One more declaration the audit already recorded
+
+`CMP-G21`. Chapter 15 recorded `swap2_schedule_vs_history_class_counts`. The same From-U0 audit records `fibre_descent_vs_fibre_aggregation` in [BoundaryProjectionBridge.lean](from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean). A later section of [computation_vision_verification.md](computation_vision_verification.md) records it as item 25 on ledger `p33`. The stored mark on `p33` is obstructed. Citing the row does not discharge a node. `CMP-018` through `CMP-022` stay open. `OWE-51` stays open.
+
+The row's terms are `HOST` and `ALGEBRA`, the graph terms on [cmp-022.md](dag/derivations/cmp-022.md). The source states that descent requires equal weights on a fibre, and that a fibre-constant weight pushes forward as the boundary value added once for each element of the fibre. On the carrier `[false, true]`, with both points sent to one boundary point, the weights 1 and 2 do not descend, and the pushed total is 3. This chapter does not restate that source as a new theorem.
+
+The dependency list is the one stored for this declaration in [lean_axiom_audit.json](from_u0_to_computation/evidence/lean_axiom_audit.json): `Quot.sound` and `propext`. This edition did not re-elaborate the Lean file. [monograph_support.jsonl](monograph_support.jsonl) was regenerated from the verification tables, including this row. [monograph_disposition.jsonl](monograph_disposition.jsonl) was not regenerated. A file class and a chapter number do not make a support row.
+
 Further declarations in that same audit stay outside this table. Adding another is a later change. This chapter states no new theorem. Open vision-ledger entries stay open.
 
 ## Statement
@@ -353,6 +363,6 @@ The node table is the receipt index. Each card is the obligation. Local Lean and
 
 The package [README](README.md) keeps the projection examples and the source-inventory reading rule. A full reading of a source file is not a discharge of the node that cites it.
 
-Chapters 1 through 15 carry this edition from the register and the unaccepted draft through one declaration the first verification table omitted. The node table remains the index of open obligations. No node is discharged.
+Chapters 1 through 16 carry this edition from the register and the unaccepted draft through one more declaration the same audit already stored. The node table remains the index of open obligations. No node is discharged.
 
 [Claim ledger](paper_claim_ledger.md) | [Change log](paper_change_log.md)
