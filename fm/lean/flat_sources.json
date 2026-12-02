@@ -2896,7 +2896,7 @@
       "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
     },
     "Checkpoint.lean": {
-      "flat_sha256": "a615bbaca1b891862bfc664dc2f18695b785d1e760056900d95a53a98ad0154c",
+      "flat_sha256": "8be72795bed0dfb56b01ec47263edae7b3e1ded29751ad7a649d531115dafe05",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -3352,6 +3352,10 @@
     "VerdictMinimum.lean": {
       "origin": "Least report retaining positive and negative warrant on realized crossing views",
       "flat_sha256": "a3102fb879825f7a1ea011eb4e8c1cccca5b72a795da0bca21da346a33902d1b"
+    },
+    "AcceptanceLawCollision.lean": {
+      "origin": "Positive-mass laws and loss of the refuted/unresolved distinction",
+      "flat_sha256": "3958212d1fa9b66f3eb9aa30205d33e0a9d67831ac4ef160473a3747ba8002c1"
     }
   },
   "reading_order": [
@@ -5197,6 +5201,7 @@
       "ReportDescent.lean"
     ],
     "Checkpoint.lean": [
+      "AcceptanceLawCollision.lean",
       "AttestationControls.lean",
       "CorrectionCensus.lean",
       "CorrectionOrigins.lean",
@@ -6689,6 +6694,9 @@
     ],
     "VerdictMinimum.lean": [
       "OccasionNameVerdict.lean"
+    ],
+    "AcceptanceLawCollision.lean": [
+      "OccasionNameVerdict.lean"
     ]
   },
   "host_imports": {
@@ -7126,14 +7134,18 @@
     ],
     "WholeSpace.lean": [
       "Mathlib"
+    ],
+    "AcceptanceLawCollision.lean": [
+      "Std",
+      "Tfqm.LggrFiniteResults"
     ]
   },
   "coverage": {
-    "current_files": 552,
+    "current_files": 553,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 552,
+    "reachable_files": 553,
     "unreached_files": []
   },
   "source_walk": {

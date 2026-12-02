@@ -99,3 +99,23 @@
 'OmegaCodex.Cosmos.VerdictMinimum.report_preserves_positive' depends on axioms: [propext]
 'OmegaCodex.Cosmos.VerdictMinimum.report_preserves_negative' depends on axioms: [propext]
 'OmegaCodex.Cosmos.VerdictMinimum.minimum_on_exemplars' depends on axioms: [propext]
+'OmegaCodex.Cosmos.AcceptanceLawCollision.law_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.AcceptanceLawCollision.normalized_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.AcceptanceLawCollision.matched_histories' depends on axioms: [propext]
+'OmegaCodex.Cosmos.AcceptanceLawCollision.three_outcome_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.AcceptanceLawCollision.one_outcome_supports' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaCodex.Cosmos.AcceptanceLawCollision.both_bernoulli_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaCodex.Cosmos.AcceptanceLawCollision.acceptance_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaCodex.Cosmos.AcceptanceLawCollision.downstream_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaCodex.Cosmos.AcceptanceLawCollision.lost_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.AcceptanceLawCollision.probability_one_without_warrant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

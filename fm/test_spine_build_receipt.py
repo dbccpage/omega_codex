@@ -88,6 +88,13 @@ class SpineBuildReceiptTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "axiom names, sets, or count"):
             self.check()
 
+    def test_imported_finite_weights_are_in_the_build_receipt(self):
+        source = "lean4/Tfqm/LggrFiniteResults.lean"
+        self.assertIn(source, self.run["scoped_source_paths"])
+        self.run["scoped_source_paths"].remove(source)
+        with self.assertRaisesRegex(ValueError, "Scoped source closure differs"):
+            self.check()
+
     def test_false_census_disagrees_with_actual_corpus(self):
         self.run["flat_audit"]["source_files"] -= 1
         original_read = Path.read_bytes

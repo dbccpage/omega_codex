@@ -10,5 +10,6 @@ import ReportReader
 import WitnessedComparison
 import OccasionNameVerdict
 import VerdictMinimum
+import AcceptanceLawCollision
 
 /-! Import the three-pass reciprocal-witness checkpoint and its falsifying cases. -/

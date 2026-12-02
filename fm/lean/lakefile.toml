@@ -38,6 +38,7 @@ roots = [
   "WitnessedComparison",
   "OccasionNameVerdict",
   "VerdictMinimum",
+  "AcceptanceLawCollision",
 ]
 
 [[lean_lib]]
@@ -583,3 +584,8 @@ roots = [
   "OmegaCodexEschaton.Observation",
   "OmegaCodexEschaton.PrimitiveWitness",
 ]
+
+[[lean_lib]]
+name = "FiniteReportMeasures"
+srcDir = "../../lean4"
+roots = ["Tfqm.LggrFiniteResults"]

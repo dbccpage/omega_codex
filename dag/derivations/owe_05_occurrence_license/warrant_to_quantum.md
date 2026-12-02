@@ -29,3 +29,17 @@ The eligible Genesis inventory contains 75 initial, 483 research, 191 ongoing an
 obstructs: Counting labels alone cannot establish the two preservation equivalences. An always-withholding reader can be sound on just one label.
 
 **Lean / Rust / Receipt Pointers.** [VerdictMinimum](../../../fm/lean/VerdictMinimum.lean) proves both preservation directions and the minimum on the three exemplars. Independent finite replay tested all 512 Boolean functions on a speaker's nine views. None preserved both warrants on every trial.
+
+## 3. A distinction lost at the acceptance bit
+
+**Statement.** Both model preparations display the intended partner's name and assign weight one to a straight crossing and one to an exchange. Both sightings are clear in the first preparation. In the second, the exchange is hidden. In confirmed/refuted/unresolved order the laws are (½,½,0) and (½,0,½). Their total variation is ½. Both acceptance-bit laws put ½ on each value, giving total variation zero. Every fixed function of this normalized law alone gives equal outputs.
+
+**Holds On (Terms).** The weight list has positive total mass. Add the weights of repeated outcomes before dividing. The speaker, occasion, names, actual routes, question, and postprocessing agree. The lists specify records and weights. A law over those records does not supply a performed encounter.
+
+**Discharges / Extends.** Among these two promised preparations, a confirmed outcome leaves both possible, a refuted outcome identifies the first, and an unresolved outcome identifies the second. The binary report loses that distinction. Later channels and effects must keep the collision whenever their only preparation input is this law.
+
+**Counterexamples / Excluded Scope.** countermodel: Give a true blind straight crossing weight one and a compatible false blind exchange weight zero. The event has probability one. Its negation still holds at a history with exactly the same local view.
+
+obstructs: Probability one by itself cannot warrant the claim on the original family. Adding a preparation label or an instrument that sees the original records supplies a further input.
+
+**Lean / Rust / Receipt Pointers.** [AcceptanceLawCollision](../../../fm/lean/AcceptanceLawCollision.lean) wraps the maintained [weighted lists](../../../lean4/Tfqm/LggrFiniteResults.lean). The scoped receipt binds the source at its owning path. The original implementation at main has Git blob `7bd0db79b4e52e070441ee5b637d5c687acd532a`; the non-external Genesis donor has SHA-256 `ce736b577beb07997dba02bd7f86f83f1ecac7ce7a569e72b6350171179f34de`.
