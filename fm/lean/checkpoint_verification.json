@@ -5,7 +5,7 @@
   "source_bytes_commit": "71bfd31da1fc5502cee350fd7ea3906e099fddbd",
   "preceding_flat_layout": "95b0e7495808cd3ae8844a1908a3ac361a0d98f2",
   "spine_v2_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
-  "layout_map_sha256": "57c73b0f3526e4c132e76e688013723239270ce9e51794e32d3455b8693a50c3",
+  "layout_map_sha256": "108785096c065f84c9a5a6d67addb686e2c1095cce4323d8c82962dd3f08ee7f",
   "module_inventory": {
     "current_files": 560,
     "direct_graph_citations": 96,
@@ -575,12 +575,6 @@
     "OmegaCodex.Cosmos.VerdictMinimum.three_report_values": [
       "propext"
     ],
-    "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.positive": [],
-    "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.negative": [],
-    "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.preserves_both": [],
-    "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.only_two_reports": [
-      "propext"
-    ],
     "OmegaCodex.Cosmos.VerdictMinimum.report_factors": [
       "propext"
     ],
@@ -591,6 +585,9 @@
       "propext"
     ],
     "OmegaCodex.Cosmos.VerdictMinimum.minimum_on_exemplars": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.VerdictMinimum.bool_report_cannot_preserve_both": [
       "propext"
     ],
     "OmegaCodex.Cosmos.AcceptanceLawCollision.law_nonnegative": [
@@ -731,11 +728,6 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "OmegaCodex.Cosmos.BinaryVariation.acceptance_binaryTV_agrees": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
-    ],
     "OmegaCodex.Cosmos.BinaryVariation.stochastic_inverse_only": [
       "propext",
       "Classical.choice",
@@ -847,11 +839,6 @@
       "Quot.sound"
     ],
     "OmegaCodex.Cosmos.DiagonalTrace.fixed_acceptance_collision": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
-    ],
-    "OmegaCodex.Cosmos.DiagonalTrace.fixed_acceptance_collision_unconditional": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -1589,7 +1576,7 @@
     ],
     "exit_code": 0,
     "jobs": 222,
-    "log_sha256": "2025733f83cb48d62487dac29dab37b7757c128a1a71b8a3ba7bf2f03bbdd783",
+    "log_sha256": "a20b8b1b8d79663d30ef700190eb27f4851b2d0ad894d02c64e1cff1700d43d2",
     "scoped_source_paths": [
       "fm/lean/AcceptanceLawCollision.lean",
       "fm/lean/AdditiveTensorCompletion.lean",
@@ -1811,11 +1798,11 @@
       "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
       "lean4/Tfqm/LggrFiniteResults.lean"
     ],
-    "source_list_sha256": "83d778949ad1571c353b22b7c810378e143ea8900a2f9940595846492b980f3c",
+    "source_list_sha256": "a11e7375fb99141254ea9dd2788c66c1d23bf9a0c4f78109056d2c78f3a224b3",
     "source_list_algorithm": "UTF-8 sorted repo path, tab, lowercase SHA-256 of raw source, LF, then SHA-256 of the concatenation",
     "lakefile_sha256": "1cfb432d998844cd26d2a22ba7e81c2afd72aaab282d55e45c274a7ff27830fb",
     "lake_manifest_sha256": "f9932fa4bbde79e95652098090940d98e20a0d32171186bdad6f507df61f5b2c",
-    "checkpoint_axiom_sets_rechecked": 172,
+    "checkpoint_axiom_sets_rechecked": 167,
     "axiom_sets": "public_checkpoint_theorem_axioms",
     "axiom_check": "lake env lean on an import Checkpoint file with #print axioms for every key; compared all names and sets",
     "flat_audit": {
@@ -1830,7 +1817,7 @@
     "coverage_scope": "The source list counts the exact project modules in the declared import closures. Lake job counts include build and replay work and are a separate unit.",
     "compressed_log": "verification/source_walk_build.log.gz",
     "axiom_log": "verification/checkpoint_axioms.txt",
-    "axiom_log_sha256": "99d5ac38328fd982272147c0680e2b403e2c0689fd574caf7ba3feb1d6f348d1"
+    "axiom_log_sha256": "b7868545f6596612da7cd75aab0de5a24b6cfece0efe4fbf44850cab1914b5d6"
   },
   "partner_name_warrant_check": {
     "snapshot_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",
@@ -1868,23 +1855,21 @@
     },
     "2": {
       "module": "VerdictMinimum",
-      "source_sha256": "a3102fb879825f7a1ea011eb4e8c1cccca5b72a795da0bca21da346a33902d1b",
+      "source_sha256": "9fa4b4bdba4ce97f9a4e740f7f7fcfb85cb675b6055140e0f0953397b4282f3d",
       "theorems": [
         "OmegaCodex.Cosmos.VerdictMinimum.same_report_same_warrant",
         "OmegaCodex.Cosmos.VerdictMinimum.three_report_values",
-        "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.positive",
-        "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.negative",
-        "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.preserves_both",
-        "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.only_two_reports",
         "OmegaCodex.Cosmos.VerdictMinimum.report_factors",
         "OmegaCodex.Cosmos.VerdictMinimum.report_preserves_positive",
         "OmegaCodex.Cosmos.VerdictMinimum.report_preserves_negative",
-        "OmegaCodex.Cosmos.VerdictMinimum.minimum_on_exemplars"
+        "OmegaCodex.Cosmos.VerdictMinimum.minimum_on_exemplars",
+        "OmegaCodex.Cosmos.VerdictMinimum.bool_report_cannot_preserve_both"
       ],
       "atlas_packet_revision": "53ca07233ba8578f10cada9a4e5ba94722e5c10e",
       "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
       "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
-      "parent_commit": "2d86605c97371b5972fdbcc76d683c3dcaedb5ca"
+      "parent_commit": "2d86605c97371b5972fdbcc76d683c3dcaedb5ca",
+      "reviewed_source_revision": "aed04b7874156d2bd72bfd84368cb757d13fd38a"
     },
     "3": {
       "module": "AcceptanceLawCollision",
@@ -1941,14 +1926,13 @@
     },
     "6": {
       "module": "BinaryVariation",
-      "source_sha256": "8f2954534fcfb7b350396780c16737eafbd6bb9a736e19fdd0935f3687c2e4a2",
+      "source_sha256": "d39eb7e5293fe413244fb6061363ac695def43d2988c14525fd0c9d82bc5d2ee",
       "theorems": [
         "OmegaCodex.Cosmos.BinaryVariation.binaryTV_eq",
         "OmegaCodex.Cosmos.BinaryVariation.variation_factor",
         "OmegaCodex.Cosmos.BinaryVariation.no_one_observation",
         "OmegaCodex.Cosmos.BinaryVariation.overlap_channel_injective",
         "OmegaCodex.Cosmos.BinaryVariation.no_stochastic_inverse_for_interior_false",
-        "OmegaCodex.Cosmos.BinaryVariation.acceptance_binaryTV_agrees",
         "OmegaCodex.Cosmos.BinaryVariation.stochastic_inverse_only",
         "OmegaCodex.Cosmos.BinaryVariation.stochastic_inverse_identity",
         "OmegaCodex.Cosmos.BinaryVariation.stochastic_inverse_flip",
@@ -1957,7 +1941,8 @@
       "atlas_packet_revision": "53ca07233ba8578f10cada9a4e5ba94722e5c10e",
       "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
       "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
-      "parent_commit": "48f1f21690c815c7cb014e49c2ef166548afc178"
+      "parent_commit": "48f1f21690c815c7cb014e49c2ef166548afc178",
+      "reviewed_source_revision": "aed04b7874156d2bd72bfd84368cb757d13fd38a"
     },
     "7": {
       "module": "RationalQubitCarrier",
@@ -1987,17 +1972,17 @@
     },
     "8": {
       "module": "DiagonalTrace",
-      "source_sha256": "3a909f1f0998328db13f62c823ace796b1c53af43fc1ba3c2736caaaef04023f",
+      "source_sha256": "32fd5696fff7d9774e7096951ae5543c729df03512e6c78e0b1a648fb77a5dae",
       "theorems": [
         "OmegaCodex.Cosmos.DiagonalTrace.diagonal_agreement",
         "OmegaCodex.Cosmos.DiagonalTrace.same_encoded_law_same_read",
-        "OmegaCodex.Cosmos.DiagonalTrace.fixed_acceptance_collision",
-        "OmegaCodex.Cosmos.DiagonalTrace.fixed_acceptance_collision_unconditional"
+        "OmegaCodex.Cosmos.DiagonalTrace.fixed_acceptance_collision"
       ],
       "atlas_packet_revision": "53ca07233ba8578f10cada9a4e5ba94722e5c10e",
       "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
       "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
-      "parent_commit": "fe7caeb87efe4983c4f89d8f36ded106687dabe7"
+      "parent_commit": "fe7caeb87efe4983c4f89d8f36ded106687dabe7",
+      "reviewed_source_revision": "aed04b7874156d2bd72bfd84368cb757d13fd38a"
     },
     "9": {
       "module": "CoherentPreparations",
