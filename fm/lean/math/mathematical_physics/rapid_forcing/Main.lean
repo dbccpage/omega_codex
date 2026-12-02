@@ -1,0 +1,1 @@
+import mathematical_physics.rapid_forcing.EffectiveResult
