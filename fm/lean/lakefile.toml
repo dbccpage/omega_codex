@@ -39,6 +39,7 @@ roots = [
   "OccasionNameVerdict",
   "VerdictMinimum",
   "AcceptanceLawCollision",
+  "BinaryChannel",
 ]
 
 [[lean_lib]]

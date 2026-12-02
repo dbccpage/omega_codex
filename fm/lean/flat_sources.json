@@ -2896,7 +2896,7 @@
       "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
     },
     "Checkpoint.lean": {
-      "flat_sha256": "8be72795bed0dfb56b01ec47263edae7b3e1ded29751ad7a649d531115dafe05",
+      "flat_sha256": "5c14ec382f705d54effcafa8b22d5e32500fadf476cedfbccc5ec07105fe1fb4",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -3356,6 +3356,10 @@
     "AcceptanceLawCollision.lean": {
       "origin": "Positive-mass laws and loss of the refuted/unresolved distinction",
       "flat_sha256": "3958212d1fa9b66f3eb9aa30205d33e0a9d67831ac4ef160473a3747ba8002c1"
+    },
+    "BinaryChannel.lean": {
+      "origin": "Independent binary stochastic rows over the pinned Std rational implementation.",
+      "flat_sha256": "ae06776dd50e9dd1797e1959371274af8313259475c3279dca41c53bb2aebd86"
     }
   },
   "reading_order": [
@@ -5203,6 +5207,7 @@
     "Checkpoint.lean": [
       "AcceptanceLawCollision.lean",
       "AttestationControls.lean",
+      "BinaryChannel.lean",
       "CorrectionCensus.lean",
       "CorrectionOrigins.lean",
       "OccasionNameBinding.lean",
@@ -7138,14 +7143,17 @@
     "AcceptanceLawCollision.lean": [
       "Std",
       "Tfqm.LggrFiniteResults"
+    ],
+    "BinaryChannel.lean": [
+      "Std"
     ]
   },
   "coverage": {
-    "current_files": 553,
+    "current_files": 554,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 553,
+    "reachable_files": 554,
     "unreached_files": []
   },
   "source_walk": {

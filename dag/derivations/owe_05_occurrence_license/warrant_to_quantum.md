@@ -43,3 +43,17 @@ obstructs: Counting labels alone cannot establish the two preservation equivalen
 obstructs: Probability one by itself cannot warrant the claim on the original family. Adding a preparation label or an instrument that sees the original records supplies a further input.
 
 **Lean / Rust / Receipt Pointers.** [AcceptanceLawCollision](../../../fm/lean/AcceptanceLawCollision.lean) wraps the maintained [weighted lists](../../../lean4/Tfqm/LggrFiniteResults.lean). The scoped receipt binds the source at its owning path. The original implementation at main has Git blob `7bd0db79b4e52e070441ee5b637d5c687acd532a`; the non-external Genesis donor has SHA-256 `ce736b577beb07997dba02bd7f86f83f1ecac7ce7a569e72b6350171179f34de`.
+
+## 4. A binary channel on rational laws
+
+**Statement.** Let the input bit be true with probability (p). Given input false or true, let the probabilities of output true be (r) and (s), respectively. The two output probabilities are nonnegative and sum to one. The probability of true is `r + p*(s-r)`. The map respects mixtures of input laws.
+
+**Holds On (Terms).** All three parameters range independently over the rational unit interval. Each input row pairs its own probability of true with its complement. The receiving party has the stipulated complete input law and the same channel for both preparations.
+
+**Discharges / Extends.** This defines an admissible common postprocessing of the acceptance law from slice 3. Identity uses rows 0 and 1, flip uses 1 and 0, and a constant true channel uses 1 and 1.
+
+**Counterexamples / Excluded Scope.** countermodel: Choose rows ¼ and ½ and input ⅓. The output probabilities are ⅓ and ⅔ even though the two true-row probabilities sum to ¾. Conversely identity and flip agree on the single midpoint input.
+
+obstructs: A normalization condition between the two rows discards valid channels. One agreeing complete output law does not identify the channel.
+
+**Lean / Rust / Receipt Pointers.** [BinaryChannel](../../../fm/lean/BinaryChannel.lean) proves the row and affine identities. [Verification](../../../fm/lean/checkpoint_verification.json) records each theorem and its axiom dependencies.

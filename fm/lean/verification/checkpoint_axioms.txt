@@ -119,3 +119,13 @@
 'OmegaCodex.Cosmos.AcceptanceLawCollision.probability_one_without_warrant' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'OmegaCodex.Cosmos.BinaryChannel.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.BinaryChannel.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.BinaryChannel.affine_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.BinaryChannel.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.BinaryChannel.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.BinaryChannel.constant_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.BinaryChannel.constant_true_excludes_row_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaCodex.Cosmos.BinaryChannel.midpoint_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
