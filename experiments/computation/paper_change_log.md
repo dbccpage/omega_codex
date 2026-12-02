@@ -35,3 +35,9 @@ The `CMP-008` paragraph now names the card's terms in the live text: determinist
 Added chapter 5 to [paper.md](paper.md). `CMP-G10` binds `CMP-013` through `CMP-017`. For a declared cost model and pairing, erasing a polynomially bounded second end leaves a polynomial-cost decision exactly when P equals NP in that model. `OWE-51` stays open. External comparisons do not decide it. This edition does not close P versus NP.
 
 No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The source file was read and was not re-elaborated.
+
+## v0.5 - 2026-12-01
+
+Added chapters 6 and 7 to [paper.md](paper.md). `CMP-G11` binds `CMP-018` through `CMP-022` and quotes `swap2_schedule_vs_history_class_counts` and `signed_and_gi_cancellation_break_support`. `CMP-G12` names normalized amplitudes, gate composition, and Born readout as further terms. `CMP-024` and `CMP-025` stay open. The draft's quantum question stays open. `OWE-51` stays open.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The boundary source was read and was not re-elaborated.
