@@ -6,7 +6,7 @@
 
 **AuthorityEffect:** None
 
-This file is the live manuscript for the local computation research map. Chapters 1 through 10 are in this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
+This file is the live manuscript for the local computation research map. Chapters 1 through 12 are in this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
 
 ## 1. How to read
 
@@ -162,6 +162,51 @@ The review, pinned at `e62b834471eaa85453fb23fa0e4a9fc5ec48e070`, states that no
 
 The review lists priority 4 as future work: one explicit obstruction family, a held-out protocol, a measurable human reference, then three interventions kept separate, a missing observation, extra compute, and a changed task. This edition does not perform that test.
 
+## 11. The node table
+
+`CMP-G16`. The node table under Lean / Rust / Receipt Pointers is the index of `CMP-000` through `CMP-031`. Every one of those rows stays `OPEN`. This chapter does not change a status, and it does not print a second copy. Citing the table does not discharge a node. `CMP-000` stays in that table and stays open. No chapter in this edition moves it.
+
+The chapters above bind spans of that same table and leave the buckets where they were.
+
+| Chapters | Nodes | What this edition keeps open |
+| --- | --- | --- |
+| 3 | `CMP-001` through `CMP-006` | `OWE-05` |
+| 4 | `CMP-007` through `CMP-012` | Halting and the reading of an output stay separate. |
+| 5 | `CMP-013` through `CMP-017` | `OWE-51`. This edition does not close P versus NP. |
+| 5, as comparisons | `CMP-028` through `CMP-031` | External comparisons do not decide `OWE-51`. |
+| 6 | `CMP-018` through `CMP-022` | The classical sum does not supply the further quantum terms. |
+| 7 | `CMP-023`, with `CMP-024` and `CMP-025` still open | The draft's quantum question stays open. |
+| 8 | `CMP-026` and `CMP-027` | No physical observation is reported here. The loop is not an agent. |
+| 9 and 10 | no added node | Chapter 9 writes no theorem. Chapter 10 records the measurement sentence. |
+
+## 12. Support map and file guide
+
+`CMP-G17`. [monograph_disposition.jsonl](monograph_disposition.jsonl) is the file register. [code/monograph_disposition.py](code/monograph_disposition.py) is its witness. [monograph_support.jsonl](monograph_support.jsonl) is the support map. [code/monograph_support.py](code/monograph_support.py) joins that map to [computation_vision_ledger.json](computation_vision_ledger.json) and [computation_vision_verification.md](computation_vision_verification.md). Each support row names a section, a declaration or test, a limit, and a register path. A file class and a chapter number do not make a support row. The support map is not the whole book. Where the vision ledger marks an entry open, the support row keeps that entry open. This chapter states no new theorem.
+
+A chapter uses a register row when this manuscript cites that path and names a limit. The support map may join a declaration at that path. When the host lies outside the register, the row uses the verification note. Those joins are not a second narrative.
+
+The register classes, and the rule for this edition, are these.
+
+- `LIVE_MANUSCRIPT`. This file only.
+- `HISTORICAL_MANUSCRIPT`. The two companion manuscripts. They stay linked. They are not pasted into this chapter.
+- `CHAPTER_SOURCE`. A named source a chapter may restate only with a claim id, a host, and a limit. AuthorityEffect on that source stays None. The unaccepted draft and [COMPUTATION_REVIEW.md](COMPUTATION_REVIEW.md) are in this class.
+- `CHECK`. Lean, Rust, and Python that recompute a stated finite witness. The axiom-audit files stay separate rows in this class. A shared filename is not byte-identity evidence. These files stay witnesses. They are not chapters.
+- `FROZEN_EVIDENCE`. Cards, inventories, receipts, encyclopedia intake, PFP yaml, and evidence JSON. The register and the support map are in this class. Citing a frozen file does not discharge a node.
+- `EXTERNAL_COMPARISON`. Cogentic sources and the ETH notes. They do not decide `OWE-51`.
+- `WORDING_PRESSURE`. The model and textbook essays under the intake tree. They are not authorities.
+- `DUPLICATE`. Admitted only with byte-identity evidence or a supersession record.
+- `OUT_OF_TREE_RADAR`. A path outside the two directories. This edition does not make that path a chapter.
+
+These trees stay appendices. A chapter may cite a witness in them. It does not absorb the tree.
+
+- Lean witnesses under [lean](lean), [from_u0_to_computation/lean4](from_u0_to_computation/lean4), and [intake/z_jhc/pfp_classical_computation/lean4](intake/z_jhc/pfp_classical_computation/lean4), together with the repository host [lean4/Computation](../../lean4/Computation). That host stays cited and is not copied.
+- Rust witnesses under [rust](rust).
+- Python checks under [code](code).
+- Cogentic comparison files under [sources/google_cogentic](sources/google_cogentic) and [sources/google_integer_factorization](sources/google_integer_factorization).
+- PFP yaml and evidence under [intake/z_jhc/pfp_classical_computation](intake/z_jhc/pfp_classical_computation).
+
+The named gap is the join this map does not finish. The support map does not join every register row, and this manuscript does not cite every support row. Filling either list is a later change. This chapter does not fill it.
+
 ## Statement
 
 Record the local route from a supplied U0 occurrence and a witnessed irreflexive relation through naming, rewriting, machines, cost, counting, multiway histories, quantum readout, and physical interpretation. Each node remains an open review obligation. An incoming edge is either a proposed research prerequisite or a comparison. Neither kind transfers a proof.
@@ -240,6 +285,6 @@ The node table is the receipt index. Each card is the obligation. Local Lean and
 
 The package [README](README.md) keeps the projection examples and the source-inventory reading rule. A full reading of a source file is not a discharge of the node that cites it.
 
-Chapters 1 through 10 carry this edition from the register and the unaccepted draft through the boundary sum, the further quantum terms, the physical readout, the short open question, and the intelligence comparison. The node table remains the index of open obligations. Later chapters stay scheduled in [comp_merge_epic_plan.md](comp_merge_epic_plan.md) and are not written in this edition. No node is discharged.
+Chapters 1 through 12 carry this edition from the register and the unaccepted draft through the file guide. The node table remains the index of open obligations. A register row the support map does not join remains a later change. No node is discharged.
 
 [Claim ledger](paper_claim_ledger.md) | [Change log](paper_change_log.md)

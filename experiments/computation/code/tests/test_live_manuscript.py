@@ -21,7 +21,7 @@ TAPE = (
     "A tape and a head are one priced computation, with a grammar and a supply of marks. "
     "They are not the foundation, and their absence is not the absence of computation."
 )
-EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 16)} | {f"CMP-{index:03d}" for index in range(32)}
+EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 18)} | {f"CMP-{index:03d}" for index in range(32)}
 
 
 def _read(name: str) -> str:
@@ -79,9 +79,17 @@ class LiveManuscript(unittest.TestCase):
             rows["CMP-G15"]["claim"],
         )
         self.assertIn("not a permanent census", rows["CMP-G15"]["limit"])
+        self.assertEqual(rows["CMP-G16"]["section"], "11. The node table")
+        self.assertEqual(rows["CMP-G16"]["status"], "RECORDED")
+        self.assertIn("does not change a status", rows["CMP-G16"]["claim"])
+        self.assertIn("CMP-000 stays open", rows["CMP-G16"]["claim"])
+        self.assertEqual(rows["CMP-G17"]["section"], "12. Support map and file guide")
+        self.assertEqual(rows["CMP-G17"]["status"], "RECORDED")
+        self.assertIn("not the whole book", rows["CMP-G17"]["claim"])
+        self.assertIn("later change", rows["CMP-G17"]["limit"])
         for index in range(32):
             self.assertEqual(rows[f"CMP-{index:03d}"]["status"], "OPEN")
-        for index in range(1, 16):
+        for index in range(1, 18):
             self.assertEqual(rows[f"CMP-G{index:02d}"]["status"], "RECORDED")
         self.assertIn(OPENING, paper)
         self.assertIn(TAPE, paper)
@@ -92,6 +100,11 @@ class LiveManuscript(unittest.TestCase):
         self.assertIn("## 8. Physical readout and the continuation loop", paper)
         self.assertIn("## 9. A short open question", paper)
         self.assertIn("## 10. Intelligence and ASI", paper)
+        self.assertIn("## 11. The node table", paper)
+        self.assertIn("## 12. Support map and file guide", paper)
+        self.assertIn("not the whole book", paper)
+        self.assertIn("stay appendices", paper)
+        self.assertIn("This chapter states no new theorem.", paper)
         self.assertIn("string theory", paper.lower())
         self.assertIn("m-theory", paper.lower())
         self.assertIn("No theorem is written here.", paper)
@@ -126,7 +139,7 @@ class LiveManuscript(unittest.TestCase):
         with contextlib.redirect_stdout(buf):
             code = live.main([])
         self.assertEqual(code, 0)
-        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=47))
+        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=49))
 
     def test_open_node_marked_recorded_fails(self) -> None:
         paper = _read(live.PAPER)
