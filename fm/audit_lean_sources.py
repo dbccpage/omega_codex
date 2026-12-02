@@ -600,6 +600,22 @@ def check_declaration_view(package: Path, manifest: dict) -> None:
         if (owner, row["declaration"]) not in declared:
             raise ValueError(f"Research declaration absent from elaborated index: {row['declaration']}")
 
+def check_nested_sources(package: Path) -> None:
+    """Only the MUB modules owned by the repository Lake package may be nested here."""
+    registered = set()
+    repository_lake = package.parents[1] / "lakefile.toml"
+    if repository_lake.is_file():
+        config = tomllib.loads(repository_lake.read_text(encoding="utf-8"))
+        for lib in config.get("lean_lib", []):
+            if lib["name"] == "MUB" and lib.get("srcDir") == "fm/lean/mub":
+                registered.update(Path("mub", *module.split(".")).with_suffix(".lean")
+                                  for module in lib["roots"])
+    nested = {p.relative_to(package) for p in package.rglob("*.lean")
+              if p.parent != package and ".lake" not in p.relative_to(package).parts}
+    if nested != registered:
+        raise ValueError(f"Unexpected nested source inventory: {sorted(nested ^ registered)}")
+
+
 def inspect(package: Path, transcript: Path | None = None) -> dict:
     raw_map = (package / "flat_sources.json").read_bytes()
     receipt = json.loads((package / "checkpoint_verification.json").read_bytes())
@@ -615,12 +631,10 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
     if len(expected) != len(manifest["files"]) or expected.keys() & manifest["added"].keys():
         raise ValueError("More than one manifest entry identifies the same current module")
     expected.update({name: row["flat_sha256"] for name, row in manifest["added"].items()})
-    sources = {p.name: p for p in sorted(package.rglob("*.lean"))
-               if ".lake" not in p.relative_to(package).parts}
-    nested = [str(p.relative_to(package)) for p in package.rglob("*.lean")
-              if ".lake" not in p.relative_to(package).parts and p.parent != package]
-    if nested or expected.keys() != sources.keys():
-        raise ValueError(f"Unexpected source inventory: {nested}, {expected.keys() ^ sources.keys()}")
+    check_nested_sources(package)
+    sources = {p.name: p for p in sorted(package.glob("*.lean"))}
+    if expected.keys() != sources.keys():
+        raise ValueError(f"Unexpected source inventory: {expected.keys() ^ sources.keys()}")
     imports, lines, hashes, token_hashes = {}, {}, defaultdict(list), defaultdict(list)
     tokens = re.compile(r'"(?:\\.|[^"\\])*"|«[^»]*»|[\w\']+|:=|=>|<;>|<->|->|::|[^\s]')
     for name, path in sources.items():

@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit_lean_sources import PACKAGE, check_lake_roots, check_research_spine, check_review_inputs, check_source_walk, verify_upstream
+from audit_lean_sources import PACKAGE, check_lake_roots, check_nested_sources, check_research_spine, check_review_inputs, check_source_walk, verify_upstream
 
 
 class CosmosAuditTests(unittest.TestCase):
@@ -14,6 +14,27 @@ class CosmosAuditTests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = json.loads((PACKAGE / "flat_sources.json").read_bytes())
         cls.graph_path = PACKAGE / cls.manifest["graph"]
+
+    def test_only_registered_mub_modules_may_be_nested(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "fm" / "lean"
+            source = package / "mub" / "MUB" / "Example.lean"
+            source.parent.mkdir(parents=True)
+            (repo / "lakefile.toml").write_text(
+                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean/mub"\nroots = ["MUB.Example"]\n'
+            )
+            with self.assertRaisesRegex(ValueError, "Example.lean"):
+                check_nested_sources(package)
+            source.touch()
+            check_nested_sources(package)
+            for path in (source.with_name("Unregistered.lean"), package / "stray" / source.name):
+                with self.subTest(path=path):
+                    path.parent.mkdir(exist_ok=True)
+                    path.touch()
+                    with self.assertRaisesRegex(ValueError, "Unexpected nested source"):
+                        check_nested_sources(package)
+                    path.unlink()
 
     def test_replay_must_be_in_its_built_target(self):
         config = (PACKAGE / "lakefile.toml").read_text(encoding="utf-8")

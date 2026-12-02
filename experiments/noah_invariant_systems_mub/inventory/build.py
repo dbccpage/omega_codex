@@ -1,0 +1,286 @@
+"""Index the working Rust sources and pinned MUB corpus and DAG using the standard library."""
+
+import argparse
+import collections
+import csv
+import hashlib
+import json
+import re
+import subprocess
+import zipfile
+from io import StringIO
+from pathlib import Path
+from urllib.parse import unquote
+
+ROOT = Path(__file__).resolve().parents[3]
+PROJECT = Path("experiments/noah_invariant_systems_mub")
+PROGRAMS = ("0_mub_invariant_systems", "1_mub_omega_extension", "2_mub_invariant_systems_20261201", "mub6")
+PIN = "c5735d7fd1d9e916c67e27203b0d4b987fafcd92"
+PACKAGE = "code/rust/sciences/physics/quantum_physics/mub/"
+TOPIC = re.compile(r"mub|mutually[ _-]*unbiased|unbiased (?:bases|basis|vectors?)|"
+                   r"di[tţț]a[ _-]*(?:torus|seed)|sz[oöő]ll?[oöő]si|haagerup|matolcsi|"
+                   r"tao.{0,12}(?:matrix|laurent)|two[ _-]*circulant|frame[ _-]*potential|"
+                   r"zauner.{0,12}conjecture|hadamard.{0,16}(?:order.?six|cube.?fiber)", re.I)
+RUST_NAME = re.compile(r"[A-Za-z0-9_-]+\.rs\b")
+GRAPH_ID = re.compile(r"\b(?:DER|OWE|IMG|TFQ)-[0-9]+\b")
+LINK = re.compile(r"\]\(([^\s)]+)\)|^\[[\w-]+\]:\s+(\S+)", re.M)
+
+
+def git(*args, data=None):
+    return subprocess.check_output(["git", *args], cwd=ROOT, input=data)
+
+
+def tsv(header, rows):
+    stream = StringIO(newline="")
+    writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
+    writer.writerow(header)
+    writer.writerows(rows)
+    return stream.getvalue()
+
+
+def save(directory, name, contents):
+    directory.mkdir(parents=True, exist_ok=True)
+    (directory / name).write_bytes(contents.encode())
+
+
+def git_tree(revision, *paths):
+    entries = {}
+    for row in git("ls-tree", "-rz", revision, "--", *paths).decode().rstrip("\0").split("\0"):
+        meta, path = row.split("\t", 1)
+        entries[path] = meta.split()[2]
+    return entries
+
+
+def stream_digest(stream):
+    digest = hashlib.sha256()
+    for chunk in iter(lambda: stream.read(1 << 20), b""):
+        digest.update(chunk)
+    return digest.hexdigest()
+
+
+def lfs_source(path, oid, size, extra):
+    store = Path(git("rev-parse", "--git-common-dir").decode().strip())
+    locations = [ROOT / path, ROOT / store / "lfs/objects" / oid[:2] / oid[2:4] / oid, *extra]
+    for candidate in locations:
+        if candidate.is_file() and candidate.stat().st_size == size:
+            with candidate.open("rb") as stream:
+                if stream_digest(stream) == oid:
+                    return candidate
+    raise ValueError(f"Missing LFS payload {path} ({oid}). Hydrate it or supply --lfs-object PATH.")
+
+
+def source_register(revision, archive_zip, lfs_objects):
+    paths = git_tree(revision, *((PROJECT / p).as_posix() for p in PROGRAMS))
+    refs = collections.defaultdict(set)
+    for doc in ("paper.md", "paper_claim_ledger.md", "paper_change_log.md", "system_inventory.md"):
+        source = ROOT / PROJECT / doc
+        if not source.exists():
+            continue
+        for match in LINK.finditer(source.read_text(encoding="utf-8")):
+            link = unquote(next(group for group in match.groups() if group)).split("#")[0]
+            match_path = re.search(r"github\.com/dbccpage/omega_codex/(?:blob|tree)/[^/]+/(.+)", link)
+            if match_path:
+                path = match_path[1]
+            elif link and "://" not in link:
+                path = (source.parent / link).resolve().relative_to(ROOT).as_posix()
+            else:
+                continue
+            if path in paths:
+                refs[path].add(doc)
+    kit = PROJECT / PROGRAMS[2] / "One_equator_three_axes_verification"
+    manifest_path = (kit / "manifest.json").as_posix()
+    manifest_bytes = git("cat-file", "blob", paths[manifest_path])
+    integrity_path = "experiments/product_paper_ripper/one_equator_three_axes/evidence/integrity.json"
+    integrity = json.loads((ROOT / integrity_path).read_bytes())
+    assert hashlib.sha256(manifest_bytes).hexdigest() == integrity["manifest_sha256"]
+    kit_inputs = {(kit / p).as_posix(): v for p, v in json.loads(manifest_bytes)["files"].items()}
+    assert len(kit_inputs) == integrity["payload_files_verified"]
+    used = collections.defaultdict(set)
+    used[manifest_path].add(integrity_path)
+    for path in kit_inputs:
+        used[path].add(manifest_path)
+    # These Rust sources include particular archive members by their literal repository paths.
+    prefix = PROJECT.as_posix() + "/"
+    literal_path = re.compile(re.escape(prefix) + r'[^"\s)]+')
+    for path in working_rust():
+        if path.startswith(PACKAGE):
+            for match in literal_path.finditer((ROOT / path).read_text(encoding="utf-8", errors="replace")):
+                if match[0] in paths:
+                    used[match[0]].add(path)
+    copies = collections.Counter(paths.values())
+    rows = []
+    archive = ROOT / PROJECT / "archive"
+    blobs = {}
+    hydrated = {}
+    for path, blob in paths.items():
+        if blob not in blobs:
+            blobs[blob] = git("cat-file", "blob", blob)
+        payload = blobs[blob]
+        digest, size = hashlib.sha256(payload).hexdigest(), len(payload)
+        pointer = re.fullmatch(rb"version https://git-lfs.github.com/spec/v1\noid sha256:([a-f0-9]{64})\nsize (\d+)\n?", payload)
+        if pointer:
+            digest, size = pointer[1].decode(), int(pointer[2])
+            if archive_zip:
+                hydrated[blob] = lfs_source(path, digest, size, lfs_objects)
+        if path in kit_inputs:
+            assert (digest, size) == (kit_inputs[path]["sha256"], kit_inputs[path]["bytes"]), path
+        program = Path(path).relative_to(PROJECT).parts[0]
+        disposition = "linked file" if refs[path] else "evidence input" if used[path] else "archive"
+        rows.append((program, path, blob, "git-lfs" if pointer else "git", digest, size, copies[blob],
+                     disposition, "|".join(sorted(refs[path])) or "-", "|".join(sorted(used[path])) or "-"))
+    manifest = tsv(("program", "repository_path", "git_blob", "storage", "sha256", "bytes",
+                    "paths_with_same_blob", "disposition", "direct_file_links_in", "input_of"), rows)
+    save(archive, "source_manifest.tsv", manifest)
+    if archive_zip:
+        archive_zip.parent.mkdir(parents=True, exist_ok=True)
+        with zipfile.ZipFile(archive_zip, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as bundle:
+            bundle.writestr("SOURCE_REVISION.txt", revision + "\n")
+            bundle.writestr("source_manifest.tsv", manifest)
+            bundle.writestr("README.md", (archive / "README.md").read_bytes())
+            for path, blob in paths.items():
+                if blob in hydrated:
+                    bundle.write(hydrated[blob], path, compress_type=zipfile.ZIP_STORED)
+                else:
+                    bundle.writestr(path, blobs[blob])
+        with zipfile.ZipFile(archive_zip) as bundle:
+            for _, path, _, _, digest, size, *_ in rows:
+                assert bundle.getinfo(path).file_size == size
+                with bundle.open(path) as stream:
+                    assert stream_digest(stream) == digest, path
+    return len(rows), len(blobs)
+
+
+def working_rust():
+    paths = git("ls-files", "-z", "-co", "--exclude-standard", "--", "code/rust").decode().split("\0")
+    return sorted({p for p in paths if p.endswith(".rs") and (ROOT / p).is_file()})
+
+
+def artifact_paths(value):
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, (list, dict)):
+        for item in value.values() if isinstance(value, dict) else value:
+            yield from artifact_paths(item)
+
+
+def rust_and_dag(revision):
+    pinned = git_tree(revision, "code/rust", "dag")
+    rust = working_rust()
+    selected = {}
+    for path in rust:
+        source = (ROOT / path).read_bytes()
+        lines = source.decode("utf-8", errors="replace").splitlines()
+        hit = next(((i, m[0]) for i, line in enumerate(lines, 1) if (m := TOPIC.search(line))), None)
+        if path.startswith(PACKAGE) or "/math/mub/" in path or "/representations/mub/" in path or "/tests/mub/" in path:
+            reason = "dedicated code or tests"
+        elif TOPIC.search(path):
+            reason = "named module"
+        elif hit:
+            reason = "source text"
+        elif Path(path).name == "cyclotomic.rs" and "/math/number_theory/" in path:
+            reason = "shared arithmetic dependency"
+        elif any("hadamard" in line.lower() for line in lines):
+            reason = "Hadamard lead; inspect use"
+        else:
+            continue
+        selected[path] = [reason, hit[0] if hit else "-", hit[1] if hit else "-",
+                          hashlib.sha256(source).hexdigest()]
+    graph = json.loads(git("show", revision + ":dag/derivation_dag.json"))
+    direct = collections.defaultdict(set)
+    subjects = []
+    doc_paths = set()
+    for n in graph["nodes"]:
+        artifacts = n.get("artifacts", {})
+        fields = set()
+        for key, value in artifacts.items():
+            for path in artifact_paths(value):
+                if path in selected:
+                    direct[path].add((n["id"], key))
+                    fields.add(path)
+        docs = [p for p in artifacts.get("doc_refs", []) if isinstance(p, str) and p in pinned]
+        title = " ".join(str(n.get(k, "")) for k in ("code", "title", "statement"))
+        topic_docs = [p for p in docs if TOPIC.search(p) or "/25_mub/" in p]
+        if fields or TOPIC.search(title) or topic_docs:
+            subjects.append((n["id"], n["bucket"], n["status_detail"], n["title"],
+                             ",".join(n.get("holds_on", [])) or "-", "|".join(sorted(fields)) or "-",
+                             "|".join(docs) or "-"))
+            doc_paths.update(topic_docs)
+    for path in pinned:
+        if path.startswith("dag/derivations/") and (TOPIC.search(path) or "/25_mub/" in path):
+            doc_paths.add(path)
+    # Review citations by basename are hints only; omit nonunique names across all Rust sources.
+    names = collections.defaultdict(list)
+    for path in rust:
+        names[Path(path).name].append(path)
+    mentions = collections.defaultdict(list)
+    evidence = []
+    for path in sorted(doc_paths):
+        if not path.endswith((".md", ".json", ".yaml", ".tsv", ".jsonl")):
+            continue
+        lines = git("show", revision + ":" + path).decode("utf-8", errors="replace").splitlines()
+        ids = set()
+        for number, line in enumerate(lines, 1):
+            ids.update(GRAPH_ID.findall(line))
+            for word in set(RUST_NAME.findall(line)):
+                if len(names[word]) == 1 and names[word][0] in selected:
+                    mentions[names[word][0]].append(f"{path}#L{number}")
+        evidence.append((path, pinned[path], ",".join(sorted(ids)) or "-"))
+    rows = []
+    for path, (reason, line, term, digest) in sorted(selected.items()):
+        blob = pinned.get(path)
+        version = revision if blob and hashlib.sha256(git("cat-file", "blob", blob)).hexdigest() == digest else "working tree"
+        ids = "|".join(f"{i}.{key}" for i, key in sorted(direct[path]))
+        rows.append((path, reason, line, term, version, digest, ids or "-", "|".join(mentions[path]) or "-"))
+    dest = ROOT / PROJECT / "inventory"
+    save(dest, "rust.tsv", tsv(("path", "selection", "first_topic_line", "matched_term", "version", "sha256",
+                                "explicit_node_and_artifact_field", "review_mentions_by_unique_basename"), rows))
+    save(dest, "dag_nodes.tsv", tsv(("id", "bucket", "recorded_status", "title", "holds_on", "explicit_rust_paths",
+                                     "existing_doc_refs"), sorted(subjects)))
+    save(dest, "dag_evidence.tsv", tsv(("path", "git_blob", "ids_printed_in_file"), evidence))
+    return len(rust), len(rows), sum(bool(direct[p]) for p in selected), len(subjects), len(evidence)
+
+
+def lean_map(revision):
+    form = ROOT / "fm/lean/mub"
+    rows = []
+    receipt = json.loads(git("show", revision + ":dag/derivations/integration/dita_torus_replay/DitaTorus.json"))
+    signed = {receipt["source"]: receipt["source_sha256"], **receipt["import_closure"]}
+    with (ROOT / "lean4/MUB/inventory.tsv").open(encoding="utf-8") as stream:
+        for row in csv.DictReader(stream, delimiter="\t"):
+            path = row["source_path"]
+            role = row["role"]
+            digest = hashlib.sha256(git("show", revision + ":" + path)).hexdigest()
+            if path in signed:
+                assert digest == signed[path]
+                status = "source-bound Dita receipt"
+            elif role in {"historical or evidence", "challenge", "solution", "contract support"}:
+                status = role if role == "historical or evidence" else "historical " + role
+            elif path.startswith("lean4/Tfqm/"):
+                status = "TFQM source; inspect legacy imports and contracts"
+            else:
+                status = "inspect owning target, callers and MUB declaration"
+            rows.append((path, path, digest, role, status))
+    for file in sorted((form / "MUB").glob("*.lean")):
+        rows.append(("lean4/MUB/" + file.name, file.relative_to(ROOT).as_posix(),
+                     hashlib.sha256(file.read_bytes()).hexdigest(), "active Omega MUB library",
+                     "moved; original module name retained"))
+    save(form, "source_map.tsv", tsv(("original_path", "current_path", "sha256", "role", "disposition"), rows))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--revision", default=PIN, help="revision for the source archive and DAG")
+    parser.add_argument("--archive-zip", type=Path, help="also export and verify the original corpus")
+    parser.add_argument("--lfs-object", action="append", type=Path, default=[],
+                        help="additional hydrated Git LFS file for the offline export")
+    args = parser.parse_args()
+    revision = git("rev-parse", "--verify", args.revision + "^{commit}").decode().strip()
+    lean_map(revision)
+    archived, distinct = source_register(revision, args.archive_zip, args.lfs_object)
+    total, rust, direct, nodes, docs = rust_and_dag(revision)
+    print(f"{archived} archived source paths, {distinct} distinct blobs; {rust} of {total} working Rust files "
+          f"selected, {direct} with explicit DAG artifact fields; {nodes} candidate nodes, {docs} evidence files")
+
+
+if __name__ == "__main__":
+    main()

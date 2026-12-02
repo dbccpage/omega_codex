@@ -1,0 +1,550 @@
+Starting published
+Deposited baseline verified, 91 manifest entries.
++ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python /workspace/omega-mub-review-evidence/scratch/mub-xzgi8w3x/proofs/t0_equivalence_check.py
+EXACT (Q(zeta_24) Fractions): H_x = Q0, H_y = Q1, j_x = X2, j_y = Y2 — entrywise.
+Therefore T0 = {Z2(x)Z3, X2(x)Q0, Y2(x)Q1}: the canonical triple IS
+McNulty-Weigert's Heisenberg-Weyl triple T0, as identical matrices.
++ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python /tmp/mub6-replay-23e6n12j/public-export/python/mub6_d6_wall_attainment_exact.py
+EXACT STAGE — all identities verified in Q(ζ₂₄)(√5):
+  • joint eigenbasis: norms 3(3±√3), pairwise orthogonal
+  • triple exactly orthonormal + mutually unbiased (Lemma-1 hypotheses)
+  • coefficient Gram Λ: Hermitian, positive diagonal, rank-1 (a genuine vector)
+  • 18/18 overlaps ∈ {a, b, c}; every basis sees {a,a,b,b,c,c}
+  • f(v*) = 1 − (36/5)Σ(x−1/6)² = (88+3√6)/100 EXACTLY
+  • each joint eigenvector ŵ_k sits at feasibility EXACTLY 4/5
+  • e1 = 1/2, e2 = (36+√6)/480, e3 = (444+59√6)/144000
+
+NUMERIC CROSS-CHECK: f(v*) = 0.953484692283496 vs W = 0.953484692283495 (|Δ| = 2.22e-16)
+evidence: evidence/d6-wall-attainment-exact-2026-06-11.json
++ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python /tmp/mub6-replay-23e6n12j/public-export/verify_global_certificate.py
+== MUB6 global-wall certificate: INDEPENDENT verification ==
+   stdlib-only; no construction code imported; Q is LOADED,
+   never rebuilt.
+[A] PASS  well-formed Q: 22998 stored upper-triangle entries, denominator 2095 digits, max component 6961 bits; W 441x370, K 441x71x8 (3s)
+[B]       canonical triple rebuilt; orthonormality + mutual unbiasedness exact
+[B]       RHS form expanded: 6846 monomial coefficients (0s)
+  [B] LHS expansion 0/22998 t=0s
+  [B] LHS expansion 20000/22998 t=1s
+[B] PASS  IDENTITY ztilde^T Q ztilde = G_hom |v|^4: all 10860 bidegree-(4,4) coefficients match exactly (2s)
+[C]       Q packed for exact congruence (digit width 7053 bits)
+  [C1] kernel column 0/71 t=2s
+  [C1] kernel column 8/71 t=21s
+  [C1] kernel column 16/71 t=38s
+  [C1] kernel column 24/71 t=57s
+  [C1] kernel column 32/71 t=75s
+  [C1] kernel column 40/71 t=92s
+  [C1] kernel column 48/71 t=107s
+  [C1] kernel column 56/71 t=120s
+  [C1] kernel column 64/71 t=134s
+[C1] PASS Q K = 0 exactly for all 71 kernel columns (145s)
+  [C2] S column 0/370 t=0s
+  [C2] S column 16/370 t=8s
+  [C2] S column 32/370 t=15s
+  [C2] S column 48/370 t=20s
+  [C2] S column 64/370 t=23s
+  [C2] S column 80/370 t=28s
+  [C2] S column 96/370 t=33s
+  [C2] S column 112/370 t=39s
+  [C2] S column 128/370 t=44s
+  [C2] S column 144/370 t=49s
+  [C2] S column 160/370 t=54s
+  [C2] S column 176/370 t=60s
+  [C2] S column 192/370 t=65s
+  [C2] S column 208/370 t=70s
+  [C2] S column 224/370 t=75s
+  [C2] S column 240/370 t=81s
+  [C2] S column 256/370 t=88s
+  [C2] S column 272/370 t=93s
+  [C2] S column 288/370 t=98s
+  [C2] S column 304/370 t=101s
+  [C2] S column 320/370 t=107s
+  [C2] S column 336/370 t=115s
+  [C2] S column 352/370 t=122s
+  [C2] S column 368/370 t=126s
+  [C2] S assembled+symmetric t=128s
+  [C2] gershgorin row 0/370 t=128s
+  [C2] gershgorin row 64/370 t=128s
+  [C2] gershgorin row 128/370 t=128s
+  [C2] gershgorin row 192/370 t=128s
+  [C2] gershgorin row 256/370 t=129s
+  [C2] gershgorin row 320/370 t=129s
+[C2] PASS S = W^T Q W symmetric, positive diagonal, STRICTLY diagonally dominant (370/370 rows) (129s)
+          worst margin at row 23: exact F4 element with component bit-lengths [7027, 7027, 7025, 7024];
+          certified rational lower bound margin/diag >= 9.999986e-01
+[C3] PASS det[W | K] != 0 (nonzero residue mod p = 67108439; certifies invertibility over R) (3s)
+
+== VERDICT: ALL CHECKS PASS ==
+   Q loaded from the committed artifact is symmetric PSD with the
+   71-dim kernel killed exactly, and ztilde^T Q ztilde equals
+   G_hom(v)|v|^4 as polynomials.  Hence for every v in C^6:
+     sum_j (|<w_j,v>|^2 - |v|^2/6)^2 >= (4-sqrt6)/40 |v|^4,
+   i.e. max_{|v|=1} f(v) <= W = (88+3 sqrt6)/100.
+   total runtime 282s
+{
+  "qutrit_clock_label_checks": 27,
+  "internal_gram_entries": 144,
+  "cross_norm_entries": 216,
+  "cross_failures": 0,
+  "repeated_axis_control_failures": 36,
+  "control_pair": "B1[0], B3[0]",
+  "control_probability": "1/3",
+  "required_probability": "1/6"
+}
+S = W^T Q W recomputed exactly (133s)
+PASS  all 370 rows: margin > 99.999% of the diagonal entry (exact)
+PASS  smallest ratio is at row 23 and lies strictly between 0.9999985 and 0.9999987 (exact)
+total 134s
+PASS published
+Starting boundary
+PASS 12 centers checked
+0 0.1707911999999999999999999999999999999999999999999951454
+1 0.1707911999999999999999999999999999999999999999999951454
+2 0.1707911999999999999999999999999999999999999999999951454
+3 0.1707911999999999999999999999999999999999999999999951454
+PASS. Independent rational Gram and exact symmetry checks reproduced.
+PASS. Fixed alpha = 1, all complex pure states; exactly 12 minimizing rays.
+Minimum agreement probability lies in 0.1707911339891456085287097122129847244776037845896753772 0.1707911339891456085287097122129847244776508986121626758
+PASS boundary
+Starting center
+Center identification
+Exact orbit and stationarity
+First-jet constraints
+Cubic equality locus
+Regenerate exact-input enclosures
+Independent block positivity checks
+Exact one-over-512 block margin
+Surjectivity condition
+Exact coefficient bridge
+{
+  "status": "PASS",
+  "scope": "All pure complex states for the T1 center triple in dimension six",
+  "minimum_two_copy_agreement": "(861-38*sqrt(3))/4554",
+  "attaining_projective_rays": 36,
+  "manifest_sha256": "e1c600048f225d8549cdb9b0319ea8cea94d51a306f1f659f55de3710fc349a9",
+  "verified_inputs": 18,
+  "integer_only_conditioning": false,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "seconds": 12.25,
+  "checks": {
+    "center": {
+      "alpha": "0",
+      "exact_equalities": [
+        "all 108 normalized basis entries after column rephasing",
+        "all 36 entries of sqrt(6) U2^* U3 reproduce (138)",
+        "both row ratio sums vanish",
+        "Fourier diagonalizations in (139) are exact"
+      ]
+    },
+    "orbit": {
+      "distinct_rays": 36,
+      "generators": 4,
+      "stationary_embeddings": [
+        "plus",
+        "minus"
+      ]
+    },
+    "jets": {
+      "primes": [
+        1009,
+        1033
+      ],
+      "independent_rows": 132,
+      "columns": 1048,
+      "kernel_dimension": 916
+    },
+    "equality_locus": {
+      "primes": [
+        1009,
+        1033
+      ],
+      "cubic_evaluation_rank": 36,
+      "vanishing_cubic_dimension": 20,
+      "quartic_products_rank": 90
+    },
+    "enclosures": {
+      "bits": 70,
+      "matched_reference": true,
+      "measurement_vectors": 18,
+      "clock_classes": 12
+    },
+    "positive_blocks": {
+      "dimensions": [
+        30,
+        30,
+        30,
+        8,
+        6,
+        6
+      ],
+      "all_eigenvalues_strictly_above": "1/512",
+      "independent_methods": [
+        "positive exact Gaussian-integer Bareiss leading principal minors",
+        "integer congruence and exact strict Gershgorin bounds"
+      ]
+    },
+    "conditioning": {
+      "status": "PASS",
+      "input_sha256": "3ca912f28832e3005b753050adacb11214d5a6af902ee97f22f7bb387539235e",
+      "checker_sha256": "2c1e967e597c7d87615705fb524e2e40b26a630973128a5b4be5e286b54bf58a",
+      "grid_denominator": 131072,
+      "product_mode": "guarded integer-valued float64",
+      "largest_float_integer_partial_sum_bound": 4486576975200,
+      "real_float_subproducts": 16,
+      "WWstar_abs_row_bound_numerator": 17217196238,
+      "RstarR_abs_row_bound_numerator": 76195101747,
+      "gram_row_denominator": 17179869184,
+      "norm_W_at_most": 2,
+      "norm_R_at_most": 4,
+      "rounding_residual_frobenius_squared_numerator": 7390742780757377,
+      "rounding_residual_squared_denominator": 295147905179352825856,
+      "rounding_frobenius_upper": "42984715/8589934592",
+      "compressed_residual_frobenius_squared_numerator": 11706681243552381,
+      "compressed_residual_abs_row_numerator": 168810382,
+      "compressed_residual_abs_column_numerator": 189561376,
+      "compressed_residual_upper": "54098709/8589934592",
+      "W_A_low_R_minus_I_norm_upper": "226037569/8589934592",
+      "sigma916_A_low_lower": "8363897023/68719476736",
+      "sigma916_A_low_strictly_greater_than": "1/16"
+    },
+    "bridge": {
+      "coefficient_map_error_upper": "287676368354409998542799796150287500332902520913532660627069074181619758393568849/30354201440668043069288144597608110212140510776570513307815376774865551465797124096",
+      "target_residual_upper": "43863414249278602179019781794650967389431862810426000849473427697384181848209218434028829120304927878931174879656658111352618768579548964213247319553904779788533502486085567/49794186825926677371915853538309424418371873216773766667464421690731448479535177098662190279052156776814256649779633748583851445849700882682489604803482674653443999132373900903579648",
+      "reduced_gram_correction_upper": "43863414249278602179019781794650967389431862810426000849473427697384181848209218434028829120304927878931174879656658111352618768579548964213247319553904779788533502486085567/1556068338310208667872370423072169513074121038024180208358263177835357764985474284333193446220379899275445520305613554643245357682803152583827800150108833582920124972886684403236864",
+      "exact_rank": 916
+    }
+  }
+}
+PASS center
+Starting minimum
+Checking replay_fixed_alpha.py
+Checking replay_bracket.py
+Checking verify_chart.py
+Checking verify_local_family.py
+Checking replay_disk_cards.py
+Checking verify_disk.py 3
+Checking centered_caps.py .0002 .0101
+Checking replay_5000.py
+Checking join_caps.py centered-.0002.json /workspace/omega-mub-review-evidence/scratch/mub-u4m32nfk/2026-11-30/MUB6-family-floor/chart/near-exterior/checked-5000.json
+Checking verify_refinements.py outer-65536.json
+{
+  "status": "PASS",
+  "source_main": null,
+  "scope": "All pure complex unit states and all triples in the continuous family parametrized by Jaswal.",
+  "exact_minimum": "Agreement of the isolated algebraic minimizing ray at alpha=1.",
+  "probability_interval": [
+    "0.1707911339891456085287097122129847244776037845896753772",
+    "0.1707911339891456085287097122129847244776508986121626758"
+  ],
+  "equality": "In the fundamental sector only alpha=1, with twelve projective state rays there. Include their images under family equivalences.",
+  "disk_radius": "7/8",
+  "disk_vertex_certificates": 190,
+  "disk_lower": "854632958257055122070312499999473025739675069117910871/5000000000000000000000000000000000000000000000000000000",
+  "strict_outer_leaf_lower": "36677116747416642383802603/214748364800000000000000000",
+  "outer_strict_cells": 2518,
+  "local_cells": 88,
+  "largest_residual_coordinate": "7/65536",
+  "proved_local_halfwidth": "1/5000",
+  "local_exterior_certificates": 16,
+  "component_sha256": {
+    "MUB6-alpha1-global/fixed-alpha-proof.json": "336004036cee654ecfbf60709658339d6671b59e3571f69b87090d6557561554",
+    "MUB6-alpha1-global/sharp-bracket.json": "c7e1ad854c531d2dd30c21350d8dd577cc3e7b5fec6f6a3591493cd0012c4a99",
+    "MUB6-family-floor/boundary/chart/chart.json": "c54dd3c93121b62bf92a137cb1ff9826eb45c32fff08774b5ed63dc09e867e59",
+    "MUB6-family-floor/search/grid/disk-cards-replayed.json": "266e705524a31ffc7cb10df502f570d0773dda13d5cbc908d11540805b257550",
+    "MUB6-family-floor/search/grid/disk-receipt.json": "71a2c406a360f07aa19b8e758ae81023cb96926a18b4063cb63062c4f89bf907",
+    "MUB6-family-floor/search/grid/refinement-65536-independent.json": "774aec87cc6af131c672e49c5a17913b181a8881b687797422cfdc6ebfd613bb",
+    "MUB6-family-floor/search/grid/outer-128-independent.json": "83e6bc0dcca8a57875f3c855f6943f19442c6f6752e00fbe74a4d0f8ca25412e",
+    "MUB6-family-floor/boundary/joint-local.json": "ad6fc58f54e336184d1597b3680dacd6067843e9e5428356f50ad5d5fc593e72",
+    "MUB6-family-floor/boundary/chart/centered-.0002.json": "d414e04e0e0082151b766afe47115988c1fac5b21cb7ed2941ce609adff072da",
+    "MUB6-family-floor/chart/near-exterior/checked-5000.json": "ca47c1f943427c675a973893ef86e1edf880d927f81f512a196309d851a01482",
+    "MUB6-family-floor/boundary/chart/joined-5000.json": "8acc367555507a76b8ac1a8021496063c0e568573fdd1a68616dbb90a71ee865"
+  }
+}
+PASS minimum
+Starting maximum
+Checking tighten.py verify peak-witnesses.json
+17755863007619/100000000000000 787
+Checking tip.py verify 0 exact-tip-tight
+tip floor 0.1775586300752875 0.1775586300757432
+Checking localize.py peak-witnesses.json exact-tip-tight-receipt.json
+bounds percent 17.75586300752875 17.755863007618096 gap percent 8.934679629659729e-11 tip radius 1.7716426053040207e-09 possible cells 21
+Checking moving_tip.py verify 1/25000
+mu 2 mean energy 0.1775586300757357 gradient 7.759778900187195e-21 upper 0.1775586300757357
+percent 17.75586300752875 17.755863007573566 gap pp 4.482000760082331e-11 chart radius 6.6947755e-07 alpha radius 7.337596727370864e-11
+112 0.0000000000011584322557904456558357041440254719810792466
+112 0.0000000000011584950090529936781402816955130540156070547
+112 0.0000000000019888888892789828256296479270648170480400330
+caps 24 tangent and phase-aligned bound 2000129/10000000000000 2.000129e-07
+PASS 1.2206595979500823 [(-11.108, 1.455, -3.092), (-2.885, 1.281, -12.609), (-11.364, 1.308, -3.175), (-10.879, 1.589, -3.008)]
+PASS: attained maximum percent ['17.7558630075735680075988118320310222505', '17.7558630075735680075988118320310222506']
+PASS: the algebraic sector tip is uniquely highest; 24 minimizing rays form one unitary orbit.
+PASS maximum
+Starting isolated
+PASS isolated
+Starting fixed-pair
+PASS  verify_mub6_unbiased_pair.py
+PASS  check_pair.py
+PASS  certify_pair_no_third.py
+PASS  independent_audit.py
+PASS  exact endpoints and existence bounds match verification-rev1.json
+PASS fixed-pair
+Starting regular
+{
+  "status": "PASS",
+  "scope": "singular loci, transverse isolation, regular zero-coordinate classification and prior circle/isolated/mixed graph",
+  "checked": {
+    "reduction-receipt.json": "381fb6109f2fc16a547ead9a685024c91d74c9c33e6747bd07ac1d7d21227a95",
+    "zero-coordinate-receipt.json": "41caa7fbff25f2edbd6d9cf03e4597cfbdc421d48a8866af6b8d17d495798d06",
+    "circle-isolation-receipt.json": "5097f3f36c8e205a9ec2986a11166e380ed936f2fd2b0ccf68a5f7fc75d44e89",
+    "expanded-graph-receipt.json": "48d7cb6d68091f5f0c9fba5965c5b05824865947e2d5ea4a7bd245f620fb7885",
+    "expanded-mixed-certificate.json": "4b9ed9a0799a5b2be12277a4fd48021c7afb6d1e90e5882f0586bf39defb7541"
+  }
+}
+PASS regular
+Starting pairs
+{
+  "status": "PASS",
+  "certified_roots": 384,
+  "candidate_edges": 816,
+  "arbitrary_third_excluded": 816,
+  "full_quadratic_column_rank": 624,
+  "physical_trace_cubic": 192,
+  "independent_sign_flip_cross_check": 192,
+  "sign_flips_already_in_quadratics": 192,
+  "max_conjugation_partner_center_difference_units": 1,
+  "max_quadratic_left_residual": "810810359/25000000000000",
+  "max_physical_cubic_upper": "9896834713/6250000000000",
+  "strict_physical_cubic_lower": "1/8",
+  "scope": "Every orthogonal triple must have at most one of the 384 certified isolated rays. The existence of other triples remains open.",
+  "receipts": {
+    "pluecker-certified.json": "f9bc877d22a0309a7ffe585d11395c0df63541ad55b45e67bc494a1204c1c2fe",
+    "trace-cubic-receipt.json": "a0cfd7bf7e32ffbff59a4fbea3648a60e68740eb4425ea90abe15aee7eee0ff4",
+    "sign-flip-receipt.json": "f29e0f3cdd8ad6f774a42b2d97e7225a53f4662e26a2e27b565b030b736206b0",
+    "expanded-graph-receipt.json": "48d7cb6d68091f5f0c9fba5965c5b05824865947e2d5ea4a7bd245f620fb7885",
+    "expanded-centers.json": "f367fb16f7907cf0e5b6f79bc3e4e1f842f7ba81732b220e6a6744b678a67d3a"
+  }
+}
+{
+  "coverage": {
+    "status": "PASS",
+    "boxes": 384,
+    "tested_unordered_pairs": 73536,
+    "candidate_edges": 816,
+    "quadratic": 624,
+    "physical_trace_cubed": 192,
+    "sign_flip_subset_of_quadratic": 192,
+    "uncovered_candidate_edges": 0
+  },
+  "input_sha256": {
+    "expanded-centers.json": "f367fb16f7907cf0e5b6f79bc3e4e1f842f7ba81732b220e6a6744b678a67d3a",
+    "expanded-graph-receipt.json": "48d7cb6d68091f5f0c9fba5965c5b05824865947e2d5ea4a7bd245f620fb7885"
+  },
+  "generated_sha256": {
+    "pluecker-certified.json": "f9bc877d22a0309a7ffe585d11395c0df63541ad55b45e67bc494a1204c1c2fe",
+    "sign-flip-receipt.json": "f29e0f3cdd8ad6f774a42b2d97e7225a53f4662e26a2e27b565b030b736206b0",
+    "trace-cubic-receipt.json": "a0cfd7bf7e32ffbff59a4fbea3648a60e68740eb4425ea90abe15aee7eee0ff4"
+  },
+  "reference_bytes_reproduced": {
+    "pluecker-certified.json": false,
+    "sign-flip-receipt.json": false,
+    "trace-cubic-receipt.json": false
+  },
+  "max_quadratic_residual": "810810359/25000000000000",
+  "max_cubic_upper": "9896834713/6250000000000",
+  "strict_physical_lower": "1/8"
+}
+PASS pairs
+Starting circles
+96 circle traces checked; numerical proposals reproduced reference exactly: False
+PASS circles
+{
+  "status": "PASS",
+  "python": "3.12.14",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "manifest_sha256": "6cd5b1ae3828c71562f78e80f06db7b179d7b6b27aaa0f1ddb66fea5cdab8f9d",
+  "payload_files_verified": 28,
+  "jobs": [
+    {
+      "job": "published",
+      "seconds": 420.51,
+      "rows": 370,
+      "minimum_margin_zero_based_row": 23,
+      "minimum_margin_open_interval": [
+        "0.9999985",
+        "0.9999987"
+      ],
+      "checker_sha256": "ccee50851d71d6bf5cbb28e9f31cadf4cade37dcd0366343e4d5e4074e331108"
+    },
+    {
+      "job": "boundary",
+      "seconds": 44.83
+    },
+    {
+      "job": "center",
+      "seconds": 12.62,
+      "archive_sha256": "80ed1c7b0aea532d55e0ab50f52de0ff821c9da9d69ce1fe89cbbcd9c3f8f72f",
+      "proof": {
+        "status": "PASS",
+        "scope": "All pure complex states for the T1 center triple in dimension six",
+        "minimum_two_copy_agreement": "(861-38*sqrt(3))/4554",
+        "attaining_projective_rays": 36,
+        "manifest_sha256": "e1c600048f225d8549cdb9b0319ea8cea94d51a306f1f659f55de3710fc349a9",
+        "verified_inputs": 18,
+        "integer_only_conditioning": false,
+        "python": "3.12.14",
+        "numpy": "2.3.5",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "seconds": 12.25,
+        "checks": {
+          "center": {
+            "alpha": "0",
+            "exact_equalities": [
+              "all 108 normalized basis entries after column rephasing",
+              "all 36 entries of sqrt(6) U2^* U3 reproduce (138)",
+              "both row ratio sums vanish",
+              "Fourier diagonalizations in (139) are exact"
+            ]
+          },
+          "orbit": {
+            "distinct_rays": 36,
+            "generators": 4,
+            "stationary_embeddings": [
+              "plus",
+              "minus"
+            ]
+          },
+          "jets": {
+            "primes": [
+              1009,
+              1033
+            ],
+            "independent_rows": 132,
+            "columns": 1048,
+            "kernel_dimension": 916
+          },
+          "equality_locus": {
+            "primes": [
+              1009,
+              1033
+            ],
+            "cubic_evaluation_rank": 36,
+            "vanishing_cubic_dimension": 20,
+            "quartic_products_rank": 90
+          },
+          "enclosures": {
+            "bits": 70,
+            "matched_reference": true,
+            "measurement_vectors": 18,
+            "clock_classes": 12
+          },
+          "positive_blocks": {
+            "dimensions": [
+              30,
+              30,
+              30,
+              8,
+              6,
+              6
+            ],
+            "all_eigenvalues_strictly_above": "1/512",
+            "independent_methods": [
+              "positive exact Gaussian-integer Bareiss leading principal minors",
+              "integer congruence and exact strict Gershgorin bounds"
+            ]
+          },
+          "conditioning": {
+            "status": "PASS",
+            "input_sha256": "3ca912f28832e3005b753050adacb11214d5a6af902ee97f22f7bb387539235e",
+            "checker_sha256": "2c1e967e597c7d87615705fb524e2e40b26a630973128a5b4be5e286b54bf58a",
+            "grid_denominator": 131072,
+            "product_mode": "guarded integer-valued float64",
+            "largest_float_integer_partial_sum_bound": 4486576975200,
+            "real_float_subproducts": 16,
+            "WWstar_abs_row_bound_numerator": 17217196238,
+            "RstarR_abs_row_bound_numerator": 76195101747,
+            "gram_row_denominator": 17179869184,
+            "norm_W_at_most": 2,
+            "norm_R_at_most": 4,
+            "rounding_residual_frobenius_squared_numerator": 7390742780757377,
+            "rounding_residual_squared_denominator": 295147905179352825856,
+            "rounding_frobenius_upper": "42984715/8589934592",
+            "compressed_residual_frobenius_squared_numerator": 11706681243552381,
+            "compressed_residual_abs_row_numerator": 168810382,
+            "compressed_residual_abs_column_numerator": 189561376,
+            "compressed_residual_upper": "54098709/8589934592",
+            "W_A_low_R_minus_I_norm_upper": "226037569/8589934592",
+            "sigma916_A_low_lower": "8363897023/68719476736",
+            "sigma916_A_low_strictly_greater_than": "1/16"
+          },
+          "bridge": {
+            "coefficient_map_error_upper": "287676368354409998542799796150287500332902520913532660627069074181619758393568849/30354201440668043069288144597608110212140510776570513307815376774865551465797124096",
+            "target_residual_upper": "43863414249278602179019781794650967389431862810426000849473427697384181848209218434028829120304927878931174879656658111352618768579548964213247319553904779788533502486085567/49794186825926677371915853538309424418371873216773766667464421690731448479535177098662190279052156776814256649779633748583851445849700882682489604803482674653443999132373900903579648",
+            "reduced_gram_correction_upper": "43863414249278602179019781794650967389431862810426000849473427697384181848209218434028829120304927878931174879656658111352618768579548964213247319553904779788533502486085567/1556068338310208667872370423072169513074121038024180208358263177835357764985474284333193446220379899275445520305613554643245357682803152583827800150108833582920124972886684403236864",
+            "exact_rank": 916
+          }
+        }
+      }
+    },
+    {
+      "job": "minimum",
+      "seconds": 161.11
+    },
+    {
+      "job": "maximum",
+      "seconds": 19.75
+    },
+    {
+      "job": "isolated",
+      "seconds": 18.1
+    },
+    {
+      "job": "fixed-pair",
+      "seconds": 0.62
+    },
+    {
+      "job": "regular",
+      "seconds": 20.71,
+      "circle_labels": 32,
+      "distinct_ray_circles": 8,
+      "triangles_in_union": 0,
+      "circle_checker_sha256": "596144424465f6d93e703f1fef5578bf7cb1a68ebba709090cacaca3190c2f94"
+    },
+    {
+      "job": "pairs",
+      "seconds": 62.2,
+      "coverage": {
+        "status": "PASS",
+        "boxes": 384,
+        "tested_unordered_pairs": 73536,
+        "candidate_edges": 816,
+        "quadratic": 624,
+        "physical_trace_cubed": 192,
+        "sign_flip_subset_of_quadratic": 192,
+        "uncovered_candidate_edges": 0
+      },
+      "input_sha256": {
+        "expanded-centers.json": "f367fb16f7907cf0e5b6f79bc3e4e1f842f7ba81732b220e6a6744b678a67d3a",
+        "expanded-graph-receipt.json": "48d7cb6d68091f5f0c9fba5965c5b05824865947e2d5ea4a7bd245f620fb7885"
+      },
+      "generated_sha256": {
+        "pluecker-certified.json": "f9bc877d22a0309a7ffe585d11395c0df63541ad55b45e67bc494a1204c1c2fe",
+        "sign-flip-receipt.json": "f29e0f3cdd8ad6f774a42b2d97e7225a53f4662e26a2e27b565b030b736206b0",
+        "trace-cubic-receipt.json": "a0cfd7bf7e32ffbff59a4fbea3648a60e68740eb4425ea90abe15aee7eee0ff4"
+      },
+      "reference_bytes_reproduced": {
+        "pluecker-certified.json": false,
+        "sign-flip-receipt.json": false,
+        "trace-cubic-receipt.json": false
+      },
+      "max_quadratic_residual": "810810359/25000000000000",
+      "max_cubic_upper": "9896834713/6250000000000",
+      "strict_physical_lower": "1/8"
+    },
+    {
+      "job": "circles",
+      "seconds": 12.5
+    }
+  ]
+}
