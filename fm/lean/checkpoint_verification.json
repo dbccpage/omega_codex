@@ -5,16 +5,16 @@
   "source_bytes_commit": "71bfd31da1fc5502cee350fd7ea3906e099fddbd",
   "preceding_flat_layout": "95b0e7495808cd3ae8844a1908a3ac361a0d98f2",
   "spine_v2_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
-  "layout_map_sha256": "1178e459015b24aa102f2c7b45818cc1e3ef135a2905a0592ad8d83043699b7a",
+  "layout_map_sha256": "57c73b0f3526e4c132e76e688013723239270ce9e51794e32d3455b8693a50c3",
   "module_inventory": {
-    "current_files": 559,
+    "current_files": 560,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 559,
+    "reachable_files": 560,
     "unreached_files": [],
     "source_files_in_subdirectories": 0,
-    "registered_lake_roots": 559,
+    "registered_lake_roots": 560,
     "original_sources_preserved_at_baseline": 482,
     "retired_import_only_modules": [
       "Common.lean",
@@ -895,6 +895,56 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.WeightedFlipChannel.encode_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.WeightedFlipChannel.flip_matrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.WeightedFlipChannel.flip_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.WeightedFlipChannel.weighted_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.WeightedFlipChannel.weighted_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.WeightedFlipChannel.weighted_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.WeightedFlipChannel.weighted_matrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.WeightedFlipChannel.channel_matrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.WeightedFlipChannel.channel_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.WeightedFlipChannel.channel_diagonal_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "remaining_terms": [
@@ -1538,8 +1588,8 @@
       "+DerivationDagQMClosure"
     ],
     "exit_code": 0,
-    "jobs": 221,
-    "log_sha256": "2568892ccf4e13688058ddcd18bd01dad0b4cdbf192cde53b6ce071a9bb7a83d",
+    "jobs": 222,
+    "log_sha256": "2025733f83cb48d62487dac29dab37b7757c128a1a71b8a3ba7bf2f03bbdd783",
     "scoped_source_paths": [
       "fm/lean/AcceptanceLawCollision.lean",
       "fm/lean/AdditiveTensorCompletion.lean",
@@ -1749,6 +1799,7 @@
       "fm/lean/WarrantHistories.lean",
       "fm/lean/WeightProfile.lean",
       "fm/lean/WeightSplitting.lean",
+      "fm/lean/WeightedFlipChannel.lean",
       "fm/lean/WindowCapacity.lean",
       "fm/lean/WitnessedComparison.lean",
       "fm/lean/WitnessedPackageComposition.lean",
@@ -1760,15 +1811,15 @@
       "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
       "lean4/Tfqm/LggrFiniteResults.lean"
     ],
-    "source_list_sha256": "2c4970cc0e588058ccfbf81daefff9d13b9ba0650ea99c30e7174d5457121286",
+    "source_list_sha256": "83d778949ad1571c353b22b7c810378e143ea8900a2f9940595846492b980f3c",
     "source_list_algorithm": "UTF-8 sorted repo path, tab, lowercase SHA-256 of raw source, LF, then SHA-256 of the concatenation",
-    "lakefile_sha256": "97bfc821debe51a8f5050066dc56109c817e5de0dbac24a80a65db0dc3c80311",
+    "lakefile_sha256": "1cfb432d998844cd26d2a22ba7e81c2afd72aaab282d55e45c274a7ff27830fb",
     "lake_manifest_sha256": "f9932fa4bbde79e95652098090940d98e20a0d32171186bdad6f507df61f5b2c",
-    "checkpoint_axiom_sets_rechecked": 162,
+    "checkpoint_axiom_sets_rechecked": 172,
     "axiom_sets": "public_checkpoint_theorem_axioms",
     "axiom_check": "lake env lean on an import Checkpoint file with #print axioms for every key; compared all names and sets",
     "flat_audit": {
-      "source_files": 559,
+      "source_files": 560,
       "raw_duplicate_groups": 0,
       "whole_token_duplicate_groups": 0,
       "source_walk_root_count": 36,
@@ -1779,7 +1830,7 @@
     "coverage_scope": "The source list counts the exact project modules in the declared import closures. Lake job counts include build and replay work and are a separate unit.",
     "compressed_log": "verification/source_walk_build.log.gz",
     "axiom_log": "verification/checkpoint_axioms.txt",
-    "axiom_log_sha256": "9dd351f4dde205e523462521335996402ab0fbd345a446e3aabc18a98439068f"
+    "axiom_log_sha256": "99d5ac38328fd982272147c0680e2b403e2c0689fd574caf7ba3feb1d6f348d1"
   },
   "partner_name_warrant_check": {
     "snapshot_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",
@@ -1965,6 +2016,26 @@
       "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
       "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
       "parent_commit": "006d903df1996cccf2f0158b855c36b9911dd9b9"
+    },
+    "10": {
+      "module": "WeightedFlipChannel",
+      "source_sha256": "1caa2762b608898bf380bfe2a8e1f7b95c2b8305146123eebfa7b05cbb8ccdb5",
+      "theorems": [
+        "OmegaCodex.Cosmos.WeightedFlipChannel.encode_neg",
+        "OmegaCodex.Cosmos.WeightedFlipChannel.flip_matrix",
+        "OmegaCodex.Cosmos.WeightedFlipChannel.flip_quadratic",
+        "OmegaCodex.Cosmos.WeightedFlipChannel.weighted_quadratic",
+        "OmegaCodex.Cosmos.WeightedFlipChannel.weighted_positive",
+        "OmegaCodex.Cosmos.WeightedFlipChannel.weighted_trace",
+        "OmegaCodex.Cosmos.WeightedFlipChannel.weighted_matrix",
+        "OmegaCodex.Cosmos.WeightedFlipChannel.channel_matrix",
+        "OmegaCodex.Cosmos.WeightedFlipChannel.channel_diagonal",
+        "OmegaCodex.Cosmos.WeightedFlipChannel.channel_diagonal_bounds"
+      ],
+      "atlas_packet_revision": "53ca07233ba8578f10cada9a4e5ba94722e5c10e",
+      "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
+      "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
+      "parent_commit": "2027338326541660a26d1d15cdaf7202cd435834"
     }
   }
 }

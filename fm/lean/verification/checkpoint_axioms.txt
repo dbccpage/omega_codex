@@ -182,3 +182,15 @@
 'OmegaCodex.Cosmos.CoherentPreparations.separated_by_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OmegaCodex.Cosmos.CoherentPreparations.states_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OmegaCodex.Cosmos.CoherentPreparations.no_law_only_encoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.WeightedFlipChannel.encode_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.WeightedFlipChannel.flip_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.WeightedFlipChannel.flip_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.WeightedFlipChannel.weighted_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.WeightedFlipChannel.weighted_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.WeightedFlipChannel.weighted_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.WeightedFlipChannel.weighted_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.WeightedFlipChannel.channel_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.WeightedFlipChannel.channel_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.WeightedFlipChannel.channel_diagonal_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

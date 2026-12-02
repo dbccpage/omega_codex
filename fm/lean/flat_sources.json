@@ -2896,7 +2896,7 @@
       "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
     },
     "Checkpoint.lean": {
-      "flat_sha256": "737dbe95b3fea8830dc136871c579644571cf22d4106527070d7b5aecc4eb836",
+      "flat_sha256": "ebed052edce2865223237c7e9359d0332bd1eccf0ae90fd8c3e56114c1699ac7",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -3380,6 +3380,10 @@
     "CoherentPreparations.lean": {
       "origin": "Uses the common Gaussian matrix trace and the earlier law-only collision theorem.",
       "flat_sha256": "9bebb7a095681e0ed58d100e5bea84e323750bd74973c835fe15f6dd6ffdd5dd"
+    },
+    "WeightedFlipChannel.lean": {
+      "origin": "Uses the common rational carrier, the actual Q4 matrix product and independent binary rows.",
+      "flat_sha256": "1caa2762b608898bf380bfe2a8e1f7b95c2b8305146123eebfa7b05cbb8ccdb5"
     }
   },
   "reading_order": [
@@ -5243,6 +5247,7 @@
       "ReportReader.lean",
       "TwoSidedCorrectionControls.lean",
       "VerdictMinimum.lean",
+      "WeightedFlipChannel.lean",
       "WitnessedComparison.lean"
     ],
     "ChordSquareRepairPrice.lean": [
@@ -6747,6 +6752,10 @@
     "CoherentPreparations.lean": [
       "AcceptanceLawCollision.lean",
       "RationalQubitCarrier.lean"
+    ],
+    "WeightedFlipChannel.lean": [
+      "BinaryChannel.lean",
+      "RationalQubitCarrier.lean"
     ]
   },
   "host_imports": {
@@ -7197,11 +7206,11 @@
     ]
   },
   "coverage": {
-    "current_files": 559,
+    "current_files": 560,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 559,
+    "reachable_files": 560,
     "unreached_files": []
   },
   "source_walk": {

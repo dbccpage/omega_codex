@@ -45,6 +45,7 @@ roots = [
   "RationalQubitCarrier",
   "DiagonalTrace",
   "CoherentPreparations",
+  "WeightedFlipChannel",
 ]
 
 [[lean_lib]]

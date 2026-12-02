@@ -144,3 +144,17 @@ obstructs: An unnoticed exchange of effect entries can change the probability. H
 obstructs: Equating two densities from agreement on a single measurement or even on every diagonal measurement. The richer preparations require an additional input beyond the accepted bit law.
 
 **Lean / Rust / Receipt Pointers.** [CoherentPreparations](../../../fm/lean/CoherentPreparations.lean) constructs the states and effects and proves `no_law_only_encoder`. The [axiom transcript](../../../fm/lean/verification/checkpoint_axioms.txt) records the checked declarations.
+
+## 10. A weighted identity and bit-flip channel
+
+**Statement.** The rational convex mixture of a density and its conjugate by the bit-flip matrix is a density. On the common matrix carrier the map equals `(1-λ)ρ + λXρX`. A diagonal input with true parameter (p) goes to the diagonal with parameter `λ+(1-2λ)*p`.
+
+**Holds On (Terms).** The input is any density of this rational two-by-two carrier and the external rational weight is between zero and one. Positivity and trace one are proved for the output. The weights multiply the two branch matrices directly.
+
+**Discharges / Extends.** The actual Gaussian matrix product realizes conjugation. The two diagonal entries exchange, the real off-diagonal part stays fixed, and the imaginary part changes sign under the flip. On diagonal inputs this gives the binary channel with rows (λ,1-λ). Every fixed channel on a common law-only encoding preserves the slice-3 collision.
+
+**Counterexamples / Excluded Scope.** countermodel: A valid density with both diagonal entries ½ and upper off-diagonal entry (i/2) has upper off-diagonal entry (−i/4) at (λ=¾); its lower entry is (i/4).
+
+obstructs: Transposing the diagonal entries while leaving the imaginary part unchanged would yield a different channel. Square roots of mixture weights are unnecessary for this rational weighted interface. A uniform instrument with outcomes and arbitrary compatible operators remains a wider obligation.
+
+**Lean / Rust / Receipt Pointers.** [WeightedFlipChannel](../../../fm/lean/WeightedFlipChannel.lean) checks conjugation on every Hermitian input, normalizes the diagonal output and supplies the full density constructor. [Verification](../../../fm/lean/checkpoint_verification.json) records the checked theorem and dependency inventory.
