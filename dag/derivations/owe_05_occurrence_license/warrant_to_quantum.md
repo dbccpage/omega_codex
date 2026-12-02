@@ -130,3 +130,17 @@ obstructs: Discarding imaginary coordinates or distinguishing fraction represent
 obstructs: An unnoticed exchange of effect entries can change the probability. Holding the input law fixed while changing the effect supplies new experimental terms.
 
 **Lean / Rust / Receipt Pointers.** [DiagonalTrace](../../../fm/lean/DiagonalTrace.lean) uses the registered [Gaussian readout](../../../fm/lean/RationalQubitCarrier.lean), [binary channel](../../../fm/lean/BinaryChannel.lean) and [weighted histories](../../../fm/lean/AcceptanceLawCollision.lean). [Verification](../../../fm/lean/checkpoint_verification.json) binds all four theorem statements to their source.
+
+## 9. Two fresh preparations that diagonal readings cannot distinguish
+
+**Statement.** The trace-one forms with diagonal entries ½ and off-diagonal entries respectively +½ and −½ are positive rational densities. Every diagonal effect gives the same result on both; the plus projector gives probabilities one and zero.
+
+**Holds On (Terms).** The parties supply the two distinct preparations and the chosen effect on the rational carrier. Positivity holds on every rational complex vector. The plus effect's complement is exactly the minus form.
+
+**Discharges / Extends.** This determines what the chosen family of measurements can distinguish. The earlier acceptance laws are equal. Lean proves that no single encoder taking only those laws can assign the plus state to the first preparation and the minus state to the second.
+
+**Counterexamples / Excluded Scope.** countermodel: The computational-basis effect gives ½ in both histories; the plus effect perfectly distinguishes the same newly supplied pair. Even the probabilities for all diagonal effects coincide.
+
+obstructs: Equating two densities from agreement on a single measurement or even on every diagonal measurement. The richer preparations require an additional input beyond the accepted bit law.
+
+**Lean / Rust / Receipt Pointers.** [CoherentPreparations](../../../fm/lean/CoherentPreparations.lean) constructs the states and effects and proves `no_law_only_encoder`. The [axiom transcript](../../../fm/lean/verification/checkpoint_axioms.txt) records the checked declarations.

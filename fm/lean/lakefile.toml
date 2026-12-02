@@ -44,6 +44,7 @@ roots = [
   "BinaryVariation",
   "RationalQubitCarrier",
   "DiagonalTrace",
+  "CoherentPreparations",
 ]
 
 [[lean_lib]]
