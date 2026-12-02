@@ -1,0 +1,33 @@
+# MUB formal mathematics
+
+The [active MUB library](../../fm/lean/mub/README.md) now lives in `fm/lean/mub/`. This directory retains the discovery tools and historical inventory. The root pin is Lean 4.33.0. All active MUB modules use Lean's standard library. From the repository root run `lake build MUB`. [Root Lake configuration](../../lakefile.toml) · [Paper](../../experiments/noah_invariant_systems_mub/paper.md) · [Rust calculations](../../code/rust/math/mub/README.md)
+
+| Module | What Lean proves |
+| --- | --- |
+| [Erlwein’s quartet](../../fm/lean/mub/MUB/QuaternionicMUB6.lean) | For the four explicit bases in right quaternionic dimension six, proves positive squared column lengths, the within-basis Gram matrix identity and the scaled between-basis Gram norm identity. Repeating an axis shows one squared norm of 192 where 96 is required. |
+| [Archived pairing](../Tfqm/SzollosiLaurentPairing.lean) | Gives an explicit injective match of the left and right columns, proves that the bottom exponent is odd, counts 20 balanced masks, and proves a logical orientation lemma. The active target imports the existing file at its existing location. |
+| [AgreementMargin](../../fm/lean/mub/MUB/AgreementMargin.lean) | `squareSum_le` bounds the sum of squares of a list of bounded nonnegative rationals. `excludes_flat_readings` uses a supplied agreement floor to rule out 18 such deviations all lying inside the given tolerance. `weakest_floor_margin` checks the exact rational inequality at radius 1/40 and calibration 1/1000. |
+| [TwoCirculant](../../fm/lean/mub/MUB/TwoCirculant.lean) | `balanced_columns_match` checks the permutation of the three left and three right Laurent exponent vectors for every balanced six-bit mask, in either orientation. `scaled_words_match` proves that multiplying the exponents by any integer preserves that match. The [paper, §4](../../experiments/noah_invariant_systems_mub/paper.md) evaluates the corresponding monomials on unit phases and treats the sign. |
+
+For each of the three agreement and two new exponent-list statements, Lean reported `propext`, `Classical.choice` and `Quot.sound`. For the archived `balanced_monomial_pairing` it reported `propext` and `Quot.sound`. The `bottom_exponent_odd` theorem uses `propext`, `balanced_mask_count` has no reported dependencies, and `uniform_orientation` uses all three. For the quartet, `within_basis_gram`, `between_basis_norm` and `positive_lengths` have no reported dependencies. The `repeated_axis_control` uses `propext`. [Quartet axiom report](../../experiments/product_paper_ripper/one_equator_three_axes/evidence/quartet-lean.txt)
+
+[Sixth-root cube fibers](../../fm/lean/mub/MUB/CubeFibers.lean) adds the exact two-moment histogram theorem. Its declarations and axiom dependencies are in the [active library guide](../../fm/lean/mub/README.md).
+
+## Finding the existing work
+
+The [inventory](inventory.tsv) records 305 candidates from 5,419 tracked Lean source paths at [the surveyed revision](https://github.com/dbccpage/omega_codex/tree/c5735d7fd1d9e916c67e27203b0d4b987fafcd92). It contains 186 TFQM source modules, 33 challenge modules, 33 solution modules, two contract-support modules, 36 other root Lean modules, 14 historical or evidence modules and one other repository module. Each row gives the path, selection criterion and first matching line when present. A name or text hit can be incidental. The [local collection search guide](source_guide.md) includes the high-signal theorem names, Windows scanner, Diţă proof and upstream OpenAI solution paths. The [formal path map](../../fm/lean/mub/source_map.tsv) records the historical source bytes and the four active working modules.
+
+| Existing source | Role in migration |
+| --- | --- |
+| [MubOpenAIBridge](../Tfqm/MubOpenAIBridge.lean) | Carries a supplied `OpenAIFamilyBound` into the local model. Preserve this premise. |
+| [SzollosiTwoCirculant](../Tfqm/SzollosiTwoCirculant.lean) and [Conjecture2GeneralMechanization](../Tfqm/Conjecture2GeneralMechanization.lean) | Start the character-sum import walk here. Compare phase normalization, adjoint and transpose conventions with the new exponent-vector proof. |
+| [Mub6](../Mub6.lean) | Existing root module. Inspect declarations and callers before choosing a new import name. |
+| [TFQM source guide](../Tfqm/README.md) | Records its original Lean 4.35 and Mathlib environment. Some modules import other TFQM modules by bare name. Check both the original import graph and the active root pin when moving them. |
+| [Erlwein v1.3 quartet](../../fm/lean/mub/MUB/QuaternionicMUB6.lean) | Source SHA-256 `7c1206f17cd9dacd0b9201e29088397254a8436dda6972bb51705524e3193e5c`. The active module is byte-identical to `proofs/QuaternionicMUB6.lean` from Erlwein’s v1.3 deposit. Its verification code is licensed under [Apache-2.0](../../LICENSE). [Deposit](https://doi.org/10.5281/zenodo.24637309) · [Provenance and replay](../../experiments/product_paper_ripper/one_equator_three_axes/1_README.md) |
+| OpenAI `ComparatorChallenges/MUBSix.lean` | The public challenge file ends in `sorry`. It asks for a Fourier identity and an attainable-family bound of five. The paired solution and scope are linked by the authors. SHA-256 `7a634ee492b54abe357901a69272c42aa8dfc85b7a3401eef723468bb0c6c355`. The separate Windows checkout named in the request was unavailable for byte comparison. [Pinned challenge](https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/ComparatorChallenges/MUBSix.lean) · [Upstream scope and solution](https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/docs/266.md) |
+
+## Moving modules in reviewable slices
+
+1. For a selected theorem, identify the implementation, transitive imports, exact toolchain and legacy import sites. Check whether a similarly named contract file is a statement, a solution or support. Record any proof placeholders or externally supplied hypotheses.
+2. Place the active implementation under `fm/lean/mub/` with an explicit Lake root. Keep the original import path as a compatibility module when callers use it. Keep theorem names and historical deposit files stable. A Mathlib-dependent source first needs a checked path for its original dependencies or a separately reviewed port to the active package.
+3. Build the moved target and an existing caller. Compare its statement and `#print axioms` with the source result, and record its status in the [claim ledger](../../experiments/noah_invariant_systems_mub/paper_claim_ledger.md). Migrate the next dependency cone only after the previous one has a reproducible check.

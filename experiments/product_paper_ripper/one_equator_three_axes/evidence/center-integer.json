@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "scope": "All pure complex states for the T1 center triple in dimension six",
+  "minimum_two_copy_agreement": "(861-38*sqrt(3))/4554",
+  "attaining_projective_rays": 36,
+  "manifest_sha256": "e1c600048f225d8549cdb9b0319ea8cea94d51a306f1f659f55de3710fc349a9",
+  "verified_inputs": 18,
+  "integer_only_conditioning": true,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "seconds": 54.02,
+  "checks": {
+    "center": {
+      "alpha": "0",
+      "exact_equalities": [
+        "all 108 normalized basis entries after column rephasing",
+        "all 36 entries of sqrt(6) U2^* U3 reproduce (138)",
+        "both row ratio sums vanish",
+        "Fourier diagonalizations in (139) are exact"
+      ]
+    },
+    "orbit": {
+      "distinct_rays": 36,
+      "generators": 4,
+      "stationary_embeddings": [
+        "plus",
+        "minus"
+      ]
+    },
+    "jets": {
+      "primes": [
+        1009,
+        1033
+      ],
+      "independent_rows": 132,
+      "columns": 1048,
+      "kernel_dimension": 916
+    },
+    "equality_locus": {
+      "primes": [
+        1009,
+        1033
+      ],
+      "cubic_evaluation_rank": 36,
+      "vanishing_cubic_dimension": 20,
+      "quartic_products_rank": 90
+    },
+    "enclosures": {
+      "bits": 70,
+      "matched_reference": true,
+      "measurement_vectors": 18,
+      "clock_classes": 12
+    },
+    "positive_blocks": {
+      "dimensions": [
+        30,
+        30,
+        30,
+        8,
+        6,
+        6
+      ],
+      "all_eigenvalues_strictly_above": "1/512",
+      "independent_methods": [
+        "positive exact Gaussian-integer Bareiss leading principal minors",
+        "integer congruence and exact strict Gershgorin bounds"
+      ]
+    },
+    "conditioning": {
+      "status": "PASS",
+      "input_sha256": "3ca912f28832e3005b753050adacb11214d5a6af902ee97f22f7bb387539235e",
+      "checker_sha256": "2c1e967e597c7d87615705fb524e2e40b26a630973128a5b4be5e286b54bf58a",
+      "grid_denominator": 131072,
+      "product_mode": "int64",
+      "largest_float_integer_partial_sum_bound": 0,
+      "real_float_subproducts": 0,
+      "WWstar_abs_row_bound_numerator": 17217196238,
+      "RstarR_abs_row_bound_numerator": 76195101747,
+      "gram_row_denominator": 17179869184,
+      "norm_W_at_most": 2,
+      "norm_R_at_most": 4,
+      "rounding_residual_frobenius_squared_numerator": 7390742780757377,
+      "rounding_residual_squared_denominator": 295147905179352825856,
+      "rounding_frobenius_upper": "42984715/8589934592",
+      "compressed_residual_frobenius_squared_numerator": 11706681243552381,
+      "compressed_residual_abs_row_numerator": 168810382,
+      "compressed_residual_abs_column_numerator": 189561376,
+      "compressed_residual_upper": "54098709/8589934592",
+      "W_A_low_R_minus_I_norm_upper": "226037569/8589934592",
+      "sigma916_A_low_lower": "8363897023/68719476736",
+      "sigma916_A_low_strictly_greater_than": "1/16"
+    },
+    "bridge": {
+      "coefficient_map_error_upper": "287676368354409998542799796150287500332902520913532660627069074181619758393568849/30354201440668043069288144597608110212140510776570513307815376774865551465797124096",
+      "target_residual_upper": "43863414249278602179019781794650967389431862810426000849473427697384181848209218434028829120304927878931174879656658111352618768579548964213247319553904779788533502486085567/49794186825926677371915853538309424418371873216773766667464421690731448479535177098662190279052156776814256649779633748583851445849700882682489604803482674653443999132373900903579648",
+      "reduced_gram_correction_upper": "43863414249278602179019781794650967389431862810426000849473427697384181848209218434028829120304927878931174879656658111352618768579548964213247319553904779788533502486085567/1556068338310208667872370423072169513074121038024180208358263177835357764985474284333193446220379899275445520305613554643245357682803152583827800150108833582920124972886684403236864",
+      "exact_rank": 916
+    }
+  }
+}

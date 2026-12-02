@@ -5,6 +5,14 @@
 //! exact crate-level invariants on terms of explicit algebraic identities over `Q(zeta_24)`.
 
 extern crate self as omega_mub;
+#[path = "../../../../math/mub/agreement.rs"]
+pub mod agreement;
+#[path = "../../../../math/mub/cube_fibers.rs"]
+pub mod cube_fibers;
+#[path = "../../../../math/mub/quaternionic_quartet.rs"]
+pub mod quaternionic_quartet;
+#[path = "../../../../math/mub/two_circulant.rs"]
+pub mod two_circulant;
 pub mod deep_run;
 pub mod dita_torus_replay;
 pub mod invariant_systems;

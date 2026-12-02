@@ -1,6 +1,9 @@
 use std::path::Path;
 use std::process::ExitCode;
 
+use num_rational::BigRational;
+use num_traits::Zero;
+use omega_mub::agreement::separation_gap;
 use omega_mub::invariant_systems::{check_invariant_systems_inputs, replay_invariant_systems};
 use omega_mub::native::exact::mub6_cover::cover_pinned_torus;
 use omega_mub::native::exact::mub6_indirect_attainment::{
@@ -16,6 +19,32 @@ fn replay(args: &[String]) -> Result<Value, String> {
     match args {
         [job] if job == "product-ceilings" => Ok(json!(replay_product_ceilings()?)),
         [job] if job == "indirect-attainment" => Ok(json!(replay_indirect_wall_attainment()?)),
+        [job] if job == "cube-fibers" => {
+            Ok(json!(omega_mub::cube_fibers::verify_sixth_root_cube_fibers()?))
+        }
+        [job] if job == "quaternionic-quartet" => {
+            Ok(json!(omega_mub::quaternionic_quartet::verify_quaternionic_quartet()?))
+        }
+        [job] if job == "two-circulant" => {
+            let identities = omega_mub::two_circulant::verify_two_circulant_characters()?;
+            Ok(json!({ "identities": identities, "status": "all_laurent_coefficients_cancel" }))
+        }
+        [job, floor, radius, error] if job == "agreement-margin" => {
+            let rational = |value: &str| {
+                value.parse::<BigRational>().map_err(|_| format!("invalid rational {value} (use an integer or n/d)"))
+            };
+            let floor = rational(floor)?;
+            let radius = rational(radius)?;
+            let error = rational(error)?;
+            let gap = separation_gap(&floor, &radius, &error)?;
+            Ok(json!({
+                "floor_lower_bound": floor.to_string(),
+                "reported_radius": radius.to_string(),
+                "calibration_error": error.to_string(),
+                "gap": gap.to_string(),
+                "status": if gap > BigRational::zero() { "excluded_on_supplied_floor" } else { "inconclusive" },
+            }))
+        }
         [job] if job == "attainment" => {
             Ok(json!(replay_pinned_wall_attainment()?))
         }
@@ -40,7 +69,7 @@ fn replay(args: &[String]) -> Result<Value, String> {
         [job, root] if job == "all" => {
             Ok(json!(replay_invariant_systems(Path::new(root)).map_err(|error| error.to_string())?))
         }
-        _ => Err("usage: mub_invariant_systems attainment | indirect-attainment | product-ceilings | wall EVIDENCE_DIR | quadrant | d10-census | d10-phase [DIGITS] | manifest EXPERIMENT_ROOT | all EXPERIMENT_ROOT".into()),
+        _ => Err("usage: mub_invariant_systems cube-fibers | quaternionic-quartet | two-circulant | agreement-margin FLOOR RADIUS CALIBRATION | attainment | indirect-attainment | product-ceilings | wall EVIDENCE_DIR | quadrant | d10-census | d10-phase [DIGITS] | manifest EXPERIMENT_ROOT | all EXPERIMENT_ROOT".into()),
     }
 }
 

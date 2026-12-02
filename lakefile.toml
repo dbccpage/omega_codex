@@ -998,6 +998,16 @@ roots = [
   "OmegaCodex.HistogramDescent"
 ]
 
+[[lean_lib]]
+name = "MUBPairingSource"
+srcDir = "lean4"
+roots = ["Tfqm.SzollosiLaurentPairing"]
+
+[[lean_lib]]
+name = "MUB"
+srcDir = "fm/lean/mub"
+roots = ["MUB.AgreementMargin", "MUB.CubeFibers", "MUB.TwoCirculant", "MUB.QuaternionicMUB6"]
+
 # Track N2 (HYP-N2-M0 / HYP-N2-M1): Fermat numbers, Goldbach coprimality, Euler-Lucas congruence; core only.
 [[lean_lib]]
 name = "NumberTheory"

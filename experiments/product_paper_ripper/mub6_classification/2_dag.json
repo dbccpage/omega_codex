@@ -1,0 +1,213 @@
+{
+  "editions": {
+    "J": {
+      "title": "Triplets of mutually unbiased bases in dimension six",
+      "pages": 75,
+      "pdf_sha256": "3bf535cb3fbbdd18bd3ba7bcd9bf2b87ca9866e29850f0f24c9dd9eb38e51165",
+      "deposit": "10.5281/zenodo.23991125"
+    },
+    "CT": {
+      "title": "Using topology to reveal all mutually unbiased bases in dimension six",
+      "pages": 34,
+      "pdf_sha256": "2937fd8fd16e4db5c9d93ad9e6889edb4a6b9dbdf3bb2a2e9f0ee7c3f4d5f69b",
+      "code_revision": "ab10f340db18562797139a8e8cd2abc72aaf9fb4"
+    }
+  },
+  "evidence_sha256": {
+    "balls.tsv": "280e0beb1ae927215bb58887992de416a165d97be242d4b0e7940a63801d0757",
+    "fourier-shell.json": "1becc6559bdfd5c13e7c863e7679af49b95a2721add7402f882d51f741b9b93e",
+    "jaswal-assembly-lists.zip": "731c5efb409c9d7869b4493f0e35240eda480b22731f08239bd4c5020fc313cb",
+    "seed-summary.json": "d0b1e054a6290babe0e212c4b37ffa5bb548fe049f8be1b699a0a5b9465b543e"
+  },
+  "claims": [
+    {
+      "id": "J-clock",
+      "edition": "J",
+      "pages": [
+        3,
+        9
+      ],
+      "terms": "Permutational unitary equivalence, up to phases. A non-scalar order-three symmetry fixes the lines of one basis.",
+      "statement": "Theorem 1.3 characterizes membership in the construction by existence of a clock.",
+      "evidence": "Analytic argument in §2, supported as a paper dependency.",
+      "depends_on": []
+    },
+    {
+      "id": "J-cover",
+      "edition": "J",
+      "pages": [
+        14,
+        47
+      ],
+      "terms": "The declared seed cover and reordering moves, with the execution terms of Appendix A.1.",
+      "statement": "Propositions 4.1 and 4.3 cover 8,630 records and leave 1,565 to resolve. The local lemmas classify or route their members.",
+      "evidence": "External interval, exact and branch certificates. The independent-check exceptions are listed in Appendix A.2.",
+      "depends_on": []
+    },
+    {
+      "id": "J-partition",
+      "edition": "J",
+      "pages": [
+        47,
+        48
+      ],
+      "terms": "Nine deposited lists of integer record IDs.",
+      "statement": "Proposition 9.1 partitions the 1,565 surviving IDs.",
+      "evidence": "Replayed the deposited integer checker and independently checked set identity, disjointness and ranges.",
+      "depends_on": []
+    },
+    {
+      "id": "J-class",
+      "edition": "J",
+      "pages": [
+        47,
+        56
+      ],
+      "terms": "If the finite coverage, descending graph and local certificates hold, every triple has a clock.",
+      "statement": "Theorems 1.2 and 9.8 give the two-parameter construction and the isolated class.",
+      "evidence": "Supplied global argument. The independently checked partition is one input.",
+      "depends_on": [
+        "J-clock",
+        "J-cover",
+        "J-partition"
+      ]
+    },
+    {
+      "id": "J-four",
+      "edition": "J",
+      "pages": [
+        3,
+        5
+      ],
+      "terms": "Complex Hilbert dimension six and the cited nonextension of a Fourier pair.",
+      "statement": "Corollary 1.4 excludes four mutually unbiased bases.",
+      "evidence": "Classification plus Jaming et al. The Fourier nonextension certificate was not repeated.",
+      "depends_on": [
+        "J-class"
+      ]
+    },
+    {
+      "id": "J-char",
+      "edition": "J",
+      "pages": [
+        57,
+        59
+      ],
+      "terms": "Two-circulant signed adjoint block form, unit phases, both displayed balanced charges and every row permutation.",
+      "statement": "Proposition 9.12(b) gives zero for M and its transpose.",
+      "evidence": "Exact symbolic Rust check, 80 identities. Lean matches the Laurent exponent lists for every balanced mask and both orientations. Reference [8] credits the earlier proof.",
+      "depends_on": []
+    },
+    {
+      "id": "J-cube",
+      "edition": "J",
+      "pages": [
+        58,
+        60
+      ],
+      "terms": "Transitions of a clocked triplet, with alternatives for the second charge; all triples use the classification.",
+      "statement": "Proposition 9.12(c) supplies Conjecture 2 and identity (4.9) for these triplets.",
+      "evidence": "Derived from the character cases, their behavior under equivalence and the clock criterion. Remark 9.13 supplies a counterexample to strengthening the orientation.",
+      "depends_on": [
+        "J-char",
+        "J-clock",
+        "J-class"
+      ]
+    },
+    {
+      "id": "CT-reconstruction",
+      "edition": "CT",
+      "pages": [
+        2,
+        4
+      ],
+      "terms": "Dephasing, equivalence and strict-corner hypotheses. Treat the Fourier and Tao exceptions separately.",
+      "statement": "Theorem 1 reconstructs the nonexceptional Hadamards from four phases.",
+      "evidence": "Analytic proof and supporting checks. No full reconstruction replay here.",
+      "depends_on": []
+    },
+    {
+      "id": "CT-connected",
+      "edition": "CT",
+      "pages": [
+        4,
+        5
+      ],
+      "terms": "Space of Hadamard equivalence classes with the Tao class removed, including the Fourier limit.",
+      "statement": "Theorem 2 gives connectedness.",
+      "evidence": "Critical-point argument and supporting exact/interval checks are supplied.",
+      "depends_on": [
+        "CT-reconstruction"
+      ]
+    },
+    {
+      "id": "CT-atlas",
+      "edition": "CT",
+      "pages": [
+        5,
+        10
+      ],
+      "terms": "Interval enclosures, chart handoffs and a separately covered Fourier neighborhood.",
+      "statement": "The paper certifies a finite cover by 2,775 original seed balls and the Fourier chart.",
+      "evidence": "Read release proof and input terms. Underlying numerical certificates were not replayed.",
+      "depends_on": [
+        "CT-connected"
+      ]
+    },
+    {
+      "id": "CT-account",
+      "edition": "CT",
+      "pages": [
+        24,
+        31
+      ],
+      "terms": "All original seed IDs, four restricted scopes, plus the Fourier core and shell.",
+      "statement": "The tagged release provides exactly one CLOSED row for each original ball.",
+      "evidence": "Recounted all IDs and scopes; checked the numerical bookkeeping in the separate Fourier receipt.",
+      "depends_on": []
+    },
+    {
+      "id": "CT-class",
+      "edition": "CT",
+      "pages": [
+        24,
+        31
+      ],
+      "terms": "Choose a minimum-score transition, allowing ties. Classify actual zeros on every retained branch.",
+      "statement": "Proposition S.7 and Theorem 3(3) give the continuous family or the isolated triple.",
+      "evidence": "Conditional on correct leaf, core and shell certificates. The rows establish index coverage.",
+      "depends_on": [
+        "CT-atlas",
+        "CT-account"
+      ]
+    },
+    {
+      "id": "CT-four",
+      "edition": "CT",
+      "pages": [
+        6,
+        10
+      ],
+      "terms": "Pair of complete six-element bases extending a pair in complex dimension six.",
+      "statement": "No quartet by classification and Fourier nonextension; Proposition S.6 gives a second route via the compatibility graphs.",
+      "evidence": "The direct route uses two disjoint six-cliques and all 36 cross edges plus the Fourier and Tao cases. External proofs.",
+      "depends_on": [
+        "CT-atlas"
+      ]
+    },
+    {
+      "id": "CT-character",
+      "edition": "CT",
+      "pages": [
+        32,
+        34
+      ],
+      "terms": "Non-Tao order-six Hadamards, balanced charge (1,1,1,−1,−1,−1).",
+      "statement": "Proposition S.8 derives Fourier vanishing.",
+      "evidence": "Exact polynomial reductions and the reconstruction result supplied. The Tao exception matters.",
+      "depends_on": [
+        "CT-reconstruction"
+      ]
+    }
+  ]
+}
