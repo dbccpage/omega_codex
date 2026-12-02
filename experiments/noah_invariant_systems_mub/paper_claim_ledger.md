@@ -13,7 +13,7 @@ The identifiers below refer to the [synthesis](paper.md). **Replayed** names a p
 | MUB-07 | Erlwein supplies the quaternionic quartet, its original Lean file and the subsequent fixed-pair and extension results. | The local quartet source preserves his v1.3 bytes. Omega supplies an independent Rust entry-by-entry replay. [Native verifier](../../code/rust/math/mub/quaternionic_quartet.rs) |
 | MUB-08 | Invariant Systems supplies the dimension-ten baseline. The upgrade pack names Jeremy H. Carroll as author of the 460-digit extension and Clifford census correction. | The ledger retains the extension’s numerical scope. [Package credit](0_mub_invariant_systems/mub_d10_wall/share/mub6_wall_upgrade_20260724/CITATION.md) |
 | MUB-09, MUB-10 | Carroll’s MUB archive, TFQM and Anomalon supply the local research program. Omega’s source-bound six-seed theorem is separately identified as DER-16572. OpenAI supplies its own Fourier theorem, cardinality paper and Lean family bound. | The system survey traces these sources, verifies the Diţă receipt’s 17 source hashes, and distinguishes the externally supplied family bound in the local bridge. [System inventory](system_inventory.md) |
-| MUB-11 | OpenAI supplies the general two-cube-value identity for Hadamard row ratios on its stated terms. | Omega supplies the sixth-root histogram lemma and executable 462-multiset census as a specialization. [Lean source](../../fm/lean/mub/MUB/CubeFibers.lean) |
+| MUB-11 | OpenAI supplies the general two-cube-value identity for Hadamard row ratios on its stated terms. | Omega supplies the sixth-root histogram lemma and executable 462-multiset census as a specialization. [Lean source](../../fm/lean/mub/CubeFibers.lean) |
 
 This register attributes individual results and replays. Authorship of a future joint paper requires agreement from the people named.
 
@@ -65,7 +65,7 @@ obstructs: Extending the lower bound to all mixed preparations.
 
 **Counterexamples / Excluded Scope** At equality with the calculated ceiling the strict test is inconclusive. An experiment with unbounded preparation, sampling or calibration errors cannot infer this per-entry guarantee from a raw count.
 
-**Lean / Rust / Receipt Pointers** [Exact Rust arithmetic](../../code/rust/math/mub/agreement.rs) · [Rational-list implication and strict threshold](../../fm/lean/mub/MUB/AgreementMargin.lean) · [Commands and outputs](paper_change_log.md). The real-probability derivation is in §3. No Hilbert-space semantics or decimal floor certificate is assumed to have been formalized by the rational lemma.
+**Lean / Rust / Receipt Pointers** [Exact Rust arithmetic](../../code/rust/math/mub/agreement.rs) · [Rational-list implication and strict threshold](../../fm/lean/mub/AgreementMargin.lean) · [Commands and outputs](paper_change_log.md). The real-probability derivation is in §3. No Hilbert-space semantics or decimal floor certificate is assumed to have been formalized by the rational lemma.
 
 ## MUB-05 · Two-circulant cancellation and odd charges
 
@@ -79,7 +79,7 @@ obstructs: Extending the lower bound to all mixed preparations.
 
 obstructs: Extending this whole-block cancellation to all integer multiples. Arbitrary complex Hadamard matrices lack the displayed block structure.
 
-**Lean / Rust / Receipt Pointers** [Carroll’s preserved proof](https://github.com/dbccpage/omega_codex/blob/a59dcac023119dac02f14177618e533d7f21563c/experiments/noah_invariant_systems_mub/mub6/documentation/theorem_two_circulant_parity_pairing.md) · [Finite exact Rust calculation](../../code/rust/math/mub/two_circulant.rs) · [Lean exponent permutations](../../fm/lean/mub/MUB/TwoCirculant.lean) · [Jaswal review](../product_paper_ripper/mub6_classification/jaswal/5_dissection.md). Lean establishes equality up to permutation of formal exponent lists and preservation under scaling. The unit-phase interpretation and odd-sign argument are in §4.
+**Lean / Rust / Receipt Pointers** [Carroll’s preserved proof](https://github.com/dbccpage/omega_codex/blob/a59dcac023119dac02f14177618e533d7f21563c/experiments/noah_invariant_systems_mub/mub6/documentation/theorem_two_circulant_parity_pairing.md) · [Finite exact Rust calculation](../../code/rust/math/mub/two_circulant.rs) · [Lean exponent permutations](../../fm/lean/mub/TwoCirculant.lean) · [Jaswal review](../product_paper_ripper/mub6_classification/jaswal/5_dissection.md). Lean establishes equality up to permutation of formal exponent lists and preservation under scaling. The unit-phase interpretation and odd-sign argument are in §4.
 
 ## MUB-06 · The two exceptional order-six matrices
 
@@ -105,7 +105,7 @@ obstructs: Identifying Fourier from a single zero or ruling out Tao from a singl
 
 **Counterexamples / Excluded Scope** Testing 24 phases on a circle cannot bound a function between them without further information. Whether unclassified rays supply a triple or fifth basis remains open.
 
-**Lean / Rust / Receipt Pointers** [Native quaternionic quartet](../../code/rust/math/mub/quaternionic_quartet.rs) · [Deposited Lean proof, compiled in MUB](../../fm/lean/mub/MUB/QuaternionicMUB6.lean) · [Quartet axiom report](../product_paper_ripper/one_equator_three_axes/evidence/quartet-lean.txt) · [Full replay including pairs and circles](../product_paper_ripper/one_equator_three_axes/evidence/full-replay.txt). The archived Gram identities concern the explicit quartet. The other exclusions use separate computation.
+**Lean / Rust / Receipt Pointers** [Native quaternionic quartet](../../code/rust/math/mub/quaternionic_quartet.rs) · [Deposited Lean proof, compiled in MUB](../../fm/lean/mub/QuaternionicMUB6.lean) · [Quartet axiom report](../product_paper_ripper/one_equator_three_axes/evidence/quartet-lean.txt) · [Full replay including pairs and circles](../product_paper_ripper/one_equator_three_axes/evidence/full-replay.txt). The archived Gram identities concern the explicit quartet. The other exclusions use separate computation.
 
 ## MUB-08 · Omega controls and dimension ten
 
@@ -129,7 +129,7 @@ obstructs: Identifying Fourier from a single zero or ruling out Tao from a singl
 
 **Counterexamples / Excluded Scope** R6 and R7 are recorded as `NOT_A_CERTIFICATE`. A proof of $n\le5$ allows $n=4$. Neither item discharges the local no-four theorem.
 
-**Lean / Rust / Receipt Pointers** [Archive ledger][archive-ledger] · [Local bridge](../../lean4/Tfqm/MubOpenAIBridge.lean) · [Upstream scope](https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/docs/266.md) · [Lean inventory](../../lean4/MUB/inventory.tsv).
+**Lean / Rust / Receipt Pointers** [Archive ledger][archive-ledger] · [Local bridge](../../fm/lean/mub/Tfqm/MubOpenAIBridge.lean) · [Upstream scope](https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/docs/266.md) · [Lean inventory](../../lean4/MUB/inventory.tsv).
 
 [archive-ledger]: https://github.com/dbccpage/omega_codex/blob/a59dcac023119dac02f14177618e533d7f21563c/experiments/noah_invariant_systems_mub/mub6/mub6_claim_ledger.md
 
@@ -143,7 +143,7 @@ obstructs: Identifying Fourier from a single zero or ruling out Tao from a singl
 
 **Counterexamples / Excluded Scope** Dropping the neighborhood constraint and taking both matrices to be the identity makes every squared overlap of a standard-flat vector equal to 1/6. This example concerns arbitrary replacement columns. Global conclusions over arbitrary MUB triples require the separate classification and coverage premises.
 
-**Lean / Rust / Receipt Pointers** The seventeen source digests match the Lean receipt. `six_seed_neighborhood_gap`, `six_seed_no_common_vector` and `six_seed_centers` depend on `propext` and `Quot.sound`. Two historical Rust input files have changed since their recorded interval replays. [Lean theorem](../../lean4/DitaTorus.lean) · [Lean receipt](../../dag/derivations/integration/dita_torus_replay/DitaTorus.json) · [Recorded Rust runs](../../dag/derivations/integration/dita_torus_replay/replay.omega-mub.json) · [Source mapping](../../dag/derivations/integration/dita_torus_replay/current_sources.json)
+**Lean / Rust / Receipt Pointers** The seventeen source digests match the Lean receipt. `six_seed_neighborhood_gap`, `six_seed_no_common_vector` and `six_seed_centers` depend on `propext` and `Quot.sound`. Two historical Rust input files have changed since their recorded interval replays. [Lean theorem](../../fm/lean/mub/DitaTorus.lean) · [Lean receipt](../../dag/derivations/integration/dita_torus_replay/DitaTorus.json) · [Recorded Rust runs](../../dag/derivations/integration/dita_torus_replay/replay.omega-mub.json) · [Source mapping](../../dag/derivations/integration/dita_torus_replay/current_sources.json)
 
 ## MUB-11 · Sixth-root cube fibers
 
@@ -155,4 +155,4 @@ obstructs: Identifying Fourier from a single zero or ruling out Tao from a singl
 
 **Counterexamples / Excluded Scope** Three copies each of 1 and −1 give zero first moment, second moment six, and sum three on the positive cube fiber. First-moment orthogonality alone cannot justify the inference.
 
-**Lean / Rust / Receipt Pointers** `zero_moments_iff`, `cube_fibers_cancel` and `six_entry_histograms` depend on `propext`, `Classical.choice` and `Quot.sound`. `first_moment_alone` uses none. The CLI checks all 462 histograms using exact cyclotomic arithmetic. [Upstream proof](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/LinearAlgebra/Hadamard/CubeFibers.lean#L172-L178) · [Lean specialization](../../fm/lean/mub/MUB/CubeFibers.lean) · [Rust census](../../code/rust/math/mub/cube_fibers.rs)
+**Lean / Rust / Receipt Pointers** `zero_moments_iff`, `cube_fibers_cancel` and `six_entry_histograms` depend on `propext`, `Classical.choice` and `Quot.sound`. `first_moment_alone` uses none. The CLI checks all 462 histograms using exact cyclotomic arithmetic. [Upstream proof](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/LinearAlgebra/Hadamard/CubeFibers.lean#L172-L178) · [Lean specialization](../../fm/lean/mub/CubeFibers.lean) · [Rust census](../../code/rust/math/mub/cube_fibers.rs)

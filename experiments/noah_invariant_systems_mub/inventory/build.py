@@ -243,12 +243,24 @@ def rust_and_dag(revision):
 def lean_map(revision):
     form = ROOT / "fm/lean/mub"
     rows = []
+    with (form / "source_map.tsv").open(encoding="utf-8", newline="") as stream:
+        relocated = {
+            row["original_path"]: row
+            for row in csv.DictReader(stream, delimiter="\t")
+            if row["original_path"] != row["current_path"]
+        }
     receipt = json.loads(git("show", revision + ":dag/derivations/integration/dita_torus_replay/DitaTorus.json"))
     signed = {receipt["source"]: receipt["source_sha256"], **receipt["import_closure"]}
     with (ROOT / "lean4/MUB/inventory.tsv").open(encoding="utf-8") as stream:
         for row in csv.DictReader(stream, delimiter="\t"):
             path = row["source_path"]
             role = row["role"]
+            if path in relocated:
+                record = relocated.pop(path)
+                if hashlib.sha256((ROOT / record["current_path"]).read_bytes()).hexdigest() != record["sha256"]:
+                    raise ValueError(f"Relocated MUB source changed: {record['current_path']}")
+                rows.append(tuple(record[key] for key in ("original_path", "current_path", "sha256", "role", "disposition")))
+                continue
             digest = hashlib.sha256(git("show", revision + ":" + path)).hexdigest()
             if path in signed:
                 assert digest == signed[path]
@@ -260,10 +272,10 @@ def lean_map(revision):
             else:
                 status = "inspect owning target, callers and MUB declaration"
             rows.append((path, path, digest, role, status))
-    for file in sorted((form / "MUB").glob("*.lean")):
-        rows.append(("lean4/MUB/" + file.name, file.relative_to(ROOT).as_posix(),
-                     hashlib.sha256(file.read_bytes()).hexdigest(), "active Omega MUB library",
-                     "moved; original module name retained"))
+    for record in relocated.values():
+        if hashlib.sha256((ROOT / record["current_path"]).read_bytes()).hexdigest() != record["sha256"]:
+            raise ValueError(f"Relocated MUB source changed: {record['current_path']}")
+        rows.append(tuple(record[key] for key in ("original_path", "current_path", "sha256", "role", "disposition")))
     save(form, "source_map.tsv", tsv(("original_path", "current_path", "sha256", "role", "disposition"), rows))
 
 
