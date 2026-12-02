@@ -1,7 +1,7 @@
 # Omega Codex Eschaton
 
 The [dependency spine](SPINE.md) explains the alternative roots, proved
-consequences, counterexamples, and open application bridges. All 548 FM-facing
+consequences, counterexamples, and open application bridges. All 549 FM-facing
 Lean files are immediate children of this folder. Four import shared
 implementations at the original repository paths required by existing
 receipts. Import the flat PascalCase filename without its extension, for
@@ -14,14 +14,16 @@ Run this command from the repository root.
 lake -d fm/lean build CosmosCheckpoint SpineReplays
 ```
 
-The declared roots of these two libraries have a 67-file local source closure
+The declared roots of these two libraries have a 68-file local source closure
 on Lean 4.33.0. Use `lake -d fm/lean build +ModuleName` for one module. The
 [verification receipt](checkpoint_verification.json) records the larger scoped
 build and links its inputs to the [Lake transcript](verification/source_walk_build.log.gz).
 The [Lean axiom output](verification/checkpoint_axioms.txt) lists the dependencies
-of all 72 checkpoint theorems. Some of the wider graph requires an external
+of all 78 checkpoint theorems. Some of the wider graph requires an external
 Mathlib host. The [OWE-05 partner-name slice](../../dag/derivations/owe_05_occurrence_license/partner_name_warrant.md)
 tests what either party can warrant once the two-end orbit is covered.
+[Tracking the person on this occasion](../../dag/derivations/owe_05_occurrence_license/occasion_name_binding.md)
+tests whether a copied name tag can pass the local reader.
 
 ## Three-pass review at B_RECIPROCAL
 

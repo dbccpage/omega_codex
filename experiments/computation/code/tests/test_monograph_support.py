@@ -29,8 +29,8 @@ class MonographSupport(unittest.TestCase):
         register = {item["path"] for item in disposition.load_register()}
         self.assertEqual(support.check_rows(rows, rows, register, accepted, dropped), [])
         self.assertEqual(support.load_support(), rows)
-        self.assertEqual(len(rows), 101)
-        self.assertEqual(len({row["declaration_or_test"] for row in rows}), 101)
+        self.assertEqual(len(rows), 103)
+        self.assertEqual(len({row["declaration_or_test"] for row in rows}), 103)
         self.assertTrue(all(set(row) == set(support.REQUIRED) for row in rows))
         seeded = {part.strip() for row in rows for part in row["ledger_id"].split(",")}
         self.assertEqual(seeded, accepted)
@@ -94,6 +94,21 @@ class MonographSupport(unittest.TestCase):
         self.assertEqual(rows["halts_iff"]["path"], support.VERIFICATION)
         bridge = "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean"
         self.assertEqual(rows["signed_and_gi_cancellation_break_support"]["path"], bridge)
+        self.assertEqual(rows["signed_and_gi_cancellation_break_support"]["ledger_id"], "p31")
+        swap2 = rows["swap2_schedule_vs_history_class_counts"]
+        self.assertEqual(swap2["ledger_id"], "p32")
+        self.assertEqual(swap2["section"], "24")
+        self.assertEqual(swap2["path"], bridge)
+        self.assertEqual(swap2["limit"], "HOST; RULES; COST")
+        self.assertNotIn("The open ledger entry stays open", swap2["limit"])
+        fibre = rows["fibre_descent_vs_fibre_aggregation"]
+        self.assertEqual(fibre["ledger_id"], "p33")
+        self.assertEqual(fibre["section"], "25")
+        self.assertEqual(fibre["path"], bridge)
+        self.assertEqual(fibre["limit"], "HOST; ALGEBRA")
+        self.assertNotIn("The open ledger entry stays open", fibre["limit"])
+        self.assertNotEqual(fibre["ledger_id"], swap2["ledger_id"])
+        self.assertEqual(list(rows)[-1], "fibre_descent_vs_fibre_aggregation")
         self.assertEqual(rows["leftover_with_still_picture"]["path"], support.VERIFICATION)
         self.assertEqual(rows["residual_does_not_entail_authorization"]["path"], support.VERIFICATION)
 

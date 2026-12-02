@@ -22,6 +22,7 @@ roots = [
   "FixedReader",
   "ObsDescent",
   "PartialObservation",
+  "OccasionNameBinding",
   "PartnerNameWarrant",
   "PartnerOrbitCoverage",
   "PrimDiff",

@@ -118,6 +118,6 @@ python -m unittest experiments.computation.code.tests.test_live_manuscript
 | Focused Rust tests | 2 passed, 0 failed, 405 filtered out, finished in 0.85s. The clean report is total 45, ideal 36, defect 9, and Welch bound 192/7. A repeated Fourier basis, an altered identity entry, and a nonexistence reading are rejected. The native total on the same ensemble is 45. |
 | `frame-potential` | `accepted` is true. `total` is 45, `ideal` is 36, `defect` is 9, `welch_bound` is 192/7, the bases are orthonormal, and `nonexistence_established` is false. |
 | `lake build MUB` | Completed successfully, 9 jobs, including `MUB.FramePotential`. `ideal_order_two_potential`, `ensemble_defect`, and `candidate_exceeds_welch_bound` depend on no axioms. |
-| Live computation manuscript | The checker reported 48 claim ids. `CMP-000` through `CMP-031` stay open. `CMP-G16` is recorded. The five live-manuscript tests passed. |
+| Live computation manuscript | The checker reported 48 claim ids. `CMP-000` through `CMP-031` stay open. `CMP-G16` was the MUB row in that branch-local run. In the combined manuscript the node table keeps that ID and the frame-potential row is `CMP-G22`. The five live-manuscript tests passed. |
 
 The computation monograph records this ensemble only after ledger row MUB-12. The row does not discharge `CMP-023`, `CMP-024`, or `CMP-025`. The corpus pin stays `c5735d7fd1d9e916c67e27203b0d4b987fafcd92`. The derivation graph was not regenerated.

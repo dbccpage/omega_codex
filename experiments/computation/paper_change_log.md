@@ -48,8 +48,38 @@ Added chapters 8, 9, and 10 to [paper.md](paper.md). `CMP-G13` binds `CMP-026` a
 
 No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The readout sources were read and were not re-elaborated.
 
-## v0.7 - 2026-12-01
+## v0.7 - 2026-12-02
 
-Added `CMP-G16` to chapter 7 of [paper.md](paper.md) and to [paper_claim_ledger.md](paper_claim_ledger.md). One exact ensemble in dimension six, the identity basis, the Fourier basis, its quadratic chirp, and Tao's matrix, has order-2 frame potential 45. The ideal value for four mutually unbiased bases is 36, so the defect on this ensemble is 9. The total lies above the Welch lower bound 192/7. The defect does not establish that no quartet exists. A repeated Fourier basis, an altered identity entry, and a nonexistence reading are rejected.
+Added chapters 11 and 12 to [paper.md](paper.md). `CMP-G16` records the node table. `CMP-000` through `CMP-031` stay `OPEN`. `CMP-G17` records the file register and the support map. Lean, Rust, `code/`, Cogentic comparisons, and PFP yaml and evidence stay appendices. The support map is not the whole book. A register row the support map does not join remains a later change.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The register and the support map were read and were not regenerated.
+
+## v0.8 - 2026-12-02
+
+Added chapter 13 to [paper.md](paper.md). `CMP-G18` cites the program table in the verification note. `p17`, `p23`, `p27`, and `p30` stay open. `OWE-51` stays open. Citing that table does not discharge a node. A register row the support map does not join remains a later change.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The support seed was read from the program table and was not regenerated.
+
+## v0.9 - 2026-12-02
+
+Added chapter 14 to [paper.md](paper.md). `CMP-G19` records the path column of the support map. A register row absent from that column stays outside the map. A file class and a chapter number do not make a support row. This chapter adds no support row. Adding a declaration to the verification table is a later change.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The register and the support map were read and were not regenerated.
+
+## v0.10 - 2026-12-02
+
+Added chapter 15 to [paper.md](paper.md). `CMP-G20` records `swap2_schedule_vs_history_class_counts` in a later section of the verification note, on ledger `p32`. The stored mark is obstructed. The support map was regenerated from that table. The file register was not. No new theorem was stated.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. `OWE-51` stays open.
+
+## v0.11 - 2026-12-02
+
+Added chapter 16 to [paper.md](paper.md). `CMP-G21` records `fibre_descent_vs_fibre_aggregation` in a later section of the verification note, on ledger `p33`. The stored mark is obstructed. The support map was regenerated from that table. The file register was not. No new theorem was stated. The statement of the pushforward counts matching list entries, including repetitions.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. `OWE-51` stays open.
+
+## v0.12 - 2026-12-02
+
+Added `CMP-G22` to chapter 7 of [paper.md](paper.md) and to [paper_claim_ledger.md](paper_claim_ledger.md). One exact ensemble in dimension six, the identity basis, the Fourier basis, its quadratic chirp, and Tao's matrix, has order-2 frame potential 45. The ideal value for four mutually unbiased bases is 36, so the defect on this ensemble is 9. The total lies above the Welch lower bound 192/7. The defect does not establish that no quartet exists. A repeated Fourier basis, an altered identity entry, and a nonexistence reading are rejected.
 
 No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. `CMP-023`, `CMP-024`, and `CMP-025` stay open. The calculation does not answer what a quantum computation is. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None.
