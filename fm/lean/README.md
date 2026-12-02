@@ -1,10 +1,10 @@
 # Omega Codex Eschaton
 
+The [twelve-slice warrant-to-quantum derivation](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum.md) follows the local verdict through its acceptance law, binary channels and rational matrix readouts. The [bridge comparison](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum_bridges.json) records the checked instances under their original edge IDs.
+
 The [dependency spine](SPINE.md) explains the alternative roots, proved
-consequences, counterexamples, and open application bridges. All 561 FM-facing
-Lean files are immediate children of this folder. Four import shared
-implementations at the original repository paths required by existing
-receipts. Import the flat PascalCase filename without its extension, for
+consequences, counterexamples, and open application bridges. All 562 FM-facing
+Lean files are immediate children of this folder. Four historical wrappers import shared implementations at the repository paths required by their receipts. The acceptance-law module also imports the maintained weighted-list implementation from its owning package. Import the flat PascalCase filename without its extension, for
 example `import FixedReader`. The original declaration namespaces are
 preserved.
 
@@ -14,12 +14,12 @@ Run this command from the repository root.
 lake -d fm/lean build CosmosCheckpoint SpineReplays
 ```
 
-The declared roots of these two libraries reach 81 flat modules and 2 shared implementations (83 source files)
+The declared roots of these two libraries reach 82 flat modules and 2 shared implementations (84 source files)
 on Lean 4.33.0. Use `lake -d fm/lean build +ModuleName` for one module. The
 [verification receipt](checkpoint_verification.json) records the larger scoped
-build covering 220 source paths and links its inputs to the [Lake transcript](verification/source_walk_build.log.gz).
+build covering 221 source paths and links its inputs to the [Lake transcript](verification/source_walk_build.log.gz).
 The [Lean axiom output](verification/checkpoint_axioms.txt) lists the dependencies
-of all 183 checkpoint theorems. Some of the wider graph requires an external
+of all 200 checkpoint theorems. Some of the wider graph requires an external
 Mathlib host. The [OWE-05 partner-name slice](../../dag/derivations/owe_05_occurrence_license/partner_name_warrant.md)
 tests what either party can warrant once the two-end orbit is covered.
 [Tracking the person on this occasion](../../dag/derivations/owe_05_occurrence_license/occasion_name_binding.md)

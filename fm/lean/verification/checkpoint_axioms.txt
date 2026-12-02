@@ -209,3 +209,32 @@
 'OmegaCodex.Cosmos.DiagonalErasure.half_preserves_perfect_separation' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.rat_num_times_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.no_rational_squares_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.gram_det_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.output_determinant_not_a_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.det_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.no_square_at_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.repair_gram' depends on axioms: [propext, Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.repair_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.channel_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.divided_eq_scaled' depends on axioms: [propext, Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.repair_normalized_divided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.repair_trace' depends on axioms: [propext, Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.input_basis' depends on axioms: [propext, Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.repair_normalized_by_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.channel_basis_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.square_factor_channel_obstruction_and_repair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaCodex.Cosmos.SquareGramRepair.fixed_encoder_channel_effect_collision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
