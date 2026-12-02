@@ -260,10 +260,21 @@ def lean_map(revision):
             else:
                 status = "inspect owning target, callers and MUB declaration"
             rows.append((path, path, digest, role, status))
+    relocated = {
+        "AgreementMargin.lean",
+        "CubeFibers.lean",
+        "QuaternionicMUB6.lean",
+        "TwoCirculant.lean",
+    }
     for file in sorted((form / "MUB").glob("*.lean")):
-        rows.append(("lean4/MUB/" + file.name, file.relative_to(ROOT).as_posix(),
-                     hashlib.sha256(file.read_bytes()).hexdigest(), "active Omega MUB library",
-                     "moved; original module name retained"))
+        digest = hashlib.sha256(file.read_bytes()).hexdigest()
+        current = file.relative_to(ROOT).as_posix()
+        if file.name in relocated:
+            rows.append(("lean4/MUB/" + file.name, current, digest, "active Omega MUB library",
+                         "moved; original module name retained"))
+        else:
+            rows.append((current, current, digest, "active Omega MUB library",
+                         "new module; the Rust census supplies the rank hypotheses"))
     save(form, "source_map.tsv", tsv(("original_path", "current_path", "sha256", "role", "disposition"), rows))
 
 

@@ -7,6 +7,8 @@
 extern crate self as omega_mub;
 #[path = "../../../../math/mub/agreement.rs"]
 pub mod agreement;
+#[path = "../../../../math/mub/center_locus.rs"]
+pub mod center_locus;
 #[path = "../../../../math/mub/cube_fibers.rs"]
 pub mod cube_fibers;
 #[path = "../../../../math/mub/quaternionic_quartet.rs"]

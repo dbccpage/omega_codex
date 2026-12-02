@@ -19,6 +19,31 @@ fn replay(args: &[String]) -> Result<Value, String> {
     match args {
         [job] if job == "product-ceilings" => Ok(json!(replay_product_ceilings()?)),
         [job] if job == "indirect-attainment" => Ok(json!(replay_indirect_wall_attainment()?)),
+        [job] if job == "center-locus" => {
+            let report = omega_mub::center_locus::certify_center_locus(Default::default())?;
+            Ok(json!({
+                "accepted": report.accepted,
+                "kernel_dimension": report.kernel_dimension,
+                "jets": report.jets.iter().map(|jet| json!({
+                    "prime": jet.prime,
+                    "zeta24": jet.zeta24,
+                    "radical": jet.radical,
+                    "ray_count": jet.ray_count,
+                    "rows": jet.rows,
+                    "columns": jet.columns,
+                    "rank": jet.rank,
+                    "minor_determinant": jet.minor_determinant,
+                })).collect::<Vec<_>>(),
+                "loci": report.loci.iter().map(|locus| json!({
+                    "prime": locus.prime,
+                    "ray_count": locus.ray_count,
+                    "cubic_eval_rank": locus.cubic_eval_rank,
+                    "vanishing_cubic_dimension": locus.vanishing_cubic_dimension,
+                    "quartic_rank": locus.quartic_rank,
+                    "quartic_ambient": locus.quartic_ambient,
+                })).collect::<Vec<_>>(),
+            }))
+        }
         [job] if job == "cube-fibers" => {
             Ok(json!(omega_mub::cube_fibers::verify_sixth_root_cube_fibers()?))
         }
@@ -69,7 +94,7 @@ fn replay(args: &[String]) -> Result<Value, String> {
         [job, root] if job == "all" => {
             Ok(json!(replay_invariant_systems(Path::new(root)).map_err(|error| error.to_string())?))
         }
-        _ => Err("usage: mub_invariant_systems cube-fibers | quaternionic-quartet | two-circulant | agreement-margin FLOOR RADIUS CALIBRATION | attainment | indirect-attainment | product-ceilings | wall EVIDENCE_DIR | quadrant | d10-census | d10-phase [DIGITS] | manifest EXPERIMENT_ROOT | all EXPERIMENT_ROOT".into()),
+        _ => Err("usage: mub_invariant_systems center-locus | cube-fibers | quaternionic-quartet | two-circulant | agreement-margin FLOOR RADIUS CALIBRATION | attainment | indirect-attainment | product-ceilings | wall EVIDENCE_DIR | quadrant | d10-census | d10-phase [DIGITS] | manifest EXPERIMENT_ROOT | all EXPERIMENT_ROOT".into()),
     }
 }
 
