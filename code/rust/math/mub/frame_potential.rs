@@ -1,7 +1,8 @@
 //! Order-2 frame potential of one complex candidate quartet in dimension six.
 //!
-//! The ensemble is the identity basis, the Fourier basis, its quadratic chirp,
-//! and Tao's matrix, each scaled by `1/sqrt(6)`. The calculation follows the
+//! The ensemble uses the standard identity basis. The Fourier, chirped Fourier
+//! and Tao phase matrices are divided by `sqrt(6)`. The chirped entry in row r,
+//! column j is `ζ₆^(r*j + 2*r²)/sqrt(6)`. The calculation follows the
 //! native census in `native/mub6_frame_potential.rs` and uses the same
 //! cyclotomic arithmetic. A positive defect on this ensemble does not establish
 //! that no mutually unbiased quartet exists.
@@ -241,7 +242,7 @@ mod tests {
         })
         .expect("repeated basis");
         assert!(!repeated.accepted);
-        assert_ne!(repeated.total, "45");
+        assert_eq!(repeated.total, "50");
 
         let altered = certify_frame_potential(FrameCheckOptions {
             alter_identity_entry: true,
@@ -250,6 +251,7 @@ mod tests {
         .expect("altered entry");
         assert!(!altered.accepted);
         assert!(!altered.bases_orthonormal);
+        assert_eq!(altered.total, "315");
 
         let overread = certify_frame_potential(FrameCheckOptions {
             treat_defect_as_nonexistence: true,

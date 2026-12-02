@@ -40,9 +40,9 @@ obstructs: Extending the lower bound to all mixed preparations.
 
 **Discharges / Extends** The December certificates turn the earlier stationary center value into a sharp optimum. The family proof combines a parameter cover with all-state bounds where the quantifiers require them.
 
-**Counterexamples / Excluded Scope** An exact value at a stationary state allows another state with a lower score. Endpoint witnesses alone also allow a lower intermediate floor.
+**Counterexamples / Excluded Scope** An exact value at a stationary state allows another state with a lower score. Endpoint witnesses alone also allow a lower intermediate floor. Adding 1009 × 1033 to the first eigenbasis coordinate preserves both modular reports, so the ranks alone cannot identify the exact witness.
 
-**Lean / Rust / Receipt Pointers** [Center integer replay](../product_paper_ripper/one_equator_three_axes/evidence/center-integer.json) · [Review of all 14 numbered results](../product_paper_ripper/one_equator_three_axes/2_dag.json) · [Independent jet and locus census](../../code/rust/math/mub/center_locus.rs) · [Kernel count](../../fm/lean/mub/MUB/CenterLocus.lean). The native indirect-attainment path checks the June witness. The new census recomputes rank 132 on the 132-by-1,048 jet, kernel dimension 916, 36 rays, cubic rank 36 and quartic rank 90 at primes 1009 and 1033. It rejects a dropped clock class, a dropped ray and one altered witness coordinate. The positive Gram correction and the family endpoint certificates remain Erlwein's.
+**Lean / Rust / Receipt Pointers** [Center integer replay](../product_paper_ripper/one_equator_three_axes/evidence/center-integer.json) · [Review of all 14 numbered results](../product_paper_ripper/one_equator_three_axes/2_dag.json) · [Independent jet and locus census](../../code/rust/math/mub/center_locus.rs) · [Kernel count](../../fm/lean/mub/MUB/CenterLocus.lean). The native indirect-attainment path checks the June witness. The new census recomputes rank 132 on the 132-by-1,048 jet, kernel dimension 916, 36 rays, cubic rank 36 and quartic rank 90 at primes 1009 and 1033. Dropping a clock class or a ray changes the census. The independent [deposited coefficient replay](../../code/rust/math/mub/check_center_witness.py) supplies the exact radicand and six coordinate pairs against which the Rust checker rejects that edit. The positive Gram correction and the family endpoint certificates remain Erlwein's.
 
 ## MUB-03 · Exhaustiveness over all complex triples
 
@@ -160,12 +160,12 @@ obstructs: Identifying Fourier from a single zero or ruling out Tao from a singl
 
 ## MUB-12 · Frame potential of one candidate quartet
 
-**Statement** The identity basis, the Fourier basis, its quadratic chirp, and Tao's matrix, each scaled by $1/\sqrt6$, have order-2 frame potential 45. The ideal value for four mutually unbiased bases in dimension six is 36, so the defect on this ensemble is 9. The total lies above the Welch bound $192/7$. The nonexistence flag stays false.
+**Statement** The standard identity basis, together with the Fourier, chirped Fourier and Tao phase matrices each divided by $\sqrt6$, has order-2 frame potential 45. The chirped matrix has entries $C_{rj}=\zeta_6^{rj+2r^2}/\sqrt6$ for $0\le r,j<6$. The ideal value for four mutually unbiased bases in dimension six is 36, so the defect on this ensemble is 9. The total lies above the Welch bound $192/7$. The nonexistence flag stays false.
 
 **Holds On (Terms)** The space is $\mathbb C^6$. Each of the four bases is orthonormal. The potential sums the fourth powers of all pairwise inner-product moduli, including the pairs inside each basis. The ideal value is $k(d+k-1)$ at $k=4$ and $d=6$.
 
 **Discharges / Extends** Recomputes the native campaign's fixed four-basis ensemble. It does not extend to a census of all quartets, and it does not discharge an external cardinality theorem.
 
-**Counterexamples / Excluded Scope** Replacing Tao's basis by a second Fourier basis changes the total away from 45 and is rejected. Adding 1 to the first identity coordinate destroys orthonormality and is rejected. Reading the defect 9 as a proof that no quartet exists is rejected.
+**Counterexamples / Excluded Scope** Replacing Tao's basis by a second Fourier basis gives total 50 and is rejected. Adding 1 to the first identity coordinate gives total 315 and destroys orthonormality. Reading the defect 9 as a proof that no quartet exists is rejected.
 
 **Lean / Rust / Receipt Pointers** `ideal_order_two_potential`, `ensemble_defect`, and `candidate_exceeds_welch_bound` depend on no axioms. The Rust census evaluates the ensemble and the three failing controls. The native campaign file remains in place. [Lean counts](../../fm/lean/mub/MUB/FramePotential.lean) · [Rust census](../../code/rust/math/mub/frame_potential.rs) · [Native campaign](../../code/rust/sciences/physics/quantum_physics/mub/native/mub6_frame_potential.rs)

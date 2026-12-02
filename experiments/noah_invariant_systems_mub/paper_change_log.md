@@ -95,6 +95,8 @@ lake build MUB
 | `center-locus` | `accepted` is true and `kernel_dimension` is 916. Both prime records repeat the counts above. |
 | `lake build MUB` | Completed successfully, 8 jobs, including `MUB.CenterLocus`. The three dimension identities depend on no axioms. `kernel_count_of_full_row_rank` depends on `propext` and `Quot.sound`. |
 
+Rechecking Erlwein’s pinned archive member with `python3 code/rust/math/mub/check_center_witness.py` reproduced the radicand and all 96 rational coordinate coefficients. Five focused Rust tests passed. Adding 1 to the first eigenbasis coordinate gave signed minors 484 and 584. Adding 1009 × 1033 preserved the two clean modular reports. The exact coefficient comparison rejected both edits.
+
 The remaining center work is Erlwein's corrected positive Gram: the dyadic blocks, the conditioning bound, and the exact preimage of the agreement polynomial. The 28,380,956-byte `face/condition.npz` is not ported. The all-state lower bound still uses that certificate. The corpus pin stays `c5735d7fd1d9e916c67e27203b0d4b987fafcd92`. The derivation graph was not regenerated.
 
 ## 1 December 2026 · Frame potential of one candidate quartet
