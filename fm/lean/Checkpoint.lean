@@ -13,5 +13,6 @@ import VerdictMinimum
 import AcceptanceLawCollision
 import BinaryChannel
 import BinaryLawDistinction
+import BinaryVariation
 
 /-! Import the three-pass reciprocal-witness checkpoint and its falsifying cases. -/

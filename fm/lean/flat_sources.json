@@ -2896,7 +2896,7 @@
       "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
     },
     "Checkpoint.lean": {
-      "flat_sha256": "de61442d27f9ac315b2a3e07e921b84483290154584ddd8931ec6ea33cc9bd23",
+      "flat_sha256": "152c4d8079a97d261b8dee19a4aca765f1a3e4a074fd1c14c750cf05a7b98909",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -3364,6 +3364,10 @@
     "BinaryLawDistinction.lean": {
       "origin": "Derived from the independent binary channel and the two weighted encounter preparations.",
       "flat_sha256": "8ab1415f7d9ed03b7a41d9255970bb3535694549e22bb3e8b9aab41a8e9ec148"
+    },
+    "BinaryVariation.lean": {
+      "origin": "Uses BinaryLawDistinction.output_difference and the normalized acceptance-law variation.",
+      "flat_sha256": "8f2954534fcfb7b350396780c16737eafbd6bb9a736e19fdd0935f3687c2e4a2"
     }
   },
   "reading_order": [
@@ -5213,6 +5217,7 @@
       "AttestationControls.lean",
       "BinaryChannel.lean",
       "BinaryLawDistinction.lean",
+      "BinaryVariation.lean",
       "CorrectionCensus.lean",
       "CorrectionOrigins.lean",
       "OccasionNameBinding.lean",
@@ -6711,6 +6716,10 @@
     "BinaryLawDistinction.lean": [
       "AcceptanceLawCollision.lean",
       "BinaryChannel.lean"
+    ],
+    "BinaryVariation.lean": [
+      "AcceptanceLawCollision.lean",
+      "BinaryLawDistinction.lean"
     ]
   },
   "host_imports": {
@@ -7158,11 +7167,11 @@
     ]
   },
   "coverage": {
-    "current_files": 555,
+    "current_files": 556,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 555,
+    "reachable_files": 556,
     "unreached_files": []
   },
   "source_walk": {

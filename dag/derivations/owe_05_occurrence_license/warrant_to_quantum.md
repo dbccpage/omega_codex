@@ -71,3 +71,34 @@ obstructs: A normalization condition between the two rows discards valid channel
 obstructs: Injectivity on complete laws cannot identify the preparation on every single observation.
 
 **Lean / Rust / Receipt Pointers.** [BinaryLawDistinction](../../../fm/lean/BinaryLawDistinction.lean) uses [BinaryChannel](../../../fm/lean/BinaryChannel.lean) and the [acceptance collision](../../../fm/lean/AcceptanceLawCollision.lean). The new proofs and axiom sets are in the [FM receipt](../../../fm/lean/checkpoint_verification.json).
+
+## 6. Distance, recovery, and a single observation
+
+**Statement.** A common binary channel multiplies total variation between complete Bernoulli laws by `|s-r|`. For rational stochastic rows a stochastic channel on the full output interval restores every input law exactly if the forward and reverse channels are both identity or both flip.
+
+**Holds On (Terms).** Each of the four row parameters is in the rational unit interval. Recovery quantifies over every input in that interval. Total variation is half the sum of the two absolute coordinate differences. The law comparison uses the entire output distribution.
+
+**Discharges / Extends.** `acceptance_binaryTV_agrees` connects the event-wise distance in slice 3 to the parameter formula. In particular the acceptance collision still has distance zero. For distinct rows a full output law determines the input law, even when the stochastic inverse criterion fails.
+
+**Counterexamples / Excluded Scope.** countermodel: Rows ¼ and ¾ yield four positive input/output possibilities. At either observed bit the opposite proposed input still has that same observation, so neither input is warranted from the observation alone. Endpoints sent through rows ⅞ and ⅛ have distance ¾, testing the absolute value for a decreasing channel.
+
+obstructs: Inferring reliable single-observation identification or a stochastic inverse from law injectivity.
+
+**Lean / Rust / Receipt Pointers.** [BinaryVariation](../../../fm/lean/BinaryVariation.lean) proves both directions of the inverse classification. [FM receipt](../../../fm/lean/checkpoint_verification.json) records dependencies. The reviewer also checked the following local-warrant control against this module.
+
+```lean
+import BinaryVariation
+open OmegaCodex.Cosmos
+open EncounterPerformance
+
+theorem one_sample_warrants_neither (h : Bool × Bool) (candidate : Bool) :
+    (∀ input bit : Bool,
+      0 < BinaryVariation.bernoulli (if input then 3/4 else 1/4) bit) ∧
+    ¬ WarrantsAt Prod.snd (fun k : Bool × Bool => k.1 = candidate) h := by
+  constructor
+  · intro input bit
+    cases input <;> cases bit <;> decide +kernel
+  · intro w
+    have bad := (warrantsAt_iff ..).mp w (!candidate, h.2) rfl
+    cases candidate <;> contradiction
+```

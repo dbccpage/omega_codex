@@ -41,6 +41,7 @@ roots = [
   "AcceptanceLawCollision",
   "BinaryChannel",
   "BinaryLawDistinction",
+  "BinaryVariation",
 ]
 
 [[lean_lib]]
