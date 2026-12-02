@@ -102,6 +102,15 @@ def _reject_non_finite_json_float(token: str) -> float:
     return val
 
 
+def _read_single_yaml(text: str, loader_cls: type) -> Any:
+    """Read one YAML document with the given SafeLoader subclass."""
+    loader = loader_cls(text)
+    try:
+        return loader.get_single_data()
+    finally:
+        loader.dispose()
+
+
 def sha256_bytes(data: bytes) -> str:
     """Return lowercase hex SHA-256 of raw bytes."""
     return hashlib.sha256(data).hexdigest()
@@ -140,9 +149,9 @@ def load_structured_bytes(
         except (json.JSONDecodeError, ValueError) as exc:
             raise StructuredParseError(f"{source_name}: malformed JSON: {exc}") from exc
 
-    loader = _StrictSafeLoader if strict else _YAML_LOADER
+    loader_cls = _StrictSafeLoader if strict else _YAML_LOADER
     try:
-        return yaml.load(text, Loader=loader)
+        return _read_single_yaml(text, loader_cls)
     except yaml.YAMLError as exc:
         raise StructuredParseError(f"{source_name}: malformed YAML: {exc}") from exc
 
@@ -222,9 +231,9 @@ def parse_structured_text(
             )
         except (json.JSONDecodeError, ValueError) as exc:
             raise StructuredParseError(f"{source_name}: malformed JSON payload: {exc}") from exc
-    loader = _StrictSafeLoader if strict else _YAML_LOADER
+    loader_cls = _StrictSafeLoader if strict else _YAML_LOADER
     try:
-        return yaml.load(raw, Loader=loader)
+        return _read_single_yaml(raw, loader_cls)
     except yaml.YAMLError as exc:
         raise StructuredParseError(f"{source_name}: malformed YAML payload: {exc}") from exc
 
