@@ -168,3 +168,9 @@
 'OmegaCodex.Cosmos.RationalQubitCarrier.diag_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OmegaCodex.Cosmos.RationalQubitCarrier.read_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OmegaCodex.Cosmos.RationalQubitCarrier.trace_imaginary_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.DiagonalTrace.diagonal_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.DiagonalTrace.same_encoded_law_same_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.DiagonalTrace.fixed_acceptance_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.DiagonalTrace.fixed_acceptance_collision_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

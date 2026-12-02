@@ -116,3 +116,17 @@ theorem one_sample_warrants_neither (h : Bool × Bool) (candidate : Bool) :
 obstructs: Discarding imaginary coordinates or distinguishing fraction representatives can change the stated equality. The wider Mathlib Q7 scalar transport and its full image characterization remain open here.
 
 **Lean / Rust / Receipt Pointers.** [RationalQubitCarrier](../../../fm/lean/RationalQubitCarrier.lean) imports [FiniteStateEffectReadout](../../../fm/lean/FiniteStateEffectReadout.lean) and [its quotient scalar](../../../fm/lean/FiniteHermitianization.lean). The [FM verification](../../../fm/lean/checkpoint_verification.json) uses Lean 4.33.0. The historical `RT_COMPLEX_CP` receipt in the [pinned backbone](../01_pregenesis/owe_05/reciprocal_witness_review/backbone_v2.json) records a separate Lean 4.35.0 and Mathlib build.
+
+## 8. The classical and matrix readouts agree
+
+**Statement.** On the common rational carrier, the trace probability on `diag(1-p,p)` and the effect `diag(r,s)` is `(1-p)*r+p*s`. A fixed diagonal encoding and a fixed effect give equal readouts for the two equal acceptance laws from slice 3.
+
+**Holds On (Terms).** The probabilities lie in the rational unit interval; (r) and (s) are independent. The preparation is a supplied diagonal density. The positivity of the effect and its complement hold on these bounds. For the two encounter preparations the input bounds follow from their computed acceptance laws.
+
+**Discharges / Extends.** This gives the same probability on either route from a Bernoulli law to the binary readout. The generic collision theorem of slice 3 also applies to any common law-only encoding followed by any common effect.
+
+**Counterexamples / Excluded Scope.** countermodel: For (p=¼), decreasing effect entries (¾,¼) give the raw Gaussian trace (⅝+0i); exchanging the outcome for its complement gives (⅜).
+
+obstructs: An unnoticed exchange of effect entries can change the probability. Holding the input law fixed while changing the effect supplies new experimental terms.
+
+**Lean / Rust / Receipt Pointers.** [DiagonalTrace](../../../fm/lean/DiagonalTrace.lean) uses the registered [Gaussian readout](../../../fm/lean/RationalQubitCarrier.lean), [binary channel](../../../fm/lean/BinaryChannel.lean) and [weighted histories](../../../fm/lean/AcceptanceLawCollision.lean). [Verification](../../../fm/lean/checkpoint_verification.json) binds all four theorem statements to their source.

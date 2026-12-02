@@ -43,6 +43,7 @@ roots = [
   "BinaryLawDistinction",
   "BinaryVariation",
   "RationalQubitCarrier",
+  "DiagonalTrace",
 ]
 
 [[lean_lib]]
