@@ -16,7 +16,7 @@ use inquiry_boundary::archived_lean::{
     strip_lean_comments, Scratch,
 };
 use inquiry_boundary::{
-    blind_source, epistemic_witnesses, institution::ProofChecker, institutional_correction,
+    blind_source, epistemic_witnesses, institution::{ProofChecker, PROOF_SOURCE}, institutional_correction,
     py::py_eq, situated_inquiry,
 };
 use serde_json::{json, Map, Value};
@@ -88,10 +88,15 @@ fn replay_module(lean: &[String], build: &Path, archive: &Path, job: (&str, &str
     Ok(json!({"theorems_reported": axioms.len(), "axioms": axioms}))
 }
 
+fn institutional_checker(root: &Path) -> Result<ProofChecker> {
+    contained(root, &root.join(PROOF_SOURCE))?;
+    Ok(ProofChecker::new(root))
+}
+
 /// The four suites and the committed receipts they must reproduce.
 fn suites(root: &Path) -> Result<Vec<(&'static str, Value, String)>> {
     let archive = root.join(ARCHIVE);
-    let mut checker = ProofChecker::new(root);
+    let mut checker = institutional_checker(root)?;
     Ok(vec![
         (
             "epistemic_witnesses.py",
@@ -158,5 +163,28 @@ fn main() -> ExitCode {
             eprintln!("{error}");
             ExitCode::FAILURE
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn registered_institution_source_is_inside_repository() {
+        assert!(institutional_checker(&repository_root().unwrap()).is_ok());
+    }
+
+    #[cfg(unix)]
+    #[test]
+    fn institutional_checker_requires_a_contained_source() {
+        let scratch = Scratch::create("replay_institution_scope_").unwrap();
+        let root = scratch.path.join("repository");
+        let source = root.join(PROOF_SOURCE);
+        fs::create_dir_all(source.parent().unwrap()).unwrap();
+        let other = scratch.path.join("sample.lean");
+        fs::write(&other, "-- fixture").unwrap();
+        std::os::unix::fs::symlink(other, source).unwrap();
+        assert!(matches!(institutional_checker(&root), Err(reason) if reason.contains("outside")));
     }
 }

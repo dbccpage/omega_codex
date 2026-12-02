@@ -27,7 +27,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "79c29780a6d1381cd6cd7a4aff78643cda31f4599ec02ac86d9c6902087f621a",
+      "content_sha256": "31814847242dc1d81e069f0cfc999c6dda46cd9e1bd4896a41dafdc1a148b05f",
       "kind": "local_disk",
       "path": "code/rust/cognitive_warfare/bin/replay_papers_009_011.rs",
       "role": "rust_implementation"
