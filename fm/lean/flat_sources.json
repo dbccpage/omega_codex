@@ -2896,7 +2896,7 @@
       "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
     },
     "Checkpoint.lean": {
-      "flat_sha256": "3345a4f4dccde6e0a9a360110a61ce01d76fa92734cac6916a1b10b6fbde3a03",
+      "flat_sha256": "830dfb4e488e770724b9c576631082fff5022df4c5b7ffa54fd4d1edcb374d58",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -3336,6 +3336,10 @@
     "PartnerNameWarrant.lean": {
       "flat_sha256": "54221906fec9def4ff894b9be8a7da05dd083ce1aeadd8bfffc05d452bd10901",
       "origin": "OWE-05 follow-up to rank 19, local warrant for the named partner"
+    },
+    "WitnessedComparison.lean": {
+      "flat_sha256": "e61c0184a4a167218b2b52b80248f6528a837ead65348151560ae292a93884d5",
+      "origin": "FM spine conditional bridge from a witnessed primitive difference to a nonzero comparison"
     }
   },
   "reading_order": [
@@ -5188,7 +5192,8 @@
       "PartnerOrbitCoverage.lean",
       "ReaderCorpusReuse.lean",
       "ReportReader.lean",
-      "TwoSidedCorrectionControls.lean"
+      "TwoSidedCorrectionControls.lean",
+      "WitnessedComparison.lean"
     ],
     "ChordSquareRepairPrice.lean": [
       "NaturalSectionHolonomy.lean"
@@ -6656,6 +6661,10 @@
     ],
     "PartnerNameWarrant.lean": [
       "PartnerOrbitCoverage.lean"
+    ],
+    "WitnessedComparison.lean": [
+      "DifferenceVocabulary.lean",
+      "PrimitiveWitness.lean"
     ]
   },
   "host_imports": {
@@ -7096,11 +7105,11 @@
     ]
   },
   "coverage": {
-    "current_files": 548,
+    "current_files": 549,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 548,
+    "reachable_files": 549,
     "unreached_files": []
   },
   "source_walk": {
@@ -10686,7 +10695,8 @@
       "warrant": "A supplied account of the participants, their views, the act and the agreed test for its performance.",
       "chosenNonzero": "A selected x and y with evidence that Z (D x y) fails.",
       "pointwiseDecision": "For every x and y the caller supplies Decidable (r x y). The resulting classifier computes when the supplied decisions compute.",
-      "integerModel": "The displayed integer coordinates and integer equalities, inequalities and divisibility tests."
+      "integerModel": "The displayed integer coordinates and integer equalities, inequalities and divisibility tests.",
+      "pairZeroReflectsEquality": "For this ordered pair, a zero verdict for D a b implies a = b."
     },
     "nodes": {
       "rel": {
@@ -10802,6 +10812,20 @@
         "status": "checked instance",
         "file": "FiniteQM.lean",
         "declaration": "FiniteQM.unit_sphere_standard_ray_witness"
+      },
+      "witnessNonzero": {
+        "status": "checked consequence",
+        "file": "WitnessedComparison.lean",
+        "declaration": "OmegaCodex.Cosmos.WitnessedComparison.witnessed_nonzero_of_zero_reflects_eq"
+      },
+      "missedSwitch": {
+        "status": "counterexample",
+        "file": "WitnessedComparison.lean",
+        "declaration": "OmegaCodex.Cosmos.WitnessedComparison.missed_right_switch"
+      },
+      "automaticWitnessDetection": {
+        "status": "refuted universal claim",
+        "question": "Every witnessed irreflexive difference counts as nonzero under any comparison with diagonal zero."
       }
     },
     "edges": [
@@ -10956,22 +10980,49 @@
           "0"
         ],
         "checked_application": "FiniteQM.degree4_unit_sphere_basis_identity 1 0 0 FiniteQM.unit_sphere_standard_ray_witness.1"
+      },
+      {
+        "from": "witnessNonzero",
+        "kind": "holds_on_terms",
+        "to": "terms/relation"
+      },
+      {
+        "from": "witnessNonzero",
+        "kind": "holds_on_terms",
+        "to": "terms/comparison"
+      },
+      {
+        "from": "witnessNonzero",
+        "kind": "holds_on_terms",
+        "to": "terms/pairZeroReflectsEquality"
+      },
+      {
+        "from": "rel",
+        "kind": "bridge",
+        "to": "witnessNonzero",
+        "witness": "OmegaCodex.Cosmos.WitnessedComparison.witnessed_nonzero_of_zero_reflects_eq"
+      },
+      {
+        "from": "missedSwitch",
+        "kind": "counterexample_to",
+        "to": "automaticWitnessDetection",
+        "witness": "OmegaCodex.Cosmos.WitnessedComparison.missed_right_switch"
       }
     ]
   },
   "declaration_view": {
     "file": "spine_declarations.json.gz",
-    "sha256": "5d573274d3ca04cddfda30876f55338dcd762bd7884d2b094adff0aa3cad70b2",
-    "uncompressed_sha256": "199ddab246ce763e8852f00eefb92c8d5f033f95b99461036d592b0d84a97039",
-    "compressed_bytes": 732831,
-    "uncompressed_bytes": 9594754,
-    "modules": 54,
-    "declarations": 5628,
-    "named_endpoints": 7344,
+    "sha256": "f896e926d175022494d5ca5097ddfca19136643987dbd0e1fec1e91a58695b87",
+    "uncompressed_sha256": "3f88d061d54f369732faa0a87f4f947bf55079723819e5c5d33fcc78f4601535",
+    "compressed_bytes": 734387,
+    "uncompressed_bytes": 9604735,
+    "modules": 55,
+    "declarations": 5637,
+    "named_endpoints": 7353,
     "type_renderings_length_capped": 217,
     "source_exporter": "../export_spine_declarations.py",
-    "source_exporter_sha256": "f2865c57c0652184e1ad84cfbf8c693f9364ff8d9a5e99ad0042e83761591368",
+    "source_exporter_sha256": "8fc393de9e3d0df3c5dd4ac79ba98aae6f2651496bc1cc19bcf6100fed5061cf",
     "reproduce": "python fm/export_spine_declarations.py after the scoped build in checkpoint_verification.json",
-    "coverage": "All kernel constants owned by the 36 migrated entry modules, four shared source modules, twelve repair and control modules, and the two application modules. Generated and private declarations are included. An external reference resolves to an owner and name; declarations outside the selected modules are not recursively catalogued."
+    "coverage": "All kernel constants owned by the 36 migrated entry modules, four shared source modules, twelve repair and control modules, the witnessed comparison bridge, and the two application modules. Generated and private declarations are included. An external reference resolves to an owner and name; declarations outside the selected modules are not recursively catalogued."
   }
 }

@@ -5,16 +5,16 @@
   "source_bytes_commit": "71bfd31da1fc5502cee350fd7ea3906e099fddbd",
   "preceding_flat_layout": "95b0e7495808cd3ae8844a1908a3ac361a0d98f2",
   "spine_v2_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
-  "layout_map_sha256": "9a390d171e3f1b9c87b2ca3fd240dbc3632900596a9332fffd0b5b04bb54d168",
+  "layout_map_sha256": "28f5b742851e7a5732a5862a3ea39a84ea77266f8100d74e08dd36cf0464f9e9",
   "module_inventory": {
-    "current_files": 548,
+    "current_files": 549,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 548,
+    "reachable_files": 549,
     "unreached_files": [],
     "source_files_in_subdirectories": 0,
-    "registered_lake_roots": 548,
+    "registered_lake_roots": 549,
     "original_sources_preserved_at_baseline": 482,
     "retired_import_only_modules": [
       "Common.lean",
@@ -523,7 +523,13 @@
     ],
     "OmegaCodex.Cosmos.PartnerNameWarrant.third_name_control": [
       "propext"
-    ]
+    ],
+    "OmegaCodex.Cosmos.WitnessedComparison.detects_iff_no_zero_witness": [],
+    "OmegaCodex.Cosmos.WitnessedComparison.nonzero_of_distinct_readings": [],
+    "OmegaCodex.Cosmos.WitnessedComparison.witnessed_nonzero_of_zero_reflects_eq": [],
+    "OmegaCodex.Cosmos.WitnessedComparison.switch_zero_iff": [],
+    "OmegaCodex.Cosmos.WitnessedComparison.right_switch_detects": [],
+    "OmegaCodex.Cosmos.WitnessedComparison.missed_right_switch": []
   },
   "remaining_terms": [
     "T-encounter-alignment",
@@ -1166,8 +1172,8 @@
       "+DerivationDagQMClosure"
     ],
     "exit_code": 0,
-    "jobs": 209,
-    "log_sha256": "55890bfd41003d013af16c78b9cb863e148c8ffb2199c7e89e68798f75546f0c",
+    "jobs": 210,
+    "log_sha256": "5506666ba9b3108fc96cb7b0cf6ef07e3d5065b87d327adff2abf3614df44956",
     "scoped_source_paths": [
       "fm/lean/AdditiveTensorCompletion.lean",
       "fm/lean/AdmissionReplay.lean",
@@ -1368,6 +1374,7 @@
       "fm/lean/WeightProfile.lean",
       "fm/lean/WeightSplitting.lean",
       "fm/lean/WindowCapacity.lean",
+      "fm/lean/WitnessedComparison.lean",
       "fm/lean/WitnessedPackageComposition.lean",
       "fm/lean/ZeroEquivalence.lean",
       "fm/lean/ZeroGap.lean",
@@ -1376,15 +1383,15 @@
       "lean4/OmegaCodexEschaton/Observation.lean",
       "lean4/OmegaCodexEschaton/PrimitiveWitness.lean"
     ],
-    "source_list_sha256": "5b68e51981613a630a053a6cc6416b8a4a84812eebafd19f34772da946148e24",
+    "source_list_sha256": "2169b2742bd36e24cc3a7da53de15d80b67e7aa09cd9e34ca5fd274ed6b369cf",
     "source_list_algorithm": "UTF-8 sorted repo path, tab, lowercase SHA-256 of raw source, LF, then SHA-256 of the concatenation",
-    "lakefile_sha256": "a94260ac9f4b26d005c03c5eff80cef49d318845d50d966709108bf8b0efb5dd",
+    "lakefile_sha256": "78807e8b24ec77a88e8a9b0b5f73eb24bbae2b8105aa328542a747f8a72a2126",
     "lake_manifest_sha256": "f9932fa4bbde79e95652098090940d98e20a0d32171186bdad6f507df61f5b2c",
-    "checkpoint_axiom_sets_rechecked": 72,
+    "checkpoint_axiom_sets_rechecked": 78,
     "axiom_sets": "public_checkpoint_theorem_axioms",
     "axiom_check": "lake env lean on an import Checkpoint file with #print axioms for every key; compared all names and sets",
     "flat_audit": {
-      "source_files": 548,
+      "source_files": 549,
       "raw_duplicate_groups": 0,
       "whole_token_duplicate_groups": 0,
       "source_walk_root_count": 36,
@@ -1395,7 +1402,7 @@
     "coverage_scope": "The source list counts the exact project modules in the declared import closures. Lake job counts include build and replay work and are a separate unit.",
     "compressed_log": "verification/source_walk_build.log.gz",
     "axiom_log": "verification/checkpoint_axioms.txt",
-    "axiom_log_sha256": "00a301ab8ee7d440968dc302299df1bff0fe7de1df87d7f48922fa17ddf9ac59"
+    "axiom_log_sha256": "075646aced88f7f1aa18ff70bf95df1c7494951f6eb78f2069aa657041a13f5c"
   },
   "partner_name_warrant_check": {
     "snapshot_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",

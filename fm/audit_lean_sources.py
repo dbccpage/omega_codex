@@ -273,6 +273,14 @@ def check_reviewed_inferences(spine: dict) -> None:
             "OmegaCodex.Cosmos.PrimitiveVocabulary.Difference",
             "OmegaCodex.Cosmos.PrimitiveVocabulary.noSameness_ne",
         ),
+        ("bridge", "rel", "witnessNonzero"): (
+            "OmegaCodexEschaton.PrimitiveWitness.WitnessedIrrefl",
+            "OmegaCodex.Cosmos.WitnessedComparison.witnessed_nonzero_of_zero_reflects_eq",
+        ),
+        ("counterexample_to", "missedSwitch", "automaticWitnessDetection"): (
+            "OmegaCodex.Cosmos.WitnessedComparison.missed_right_switch",
+            "Every witnessed irreflexive difference counts as nonzero under any comparison with diagonal zero.",
+        ),
         ("bridge", "maps", "bij"): (
             "PresentationDescent.RoundTripCoherent", "PresentationDescent.coherent_to_bij",
         ),
@@ -291,6 +299,7 @@ def check_reviewed_inferences(spine: dict) -> None:
     required_terms = {
         "rel": {"relation"}, "apart": {"relation"}, "difference": {"comparison"},
         "nonzero": {"comparison", "diagonal", "chosenNonzero"},
+        "witnessNonzero": {"relation", "comparison", "pairZeroReflectsEquality"},
         "maps": {"inverse"}, "bij": {"inverse"}, "classified": {"classical"},
         "classifier": {"pointwiseDecision"}, "inv": {"section"},
         "shortword": {"decision"}, "wordcheck": {"decision"},
@@ -521,8 +530,8 @@ def check_declaration_view(package: Path, manifest: dict) -> None:
 
     root = package.parent.parent
     kernel = manifest["kernel_spine"]
-    # The selected kernel modules and these three additional modules supplement the source walk.
-    extras = set(kernel["modules"]) | {"PrimitiveDifference", "FiniteQM", "DerivationDagQMClosure"}
+    # The selected kernel modules, bridge and application modules supplement the source walk.
+    extras = set(kernel["modules"]) | {"PrimitiveDifference", "FiniteQM", "DerivationDagQMClosure", "WitnessedComparison"}
     sources = {owner: package / f"{owner}.lean" for owner in extras}
     shims = set()
     for owner in walk["roots"]:

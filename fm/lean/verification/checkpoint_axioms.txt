@@ -70,3 +70,9 @@
 'OmegaCodex.Cosmos.PartnerNameWarrant.named_match_suffices' depends on axioms: [propext]
 'OmegaCodex.Cosmos.PartnerNameWarrant.two_name_roster' depends on axioms: [propext]
 'OmegaCodex.Cosmos.PartnerNameWarrant.third_name_control' depends on axioms: [propext]
+'OmegaCodex.Cosmos.WitnessedComparison.detects_iff_no_zero_witness' does not depend on any axioms
+'OmegaCodex.Cosmos.WitnessedComparison.nonzero_of_distinct_readings' does not depend on any axioms
+'OmegaCodex.Cosmos.WitnessedComparison.witnessed_nonzero_of_zero_reflects_eq' does not depend on any axioms
+'OmegaCodex.Cosmos.WitnessedComparison.switch_zero_iff' does not depend on any axioms
+'OmegaCodex.Cosmos.WitnessedComparison.right_switch_detects' does not depend on any axioms
+'OmegaCodex.Cosmos.WitnessedComparison.missed_right_switch' does not depend on any axioms
