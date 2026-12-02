@@ -158,3 +158,17 @@ obstructs: Equating two densities from agreement on a single measurement or even
 obstructs: Transposing the diagonal entries while leaving the imaginary part unchanged would yield a different channel. Square roots of mixture weights are unnecessary for this rational weighted interface. A uniform instrument with outcomes and arbitrary compatible operators remains a wider obligation.
 
 **Lean / Rust / Receipt Pointers.** [WeightedFlipChannel](../../../fm/lean/WeightedFlipChannel.lean) checks conjugation on every Hermitian input, normalizes the diagonal output and supplies the full density constructor. [Verification](../../../fm/lean/checkpoint_verification.json) records the checked theorem and dependency inventory.
+
+## 11. Exactly which preparations the half mixture erases
+
+**Statement.** For two diagonal densities the largest absolute probability gap over all rational binary effects is `|p-q|`, attained by the computational-basis effect. The weighted flip changes this optimum exactly to `|1-2λ|*|p-q|`. At half mixing every diagonal density becomes the same matrix. Both coherent preparations from slice 9 stay fixed for every allowed weight.
+
+**Holds On (Terms).** The two inputs of the distance formula are diagonal states, (p,q,λ) lie in the rational unit interval, and the measurement is any effect with positive form and positive complement on the stated carrier. The distance is the largest attainable single-effect probability difference. The parties supply the preparations, channel and readout.
+
+**Discharges / Extends.** Testing an arbitrary effect and its complement on the two coordinate vectors puts both diagonal entries in the unit interval. The diagonal trace depends only on those entries. The bound and attaining effect give an exact optimum and connect it to slice 6. Equal acceptance laws keep zero separation throughout the chain.
+
+**Counterexamples / Excluded Scope.** countermodel: At half mixing the plus and minus preparations still give probabilities one and zero on the plus projector, a unit gap when the diagonal factor is zero.
+
+obstructs: Extending the diagonal contraction factor to every qubit pair, or crediting the originally discarded verdict with that surviving distinction.
+
+**Lean / Rust / Receipt Pointers.** [DiagonalErasure](../../../fm/lean/DiagonalErasure.lean) proves the all-effects bound, its attainment, equality of half-mixed diagonal states, and fixedness of the coherent pair. The [registered receipt](../../../fm/lean/checkpoint_verification.json) lists its public axiom reports.

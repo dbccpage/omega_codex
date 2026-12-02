@@ -46,6 +46,7 @@ roots = [
   "DiagonalTrace",
   "CoherentPreparations",
   "WeightedFlipChannel",
+  "DiagonalErasure",
 ]
 
 [[lean_lib]]

@@ -18,5 +18,6 @@ import RationalQubitCarrier
 import DiagonalTrace
 import CoherentPreparations
 import WeightedFlipChannel
+import DiagonalErasure
 
 /-! Import the three-pass reciprocal-witness checkpoint and its falsifying cases. -/

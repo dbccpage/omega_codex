@@ -5,16 +5,16 @@
   "source_bytes_commit": "71bfd31da1fc5502cee350fd7ea3906e099fddbd",
   "preceding_flat_layout": "95b0e7495808cd3ae8844a1908a3ac361a0d98f2",
   "spine_v2_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
-  "layout_map_sha256": "57c73b0f3526e4c132e76e688013723239270ce9e51794e32d3455b8693a50c3",
+  "layout_map_sha256": "1544c40e19ffbbe2585e9aaa9ad3bfa3bcd74d9a030eb2b0b583d06f03053601",
   "module_inventory": {
-    "current_files": 560,
+    "current_files": 561,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 560,
+    "reachable_files": 561,
     "unreached_files": [],
     "source_files_in_subdirectories": 0,
-    "registered_lake_roots": 560,
+    "registered_lake_roots": 561,
     "original_sources_preserved_at_baseline": 482,
     "retired_import_only_modules": [
       "Common.lean",
@@ -945,6 +945,61 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.DiagonalErasure.effect_diagonal_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.DiagonalErasure.read_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.DiagonalErasure.effect_contrast_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.DiagonalErasure.every_effect_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.DiagonalErasure.z_attains": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.DiagonalErasure.channel_as_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.DiagonalErasure.diagonal_output_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.DiagonalErasure.channel_every_effect_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.DiagonalErasure.half_erases_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.DiagonalErasure.fixed_coherent_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.DiagonalErasure.half_preserves_perfect_separation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "remaining_terms": [
@@ -1588,8 +1643,8 @@
       "+DerivationDagQMClosure"
     ],
     "exit_code": 0,
-    "jobs": 222,
-    "log_sha256": "2025733f83cb48d62487dac29dab37b7757c128a1a71b8a3ba7bf2f03bbdd783",
+    "jobs": 223,
+    "log_sha256": "3715832cc61355b7e13809d436b92129277b7cb5ecfb0d559bc304e3ef4c0fb7",
     "scoped_source_paths": [
       "fm/lean/AcceptanceLawCollision.lean",
       "fm/lean/AdditiveTensorCompletion.lean",
@@ -1633,6 +1688,7 @@
       "fm/lean/DaggerObserverPairing.lean",
       "fm/lean/DerivationBasic.lean",
       "fm/lean/DerivationDagQMClosure.lean",
+      "fm/lean/DiagonalErasure.lean",
       "fm/lean/DiagonalTrace.lean",
       "fm/lean/DiffInterface.lean",
       "fm/lean/DifferenceVocabulary.lean",
@@ -1811,15 +1867,15 @@
       "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
       "lean4/Tfqm/LggrFiniteResults.lean"
     ],
-    "source_list_sha256": "83d778949ad1571c353b22b7c810378e143ea8900a2f9940595846492b980f3c",
+    "source_list_sha256": "feb6e8323411d778f70c64a383ab2f3b050e59bfdd7701fc8598c04116204fcd",
     "source_list_algorithm": "UTF-8 sorted repo path, tab, lowercase SHA-256 of raw source, LF, then SHA-256 of the concatenation",
-    "lakefile_sha256": "1cfb432d998844cd26d2a22ba7e81c2afd72aaab282d55e45c274a7ff27830fb",
+    "lakefile_sha256": "68b3ac177aaf642d439867fc0f44c61df04f64491b9a495c0ff9fe0becef523c",
     "lake_manifest_sha256": "f9932fa4bbde79e95652098090940d98e20a0d32171186bdad6f507df61f5b2c",
-    "checkpoint_axiom_sets_rechecked": 172,
+    "checkpoint_axiom_sets_rechecked": 183,
     "axiom_sets": "public_checkpoint_theorem_axioms",
     "axiom_check": "lake env lean on an import Checkpoint file with #print axioms for every key; compared all names and sets",
     "flat_audit": {
-      "source_files": 560,
+      "source_files": 561,
       "raw_duplicate_groups": 0,
       "whole_token_duplicate_groups": 0,
       "source_walk_root_count": 36,
@@ -1830,7 +1886,7 @@
     "coverage_scope": "The source list counts the exact project modules in the declared import closures. Lake job counts include build and replay work and are a separate unit.",
     "compressed_log": "verification/source_walk_build.log.gz",
     "axiom_log": "verification/checkpoint_axioms.txt",
-    "axiom_log_sha256": "99d5ac38328fd982272147c0680e2b403e2c0689fd574caf7ba3feb1d6f348d1"
+    "axiom_log_sha256": "10b75ea6e55ab80ecaff55ad3d5e42ad854ab4d147233fb386574374d2a6189d"
   },
   "partner_name_warrant_check": {
     "snapshot_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",
@@ -2036,6 +2092,27 @@
       "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
       "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
       "parent_commit": "2027338326541660a26d1d15cdaf7202cd435834"
+    },
+    "11": {
+      "module": "DiagonalErasure",
+      "source_sha256": "47ff4bd67f51015081b6b567a34805b77a91d7e82ab4eb17e68e786009c4160d",
+      "theorems": [
+        "OmegaCodex.Cosmos.DiagonalErasure.effect_diagonal_bounds",
+        "OmegaCodex.Cosmos.DiagonalErasure.read_diagonal",
+        "OmegaCodex.Cosmos.DiagonalErasure.effect_contrast_bound",
+        "OmegaCodex.Cosmos.DiagonalErasure.every_effect_bound",
+        "OmegaCodex.Cosmos.DiagonalErasure.z_attains",
+        "OmegaCodex.Cosmos.DiagonalErasure.channel_as_diagonal",
+        "OmegaCodex.Cosmos.DiagonalErasure.diagonal_output_factor",
+        "OmegaCodex.Cosmos.DiagonalErasure.channel_every_effect_bound",
+        "OmegaCodex.Cosmos.DiagonalErasure.half_erases_diagonal",
+        "OmegaCodex.Cosmos.DiagonalErasure.fixed_coherent_pair",
+        "OmegaCodex.Cosmos.DiagonalErasure.half_preserves_perfect_separation"
+      ],
+      "atlas_packet_revision": "53ca07233ba8578f10cada9a4e5ba94722e5c10e",
+      "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
+      "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
+      "parent_commit": "aed04b7874156d2bd72bfd84368cb757d13fd38a"
     }
   }
 }

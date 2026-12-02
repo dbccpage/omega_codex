@@ -194,3 +194,18 @@
 'OmegaCodex.Cosmos.WeightedFlipChannel.channel_diagonal_bounds' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'OmegaCodex.Cosmos.DiagonalErasure.effect_diagonal_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.DiagonalErasure.read_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.DiagonalErasure.effect_contrast_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.DiagonalErasure.every_effect_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.DiagonalErasure.z_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.DiagonalErasure.channel_as_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.DiagonalErasure.diagonal_output_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.DiagonalErasure.channel_every_effect_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OmegaCodex.Cosmos.DiagonalErasure.half_erases_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.DiagonalErasure.fixed_coherent_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OmegaCodex.Cosmos.DiagonalErasure.half_preserves_perfect_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

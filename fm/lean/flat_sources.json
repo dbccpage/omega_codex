@@ -2896,7 +2896,7 @@
       "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
     },
     "Checkpoint.lean": {
-      "flat_sha256": "ebed052edce2865223237c7e9359d0332bd1eccf0ae90fd8c3e56114c1699ac7",
+      "flat_sha256": "c8dd96ec51168fc0d2405a00439a3c27cb9338223fc44e330191571e24be1091",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -3384,6 +3384,10 @@
     "WeightedFlipChannel.lean": {
       "origin": "Uses the common rational carrier, the actual Q4 matrix product and independent binary rows.",
       "flat_sha256": "1caa2762b608898bf380bfe2a8e1f7b95c2b8305146123eebfa7b05cbb8ccdb5"
+    },
+    "DiagonalErasure.lean": {
+      "origin": "Uses the complete binary TV result and the full rational weighted channel together with the two supplied coherent states.",
+      "flat_sha256": "47ff4bd67f51015081b6b567a34805b77a91d7e82ab4eb17e68e786009c4160d"
     }
   },
   "reading_order": [
@@ -5237,6 +5241,7 @@
       "CoherentPreparations.lean",
       "CorrectionCensus.lean",
       "CorrectionOrigins.lean",
+      "DiagonalErasure.lean",
       "DiagonalTrace.lean",
       "OccasionNameBinding.lean",
       "OccasionNameVerdict.lean",
@@ -6756,6 +6761,11 @@
     "WeightedFlipChannel.lean": [
       "BinaryChannel.lean",
       "RationalQubitCarrier.lean"
+    ],
+    "DiagonalErasure.lean": [
+      "BinaryVariation.lean",
+      "CoherentPreparations.lean",
+      "WeightedFlipChannel.lean"
     ]
   },
   "host_imports": {
@@ -7206,11 +7216,11 @@
     ]
   },
   "coverage": {
-    "current_files": 560,
+    "current_files": 561,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 560,
+    "reachable_files": 561,
     "unreached_files": []
   },
   "source_walk": {
