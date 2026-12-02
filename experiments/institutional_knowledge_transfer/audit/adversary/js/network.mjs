@@ -131,7 +131,7 @@ function execute(n, task, regime, plan, world, extraWire) {
         actor.got++;
         if (actor.cells.has(columns[q])) assert.equal(actor.cells.get(columns[q]), value);
         else if (actor.cells.size < actor.memory) {
-          actor.cells.set(columns[q], value);
+          if (!["__proto__", "constructor", "prototype"].includes(columns[q])) actor.cells.set(columns[q], value);
           actor.depths.set(columns[q],depth);
         }
         else refuse('cell_full');
