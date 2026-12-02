@@ -15,3 +15,17 @@ obstructs: A withheld positive verdict cannot in general distinguish a justified
 **Lean / Rust / Receipt Pointers.** [OccasionNameVerdict](../../../fm/lean/OccasionNameVerdict.lean) proves the two warrant equivalences, the characterization of unresolved records, three realized examples and both counts. [Verification and axiom reports](../../../fm/lean/checkpoint_verification.json) bind each slice to the checked sources. The PostgreSQL OWE-05 packet at `53ca07233` labels the root obligation open. The source dossier was inspected at `25eaa78bc`; its historical backbone edition is `b22e001fd`.
 
 The eligible Genesis inventory contains 75 initial, 483 research, 191 ongoing and 4,569 Omega Codex Lean files. To reproduce this selection, intersect the four folders of `_genesis_lean_files` with live paths in `_genesis_lean/dags/lean_file_dag.json`. The 5,318 paths have digest `e1fde4690a3f9324a116ed35771292bda7dacc71bd4e47edd7a48f17a7233be4`. Sort the relative paths from the Genesis root by Unicode code point. For each path hash its UTF-8 slash spelling, a NUL, the raw 32-byte SHA-256 of the file, and a newline into the cumulative SHA-256. External sources and reparse points are excluded.
+
+## 2. The smallest report preserving both warrants
+
+**Statement.** Fix the speaker, scope and claim that this trial's displayed name fits the arrival. A deterministic report on the speaker's view preserves all available positive and negative warrants if both equivalences hold after recomputing warrant at every history. Such a report takes at least three distinct values on realized views. The executable three-verdict report attains this cost.
+
+**Holds On (Terms).** The cost counts attained report values. The receiver uses the report alone in the fixed question and context. Both warrant predicates use every compatible history. The lower bound uses one confirming, one refuting, and one unresolved exemplar.
+
+**Discharges / Extends.** The lower bound applies to arbitrary alphabets; the local report constructs an attaining alphabet. The three values do not transmit the tag, speaker, occasion or an authenticated sighting. In a two-history family with an identifying view, only two warrant states occur.
+
+**Counterexamples / Excluded Scope.** countermodel: A report can use distinct labels for two confirming crossings and a third label for every other case. This uses three labels while merging a refutation with a viable blind crossing.
+
+obstructs: Counting labels alone cannot establish the two preservation equivalences. An always-withholding reader can be sound on just one label.
+
+**Lean / Rust / Receipt Pointers.** [VerdictMinimum](../../../fm/lean/VerdictMinimum.lean) proves both preservation directions and the minimum on the three exemplars. Independent finite replay tested all 512 Boolean functions on a speaker's nine views. None preserved both warrants on every trial.

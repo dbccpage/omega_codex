@@ -2896,7 +2896,7 @@
       "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
     },
     "Checkpoint.lean": {
-      "flat_sha256": "774bbae66694dac2bec203f2eb3c82272d0da102fbcbf5bfc534155fef9fb167",
+      "flat_sha256": "a615bbaca1b891862bfc664dc2f18695b785d1e760056900d95a53a98ad0154c",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -3348,6 +3348,10 @@
     "OccasionNameVerdict.lean": {
       "origin": "Local name confirmation, refutation and unresolved crossings",
       "flat_sha256": "ab039d87c5c72945b21bbc0ac87d274bb26ce96b9b9a8a5df14fcdb9e6615e47"
+    },
+    "VerdictMinimum.lean": {
+      "origin": "Least report retaining positive and negative warrant on realized crossing views",
+      "flat_sha256": "a3102fb879825f7a1ea011eb4e8c1cccca5b72a795da0bca21da346a33902d1b"
     }
   },
   "reading_order": [
@@ -5203,6 +5207,7 @@
       "ReaderCorpusReuse.lean",
       "ReportReader.lean",
       "TwoSidedCorrectionControls.lean",
+      "VerdictMinimum.lean",
       "WitnessedComparison.lean"
     ],
     "ChordSquareRepairPrice.lean": [
@@ -6681,6 +6686,9 @@
     ],
     "OccasionNameVerdict.lean": [
       "OccasionNameBinding.lean"
+    ],
+    "VerdictMinimum.lean": [
+      "OccasionNameVerdict.lean"
     ]
   },
   "host_imports": {
@@ -7121,11 +7129,11 @@
     ]
   },
   "coverage": {
-    "current_files": 551,
+    "current_files": 552,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 551,
+    "reachable_files": 552,
     "unreached_files": []
   },
   "source_walk": {

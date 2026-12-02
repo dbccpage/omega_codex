@@ -89,3 +89,13 @@
 'OmegaCodex.Cosmos.OccasionNameVerdict.unresolved_iff_neither_warrant' depends on axioms: [propext]
 'OmegaCodex.Cosmos.OccasionNameVerdict.verdict_exemplar' depends on axioms: [propext]
 'OmegaCodex.Cosmos.OccasionNameVerdict.trial_and_view_counts' depends on axioms: [propext]
+'OmegaCodex.Cosmos.VerdictMinimum.same_report_same_warrant' depends on axioms: [propext]
+'OmegaCodex.Cosmos.VerdictMinimum.three_report_values' depends on axioms: [propext]
+'OmegaCodex.Cosmos.VerdictMinimum.TwoValues.positive' does not depend on any axioms
+'OmegaCodex.Cosmos.VerdictMinimum.TwoValues.negative' does not depend on any axioms
+'OmegaCodex.Cosmos.VerdictMinimum.TwoValues.preserves_both' does not depend on any axioms
+'OmegaCodex.Cosmos.VerdictMinimum.TwoValues.only_two_reports' depends on axioms: [propext]
+'OmegaCodex.Cosmos.VerdictMinimum.report_factors' depends on axioms: [propext]
+'OmegaCodex.Cosmos.VerdictMinimum.report_preserves_positive' depends on axioms: [propext]
+'OmegaCodex.Cosmos.VerdictMinimum.report_preserves_negative' depends on axioms: [propext]
+'OmegaCodex.Cosmos.VerdictMinimum.minimum_on_exemplars' depends on axioms: [propext]
