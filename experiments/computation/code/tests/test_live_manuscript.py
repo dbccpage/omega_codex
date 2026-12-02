@@ -23,7 +23,7 @@ TAPE = (
     "A tape and a head are one priced computation, with a grammar and a supply of marks. "
     "They are not the foundation, and their absence is not the absence of computation."
 )
-EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 22)} | {f"CMP-{index:03d}" for index in range(32)}
+EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 23)} | {f"CMP-{index:03d}" for index in range(32)}
 
 
 def _read(name: str) -> str:
@@ -130,9 +130,21 @@ class LiveManuscript(unittest.TestCase):
         self.assertIn("did not re-elaborate the Lean file", rows["CMP-G21"]["limit"])
         self.assertIn("Adding another is a later change", rows["CMP-G21"]["limit"])
         self.assertIn("This chapter states no new theorem.", rows["CMP-G21"]["limit"])
+        self.assertEqual(rows["CMP-G22"]["section"], "7. Qubits as further terms")
+        self.assertEqual(rows["CMP-G22"]["status"], "RECORDED")
+        self.assertIn("order-2 frame potential 45", rows["CMP-G22"]["claim"])
+        self.assertIn("defect on this ensemble is 9", rows["CMP-G22"]["claim"])
+        self.assertIn("192/7", rows["CMP-G22"]["claim"])
+        self.assertIn("does not establish that no quartet exists", rows["CMP-G22"]["claim"])
+        self.assertIn("does not discharge CMP-023", rows["CMP-G22"]["limit"])
+        self.assertIn("not a quartet census", rows["CMP-G22"]["limit"])
+        self.assertIn("order-2 frame potential 45", paper)
+        self.assertIn("defect on this ensemble is 9", paper)
+        self.assertIn("does not establish that no quartet exists", paper)
+        self.assertIn("does not discharge CMP-023, CMP-024, or CMP-025", paper)
         for index in range(32):
             self.assertEqual(rows[f"CMP-{index:03d}"]["status"], "OPEN")
-        for index in range(1, 22):
+        for index in range(1, 23):
             self.assertEqual(rows[f"CMP-G{index:02d}"]["status"], "RECORDED")
         self.assertIn(OPENING, paper)
         self.assertIn(TAPE, paper)
@@ -249,7 +261,7 @@ class LiveManuscript(unittest.TestCase):
         with contextlib.redirect_stdout(buf):
             code = live.main([])
         self.assertEqual(code, 0)
-        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=53))
+        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=54))
 
     def test_open_node_marked_recorded_fails(self) -> None:
         paper = _read(live.PAPER)

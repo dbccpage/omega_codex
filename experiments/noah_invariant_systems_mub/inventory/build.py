@@ -103,7 +103,7 @@ def source_register(revision, archive_zip, lfs_objects):
     prefix = PROJECT.as_posix() + "/"
     literal_path = re.compile(re.escape(prefix) + r'[^"\s)]+')
     for path in working_rust():
-        if path.startswith(PACKAGE):
+        if path.startswith((PACKAGE, "code/rust/math/mub/")):
             for match in literal_path.finditer((ROOT / path).read_text(encoding="utf-8", errors="replace")):
                 if match[0] in paths:
                     used[match[0]].add(path)
@@ -260,10 +260,24 @@ def lean_map(revision):
             else:
                 status = "inspect owning target, callers and MUB declaration"
             rows.append((path, path, digest, role, status))
+    relocated = {
+        "AgreementMargin.lean",
+        "CubeFibers.lean",
+        "QuaternionicMUB6.lean",
+        "TwoCirculant.lean",
+    }
     for file in sorted((form / "MUB").glob("*.lean")):
-        rows.append(("lean4/MUB/" + file.name, file.relative_to(ROOT).as_posix(),
-                     hashlib.sha256(file.read_bytes()).hexdigest(), "active Omega MUB library",
-                     "moved; original module name retained"))
+        digest = hashlib.sha256(file.read_bytes()).hexdigest()
+        current = file.relative_to(ROOT).as_posix()
+        if file.name in relocated:
+            rows.append(("lean4/MUB/" + file.name, current, digest, "active Omega MUB library",
+                         "moved; original module name retained"))
+        else:
+            note = {
+                "CenterLocus.lean": "new module; the Rust census supplies the rank hypotheses",
+                "FramePotential.lean": "new module; the Rust census supplies the ensemble potential",
+            }.get(file.name, "new module; the Rust census supplies the checked counts")
+            rows.append((current, current, digest, "active Omega MUB library", note))
     save(form, "source_map.tsv", tsv(("original_path", "current_path", "sha256", "role", "disposition"), rows))
 
 
