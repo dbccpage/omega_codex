@@ -35,7 +35,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "4791e6ca9d092107f8137c44b694f546540515bed52e6623c9acd5d655e32578",
+      "content_sha256": "a54a82aea22038aa807e190b59fb9d854031e257bfbdd8d5696ede57bcaeb756",
       "kind": "local_disk",
       "path": "dag/derivations/integration/dita_torus_replay/README.md",
       "role": "document_reference"

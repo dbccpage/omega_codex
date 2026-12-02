@@ -1,6 +1,7 @@
 path	selection	first_topic_line	matched_term	version	sha256	explicit_node_and_artifact_field	review_mentions_by_unique_basename
 code/rust/autop/auto_p/compiler/codegen.rs	Hadamard lead; inspect use	-	-	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	19510165d5be76ea85275a1351dd4e35306e26747c50c472c14536f5f1a4f896	-	-
 code/rust/autop/auto_p/stubs/omega_engine_os.rs	Hadamard lead; inspect use	-	-	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	cff931f89d4a1565854c4882425c9ffea9573825dfb9715d3ba69f6fc056d4a8	-	-
+code/rust/checks/checks_g02/lean_checker.rs	source text	111	DitaTorus	working tree	4ebf1ab82d2823711bbe281c9bf6f9c3d8a00b53f0092ab77592714b34288282	-	-
 code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs	source text	1764	mub	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd	DER-47.rust_checks|DER-48.rust_checks|DER-50.rust_checks|DER-51.rust_checks|DER-53.rust_checks|DER-54.rust_checks|DER-55.rust_checks|DER-57.rust_checks|DER-58.rust_checks|DER-59.rust_checks|DER-60.rust_checks|DER-61.rust_checks|DER-62.rust_checks|DER-63.rust_checks|DER-64.rust_checks|DER-65.rust_checks|DER-66.rust_checks|DER-67.rust_checks|DER-68.rust_checks|DER-69.rust_checks|DER-70.rust_checks|DER-71.rust_checks|DER-72.rust_checks|DER-73.rust_checks|DER-74.rust_checks|DER-75.rust_checks	-
 code/rust/checks/checks_g05/drop_one_imports.rs	Hadamard lead; inspect use	-	-	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	449b43972d4f39d552db535f76ea4d9bfc3f69211ff60f5278d418dcd5097d7c	-	-
 code/rust/checks/checks_g05/tests/test_shadow_descent.rs	Hadamard lead; inspect use	-	-	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	679ee7ab18a6aa120f33d61caa5cd5f2ae266e424cbb9b0d94589ffa87f142df	DER-263.rust_checks	-
@@ -20,7 +21,6 @@ code/rust/checks/checks_g09/tests/test_diagonal_retraction_mutations.rs	Hadamard
 code/rust/checks/checks_g09/tests/test_finite_field_gauss_norm_mutations.rs	source text	29	mub	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	d81b07a1cf9f6b28a3f2cef07717a67b3f9b30aa33a5c7c9529d3575ab2c7853	DER-11515.rust_checks	-
 code/rust/checks/checks_g09/tests/test_report_fibre_mutations.rs	Hadamard lead; inspect use	-	-	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	3d4777dfea83071c7075e145d15167be084d6b02bd92d00e426b5c5c99082307	DER-12800.rust_checks	-
 code/rust/checks/checks_g09/tests/test_signed_tensor_crossing_mutations.rs	Hadamard lead; inspect use	-	-	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	7be6cb08d5ba2b59fa042028891da49d2657a071b61f19b7dac352e8638e0da0	-	-
-code/rust/checks/common/lib.rs	source text	25	DitaTorus	working tree	8f2a741938786c0b4adea9152e5c3f0a901ec5418e4624dfffa5a97ca3b0f794	-	-
 code/rust/core/certifiers/mathematical_claim.rs	source text	823	MUB	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	305869954a6dc29df938d046127ab67b55ad9d9afc4974df2fb29445979e2f33	-	-
 code/rust/core/contracts/contract_descriptors.rs	source text	547	mub	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	f67b4d0135ebe1487f5c41c342c46b6e5b7a086b56bee9f562f7cbaaeddddc9b	-	-
 code/rust/core/contracts/lib.rs	source text	24	mub	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	9248983552c54d134226027063925c522d6dc8545e26d78f5502a5d759fd5960	-	-

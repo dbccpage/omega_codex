@@ -273,12 +273,11 @@ def lean_map(revision):
                 if not candidate.is_file() or hashlib.sha256(candidate.read_bytes()).hexdigest() != digest:
                     raise ValueError(f"Relocated MUB source missing or changed: {current}")
                 if path in signed:
-                    status = "relocated; " + status
+                    status = "registered at central path; historical receipt path retained; " + status
                 else:
                     status = "historical package path retained; " + status
-            if current == path or path not in signed:
-                if not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest:
-                    raise ValueError(f"MUB source missing or changed: {path}")
+            if not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest:
+                raise ValueError(f"MUB source missing or changed: {path}")
             rows.append((path, current, digest, role, status))
     if intake:
         raise ValueError(f"MUB intake absent from survey: {sorted(intake)}")

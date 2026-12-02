@@ -22,8 +22,6 @@ pub fn repo_root() -> PathBuf {
 pub fn lean_module_source(module: &str) -> String {
     let suffix = format!("{}.lean", module.replace('.', "/"));
     let recovered_dir = match module {
-        "DitaTorus" | "Tfqm.SzollosiLaurentPairing" => Some("fm/lean/mub"),
-        _ if module.starts_with("DitaTorus.") || module.starts_with("MUB.") => Some("fm/lean/mub"),
         "PointedObstructionClassifier" | "PrimitiveAdmissibleRepair" | "PrimitiveLiftCandidate" |
         "PrimitiveLiftCertificate" | "PrimitiveObstructionPipeline" | "PrimitiveRepairBoundary" |
         "PrimitiveRepairCertificate" | "PrimitiveRepairWitness" | "PrimitiveSpineSummary" |
