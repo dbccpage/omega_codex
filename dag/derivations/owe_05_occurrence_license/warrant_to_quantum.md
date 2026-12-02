@@ -28,4 +28,4 @@ The eligible Genesis inventory contains 75 initial, 483 research, 191 ongoing an
 
 obstructs: Counting labels alone cannot establish the two preservation equivalences. An always-withholding reader can be sound on just one label.
 
-**Lean / Rust / Receipt Pointers.** [VerdictMinimum](../../../fm/lean/VerdictMinimum.lean) proves both preservation directions and the minimum on the three exemplars. Independent finite replay tested all 512 Boolean functions on a speaker's nine views. None preserved both warrants on every trial.
+**Lean / Rust / Receipt Pointers.** [VerdictMinimum](../../../fm/lean/VerdictMinimum.lean) proves both preservation directions and uses the minimum on the three exemplars to rule out Boolean reports. Independent finite replay tested all 512 Boolean functions on a speaker's nine views. None preserved both warrants on every trial.
