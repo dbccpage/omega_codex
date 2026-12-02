@@ -2896,7 +2896,7 @@
       "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
     },
     "Checkpoint.lean": {
-      "flat_sha256": "5c14ec382f705d54effcafa8b22d5e32500fadf476cedfbccc5ec07105fe1fb4",
+      "flat_sha256": "de61442d27f9ac315b2a3e07e921b84483290154584ddd8931ec6ea33cc9bd23",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -3360,6 +3360,10 @@
     "BinaryChannel.lean": {
       "origin": "Independent binary stochastic rows over the pinned Std rational implementation.",
       "flat_sha256": "ae06776dd50e9dd1797e1959371274af8313259475c3279dca41c53bb2aebd86"
+    },
+    "BinaryLawDistinction.lean": {
+      "origin": "Derived from the independent binary channel and the two weighted encounter preparations.",
+      "flat_sha256": "8ab1415f7d9ed03b7a41d9255970bb3535694549e22bb3e8b9aab41a8e9ec148"
     }
   },
   "reading_order": [
@@ -5208,6 +5212,7 @@
       "AcceptanceLawCollision.lean",
       "AttestationControls.lean",
       "BinaryChannel.lean",
+      "BinaryLawDistinction.lean",
       "CorrectionCensus.lean",
       "CorrectionOrigins.lean",
       "OccasionNameBinding.lean",
@@ -6702,6 +6707,10 @@
     ],
     "AcceptanceLawCollision.lean": [
       "OccasionNameVerdict.lean"
+    ],
+    "BinaryLawDistinction.lean": [
+      "AcceptanceLawCollision.lean",
+      "BinaryChannel.lean"
     ]
   },
   "host_imports": {
@@ -7149,11 +7158,11 @@
     ]
   },
   "coverage": {
-    "current_files": 554,
+    "current_files": 555,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 554,
+    "reachable_files": 555,
     "unreached_files": []
   },
   "source_walk": {

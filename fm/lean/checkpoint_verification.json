@@ -5,16 +5,16 @@
   "source_bytes_commit": "71bfd31da1fc5502cee350fd7ea3906e099fddbd",
   "preceding_flat_layout": "95b0e7495808cd3ae8844a1908a3ac361a0d98f2",
   "spine_v2_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
-  "layout_map_sha256": "df4851b4d89f4250d7c9a5dc512a92771d1cf284ea1b916f3ea0153c00809e4d",
+  "layout_map_sha256": "d43fff06e88f5803404d1f3bb3c0a33a41f9b9491e03ab3580a59105f5f7305c",
   "module_inventory": {
-    "current_files": 554,
+    "current_files": 555,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 554,
+    "reachable_files": 555,
     "unreached_files": [],
     "source_files_in_subdirectories": 0,
-    "registered_lake_roots": 554,
+    "registered_lake_roots": 555,
     "original_sources_preserved_at_baseline": 482,
     "retired_import_only_modules": [
       "Common.lean",
@@ -680,6 +680,31 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.BinaryLawDistinction.output_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.BinaryLawDistinction.output_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.BinaryLawDistinction.output_ne_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.BinaryLawDistinction.collision_through_channel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OmegaCodex.Cosmos.BinaryLawDistinction.overlapping_outputs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "remaining_terms": [
@@ -1323,8 +1348,8 @@
       "+DerivationDagQMClosure"
     ],
     "exit_code": 0,
-    "jobs": 216,
-    "log_sha256": "2b215dac5b77aa1229710df566c4c443ff0f5e05284e43f2628bead109d0a29e",
+    "jobs": 217,
+    "log_sha256": "a71f0a111e3fc92bae4caeb1eed7df82cdf81818468ac63685190bd068332d85",
     "scoped_source_paths": [
       "fm/lean/AcceptanceLawCollision.lean",
       "fm/lean/AdditiveTensorCompletion.lean",
@@ -1338,6 +1363,7 @@
       "fm/lean/BehavioralQuotient.lean",
       "fm/lean/BinaryChannel.lean",
       "fm/lean/BinaryCoordinates.lean",
+      "fm/lean/BinaryLawDistinction.lean",
       "fm/lean/BoundaryCancellation.lean",
       "fm/lean/BoundaryReceipt.lean",
       "fm/lean/BoundaryWeights.lean",
@@ -1540,15 +1566,15 @@
       "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
       "lean4/Tfqm/LggrFiniteResults.lean"
     ],
-    "source_list_sha256": "5637bcf59a92ee7b564f649710f68edf327413381c8a32426ef22661ca9ec242",
+    "source_list_sha256": "27a4a1834345aae61ee93e6fe0423a140a0f6872487b07a5e0da9d3e12a1cc49",
     "source_list_algorithm": "UTF-8 sorted repo path, tab, lowercase SHA-256 of raw source, LF, then SHA-256 of the concatenation",
-    "lakefile_sha256": "07ce9c1182b5cd78e6256f1e668adb4993a4fbe5ff70edbd08b91b4ab3584dbe",
+    "lakefile_sha256": "4fe75426eaf9c67a6ae25902497e1a0212df388824ad7bb4f5681e272dc67ab2",
     "lake_manifest_sha256": "f9932fa4bbde79e95652098090940d98e20a0d32171186bdad6f507df61f5b2c",
-    "checkpoint_axiom_sets_rechecked": 119,
+    "checkpoint_axiom_sets_rechecked": 124,
     "axiom_sets": "public_checkpoint_theorem_axioms",
     "axiom_check": "lake env lean on an import Checkpoint file with #print axioms for every key; compared all names and sets",
     "flat_audit": {
-      "source_files": 554,
+      "source_files": 555,
       "raw_duplicate_groups": 0,
       "whole_token_duplicate_groups": 0,
       "source_walk_root_count": 36,
@@ -1559,7 +1585,7 @@
     "coverage_scope": "The source list counts the exact project modules in the declared import closures. Lake job counts include build and replay work and are a separate unit.",
     "compressed_log": "verification/source_walk_build.log.gz",
     "axiom_log": "verification/checkpoint_axioms.txt",
-    "axiom_log_sha256": "9f822ba56cf391cb0600a4c85f8106e4fcb0bfe9991c8adc35b1113059764a60"
+    "axiom_log_sha256": "bea8bcb654a1a7f112f210ebc2d7a7fef3a99d33913665f9011a4e4071da7fde"
   },
   "partner_name_warrant_check": {
     "snapshot_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",
@@ -1652,6 +1678,21 @@
       "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
       "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
       "parent_commit": "882e51d90f22c89a90b110c09744055eaaf3b3b1"
+    },
+    "5": {
+      "module": "BinaryLawDistinction",
+      "source_sha256": "8ab1415f7d9ed03b7a41d9255970bb3535694549e22bb3e8b9aab41a8e9ec148",
+      "theorems": [
+        "OmegaCodex.Cosmos.BinaryLawDistinction.output_difference",
+        "OmegaCodex.Cosmos.BinaryLawDistinction.output_eq_iff",
+        "OmegaCodex.Cosmos.BinaryLawDistinction.output_ne_iff",
+        "OmegaCodex.Cosmos.BinaryLawDistinction.collision_through_channel",
+        "OmegaCodex.Cosmos.BinaryLawDistinction.overlapping_outputs"
+      ],
+      "atlas_packet_revision": "53ca07233ba8578f10cada9a4e5ba94722e5c10e",
+      "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
+      "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
+      "parent_commit": "d0bd81ea9d0f1e216ae991e0f94d58c2f62720e9"
     }
   }
 }

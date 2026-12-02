@@ -57,3 +57,17 @@ obstructs: Probability one by itself cannot warrant the claim on the original fa
 obstructs: A normalization condition between the two rows discards valid channels. One agreeing complete output law does not identify the channel.
 
 **Lean / Rust / Receipt Pointers.** [BinaryChannel](../../../fm/lean/BinaryChannel.lean) proves the row and affine identities. [Verification](../../../fm/lean/checkpoint_verification.json) records each theorem and its axiom dependencies.
+
+## 5. When a channel distinguishes complete laws
+
+**Statement.** Applying a fixed binary channel to inputs with true probabilities (p) and (q) gives a difference of `(s-r)*(p-q)`. The resulting complete normalized laws differ exactly when the row probabilities differ and the two input parameters differ.
+
+**Holds On (Terms).** The probability reading uses rational parameters in the unit interval. The algebraic identity holds over all rationals. The channel is fixed across the two inputs. Both coordinates of a normalized Bernoulli law are determined by its true coordinate.
+
+**Discharges / Extends.** Slice 3's two preparations give the same output on both channel coordinates for arbitrary fixed rows. A different pair of supplied input laws can survive this processing. The equalities and inequalities concern entire output laws.
+
+**Counterexamples / Excluded Scope.** countermodel: For rows ¼ and ¾, pure false and pure true inputs give unequal output laws. Both individual output values have positive probability from each preparation.
+
+obstructs: Injectivity on complete laws cannot identify the preparation on every single observation.
+
+**Lean / Rust / Receipt Pointers.** [BinaryLawDistinction](../../../fm/lean/BinaryLawDistinction.lean) uses [BinaryChannel](../../../fm/lean/BinaryChannel.lean) and the [acceptance collision](../../../fm/lean/AcceptanceLawCollision.lean). The new proofs and axiom sets are in the [FM receipt](../../../fm/lean/checkpoint_verification.json).
