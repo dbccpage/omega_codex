@@ -2,6 +2,8 @@
 
 import contextlib
 import io
+import json
+import re
 import sys
 import tempfile
 import unittest
@@ -21,7 +23,7 @@ TAPE = (
     "A tape and a head are one priced computation, with a grammar and a supply of marks. "
     "They are not the foundation, and their absence is not the absence of computation."
 )
-EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 19)} | {f"CMP-{index:03d}" for index in range(32)}
+EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 20)} | {f"CMP-{index:03d}" for index in range(32)}
 
 
 def _read(name: str) -> str:
@@ -86,7 +88,7 @@ class LiveManuscript(unittest.TestCase):
         self.assertEqual(rows["CMP-G17"]["section"], "12. Support map and file guide")
         self.assertEqual(rows["CMP-G17"]["status"], "RECORDED")
         self.assertIn("not the whole book", rows["CMP-G17"]["claim"])
-        self.assertIn("later change", rows["CMP-G17"]["limit"])
+        self.assertIn("Chapter 14 records a register row this map does not join", rows["CMP-G17"]["limit"])
         self.assertNotIn("does not cite", rows["CMP-G17"]["limit"])
         self.assertEqual(rows["CMP-G18"]["section"], "13. What the support seed joins")
         self.assertEqual(rows["CMP-G18"]["status"], "RECORDED")
@@ -94,12 +96,18 @@ class LiveManuscript(unittest.TestCase):
         self.assertIn("`OWE-51` stays open", rows["CMP-G18"]["claim"])
         self.assertIn("does not discharge a node", rows["CMP-G18"]["claim"])
         self.assertIn("not re-elaborated", rows["CMP-G18"]["limit"])
-        self.assertIn("later change", rows["CMP-G18"]["limit"])
+        self.assertIn("Chapter 14 records a register row this map does not join", rows["CMP-G18"]["limit"])
         self.assertIn("This chapter states no new theorem.", rows["CMP-G18"]["limit"])
         self.assertIn("Dropped ledger ids stay out", rows["CMP-G18"]["limit"])
+        self.assertEqual(rows["CMP-G19"]["section"], "14. What the map leaves out")
+        self.assertEqual(rows["CMP-G19"]["status"], "RECORDED")
+        self.assertIn("absent from that column stays outside the map", rows["CMP-G19"]["claim"])
+        self.assertIn("adds no support row", rows["CMP-G19"]["claim"])
+        self.assertIn("later change", rows["CMP-G19"]["limit"])
+        self.assertIn("`OWE-51` stays open", rows["CMP-G19"]["limit"])
         for index in range(32):
             self.assertEqual(rows[f"CMP-{index:03d}"]["status"], "OPEN")
-        for index in range(1, 19):
+        for index in range(1, 20):
             self.assertEqual(rows[f"CMP-G{index:02d}"]["status"], "RECORDED")
         self.assertIn(OPENING, paper)
         self.assertIn(TAPE, paper)
@@ -113,6 +121,40 @@ class LiveManuscript(unittest.TestCase):
         self.assertIn("## 11. The node table", paper)
         self.assertIn("## 12. Support map and file guide", paper)
         self.assertIn("## 13. What the support seed joins", paper)
+        self.assertIn("## 14. What the map leaves out", paper)
+        chapter = paper.split("## 14. What the map leaves out", 1)[1].split("\n## Statement", 1)[0]
+        support_rows = [
+            json.loads(line)
+            for line in (live.REPO / "experiments/computation/monograph_support.jsonl").read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        ]
+        register_rows = [
+            json.loads(line)
+            for line in (live.REPO / "experiments/computation/monograph_disposition.jsonl").read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        ]
+        by_path = {row["path"]: row["class"] for row in register_rows}
+        expected_paths: list[str] = []
+        for row in support_rows:
+            relative = row["path"].removeprefix("experiments/computation/")
+            if relative not in expected_paths:
+                expected_paths.append(relative)
+        for relative in expected_paths:
+            self.assertIn(f"]({relative}). `{by_path['experiments/computation/' + relative]}`.", chapter)
+        links = re.findall(r"\]\(([^)]+)\)", chapter)
+        witnesses = {
+            "monograph_support.jsonl",
+            "monograph_disposition.jsonl",
+            "code/monograph_support.py",
+        }
+        self.assertEqual(set(links) - witnesses, set(expected_paths))
+        classes = {row["class"] for row in register_rows}
+        self.assertNotIn("DUPLICATE", classes)
+        self.assertNotIn("OUT_OF_TREE_RADAR", classes)
+        self.assertIn("no `DUPLICATE` row and no `OUT_OF_TREE_RADAR` row", chapter)
+        self.assertIn("adds no support row", chapter)
+        self.assertNotIn("777", chapter)
+        self.assertNotIn("101", chapter)
         self.assertIn("neither open nor obstructed", paper)
         self.assertIn("`p17`, `p23`, `p27`, and `p30` stay open", paper)
         self.assertIn("`p10` neither; `p11` obstructed", paper)
@@ -155,7 +197,7 @@ class LiveManuscript(unittest.TestCase):
         with contextlib.redirect_stdout(buf):
             code = live.main([])
         self.assertEqual(code, 0)
-        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=50))
+        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=51))
 
     def test_open_node_marked_recorded_fails(self) -> None:
         paper = _read(live.PAPER)
