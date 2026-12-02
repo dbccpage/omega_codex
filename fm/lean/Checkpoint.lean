@@ -8,5 +8,6 @@ import PartnerNameWarrant
 import PartnerOrbitCoverage
 import ReportReader
 import WitnessedComparison
+import OccasionNameVerdict
 
 /-! Import the three-pass reciprocal-witness checkpoint and its falsifying cases. -/

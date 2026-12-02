@@ -36,6 +36,7 @@ roots = [
   "TwoSidedCorrectionControls",
   "WarrantHistories",
   "WitnessedComparison",
+  "OccasionNameVerdict",
 ]
 
 [[lean_lib]]

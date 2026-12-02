@@ -5,16 +5,16 @@
   "source_bytes_commit": "71bfd31da1fc5502cee350fd7ea3906e099fddbd",
   "preceding_flat_layout": "95b0e7495808cd3ae8844a1908a3ac361a0d98f2",
   "spine_v2_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
-  "layout_map_sha256": "a611a29fc4262f4647ce3723dd7dafb3f8d379a1db168cd581062f58c9a0a500",
+  "layout_map_sha256": "5b87ac4829cddac7b6c9a977a055217bfe6e9872a0562d19d431a9210f50e80d",
   "module_inventory": {
-    "current_files": 550,
+    "current_files": 551,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 550,
+    "reachable_files": 551,
     "unreached_files": [],
     "source_files_in_subdirectories": 0,
-    "registered_lake_roots": 550,
+    "registered_lake_roots": 551,
     "original_sources_preserved_at_baseline": 482,
     "retired_import_only_modules": [
       "Common.lean",
@@ -546,6 +546,27 @@
       "propext"
     ],
     "OmegaCodex.Cosmos.OccasionNameBinding.exchanged_start": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.OccasionNameVerdict.warrants_refutation_iff": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.OccasionNameVerdict.confirmed_iff_warrants": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.OccasionNameVerdict.refuted_iff_warrants": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.OccasionNameVerdict.unresolved_iff": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.OccasionNameVerdict.unresolved_iff_neither_warrant": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.OccasionNameVerdict.verdict_exemplar": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.OccasionNameVerdict.trial_and_view_counts": [
       "propext"
     ]
   },
@@ -1190,8 +1211,8 @@
       "+DerivationDagQMClosure"
     ],
     "exit_code": 0,
-    "jobs": 211,
-    "log_sha256": "60e827ddfc8e4994424e049efae920fd384cf0562522af813f1dd8100e706781",
+    "jobs": 212,
+    "log_sha256": "0c9d798ea29d42a464cc333c9390e7cbcd3b9e8e80b65fee8c34a0d44968c1c3",
     "scoped_source_paths": [
       "fm/lean/AdditiveTensorCompletion.lean",
       "fm/lean/AdmissionReplay.lean",
@@ -1304,6 +1325,7 @@
       "fm/lean/ObserverPairsCompat.lean",
       "fm/lean/ObserverResolution.lean",
       "fm/lean/OccasionNameBinding.lean",
+      "fm/lean/OccasionNameVerdict.lean",
       "fm/lean/OccurrenceChartGluing.lean",
       "fm/lean/OccurrenceCoverage.lean",
       "fm/lean/PartialObservation.lean",
@@ -1402,15 +1424,15 @@
       "lean4/OmegaCodexEschaton/Observation.lean",
       "lean4/OmegaCodexEschaton/PrimitiveWitness.lean"
     ],
-    "source_list_sha256": "d9b4212a7f36dedba1392dbe819980fcbf2ec3c040c3f444f64c36cfc5c44c4b",
+    "source_list_sha256": "3d8b82e2694462cb515eb355fe905d165a2971cc3c33bd9951e630faa2424aaa",
     "source_list_algorithm": "UTF-8 sorted repo path, tab, lowercase SHA-256 of raw source, LF, then SHA-256 of the concatenation",
-    "lakefile_sha256": "86d99004f3be92733215d3f6d5b0339bbbc6ed338c6b71429c3072d14c4b08f1",
+    "lakefile_sha256": "fdee71786dd08a01b6422a5ab34edc05a0866523a960c16c4f3aed6c88e3ff62",
     "lake_manifest_sha256": "f9932fa4bbde79e95652098090940d98e20a0d32171186bdad6f507df61f5b2c",
-    "checkpoint_axiom_sets_rechecked": 84,
+    "checkpoint_axiom_sets_rechecked": 91,
     "axiom_sets": "public_checkpoint_theorem_axioms",
     "axiom_check": "lake env lean on an import Checkpoint file with #print axioms for every key; compared all names and sets",
     "flat_audit": {
-      "source_files": 550,
+      "source_files": 551,
       "raw_duplicate_groups": 0,
       "whole_token_duplicate_groups": 0,
       "source_walk_root_count": 36,
@@ -1421,7 +1443,7 @@
     "coverage_scope": "The source list counts the exact project modules in the declared import closures. Lake job counts include build and replay work and are a separate unit.",
     "compressed_log": "verification/source_walk_build.log.gz",
     "axiom_log": "verification/checkpoint_axioms.txt",
-    "axiom_log_sha256": "908504304b8e1ee32211e7157bb4b2e0ab77c6d300607dc350b8196cd8cde2e6"
+    "axiom_log_sha256": "0ad306f9804aa00a0eeb572e30c62e99e9f95b45d3aeb8ac7c604dbd57f4a777"
   },
   "partner_name_warrant_check": {
     "snapshot_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",
@@ -1438,5 +1460,24 @@
     "exit_code": 0,
     "jobs": 55,
     "note": "../../dag/derivations/owe_05_occurrence_license/occasion_name_binding.md"
+  },
+  "warrant_to_quantum": {
+    "1": {
+      "module": "OccasionNameVerdict",
+      "source_sha256": "ab039d87c5c72945b21bbc0ac87d274bb26ce96b9b9a8a5df14fcdb9e6615e47",
+      "theorems": [
+        "OmegaCodex.Cosmos.OccasionNameVerdict.warrants_refutation_iff",
+        "OmegaCodex.Cosmos.OccasionNameVerdict.confirmed_iff_warrants",
+        "OmegaCodex.Cosmos.OccasionNameVerdict.refuted_iff_warrants",
+        "OmegaCodex.Cosmos.OccasionNameVerdict.unresolved_iff",
+        "OmegaCodex.Cosmos.OccasionNameVerdict.unresolved_iff_neither_warrant",
+        "OmegaCodex.Cosmos.OccasionNameVerdict.verdict_exemplar",
+        "OmegaCodex.Cosmos.OccasionNameVerdict.trial_and_view_counts"
+      ],
+      "atlas_packet_revision": "53ca07233ba8578f10cada9a4e5ba94722e5c10e",
+      "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
+      "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
+      "parent_commit": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e"
+    }
   }
 }

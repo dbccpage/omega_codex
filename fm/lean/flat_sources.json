@@ -2896,7 +2896,7 @@
       "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
     },
     "Checkpoint.lean": {
-      "flat_sha256": "859e6ec732a347c74564644989f05302541a0a72dda0f1f345f5257b05a4890c",
+      "flat_sha256": "774bbae66694dac2bec203f2eb3c82272d0da102fbcbf5bfc534155fef9fb167",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -3344,6 +3344,10 @@
     "OccasionNameBinding.lean": {
       "flat_sha256": "af43ae7249eac60dbcdec450c20c0d4d243851850b5bac563ccda99f5fd8abc6",
       "origin": "OWE-05 current-occasion body tracking and copied-tag controls"
+    },
+    "OccasionNameVerdict.lean": {
+      "origin": "Local name confirmation, refutation and unresolved crossings",
+      "flat_sha256": "ab039d87c5c72945b21bbc0ac87d274bb26ce96b9b9a8a5df14fcdb9e6615e47"
     }
   },
   "reading_order": [
@@ -5193,6 +5197,7 @@
       "CorrectionCensus.lean",
       "CorrectionOrigins.lean",
       "OccasionNameBinding.lean",
+      "OccasionNameVerdict.lean",
       "PartnerNameWarrant.lean",
       "PartnerOrbitCoverage.lean",
       "ReaderCorpusReuse.lean",
@@ -6673,6 +6678,9 @@
     ],
     "OccasionNameBinding.lean": [
       "PartnerNameWarrant.lean"
+    ],
+    "OccasionNameVerdict.lean": [
+      "OccasionNameBinding.lean"
     ]
   },
   "host_imports": {
@@ -7113,11 +7121,11 @@
     ]
   },
   "coverage": {
-    "current_files": 550,
+    "current_files": 551,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 550,
+    "reachable_files": 551,
     "unreached_files": []
   },
   "source_walk": {

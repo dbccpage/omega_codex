@@ -1,7 +1,7 @@
 # Omega Codex Eschaton
 
 The [dependency spine](SPINE.md) explains the alternative roots, proved
-consequences, counterexamples, and open application bridges. All 550 FM-facing
+consequences, counterexamples, and open application bridges. All 551 FM-facing
 Lean files are immediate children of this folder. Four import shared
 implementations at the original repository paths required by existing
 receipts. Import the flat PascalCase filename without its extension, for
@@ -14,16 +14,16 @@ Run this command from the repository root.
 lake -d fm/lean build CosmosCheckpoint SpineReplays
 ```
 
-The declared roots of these two libraries reach 70 flat modules and one shared implementation (71 source files)
+The declared roots of these two libraries reach 71 flat modules and one shared implementation (72 source files)
 on Lean 4.33.0. Use `lake -d fm/lean build +ModuleName` for one module. The
 [verification receipt](checkpoint_verification.json) records the larger scoped
-build covering 208 source paths and links its inputs to the [Lake transcript](verification/source_walk_build.log.gz).
+build covering 209 source paths and links its inputs to the [Lake transcript](verification/source_walk_build.log.gz).
 The [Lean axiom output](verification/checkpoint_axioms.txt) lists the dependencies
-of all 84 checkpoint theorems. Some of the wider graph requires an external
+of all 91 checkpoint theorems. Some of the wider graph requires an external
 Mathlib host. The [OWE-05 partner-name slice](../../dag/derivations/owe_05_occurrence_license/partner_name_warrant.md)
 tests what either party can warrant once the two-end orbit is covered.
 [Tracking the person on this occasion](../../dag/derivations/owe_05_occurrence_license/occasion_name_binding.md)
-tests whether a copied name tag can pass the local reader.
+tests whether a copied name tag can pass the local reader. The [warrant-to-quantum run](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum.md) starts with both warrants on that same view.
 
 ## Three-pass review at B_RECIPROCAL
 
