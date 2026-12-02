@@ -2,6 +2,8 @@
 
 import contextlib
 import io
+import json
+import re
 import sys
 import tempfile
 import unittest
@@ -21,7 +23,7 @@ TAPE = (
     "A tape and a head are one priced computation, with a grammar and a supply of marks. "
     "They are not the foundation, and their absence is not the absence of computation."
 )
-EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 16)} | {f"CMP-{index:03d}" for index in range(32)}
+EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 22)} | {f"CMP-{index:03d}" for index in range(32)}
 
 
 def _read(name: str) -> str:
@@ -79,9 +81,58 @@ class LiveManuscript(unittest.TestCase):
             rows["CMP-G15"]["claim"],
         )
         self.assertIn("not a permanent census", rows["CMP-G15"]["limit"])
+        self.assertEqual(rows["CMP-G16"]["section"], "11. The node table")
+        self.assertEqual(rows["CMP-G16"]["status"], "RECORDED")
+        self.assertIn("does not change a status", rows["CMP-G16"]["claim"])
+        self.assertIn("CMP-000 stays open", rows["CMP-G16"]["claim"])
+        self.assertEqual(rows["CMP-G17"]["section"], "12. Support map and file guide")
+        self.assertEqual(rows["CMP-G17"]["status"], "RECORDED")
+        self.assertIn("not the whole book", rows["CMP-G17"]["claim"])
+        self.assertIn("Chapter 14 records a register row this map does not join", rows["CMP-G17"]["limit"])
+        self.assertNotIn("does not cite", rows["CMP-G17"]["limit"])
+        self.assertEqual(rows["CMP-G18"]["section"], "13. What the support seed joins")
+        self.assertEqual(rows["CMP-G18"]["status"], "RECORDED")
+        self.assertIn("`p17`, `p23`, `p27`, and `p30`", rows["CMP-G18"]["claim"])
+        self.assertIn("`OWE-51` stays open", rows["CMP-G18"]["claim"])
+        self.assertIn("does not discharge a node", rows["CMP-G18"]["claim"])
+        self.assertIn("not re-elaborated", rows["CMP-G18"]["limit"])
+        self.assertIn("Chapter 14 records a register row this map does not join", rows["CMP-G18"]["limit"])
+        self.assertIn("This chapter states no new theorem.", rows["CMP-G18"]["limit"])
+        self.assertIn("Dropped ledger ids stay out", rows["CMP-G18"]["limit"])
+        self.assertEqual(rows["CMP-G19"]["section"], "14. What the map leaves out")
+        self.assertEqual(rows["CMP-G19"]["status"], "RECORDED")
+        self.assertIn("absent from that column stays outside the map", rows["CMP-G19"]["claim"])
+        self.assertIn("adds no support row", rows["CMP-G19"]["claim"])
+        self.assertIn("not regenerated in that chapter", rows["CMP-G19"]["limit"])
+        self.assertIn("Chapter 15 records one declaration the first verification table omitted", rows["CMP-G19"]["limit"])
+        self.assertIn("`OWE-51` stays open", rows["CMP-G19"]["limit"])
+        self.assertNotIn("later change", rows["CMP-G19"]["limit"])
+        self.assertEqual(rows["CMP-G20"]["section"], "15. One declaration the audit already recorded")
+        self.assertEqual(rows["CMP-G20"]["status"], "RECORDED")
+        self.assertIn("swap2_schedule_vs_history_class_counts", rows["CMP-G20"]["claim"])
+        self.assertIn("p32", rows["CMP-G20"]["claim"])
+        self.assertIn("obstructed", rows["CMP-G20"]["claim"])
+        self.assertIn("`CMP-018` through `CMP-022` stay open", rows["CMP-G20"]["claim"])
+        self.assertIn("`OWE-51` stays open", rows["CMP-G20"]["claim"])
+        self.assertIn("does not discharge a node", rows["CMP-G20"]["claim"])
+        self.assertIn("did not re-elaborate the Lean file", rows["CMP-G20"]["limit"])
+        self.assertIn("Chapter 16 records one more declaration that audit already stored", rows["CMP-G20"]["limit"])
+        self.assertNotIn("later change", rows["CMP-G20"]["limit"])
+        self.assertIn("This chapter states no new theorem.", rows["CMP-G20"]["limit"])
+        self.assertEqual(rows["CMP-G21"]["section"], "16. One more declaration the audit already recorded")
+        self.assertEqual(rows["CMP-G21"]["status"], "RECORDED")
+        self.assertIn("fibre_descent_vs_fibre_aggregation", rows["CMP-G21"]["claim"])
+        self.assertIn("p33", rows["CMP-G21"]["claim"])
+        self.assertIn("obstructed", rows["CMP-G21"]["claim"])
+        self.assertIn("`CMP-018` through `CMP-022` stay open", rows["CMP-G21"]["claim"])
+        self.assertIn("`OWE-51` stays open", rows["CMP-G21"]["claim"])
+        self.assertIn("does not discharge a node", rows["CMP-G21"]["claim"])
+        self.assertIn("did not re-elaborate the Lean file", rows["CMP-G21"]["limit"])
+        self.assertIn("Adding another is a later change", rows["CMP-G21"]["limit"])
+        self.assertIn("This chapter states no new theorem.", rows["CMP-G21"]["limit"])
         for index in range(32):
             self.assertEqual(rows[f"CMP-{index:03d}"]["status"], "OPEN")
-        for index in range(1, 16):
+        for index in range(1, 22):
             self.assertEqual(rows[f"CMP-G{index:02d}"]["status"], "RECORDED")
         self.assertIn(OPENING, paper)
         self.assertIn(TAPE, paper)
@@ -92,6 +143,78 @@ class LiveManuscript(unittest.TestCase):
         self.assertIn("## 8. Physical readout and the continuation loop", paper)
         self.assertIn("## 9. A short open question", paper)
         self.assertIn("## 10. Intelligence and ASI", paper)
+        self.assertIn("## 11. The node table", paper)
+        self.assertIn("## 12. Support map and file guide", paper)
+        self.assertIn("## 13. What the support seed joins", paper)
+        self.assertIn("## 14. What the map leaves out", paper)
+        self.assertIn("## 15. One declaration the audit already recorded", paper)
+        self.assertIn("## 16. One more declaration the audit already recorded", paper)
+        self.assertIn("Chapters 1 through 16 are in this edition.", paper)
+        self.assertNotIn("Chapters 1 through 15", paper)
+        self.assertNotIn("Chapters 1 through 14", paper)
+        chapter = paper.split("## 14. What the map leaves out", 1)[1].split("\n## 15.", 1)[0]
+        support_rows = [
+            json.loads(line)
+            for line in (live.REPO / "experiments/computation/monograph_support.jsonl").read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        ]
+        register_rows = [
+            json.loads(line)
+            for line in (live.REPO / "experiments/computation/monograph_disposition.jsonl").read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        ]
+        by_path = {row["path"]: row["class"] for row in register_rows}
+        expected_paths: list[str] = []
+        for row in support_rows:
+            relative = row["path"].removeprefix("experiments/computation/")
+            if relative not in expected_paths:
+                expected_paths.append(relative)
+        for relative in expected_paths:
+            self.assertIn(f"]({relative}). `{by_path['experiments/computation/' + relative]}`.", chapter)
+        links = re.findall(r"\]\(([^)]+)\)", chapter)
+        witnesses = {
+            "monograph_support.jsonl",
+            "monograph_disposition.jsonl",
+            "code/monograph_support.py",
+        }
+        self.assertEqual(set(links) - witnesses, set(expected_paths))
+        classes = {row["class"] for row in register_rows}
+        self.assertNotIn("DUPLICATE", classes)
+        self.assertNotIn("OUT_OF_TREE_RADAR", classes)
+        self.assertIn("no `DUPLICATE` row and no `OUT_OF_TREE_RADAR` row", chapter)
+        self.assertIn("adds no support row", chapter)
+        self.assertNotIn("777", chapter)
+        self.assertNotIn("101", chapter)
+        chapter15 = paper.split("\n## 15. ", 1)[1].split("\n## 16.", 1)[0]
+        self.assertIn("swap2_schedule_vs_history_class_counts", chapter15)
+        self.assertIn("`p32` is obstructed", chapter15)
+        self.assertIn("lean_axiom_audit.json", chapter15)
+        self.assertIn("did not re-elaborate the Lean file", chapter15)
+        self.assertIn("Chapter 16 records one more declaration", chapter15)
+        self.assertNotIn("Adding another is a later change", chapter15)
+        self.assertIn("HOST", chapter15)
+        self.assertIn("RULES", chapter15)
+        self.assertIn("COST", chapter15)
+        for banned in ("101", "102", "777", "24-entry", "proved", "admission"):
+            self.assertNotIn(banned, chapter15.lower())
+        chapter16 = paper.split("\n## 16. ", 1)[1].split("\n## Statement", 1)[0]
+        self.assertIn("fibre_descent_vs_fibre_aggregation", chapter16)
+        self.assertIn("`p33` is obstructed", chapter16)
+        self.assertIn("lean_axiom_audit.json", chapter16)
+        self.assertIn("did not re-elaborate the Lean file", chapter16)
+        self.assertIn("Adding another is a later change", chapter16)
+        self.assertIn("HOST", chapter16)
+        self.assertIn("ALGEBRA", chapter16)
+        for banned in ("101", "102", "103", "777", "24-entry", "proved", "admission"):
+            self.assertNotIn(banned, chapter16.lower())
+        self.assertIn("neither open nor obstructed", paper)
+        self.assertIn("`p17`, `p23`, `p27`, and `p30` stay open", paper)
+        self.assertIn("`p10` neither; `p11` obstructed", paper)
+        self.assertNotIn("does not cite every support row", paper)
+        self.assertNotIn("proved", paper.lower())
+        self.assertIn("not the whole book", paper)
+        self.assertIn("stay appendices", paper)
+        self.assertIn("This chapter states no new theorem.", paper)
         self.assertIn("string theory", paper.lower())
         self.assertIn("m-theory", paper.lower())
         self.assertIn("No theorem is written here.", paper)
@@ -126,7 +249,7 @@ class LiveManuscript(unittest.TestCase):
         with contextlib.redirect_stdout(buf):
             code = live.main([])
         self.assertEqual(code, 0)
-        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=47))
+        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=53))
 
     def test_open_node_marked_recorded_fails(self) -> None:
         paper = _read(live.PAPER)

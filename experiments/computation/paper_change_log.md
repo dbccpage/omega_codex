@@ -47,3 +47,33 @@ No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion m
 Added chapters 8, 9, and 10 to [paper.md](paper.md). `CMP-G13` binds `CMP-026` and `CMP-027`. For one depolarizing schedule, per-step noise does not force the retained-distance product under one half at every finite depth. The continuation loop is continuing, completing, or returning an obstruction with a charged cost. The loop is not an agent. This edition does not report a physical observation. `CMP-G14` records that nothing in this tree states string theory or M-theory as this proceeding. No theorem is written here. `CMP-G15` records the review's capability profile, the crossed profiles `(1, 1/2)` and `(1/2, 1)`, and that this edition reports no system measured against the proposed human reference on the declared tasks and budgets.
 
 No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The readout sources were read and were not re-elaborated.
+
+## v0.7 - 2026-12-02
+
+Added chapters 11 and 12 to [paper.md](paper.md). `CMP-G16` records the node table. `CMP-000` through `CMP-031` stay `OPEN`. `CMP-G17` records the file register and the support map. Lean, Rust, `code/`, Cogentic comparisons, and PFP yaml and evidence stay appendices. The support map is not the whole book. A register row the support map does not join remains a later change.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The register and the support map were read and were not regenerated.
+
+## v0.8 - 2026-12-02
+
+Added chapter 13 to [paper.md](paper.md). `CMP-G18` cites the program table in the verification note. `p17`, `p23`, `p27`, and `p30` stay open. `OWE-51` stays open. Citing that table does not discharge a node. A register row the support map does not join remains a later change.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The support seed was read from the program table and was not regenerated.
+
+## v0.9 - 2026-12-02
+
+Added chapter 14 to [paper.md](paper.md). `CMP-G19` records the path column of the support map. A register row absent from that column stays outside the map. A file class and a chapter number do not make a support row. This chapter adds no support row. Adding a declaration to the verification table is a later change.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The register and the support map were read and were not regenerated.
+
+## v0.10 - 2026-12-02
+
+Added chapter 15 to [paper.md](paper.md). `CMP-G20` records `swap2_schedule_vs_history_class_counts` in a later section of the verification note, on ledger `p32`. The stored mark is obstructed. The support map was regenerated from that table. The file register was not. No new theorem was stated.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. `OWE-51` stays open.
+
+## v0.11 - 2026-12-02
+
+Added chapter 16 to [paper.md](paper.md). `CMP-G21` records `fibre_descent_vs_fibre_aggregation` in a later section of the verification note, on ledger `p33`. The stored mark is obstructed. The support map was regenerated from that table. The file register was not. No new theorem was stated. The statement of the pushforward counts matching list entries, including repetitions.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. `OWE-51` stays open.
