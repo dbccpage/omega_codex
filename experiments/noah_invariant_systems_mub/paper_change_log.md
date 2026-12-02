@@ -15,7 +15,7 @@ The [paper](paper.md) brings the four research programs together. The [claim led
 
 Manvir Jaswal explicitly identifies `dbccpage/theory_of_finite_quantum_mechanics`, 18 October 2026 and `SZOLLOSI_2CIRCULANT_PROOF.md` for his Proposition 9.12(b). Reference 8 gives commit `eb88d0892bd5501c7065a1dab39eede2b657f1ca`. The contemporary Omega archive preserves the argument for the 20 balanced assignments and both printed charges. Its source map also records the limits of an older generalization and a verifier that printed its final success line unconditionally. The direct citation and the surviving proof can be checked separately. The old October URL returned 404 during this review. [Acknowledgment, p. 58](https://zenodo.org/records/23991331/files/jaswal-mub6-triplets.pdf#page=58) · [Reference 8, p. 73](https://zenodo.org/records/23991331/files/jaswal-mub6-triplets.pdf#page=73) · [Preserved proof](mub6/documentation/theorem_two_circulant_parity_pairing.md) · [Historical source map](https://github.com/dbccpage/omega_codex/blob/a59dcac023119dac02f14177618e533d7f21563c/dag/derivations/integration/tfqm_pfprust_2026-11-11/units/mub_numbertheory-0.map.json#L246-L255)
 
-Erlwein's original `proofs/QuaternionicMUB6.lean` now lives in the active MUB folder. Its bytes match the member of his v1.3 ZIP, SHA-256 `7c1206f17cd9dacd0b9201e29088397254a8436dda6972bb51705524e3193e5c`. The deposit licenses the verification code under Apache-2.0. Rust independently represents a quaternion as $a+bj$ over the twelfth cyclotomic field, while the author's Lean proof represents its four Hamilton coordinates over $\mathbb Z[\sqrt3]$. [Erlwein deposit](https://doi.org/10.5281/zenodo.24637309) · [Lean source](../../fm/lean/mub/QuaternionicMUB6.lean) · [Rust source](../../code/rust/math/mub/quaternionic_quartet.rs)
+Erlwein's original `proofs/QuaternionicMUB6.lean` now lives in the active MUB folder. Its bytes match the member of his v1.3 ZIP, SHA-256 `7c1206f17cd9dacd0b9201e29088397254a8436dda6972bb51705524e3193e5c`. The deposit licenses the verification code under Apache-2.0. Rust independently represents a quaternion as $a+bj$ over the twelfth cyclotomic field, while the author's Lean proof represents its four Hamilton coordinates over $\mathbb Z[\sqrt3]$. [Erlwein deposit](https://doi.org/10.5281/zenodo.24637309) · [Lean source](../../fm/lean/mub/MUB/QuaternionicMUB6.lean) · [Rust source](../../code/rust/math/mub/quaternionic_quartet.rs)
 
 ### Native verification
 
@@ -48,7 +48,7 @@ All ten jobs passed with Erlwein's verifier on the same December source tree. Th
 | --- | --- | --- |
 | `published` | Native June $T_0$ Gram, kernel, complementary positivity and attaining vector. The quartet now has independent native Gram checks. | Add the December exact minimum row-ratio comparison across all 370 rows and match zero-based row 23 and its open bracket. |
 | `boundary` | Author checked the boundary triple at $\alpha=1$, its all-state bound and 12 minimizers. Omega's 177-node quadrant calculation concerns a separate vector cell. | Read the actual boundary certificate, verify both cap and exterior estimates, and reproduce the 12 rays. |
-| `center` | Native June exact stationary witness. The author's integer-only and guarded computations agree on the repaired bound and 36 rays. | Recalculate the positive Gram correction and rank 916, then the cubic and quartic equality-locus ranks. Reject an altered entry and a missing orbit member. |
+| `center` | Native June exact stationary witness. The author's integer-only and guarded computations agree on the repaired bound and 36 rays. The new Rust census recomputes jet rank 132, kernel dimension 916, 36 rays, cubic rank 36 and quartic rank 90, and rejects a dropped class, a dropped ray and an altered coordinate. | The positive Gram blocks, their conditioning bound and the exact preimage of the agreement polynomial remain with Erlwein's certificate. |
 | `minimum` | Author's radius, 190 vertex certificates, 2,518 strict exterior cells, and 88 local cells. | Verify their geometric union and the bound over every state, including the 12 equality rays at the endpoint. |
 | `maximum` | Author's 787-square exterior cover with local comparison, and 24 minimizers at the tip. | Verify one admissible trial state per exterior cell, the all-state bound at the tip, and the 24 equality neighborhoods. |
 | `isolated` | Native sharp floor at $T_0$. Author's modular rank bounds and orbit argument give exactly 72 rays. | Recover all distinct orbit points and the two modular rank checks (1,104 and 1,470) together with the higher-degree propagation. |
@@ -60,7 +60,7 @@ All ten jobs passed with Erlwein's verifier on the same December source tree. Th
 ## Implementation sequence
 
 1. **One source of evidence per claim.** Start with the archive ledger, its 220-file manifest and the Lean inventory. Walk the transitive imports and the existing Rust `native` and `campaign` callers for the claim being ported. Record its historical identifier, public source, digest, normalization, existing check and any missing input. A name match or a successful manifest comparison counts as discovery. An implementation must exercise the actual identity or certificate to count as recovered.
-2. **Port the center next.** Its exact inputs, independent integer execution and 36-ray result give three comparisons. Introduce the corrected Gram and rank operations in the existing Rust math source. Add the corresponding finite implication to the MUB Lean library. Compare a clean Rust run with the author's actual inputs. Exercise a perturbation that destroys the asserted strict inequality.
+2. **Port the center next.** The jet rank, kernel dimension 916, 36-ray count and cubic/quartic locus ranks now have an independent Rust census and a Lean dimension count. The remaining piece is the corrected positive Gram: its dyadic blocks, the conditioning bound and the exact preimage of the agreement polynomial. Compare those against the author's inputs, and keep the altered-entry control.
 3. **Move one dependency cone at a time.** Register active Lean proofs under the MUB target and keep import compatibility. Preserve historical deposits and the distinction between challenge statements and solutions. Native verifiers should reuse the repository's exact arithmetic, report scope and source hashes with the verdict, and reject missing evidence, incomplete coverage or a manifest tagged `NOT_A_CERTIFICATE`. Check each of the ten jobs above before describing the December program as recovered. Apply the same standard to the archive's open and conditional claims.
 4. **Extend the mathematics on explicit terms.** The calibrated reading bound and the odd-charge consequence are available now. A further target is a nonzero closed interval on the quaternionic equal-sign curve $v=iu$. It needs outward-rounded bounds, both endpoints and a strict physical trace inequality on the whole interval. Another independent target is a single case in Jaswal's Appendix A.2 that the author flags as lacking a second computation. The dimension-ten global optimum is a separate open question.
 5. **Give Anomalon a stable input.** Keep the library and its JSON-returning CLI usable without hosted inference. A transferable edition should include the paper, claim graph, versioned sources or public retrieval instructions, native commands and failure controls. A clean offline replay with the pinned toolchains and declared caches is the acceptance test for a standalone distribution. Source licenses and publication credit travel with the material.
@@ -76,3 +76,48 @@ OpenAI’s separate computer-assisted cardinality proof gives the value three un
 The four active `MUB.*` modules moved from `lean4/MUB/` to `fm/lean/mub/MUB/` with their public module names and source bytes retained. The historical pairing remains an explicit Lake input. The [formal source map](../../fm/lean/mub/source_map.tsv) also locates the 305 historical candidates, including receipt-bound files, shared modules and sources from other toolchains. The [research prompt](grok_research_prompt.md) sets out the remaining per-module migration and credit decisions. The [Rust–DAG inventory](inventory/README.md) records direct links, historical review mentions and missing mappings. The [source archive](archive/README.md) preserves all 607 input paths across the four programs and tracks direct use in the manuscript and accompanying documents.
 
 Verification used the integration source at `a59dcac023119dac02f14177618e533d7f21563c` plus the working changes identified by the source maps. The relevant tracked sources and DAG match the `c5735d7f` survey pin. `lake build MUB` completed all seven jobs using matching cached artifacts. A separate `lake env lean` consumer imported the four public modules from the reconfigured package and checked declarations from each. The Rust checks used `cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --lib -- cube_fibers::tests` and the resulting test executable for `crate_tests::test_mub_crate_invariants` and `runtime_adapter::tests::hostile_exact_closure_fixture_routes_open_without_authority`. All three tests passed. The offline archive includes the hydrated 184,784,045-byte December family-minimum kit with the SHA-256 recorded in the author’s manifest.
+
+## 1 December 2026 · Center jet rank and equality locus
+
+This slice starts from `4478feefb` on `codex/mub-center-rank`. The census transcribes Noah Erlwein's witness member `input/mub6_t1_exact_attainment.py` inside `T1-center-proof.zip`, SHA-256 `fbf281b1994a55b5c7ac16380607c40d47080686c9d8b671671f6bc542b1e869`. Specialization follows his `check_double_point_rank.py` and `check_cubic_locus.py`. The positive Gram correction is not part of this check.
+
+Commands run from the repository root:
+
+```sh
+cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --lib -- center_locus::tests -- --test-threads=8
+cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --bin mub_invariant_systems -- center-locus
+lake build MUB
+```
+
+| Check | Result |
+| --- | --- |
+| Focused Rust tests | 3 passed, 0 failed, 402 filtered out, finished in 0.65s. The clean report matches primes 1009 and 1033, 24th roots 169 and 135, radicals 401 and 375, minors 620 and 503, 36 rays, a 132-by-1,048 jet of rank 132, cubic rank 36 and quartic rank 90. Dropping the last clock class leaves 33 rays and 121 rows and withholds the kernel dimension. Altering the first coordinate moves the 1009 minor away from 620. Dropping one cubic point leaves 35 rays and cubic rank below 36. |
+| `center-locus` | `accepted` is true and `kernel_dimension` is 916. Both prime records repeat the counts above. |
+| `lake build MUB` | Completed successfully, 8 jobs, including `MUB.CenterLocus`. The three dimension identities depend on no axioms. `kernel_count_of_full_row_rank` depends on `propext` and `Quot.sound`. |
+
+Rechecking Erlwein’s pinned archive member with `python3 code/rust/math/mub/check_center_witness.py` reproduced the radicand and all 96 rational coordinate coefficients. Five focused Rust tests passed. Adding 1 to the first eigenbasis coordinate gave signed minors 484 and 584. Adding 1009 × 1033 preserved the two clean modular reports. The exact coefficient comparison rejected both edits.
+
+The remaining center work is Erlwein's corrected positive Gram: the dyadic blocks, the conditioning bound, and the exact preimage of the agreement polynomial. The 28,380,956-byte `face/condition.npz` is not ported. The all-state lower bound still uses that certificate. The corpus pin stays `c5735d7fd1d9e916c67e27203b0d4b987fafcd92`. The derivation graph was not regenerated.
+
+## 1 December 2026 · Frame potential of one candidate quartet
+
+This slice stays on `codex/mub-frame-potential`, branched from the center-locus commit. The census recomputes the native campaign's fixed ensemble: the identity basis, the Fourier basis, its quadratic chirp, and Tao's matrix. The native file stays in place. A positive defect on this ensemble is not a quartet census.
+
+Commands run from the repository root:
+
+```sh
+cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --lib -- frame_potential::tests -- --test-threads=8
+cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --bin mub_invariant_systems -- frame-potential
+lake build MUB
+python experiments/computation/code/check_live_manuscript.py
+python -m unittest experiments.computation.code.tests.test_live_manuscript
+```
+
+| Check | Result |
+| --- | --- |
+| Focused Rust tests | 2 passed, 0 failed, 405 filtered out, finished in 0.85s. The clean report is total 45, ideal 36, defect 9, and Welch bound 192/7. A repeated Fourier basis, an altered identity entry, and a nonexistence reading are rejected. The native total on the same ensemble is 45. |
+| `frame-potential` | `accepted` is true. `total` is 45, `ideal` is 36, `defect` is 9, `welch_bound` is 192/7, the bases are orthonormal, and `nonexistence_established` is false. |
+| `lake build MUB` | Completed successfully, 9 jobs, including `MUB.FramePotential`. `ideal_order_two_potential`, `ensemble_defect`, and `candidate_exceeds_welch_bound` depend on no axioms. |
+| Live computation manuscript | The checker reported 48 claim ids. `CMP-000` through `CMP-031` stay open. `CMP-G16` was the MUB row in that branch-local run. In the combined manuscript the node table keeps that ID and the frame-potential row is `CMP-G22`. The five live-manuscript tests passed. |
+
+The computation monograph records this ensemble only after ledger row MUB-12. The row does not discharge `CMP-023`, `CMP-024`, or `CMP-025`. The corpus pin stays `c5735d7fd1d9e916c67e27203b0d4b987fafcd92`. The derivation graph was not regenerated.

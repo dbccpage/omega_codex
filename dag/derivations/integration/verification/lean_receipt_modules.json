@@ -9097,7 +9097,7 @@
         "DitaTorus.Cover",
         "DitaTorus.Seeds"
       ],
-      "receipt": "dag/derivations/integration/dita_torus_replay/DitaTorus.json"
+      "receipt": "dag/derivations/integration/dita_torus_replay/DitaTorus.relocated.json"
     },
     {
       "module": "Reasoning.DirectedStability",

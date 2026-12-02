@@ -36,6 +36,11 @@ class ResearchEdgeTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "reviewed terms for nonzero"):
             check_reviewed_inferences(self.spine)
 
+    def test_diagonal_zero_cannot_replace_zero_reflection(self):
+        self.edge("holds_on_terms", "terms/pairZeroReflectsEquality")["to"] = "terms/diagonal"
+        with self.assertRaisesRegex(ValueError, "reviewed terms for witnessNonzero"):
+            check_reviewed_inferences(self.spine)
+
     def test_standard_ray_arguments_and_lean_application_must_agree(self):
         instance = self.edge("instance", "sphere")
         for changes in (

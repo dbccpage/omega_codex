@@ -22,6 +22,52 @@ Those distinctions matter before any quotient is formed. Equality of two
 participants’ readouts leaves the identity and felt quality of their
 encounters open.
 
+## When does a witnessed difference count as nonzero?
+
+**Statement** — If a zero verdict for the ordered pair `(a, b)` would imply
+`a = b`, a witnessed irreflexive difference on that pair counts as nonzero.
+Here “nonzero” means that the comparison result fails its supplied zero test.
+
+**Holds On (Terms)** — The relation `r` and comparison `D` use the same two
+inputs in the same order. We have a witness of `r a b`, a rule excluding
+`r x x`, and a predicate `Z` saying which results count as zero. The extra
+term for this proof is `Z (D a b) → a = b`. Try assuming the comparison
+counts as zero. The extra term identifies the endpoints, so the witness
+would give a forbidden self-witness. This proves `¬ Z (D a b)`.
+
+**Discharges / Extends** — This supplies one conditional bridge between the
+relation and comparison entries above. A fixed comparison detects every
+`r` witness exactly when no witnessed pair counts as zero. One way to
+prove this is to identify a feature the witness distinguishes and show
+that a zero verdict forces agreement on that feature.
+The comparison can forget other features. Which pair and comparison the
+parties can supply remains open.
+
+**Counterexamples / Excluded Scope** — Think of two panels, each with a left
+and a right switch. Panel A is (off, off). Panel B is (off, on). The witness
+says their right switches differ. Both comparisons return a bit, with
+`false` counting as zero.
+
+| What the comparison reads | Panel A | Panel B | Result |
+| --- | --- | --- | --- |
+| Right switch | off | on | `true` (nonzero) |
+| Left switch | off | off | `false` (zero) |
+
+Checking the four possible pairs of bit readings proves that a zero verdict
+means the selected bits agree. That supplies the feature-agreement term
+independently of the example. Even the successful right-switch comparison
+can give zero for panels that differ only on the left.
+
+countermodel: The left-switch comparison gives zero on every diagonal pair and on A and B, even though the witnessed relation is irreflexive.
+
+obstructs: Endpoint inequality and diagonal zero alone cannot establish a nonzero comparison on the witnessed pair.
+
+**Lean / Rust / Receipt Pointers** — `witnessed_nonzero_of_zero_reflects_eq`
+checks the equality argument. `detects_iff_no_zero_witness` gives the exact
+test. `right_switch_detects` proves detection for every right-switch witness,
+and `missed_right_switch` checks both readings on the same panels.
+[Lean source](WitnessedComparison.lean) · [Lean axiom output](verification/checkpoint_axioms.txt).
+
 ## What the repaired proofs give you
 
 1. **Choosing a classifier.** The matrix compares nine readings on a supplied
@@ -67,8 +113,8 @@ isomorphisms. [Swap control](PrimitiveDifference.lean) ·
 [Transport](PresentationNaturality.lean) · [Endpoint models](PrimitiveCats.lean)
 
 The [compressed declaration view](spine_declarations.json.gz) contains all
-5,628 kernel declarations owned by the 54 selected modules, including
-generated and private declarations. It records 7,344 named endpoints,
+5,637 kernel declarations owned by the 55 selected modules, including
+generated and private declarations. It records 7,353 named endpoints,
 direct type and body dependencies, ordered binders, and transitive axioms.
 Very large types have a bounded text display. An owner, fully qualified
 name, and source and compiled-object hashes identify the exact type.
@@ -129,8 +175,9 @@ surjection preserving actions and readouts. Its identity map qualifies.
 File counts, source bytes and import closure measure separate changes.
 The next work follows this order.
 
-1. State and test a candidate bridge between the alternative starting
-   terms. Specify what would refute it before promoting a dependency.
+1. For a proposed comparison, identify the feature it reads and prove that
+   its zero verdict preserves that feature. The [witnessed difference bridge](WitnessedComparison.lean)
+   checks the right-switch example. Other choices of readout need their own evidence.
 2. If developing the simulator independently of the matrix, move
    `inducedSetting` and its transport theorem into a downstream adapter,
    preserving callers. The minimal comparison and inverse-map interfaces
