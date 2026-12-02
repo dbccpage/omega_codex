@@ -27,11 +27,15 @@ impl PreparedProof {
     /// Bind the benchmark to the checked, repository-owned total-threshold declaration.
     /// The prepared proof is shared by the three treatments.
     pub fn check(root: &Path) -> Result<Self> {
-        let path = root.join("lean4/CognitiveWarfare/Source/Institution.lean");
+        let root = fs::canonicalize(root)?;
+        let path = fs::canonicalize(root.join("lean4/CognitiveWarfare/Source/Institution.lean"))?;
+        if !path.starts_with(&root) {
+            return Err("registered proof source resolves outside the repository".into());
+        }
         let raw_sha256 = sha256(&fs::read(&path)?);
         let packet = proof_packet();
         let request: ProofRequest = serde_json::from_value(packet.clone())?;
-        let mut checked = check_proof(&request, root, Duration::from_secs(25));
+        let mut checked = check_proof(&request, &root, Duration::from_secs(25));
         if checked.status != ProofStatus::Checked || sha256(&fs::read(&path)?) != raw_sha256 {
             return Err(format!("shared proof preparation unavailable: {}", checked.reason).into());
         }

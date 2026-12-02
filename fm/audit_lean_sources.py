@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import hashlib
 import json
 import re
@@ -273,6 +274,14 @@ def check_reviewed_inferences(spine: dict) -> None:
             "OmegaCodex.Cosmos.PrimitiveVocabulary.Difference",
             "OmegaCodex.Cosmos.PrimitiveVocabulary.noSameness_ne",
         ),
+        ("bridge", "rel", "witnessNonzero"): (
+            "OmegaCodexEschaton.PrimitiveWitness.WitnessedIrrefl",
+            "OmegaCodex.Cosmos.WitnessedComparison.witnessed_nonzero_of_zero_reflects_eq",
+        ),
+        ("counterexample_to", "missedSwitch", "automaticWitnessDetection"): (
+            "OmegaCodex.Cosmos.WitnessedComparison.missed_right_switch",
+            "Every witnessed irreflexive difference counts as nonzero under any comparison with diagonal zero.",
+        ),
         ("bridge", "maps", "bij"): (
             "PresentationDescent.RoundTripCoherent", "PresentationDescent.coherent_to_bij",
         ),
@@ -291,6 +300,7 @@ def check_reviewed_inferences(spine: dict) -> None:
     required_terms = {
         "rel": {"relation"}, "apart": {"relation"}, "difference": {"comparison"},
         "nonzero": {"comparison", "diagonal", "chosenNonzero"},
+        "witnessNonzero": {"relation", "comparison", "pairZeroReflectsEquality"},
         "maps": {"inverse"}, "bij": {"inverse"}, "classified": {"classical"},
         "classifier": {"pointwiseDecision"}, "inv": {"section"},
         "shortword": {"decision"}, "wordcheck": {"decision"},
@@ -521,8 +531,8 @@ def check_declaration_view(package: Path, manifest: dict) -> None:
 
     root = package.parent.parent
     kernel = manifest["kernel_spine"]
-    # The selected kernel modules and these three additional modules supplement the source walk.
-    extras = set(kernel["modules"]) | {"PrimitiveDifference", "FiniteQM", "DerivationDagQMClosure"}
+    # The selected kernel modules, bridge and application modules supplement the source walk.
+    extras = set(kernel["modules"]) | {"PrimitiveDifference", "FiniteQM", "DerivationDagQMClosure", "WitnessedComparison"}
     sources = {owner: package / f"{owner}.lean" for owner in extras}
     shims = set()
     for owner in walk["roots"]:
@@ -601,15 +611,29 @@ def check_declaration_view(package: Path, manifest: dict) -> None:
             raise ValueError(f"Research declaration absent from elaborated index: {row['declaration']}")
 
 def check_nested_sources(package: Path) -> None:
-    """Only the MUB modules owned by the repository Lake package may be nested here."""
+    """Check the roots and source-bound intake of the separate MUB package."""
     registered = set()
     repository_lake = package.parents[1] / "lakefile.toml"
     if repository_lake.is_file():
         config = tomllib.loads(repository_lake.read_text(encoding="utf-8"))
         for lib in config.get("lean_lib", []):
-            if lib["name"] == "MUB" and lib.get("srcDir") == "fm/lean/mub":
+            if lib.get("srcDir") == "fm/lean/mub":
                 registered.update(Path("mub", *module.split(".")).with_suffix(".lean")
-                                  for module in lib["roots"])
+                                  for module in lib.get("roots", [lib["name"]]))
+    mapping = package / "mub" / "source_map.tsv"
+    if mapping.is_file():
+        with mapping.open(encoding="utf-8", newline="") as stream:
+            for row in csv.DictReader(stream, delimiter="\t"):
+                path = Path(row["current_path"])
+                if not path.is_relative_to("fm/lean/mub"):
+                    continue
+                if ".." in path.parts or path.suffix != ".lean":
+                    raise ValueError(f"Invalid nested MUB source: {path}")
+                relative = path.relative_to("fm/lean")
+                source = package / relative
+                if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest() != row["sha256"]:
+                    raise ValueError(f"MUB source missing or changed: {path}")
+                registered.add(relative)
     nested = {p.relative_to(package) for p in package.rglob("*.lean")
               if p.parent != package and ".lake" not in p.relative_to(package).parts}
     if nested != registered:

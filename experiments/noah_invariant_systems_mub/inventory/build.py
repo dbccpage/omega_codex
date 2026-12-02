@@ -103,7 +103,7 @@ def source_register(revision, archive_zip, lfs_objects):
     prefix = PROJECT.as_posix() + "/"
     literal_path = re.compile(re.escape(prefix) + r'[^"\s)]+')
     for path in working_rust():
-        if path.startswith(PACKAGE):
+        if path.startswith((PACKAGE, "code/rust/math/mub/")):
             for match in literal_path.finditer((ROOT / path).read_text(encoding="utf-8", errors="replace")):
                 if match[0] in paths:
                     used[match[0]].add(path)
@@ -241,6 +241,9 @@ def rust_and_dag(revision):
 
 
 def lean_map(revision):
+    # The input list names the approved intake. source_map.tsv is purely an output.
+    intake_file = ROOT / PROJECT / "inventory" / "lean_intake.txt"
+    intake = set(intake_file.read_text(encoding="utf-8").splitlines())
     form = ROOT / "fm/lean/mub"
     rows = []
     receipt = json.loads(git("show", revision + ":dag/derivations/integration/dita_torus_replay/DitaTorus.json"))
@@ -259,11 +262,43 @@ def lean_map(revision):
                 status = "TFQM source; inspect legacy imports and contracts"
             else:
                 status = "inspect owning target, callers and MUB declaration"
-            rows.append((path, path, digest, role, status))
+            # Locate historical sources by their original module path, independently
+            # of the generated TSV. Every relocated byte must match the survey pin.
+            current = path
+            original = ROOT / path
+            if path in intake:
+                intake.remove(path)
+                candidate = form / Path(path).relative_to("lean4")
+                current = candidate.relative_to(ROOT).as_posix()
+                if not candidate.is_file() or hashlib.sha256(candidate.read_bytes()).hexdigest() != digest:
+                    raise ValueError(f"Relocated MUB source missing or changed: {current}")
+                if path in signed:
+                    status = "registered at central path; historical receipt path retained; " + status
+                else:
+                    status = "historical package path retained; " + status
+            if not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest:
+                raise ValueError(f"MUB source missing or changed: {path}")
+            rows.append((path, current, digest, role, status))
+    if intake:
+        raise ValueError(f"MUB intake absent from survey: {sorted(intake)}")
+    relocated = {
+        "AgreementMargin.lean",
+        "CubeFibers.lean",
+        "QuaternionicMUB6.lean",
+        "TwoCirculant.lean",
+    }
     for file in sorted((form / "MUB").glob("*.lean")):
-        rows.append(("lean4/MUB/" + file.name, file.relative_to(ROOT).as_posix(),
-                     hashlib.sha256(file.read_bytes()).hexdigest(), "active Omega MUB library",
-                     "moved; original module name retained"))
+        digest = hashlib.sha256(file.read_bytes()).hexdigest()
+        current = file.relative_to(ROOT).as_posix()
+        if file.name in relocated:
+            rows.append(("lean4/MUB/" + file.name, current, digest, "active Omega MUB library",
+                         "moved; original module name retained"))
+        else:
+            note = {
+                "CenterLocus.lean": "new module; the Rust census supplies the rank hypotheses",
+                "FramePotential.lean": "new module; the Rust census supplies the ensemble potential",
+            }.get(file.name, "new module; the Rust census supplies the checked counts")
+            rows.append((current, current, digest, "active Omega MUB library", note))
     save(form, "source_map.tsv", tsv(("original_path", "current_path", "sha256", "role", "disposition"), rows))
 
 

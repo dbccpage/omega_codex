@@ -237,9 +237,18 @@ fn lexical_normalization(text: &str) -> Vec<u8> {
 
 fn walk_rs(directory: &Path, files: &mut Vec<PathBuf>) -> io::Result<()> {
     for entry in fs::read_dir(directory)? {
-        let entry = entry?; let path = entry.path();
-        if path.is_dir() { walk_rs(&path, files)?; }
-        else if path.extension().and_then(|value| value.to_str()) == Some("rs") { files.push(path); }
+        let entry = entry?;
+        let path = entry.path();
+        let kind = entry.file_type()?;
+        if kind.is_symlink() {
+            return Err(io::Error::new(io::ErrorKind::InvalidInput,
+                format!("symbolic link in source tree: {}", path.display())));
+        }
+        if kind.is_dir() {
+            walk_rs(&path, files)?;
+        } else if kind.is_file() && path.extension().and_then(|ext| ext.to_str()) == Some("rs") {
+            files.push(path);
+        }
     }
     Ok(())
 }
@@ -399,4 +408,13 @@ mod tests {
         assert_eq!(lexical_normalization("mod x;"), lexical_normalization("  /* nested /* note */ */\nmod x;"));
         assert_ne!(lexical_normalization("mod x;"), lexical_normalization("modx;"));
     }
+}
+
+#[cfg(all(test, unix))]
+mod test_scan_links;
+
+#[cfg(all(test, unix))]
+#[test]
+fn inventory_rejects_file_and_directory_links() {
+    test_scan_links::check(|dir| walk_rs(dir, &mut Vec::new()));
 }

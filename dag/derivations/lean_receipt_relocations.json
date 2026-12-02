@@ -1306,5 +1306,22 @@
   "dag/derivations/10_quantum_intake/phase_kernels/root_order_all_moduli/evidence/lean.json": "dag/derivations/10_finite_qm_core/phase_kernels/root_order_all_moduli/evidence/lean.json",
   "dag/derivations/10_quantum_intake/phase_kernels/root_order_forced/evidence/lean.json": "dag/derivations/10_finite_qm_core/phase_kernels/root_order_forced/evidence/lean.json",
   "dag/derivations/10_quantum_intake/phase_kernels/site_cost/evidence/lean.json": "dag/derivations/10_finite_qm_core/phase_kernels/site_cost/evidence/lean.json",
-  "dag/derivations/10_quantum_intake/phase_kernels/transfer_sums/evidence/lean.json": "dag/derivations/10_finite_qm_core/phase_kernels/transfer_sums/evidence/lean.json"
+  "dag/derivations/10_quantum_intake/phase_kernels/transfer_sums/evidence/lean.json": "dag/derivations/10_finite_qm_core/phase_kernels/transfer_sums/evidence/lean.json",
+  "lean4/DitaTorus.lean": "fm/lean/mub/DitaTorus.lean",
+  "lean4/DitaTorus/Algebra.lean": "fm/lean/mub/DitaTorus/Algebra.lean",
+  "lean4/DitaTorus/Arithmetic.lean": "fm/lean/mub/DitaTorus/Arithmetic.lean",
+  "lean4/DitaTorus/Boxes.lean": "fm/lean/mub/DitaTorus/Boxes.lean",
+  "lean4/DitaTorus/Cover.lean": "fm/lean/mub/DitaTorus/Cover.lean",
+  "lean4/DitaTorus/Encoding.lean": "fm/lean/mub/DitaTorus/Encoding.lean",
+  "lean4/DitaTorus/Frames.lean": "fm/lean/mub/DitaTorus/Frames.lean",
+  "lean4/DitaTorus/Seeds.lean": "fm/lean/mub/DitaTorus/Seeds.lean",
+  "lean4/DitaTorus/Soundness.lean": "fm/lean/mub/DitaTorus/Soundness.lean",
+  "lean4/DitaTorus/Tiles0.lean": "fm/lean/mub/DitaTorus/Tiles0.lean",
+  "lean4/DitaTorus/Tiles1.lean": "fm/lean/mub/DitaTorus/Tiles1.lean",
+  "lean4/DitaTorus/Tiles2.lean": "fm/lean/mub/DitaTorus/Tiles2.lean",
+  "lean4/DitaTorus/Tiles3.lean": "fm/lean/mub/DitaTorus/Tiles3.lean",
+  "lean4/DitaTorus/Tiles4.lean": "fm/lean/mub/DitaTorus/Tiles4.lean",
+  "lean4/DitaTorus/Tiles5.lean": "fm/lean/mub/DitaTorus/Tiles5.lean",
+  "lean4/DitaTorus/Tiles6.lean": "fm/lean/mub/DitaTorus/Tiles6.lean",
+  "lean4/DitaTorus/Tiles7.lean": "fm/lean/mub/DitaTorus/Tiles7.lean"
 }

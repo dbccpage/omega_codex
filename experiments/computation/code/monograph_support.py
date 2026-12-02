@@ -57,24 +57,25 @@ def _cells(line: str) -> list[str]:
 
 def _table_rows(text: str, header_marks: tuple[str, ...]) -> list[list[str]]:
     lines = text.splitlines()
-    start = None
-    for index, line in enumerate(lines):
-        if not line.startswith("|"):
+    rows: list[list[str]] = []
+    found = False
+    index = 0
+    while index < len(lines):
+        line = lines[index]
+        cells = _cells(line) if line.startswith("|") else []
+        if cells and all(mark in cells for mark in header_marks):
+            found = True
+            index += 2
+            while index < len(lines) and lines[index].startswith("|"):
+                cells = _cells(lines[index])
+                index += 1
+                if cells and set(cells[0]) <= {"-", ":"}:
+                    continue
+                rows.append(cells)
             continue
-        cells = _cells(line)
-        if all(mark in cells for mark in header_marks):
-            start = index + 2
-            break
-    if start is None:
+        index += 1
+    if not found:
         raise ValueError(f"missing table {header_marks}")
-    rows = []
-    for line in lines[start:]:
-        if not line.startswith("|"):
-            break
-        cells = _cells(line)
-        if cells and set(cells[0]) <= {"-", ":"}:
-            continue
-        rows.append(cells)
     return rows
 
 

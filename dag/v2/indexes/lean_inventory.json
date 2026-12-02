@@ -7812,8 +7812,8 @@
       "propext"
     ],
     "module": "DitaTorus",
-    "receipt": "dag/derivations/integration/dita_torus_replay/DitaTorus.json",
-    "source": "lean4/DitaTorus.lean",
+    "receipt": "dag/derivations/integration/dita_torus_replay/DitaTorus.relocated.json",
+    "source": "fm/lean/mub/DitaTorus.lean",
     "theorems_checked": 6
   },
   {
