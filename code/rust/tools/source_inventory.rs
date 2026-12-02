@@ -237,7 +237,12 @@ fn lexical_normalization(text: &str) -> Vec<u8> {
 
 fn walk_rs(directory: &Path, files: &mut Vec<PathBuf>) -> io::Result<()> {
     for entry in fs::read_dir(directory)? {
-        let entry = entry?; let path = entry.path();
+        let entry = entry?;
+        // Prevent path traversal attacks by rejecting paths containing '..'.
+        let path = entry.path();
+        if path.components().any(|c| c == std::path::Component::ParentDir) {
+            return Err(io::Error::new(io::ErrorKind::InvalidInput, format!("Invalid input: {}", path.display())));
+        }
         if path.is_dir() { walk_rs(&path, files)?; }
         else if path.extension().and_then(|value| value.to_str()) == Some("rs") { files.push(path); }
     }

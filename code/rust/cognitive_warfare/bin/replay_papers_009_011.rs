@@ -39,6 +39,10 @@ const LEAN_JOBS: [(&str, &str, &str, &str, usize); 3] = [
 type Result<T> = std::result::Result<T, String>;
 
 fn read(path: &Path) -> Result<String> {
+    // Prevent path traversal attacks by rejecting paths containing '..'.
+    if path.components().any(|c| c == std::path::Component::ParentDir) {
+        return Err(format!("Invalid input: {}", path.display()));
+    }
     fs::read_to_string(path).map_err(|error| format!("{}: {error}", path.display()))
 }
 

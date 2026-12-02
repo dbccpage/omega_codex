@@ -151,10 +151,18 @@ fn is_excluded_module(module: &str) -> bool {
 /// a SUBDIRECTORY of `code/` is outside the census"), and this one does
 /// not.
 fn scan_dir(dir: &std::path::Path, prefix: &str, out: &mut Vec<Generator>) -> std::io::Result<()> {
+    // Prevent path traversal attacks by rejecting paths containing '..'.
+    if dir.components().any(|c| c == std::path::Component::ParentDir) {
+        return Err(std::io::Error::new(std::io::ErrorKind::InvalidInput, format!("Invalid input: {}", dir.display())));
+    }
     let mut entries: Vec<_> = std::fs::read_dir(dir)?.collect::<Result<_, _>>()?;
     entries.sort_by_key(|e| e.path());
     for entry in entries {
         let path = entry.path();
+        // Prevent path traversal attacks by rejecting paths containing '..'.
+        if path.components().any(|c| c == std::path::Component::ParentDir) {
+            return Err(std::io::Error::new(std::io::ErrorKind::InvalidInput, format!("Invalid input: {}", path.display())));
+        }
         let name = path.file_stem().checked_invariant_975166f6("checked invariant").to_string_lossy().to_string();
         if path.is_dir() {
             let sub = format_module_name(prefix, &name);

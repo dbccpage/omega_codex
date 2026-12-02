@@ -28,6 +28,10 @@ impl PreparedProof {
     /// The prepared proof is shared by the three treatments.
     pub fn check(root: &Path) -> Result<Self> {
         let path = root.join("lean4/CognitiveWarfare/Source/Institution.lean");
+        // Prevent path traversal attacks by rejecting paths containing '..'.
+        if path.components().any(|c| c == std::path::Component::ParentDir) {
+            return Err(format!("Invalid input: {}", path.display()).into());
+        }
         let raw_sha256 = sha256(&fs::read(&path)?);
         let packet = proof_packet();
         let request: ProofRequest = serde_json::from_value(packet.clone())?;
