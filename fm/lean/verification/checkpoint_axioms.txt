@@ -76,3 +76,9 @@
 'OmegaCodex.Cosmos.WitnessedComparison.switch_zero_iff' does not depend on any axioms
 'OmegaCodex.Cosmos.WitnessedComparison.right_switch_detects' does not depend on any axioms
 'OmegaCodex.Cosmos.WitnessedComparison.missed_right_switch' does not depend on any axioms
+'OmegaCodex.Cosmos.OccasionNameBinding.warrants_binding_iff' depends on axioms: [propext]
+'OmegaCodex.Cosmos.OccasionNameBinding.accepts_iff_warrants' depends on axioms: [propext]
+'OmegaCodex.Cosmos.OccasionNameBinding.warrants_display' depends on axioms: [propext]
+'OmegaCodex.Cosmos.OccasionNameBinding.copied_tag' depends on axioms: [propext]
+'OmegaCodex.Cosmos.OccasionNameBinding.replay_clear_sighting' depends on axioms: [propext]
+'OmegaCodex.Cosmos.OccasionNameBinding.exchanged_start' depends on axioms: [propext]

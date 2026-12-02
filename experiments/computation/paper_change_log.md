@@ -53,3 +53,15 @@ No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion m
 Added chapters 11 and 12 to [paper.md](paper.md). `CMP-G16` records the node table. `CMP-000` through `CMP-031` stay `OPEN`. `CMP-G17` records the file register and the support map. Lean, Rust, `code/`, Cogentic comparisons, and PFP yaml and evidence stay appendices. The support map is not the whole book. A register row the support map does not join remains a later change.
 
 No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The register and the support map were read and were not regenerated.
+
+## v0.8 - 2026-12-02
+
+Added chapter 13 to [paper.md](paper.md). `CMP-G18` cites the program table in the verification note. `p17`, `p23`, `p27`, and `p30` stay open. `OWE-51` stays open. Citing that table does not discharge a node. A register row the support map does not join remains a later change.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The support seed was read from the program table and was not regenerated.
+
+## v0.9 - 2026-12-02
+
+Added chapter 14 to [paper.md](paper.md). `CMP-G19` records the path column of the support map. A register row absent from that column stays outside the map. A file class and a chapter number do not make a support row. This chapter adds no support row. Adding a declaration to the verification table is a later change.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The register and the support map were read and were not regenerated.

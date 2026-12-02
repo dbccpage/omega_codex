@@ -2896,7 +2896,7 @@
       "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
     },
     "Checkpoint.lean": {
-      "flat_sha256": "830dfb4e488e770724b9c576631082fff5022df4c5b7ffa54fd4d1edcb374d58",
+      "flat_sha256": "859e6ec732a347c74564644989f05302541a0a72dda0f1f345f5257b05a4890c",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -3340,6 +3340,10 @@
     "WitnessedComparison.lean": {
       "flat_sha256": "e61c0184a4a167218b2b52b80248f6528a837ead65348151560ae292a93884d5",
       "origin": "FM spine conditional bridge from a witnessed primitive difference to a nonzero comparison"
+    },
+    "OccasionNameBinding.lean": {
+      "flat_sha256": "af43ae7249eac60dbcdec450c20c0d4d243851850b5bac563ccda99f5fd8abc6",
+      "origin": "OWE-05 current-occasion body tracking and copied-tag controls"
     }
   },
   "reading_order": [
@@ -5188,6 +5192,7 @@
       "AttestationControls.lean",
       "CorrectionCensus.lean",
       "CorrectionOrigins.lean",
+      "OccasionNameBinding.lean",
       "PartnerNameWarrant.lean",
       "PartnerOrbitCoverage.lean",
       "ReaderCorpusReuse.lean",
@@ -6665,6 +6670,9 @@
     "WitnessedComparison.lean": [
       "DifferenceVocabulary.lean",
       "PrimitiveWitness.lean"
+    ],
+    "OccasionNameBinding.lean": [
+      "PartnerNameWarrant.lean"
     ]
   },
   "host_imports": {
@@ -7105,11 +7113,11 @@
     ]
   },
   "coverage": {
-    "current_files": 549,
+    "current_files": 550,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 549,
+    "reachable_files": 550,
     "unreached_files": []
   },
   "source_walk": {
@@ -11012,10 +11020,10 @@
   },
   "declaration_view": {
     "file": "spine_declarations.json.gz",
-    "sha256": "f896e926d175022494d5ca5097ddfca19136643987dbd0e1fec1e91a58695b87",
-    "uncompressed_sha256": "3f88d061d54f369732faa0a87f4f947bf55079723819e5c5d33fcc78f4601535",
-    "compressed_bytes": 734387,
-    "uncompressed_bytes": 9604735,
+    "sha256": "ef732a776151abb8cc3f629805fd14f188f25bf0cce24f908a6f476bf937cfc2",
+    "uncompressed_sha256": "e85af730ae3a6b401f87ce72a1574f06a0bf665bc6185dd4b6bea6e8e82dc5af",
+    "compressed_bytes": 734394,
+    "uncompressed_bytes": 9604737,
     "modules": 55,
     "declarations": 5637,
     "named_endpoints": 7353,
