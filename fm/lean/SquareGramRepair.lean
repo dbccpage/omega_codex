@@ -59,7 +59,6 @@ theorem no_rational_squares_three (x y : _root_.Rat) : x*x+y*y ≠ 3 := by
 def det (b : GMatrix2) : GaussianRat :=
   gadd (gmul b.a00 b.a11) (gneg (gmul b.a01 b.a10))
 
-set_option maxHeartbeats 1000000 in
 theorem gram_det_norm (b : GMatrix2) :
     scalar (det (gram b)).re = scalar (det b).re * scalar (det b).re +
       scalar (det b).im * scalar (det b).im := by
@@ -111,11 +110,15 @@ structure Rows3x2 where
   a20 : GaussianRat
   a21 : GaussianRat
 
+private def rowGramEntry (rows : List (GaussianRat × GaussianRat)) (i j : Bool) : GaussianRat :=
+  let entry (row : GaussianRat × GaussianRat) (column : Bool) :=
+    if column then row.2 else row.1
+  rows.foldl (fun sum row => gadd sum (gmul (gconj (entry row i)) (entry row j))) ⟨0, 0⟩
+
 def rowGram (a : Rows3x2) : GMatrix2 :=
-  ⟨gadd (gadd (gmul (gconj a.a00) a.a00) (gmul (gconj a.a10) a.a10)) (gmul (gconj a.a20) a.a20),
-   gadd (gadd (gmul (gconj a.a00) a.a01) (gmul (gconj a.a10) a.a11)) (gmul (gconj a.a20) a.a21),
-   gadd (gadd (gmul (gconj a.a01) a.a00) (gmul (gconj a.a11) a.a10)) (gmul (gconj a.a21) a.a20),
-   gadd (gadd (gmul (gconj a.a01) a.a01) (gmul (gconj a.a11) a.a11)) (gmul (gconj a.a21) a.a21)⟩
+  let rows := [(a.a00, a.a01), (a.a10, a.a11), (a.a20, a.a21)]
+  ⟨rowGramEntry rows false false, rowGramEntry rows false true,
+   rowGramEntry rows true false, rowGramEntry rows true true⟩
 
 def repair : Rows3x2 := ⟨⟨1,0⟩,⟨0,0⟩, ⟨0,0⟩,⟨1,1⟩, ⟨0,0⟩,⟨1,0⟩⟩
 theorem repair_gram : rowGram repair = matrix (diag 1 3) := by decide +kernel

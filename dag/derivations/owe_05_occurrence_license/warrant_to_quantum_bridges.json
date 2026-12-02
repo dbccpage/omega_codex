@@ -52,7 +52,7 @@
         {
           "slice": 12,
           "source": "fm/lean/SquareGramRepair.lean",
-          "sha256": "db6b49399170065d46185d190d7040ff65be2cf1e5d25175c7fee9b5c5699a9e",
+          "sha256": "ce816a5fde7ea78329a0295a78d5730424c13d3e77ea47e4ce179cef18844d42",
           "theorems": [
             "OmegaCodex.Cosmos.SquareGramRepair.fixed_encoder_channel_effect_collision"
           ]
@@ -121,7 +121,7 @@
         {
           "slice": 12,
           "source": "fm/lean/SquareGramRepair.lean",
-          "sha256": "db6b49399170065d46185d190d7040ff65be2cf1e5d25175c7fee9b5c5699a9e",
+          "sha256": "ce816a5fde7ea78329a0295a78d5730424c13d3e77ea47e4ce179cef18844d42",
           "theorems": [
             "OmegaCodex.Cosmos.SquareGramRepair.rat_num_times_den",
             "OmegaCodex.Cosmos.SquareGramRepair.no_rational_squares_three",
@@ -289,7 +289,7 @@
         {
           "slice": 8,
           "source": "fm/lean/DiagonalTrace.lean",
-          "sha256": "3a909f1f0998328db13f62c823ace796b1c53af43fc1ba3c2736caaaef04023f",
+          "sha256": "32fd5696fff7d9774e7096951ae5543c729df03512e6c78e0b1a648fb77a5dae",
           "theorems": [
             "OmegaCodex.Cosmos.DiagonalTrace.diagonal_agreement"
           ]

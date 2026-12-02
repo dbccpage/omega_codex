@@ -39,7 +39,7 @@ The eligible Genesis inventory contains 75 initial, 483 research, 191 ongoing an
 
 obstructs: Counting labels alone cannot establish the two preservation equivalences. An always-withholding reader can be sound on just one label.
 
-**Lean / Rust / Receipt Pointers.** [VerdictMinimum](../../../fm/lean/VerdictMinimum.lean) proves both preservation directions and the minimum on the three exemplars. Independent finite replay tested all 512 Boolean functions on a speaker's nine views. None preserved both warrants on every trial.
+**Lean / Rust / Receipt Pointers.** [VerdictMinimum](../../../fm/lean/VerdictMinimum.lean) proves both preservation directions and uses the minimum on the three exemplars to rule out Boolean reports. Independent finite replay tested all 512 Boolean functions on a speaker's nine views. None preserved both warrants on every trial.
 
 ## 3. A distinction lost at the acceptance bit
 
@@ -89,13 +89,13 @@ obstructs: Injectivity on complete laws cannot identify the preparation on every
 
 **Holds On (Terms).** Each of the four row parameters is in the rational unit interval. Recovery quantifies over every input in that interval. Total variation is half the sum of the two absolute coordinate differences. The law comparison uses the entire output distribution.
 
-**Discharges / Extends.** `acceptance_binaryTV_agrees` connects the event-wise distance in slice 3 to the parameter formula. In particular the acceptance collision still has distance zero. For distinct rows a full output law determines the input law, even when the stochastic inverse criterion fails.
+**Discharges / Extends.** `binaryTV_eq` evaluates the event-wise distance from slice 3 on Bernoulli laws. In particular the acceptance collision still has distance zero. For distinct rows a full output law determines the input law, even when the stochastic inverse criterion fails.
 
 **Counterexamples / Excluded Scope.** countermodel: Rows ¼ and ¾ yield four positive input/output possibilities. At either observed bit the opposite proposed input still has that same observation, so neither input is warranted from the observation alone. Endpoints sent through rows ⅞ and ⅛ have distance ¾, testing the absolute value for a decreasing channel.
 
 obstructs: Inferring reliable single-observation identification or a stochastic inverse from law injectivity.
 
-**Lean / Rust / Receipt Pointers.** [BinaryVariation](../../../fm/lean/BinaryVariation.lean) proves both directions of the inverse classification. [FM receipt](../../../fm/lean/checkpoint_verification.json) records dependencies. The reviewer also checked the following local-warrant control against this module.
+**Lean / Rust / Receipt Pointers.** [BinaryVariation](../../../fm/lean/BinaryVariation.lean) proves both directions of the inverse classification. Its `no_one_observation` rules out any decoder that must recover the input from every positive-probability output of the ¼, ¾ channel. [FM receipt](../../../fm/lean/checkpoint_verification.json) records dependencies. The reviewer also checked the following local-warrant control against this module.
 
 ```lean
 import BinaryVariation
@@ -140,7 +140,7 @@ obstructs: Discarding imaginary coordinates or distinguishing fraction represent
 
 obstructs: An unnoticed exchange of effect entries can change the probability. Holding the input law fixed while changing the effect supplies new experimental terms.
 
-**Lean / Rust / Receipt Pointers.** [DiagonalTrace](../../../fm/lean/DiagonalTrace.lean) uses the registered [Gaussian readout](../../../fm/lean/RationalQubitCarrier.lean), [binary channel](../../../fm/lean/BinaryChannel.lean) and [weighted histories](../../../fm/lean/AcceptanceLawCollision.lean). [Verification](../../../fm/lean/checkpoint_verification.json) binds all four theorem statements to their source.
+**Lean / Rust / Receipt Pointers.** [DiagonalTrace](../../../fm/lean/DiagonalTrace.lean) uses the registered [Gaussian readout](../../../fm/lean/RationalQubitCarrier.lean), [binary channel](../../../fm/lean/BinaryChannel.lean) and [weighted histories](../../../fm/lean/AcceptanceLawCollision.lean). [Verification](../../../fm/lean/checkpoint_verification.json) binds the three theorem statements to their source.
 
 ## 9. Two fresh preparations that diagonal readings cannot distinguish
 
