@@ -7,7 +7,7 @@ The rank hypotheses are not proved in this file. The Rust census in
 `code/rust/math/mub/center_locus.rs` recomputes them at the split primes
 1009 and 1033 from Erlwein's transcribed witness. A nonzero residue minor
 of size 132, in a matrix with 132 rows and 1,048 columns, forces rank 132
-over the rationals. Rank-nullity then gives kernel dimension 916. The same
+over the characteristic-zero coefficient field ℚ(ζ₂₄, √δ). Rank-nullity then gives kernel dimension 916. The same
 census gives cubic evaluation rank 36 and quartic rank 90. The positive
 Gram correction that places the agreement polynomial in that kernel remains
 Erlwein's certificate.

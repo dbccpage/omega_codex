@@ -103,7 +103,7 @@ def source_register(revision, archive_zip, lfs_objects):
     prefix = PROJECT.as_posix() + "/"
     literal_path = re.compile(re.escape(prefix) + r'[^"\s)]+')
     for path in working_rust():
-        if path.startswith(PACKAGE):
+        if path.startswith((PACKAGE, "code/rust/math/mub/")):
             for match in literal_path.finditer((ROOT / path).read_text(encoding="utf-8", errors="replace")):
                 if match[0] in paths:
                     used[match[0]].add(path)

@@ -47,7 +47,7 @@ code/rust/math/lie_theory/tests/twisted_abelian_algebra.rs	source text	2	MUB	c57
 code/rust/math/linear_algebra/exact_field/involution.rs	Hadamard lead; inspect use	-	-	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	c4ab12b36d4b24a33c9d121ec078a223c4b417827ff22919049cc6ca9e964dba	-	-
 code/rust/math/linear_algebra/exact_ldlt.rs	source text	8	mub	c5735d7fd1d9e916c67e27203b0d4b987fafcd92	2a926f6e59b74e34dc681b6c64ec590566ecf90abededcdbfc73b90da512bb66	-	-
 code/rust/math/mub/agreement.rs	dedicated code or tests	-	-	working tree	eb748729a01245e5650efaf37f7c7b6efdfaf750ca510c44e99239108f552e76	-	-
-code/rust/math/mub/center_locus.rs	dedicated code or tests	4	mub	working tree	3fc77dd3a1099e7c6fd9b554712dc1dc897d200c443c4c964e93f0667115a253	-	-
+code/rust/math/mub/center_locus.rs	dedicated code or tests	4	mub	working tree	6f67bddb3012ced3d431399081b7235c67d58419c04c9f947992a4ed627b703e	-	-
 code/rust/math/mub/cube_fibers.rs	dedicated code or tests	-	-	working tree	42ff80021f1a6d7a25bd613c4dbfa4ee28b9e4baea9843c05282918e3a8278f8	-	-
 code/rust/math/mub/quaternionic_quartet.rs	dedicated code or tests	-	-	working tree	1a7d1f6f1488dd0b78eb9d9138031119b2386b899b1a95c0bc583918181f5eff	-	-
 code/rust/math/mub/two_circulant.rs	dedicated code or tests	5	mub	working tree	1b7d8f605f9d44daf3bf66d5834ca63689eef13fe10109733ea6a11cc29c83a3	-	-

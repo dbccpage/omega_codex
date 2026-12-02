@@ -123,8 +123,8 @@ fn cyc8(coeffs: [(i64, i64); 8]) -> Cyc24 {
     value
 }
 
-fn witness_state(alter_first_coordinate: bool) -> [L1; 6] {
-    let w0 = [
+fn witness_state(first_offset: i64) -> [L1; 6] {
+    let mut w0 = [
         cyc8([(0, 1), (1, 3), (0, 1), (-2, 3), (1, 1), (-2, 3), (0, 1), (1, 3)]),
         cyc8([(-1, 1), (1, 3), (0, 1), (1, 3), (0, 1), (1, 3), (0, 1), (-2, 3)]),
         cyc8([(0, 1), (4, 3), (0, 1), (-2, 3), (0, 1), (-2, 3), (0, 1), (-2, 3)]),
@@ -140,10 +140,7 @@ fn witness_state(alter_first_coordinate: bool) -> [L1; 6] {
         cyc8([(0, 1), (-1, 5), (0, 1), (2, 5), (1, 5), (2, 5), (0, 1), (-1, 5)]),
         cyc8([(1, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1)]),
     ];
-    let mut w0_first = w0[0].clone();
-    if alter_first_coordinate {
-        w0_first = w0_first.add(&Cyc24::one());
-    }
+    w0[0] = w0[0].add(&Cyc24::from_int(first_offset));
     let lam00 = surd(3192, -633, -326, 87, 50600);
     let e2 = surd(-46, 94, -92, 89, 5060);
     let qb = surd(276, -267, 46, -94, 2530);
@@ -153,13 +150,21 @@ fn witness_state(alter_first_coordinate: bool) -> [L1; 6] {
         q: zeta2_over_4,
     };
     let mut state = std::array::from_fn(|_| L1::base(Cyc24::zero()));
-    let coords0 = [w0_first, w0[1].clone(), w0[2].clone(), w0[3].clone(), w0[4].clone(), w0[5].clone()];
     for index in 0..6 {
-        let from_w0 = L1::base(lam00.mul(&coords0[index]));
+        let from_w0 = L1::base(lam00.mul(&w0[index]));
         let from_w1 = lam01.mul_cyc(&w1[index]);
         state[index] = from_w0.add(&from_w1);
     }
     state
+}
+
+// The deposited file records delta, then the p and q power-basis coefficients
+// of each coordinate p + q sqrt(delta). Compare in characteristic zero.
+fn matches_deposit(delta: &Cyc24, state: &[L1; 6]) -> bool {
+    let mut expected = include_str!("center_witness.txt").split_whitespace();
+    let rows = std::iter::once(delta).chain(state.iter().flat_map(|z| [&z.p, &z.q]));
+    rows.flat_map(|row| &row.a).all(|r| expected.next() == Some(r.to_string().as_str()))
+        && expected.next().is_none()
 }
 
 fn mod_big(value: &BigInt, prime: u64) -> u64 {
@@ -340,13 +345,15 @@ fn minor_rank(rows: &[Vec<u64>], prime: u64) -> Result<(usize, u64), String> {
     }
     let mut mat = rows.to_vec();
     let mut k = 0usize;
-    let mut diagonal = Vec::new();
+    let mut row_ids: Vec<_> = (0..rows.len()).collect();
+    let mut det = 1u64;
     for column in 0..mat[0].len() {
         let pivot = (k..mat.len()).find(|i| mat[*i][column] != 0);
         let Some(pivot) = pivot else { continue };
         mat.swap(k, pivot);
+        row_ids.swap(k, pivot);
         let pv = mat[k][column];
-        diagonal.push(pv);
+        det = det * pv % prime;
         let inverse = mod_inv(pv, prime)?;
         for i in (k + 1)..mat.len() {
             let factor = mat[i][column] * inverse % prime;
@@ -362,9 +369,11 @@ fn minor_rank(rows: &[Vec<u64>], prime: u64) -> Result<(usize, u64), String> {
             break;
         }
     }
-    let mut det = 1u64;
-    for pivot in diagonal {
-        det = det * pivot % prime;
+    // Restore the original order of the selected rows of this minor.
+    for (i, row) in row_ids[..k].iter().enumerate() {
+        if row_ids[..i].iter().filter(|prior| *prior > row).count() % 2 == 1 {
+            det = (prime - det) % prime;
+        }
     }
     Ok((k, det))
 }
@@ -423,9 +432,8 @@ fn embed_state(state: &[L1; 6], split: &Split, prime: u64) -> Result<([u64; 6], 
     Ok((x, xb))
 }
 
-fn jet_at(state: &[L1; 6], prime: u64, omit_last_clock_class: bool) -> Result<JetCertificate, String> {
-    let delta = surd(24797, 0, -3558, 0, 128018);
-    let split = specialize(&delta, prime)?;
+fn jet_at(state: &[L1; 6], delta: &Cyc24, prime: u64, omit_last_clock_class: bool) -> Result<JetCertificate, String> {
+    let split = specialize(delta, prime)?;
     let (x, xb) = embed_state(state, &split, prime)?;
     let triples = monomials(3);
     if triples.len() != 56 {
@@ -520,9 +528,8 @@ fn jet_at(state: &[L1; 6], prime: u64, omit_last_clock_class: bool) -> Result<Je
     })
 }
 
-fn locus_at(state: &[L1; 6], prime: u64, omit_last_cubic_point: bool) -> Result<LocusCertificate, String> {
-    let delta = surd(24797, 0, -3558, 0, 128018);
-    let split = specialize(&delta, prime)?;
+fn locus_at(state: &[L1; 6], delta: &Cyc24, prime: u64, omit_last_cubic_point: bool) -> Result<LocusCertificate, String> {
+    let split = specialize(delta, prime)?;
     let (x, xb) = embed_state(state, &split, prime)?;
     let mut points = Vec::new();
     for a in 0..3 {
@@ -594,15 +601,20 @@ fn locus_at(state: &[L1; 6], prime: u64, omit_last_cubic_point: bool) -> Result<
 ///
 /// `accepted` requires 36 rays, a 132-by-1,048 jet of rank 132, cubic
 /// evaluation rank 36, a 20-dimensional space of vanishing cubics, and
-/// quartic rank 90 inside the 126 monomials of degree four. Any requested
-/// omission or alteration is a failing control and is not accepted.
+/// quartic rank 90 inside the 126 monomials of degree four. The exact witness
+/// and its radicand must match the deposited coefficients before reduction.
 pub fn certify_center_locus(options: CenterCheckOptions) -> Result<CenterReport, String> {
-    let state = witness_state(options.alter_first_coordinate);
+    let state = witness_state(i64::from(options.alter_first_coordinate));
+    certify_candidate(&state, options.omit_last_clock_class, options.omit_last_cubic_point)
+}
+
+fn certify_candidate(state: &[L1; 6], omit_clock: bool, omit_point: bool) -> Result<CenterReport, String> {
+    let delta = surd(24797, 0, -3558, 0, 128018);
     let mut jets = Vec::new();
     let mut loci = Vec::new();
     for prime in SPLIT_PRIMES {
-        jets.push(jet_at(&state, prime, options.omit_last_clock_class)?);
-        loci.push(locus_at(&state, prime, options.omit_last_cubic_point)?);
+        jets.push(jet_at(state, &delta, prime, omit_clock)?);
+        loci.push(locus_at(state, &delta, prime, omit_point)?);
     }
     let ranks_match = jets.iter().all(|jet| {
         jet.ray_count == 36 && jet.rows == CLOCK_CLASSES * JET_ROWS_PER_CLASS && jet.columns == 1048 && jet.rank == 132
@@ -613,9 +625,6 @@ pub fn certify_center_locus(options: CenterCheckOptions) -> Result<CenterReport,
             && locus.quartic_rank == 90
             && locus.quartic_ambient == 126
     });
-    let untouched = !options.omit_last_clock_class
-        && !options.alter_first_coordinate
-        && !options.omit_last_cubic_point;
     let kernel_dimension = if jets.iter().all(|jet| jet.columns == 1048 && jet.rank == 132) {
         Some(1048 - 132)
     } else {
@@ -625,7 +634,7 @@ pub fn certify_center_locus(options: CenterCheckOptions) -> Result<CenterReport,
         jets,
         loci,
         kernel_dimension,
-        accepted: untouched && ranks_match && kernel_dimension == Some(916),
+        accepted: matches_deposit(&delta, state) && ranks_match && kernel_dimension == Some(916),
     })
 }
 
@@ -677,7 +686,7 @@ mod tests {
     }
 
     #[test]
-    fn deposited_witness_matches_the_transcribed_source() {
+    fn deposited_witness_member_has_the_recorded_digest() {
         let path = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join(
             "../../../../../../experiments/noah_invariant_systems_mub/2_mub_invariant_systems_20261201/One_equator_three_axes_verification/proofs/T1-center-proof.zip",
         );
@@ -726,6 +735,21 @@ mod tests {
     }
 
     #[test]
+    fn residue_preserving_edit_fails_the_exact_check() {
+        let clean = certify_center_locus(CenterCheckOptions::default()).unwrap();
+        let changed = certify_candidate(&witness_state(1009 * 1033), false, false).unwrap();
+        assert_eq!(clean.jets, changed.jets);
+        assert_eq!(clean.loci, changed.loci);
+        assert!(!changed.accepted);
+    }
+
+    #[test]
+    fn selected_minor_uses_original_row_order() {
+        assert_eq!(minor_rank(&[vec![0, 1], vec![1, 0]], 1009).unwrap(), (2, 1008));
+        assert_eq!(minor_rank(&[vec![0, 0], vec![2, 0]], 1009).unwrap(), (1, 2));
+    }
+
+    #[test]
     fn a_missing_clock_class_or_an_altered_coordinate_is_rejected() {
         let missing = certify_center_locus(CenterCheckOptions {
             omit_last_clock_class: true,
@@ -743,7 +767,8 @@ mod tests {
         })
         .expect("control");
         assert!(!altered.accepted);
-        assert_ne!(altered.jets[0].minor_determinant, 620);
+        assert_eq!(altered.jets[0].minor_determinant, 484);
+        assert_eq!(altered.jets[1].minor_determinant, 584);
 
         let short_orbit = certify_center_locus(CenterCheckOptions {
             omit_last_cubic_point: true,
