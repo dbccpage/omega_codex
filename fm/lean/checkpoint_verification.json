@@ -5,16 +5,16 @@
   "source_bytes_commit": "71bfd31da1fc5502cee350fd7ea3906e099fddbd",
   "preceding_flat_layout": "95b0e7495808cd3ae8844a1908a3ac361a0d98f2",
   "spine_v2_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
-  "layout_map_sha256": "673e750f17b885a51d26cead040f2d31318f7b39b9cf9fa785cd5230ad27222c",
+  "layout_map_sha256": "a611a29fc4262f4647ce3723dd7dafb3f8d379a1db168cd581062f58c9a0a500",
   "module_inventory": {
-    "current_files": 549,
+    "current_files": 550,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 549,
+    "reachable_files": 550,
     "unreached_files": [],
     "source_files_in_subdirectories": 0,
-    "registered_lake_roots": 549,
+    "registered_lake_roots": 550,
     "original_sources_preserved_at_baseline": 482,
     "retired_import_only_modules": [
       "Common.lean",
@@ -524,6 +524,12 @@
     "OmegaCodex.Cosmos.PartnerNameWarrant.third_name_control": [
       "propext"
     ],
+    "OmegaCodex.Cosmos.WitnessedComparison.detects_iff_no_zero_witness": [],
+    "OmegaCodex.Cosmos.WitnessedComparison.nonzero_of_distinct_readings": [],
+    "OmegaCodex.Cosmos.WitnessedComparison.witnessed_nonzero_of_zero_reflects_eq": [],
+    "OmegaCodex.Cosmos.WitnessedComparison.switch_zero_iff": [],
+    "OmegaCodex.Cosmos.WitnessedComparison.right_switch_detects": [],
+    "OmegaCodex.Cosmos.WitnessedComparison.missed_right_switch": [],
     "OmegaCodex.Cosmos.OccasionNameBinding.warrants_binding_iff": [
       "propext"
     ],
@@ -1130,7 +1136,7 @@
   "source_walk_verification": {
     "cwd": "fm/lean",
     "toolchain": "leanprover/lean4:v4.33.0",
-    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
     "command": [
       "lake",
       "build",
@@ -1184,8 +1190,8 @@
       "+DerivationDagQMClosure"
     ],
     "exit_code": 0,
-    "jobs": 210,
-    "log_sha256": "b24f095e323d7706e0e2fb9f546b0b45301c7378d41fe6c994acfebda1d51c61",
+    "jobs": 211,
+    "log_sha256": "60e827ddfc8e4994424e049efae920fd384cf0562522af813f1dd8100e706781",
     "scoped_source_paths": [
       "fm/lean/AdditiveTensorCompletion.lean",
       "fm/lean/AdmissionReplay.lean",
@@ -1387,6 +1393,7 @@
       "fm/lean/WeightProfile.lean",
       "fm/lean/WeightSplitting.lean",
       "fm/lean/WindowCapacity.lean",
+      "fm/lean/WitnessedComparison.lean",
       "fm/lean/WitnessedPackageComposition.lean",
       "fm/lean/ZeroEquivalence.lean",
       "fm/lean/ZeroGap.lean",
@@ -1395,15 +1402,15 @@
       "lean4/OmegaCodexEschaton/Observation.lean",
       "lean4/OmegaCodexEschaton/PrimitiveWitness.lean"
     ],
-    "source_list_sha256": "8869887fca5cf324a1d7e21b7ad3dbe1e186ae7f4bdbbfae53b1d928133d692b",
+    "source_list_sha256": "d9b4212a7f36dedba1392dbe819980fcbf2ec3c040c3f444f64c36cfc5c44c4b",
     "source_list_algorithm": "UTF-8 sorted repo path, tab, lowercase SHA-256 of raw source, LF, then SHA-256 of the concatenation",
-    "lakefile_sha256": "9ccbd76668825169d94230dc9f21683cc50b1d24cf4c9397fa50587a507c8943",
+    "lakefile_sha256": "86d99004f3be92733215d3f6d5b0339bbbc6ed338c6b71429c3072d14c4b08f1",
     "lake_manifest_sha256": "f9932fa4bbde79e95652098090940d98e20a0d32171186bdad6f507df61f5b2c",
-    "checkpoint_axiom_sets_rechecked": 78,
+    "checkpoint_axiom_sets_rechecked": 84,
     "axiom_sets": "public_checkpoint_theorem_axioms",
     "axiom_check": "lake env lean on an import Checkpoint file with #print axioms for every key; compared all names and sets",
     "flat_audit": {
-      "source_files": 549,
+      "source_files": 550,
       "raw_duplicate_groups": 0,
       "whole_token_duplicate_groups": 0,
       "source_walk_root_count": 36,
@@ -1414,7 +1421,7 @@
     "coverage_scope": "The source list counts the exact project modules in the declared import closures. Lake job counts include build and replay work and are a separate unit.",
     "compressed_log": "verification/source_walk_build.log.gz",
     "axiom_log": "verification/checkpoint_axioms.txt",
-    "axiom_log_sha256": "b2a678d7e968f7d42a2b2ec685de577ca824d82bda43666fc67386cc5a339260"
+    "axiom_log_sha256": "908504304b8e1ee32211e7157bb4b2e0ab77c6d300607dc350b8196cd8cde2e6"
   },
   "partner_name_warrant_check": {
     "snapshot_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",

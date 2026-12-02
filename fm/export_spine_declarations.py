@@ -16,7 +16,7 @@ REPO = FM.parent.parent
 REPAIR_MODULES = {
     "InverseMaps", "PresentationDescent", "PrimitiveCore", "DifferenceVocabulary",
     "PrimitiveVocabulary", "ZeroEquivalence", "PrimitiveCats", "PresentationNaturality",
-    "PresentationIdentity", "PrimDiff", "PrimitivePassage", "PrimitiveDifference",
+    "PresentationIdentity", "PrimDiff", "PrimitivePassage", "PrimitiveDifference", "WitnessedComparison",
 }
 APPLICATION_MODULES = {"FiniteQM", "DerivationDagQMClosure"}
 
