@@ -6,7 +6,7 @@
 
 **AuthorityEffect:** None
 
-This file is the live manuscript for the local computation research map. Chapters 1 through 12 are in this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
+This file is the live manuscript for the local computation research map. Chapters 1 through 13 are in this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
 
 ## 1. How to read
 
@@ -205,7 +205,41 @@ These trees stay appendices. A chapter may cite a witness in them. It does not a
 - Cogentic comparison files under [sources/google_cogentic](sources/google_cogentic) and [sources/google_integer_factorization](sources/google_integer_factorization).
 - PFP yaml and evidence under [intake/z_jhc/pfp_classical_computation](intake/z_jhc/pfp_classical_computation).
 
-The named gap is the join this map does not finish. The support map does not join every register row, and this manuscript does not cite every support row. Filling either list is a later change. This chapter does not fill it.
+The named gap is the join this map does not finish. The support map does not join every register row. Chapter 13 cites the support seed through the program table. A register row outside that map remains a later change. This chapter does not fill that join.
+
+## 13. What the support seed joins
+
+`CMP-G18`. Chapter 12 left two lists. This chapter cites the support rows through the program table in [computation_vision_verification.md](computation_vision_verification.md). [monograph_support.jsonl](monograph_support.jsonl) is the map those rows join. The stored marks are read from [computation_vision_ledger.json](computation_vision_ledger.json). This chapter does not join the register rows that map leaves out. A stored mark is not a discharge of a CMP node. This chapter states no new theorem.
+
+In the table below, the terms are the terms column of that program table. The stored mark is open, obstructed, or neither. Neither means the stored mark is neither open nor obstructed.
+
+| Item | Ledger | Stored mark | Terms |
+| --- | --- | --- | --- |
+| 1 | `p2` | obstructed | Inscription alone, the accepted byte frame with receipt and supply event, and swap invariance on supplied `U0`. |
+| 2 | `p4` | neither | Decidable equality, chosen reference, fixed-point freedom and two-slot coverage. |
+| 3 | `p5` | obstructed | `XorForm` with constants and variables, and `MonoForm` with and/or. |
+| 4 | `p6` | neither | True leaf, NAND, repeated formula variables and a false-initialized second slot. |
+| 5 | `p8` | neither | One binary tape, blank cells, one enabled transition per tape step, clean output and four binary stacks. |
+| 6 | `p9` | neither | A represented configuration `Rep c w`, with far-end blank equivalence and the machine's contextual rules. |
+| 7 | `p10`, `p11` | `p10` neither; `p11` obstructed | Declared target and certificate, bounded rule sides and sizes, unit cost per mark, cell or write, and separate blind-search code/offset bounds. |
+| 8 | `p12` | neither | Earlier-wire Boolean gates, gate count and finite representability at every length for prefix absorption. |
+| 9 | `p13` | neither | Well-formed earlier-wire NAND straight-line circuits, a free output-wire choice and size counted in gates. |
+| 10 | `p14` | obstructed | Half-count on the named finite reports, sealed interior for Fano compression and pole flip for the separate full-count identity. |
+| 11 | `p16` | neither | Monotone fuel, self-delimiting programs, the declared simulation overhead and pointwise clock comparison. |
+| 12 | `p17` | open | Cost model and pairing for `PEqualsNP`, the one-head standard model, and the output-length function model as a separate instance. |
+| 13 | `p18` | neither | Finite CNF and a `LocalTableau` machine, input and supplied clock. |
+| 14 | `p22` | neither | Retained Boolean mark, well-formed vertex indices, sealed patch and clocked local-machine compilation. |
+| 15 | `p23` | open | The punctured Fano boundary, fresh interior, polynomial second-end length bound, declared model and pairing. |
+| 16 | `p24` | neither | Finite Boolean carrier, true Toffoli ancilla, injective dilation and cleared Gaussian-integer basis encoding. |
+| 17 | `p25` | neither | A primitive root in the declared cyclotomic ring, the fixed `Z[zeta_8]` circuit and its algebraic scale. |
+| 18 | `p26` | obstructed | Integer three-bit crossing tables, degree ≤ 2, entrywise nonnegative pieces, and ordinary versus fermionic closure. |
+| 19 | `p27` | open | Fixed-width gate encoding, normalized rational carrier for the telescope, and separate terms for a uniform generator, error and readout. |
+| 20 | `p28` | obstructed | Supplied validity and report maps, and independently supplied terminal policies. |
+| 21 | `p29` | neither | Unary `certModel`, concatenation, polynomial size bound and encoded rewrite reachability. |
+| 22 | `p30` | open | Declared queue and squared-error sequences, supplied error decay and bounded backlog. |
+| 23 | `p31` | obstructed | Commutative `Int` and Gaussian-integer weights, Boolean support and the declared two-bit projection fixture. |
+
+The mark is the kind stored in the vision ledger. It is not a discharge of a CMP node. `p17`, `p23`, `p27`, and `p30` stay open. `OWE-51` stays open on item 12, and the output-length model stays a separate instance. On item 19, the verification note records that uniform compilation and a comparison of this model with NP stay open. On item 22, the verification note records that a physical threshold still needs its own noise, gadget, decoding, and scaling terms. The support row whose declaration is `p_iff` joins `p8` and `p17` and keeps `OWE-51` open. Dropped ledger ids stay out of the support map: `p0`, `p1`, `p3`, `p7`, `p15`, `p19`, `p20`, and `p21`. The checked-result column of the verification note is not restated here. Citing this table does not discharge a node. A register row the support map does not join remains a later change. A file class and a chapter number do not make that row.
 
 ## Statement
 
@@ -285,6 +319,6 @@ The node table is the receipt index. Each card is the obligation. Local Lean and
 
 The package [README](README.md) keeps the projection examples and the source-inventory reading rule. A full reading of a source file is not a discharge of the node that cites it.
 
-Chapters 1 through 12 carry this edition from the register and the unaccepted draft through the file guide. The node table remains the index of open obligations. A register row the support map does not join remains a later change. No node is discharged.
+Chapters 1 through 13 carry this edition from the register and the unaccepted draft through the support seed. The node table remains the index of open obligations. A register row the support map does not join remains a later change. No node is discharged.
 
 [Claim ledger](paper_claim_ledger.md) | [Change log](paper_change_log.md)
