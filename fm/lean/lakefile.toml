@@ -36,6 +36,17 @@ roots = [
   "TwoSidedCorrectionControls",
   "WarrantHistories",
   "WitnessedComparison",
+  "OccasionNameVerdict",
+  "VerdictMinimum",
+  "AcceptanceLawCollision",
+  "BinaryChannel",
+  "BinaryLawDistinction",
+  "BinaryVariation",
+  "RationalQubitCarrier",
+  "DiagonalTrace",
+  "CoherentPreparations",
+  "WeightedFlipChannel",
+  "DiagonalErasure",
 ]
 
 [[lean_lib]]
@@ -581,3 +592,8 @@ roots = [
   "OmegaCodexEschaton.Observation",
   "OmegaCodexEschaton.PrimitiveWitness",
 ]
+
+[[lean_lib]]
+name = "FiniteReportMeasures"
+srcDir = "../../lean4"
+roots = ["Tfqm.LggrFiniteResults"]

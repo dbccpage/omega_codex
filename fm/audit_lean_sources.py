@@ -455,6 +455,32 @@ def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
     paths = {"fm/lean/" + file for file in seen}
     paths.update(row["path"] for row in walk["sources"].values()
                  if row["disposition"] == "shared implementation" and row["file"] in seen)
+    # Follow imports supplied by the package's other local Lake source roots.
+    # Shared-source shims above preserve their original module mappings.
+    repository = package.parent.parent.resolve()
+    owners = {
+        module: (package / lib["srcDir"]).resolve()
+        for lib in libs if "srcDir" in lib
+        for module in lib.get("roots", [lib["name"]])
+    }
+    outside_flat = {module for name in seen for module in manifest["host_imports"].get(name, [])}
+    todo_shared = [(owners[m], m) for m in outside_flat if m in owners]
+    visited_shared = set()
+    while todo_shared:
+        directory, module = todo_shared.pop()
+        source = (directory / Path(*module.split("."))).with_suffix(".lean").resolve(strict=True)
+        relative = source.relative_to(repository).as_posix()
+        if relative in visited_shared:
+            continue
+        visited_shared.add(relative)
+        paths.add(relative)
+        for line in without_comments(source.read_text(encoding="utf-8-sig")).splitlines():
+            match = IMPORT.match(line)
+            if match:
+                for dependency in match[1].split():
+                    base = owners.get(dependency, directory)
+                    if (base / Path(*dependency.split("."))).with_suffix(".lean").is_file():
+                        todo_shared.append((base, dependency))
     if sorted(paths) != run["scoped_source_paths"]:
         raise ValueError("Scoped source closure differs from the recorded build")
     root = package.parent.parent

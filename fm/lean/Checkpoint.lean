@@ -8,5 +8,16 @@ import PartnerNameWarrant
 import PartnerOrbitCoverage
 import ReportReader
 import WitnessedComparison
+import OccasionNameVerdict
+import VerdictMinimum
+import AcceptanceLawCollision
+import BinaryChannel
+import BinaryLawDistinction
+import BinaryVariation
+import RationalQubitCarrier
+import DiagonalTrace
+import CoherentPreparations
+import WeightedFlipChannel
+import DiagonalErasure
 
 /-! Import the three-pass reciprocal-witness checkpoint and its falsifying cases. -/
