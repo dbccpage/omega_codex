@@ -6,7 +6,7 @@
 
 **AuthorityEffect:** None
 
-This file is the live manuscript for the local computation research map. Chapters 1 through 7 are in this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
+This file is the live manuscript for the local computation research map. Chapters 1 through 10 are in this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
 
 ## 1. How to read
 
@@ -126,6 +126,42 @@ The source [BoundaryProjectionBridge.lean](from_u0_to_computation/lean4/FromU0To
 
 `CMP-025`. The card asks for a bounded-error circuit family on stated computational terms, and then which physical preparation, gates, readout, and recovery realize it at each input size. It records a polynomial-time uniform, polynomial-size family over a specified finite basis, with acceptance at least 2/3 on yes inputs and at most 1/3 on no inputs, and a per-gate operator-norm account. The card also records that a checked uniform-family realization and the fault-tolerance account remain open. A fixed-width query success and an algebraic Fourier gate count each leave the uniform bounded-error language decision open. A finite gate table is not a fault-tolerant quantum computer. The card's comparison of this model with NP stays open. This edition does not treat BQP as having swallowed NP.
 
+## 8. Physical readout and the continuation loop
+
+`CMP-G13`. This chapter binds [CMP-026](dag/derivations/cmp-026.md) and [CMP-027](dag/derivations/cmp-027.md). [CMP-026](dag/derivations/cmp-026.md) and [CMP-027](dag/derivations/cmp-027.md) stay open. A result here has force only on the terms the cards name: `PHYSICS`, `HOST`, `RULES`, `COST`, and `RESOURCE`. Citing a card does not discharge a node. This edition does not report a physical observation.
+
+`CMP-026`. The card states that, for the specified global depolarizing model, the exact retained-distance product can stay above one half at all finite depths while every step adds noise. The catalog [catalog_limits.md](dag/derivations/catalog_limits.md) records the schedule `p_i = 1/(i+2)^2`. Each step diminishes contrast. After `t` steps the exact fraction of input trace distance retained is `(t+2)/(2(t+1))`. That fraction stays above one half and tends to one half. For a constant rate `1/4` the fraction is `(3/4)^t`. Per-step noise on this schedule does not force the retained-distance product under one half at every finite depth. The catalog records that a Lean check covers the finite-product identity and the strict lower bound at every depth, and that the matrix-channel product is credited to the source. This edition did not re-elaborate that check. The blanket inference from positive per-step noise to total forgetting fails for this schedule. Inferring that a machine's error exceeds a budget because a sufficient upper-bound test failed also needs further evidence. Carroll's correction-window calculation separately requires an independently justified enclosure for the actual trajectory. A named device still needs its own preparation, gate order, readout, and error model. The physical realization on the card remains open.
+
+`CMP-027`. The card's task is to specify continuing on a report, completing it, or returning an obstruction with a charged cost. The continuation loop is that specification: continuing, completing, or returning an obstruction with a charged cost. The loop is not an agent. Individually compatible reports can lack a common execution. Lean and Rust receipts for the loop are pending. The work remaining on the card includes reading each bound source and recording line spans and hashes.
+
+The note [report_verdicts.md](dag/derivations/report_verdicts.md) records one unresolved-report case. Four proposals produce two reports. The first occurs once on a valid proposal and once on an invalid proposal. The second occurs on two valid proposals. The note records that a procedure may authorize the second, and that it leaves the first unresolved when both authorization and rejection are required to be sound. Of nine two-report policies, the note records exactly two that meet those terms: `(unresolved, authorized)` or `(unresolved, unresolved)`. The note records that its site fixtures supply neither a physical observer nor a trust rule. Citing that note does not discharge `CMP-027`.
+
+## 9. A short open question
+
+`CMP-G14`. Nothing in this tree states string theory or M-theory as this proceeding. No theorem is written here. A later source inside the tree would have to state that question, or state the proceeding, and name a Lean or Rust host or the missing check. General relativity stays outside this chapter. The Chalmers experiments stay outside this chapter. Question 5 in the draft stays closed. This chapter does not answer questions 2 through 5.
+
+The schedule of this question is [comp_merge_epic_plan.md](comp_merge_epic_plan.md). Citing that plan does not discharge a node.
+
+## 10. Intelligence and ASI
+
+`CMP-G15`. [COMPUTATION_REVIEW.md](COMPUTATION_REVIEW.md) proposes a capability profile and a human-reference test. This edition does not accept that proposal as a theorem. AuthorityEffect stays None. This edition does not rank a system here as intelligent, as an ASI, or as beyond an ASI.
+
+The review proposes these terms before a ranking: a family of tasks and environments, an observation channel, permitted actions, a feedback protocol, and budgets for time, memory, data, and tools. The cost measure is the declared budget. The comparison class is the set of agents scored on that same family. A scalar order needs published weights. Without those weights, two profiles can cross and the order is not total. A ranking that holds off the declared terms is not established by the review.
+
+The review records two equally priced one-query policies on two independent fair hidden bits. One policy queries the first bit. The other queries the second. Scored on reporting each bit, with a fair guess for an unseen bit, their profiles are `(1, 1/2)` and `(1/2, 1)`. Those crossed profiles stay incomparable. If two equiprobable worlds give the same record and require opposite answers, any policy that sees only that record succeeds with probability at most 1/2. Giving the missing observation changes that ceiling. Faster postprocessing of the original record preserves the collision.
+
+The review's proposal for ASI is measured performance that exceeds a predeclared human reference on a broad, explicitly specified family of domains. One proposal in the review takes `h_j` as a chosen expert-human quantile on domain `j` and asks that the agent's lower confidence bound in each domain exceed `h_j` by a specified margin, with human-baseline uncertainty, margins, and joint uncertainty fixed before testing. The quantile, the margins, and the domains are research choices in that review. A benchmark win on one task is that benchmark result. It does not meet the every-domain proposal.
+
+This edition reports no system measured against the proposed human reference on the declared tasks and budgets.
+
+A PFP campaign, the continuation loop, and a quantum circuit are not that measurement. The loop is not an agent.
+
+The review separates what it calls beyond ASI into two distinct tests. One compares a candidate with a specified system that already meets the human-reference test, on shared tasks, observations, and resources, and asks for weak dominance on the predeclared domains together with a reproducible strict gain on at least one domain. Gains and losses on different domains leave the profiles incomparable. The other test changes the terms, by an additional observation, more time, or an oracle. Adding an observation or an oracle is a different test from exceeding a declared human quantile on shared terms. Calling a system beyond ASI supplies no evidence that it possesses a halting oracle.
+
+The review, pinned at `e62b834471eaa85453fb23fa0e4a9fc5ec48e070`, states that none of the files in its own 144-file index measures the proposed human comparison. [comp_merge_epic_plan.md](comp_merge_epic_plan.md) records a later census of [comp_merge.jsonl](comp_merge.jsonl): 676 rows, written 2026-11-28. Those counts belong to those documents. They are not a permanent census. This edition did not re-count them.
+
+The review lists priority 4 as future work: one explicit obstruction family, a held-out protocol, a measurable human reference, then three interventions kept separate, a missing observation, extra compute, and a changed task. This edition does not perform that test.
+
 ## Statement
 
 Record the local route from a supplied U0 occurrence and a witnessed irreflexive relation through naming, rewriting, machines, cost, counting, multiway histories, quantum readout, and physical interpretation. Each node remains an open review obligation. An incoming edge is either a proposed research prerequisite or a comparison. Neither kind transfers a proof.
@@ -204,6 +240,6 @@ The node table is the receipt index. Each card is the obligation. Local Lean and
 
 The package [README](README.md) keeps the projection examples and the source-inventory reading rule. A full reading of a source file is not a discharge of the node that cites it.
 
-Chapters 1 through 7 carry this edition from the register and the unaccepted draft through the boundary sum and the further quantum terms. The node table remains the index of open obligations. Later chapters stay scheduled in [comp_merge_epic_plan.md](comp_merge_epic_plan.md) and are not written in this edition. No node is discharged.
+Chapters 1 through 10 carry this edition from the register and the unaccepted draft through the boundary sum, the further quantum terms, the physical readout, the short open question, and the intelligence comparison. The node table remains the index of open obligations. Later chapters stay scheduled in [comp_merge_epic_plan.md](comp_merge_epic_plan.md) and are not written in this edition. No node is discharged.
 
 [Claim ledger](paper_claim_ledger.md) | [Change log](paper_change_log.md)
