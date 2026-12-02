@@ -42,6 +42,7 @@ roots = [
   "BinaryChannel",
   "BinaryLawDistinction",
   "BinaryVariation",
+  "RationalQubitCarrier",
 ]
 
 [[lean_lib]]

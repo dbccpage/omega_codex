@@ -14,5 +14,6 @@ import AcceptanceLawCollision
 import BinaryChannel
 import BinaryLawDistinction
 import BinaryVariation
+import RationalQubitCarrier
 
 /-! Import the three-pass reciprocal-witness checkpoint and its falsifying cases. -/

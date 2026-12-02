@@ -2896,7 +2896,7 @@
       "origin": "OWE-05 occurrence licence, Grade 5 rank 19, and local warrant"
     },
     "Checkpoint.lean": {
-      "flat_sha256": "152c4d8079a97d261b8dee19a4aca765f1a3e4a074fd1c14c750cf05a7b98909",
+      "flat_sha256": "86e8c6678ab0f673af5ace78a488fdc44e028224fdaf7324b7763c4c22bcefce",
       "origin": "Three-pass review and package integration"
     },
     "CorrectionCensus.lean": {
@@ -3368,6 +3368,10 @@
     "BinaryVariation.lean": {
       "origin": "Uses BinaryLawDistinction.output_difference and the normalized acceptance-law variation.",
       "flat_sha256": "8f2954534fcfb7b350396780c16737eafbd6bb9a736e19fdd0935f3687c2e4a2"
+    },
+    "RationalQubitCarrier.lean": {
+      "origin": "Adapts FiniteHermitianization and FiniteStateEffectReadout at their maintained FM source paths.",
+      "flat_sha256": "b4ef8823543384d00fbb95723304e51dc482227c7600289cdc20d2ef5ace65b3"
     }
   },
   "reading_order": [
@@ -5224,6 +5228,7 @@
       "OccasionNameVerdict.lean",
       "PartnerNameWarrant.lean",
       "PartnerOrbitCoverage.lean",
+      "RationalQubitCarrier.lean",
       "ReaderCorpusReuse.lean",
       "ReportReader.lean",
       "TwoSidedCorrectionControls.lean",
@@ -6720,6 +6725,9 @@
     "BinaryVariation.lean": [
       "AcceptanceLawCollision.lean",
       "BinaryLawDistinction.lean"
+    ],
+    "RationalQubitCarrier.lean": [
+      "FiniteStateEffectReadout.lean"
     ]
   },
   "host_imports": {
@@ -7164,14 +7172,17 @@
     ],
     "BinaryChannel.lean": [
       "Std"
+    ],
+    "RationalQubitCarrier.lean": [
+      "Std"
     ]
   },
   "coverage": {
-    "current_files": 556,
+    "current_files": 557,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
     "distinct_development_roots": 137,
-    "reachable_files": 556,
+    "reachable_files": 557,
     "unreached_files": []
   },
   "source_walk": {

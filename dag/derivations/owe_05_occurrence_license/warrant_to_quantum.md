@@ -102,3 +102,17 @@ theorem one_sample_warrants_neither (h : Bool × Bool) (candidate : Bool) :
     have bad := (warrantsAt_iff ..).mp w (!candidate, h.2) rfl
     cases candidate <;> contradiction
 ```
+
+## 7. One rational carrier for preparations and effects
+
+**Statement.** An archived positive-denominator rational and Lean's normalized rational convert in both directions. The conversions preserve arithmetic, division and order. A rational Hermitian two-by-two form with nonnegative quadratic form and trace one is a density. An effect and its complement each have nonnegative quadratic form. The archived Gaussian matrix product and trace compute the readout; its imaginary coordinate vanishes for these inputs.
+
+**Holds On (Terms).** Tests for positivity range over both real and imaginary rational coordinates of both vector components. A diagonal preparation uses any rational (p) between zero and one. A diagonal effect uses independent entries (r,s) in the same interval. The scalar and matrix representations, their operations, and the preparation and effect are supplied.
+
+**Discharges / Extends.** This supplies the common carrier for the next calculations and transports the actual Q4 scalar arithmetic into it. The diagonal positivity and effect-complement proofs provide the constructor terms even for diagonal states outside the square-factor image. The atlas packet identifies TFQ-0619 for the archived effect readout. Its Rust check has no current execution receipt in that packet.
+
+**Counterexamples / Excluded Scope.** countermodel: The imaginary Hermitian off-diagonal entries (i,-i) contribute 2 to the trace of the square. Changing the sign of the lower entry would change the calculation. Distinct fraction spellings ½ and 2/4 denote the same archived scalar.
+
+obstructs: Discarding imaginary coordinates or distinguishing fraction representatives can change the stated equality. The wider Mathlib Q7 scalar transport and its full image characterization remain open here.
+
+**Lean / Rust / Receipt Pointers.** [RationalQubitCarrier](../../../fm/lean/RationalQubitCarrier.lean) imports [FiniteStateEffectReadout](../../../fm/lean/FiniteStateEffectReadout.lean) and [its quotient scalar](../../../fm/lean/FiniteHermitianization.lean). The [FM verification](../../../fm/lean/checkpoint_verification.json) uses Lean 4.33.0. The historical `RT_COMPLEX_CP` receipt in the [pinned backbone](../01_pregenesis/owe_05/reciprocal_witness_review/backbone_v2.json) records a separate Lean 4.35.0 and Mathlib build.
