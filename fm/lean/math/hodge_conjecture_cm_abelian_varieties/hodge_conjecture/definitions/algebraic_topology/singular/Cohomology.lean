@@ -15,9 +15,9 @@ limitations under the License.
 
 This file has been modified.
 -/
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation -- shake: keep
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation -- shake: keep
 
-import HodgeConjecture.Lemmas.Algebra.Homology.LinearDualNaturality
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebra.homology.LinearDualNaturality
 import Mathlib.Algebra.Algebra.Rat
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Colimits

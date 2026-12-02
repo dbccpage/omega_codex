@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Subdivision.BarycentricHomotopy
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.subdivision.BarycentricHomotopy
 
 namespace OAI.AlgebraicTopology.Singular.StandardSimplexCone
 

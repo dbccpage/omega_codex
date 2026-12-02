@@ -5,15 +5,15 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Stratification.ClosedFiltration
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Smooth.SingularLocusDimension
-import HodgeConjecture.Lemmas.Topology.Dimension.ClosedSubset
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.stratification.ClosedFiltration
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.smooth.SingularLocusDimension
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.topology.dimension.ClosedSubset
 import Mathlib.Topology.NoetherianSpace
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Stratification.Analytification
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Smooth.AffineRelativeDimension
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.Open
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.stratification.Analytification
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.smooth.AffineRelativeDimension
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.Open
 
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
 
 namespace OAI.AlgebraicGeometry.Cycle.ComponentSingularClosedFiltration
 

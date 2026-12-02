@@ -16,9 +16,9 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.Geometry.Convex.StdSimplexMetric
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.geometry.convex.StdSimplexMetric
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Excision.CoverSmall
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.excision.CoverSmall
 
 namespace OAI.AlgebraicTopology.Singular.SubsetChains
 

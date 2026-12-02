@@ -16,10 +16,10 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Definitions.AlgebraicGeometry.ComplexPoint.Basic
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.complex_point.Basic
 
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
-import HodgeConjecture.Mathlib.Topology.Algebra.IsOpenUnits
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.topology.algebra.IsOpenUnits
 
 namespace OAI.AlgebraicGeometry.ComplexPoint.BasicNe
 

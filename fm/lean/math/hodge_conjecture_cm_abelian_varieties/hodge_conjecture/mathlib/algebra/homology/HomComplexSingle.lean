@@ -9,7 +9,7 @@ import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexSingle
 import Mathlib.Algebra.Homology.Additive
 import Mathlib.CategoryTheory.Preadditive.Yoneda.Basic
 
-import HodgeConjecture.Mathlib.Algebra.Homology.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
 
 namespace OAI.Algebra.Homology.HomComplexSingle
 

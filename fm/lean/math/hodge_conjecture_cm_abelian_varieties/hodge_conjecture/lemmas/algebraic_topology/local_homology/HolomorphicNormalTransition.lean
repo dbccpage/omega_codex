@@ -5,8 +5,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.ChartFundamentalClassInvariance
-import HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.ChartFundamentalClassGenerator
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.ChartFundamentalClassInvariance
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.ChartFundamentalClassGenerator
 import Mathlib.Analysis.Calculus.FDeriv.Prod
 
 namespace OAI.AlgebraicTopology.LocalHomology.HolomorphicNormalTransition

@@ -5,7 +5,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Support.DerivedSectionsNaturality
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.support.DerivedSectionsNaturality
 import Mathlib.Topology.Sheaves.Flasque
 import Mathlib.Topology.Sheaves.SheafCondition.PairwiseIntersections
 

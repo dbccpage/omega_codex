@@ -16,9 +16,9 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.Cochain
-import HodgeConjecture.Mathlib.AlgebraicTopology.SimplicialSet.ChainComplexSplit
-import HodgeConjecture.Mathlib.LinearAlgebra.Dual.Defs
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.Cochain
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebraic_topology.simplicial_set.ChainComplexSplit
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.linear_algebra.dual.Defs
 import Mathlib.Algebra.Module.Projective -- shake: keep
 import Mathlib.Topology.Sheaves.Flasque
 

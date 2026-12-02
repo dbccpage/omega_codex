@@ -5,10 +5,10 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.Manifold
-import HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.ChartFundamentalClassGenerator
-import HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.EuclideanVanishing
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.ChainStalk
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.Manifold
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.ChartFundamentalClassGenerator
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.EuclideanVanishing
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.ChainStalk
 
 namespace OAI.AlgebraicGeometry.ComplexPoint.LocalHomologyVanishing
 

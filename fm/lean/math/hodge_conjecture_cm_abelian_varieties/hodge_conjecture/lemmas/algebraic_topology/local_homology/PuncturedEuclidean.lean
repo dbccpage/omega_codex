@@ -16,17 +16,17 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.Geometry.Convex.StdSimplexMetric
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.geometry.convex.StdSimplexMetric
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.Euclidean
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Excision.Field
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.SubsetChains
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.StandardSimplexCone
-import HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.SphereAffineBoundary
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.Euclidean
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.excision.Field
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.SubsetChains
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.StandardSimplexCone
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.SphereAffineBoundary
 import Mathlib.Topology.Homotopy.Contractible
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Subdivision.AffinePrism
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Contractible
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.subdivision.AffinePrism
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.Contractible
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Analysis.Convex.Contractible

@@ -5,12 +5,12 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.Algebra.Homology.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Support.SectionRestrictionConeNaturality
-import HodgeConjecture.Definitions.AlgebraicTopology.Support.SingularSectionCohomology
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.CochainOpenConeNaturality
-import HodgeConjecture.Lemmas.AlgebraicTopology.Support.RelativeCohomologySheaf
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.support.SectionRestrictionConeNaturality
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.support.SingularSectionCohomology
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.CochainOpenConeNaturality
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.support.RelativeCohomologySheaf
 
 namespace OAI.AlgebraicTopology.Support.SingularSectionNaturality
 

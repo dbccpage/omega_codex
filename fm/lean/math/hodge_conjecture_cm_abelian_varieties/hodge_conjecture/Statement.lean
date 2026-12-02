@@ -16,8 +16,8 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Definitions.AlgebraicGeometry.Cycle.FundamentalClass
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Hodge.Filtration
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.cycle.FundamentalClass
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.hodge.Filtration
 
 namespace OAI.AlgebraicGeometry.Foundations.Core
 

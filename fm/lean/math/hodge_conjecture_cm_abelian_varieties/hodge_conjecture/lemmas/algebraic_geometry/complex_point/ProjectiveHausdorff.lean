@@ -16,10 +16,10 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.ProjectiveCompact
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.ProjectiveCompact
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.Open
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.Open
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
 
 namespace OAI.AlgebraicGeometry.ComplexPoint.ProjectiveHausdorff
 

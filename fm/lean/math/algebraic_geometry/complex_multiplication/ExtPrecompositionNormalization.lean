@@ -1,5 +1,5 @@
 import algebraic_geometry.complex_multiplication.ExtSmallComparison
-import category_theory.Sites.SheafCohomologyPair
+import category_theory.SheafCohomologyPair
 
 /-! # Ext Precomposition Normalization -/
 

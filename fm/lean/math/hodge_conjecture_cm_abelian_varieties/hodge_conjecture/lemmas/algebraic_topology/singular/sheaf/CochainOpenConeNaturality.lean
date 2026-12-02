@@ -5,10 +5,10 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.Algebra.Homology.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
 
-import HodgeConjecture.Definitions.AlgebraicTopology.Singular.Sheaf.CochainOpenCone
-import HodgeConjecture.Lemmas.Algebra.Homology.DerivedCategory.MappingConeMapNaturality
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.singular.sheaf.CochainOpenCone
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebra.homology.derived_category.MappingConeMapNaturality
 
 namespace OAI.AlgebraicTopology.Singular.CochainOpenConeNaturality
 

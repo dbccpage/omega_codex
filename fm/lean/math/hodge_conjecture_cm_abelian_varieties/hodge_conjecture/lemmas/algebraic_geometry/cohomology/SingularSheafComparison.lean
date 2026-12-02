@@ -16,8 +16,8 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Hodge.Filtration
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cohomology.SingularComparison
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.hodge.Filtration
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cohomology.SingularComparison
 
 namespace OAI.AlgebraicGeometry.Cohomology.SingularSheafComparison
 

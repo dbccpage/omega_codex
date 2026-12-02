@@ -16,15 +16,15 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Definitions.AlgebraicTopology.Support.CohomologyInjectiveModel
-import HodgeConjecture.Lemmas.AlgebraicTopology.Support.FlasqueComparison
-import HodgeConjecture.Lemmas.AlgebraicTopology.Sheaf.InjectiveFlasque
-import HodgeConjecture.Mathlib.Algebra.Homology.LiftToInjective
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.support.CohomologyInjectiveModel
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.support.FlasqueComparison
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.sheaf.InjectiveFlasque
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.LiftToInjective
 import Mathlib.CategoryTheory.Abelian.Injective.Resolution
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 import Mathlib.Algebra.Homology.DerivedCategory.KInjective
 
-import HodgeConjecture.Mathlib.Algebra.Homology.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
 
 namespace OAI.AlgebraicTopology.Support.CohomologyFlasqueModel
 

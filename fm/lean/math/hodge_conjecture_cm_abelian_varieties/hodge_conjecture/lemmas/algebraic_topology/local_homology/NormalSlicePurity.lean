@@ -5,8 +5,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.LocalHomologyVanishing
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.RelativeHomotopyInvariance
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.LocalHomologyVanishing
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.RelativeHomotopyInvariance
 
 namespace OAI.AlgebraicTopology.LocalHomology.NormalSlicePurity
 

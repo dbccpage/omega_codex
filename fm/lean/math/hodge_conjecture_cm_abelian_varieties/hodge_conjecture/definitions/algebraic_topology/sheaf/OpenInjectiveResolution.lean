@@ -5,8 +5,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Sheaf.OpenRestriction
-import HodgeConjecture.Mathlib.Algebra.Homology.LiftToInjective
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.sheaf.OpenRestriction
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.LiftToInjective
 import Mathlib.CategoryTheory.Abelian.Injective.Resolution
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 

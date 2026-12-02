@@ -5,9 +5,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.SmoothPair.CoclassSection
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Component.SmoothSupportPurity
-import HodgeConjecture.Definitions.AlgebraicTopology.Support.RelativeCohomologyOpenTransport
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.smooth_pair.CoclassSection
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.component.SmoothSupportPurity
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.support.RelativeCohomologyOpenTransport
 
 namespace OAI.AlgebraicGeometry.Cycle.SmoothSupportCoclassSection
 

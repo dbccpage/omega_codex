@@ -16,12 +16,12 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.RingTheory.SmoothKrullDimension
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.ring_theory.SmoothKrullDimension
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Component.Dimension
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.SmoothCoordinates
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.component.Dimension
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.SmoothCoordinates
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
 import Mathlib.RingTheory.KrullDimension.Field
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import Mathlib.RingTheory.Unramified.LocalStructure

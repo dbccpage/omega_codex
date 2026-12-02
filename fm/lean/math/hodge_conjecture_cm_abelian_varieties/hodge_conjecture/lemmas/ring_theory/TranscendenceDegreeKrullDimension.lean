@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.Algebra.PolynomialCatenary
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.PolynomialCatenary
 import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 import Mathlib.RingTheory.QuasiFinite.Basic
 

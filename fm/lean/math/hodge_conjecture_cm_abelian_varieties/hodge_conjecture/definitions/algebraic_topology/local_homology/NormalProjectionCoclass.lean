@@ -5,9 +5,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.FlattenedSupport
-import HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.CenteredComplexOrientation
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Local.Purity
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.FlattenedSupport
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.CenteredComplexOrientation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.local.Purity
 
 namespace OAI.AlgebraicTopology.LocalHomology.NormalProjectionCoclass
 

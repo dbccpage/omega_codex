@@ -16,17 +16,17 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Definitions.AlgebraicTopology.Sheaf.Constant
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Hodge.AnalyticDifferentialForms
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Smooth.Equidimensional
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.sheaf.Constant
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.hodge.AnalyticDifferentialForms
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.smooth.Equidimensional
 import Mathlib.Algebra.Homology.Embedding.CochainComplex
 import Mathlib.Algebra.Homology.Embedding.Extend
 import Mathlib.Algebra.Homology.SingleHomology
 import Mathlib.Topology.Sheaves.Abelian
 
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Hodge.HolomorphicPoincare
-import HodgeConjecture.Mathlib.Topology.Sheaves.StalkExact
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.hodge.HolomorphicPoincare
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.topology.sheaves.StalkExact
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 import Mathlib.Topology.Sheaves.Sheafify

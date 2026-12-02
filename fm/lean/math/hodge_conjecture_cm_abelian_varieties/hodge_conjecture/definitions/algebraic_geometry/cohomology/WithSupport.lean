@@ -16,12 +16,12 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Support.CohomologyFlasqueModel
-import HodgeConjecture.Definitions.AlgebraicGeometry.Cohomology.AmbientInjectiveResolution
-import HodgeConjecture.Definitions.AlgebraicGeometry.Cohomology.SupportedSingularModel
-import HodgeConjecture.Definitions.AlgebraicGeometry.Cycle.Transport.CohomologySheaf
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.support.CohomologyFlasqueModel
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.cohomology.AmbientInjectiveResolution
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.cohomology.SupportedSingularModel
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.cycle.transport.CohomologySheaf
 
-import HodgeConjecture.Mathlib.Algebra.Homology.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
 
 namespace OAI.AlgebraicGeometry.Cohomology.WithSupport
 

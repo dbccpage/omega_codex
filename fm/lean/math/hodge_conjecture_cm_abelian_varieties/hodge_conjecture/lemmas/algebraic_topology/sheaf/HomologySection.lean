@@ -13,7 +13,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.ChainStalk
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.ChainStalk
 
 namespace OAI.AlgebraicTopology.Sheaf.HomologySection
 

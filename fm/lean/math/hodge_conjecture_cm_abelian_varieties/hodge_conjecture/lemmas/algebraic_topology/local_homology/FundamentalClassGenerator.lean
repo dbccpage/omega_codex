@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Definitions.AlgebraicTopology.LocalHomology.ComplexClass
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.local_homology.ComplexClass
 import Mathlib.AlgebraicTopology.SingularHomology.HomologyZero
 import Mathlib.Geometry.Convex.ConvexSpace.Barycenter
 

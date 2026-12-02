@@ -16,13 +16,13 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.Algebra.Homology.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
 
-import HodgeConjecture.Lemmas.Algebra.FieldToComplex
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Hodge.HolomorphicDeRham
-import HodgeConjecture.Lemmas.LinearAlgebra.HodgeStructure
-import HodgeConjecture.Mathlib.Algebra.Homology.MapExtend
-import HodgeConjecture.Mathlib.Algebra.Homology.StupidTruncation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebra.FieldToComplex
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.hodge.HolomorphicDeRham
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.linear_algebra.HodgeStructure
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.MapExtend
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.StupidTruncation
 import Mathlib.Algebra.Homology.DerivedCategory.Basic
 import Mathlib.Algebra.Homology.Embedding.CochainComplex
 import Mathlib.Algebra.Module.MinimalAxioms
@@ -30,7 +30,7 @@ import Mathlib.CategoryTheory.Localization.SmallShiftedHom
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 import Mathlib.Data.Int.Cast.Lemmas
 
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
 
 namespace OAI.AlgebraicGeometry.Hodge.Filtration
 

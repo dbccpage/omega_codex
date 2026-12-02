@@ -5,9 +5,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Component.SingularClosedFiltration
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ClosedImmersion.SourceOpen
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Component.ClosedPointDimension
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.component.SingularClosedFiltration
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.closed_immersion.SourceOpen
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.component.ClosedPointDimension
 import Mathlib.RingTheory.DedekindDomain.Basic
 
 namespace OAI.AlgebraicGeometry.Cycle.ComponentSmoothClosedLift

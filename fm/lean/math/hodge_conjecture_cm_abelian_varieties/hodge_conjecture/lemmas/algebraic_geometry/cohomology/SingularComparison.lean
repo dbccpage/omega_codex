@@ -16,14 +16,14 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.Basic
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.Cochain
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.Basic
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.Cochain
 import Mathlib.Algebra.Homology.Embedding.CochainComplex
 import Mathlib.Algebra.Homology.Embedding.Extend
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.Manifold
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.Manifold
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 namespace OAI.AlgebraicGeometry.Cohomology.SingularComparison

@@ -1,5 +1,5 @@
 import algebraic_geometry.complex_multiplication.GlobalNaturality
-import category_theory.Sites.SheafCohomologyPair
+import category_theory.SheafCohomologyPair
 import algebraic_topology.support.CohomologyInjectiveModel
 
 /-! # Supported To Global Hom -/

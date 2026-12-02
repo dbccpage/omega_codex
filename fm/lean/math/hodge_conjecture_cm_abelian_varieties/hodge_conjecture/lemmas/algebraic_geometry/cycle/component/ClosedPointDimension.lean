@@ -16,14 +16,14 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Component.LocalGenerator
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.component.LocalGenerator
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Component.Dimension
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Smooth.DimensionFormula
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Smooth.PointwiseDimension
-import HodgeConjecture.Mathlib.Algebra.PolynomialCatenary
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Component.NormalGeometry
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Smooth.CatenaryDimension
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.component.Dimension
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.smooth.DimensionFormula
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.smooth.PointwiseDimension
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.PolynomialCatenary
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.component.NormalGeometry
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.smooth.CatenaryDimension
 import Mathlib.RingTheory.IntegralClosure.GoingDown
 import Mathlib.RingTheory.KrullDimension.Field
 import Mathlib.RingTheory.KrullDimension.Polynomial

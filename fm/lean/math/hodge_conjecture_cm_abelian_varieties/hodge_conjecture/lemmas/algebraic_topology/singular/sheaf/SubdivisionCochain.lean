@@ -18,13 +18,13 @@ This file has been modified.
 
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.Topology.ShrinkingLemma
-import HodgeConjecture.Mathlib.Algebra.Homology.KernelAcyclic
-import HodgeConjecture.Lemmas.AlgebraicTopology.Sheaf.FlasqueAcyclic
-import HodgeConjecture.Lemmas.Algebra.Homology.LinearDual
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Cohomology
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.CochainDescent
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Excision.Field
-import HodgeConjecture.Mathlib.Topology.ChartedSpaceParacompact
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.KernelAcyclic
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.sheaf.FlasqueAcyclic
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebra.homology.LinearDual
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.Cohomology
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.CochainDescent
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.excision.Field
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.topology.ChartedSpaceParacompact
 
 namespace OAI.AlgebraicTopology.Singular.SheafSubdivisionCochain
 

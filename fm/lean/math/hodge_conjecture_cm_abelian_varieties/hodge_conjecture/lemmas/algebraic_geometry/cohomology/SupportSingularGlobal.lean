@@ -16,10 +16,10 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.Algebra.Homology.MapExtendNaturality
-import HodgeConjecture.Definitions.AlgebraicGeometry.Cohomology.GlobalSections
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.GlobalRestriction
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.RelativeCochainCone
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebra.homology.MapExtendNaturality
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.cohomology.GlobalSections
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.GlobalRestriction
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.RelativeCochainCone
 
 namespace OAI.AlgebraicGeometry.Cohomology.SupportSingularGlobal
 

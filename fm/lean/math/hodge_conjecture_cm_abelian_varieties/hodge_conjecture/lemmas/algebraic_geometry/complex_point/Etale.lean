@@ -16,15 +16,15 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.AffineSpace
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.Localization
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.StandardEtale
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.AffineSpace
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.Localization
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.StandardEtale
 import Mathlib.Analysis.Calculus.ContDiff.RCLike -- shake: keep
 import Mathlib.Analysis.Calculus.Deriv.Polynomial -- shake: keep
 import Mathlib.Analysis.Calculus.ImplicitFunction.ProdDomain
 import Mathlib.Topology.OpenPartialHomeomorph.Constructions
 
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
 import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.RingTheory.Unramified.LocalStructure
 

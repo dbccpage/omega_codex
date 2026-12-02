@@ -5,7 +5,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Definitions.AlgebraicGeometry.Cycle.SmoothPair.CoclassOverlap
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.cycle.smooth_pair.CoclassOverlap
 
 namespace OAI.AlgebraicGeometry.Cycle.SmoothPairOpen
 

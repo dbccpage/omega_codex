@@ -16,10 +16,10 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Excision.CoverSmall
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.excision.CoverSmall
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Excision.OpenCover
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.excision.OpenCover
 
 namespace OAI.AlgebraicTopology.Singular.ExcisionField
 

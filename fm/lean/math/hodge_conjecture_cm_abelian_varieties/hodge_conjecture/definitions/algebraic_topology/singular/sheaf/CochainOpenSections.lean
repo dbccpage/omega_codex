@@ -5,8 +5,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.CochainOpenRestriction
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.GlobalRestriction
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.CochainOpenRestriction
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.GlobalRestriction
 
 namespace OAI.AlgebraicTopology.Singular.SheafCochainOpenSections
 

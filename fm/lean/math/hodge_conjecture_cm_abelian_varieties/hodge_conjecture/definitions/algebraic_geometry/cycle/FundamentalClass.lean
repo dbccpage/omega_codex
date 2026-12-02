@@ -5,12 +5,12 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.Algebra.Homology.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
 
-import HodgeConjecture.Definitions.AlgebraicGeometry.Cohomology.WithSupport
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Component.SupportExtension
-import HodgeConjecture.Definitions.AlgebraicGeometry.Cycle.Component.SmoothSupportCoclassSection
-import HodgeConjecture.Definitions.AlgebraicTopology.Support.SingularCohomologySheafComparison
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.cohomology.WithSupport
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.component.SupportExtension
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.cycle.component.SmoothSupportCoclassSection
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.support.SingularCohomologySheafComparison
 
 namespace OAI.AlgebraicGeometry.Cycle.FundamentalClass
 

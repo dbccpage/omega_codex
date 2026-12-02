@@ -16,13 +16,13 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.SmoothCoordinates
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.SmoothCoordinates
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
 import Mathlib.Analysis.InnerProductSpace.Basic
 import Mathlib.Geometry.Manifold.IsManifold.Basic
 import Mathlib.Topology.Homotopy.Contractible
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Smooth.Equidimensional
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.smooth.Equidimensional
 import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.Geometry.Manifold.Complex
 

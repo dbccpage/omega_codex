@@ -16,9 +16,9 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Definitions.Topology.Dimension.Basic
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.topology.dimension.Basic
 
-import HodgeConjecture.Mathlib.Topology.KrullDimension
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.topology.KrullDimension
 
 namespace OAI.Topology.Dimension.BasicEq
 

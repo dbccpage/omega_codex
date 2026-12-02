@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Support
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.Support
 
 namespace OAI.AlgebraicGeometry.Cycle.ComponentDimension
 

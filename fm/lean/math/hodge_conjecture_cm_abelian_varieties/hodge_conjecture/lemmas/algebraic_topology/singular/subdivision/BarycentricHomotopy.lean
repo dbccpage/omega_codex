@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Subdivision.BarycentricOuterFaces
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.subdivision.BarycentricOuterFaces
 
 namespace OAI.AlgebraicTopology.Singular.SubdivisionBarycentricHomotopy
 

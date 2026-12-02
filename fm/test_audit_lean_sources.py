@@ -36,6 +36,23 @@ class CosmosAuditTests(unittest.TestCase):
                         check_nested_sources(package)
                     path.unlink()
 
+    def test_genesis_math_has_a_separate_package_boundary(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp) / "fm" / "lean"
+            math = package / "math"
+            math.mkdir(parents=True)
+            (math / "Example.lean").touch()
+            (math / "lakefile.lean").touch()
+            with self.assertRaisesRegex(ValueError, "Unexpected nested source"):
+                check_nested_sources(package)
+            (math / "directory_moves.tsv").touch()
+            check_nested_sources(package)
+            stray = package / "other" / "math"
+            stray.mkdir(parents=True)
+            (stray / "Example.lean").touch()
+            with self.assertRaisesRegex(ValueError, "other/math/Example.lean"):
+                check_nested_sources(package)
+
     def test_replay_must_be_in_its_built_target(self):
         config = (PACKAGE / "lakefile.toml").read_text(encoding="utf-8")
         with tempfile.TemporaryDirectory() as tmp:

@@ -16,15 +16,15 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Definitions.AlgebraicGeometry.ProjectiveSpace
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.ProjectiveSpace
 import Mathlib.Algebra.Category.Ring.Topology
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.RingTheory.Valuation.ValuationRing
 import Mathlib.Topology.Algebra.IsOpenUnits
 
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
-import HodgeConjecture.Mathlib.Topology.Algebra.IsOpenUnits
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.topology.algebra.IsOpenUnits
 
 namespace OAI.AlgebraicGeometry.ComplexPoint.Basic
 

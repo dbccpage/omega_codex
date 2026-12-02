@@ -16,11 +16,11 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.FundamentalClass
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.ChainStalk
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.FundamentalClass
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.ChainStalk
 import Mathlib.Analysis.Normed.Module.Convex
-import HodgeConjecture.Definitions.AlgebraicTopology.LocalHomology.ComplexClass
-import HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.ChartFundamentalClassInvariance
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.local_homology.ComplexClass
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.ChartFundamentalClassInvariance
 
 namespace OAI.AlgebraicTopology.LocalHomology.CenteredComplexOrientation
 

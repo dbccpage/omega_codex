@@ -1,0 +1,11 @@
+# Genesis math source collection
+
+The local Genesis collection at `_genesis_lean_files/external/math` supplied 189,342 Lean files. Their original upstream revisions were not recorded at intake. The first Omega Codex import is commit `3e6152d11c3f3c06f2865aa267ba3e9db6918575`, with Git tree `9e026c4f2a024b43d06ec04f7a73668bd2b5d85f` at this directory. That tree includes the 135 additional Omega Codex files, bringing the count to 189,477, including the Lake configuration. Existing callers can still read the 135 files at their original paths under `lean4/`.
+
+Use the [directory map](directory_moves.tsv) to find the snake_case directory for a Genesis path. The 35 corresponding directories added under `code/rust/math` contain README files for locating future Rust work. The source collection has its own Lake package. Its default target is the `OAI.lean` aggregate. The parent FM checkpoint has a separate source census.
+
+## Package provenance and checks
+
+The dependency declarations and compatibility hook trace to revision `3344da59991ed94f9ba711217b29c1d760badfa6` of OpenAI's math repository. The nested toolchain pins Lean 4.34.1. Its manifest and all 28 patch files reproduce the upstream Git blobs. The library declarations in the local Lake configuration account for the directory names used here. The upstream package license is preserved as [LICENSE.OAI](LICENSE.OAI). Individual sources retain their author and license notices. [Upstream Lean package](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/lean)
+
+The intake checks covered destination paths and case, module ownership for the OAI aggregate, the Hodge challenge's relocated imports, the SheafCohomologyPair imports, and the original paths used by the enclosing repository. The Lean build and theorem checks for this package are deferred. In particular, the standalone Brownian motion sources refer to nine modules under the original `BrownianMotion` namespace, and the FLRW example refers to two `Physlib` modules whose named paths are absent from this intake. They are outside the default OAI aggregate's local import closure. Their original imports are retained for future dependency reconstruction.

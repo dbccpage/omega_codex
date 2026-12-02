@@ -16,13 +16,13 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.Geometry.Convex.StdSimplexMetric
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.geometry.convex.StdSimplexMetric
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.Cochain
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.Cochain
 import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
 import Mathlib.Topology.Sheaves.Flasque
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.CochainFlasque
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.CochainFlasque
 import Mathlib.Topology.Sheaves.SheafOfFunctions
 
 namespace OAI.AlgebraicTopology.Singular.SheafCochainDescent

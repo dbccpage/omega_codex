@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.Algebra.Ring.Basic
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.ring.Basic
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 

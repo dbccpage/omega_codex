@@ -16,13 +16,13 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.Basic
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.SubdivisionCochain
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.Basic
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.SubdivisionCochain
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.Manifold
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Smooth.Equidimensional
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.ProjectiveHausdorff
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.Manifold
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.smooth.Equidimensional
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.ProjectiveHausdorff
 
 namespace OAI.AlgebraicGeometry.ComplexPoint.ProjectiveParacompact
 

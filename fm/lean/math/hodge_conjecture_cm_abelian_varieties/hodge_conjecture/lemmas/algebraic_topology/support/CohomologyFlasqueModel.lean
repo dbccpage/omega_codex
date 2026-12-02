@@ -16,10 +16,10 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Definitions.AlgebraicTopology.Support.CohomologyFlasqueModel
-import HodgeConjecture.Lemmas.AlgebraicTopology.Support.CohomologyInjectiveModel
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.support.CohomologyFlasqueModel
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.support.CohomologyInjectiveModel
 
-import HodgeConjecture.Mathlib.Algebra.Homology.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
 
 namespace OAI.AlgebraicTopology.Support.CohomologyFlasqueRestrict
 

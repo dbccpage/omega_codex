@@ -16,9 +16,9 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.Algebra.Homology.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
 
-import HodgeConjecture.Definitions.AlgebraicTopology.Sheaf.FlasqueBoundedBelow
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.sheaf.FlasqueBoundedBelow
 
 namespace OAI.AlgebraicTopology.Sheaf.FlasqueBoundedIs
 

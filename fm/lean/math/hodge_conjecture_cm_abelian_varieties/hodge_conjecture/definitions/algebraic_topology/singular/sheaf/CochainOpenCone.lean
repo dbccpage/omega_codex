@@ -5,14 +5,14 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.Algebra.Homology.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.CochainOpenSections
-import HodgeConjecture.Lemmas.Algebra.Homology.MappingConeQuasiIso
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.RelativeCochainCone
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.RelativeCochainConeNaturality
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cohomology.SupportSingularGlobal
-import HodgeConjecture.Lemmas.Algebra.Homology.MapExtendNaturality
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.CochainOpenSections
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebra.homology.MappingConeQuasiIso
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.RelativeCochainCone
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.RelativeCochainConeNaturality
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cohomology.SupportSingularGlobal
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebra.homology.MapExtendNaturality
 
 namespace OAI.AlgebraicTopology.Singular.SheafCochainOpenCone
 

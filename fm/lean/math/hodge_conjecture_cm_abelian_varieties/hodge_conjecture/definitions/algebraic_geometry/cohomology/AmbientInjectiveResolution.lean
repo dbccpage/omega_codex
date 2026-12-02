@@ -16,11 +16,11 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Definitions.AlgebraicTopology.Sheaf.OpenInjectiveResolution
-import HodgeConjecture.Definitions.AlgebraicGeometry.Hodge.Filtration
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.sheaf.OpenInjectiveResolution
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.hodge.Filtration
 import Mathlib.Algebra.Homology.DerivedCategory.KInjective
 
-import HodgeConjecture.Mathlib.Algebra.Homology.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
 
 namespace OAI.AlgebraicGeometry.Cohomology.AmbientInjectiveResolution
 

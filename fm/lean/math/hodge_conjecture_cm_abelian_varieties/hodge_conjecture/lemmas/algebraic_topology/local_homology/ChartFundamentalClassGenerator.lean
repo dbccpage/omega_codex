@@ -16,10 +16,10 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.RelativePairExcision
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.RelativePairExcision
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.FundamentalClassGenerator
-import HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.PuncturedEuclidean
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.FundamentalClassGenerator
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.PuncturedEuclidean
 
 namespace OAI.AlgebraicTopology.LocalHomology.ChartFundamentalClassGenerator
 

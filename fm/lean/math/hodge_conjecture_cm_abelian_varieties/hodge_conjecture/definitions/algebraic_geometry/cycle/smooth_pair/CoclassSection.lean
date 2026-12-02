@@ -5,8 +5,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.SmoothPair.CoclassOverlap
-import HodgeConjecture.Lemmas.AlgebraicTopology.Support.RelativeCohomologySheaf
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.smooth_pair.CoclassOverlap
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.support.RelativeCohomologySheaf
 
 namespace OAI.AlgebraicGeometry.Cycle.SmoothPairCoclassSection
 

@@ -6,7 +6,7 @@ This file has been modified.
 -/
 
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Stratification.Analytification
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.stratification.Analytification
 
 namespace OAI.AlgebraicGeometry.ClosedImmersion.SourceOpen
 

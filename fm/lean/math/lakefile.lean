@@ -101,106 +101,56 @@ require mathlib from git
 
 @[default_target] lean_lib OAI
 
-lean_lib hyperbolic_obstruction where globs := #[`hyperbolic_obstruction.+]
-lean_lib hierarchy where globs := #[`hierarchy.+]
-lean_lib three_flat where globs := #[`three_flat.+]
-
+lean_lib algebra where globs := #[`algebra.+]
+lean_lib algebraic_geometry where globs := #[`algebraic_geometry.+]
+lean_lib algebraic_topology where globs := #[`algebraic_topology.+]
+lean_lib algorithms where globs := #[`algorithms.+]
 lean_lib analysis where
-  roots := #[`analysis]
-  globs := #[`analysis.+]
-lean_lib algebra where
-  roots := #[`algebra]
-  globs := #[`algebra.+]
-lean_lib algebraic_geometry where
-  roots := #[`algebraic_geometry]
-  globs := #[`algebraic_geometry.+]
-lean_lib algebraic_topology where
-  roots := #[`algebraic_topology]
-  globs := #[`algebraic_topology.+]
+  roots := #[`analysis, `Analysis]
+  globs := #[`analysis.+, .one `Analysis]
+lean_lib arithmetic_geometry where globs := #[`arithmetic_geometry.+]
+lean_lib category_theory where globs := #[`category_theory.+]
+lean_lib combinatorics where globs := #[`combinatorics.+]
+lean_lib computability where globs := #[`computability.+]
+lean_lib dynamics where globs := #[`dynamics.+]
+lean_lib game_theory where globs := #[`game_theory.+]
 lean_lib geometry where
-  roots := #[`geometry]
-  globs := #[`geometry.+]
-lean_lib probability where
-  roots := #[`probability]
-  globs := #[`probability.+]
-lean_lib combinatorics where
-  roots := #[`combinatorics]
-  globs := #[`combinatorics.+]
--- Keep the preserved challenge sources under their original HodgeConjecture module names.
-lean_lib HodgeConjecture where
-  srcDir := "ComparatorChallenges/HodgeConjectureCMAbelianVarieties"
-  globs := #[.submodules `HodgeConjecture]
-
--- Preserve the helper modules' original names when enumerating ComparatorChallenges.
-@[«library_facet»] def comparatorSourceModules : LibraryFacetDecl :=
-  .mk LeanLib.modulesFacet <|
-    mkFacetJobConfig (buildable := false) fun (lib : LeanLib) => do
-      let some builtin := initLibraryFacetConfigs.get? LeanLib.modulesFacet
-        | error "Missing built-in library module collector"
-      if lib.pkg.baseName != `OAI || lib.name != `ComparatorChallenges then
-        return ← builtin.run lib
-      let modules ← lib.getModuleArray
-      let globs := modules.filterMap fun mod =>
-        if (`ComparatorChallenges.HodgeConjectureCMAbelianVarieties.HodgeConjecture).isPrefixOf mod.name then
-          none
-        else
-          some (Glob.one mod.name)
-      let ordinary : LeanLib := { lib with config := { lib.config with globs } }
-      let ordinaryModules ← (← builtin.run ordinary).await
-      let some helpers := lib.pkg.findLeanLib? `HodgeConjecture
-        | error "Missing HodgeConjecture source-root configuration"
-      let helperModules ← (← builtin.run helpers).await
-      return Job.pure (ordinaryModules ++ helperModules)
-
-lean_lib ComparatorChallenges where globs := #[`ComparatorChallenges.+]
-lean_lib information_theory where
-  roots := #[`information_theory]
-  globs := #[`information_theory.+]
-lean_lib model_theory where
-  roots := #[`model_theory]
-  globs := #[`model_theory.+]
-lean_lib representation_theory where
-  roots := #[`representation_theory]
-  globs := #[`representation_theory.+]
-lean_lib number_theory where
-  roots := #[`number_theory]
-  globs := #[`number_theory.+]
-lean_lib measure_theory where
-  roots := #[`measure_theory]
-  globs := #[`measure_theory.+]
-lean_lib group_theory where
-  roots := #[`group_theory]
-  globs := #[`group_theory.+]
+  roots := #[`geometry, `Geometry]
+  globs := #[`geometry.+, .one `Geometry]
+lean_lib group_theory where globs := #[`group_theory.+]
+lean_lib hierarchy where globs := #[`hierarchy.+]
+lean_lib hodge_conjecture_cm_abelian_varieties where globs := #[`hodge_conjecture_cm_abelian_varieties.+]
+lean_lib hyperbolic_obstruction where globs := #[`hyperbolic_obstruction.+]
+lean_lib information_theory where globs := #[`information_theory.+]
+lean_lib internal where globs := #[`internal.+]
+lean_lib lie_theory where globs := #[`lie_theory.+]
 lean_lib linear_algebra where
-  roots := #[`linear_algebra]
-  globs := #[`linear_algebra.+]
-lean_lib ring_theory where
-  roots := #[`ring_theory]
-  globs := #[`ring_theory.+]
-lean_lib computability where
-  roots := #[`computability]
-  globs := #[`computability.+]
-lean_lib dynamics where
-  roots := #[`dynamics]
-  globs := #[`dynamics.+]
-lean_lib category_theory where
-  roots := #[`category_theory]
-  globs := #[`category_theory.+]
-lean_lib mathematical_physics where
-  roots := #[`mathematical_physics]
-  globs := #[`mathematical_physics.+]
-lean_lib topology where
-  roots := #[`topology]
-  globs := #[`topology.+]
-lean_lib optimization where
-  roots := #[`optimization]
-  globs := #[`optimization.+]
-lean_lib game_theory where
-  roots := #[`game_theory]
-  globs := #[`game_theory.+]
-lean_lib set_theory where
-  roots := #[`set_theory]
-  globs := #[`set_theory.+]
+  roots := #[`linear_algebra, `LinearAlgebra]
+  globs := #[`linear_algebra.+, .one `LinearAlgebra]
+lean_lib mathematical_physics where globs := #[`mathematical_physics.+]
+lean_lib measure_theory where
+  roots := #[`measure_theory, `MeasureTheory]
+  globs := #[`measure_theory.+, .one `MeasureTheory]
+lean_lib model_theory where globs := #[`model_theory.+]
+lean_lib number_theory where globs := #[`number_theory.+]
+lean_lib optimization where globs := #[`optimization.+]
+lean_lib order where globs := #[`order.+]
+lean_lib physlib where globs := #[`physlib.+]
+lean_lib physlib_alpha where globs := #[`physlib_alpha.+]
+lean_lib probability where globs := #[`probability.+]
+lean_lib quantum_info where globs := #[`quantum_info.+]
+lean_lib representation_theory where globs := #[`representation_theory.+]
+lean_lib ring_theory where globs := #[`ring_theory.+]
+lean_lib set_theory where globs := #[`set_theory.+]
+lean_lib three_flat where globs := #[`three_flat.+]
+lean_lib topology where globs := #[`topology.+]
+
+lean_lib born_observer where globs := #[`born_observer.+]
+lean_lib computation where globs := #[`computation.+]
+lean_lib finite_to_continuum where globs := #[`finite_to_continuum.+]
+lean_lib fqcd where globs := #[`fqcd.+]
+lean_lib projection_obstruction where globs := #[`projection_obstruction.+]
+lean_lib tensor where globs := #[`tensor.+]
 
 private def preResolutionPatchNames : Array Lean.Name := #[
   `iut, `«tate-curves-theta», `genl, `heights, `pi1, `«orbicurve-cores», `oka,

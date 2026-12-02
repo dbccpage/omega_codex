@@ -5,7 +5,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.NormalSlicePurity
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.NormalSlicePurity
 import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
 
 namespace OAI.AlgebraicTopology.LocalHomology.FlattenedSupport

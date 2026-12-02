@@ -5,9 +5,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Local.LocalHomology
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ClosedImmersion.SourceOpen
-import HodgeConjecture.Definitions.AlgebraicTopology.Support.NeighborhoodPairImage
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.local.LocalHomology
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.closed_immersion.SourceOpen
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.support.NeighborhoodPairImage
 
 namespace OAI.AlgebraicGeometry.Cycle.SmoothPairOpenTransport
 

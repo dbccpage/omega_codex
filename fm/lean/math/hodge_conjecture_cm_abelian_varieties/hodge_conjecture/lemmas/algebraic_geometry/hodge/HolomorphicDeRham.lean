@@ -16,21 +16,21 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Definitions.AlgebraicGeometry.Hodge.HolomorphicDeRham
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_geometry.hodge.HolomorphicDeRham
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Hodge.HolomorphicPoincare
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.hodge.HolomorphicPoincare
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 import Mathlib.Topology.Sheaves.Sheafify
-import HodgeConjecture.Mathlib.Topology.Sheaves.StalkExact
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Hodge.AnalyticDifferentialForms
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Smooth.Equidimensional
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.topology.sheaves.StalkExact
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.hodge.AnalyticDifferentialForms
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.smooth.Equidimensional
 import Mathlib.Algebra.Homology.Embedding.CochainComplex
 import Mathlib.Algebra.Homology.Embedding.Extend
 import Mathlib.Algebra.Homology.SingleHomology
 import Mathlib.Topology.Sheaves.Abelian
 
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
 
 namespace OAI.AlgebraicGeometry.Hodge.HolomorphicDeRhamAdd
 

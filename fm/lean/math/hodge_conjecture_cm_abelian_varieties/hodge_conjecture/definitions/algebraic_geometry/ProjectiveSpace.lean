@@ -20,7 +20,7 @@ import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Scheme
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
 
 namespace OAI.AlgebraicGeometry.Foundations.ProjectiveSpaceIs

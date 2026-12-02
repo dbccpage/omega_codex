@@ -5,14 +5,14 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.Topology.Dimension.ClosedSubset
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Stratification.Basic
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Component.NormalGeometry
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Smooth.Equidimensional
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.topology.dimension.ClosedSubset
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.stratification.Basic
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.component.NormalGeometry
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.smooth.Equidimensional
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.SmoothCoordinates
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Component.Dimension
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.SmoothCoordinates
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.component.Dimension
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
 
 namespace OAI.AlgebraicGeometry.Smooth.SingularLocusDimension
 

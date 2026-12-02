@@ -19,11 +19,11 @@ This file has been modified.
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.Basic.Complex.Basic
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Component.Dimension
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.SmoothCoordinates
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Smooth.DimensionFormula
-import HodgeConjecture.Mathlib.AlgebraicGeometry.GenericPoint
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.component.Dimension
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.SmoothCoordinates
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.smooth.DimensionFormula
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebraic_geometry.GenericPoint
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 namespace OAI.AlgebraicGeometry.Smooth.PointwiseDimension

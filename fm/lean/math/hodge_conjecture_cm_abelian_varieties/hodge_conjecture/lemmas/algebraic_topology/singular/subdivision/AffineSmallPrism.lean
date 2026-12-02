@@ -16,8 +16,8 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Subdivision.AffinePrism
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Subdivision.AffineSmall
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.subdivision.AffinePrism
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.subdivision.AffineSmall
 
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.Algebra.Homology.HomologicalComplexLimits

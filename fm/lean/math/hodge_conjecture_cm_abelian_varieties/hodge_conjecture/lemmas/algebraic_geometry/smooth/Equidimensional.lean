@@ -16,15 +16,15 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.Topology.Dimension.Basic
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.topology.dimension.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.Basic.Complex.Basic
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cycle.Component.Dimension
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.SmoothCoordinates
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Smooth.DimensionFormula
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Smooth.PointwiseDimension
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cycle.component.Dimension
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.SmoothCoordinates
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.smooth.DimensionFormula
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.smooth.PointwiseDimension
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
 
 namespace OAI.AlgebraicGeometry.Smooth.Equidimensional
 

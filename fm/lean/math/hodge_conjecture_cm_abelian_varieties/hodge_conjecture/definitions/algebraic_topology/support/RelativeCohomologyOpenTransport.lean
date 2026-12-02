@@ -5,9 +5,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicTopology.Support.RelativeCohomologySheaf
-import HodgeConjecture.Definitions.AlgebraicTopology.Support.NeighborhoodPairImage
-import HodgeConjecture.Lemmas.AlgebraicTopology.Sheaf.OpenSheafification
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.support.RelativeCohomologySheaf
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.support.NeighborhoodPairImage
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.sheaf.OpenSheafification
 
 namespace OAI.AlgebraicTopology.Support.RelativeCohomologyOpenTransport
 

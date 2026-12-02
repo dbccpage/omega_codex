@@ -16,10 +16,10 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.Algebra.Homology.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
 
-import HodgeConjecture.Definitions.AlgebraicTopology.Singular.RelativeCochainCone
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.SubdivisionCochain
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.singular.RelativeCochainCone
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.SubdivisionCochain
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Analysis.Normed.Group.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas

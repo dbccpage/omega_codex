@@ -16,9 +16,9 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.AlgebraicTopology.SimplicialSet.ChainComplexSplit
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebraic_topology.simplicial_set.ChainComplexSplit
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
-import HodgeConjecture.Definitions.AlgebraicTopology.Singular.Cohomology
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.singular.Cohomology
 
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 

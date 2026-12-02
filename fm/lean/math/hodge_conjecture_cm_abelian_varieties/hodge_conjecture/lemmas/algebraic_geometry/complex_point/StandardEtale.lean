@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.AffineScheme
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.AffineScheme
 import Mathlib.RingTheory.Etale.StandardEtale
 
 import Mathlib.Logic.Equiv.PartialEquiv

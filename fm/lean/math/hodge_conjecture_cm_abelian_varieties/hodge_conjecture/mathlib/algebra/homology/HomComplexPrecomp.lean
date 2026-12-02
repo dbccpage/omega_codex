@@ -17,9 +17,9 @@ This file has been modified.
 -/
 
 import Mathlib.Algebra.Homology.DerivedCategory.KInjective
-import HodgeConjecture.Mathlib.Algebra.Homology.HomComplexSingle
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.HomComplexSingle
 
-import HodgeConjecture.Mathlib.Algebra.Homology.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
 
 namespace OAI.Algebra.Homology.HomComplexPrecomp
 

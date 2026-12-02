@@ -16,19 +16,19 @@ limitations under the License.
 This file has been modified.
 -/
 
-import HodgeConjecture.Mathlib.Algebra.Homology.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
 
-import HodgeConjecture.Definitions.AlgebraicTopology.Sheaf.Constant
-import HodgeConjecture.Lemmas.AlgebraicGeometry.Cohomology.SingularSheafComparison
-import HodgeConjecture.Lemmas.AlgebraicTopology.Sheaf.FlasqueQuasiIso
-import HodgeConjecture.Lemmas.AlgebraicTopology.Sheaf.InjectiveFlasque
-import HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.SubdivisionCochain
-import HodgeConjecture.Mathlib.Algebra.Homology.MapExtend
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.sheaf.Constant
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cohomology.SingularSheafComparison
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.sheaf.FlasqueQuasiIso
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.sheaf.InjectiveFlasque
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.SubdivisionCochain
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.MapExtend
 import Mathlib.Algebra.Homology.DerivedCategory.KInjective
 import Mathlib.Algebra.Homology.Factorizations.CM5a
-import HodgeConjecture.Mathlib.Algebra.Homology.HomComplexSingle
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.HomComplexSingle
 
-import HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
+import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
 
 namespace OAI.AlgebraicGeometry.Cohomology.GlobalSections
 

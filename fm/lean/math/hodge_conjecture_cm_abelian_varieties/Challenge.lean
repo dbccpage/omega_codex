@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import ComparatorChallenges.HodgeConjectureCMAbelianVarieties.CM
+import hodge_conjecture_cm_abelian_varieties.CM
 
 /-!
 # Comparator challenge: the Hodge conjecture for CM abelian varieties
