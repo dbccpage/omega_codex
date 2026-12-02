@@ -6,7 +6,7 @@
 
 **AuthorityEffect:** None
 
-This file is the live manuscript for the local computation research map. Chapters 1 through 13 are in this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
+This file is the live manuscript for the local computation research map. Chapters 1 through 14 are in this edition. The node table remains the index of open obligations. Checked arguments stay on their cards and in the two historical manuscripts named below. This edition does not discharge the thirty-two nodes.
 
 ## 1. How to read
 
@@ -205,7 +205,7 @@ These trees stay appendices. A chapter may cite a witness in them. It does not a
 - Cogentic comparison files under [sources/google_cogentic](sources/google_cogentic) and [sources/google_integer_factorization](sources/google_integer_factorization).
 - PFP yaml and evidence under [intake/z_jhc/pfp_classical_computation](intake/z_jhc/pfp_classical_computation).
 
-The named gap is the join this map does not finish. The support map does not join every register row. Chapter 13 cites the support seed through the program table. A register row outside that map remains a later change. This chapter does not fill that join.
+The named gap is the join this map does not finish. The support map does not join every register row. Chapter 13 cites the support seed through the program table. Chapter 14 records the register rows outside that map. This chapter does not fill that join.
 
 ## 13. What the support seed joins
 
@@ -239,7 +239,31 @@ In the table below, the terms are the terms column of that program table. The st
 | 22 | `p30` | open | Declared queue and squared-error sequences, supplied error decay and bounded backlog. |
 | 23 | `p31` | obstructed | Commutative `Int` and Gaussian-integer weights, Boolean support and the declared two-bit projection fixture. |
 
-The mark is the kind stored in the vision ledger. It is not a discharge of a CMP node. `p17`, `p23`, `p27`, and `p30` stay open. `OWE-51` stays open on item 12, and the output-length model stays a separate instance. On item 19, the verification note records that uniform compilation and a comparison of this model with NP stay open. On item 22, the verification note records that a physical threshold still needs its own noise, gadget, decoding, and scaling terms. The support row whose declaration is `p_iff` joins `p8` and `p17` and keeps `OWE-51` open. Dropped ledger ids stay out of the support map: `p0`, `p1`, `p3`, `p7`, `p15`, `p19`, `p20`, and `p21`. The checked-result column of the verification note is not restated here. Citing this table does not discharge a node. A register row the support map does not join remains a later change. A file class and a chapter number do not make that row.
+The mark is the kind stored in the vision ledger. It is not a discharge of a CMP node. `p17`, `p23`, `p27`, and `p30` stay open. `OWE-51` stays open on item 12, and the output-length model stays a separate instance. On item 19, the verification note records that uniform compilation and a comparison of this model with NP stay open. On item 22, the verification note records that a physical threshold still needs its own noise, gadget, decoding, and scaling terms. The support row whose declaration is `p_iff` joins `p8` and `p17` and keeps `OWE-51` open. Dropped ledger ids stay out of the support map: `p0`, `p1`, `p3`, `p7`, `p15`, `p19`, `p20`, and `p21`. The checked-result column of the verification note is not restated here. Citing this table does not discharge a node. Chapter 14 records a register row the support map does not join. A file class and a chapter number do not make that row.
+
+## 14. What the map leaves out
+
+`CMP-G19`. Chapter 13 cited the support seed. This chapter records the register rows that seed does not join. [monograph_support.jsonl](monograph_support.jsonl) joins a declaration to one path. [monograph_disposition.jsonl](monograph_disposition.jsonl) is the register. [code/monograph_support.py](code/monograph_support.py) is the witness that a file class and a chapter number do not make a row. This chapter adds no support row. The register and the support map were not regenerated. This chapter states no new theorem.
+
+The path column names these files, and no other register path.
+
+- [computation_vision_verification.md](computation_vision_verification.md). `FROZEN_EVIDENCE`.
+- [dag/derivations/tape_classes.md](dag/derivations/tape_classes.md). `FROZEN_EVIDENCE`.
+- [lean/ComputationReview/CircuitLengths.lean](lean/ComputationReview/CircuitLengths.lean). `CHECK`.
+- [from_u0_to_computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean](from_u0_to_computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean). `CHECK`.
+- [witnessed_difference_erasure/paper.md](witnessed_difference_erasure/paper.md). `HISTORICAL_MANUSCRIPT`.
+- [from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean](from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean). `CHECK`.
+- [from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean](from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean). `CHECK`.
+- [from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean](from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean). `CHECK`.
+- [from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean](from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean). `CHECK`.
+- [from_u0_to_computation/paper.md](from_u0_to_computation/paper.md). `HISTORICAL_MANUSCRIPT`.
+- [from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean](from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean). `CHECK`.
+
+A register row whose path is absent from that column stays outside the map. Both historical manuscripts are in the column. That join does not paste either manuscript into this chapter and does not discharge a node. This file is in the register and is absent from the column.
+
+`CHECK` and `FROZEN_EVIDENCE` each have rows in the column and rows outside it. A class does not move the outside rows in. The column names no `LIVE_MANUSCRIPT` row, no `CHAPTER_SOURCE` row, no `EXTERNAL_COMPARISON` row, and no `WORDING_PRESSURE` row. `WORDING_PRESSURE` is not an authority. External comparisons do not decide `OWE-51`. The register read with this chapter has no `DUPLICATE` row and no `OUT_OF_TREE_RADAR` row.
+
+Adding a declaration to the verification table is a later change. This chapter does not add one. Open vision-ledger entries stay open. `OWE-51` stays open. Citing the path column does not discharge a node.
 
 ## Statement
 
@@ -319,6 +343,6 @@ The node table is the receipt index. Each card is the obligation. Local Lean and
 
 The package [README](README.md) keeps the projection examples and the source-inventory reading rule. A full reading of a source file is not a discharge of the node that cites it.
 
-Chapters 1 through 13 carry this edition from the register and the unaccepted draft through the support seed. The node table remains the index of open obligations. A register row the support map does not join remains a later change. No node is discharged.
+Chapters 1 through 14 carry this edition from the register and the unaccepted draft through the rows the support map leaves out. The node table remains the index of open obligations. No node is discharged.
 
 [Claim ledger](paper_claim_ledger.md) | [Change log](paper_change_log.md)
