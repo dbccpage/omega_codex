@@ -21,7 +21,7 @@ TAPE = (
     "A tape and a head are one priced computation, with a grammar and a supply of marks. "
     "They are not the foundation, and their absence is not the absence of computation."
 )
-EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 13)} | {f"CMP-{index:03d}" for index in range(32)}
+EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 16)} | {f"CMP-{index:03d}" for index in range(32)}
 
 
 def _read(name: str) -> str:
@@ -61,9 +61,27 @@ class LiveManuscript(unittest.TestCase):
         self.assertEqual(rows["CMP-G12"]["status"], "RECORDED")
         self.assertIn("CMP-024 and CMP-025 stay open", rows["CMP-G12"]["claim"])
         self.assertIn("quantum question stays open", rows["CMP-G12"]["claim"])
+        self.assertEqual(rows["CMP-G13"]["section"], "8. Physical readout and the continuation loop")
+        self.assertEqual(rows["CMP-G13"]["status"], "RECORDED")
+        self.assertIn("The loop is not an agent", rows["CMP-G13"]["claim"])
+        self.assertIn("does not report a physical observation", rows["CMP-G13"]["claim"])
+        self.assertIn("CMP-026 and CMP-027 stay open", rows["CMP-G13"]["claim"])
+        self.assertEqual(rows["CMP-G14"]["section"], "9. A short open question")
+        self.assertEqual(rows["CMP-G14"]["status"], "RECORDED")
+        self.assertIn("No theorem is written here", rows["CMP-G14"]["claim"])
+        self.assertIn("Question 5 stays closed", rows["CMP-G14"]["limit"])
+        self.assertEqual(rows["CMP-G15"]["section"], "10. Intelligence and ASI")
+        self.assertEqual(rows["CMP-G15"]["status"], "RECORDED")
+        self.assertIn("(1, 1/2)", rows["CMP-G15"]["claim"])
+        self.assertIn("(1/2, 1)", rows["CMP-G15"]["claim"])
+        self.assertIn(
+            "This edition reports no system measured against the proposed human reference on the declared tasks and budgets.",
+            rows["CMP-G15"]["claim"],
+        )
+        self.assertIn("not a permanent census", rows["CMP-G15"]["limit"])
         for index in range(32):
             self.assertEqual(rows[f"CMP-{index:03d}"]["status"], "OPEN")
-        for index in range(1, 13):
+        for index in range(1, 16):
             self.assertEqual(rows[f"CMP-G{index:02d}"]["status"], "RECORDED")
         self.assertIn(OPENING, paper)
         self.assertIn(TAPE, paper)
@@ -71,9 +89,22 @@ class LiveManuscript(unittest.TestCase):
         self.assertIn("four-slot", paper)
         self.assertNotIn("776", paper)
         self.assertNotIn("admission", paper.lower())
-        self.assertNotIn("string theory", paper.lower())
-        self.assertNotIn("m-theory", paper.lower())
-        self.assertNotIn("no system measured", paper.lower())
+        self.assertIn("## 8. Physical readout and the continuation loop", paper)
+        self.assertIn("## 9. A short open question", paper)
+        self.assertIn("## 10. Intelligence and ASI", paper)
+        self.assertIn("string theory", paper.lower())
+        self.assertIn("m-theory", paper.lower())
+        self.assertIn("No theorem is written here.", paper)
+        self.assertIn("The loop is not an agent.", paper)
+        self.assertIn("cmp-027.md) stay open", paper)
+        self.assertIn("does not report a physical observation", paper)
+        self.assertIn("(1, 1/2)", paper)
+        self.assertIn("(1/2, 1)", paper)
+        self.assertIn(
+            "This edition reports no system measured against the proposed human reference on the declared tasks and budgets.",
+            paper,
+        )
+        self.assertNotIn("nothing in the repository is an asi", paper.lower())
         self.assertIn("OWE-05` stays open", paper)
         self.assertIn("does not close P versus NP", paper)
         self.assertIn("ordinary binary-tape question, stays open", paper)
@@ -95,7 +126,7 @@ class LiveManuscript(unittest.TestCase):
         with contextlib.redirect_stdout(buf):
             code = live.main([])
         self.assertEqual(code, 0)
-        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=44))
+        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=47))
 
     def test_open_node_marked_recorded_fails(self) -> None:
         paper = _read(live.PAPER)

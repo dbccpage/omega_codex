@@ -41,3 +41,9 @@ No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion m
 Added chapters 6 and 7 to [paper.md](paper.md). `CMP-G11` binds `CMP-018` through `CMP-022` and quotes `swap2_schedule_vs_history_class_counts` and `signed_and_gi_cancellation_break_support`. `CMP-G12` names normalized amplitudes, gate composition, and Born readout as further terms. `CMP-024` and `CMP-025` stay open. The draft's quantum question stays open. `OWE-51` stays open.
 
 No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The boundary source was read and was not re-elaborated.
+
+## v0.6 - 2026-12-02
+
+Added chapters 8, 9, and 10 to [paper.md](paper.md). `CMP-G13` binds `CMP-026` and `CMP-027`. For one depolarizing schedule, per-step noise does not force the retained-distance product under one half at every finite depth. The continuation loop is continuing, completing, or returning an obstruction with a charged cost. The loop is not an agent. This edition does not report a physical observation. `CMP-G14` records that nothing in this tree states string theory or M-theory as this proceeding. No theorem is written here. `CMP-G15` records the review's capability profile, the crossed profiles `(1, 1/2)` and `(1/2, 1)`, and that this edition reports no system measured against the proposed human reference on the declared tasks and budgets.
+
+No node was discharged. `CMP-000` through `CMP-031` stay `OPEN`. The companion manuscripts were not edited. The draft was not accepted. AuthorityEffect stays None. The readout sources were read and were not re-elaborated.
