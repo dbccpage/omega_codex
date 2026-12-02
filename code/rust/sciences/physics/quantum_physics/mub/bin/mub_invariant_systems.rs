@@ -44,6 +44,19 @@ fn replay(args: &[String]) -> Result<Value, String> {
                 })).collect::<Vec<_>>(),
             }))
         }
+        [job] if job == "frame-potential" => {
+            let report = omega_mub::frame_potential::certify_frame_potential(Default::default())?;
+            Ok(json!({
+                "accepted": report.accepted,
+                "total": report.total,
+                "ideal": report.ideal,
+                "defect": report.defect,
+                "welch_bound": report.welch_bound,
+                "welch_bound_satisfied": report.welch_bound_satisfied,
+                "bases_orthonormal": report.bases_orthonormal,
+                "nonexistence_established": report.nonexistence_established,
+            }))
+        }
         [job] if job == "cube-fibers" => {
             Ok(json!(omega_mub::cube_fibers::verify_sixth_root_cube_fibers()?))
         }
@@ -94,7 +107,7 @@ fn replay(args: &[String]) -> Result<Value, String> {
         [job, root] if job == "all" => {
             Ok(json!(replay_invariant_systems(Path::new(root)).map_err(|error| error.to_string())?))
         }
-        _ => Err("usage: mub_invariant_systems center-locus | cube-fibers | quaternionic-quartet | two-circulant | agreement-margin FLOOR RADIUS CALIBRATION | attainment | indirect-attainment | product-ceilings | wall EVIDENCE_DIR | quadrant | d10-census | d10-phase [DIGITS] | manifest EXPERIMENT_ROOT | all EXPERIMENT_ROOT".into()),
+        _ => Err("usage: mub_invariant_systems center-locus | frame-potential | cube-fibers | quaternionic-quartet | two-circulant | agreement-margin FLOOR RADIUS CALIBRATION | attainment | indirect-attainment | product-ceilings | wall EVIDENCE_DIR | quadrant | d10-census | d10-phase [DIGITS] | manifest EXPERIMENT_ROOT | all EXPERIMENT_ROOT".into()),
     }
 }
 

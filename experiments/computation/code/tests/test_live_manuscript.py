@@ -21,7 +21,7 @@ TAPE = (
     "A tape and a head are one priced computation, with a grammar and a supply of marks. "
     "They are not the foundation, and their absence is not the absence of computation."
 )
-EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 16)} | {f"CMP-{index:03d}" for index in range(32)}
+EXPECTED = {f"CMP-G{index:02d}" for index in range(1, 17)} | {f"CMP-{index:03d}" for index in range(32)}
 
 
 def _read(name: str) -> str:
@@ -79,9 +79,17 @@ class LiveManuscript(unittest.TestCase):
             rows["CMP-G15"]["claim"],
         )
         self.assertIn("not a permanent census", rows["CMP-G15"]["limit"])
+        self.assertEqual(rows["CMP-G16"]["section"], "7. Qubits as further terms")
+        self.assertEqual(rows["CMP-G16"]["status"], "RECORDED")
+        self.assertIn("order-2 frame potential 45", rows["CMP-G16"]["claim"])
+        self.assertIn("defect on this ensemble is 9", rows["CMP-G16"]["claim"])
+        self.assertIn("192/7", rows["CMP-G16"]["claim"])
+        self.assertIn("does not establish that no quartet exists", rows["CMP-G16"]["claim"])
+        self.assertIn("does not discharge CMP-023", rows["CMP-G16"]["limit"])
+        self.assertIn("not a quartet census", rows["CMP-G16"]["limit"])
         for index in range(32):
             self.assertEqual(rows[f"CMP-{index:03d}"]["status"], "OPEN")
-        for index in range(1, 16):
+        for index in range(1, 17):
             self.assertEqual(rows[f"CMP-G{index:02d}"]["status"], "RECORDED")
         self.assertIn(OPENING, paper)
         self.assertIn(TAPE, paper)
@@ -112,6 +120,10 @@ class LiveManuscript(unittest.TestCase):
         self.assertIn("swap2_schedule_vs_history_class_counts", paper)
         self.assertIn("signed_and_gi_cancellation_break_support", paper)
         self.assertIn("does not answer what a quantum computation is", paper)
+        self.assertIn("order-2 frame potential 45", paper)
+        self.assertIn("defect on this ensemble is 9", paper)
+        self.assertIn("does not establish that no quartet exists", paper)
+        self.assertIn("does not discharge CMP-023, CMP-024, or CMP-025", paper)
         self.assertIn("cmp-025.md) stay open", paper)
         self.assertNotIn("P = NP", paper)
         self.assertNotIn("P ≠ NP", paper)
@@ -126,7 +138,7 @@ class LiveManuscript(unittest.TestCase):
         with contextlib.redirect_stdout(buf):
             code = live.main([])
         self.assertEqual(code, 0)
-        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=47))
+        self.assertEqual(buf.getvalue().strip(), live.REPORT.format(count=48))
 
     def test_open_node_marked_recorded_fails(self) -> None:
         paper = _read(live.PAPER)

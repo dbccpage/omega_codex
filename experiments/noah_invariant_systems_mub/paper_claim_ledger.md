@@ -13,6 +13,7 @@ The identifiers below refer to the [synthesis](paper.md). **Replayed** names a p
 | MUB-07 | Erlwein supplies the quaternionic quartet, its original Lean file and the subsequent fixed-pair and extension results. | The local quartet source preserves his v1.3 bytes. Omega supplies an independent Rust entry-by-entry replay. [Native verifier](../../code/rust/math/mub/quaternionic_quartet.rs) |
 | MUB-08 | Invariant Systems supplies the dimension-ten baseline. The upgrade pack names Jeremy H. Carroll as author of the 460-digit extension and Clifford census correction. | The ledger retains the extension’s numerical scope. [Package credit](0_mub_invariant_systems/mub_d10_wall/share/mub6_wall_upgrade_20260724/CITATION.md) |
 | MUB-09, MUB-10 | Carroll’s MUB archive, TFQM and Anomalon supply the local research program. Omega’s source-bound six-seed theorem is separately identified as DER-16572. OpenAI supplies its own Fourier theorem, cardinality paper and Lean family bound. | The system survey traces these sources, verifies the Diţă receipt’s 17 source hashes, and distinguishes the externally supplied family bound in the local bridge. [System inventory](system_inventory.md) |
+| MUB-12 | The native Omega campaign supplies this four-basis ensemble and the certificate that a positive defect is not a nonexistence proof. | The math module recomputes the potential in the same cyclotomic arithmetic and rejects a repeated basis, an altered entry, and a nonexistence reading. [Frame potential](../../code/rust/math/mub/frame_potential.rs) |
 | MUB-11 | OpenAI supplies the general two-cube-value identity for Hadamard row ratios on its stated terms. | Omega supplies the sixth-root histogram lemma and executable 462-multiset census as a specialization. [Lean source](../../fm/lean/mub/MUB/CubeFibers.lean) |
 
 This register attributes individual results and replays. Authorship of a future joint paper requires agreement from the people named.
@@ -156,3 +157,15 @@ obstructs: Identifying Fourier from a single zero or ruling out Tao from a singl
 **Counterexamples / Excluded Scope** Three copies each of 1 and −1 give zero first moment, second moment six, and sum three on the positive cube fiber. First-moment orthogonality alone cannot justify the inference.
 
 **Lean / Rust / Receipt Pointers** `zero_moments_iff`, `cube_fibers_cancel` and `six_entry_histograms` depend on `propext`, `Classical.choice` and `Quot.sound`. `first_moment_alone` uses none. The CLI checks all 462 histograms using exact cyclotomic arithmetic. [Upstream proof](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/LinearAlgebra/Hadamard/CubeFibers.lean#L172-L178) · [Lean specialization](../../fm/lean/mub/MUB/CubeFibers.lean) · [Rust census](../../code/rust/math/mub/cube_fibers.rs)
+
+## MUB-12 · Frame potential of one candidate quartet
+
+**Statement** The identity basis, the Fourier basis, its quadratic chirp, and Tao's matrix, each scaled by $1/\sqrt6$, have order-2 frame potential 45. The ideal value for four mutually unbiased bases in dimension six is 36, so the defect on this ensemble is 9. The total lies above the Welch bound $192/7$. The nonexistence flag stays false.
+
+**Holds On (Terms)** The space is $\mathbb C^6$. Each of the four bases is orthonormal. The potential sums the fourth powers of all pairwise inner-product moduli, including the pairs inside each basis. The ideal value is $k(d+k-1)$ at $k=4$ and $d=6$.
+
+**Discharges / Extends** Recomputes the native campaign's fixed four-basis ensemble. It does not extend to a census of all quartets, and it does not discharge an external cardinality theorem.
+
+**Counterexamples / Excluded Scope** Replacing Tao's basis by a second Fourier basis changes the total away from 45 and is rejected. Adding 1 to the first identity coordinate destroys orthonormality and is rejected. Reading the defect 9 as a proof that no quartet exists is rejected.
+
+**Lean / Rust / Receipt Pointers** `ideal_order_two_potential`, `ensemble_defect`, and `candidate_exceeds_welch_bound` depend on no axioms. The Rust census evaluates the ensemble and the three failing controls. The native campaign file remains in place. [Lean counts](../../fm/lean/mub/MUB/FramePotential.lean) · [Rust census](../../code/rust/math/mub/frame_potential.rs) · [Native campaign](../../code/rust/sciences/physics/quantum_physics/mub/native/mub6_frame_potential.rs)

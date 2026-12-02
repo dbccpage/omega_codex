@@ -273,8 +273,11 @@ def lean_map(revision):
             rows.append(("lean4/MUB/" + file.name, current, digest, "active Omega MUB library",
                          "moved; original module name retained"))
         else:
-            rows.append((current, current, digest, "active Omega MUB library",
-                         "new module; the Rust census supplies the rank hypotheses"))
+            note = {
+                "CenterLocus.lean": "new module; the Rust census supplies the rank hypotheses",
+                "FramePotential.lean": "new module; the Rust census supplies the ensemble potential",
+            }.get(file.name, "new module; the Rust census supplies the checked counts")
+            rows.append((current, current, digest, "active Omega MUB library", note))
     save(form, "source_map.tsv", tsv(("original_path", "current_path", "sha256", "role", "disposition"), rows))
 
 

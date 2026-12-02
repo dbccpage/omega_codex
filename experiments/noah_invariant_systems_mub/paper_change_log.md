@@ -96,3 +96,26 @@ lake build MUB
 | `lake build MUB` | Completed successfully, 8 jobs, including `MUB.CenterLocus`. The three dimension identities depend on no axioms. `kernel_count_of_full_row_rank` depends on `propext` and `Quot.sound`. |
 
 The remaining center work is Erlwein's corrected positive Gram: the dyadic blocks, the conditioning bound, and the exact preimage of the agreement polynomial. The 28,380,956-byte `face/condition.npz` is not ported. The all-state lower bound still uses that certificate. The corpus pin stays `c5735d7fd1d9e916c67e27203b0d4b987fafcd92`. The derivation graph was not regenerated.
+
+## 1 December 2026 · Frame potential of one candidate quartet
+
+This slice stays on `codex/mub-frame-potential`, branched from the center-locus commit. The census recomputes the native campaign's fixed ensemble: the identity basis, the Fourier basis, its quadratic chirp, and Tao's matrix. The native file stays in place. A positive defect on this ensemble is not a quartet census.
+
+Commands run from the repository root:
+
+```sh
+cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --lib -- frame_potential::tests -- --test-threads=8
+cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --bin mub_invariant_systems -- frame-potential
+lake build MUB
+python experiments/computation/code/check_live_manuscript.py
+python -m unittest experiments.computation.code.tests.test_live_manuscript
+```
+
+| Check | Result |
+| --- | --- |
+| Focused Rust tests | 2 passed, 0 failed, 405 filtered out, finished in 0.85s. The clean report is total 45, ideal 36, defect 9, and Welch bound 192/7. A repeated Fourier basis, an altered identity entry, and a nonexistence reading are rejected. The native total on the same ensemble is 45. |
+| `frame-potential` | `accepted` is true. `total` is 45, `ideal` is 36, `defect` is 9, `welch_bound` is 192/7, the bases are orthonormal, and `nonexistence_established` is false. |
+| `lake build MUB` | Completed successfully, 9 jobs, including `MUB.FramePotential`. `ideal_order_two_potential`, `ensemble_defect`, and `candidate_exceeds_welch_bound` depend on no axioms. |
+| Live computation manuscript | The checker reported 48 claim ids. `CMP-000` through `CMP-031` stay open. `CMP-G16` is recorded. The five live-manuscript tests passed. |
+
+The computation monograph records this ensemble only after ledger row MUB-12. The row does not discharge `CMP-023`, `CMP-024`, or `CMP-025`. The corpus pin stays `c5735d7fd1d9e916c67e27203b0d4b987fafcd92`. The derivation graph was not regenerated.

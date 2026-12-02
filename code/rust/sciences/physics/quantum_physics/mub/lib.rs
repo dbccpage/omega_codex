@@ -11,6 +11,8 @@ pub mod agreement;
 pub mod center_locus;
 #[path = "../../../../math/mub/cube_fibers.rs"]
 pub mod cube_fibers;
+#[path = "../../../../math/mub/frame_potential.rs"]
+pub mod frame_potential;
 #[path = "../../../../math/mub/quaternionic_quartet.rs"]
 pub mod quaternionic_quartet;
 #[path = "../../../../math/mub/two_circulant.rs"]
