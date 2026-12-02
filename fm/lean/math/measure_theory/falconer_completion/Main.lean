@@ -1,0 +1,10 @@
+import measure_theory.falconer_completion.estimates.EuclideanSourceFarRegion
+import measure_theory.falconer_completion.estimates.SourceFullFar
+import measure_theory.falconer_completion.graphs.GraphHFFiniteJetEstimate
+import measure_theory.falconer_completion.graphs.LiteralDyadicPaths
+import measure_theory.falconer_completion.measures.StartingPairCompletion
+import measure_theory.falconer_completion.recursion.OccupiedFarCountTerminal
+import measure_theory.falconer_completion.recursion.PrefixShellLeSourceShellSuccessor
+import measure_theory.falconer_completion.shells.PrefixPhasedGlobalBound
+
+/-! Conditional starting-pair completion for Euclidean distance sets. -/

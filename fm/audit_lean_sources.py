@@ -5,6 +5,7 @@ import argparse
 import csv
 import hashlib
 import json
+import os
 import re
 import tomllib
 from collections import defaultdict
@@ -634,8 +635,22 @@ def check_nested_sources(package: Path) -> None:
                 if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest() != row["sha256"]:
                     raise ValueError(f"MUB source missing or changed: {path}")
                 registered.add(relative)
-    nested = {p.relative_to(package) for p in package.rglob("*.lean")
-              if p.parent != package and ".lake" not in p.relative_to(package).parts}
+    # The Genesis math collection is a separate Lake package with its own intake map.
+    math = package / "math"
+    separate_math = (math / "lakefile.lean").is_file() and (math / "directory_moves.tsv").is_file()
+    nested = set()
+
+    def raise_walk_error(error: OSError) -> None:
+        raise error
+
+    for directory, subdirs, filenames in os.walk(package, onerror=raise_walk_error):
+        path = Path(directory)
+        subdirs[:] = [name for name in subdirs if name != ".lake"]
+        if path == package:
+            if separate_math and "math" in subdirs:
+                subdirs.remove("math")
+            continue
+        nested.update((path / name).relative_to(package) for name in filenames if name.endswith(".lean"))
     if nested != registered:
         raise ValueError(f"Unexpected nested source inventory: {sorted(nested ^ registered)}")
 
