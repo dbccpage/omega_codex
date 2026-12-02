@@ -3351,7 +3351,7 @@
     },
     "VerdictMinimum.lean": {
       "origin": "Least report retaining positive and negative warrant on realized crossing views",
-      "flat_sha256": "a3102fb879825f7a1ea011eb4e8c1cccca5b72a795da0bca21da346a33902d1b"
+      "flat_sha256": "9fa4b4bdba4ce97f9a4e740f7f7fcfb85cb675b6055140e0f0953397b4282f3d"
     },
     "AcceptanceLawCollision.lean": {
       "origin": "Positive-mass laws and loss of the refuted/unresolved distinction",
@@ -3367,7 +3367,7 @@
     },
     "BinaryVariation.lean": {
       "origin": "Uses BinaryLawDistinction.output_difference and the normalized acceptance-law variation.",
-      "flat_sha256": "8f2954534fcfb7b350396780c16737eafbd6bb9a736e19fdd0935f3687c2e4a2"
+      "flat_sha256": "d39eb7e5293fe413244fb6061363ac695def43d2988c14525fd0c9d82bc5d2ee"
     },
     "RationalQubitCarrier.lean": {
       "origin": "Adapts FiniteHermitianization and FiniteStateEffectReadout at their maintained FM source paths.",
@@ -3375,7 +3375,7 @@
     },
     "DiagonalTrace.lean": {
       "origin": "Uses the Q4 matrix trace, binary channel law and actual normalized acceptance report.",
-      "flat_sha256": "3a909f1f0998328db13f62c823ace796b1c53af43fc1ba3c2736caaaef04023f"
+      "flat_sha256": "32fd5696fff7d9774e7096951ae5543c729df03512e6c78e0b1a648fb77a5dae"
     },
     "CoherentPreparations.lean": {
       "origin": "Uses the common Gaussian matrix trace and the earlier law-only collision theorem.",
