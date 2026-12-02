@@ -5,7 +5,7 @@
   "source_bytes_commit": "71bfd31da1fc5502cee350fd7ea3906e099fddbd",
   "preceding_flat_layout": "95b0e7495808cd3ae8844a1908a3ac361a0d98f2",
   "spine_v2_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
-  "layout_map_sha256": "eca7219090905d5f515893ee89edc08d66182e67b2b925634d91a63c18b09ada",
+  "layout_map_sha256": "f3a7c58d257cd81faada040ba5b1b52749fac37c6abc127917fbceda732d80bd",
   "module_inventory": {
     "current_files": 553,
     "direct_graph_citations": 96,
@@ -575,12 +575,6 @@
     "OmegaCodex.Cosmos.VerdictMinimum.three_report_values": [
       "propext"
     ],
-    "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.positive": [],
-    "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.negative": [],
-    "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.preserves_both": [],
-    "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.only_two_reports": [
-      "propext"
-    ],
     "OmegaCodex.Cosmos.VerdictMinimum.report_factors": [
       "propext"
     ],
@@ -591,6 +585,9 @@
       "propext"
     ],
     "OmegaCodex.Cosmos.VerdictMinimum.minimum_on_exemplars": [
+      "propext"
+    ],
+    "OmegaCodex.Cosmos.VerdictMinimum.bool_report_cannot_preserve_both": [
       "propext"
     ],
     "OmegaCodex.Cosmos.AcceptanceLawCollision.law_nonnegative": [
@@ -1284,7 +1281,7 @@
     ],
     "exit_code": 0,
     "jobs": 215,
-    "log_sha256": "ccdd35a4ba59a5e3d8fde252c2ff4065cc061561ff48bba09d26854800630762",
+    "log_sha256": "cb6512ecf04673c0ab5f261d28bb8054f4e8bbb64197bb4bbdbaa14b7f7a9e9b",
     "scoped_source_paths": [
       "fm/lean/AcceptanceLawCollision.lean",
       "fm/lean/AdditiveTensorCompletion.lean",
@@ -1499,11 +1496,11 @@
       "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
       "lean4/Tfqm/LggrFiniteResults.lean"
     ],
-    "source_list_sha256": "7cd7bebad163259e2c24737dd5138517ba280ab13c8ee3646329679bb96e5593",
+    "source_list_sha256": "f77f50d1e6e6c94ef1fe4f7d73881ae513c25935657a27c84ca9b7cb1e421b29",
     "source_list_algorithm": "UTF-8 sorted repo path, tab, lowercase SHA-256 of raw source, LF, then SHA-256 of the concatenation",
     "lakefile_sha256": "ae72b0a441870884e0ee394448caac69fb066c409e168e2f82e9cc88f71b0da2",
     "lake_manifest_sha256": "f9932fa4bbde79e95652098090940d98e20a0d32171186bdad6f507df61f5b2c",
-    "checkpoint_axiom_sets_rechecked": 111,
+    "checkpoint_axiom_sets_rechecked": 108,
     "axiom_sets": "public_checkpoint_theorem_axioms",
     "axiom_check": "lake env lean on an import Checkpoint file with #print axioms for every key; compared all names and sets",
     "flat_audit": {
@@ -1518,7 +1515,7 @@
     "coverage_scope": "The source list counts the exact project modules in the declared import closures. Lake job counts include build and replay work and are a separate unit.",
     "compressed_log": "verification/source_walk_build.log.gz",
     "axiom_log": "verification/checkpoint_axioms.txt",
-    "axiom_log_sha256": "63119ff7edd0d322c873a814fb5678c866e3a72744748a31e21b9b4971830f61"
+    "axiom_log_sha256": "5b8a77d8e882cd8fb2525ea7887fa04f70db26eefca2f7a8e990a0e601c4a640"
   },
   "partner_name_warrant_check": {
     "snapshot_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",
@@ -1556,23 +1553,21 @@
     },
     "2": {
       "module": "VerdictMinimum",
-      "source_sha256": "a3102fb879825f7a1ea011eb4e8c1cccca5b72a795da0bca21da346a33902d1b",
+      "source_sha256": "9fa4b4bdba4ce97f9a4e740f7f7fcfb85cb675b6055140e0f0953397b4282f3d",
       "theorems": [
         "OmegaCodex.Cosmos.VerdictMinimum.same_report_same_warrant",
         "OmegaCodex.Cosmos.VerdictMinimum.three_report_values",
-        "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.positive",
-        "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.negative",
-        "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.preserves_both",
-        "OmegaCodex.Cosmos.VerdictMinimum.TwoValues.only_two_reports",
         "OmegaCodex.Cosmos.VerdictMinimum.report_factors",
         "OmegaCodex.Cosmos.VerdictMinimum.report_preserves_positive",
         "OmegaCodex.Cosmos.VerdictMinimum.report_preserves_negative",
-        "OmegaCodex.Cosmos.VerdictMinimum.minimum_on_exemplars"
+        "OmegaCodex.Cosmos.VerdictMinimum.minimum_on_exemplars",
+        "OmegaCodex.Cosmos.VerdictMinimum.bool_report_cannot_preserve_both"
       ],
       "atlas_packet_revision": "53ca07233ba8578f10cada9a4e5ba94722e5c10e",
       "backbone_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
       "source_main_revision": "25eaa78bcb90660874e9cfc2106a206fb2b8f67e",
-      "parent_commit": "2d86605c97371b5972fdbcc76d683c3dcaedb5ca"
+      "parent_commit": "2d86605c97371b5972fdbcc76d683c3dcaedb5ca",
+      "reviewed_source_revision": "882e51d90f22c89a90b110c09744055eaaf3b3b1"
     },
     "3": {
       "module": "AcceptanceLawCollision",
