@@ -16,7 +16,7 @@ use inquiry_boundary::archived_lean::{
     strip_lean_comments, Scratch,
 };
 use inquiry_boundary::{
-    blind_source, epistemic_witnesses, institution::ProofChecker, institutional_correction,
+    blind_source, epistemic_witnesses, institution::{ProofChecker, PROOF_SOURCE}, institutional_correction,
     py::py_eq, situated_inquiry,
 };
 use serde_json::{json, Map, Value};
@@ -38,26 +38,31 @@ const LEAN_JOBS: [(&str, &str, &str, &str, usize); 3] = [
 
 type Result<T> = std::result::Result<T, String>;
 
-fn read(path: &Path) -> Result<String> {
-    // Prevent path traversal attacks by rejecting paths containing '..'.
-    if path.components().any(|c| c == std::path::Component::ParentDir) {
-        return Err(format!("Invalid input: {}", path.display()));
+fn contained(root: &Path, path: &Path) -> Result<std::path::PathBuf> {
+    let resolved = path.canonicalize().map_err(|error| format!("{}: {error}", path.display()))?;
+    if !resolved.starts_with(root) {
+        return Err(format!("path resolves outside {}: {}", root.display(), path.display()));
     }
-    fs::read_to_string(path).map_err(|error| format!("{}: {error}", path.display()))
+    Ok(resolved)
+}
+
+fn read(root: &Path, path: &Path) -> Result<String> {
+    fs::read_to_string(contained(root, path)?).map_err(|error| format!("{}: {error}", path.display()))
 }
 
 fn replay_module(lean: &[String], build: &Path, archive: &Path, job: (&str, &str, &str, &str, usize)) -> Result<Value> {
     let (module, paper, source, receipt, expected) = job;
-    let package = archive.join(paper);
+    let package = contained(archive, &archive.join(paper))?;
+    let source_path = contained(&package, &package.join(source))?;
     let mut argv = lean.to_vec();
     argv.extend([
         "-o".to_owned(),
         build.join(format!("{module}.olean")).display().to_string(),
-        source.to_owned(),
+        source_path.display().to_string(),
     ]);
     let text = run_checked(&argv, &package, build)?;
     let axioms = axioms_single_line(&text);
-    let code = strip_lean_comments(&read(&package.join(source))?);
+    let code = strip_lean_comments(&read(&package, &source_path)?);
     if text.contains("sorryAx") || has_forbidden_keyword(&code) {
         return Err(format!("{module}: forbidden keyword or sorryAx present"));
     }
@@ -77,16 +82,21 @@ fn replay_module(lean: &[String], build: &Path, archive: &Path, job: (&str, &str
             axioms.len()
         ));
     }
-    if text.trim() != read(&package.join(receipt))?.trim() {
+    if text.trim() != read(&package, &package.join(receipt))?.trim() {
         return Err(format!("{module}: fresh Lean axiom output differs from {receipt}"));
     }
     Ok(json!({"theorems_reported": axioms.len(), "axioms": axioms}))
 }
 
+fn institutional_checker(root: &Path) -> Result<ProofChecker> {
+    contained(root, &root.join(PROOF_SOURCE))?;
+    Ok(ProofChecker::new(root))
+}
+
 /// The four suites and the committed receipts they must reproduce.
 fn suites(root: &Path) -> Result<Vec<(&'static str, Value, String)>> {
     let archive = root.join(ARCHIVE);
-    let mut checker = ProofChecker::new(root);
+    let mut checker = institutional_checker(root)?;
     Ok(vec![
         (
             "epistemic_witnesses.py",
@@ -118,7 +128,7 @@ fn suites(root: &Path) -> Result<Vec<(&'static str, Value, String)>> {
 fn replay_suites(root: &Path) -> Result<Map<String, Value>> {
     let mut reproduced = Map::new();
     for (script, fresh, receipt) in suites(root)? {
-        let committed: Value = serde_json::from_str(&read(Path::new(&receipt))?)
+        let committed: Value = serde_json::from_str(&read(root, Path::new(&receipt))?)
             .map_err(|error| format!("{receipt}: {error}"))?;
         if !py_eq(&fresh, &committed) {
             let name = Path::new(&receipt).file_name().map_or_else(String::new, |n| n.to_string_lossy().into_owned());
@@ -130,9 +140,9 @@ fn replay_suites(root: &Path) -> Result<Map<String, Value>> {
 }
 
 fn run() -> Result<Value> {
-    let root = repository_root()?;
+    let root = repository_root()?.canonicalize().map_err(|error| error.to_string())?;
     let lean = lean_command()?;
-    let archive = root.join(ARCHIVE);
+    let archive = contained(&root, &root.join(ARCHIVE))?;
     let build = Scratch::create("papers_009_011_lean_")?;
     let mut modules = Map::new();
     for job in LEAN_JOBS {
@@ -153,5 +163,28 @@ fn main() -> ExitCode {
             eprintln!("{error}");
             ExitCode::FAILURE
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn registered_institution_source_is_inside_repository() {
+        assert!(institutional_checker(&repository_root().unwrap()).is_ok());
+    }
+
+    #[cfg(unix)]
+    #[test]
+    fn institutional_checker_requires_a_contained_source() {
+        let scratch = Scratch::create("replay_institution_scope_").unwrap();
+        let root = scratch.path.join("repository");
+        let source = root.join(PROOF_SOURCE);
+        fs::create_dir_all(source.parent().unwrap()).unwrap();
+        let other = scratch.path.join("sample.lean");
+        fs::write(&other, "-- fixture").unwrap();
+        std::os::unix::fs::symlink(other, source).unwrap();
+        assert!(matches!(institutional_checker(&root), Err(reason) if reason.contains("outside")));
     }
 }
