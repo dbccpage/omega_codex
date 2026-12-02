@@ -1,7 +1,9 @@
 """Exact graph analysis from the GP status file: 0 orthogonal, 1 unbiased, 2 neither."""
-import sys, itertools, json
+import ast, sys, itertools, json
 import networkx as nx
-rows=eval([l for l in open(sys.argv[1]).read().split('\n') if l.strip()][-1])
+rows=ast.literal_eval([l for l in open(sys.argv[1]).read().split('\n') if l.strip()][-1])
+if type(rows) is not list:
+    raise SystemExit("status file did not end with a list")
 st={}
 for k1,i1,k2,i2,s in rows:
     a=(k1,i1); b=(k2,i2)

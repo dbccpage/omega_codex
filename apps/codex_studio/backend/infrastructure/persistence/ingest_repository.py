@@ -4,8 +4,10 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from dataclasses import dataclass
+import re
 
 import psycopg
+from psycopg import sql
 from sqlalchemy import Connection, Engine, text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session, sessionmaker
@@ -22,6 +24,38 @@ from apps.codex_studio.backend.domain.rop import (
     Result,
     StudioErrorCode,
 )
+
+
+_SQL_IDENT = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
+_SQL_COLUMN = re.compile(r"^([A-Za-z_][A-Za-z0-9_]*) (TEXT|INTEGER|BIGINT) NOT NULL$")
+
+
+def _sql_ident(name: str) -> sql.Identifier:
+    """Return a quoted PostgreSQL identifier, or refuse the name."""
+    if not isinstance(name, str) or _SQL_IDENT.fullmatch(name) is None:
+        raise ValueError(f"refusing SQL identifier: {name!r}")
+    return sql.Identifier(name)
+
+
+def _sql_columns_ddl(columns_ddl: str) -> sql.Composed:
+    """Rebuild a temp-table column list from identifier and type allowlists."""
+    rebuilt: list[sql.Composable] = []
+    for part in columns_ddl.split(","):
+        match = _SQL_COLUMN.fullmatch(part.strip())
+        if match is None:
+            raise ValueError(f"refusing SQL column declaration: {part!r}")
+        rebuilt.append(
+            sql.SQL("{} {} NOT NULL").format(sql.Identifier(match.group(1)), sql.SQL(match.group(2)))
+        )
+    if not rebuilt:
+        raise ValueError("refusing empty SQL column list")
+    return sql.SQL(", ").join(rebuilt)
+
+
+def _qualified_column_pairs(columns: Sequence[str]) -> sql.Composed:
+    return sql.SQL(" AND ").join(
+        sql.SQL("tgt.{} = src.{}").format(_sql_ident(column), _sql_ident(column)) for column in columns
+    )
 
 
 @dataclass(frozen=True, slots=True)
@@ -41,50 +75,63 @@ def _load_temp_table(
     column_names: tuple[str, ...],
     rows: Sequence[tuple[object, ...]],
 ) -> None:
-    raw_cur.execute(f"CREATE TEMP TABLE {temp_name} ({columns_ddl}) ON COMMIT DROP")
+    temp_sql = _sql_ident(temp_name)
+    column_sql = sql.SQL(", ").join(_sql_ident(name) for name in column_names)
+    raw_cur.execute(
+        sql.SQL("CREATE TEMP TABLE {} ({}) ON COMMIT DROP").format(temp_sql, _sql_columns_ddl(columns_ddl))
+    )
     if not rows:
         return
-    col_list = ", ".join(column_names)
-    with raw_cur.copy(f"COPY {temp_name} ({col_list}) FROM STDIN") as copy:
+    with raw_cur.copy(sql.SQL("COPY {} ({}) FROM STDIN").format(temp_sql, column_sql)) as copy:
         for row in rows:
             copy.write_row(row)
 
 
 def _sync_temporal_relvar(
-    sa_conn: Connection,
+    raw_cur: psycopg.Cursor,
     spec: _RelvarSyncSpec,
     rev_seq: int,
     ts_iso: str,
 ) -> tuple[int, int]:
-    all_cols = spec.key_columns + spec.value_columns
-    key_join = " AND ".join(f"tgt.{c} = src.{c}" for c in spec.key_columns)
-    row_join = " AND ".join(f"tgt.{c} = src.{c}" for c in all_cols)
-    src_select = ", ".join(f"src.{c}" for c in all_cols)
-    all_col_list = ", ".join(all_cols)
+    table_sql = _sql_ident(spec.table_name)
+    temp_sql = _sql_ident(spec.temp_name)
+    all_names = spec.key_columns + spec.value_columns
+    key_join = _qualified_column_pairs(spec.key_columns)
+    row_join = _qualified_column_pairs(all_names)
+    src_select = sql.SQL(", ").join(sql.SQL("src.{}").format(_sql_ident(column)) for column in all_names)
+    all_col_list = sql.SQL(", ").join(_sql_ident(column) for column in all_names)
 
-    close_sql = f"""
-        UPDATE codex_studio.{spec.table_name} AS tgt
-        SET valid_during = tstzrange(lower(tgt.valid_during), CAST(:ts AS TIMESTAMPTZ), '[)')
-        WHERE tgt.is_current
-          AND NOT EXISTS (
-              SELECT 1 FROM {spec.temp_name} AS src
-              WHERE {row_join}
-          )
-    """
-    closed_res = sa_conn.execute(text(close_sql), {"ts": ts_iso})
-    rows_closed = int(closed_res.rowcount or 0)
+    raw_cur.execute(
+        sql.SQL(
+            """
+            UPDATE codex_studio.{} AS tgt
+            SET valid_during = tstzrange(lower(tgt.valid_during), CAST(%s AS TIMESTAMPTZ), '[)')
+            WHERE tgt.is_current
+              AND NOT EXISTS (
+                  SELECT 1 FROM {} AS src
+                  WHERE {}
+              )
+            """
+        ).format(table_sql, temp_sql, row_join),
+        (ts_iso,),
+    )
+    rows_closed = int(raw_cur.rowcount or 0)
 
-    insert_sql = f"""
-        INSERT INTO codex_studio.{spec.table_name} ({all_col_list}, rev_seq, valid_during)
-        SELECT {src_select}, :rev_seq, tstzrange(CAST(:ts AS TIMESTAMPTZ), 'infinity', '[)')
-        FROM {spec.temp_name} AS src
-        WHERE NOT EXISTS (
-            SELECT 1 FROM codex_studio.{spec.table_name} AS tgt
-            WHERE tgt.is_current AND {key_join}
-        )
-    """
-    ins_res = sa_conn.execute(text(insert_sql), {"rev_seq": rev_seq, "ts": ts_iso})
-    rows_inserted = int(ins_res.rowcount or 0)
+    raw_cur.execute(
+        sql.SQL(
+            """
+            INSERT INTO codex_studio.{} ({}, rev_seq, valid_during)
+            SELECT {}, %s, tstzrange(CAST(%s AS TIMESTAMPTZ), 'infinity', '[)')
+            FROM {} AS src
+            WHERE NOT EXISTS (
+                SELECT 1 FROM codex_studio.{} AS tgt
+                WHERE tgt.is_current AND {}
+            )
+            """
+        ).format(table_sql, all_col_list, src_select, temp_sql, table_sql, key_join),
+        (rev_seq, ts_iso),
+    )
+    rows_inserted = int(raw_cur.rowcount or 0)
     return rows_inserted, rows_closed
 
 
@@ -349,97 +396,93 @@ class PostgresCorpusIngestRepository:
                     ],
                 )
 
-            total_inserted = 0
-            total_closed = 0
+                total_inserted = 0
+                total_closed = 0
 
-            node_ins = sa_conn.execute(
-                text(
+                raw_cur.execute(
                     """
                     INSERT INTO codex_studio.dag_node (dag_id, created_at)
-                    SELECT dag_id, CAST(:ts AS TIMESTAMPTZ) FROM tmp_dag_node
+                    SELECT dag_id, CAST(%s AS TIMESTAMPTZ) FROM tmp_dag_node
                     ON CONFLICT (dag_id) DO NOTHING
-                    """
-                ),
-                {"ts": recorded_at_iso},
-            )
-            total_inserted += int(node_ins.rowcount or 0)
+                    """,
+                    (recorded_at_iso,),
+                )
+                total_inserted += int(raw_cur.rowcount or 0)
 
-            term_ins = sa_conn.execute(
-                text(
+                raw_cur.execute(
                     """
                     INSERT INTO codex_studio.term (term_id, statement, source_rev_seq, created_at)
-                    SELECT term_id, term_id, :rev_seq, CAST(:ts AS TIMESTAMPTZ) FROM tmp_term
+                    SELECT term_id, term_id, %s, CAST(%s AS TIMESTAMPTZ) FROM tmp_term
                     ON CONFLICT (term_id) DO NOTHING
-                    """
-                ),
-                {"rev_seq": rev_seq, "ts": recorded_at_iso},
-            )
-            total_inserted += int(term_ins.rowcount or 0)
+                    """,
+                    (rev_seq, recorded_at_iso),
+                )
+                total_inserted += int(raw_cur.rowcount or 0)
 
-            specs = (
-                _RelvarSyncSpec("node_presence", "tmp_dag_node", ("dag_id",), ()),
-                _RelvarSyncSpec("term_definer", "tmp_term", ("term_id",), ("defining_dag_id",)),
-                _RelvarSyncSpec("node_stage", "tmp_node_stage", ("dag_id",), ("stage_key",)),
-                _RelvarSyncSpec("node_statement", "tmp_node_statement", ("dag_id",), ("statement",)),
-                _RelvarSyncSpec("node_bucket", "tmp_node_bucket", ("dag_id",), ("bucket_code",)),
-                _RelvarSyncSpec(
-                    "node_readiness",
-                    "tmp_node_readiness",
-                    ("dag_id",),
-                    ("readiness_color", "rationale"),
-                ),
-                _RelvarSyncSpec("node_title", "tmp_node_title", ("dag_id",), ("title",)),
-                _RelvarSyncSpec("node_code", "tmp_node_code", ("dag_id",), ("node_code",)),
-                _RelvarSyncSpec(
-                    "node_source_layer", "tmp_node_source_layer", ("dag_id",), ("source_layer",)
-                ),
-                _RelvarSyncSpec(
-                    "node_status_detail", "tmp_node_status_detail", ("dag_id",), ("status_detail",)
-                ),
-                _RelvarSyncSpec(
-                    "node_source_bucket", "tmp_node_source_bucket", ("dag_id",), ("source_bucket",)
-                ),
-                _RelvarSyncSpec(
-                    "dag_edge",
-                    "tmp_dag_edge",
-                    ("parent_dag_id", "child_dag_id", "edge_kind"),
-                    (),
-                ),
-                _RelvarSyncSpec(
-                    "node_term_link",
-                    "tmp_node_term_link",
-                    ("dag_id", "term_id", "role_kind"),
-                    (),
-                ),
-                _RelvarSyncSpec(
-                    "node_obligation",
-                    "tmp_node_obligation",
-                    ("obligation_id",),
-                    ("dag_id", "deficit_kind", "blocking_reason", "priority_rank"),
-                ),
-                _RelvarSyncSpec(
-                    "proof_anchor",
-                    "tmp_proof_anchor",
-                    ("anchor_id",),
-                    ("dag_id", "anchor_kind", "target_ref", "locator_sha256"),
-                ),
-                _RelvarSyncSpec(
-                    "artifact",
-                    "tmp_artifact",
-                    ("artifact_id",),
-                    ("dag_id", "artifact_kind", "content_sha256", "closure_sha256", "toolchain_sha256"),
-                ),
-                _RelvarSyncSpec(
-                    "atlas_document",
-                    "tmp_atlas_document",
-                    ("rel_path",),
-                    ("media_kind", "byte_size", "content_sha256"),
-                ),
-            )
-            for spec in specs:
-                ins_n, cls_n = _sync_temporal_relvar(sa_conn, spec, rev_seq, recorded_at_iso)
-                total_inserted += ins_n
-                total_closed += cls_n
+                specs = (
+                    _RelvarSyncSpec("node_presence", "tmp_dag_node", ("dag_id",), ()),
+                    _RelvarSyncSpec("term_definer", "tmp_term", ("term_id",), ("defining_dag_id",)),
+                    _RelvarSyncSpec("node_stage", "tmp_node_stage", ("dag_id",), ("stage_key",)),
+                    _RelvarSyncSpec("node_statement", "tmp_node_statement", ("dag_id",), ("statement",)),
+                    _RelvarSyncSpec("node_bucket", "tmp_node_bucket", ("dag_id",), ("bucket_code",)),
+                    _RelvarSyncSpec(
+                        "node_readiness",
+                        "tmp_node_readiness",
+                        ("dag_id",),
+                        ("readiness_color", "rationale"),
+                    ),
+                    _RelvarSyncSpec("node_title", "tmp_node_title", ("dag_id",), ("title",)),
+                    _RelvarSyncSpec("node_code", "tmp_node_code", ("dag_id",), ("node_code",)),
+                    _RelvarSyncSpec(
+                        "node_source_layer", "tmp_node_source_layer", ("dag_id",), ("source_layer",)
+                    ),
+                    _RelvarSyncSpec(
+                        "node_status_detail", "tmp_node_status_detail", ("dag_id",), ("status_detail",)
+                    ),
+                    _RelvarSyncSpec(
+                        "node_source_bucket", "tmp_node_source_bucket", ("dag_id",), ("source_bucket",)
+                    ),
+                    _RelvarSyncSpec(
+                        "dag_edge",
+                        "tmp_dag_edge",
+                        ("parent_dag_id", "child_dag_id", "edge_kind"),
+                        (),
+                    ),
+                    _RelvarSyncSpec(
+                        "node_term_link",
+                        "tmp_node_term_link",
+                        ("dag_id", "term_id", "role_kind"),
+                        (),
+                    ),
+                    _RelvarSyncSpec(
+                        "node_obligation",
+                        "tmp_node_obligation",
+                        ("obligation_id",),
+                        ("dag_id", "deficit_kind", "blocking_reason", "priority_rank"),
+                    ),
+                    _RelvarSyncSpec(
+                        "proof_anchor",
+                        "tmp_proof_anchor",
+                        ("anchor_id",),
+                        ("dag_id", "anchor_kind", "target_ref", "locator_sha256"),
+                    ),
+                    _RelvarSyncSpec(
+                        "artifact",
+                        "tmp_artifact",
+                        ("artifact_id",),
+                        ("dag_id", "artifact_kind", "content_sha256", "closure_sha256", "toolchain_sha256"),
+                    ),
+                    _RelvarSyncSpec(
+                        "atlas_document",
+                        "tmp_atlas_document",
+                        ("rel_path",),
+                        ("media_kind", "byte_size", "content_sha256"),
+                    ),
+                )
+                for spec in specs:
+                    ins_n, cls_n = _sync_temporal_relvar(raw_cur, spec, rev_seq, recorded_at_iso)
+                    total_inserted += ins_n
+                    total_closed += cls_n
 
             return Ok(
                 IngestReceipt(

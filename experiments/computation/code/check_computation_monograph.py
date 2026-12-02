@@ -21,6 +21,7 @@ from collections import Counter
 from contextlib import contextmanager
 from dataclasses import dataclass
 import hashlib
+import importlib.machinery
 import importlib.util
 import json
 import os
@@ -826,19 +827,24 @@ def check_manifests_and_pinned_artifacts(
 
 
 def _compute_expected_replay_bytes(worker_path: Path) -> bytes:
+    if worker_path.suffix != ".py" or worker_path.is_symlink() or not worker_path.is_file():
+        raise ImportError(f"replay worker must be a .py file: {worker_path}")
     w_raw = worker_path.read_bytes()
     digest = sha256_hex(w_raw)
     cached = _REPLAY_BYTES_CACHE.get(digest)
     if cached is not None:
         return cached
     mod_name = f"_m4_replay_worker_{digest[:12]}"
-    spec = importlib.util.spec_from_file_location(mod_name, str(worker_path))
-    if spec is None or spec.loader is None:
+    loader = importlib.machinery.SourceFileLoader(mod_name, str(worker_path))
+    spec = importlib.util.spec_from_loader(mod_name, loader)
+    if spec is None:
         raise ImportError(f"Unable to load replay worker {worker_path}")
     module = importlib.util.module_from_spec(spec)
     sys.modules[mod_name] = module
     try:
-        exec(compile(w_raw, str(worker_path), "exec"), module.__dict__)
+        loader.exec_module(module)
+        if sha256_hex(worker_path.read_bytes()) != digest:
+            raise ImportError(f"replay worker bytes changed during load: {worker_path}")
         rendered = module.render_json(module.build_receipt())
         out_bytes = rendered.encode("utf-8")
     finally:
