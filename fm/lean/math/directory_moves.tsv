@@ -3209,7 +3209,7 @@ directory	Topology/TorusCompression	topology/torus_compression
 lakefile			src_dir_missing	ComparatorChallenges/HodgeConjectureCMAbelianVarieties
 file	lean4/NumberTheory/FermatPrimes.lean	fm/lean/math/number_theory/FermatPrimes.lean	
 file	lean4/BornObserver/DiagonalRetraction.lean	fm/lean/math/born_observer/DiagonalRetraction.lean	
-file	lean4/Fqcd/StrongCouplingAreaLaw.lean	fm/lean/math/fqcd/StrongCouplingAreaLaw.lean	
+file	lean4/FQCD/StrongCouplingAreaLaw.lean	fm/lean/math/fqcd/StrongCouplingAreaLaw.lean	
 file	lean4/FiniteToContinuum/DyadicTower.lean	fm/lean/math/finite_to_continuum/DyadicTower.lean	
 file	lean4/FiniteToContinuum/DyadicDualThreads.lean	fm/lean/math/finite_to_continuum/DyadicDualThreads.lean	
 file	lean4/FiniteToContinuum/DyadicCharacterStabilization.lean	fm/lean/math/finite_to_continuum/DyadicCharacterStabilization.lean	
