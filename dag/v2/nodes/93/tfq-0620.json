@@ -51,9 +51,9 @@
       "role": "tfq_primary_rust_module"
     },
     {
-      "content_sha256": "21ac7bf654da4dc83ae97b8d65d54cdc0a118f2277a73c2c9677c1923965e3b8",
+      "content_sha256": "4435d05f04e935359ffa3d1941075e5a6a5ccd3ac3c267e75ecca3c5f780d01e",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
       "role": "document_reference"
     }
   ],

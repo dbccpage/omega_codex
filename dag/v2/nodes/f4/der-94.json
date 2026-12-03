@@ -68,13 +68,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "21ac7bf654da4dc83ae97b8d65d54cdc0a118f2277a73c2c9677c1923965e3b8",
+      "content_sha256": "4435d05f04e935359ffa3d1941075e5a6a5ccd3ac3c267e75ecca3c5f780d01e",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9090cafb216bed1b86b5795a4275165c9cc74b3518fb34d720a43624e9f85e20",
+      "content_sha256": "877ac3c1613b12377dcba8b52b334ce0698b74c2795a1de8095ddadf9096c937",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_94_eschaton_shared_table.md",
       "role": "document_reference"

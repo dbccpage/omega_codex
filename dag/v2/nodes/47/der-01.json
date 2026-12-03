@@ -72,7 +72,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "7daec701096db2a37adf9e339089ddb3d68e0f1c4b9c66f6392ab6a591b42f0b",
+      "content_sha256": "eefacaf132e0e5d4857f66529ac17d53d5dbc9b3135bae4fefe15cb09d9bc4e5",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
       "role": "document_reference"
@@ -84,21 +84,21 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "57eb14e7b97c43a1c7aafc978150b6cf1f6fb7702b662ef2b7f9a4220d894d00",
+      "content_sha256": "6b96295514bcc0a873cd0e99147f535d29d556c8a8e8448490485c6a8689cabc",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Primitive_Witness.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Primitive_Witness.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "7d56a104c4ea34743fae31d7972b732fd4432db83d5b33024c03f96414bedd8d",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/primitive_witness.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "0e79ffc30e0a2ca67e04d576193011302de0f47d416ad4a005f7bde266457b1f",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness_compat.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/primitive_witness_compat.json",
       "role": "document_reference"
     },
     {

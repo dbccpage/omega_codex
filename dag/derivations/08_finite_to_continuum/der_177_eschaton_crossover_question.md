@@ -8,7 +8,7 @@
 
 - **Counterexamples / Excluded Scope** Every finite prefix being matched in a source does not imply some source state matches the entire thread. The mathematical example does not establish or refute a spacetime crossover or generate performed witnessing.
 
-- **Lean / Rust / Receipt Pointers** [Dyadic proof](../../../fm/lean/math/FiniteToContinuum/DyadicDualThreads.lean) · [Compiler receipt](evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json) · [Crossover lesson and primary papers](../../../education/4_genesis_primitives/omega_codex_eschaton/Crossover_Questions.md).
+- **Lean / Rust / Receipt Pointers** [Dyadic proof](../../../fm/lean/math/FiniteToContinuum/DyadicDualThreads.lean) · [Compiler receipt](evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json) · [Crossover lesson and primary papers](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/Crossover_Questions.md).
 
 countermodel: At each level choose the unique residue whose triple equals one modulo that power of two. A single integer producing the thread would make 3m−1 divisible by every power of two, forcing 3m=1.
 

@@ -13,27 +13,27 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e8585d67d2ceeeedf460e9df4e3cc26c688bba0cecda034c2c45a5c804a243ff",
+      "content_sha256": "d617be6358381796ccf59ed89e6981b1f94af0e7b92a7d64abb602ca7471fb8c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/owe_6191_reading_f_catalog.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c404787921c512562385ee6ceff63dcd89e700e051eec932c998b4efff5ad163",
+      "content_sha256": "bdc89881e546d3367ee2ee21df0277d1bfc1945567cc5161f2a49cb6d7c0157c",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Reading_F_Classes.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Reading_F_Classes.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "f56a689b814c73eb7e19a22c09d523a3b2006180fc3d5a1ddf73704679b5ad2c",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/reading_f_classes.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "cded8f1e4590acbb689c69eb463e2bcd1f5ed82afa20e54a4acf5c5f65f7725d",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_1.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/research_readings/s6_1.json",
       "role": "document_reference"
     }
   ],

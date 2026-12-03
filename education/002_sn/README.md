@@ -10,7 +10,7 @@ aliases:
   - 002_sn
 related:
   - ../001_pregenesis/README.md
-  - ../4_genesis_primitives/README.md
+  - ../004_u1_genesis/primitives/README.md
   - ../003_mssn/README.md
   - ../000_eschaton/004_oepfp/README.md
 ---
@@ -48,7 +48,7 @@ admitted data. Supply and admission remain distinct operations.
 
 The active combined paper is [Omega Codex Eschaton](../../atlas/archive/000_genesis/paper/paper.md).
 The Rust primitive owner is [omega_ooutwire_primitives](../../omega_engine/crates_rs/omega_ooutwire_primitives/src/lib.rs);
-its planned name is `omega_genesis`. The [WDP construction](/atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/derivations/genesis_construction.md)
+its planned name is `omega_genesis`. The [WDP construction](/atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/derivations/genesis_construction.md)
 is the executable continuation from literal `<>` through recorded admissions
 to a chosen finite simplicial interpretation.
 

@@ -108,27 +108,27 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "95ff17f5fe2c40d0b0c40e50b504b62211f3d2cbe298f6c1d81c5c0549884c76",
+      "content_sha256": "170971f7f1d9d629a65638bd18d53645d9866c2050b89da688ca0c89b7aa0177",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3b8276ad752dd36d691220347341cb74f0f08f19e92b5f43b89e3dc4bda10574",
+      "content_sha256": "a3584a898372b122136aa57a58adc1f572673d6e56043f3a3de3762791f3e889",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Succession_and_Duration.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Succession_and_Duration.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "9d1a66c670e57390c094dc5e4de04064c56e0428f0997df39f659be1bfeb6c52",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_2.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/research_readings/s6_2.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "44a3e17707c67371a01d1e8e1eab2aca44ef7f5c379957afd185ed51ad01984e",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/succession_duration.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/succession_duration.json",
       "role": "document_reference"
     }
   ],

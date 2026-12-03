@@ -87,27 +87,27 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "8a9c9cc9ec46bb3f542202ecdcf269084f5015cafb24e9af8928509e67d11145",
+      "content_sha256": "08770323331de7f74fb8316569ab0001f0c6c4fe940ce83bbc3540e98a6cbb62",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_102_pointed_initiality.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d1322a3823cf9a4b633b0288a07cdc3528cc472974fdc4ad4624b625da742404",
+      "content_sha256": "91ec1b9a3b85d1ec4a933e3b1c2cd62b70a69dba03961011cd7086b09f66f911",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Pointed_Occurrence.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Pointed_Occurrence.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "8215bb462bee6a4c1612d9f673d316208c674fd5ca768e145fd987e347da802d",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/pointed_occurrence.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "4dd18e9e179829cfd3e5ca1a7b39a15de0ae0b57a2c7f67487c0f234bc588d2c",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json",
       "role": "document_reference"
     }
   ],

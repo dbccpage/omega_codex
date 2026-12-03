@@ -62,13 +62,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "2b4cc1e409b56cbd46170cb0db92d46564fc4224624712ff94a1383b7f7ab39a",
+      "content_sha256": "e5a56007b6d86c16ecf7c0ca8e5b16df051cb30805a42935b342905a910813b4",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Crossover_Questions.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Crossover_Questions.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8f80caad5e8740ae16de4617ddad36ed09d1383e96928dc4b2fd93d2ef47acc2",
+      "content_sha256": "45a1ac4f2c833a91f2fd4399f85787c5808be9a346a8eef0069ca31b44b65e5e",
       "kind": "local_disk",
       "path": "dag/derivations/08_finite_to_continuum/der_177_eschaton_crossover_question.md",
       "role": "document_reference"

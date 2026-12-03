@@ -37,21 +37,21 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "867d0d92adef62cb860f9c759599def8326f50724b70e75336431eed23b151b9",
+      "content_sha256": "8044a9b155c99410a7cda169f38874b8d0f28e127bb644320a3629f26261e299",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/der_16822_supply_and_demand.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5316d03543113a15b2ff043bcb3e2303bf4aa8aa9b5908877a8f43486b61b723",
+      "content_sha256": "c112074773cffbc989830b6b40874119ee70b035b45f2975f5fc54b43686b404",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Supply_and_Demand.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Supply_and_Demand.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "175ef985609688d8d26a792f8ce1f4bc10f74eda067563b0e423de602a4dbb76",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/supply_and_demand.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/supply_and_demand.json",
       "role": "document_reference"
     }
   ],

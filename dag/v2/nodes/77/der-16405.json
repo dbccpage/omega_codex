@@ -34,27 +34,27 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "967a8956f296215988b8aaf7b56d0b66322e255b52317bdd09d0fc8e2a3424e5",
+      "content_sha256": "b1ee4e0bf0f76250f282bc7cae333bd7abe0f65079e2673260a7947b466dc6cb",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/der_16405_common_refinement.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9f9b58e5f67b444fbfac053fc90e92fc7ed6280eb3923572d1bba5482e2bc1fd",
+      "content_sha256": "b545f03b609a7176d0cceffb51c6fbef98253005f3fc3f57d29642d5da876462",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Closure_Continuation.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Closure_Continuation.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "8c56f5324dcaf03ea62d80c24fd524309c1cc363cf91e5530755ac84c926ea85",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "885451b0b977519db41ff70231af6bec92189a296596aec472ac30d3bc2a88d3",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/closure_continuation.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/closure_continuation.json",
       "role": "document_reference"
     }
   ],

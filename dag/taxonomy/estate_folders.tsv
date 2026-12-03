@@ -3130,7 +3130,7 @@ dag/derivations/tfqm/derivations/overclaim/reviews	derivations	257	0
 dag/derivations/tfqm/derivations/specifications	derivations	1	0		
 dag/derivations/witnessed_difference	derivations	12	11	DER-14800,DER-14801,DER-14802,DER-14850,DER-14851,DER-14852,DER-14900,DER-14901,OWE-18,OWE-19,OWE-21,OWE-22,OWE-27	automata-and-languages,chain-complexes,discrete-optimization,enumeration,finite-state-behavior,formal-verification,information-theory,logic,relational-structures,rewriting,statistics
 dag/derivations/witnessed_difference/evidence	derivations	8	8	DER-14800,DER-14801,DER-14802,DER-14850,DER-14851,DER-14852,DER-14900,DER-14901	automata-and-languages,chain-complexes,discrete-optimization,enumeration,finite-state-behavior,formal-verification,information-theory,logic,relational-structures,rewriting,statistics
-education	education	2649	60	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-94,DER-102,DER-110,DER-113,DER-132,DER-133,DER-134,DER-177,DER-384,DER-14700,DER-16238,DER-16400,DER-16405,DER-16534,DER-16579,DER-16822,DER-17119,DER-24263,DER-44977,DER-44985,OWE-3568,OWE-6191,TFQ-0620	algebraic-topology,automata-and-languages,category-theory,chain-complexes,clifford-algebra,combinatorial-geometry,computational-complexity,contextuality,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,general-relativity,geometry,graph-theory,group-theory,harmonic-analysis,information-theory,linear-algebra,logic,number-theory,order-theory,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,sets-and-relations,special-relativity,topology,universal-algebra
+education	education	2650	60	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-94,DER-102,DER-110,DER-113,DER-132,DER-133,DER-134,DER-177,DER-384,DER-14700,DER-16238,DER-16400,DER-16405,DER-16534,DER-16579,DER-16822,DER-17119,DER-24263,DER-44977,DER-44985,OWE-3568,OWE-6191,TFQ-0620	algebraic-topology,automata-and-languages,category-theory,chain-complexes,clifford-algebra,combinatorial-geometry,computational-complexity,contextuality,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,general-relativity,geometry,graph-theory,group-theory,harmonic-analysis,information-theory,linear-algebra,logic,number-theory,order-theory,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,sets-and-relations,special-relativity,topology,universal-algebra
 education/000_u0_eschaton	education	1	0		
 education/001_pregenesis	education	22	0		
 education/001_pregenesis/code	education	2	0		
@@ -3209,58 +3209,58 @@ education/003_mssn/prompts	education	1	0
 education/003_mssn/rewriting	education	1	0		
 education/003_mssn/video	education	1	0		
 education/003_mssn/wire_representations	education	1	0		
-education/004_u1_genesis	education	1	0		
-education/0_start_here	education	24	0		
-education/0_start_here/how_we_know	education	3	0		
-education/0_start_here/toys	education	19	0		
-education/4_genesis_primitives	education	241	60	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-94,DER-102,DER-110,DER-113,DER-132,DER-133,DER-134,DER-177,DER-384,DER-14700,DER-16238,DER-16400,DER-16405,DER-16534,DER-16579,DER-16822,DER-17119,DER-24263,DER-44977,DER-44985,OWE-3568,OWE-6191,TFQ-0620	algebraic-topology,automata-and-languages,category-theory,chain-complexes,clifford-algebra,combinatorial-geometry,computational-complexity,contextuality,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,general-relativity,geometry,graph-theory,group-theory,harmonic-analysis,information-theory,linear-algebra,logic,number-theory,order-theory,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,sets-and-relations,special-relativity,topology,universal-algebra
-education/4_genesis_primitives/_docs	education	1	0		
-education/4_genesis_primitives/_images	education	23	0		
-education/4_genesis_primitives/archive	education	2	0		
-education/4_genesis_primitives/code	education	4	0		
-education/4_genesis_primitives/code/tests	education	1	0		
-education/4_genesis_primitives/cosmology	education	6	0		
-education/4_genesis_primitives/demos	education	6	0		
-education/4_genesis_primitives/docs	education	1	0		
-education/4_genesis_primitives/grammar	education	3	0		
-education/4_genesis_primitives/levels	education	34	0		
-education/4_genesis_primitives/normal_forms	education	17	0		
-education/4_genesis_primitives/omega_codex_eschaton	education	77	60	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-94,DER-102,DER-110,DER-113,DER-132,DER-133,DER-134,DER-177,DER-384,DER-14700,DER-16238,DER-16400,DER-16405,DER-16534,DER-16579,DER-16822,DER-17119,DER-24263,DER-44977,DER-44985,OWE-3568,OWE-6191,TFQ-0620	algebraic-topology,automata-and-languages,category-theory,chain-complexes,clifford-algebra,combinatorial-geometry,computational-complexity,contextuality,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,general-relativity,geometry,graph-theory,group-theory,harmonic-analysis,information-theory,linear-algebra,logic,number-theory,order-theory,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,sets-and-relations,special-relativity,topology,universal-algebra
-education/4_genesis_primitives/omega_codex_eschaton/research_readings	education	5	5	DER-110,DER-133,DER-134,OWE-6191	chain-complexes,discrete-optimization,enumeration,finite-state-behavior,functional-analysis,graph-theory,group-theory,order-theory,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/verification	education	33	29	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-102,DER-132,DER-133,DER-134,DER-16400,DER-16405,DER-16534,DER-16822,DER-17119,DER-24263,OWE-3568,OWE-6191	algebraic-topology,category-theory,chain-complexes,discrete-optimization,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,information-theory,logic,order-theory,proof-theory,relational-structures,sets-and-relations,universal-algebra
-education/4_genesis_primitives/primitives	education	57	0		
-education/4_genesis_primitives/primitives/code	education	28	0		
-education/4_genesis_primitives/primitives/code/tests	education	4	0		
-education/4_genesis_primitives/primitives/lean4	education	24	0		
-education/4_genesis_primitives/primitives/scripts	education	1	0		
-education/4_genesis_primitives/rewriting	education	1	0		
-education/4_genesis_primitives/scripts	education	1	0		
-education/4_genesis_primitives/video	education	1	0		
-education/5_genesis_reading_notes	education	77	0		
-education/5_genesis_reading_notes/_images	education	22	0		
-education/5_genesis_reading_notes/code	education	2	0		
-education/5_genesis_reading_notes/curriculum	education	21	0		
-education/5_genesis_reading_notes/curriculum/600_genesis_ongoing_overview	education	6	0		
-education/5_genesis_reading_notes/curriculum/600_genesis_ongoing_overview/concepts	education	1	0		
-education/5_genesis_reading_notes/curriculum/600_genesis_ongoing_overview/notebooks	education	1	0		
-education/5_genesis_reading_notes/curriculum/600_genesis_ongoing_overview/scripts	education	2	0		
-education/5_genesis_reading_notes/curriculum/600_genesis_ongoing_overview/videos	education	1	0		
-education/5_genesis_reading_notes/curriculum/610_h3v7n5qf_derivations	education	6	0		
-education/5_genesis_reading_notes/curriculum/610_h3v7n5qf_derivations/concepts	education	1	0		
-education/5_genesis_reading_notes/curriculum/610_h3v7n5qf_derivations/notebooks	education	1	0		
-education/5_genesis_reading_notes/curriculum/610_h3v7n5qf_derivations/scripts	education	2	0		
-education/5_genesis_reading_notes/curriculum/610_h3v7n5qf_derivations/videos	education	1	0		
-education/5_genesis_reading_notes/curriculum/620_genesis_ongoing_levels	education	6	0		
-education/5_genesis_reading_notes/curriculum/620_genesis_ongoing_levels/concepts	education	1	0		
-education/5_genesis_reading_notes/curriculum/620_genesis_ongoing_levels/notebooks	education	1	0		
-education/5_genesis_reading_notes/curriculum/620_genesis_ongoing_levels/scripts	education	2	0		
-education/5_genesis_reading_notes/curriculum/620_genesis_ongoing_levels/videos	education	1	0		
-education/5_genesis_reading_notes/curriculum/scripts	education	1	0		
-education/5_genesis_reading_notes/curriculum/videos	education	1	0		
-education/5_genesis_reading_notes/levels	education	23	0		
-education/5_genesis_reading_notes/normal_forms	education	7	0		
-education/6_genesis_foundations	education	3	0		
-education/7_genesis_language	education	1	0		
+education/004_u1_genesis	education	348	60	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-94,DER-102,DER-110,DER-113,DER-132,DER-133,DER-134,DER-177,DER-384,DER-14700,DER-16238,DER-16400,DER-16405,DER-16534,DER-16579,DER-16822,DER-17119,DER-24263,DER-44977,DER-44985,OWE-3568,OWE-6191,TFQ-0620	algebraic-topology,automata-and-languages,category-theory,chain-complexes,clifford-algebra,combinatorial-geometry,computational-complexity,contextuality,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,general-relativity,geometry,graph-theory,group-theory,harmonic-analysis,information-theory,linear-algebra,logic,number-theory,order-theory,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,sets-and-relations,special-relativity,topology,universal-algebra
+education/004_u1_genesis/foundations	education	3	0		
+education/004_u1_genesis/language	education	1	0		
+education/004_u1_genesis/primitives	education	241	60	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-94,DER-102,DER-110,DER-113,DER-132,DER-133,DER-134,DER-177,DER-384,DER-14700,DER-16238,DER-16400,DER-16405,DER-16534,DER-16579,DER-16822,DER-17119,DER-24263,DER-44977,DER-44985,OWE-3568,OWE-6191,TFQ-0620	algebraic-topology,automata-and-languages,category-theory,chain-complexes,clifford-algebra,combinatorial-geometry,computational-complexity,contextuality,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,general-relativity,geometry,graph-theory,group-theory,harmonic-analysis,information-theory,linear-algebra,logic,number-theory,order-theory,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,sets-and-relations,special-relativity,topology,universal-algebra
+education/004_u1_genesis/primitives/_docs	education	1	0		
+education/004_u1_genesis/primitives/_images	education	23	0		
+education/004_u1_genesis/primitives/archive	education	2	0		
+education/004_u1_genesis/primitives/code	education	4	0		
+education/004_u1_genesis/primitives/code/tests	education	1	0		
+education/004_u1_genesis/primitives/cosmology	education	6	0		
+education/004_u1_genesis/primitives/demos	education	6	0		
+education/004_u1_genesis/primitives/docs	education	1	0		
+education/004_u1_genesis/primitives/grammar	education	3	0		
+education/004_u1_genesis/primitives/levels	education	34	0		
+education/004_u1_genesis/primitives/normal_forms	education	17	0		
+education/004_u1_genesis/primitives/omega_codex_eschaton	education	77	60	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-94,DER-102,DER-110,DER-113,DER-132,DER-133,DER-134,DER-177,DER-384,DER-14700,DER-16238,DER-16400,DER-16405,DER-16534,DER-16579,DER-16822,DER-17119,DER-24263,DER-44977,DER-44985,OWE-3568,OWE-6191,TFQ-0620	algebraic-topology,automata-and-languages,category-theory,chain-complexes,clifford-algebra,combinatorial-geometry,computational-complexity,contextuality,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,general-relativity,geometry,graph-theory,group-theory,harmonic-analysis,information-theory,linear-algebra,logic,number-theory,order-theory,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,sets-and-relations,special-relativity,topology,universal-algebra
+education/004_u1_genesis/primitives/omega_codex_eschaton/research_readings	education	5	5	DER-110,DER-133,DER-134,OWE-6191	chain-complexes,discrete-optimization,enumeration,finite-state-behavior,functional-analysis,graph-theory,group-theory,order-theory,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification	education	33	29	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-102,DER-132,DER-133,DER-134,DER-16400,DER-16405,DER-16534,DER-16822,DER-17119,DER-24263,OWE-3568,OWE-6191	algebraic-topology,category-theory,chain-complexes,discrete-optimization,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,information-theory,logic,order-theory,proof-theory,relational-structures,sets-and-relations,universal-algebra
+education/004_u1_genesis/primitives/primitives	education	57	0		
+education/004_u1_genesis/primitives/primitives/code	education	28	0		
+education/004_u1_genesis/primitives/primitives/code/tests	education	4	0		
+education/004_u1_genesis/primitives/primitives/lean4	education	24	0		
+education/004_u1_genesis/primitives/primitives/scripts	education	1	0		
+education/004_u1_genesis/primitives/rewriting	education	1	0		
+education/004_u1_genesis/primitives/scripts	education	1	0		
+education/004_u1_genesis/primitives/video	education	1	0		
+education/004_u1_genesis/reading_notes	education	77	0		
+education/004_u1_genesis/reading_notes/_images	education	22	0		
+education/004_u1_genesis/reading_notes/code	education	2	0		
+education/004_u1_genesis/reading_notes/curriculum	education	21	0		
+education/004_u1_genesis/reading_notes/curriculum/600_genesis_ongoing_overview	education	6	0		
+education/004_u1_genesis/reading_notes/curriculum/600_genesis_ongoing_overview/concepts	education	1	0		
+education/004_u1_genesis/reading_notes/curriculum/600_genesis_ongoing_overview/notebooks	education	1	0		
+education/004_u1_genesis/reading_notes/curriculum/600_genesis_ongoing_overview/scripts	education	2	0		
+education/004_u1_genesis/reading_notes/curriculum/600_genesis_ongoing_overview/videos	education	1	0		
+education/004_u1_genesis/reading_notes/curriculum/610_h3v7n5qf_derivations	education	6	0		
+education/004_u1_genesis/reading_notes/curriculum/610_h3v7n5qf_derivations/concepts	education	1	0		
+education/004_u1_genesis/reading_notes/curriculum/610_h3v7n5qf_derivations/notebooks	education	1	0		
+education/004_u1_genesis/reading_notes/curriculum/610_h3v7n5qf_derivations/scripts	education	2	0		
+education/004_u1_genesis/reading_notes/curriculum/610_h3v7n5qf_derivations/videos	education	1	0		
+education/004_u1_genesis/reading_notes/curriculum/620_genesis_ongoing_levels	education	6	0		
+education/004_u1_genesis/reading_notes/curriculum/620_genesis_ongoing_levels/concepts	education	1	0		
+education/004_u1_genesis/reading_notes/curriculum/620_genesis_ongoing_levels/notebooks	education	1	0		
+education/004_u1_genesis/reading_notes/curriculum/620_genesis_ongoing_levels/scripts	education	2	0		
+education/004_u1_genesis/reading_notes/curriculum/620_genesis_ongoing_levels/videos	education	1	0		
+education/004_u1_genesis/reading_notes/curriculum/scripts	education	1	0		
+education/004_u1_genesis/reading_notes/curriculum/videos	education	1	0		
+education/004_u1_genesis/reading_notes/levels	education	23	0		
+education/004_u1_genesis/reading_notes/normal_forms	education	7	0		
+education/004_u1_genesis/start_here	education	24	0		
+education/004_u1_genesis/start_here/how_we_know	education	3	0		
+education/004_u1_genesis/start_here/toys	education	19	0		
 education/8_witnessed_difference_programme	education	329	0		
 education/8_witnessed_difference_programme/_images	education	40	0		
 education/8_witnessed_difference_programme/code	education	17	0		

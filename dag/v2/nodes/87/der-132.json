@@ -92,21 +92,21 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "18dab511e451a1ac475f68555f1c8b2824b8339641ec292d303bbb490b7455f7",
+      "content_sha256": "96ffb0ed5fc51b6b7d6e01e1ac9258883cd36ee8e1699585146fdfaa54d5f70e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/der_132_natural_section_fidelity.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "fc44d5bc54e5eca6a2dd49e6c7ade270a00f557403198ad244e5d3f4af32c541",
+      "content_sha256": "394b2eec15187c7f90ea622864983f3e1945759c75b8d5f5256abd393a75d15b",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Network_Fidelity.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Network_Fidelity.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "323c8857b460ccdf32df739bf1a31e1b1fb123af7fabb378fa7c6f3a463e44e5",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/network_fidelity.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/network_fidelity.json",
       "role": "document_reference"
     }
   ],

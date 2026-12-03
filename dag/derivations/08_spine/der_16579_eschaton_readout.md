@@ -8,7 +8,7 @@
 
 - **Counterexamples / Excluded Scope** Two traversals on the equilateral star take amplitude 1 to −1. Both project to 1 while their readings are 4 and 0. This blocks decoding the readout from the coarse report. Physical realization and reciprocal registration would require further terms.
 
-- **Lean / Rust / Receipt Pointers** [Spin proof](../../../lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean) · [Compiler receipt](evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json) · [Lesson and campaign audit](../../../education/4_genesis_primitives/omega_codex_eschaton/Campaign_Audit.md).
+- **Lean / Rust / Receipt Pointers** [Spin proof](../../../lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean) · [Compiler receipt](evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json) · [Lesson and campaign audit](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/Campaign_Audit.md).
 
 countermodel: The initial and twice-traversed equilateral lifts share a star and projected vector but have different readouts.
 

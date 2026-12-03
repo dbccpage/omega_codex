@@ -69,9 +69,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "fb0a34df1694fa5e1829253a2a81837eb2e6e1f087c6307a396b6cbb76a31972",
+      "content_sha256": "91f0e78a3df8bb20b5638299add88120baf9adf8ddb09043d132c9eb804b2ddd",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Clock_and_Cone.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Clock_and_Cone.md",
       "role": "document_reference"
     }
   ],

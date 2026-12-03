@@ -19,27 +19,27 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c2df7688f3999f33eff9809d0ed60b69665270bb18fd3f9e7503fccf219d7aa7",
+      "content_sha256": "d9ae300e40de8b6936283a4238dc64650e7d22708be3011a13d0dd007da667fe",
       "kind": "local_disk",
       "path": "atlas/eschaton/owe_3568_relative_compression.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a5427d9d4ffbd01b5c8e8932fdaa35d39ee7f672b894932ae4af2ce9f9524bd0",
+      "content_sha256": "918d76c5b191b9a19923e6986de6cf5067c315cc014fd1235e4cae790e78265d",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Relative_Compression.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Relative_Compression.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "ba257993b4c4458c1638b827e09485637c019055a341fabf908888173a0b1a39",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/relative_compression.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "9700b90e834035e73853f412f3581488320cd2df97f43e61fb84bb42b555cf88",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression_compat.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/relative_compression_compat.json",
       "role": "document_reference"
     }
   ],
