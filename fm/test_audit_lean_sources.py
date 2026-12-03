@@ -43,6 +43,30 @@ class CosmosAuditTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "U1 foundation|U1 package roots"):
                 check_lake_roots(package, self.manifest)
 
+    def test_standalone_targets_build_their_published_imports(self):
+        aliases = self.manifest["u1_import_aliases"]
+        sources = {name: f"fm/lean/LegacyImports/{name}.lean" for name in aliases}
+        prototype = {sources["GenesisPrototype"]}
+        foundations = scoped_sources(PACKAGE, ["GenesisFoundations"])
+        prototype_sources = scoped_sources(PACKAGE, ["GenesisPrototype"])
+        for name in ("ComputationDescent", "EncounterAlignment", "EncounterCollision",
+                     "PartialObservation", "ReciprocalHandoff"):
+            self.assertIn(f"fm/lean/U1/{name}.lean", foundations)
+        self.assertEqual(foundations.intersection(sources.values()), set(sources.values()) - prototype)
+        self.assertEqual(prototype_sources.intersection(sources.values()), prototype)
+        self.assertIn("fm/lean/U1/FourStartingPoints.lean", prototype_sources)
+        self.assertEqual(scoped_sources(PACKAGE, ["LegacyU1Imports"]), foundations | prototype_sources)
+
+        config = (PACKAGE / "lakefile.toml").read_text(encoding="utf-8")
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp)
+            for old, new in [('defaultFacets = ["extraDep"]', 'defaultFacets = ["leanArts"]'),
+                             ('needs = ["GenesisFoundations", "GenesisPrototype"]', 'needs = ["GenesisFoundations"]')]:
+                with self.subTest(old=old):
+                    (package / "lakefile.toml").write_text(config.replace(old, new), encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, "must build both published libraries"):
+                        check_lake_roots(package, self.manifest)
+
     def test_u0_inventory_requires_its_registered_sources(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
