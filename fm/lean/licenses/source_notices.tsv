@@ -1,0 +1,912 @@
+provider	source_relative_to_fm_lean	notice_line	notice_excerpt	credit
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/CompatibleCoordinateSections.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/ExtCocomplexHomology.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/ExtInjectiveHomology.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/ExtRepresentedHomology.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/FirstQuadrantTotalCoordinates.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/FirstQuadrantTotalSigns.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/FlasqueIntrinsicCechExactness.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/FormalCoproductEvaluationAdditive.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/FormalCoproductForget.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/MappedComplexExtension.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/MappedComplexExtensionIso.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/MappedComplexExtensionNaturality.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/RepresentedCochainNaturality.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/RepresentedCochainSections.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/RepresentedCohomologyMaps.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/RepresentedDerivedFunctor.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/RestrictionGeneratingSections.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/RestrictionSectionFiniteness.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/SheafificationLocalEquivalences.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/TopologicalSheafCohomology.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/TopologicalSheafRestriction.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/UnderlyingAdditiveSheafExactness.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/additive/GroupProductCoordinates.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/affine/ModuleGlobalSectionsIsomorphism.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/affine/OverGeneratorFiniteness.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/affine/QuasicoherentEpimorphisms.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/affine/QuasicoherentFiniteTypeSections.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/affine_open/QuasicoherentLocalization.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/affine_open/SectionExtension.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/affine_open/SectionVanishing.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/AlternatingNullHomotopy.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/DeletedTupleSigns.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/GlobalAugmentation.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/GlobalAugmentationComplex.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/GlobalAugmentationExactness.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/GlobalAugmentationNaturality.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/GlobalSectionsComplex.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/InjectiveAugmentation.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/InjectiveBicomplex.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/InjectiveVerticalEdge.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/LocalContraction.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/LocalContractionFaces.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/LocalContractionIndices.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/LocalContractionSections.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/PermutedTupleSigns.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/PositiveCycleStalks.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/RepeatedTuplePartners.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/SheafAugmentation.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/SheafCofaces.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/SheafDifferential.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/SheafFactorRestriction.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/SheafResolution.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/TopSectionCoordinates.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/TopSectionDifferential.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/ZeroCycleCompatibility.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/ZeroCycleIndices.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/ZeroCycleLifting.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech/ZeroCycleStalks.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech_tuple/SectionAlternation.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech_tuple/SectionBoundary.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech_tuple/SectionCompositionRows.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech_tuple/SectionMaps.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech_tuple/SectionRestrictions.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech_tuple/SectionZero.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/cech_tuple/SupportFunctoriality.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/coefficient_cech/AlternatingCoordinates.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/coefficient_cech/AlternatingExtension.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/coefficient_cech/AlternatingRetraction.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/coefficient_cech/ComplexForget.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/coefficient_cech/DegenerateDifferential.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/coefficient_cech/InjectiveDifferential.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/coefficient_cech/PairCancellation.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/coefficient_cech/Permutations.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/coefficient_cech/PushforwardFactorNaturality.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/coefficient_cech/ZeroExtension.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/coordinate/ChartDifference.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/coordinate/ChartSectionExtension.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/finite/FreeSheafSections.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/finite/HomologyExactSequences.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/free_cech/TupleAlternatingChainMap.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/free_cech/TupleAlternation.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/free_cech/TupleBoundarySquare.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/free_cech/TupleChains.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/free_cech/TupleContraction.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/free_cech/TupleDegenerateBoundary.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/free_cech/TupleHomotopyIdentity.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/free_cech/TupleHomotopySupport.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/free_cech/TupleInjectiveBoundary.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/free_cech/TuplePermutationFaces.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/free_cech/TupleRecursiveHomotopy.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/free_cech/TupleSupport.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/free_cech/TupleSupportOperations.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/intrinsic_cech/Cochains.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/intrinsic_cech/Cofaces.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/intrinsic_cech/Differential.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/intrinsic_cech/SheafComplex.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/intrinsic_cech/SheafEvaluation.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/intrinsic_cech/SheafForgetProjection.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/intrinsic_cech/SheafSectionCoordinates.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/intrinsic_cech/SheafTerms.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/module/CechTupleComparison.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/module/EpiOpenCover.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/module/ProductForget.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/module/RestrictionLimits.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/module/SheafMonoidal.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/open/RestrictionPushforward.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/ordered/CoefficientCechComplex.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/ordered/CoefficientCechFunctor.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/ordered/SectionCechIndices.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/ordered_cech/FormalProjection.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/ordered_cech/ProjectionCoordinates.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/ordered_cech/PushforwardCofaces.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/ordered_cech/PushforwardComplex.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/ordered_cech/PushforwardObjects.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/polynomial/Homogenization.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/positive/PositiveCycleHomology.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/sheaf/CohomologyExact.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/sheaf/DerivedGlobalSections.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/sheaf/TensorLocalMaps.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/sheaf/TensorLocalizationAssembly.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/sheaf/TensorPairingBilinearity.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/sheaf/TensorPairingGluing.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/sheaf/TensorPairingLocality.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/sheaf/TensorPairingMorphisms.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/spec/FiniteGeneratingSections.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/spec/KernelSections.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/spec/QuasicoherentKernels.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/total/DegreeDecomposition.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/total_complex/BoundaryCoordinates.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/total_complex/HomologyComparison.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/total_complex/HomologySurjectivity.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/total_complex/HorizontalEdge.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/hilbert_construction/total_complex/VerticalEdge.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/abelian_moduli/reference_family/local/SplitInjection.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/divisor_class/chern/ResolutionExtensionSections.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/Exact.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/Module.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/Augmentation.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/Cochains.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/Compat.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/ComplexUpNatComparison.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/ComplexUpNatCoordinates.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/ComplexUpNatSurjective.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/DerivedGlobalSections.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/Differential.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/FlasqueExact.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/FlasqueOne.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/FormalCoproductAdditive.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/GlobalSections.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/GlobalSectionsFunctor.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/InjectiveAugmentation.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/InjectiveBicomplex.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/InjectiveComparison.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/LocalContraction.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/NatHorizontalEdgeOne.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/PositiveCycleHomology.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/PositiveExact.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/Resolution.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/SchemeModuleBaseBasic.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/SheafComplex.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/SheafDifferential.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/Terms.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/TopCatRestrict.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/TotalComplexUpNat.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/UpNatHorizontalEdge.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/UpNatLowDegrees.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/UpNatVerticalEdge.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/cech/ZeroExact.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/AddMonoidAlgebraLocalization.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/AwayCongr.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/BaseCechExact.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/BaseCechForget.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/BaseCechHomology.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/BaseCechHomotopyEquiv.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/BaseCechProducts.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/BaseCechTupleHomotopy.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/CanonicalIdealFrame.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/CechSupportContraction.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/CechTupleAlternatingHomotopy.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/ClosedImmersion.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/ClosedSerreVanishing.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/CoordinateCompatibleExtensions.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/CoordinateExtensions.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/Dual.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/DualFrameScalar.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/DualOpenFrames.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/EquivalenceRightAdjointMate.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/Evaluation.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/FiniteHomologySequence.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/FixedNegativeQuotient.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/FrameSectionComparison.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/FrameSections.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/GeneralDualFrameScalar.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/GradedQuotient.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/HilbertSyzygyM.lean	2	Copyright (c) 2026 AINTLIB contributors. All rights reserved.	Copyright (c) 2026 AINTLIB contributors.
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/HomologicalComplexExactRetract.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/HyperplaneCoordinateSection.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/HyperplaneFrames.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/HyperplaneIdeal.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/HyperplaneLocalSection.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/HyperplaneOverlap.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/HyperplanePole.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/HyperplaneTransitions.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/IdealInvertible.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/IdealModule.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/IdealOverFrame.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/IntegerTwistTransitions.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/Invertible.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/InvertibleEvaluation.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/InvertibleTensorCoherent.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/LaurentCechData.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/LaurentCocycleDecomposition.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/LaurentExceptionalWeights.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/LaurentExponentLocalization.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/LaurentMonomialBasis.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/LaurentWeight.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/LaurentWeightFinite.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/LinearHom.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/ModuleEpiCover.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/ModuleRestrictLimits.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/ModuleRestrictPushforward.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/Monoidal.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/MvPolynomialClosure.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/MvPolynomialHomogenize.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/NegativeQuotient.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/NegativeTwistMaps.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/NegativeTwistTransitions.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OfModulesMonoidal.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OpenFrameTransitivity.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OpenFrames.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OpenPullbackFrame.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OpensMap.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OrderedBaseCech.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OrderedBaseCechAlternating.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OrderedBaseCechComparison.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OrderedBaseCechExact.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OrderedBaseCechFunctor.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OrderedBaseCechPushforward.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OrderedCechSupportAlternating.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OrderedCechSupportContraction.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OverFrameScalarTransfer.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OverFrameTransitions.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OverScalarRestriction.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/OverlapTopUnit.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PairedTwistEquivalence.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PositiveTwistCoproduct.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PositiveTwistEquivalence.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PositiveTwistTensorCech.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PowerCancellationPairing.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PowerFrameRestriction.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PowerFrameScalar.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PowerFrameSections.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PresheafPullbackCompMonoidal.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PullbackCompMonoidal.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PullbackCompositionMate.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PullbackFrameComposition.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PullbackTensorGeneral.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PullbackTensorMonoidal.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PullbackTensorObj.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/PullbackUnitMonoidal.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/Quasicoherent.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/RestrictionPullbackComposition.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/RestrictionUnit.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/SectionIdentities.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/SerreVanishing.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/ShiftedQuotient.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/SpaceChart.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/SpaceHyperplane.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/SpecBasicOpen.lean	2	Copyright (c) 2026 The AINTLIB Authors. All rights reserved.	Copyright (c) 2026 The AINTLIB Authors. | Authors: The AINTLIB Authors
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/StandardCech.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/StandardIntersectionRing.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TensorFrameRestriction.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TensorFrameSections.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TensorSectionBilinear.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TensorSections.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/ToSpecZero.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TwistCech.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TwistCechFactors.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TwistCechFinite.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TwistCechFirstFrame.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TwistCechFirstLaurent.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TwistCechHigher.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TwistCechWeightAssembly.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TwistCechWeightComponents.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TwistCechWeights.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TwistFrameRestriction.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TwistPowers.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TwistProjectionFormula.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TwistPullbackEquivalence.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/TwistShiftIso.lean	2	Copyright (c) 2026 The AINTLIB contributors. All rights reserved.	Copyright (c) 2026 The AINTLIB contributors. | Authors: AINTLIB ModularCurves project
+aintlib	math/algebraic_geometry/sheaf_cohomology/projective/UnitScalar.lean	2	Derived from AINTLIB:	AINTLIB (adaptation)
+aintlib	math/number_theory/padic_hodge/integral_comparison/augmented_ordered/Cech.lean	2	Copyright (c) 2026 Chris Birkbeck. All rights reserved.	Copyright (c) 2026 Chris Birkbeck. | Authors: Chris Birkbeck
+aintlib	math/patches/AINTLIB-lean4341.patch	11592	Authors: Chris Birkbeck	Chris Birkbeck
+brownian-motion	math/BrownianMotion.lean	2	Copyright (c) 2025 Rémy Degenne. All rights reserved.	Copyright (c) 2025 Rémy Degenne. | Authors: Rémy Degenne
+brownian-motion	math/ProjectiveLimit.lean	2	Copyright (c) 2025 Rémy Degenne. All rights reserved.	Copyright (c) 2025 Rémy Degenne. | Authors: Rémy Degenne
+class-field-theory	math/number_theory/padic_hodge/weak_admissibility/BaseChangeNormTrace.lean	2	Copyright (c) 2026 Naganori Yamaguchi (https://github.com/n-yamaguchi-0729). All rights reserved.	Copyright (c) 2026 Naganori Yamaguchi (https://github.com/n-yamaguchi-0729). | Authors: Naganori Yamaguchi (assisted by OpenAI Codex)
+class-field-theory	math/number_theory/padic_hodge/weak_admissibility/FiniteProductNormTrace.lean	2	Copyright (c) 2026 Naganori Yamaguchi (https://github.com/n-yamaguchi-0729). All rights reserved.	Copyright (c) 2026 Naganori Yamaguchi (https://github.com/n-yamaguchi-0729). | Authors: Naganori Yamaguchi (assisted by OpenAI Codex)
+class-field-theory	math/number_theory/padic_hodge/weak_admissibility/TensorProductProductFormulas.lean	2	Copyright (c) 2026 Naganori Yamaguchi (https://github.com/n-yamaguchi-0729). All rights reserved.	Copyright (c) 2026 Naganori Yamaguchi (https://github.com/n-yamaguchi-0729). | Authors: Naganori Yamaguchi (assisted by OpenAI Codex)
+class-field-theory	math/patches/ClassFieldTheory-lean4341.patch	6	Authors: Naganori Yamaguchi (assisted by OpenAI Codex)	Naganori Yamaguchi (assisted by OpenAI Codex)
+google	math/23.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/PvsNP.lean	2	Copyright 2025 The Formal Conjectures Authors.	Copyright 2025 The Formal Conjectures Authors.
+google	math/RiemannHypothesis.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/ZetaBounds.lean	2821	-- **Another AlphaProof collaboration (thanks to Thomas Hubert!)**	Thomas Hubert and AlphaProof (collaboration credit)
+google	math/algebra/de_rham/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/de_rham/BasicSquared.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/foundations/FieldToComplex.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/foundations/PolynomialCatenaryT.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/CoconeShortExactNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/DerivedCategoryConeNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/DerivedCategoryInjectiveHom.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/DerivedCategoryMapOf.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/DerivedFunctorPlusNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/DerivedFunctorPlusShift.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/FunctorPlusShiftNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/HomComplexPrecomp.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/HomComplexSingle.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/KernelAcyclic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/LiftToInjective.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/LinearDual.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/LinearDualHomotopy.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/LinearDualNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/MapExtend.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/MapExtendNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/MappingCoconeShortExact.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/MappingConeMapNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/MappingConeQuasiIso.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/ShortExactQuasiIso.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/homology/StupidTruncation.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/ring/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/ring_theory/SmoothKrullDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebra/ring_theory/TranscendenceDegreeKrullDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/closed_immersion/AnalyticLeftAt.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/closed_immersion/AnalyticLeftInverse.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/closed_immersion/HolomorphicCharts.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/closed_immersion/HolomorphicChartsAt.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/closed_immersion/NormalCoordinates.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/closed_immersion/NormalCoordinatesAt.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/closed_immersion/ResidueField.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/closed_immersion/SourceOpen.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/closed_immersion/SourceOpenIs.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cohomology/AmbientInjectiveResolution.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cohomology/GlobalSections.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cohomology/SingularComparison.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cohomology/SupportSingularGlobal.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cohomology/SupportedSingularHomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cohomology/SupportedSingularModel.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cohomology/WithSupport.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_multiplication/HomPostcomp.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_multiplication/coefficient/Chains.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_multiplication/coefficient/Singular.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/AffineScheme.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/AffineSpace.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/AnalyticMap.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/AnalyticSheaf.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/AnalyticSheafOn.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/BasicNe.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/ClosedImmersion.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/Etale.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/LocalHomologyVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/Localization.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/Manifold.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/Open.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/Projective.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/ProjectiveCompact.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/ProjectiveHausdorff.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/SmoothCoordinates.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/complex_point/StandardEtale.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/ComponentClosedPointDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/ComponentDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/ComponentLocalGenerator.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/ComponentNormal.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/ComponentNormalCoordinates.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/ComponentSingularClosedFiltration.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/ComponentSingularGe.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/ComponentSmoothClosedLift.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/ComponentSmoothCoe.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/ComponentSmoothSupportPurity.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/ComponentSupportExtension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/ComponentSupportIsoHom.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/FundamentalClass.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/LocalLocalHomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/LocalPurity.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/LocalPurityOf.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/SmoothPairCoclassOverlap.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/SmoothPairCoclassSection.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/SmoothPairGerm.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/SmoothPairOpen.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/SmoothPairOpenTransport.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/SmoothSupportCoclassSection.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/Support.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/cycle/SupportEq.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/foundations/GenericPoint.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/foundations/ProjectiveSpaceIs.lean	2	Copyright 2025 The Formal Conjectures Authors.	Copyright 2025 The Formal Conjectures Authors.
+google	math/algebraic_geometry/foundations/Variants.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/hodge/AnalyticDifferentialForms.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/hodge/AnalyticDifferentialLt.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/hodge/Filtration.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/hodge/FiltrationId.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/hodge/HolomorphicDeRham.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/hodge/HolomorphicDeRhamAdd.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/hodge/HolomorphicPoincare.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/log_kodaira/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/over/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/seshadri/projective/PolynomialCharts.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/smooth/AffineRelativeDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/smooth/CatenaryDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/smooth/DimensionFormula.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/smooth/Equidimensional.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/smooth/Locus.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/smooth/PointwiseDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/smooth/SingularLocusDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/stratification/Analytification.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/stratification/AnalytificationIs.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/stratification/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/stratification/BasicLe.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/stratification/ClosedFiltration.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_geometry/stratification/LocalSupportVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/integral_homology/Relative.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/CenteredComplexOrientation.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/ChartFundamentalClass.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/ChartFundamentalClassGenerator.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/ChartFundamentalClassInvariance.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/ComplexClass.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/ComplexClassDifferentiableInvariance.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/ComplexClassLinearInvariance.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/Euclidean.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/EuclideanVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/FlattenedSupport.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/FundamentalClass.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/FundamentalClassBoundary.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/FundamentalClassGenerator.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/HolomorphicNormalTransition.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/NormalProjectionCoclass.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/NormalProjectionOverlap.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/NormalProjectionTop.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/NormalSlicePurity.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/PuncturedEuclidean.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/SphereAffineBoundary.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/local_homology/SphereSimplicial.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/CohomologySection.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/CohomologyStalkIs.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/CohomologyStalkVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/Constant.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/FlasqueAcyclic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/FlasqueBoundedBelow.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/FlasqueBoundedIs.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/FlasqueCokernel.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/FlasqueExtendNat.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/FlasqueLowerVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/FlasqueLowestCohomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/FlasqueLowestIsoHom.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/FlasqueQuasiIso.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/HomologySection.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/InjectiveFlasque.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/MapOfLocalStalks.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/OpenInjectiveResolution.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/OpenInjectiveTo.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/OpenRestrictedLowestCohomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/OpenRestrictedVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/OpenRestriction.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/sheaf/OpenSheafification.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/simplicial_set/ChainComplexSplit.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/CochainOpenConeNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/Cohomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/CohomologyTo.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/Contractible.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/CoverSmallQuasiIso.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/ExcisionCoverSmall.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/ExcisionCoverSmallProjective.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/ExcisionField.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/ExcisionLebesgue.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/ExcisionOpenCover.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/GlobalRestriction.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/HomologyZeroNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/RelativeCochainCone.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/RelativeCochainConeNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/RelativeCochainG.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/RelativeCochainIntMap.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/RelativeHomotopyInvariance.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/RelativePairExcision.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SheafChain.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SheafChainStalk.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SheafCochain.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SheafCochainAt.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SheafCochainDescent.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SheafCochainFlasque.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SheafCochainOpenCone.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SheafCochainOpenRestriction.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SheafCochainOpenSections.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SheafCochainResolution.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SheafCochainRestriction.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SheafCochainTop.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SheafSubdivisionCochain.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/StandardSimplexCone.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SubdivisionAffine.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SubdivisionAffineIteration.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SubdivisionAffineMesh.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SubdivisionAffinePrism.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SubdivisionAffineRelativeMesh.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SubdivisionAffineSmall.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SubdivisionAffineSmallPrism.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SubdivisionAffineSupport.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SubdivisionBarycentricAllDegrees.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SubdivisionBarycentricChains.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SubdivisionBarycentricHomotopy.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SubdivisionBarycentricOuterFaces.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SubdivisionBasic.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/singular/SubsetChains.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/algebraic_topology/support/Cohomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/CohomologyFlasqueModel.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/CohomologyFlasqueRestrict.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/CohomologyInjectiveModel.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/CohomologyInjectiveRestrict.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/DerivedSections.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/DerivedSectionsExact.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/DerivedSectionsLocalization.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/DerivedSectionsNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/DerivedSectionsOn.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/DerivedSectionsShift.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/FiniteFiltrationVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/FlasqueComparison.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/FlasqueSections.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/NeighborhoodPairImage.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/NestedLocalization.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/NestedOnOpen.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/RelativeCohomologyEq.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/RelativeCohomologyOpenTransport.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/RelativeCohomologySheaf.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/SectionRestrictionCone.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/SectionRestrictionConeNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/SectionRestrictionIs.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/SheafCohomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/SingularCohomologySheafComparison.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/SingularFlasqueModel.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/SingularFlasqueOn.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/SingularSectionCohomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/algebraic_topology/support/SingularSectionNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/analysis/differential_forms/ExactWedge.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/analysis/differential_forms/HolomorphicPoincare.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/analysis/differential_forms/Poincare.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/analysis/foundations/NormedSpaceWedgeCovectors.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/analysis/foundations/SplitDerivativeNormalChart.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/category_theory/SheafCohomologyPair.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/category_theory/abelian/KernelCompositionShortExact.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/geometry/foundations/ConvexStdSimplexMetric.lean	4	The upstream Formal Conjectures repository is licensed under Apache 2.0.	Formal Conjectures (adaptation)
+google	math/hodge_conjecture_cm_abelian_varieties/Challenge.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/Statement.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/Variants.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebra/de_rham/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebra/homology/LinearDual.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebra/homology/derived_category/MappingCoconeShortExact.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebra/homology/derived_category/MappingCoconeShortExactNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/ProjectiveSpace.lean	2	Copyright 2025 The Formal Conjectures Authors.	Copyright 2025 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/closed_immersion/AnalyticLeftInverse.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/closed_immersion/HolomorphicCharts.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/closed_immersion/NormalCoordinates.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/closed_immersion/SourceOpen.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cohomology/AmbientInjectiveResolution.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cohomology/GlobalSections.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cohomology/SupportedSingularModel.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cohomology/WithSupport.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/complex_point/AnalyticSheaf.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/complex_point/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cycle/FundamentalClass.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cycle/Support.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cycle/component/SingularClosedFiltration.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cycle/component/SmoothClosedLift.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cycle/component/SmoothSupportCoclassSection.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cycle/component/SmoothSupportPurity.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cycle/component/SupportExtension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cycle/local/Purity.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cycle/smooth_pair/CoclassOverlap.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cycle/smooth_pair/CoclassSection.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/cycle/transport/CohomologySheaf.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/hodge/AnalyticDifferentialForms.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/hodge/Filtration.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/hodge/HolomorphicDeRham.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/stratification/Analytification.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_geometry/stratification/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/local_homology/ComplexClass.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/local_homology/FundamentalClass.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/local_homology/NormalProjectionCoclass.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/sheaf/CohomologySection.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/sheaf/CohomologyStalkVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/sheaf/Constant.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/sheaf/FlasqueBoundedBelow.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/sheaf/FlasqueLowestCohomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/sheaf/MapOfLocalStalks.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/sheaf/OpenInjectiveResolution.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/sheaf/OpenRestrictedLowestCohomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/singular/Cohomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/singular/RelativeCochainCone.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/singular/RelativeCochainConeNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/singular/sheaf/Cochain.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/singular/sheaf/CochainOpenCone.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/singular/sheaf/CochainOpenSections.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/support/Cohomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/support/CohomologyFlasqueModel.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/support/CohomologyInjectiveModel.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/support/DerivedSections.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/support/DerivedSectionsLocalization.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/support/NeighborhoodPairImage.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/support/RelativeCohomologyOpenTransport.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/support/RelativeCohomologySheaf.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/support/SectionRestrictionCone.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/support/SingularCohomologySheafComparison.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/support/SingularFlasqueModel.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/algebraic_topology/support/SingularSectionCohomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/definitions/topology/dimension/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebra/FieldToComplex.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebra/de_rham/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebra/homology/LinearDual.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebra/homology/LinearDualNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebra/homology/MapExtendNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebra/homology/MappingConeQuasiIso.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebra/homology/derived_category/MappingCoconeShortExact.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebra/homology/derived_category/MappingCoconeShortExactNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebra/homology/derived_category/MappingConeMapNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebra/homology/derived_category/RightDerivedFunctorPlusNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebra/homology/derived_category/RightDerivedFunctorPlusShift.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebra/homology/derived_category/RightDerivedFunctorPlusShiftNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebra/homology/derived_category/ShortExactQuasiIso.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/closed_immersion/AnalyticLeftInverse.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/closed_immersion/HolomorphicCharts.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/closed_immersion/NormalCoordinates.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/closed_immersion/ResidueField.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/closed_immersion/SourceOpen.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cohomology/SingularComparison.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cohomology/SingularSheafComparison.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cohomology/SupportSingularGlobal.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cohomology/SupportedSingularModel.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/AffineScheme.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/AffineSpace.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/AnalyticMap.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/AnalyticSheaf.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/ClosedImmersion.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/Etale.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/LocalHomologyVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/Localization.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/Manifold.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/Open.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/Projective.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/ProjectiveCompact.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/ProjectiveHausdorff.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/ProjectiveParacompact.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/SmoothCoordinates.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/complex_point/StandardEtale.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/Support.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/component/ClosedPointDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/component/Dimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/component/LocalGenerator.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/component/NormalCoordinates.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/component/NormalGeometry.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/component/SingularClosedFiltration.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/component/SmoothClosedLift.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/component/SmoothSupportPurity.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/component/SupportExtension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/local/LocalHomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/local/Purity.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/smooth_pair/CoclassOverlap.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/smooth_pair/CoclassSection.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/smooth_pair/OpenTransport.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/cycle/transport/CohomologySheaf.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/hodge/AnalyticDifferentialForms.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/hodge/Filtration.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/hodge/HolomorphicDeRham.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/hodge/HolomorphicPoincare.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/smooth/AffineRelativeDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/smooth/CatenaryDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/smooth/DimensionFormula.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/smooth/Equidimensional.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/smooth/Locus.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/smooth/PointwiseDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/smooth/SingularLocusDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/stratification/Analytification.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/stratification/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/stratification/ClosedFiltration.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_geometry/stratification/LocalSupportVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/CenteredComplexOrientation.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/ChartFundamentalClass.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/ChartFundamentalClassGenerator.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/ChartFundamentalClassInvariance.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/ComplexClassDifferentiableInvariance.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/ComplexClassLinearInvariance.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/Euclidean.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/EuclideanVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/FlattenedSupport.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/FundamentalClass.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/FundamentalClassGenerator.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/HolomorphicNormalTransition.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/NormalProjectionCoclass.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/NormalProjectionOverlap.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/NormalSlicePurity.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/PuncturedEuclidean.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/SphereAffineBoundary.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/local_homology/SphereSimplicialHomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/sheaf/CohomologyStalkVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/sheaf/FlasqueAcyclic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/sheaf/FlasqueBoundedBelow.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/sheaf/FlasqueCokernel.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/sheaf/FlasqueExtendNat.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/sheaf/FlasqueLowerVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/sheaf/FlasqueLowestCohomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/sheaf/FlasqueQuasiIso.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/sheaf/HomologySection.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/sheaf/InjectiveFlasque.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/sheaf/OpenInjectiveResolution.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/sheaf/OpenRestrictedVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/sheaf/OpenRestriction.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/sheaf/OpenSheafification.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/Cohomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/Contractible.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/GlobalRestriction.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/HomologyZeroNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/RelativeCochainCone.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/RelativeCochainConeNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/RelativeHomotopyInvariance.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/RelativePairExcision.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/StandardSimplexCone.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/SubsetChains.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/excision/CoverSmall.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/excision/CoverSmallProjective.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/excision/CoverSmallQuasiIso.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/excision/Field.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/excision/Lebesgue.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/excision/OpenCover.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/sheaf/Chain.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/sheaf/ChainStalk.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/sheaf/Cochain.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/sheaf/CochainDescent.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/sheaf/CochainFlasque.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/sheaf/CochainOpenConeNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/sheaf/CochainOpenRestriction.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/sheaf/CochainOpenSections.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/sheaf/CochainResolution.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/sheaf/CochainRestriction.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/sheaf/SubdivisionCochain.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/Affine.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/AffineIteration.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/AffineMesh.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/AffinePrism.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/AffineRelativeMesh.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/AffineSmall.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/AffineSmallPrism.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/AffineSupport.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/BarycentricAllDegrees.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/BarycentricChains.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/BarycentricHomotopy.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/BarycentricOuterFaces.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/Basic.lean	2	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.	Copyright 2026 Paul Lezeau and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/CohomologyFlasqueModel.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/CohomologyInjectiveModel.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/DerivedSections.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/DerivedSectionsLocalization.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/DerivedSectionsNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/DerivedSectionsShift.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/FiniteFiltrationVanishing.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/FlasqueComparison.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/FlasqueSections.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/NestedLocalization.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/NestedOnOpen.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/RelativeCohomologySheaf.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/SectionRestrictionCone.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/SectionRestrictionConeNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/SheafCohomology.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/SingularFlasqueModel.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/support/SingularSectionNaturality.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/analysis/calculus/differential_form/ExactWedge.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/analysis/calculus/differential_form/HolomorphicPoincare.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/linear_algebra/ComplexOrientation.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/linear_algebra/HodgeStructure.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/ring_theory/TranscendenceDegreeKrullDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/topology/dimension/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/topology/dimension/ClosedSubset.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/algebra/PolynomialCatenary.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/algebra/homology/HomComplexPrecomp.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/algebra/homology/HomComplexSingle.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/algebra/homology/KernelAcyclic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/algebra/homology/LiftToInjective.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/algebra/homology/MapExtend.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/algebra/homology/Notation.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/algebra/homology/StupidTruncation.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/algebra/homology/derived_category/KInjectiveHom.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/algebra/ring/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/algebraic_geometry/GenericPoint.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/algebraic_geometry/over/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/algebraic_topology/simplicial_set/ChainComplexSplit.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/analysis/calculus/SplitDerivativeNormalChart.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/analysis/calculus/differential_form/Poincare.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/analysis/normed_space/WedgeCovectors.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/category_theory/abelian/KernelCompositionShortExact.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/category_theory/concrete_category/Notation.lean	2	Copyright 2026 Yaël Dillies and The Formal Conjectures Authors.	Copyright 2026 Yaël Dillies and The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/category_theory/sites/sheaf_cohomology/Pair.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/ring_theory/SmoothKrullDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/topology/ChartedSpaceParacompact.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/topology/KrullDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/topology/algebra/IsOpenUnits.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/topology/category/TopPair.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/topology/sheaves/StalkExact.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/linear_algebra/foundations/ComplexOrientation.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/linear_algebra/foundations/DualDefs.lean	4	The upstream Formal Conjectures repository is licensed under Apache 2.0.	Formal Conjectures (adaptation)
+google	math/linear_algebra/foundations/HodgeStructureOf.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/linear_algebra/foundations/QuotientBasic.lean	4	The upstream Formal Conjectures repository is licensed under Apache 2.0.	Formal Conjectures (adaptation)
+google	math/topology/algebra/IsOpenUnits.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/topology/category/TopPairOf.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/topology/dimension/Basic.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/topology/dimension/BasicEq.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/topology/dimension/ClosedSubset.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/topology/foundations/ChartedSpaceParacompact.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/topology/foundations/KrullDimension.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+google	math/topology/sheaves/StalkExact.lean	2	Copyright 2026 The Formal Conjectures Authors.	Copyright 2026 The Formal Conjectures Authors.
+harmonic	math/Isofibrations.lean	75	/-- Note: proven by Aristotle. -/	Aristotle (proof credit)
+harmonic	math/patches/gromov-lean4341.patch	7148	+and finite generation of finite-index subgroups. Formalized by Aristotle.	Aristotle (formalization credit)
+jhu	math/Isofibrations.lean	4	Copyright (c) 2024 Emily Riehl. All rights reserved.	Copyright (c) 2024 Emily Riehl. | Authors: JHU Category Theory Seminar
+lana-agents	math/patches/elliptic-curves-lean4341.patch	505	Authors: The Elliptic Curves formalisation contributors	The Elliptic Curves formalisation contributors
+lana-agents	math/patches/oka-lean4341.patch	385	Authors: Yuichiro Hoshi, Junnosuke Koizumi, Christian Merten	Yuichiro Hoshi, Junnosuke Koizumi, Christian Merten | Christian Merten
+lean-fro	math/optimization/linear_programming/lattice/BitArithmeticBridge.lean	6	(© 2026 Lean FRO, LLC, Apache-2.0). -/	Kim Morrison, © 2026 Lean FRO, LLC
+lean-fro	math/optimization/linear_programming/lattice/BitInitCorrespondence.lean	8	Kim Morrison's Hex Gram–Schmidt formalization (© 2026 Lean FRO, LLC, Apache-2.0)	Kim Morrison, © 2026 Lean FRO, LLC
+lean-fro	math/optimization/linear_programming/lattice/BitNativeFold.lean	10	(© 2026 Lean FRO, LLC, Apache-2.0). -/	Kim Morrison, © 2026 Lean FRO, LLC
+lean-fro	math/optimization/linear_programming/lattice/BitState.lean	9	(© 2026 Lean FRO, LLC, Apache-2.0). -/	Kim Morrison, © 2026 Lean FRO, LLC
+lean-fro	math/optimization/linear_programming/lattice/LLLLoopNative.lean	11	(© 2026 Lean FRO, LLC, Apache-2.0). -/	Kim Morrison, © 2026 Lean FRO, LLC
+lean-fro	math/optimization/linear_programming/lattice/LLLNative.lean	10	are by Kim Morrison (© 2026 Lean FRO, LLC, Apache-2.0). -/	Kim Morrison, © 2026 Lean FRO, LLC
+lean-fro	math/optimization/linear_programming/lattice/LLLStateNative.lean	8	(© 2026 Lean FRO, LLC, Apache-2.0). -/	Kim Morrison, © 2026 Lean FRO, LLC
+lean-fro	math/optimization/linear_programming/lattice/LLLSwapNative.lean	6	(© 2026 Lean FRO, LLC, Apache-2.0). -/	Kim Morrison, © 2026 Lean FRO, LLC
+lean-fro	math/optimization/linear_programming/lattice/NativeColumnValidity.lean	9	(© 2026 Lean FRO, LLC, Apache-2.0). -/	Kim Morrison, © 2026 Lean FRO, LLC
+lean-fro	math/optimization/linear_programming/lattice/NativeNearestPublic.lean	8	(© 2026 Lean FRO, LLC, Apache-2.0). -/	Kim Morrison, © 2026 Lean FRO, LLC
+lemmata	math/computability/border_vnp/CrossingIntegral.lean	14	[Crossing Decomposition for Subquadratic Noncommutative Circuits](https://github.com/ZIB-IOL/lemmata/blob/a2dd430f283febd755a6ee6932d0b0fdabfb330c/docs/crossing-decomposition/index.md),	Kirill Khoruzhii (CC BY 4.0 crossing-decomposition entry)
+lemmata	math/computability/border_vnp/CrossingSignedModes.lean	14	[Crossing Decomposition for Subquadratic Noncommutative Circuits](https://github.com/ZIB-IOL/lemmata/blob/a2dd430f283febd755a6ee6932d0b0fdabfb330c/docs/crossing-decomposition/index.md),	Kirill Khoruzhii (CC BY 4.0 crossing-decomposition entry)
+mathlib	math/algebra/determinantal/Nilpotents.lean	19	Copyright (c) 2022 Pierre-Alexandre Bazin. All rights reserved.	Copyright (c) 2022 Pierre-Alexandre Bazin. | Authors: Pierre-Alexandre Bazin
+mathlib	math/algebra/foundations/PolynomialCatenaryT.lean	38	"`leanprover-community/mathlib4#18247`, whose copyright header reads ""Copyright (c) 2025 Sihan Su."	Copyright 2025 Sihan Su. Authors: Riccardo Brasca, Sihan Su, Wan Lin, Xiaoyang Su
+mathlib	math/algebra/ordered_states/RationalCone.lean	102	Copyright (c) 2020 Yury Kudryashov. All rights reserved.	Copyright (c) 2020 Yury Kudryashov. | Authors: Yury Kudryashov, Frédéric Dupuis
+mathlib	math/algebraic_geometry/seshadri/cohomology/AffineDenominators.lean	39	Copyright (c) 2024 Weihong Xu. All rights reserved.	Copyright (c) 2024 Weihong Xu. | Authors: Kevin Buzzard, Johan Commelin, Amelia Livingston, Sophie Morel, Jujian Zhang, Weihong Xu, Andrew Yang, Brian Nugent
+mathlib	math/algebraic_geometry/surface_cones/KummerCMRestriction.lean	400	Copyright (c) 2026 Kenny Lau. All rights reserved.	Copyright (c) 2026 Kenny Lau.
+mathlib	math/analysis/brenier/Quantiles.lean	285	(copyright 2025 Gaëtan Serré; authors Gaëtan Serré and Rémy Degenne),	Copyright 2025 Gaëtan Serré. Authors: Gaëtan Serré, Rémy Degenne
+mathlib	math/analysis/direct_crouzeix/ExtremalEmbedding.lean	35	Copyright (c) 2026 Yury Kudryashov. All rights reserved.	Copyright (c) 2026 Yury Kudryashov. | Authors: Yury Kudryashov
+mathlib	math/analysis/hot_spots/Riemann.lean	34	Copyright (c) 2026 Yury Kudryashov. All rights reserved.	Copyright (c) 2026 Yury Kudryashov. | Authors: Yury Kudryashov
+mathlib	math/analysis/jiang_su/cuntz_semigroup/SemigroupGrothendieck.lean	151	Copyright (c) 2020 Yury Kudryashov. All rights reserved.	Copyright (c) 2020 Yury Kudryashov. | Authors: Yury Kudryashov, Frédéric Dupuis
+mathlib	math/analysis/pureness/cuntz/RationalRieszExtension.lean	20	Copyright (c) 2020 Yury Kudryashov. All rights reserved.	Copyright (c) 2020 Yury Kudryashov. | Authors: Yury Kudryashov, Frédéric Dupuis
+mathlib	math/combinatorics/sharp_ramsey/geometry/RichLines.lean	22	Copyright (c) 2021 Johan Commelin. All rights reserved.	Copyright (c) 2021 Johan Commelin. | Authors: Johan Commelin
+mathlib	math/computability/bin_packing/packing/FiniteHall.lean	7	Copyright (c) 2021 Alena Gusakov, Bhavik Mehta, Kyle Miller. All rights reserved.	Copyright (c) 2021 Alena Gusakov, Bhavik Mehta, Kyle Miller. | Authors: Alena Gusakov, Bhavik Mehta, Kyle Miller
+mathlib	math/geometry/log_volume/BrunnMinkowski.lean	12061	Copyright (c) 2025 Moritz Doll. All rights reserved.	Copyright (c) 2025 Moritz Doll. | Authors: Moritz Doll, Anatole Dedecker, Sébastien Gouëzel
+mathlib	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/mathlib/algebra/PolynomialCatenary.lean	39	"`leanprover-community/mathlib4#18247`, whose copyright header reads ""Copyright (c) 2025 Sihan Su."	Copyright 2025 Sihan Su. Authors: Riccardo Brasca, Sihan Su, Wan Lin, Xiaoyang Su
+mathlib	math/probability/sle_localization/SlitMaps.lean	319	Copyright (c) 2026 Yury Kudryashov. All rights reserved.	Copyright (c) 2026 Yury Kudryashov. | Authors: Yury Kudryashov
+named-contributors/amelia-livingston	math/order/setoid/Basic.lean	2	Copyright (c) 2019 Amelia Livingston. All rights reserved.	Copyright (c) 2019 Amelia Livingston. | Authors: Amelia Livingston, Bryan Gin-ge Chen
+named-contributors/amelia-livingston	math/order/setoid/Partition.lean	2	Copyright (c) 2019 Amelia Livingston. All rights reserved.	Copyright (c) 2019 Amelia Livingston. | Authors: Amelia Livingston, Bryan Gin-ge Chen, Patrick Massot, Wen Yang, Johan Commelin
+named-contributors/andrew-yang	math/algebraic_geometry/abelian_moduli/hilbert_construction/finite/GeneratorHeightBound.lean	2	Copyright (c) 2025 Andrew Yang. All rights reserved.	Copyright (c) 2025 Andrew Yang. | Authors: Wanyi He, Jiedong Jiang, Christian Merten, Jingting Wang, Andrew Yang, Shouxin Zhang
+named-contributors/antoine-chambert-loir	math/algebraic_geometry/abelian_moduli/hilbert_construction/finite/FreeDualBaseChange.lean	2	Copyright (c) 2025 Antoine Chambert-Loir. All rights reserved.	Copyright (c) 2025 Antoine Chambert-Loir. | Authors: Antoine Chambert-Loir
+named-contributors/antoine-chambert-loir	math/algebraic_geometry/abelian_moduli/hilbert_construction/linear/MapBaseChangeHom.lean	2	Copyright (c) 2025 Antoine Chambert-Loir. All rights reserved.	Copyright (c) 2025 Antoine Chambert-Loir. | Authors: Antoine Chambert-Loir
+named-contributors/brendan-murphy	math/algebraic_geometry/abelian_moduli/hilbert_construction/regular/SequenceBasic.lean	2	Copyright (c) 2024 Brendan Murphy. All rights reserved.	Copyright (c) 2024 Brendan Murphy. | Authors: Brendan Murphy
+named-contributors/joel-riou	math/algebraic_geometry/abelian_moduli/hilbert_construction/projective/DimensionBasic.lean	2	Copyright (c) 2024 Joël Riou. All rights reserved.	Copyright (c) 2024 Joël Riou. | Authors: Joël Riou, Nailin Guan
+named-contributors/joel-riou	math/algebraic_geometry/crystalline/cohomology/large_zariski/Points.lean	2	Copyright (c) 2026 Joël Riou. All rights reserved.	Copyright (c) 2026 Joël Riou. | Authors: Joël Riou
+named-contributors/joel-riou	math/category_theory/DescentData.lean	2	Copyright (c) 2025 Joël Riou. All rights reserved.	Copyright (c) 2025 Joël Riou. | Authors: Joël Riou, Christian Merten
+named-contributors/kim-morrison	math/algebraic_geometry/abelian_moduli/hilbert_construction/projective/ResolutionBasic.lean	2	Copyright (c) 2021 Kim Morrison. All rights reserved.	Copyright (c) 2021 Kim Morrison. | Authors: Kim Morrison, Joël Riou
+named-contributors/kim-morrison	math/category_theory/path_category/Basic.lean	2	Copyright (c) 2021 Kim Morrison. All rights reserved.	Copyright (c) 2021 Kim Morrison. | Authors: Kim Morrison, Robin Carlier
+named-contributors/markus-himmel	math/algebraic_geometry/abelian_moduli/hilbert_construction/module/CategoryProjectives.lean	2	Copyright (c) 2020 Markus Himmel. All rights reserved.	Copyright (c) 2020 Markus Himmel. | Authors: Markus Himmel, Kim Morrison
+named-contributors/matej-penciak	math/linear_algebra/symplectic/BigCell.lean	2	Copyright (c) 2022 Matej Penciak. All rights reserved.	Copyright (c) 2022 Matej Penciak. | Authors: Matej Penciak, Moritz Doll, Fabien Clery, Seed Prover, Huanyu Zheng
+named-contributors/nailin-guan	math/algebraic_geometry/abelian_moduli/hilbert_construction/regular/SequenceProjectiveDimension.lean	2	Copyright (c) 2025 Nailin Guan. All rights reserved.	Copyright (c) 2025 Nailin Guan. | Authors: Nailin Guan
+named-contributors/remy-degenne	math/probability/kernel/composition/MapComap.lean	2	Copyright (c) 2023 Rémy Degenne. All rights reserved.	Copyright (c) 2023 Rémy Degenne. | Authors: Rémy Degenne, Lorenzo Luccioli
+oai	TwoSidedCorrection.lean	16	lines 14–23 (Apache-2.0). This module checks its own interpreter on the host toolchain.	OpenAI math (source credit)
+oai	math/algebraic_geometry/CartierSections.lean	2	Copyright (c) 2026 OpenAI. All rights reserved.	Copyright (c) 2026 OpenAI. | Authors: OpenAI
+oai	math/algebraic_geometry/cartier_sections/ChartCompactness.lean	2	Copyright (c) 2026 OpenAI. All rights reserved.	Copyright (c) 2026 OpenAI. | Authors: OpenAI
+oai	math/algebraic_geometry/cartier_sections/ChartCompletion.lean	2	Copyright (c) 2026 OpenAI. All rights reserved.	Copyright (c) 2026 OpenAI. | Authors: OpenAI
+oai	math/algebraic_geometry/cartier_sections/ClosedCharts.lean	2	Copyright (c) 2026 OpenAI. All rights reserved.	Copyright (c) 2026 OpenAI. | Authors: OpenAI
+oai	math/algebraic_geometry/cartier_sections/ConeTopology.lean	2	Copyright (c) 2026 OpenAI. All rights reserved.	Copyright (c) 2026 OpenAI. | Authors: OpenAI
+oai	math/algebraic_geometry/cartier_sections/FieldTopology.lean	2	Copyright (c) 2026 OpenAI. All rights reserved.	Copyright (c) 2026 OpenAI. | Authors: OpenAI
+oai	math/algebraic_geometry/cartier_sections/InfinitesimalCharts.lean	2	Copyright (c) 2026 OpenAI. All rights reserved.	Copyright (c) 2026 OpenAI. | Authors: OpenAI
+oai	math/algebraic_geometry/cartier_sections/LocalMultiplier.lean	2	Copyright (c) 2026 OpenAI. All rights reserved.	Copyright (c) 2026 OpenAI. | Authors: OpenAI
+oai	math/combinatorics/sparsest_cut/FiniteWeights.lean	2	Copyright (c) 2026 OpenAI. All rights reserved.	Copyright (c) 2026 OpenAI. | Authors: OpenAI
+oai	math/combinatorics/sparsest_cut/WeightNormalization.lean	2	Copyright (c) 2026 OpenAI. All rights reserved.	Copyright (c) 2026 OpenAI. | Authors: OpenAI
+oai	math/combinatorics/sparsest_cut/WeightReplication.lean	2	Copyright (c) 2026 OpenAI. All rights reserved.	Copyright (c) 2026 OpenAI. | Authors: OpenAI
+oai	math/number_theory/padic_hodge/weak_admissibility/BaseChangeNormTrace.lean	4	Authors: Naganori Yamaguchi (assisted by OpenAI Codex)	OpenAI Codex (assistance credited by Naganori Yamaguchi)
+oai	math/number_theory/padic_hodge/weak_admissibility/FiniteProductNormTrace.lean	4	Authors: Naganori Yamaguchi (assisted by OpenAI Codex)	OpenAI Codex (assistance credited by Naganori Yamaguchi)
+oai	math/number_theory/padic_hodge/weak_admissibility/TensorProductProductFormulas.lean	4	Authors: Naganori Yamaguchi (assisted by OpenAI Codex)	OpenAI Codex (assistance credited by Naganori Yamaguchi)
+oai	mub/Tfqm/MubOpenAIBridge.lean	10	The upstream model (OpenAI, Apache-2.0, https://github.com/openai/math, commit	OpenAI math (source credit)
+physlib	math/physlib/cosmology/flrw/Basic.lean	2	Copyright (c) 2025 Joseph Tooby-Smith. All rights reserved.	Copyright (c) 2025 Joseph Tooby-Smith. | Authors: Luis Gabriel C. Bariuan, Joseph Tooby-Smith
+physlib	math/physlib_alpha/mathematics/probability/kernel/Factorization.lean	2	Copyright (c) 2026 Tom Ole Diem. All rights reserved.	Copyright (c) 2026 Tom Ole Diem. | Authors: Tom Ole Diem
+physlib	math/physlib_alpha/probabilistic_theory/measurement/Instrument.lean	2	Copyright (c) 2026 Tom Ole Diem. All rights reserved.	Copyright (c) 2026 Tom Ole Diem. | Authors: Tom Ole Diem
+physlib	math/physlib_alpha/probabilistic_theory/measurement/Postprocessing.lean	2	Copyright (c) 2026 Tom Ole Diem. All rights reserved.	Copyright (c) 2026 Tom Ole Diem. | Authors: Tom Ole Diem
+prime-number-theorem	math/RiemannZetaAbelContinuation.lean	2	Copyright (c) 2026 Matteo Cipollina. All rights reserved.	Copyright (c) 2026 Matteo Cipollina. | Authors: Matteo Cipollina
+prime-number-theorem	math/number_theory/jacobsthal/estimates/PVIdentity.lean	10	Source: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/c39a751132c88b6e8080b74c74023fd95b3d8be0/PrimeNumberTheoremAnd/IEANTN/PVIdentity.lean	PrimeNumberTheoremAnd (pinned source adaptation)
+prime-number-theorem	math/number_theory/jacobsthal/siegel/E.lean	303	Source: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/c39a751132c88b6e8080b74c74023fd95b3d8be0/PrimeNumberTheoremAnd/IEANTN/Mertens.lean	PrimeNumberTheoremAnd (pinned source adaptation)
+prime-number-theorem	math/number_theory/ostmann/dirichlet/PrimeCountAbel.lean	32	Source: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/c39a751132c88b6e8080b74c74023fd95b3d8be0/PrimeNumberTheoremAnd/Consequences.lean	PrimeNumberTheoremAnd (pinned source adaptation)
+prime-number-theorem	math/number_theory/siegel_zeros/structure/CharacterEstimates.lean	287	Source: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/c39a751132c88b6e8080b74c74023fd95b3d8be0/PrimeNumberTheoremAnd/IEANTN/Mertens.lean	PrimeNumberTheoremAnd (pinned source adaptation)
+prime-number-theorem	math/patches/PrimeNumberTheoremAnd-lean4341.patch	29113	+Authors: Matteo Cipollina	Matteo Cipollina | Stefan Kebekus, Matteo Cipollina
+quantum-info	math/quantum_info/measurements/POVM.lean	2	Copyright (c) 2025 Alex Meiburg. All rights reserved.	Copyright (c) 2025 Alex Meiburg. | Authors: Alex Meiburg
+rellich-kondrachov	math/patches/rellich-kondrachov-lean4341.patch	9	+Authors: Adam Benenson	Adam Benenson
+seed-prover	math/linear_algebra/symplectic/BigCell.lean	4	Authors: Matej Penciak, Moritz Doll, Fabien Clery, Seed Prover, Huanyu Zheng	Seed Prover (named co-author)
+sphere-six-complex	math/algebraic_topology/singular/HomologyZeroNaturality.lean	25	[`SphereSixComplex/Topology/StandardSimplexSimplicialSingularComparisonGeneral.lean`](https://github.com/deancureton/sphere-six-complex/blob/895c0a0/SphereSixComplex/Topology/StandardSimplexSimplicialSingularComparisonGeneral.lean)	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/HomologyZeroNaturality.lean	23	[`SphereSixComplex/Topology/StandardSimplexSimplicialSingularComparisonGeneral.lean`](https://github.com/deancureton/sphere-six-complex/blob/895c0a0/SphereSixComplex/Topology/StandardSimplexSimplicialSingularComparisonGeneral.lean)	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/StandardSimplexCone.lean	25	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/excision/CoverSmall.lean	28	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/excision/CoverSmallProjective.lean	29	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/excision/CoverSmallQuasiIso.lean	30	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/excision/Lebesgue.lean	27	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/excision/OpenCover.lean	28	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/Affine.lean	32	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/AffineIteration.lean	25	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/AffineMesh.lean	28	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/AffinePrism.lean	34	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/AffineRelativeMesh.lean	31	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/AffineSmall.lean	27	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/AffineSmallPrism.lean	29	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/AffineSupport.lean	27	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/BarycentricAllDegrees.lean	26	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/BarycentricChains.lean	25	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/BarycentricHomotopy.lean	25	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/BarycentricOuterFaces.lean	27	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+sphere-six-complex	math/hodge_conjecture_cm_abelian_varieties/hodge_conjecture/lemmas/algebraic_topology/singular/subdivision/Basic.lean	26	`sphere-six-complex` pull request #49, under the Apache-2.0 license.	Sphere Six Complex (source credit)
+zeta3-irrational	math/patches/Zeta3Irrational-lean4341.patch	21	Author: Junqi Liu and Jujian Zhang.	Junqi Liu and Jujian Zhang
