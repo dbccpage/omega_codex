@@ -184,6 +184,7 @@ def compile_to_sqlite_triggers(
     create_table_sql = f"CREATE TABLE {q_table} ({col_defs});"
 
     cid = spec.contract_id
+    _sanitize_ident(cid)
     ins_trig_name = _sanitize_ident(f"trg_{table_name}_before_insert")
     upd_trig_name = _sanitize_ident(f"trg_{table_name}_before_update")
 
@@ -204,6 +205,7 @@ def compile_to_sqlite_triggers(
         ]
         if dropped_prot:
             bad_pf = dropped_prot[0]
+            _sanitize_ident(bad_pf)
             abort_drop = (
                 f"SELECT RAISE(ABORT, 'NF_VIOLATION:{cid}:TransportViolation:{bad_pf}');"
             )
