@@ -275,7 +275,7 @@ def run_static_gates(
     """Run P0/P1 deterministic host gates: lexical gap audit, Thymus selection, WF56 operad catalog."""
     out_dir = receipts_dir if receipts_dir is not None else (evidence_dir if evidence_dir is not None else EVIDENCE_DIR)
     out_dir.mkdir(parents=True, exist_ok=True)
-    tb_audit = audit_textbook_definitions(PKG_ROOT.parent / "classical_computation_definitions.md")
+    tb_audit = audit_textbook_definitions(PKG_ROOT.parents[1] / "papers" / "classical_computation_definitions.md")
     (out_dir / "textbook_definition_audit.json").write_text(json.dumps(tb_audit, indent=2) + "\n", encoding="utf-8")
 
     thymus_batch = screen_all_candidates()
