@@ -699,14 +699,15 @@ def check_mub_source_map(package: Path, mapping: Path) -> set[Path]:
 
 
 def check_nested_sources(package: Path) -> None:
-    """Check the roots and source-bound intake of the separate MUB package."""
+    """Check registered nested modules and the source-bound MUB intake."""
     registered = set()
     repository_lake = package.parents[1] / "lakefile.toml"
     if repository_lake.is_file():
         config = tomllib.loads(repository_lake.read_text(encoding="utf-8"))
         for lib in config.get("lean_lib", []):
-            if lib.get("srcDir") == "fm/lean/mub":
-                registered.update(Path("mub", *module.split(".")).with_suffix(".lean")
+            if lib.get("srcDir") in {"fm/lean/mub", "fm/lean/U0"}:
+                directory = Path(lib["srcDir"]).name
+                registered.update(Path(directory, *module.split(".")).with_suffix(".lean")
                                   for module in lib.get("roots", [lib["name"]]))
     config_file = package / "lakefile.toml"
     if config_file.is_file():

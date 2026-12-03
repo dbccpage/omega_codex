@@ -16,20 +16,26 @@ class CosmosAuditTests(unittest.TestCase):
         cls.manifest = json.loads((PACKAGE / "flat_sources.json").read_bytes())
         cls.graph_path = PACKAGE / cls.manifest["graph"]
 
-    def test_only_registered_mub_modules_may_be_nested(self):
+    def test_only_registered_mub_and_u0_modules_may_be_nested(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
             package = repo / "fm" / "lean"
             source = package / "mub" / "MUB" / "Example.lean"
+            study = package / "U0" / "Study.lean"
+            study.parent.mkdir(parents=True)
             source.parent.mkdir(parents=True)
             (repo / "lakefile.toml").write_text(
                 '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean/mub"\nroots = ["MUB.Example"]\n'
+                '[[lean_lib]]\nname = "U0Studies"\nsrcDir = "fm/lean/U0"\nroots = ["Study"]\n'
             )
             with self.assertRaisesRegex(ValueError, "Example.lean"):
                 check_nested_sources(package)
             source.touch()
+            with self.assertRaisesRegex(ValueError, "Study.lean"):
+                check_nested_sources(package)
+            study.touch()
             check_nested_sources(package)
-            for path in (source.with_name("Unregistered.lean"), package / "stray" / source.name):
+            for path in (source.with_name("Unregistered.lean"), study.with_name("Extra.lean"), package / "stray" / source.name):
                 with self.subTest(path=path):
                     path.parent.mkdir(exist_ok=True)
                     path.touch()
