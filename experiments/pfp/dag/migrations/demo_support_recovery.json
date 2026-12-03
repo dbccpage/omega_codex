@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-11-10T06:52:38.412105+00:00",
+  "archive": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\11\\10\\01a1c373-155b-7b31-94f8-3156bd6dbc35\\.support_recovery\\demo_support_before_move.zip",
+  "sha256": "db851cc2bbe8b5b01f1a4d1cc565a224e8fb2a13a6da8efdb8add640e18d3805",
+  "bytes": 5937728,
+  "plan_sha256": "e35c7e476383487c0d24dd828d44be1a8350e7bb4d5ab3dbf57388d744f43724",
+  "source_files": 300,
+  "source_bytes": 11966171,
+  "all_member_hashes_verified": true,
+  "all_member_crc_verified": true,
+  "scope": "Original bytes and paths only; not semantic verification or a claim that old campaigns executed."
+}

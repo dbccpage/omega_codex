@@ -1,0 +1,157 @@
+{
+  "schema_version": "pfp.governance-policy.v1",
+  "AuthorityEffect": "None",
+  "description": "Single source of truth for the acceptance floor of SCORING.md section 1.5 in this repository. Read by governance/tools/checker.py.",
+  "rubric": "SCORING.md",
+  "level_order": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5"
+  ],
+  "grade_order": [
+    "E",
+    "D",
+    "C",
+    "B",
+    "A",
+    "A+"
+  ],
+  "floor": {
+    "min_level": "L4",
+    "min_grade": "D",
+    "statement": "A governed source is accepted only with a completed score (every gate graded, composite = weakest gate, score_token = level + composite) at L4 or L5 and composite grade D or better, bound to the SHA-256 of its exact bytes. Sources in governance/baseline.json with unchanged bytes are grandfathered."
+  },
+  "companion_suffix": ".contract.score.json",
+  "companion_schema": "pfp.contract-score.v1",
+  "populations": [
+    {
+      "language": "Python",
+      "globs": [
+        "pfp_lab/**/*.py",
+        "governance/**/*.py",
+        "pfp/**/*.py",
+        "eis/**/*.py",
+        "operads/**/*.py",
+        "pciv/**/*.py",
+        "ops/**/*.py",
+        "atlas/archive/**/*.py",
+        "education/**/*.py",
+        "code/**/*.py",
+        "workflows/**/*.py",
+        "pfp_core/**/*.py"
+      ]
+    },
+    {
+      "language": "C#",
+      "globs": [
+        "csharp/**/*.cs"
+      ]
+    },
+    {
+      "language": "Rust",
+      "globs": [
+        "pfp/**/*.rs",
+        "eis/**/*.rs",
+        "operads/**/*.rs",
+        "pciv/**/*.rs",
+        "ops/**/*.rs",
+        "atlas/archive/**/*.rs",
+        "education/**/*.rs",
+        "code/**/*.rs",
+        "workflows/**/*.rs"
+      ]
+    },
+    {
+      "language": "Lean 4",
+      "globs": [
+        "pfp/**/*.lean",
+        "eis/**/*.lean",
+        "operads/**/*.lean",
+        "pciv/**/*.lean",
+        "ops/**/*.lean",
+        "atlas/archive/**/*.lean",
+        "education/**/*.lean",
+        "code/**/*.lean",
+        "workflows/**/*.lean",
+        "lean4/**/*.lean"
+      ]
+    }
+  ],
+  "exclusions": {
+    "path_parts": [
+      "__pycache__",
+      "bin",
+      "obj",
+      ".venv",
+      "node_modules",
+      "target",
+      ".lake"
+    ]
+  },
+  "support_categories": [
+    {
+      "name": "test",
+      "globs": [
+        "pfp_lab/tests/**/*.py",
+        "governance/tools/tests/**/*.py",
+        "csharp/PfpLab.Tests/**/*.cs",
+        "pfp/**/tests/**/*.py",
+        "pfp/**/test_*.py",
+        "pfp/**/conftest.py",
+        "pfp/**/tests/**/*.rs",
+        "eis/**/tests/**/*.py",
+        "eis/**/test_*.py",
+        "eis/**/conftest.py",
+        "eis/**/tests/**/*.rs",
+        "operads/**/tests/**/*.py",
+        "operads/**/test_*.py",
+        "operads/**/conftest.py",
+        "operads/**/tests/**/*.rs",
+        "pciv/**/tests/**/*.py",
+        "pciv/**/test_*.py",
+        "pciv/**/conftest.py",
+        "pciv/**/tests/**/*.rs",
+        "ops/**/tests/**/*.py",
+        "ops/**/test_*.py",
+        "ops/**/conftest.py",
+        "ops/**/tests/**/*.rs",
+        "atlas/archive/**/tests/**/*.py",
+        "atlas/archive/**/test_*.py",
+        "atlas/archive/**/conftest.py",
+        "atlas/archive/**/tests/**/*.rs",
+        "education/**/tests/**/*.py",
+        "education/**/test_*.py",
+        "education/**/conftest.py",
+        "education/**/tests/**/*.rs",
+        "code/**/tests/**/*.py",
+        "code/**/test_*.py",
+        "code/**/conftest.py",
+        "code/**/tests/**/*.rs",
+        "workflows/**/tests/**/*.py",
+        "workflows/**/test_*.py",
+        "workflows/**/conftest.py",
+        "workflows/**/tests/**/*.rs",
+        "pfp_core/**/tests/**/*.py",
+        "pfp_core/**/test_*.py",
+        "pfp_core/**/conftest.py"
+      ],
+      "min_level": "L2",
+      "min_grade": "D",
+      "status": "approved by the maintainer on 2026-10-26",
+      "reason": "Test modules are verification harnesses, not production code. They keep a completed score, grade D or better and every integrity check, but are not held to capability level L4."
+    }
+  ],
+  "pinned_boilerplate": [
+    {
+      "glob": "**/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "Empty package markers (zero bytes). They hold no code, so there is nothing to score; only the exact empty file is admitted, as with the sibling repository's pinned build hook."
+    }
+  ],
+  "not_yet_governed": {
+    "paths": ["pfp_core"],
+    "reason": "pfp_core is explicitly covered here and by the Python population glob. Existing bytes are grandfathered in governance/baseline.json. An edited pfp_core source must come with a completed score at its category floor or an updated baseline hash of those exact bytes."
+  }
+}

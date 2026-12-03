@@ -1,0 +1,1992 @@
+{
+  "schema_version": "pfp.mutation-report.v1",
+  "AuthorityEffect": "None",
+  "name": "m-workflow-families-layer4-py",
+  "pytest_args": [
+    "pfp_core/workflow_families/tests/test_families.py",
+    "-q",
+    "-x",
+    "-p",
+    "no:cacheprovider"
+  ],
+  "python": "3.13.18",
+  "targets": {
+    "pfp_core/workflow_families/layer4.py": "e297cd876d2a15736e99aa9d9dbd3c88cd3c175663d6f1a9fe29988991dc607c"
+  },
+  "per_file": {
+    "pfp_core/workflow_families/layer4.py": {
+      "killed": 200,
+      "survived": 44,
+      "demonstrably_equivalent": 0,
+      "invalid": 0,
+      "inconclusive": 0,
+      "unrun": 0,
+      "total": 244,
+      "conservative_ratio": "50/61"
+    }
+  },
+  "totals": {
+    "killed": 200,
+    "survived": 44,
+    "demonstrably_equivalent": 0,
+    "invalid": 0,
+    "inconclusive": 0,
+    "unrun": 0,
+    "total": 244,
+    "conservative_ratio": "50/61"
+  },
+  "mutants": [
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 0,
+      "line": 56,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 0.66
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 1,
+      "line": 209,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 0.6
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 2,
+      "line": 42,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 0.7
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 3,
+      "line": 80,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 0.74
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 4,
+      "line": 114,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 0.55
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 5,
+      "line": 153,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 0.7
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 6,
+      "line": 196,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 0.67
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 7,
+      "line": 250,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 0.7
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 8,
+      "line": 290,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 0.78
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 9,
+      "line": 325,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 0.69
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 10,
+      "line": 28,
+      "description": "4 -> 5",
+      "outcome": "killed",
+      "seconds": 0.82
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 11,
+      "line": 67,
+      "description": "4 -> 5",
+      "outcome": "killed",
+      "seconds": 0.73
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 12,
+      "line": 101,
+      "description": "4 -> 5",
+      "outcome": "killed",
+      "seconds": 0.7
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 13,
+      "line": 135,
+      "description": "4 -> 5",
+      "outcome": "killed",
+      "seconds": 0.96
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 14,
+      "line": 175,
+      "description": "4 -> 5",
+      "outcome": "killed",
+      "seconds": 0.86
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 15,
+      "line": 195,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 2.62
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 16,
+      "line": 221,
+      "description": "4 -> 5",
+      "outcome": "killed",
+      "seconds": 1.1
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 17,
+      "line": 237,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 3.02
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 18,
+      "line": 240,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 0.8
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 19,
+      "line": 248,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 2.58
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 20,
+      "line": 272,
+      "description": "4 -> 5",
+      "outcome": "killed",
+      "seconds": 0.8
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 21,
+      "line": 289,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 3.57
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 22,
+      "line": 310,
+      "description": "4 -> 5",
+      "outcome": "killed",
+      "seconds": 0.82
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 23,
+      "line": 324,
+      "description": "return value -> return None",
+      "outcome": "killed",
+      "seconds": 4.58
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 24,
+      "line": 72,
+      "description": "Add -> Sub",
+      "outcome": "killed",
+      "seconds": 0.55
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 25,
+      "line": 182,
+      "description": "3121 -> 3122",
+      "outcome": "killed",
+      "seconds": 2.21
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 26,
+      "line": 192,
+      "description": "3121 -> 3122",
+      "outcome": "killed",
+      "seconds": 2.43
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 27,
+      "line": 228,
+      "description": "3121 -> 3122",
+      "outcome": "killed",
+      "seconds": 2.46
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 28,
+      "line": 276,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 3.26
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 29,
+      "line": 276,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 3.59
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 30,
+      "line": 276,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 3.61
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 31,
+      "line": 276,
+      "description": "7 -> 8",
+      "outcome": "killed",
+      "seconds": 3.33
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 32,
+      "line": 34,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 0.74
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 33,
+      "line": 34,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.06
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 34,
+      "line": 34,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 0.84
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 35,
+      "line": 34,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 0.78
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 36,
+      "line": 34,
+      "description": "3 -> 4",
+      "outcome": "survived",
+      "seconds": 7.94
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 37,
+      "line": 39,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 7.08
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 38,
+      "line": 40,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 0.93
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 39,
+      "line": 40,
+      "description": "1 -> 2",
+      "outcome": "survived",
+      "seconds": 8.4
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 40,
+      "line": 41,
+      "description": "1 -> 2",
+      "outcome": "survived",
+      "seconds": 8.26
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 41,
+      "line": 41,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 6.91
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 42,
+      "line": 56,
+      "description": "Add -> Sub",
+      "outcome": "killed",
+      "seconds": 1.11
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 43,
+      "line": 72,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 1.12
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 44,
+      "line": 72,
+      "description": "5 -> 6",
+      "outcome": "killed",
+      "seconds": 1.16
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 45,
+      "line": 74,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.16
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 46,
+      "line": 74,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.18
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 47,
+      "line": 76,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 7.35
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 48,
+      "line": 76,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 0.74
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 49,
+      "line": 77,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 0.69
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 50,
+      "line": 77,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 0.74
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 51,
+      "line": 78,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 6.96
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 52,
+      "line": 78,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 0.57
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 53,
+      "line": 106,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 0.59
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 54,
+      "line": 106,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 2.03
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 55,
+      "line": 107,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.98
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 56,
+      "line": 107,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 2.11
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 57,
+      "line": 108,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 1.97
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 58,
+      "line": 108,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 2.02
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 59,
+      "line": 108,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 2.03
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 60,
+      "line": 108,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.87
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 61,
+      "line": 110,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 2.01
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 62,
+      "line": 110,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.98
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 63,
+      "line": 110,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 1.97
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 64,
+      "line": 110,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.86
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 65,
+      "line": 113,
+      "description": "2 -> 3",
+      "outcome": "survived",
+      "seconds": 8.73
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 66,
+      "line": 316,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 4.34
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 67,
+      "line": 316,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 4.58
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 68,
+      "line": 318,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 4.54
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 69,
+      "line": 318,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 4.5
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 70,
+      "line": 318,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 4.7
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 71,
+      "line": 318,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 4.53
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 72,
+      "line": 318,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 4.46
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 73,
+      "line": 320,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 4.7
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 74,
+      "line": 320,
+      "description": "5 -> 6",
+      "outcome": "killed",
+      "seconds": 4.55
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 75,
+      "line": 321,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 4.6
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 76,
+      "line": 321,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 4.63
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 77,
+      "line": 321,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 4.78
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 78,
+      "line": 321,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 4.55
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 79,
+      "line": 321,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 4.69
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 80,
+      "line": 321,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 4.94
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 81,
+      "line": 321,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 4.6
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 82,
+      "line": 321,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 4.62
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 83,
+      "line": 321,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 4.71
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 84,
+      "line": 321,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 4.65
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 85,
+      "line": 321,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 4.54
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 86,
+      "line": 321,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 4.53
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 87,
+      "line": 32,
+      "description": "5 -> 6",
+      "outcome": "killed",
+      "seconds": 7.01
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 88,
+      "line": 32,
+      "description": "6 -> 7",
+      "outcome": "killed",
+      "seconds": 6.87
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 89,
+      "line": 32,
+      "description": "1 -> 2",
+      "outcome": "survived",
+      "seconds": 8.3
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 90,
+      "line": 32,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 7.01
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 91,
+      "line": 56,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 0.62
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 92,
+      "line": 72,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 1.11
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 93,
+      "line": 72,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.05
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 94,
+      "line": 72,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.1
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 95,
+      "line": 72,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 1.27
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 96,
+      "line": 74,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.06
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 97,
+      "line": 74,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.05
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 98,
+      "line": 74,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.11
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 99,
+      "line": 74,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.21
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 100,
+      "line": 76,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 6.99
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 101,
+      "line": 77,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 6.78
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 102,
+      "line": 78,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 6.78
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 103,
+      "line": 79,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 7.0
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 104,
+      "line": 79,
+      "description": "0 -> 1",
+      "outcome": "survived",
+      "seconds": 8.58
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 105,
+      "line": 79,
+      "description": "0 -> 1",
+      "outcome": "survived",
+      "seconds": 8.2
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 106,
+      "line": 106,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 2.11
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 107,
+      "line": 106,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.87
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 108,
+      "line": 107,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.94
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 109,
+      "line": 107,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.83
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 110,
+      "line": 107,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.84
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 111,
+      "line": 107,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.78
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 112,
+      "line": 107,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 2.1
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 113,
+      "line": 107,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.84
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 114,
+      "line": 107,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.85
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 115,
+      "line": 107,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.91
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 116,
+      "line": 107,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.88
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 117,
+      "line": 107,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.93
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 118,
+      "line": 107,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 2.01
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 119,
+      "line": 107,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.76
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 120,
+      "line": 107,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.81
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 121,
+      "line": 107,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.78
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 122,
+      "line": 108,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.68
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 123,
+      "line": 108,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.81
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 124,
+      "line": 108,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 1.94
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 125,
+      "line": 108,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.9
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 126,
+      "line": 109,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 2.08
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 127,
+      "line": 109,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.82
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 128,
+      "line": 110,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.99
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 129,
+      "line": 110,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 1.97
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 130,
+      "line": 110,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.98
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 131,
+      "line": 110,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 2.15
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 132,
+      "line": 110,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 2.1
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 133,
+      "line": 111,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 2.12
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 134,
+      "line": 112,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 6.64
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 135,
+      "line": 112,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 6.09
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 136,
+      "line": 181,
+      "description": "12 -> 13",
+      "outcome": "killed",
+      "seconds": 2.31
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 137,
+      "line": 181,
+      "description": "5 -> 6",
+      "outcome": "killed",
+      "seconds": 2.46
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 138,
+      "line": 181,
+      "description": "7 -> 8",
+      "outcome": "killed",
+      "seconds": 2.34
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 139,
+      "line": 181,
+      "description": "263 -> 264",
+      "outcome": "killed",
+      "seconds": 2.36
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 140,
+      "line": 184,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 2.33
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 141,
+      "line": 188,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 6.75
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 142,
+      "line": 189,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 6.7
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 143,
+      "line": 284,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 6.72
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 144,
+      "line": 284,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 6.19
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 145,
+      "line": 284,
+      "description": "4 -> 5",
+      "outcome": "survived",
+      "seconds": 8.47
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 146,
+      "line": 284,
+      "description": "2 -> 3",
+      "outcome": "survived",
+      "seconds": 8.46
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 147,
+      "line": 284,
+      "description": "1 -> 2",
+      "outcome": "survived",
+      "seconds": 8.18
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 148,
+      "line": 284,
+      "description": "2 -> 3",
+      "outcome": "survived",
+      "seconds": 8.01
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 149,
+      "line": 284,
+      "description": "4 -> 5",
+      "outcome": "survived",
+      "seconds": 8.64
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 150,
+      "line": 285,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 6.52
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 151,
+      "line": 285,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 6.7
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 152,
+      "line": 285,
+      "description": "4 -> 5",
+      "outcome": "survived",
+      "seconds": 8.16
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 153,
+      "line": 285,
+      "description": "0 -> 1",
+      "outcome": "survived",
+      "seconds": 8.08
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 154,
+      "line": 285,
+      "description": "1 -> 2",
+      "outcome": "survived",
+      "seconds": 7.83
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 155,
+      "line": 285,
+      "description": "3 -> 4",
+      "outcome": "survived",
+      "seconds": 8.04
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 156,
+      "line": 285,
+      "description": "1 -> 2",
+      "outcome": "survived",
+      "seconds": 7.58
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 157,
+      "line": 285,
+      "description": "2 -> 3",
+      "outcome": "survived",
+      "seconds": 7.92
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 158,
+      "line": 285,
+      "description": "4 -> 5",
+      "outcome": "survived",
+      "seconds": 8.28
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 159,
+      "line": 285,
+      "description": "0 -> 1",
+      "outcome": "survived",
+      "seconds": 7.68
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 160,
+      "line": 286,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 6.18
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 161,
+      "line": 286,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 6.6
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 162,
+      "line": 286,
+      "description": "4 -> 5",
+      "outcome": "survived",
+      "seconds": 8.45
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 163,
+      "line": 286,
+      "description": "0 -> 1",
+      "outcome": "survived",
+      "seconds": 8.16
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 164,
+      "line": 286,
+      "description": "0 -> 1",
+      "outcome": "survived",
+      "seconds": 8.15
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 165,
+      "line": 286,
+      "description": "0 -> 1",
+      "outcome": "survived",
+      "seconds": 7.76
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 166,
+      "line": 286,
+      "description": "0 -> 1",
+      "outcome": "survived",
+      "seconds": 7.45
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 167,
+      "line": 316,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 4.13
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 168,
+      "line": 320,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 4.11
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 169,
+      "line": 320,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 4.12
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 170,
+      "line": 320,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 4.0
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 171,
+      "line": 320,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 4.01
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 172,
+      "line": 321,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 4.2
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 173,
+      "line": 321,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 4.05
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 174,
+      "line": 32,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 6.55
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 175,
+      "line": 32,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 6.4
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 176,
+      "line": 32,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 6.45
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 177,
+      "line": 32,
+      "description": "4 -> 5",
+      "outcome": "killed",
+      "seconds": 6.54
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 178,
+      "line": 32,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 6.45
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 179,
+      "line": 32,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 6.92
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 180,
+      "line": 32,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 6.84
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 181,
+      "line": 32,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 6.88
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 182,
+      "line": 38,
+      "description": "4 -> 5",
+      "outcome": "killed",
+      "seconds": 6.68
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 183,
+      "line": 38,
+      "description": "4 -> 5",
+      "outcome": "killed",
+      "seconds": 6.93
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 184,
+      "line": 39,
+      "description": "4 -> 5",
+      "outcome": "survived",
+      "seconds": 7.82
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 185,
+      "line": 57,
+      "description": "True -> False",
+      "outcome": "survived",
+      "seconds": 7.94
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 186,
+      "line": 77,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 1.15
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 187,
+      "line": 107,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.84
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 188,
+      "line": 107,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.88
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 189,
+      "line": 107,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.87
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 190,
+      "line": 107,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 1.95
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 191,
+      "line": 108,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 2.02
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 192,
+      "line": 108,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 2.1
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 193,
+      "line": 110,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 2.29
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 194,
+      "line": 111,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 2.09
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 195,
+      "line": 241,
+      "description": "Mult -> Add",
+      "outcome": "killed",
+      "seconds": 0.68
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 196,
+      "line": 281,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 0.65
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 197,
+      "line": 281,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 3.37
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 198,
+      "line": 281,
+      "description": "4 -> 5",
+      "outcome": "killed",
+      "seconds": 3.35
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 199,
+      "line": 282,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 3.31
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 200,
+      "line": 282,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 3.43
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 201,
+      "line": 282,
+      "description": "4 -> 5",
+      "outcome": "killed",
+      "seconds": 3.36
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 202,
+      "line": 282,
+      "description": "Add -> Sub",
+      "outcome": "survived",
+      "seconds": 8.35
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 203,
+      "line": 283,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 3.32
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 204,
+      "line": 283,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 3.15
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 205,
+      "line": 283,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 3.48
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 206,
+      "line": 283,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 3.42
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 207,
+      "line": 283,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 3.48
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 208,
+      "line": 284,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 7.01
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 209,
+      "line": 284,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 6.7
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 210,
+      "line": 285,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 7.01
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 211,
+      "line": 285,
+      "description": "3 -> 4",
+      "outcome": "survived",
+      "seconds": 8.61
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 212,
+      "line": 286,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 6.84
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 213,
+      "line": 324,
+      "description": "Or -> And",
+      "outcome": "killed",
+      "seconds": 4.42
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 214,
+      "line": 47,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 0.88
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 215,
+      "line": 119,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 0.91
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 216,
+      "line": 119,
+      "description": "3 -> 4",
+      "outcome": "survived",
+      "seconds": 8.21
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 217,
+      "line": 190,
+      "description": "Add -> Sub",
+      "outcome": "killed",
+      "seconds": 2.61
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 218,
+      "line": 241,
+      "description": "64 -> 65",
+      "outcome": "survived",
+      "seconds": 8.42
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 219,
+      "line": 281,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 3.37
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 220,
+      "line": 282,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 3.35
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 221,
+      "line": 282,
+      "description": "5 -> 6",
+      "outcome": "survived",
+      "seconds": 8.23
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 222,
+      "line": 283,
+      "description": "2 -> 3",
+      "outcome": "killed",
+      "seconds": 3.16
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 223,
+      "line": 283,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 3.07
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 224,
+      "line": 283,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 3.42
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 225,
+      "line": 326,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 4.36
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 226,
+      "line": 326,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 4.41
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 227,
+      "line": 326,
+      "description": "3 -> 4",
+      "outcome": "killed",
+      "seconds": 4.39
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 228,
+      "line": 330,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 7.01
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 229,
+      "line": 330,
+      "description": "0 -> 1",
+      "outcome": "survived",
+      "seconds": 8.68
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 230,
+      "line": 330,
+      "description": "1 -> 2",
+      "outcome": "killed",
+      "seconds": 6.6
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 231,
+      "line": 330,
+      "description": "0 -> 1",
+      "outcome": "survived",
+      "seconds": 8.68
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 232,
+      "line": 330,
+      "description": "0 -> 1",
+      "outcome": "killed",
+      "seconds": 7.02
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 233,
+      "line": 331,
+      "description": "1 -> 2",
+      "outcome": "survived",
+      "seconds": 8.27
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 234,
+      "line": 331,
+      "description": "1 -> 2",
+      "outcome": "survived",
+      "seconds": 8.09
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 235,
+      "line": 331,
+      "description": "1 -> 2",
+      "outcome": "survived",
+      "seconds": 7.75
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 236,
+      "line": 331,
+      "description": "1 -> 2",
+      "outcome": "survived",
+      "seconds": 7.65
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 237,
+      "line": 333,
+      "description": "0 -> 1",
+      "outcome": "survived",
+      "seconds": 8.17
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 238,
+      "line": 333,
+      "description": "1 -> 2",
+      "outcome": "survived",
+      "seconds": 8.02
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 239,
+      "line": 333,
+      "description": "3 -> 4",
+      "outcome": "survived",
+      "seconds": 8.83
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 240,
+      "line": 119,
+      "description": "1 -> 2",
+      "outcome": "survived",
+      "seconds": 8.8
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 241,
+      "line": 119,
+      "description": "1 -> 2",
+      "outcome": "survived",
+      "seconds": 8.72
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 242,
+      "line": 190,
+      "description": "6 -> 7",
+      "outcome": "survived",
+      "seconds": 8.34
+    },
+    {
+      "path": "pfp_core/workflow_families/layer4.py",
+      "index": 243,
+      "line": 249,
+      "description": "Eq -> NotEq",
+      "outcome": "killed",
+      "seconds": 3.03
+    }
+  ]
+}
