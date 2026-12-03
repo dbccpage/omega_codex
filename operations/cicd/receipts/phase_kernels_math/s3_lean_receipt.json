@@ -44,7 +44,7 @@
     "code/rust/autop/autop_s2/value.rs": "95a9d1ad1a27fe90bd2c0b673b67f61effedb618c7a6daf77462bae57b44ac16",
     "dag/derivations/integration/omega_products_2026-11-13/s3/coverage.json": "b77c785182b923a8388e72f0ebb1f1df024141901384642efc05f6d767e6b33f",
     "lake-manifest.json": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a",
-    "lakefile.toml": "c2102c6c8c7b4ee879e7fa22e936c95e51a929e0b25c35db01683ac97decb9c4",
+    "lakefile.toml": "0c7e6089888821fc91447f83d426cfd2c7515a7c368a3f43b3c0e224a0ed1b5f",
     "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
     "lean4/AutoP/AutoPFinite/Boundary.lean": "71dcb619a7987f2a184b572f87045060b7a62d6fb0f77a235d37c82a25f66c17",
     "lean4/AutoP/AutoPFinite/Core.lean": "aef33c881c55632c93fdd7f35bb4cf743305c59faa816109035296478741e86f",
