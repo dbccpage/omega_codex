@@ -1,6 +1,6 @@
 {
   "base_revision": "30f151150780ac0669f06fff0af41d65627da3ae",
-  "tested_revision": "1272a123e240f5510201eb8987974ec31e05f098",
+  "tested_revision": "7d3788351dc1a3b6fca227b1ac94fc2f6c88d6f9",
   "predecessor": {
     "ledger": "governance/rust/math_ownership/ownership.jsonl",
     "file_id": "rust:76c7732b-e952-523a-b3a0-c4884fc30bb2",
@@ -11,11 +11,12 @@
       "end_line": 48,
       "start_line": 42,
       "symbol": "dot"
-    }
+    },
+    "census_source_revision": "7476249951e35f05f5bc57f286dc2e1bf52335ae"
   },
   "caller": {
     "path": "code/rust/sciences/physics/quantum_physics/verification/campaigns/stinespring.rs",
-    "sha256": "762afcd91c68fb6056a1596e6d2d9c2dbb4660dedea7ef4098ea4f4f79fe8f1f"
+    "sha256": "26f11c100e90f55e3a99869f3b8441c42be13782fb8f7b0d24e70c0e1b969845"
   },
   "provider": {
     "path": "code/rust/math/linear_algebra/exact_field/matrix.rs",
@@ -44,7 +45,7 @@
       "status": "verified",
       "destination": "code/rust/math/linear_algebra/exact_field/matrix.rs",
       "callers": [
-        "engine_quantum_physics::campaigns::stinespring::verify_gram_identity"
+        "engine_quantum_physics::campaigns::stinespring::verify_columns"
       ],
       "preserved_contracts": [
         "Evaluate g00, g11 and g01 in that order. Both column norms must be one and their inner product must be zero.",
@@ -57,32 +58,77 @@
     }
   },
   "verification": {
-    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
-    "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+    "worker_receipt": {
+      "revision": "ad6262c32b81cac638adaf9728b232179dad67d9",
+      "path": "governance/rust/math_ownership/stinespring_dot_successor.json",
+      "sha256": "45593c4c3700d8cc04db9deb3265230885975a76871402d55aa4f24e9e948b13"
+    },
+    "rust_workspace_tree": "42e5517c4504501ea24bf163dac138b246466b01",
+    "gate_catalog_blob": "74698170d8729e3e0e7a7597c441af7ac36a0b5f",
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)",
     "environment": {
       "CARGO_PROFILE_TEST_DEBUG": "0",
       "CARGO_INCREMENTAL": "0",
-      "CARGO_BUILD_JOBS": "2",
-      "TFQM_GOVERNANCE": "warn"
+      "CARGO_BUILD_JOBS": "2"
     },
     "runs": [
       {
         "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p engine_quantum_physics --lib campaigns::stinespring::",
+        "exit_code": 0,
+        "source_revision": "7d3788351dc1a3b6fca227b1ac94fc2f6c88d6f9",
         "passed_tests": [
           "campaigns::stinespring::tests::fixture_gram_matches_prior_dot_and_amplitude_squares",
           "campaigns::stinespring::tests::rejects_either_nonunit_column_and_nonorthogonal_unit_columns",
+          "campaigns::stinespring::tests::signed_products_and_exact_cancellation_match_prior_dot",
           "campaigns::stinespring::tests::rejects_zero_denominator",
-          "campaigns::stinespring::tests::signed_products_and_exact_cancellation_match_prior_dot"
+          "campaigns::stinespring::tests::rejects_disagreeing_squares_after_checking_the_gram"
         ]
       },
       {
         "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p linear_algebra --lib dot_is_the_bilinear_sum_and_checks_lengths",
+        "exit_code": 0,
+        "source_revision": "7d3788351dc1a3b6fca227b1ac94fc2f6c88d6f9",
         "passed_tests": [
           "exact_field::matrix::tests::dot_is_the_bilinear_sum_and_checks_lengths"
         ]
       }
     ],
+    "refusal_controls": {
+      "method": "Compile the isolated caller with rustc --test and the compiled physics consumer’s exact rational and linear algebra dependencies. Run all its unit tests on each edit.",
+      "arms": [
+        {
+          "arm": "prior-without-squares",
+          "source_sha256": "365685f5d2e0cece48c988ce8ab923672da36472c8913253bb7a3dd7e796eb76",
+          "passed": 4,
+          "failed": 0
+        },
+        {
+          "arm": "repaired",
+          "source_sha256": "26f11c100e90f55e3a99869f3b8441c42be13782fb8f7b0d24e70c0e1b969845",
+          "passed": 5,
+          "failed": 0
+        },
+        {
+          "arm": "repaired-without-squares",
+          "source_sha256": "9600c45ed564819758086133a042f82dc5d3f1da5d84eaae9cafd51b820f2399",
+          "passed": 4,
+          "failed": 1
+        },
+        {
+          "arm": "repaired-swapped-refusals",
+          "source_sha256": "b3aa43b05a451dab926986cfc36ff35fa4019c67ecc5174bf72907688c35cd6c",
+          "passed": 3,
+          "failed": 2
+        }
+      ]
+    },
+    "integration_gate": {
+      "id": "rust_build",
+      "command": "cargo build --offline --manifest-path code/rust/Cargo.toml --workspace",
+      "receipt": "Standard local-gate receipt for the final pull request head."
+    },
     "governance_warning": "The build hook reports MISSING_COMPANION for the caller. At the common base its contract-score record still uses governance/rust/records/src/quantum_physics/src/campaigns/stinespring.rs/record.contract.score.yaml.",
-    "scope": "Focused local library tests for this finding. The combined workspace build belongs to the coordinator."
+    "scope": "The five consumer tests exercise nonunit columns, nonorthogonal columns and disagreement with the independent amplitude sum. The provider test checks unequal-length inputs. The final integration commit is checked separately by the required workspace gate."
   }
 }
