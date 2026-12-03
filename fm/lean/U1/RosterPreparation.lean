@@ -1,4 +1,4 @@
-import GenesisRealization
+import ColumnInstallation
 
 /-!
 # Preparing the finite instrument from the archived starting state

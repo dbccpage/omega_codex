@@ -6,7 +6,7 @@ New U0 Lean proofs belong directly in this directory. Register each module in th
 
 Start with a pair of marks, one in each direction. Could both marks use the same name? Try the one-name and two-name examples in [U0Beginning.lean](U0Beginning.lean). Both accept the same positive mark. Then compare the terms in these two proofs.
 
-| U0 · [`distinctIfNoSelfMark`](U0Beginning.lean) | U1 · [`ne_of_local_refusal`](../U1/GenesisPrototype.lean) |
+| U0 · [`distinctIfNoSelfMark`](U0Beginning.lean) | U1 · [`ne_of_local_refusal`](../U1/FourStartingPoints.lean) |
 | --- | --- |
 | Given marks in both directions and a rule excluding self-marks at every name, the two names differ. | One mark from `a` to `b` and a refusal at `(a, a)` already force `a ≠ b`. If the names were equal, the accepted mark would be precisely the one refused. |
 

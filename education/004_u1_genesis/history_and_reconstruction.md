@@ -2,7 +2,7 @@
 
 Take two positions on a sheet. Give them the labels `a` and `b`. Write `r a b` between them. Could both labels refer to the same thing? Yes. Take a type with a single value, put that value in both positions, and choose a relation that always holds. You can even exchange the positions and keep the same answer. This is the frozen derivation’s one-point test. [PrimDiff](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/PrimDiff.lean#L40-L88)
 
-Now supply `h : r a b` and a refusal at just one place, `¬ r a a`. If the labels named the same thing, substituting one for the other in `h` would prove the very statement refused there. Hence `a ≠ b`. Global irreflexivity also supplies that refusal. We had to give Lean the carrier, the relation, the pair in argument order, and the two pieces of evidence. The origin of those terms stays open. [Local refusal in the recovered prototype](../../fm/lean/U1/GenesisPrototype.lean#L55-L61) · [Global version](../../lean4/PrimitiveDifference.lean#L19)
+Now supply `h : r a b` and a refusal at just one place, `¬ r a a`. If the labels named the same thing, substituting one for the other in `h` would prove the very statement refused there. Hence `a ≠ b`. Global irreflexivity also supplies that refusal. We had to give Lean the carrier, the relation, the pair in argument order, and the two pieces of evidence. The origin of those terms stays open. [Local refusal in the recovered prototype](../../fm/lean/U1/FourStartingPoints.lean#L55-L61) · [Global version](../../lean4/PrimitiveDifference.lean#L19)
 
 ## Three ways the earlier work starts
 

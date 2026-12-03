@@ -61,7 +61,7 @@ class SpineBuildReceiptTests(unittest.TestCase):
         finally:
             proof.write_bytes(original)
         paths = self.run["scoped_source_paths"]
-        paths[paths.index(historical)] = current
+        paths[paths.index(current)] = historical
         paths.sort()
         with self.assertRaisesRegex(ValueError, "Scoped source closure differs"):
             self.check()
