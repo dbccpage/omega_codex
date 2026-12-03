@@ -1,6 +1,7 @@
 """Regressions for source credits whose first quoted line is insufficient."""
 
 from contextlib import redirect_stdout
+from hashlib import sha1
 from io import StringIO
 from pathlib import Path
 import subprocess
@@ -12,6 +13,40 @@ import audit_lean_licenses as audit
 
 
 class LicenseSourceCustodyTests(unittest.TestCase):
+    def test_retained_notice_must_exist_at_its_registered_path(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            lean = root / "fm" / "lean"
+            licenses = lean / "licenses"
+            provider = licenses / "fixture"
+            provider.mkdir(parents=True)
+            notice = provider / "LICENSE"
+            text = b"Fixture terms\n"
+            notice.write_bytes(text)
+            row = {"retained_file": "fixture/LICENSE", "pinned_source": "fixture",
+                   "git_blob": sha1(f"blob {len(text)}\0".encode() + text).hexdigest()}
+            tables = {"upstream_notices.tsv": [row], "source_notices.tsv": [], "patch_headers.tsv": []}
+            subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+            with (patch.object(audit, "LEAN", lean), patch.object(audit, "LICENSES", licenses),
+                  patch.object(audit, "rows", side_effect=tables.__getitem__),
+                  redirect_stdout(StringIO())):
+                audit.verify()
+                other = root / "fixture-provider"
+                provider.rename(other)
+                try:
+                    provider.symlink_to(other, target_is_directory=True)
+                except OSError as error:
+                    if getattr(error, "winerror", None) == 1314:
+                        self.skipTest("This Windows session cannot create symlinks")
+                    raise
+                with self.assertRaisesRegex(ValueError, "regular retained notice"):
+                    audit.verify()
+                provider.unlink()
+                provider.mkdir()
+                notice.symlink_to(other / "LICENSE")
+                with self.assertRaisesRegex(ValueError, "regular retained notice"):
+                    audit.verify()
+
     def test_sparse_source_must_be_absent_before_using_the_index(self):
         with TemporaryDirectory() as temp:
             root = Path(temp)

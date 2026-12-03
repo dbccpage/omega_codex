@@ -37,11 +37,17 @@ def check_source_passage(row, lines):
         raise ValueError(f"{name}:{row['notice_line']}: the registered attribution passage has changed")
 
 
+def is_regular_file(path):
+    return path.is_file() and path.resolve() == LEAN.resolve() / path.relative_to(LEAN)
+
+
 def verify():
     headers = rows("patch_headers.tsv")
     notices = rows("upstream_notices.tsv")
     for row in notices:
         path = LICENSES / row["retained_file"]
+        if not is_regular_file(path):
+            raise ValueError(f"Expected a regular retained notice: {row['retained_file']}")
         data = path.read_bytes()
         digest = sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
         if digest != row["git_blob"]:
@@ -57,7 +63,7 @@ def verify():
     missing = []
     for name in paths:
         path = LEAN / name
-        if path.is_file() and not path.is_symlink():
+        if is_regular_file(path):
             lines[name] = path.read_bytes().splitlines()
         elif lexists(path):
             raise ValueError(f"Expected a regular credited source: {name}")
