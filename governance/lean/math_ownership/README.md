@@ -8,11 +8,23 @@ toolchain pin, the stock parser result, and a separate elaboration status.
 It also includes current Lake routes, possible importers, DAG index
 references and byte-identical paths.
 
-The latest checkpoint has **754 reviewed paths out of 3,702**, with
-2,948 pending. It adds decisions for 53 computation and 12 finite-to-continuum
-modules. Of the 48 original files with an exact copy under `fm/lean/math`,
-47 have ownership decisions. The outstanding one is the FQCD area-law module.
-[Latest counts and catalogue digest](checkpoints/computation-finite-to-continuum-summary.json) · [Previous checkpoint with 689 decisions](checkpoints/summary.json)
+All **3,702 original files have an ownership decision**. The final 2,948
+extend the 754-path checkpoint. All 48 files with an exact copy under
+`fm/lean/math` have been reviewed. The stock parser recovered 94,453
+named declarations and issued diagnostics for 639 files. The elaboration
+column records 967 matching historical passes, five standalone passes and
+2,730 files without a matching run.
+[Complete checkpoint](checkpoints/complete-ownership-summary.json) · [Subject ledgers](reviews) · [754-path checkpoint](checkpoints/computation-finite-to-continuum-summary.json)
+
+| Ownership decision | Original files |
+| --- | ---: |
+| Move the whole mathematical source | 1,187 |
+| Extract specified math from a mixed file | 214 |
+| Reuse a byte-identical source | 64 |
+| Retain a shared implementation | 62 |
+| Retain with its application | 322 |
+| Retain as a verification fixture | 945 |
+| Preserve a historical source | 908 |
 
 ## Run
 
@@ -26,7 +38,7 @@ Lean version pinned by the input revision are sufficient.
 ```sh
 python3 -B governance/lean/math_ownership/audit.py \
   --revision 37ca8550acf142eed9ef6b0f68d6805dc4382019 \
-  --out ../omega-math-ownership-slice-2-computation-report
+  --out ../omega-math-ownership-parallel-report
 ```
 
 Use `--lean /path/to/lean` to select an installed compiler. The run writes
@@ -58,7 +70,7 @@ moving it. DAG index links identify existing records for review.
 Reviewed dispositions bind to source digests. The audit carries forward
 matching Diţă and historical-source decisions and verifies byte equality
 before recommending reuse. A changed reviewed digest is marked stale.
-[Reviewed decisions](reviews.tsv) · [MUB source map](../../../fm/lean/mub/source_map.tsv)
+[Original review ledger](reviews.tsv) · [Subject review ledgers](reviews) · [MUB source map](../../../fm/lean/mub/source_map.tsv)
 
 `check_duplicate` rows need a review of declaration identity, target
 ownership and consumers. `review_required` rows need a decision from the
@@ -164,11 +176,16 @@ The ledger assigns these declarations to math and keeps the `NonForcingPack`
 test with the caller. The probe covers those two proofs only.
 [Reviewed decisions](reviews.tsv) · [Finite Hilbert source bindings](../../../dag/derivations/integration/tfqm/finite_hilbert.json)
 
-The remaining exact-copy case, `FQCD/StrongCouplingAreaLaw.lean`, contains
-real bounds on geometric sums, gauge-theory hypotheses and Wilson–Dirac
-matrix constructions across 2,864 lines. The extraction boundaries and
-imports still need review.
-[FQCD source](../../../lean4/FQCD/StrongCouplingAreaLaw.lean)
+`FQCD/StrongCouplingAreaLaw.lean` has a byte-identical math copy. The block
+from `animalGeometricSum` through `geometric_sum_bound` gives a reusable real
+bound. For `0 ≤ z ≤ 1/5` and a natural `A0 ≥ 1`, it bounds
+`z ^ A0 / (1 - z)` by `(1/4) ^ A0`. The proposed home for that block is
+`fm/lean/math/fqcd/GeometricSum.lean`. The subsequent lattice specialization
+and the Wilson–Dirac interface belong with FQCD. In particular, the Abelian
+area-law theorem uses the supplied `cluster_expansion_bound`. The original
+Lean 4.35.0 receipt lists `propext`, `Classical.choice` and `Quot.sound`
+for the area-law theorem. Rechecking the extraction is a subsequent step.
+[FQCD decision](reviews/fqcd.tsv) · [Original replay](../../../dag/derivations/evidence/lean_receipts/campaign_tfq-1052_lean_replay.json)
 
 ## Compare the checkpoint with file moves
 
@@ -180,8 +197,8 @@ copies. The review status in each row belongs to the original checkpoint.
 
 ```sh
 python3 -B governance/lean/math_ownership/compare_moves.py \
-  --checkpoint ../omega-math-ownership-slice-2-computation-report \
-  --target ce5a7ec0b081cc89b55a7c600d788efd843e4e15
+  --checkpoint ../omega-math-ownership-parallel-report \
+  --target dd26a6ffd783d9a2edf093575314c440c8d3ef66
 ```
 
 At the earlier 689-decision checkpoint, all 3,702 original paths and blobs
@@ -236,3 +253,74 @@ All 103 moves now have an ownership decision. For the earlier 38, the
 historical proposed paths differ from the registered destinations.
 The other 3,599 baseline sources still match at their original paths.
 [Lake configuration at the compared revision](https://github.com/dbccpage/omega_codex/blob/ce5a7ec0b081cc89b55a7c600d788efd843e4e15/lakefile.toml)
+
+## Subject reviews
+
+Each TSV row binds an original path and SHA-256 to an ownership decision,
+its proposed owner and the evidence used to identify its current role.
+The audit reads the original ledger and every `reviews/*.tsv` file. It
+checks source paths against the pinned input, validates each destination
+against its disposition, and resolves evidence files and cited Lake targets.
+The five standalone checks use the later receipt that ships with this audit.
+A changed source makes its decision stale. A different canonical home for a
+shared implementation or an exact-reuse decision must still have identical
+bytes. For `extract_math`, read the reason for the
+specific declarations and the caller that keeps the remainder. Proposed
+owners need their public imports, package routes and replay consumers
+checked at relocation time.
+
+The original odd-characteristic MUB package and its central reference copy
+have identical bytes. Its saved Lean 4.35.0 replay assumes a supplied
+nontrivial unitary additive character on a finite field of odd
+characteristic. On those terms `mub_family` gives the unnormalised pairing
+identity across its `q + 1` indexed bases. The receipt lists `propext`,
+`Classical.choice` and `Quot.sound`. The construction of the complex
+character remains open in that file. The independent qubit result
+`mub2_three_bases_orthogonality_and_unbiasedness` uses explicit
+Gaussian-integer vectors in `WitnessedDifference.GaussianIntQuantumReadout`.
+The ledger identifies their extraction from the project-specific readout.
+[Odd-characteristic replay](../../../dag/derivations/integration/ready_intake_50/odd_characteristic/campaign_mub-prime-power-construction-odd_lean_replay.json) · [MUB source map](../../../fm/lean/mub/source_map.tsv) · [Qubit decision](reviews/witnessed-difference.tsv)
+
+All 42 `ProjectionObstruction` sources have corresponding FM math files.
+Twenty are byte-identical. The remaining 22 have identical declaration
+and proof lines, with differences confined to case and underscores in the
+imports. Twenty of these decisions point to existing math destinations.
+Two files contain axiom-print queries and stay verification fixtures. Package-level
+import resolution and elaboration are still required before unifying the
+routes. The stricter `reuse_existing_math_source` decision requires exact
+bytes.
+[Projection decisions](reviews/projection-obstruction.tsv)
+
+The TFQM review traced bare `Imported.LegacyTopLevel.*` imports through the
+Grade One replay as well as the package-qualified names. This identified
+six live dependencies that the stock import-name index did not resolve.
+The Reasoning ledger records 56 pinned upstream sources and 38 forwarding
+modules that call 254 named proofs. The 15 rejected
+`Research/UnnamedStructure/C1` mutants stay paired with their refutations
+and the recorded failure of each attempted proof.
+[TFQM decisions](reviews/tfqm.tsv) · [Reasoning and OWE-200 decisions](reviews/reasoning-owe200.tsv) · [C1 counterexample decisions](reviews/research-fixtures.tsv)
+
+## Routes for the first moves
+
+At `efdbf01f3cab`, all original files retained their paths and bytes on
+`main`. At `dd26a6ffd783` in #808, 103 had exactly one location at their
+registered destination and the other 3,599 retained their original paths
+and bytes. Sixty-five proposed paths match the registered destination.
+The table below lists the 38 that differ. Sixteen change only the
+capitalization of `Computation`. Use the registered routes for that
+revision. The proposed homes for `QcConcatenation` and `QcRepairQueue`
+use the same uppercase package directory.
+[38 earlier aliases and their registered destinations](checkpoints/pr808-aliases.tsv) · [Registration at the checked revision](https://github.com/dbccpage/omega_codex/blob/dd26a6ffd783d9a2edf093575314c440c8d3ef66/dag/derivations/lean_receipt_relocations.json)
+
+Applying those registrations, 1,467 distinct proposed FM file destinations
+and 103 directory prefixes have consistent spelling under case folding.
+The two identical `Core` sources reuse one existing implementation. Two
+mixed engine files propose one extraction into `FiniteTableDecision.lean`.
+`EngineObstructionGate` supplies `Factor` and `lookupRow`, and
+`EngineCertificateBoundary` supplies `RowsValid` and the conversions.
+For 12 tensor sources and 20 projection-obstruction sources, the existing
+FM versions contain the same declaration and proof bytes outside their
+import directives. The 42 rewritten imports resolved across 45 module
+pairs. A physical migration should keep those FM imports. Its acceptance
+still requires package and caller builds under the selected pin.
+[Tensor decisions](reviews/quantum-libraries.tsv) · [Projection decisions](reviews/projection-obstruction.tsv) · [Mixed engine decisions](reviews/witnessed-difference.tsv)
