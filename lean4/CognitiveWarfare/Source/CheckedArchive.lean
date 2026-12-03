@@ -1,4 +1,7 @@
 /-! Exact append and recall checks on finite record/value archives. -/
+
+namespace CheckedArchive
+
 -- Lean 4.33 port shim (omega_codex, 2026-11-17): 4.35 names for if_pos/if_neg/dif_pos.
 private theorem ite_eq_left {α : Sort _} {c : Prop} [Decidable c] {a b : α} (h : c) :
     (if c then a else b) = a := if_pos h
@@ -6,9 +9,6 @@ private theorem ite_eq_right {α : Sort _} {c : Prop} [Decidable c] {a b : α} (
     (if c then a else b) = b := if_neg h
 private theorem dite_eq_left {α : Sort _} {c : Prop} [Decidable c] {a : c → α} {b : ¬c → α}
     (h : c) : dite c a b = a h := dif_pos h
-
-
-namespace CheckedArchive
 
 def Compatible {O Y : Type} (rows : List (O × Y)) : Prop :=
   ∀ p ∈ rows, ∀ q ∈ rows, p.1 = q.1 → p.2 = q.2

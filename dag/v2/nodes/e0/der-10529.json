@@ -36,7 +36,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "On worlds 0, 1, 2, and 3 the consent mask is false, true, false, true and the welcome mask is false, false, false, true. World 0 differs from world 1. A hope flag can change salience while the mask flag stays false. The overlap of a bit with its opposite is empty. The kiss cover follows the consent bit. The all-false triangle labels have a Bool solution, and the all-true labels have none. This triangle is a three-edge control in CognitiveWarfare.Papers009to014. The 3-window obstruction stays at DER-52.",
   "statement_sha256": "2c2ee39ac394add1ce0dc7014ad7d4b63e3cb7cb06eb8f3b72a33ad37ff1b9b4",

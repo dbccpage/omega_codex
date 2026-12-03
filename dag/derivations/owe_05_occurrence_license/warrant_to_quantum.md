@@ -126,7 +126,7 @@ theorem one_sample_warrants_neither (h : Bool × Bool) (candidate : Bool) :
 
 obstructs: Discarding imaginary coordinates or distinguishing fraction representatives can change the stated equality. The wider Mathlib Q7 scalar transport and its full image characterization remain open here.
 
-**Lean / Rust / Receipt Pointers.** [RationalQubitCarrier](../../../fm/lean/RationalQubitCarrier.lean) imports [FiniteStateEffectReadout](../../../fm/lean/FiniteStateEffectReadout.lean) and [its quotient scalar](../../../fm/lean/FiniteHermitianization.lean). The [FM verification](../../../fm/lean/checkpoint_verification.json) uses Lean 4.33.0. The historical `RT_COMPLEX_CP` receipt in the [pinned backbone](../01_pregenesis/owe_05/reciprocal_witness_review/backbone_v2.json) records a separate Lean 4.35.0 and Mathlib build.
+**Lean / Rust / Receipt Pointers.** [RationalQubitCarrier](../../../fm/lean/RationalQubitCarrier.lean) imports [FiniteStateEffectReadout](../../../fm/lean/FiniteStateEffectReadout.lean) and [its quotient scalar](../../../fm/lean/WitnessedDifference/FiniteHermitianization.lean). The [FM verification](../../../fm/lean/checkpoint_verification.json) uses Lean 4.33.0. The historical `RT_COMPLEX_CP` receipt in the [pinned backbone](../01_pregenesis/owe_05/reciprocal_witness_review/backbone_v2.json) records a separate Lean 4.35.0 and Mathlib build.
 
 ## 8. The classical and matrix readouts agree
 

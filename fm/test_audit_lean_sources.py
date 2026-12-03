@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit_lean_sources import PACKAGE, check_lake_roots, check_mub_source_map, check_nested_sources, check_research_spine, check_review_inputs, check_source_walk, lake_builds_module, scoped_sources, verify_upstream
+from audit_lean_sources import PACKAGE, check_lake_roots, check_mub_source_map, check_nested_sources, check_research_spine, check_review_inputs, check_source_walk, lake_builds_module, lake_sources, scoped_sources, verify_upstream
 
 
 class CosmosAuditTests(unittest.TestCase):
@@ -16,6 +16,28 @@ class CosmosAuditTests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = json.loads((PACKAGE / "flat_sources.json").read_bytes())
         cls.graph_path = PACKAGE / cls.manifest["graph"]
+
+    def test_root_and_checkpoint_share_the_reviewed_cayley_sources(self):
+        root = PACKAGE.parents[1]
+        moves = json.loads((root / "dag/derivations/lean_receipt_relocations.json").read_bytes())
+        for name, checkpoint_path in (("CayleyStep", "CayleyStep.lean"),
+                                      ("QiMatrixCayley", "PhaseKernels/QiMatrixCayley.lean")):
+            module = "PhaseKernels." + name
+            old_root = "lean4/PhaseKernels/" + name + ".lean"
+            canonical = "fm/lean/Math/PhaseKernels/" + name + ".lean"
+            with self.subTest(module=module):
+                for old in (old_root, "fm/lean/" + checkpoint_path):
+                    self.assertEqual(moves[old], canonical)
+                    self.assertFalse((root / old).exists(), old)
+                if name == "QiMatrixCayley":
+                    self.assertEqual(moves["fm/lean/QiMatrixCayley.lean"], canonical)
+                    self.assertFalse((PACKAGE / "QiMatrixCayley.lean").exists())
+                    self.assertFalse((PACKAGE / "ImportAliases" / checkpoint_path).exists())
+                for package in (root, PACKAGE):
+                    libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
+                    owners = [lib for lib in libs if lake_builds_module(lib, module)]
+                    self.assertEqual(len(owners), 1)
+                    self.assertEqual(lake_sources(package, owners)[module], root / canonical)
 
     def test_u1_target_builds_every_registered_proof(self):
         config = (PACKAGE / "lakefile.toml").read_text(encoding="utf-8")
@@ -45,7 +67,7 @@ class CosmosAuditTests(unittest.TestCase):
 
     def test_standalone_targets_build_their_published_imports(self):
         aliases = self.manifest["u1_import_aliases"]
-        sources = {name: f"fm/lean/LegacyImports/{name}.lean" for name in aliases}
+        sources = {name: f"fm/lean/U1/{name}.lean" for name in aliases}
         prototype = {sources["GenesisPrototype"]}
         foundations = scoped_sources(PACKAGE, ["GenesisFoundations"])
         prototype_sources = scoped_sources(PACKAGE, ["GenesisPrototype"])
@@ -114,6 +136,33 @@ class CosmosAuditTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, "Unexpected nested source"):
                         check_nested_sources(package)
                     path.unlink()
+
+    def test_mub_full_bridge_uses_its_own_root_and_the_registered_shared_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "fm/lean"
+            shared = package / "MUB/Example.lean"
+            shared.parent.mkdir(parents=True)
+            shared.touch()
+            (repo / "lakefile.toml").write_text(
+                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean"\nroots = ["MUB.Example"]\n'
+            )
+            bridge = package / "MUBFullBridge"
+            local = bridge / "MUBFullBridge/Basic.lean"
+            local.parent.mkdir(parents=True)
+            local.touch()
+            manifest = bridge / "lakefile.toml"
+            config = ('[[lean_lib]]\nname = "MUBFullBridge"\nroots = ["MUBFullBridge.Basic"]\n'
+                      '[[lean_lib]]\nname = "MUBCore"\nsrcDir = ".."\nroots = ["MUB.Example"]\n')
+            manifest.write_text(config)
+            check_nested_sources(package)
+            manifest.write_text(config.replace('srcDir = ".."', 'srcDir = "."'))
+            with self.assertRaisesRegex(ValueError, "must reuse the registered source for MUB.Example"):
+                check_nested_sources(package)
+            manifest.write_text(config)
+            local.with_name("Unregistered.lean").touch()
+            with self.assertRaisesRegex(ValueError, "Unexpected nested source"):
+                check_nested_sources(package)
 
     def test_isolated_mub_sources_must_match_their_own_lake_roots(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -253,6 +302,8 @@ class CosmosAuditTests(unittest.TestCase):
             (rows + [dict(historical, original_path="other/Historical.lean")], "Duplicate MUB current_path"),
             (rows + [dict(historical, original_path="other/Historical.lean",
                           current_path=historical["current_path"].replace("experiments/", "Experiments/", 1))],
+             "Duplicate MUB current_path"),
+            ([dict(row, sha256="0" * 64) if row is historical else row for row in rows],
              "Duplicate MUB current_path"),
             ([row for row in rows if row is not dita], "Missing shared Dita source registrations"),
             (swapped, "Shared Dita source registration differs"),

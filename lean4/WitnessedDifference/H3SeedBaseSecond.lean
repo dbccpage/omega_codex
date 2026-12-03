@@ -2206,9 +2206,7 @@ theorem givenB_never_givenA {N : Nat} (hN : 1 < N) (n : Nat) :
   have hs := givenB_start hN
   have hk := sreach_keeps h hs.1 hs.2.1 hs.2.2.1 hs.2.2.2.1 hs.2.2.2.2.1 hs.2.2.2.2.2.1
     hs.2.2.2.2.2.2
-  have hbra := hk.2.2.2.2.2.2
-  change decide (1 = 0 ∧ 0 = 1) = true at hbra
-  rw [decide_eq_false (by intro h; omega)] at hbra
+  have hbra : false = true := hk.2.2.2.2.2.2
   cases hbra
 
 private theorem swap_left (p q : Nat) : swap p q p = q := by

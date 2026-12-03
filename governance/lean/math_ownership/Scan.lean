@@ -127,7 +127,7 @@ private def scan (env : Environment) (path : String) (parseCommands : Bool) (ind
     fields := fields ++ [("implicit_init", toJson implicitInit), ("unindexed", toJson gaps)]
   return Json.mkObj fields
 
-unsafe def scanStdin (parseCommands : Bool) : IO Unit := do
+unsafe def scanStdin (parseCommands : Bool) (index := false) : IO Unit := do
   -- Only stock syntax is loaded. Recovered syntax and imported extensions require review.
   enableInitializersExecution
   let env ← importModules (loadExts := true) #[{module := `Lean}] {}
@@ -137,18 +137,22 @@ unsafe def scanStdin (parseCommands : Bool) : IO Unit := do
     let line ← stdin.getLine
     if line.isEmpty then break
     let .ok (.str path) := Json.parse line | throw (IO.userError "expected a JSON source path")
-    let record ← try scan env path parseCommands catch error =>
+    let record ← try scan env path parseCommands index catch error =>
       pure (Json.mkObj [("path", toJson path), ("read_error", toJson error.toString)])
     stdout.putStrLn record.compress
+    stdout.flush
 
 end OmegaCodex.LeanMath
 
 unsafe def main (args : List String) : IO Unit :=
   match args with
   | [] => OmegaCodex.LeanMath.scanStdin true
+  | ["index-stdin"] => do
+    Lean.initSearchPath (← Lean.findSysroot)
+    OmegaCodex.LeanMath.scanStdin true true
   | ["headers"] => OmegaCodex.LeanMath.scanStdin false
   | ["index", path] => do
     Lean.enableInitializersExecution
     let env ← Lean.importModules (loadExts := true) #[{module := `Lean}] {}
     IO.println (← OmegaCodex.LeanMath.scan env path true true).compress
-  | _ => throw (IO.userError "expected no arguments, headers, or index FILE")
+  | _ => throw (IO.userError "expected no arguments, headers, index-stdin, or index FILE")

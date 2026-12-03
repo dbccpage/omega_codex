@@ -55,7 +55,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -79,7 +79,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.SharedReportRanking, 6 theorems check the following. A ranking excludes cycles, an acyclic chain has distinct entries, and an acyclic relation on a finite covering carrier has a rank bounded by the carrier length, so a shared rank exists exactly when the relation is acyclic, also for the relation of a finite family of traces. On three reports, the three relations 0 to 1 with 1 to 2, 1 to 2 with 2 to 0, and 2 to 0 with 0 to 1 each have a rank, and their union has none. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/shared_report_ranking.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/shared_report_ranking.rs (3 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "8afadcca98bd7690894c5f269a20034499290f213bb5d2ea5002a2bb1bbe3da5",

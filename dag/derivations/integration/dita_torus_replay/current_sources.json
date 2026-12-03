@@ -3,7 +3,7 @@
   "sources": {
     "code/rust/Cargo.lock": {
       "path": "code/rust/Cargo.lock",
-      "sha256": "ef6d7b2875e803a0e476be448630a4b9a26d071c083f3bc8855e915b45b67e21"
+      "sha256": "3c1b1da63700f677ac1b1dbe9c60810f09bc8ed937827605501453d34067e7b7"
     },
     "code/rust/src/core/kernel/src/interval.rs": {
       "path": "code/rust/core/kernel/interval.rs",
@@ -19,7 +19,7 @@
     },
     "code/rust/src/mub/native/mub6_cover.rs": {
       "path": "code/rust/sciences/physics/quantum_physics/mub/native/mub6_cover.rs",
-      "sha256": "8575645c2724a13aa69a3eef18188e41687dc8d8be4beae8eff7cfc648d50500"
+      "sha256": "86dec653407fc9e7ade803935a28d9fe0b4598b5e3c4604a8c394d9ab22f37bc"
     },
     "code/rust/src/mub/native/mub6_cover_run.rs": {
       "path": "code/rust/sciences/physics/quantum_physics/mub/native/mub6_cover_run.rs",
@@ -51,7 +51,7 @@
     },
     "code/rust/src/number_theory/src/cyclotomic.rs": {
       "path": "code/rust/math/number_theory/cyclotomic.rs",
-      "sha256": "ef94a3bba77d413e675d805063cb30b6a4d2886892103a72881b4615343fe9d9"
+      "sha256": "2ea11a78b4b813b58ba968e046fc5cf51ba2176eaeba7177fab19e2036f5aebf"
     },
     "code/rust/src/number_theory/src/rational.rs": {
       "path": "code/rust/math/number_theory/rational.rs",

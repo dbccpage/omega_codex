@@ -1,0 +1,62 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/ReportFibers.lean",
+  "source_sha256": "73b00c2412c27a81d2eda068e9b5efc5507bcf05be48ddd556fd06602e2039e7",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 28,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "ite_eq_left": [],
+    "ite_eq_right": [],
+    "dite_eq_left": [],
+    "report_eq_after_word": [],
+    "fibers_preserved_from_all_words": [],
+    "sameAtDepth_iff_bounded_words": [
+      "propext"
+    ],
+    "fixed_depth_iff_all_words": [
+      "propext"
+    ],
+    "exists_not_of_not_forall_mem": [],
+    "split_has_short_word": [],
+    "first_split_iff_shortest_word": [
+      "propext"
+    ],
+    "runWord_append": [],
+    "shortest_word_has_no_pair_loop": [
+      "propext",
+      "Quot.sound"
+    ],
+    "guarded_step_accepts": [],
+    "guarded_step_retains": [],
+    "guarded_run_preserves": [],
+    "guarded_overwrite_refuses": [],
+    "guarded_overwrites_preserve": [],
+    "encoded_run_commutes": [],
+    "decoded_run_agrees": [],
+    "equal_memory_preserves_future": [],
+    "reversed_pair_commutes": [],
+    "reversed_pair_reads_after_word": [],
+    "first_bit_fails_after_swap": [],
+    "remOne_length": [
+      "propext"
+    ],
+    "mem_remOne": [],
+    "nodup_len_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "future_classes_require_memory": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stable_partition_realizes_memory": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

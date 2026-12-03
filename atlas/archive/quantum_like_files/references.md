@@ -1,6 +1,6 @@
 # References for "The fermion sign on finite graphs"
 
-Companion to [fermion_sign_on_finite_graphs.md](fermion_sign_on_finite_graphs.md). The paper names no file; this page does.
+Companion to [fermion_sign_on_finite_graphs.md](../006_quantum_mechanics_and_gravity/004_sign_problem_fermions/fermion_sign_on_finite_graphs.md). The paper names no file; this page does.
 
 ## Records
 

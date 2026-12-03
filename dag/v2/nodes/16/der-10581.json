@@ -63,7 +63,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -87,7 +87,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "The M30 manifest comprises N-OBS-01 through N-OBS-15 and U-OBS-01 through U-OBS-15 from the 2026-11-15 run, each with manuscript.md, positive.json and negative.json. code/rust/src/cognitive_warfare/tests/m30_replay_observer_context.rs reads these 90 destination files, checks exact directory membership, byte lengths, SHA-256 pins, manuscript fields and record roles, and singles out the mutation key in N-OBS-07/negative.json. Its semantic checks cover the N-OBS-01 collision and injective control and the U-OBS-01 fixed versus enlarged evidence sets. CognitiveWarfare.Source.ReplayObserverContext specifies the duplicate-free partition, report-fiber obstruction, Case A invariance, conditional Case B shrinkage, refusal of disallowed or retroactive updates, and separation of certification and authorization from decoder existence across 16 theorems. Binding these copies neither runs replay_observer_context.rs on them nor replaces the papers 009-014 warrant numerals at DER-10525.",
   "statement_sha256": "929d0c9a11d5f308ee42537157b76ef7c1b922b6403956aa89bb22709ae170fd",

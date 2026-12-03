@@ -797,6 +797,7 @@ fn evaluate_loaded(
                         verify_lean_locator(
                             reader,
                             &mut memo,
+                            &store.relocations,
                             module,
                             file,
                             theorems,
@@ -846,6 +847,7 @@ fn evaluate_loaded(
                             verify_lean_locator(
                                 reader,
                                 &mut memo,
+                                &store.relocations,
                                 module,
                                 file,
                                 theorems,

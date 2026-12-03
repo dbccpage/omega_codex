@@ -52,18 +52,18 @@ roots = [
 
 [[lean_lib]]
 name = "GenesisFoundations"
-srcDir = "LegacyImports"
+srcDir = "U1"
 roots = ["Eschaton", "GenesisReadings", "GenesisPassage", "GenesisRealization", "GenesisRoster", "U1Genesis"]
 
 [[lean_lib]]
 name = "GenesisPrototype"
-srcDir = "LegacyImports"
+srcDir = "U1"
 roots = ["GenesisPrototype"]
 
 [[lean_lib]]
 name = "U1ContactChecks"
 srcDir = "U1"
-roots = ["LocalContactWarrant", "ContactHandoff", "FixedCueResponse"]
+roots = ["LocalContactWarrant", "ContactHandoff", "FixedCueResponse", "BypassContact"]
 
 [[lean_lib]]
 # Each historical library builds its public import modules. This target builds both.
@@ -76,9 +76,8 @@ defaultFacets = ["extraDep"]
 name = "SpineReplays"
 roots = [
   "AdditiveTensorCompletion",
-  "CayleyStep",
   "DaggerObserverPairing",
-  "FiniteHermitianization",
+  "WitnessedDifference.FiniteHermitianization",
   "FiniteStateEffectReadout",
   "HappyMincut",
   "MatrixAdapter",
@@ -621,13 +620,20 @@ roots = [
   "Computation.SourceCoding",
   "Computation.TuringRewriting",
   "FiniteToContinuum.DyadicDualThreads",
+  "PhaseKernels.CayleyStep",
+  "PhaseKernels.QiMatrixCayley",
 ]
 
 [[lean_lib]]
 name = "CheckpointMathInputs"
+srcDir = "ImportAliases"
+roots = ["WitnessedDifference.F2.DyadicSchedules"]
+needs = ["CheckpointMathSources"]
+
+[[lean_lib]]
+name = "CheckpointMathSources"
 roots = [
-  "PhaseKernels.QiMatrixCayley",
   "WitnessedDifference.DyadicPresentation",
-  "WitnessedDifference.F2.DyadicSchedules",
+  "WitnessedDifference.DyadicSchedules",
   "WitnessedDifference.ShadowPhaseBlindDescent",
 ]

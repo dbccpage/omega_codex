@@ -2018,16 +2018,17 @@
       "flat_sha256": "7fa4031b7d0d59a06aee8378119c25ea76079cd4e3876cc07f959f6d676f4d3f"
     },
     "spine/sources/lean4/PhaseKernels/CayleyStep.lean": {
-      "file": "CayleyStep.lean",
+      "file": "Math/PhaseKernels/CayleyStep.lean",
       "original_sha256": "78db1778e63b492124ccc31a5483eea6b62d167e7c95e939043ac69976e97887",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/PhaseKernels/CayleyStep.lean",
-      "flat_sha256": "78db1778e63b492124ccc31a5483eea6b62d167e7c95e939043ac69976e97887"
+      "flat_sha256": "78db1778e63b492124ccc31a5483eea6b62d167e7c95e939043ac69976e97887",
+      "baseline_file": "CayleyStep.lean"
     },
     "spine/sources/lean4/PhaseKernels/QiMatrixCayley.lean": {
-      "file": "PhaseKernels/QiMatrixCayley.lean",
+      "file": "Math/PhaseKernels/QiMatrixCayley.lean",
       "original_sha256": "0dd608cc620a4a0c57549ff267263cadf7aa91989c4800ca197f0040567b8604",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/PhaseKernels/QiMatrixCayley.lean",
-      "flat_sha256": "c7bce28d7c4e3b9678042c7e2c67f530bf6a13bc926b637178f5c2c5262d3a90",
+      "flat_sha256": "0dd608cc620a4a0c57549ff267263cadf7aa91989c4800ca197f0040567b8604",
       "baseline_file": "QiMatrixCayley.lean"
     },
     "spine/sources/lean4/PrimitiveDifference.lean": {
@@ -2298,7 +2299,7 @@
       "file": "CayleyMengerSchlafli.lean",
       "original_sha256": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/CayleyMengerSchlafli.lean",
-      "flat_sha256": "1acc0e3a28426b08079038e61dd8be8b228cc7685355d4f37574da6f484ae16f"
+      "flat_sha256": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737"
     },
     "spine/sources/lean4/WitnessedDifference/CechContextCohomology.lean": {
       "file": "CechContextCohomology.lean",
@@ -2370,7 +2371,7 @@
       "file": "ConstructiveRationalHost.lean",
       "original_sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/ConstructiveRationalHost.lean",
-      "flat_sha256": "3f7c9d6ba36f2c7001f8f9372683948f3a4a11c2d13a5c9a389e7693114a6925"
+      "flat_sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
     },
     "spine/sources/lean4/WitnessedDifference/ContextParityCertificates.lean": {
       "file": "ContextParityCertificates.lean",
@@ -2400,7 +2401,7 @@
       "file": "CurvatureRefinement.lean",
       "original_sha256": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/CurvatureRefinement.lean",
-      "flat_sha256": "3245ac2689c8f62d682aa20e5219fa9edf24392bb0131fe110197124e1cc2234"
+      "flat_sha256": "3bd0b0e30abebf33d9f0025b8a9c4a8c8c9e5f50aea0e8674a1bacce8ab2872e"
     },
     "spine/sources/lean4/WitnessedDifference/DaggerObserverPairing.lean": {
       "file": "DaggerObserverPairing.lean",
@@ -2510,7 +2511,7 @@
       "file": "FiniteCorrespondenceGate.lean",
       "original_sha256": "44c5f1002333dbb269c3a08e7f944f4455a9438258727ef3588ce7c54d1c6ad7",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/FiniteCorrespondenceGate.lean",
-      "flat_sha256": "e1418ef0650cd06cfd2c810fa1ec4bff1a7f16f4267ef880908e45f6b9d86578"
+      "flat_sha256": "b578732dea624fd868ecc8ef94780a7d209db8abefe731ea862ce2698c984241"
     },
     "spine/sources/lean4/WitnessedDifference/FiniteDistinction.lean": {
       "file": "FiniteDistinction.lean",
@@ -2525,10 +2526,11 @@
       "flat_sha256": "1959e6088c9025296ab3a2bea80e238a38d5c9e5a23280ed7a8166bd18ad5220"
     },
     "spine/sources/lean4/WitnessedDifference/FiniteHermitianization.lean": {
-      "file": "FiniteHermitianization.lean",
+      "file": "WitnessedDifference/FiniteHermitianization.lean",
       "original_sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/FiniteHermitianization.lean",
-      "flat_sha256": "8ad3e41282c002373db2e780ea08158c2a7b562a0c01b87fb4d3f1e660fbf258"
+      "flat_sha256": "8ad3e41282c002373db2e780ea08158c2a7b562a0c01b87fb4d3f1e660fbf258",
+      "baseline_file": "FiniteHermitianization.lean"
     },
     "spine/sources/lean4/WitnessedDifference/FiniteProcessComposition.lean": {
       "file": "FiniteProcessComposition.lean",
@@ -2540,7 +2542,7 @@
       "file": "FiniteStateEffectReadout.lean",
       "original_sha256": "19bc0c3f3e165ea1c8d14ec980ce9ac99bac11347a1a9b225a6a1680a0d1f3bd",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
-      "flat_sha256": "e36aa729d1a7d128b1d7d7f6c26323c7f2129def5dc835b49e70b1b132e70808"
+      "flat_sha256": "19bc0c3f3e165ea1c8d14ec980ce9ac99bac11347a1a9b225a6a1680a0d1f3bd"
     },
     "spine/sources/lean4/WitnessedDifference/FirstThings.lean": {
       "file": "FirstThings.lean",
@@ -2648,7 +2650,7 @@
       "file": "MetricInducedReggeHolonomy.lean",
       "original_sha256": "5b23352e5bd2a3569bdc50ebb1a181bdc528c4e4e71b535de08f4fb7b5c72269",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
-      "flat_sha256": "16c8a95552a49788159041ff12de4c9090b5c5a4ef100bf60bfa1292c8ac7f9b"
+      "flat_sha256": "f5975d4da17399174c405351a5603b2b38aa6297d8d44f5b138062ba0b557ec5"
     },
     "spine/sources/lean4/WitnessedDifference/MixingClassification.lean": {
       "file": "MixingClassification.lean",
@@ -2786,7 +2788,7 @@
       "file": "ResidueRefinement.lean",
       "original_sha256": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/ResidueRefinement.lean",
-      "flat_sha256": "204f571cbe1368199d08ba70d84afeb04c52724a2b4acfe37c4266ce1b7d1a47"
+      "flat_sha256": "6333d672ad7d559d86bdc534125425b21c9902606215ee465261d1df90a33504"
     },
     "spine/sources/lean4/WitnessedDifference/RulerTransport.lean": {
       "file": "RulerTransport.lean",
@@ -2810,7 +2812,7 @@
       "file": "ScalarWalkNoMixing.lean",
       "original_sha256": "b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/ScalarWalkNoMixing.lean",
-      "flat_sha256": "0f5de38b0a4243104d2634cae3c1aecbd8db76bd04d111037ddb827e2e1fad4b"
+      "flat_sha256": "b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264"
     },
     "spine/sources/lean4/WitnessedDifference/ScalarWalkStepCohomology.lean": {
       "file": "ScalarWalkStepCohomology.lean",
@@ -3481,6 +3483,10 @@
     "U1/UnaryDescent.lean": {
       "origin": "Four declarations used by U1 from the frozen Derivation/ObsDescent.lean",
       "flat_sha256": "ad17a7449bcfc053fea1f9d1e5f412b02e910ba0ce21596e6a5a8d9a480018e3"
+    },
+    "U1/BypassContact.lean": {
+      "flat_sha256": "ec4e76b8496de5711b83e7c65d69a4708e45990f9fb5007d4bb40777459ed5d2",
+      "origin": "U1 bypass contact, local replay and servo controls"
     }
   },
   "reading_order": [
@@ -3720,7 +3726,7 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "PhaseKernels/QiMatrixCayley.lean"
+        "Math/PhaseKernels/QiMatrixCayley.lean"
       ]
     },
     "D1": {
@@ -4163,8 +4169,8 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "PhaseKernels/QiMatrixCayley.lean",
-        "FiniteHermitianization.lean",
+        "Math/PhaseKernels/QiMatrixCayley.lean",
+        "WitnessedDifference/FiniteHermitianization.lean",
         "FiniteStateEffectReadout.lean"
       ]
     },
@@ -4526,7 +4532,7 @@
         "BornHermitianCarrier.lean",
         "BornHermitianPsdDecomposition.lean",
         "BornHermitianTraceRepresentation.lean",
-        "FiniteHermitianization.lean",
+        "WitnessedDifference/FiniteHermitianization.lean",
         "FiniteStateEffectReadout.lean"
       ]
     },
@@ -4578,7 +4584,7 @@
         "BornHermitianCarrier.lean",
         "BornHermitianPsdDecomposition.lean",
         "BornHermitianTraceRepresentation.lean",
-        "FiniteHermitianization.lean",
+        "WitnessedDifference/FiniteHermitianization.lean",
         "FiniteStateEffectReadout.lean"
       ]
     },
@@ -5127,6 +5133,7 @@
       "PresentationNaturality.lean"
     ],
     "u1": [
+      "U1/BypassContact.lean",
       "U1/ColumnInstallation.lean",
       "U1/ComputationDescent.lean",
       "U1/ContactHandoff.lean",
@@ -5328,7 +5335,7 @@
       "ObserverBridge.lean"
     ],
     "CayleyMengerSchlafli.lean": [
-      "FiniteHermitianization.lean"
+      "WitnessedDifference/FiniteHermitianization.lean"
     ],
     "CechContextCohomology.lean": [
       "ContextParityCertificates.lean",
@@ -5506,7 +5513,7 @@
       "Completion.lean"
     ],
     "ConstructiveRationalHost.lean": [
-      "FiniteHermitianization.lean"
+      "WitnessedDifference/FiniteHermitianization.lean"
     ],
     "ContactBridge.lean": [
       "Apartness.lean",
@@ -5579,7 +5586,7 @@
     "CurvatureRefinement.lean": [
       "CayleyMengerSchlafli.lean",
       "ConstructiveRationalHost.lean",
-      "FiniteHermitianization.lean"
+      "WitnessedDifference/FiniteHermitianization.lean"
     ],
     "CutoffStaircase.lean": [
       "ComponentControl.lean"
@@ -5722,11 +5729,11 @@
       "QuotientRetention.lean"
     ],
     "FiniteCorrespondenceGate.lean": [
-      "FiniteHermitianization.lean",
       "HappyMincut.lean",
       "LocalGlobalObstructionSchema.lean",
       "NonabelianCurvatureShadow.lean",
-      "ReportDescent.lean"
+      "ReportDescent.lean",
+      "WitnessedDifference/FiniteHermitianization.lean"
     ],
     "FiniteCostChartPaths.lean": [
       "BilipschitzPathCost.lean",
@@ -5739,7 +5746,7 @@
       "BoxReggeAction.lean",
       "RulerTransport.lean"
     ],
-    "FiniteHermitianization.lean": [
+    "WitnessedDifference/FiniteHermitianization.lean": [
       "DaggerObserverPairing.lean",
       "RawFractionArithmetic.lean"
     ],
@@ -5751,7 +5758,7 @@
       "GaussianIntQuantumReadout.lean"
     ],
     "FiniteStateEffectReadout.lean": [
-      "FiniteHermitianization.lean"
+      "WitnessedDifference/FiniteHermitianization.lean"
     ],
     "FinitelySuslinian.lean": [
       "BoundaryBumping.lean"
@@ -5967,7 +5974,7 @@
     ],
     "MatrixAdapter.lean": [
       "FiniteStateEffectReadout.lean",
-      "PhaseKernels/QiMatrixCayley.lean"
+      "Math/PhaseKernels/QiMatrixCayley.lean"
     ],
     "McMillanBound.lean": [
       "math/Computation/CircuitCounting.lean",
@@ -5986,8 +5993,8 @@
     "MetricInducedReggeHolonomy.lean": [
       "CayleyMengerSchlafli.lean",
       "FiniteGravityObstructions.lean",
-      "FiniteHermitianization.lean",
-      "NonabelianCurvatureShadow.lean"
+      "NonabelianCurvatureShadow.lean",
+      "WitnessedDifference/FiniteHermitianization.lean"
     ],
     "MinimalSeparation.lean": [
       "TorsorAndOperations.lean",
@@ -6345,9 +6352,9 @@
     "Purification.lean": [
       "SpectralEntropy.lean"
     ],
-    "PhaseKernels/QiMatrixCayley.lean": [
-      "CayleyStep.lean",
-      "FiniteHermitianization.lean"
+    "Math/PhaseKernels/QiMatrixCayley.lean": [
+      "Math/PhaseKernels/CayleyStep.lean",
+      "WitnessedDifference/FiniteHermitianization.lean"
     ],
     "QuadraticCancellationEq.lean": [
       "Reflection.lean"
@@ -6382,7 +6389,7 @@
       "MooreReduction.lean"
     ],
     "math/Computation/RationalCircuitError.lean": [
-      "PhaseKernels/QiMatrixCayley.lean",
+      "Math/PhaseKernels/QiMatrixCayley.lean",
       "WitnessedDifference/F2/DyadicSchedules.lean"
     ],
     "RationalTimeIntervals.lean": [
@@ -6532,10 +6539,10 @@
     ],
     "ResidueRefinement.lean": [
       "ConstructiveRationalHost.lean",
-      "FiniteHermitianization.lean",
       "ReportClosure.lean",
       "ReportDescent.lean",
-      "SummarySufficiency.lean"
+      "SummarySufficiency.lean",
+      "WitnessedDifference/FiniteHermitianization.lean"
     ],
     "Resolvent.lean": [
       "EntangledGamesBasic.lean"
@@ -6583,7 +6590,7 @@
       "ClosedMapDescent.lean"
     ],
     "ScalarWalkNoMixing.lean": [
-      "FiniteHermitianization.lean"
+      "WitnessedDifference/FiniteHermitianization.lean"
     ],
     "ScalarWalkStepCohomology.lean": [
       "GraphTallyCohomology.lean",
@@ -6947,6 +6954,9 @@
     ],
     "U1/UnaryDescent.lean": [
       "U1/DiffInterface.lean"
+    ],
+    "U1/BypassContact.lean": [
+      "U1/FixedCueResponse.lean"
     ]
   },
   "host_imports": {
@@ -7397,11 +7407,11 @@
     ]
   },
   "coverage": {
-    "current_files": 579,
+    "current_files": 580,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 461,
-    "distinct_development_roots": 155,
-    "reachable_files": 579,
+    "distinct_development_roots": 156,
+    "reachable_files": 580,
     "unreached_files": []
   },
   "source_walk": {
