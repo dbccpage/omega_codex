@@ -24,7 +24,7 @@ renames and each edited file with its original and current sha256.
 
 | Folder | Stage | Files |
 | --- | --- | ---: |
-| [000_u0_eschaton](000_u0_eschaton/README.md) | U0 eschaton index | 1, written here |
+| [000_u0_eschaton](000_u0_eschaton/README.md) | U0 first-person experience | 1 guide and 3 lessons, written here |
 | [001_pregenesis](001_pregenesis/README.md) | Pre-Genesis | 22 imported |
 | [002_sn](002_sn/README.md) | S(n) | 97 imported |
 | [003_mssn](003_mssn/README.md) | MSS-N | 346 imported |
@@ -35,7 +35,7 @@ renames and each edited file with its original and current sha256.
 | ↳ [Foundations](004_u1_genesis/foundations/this_repo.md) | Research reviews | 3 at consolidation |
 | ↳ [Language](004_u1_genesis/language/SPEC.md) | Admit | 1 at consolidation |
 | [8_witnessed_difference_programme](8_witnessed_difference_programme/README.md) | WDP | 329 imported |
-| [9_omega_engine_documentation](9_omega_engine_documentation/README.md) | Omega Engine curriculum | 1,540 moved from anomalon |
+| [9_omega_engine_documentation](9_omega_engine_documentation/) | Omega Engine curriculum | 1,540 moved from anomalon |
 
 This destination import does not establish that the upstream files were deleted,
 that ownership transferred, or that all included mathematics or code is correct.
