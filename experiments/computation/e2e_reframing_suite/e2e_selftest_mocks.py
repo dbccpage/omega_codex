@@ -712,8 +712,8 @@ def _stage_mock_pass_repo(
         "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean",
         "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean",
         *("/".join(("experiments", "computation", "code", name)) for name in MONOGRAPH_SHARED_WORKERS),
-        "experiments/computation/from_u0_to_computation/evidence/quantum_bridge_receipt.json",
-        "experiments/computation/from_u0_to_computation/evidence/multiway_receipt.json",
+        "experiments/computation/docs/evidence/quantum_bridge_receipt.json",
+        "experiments/computation/docs/evidence/multiway_receipt.json",
     )
     for rel in baseline_copies:
         src = real_repo.joinpath(*rel.split("/"))
@@ -726,8 +726,10 @@ def _stage_mock_pass_repo(
     acl_stub.write_text("# Atlas Claim Ledger\n\n## OWE-51\n\n## OWE-54\n", encoding="utf-8", newline="\n")
 
     shutil.copytree(
-        real_repo.joinpath("experiments", "computation", "from_u0_to_computation", "sources"),
-        mock_repo.joinpath("experiments", "computation", "from_u0_to_computation", "sources"),
+        real_repo.joinpath("experiments", "computation", "docs"),
+        mock_repo.joinpath("experiments", "computation", "docs"),
+        ignore=shutil.ignore_patterns("evidence", "packets", "_encyclopedia_intake", "pfp_classical_computation"),
+        dirs_exist_ok=True,
     )
     for wde_sub in ("evidence",):
         shutil.copytree(
@@ -830,14 +832,14 @@ def _stage_mock_pass_repo(
     pkt_real = real_repo.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
+        "docs",
         "evidence",
         "atlas_packet_der193_reframing.json",
     )
     dst_pkt = mock_repo.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
+        "docs",
         "evidence",
         "atlas_packet_der193_reframing.json",
     )
@@ -993,7 +995,7 @@ def _stage_mock_pass_repo(
     # Python replay CLI, monograph verifier, road check, census check, and unit test
     u0_dir = mock_repo.joinpath("experiments", "computation", "from_u0_to_computation")
     code_dir = u0_dir.joinpath("code")
-    ev_dir = u0_dir.joinpath("evidence")
+    ev_dir = u0_dir.parent.joinpath("docs", "evidence")
     tests_dir = code_dir.joinpath("tests")
     tests_dir.mkdir(parents=True, exist_ok=True)
 
@@ -1015,7 +1017,7 @@ def _stage_mock_pass_repo(
         "import json\n"
         "from pathlib import Path\n"
         "import sys\n\n"
-        "EVIDENCE_DIR = Path(__file__).resolve().parent.parent.joinpath('evidence')\n"
+        "EVIDENCE_DIR = Path(__file__).resolve().parents[2].joinpath('docs', 'evidence')\n"
         "DATA_PATH = EVIDENCE_DIR.joinpath('replay_source_data.json')\n"
         "RECEIPT_PATH = EVIDENCE_DIR.joinpath('signed_tensor_reframing_receipt.json')\n\n"
         "def reject_float(tok: str) -> None:\n"
@@ -1118,7 +1120,7 @@ def _stage_mock_pass_repo(
         "import unittest\n\n"
         "class TestReframingMock(unittest.TestCase):\n"
         "    def test_grouped_and_network_receipt(self) -> None:\n"
-        "        rec_p = Path(__file__).resolve().parent.parent.parent.joinpath('evidence', 'signed_tensor_reframing_receipt.json')\n"
+        "        rec_p = Path(__file__).resolve().parents[3].joinpath('docs', 'evidence', 'signed_tensor_reframing_receipt.json')\n"
         "        obj = json.loads(rec_p.read_text(encoding='utf-8'))\n"
         "        self.assertIn('grouped_lambda6', obj)\n"
         "        self.assertIn('surrounding_network', obj)\n"
@@ -1245,7 +1247,7 @@ def _stage_mock_pass_repo(
         "- **Holds On (Terms)** `S0_lean_core_host`.\n"
         "- **Discharges / Extends** Extends `DER-193` (`SignedSumCount`) and `DER-44992` (`BoundaryProjectionBridge`).\n"
         "- **Counterexamples / Excluded Scope** countermodel: Entrywise absolute values `|R| + |C|` fail on all 448 off-diagonal parity-zero inputs starting at `(000,000,001,001)`, and `Ladder2x2` (`272` vs `10,306` ops) loses due to diagonal rank `1 -> 29` inflation. obstructs: Replacing signed pieces by nonnegative pieces below rank sum `64` or claiming every-instance speedup without `ResourceCert`; `OWE-51` stays open.\n"
-        "- **Lean / Rust / Receipt Pointers** [SignedTensorCrossing.lean](../../../lean4/Computation/SignedTensorCrossing.lean) and [receipt](../../../experiments/computation/from_u0_to_computation/evidence/signed_tensor_reframing_receipt.json).\n",
+        "- **Lean / Rust / Receipt Pointers** [SignedTensorCrossing.lean](../../../lean4/Computation/SignedTensorCrossing.lean) and [receipt](../../../experiments/computation/docs/evidence/signed_tensor_reframing_receipt.json).\n",
         encoding="utf-8",
         newline="\n",
     )
@@ -1651,7 +1653,7 @@ def _stage_mock_alt_compliant_repo(
 
 
 def _update_mock_replay_both(mock_repo: Path, mutator: Callable[[dict[str, Any]], None]) -> tuple[bytes, bytes]:
-    ev_dir = mock_repo.joinpath("experiments", "computation", "from_u0_to_computation", "evidence")
+    ev_dir = mock_repo.joinpath("experiments", "computation", "docs", "evidence")
     p_data = ev_dir.joinpath("replay_source_data.json")
     p_rec = ev_dir.joinpath("signed_tensor_reframing_receipt.json")
     orig_d = p_data.read_bytes()
@@ -1665,7 +1667,7 @@ def _update_mock_replay_both(mock_repo: Path, mutator: Callable[[dict[str, Any]]
 
 
 def _restore_mock_replay_both(mock_repo: Path, saved: tuple[bytes, bytes]) -> None:
-    ev_dir = mock_repo.joinpath("experiments", "computation", "from_u0_to_computation", "evidence")
+    ev_dir = mock_repo.joinpath("experiments", "computation", "docs", "evidence")
     ev_dir.joinpath("replay_source_data.json").write_bytes(saved[0])
     ev_dir.joinpath("signed_tensor_reframing_receipt.json").write_bytes(saved[1])
 
@@ -1899,7 +1901,7 @@ def run_hermetic_selftest(
 
         # 2. M_FI02: Shrink Atlas packet below 2500 tokens & inject ASCII escape into sharded dag/v2/edges/00
         pkt_mock = mock_repo.joinpath(
-            "experiments", "computation", "from_u0_to_computation", "evidence", "atlas_packet_der193_reframing.json"
+            "experiments", "computation", "docs", "evidence", "atlas_packet_der193_reframing.json"
         )
         edge_mock = mock_repo.joinpath("dag", "v2", "edges", "00", "edge_00.json")
         orig_pkt = pkt_mock.read_bytes()
@@ -2392,7 +2394,7 @@ def run_hermetic_selftest(
             "experiments", "computation", "from_u0_to_computation", "paper_claim_ledger.md"
         )
         rec_mock = mock_repo.joinpath(
-            "experiments", "computation", "from_u0_to_computation", "evidence", "signed_tensor_reframing_receipt.json"
+            "experiments", "computation", "docs", "evidence", "signed_tensor_reframing_receipt.json"
         )
         orig_ledger = ledger_mock.read_bytes()
         orig_rec = rec_mock.read_bytes()

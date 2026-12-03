@@ -28,7 +28,7 @@ from .providers import BudgetLedger, call_provider, estimate_usage_microusd
 from .transition_verifier import ResidualLedger
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
-PKG_ROOT = REPO_ROOT / "experiments" / "computation" / "intake" / "z_jhc" / "pfp_classical_computation"
+PKG_ROOT = REPO_ROOT / "experiments" / "computation" / "docs" / "pfp_classical_computation"
 RUNS_DIR = PKG_ROOT / "runs"
 EVIDENCE_DIR = PKG_ROOT / "evidence"
 YAML_DIR = PKG_ROOT / "yaml"

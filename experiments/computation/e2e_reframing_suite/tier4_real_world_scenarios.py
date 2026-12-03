@@ -406,7 +406,7 @@ def _rw_09(ctx: E2EContext) -> dict[str, Any]:
         )
         replay_py = code_dir.joinpath("signed_tensor_reframing_replay.py")
         gate_py = code_dir.joinpath("check_computation_monograph.py")
-        rec_path = code_dir.parent.joinpath("evidence", "signed_tensor_reframing_receipt.json")
+        rec_path = code_dir.parents[1].joinpath("docs", "evidence", "signed_tensor_reframing_receipt.json")
         paper_path = code_dir.parent.joinpath("paper.md")
         require(
             replay_py.is_file() and gate_py.is_file() and rec_path.is_file() and paper_path.is_file(),
@@ -456,13 +456,13 @@ def _rw_10(ctx: E2EContext) -> dict[str, Any]:
     pins = {
         "addendum": (
             ctx.repo_root.joinpath(
-                "experiments", "computation", "from_u0_to_computation", "sources", "ADDENDUM_SHA256_MANIFEST.json"
+                "experiments", "computation", "docs", "ADDENDUM_SHA256_MANIFEST.json"
             ),
             PINNED_ADDENDUM_MANIFEST_DIGEST,
         ),
         "manifest": (
             ctx.repo_root.joinpath(
-                "experiments", "computation", "from_u0_to_computation", "sources", "SHA256_MANIFEST.json"
+                "experiments", "computation", "docs", "SHA256_MANIFEST.json"
             ),
             PINNED_SHA256_MANIFEST_DIGEST,
         ),

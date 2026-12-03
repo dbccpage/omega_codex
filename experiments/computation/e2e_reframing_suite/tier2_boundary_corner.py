@@ -109,7 +109,11 @@ def _stage_u0_mini_tree_in_scratch(ctx: E2EContext, label: str) -> Path:
     require(src_u0.is_dir(), f"Missing {src_u0}")
     dst_u0 = scratch_dir.joinpath("experiments", "computation", "from_u0_to_computation")
     dst_u0.parent.mkdir(parents=True, exist_ok=True)
-    for sub_name in ("code", "evidence", "sources", "lean4"):
+    shutil.copytree(
+        src_u0.parent / "docs", dst_u0.parent / "docs",
+        ignore=shutil.ignore_patterns("_encyclopedia_intake", "pfp_classical_computation"),
+    )
+    for sub_name in ("code", "lean4"):
         s_sub = src_u0.joinpath(sub_name)
         if s_sub.is_dir():
             shutil.copytree(
@@ -192,8 +196,9 @@ def _stage_u0_mini_tree_in_scratch(ctx: E2EContext, label: str) -> Path:
         )
 
     def _skip_md_expansion(rel_posix: str) -> bool:
-        return rel_posix == "atlas/atlas_claim_ledger.md" or rel_posix.startswith(
-            "experiments/computation/from_u0_to_computation/sources/"
+        return (
+            rel_posix == "atlas/atlas_claim_ledger.md"
+            or Path(rel_posix).parent.as_posix() == "experiments/computation/docs"
         )
 
     link_re = re.compile(
@@ -426,7 +431,7 @@ def _t2_fi02_01(ctx: E2EContext) -> dict[str, Any]:
     pkt_path = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
+        "docs",
         "evidence",
         "atlas_packet_der193_reframing.json",
     )
@@ -456,7 +461,7 @@ def _t2_fi02_02(ctx: E2EContext) -> dict[str, Any]:
     pkt_path = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
+        "docs",
         "evidence",
         "atlas_packet_der193_reframing.json",
     )
@@ -498,7 +503,7 @@ def _t2_fi02_03(ctx: E2EContext) -> dict[str, Any]:
     pkt_path = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
+        "docs",
         "evidence",
         "atlas_packet_der193_reframing.json",
     )
@@ -517,7 +522,7 @@ def _t2_fi02_04(ctx: E2EContext) -> dict[str, Any]:
     pkt_path = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
+        "docs",
         "evidence",
         "atlas_packet_der193_reframing.json",
     )
@@ -763,7 +768,7 @@ def _t2_fi04_05(ctx: E2EContext) -> dict[str, Any]:
         staged_rec = scratch_root.joinpath(
             "experiments",
             "computation",
-            "from_u0_to_computation",
+            "docs",
             "evidence",
             "signed_tensor_reframing_receipt.json",
         )
@@ -1669,7 +1674,7 @@ def _t2_fi13_05(ctx: E2EContext) -> dict[str, Any]:
 
     ssc = ctx.repo_root.joinpath("lean4", "Computation", "SignedSumCount.lean")
     pkt_p = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "evidence", "atlas_packet_der193_reframing.json"
+        "experiments", "computation", "docs", "evidence", "atlas_packet_der193_reframing.json"
     )
     require(ssc.is_file() and pkt_p.is_file(), "SignedSumCount.lean and Atlas packet exist")
     require("degree" in pkt_p.read_text(encoding="utf-8").lower() or "4" in ssc.read_text(encoding="utf-8"), "Width-4 fence")
@@ -1693,7 +1698,7 @@ def _t2_fi14_01(ctx: E2EContext) -> dict[str, Any]:
     require(nat_fibre == 2 and int_fibre == 0 and gi_fibre == (0, 0), "Crossing (0,0,1,1) pushforward contrast")
 
     mw_rec = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "evidence", "multiway_receipt.json"
+        "experiments", "computation", "docs", "evidence", "multiway_receipt.json"
     )
     require(mw_rec.is_file(), f"Missing {mw_rec}")
     mw_obj = parse_json_strict_no_floats(mw_rec.read_bytes())
@@ -1940,8 +1945,7 @@ def _t2_fi15_04(ctx: E2EContext) -> dict[str, Any]:
         frozen_src = scratch_root.joinpath(
             "experiments",
             "computation",
-            "from_u0_to_computation",
-            "sources",
+            "docs",
             "p_vs_np_and_eth_from_genesis.md",
         )
         staged_paper = scratch_root.joinpath(

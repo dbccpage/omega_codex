@@ -20,7 +20,7 @@ AuthorityEffect on this manuscript is None. A result here has force only on the 
 
 ## 2. A draft definition
 
-`CMP-G07`. The draft [what_is_computation.md](intake/z_jhc/pfp_classical_computation/what_is_computation.md) is not accepted. Its opening wording is not a theorem. AuthorityEffect on that draft is None. Accepting the opening sentence would settle manuscript wording only. It would not move a CMP node.
+`CMP-G07`. The draft [what_is_computation.md](docs/pfp_classical_computation/what_is_computation.md) is not accepted. Its opening wording is not a theorem. AuthorityEffect on that draft is None. Accepting the opening sentence would settle manuscript wording only. It would not move a CMP node.
 
 The draft withdraws the previous four-slot form. That form said a computation exists only inside the form. The draft calls that a castle. The withdrawal stays. This edition does not restore the four-slot form.
 
@@ -34,7 +34,7 @@ The draft's tape sentence, quoted and not accepted, is:
 
 A tape is one priced case in the draft. It is not a theorem of this edition.
 
-The draft still names `experiments/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md` and section 1 of `experiments/z_jhc/gemini_carbon_high.md` as the source of the pressure. Those bytes are now at [chatgpt_vs_jeremy_what_is_a_computation.md](intake/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md) and [gemini_carbon_high.md](intake/z_jhc/gemini_carbon_high.md). They are wording pressure. They are not an authority.
+The draft still names `experiments/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md` and section 1 of `experiments/z_jhc/gemini_carbon_high.md` as the source of the pressure. Those bytes are now at [chatgpt_vs_jeremy_what_is_a_computation.md](docs/chatgpt_vs_jeremy_what_is_a_computation.md) and [gemini_carbon_high.md](docs/gemini_carbon_high.md). They are wording pressure. They are not an authority.
 
 Questions 2 through 5 in the draft stay closed until the opening sentence is accepted. This edition does not answer them.
 
@@ -201,11 +201,11 @@ The register classes, and the rule for this edition, are these.
 
 These trees stay appendices. A chapter may cite a witness in them. It does not absorb the tree.
 
-- Lean witnesses under [lean](lean), [from_u0_to_computation/lean4](from_u0_to_computation/lean4), and [intake/z_jhc/pfp_classical_computation/lean4](intake/z_jhc/pfp_classical_computation/lean4), together with the repository host [lean4/Computation](../../lean4/Computation). That host stays cited and is not copied.
+- Lean witnesses under [lean](lean), [from_u0_to_computation/lean4](from_u0_to_computation/lean4), and [docs/pfp_classical_computation/lean4](docs/pfp_classical_computation/lean4), together with the repository host [lean4/Computation](../../lean4/Computation). That host stays cited and is not copied.
 - Rust witnesses under [rust](rust).
 - Python checks under [code](code).
 - Cogentic comparison files under [sources/google_cogentic](sources/google_cogentic) and [sources/google_integer_factorization](sources/google_integer_factorization).
-- PFP yaml and evidence under [intake/z_jhc/pfp_classical_computation](intake/z_jhc/pfp_classical_computation).
+- PFP yaml and evidence under [docs/pfp_classical_computation](docs/pfp_classical_computation).
 
 The named gap is the join this map does not finish. The support map does not join every register row. Chapter 13 cites the support seed through the program table. Chapter 14 records the register rows outside that map. This chapter does not fill that join.
 
@@ -273,7 +273,7 @@ Chapter 15 records one declaration the first verification table omitted. This ch
 
 The row's terms are `HOST`, `RULES`, and `COST`, the graph terms on [cmp-020.md](dag/derivations/cmp-020.md). Chapter 6 records that the two schedules are distinct and one history class, and that the pushed counts differ. This chapter does not restate that source as a new theorem.
 
-The dependency list is the one stored for this declaration in [lean_axiom_audit.json](from_u0_to_computation/evidence/lean_axiom_audit.json): `Quot.sound` and `propext`. This edition did not re-elaborate the Lean file. [monograph_support.jsonl](monograph_support.jsonl) was regenerated from the verification tables, including this row. [monograph_disposition.jsonl](monograph_disposition.jsonl) was not regenerated. A file class and a chapter number do not make a support row.
+The dependency list is the one stored for this declaration in [lean_axiom_audit.json](docs/evidence/lean_axiom_audit.json): `Quot.sound` and `propext`. This edition did not re-elaborate the Lean file. [monograph_support.jsonl](monograph_support.jsonl) was regenerated from the verification tables, including this row. [monograph_disposition.jsonl](monograph_disposition.jsonl) was not regenerated. A file class and a chapter number do not make a support row.
 
 Chapter 16 records one more declaration that same audit already stored. This chapter does not add it. This chapter states no new theorem. Open vision-ledger entries stay open.
 
@@ -283,7 +283,7 @@ Chapter 16 records one more declaration that same audit already stored. This cha
 
 The row's terms are `HOST` and `ALGEBRA`, the graph terms on [cmp-022.md](dag/derivations/cmp-022.md). The source states that descent requires equal weights on a fibre, and that a fibre-constant weight pushes forward as the boundary value added once for each matching entry in the supplied carrier list. Repeated entries count separately. On the carrier `[false, true]`, with both points sent to one boundary point, the weights 1 and 2 do not descend, and the pushed total is 3. This chapter does not restate that source as a new theorem.
 
-The dependency list is the one stored for this declaration in [lean_axiom_audit.json](from_u0_to_computation/evidence/lean_axiom_audit.json): `Quot.sound` and `propext`. This edition did not re-elaborate the Lean file. [monograph_support.jsonl](monograph_support.jsonl) was regenerated from the verification tables, including this row. [monograph_disposition.jsonl](monograph_disposition.jsonl) was not regenerated. A file class and a chapter number do not make a support row.
+The dependency list is the one stored for this declaration in [lean_axiom_audit.json](docs/evidence/lean_axiom_audit.json): `Quot.sound` and `propext`. This edition did not re-elaborate the Lean file. [monograph_support.jsonl](monograph_support.jsonl) was regenerated from the verification tables, including this row. [monograph_disposition.jsonl](monograph_disposition.jsonl) was not regenerated. A file class and a chapter number do not make a support row.
 
 Further declarations in that same audit stay outside this table. Adding another is a later change. This chapter states no new theorem. Open vision-ledger entries stay open.
 

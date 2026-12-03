@@ -9,6 +9,7 @@ dag/computation_dag.json text eol=lf
 /README.md text eol=lf
 # Original release material and recovery copies carry byte-level digests.
 sources/** -text
+docs/** -text
 # These recorded sources have CRLF bytes in their original receipts.
 lean/ComputationReview/CogenticOracleCost.lean -text whitespace=trailing-space,space-before-tab,cr-at-eol
 dag/derivations/primitive_and_pointing_read.md -text whitespace=trailing-space,space-before-tab,cr-at-eol

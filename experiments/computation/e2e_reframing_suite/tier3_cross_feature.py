@@ -117,7 +117,7 @@ def _cf_03(ctx: E2EContext) -> dict[str, Any]:
     pkt_path = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
+        "docs",
         "evidence",
         "atlas_packet_der193_reframing.json",
     )
@@ -347,7 +347,7 @@ def _cf_17(ctx: E2EContext) -> dict[str, Any]:
     qi_rec = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
+        "docs",
         "evidence",
         "quantum_bridge_receipt.json",
     )
@@ -565,7 +565,7 @@ def _cf_28(ctx: E2EContext) -> dict[str, Any]:
     rec = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
+        "docs",
         "evidence",
         "signed_tensor_reframing_receipt.json",
     )
