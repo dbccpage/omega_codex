@@ -55,7 +55,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -101,7 +101,7 @@
     "OQ-08",
     "RT-12"
   ],
-  "revision": 2,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Establishes multi-step trace commutation between FullWDPWorld and pinned legacy Represented.World replay at zero admission/retention cost (oq08_full_guard_trace_commutes_at_zero_adm_ret_cost), constructs the singleton-view embedding embedHWorld : HWorld -> Bool -> World and event map embedHEv : HEv -> Event (singleton_view_bounded_eq, singleton_view_mem_map_iff), shows unconditional commutation on admitTok, require, and setBudget events (embedHWorld_commutes_admit_require_budget), and characterizes exact addView step agreement iff v notin hw.views, increaseB (embedHWorld hw licensed) [v] = true, and licensed = true (embedHWorld_addView_commutes_of_novel_separating_licensed, embedHWorld_addView_accepted_iff), narrowing OWE-12 to non-singleton multi-locus views and prose-level cost-accounting reconciliation.",
   "statement_sha256": "67ea51489f18cbfd9646556b70be95c52c73e1e5ce2ea718d9e16c240279ca13",

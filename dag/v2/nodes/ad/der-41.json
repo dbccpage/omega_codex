@@ -71,7 +71,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -116,7 +116,7 @@
     "N15",
     "N21"
   ],
-  "revision": 2,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/FaithfulRepresentation.lean, soundness transports along every history of witness-system transports (transported_sound, every_history_sound); with soundness and forward coverage a solution exists iff the final system accepts a certificate, and target emptiness reflects back only with coverage (solution_iff_certificate, reflected_exhaustion), while soundness alone can discard the sole solution (soundness_does_not_give_coverage); finite scans are sound and exhaustive (scan_sound, scan_none_iff, finite_exhaustion); fair enumerations test every certificate in a finite prefix and give coverage-relative search completeness (enumeration_prefix_contains, fair_certificate_eventually_tested, fair_finite_prefix_discovery, faithful_fair_search_complete), and interleaving retains proposals within a length bound (interleave_retains, interleave_length_bound); guarded reentry keeps anchor and ceiling, spends one unit per step within the ceiling, refuses changed anchors and cannot reset (reentry_invariants, reentry_budget_bound, changed_anchor_refused, reentry_cannot_reset); a whole-space formal repair need not solve, while a realized zero candidate is sound (whole_space_repair_does_not_solve, realized_repair_is_sound).",
   "statement_sha256": "eb13ceb915523cb50f66bc3353e9b6c91a51243ab7e658381588854fd55ca9cd",

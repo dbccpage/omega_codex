@@ -128,7 +128,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -152,7 +152,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "code/rust/src/cognitive_warfare/tests/m21_deficiency_recovery_notes.rs reads all 35 copied M21 README files under dag/derivations/cw_migration/source/ and checks byte lengths, SHA-256 digests, nonempty headings, exact link multisets (34 references to BoundedLoss.lean ported at DER-10576, 1 reference to WeightedProfileDefect.lean absent from the port directory and owed at OWE-8032, 36 Rust source link occurrences across 8 files because prior_weighted_deficiency links both deficiency_lp.rs and deficiency_lp/decision.rs, and 35 test links across 11 files), port file presence/absence, and byte-corruption, truncation, and link-tampering controls. CognitiveWarfare.Source.DeficiencyRecoveryNotes checks the manifest partition, note-reading separation, balanced mass, sharp bounded-loss transfer, primal and dual slacks, scaled weak duality and zero-gap optimality, supplied-kernel composition, and weighted indicator positivity across 39 theorems. The 99 historical test cases recorded on 2026-11-17 exercised the modules without reading the notes. BoundedLoss stays at DER-10576 and WeightedProfileDefect stays at OWE-8032.",
   "statement_sha256": "15f04fc31335a902792ba063c25ee5d74adf68302e40c174606ecf629b76c2fa",

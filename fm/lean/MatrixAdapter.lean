@@ -1,4 +1,4 @@
-import QiMatrixCayley
+import PhaseKernels.QiMatrixCayley
 import FiniteStateEffectReadout
 namespace SpineBridge24
 open WitnessedDifference.FiniteHermitianization

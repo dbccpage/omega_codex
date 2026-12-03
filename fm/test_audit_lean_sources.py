@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit_lean_sources import PACKAGE, check_lake_roots, check_nested_sources, check_research_spine, check_review_inputs, check_source_walk, verify_upstream
+from audit_lean_sources import PACKAGE, check_lake_roots, check_nested_sources, check_research_spine, check_review_inputs, check_source_walk, scoped_sources, verify_upstream
 
 
 class CosmosAuditTests(unittest.TestCase):
@@ -35,6 +35,25 @@ class CosmosAuditTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, "Unexpected nested source"):
                         check_nested_sources(package)
                     path.unlink()
+
+    def test_checkpoint_imports_resolve_from_the_registered_math_root(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp) / "fm" / "lean"
+            proof = package / "math" / "Computation" / "Example.lean"
+            proof.parent.mkdir(parents=True)
+            proof.write_text("import LocalInput\n")
+            (package / "Checkpoint.lean").write_text("import Computation.Example\n")
+            (package / "LocalInput.lean").touch()
+            config = ('[[lean_lib]]\nname = "Core"\nroots = ["Checkpoint", "LocalInput"]\n'
+                      '[[lean_lib]]\nname = "Math"\nsrcDir = "math"\nroots = ["Computation.Example"]\n')
+            lakefile = package / "lakefile.toml"
+            lakefile.write_text(config)
+            self.assertEqual(scoped_sources(package, ["+Checkpoint"]), {
+                "fm/lean/Checkpoint.lean", "fm/lean/math/Computation/Example.lean", "fm/lean/LocalInput.lean"
+            })
+            lakefile.write_text(config + '[[lean_lib]]\nname = "Other"\nroots = ["Computation.Example"]\n')
+            with self.assertRaisesRegex(ValueError, "Multiple Lake registrations for Computation.Example"):
+                scoped_sources(package, ["+Checkpoint"])
 
     def test_genesis_math_has_a_separate_package_boundary(self):
         with tempfile.TemporaryDirectory() as tmp:

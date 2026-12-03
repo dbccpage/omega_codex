@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "eb1b671560ebe9b0f377a858ad0da1d524043741f218e27c3b4018a5fb33030e",
+      "content_sha256": "f57e91220b492fbde5abea4edf8a2aecac80593f30ccb0237e850052fa501c59",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/algebra.md",
       "role": "document_reference"
@@ -33,7 +33,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "OWED: the external result behind DER-12303 states that for any square matrix T with entries +1 and -1 of order N >= 2, a nonzero nonnegative zero-normalised separable readout kept by T exists iff T^T T = N I, and then c = N and all sector functions equal one PSD quadratic form; consequently H8 behaves like H4, and the H4 odd parts vanish. DER-12303 checks in Lean only the H4 converse, the H4 scale, cyclic N = 3 and 4, and the weighted example; the Rust replay checks the order-4 census (768 of 65,536) and H8 on finite states. Owed: the statement for all N with sums over Fin N, in core Lean. Reconstruction: The derivation records the mathematical argument, its domain, and the remaining formal requirements. Reconstruction: DER-16218 checks the following result. A nonzero, nonnegative zero-normalized integer readout with rational multiplier p/q exists exactly at sign-orthogonal matrices. For every keeping readout p=Nq and the sectors agree on one positive semidefinite quadratic form. The two Sylvester examples also pass direct kernel reduction.",
   "statement_sha256": "2e04667e160b7ad4227671736b98909cac206afec3e6b99590c66e6ba7e958e2",

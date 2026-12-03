@@ -278,8 +278,8 @@ fn watched_fermat_primes_lean_source_anchors_and_hygiene() {
     assert!(!contains_lean_anchor("theorem pepin_iff_fake : True", "theorem pepin_iff"));
 
     let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../../..");
-    let src = std::fs::read_to_string(root.join("lean4/NumberTheory/FermatPrimes.lean"))
-        .expect("read lean4/NumberTheory/FermatPrimes.lean");
+    let src = std::fs::read_to_string(root.join("fm/lean/math/NumberTheory/FermatPrimes.lean"))
+        .expect("read fm/lean/math/NumberTheory/FermatPrimes.lean");
     let code = strip_lean_comments(&src);
     assert!(!contains_lean_anchor(&code, "sorry"), "FermatPrimes.lean must be sorry-free");
     assert!(!contains_lean_anchor(&code, "admit"), "FermatPrimes.lean must be admit-free");

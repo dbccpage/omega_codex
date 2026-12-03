@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-52 is the historical obligation discharged on its stated terms by the Lean module. This note records the finite census. It does not replace `gate_iff`, `tableau_iff`, or `polynomial_tableau_size`.
 - **Counterexamples / Excluded Scope** countermodel: an input list of length 3 or more. obstructs: reading the counts \(1, 2, 4\) and the widths \(1, 2, 3\) as every gate. countermodel: a machine whose width is above 2, a tap list longer than 1, or a clock above 2. obstructs: reading the twelve rows as `tableau_iff` for every machine, and reading \(3, 9, 15 \le 3, 11, 19\) as `polynomial_tableau_size` for every tap bound.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/Computation/LocalTableau.lean) · [Rust census](../../../code/rust/src/spine/succession/local_tableau.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/LocalTableau.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/math/Computation/LocalTableau.lean) · [Rust census](../../../code/rust/src/spine/succession/local_tableau.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/LocalTableau.json)
 
 ## Census
 

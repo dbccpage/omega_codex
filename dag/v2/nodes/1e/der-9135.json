@@ -52,7 +52,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -95,7 +95,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In a declared residual-family model, a plan may stop at a common admissible action. A priced read either has the same state as its only child or has at least two children of smaller natural rank. Under exact local Bellman row conditions, a row fits a budget exactly when a finite deterministic plan fits it. A finite value is the least feasible worst-case additive observation cost and a missing value denotes impossibility in the model. Lean checks these statements and the seven nonempty DER-117 three-way rows, with minimum cost 1 for choosing a common action. Rust runs the existing Codex solver and the unchanged source-pinned Anomalon module on identical action and observation tables. The solvers agree on value, selected observation and terminal action for 147,484 nonempty rows across 16,388 requests, and on the full-mask budget verdicts. The reference verifier rejects eight certificate corruptions. The seven three-way Lean row values and choices agree with both Rust solvers. The action tables, outcomes and prices are supplied. Dispatch authority, arbitrary-input Rust-to-Lean translation and empirical outcomes are outside the result.",
   "statement_sha256": "eb53affc2a148ac917accbc59c03895a9297213270dd6cb5d0d10f81dd777d8b",

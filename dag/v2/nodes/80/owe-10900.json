@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -33,7 +33,7 @@
   "research_map_refs": [
     "N12"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "OWED: DER-12902 checks that, on one declared cost model, the counted certificate check of DER-12900 is a polynomial verifier, and that a language is in NP of that model when each accepted instance has a witness inside the cubic checking budget. What is not shown is a polynomial bound, in the length of the instance, on the bit length of some certificate for every reachable target. Owed: such a bound for the reach language of a declared rule list, or a recorded reason the bound does not hold for some rule lists. Until then unbounded reach is not placed in NP of this model. Whether P and NP agree stays open (OWE-51). Reconstruction: DER-16202 checks the following result. For the fixed zero-deletion rule in arbitrary word contexts, every reachable pair has a checked certificate of bit length at most (encoded instance length+2)^2.",
   "statement_sha256": "8376187311e2a312fe313c880aab38bebb458e1abb86fe6a1fc7ecdb437f1c6b",

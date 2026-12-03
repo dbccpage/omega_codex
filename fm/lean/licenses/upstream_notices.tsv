@@ -1,0 +1,31 @@
+provider	project	upstream_file	pinned_source	git_blob	retained_file
+absorption-cutoff	AbsorptionCutoff	LICENSE	https://github.com/BennyAvelin/AbsorptionCutoff/blob/41c45c6d72e979419e46224bb7b4be5cee31f2b5/LICENSE	8dada3edaf50dbc082c9a125058f25def75e625a	mathlib/LICENSE
+absorption-cutoff	AbsorptionCutoff	NOTICE	https://github.com/BennyAvelin/AbsorptionCutoff/blob/41c45c6d72e979419e46224bb7b4be5cee31f2b5/NOTICE	5f712b8c8b59397318070f820f6b38e42a25df4a	absorption-cutoff/NOTICE
+aintlib	AINTLIB	LICENSE	https://github.com/CBirkbeck/AINTLIB/blob/160e446617a2168c34c95bbe7a76c4105b392434/LICENSE	8dada3edaf50dbc082c9a125058f25def75e625a	mathlib/LICENSE
+anthropic	ThreeSumApsp	LICENSE	https://github.com/anthropics/formal-math/blob/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/3sum-apsp/LICENSE	261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64	oai/LICENSE
+anthropic	ThreeSumApsp	NOTICE	https://github.com/anthropics/formal-math/blob/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/3sum-apsp/NOTICE	0a0dbf49888306f7d732790bbbf2ca2e75c37e6b	anthropic/NOTICE
+carleson	carleson	LICENSE	https://github.com/fpvandoorn/carleson/blob/306ae5b29300771aece1aa39f0a939183cc59486/LICENSE	261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64	oai/LICENSE
+class-field-theory	ClassFieldTheory	LICENSE	https://github.com/n-yamaguchi-0729/ClassFieldTheory/blob/2eb22d6485af45f29c5219de6c49f196a61c4f49/LICENSE	8dada3edaf50dbc082c9a125058f25def75e625a	mathlib/LICENSE
+complexitylib	complexitylib	LICENSE	https://github.com/cslib-community/complexitylib/blob/242879e6913ca3b29005f7c48536896983d2ad2f/LICENSE	261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64	oai/LICENSE
+complexitylib	complexitylib	NOTICE	https://github.com/cslib-community/complexitylib/blob/242879e6913ca3b29005f7c48536896983d2ad2f/NOTICE	693304ff7402d163b719502c72adc0b1f8b35945	complexitylib/NOTICE
+cslib	cslib	AUTHORS.md	https://github.com/leanprover/cslib/blob/254e30e6d4299c51323aaeaf5f51a4763b375d4a/AUTHORS.md	8517b90603feaf7756bdbdc57f0f6b9246091d34	cslib/AUTHORS.md
+cslib	cslib	LICENSE	https://github.com/leanprover/cslib/blob/254e30e6d4299c51323aaeaf5f51a4763b375d4a/LICENSE	261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64	oai/LICENSE
+fixed-point-theorems	fixed-point-theorems	LICENSE	https://github.com/harfe/fixed-point-theorems-lean4/blob/770940ddf9878cf61952ed53d910b92bca841838/LICENSE	5c0d13a10ee9d860d8fd71c02880d986df549b95	fixed-point-theorems/LICENSE
+google	formal-conjectures	AUTHORS	https://github.com/google-deepmind/formal-conjectures/blob/bb87df1a4a333c53c2bca4ea3dd638a713bb3329/AUTHORS	9cc91357c770c2d860a256df5f0337e0ea29bb1c	google/AUTHORS
+google	formal-conjectures	LICENSE	https://github.com/google-deepmind/formal-conjectures/blob/bb87df1a4a333c53c2bca4ea3dd638a713bb3329/LICENSE	d645695673349e3947e8e5ae42332d0ac3164cd7	google/LICENSE
+lana-agents	elliptic-curves	LICENSE	https://github.com/lana-agents/elliptic-curves/blob/bebec3fc9f2602e81c83e5236789572a541c85fb/LICENSE	d645695673349e3947e8e5ae42332d0ac3164cd7	google/LICENSE
+lana-agents	iut	LICENSE	https://github.com/lana-agents/iut/blob/d9465c111ec4073709f67e9fccec7e3eb374a816/LICENSE	261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64	oai/LICENSE
+lana-agents	pi1	LICENSE	https://github.com/lana-agents/pi1/blob/ca7def953193f861a462aa0831eec8f0a31ff69f/LICENSE	8dada3edaf50dbc082c9a125058f25def75e625a	mathlib/LICENSE
+lean-fro	HexBareiss	LICENSE	https://github.com/leanprover/hex-bareiss/blob/fea7d537c14531b3a699530f5c7776f69f0ed9a9/LICENSE	ae692e8485c96530d60d32a896171b7b5b8a6599	lean-fro/LICENSE
+lean-fro	HexGramSchmidtMathlib	LICENSE	https://github.com/leanprover/hex-gram-schmidt-mathlib/blob/c5c8f0561e94b06af7a05e2938ecdc07bc02d325/LICENSE	ae692e8485c96530d60d32a896171b7b5b8a6599	lean-fro/LICENSE
+lean-fro	HexLLL	LICENSE	https://github.com/leanprover/hex-lll/blob/5676b60afa8401aea99c77091e94152d07e9c222/LICENSE	ae692e8485c96530d60d32a896171b7b5b8a6599	lean-fro/LICENSE
+lean-fro	HexLLLMathlib	LICENSE	https://github.com/leanprover/hex-lll-theory/blob/761108380d7bdae23181785d52703b4883388da1/LICENSE	ae692e8485c96530d60d32a896171b7b5b8a6599	lean-fro/LICENSE
+lean-fro	HexMatrix	LICENSE	https://github.com/leanprover/hex-matrix/blob/3ce0f3dcaf3b51a23af13aa15f8524f387aa015f/LICENSE	ae692e8485c96530d60d32a896171b7b5b8a6599	lean-fro/LICENSE
+lemmata	Crossing Decomposition	CC BY 4.0 legal code	https://creativecommons.org/licenses/by/4.0/legalcode.txt	da6ab6cc8f333d7e89a99812866df8f24374d47c	lemmata/CC-BY-4.0.txt
+mathlib	mathlib	LICENSE	https://github.com/leanprover-community/mathlib4/blob/d13f23b723b8a846827a245b89c10fc7d3f11612/LICENSE	8dada3edaf50dbc082c9a125058f25def75e625a	mathlib/LICENSE
+oai	OpenAI math	LICENSE	https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/LICENSE	261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64	oai/LICENSE
+prime-number-theorem	PrimeNumberTheoremAnd	LICENSE	https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/c39a751132c88b6e8080b74c74023fd95b3d8be0/LICENSE	261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64	oai/LICENSE
+rellich-kondrachov	rellich-kondrachov	LICENSE	https://github.com/abenenson/rellich-kondrachov/blob/70f85d4c1bf99c6e7d61e8be4daa6f3664d08d23/LICENSE	d645695673349e3947e8e5ae42332d0ac3164cd7	google/LICENSE
+schoenflies-lean	schoenflies-lean	LICENSE	https://github.com/alonamaloh/schoenflies-lean/blob/05a43d29cde026618777db3d4e4316204ccca237/LICENSE	8dada3edaf50dbc082c9a125058f25def75e625a	mathlib/LICENSE
+sphere-eversion	SphereEversion	LICENSE	https://github.com/leanprover-community/sphere-eversion/blob/9c53f91e2a281199163ecea04dc4976cb79e2076/LICENSE	8dada3edaf50dbc082c9a125058f25def75e625a	mathlib/LICENSE
+zeta3-irrational	Zeta3Irrational	LICENSE	https://github.com/ahhwuhu/zeta_3_irrational/blob/e8785315a01c8fbcddaa0fc03b3c8b29a61bc1f1/LICENSE	261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64	oai/LICENSE

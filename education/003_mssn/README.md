@@ -41,7 +41,7 @@ addresses the source derivation itself.
 | [Alphabet and encoding note](levels/level_insert_38_symbol_ladder_and_transfinite_forms.md) | Exact alphabet inclusions, free-monoid non-isomorphism and a decodable countable code. |
 | [Grammar](grammar/README.md) | The 22 named public starts and their lexical conventions. |
 | [Code](code/README.md) | Grammar checker, codecs and targeted test commands. |
-| [Lean inventory](../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4) | The Lean modules of this module were byte copies of the atlas package; the copies were removed and the package is the one to read. |
+| [Lean inventory](../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4) | The Lean modules of this module were byte copies of the atlas package; the copies were removed and the package is the one to read. |
 | [Domain packages](domains/README.md) | Finite examples and model-specific obligations. |
 | [Publication review](publication_review.md) | Corrections, validation scope and remaining obligations. |
 

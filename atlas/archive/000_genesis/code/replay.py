@@ -9,11 +9,10 @@ import sys
 from tempfile import TemporaryDirectory
 
 EDITION = Path(__file__).resolve().parents[1]
-ARCHIVE = EDITION.parent
 REPO = EDITION.parents[2]
-PRE = EDITION / "000_pregenesis_mssn"
-SN = EDITION / "001_sn_mssn"
-GENESIS = ARCHIVE / "030_genesis"
+PRE = EDITION / "001_pregenesis_mssn"
+SN = EDITION / "002_sn_mssn"
+GENESIS = EDITION / "003_u1_genesis"
 EDUCATION = REPO / "education/002_sn/lean4"
 FOUNDATION = REPO / "lean4"
 

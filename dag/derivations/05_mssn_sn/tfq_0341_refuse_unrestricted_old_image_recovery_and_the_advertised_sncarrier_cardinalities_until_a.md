@@ -46,7 +46,7 @@ In accordance with strict constructive principles:
 - [`education/002_sn/lean4/SnCarrier.lean::sectionLift`](../../../education/002_sn/lean4/SnCarrier.lean)
 - [`education/002_sn/lean4/SnTheorems.lean::ground_carrier_empty`](../../../education/002_sn/lean4/SnTheorems.lean)
 - [`education/002_sn/lean4/SnTheorems.lean::old_image_base`](../../../education/002_sn/lean4/SnTheorems.lean)
-- [`atlas/archive/000_genesis/001_sn_mssn/lean4/SnCarrierDischarge.lean`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/SnCarrierDischarge.lean)
+- [`atlas/archive/000_genesis/002_sn_mssn/lean4/SnCarrierDischarge.lean`](../../../atlas/archive/000_genesis/002_sn_mssn/lean4/SnCarrierDischarge.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:f153673a66e02df95e99c7d046cf7edd90d654f74547e54678f3b3ecb3008a8e::MssnFunctorBridge`

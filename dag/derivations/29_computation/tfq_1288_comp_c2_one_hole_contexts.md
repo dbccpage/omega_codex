@@ -45,7 +45,7 @@ oneHole_iff_split is an iff by induction on the slot list; ofSplit_injective is 
 - *none*
 
 ### Cited by the source, not in this checkout
-- `external:atlas/archive/030_genesis/lean4/Derivation/Basic.lean::plug`
+- `external:atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/Basic.lean::plug`
 
 ---
 

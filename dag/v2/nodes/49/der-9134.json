@@ -30,7 +30,7 @@
       "target": "bin:check_actor_report"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -71,7 +71,7 @@
     "RT-07",
     "N28"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In the supplied two-situation routing model the public report is constant, the required recommendation is the situation bit, rereading yields one outcome for price 1, and inspection returns the situation bit for price 3 without changing it. Actions are free. No decoder on the report image recovers the action, and every responder satisfying DER-349's Correct contract asks. Among all finite deterministic plans formed from answers, rereading and inspection, each correct plan pays at least 3 on each situation and inspecting once attains worst-case cost 3. Holding the routing situation fixed while varying the supplied permission gives the same recommendation, so no decoder of the recommendation recovers permission. Modeled dispatch yields an action exactly on a supplied grant. Rust enumerates 5,552 plans through observation depth three, evaluates both situations per plan, finds 1,386 correct plans with one minimum-cost plan, and finds no correct plan among the eight without inspection. It executes all six situation and permission cases. The world table, observations, cost rules and permission are supplied inputs. The experiment does not authenticate permission, establish sensor reliability in a real system, or demonstrate blind discovery or cross-domain transfer.",
   "statement_sha256": "430a9e58f54a28fc06ed06cafa70c85b840e561a62456dce5f7123144450c1d8",

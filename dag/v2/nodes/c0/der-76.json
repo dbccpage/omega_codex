@@ -49,7 +49,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -92,7 +92,7 @@
     "OQ-07",
     "RT-11"
   ],
-  "revision": 2,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingCost (Slice S1, 12 theorems, zero placeholders, zero Classical.choice): bare counting with disjoint additivity forces an l1 cost on a declared window with declared weights (iabs_nonneg, iabs_of_nonneg, iabs_neg, cost_nonneg, counting_cost_forced, counting_cost_forced_weighted).",
   "statement_sha256": "bfbbb9d40dfc1b261fc0f280e6d8fcc361893243e7ab06bc8a7aa6ac66136f9f",

@@ -113,7 +113,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -156,7 +156,7 @@
     "N29",
     "OQ-07"
   ],
-  "revision": 3,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.AdditiveTensorCompletion (54 theorems, zero sorry, zero Classical.choice): constructs the formal difference quotient completion K(M) of a cancellative commutative monoid M via Setoid and Quot.lift, establishes the unique initial group-completion factorization property, and formalizes independent-subsystem additive tensor cost combination.",
   "statement_sha256": "eebce641af6c0a68b41338a8dfc07f220450eee6f58b08626e6201d19b54e769",

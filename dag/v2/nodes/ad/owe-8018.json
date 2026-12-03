@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Curriculum chapters on lenses, presentation control, case narratives, attention, and the retired-wiki reading notes are teaching prose. Withdrawn bandwidth numbers, biological readings, and intent narratives are not finite Bool or Int identities. They stay owed. The reserve split and the lens fixture are DER-10531. The diagnostic split is DER-10532. The fibre criterion stays at DER-117.",
   "statement_sha256": "9a7038cf245348cd9bf8a5409b734ffb29269e303bd37e50c3e6271c7b63c03f",

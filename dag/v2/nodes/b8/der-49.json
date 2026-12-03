@@ -85,7 +85,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -129,7 +129,7 @@
     "N20",
     "N29"
   ],
-  "revision": 2,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/TrotterCharPoly.lean, establishes cyclic permutation invariance of the trace, quadratic trace invariant, determinant, and full characteristic polynomial of 3x3 integer/ring matrix products (including Trotter-ordered operator words), shows transpose reversal invariance comparing forward and reversed update words, and exhibits non-cyclic word-order pairs where trace and characteristic polynomial split.",
   "statement_sha256": "b61e8e4f58f285fea1e988417382c9ea74ee065af8c5c79804c470168c41077f",

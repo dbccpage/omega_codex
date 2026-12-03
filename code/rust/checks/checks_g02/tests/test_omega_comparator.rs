@@ -128,7 +128,7 @@ fn test_mutation_sensitivity_suite_fails_on_unfalsifiable_check() {
 
 #[test]
 fn test_live_omega_and_tier1_challenge_surfaces() {
-    let std_src = std::fs::read_to_string(repo_path("lean4/Computation/StandardTapeClasses.lean")).unwrap();
+    let std_src = std::fs::read_to_string(repo_path("fm/lean/math/Computation/StandardTapeClasses.lean")).unwrap();
     let std_scan = scan_lean_bypass_hazards(&std_src, true);
     assert!(std_scan.is_core_clean(), "StandardTapeClasses must stay zero-Classical core clean: {:?}", std_scan);
 

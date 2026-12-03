@@ -61,7 +61,6 @@ roots = [
   "HappyMincut",
   "MatrixAdapter",
   "PatchInterval",
-  "QiMatrixCayley",
   "RawFractionArithmetic",
   "RegimeAndColon",
   "ThreeIsNotARationalNorm",
@@ -99,9 +98,7 @@ roots = [
   "Beginning",
   "BehavioralQuotient",
   "BilipschitzPathCost",
-  "BinaryCoding",
   "BlockOperators",
-  "BooleFromDifference",
   "BornEffectValuation",
   "BornGaussRat",
   "BornGaussianFiniteModel",
@@ -128,7 +125,6 @@ roots = [
   "CechToHolonomyBridge",
   "ChalmersCoreBridge",
   "ChshRepairFloor",
-  "CircuitCounting",
   "ClassicalCorner",
   "ClassicalZeroClassRetract",
   "ClippedPaths",
@@ -196,7 +192,6 @@ roots = [
   "CutoffStaircase",
   "Definitions",
   "DerivationDagQMClosure",
-  "DiagonalRetraction",
   "DiscreteSchrodingerRefinement",
   "DomainPathAdmissibility",
   "DomainPhysicalOccupation",
@@ -204,14 +199,11 @@ roots = [
   "DropOneImports",
   "DustCover",
   "DyadicCircleCharacters",
-  "DyadicDualThreads",
   "DyadicEncounterHandover",
   "DyadicMeasurePartition",
   "DyadicOpenCover",
   "DyadicPartition",
   "DyadicPhysicalOccupation",
-  "DyadicPresentation",
-  "DyadicSchedules",
   "DyadicThreadTopologyPrices",
   "DyadicTimeLength",
   "DyadicTimes",
@@ -409,7 +401,6 @@ roots = [
   "QuaternionNormSymmetry",
   "QuotientRetention",
   "QuotientTopology",
-  "RationalCircuitError",
   "RationalTimeIntervals",
   "ReadoutDescent",
   "Rebuild",
@@ -458,7 +449,6 @@ roots = [
   "ScalarQuotientDescent",
   "ScalarWalkNoMixing",
   "ScalarWalkStepCohomology",
-  "ShadowPhaseBlindDescent",
   "SheafGluing",
   "SheafQuasiIso",
   "SheafSections",
@@ -471,7 +461,6 @@ roots = [
   "SmoothJordanNeighborhoods",
   "SmoothPlaneSobolev",
   "SobolevRepresentative",
-  "SourceCoding",
   "SpectralBins",
   "SpectralEntropy",
   "SphereChartLipschitz",
@@ -557,16 +546,13 @@ roots = [
   "ObserverResolution",
   "Pigeonhole",
   "PointedOccurrenceCompat",
-  "PolyTimeClasses",
   "PrimitiveWitnessCompat",
   "Quot",
-  "ReachCertificate",
   "ReadingFClasses",
   "RelativeCompression",
   "RelativeCompressionCompat",
   "RenamingStructure",
   "ReportCollisionCompat",
-  "Rewriting",
   "SeparationCapacity",
   "StageRefinement",
   "StageRefinementCompat",
@@ -577,7 +563,6 @@ roots = [
   "TraceAlgebra",
   "TransitionAlphabet",
   "TransportObstruction",
-  "TuringRewriting",
   "WeightProfile",
   "WindowCapacity",
   "WitnessedPackageComposition",
@@ -598,3 +583,29 @@ roots = [
 name = "FiniteReportMeasures"
 srcDir = "../../lean4"
 roots = ["Tfqm.LggrFiniteResults"]
+
+[[lean_lib]]
+name = "CheckpointMath"
+srcDir = "math"
+roots = [
+  "BornObserver.DiagonalRetraction",
+  "Computation.BinaryCoding",
+  "Computation.BooleFromDifference",
+  "Computation.CircuitCounting",
+  "Computation.PolyTimeClasses",
+  "Computation.RationalCircuitError",
+  "Computation.ReachCertificate",
+  "Computation.Rewriting",
+  "Computation.SourceCoding",
+  "Computation.TuringRewriting",
+  "FiniteToContinuum.DyadicDualThreads",
+]
+
+[[lean_lib]]
+name = "CheckpointMathInputs"
+roots = [
+  "PhaseKernels.QiMatrixCayley",
+  "WitnessedDifference.DyadicPresentation",
+  "WitnessedDifference.F2.DyadicSchedules",
+  "WitnessedDifference.ShadowPhaseBlindDescent",
+]

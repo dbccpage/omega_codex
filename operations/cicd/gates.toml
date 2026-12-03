@@ -32,7 +32,7 @@ why = "Replay the Zed predicates and check the feasibility verdicts and returned
 id = "rust_fisher_check_tests_build"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "checks_g07", "-p", "checks_g09", "--test", "test_check_discrete_fisher", "--test", "test_discrete_fisher_mutations", "--no-run"]
-paths = ["code/rust/src/checks/checks_g07/**", "code/rust/src/checks/checks_g09/**", "code/rust/src/checks/common/**", "lean4/WitnessedDifference/DiscreteFisher.lean"]
+paths = ["code/rust/checks/checks_g07/**", "code/rust/checks/checks_g09/**", "code/rust/checks/common/**", "lean4/WitnessedDifference/DiscreteFisher.lean"]
 timeout = 1200
 why = "rust_build compiles libraries and binaries, not integration tests. This compiles (does not run) the two DER-336 test targets, so the six density-coefficient mutants (M10 to M15) and the cross-multiplied tests cannot stop compiling unnoticed (PR 76 review, 76-B)."
 
@@ -40,7 +40,7 @@ why = "rust_build compiles libraries and binaries, not integration tests. This c
 id = "lean_build"
 disposition = "REQUIRED"
 run = ["lake", "build"]
-paths = ["lean4/**", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
+paths = ["lean4/**", "fm/lean/math/DitaTorus.lean", "fm/lean/math/BornObserver/**", "fm/lean/math/Computation/**", "fm/lean/math/DitaTorus/**", "fm/lean/math/FiniteToContinuum/**", "fm/lean/math/NumberTheory/**", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
 timeout = 3600
 why = "Every default Lean target builds with the pinned toolchain (lean-toolchain); incremental via .lake."
 
@@ -51,6 +51,22 @@ run = ["lake", "-d", "fm/lean", "build", "CosmosCheckpoint", "SpineReplays"]
 paths = ["fm/lean/**"]
 timeout = 1200
 why = "Build the reciprocal checkpoint and six bridge replays on the pinned package toolchain."
+
+[[gate]]
+id = "math_placements"
+disposition = "REQUIRED"
+run = ["python", "fm/audit_math_placements.py"]
+paths = ["fm/lean/math/**", "fm/audit_math_placements.py"]
+timeout = 120
+why = "Check the math root inventory, pinned comparator pairings, reviewed placements and duplicate source files."
+
+[[gate]]
+id = "lean_licenses"
+disposition = "REQUIRED"
+run = ["python", "fm/audit_lean_licenses.py"]
+paths = ["fm/lean/**", "fm/audit_lean_licenses.py"]
+timeout = 120
+why = "Check source attribution lines and the exact copies of recorded third-party terms."
 
 [[gate]]
 id = "cosmos_source_audit"

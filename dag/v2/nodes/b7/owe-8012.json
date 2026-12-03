@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Campaign notes, dating-message drafts, institutional proposals, and warfare catalogues in papers 004 and 005 are social, pedagogical, or normative claims rather than finite-carrier statements. They stay owed because those claims are not finite Bool or Int identities. The integer sum split is DER-10521. The fixed-bit side bound stays at DER-209.",
   "statement_sha256": "7de0ffd222f7a49eb0481465d79ce4e2137e71f456bdab3639729704aa3f46a2",

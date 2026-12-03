@@ -10,9 +10,10 @@ editions.
 
 | Supporting sources | Contents |
 | --- | --- |
-| [000_pregenesis_mssn](000_pregenesis_mssn/README.md) | Report fibers, graph homology, language recovery, and finite readouts |
-| [001_sn_mssn](001_sn_mssn/README.md) | Stage presentations, demand accounting, typed recovery, and counterexamples |
-| [030 Genesis records](../030_genesis/README.md) | Experiment records, finite regime models, and source custody |
+| [000_u0_eschaton](000_u0_eschaton/) | Directory reserved for U0 Eschaton records |
+| [001_pregenesis_mssn](001_pregenesis_mssn/README.md) | Report fibers, graph homology, language recovery, and finite readouts |
+| [002_sn_mssn](002_sn_mssn/README.md) | Stage presentations, demand accounting, typed recovery, and counterexamples |
+| [003_u1_genesis](003_u1_genesis/README.md) | Experiment records, finite regime models, and source custody |
 
 Use the [edition replay](docs/replay.md) for the finite examples and Lean
 comparisons. The [maintained Eschaton Lean modules](../../../lean4/OmegaCodexEschaton/README.md)
@@ -22,7 +23,6 @@ have their own build targets and receipts. The education strands are
 [MSS-N](../../../education/003_mssn/README.md).
 
 This folder was `atlas/archive/000_eschaton`. The monograph files now live in
-`paper/`. The two source packages sit beside that folder as
-`000_pregenesis_mssn` and `001_sn_mssn`. Their historical editions and checksum
-instructions are linked from the package READMEs. The pre-move archive is
+`paper/`. The three source packages listed above sit beside that folder. Their
+READMEs link to the historical editions and checksum instructions. The pre-move archive is
 [8fde2d2793a6e77f1d27480f93fa16d904efc966](https://github.com/dbccpage/omega_codex/tree/8fde2d2793a6e77f1d27480f93fa16d904efc966/atlas/archive).

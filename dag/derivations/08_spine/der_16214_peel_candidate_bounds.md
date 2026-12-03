@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-9000 is the historical obligation extended on its stated terms by the Lean module. This note records the finite census. It does not replace `null_point`, `low_rank`, `contraction_rows`, `first_budgets`, or `tree_bound`. It does not claim every codimension. It does not claim every count list.
 - **Counterexamples / Excluded Scope** countermodel: the coordinate pair \((1,1)\). obstructs: reading the census as every codimension. countermodel: bit width \(5\). obstructs: reading the zero and encode laws as every width. countermodel: branch index \(5\). obstructs: reading the four products as every depth. countermodel: the trilinear form on \((1,0)\) with value true at \((e,e,e)\). obstructs: reading `low_rank` as applying where the contraction does not vanish on \(K \times K\). countermodel: a \(j=1\) list of length \(3\), for instance \((9,9,9)\). obstructs: reading the census as every admissible list. countermodel: a \(j=0\) list of length \(10\). obstructs: reading a list past the arity bound as a row.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/Computation/PeelCandidateBounds.lean) · [Rust census](../../../code/rust/src/spine/succession/peel_candidate_bounds.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/PeelCandidateBounds.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/math/Computation/PeelCandidateBounds.lean) · [Rust census](../../../code/rust/src/spine/succession/peel_candidate_bounds.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/PeelCandidateBounds.json)
 
 ## Census
 

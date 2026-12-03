@@ -10,6 +10,8 @@
 //! `MISMATCH` (the statement says more than, or other than, the evidence; the note says
 //! what), `STALE` (an earlier comparison no longer covers a rebuilt claim), or
 //! `UNREVIEWED`. A node without the field is `UNREVIEWED`.
+//! When a `MATCHED` review includes a statement fingerprint, it hashes the current
+//! UTF-8 statement. A stale review can retain the fingerprint of its earlier text.
 
 use crate::pyjson::{py_repr_list, J};
 
@@ -18,7 +20,7 @@ pub const MISMATCH: &str = "MISMATCH";
 pub const STALE: &str = "STALE";
 pub const UNREVIEWED: &str = "UNREVIEWED";
 pub const ALLOWED: [&str; 4] = [MATCHED, MISMATCH, STALE, UNREVIEWED];
-const KEYS: [&str; 3] = ["status", "reviewed", "note"];
+const KEYS: [&str; 4] = ["status", "reviewed", "note", "reviewed_statement_sha256"];
 
 fn is_date(s: &str) -> bool {
     let b = s.as_bytes();
@@ -95,6 +97,16 @@ pub fn problems(node: &J) -> Vec<String> {
             _ => out.push(format!("{nid}: claim_alignment {st} needs a non-empty note")),
         }
     }
+    if let Some(recorded) = field.get("reviewed_statement_sha256") {
+        let digest = recorded.as_str().unwrap_or("");
+        if digest.len() != 64 || !digest.bytes().all(|b| b.is_ascii_digit() || (b'a'..=b'f').contains(&b)) {
+            out.push(format!("{nid}: claim_alignment.reviewed_statement_sha256 must be a lowercase SHA-256"));
+        } else if st == MATCHED && !node.get("statement").and_then(J::as_str).is_some_and(|s| {
+            codex_check_common::sha256_hex(s.as_bytes()) == digest
+        }) {
+            out.push(format!("{nid}: claim_alignment fingerprint differs from the current statement"));
+        }
+    }
     if st == MISMATCH && node.get("evidence_class").and_then(J::as_str) == Some("FORMALLY_CORRESPONDENT") {
         out.push(format!("{nid}: a FORMALLY_CORRESPONDENT node cannot have claim_alignment MISMATCH"));
     }
@@ -114,6 +126,17 @@ mod tests {
         let n = node("");
         assert_eq!(status(&n), UNREVIEWED);
         assert!(problems(&n).is_empty());
+    }
+
+    #[test]
+    fn matched_fingerprint_binds_the_reviewed_statement() {
+        let digest = codex_check_common::sha256_hex(b"Reviewed statement.");
+        let fields = format!(r#", "statement": "Reviewed statement.", "claim_alignment": {{"status":"MATCHED","reviewed":"2026-11-17","note":"compared","reviewed_statement_sha256":"{digest}"}}"#);
+        assert!(problems(&node(&fields)).is_empty());
+        let changed = fields.replace("Reviewed statement.", "Changed statement.");
+        assert!(!problems(&node(&changed)).is_empty());
+        assert!(problems(&node(&changed.replace("MATCHED", "STALE"))).is_empty());
+        assert!(!problems(&node(&fields.replace(&digest, "invalid"))).is_empty());
     }
 
     #[test]

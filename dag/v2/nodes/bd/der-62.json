@@ -69,7 +69,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -162,7 +162,7 @@
     "N30",
     "OQ-07"
   ],
-  "revision": 2,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization of WitnessedDifference.GaussianIntQuantumReadout (24 theorems, zero sorry, zero Classical.choice): provides finite constructive model discharges across IMG-02 through IMG-10 over Z[i], establishing the two-point Parseval norm identity |z0+z1|^2 + |z0-z1|^2 = 2(|z0|^2+|z1|^2), Born projector norm completeness, 2-adic non-existence of unscaled integer Hadamard (2*a^2 != b^2 for b>0), Weyl-Heisenberg anticommutation XZ = -ZX, 3-basis qubit MUB uniform overlap, Bell state non-zero Schmidt determinant vs product-state vanishing, discrete Noether charge conservation, Landauer 2-to-1 erasure non-invertibility, and self-hosting diagonal negation obstruction.",
   "statement_sha256": "b29bbc2ffa432cb99f24ce37958fdffc10f340bc4db92f25348174ef5d8e897f",

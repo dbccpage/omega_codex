@@ -20,7 +20,7 @@ STRAND = HERE.parent
 REPO = HERE.parents[2]
 EBNF_PATH = STRAND / "grammar" / "pre_genesis.ebnf"
 CASES_PATH = STRAND / "grammar" / "pre_genesis_conformance_cases.json"
-GRAMMAR_DIR = REPO / "atlas/archive/000_genesis/000_pregenesis_mssn/code/grammar"
+GRAMMAR_DIR = REPO / "atlas/archive/000_genesis/001_pregenesis_mssn/code/grammar"
 if str(GRAMMAR_DIR) not in sys.path:
     sys.path.insert(0, str(GRAMMAR_DIR))
 
