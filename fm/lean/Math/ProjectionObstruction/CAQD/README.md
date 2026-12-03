@@ -30,4 +30,18 @@ The Rust PO receipt reader checks the original file first. When that file is mis
 
 The five reviewed math modules are `Core`, `Duhamel`, `LocalDecomposition`, `ErrorBound` and `ShortTimeRate`. Before retiring their `lean4` copies, register each old path against its byte-identical file here, route those original module names through the root Lake target, and rebind the five live DAG artifacts for TFQ-0606, TFQ-0610, TFQ-0679, TFQ-0680 and TFQ-0681. Verify that the umbrella and audit import the same declarations and that the frozen receipts pass with the old source files absent and the public compiled modules present. The existing ownership review retains `lean4/ProjectionObstruction/CAQD/AxiomAudit.lean` as the root verification fixture. Its caller must continue to reach all eleven checks when the five math implementations move. [Ownership decisions](../../../../../governance/lean/math_ownership/reviews/projection-obstruction.tsv) · [Core decision](../../../../../governance/lean/math_ownership/reviews.tsv) · [DAG source bindings](../../../../../dag/taxonomy/lean_source_bindings.tsv)
 
+An isolated root Lake trial at `a7b6f5933d93a77d310c03d0774361175982d5d1` omitted the five original math files. A separate `ProjectionObstructionCAQDMath` library with `srcDir = "fm/lean/Math"` registered exactly `Core`, `Duhamel`, `LocalDecomposition`, `ErrorBound` and `ShortTimeRate` under their public `ProjectionObstruction.CAQD` names. The original `ProjectionObstruction` library used `roots = []` and the following globs.
+
+```toml
+globs = [
+  "ProjectionObstruction", "ProjectionObstruction.CAQD.AxiomAudit",
+  "ProjectionObstruction.Curvature.+", "ProjectionObstruction.DualWitness.+",
+  "ProjectionObstruction.Factorization.+", "ProjectionObstruction.GaugeRigidity.+",
+  "ProjectionObstruction.HigherCell.+", "ProjectionObstruction.OperatorNorm.+",
+  "ProjectionObstruction.Presheaf.+"
+]
+```
+
+With Lean 4.33.0, `lake query +ProjectionObstruction.CAQD.Core:lean` and the five analogous queries returned all five math paths under `fm/lean/Math` and the audit under `lean4`. A fresh `lake build ProjectionObstruction` completed all 49 jobs. A control retaining the old broad `ProjectionObstruction` root selected the five missing paths even after their explicit entries were removed. This trial supplies the Lake routing for the coordinated migration described above. The live root configuration still selects the original files.
+
 The root package pins Lean 4.33.0. The nested math package pins Lean 4.34.1 and has its own external dependencies and patches. Its full build remains unverified by this replay. This replay establishes 4.36.0 compatibility for the six core-only CAQD modules. A shared 4.36.0 pin still requires compatible dependency revisions and package-level checks for the remaining libraries, their consumers and their receipts. [Root pin](../../../../../lean-toolchain) · [Math package pin](../../lean-toolchain)
