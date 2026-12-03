@@ -1477,7 +1477,12 @@ fn parse_entropy_cli(args: &[String]) -> Result<(Option<&str>, RawEntropyMode<'_
 }
 fn read_entropy_source(path: Option<&str>) -> Result<String> {
     if let Some(path) = path {
-        return std::fs::read_to_string(path).map_err(|e| format!("INTERFACE_READ_ERROR:{e}"));
+        // Prevent path traversal attacks by rejecting paths containing '..'.
+        let path_obj = std::path::Path::new(path);
+        if path_obj.components().any(|c| c == std::path::Component::ParentDir) {
+            return Err(format!("Invalid input: {}", path_obj.display()));
+        }
+        return std::fs::read_to_string(path_obj).map_err(|e| format!("INTERFACE_READ_ERROR:{e}"));
     }
     let mut input = String::new();
     io::stdin()

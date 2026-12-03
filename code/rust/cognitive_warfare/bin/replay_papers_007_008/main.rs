@@ -26,8 +26,13 @@ fn replay_censuses(paper: &Path) -> Result<BTreeMap<&'static str, &'static str>>
     ];
     let mut result = BTreeMap::new();
     for (source, receipt, reproduced) in replays {
+        // Prevent path traversal attacks by rejecting paths containing '..'.
+        let receipt_path = Path::new(receipt);
+        if receipt_path.components().any(|c| c == std::path::Component::ParentDir) {
+            return Err(format!("Invalid input: {}", receipt_path.display()).into());
+        }
         let expected: Value =
-            serde_json::from_slice(&fs::read(paper.join("receipts").join(receipt))?)?;
+            serde_json::from_slice(&fs::read(paper.join("receipts").join(receipt_path))?)?;
         if reproduced != expected {
             return Err(format!("{receipt} does not match the Rust replay of {source}").into());
         }
