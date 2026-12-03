@@ -1443,6 +1443,15 @@ fn collect_observed_min_margin(
 pub fn generate_dita_torus_global_cover(
     eps_cert: &ExactRat,
 ) -> Result<(ExactCoverTreeV1, DitaCoverSummary), CoverError> {
+    let cert = generate_dita_rectangle(full_dita_domain_bounds(), eps_cert)?;
+    let summary = verify_dita_torus_global_cover(&cert, eps_cert)?;
+    Ok((cert, summary))
+}
+
+fn generate_dita_rectangle(
+    bounds: [(BigRational, BigRational); 2],
+    eps_cert: &ExactRat,
+) -> Result<ExactCoverTreeV1, CoverError> {
     let eps_target = default_eps_target();
     check_collar_transport_terms(eps_cert, &eps_target)?;
     let eps_sr = active_collar_interval(eps_cert)?;
@@ -1466,20 +1475,18 @@ pub fn generate_dita_torus_global_cover(
         eps_sr,
     };
 
-    let [(a0, a1), (b0, b1)] = full_dita_domain_bounds();
+    let domain = bounds
+        .iter()
+        .map(|(lo, hi)| RatInterval::from_big_rationals(lo, hi))
+        .collect();
+    let [(a0, a1), (b0, b1)] = bounds;
     let tree = build_2d_cover_node(&shared, a0, a1, b0, b1, 0)?;
 
     let mut min_m = None;
     collect_observed_min_margin(&tree, &mut min_m)?;
     let min_m = min_m.ok_or(CoverError::EmptyTree)?;
 
-    let cert = ExactCoverTreeV1::build(
-        full_dita_domain(),
-        ExactRat::from_big_rational(&min_m),
-        tree,
-    )?;
-    let summary = verify_dita_torus_global_cover(&cert, eps_cert)?;
-    Ok((cert, summary))
+    ExactCoverTreeV1::build(domain, ExactRat::from_big_rational(&min_m), tree)
 }
 
 // ---------------------------------------------------------------------------
@@ -2154,6 +2161,19 @@ mod tests {
             assert!(summary.leaf_count >= 2);
             assert!(summary.quartet_clique_count >= 1);
         }
+    }
+
+    #[test]
+    fn generator_reproduces_the_deposited_fourier_tile() {
+        let expected =
+            ExactCoverTreeV1::from_json(include_str!("../tests/fixtures/dita_fourier_tile.json"))
+                .unwrap();
+        let bounds = [
+            (rat_i64(-1, 4096), rat_i64(0, 1)),
+            (rat_i64(0, 1), rat_i64(1, 4096)),
+        ];
+        let generated = generate_dita_rectangle(bounds, &default_eps_cert()).unwrap();
+        assert_eq!(generated, expected);
     }
 
     #[test]
