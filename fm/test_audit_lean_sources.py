@@ -49,13 +49,23 @@ class CosmosAuditTests(unittest.TestCase):
             package = repo / "fm" / "lean"
             study = package / "U0" / "Study.lean"
             study.parent.mkdir(parents=True)
-            (repo / "lakefile.toml").write_text(
-                '[[lean_lib]]\nname = "U0Studies"\nsrcDir = "fm/lean/U0"\nroots = ["Study"]\n'
-            )
+            lakefile = repo / "lakefile.toml"
+            config = '[[lean_lib]]\nname = "U0Studies"\nsrcDir = "fm/lean/U0"\nroots = ["Study"]\n'
+            lakefile.write_text(config)
             with self.assertRaisesRegex(ValueError, "Study.lean"):
                 check_nested_sources(package)
             study.touch()
             check_nested_sources(package)
+            for extra, error in (
+                ('globs = []\n', "U0Studies cannot build its public import Study"),
+                ('[[lean_lib]]\nname = "Shadow"\nroots = ["Study"]\n', "Multiple Lake registrations for Study"),
+                ('[[lean_lib]]\nname = "U0Studies"\nroots = []\n', "Multiple Lake libraries named U0Studies"),
+            ):
+                with self.subTest(extra=extra):
+                    lakefile.write_text(config + extra)
+                    with self.assertRaisesRegex(ValueError, error):
+                        check_nested_sources(package)
+            lakefile.write_text(config)
             study.with_name("Unregistered.lean").touch()
             with self.assertRaisesRegex(ValueError, "Unregistered.lean"):
                 check_nested_sources(package)
