@@ -1,2 +1,0 @@
-import dynamics.entropy_counterexample.SphereCutoffBounds
-import dynamics.entropy_counterexample.SphereAngularTransport

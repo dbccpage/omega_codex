@@ -23,7 +23,7 @@ The original TFQM reconstruction records Lean/Mathlib 4.35.0. Omega’s external
 
 For a fixed rewriting system \(R\), write \(N_R(w) = \exists v,\; w\to_R^*v \land v\text{ is irreducible}\). In DER-188, the move from self-halting to \(N_R\) requires four facts. Each allowed predicate is realized by a program row, negation preserves the source class, self-halting is equivalent to \(N_R\) on the start word, and composing any allowed word decider with the start map gives an allowed code decider. The constant-decider fixture satisfies the bundle for its small class, yet the predicate on words is decidable by testing whether the word is empty. The computable-class and encoding terms determine which impossibility the result establishes.
 
-The original [TFQM evaluator](../../../../lean4/GenesisCompUniv.lean) states the TM2 output and the TM0 halting results separately. The [core composition](../../../../fm/lean/math/Computation/CanonicalStartWord.lean), [external fixed interpreter](../../../../lean4/ExternalHosts/FixedInterpreter.lean) and [terminal decoder](../../../../fm/lean/math/Computation/TerminalTrack.lean) let the reader follow each change of model.
+The original [TFQM evaluator](../../../../lean4/GenesisCompUniv.lean) states the TM2 output and the TM0 halting results separately. The [core composition](../../../../fm/lean/Math/Computation/CanonicalStartWord.lean), [external fixed interpreter](../../../../lean4/ExternalHosts/FixedInterpreter.lean) and [terminal decoder](../../../../fm/lean/Math/Computation/TerminalTrack.lean) let the reader follow each change of model.
 
 ## A correction check anyone can trace
 

@@ -28,7 +28,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "686c7d8175e74e5b835e7ce182e88cb8597f55cf53410009f81e38ec65c91ede",
+      "content_sha256": "51e3434904847d2a01b1f8fd9e729982d4af22425f5981a9664dbf44950f131f",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_final_grade_one/replay_records.py",
       "role": "document_reference"
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The recovered JSON names REC_GENESIS_SUITE_1790618314 and the findings note cites REC_GENESIS_SUITE_1790611114. The IDs differ and the historical intake assigns them in reverse.",
   "statement_sha256": "7822c9bd95ac190a4c026c79be870c3bfb75aec993b39e441d8c2008f93eafdb",

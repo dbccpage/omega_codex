@@ -1,3 +1,0 @@
-import representation_theory.vertex_algebra.MainClauseOne
-import representation_theory.vertex_algebra.ModuleCreationRangeReduction
-import representation_theory.vertex_algebra.SourceModuleEnergy

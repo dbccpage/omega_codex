@@ -81,15 +81,13 @@ pub(crate) fn sha256_hex(bytes: &[u8]) -> String {
 }
 
 /// Streaming lowercase hexadecimal SHA-256 digest of an on-disk file (64 KiB buffer).
-pub(crate) fn sha256_file(path: &Path) -> Result<String, String> {
-    let mut file = File::open(path)
-        .map_err(|err| format!("failed to open {}: {err}", path.display()))?;
+pub(crate) fn sha256_reader(mut file: impl Read) -> Result<String, String> {
     let mut hasher = Sha256::new();
     let mut buf = [0u8; 65_536];
     loop {
         let n = file
             .read(&mut buf)
-            .map_err(|err| format!("failed reading {}: {err}", path.display()))?;
+            .map_err(|err| format!("failed hashing archive: {err}"))?;
         if n == 0 {
             break;
         }
@@ -519,6 +517,10 @@ impl ZipFileArchive {
     pub(crate) fn open(path: &Path) -> Result<Self, String> {
         let file = File::open(path)
             .map_err(|err| format!("failed to open ZIP {}: {err}", path.display()))?;
+        Self::from_file(file, path)
+    }
+
+    pub(crate) fn from_file(file: File, path: &Path) -> Result<Self, String> {
         #[cfg(not(any(unix, windows)))]
         let io_lock = std::sync::Mutex::new(());
         let file_len = file
@@ -628,13 +630,7 @@ pub(crate) fn parse_npy_i64_2d(bytes: &[u8]) -> Result<(usize, usize, Vec<i64>),
     }
     let header = std::str::from_utf8(&bytes[10..payload_start])
         .map_err(|err| format!("NPY header is not valid ASCII/UTF-8: {err}"))?;
-    if !header.contains("'descr': '<i8'") && !header.contains("\"descr\": \"<i8\"") {
-        return Err(format!("NPY dtype is not '<i8': {header:?}"));
-    }
-    if !header.contains("'fortran_order': False") && !header.contains("\"fortran_order\": False") {
-        return Err(format!("NPY array must have fortran_order False: {header:?}"));
-    }
-    let (rows, cols) = parse_npy_shape_2d(header)?;
+    let (rows, cols) = parse_npy_header(header)?;
     let expected_count = rows
         .checked_mul(cols)
         .ok_or_else(|| "NPY shape element count overflow".to_string())?;
@@ -657,35 +653,48 @@ pub(crate) fn parse_npy_i64_2d(bytes: &[u8]) -> Result<(usize, usize, Vec<i64>),
     Ok((rows, cols, values))
 }
 
-fn parse_npy_shape_2d(header: &str) -> Result<(usize, usize), String> {
-    let key_pos = header
-        .find("'shape'")
-        .or_else(|| header.find("\"shape\""))
-        .ok_or_else(|| format!("NPY header missing 'shape': {header:?}"))?;
-    let rest = &header[key_pos..];
-    let open = rest
-        .find('(')
-        .ok_or_else(|| format!("NPY shape missing '(': {header:?}"))?;
-    let after_open = &rest[open + 1..];
-    let close = after_open
-        .find(')')
-        .ok_or_else(|| format!("NPY shape missing ')': {header:?}"))?;
-    let inner = &after_open[..close];
-    let parts: Vec<&str> = inner
-        .split(',')
-        .map(str::trim)
-        .filter(|part| !part.is_empty())
-        .collect();
-    if parts.len() != 2 {
-        return Err(format!("expected 2D NPY shape, got ({inner})"));
+/// The v1.0 header is a Python dictionary literal. Consume each key and value once
+/// so a repeated dtype, storage order, or shape cannot override its checked value.
+fn parse_npy_header(header: &str) -> Result<(usize, usize), String> {
+    let mut fields = header.trim().strip_prefix('{').and_then(|s| s.strip_suffix('}'))
+        .ok_or("expected an NPY header dictionary")?.trim();
+    let mut dtype_seen = false;
+    let mut order_seen = false;
+    let mut shape = None;
+    while !fields.is_empty() {
+        let (key, value) = fields.split_once(':').ok_or("expected an NPY key and value")?;
+        let value = value.trim_start();
+        let rest = match key.trim() {
+            "'descr'" | "\"descr\"" if !dtype_seen => {
+                dtype_seen = true;
+                value.strip_prefix("'<i8'").or_else(|| value.strip_prefix("\"<i8\""))
+                    .ok_or("expected NPY dtype <i8")?
+            }
+            "'fortran_order'" | "\"fortran_order\"" if !order_seen => {
+                order_seen = true;
+                value.strip_prefix("False").ok_or("expected row-major NPY array")?
+            }
+            "'shape'" | "\"shape\"" if shape.is_none() => {
+                let (dims, rest) = value.strip_prefix('(').and_then(|s| s.split_once(')'))
+                    .ok_or("expected a shape tuple")?;
+                let dims = dims.trim_end();
+                let (rows, cols) = dims.strip_suffix(',').unwrap_or(dims)
+                    .split_once(',').ok_or("expected a two-dimensional shape")?;
+                shape = Some((rows.trim().parse().map_err(|_| "invalid NPY row count")?,
+                              cols.trim().parse().map_err(|_| "invalid NPY column count")?));
+                rest
+            }
+            key => return Err(format!("unexpected or repeated NPY key {key}")),
+        };
+        let rest = rest.trim_start();
+        fields = if rest.is_empty() { rest } else {
+            rest.strip_prefix(',').ok_or("expected a comma after NPY value")?.trim_start()
+        };
     }
-    let rows = parts[0]
-        .parse::<usize>()
-        .map_err(|err| format!("invalid NPY row count {:?}: {err}", parts[0]))?;
-    let cols = parts[1]
-        .parse::<usize>()
-        .map_err(|err| format!("invalid NPY col count {:?}: {err}", parts[1]))?;
-    Ok((rows, cols))
+    if !dtype_seen || !order_seen {
+        return Err("NPY dtype or storage order missing".into());
+    }
+    shape.ok_or_else(|| "NPY shape missing".into())
 }
 
 // ---------------------------------------------------------------------------
@@ -1379,6 +1388,14 @@ mod tests {
         assert_eq!((r, c), (2, 3));
         assert_eq!(vals, vec![-5, 0, 7, 131_072, -999_999_999_999, 42]);
 
+        for bad in [
+            "{'descr': '<i8', 'descr': '>i8', 'shape': (2, 3), 'fortran_order': False}",
+            "{'descr': '<i8', 'shape': (2,,3), 'fortran_order': False}",
+            "{'descr': '<i8', 'shape': (2,3), 'fortran_order': Falsehood}",
+        ] {
+            assert!(parse_npy_header(bad).is_err(), "{bad}");
+        }
+
         let mut bad_magic = buf.clone();
         bad_magic[0] = 0;
         assert!(parse_npy_i64_2d(&bad_magic).is_err());
@@ -1388,14 +1405,14 @@ mod tests {
     }
 
     #[test]
-    fn streaming_zip_file_archive_matches_bytes_archive_and_sha256_file() {
+    fn streaming_zip_file_archive_matches_bytes_archive_and_digest() {
         let kit = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR"))
             .ancestors()
             .nth(4)
             .expect("repo root")
             .join("experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/isolated-equality.zip");
         assert!(detect_lfs_pointer_file(&kit).expect("stat ok").is_none());
-        let file_sha = sha256_file(&kit).expect("sha256_file");
+        let file_sha = sha256_reader(File::open(&kit).unwrap()).expect("sha256_reader");
         let raw = std::fs::read(&kit).expect("read");
         assert_eq!(file_sha, sha256_hex(&raw));
 

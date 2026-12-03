@@ -1,6 +1,6 @@
 ---
 name: governance-clean-arch
-description: "Clean Architecture gate for inward dependencies, pure domain sinks, single-root contexts, and no facade imports."
+description: "Clean Architecture gate. Enforces inward dependency discipline, pure domain sinks, single-root bounded contexts, and zero-facade imports."
 operad_source_colours: ["Code"]
 operad_target_colour: "Audit"
 operad_arity: 1

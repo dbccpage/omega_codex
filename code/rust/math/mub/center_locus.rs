@@ -37,7 +37,7 @@ impl Default for CenterCheckOptions {
     }
 }
 
-#[derive(Clone, Debug, PartialEq, Eq)]
+#[derive(Clone, Debug, PartialEq, Eq, serde::Serialize)]
 pub struct JetCertificate {
     pub prime: u64,
     pub zeta24: u64,
@@ -49,7 +49,7 @@ pub struct JetCertificate {
     pub minor_determinant: u64,
 }
 
-#[derive(Clone, Debug, PartialEq, Eq)]
+#[derive(Clone, Debug, PartialEq, Eq, serde::Serialize)]
 pub struct LocusCertificate {
     pub prime: u64,
     pub ray_count: usize,
@@ -59,7 +59,7 @@ pub struct LocusCertificate {
     pub quartic_ambient: usize,
 }
 
-#[derive(Clone, Debug, PartialEq, Eq)]
+#[derive(Clone, Debug, PartialEq, Eq, serde::Serialize)]
 pub struct CenterReport {
     pub jets: Vec<JetCertificate>,
     pub loci: Vec<LocusCertificate>,
@@ -68,35 +68,43 @@ pub struct CenterReport {
     pub accepted: bool,
 }
 
-#[derive(Clone, Debug)]
-struct L1 {
-    p: Cyc24,
-    q: Cyc24,
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub(super) struct L1 {
+    pub(super) p: Cyc24,
+    pub(super) q: Cyc24,
 }
 
 impl L1 {
-    fn base(p: Cyc24) -> Self {
+    pub(super) fn base(p: Cyc24) -> Self {
         Self {
             p,
             q: Cyc24::zero(),
         }
     }
 
-    fn add(&self, other: &Self) -> Self {
+    pub(super) fn add(&self, other: &Self) -> Self {
         Self {
             p: self.p.add(&other.p),
             q: self.q.add(&other.q),
         }
     }
 
-    fn mul_cyc(&self, factor: &Cyc24) -> Self {
+    pub(super) fn mul_cyc(&self, factor: &Cyc24) -> Self {
         Self {
             p: self.p.mul(factor),
             q: self.q.mul(factor),
         }
     }
 
-    fn conj(&self) -> Self {
+    /// Multiply in the quadratic extension with real generator r and r² = delta.
+    pub(super) fn mul(&self, other: &Self, delta: &Cyc24) -> Self {
+        Self {
+            p: self.p.mul(&other.p).add(&self.q.mul(&other.q).mul(delta)),
+            q: self.p.mul(&other.q).add(&self.q.mul(&other.p)),
+        }
+    }
+
+    pub(super) fn conj(&self) -> Self {
         Self {
             p: self.p.conj(),
             q: self.q.conj(),
@@ -123,7 +131,11 @@ fn cyc8(coeffs: [(i64, i64); 8]) -> Cyc24 {
     value
 }
 
-fn witness_state(first_offset: i64) -> [L1; 6] {
+pub(super) fn witness_delta() -> Cyc24 {
+    surd(24797, 0, -3558, 0, 128018)
+}
+
+pub(super) fn witness_state(first_offset: i64) -> [L1; 6] {
     let mut w0 = [
         cyc8([(0, 1), (1, 3), (0, 1), (-2, 3), (1, 1), (-2, 3), (0, 1), (1, 3)]),
         cyc8([(-1, 1), (1, 3), (0, 1), (1, 3), (0, 1), (1, 3), (0, 1), (-2, 3)]),
@@ -609,7 +621,7 @@ pub fn certify_center_locus(options: CenterCheckOptions) -> Result<CenterReport,
 }
 
 fn certify_candidate(state: &[L1; 6], omit_clock: bool, omit_point: bool) -> Result<CenterReport, String> {
-    let delta = surd(24797, 0, -3558, 0, 128018);
+    let delta = witness_delta();
     let mut jets = Vec::new();
     let mut loci = Vec::new();
     for prime in SPLIT_PRIMES {

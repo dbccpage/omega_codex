@@ -95,8 +95,12 @@ def source_register(revision, archive_zip, lfs_objects):
     if not paths:
         project_in_rev = LEGACY_PROJECT
         paths = git_tree(revision, *((project_in_rev / p).as_posix() for p in PROGRAMS))
-    project_prefix = PROJECT.as_posix() + "/"
-    rev_prefix = project_in_rev.as_posix() + "/"
+    prefixes = (PROJECT.as_posix() + "/", LEGACY_PROJECT.as_posix() + "/")
+    def revision_path(path):
+        for prefix in prefixes:
+            if path.startswith(prefix):
+                return (project_in_rev / path[len(prefix):]).as_posix()
+        return path
     refs = collections.defaultdict(set)
     for doc in ("paper.md", "paper_claim_ledger.md", "paper_change_log.md", "system_inventory.md"):
         source = ROOT / PROJECT / doc
@@ -111,8 +115,7 @@ def source_register(revision, archive_zip, lfs_objects):
                 path = (source.parent / link).resolve().relative_to(ROOT).as_posix()
             else:
                 continue
-            if path not in paths and path.startswith(project_prefix) and project_in_rev != PROJECT:
-                path = rev_prefix + path[len(project_prefix):]
+            path = revision_path(path)
             if path in paths:
                 refs[path].add(doc)
     kit = project_in_rev / PROGRAMS[2] / "One_equator_three_axes_verification"
@@ -128,14 +131,11 @@ def source_register(revision, archive_zip, lfs_objects):
     for path in kit_inputs:
         used[path].add(manifest_path)
     # These Rust sources include particular archive members by their literal repository paths.
-    prefixes = {project_prefix, rev_prefix}
     literal_path = re.compile("(?:" + "|".join(re.escape(p) for p in sorted(prefixes)) + r')[^"\s)]+')
     for path in working_rust():
         if path.startswith((PACKAGE, "code/rust/math/mub/")):
             for match in literal_path.finditer((ROOT / path).read_text(encoding="utf-8", errors="replace")):
-                target = match[0]
-                if target not in paths and target.startswith(project_prefix) and project_in_rev != PROJECT:
-                    target = rev_prefix + target[len(project_prefix):]
+                target = revision_path(match[0])
                 if target in paths:
                     used[target].add(path)
     copies = collections.Counter(paths.values())
@@ -299,7 +299,7 @@ def lean_map(revision):
             original = ROOT / current
             if path in intake:
                 intake.remove(path)
-                destination = ROOT / "fm/lean/math" if path in signed else form
+                destination = ROOT / "fm/lean/Math" if path in signed else form
                 relative = Path(path).relative_to("lean4")
                 if relative.parts[0] == "Tfqm":
                     # Challenge and Solution use the same filenames in the historical package.
@@ -313,7 +313,7 @@ def lean_map(revision):
                 if not candidate.is_file() or hashlib.sha256(candidate.read_bytes()).hexdigest() != digest:
                     raise ValueError(f"Relocated MUB source missing or changed: {current}")
                 if path in signed:
-                    status = "registered under fm/lean/math; " + status
+                    status = "registered under fm/lean/Math; " + status
                 else:
                     status = "historical package path retained; " + status
             if path not in signed and (not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest):
@@ -331,6 +331,12 @@ def lean_map(revision):
         "CenterLocus.lean": "new module; the Rust census supplies the rank hypotheses",
         "FramePotential.lean": "new module; the Rust census supplies the ensemble potential",
     }
+    certificate_roles = {
+        "CenterGramBridge.lean": "center Gram margin from supplied conditioning and preimage bounds",
+        "IsolatedLocus.lean": "equality count from supplied rank, evaluation and orbit bounds",
+        "IsolatedWall.lean": "isolated wall, exact witness arithmetic and mixed-state control",
+        "QuaternionicObstructions.lean": "circle incidence, Cayley identities and rational physical-trace bounds",
+    }
     # Only the registered MUB library roots are active. Historical copies share the directory.
     libraries = tomllib.loads((ROOT / "lakefile.toml").read_text(encoding="utf-8"))["lean_lib"]
     library, = (lib for lib in libraries if lib["name"] == "MUB")
@@ -343,7 +349,7 @@ def lean_map(revision):
                          "moved; original module name retained"))
         else:
             original = "fm/lean/mub/MUB/" + file.name if file.name in first_edition else current
-            note = first_edition.get(file.name, "new module; the Rust census supplies the checked counts")
+            note = first_edition.get(file.name) or certificate_roles.get(file.name, "registered MUB library module")
             rows.append((original, current, digest, "active Omega MUB library", note))
     oracle = form / "Tests" / "CubeFibersOracle.lean"
     current = oracle.relative_to(ROOT).as_posix()
@@ -360,7 +366,8 @@ def main():
                         help="additional hydrated Git LFS file for the offline export")
     args = parser.parse_args()
     revision = git("rev-parse", "--verify", args.revision + "^{commit}").decode().strip()
-    lean_map(revision)
+    # The Lean survey records historical paths at its own pinned revision.
+    lean_map(PIN)
     archived, distinct = source_register(revision, args.archive_zip, args.lfs_object)
     total, rust, direct, nodes, docs = rust_and_dag(revision)
     print(f"{archived} archived source paths, {distinct} distinct blobs; {rust} of {total} working Rust files "

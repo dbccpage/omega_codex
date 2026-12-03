@@ -12,7 +12,7 @@ Ranks 14–28 continue the [first thirteen results](../../dag/derivations/integr
 | 17 · OWE-10 | The C4 settings realize both lifts with forward words of lengths 0–3 and repeat at four. Retaining a supported local outcome makes overlap matching determine a lift that flips the bit after four steps and restores it after eight. | Retention and performance of the local handoff, followed by a source of further growth and realization. [Tables and eight-state lift](../../dag/derivations/owe_10_carriers_and_completion/c4_reachable_lifts.md) |
 | 18 · OWE-10702 | The finite checker recovers spin ½ and 3 from the amplitudes at one and six sites. On two sites it distinguishes a spin-1 state from a nonzero spin-0 singlet. It rejects zero and an explicit mixed-sector input. | A preparation and independently identified crossing binding the finite spin reading to a geometric event. [Operator, controls and scope](../../dag/derivations/owe_10702_spin_ladder_and_area/spin_before_area.md) |
 
-These five modules print 49 Lean declaration audits in total. Across them the reported dependencies are drawn from `propext` and `Quot.sound`. The individual reports identify the declarations that use neither. The Cosmos Lean proof completes [rank 19](../../dag/derivations/owe_05_occurrence_license/partner_orbit_coverage.md) with a four-occupant control. Ranks 20–28 remain proposed investigations. The separate [OmegaOne experiment](../../apps/codex_omega_one/README.md) examines the boundary between recognizing the mark and interpreting an occurrence.
+These five modules print 49 Lean declaration audits in total. Across them the reported dependencies are drawn from `propext` and `Quot.sound`. The individual reports identify the declarations that use neither. The Cosmos Lean proof completes [rank 19](../../dag/derivations/owe_05_occurrence_license/partner_orbit_coverage.md) with a four-occupant control. The [acceptance review for ranks 20–28](../../dag/derivations/integration/grade5_directed_search/final_targets.md) records nine scoped results and the outstanding terms for all five parents. The separate [OmegaOne experiment](../../apps/codex_omega_one/README.md) examines the boundary between recognizing the mark and interpreting an occurrence.
 
 ## First five to start
 
@@ -50,16 +50,16 @@ A completed target should link either its checked statement on the stated terms,
 
 [receipt]: ../../lean4/WitnessedDifference/BoundaryReceipt.lean
 [occ]: ../../dag/derivations/owe_05_occurrence_license/chart_gluing.md
-[checker]: ../../lean4/Computation/ReachCertificate.lean
+[checker]: ../../fm/lean/math/Computation/ReachCertificate.lean
 [r7]: ../../dag/derivations/owe_350_r7_presentation_paths/native_boundary.md
-[r7lean]: ../../lean4/Computation/R7NativeBoundary.lean
+[r7lean]: ../../fm/lean/math/Computation/R7NativeBoundary.lean
 [routes]: ../../dag/derivations/integration/grade5_directed_search/campaign_evidence/source_routes.md
 [walk]: ../../dag/derivations/owe_10601_scalar_walk_terms/reachable_observations.md
 [walklean]: ../../lean4/WitnessedDifference/WalkReachableObservations.lean
 [c4]: ../../lean4/Research/UnnamedStructure/C4/ContextualModels.lean
 [growth]: ../../dag/derivations/owe_10_carriers_and_completion/reachable_dyadic_growth.md
 [states]: ../../dag/derivations/owe_10_carriers_and_completion/original_state_criteria.md
-[threads]: ../../lean4/FiniteToContinuum/DyadicDualThreads.lean
-[repair]: ../../lean4/FiniteToContinuum/RetainedSourceRepair.lean
+[threads]: ../../fm/lean/math/FiniteToContinuum/DyadicDualThreads.lean
+[repair]: ../../fm/lean/math/FiniteToContinuum/RetainedSourceRepair.lean
 [subset]: ../../lean4/WitnessedDifference/SpinSubsetArea.lean
 [spin]: ../../dag/derivations/owe_10702_spin_ladder_and_area/measurement_comparison.md

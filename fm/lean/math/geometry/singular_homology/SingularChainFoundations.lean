@@ -1,8 +1,0 @@
-import geometry.singular_homology.SingularChainsFinsuppBoundary
-import geometry.singular_homology.BarycentricSubdivision
-import geometry.singular_homology.SingularSimplexLebesgue
-import geometry.singular_homology.ChainComplexTransport
-import geometry.singular_homology.SingularUniversalOperator
-import geometry.singular_homology.SingularSubdivisionSupport
-import geometry.singular_homology.IteratedSubdivision
-import geometry.singular_homology.SimplexSingularRealization

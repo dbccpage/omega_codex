@@ -29,7 +29,7 @@ use num_traits::{One, Signed, Zero};
 
 use crate::archive_io::{
     div_floor_bigint, gunzip_bytes, parse_decimal_rational, parse_json, sha256_hex,
-    ZipBytesArchive, ZipFileArchive,
+    ZipBytesArchive, ZipEntry, ZipFileArchive,
 };
 use crate::family_bounds::chart::{alpha1_basis, clock_transform, exact_gaussian_h};
 use crate::family_bounds::fixed_int::{
@@ -46,16 +46,25 @@ pub(crate) const BOUNDARY_ZIP_SHA256: &str =
 
 /// Read-only archive member source implemented by both in-memory and streaming ZIP readers.
 pub(crate) trait ArchiveSource: Sync {
+    fn entries(&self) -> &[ZipEntry];
     fn read_member(&self, name: &str) -> Result<Vec<u8>, String>;
 }
 
 impl<'a> ArchiveSource for ZipBytesArchive<'a> {
+    fn entries(&self) -> &[ZipEntry] {
+        self.entries()
+    }
+
     fn read_member(&self, name: &str) -> Result<Vec<u8>, String> {
         ZipBytesArchive::read_member(self, name)
     }
 }
 
 impl ArchiveSource for ZipFileArchive {
+    fn entries(&self) -> &[ZipEntry] {
+        self.entries()
+    }
+
     fn read_member(&self, name: &str) -> Result<Vec<u8>, String> {
         ZipFileArchive::read_member(self, name)
     }

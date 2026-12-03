@@ -2,7 +2,7 @@
 
 **Grade 5 · Open proof obligation · Six-month research program**
 
-[Partner-orbit coverage in Cosmos Lean](partner_orbit_coverage.md) · [Who occupies the partner end?](partner_name_warrant.md) · [Tracking the person on this occasion](occasion_name_binding.md) · [Current campaign results, counterexamples and replay commands](campaign.md) · [DER-9167 · An edge without nodes](edge_without_nodes/README.md)
+[Can either party tell whether their pair is the whole carrier?](whole_pair.md) · [Partner-orbit coverage in Cosmos Lean](partner_orbit_coverage.md) · [Who occupies the partner end?](partner_name_warrant.md) · [Tracking the person on this occasion](occasion_name_binding.md) · [Current campaign results, counterexamples and replay commands](campaign.md) · [DER-9167 · An edge without nodes](edge_without_nodes/README.md)
 
 An instrument receives the two bytes `3C 3E` (`<>`). What entitles the parties to treat that event as one unordered occurrence with two distinct ends? A positive result would construct that interpretation from the stated presentation terms and preserve it under exchanging the ends. Choosing which end comes first is a separate operation.
 

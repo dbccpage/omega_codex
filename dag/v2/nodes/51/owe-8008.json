@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "The source image decoder selects a fiber element by a choice principle and is not ported. The fixed-bit side bound and the 216-case count remain at DER-209, which already carries the monograph and the source core. Those lines are not theorems of CognitiveWarfare.Paper002Institutions.",
   "statement_sha256": "faef77ba8cdc388ac03116a25bd015c9a0c663dee1360cf41f0ee66e6693f49b",

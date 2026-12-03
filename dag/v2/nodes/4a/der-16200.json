@@ -39,13 +39,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
+      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2ca1704a6aaa2b3f657a2a3ab375400ac81b699cb46e907c93c7ed99c8d675e0",
+      "content_sha256": "dfd5fe82bd889b2cdcc8745a8ff03bf4a2b1d4ef3f1eb8fa56c48294fe9b6a16",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16200_local_tableau.md",
       "role": "document_reference"
@@ -80,7 +80,7 @@
   "research_map_refs": [
     "N01"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "For any bounded-tap Boolean tape, the compiled CNF has a model iff a branch sequence accepts after the declared clock. Its clause count is at most w+t*w*2^(k+1)+1 with gate clauses of width at most k+2. The Rust census reads gate clause counts and widths on input lists of length 0, 1, and 2, and on one machine of width 2, tap length at most 1, and clock at most 2, where a compiled model exists exactly when some branch sequence accepts and the clause count obeys that bound; that census does not decide the claim for every machine.",
   "statement_sha256": "7042d15ea2f7601281204e32581cc1a60f5156a4984304422e007621d96a74f0",

@@ -9,7 +9,7 @@
     {
       "content_sha256": "57bbd94a51261ee65cf484464a7a7a91f970e891199b0a24c33d7e383c11f23f",
       "kind": "local_disk",
-      "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/README.md",
+      "path": "atlas/archive/005_local_green_global_red_lggr/070_lggr_vii_projection_residuals_and_witness_composition/README.md",
       "role": "document_reference"
     }
   ],
@@ -32,7 +32,7 @@
     "LGGR",
     "LGGR-PVII"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Preserved byte-locked archive package for Paper VII (070_lggr_vii_projection_residuals_and_witness_composition), containing 14 files and 31 source claims retained as unverified historical source records.",
   "statement_sha256": "e97ead595af7af23c0c4cada882a676bc7543c5b528f831c2fb2b59dadcbadde",

@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f367b9bad0f3b8a20e1000899faf490db32875da762f83a938b2c7b5a7bc3d8b",
+      "content_sha256": "f3527e40f4ac7a6de4f8c33b61b9a118a39565cd426458ea6b7f04de1c1ae061",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Original-host Lean proof registered at DER-16358. Native Lean discharge remains open. Recovered claim (high value): For every C there is a complete finite-dimensional quantum Bell table (k^2 settings per party) with attained N_min>0 and CF/N_min>C; ratio >= 3k-4+3/(k+1). Legacy source: papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CompleteQuantumUnbounded.lean:quantum_unbounded, ratio_bound; SmoothedFamily.lean; GramQuantum.lean; code/smoothed_gram.py. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/complete-quantum-unbounded; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6f03d872bf0ba40cac842760b1ba0e73b5822b1f835a9b5b1ef494fa153e755e",

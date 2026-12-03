@@ -277,7 +277,7 @@ class TestModuleFunctionalInvariants(unittest.TestCase):
         files = receipt["lean_source_directories"]["lean4_Computation"]["without_dag_receipt_files"]
         self.assertEqual(len(files), 6)
         for path in files:
-            self.assertTrue(path.startswith("fm/lean/math/Computation/") and mod.REPO_ROOT.joinpath(path).is_file(), path)
+            self.assertTrue(path.startswith("fm/lean/Math/Computation/") and mod.REPO_ROOT.joinpath(path).is_file(), path)
         archived = mod.render_json(mod.build_receipt(schema_version="1.0.0")).encode("utf-8")
         self.assertEqual(archived, mod.DEFAULT_OUTPUT_PATH.read_bytes())
 

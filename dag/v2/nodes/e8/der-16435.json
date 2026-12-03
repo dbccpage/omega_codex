@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "content_sha256": "2b1d65cf60defeb997e35e9e2f57ce88669ec3435f8013cae7a1699e9ce96850",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -42,7 +42,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The three-point transposition commutator has trace zero, satisfies K³ + 3K = 0, and satisfies the two specified annihilation identities on W₀.",
   "statement_sha256": "f4c15f45a234f11db11d66173c4a5ecf8800aa7694706f5e7dce31815865dc25",

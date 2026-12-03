@@ -35,27 +35,27 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "dafa55a9bcbe7760517639d363aa8a491221576223dc522cefb0a33837fae1c4",
+      "content_sha256": "9af5b41496db7f61c88a063f56429ad66e1f084d005ebdedd4936efb5c1edfc3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/der_16400_observer_descent.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c374c6cd5cc86ba99874bf9be74eb62f4521378cd0d7d03dc2b1f84ce8199c4d",
+      "content_sha256": "5ade183a26d135e6c97e507f50557e4ee17bdaae6fa642d090531d7f9ad7bdc0",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Observer_Pairs.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Observer_Pairs.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "2c0c75a971432fe177fe64e49749fda14ea38fbcbfafe5f40620a6afc74d7b0a",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/observer_pairs.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "b6cf84b0e265350d5464d97968cae9f509dfca59774ffff566205d686ece5411",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs_compat.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/observer_pairs_compat.json",
       "role": "document_reference"
     }
   ],
@@ -81,7 +81,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Delta descends on the two residual-quotient arguments with output modulo S exactly when delta is congruent modulo S. Two pairs of equivalent representatives whose deltas are unrelated by S refute any such factor.",
   "statement_sha256": "39db748f18044aa6844c1c81555508d9b32c1cccf9b5d79a5bc5d045d075daf8",

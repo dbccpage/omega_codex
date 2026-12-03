@@ -1,6 +1,6 @@
 ---
 name: governance-wdp
-description: "Witnessed Difference Programme gate across the CODA stack, DDC operations, Algorithm Prime, and Research Atlas."
+description: "Consolidated Witnessed Difference Programme (WDP) governance gate across CODA 9-layer stack, DDC operations, Algorithm Prime stages, and Research Atlas totality."
 operad_source_colours: ["Code", "Paper", "State", "Proof"]
 operad_target_colour: "Receipt"
 operad_arity: 4

@@ -1,0 +1,45 @@
+{
+  "id": "EXP-C046-PATH-A-ARITH",
+  "claim_type": "EXACT FINITE ALGEBRA",
+  "authority_effect": "None",
+  "stages_covered": 5,
+  "stages": [
+    {
+      "stage": "poles",
+      "validated": true,
+      "description": "Exact closed-form poles Re F(0) + Re F(1) = 2 hat g(0)^2 via certified interval sinhc/cosh",
+      "max_interval_width": 7.080026624358581e-29
+    },
+    {
+      "stage": "F",
+      "validated": true,
+      "description": "Piecewise cubic spline F(log n) evaluated at transcendental points log n with certified interval log enclosures",
+      "max_transcendental_error": 3.743956821695764e-30
+    },
+    {
+      "stage": "arch",
+      "validated": true,
+      "description": "Archimedean component interval evaluation with certified tail R8(T0) and Simpson error under certified M4",
+      "tail_bound": 1.7947297220700322e-09,
+      "quadrature_bound": 2.205772534698391e-08,
+      "delta_arch": 2.385245506905394e-08
+    },
+    {
+      "stage": "assembly",
+      "validated": true,
+      "description": "Matrix assembly perturbation error bounds under polarization basis",
+      "E_T": 2.385245506905394e-08
+    },
+    {
+      "stage": "eigensign",
+      "validated": true,
+      "description": "Eigenvalue sign certification via TW-01 (||E||_2 <= ((3d-1)/2) * E_T)",
+      "c_star": 5.5,
+      "weyl_perturbation": 1.3118850287979668e-07,
+      "lambda_min_numerical": 1.881e-07,
+      "lambda_min_lower_margin": 5.691149712020332e-08
+    }
+  ],
+  "all_stages_validated": true,
+  "producer_sha256": "ea528deeb4c927c57a9e4e7d4200b6b43a6f1a70f2b6f3131ba7c8eacde04c61"
+}

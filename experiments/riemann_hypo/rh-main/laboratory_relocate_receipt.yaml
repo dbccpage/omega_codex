@@ -1,0 +1,31 @@
+# Transport witness — riemann_hypothesis relocation
+# AuthorityEffect: None. A receipt about a move, not about mathematics.
+
+schema_version: 1
+relocation_id: RH-RELOCATE-20260905
+relocate_base_commit: "19d5a82f1992e1dd0cab7e3495778f5f4cc6565e"
+
+from_path: coda_university/coda_genx/4_do_not_work_on/riemann_hypothesis
+to_path:   coda_all_universe/1_the_tower/riemann_hypothesis
+moved_by:  operator instruction, 2026-09-05
+method:    git mv equivalent; every file detected by git as an R100 rename
+# Files whose only change was their path. Nothing was edited by the move itself;
+# the halt lift and test repairs that followed are separate, later commits.
+path_only_file_count: 182
+
+redirect_stubs: []   # none written: the source parent was itself being retired
+
+halt_surfaces_carried:
+  - rh_stop                                    # subsequently lifted, see RH_OPERATOR_RESUME_20260905.md
+  - rh_night_state.md
+  - omega_integrity/operator_authority.yaml
+
+prior_receipt:
+  expected_at: omega_engine/research/ooutwire_docs/omega_engine_frontier_research/laboratory_relocate_receipt.yaml
+  status: ABSENT
+  note: >
+    The witness for the EARLIER relocation (playpen -> frontier, 2026-08-08) is
+    referenced by CURRENT_STATUS.md and by this package's own hygiene test, but no
+    such file exists anywhere in this repository. It was never carried across. The
+    dangling reference predates the 2026-09-05 move; recorded here rather than
+    silently repaired.

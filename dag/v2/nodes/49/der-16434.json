@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "content_sha256": "2b1d65cf60defeb997e35e9e2f57ce88669ec3435f8013cae7a1699e9ce96850",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -41,7 +41,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On the two-point carrier the two scaled swap projectors have zero idempotence, orthogonality and completeness defects. The minus projector has rank one.",
   "statement_sha256": "96cb39c3fc4d51653d764ce59df8cae925b376dda7c25746869126cd88267b2e",

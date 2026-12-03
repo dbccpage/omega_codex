@@ -1,0 +1,26 @@
+-- Run with psql -X -f migrate_library_names.psql on a pre-rename database.
+-- Reinstall both sets of SQL functions in the same transaction as the renames.
+-- Consumers outside these two schemas may also contain textual schema references.
+\set ON_ERROR_STOP on
+BEGIN;
+DO $layout$
+BEGIN
+    IF to_regclass('omega_library.documents') IS NOT NULL THEN
+        IF to_regnamespace('omega_library_old') IS NOT NULL
+           OR to_regclass('omega_library.work') IS NOT NULL THEN
+            RAISE EXCEPTION 'Ambiguous library layout. Inspect the catalogs before migrating.';
+        END IF;
+        ALTER SCHEMA omega_library RENAME TO omega_library_old;
+    END IF;
+    IF to_regnamespace('omega_library_v2') IS NOT NULL THEN
+        IF to_regclass('omega_library_v2.work') IS NULL
+           OR to_regnamespace('omega_library') IS NOT NULL THEN
+            RAISE EXCEPTION 'Ambiguous book catalog. Inspect the schemas before migrating.';
+        END IF;
+        ALTER SCHEMA omega_library_v2 RENAME TO omega_library;
+    END IF;
+END
+$layout$;
+\ir omega_library_v2.sql
+\ir postgres_literature_schema.sql
+COMMIT;

@@ -1,1 +1,1 @@
-Name match for `fm/lean/math/hyperbolic_obstruction`. Not a Cargo package.
+Name match for `fm/lean/Math/HyperbolicObstruction`. Not a Cargo package.

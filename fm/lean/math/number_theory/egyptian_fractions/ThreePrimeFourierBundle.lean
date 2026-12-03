@@ -1,4 +1,0 @@
-import number_theory.egyptian_fractions.ThreePrimeFourierReduction
-import number_theory.egyptian_fractions.ThreePrimeContinuousMinorArc
-import number_theory.egyptian_fractions.ThreePrimeIntegralCount
-import number_theory.egyptian_fractions.ThreePrimeMangoldtIntegral

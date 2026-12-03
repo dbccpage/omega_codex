@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f367b9bad0f3b8a20e1000899faf490db32875da762f83a938b2c7b5a7bc3d8b",
+      "content_sha256": "f3527e40f4ac7a6de4f8c33b61b9a118a39565cd426458ea6b7f04de1c1ae061",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Rust result registered at DER-16373. Native Lean discharge remains open. Recovered claim (medium value): Let J = [[0,-1],[1,0]]. A real 2x2 matrix M with M^2 = -I that commutes with J is +-J. Block realification R(A) = [[P,-Q],[Q,P]] of complex A = P + iQ is multiplicative, intertwines i with J, sends conjugate transpose to transpose and has trace 2 Re tr A. A real matrix is in the image of R iff it commutes with J (block form). Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/realification-centralizer; main carries only a special case or weaker form (TFQ-1027). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6c22b7cf09c82a2db625c937fe2452ef2040a537d86cfb0877e45e55a96b9643",

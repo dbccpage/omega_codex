@@ -74,7 +74,7 @@ defaultTargets = [
 
 [[lean_lib]]
 name = "DitaTorus"
-srcDir = "fm/lean/math"
+srcDir = "fm/lean/Math"
 
 [[lean_lib]]
 name = "PrimitiveDifference"
@@ -786,8 +786,8 @@ name = "AdmissionReplay"
 srcDir = "lean4"
 
 [[lean_lib]]
-name = "ProjectionObstruction"
-srcDir = "lean4"
+name = "ProjectionObstructionCAQDMath"
+srcDir = "fm/lean/Math"
 roots = [
   "ProjectionObstruction.CAQD.Core",
   "ProjectionObstruction.CAQD.Duhamel",
@@ -795,36 +795,23 @@ roots = [
   "ProjectionObstruction.CAQD.ErrorBound",
   "ProjectionObstruction.CAQD.ShortTimeRate",
   "ProjectionObstruction.CAQD.AxiomAudit",
-  "ProjectionObstruction.HigherCell.Core",
-  "ProjectionObstruction.HigherCell.Theorem41Idempotence",
-  "ProjectionObstruction.HigherCell.Theorem42Isolation",
-  "ProjectionObstruction.HigherCell.AxiomAudit",
-  "ProjectionObstruction.DualWitness.DiscreteLinearSystem",
-  "ProjectionObstruction.DualWitness.WeakDuality",
-  "ProjectionObstruction.DualWitness.ZeroGap",
-  "ProjectionObstruction.Curvature.CurvedDerivation",
-  "ProjectionObstruction.Curvature.ReggeBianchi",
-  "ProjectionObstruction.Curvature.SU2Curvature",
-  "ProjectionObstruction.OperatorNorm.SchattenOrthogonal",
-  "ProjectionObstruction.Presheaf.StrictCompletion",
-  "ProjectionObstruction.Presheaf.PrimeTriadRouter",
-  "ProjectionObstruction.Presheaf.SheafContextuality",
-  "ProjectionObstruction.Factorization.AuthorizationBoundary",
-  "ProjectionObstruction.Factorization.ProjectionFactor",
-  "ProjectionObstruction.Factorization.EvalAuthFactor",
-  "ProjectionObstruction.Factorization.ShortTimeJets",
-  "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
-  "ProjectionObstruction.GaugeRigidity.CycleQuotient",
+]
+
+# Enumerate disjoint module families so the umbrella imports CAQD from Math.
+# Curvature and DualWitness include the LGGR/PFP/CW integration waves.
+[[lean_lib]]
+name = "ProjectionObstruction"
+srcDir = "lean4"
+roots = []
+globs = [
   "ProjectionObstruction",
-  # LGGR/PFP/CW integration wave A (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
-  "ProjectionObstruction.DualWitness.GeneralCertificate",
-  "ProjectionObstruction.Curvature.CurvatureCochain",
-  # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
-  "ProjectionObstruction.DualWitness.CertificateCountermodels",
-  # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
-  "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy",
-  "ProjectionObstruction.DualWitness.LinearCertificates",
-  "ProjectionObstruction.DualWitness.CombinatorialCertificates"
+  "ProjectionObstruction.Curvature.+",
+  "ProjectionObstruction.DualWitness.+",
+  "ProjectionObstruction.Factorization.+",
+  "ProjectionObstruction.GaugeRigidity.+",
+  "ProjectionObstruction.HigherCell.+",
+  "ProjectionObstruction.OperatorNorm.+",
+  "ProjectionObstruction.Presheaf.+",
 ]
 
 
@@ -881,7 +868,7 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "FiniteToContinuum"
-srcDir = "fm/lean/math"
+srcDir = "fm/lean/Math"
 roots = [
   "FiniteToContinuum.Owe10FiniteTerms",
   "FiniteToContinuum.FiniteCyclicDuality",
@@ -903,7 +890,7 @@ roots = [
 # Computation wave (atlas/archive/090_computation_complexity_pvnp, TFQM@fdf9bbd6); core only, no Mathlib.
 [[lean_lib]]
 name = "Computation"
-srcDir = "fm/lean/math"
+srcDir = "fm/lean/Math"
 roots = [
   "Computation.Rewriting",
   "Computation.BooleFromDifference",
@@ -1012,7 +999,7 @@ roots = ["MUB.AgreementMargin", "MUB.CenterLocus", "MUB.CubeFibers", "MUB.FrameP
 # Track N2 (HYP-N2-M0 / HYP-N2-M1): Fermat numbers, Goldbach coprimality, Euler-Lucas congruence; core only.
 [[lean_lib]]
 name = "NumberTheory"
-srcDir = "fm/lean/math"
+srcDir = "fm/lean/Math"
 roots = [
   "NumberTheory.FermatPrimes"
 ]
@@ -1207,7 +1194,7 @@ roots = ["BlackHoles.ReportFibre", "BlackHoles.FibreSizeInvariance", "BlackHoles
 
 [[lean_lib]]
 name = "BornObserver"
-srcDir = "fm/lean/math"
+srcDir = "fm/lean/Math"
 roots = [
   # Diagonal retraction on Z[i] matrices (DER-12400); core only.
   "BornObserver.DiagonalRetraction"
@@ -1658,3 +1645,8 @@ roots = ["OmegaCodexEschaton.SuccessionDuration"]
 name = "EschatonTransportObstruction"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.TransportObstruction"]
+
+[[lean_lib]]
+name = "U0Studies"
+srcDir = "fm/lean/U0"
+roots = ["U0Beginning", "CueWindows", "Participation", "ConcernRetake", "KeepEndorsement"]

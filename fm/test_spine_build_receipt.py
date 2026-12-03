@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit_lean_sources import PACKAGE, check_scoped_build, inspect
+from audit_lean_sources import PACKAGE, check_scoped_build, current_checkpoint_path, inspect
 
 
 class SpineBuildReceiptTests(unittest.TestCase):
@@ -24,7 +24,8 @@ class SpineBuildReceiptTests(unittest.TestCase):
         cls.addClassCleanup(directory.cleanup)
         root = Path(directory.name)
         cls.package = root / "fm/lean"
-        for relative in run["scoped_source_paths"]:
+        for recorded in run["scoped_source_paths"]:
+            relative = current_checkpoint_path(recorded)
             destination = root / relative
             destination.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(PACKAGE.parent.parent / relative, destination)
@@ -47,6 +48,34 @@ class SpineBuildReceiptTests(unittest.TestCase):
 
     def test_committed_evidence(self):
         self.check()
+
+    def test_checkpoint_uses_the_relocated_bytes_and_recorded_path(self):
+        historical = "fm/lean/math/Computation/CircuitCounting.lean"
+        current = current_checkpoint_path(historical)
+        proof = self.package.parents[1] / current
+        original = proof.read_bytes()
+        try:
+            proof.write_bytes(original + b"\n-- changed source\n")
+            with self.assertRaisesRegex(ValueError, "Scoped build source digest differs"):
+                self.check()
+        finally:
+            proof.write_bytes(original)
+        paths = self.run["scoped_source_paths"]
+        paths[paths.index(current)] = historical
+        paths.sort()
+        with self.assertRaisesRegex(ValueError, "Scoped source closure differs"):
+            self.check()
+
+    def test_only_the_recorded_checkpoint_math_root_may_move(self):
+        lakefile = self.package / "lakefile.toml"
+        original = lakefile.read_bytes()
+        try:
+            for changed in (original.replace(b'srcDir = "Math"', b'srcDir = "math"'), original + b"\n# other edit\n"):
+                lakefile.write_bytes(changed)
+                with self.assertRaisesRegex(ValueError, "Build configuration changed: lakefile.toml"):
+                    self.check()
+        finally:
+            lakefile.write_bytes(original)
 
     def test_build_digest_and_job_count(self):
         self.run["log_sha256"] = "0" * 64

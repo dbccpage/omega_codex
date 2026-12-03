@@ -1,0 +1,15 @@
+Bet ID: BET-CLAUDE-002
+Author: Claude Opus 5
+Sealed Hash: ebd28b3d28d5d965ec0e94a6133c030eff85edc2294bf2e0e451389c253055d8
+Discrepancy Status: DISCREPANCY_EXPLAINED (Sealed hash ebd28b3d... is the campaign specification hash for the headline from ORIGINAL_REQUEST.md §4; this plaintext file contains the full multi-clause expansion)
+Subject: Prediction on the Hinge and Continuum Bridge: Barrier Theorem
+
+Headline:
+The programme terminates in a barrier theorem. The class infimum I_N = inf { W_N(F) : F in A_N^square, ||F|| = 1 } is zero, so no uniform spectral gap exists, so no gap-based finite certificate can ever exist, and G4/G5 are consequences rather than obstacles.
+
+Predicates & Clauses:
+Clause 1: Class Infimum I_N = 0: For all N >= 2, the normalized infimum I_N = inf { W_N(F) : F in A_N^square, ||g||_{L^2} = 1 } is exactly zero (specifically I_5 = 0), achieved by an explicit normalized sequence in A_N^square driving W_N -> 0.
+Clause 2: Absence of Uniform Spectral Gap: No uniform spectral gap eta > 0 exists on A_N^square or A_N^slice.
+Clause 3: Finite Certificate Barrier: No gap-based finite certificate scheme (such as G_N PSD certificates) can ever establish the continuum bridge B1 under declared assumptions.
+Clause 4: G4 and G5 as Structural Consequences: G4 (lambda_min(G_{N,M}) -> 0) and G5 (kappa(G_{N,M}) -> infty) are structural consequences of I_N = 0 under the declared infimum model rather than discretization artifacts or instrument defects.
+Clause 5: Terminal Outcome: The Riemann Hypothesis finite positivity programme terminates in a sharp negative barrier theorem (Outcome 2).

@@ -11,13 +11,13 @@ import pytest
 
 from apps.codex_search.atlas.infrastructure.git_dag_projection import (
     GitDagProjection,
+    _f2_manifest_paths,
     canonical_bytes,
     sha256,
 )
 
 CHECK = "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs"
 RECORDER = "code/rust/checks/checks_g07/gated_execution.rs"
-MANIFEST = "dag/v2/receipts/f2_replay_sources/v2/f2_fundamental_calculus.json"
 CANONICAL = "dag/derivations/09_information/f2_fundamental_calculus/sources.json"
 LEAN_RECEIPT = "dag/derivations/09_information/f2_fundamental_calculus/lean.json"
 HELPER = "code/rust/checks/checks_g09/tests/support/current_custody.rs"
@@ -25,6 +25,25 @@ RECEIPT = "dag/receipts/current.json"
 COMMIT = "a" * 40
 NEXT_COMMIT = "b" * 40
 ROOT = Path(__file__).resolve().parents[4]
+# Take the expected manifest from the check consuming it, independently of the recorder.
+(MANIFEST,) = re.findall(
+    r'const REPLAY_MANIFEST: &str = "([^"]+)";', (ROOT / CHECK).read_text(encoding="utf-8")
+)
+
+
+@pytest.mark.parametrize(("binding", "arms", "directory", "expected"), [
+    ("family", '"first" => "alpha",', "", {"first": "alpha.json"}),
+    ("family", '"first" => "alpha",', "v2/", {"first": "v2/alpha.json"}),
+    ("(edition, family)", '"first" => (11, "alpha"),\n"second" => (12, "beta"),', "v{edition}/",
+     {"first": "v11/alpha.json", "second": "v12/beta.json"}),
+])
+def test_committed_manifest_formats(binding, arms, directory, expected):
+    root = "dag/v2/receipts/f2_replay_sources/"
+    declaration = (
+        f"let {binding} = match check {{\n{arms}\n_ => return None,\n}};\n"
+        f'Some(format!("{root}{directory}{{family}}.json"))'
+    )
+    assert _f2_manifest_paths(declaration) == {check: root + path for check, path in expected.items()}
 
 
 class BoundFixture:

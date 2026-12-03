@@ -43,10 +43,10 @@ use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, Signed, Zero};
 
-use crate::archive_io::{parse_decimal_rational, parse_json, sha256_hex, ZipFileArchive};
+use crate::archive_io::{parse_decimal_rational, parse_json, sha256_hex};
 use crate::family_bounds::boundary::{
     add_localizer_exact, localizer_exact_coefficients, parse_and_check_localizer,
-    verify_fixed_alpha_core, BoundaryMutations, LocalStationaryBox,
+    verify_fixed_alpha_core, ArchiveSource, BoundaryMutations, LocalStationaryBox,
 };
 use crate::family_bounds::chart::{
     alpha1_basis, alpha_curvature, classify_impossible, clock_transform, enclosure_rows,
@@ -582,7 +582,7 @@ fn refine_cubic_roots_35(
 }
 
 fn verify_one_disk_node(
-    archive: &ZipFileArchive,
+    archive: &impl ArchiveSource,
     prefix: &str,
 ) -> Result<((BigRational, BigRational), BigRational, String), String> {
     let node_raw = archive.read_member(&format!("{prefix}node.json"))?;
@@ -790,7 +790,7 @@ fn disk_capture(
 }
 
 fn verify_stage_f4_disk(
-    archive: &ZipFileArchive,
+    archive: &impl ArchiveSource,
     stationary_hi: &BigRational,
     tamper_disk_node_lower: bool,
 ) -> Result<(usize, usize, usize, BigRational, BigRational), String> {
@@ -1197,7 +1197,7 @@ fn verify_stage_f5_centered_caps(narrow: &LocalStationaryBox) -> Result<(), Stri
 // ---------------------------------------------------------------------------
 
 pub(crate) fn verify_stage_f6_and_f7(
-    archive: &ZipFileArchive,
+    archive: &impl ArchiveSource,
     narrow: &LocalStationaryBox,
     tamper_localizer_cap_center: bool,
 ) -> Result<(BigRational, usize, usize), String> {
@@ -1704,10 +1704,10 @@ fn parse_outer_doc(raw: &[u8]) -> Result<OuterDoc, String> {
     })
 }
 
-/// Stream-verify a batch of distinct `(u, v)` vertices in parallel via `ZipFileArchive` (`pread`),
+/// Stream-verify a batch of distinct `(u, v)` vertices in parallel from the archive,
 /// dropping each decompressed `factor.json.gz` immediately after verifying!
 pub(crate) fn verify_chart_vertices_batch(
-    archive: &ZipFileArchive,
+    archive: &impl ArchiveSource,
     todo: &[(BigRational, BigRational)],
     perturb_first: Option<(usize, usize, i128)>,
 ) -> Result<Vec<((BigRational, BigRational), BigRational, String)>, String> {
@@ -1771,7 +1771,7 @@ pub(crate) fn verify_chart_vertices_batch(
 }
 
 fn verify_stage_f8_refinement_chain(
-    archive: &ZipFileArchive,
+    archive: &impl ArchiveSource,
     origin_floor: &BigRational,
     mutations: &MinimumMutations,
 ) -> Result<(usize, usize, usize, BigRational, BigRational), String> {
@@ -2180,7 +2180,7 @@ pub(crate) fn verify_terminal_open_cells(terminal_cells: &[Cell]) -> Result<BigR
 // ---------------------------------------------------------------------------
 
 pub(crate) fn verify_family_minimum_from_zip(
-    archive: &ZipFileArchive,
+    archive: &impl ArchiveSource,
     mutations: &MinimumMutations,
 ) -> Result<MinimumVerificationData, String> {
     // Stage F1: Fixed alpha = 1 global proof + tight-gram sharp bracket

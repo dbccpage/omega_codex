@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "program_step": "RH-BRIDGE-THEOREM",
+  "packet": "RH-BRIDGE-THEOREM",
+  "claim_type": "CONDITIONAL",
+  "single_statement": {
+    "carrier_space": "V_L = { F in H^s(R) : supp F subset [-L, L], F even }",
+    "controlling_class": "A_L^slice = { F in V_L : hat(F)(1/2 + it) >= 0 for all t in R }",
+    "topology": "H^s(R) for fixed s in (1/2, 5/2)",
+    "premise_finite_positivity": "W_N(F) >= 0 for all N >= 2 and all F in A_{log N}^slice",
+    "conclusion": "T(F) >= 0 for all F in A_comp => RH holds by Weil criterion."
+  },
+  "imports": [
+    {
+      "name": "Weil criterion (compact-support form)",
+      "id": "BDG-02 / CP-05",
+      "citation": "Weil (1952), Bombieri (2000, Rend. Lincei \u00a73)",
+      "content": "RH holds if and only if T(F) >= 0 for all compactly supported even positive-type F in A_comp. Restricting test functions to compact support incurs no loss of generality.",
+      "named_and_cited": true
+    },
+    {
+      "name": "Explicit formula admissibility hypotheses",
+      "id": "CP-07",
+      "citation": "Guinand (1948), Weil (1952), Bombieri (2000)",
+      "content": "For even F in H^s(R) (s > 1/2) with compact support and local Lipschitz regularity at 0, the Mellin inversion contour shift and symmetric zero sum converge absolutely, yielding T(F) = sum_rho hat(F)(rho).",
+      "named_and_cited": true
+    },
+    {
+      "name": "Krein / Boas-Kac factorization",
+      "id": "CP-06",
+      "citation": "M. G. Krein (1944), R. P. Boas & M. Kac (Duke Math. J. 1945)",
+      "content": "Every even continuous positive-type function F supported in [-L, L] factors as F = g * g with g in L^2([-L/2, L/2]).",
+      "named_and_cited": true
+    },
+    {
+      "name": "Sobolev cutoff s < 5/2",
+      "id": "CP-04c / Band B",
+      "citation": "Adams & Fournier (Sobolev Spaces, 2003, Thm 4.12)",
+      "content": "Point evaluation of F''(0) is bounded on H^s(R) if and only if s > 5/2. For s < 5/2, the C^2 origin-jet lock s''(0)/s(0) = -3/h^2 is unbounded and does not obstruct approximation.",
+      "named_and_cited": true
+    },
+    {
+      "name": "H^s density of discrete splines",
+      "id": "CP-04c",
+      "citation": "de Boor (A Practical Guide to Splines, 1978), Band B (Cycle 48)",
+      "content": "The union of even cubic spline spaces bigcup_M S_{N,M} is dense in A_{log N}^slice under the H^s norm for any s in (1/2, 5/2).",
+      "named_and_cited": true
+    },
+    {
+      "name": "T-continuity modulus in H^s",
+      "id": "CP-04a / SL-01",
+      "citation": "Estate CP-04a / Cauchy-Schwarz against Lemma-3 digamma majorant (Cycle 42)",
+      "content": "For every s > 1/2 and L > 0, |T(F)| <= C_s(L) ||F||_{H^s} for all F in V_L with explicit C_s(L) < infty.",
+      "named_and_cited": true
+    }
+  ],
+  "total_imports_count": 6,
+  "all_named_and_cited": true,
+  "barrier_status": "The bridge theorem statement is formulated and mathematically unified under declared hypotheses. However, Band D established I_N = 0 (specifically I_5 = 0), which shows premise (1) cannot be satisfied with any uniform positive spectral gap by finite certificates.",
+  "producer_sha256": "cf77e773cdb6226adfcff65847171aa942563888c1c31781c7befceb990b2dda"
+}

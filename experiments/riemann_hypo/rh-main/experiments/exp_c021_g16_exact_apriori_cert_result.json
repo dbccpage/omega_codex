@@ -1,0 +1,204 @@
+{
+  "id": "EXP-C021-G16-EXACT-APRIORI-REPLAY_CONDITIONAL",
+  "cycle": 21,
+  "type": "numerical_replay_conditional_majorant",
+  "N": 16,
+  "M": 3,
+  "recipe": "A",
+  "hypothesis": "Exact poles+F + W_infty split M2 envelope gives enclosure of lambda_min(G_16) or forces nt schedule",
+  "method": "Exact poles (sinhc4); exact F; exact sinc4 phi; M2=1.25*max|(Psi phi)''|; R8 tail; Weyl eps=d*3*E_W; E01=Earith=0",
+  "result": {
+    "geometry": {
+      "L_g": 1.3862943611198906,
+      "L_F": 2.772588722239781,
+      "h": 0.19804205158855578,
+      "centers": [
+        0.39608410317711157,
+        0.5941261547656673,
+        0.7921682063542231,
+        0.990210257942779
+      ],
+      "d": 4,
+      "t_star": 10.098865286222745,
+      "T0": 150.0,
+      "B1": 2.0
+    },
+    "M2_measured_max": 25.72966985980186,
+    "M2_declared": 32.16208732475232,
+    "measured_fpp": {
+      "0": 5.344145267391422,
+      "1": 5.673960389134802,
+      "2": 6.135650806711576,
+      "3": 6.72916577153697,
+      "4": 22.036222642145304,
+      "5": 22.959657402485107,
+      "6": 24.14682191384638,
+      "7": 23.61924459596519,
+      "8": 24.806368324235184,
+      "9": 25.72966985980186
+    },
+    "K_tail": 67891506.82873467,
+    "R_T0": 1.2925484881776927e-08,
+    "float_assembly": {
+      "T_arch": 500.0,
+      "n_t": 30000,
+      "G": [
+        [
+          0.011432020173367724,
+          -0.00772531561920986,
+          0.0030143548492131966,
+          0.002107217771574424
+        ],
+        [
+          -0.00772531561920986,
+          0.005371544994366567,
+          -0.002139258175786113,
+          -0.001492035291889196
+        ],
+        [
+          0.0030143548492131966,
+          -0.002139258175786113,
+          0.0008651548532659092,
+          0.0005998376615626716
+        ],
+        [
+          0.002107217771574424,
+          -0.001492035291889196,
+          0.0005998376615626716,
+          0.00042379664223624047
+        ]
+      ],
+      "W_units": [
+        0.011432020173367724,
+        0.005371544994366567,
+        0.0008651548532659092,
+        0.00042379664223624047
+      ],
+      "eigenvalues": [
+        1.881409653234266e-07,
+        5.4291542396888675e-06,
+        0.00016527728565990222,
+        0.017921622082371535
+      ],
+      "lambda_min": 1.881409653234266e-07,
+      "sign": "positive"
+    },
+    "compare_c6_float_lmin": 7.314768680464152e-08,
+    "target_eps_abs_lmin_over_2": 9.40704826617133e-08,
+    "nt_star_eps_lt_target": 33532689,
+    "nt_star_lower_positive": 22125617,
+    "practical_table": {
+      "5000": {
+        "n_t": 5000,
+        "E_W": 0.11517200442795418,
+        "eps_weyl": 1.3820640531354502,
+        "lower": -1.382063864994485,
+        "upper": 1.3820642412764155,
+        "numerical_positivity_conditional_on_declared_m4": false,
+        "eps_lt_abs_lmin_over_2": false
+      },
+      "50000": {
+        "n_t": 50000,
+        "E_W": 0.0011517328405095748,
+        "eps_weyl": 0.013820794086114897,
+        "lower": -0.013820605945149575,
+        "upper": 0.01382098222708022,
+        "numerical_positivity_conditional_on_declared_m4": false,
+        "eps_lt_abs_lmin_over_2": false
+      },
+      "100000": {
+        "n_t": 100000,
+        "E_W": 0.00028794290424105504,
+        "eps_weyl": 0.0034553148508926603,
+        "lower": -0.0034551267099273367,
+        "upper": 0.003455502991857984,
+        "numerical_positivity_conditional_on_declared_m4": false,
+        "eps_lt_abs_lmin_over_2": false
+      },
+      "500000": {
+        "n_t": 500000,
+        "E_W": 1.1530124635128705e-05,
+        "eps_weyl": 0.00013836149562154444,
+        "lower": -0.000138173354656221,
+        "upper": 0.00013854963658686787,
+        "numerical_positivity_conditional_on_declared_m4": false,
+        "eps_lt_abs_lmin_over_2": false
+      },
+      "1000000": {
+        "n_t": 1000000,
+        "E_W": 2.8922252724435088e-06,
+        "eps_weyl": 3.470670326932211e-05,
+        "lower": -3.451856230399868e-05,
+        "upper": 3.489484423464553e-05,
+        "numerical_positivity_conditional_on_declared_m4": false,
+        "eps_lt_abs_lmin_over_2": false
+      },
+      "2000000": {
+        "n_t": 2000000,
+        "E_W": 7.327504317722098e-07,
+        "eps_weyl": 8.793005181266518e-06,
+        "lower": -8.604864215943092e-06,
+        "upper": 8.981146146589945e-06,
+        "numerical_positivity_conditional_on_declared_m4": false,
+        "eps_lt_abs_lmin_over_2": false
+      },
+      "5000000": {
+        "n_t": 5000000,
+        "E_W": 1.280974763842462e-07,
+        "eps_weyl": 1.5371697166109544e-06,
+        "lower": -1.3490287512875278e-06,
+        "upper": 1.725310681934381e-06,
+        "numerical_positivity_conditional_on_declared_m4": false,
+        "eps_lt_abs_lmin_over_2": false
+      },
+      "10000000": {
+        "n_t": 10000000,
+        "E_W": 4.171848275739425e-08,
+        "eps_weyl": 5.00621793088731e-07,
+        "lower": -3.124808277653044e-07,
+        "upper": 6.887627584121576e-07,
+        "numerical_positivity_conditional_on_declared_m4": false,
+        "eps_lt_abs_lmin_over_2": false
+      },
+      "50000000": {
+        "n_t": 50000000,
+        "E_W": 1.407720479680162e-08,
+        "eps_weyl": 1.6892645756161946e-07,
+        "lower": 1.9214507761807154e-08,
+        "upper": 3.5706742288504606e-07,
+        "numerical_positivity_conditional_on_declared_m4": true,
+        "eps_lt_abs_lmin_over_2": true
+      }
+    },
+    "replay_positive_under_declared_m4_at_5e5": false,
+    "replay_positive_under_declared_m4_at_2e6": false,
+    "E01": 0.0,
+    "E_arith": 0.0,
+    "verdict": "NT_STAR_33532689_EXCEEDS_2E6_BY_16.8X",
+    "T0_budget": 200.0,
+    "M2_at_T0_200": 32.028501323872646,
+    "M2_measured_T0_200": 25.62280105909812,
+    "R_T0_200": 1.7947297220700322e-09,
+    "practical_T0_200": {
+      "2e6": {
+        "eps": 2.041151397874342e-05,
+        "lower": -2.0223373013419993e-05
+      },
+      "1e7": {
+        "eps": 8.371358455479838e-07,
+        "lower": -6.489948802245572e-07
+      },
+      "nt_star": {
+        "eps": 9.407047972512349e-08,
+        "lower": 9.407048559830312e-08
+      }
+    },
+    "bottleneck": "tiny_lambda_min_vs_Weyl_d3_and_M2_trap; R8 ok at T0=200"
+  },
+  "exactness": "exact_poles_F_declared_M2_1p25x_measured_t8_tail",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Finite G_16 enclosure attempt only. Not RH. Small lambda_min forces large nt under present M2.",
+  "producer_sha256": "35a37dc3e369c2f443f41966282b66ea7cd396b5b039db7e37813086470e18d4"
+}

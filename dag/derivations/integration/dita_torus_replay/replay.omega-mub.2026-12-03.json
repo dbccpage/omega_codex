@@ -4,7 +4,7 @@
   "target": "OWE-3528",
   "owner": "DER-16572",
   "replayed_date": "2026-12-03",
-  "branch": "codex/mub-derivations-monograph",
+  "branch": "codex/mub-derivations-m3-to-m7",
   "previous_receipt": {
     "path": "dag/derivations/integration/dita_torus_replay/replay.omega-mub.json",
     "sha256": "acfe3cf89e2d155eb2593123c2e4310fb0b3a8bc24f2d091cf83e63d67f3446a"
@@ -25,7 +25,7 @@
   "lean_verification": {
     "relocated_receipt_path": "dag/derivations/integration/dita_torus_replay/DitaTorus.relocated.json",
     "relocated_receipt_sha256": "07ec67620a292dc108833b3cd81d54bb0404c9329c01c3b19aaf5d5a835936a1",
-    "active_lean_root": "fm/lean/math/DitaTorus.lean",
+    "active_lean_root": "fm/lean/Math/DitaTorus.lean",
     "files_verified": 17,
     "all_17_sha256_matched_relocated_receipt": true,
     "command": "lake build DitaTorus",
@@ -56,23 +56,23 @@
       "DitaTorus.checks_leaf_column": []
     },
     "sources_sha256": {
-      "fm/lean/math/DitaTorus.lean": "ccfe4d0e55c3cdda37bf927c7b78c572269c1fb1b4b57f9b789909cbe9bc857b",
-      "fm/lean/math/DitaTorus/Algebra.lean": "44b7a6ff3643fca5d395dc0ad5b4765f9f24c259dced6d8e58856df5b036452c",
-      "fm/lean/math/DitaTorus/Arithmetic.lean": "69a8172d33b3918b73f8b12655797527e14d797e8c093a65d52b13f193c3ef1a",
-      "fm/lean/math/DitaTorus/Boxes.lean": "289d8d7cb4ed14a215ceb8119ffd658604e233b8a9c1d44d71c8e9c93f0fdb8a",
-      "fm/lean/math/DitaTorus/Cover.lean": "4029d0d844f7dfd854ccac6ca2c9cbf47b900b08dd4e2a2f6bed9e09d9492df4",
-      "fm/lean/math/DitaTorus/Encoding.lean": "f15c800cd318943fdbd2036b1c2713b01e7fe670a47c4e0ad10931c9446393c6",
-      "fm/lean/math/DitaTorus/Frames.lean": "9a7003a2a230271bcb7ce4733f579a5c5b5d8c8f9f8a94b4d1314823bb23a325",
-      "fm/lean/math/DitaTorus/Seeds.lean": "f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950",
-      "fm/lean/math/DitaTorus/Soundness.lean": "a3c206cf043795f4611263e1993520a1f0e1747bd0d71164a76f0e223b072951",
-      "fm/lean/math/DitaTorus/Tiles0.lean": "41c93f292306d00c3d275219c460f2869dee0fab5bcb84c4673d6d6fdacd8462",
-      "fm/lean/math/DitaTorus/Tiles1.lean": "103e5ee7b8dc01bc1d7b5c6ba5e2948b1e822e2e39697accadeec5fa1408722b",
-      "fm/lean/math/DitaTorus/Tiles2.lean": "fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac",
-      "fm/lean/math/DitaTorus/Tiles3.lean": "ab7675f840acc154c721ae19d2036dd8b8b656f7608f22a0ce2d82f0ceadf0ce",
-      "fm/lean/math/DitaTorus/Tiles4.lean": "694717dfaf5452722fd8347456727f8cdd4e50bd1350fe2f4337b119fa69d09c",
-      "fm/lean/math/DitaTorus/Tiles5.lean": "a10cc8b1ea449692626b782f3fdd8af44761a274533f821e8b7a13279d11a3d9",
-      "fm/lean/math/DitaTorus/Tiles6.lean": "211009966437f401f387fb1f949eedfc44801491c953af91829faced821b8e41",
-      "fm/lean/math/DitaTorus/Tiles7.lean": "e2c30e4756ae090bdb0b5f3951f2e7e7c4d44b87744351508d88688432de5aa4"
+      "fm/lean/Math/DitaTorus.lean": "ccfe4d0e55c3cdda37bf927c7b78c572269c1fb1b4b57f9b789909cbe9bc857b",
+      "fm/lean/Math/DitaTorus/Algebra.lean": "44b7a6ff3643fca5d395dc0ad5b4765f9f24c259dced6d8e58856df5b036452c",
+      "fm/lean/Math/DitaTorus/Arithmetic.lean": "69a8172d33b3918b73f8b12655797527e14d797e8c093a65d52b13f193c3ef1a",
+      "fm/lean/Math/DitaTorus/Boxes.lean": "289d8d7cb4ed14a215ceb8119ffd658604e233b8a9c1d44d71c8e9c93f0fdb8a",
+      "fm/lean/Math/DitaTorus/Cover.lean": "4029d0d844f7dfd854ccac6ca2c9cbf47b900b08dd4e2a2f6bed9e09d9492df4",
+      "fm/lean/Math/DitaTorus/Encoding.lean": "f15c800cd318943fdbd2036b1c2713b01e7fe670a47c4e0ad10931c9446393c6",
+      "fm/lean/Math/DitaTorus/Frames.lean": "9a7003a2a230271bcb7ce4733f579a5c5b5d8c8f9f8a94b4d1314823bb23a325",
+      "fm/lean/Math/DitaTorus/Seeds.lean": "f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950",
+      "fm/lean/Math/DitaTorus/Soundness.lean": "a3c206cf043795f4611263e1993520a1f0e1747bd0d71164a76f0e223b072951",
+      "fm/lean/Math/DitaTorus/Tiles0.lean": "41c93f292306d00c3d275219c460f2869dee0fab5bcb84c4673d6d6fdacd8462",
+      "fm/lean/Math/DitaTorus/Tiles1.lean": "103e5ee7b8dc01bc1d7b5c6ba5e2948b1e822e2e39697accadeec5fa1408722b",
+      "fm/lean/Math/DitaTorus/Tiles2.lean": "fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac",
+      "fm/lean/Math/DitaTorus/Tiles3.lean": "ab7675f840acc154c721ae19d2036dd8b8b656f7608f22a0ce2d82f0ceadf0ce",
+      "fm/lean/Math/DitaTorus/Tiles4.lean": "694717dfaf5452722fd8347456727f8cdd4e50bd1350fe2f4337b119fa69d09c",
+      "fm/lean/Math/DitaTorus/Tiles5.lean": "a10cc8b1ea449692626b782f3fdd8af44761a274533f821e8b7a13279d11a3d9",
+      "fm/lean/Math/DitaTorus/Tiles6.lean": "211009966437f401f387fb1f949eedfc44801491c953af91829faced821b8e41",
+      "fm/lean/Math/DitaTorus/Tiles7.lean": "e2c30e4756ae090bdb0b5f3951f2e7e7c4d44b87744351508d88688432de5aa4"
     }
   },
   "historical_source": {
@@ -98,7 +98,7 @@
   "executed_binary": "code/rust/target/release/build/omega_mub/372915d509e7f1ae/out/dita_torus_replay-372915d509e7f1ae --nocapture",
   "tests_passed": 3,
   "tests_failed": 0,
-  "elapsed_seconds": "20.17",
+  "elapsed_seconds": "21.10",
   "scope_terms": {
     "vector_grid_denominator": 160000,
     "coefficient_grid_denominator": 1000000000000,

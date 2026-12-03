@@ -50,7 +50,7 @@ def check(repo, root):
             and result["live"] is False and result["live_turn_proposer_called"] is False, "mock provenance")
     yield "OWE-6060", {"counts": counts, "latency_ms_and_turns": runs, "live": result["live"], "raw_digest_mismatches": mismatches}
 
-    probes = root / "atlas/archive/100_cognitive_warfare/180_research/2026_10_23_rsi_review/supplied_packet/review_probes.json"
+    probes = root / "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/180_research/2026_10_23_rsi_review/supplied_packet/review_probes.json"
     entry = json.loads(probes.read_bytes())["findings"]["equal_reports_receive_prescribed_stale_defect"]
     require(entry == {"confirmed": True, "delivered_reports": [0,0], "emitted_reports": [0,0],
                       "prescribed_phi1": "1/6"}, "stale-report probe")
