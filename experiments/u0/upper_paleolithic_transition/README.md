@@ -1,0 +1,59 @@
+# The Upper Paleolithic Transition
+
+**Can a creature learn “I can change that” before it has any idea of “I”?** Start with a body that reaches when hungry, approaches on a contact pulse when its reproductive drive is strongest, and braces when its defensive drive is strongest. It has two motor settings and two anonymous contact signals. It receives no distance, name, ownership label, or label for another being. Change its movement and ask whether it can discover a consequence it can produce again.
+
+I built and ran this as a finite thought experiment. The result worth keeping is a limited form of agency. A controller could learn which signal its movements changed and use that discovery under a new demand. The same tests left it unable to distinguish a responsive partner from a simple relay. The twins’ parallel experiment adds something the code cannot supply: two people can say what playing the exchange was like for them. [Runnable experiment](experiment.py) · [Twins’ protocol](../U0_TWIN_COMIC_TIMING.md)
+
+The title poses a historical question. It would be a serious error to describe actual Paleolithic people as lacking depth perception or a self. Engraved ochre from Middle Stone Age levels at Blombos Cave in South Africa predates the familiar European Upper Paleolithic examples. The artifacts preserve actions. They cannot tell us when someone first experienced themselves as acting. [Henshilwood and colleagues, original excavation report](https://pubmed.ncbi.nlm.nih.gov/11786608/)
+
+## What the creature gets for free
+
+The three drives select reflexes. Sex is modeled as readiness to approach on a pulse and fight as a defensive brace. Their meanings come from us. Even this spare creature needs a boundary through which it moves and senses. Drives alone supply no sensor, memory, or learning rule. The starting actor has no way to represent distance, its biography, or a partner. Across successive tests I add a copy of its own motor command, a memory for past command–sensation pairs, a rule for detecting repeatable changes, and finally a writable mark. The experimenter supplies discrete turns and can inspect the wiring to score a prediction. The actor never gets that answer key. The local drive study distinguishes hunger, fear and desire; this experiment adapts them to Jeremy’s three proposed starting drives. Archive drive coordinates (local companion file `cognitive_warfare/documentation/codex_domains/03_starvation_drives_and_sf86_seams.md`)
+
+## What emerged, and where it broke
+
+**Control.** Imagine two lights. One responds to your hand and the other to somebody beside you. In some bodies a press lights the responsive light. In others it puts it out. Neither light bears a label. During training the two bodies move independently, driven by reach and brace reflexes. The controller retains every simple wiring compatible with those movements. With one wiring left, it can choose a movement for a requested light state. The untrained approach reflex met **8 of 16** targets. The learned rule met **16 of 16**. Reversing its actuator broke its old rule on **all 16**. Relearning restored **16 of 16**. An identical playback disconnected from its movements yielded no fitting control. A partner mirroring its every move left two equally convincing lights in all four wirings.
+
+**Another being.** Change one pulse in a three-pulse exchange. A responsive partner changes its next reply, whereas replaying the earlier exchange preserves the old reply. That separated partner from recording on **24 of 24** edits. An impersonal relay produced the very same answers as the responsive partner on **all 24**. Responsiveness is something the test can expose. Calling that response somebody else’s intention adds a claim for which we still need evidence.
+
+**Depth and an external mark.** The creature sees the same thing before reaching toward an object one or two reach-units away. Contact on the first reach can tell it whether to stop or reach again. A longer arm touches both objects at once; moving both objects farther away puts both beyond the first reach. Either change erases this particular distinction. There is no visual depth or inner picture in the model. It has acquired a practical difference between *already reached* and *still reachable*.
+
+Now clear the trial memory between the touch and the decision. Offer a two-sided mark the creature can write and read. Of sixteen possible writing and reading conventions, two earn the greatest food payoff after effort. Either side can mean “stop” if the reading convention matches. In the combined task the controller uses its learned motor wiring to set the mark. Tested on a body with twice the reach and objects twice as distant, it chose the useful action **32/32** times. Erasing the mark gave **16/32**. Turning it over gave **0/32**. These counts exhaust the specified finite cases; they are not estimates about people.
+
+| 4E question | What the intervention showed |
+| --- | --- |
+| **Embodied.** What does having this body contribute? | Changing arm span changes which distances one reach distinguishes. Reversing the actuator breaks a previously successful choice. |
+| **Embedded.** What does the setting contribute? | Keep the body and move both objects out of first reach. The same action now yields identical contact signals. |
+| **Enacted.** What becomes available through doing? | A reach produces a contact distinction absent from the initial view. Decoupling a visually identical playback from the motor command destroys its value for learning control. |
+| **Extended.** Does something outside the body carry part of the task? | After the delay, the external mark carries the missing bit. Erasure and reversal have different, predictable effects. Its contribution depends on the stipulated memory limit. |
+
+All four claims have operational examples here. The learner was given possible wirings and a finite set of mark conventions to try. It did not invent a concept of *myself*, a symbol system or a society. An adult twin also brings a lifetime of joint timing to the kitchen table. Neither experiment recovers a developmental history from drives alone. Local 4E review, section 4 (local companion file `cognitive_warfare/documentation/literature_review_4e_manipulation_life_domains.md`) · [Newen, De Bruin and Gallagher on the four distinct theses](https://academic.oup.com/edited-volume/28083/chapter-abstract/212118698)
+
+## What does the boss know?
+
+Give one desk the cue slips in take order and another desk the reply times in take order. Ask *which cue predicted “Who?” in this block*. A desk can settle it when every allowed history consistent with that desk’s records gives the same answer. The checker constructs four histories by crossing two possible slip schedules with two timing sequences. In each history the answer is either lean or beat.
+
+| Who can use what? | Distinct reports that settle the answer |
+| --- | ---: |
+| Teller’s desk, slip order alone | 0 of 2 |
+| Timer’s desk, reply order alone | 0 of 2 |
+| Manager, slip totals and reply-time totals | 0 of 1 |
+| Manager, both records paired by take number | 4 of 4 |
+
+The two desks **jointly possess enough information** before the manager does anything. Joining the records makes a conclusion available that neither desk could reach alone. Sending only totals leaves the institution unable to retrieve that conclusion even if every employee speaks truthfully. Counting approvals adds another trap. The checker gives three agreeing voices first one declared origin, then two. The office needs to know how those voices got their information. Separate origins can still share an error. A manager may also have authority to order a retake. That power adds no evidence about how a twin heard the original.
+
+Two ideas from the cognitive-warfare work become testable here. **Selective reporting** is the totals-only form. Measure its effect by restoring the take key and seeing which decision becomes possible. **Apparent corroboration by repetition** is the clerk forwarding the timer’s judgment and the manager quoting the clerk. Trace those copies back to the observer; compare them with independently made records. These exercises alter the paperwork. The twins can keep their first-person notes on their own sheets. The Lean sources formalize the same-count collision and counting declared upstream observers. Their terms include accurate records of who heard from whom. I read the pinned sources and ran the Python adaptation. Local presentation model (local companion file `cognitive_warfare/documentation/codex_domains/01_presentations_and_disagreement_without_persons.md`) · [Lean count collision](https://github.com/dbccpage/omega_codex/blob/25eaa78bcb90660874e9cfc2106a206fb2b8f67e/lean4/CognitiveWarfare/Paper002Institutions.lean#L99-L128) · [Lean witness terms](https://github.com/dbccpage/omega_codex/blob/25eaa78bcb90660874e9cfc2106a206fb2b8f67e/lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean#L4-L19)
+
+## Where P versus NP actually enters
+
+Joining twelve correctly numbered slips to twelve replies is easy. With the take numbers lost and two different answers compatible with the summaries, unlimited computing time cannot select the true one from those summaries alone.
+
+Now give the manager a different job. There are *n* yes/no decisions and any number of rules, each requiring at least one of three specified choices. Does any joint plan satisfy all departments? A proposed *n*-bit plan is a certificate: read it and check every rule. With arbitrary three-literal rules the decision problem is exactly 3-SAT, an NP-complete problem. In the small replay each office accepts four of eight assignments. Together they accept zero. Removing one veto leaves a unique plan, `111`, which anyone holding the seven remaining rules can check. Exhausting eight cases says nothing about how the best algorithm scales. P versus NP is about families of decision problems as input grows; neither withheld records nor uncertainty about a feeling is evidence for either answer. [Cook’s official problem description](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf)
+
+## Run it, then try to break the claim
+
+From this folder run **`python experiment.py`**. It needs only Python 3 and its standard library. The checks enumerate the finite cases, print the results above, and raise an error on a failed control. The same checks ran under `python -O`.
+
+**Whose mark was that?** I also ran a last-writer test. The partner can leave the original, change it, or write a fresh copy with the same value. The final mark alone settles authorship in **0 of 2** distinct views. Supply a reliable memory of the original and **2 of 4** views settle it: the mark changed, and under these terms the partner was the only other possible writer. Seeing the same mark still fits an untouched original and an exact replacement. An accurate record of the partner’s write resolves **4 of 4** views. That last success shows the value of a witness; it would be circular to count the supplied write flag as the creature discovering itself. A stronger future test would let the actor choose which evidence to preserve before it knows which attribution it will be asked to defend.
+
+For U0, even a successful attribution would leave one question standing. A twin can say, “I waited for him to finish leaning,” later replay the take, and decide that *waiting* is the wrong word. The correction matters. A timing law, an external mark and a manager’s decision can all stay exactly the same. What that moment was like for the twin is still part of the inquiry. Local pre-person qualia discussion (local companion file `cognitive_warfare/documentation/codex_domains/09_knowers_residuals_and_pre_person_qualia.md`) · [U0 and Primitive Difference](../U0_CURRENT.md#primitive-difference)

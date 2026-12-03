@@ -755,12 +755,17 @@ def check_mub_source_map(package: Path, mapping: Path) -> tuple[set[Path], set[P
 
 
 def check_nested_sources(package: Path) -> None:
-    """Check the roots and source-bound intake of the separate MUB package."""
+    """Check nested study roots and the source-bound MUB intake."""
     registered = set()
     repository_lake = package.parents[1] / "lakefile.toml"
     config = tomllib.loads(repository_lake.read_text(encoding="utf-8")) if repository_lake.is_file() else {}
     root_src_dir = repository_lake.parent / config.get("srcDir", ".")
     libs = config.get("lean_lib", [])
+    u0_libs = [lib for lib in libs if lib["name"] == "U0Studies"]
+    for source in lake_sources(root_src_dir, u0_libs).values():
+        if not source.is_relative_to(package / "U0"):
+            raise ValueError(f"Lake U0 source outside its package: {source}")
+        registered.add(source.relative_to(package))
     mub_libs = [lib for lib in libs if lib["name"] == "MUB"]
     pairing_libs = [lib for lib in libs if lib["name"] == "MUBPairingSource"]
     for declarations in (mub_libs, pairing_libs):

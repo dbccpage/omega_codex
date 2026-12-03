@@ -29,6 +29,23 @@ class CosmosAuditTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, error):
                         check_lake_roots(package, self.manifest)
 
+    def test_u0_inventory_requires_its_registered_sources(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "fm" / "lean"
+            study = package / "U0" / "Study.lean"
+            study.parent.mkdir(parents=True)
+            (repo / "lakefile.toml").write_text(
+                '[[lean_lib]]\nname = "U0Studies"\nsrcDir = "fm/lean/U0"\nroots = ["Study"]\n'
+            )
+            with self.assertRaisesRegex(ValueError, "Study.lean"):
+                check_nested_sources(package)
+            study.touch()
+            check_nested_sources(package)
+            study.with_name("Unregistered.lean").touch()
+            with self.assertRaisesRegex(ValueError, "Unregistered.lean"):
+                check_nested_sources(package)
+
     def test_only_registered_mub_modules_may_be_nested(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
