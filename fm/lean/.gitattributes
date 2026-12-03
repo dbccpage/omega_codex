@@ -17,3 +17,6 @@
 /HigherStructure.lean whitespace=cr-at-eol,-blank-at-eof
 /MinimalSeparation.lean whitespace=cr-at-eol,-blank-at-eof
 /Succession.lean whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve the Creative Commons legal code as published, including its trailing blank line.
+/licenses/lemmata/CC-BY-4.0.txt -text whitespace=-blank-at-eof

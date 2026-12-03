@@ -61,6 +61,14 @@ timeout = 120
 why = "Check the math root inventory, pinned comparator pairings, reviewed placements and duplicate source files."
 
 [[gate]]
+id = "lean_licenses"
+disposition = "REQUIRED"
+run = ["python", "fm/audit_lean_licenses.py"]
+paths = ["fm/lean/**", "fm/audit_lean_licenses.py"]
+timeout = 120
+why = "Check source attribution lines and the exact copies of recorded third-party terms."
+
+[[gate]]
 id = "cosmos_source_audit"
 disposition = "REQUIRED"
 run = ["python", "fm/audit_lean_sources.py"]
