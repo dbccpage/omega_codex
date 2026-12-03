@@ -1,12 +1,14 @@
 import hashlib
 import json
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit import (FORMER_MUB_SOURCE_MAP, MUB_SOURCE_MAP, REVIEW_COLUMNS, REVIEW_INPUT,
-                   check_review_evidence, load_reviews, math_review_destinations, mub_evidence, review)
+from audit import (DAG_INDEX, FORMER_MUB_SOURCE_MAP, MUB_SOURCE_MAP, RECEIPT_RELOCATIONS,
+                   REVIEW_COLUMNS, REVIEW_INPUT, check_review_evidence, evidence_by_path,
+                   load_reviews, math_review_destinations, mub_evidence, review)
 from compare_moves import read_checkpoint
 
 
@@ -94,6 +96,51 @@ class ReviewLedgerTests(unittest.TestCase):
         self.assertEqual(review(path, "b" * 64, [row["canonical_path"]], decisions, {}, fixture)["status"], "stale")
         row["canonical_path"] = path
         self.assertEqual(review(path, row["sha256"], [], decisions, {})["status"], "reviewed")
+
+    def test_receipt_requires_matching_bytes_at_the_original_or_registered_dependency_path(self):
+        source = "lean4/Reasoning.lean"
+        original = "lean4/Computation/Core.lean"
+        destination = "fm/lean/Math/Computation/Core.lean"
+        receipt_path = "receipts/Reasoning.json"
+        body = b"def core := 1\n"
+        expected = hashlib.sha256(body).hexdigest()
+        pin = "leanprover/lean4:v4.33.0"
+        receipt = {"source": source, "source_sha256": "a" * 64, "verified": True,
+                   "toolchain": pin, "direct_imports": {original: expected},
+                   "import_closure": {original: expected}}
+        for name, contents in {
+            DAG_INDEX: json.dumps([{"source": source, "module": "Reasoning", "receipt": receipt_path}]),
+            receipt_path: json.dumps(receipt), MUB_SOURCE_MAP: "original_path\tcurrent_path\tsha256\n",
+            RECEIPT_RELOCATIONS: json.dumps({original: destination}),
+        }.items():
+            file = self.root / name
+            file.parent.mkdir(parents=True, exist_ok=True)
+            file.write_text(contents, encoding="utf-8")
+        subprocess.run(["git", "init", "--quiet"], cwd=self.root, check=True)
+
+        def recorded():
+            subprocess.run(["git", "add", "-A"], cwd=self.root, check=True)
+            tree = subprocess.check_output(["git", "write-tree"], cwd=self.root, text=True).strip()
+            return evidence_by_path(tree, {source: "a" * 64}, {".": pin})[1].get(source, [])
+
+        moved = self.root / destination
+        moved.parent.mkdir(parents=True)
+        with patch("audit.REPO", self.root):
+            self.assertEqual(recorded(), [])
+            moved.write_bytes(body)
+            self.assertEqual(recorded(), [receipt_path])
+            moved.write_bytes(b"def core := 2\n")
+            self.assertEqual(recorded(), [])
+            moved.write_bytes(body)
+            old = self.root / original
+            old.parent.mkdir(parents=True)
+            old.write_bytes(b"def core := 3\n")
+            self.assertEqual(recorded(), [])
+            (self.root / RECEIPT_RELOCATIONS).unlink()
+            old.write_bytes(body)
+            self.assertEqual(recorded(), [receipt_path])
+            old.unlink()
+            self.assertEqual(recorded(), [])
 
     def test_pinned_mub_maps_supply_the_reviewed_path_and_digest(self):
         path = "lean4/Tfqm/Pairing.lean"
