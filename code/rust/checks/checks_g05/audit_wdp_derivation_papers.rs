@@ -91,6 +91,13 @@ pub const PO_CORE_ORACLES: [&str; 2] = ["code/python/src/po/core.py", "code/rust
 
 /// Read a text file as Python's `read_text` does: `\r\n` and lone `\r` become `\n`.
 pub fn read_text(path: &Path) -> std::io::Result<String> {
+    // Prevent path traversal attacks by rejecting paths containing '..'.
+    if path.components().any(|c| c == std::path::Component::ParentDir) {
+        return Err(std::io::Error::new(
+            std::io::ErrorKind::InvalidInput,
+            format!("Invalid input: {}", path.display()),
+        ));
+    }
     Ok(std::fs::read_to_string(path)?.replace("\r\n", "\n").replace('\r', "\n"))
 }
 

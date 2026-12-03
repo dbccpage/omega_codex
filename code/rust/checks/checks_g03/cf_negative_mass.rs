@@ -1152,6 +1152,13 @@ pub fn parse_args(argv: &[String]) -> Result<Args, String> {
 pub fn run(args: &Args, out: &mut dyn Write) -> std::io::Result<i32> {
     let t0 = Instant::now();
     let path = args.fixture.clone().unwrap_or_else(default_fixture);
+    // Prevent path traversal attacks by rejecting paths containing '..'.
+    if path.components().any(|c| c == std::path::Component::ParentDir) {
+        return Err(std::io::Error::new(
+            std::io::ErrorKind::InvalidInput,
+            format!("Invalid input: {}", path.display()),
+        ));
+    }
     let stored = load_stored_five(Some(&path));
     let mut failures = Vec::new();
     let computed = (|| -> Result<_, CfError> {
