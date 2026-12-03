@@ -229,6 +229,15 @@ mod with_dag_validator {
     }
 
     #[test]
+    fn retired_agda_document_cannot_supply_owe_350() {
+        let src = Source::repo()
+            .with_override("agda/README.md", b"retired location")
+            .with_missing("fm/agda/README.md");
+        let error = validate(&J::parse(&dag_text()).unwrap(), &src).unwrap_err();
+        assert_eq!(error, "Node OWE-350 references missing doc_ref: fm/agda/README.md");
+    }
+
+    #[test]
     fn test_transitive_change_fails_dag_validation() {
         // TorsorAndOperations is imported by ProfilePreorderAndGenerator, not by BinaryCoding.
         let rel = "lean4/TorsorAndOperations.lean";
