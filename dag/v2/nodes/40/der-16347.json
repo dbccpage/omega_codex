@@ -15,7 +15,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "fd685c7f9b1bb51145fb3cefffb2c250ef45ef5e3ceec4059bc38de554c6de51",
+      "content_sha256": "9c6785196d06b9cacb8f11c52bfb304095ea2200a79931b4a33e827ebc240ac1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "A trace-one 4×4 Cabello witness gives all 18 expectations in [0,1] and unit context sums, yet its exhibited eigenvector has eigenvalue −1/2.",
   "statement_sha256": "62eaa45dcde635274bcb38552ab0234485fd52bc52f2429140656743f2c60e6e",

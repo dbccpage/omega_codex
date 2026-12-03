@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "fd685c7f9b1bb51145fb3cefffb2c250ef45ef5e3ceec4059bc38de554c6de51",
+      "content_sha256": "9c6785196d06b9cacb8f11c52bfb304095ea2200a79931b4a33e827ebc240ac1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16305. Recovered claim (high value): QM_020 Theorem 6.1 as one statement: l^1 weights do not force the quadratic (Born) form. Pieces exist (TFQ-0579, DER-9201, DER-80, DER-85); the single fence theorem is not stated, and the cited TFQM Lean was a True stub. Source: TFQM qm_020 (Hilbert lift paper), Theorem 6.1. From the phase-origin report of 2026-11-16. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7d36b1e2b6efee60a17402a904a48ff5da882afa59e6584575c3105077ada2e7",

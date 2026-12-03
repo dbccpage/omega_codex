@@ -1,5 +1,5 @@
 {
-  "dag_sha256_lf": "f306467b1456d51c235d586f9aea2f7c391b58f478942694729060d5a8d06790",
+  "dag_sha256_lf": "465da77c7353bb58d58f4dba906a433e0dc973de07b35c7208463c73ad752c52",
   "canonical_nodes": 4802,
   "canonical_edges": 11231,
   "topic_review": {
@@ -22,13 +22,13 @@
   },
   "estate_by_registration": {
     "atlas-archive/direct-reference": 35,
-    "atlas-archive/no-direct-reference": 8308,
+    "atlas-archive/no-direct-reference": 8069,
     "derivations/direct-reference": 2226,
-    "derivations/no-direct-reference": 9060,
+    "derivations/no-direct-reference": 9064,
     "education/direct-reference": 60,
-    "education/no-direct-reference": 2588,
+    "education/no-direct-reference": 2589,
     "experiments/direct-reference": 11,
-    "experiments/no-direct-reference": 3159,
+    "experiments/no-direct-reference": 3379,
     "lean/direct-reference": 1259,
     "lean/no-direct-reference": 2536,
     "normal-forms/no-direct-reference": 369,

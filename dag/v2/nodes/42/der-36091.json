@@ -28,7 +28,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "686c7d8175e74e5b835e7ce182e88cb8597f55cf53410009f81e38ec65c91ede",
+      "content_sha256": "51e3434904847d2a01b1f8fd9e729982d4af22425f5981a9664dbf44950f131f",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_final_grade_one/replay_records.py",
       "role": "document_reference"
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The pinned tracker accepts energies 0,1,1,2 on R,E,M,Lambda. It checks positive changes in Φ on E and M, allows equality, and does not enforce the docstring's Φ+Γ bound or its Lambda restriction.",
   "statement_sha256": "0a28224bbb8f9225ac221c2027f329465e51e5162549058d519d853038b03064",

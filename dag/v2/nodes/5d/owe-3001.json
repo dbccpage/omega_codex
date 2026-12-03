@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "fd685c7f9b1bb51145fb3cefffb2c250ef45ef5e3ceec4059bc38de554c6de51",
+      "content_sha256": "9c6785196d06b9cacb8f11c52bfb304095ea2200a79931b4a33e827ebc240ac1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16301. Recovered claim (high value): In C^3 with entries in Z[omega] (omega^2 = -1-omega), the computational basis together with the three chirp bases v_{s,k}(j) = omega^(2^{-1} s j^2 + k j) (s,k in Z/3; 2^{-1}=2 mod 3) form 4 bases of 3 unnormalised vectors (12 vectors in all). Within each basis the Hermitian overlaps are 0. Across chirp bases |<u,v>|^2 = 3 (the unnormalised form of 1/3), and computational-vs-chirp |<e_j,v>|^2 = 1. So these are 4 = d+1 mutually unbiased bases in d=3. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-1.map.json as mub_numbertheory-1/d3-mub-eisenstein; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c9e24714bcb0575bc7250377552e2d472ae39b7c0d6aeddd20faa648f352b507",
