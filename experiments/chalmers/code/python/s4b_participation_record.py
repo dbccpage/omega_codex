@@ -20,7 +20,7 @@ from pathlib import Path
 
 _CODE_DIR = Path(__file__).resolve().parent
 _REPO = _CODE_DIR.parents[3]
-_GR_SRC = _REPO / "experiments" / "general_relativity" / "src"
+_GR_SRC = _REPO / "atlas" / "archive" / "general_relativity" / "src"
 for _path in (_CODE_DIR, _GR_SRC):
     if str(_path) not in sys.path:
         sys.path.insert(0, str(_path))
