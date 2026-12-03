@@ -15,7 +15,7 @@ The historical base cited by the manuscript is `25f6b6b2db89bb77b968e6746528e0d9
 | [Change log](paper_change_log.md) | Prior identifiers reconciled to the current ledger. |
 | [Program review](../institutional_program_review/REVIEW.md) | 2026-11-26 review. Sections 5 and 6 record the DAG decision and the completion criteria. |
 | [Promotion register](docs/integration_candidates.md) | CAND-01, CAND-02, CAND-04, and CAND-05 dispositions, with the maintained commands. |
-| [Companion studies](../../atlas/archive/100_cognitive_warfare/README.md) | Cognitive-warfare manuscripts that share vocabulary and keep their own tasks. |
+| [Companion studies](../../atlas/archive/004_cognitive_warfare_and_limits_of_knowing/README.md) | Cognitive-warfare manuscripts that share vocabulary and keep their own tasks. |
 
 `apps/codex_search/omega_memory.sqlite3` is absent on this tree, so this publication read no atlas packet. That absence is recorded. It is not a proof.
 

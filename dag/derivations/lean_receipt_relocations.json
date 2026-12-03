@@ -1426,5 +1426,8 @@
   "lean4/FiniteToContinuum/ReachableDyadicGrowth.lean": "fm/lean/math/FiniteToContinuum/ReachableDyadicGrowth.lean",
   "lean4/FiniteToContinuum/RetainedSourceRepair.lean": "fm/lean/math/FiniteToContinuum/RetainedSourceRepair.lean",
   "lean4/FiniteToContinuum/SourceRealizationBoundary.lean": "fm/lean/math/FiniteToContinuum/SourceRealizationBoundary.lean",
-  "lean4/NumberTheory/FermatPrimes.lean": "fm/lean/math/NumberTheory/FermatPrimes.lean"
+  "lean4/NumberTheory/FermatPrimes.lean": "fm/lean/math/NumberTheory/FermatPrimes.lean",
+  "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean",
+  "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean",
+  "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/RsiImpossible.lean": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/RsiImpossible.lean"
 }

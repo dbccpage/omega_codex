@@ -56,7 +56,7 @@ The passage table assigns arrow 12 “DEFINITION, separately typed” and arrow 
 
 For k ≥ 2 the smoothed Gram family gives a complete finite-dimensional quantum table with k² settings per party. Its signed extension minimizes negative mass and has strictly positive minimum. Dividing the comparison bound by that minimum gives CF/N_min ≥ 3k − 4 + 3/(k+1). Choosing k > max(C,0) + 4 gives CF/N_min > C. The archived build records both the bound and the existential theorem with their original dependencies.
 
-DAG owner `DER-16358`. Queue inputs `DER-201`. Original-host Lean build, audited by source hash and theorem name. [CompleteQuantumUnbounded.lean](../../../../atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CompleteQuantumUnbounded.lean) · [axiom_census.json](../../../../atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json).
+DAG owner `DER-16358`. Queue inputs `DER-201`. Original-host Lean build, audited by source hash and theorem name. [CompleteQuantumUnbounded.lean](../../../../atlas/archive/004_cognitive_warfare_and_limits_of_knowing/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CompleteQuantumUnbounded.lean) · [axiom_census.json](../../../../atlas/archive/004_cognitive_warfare_and_limits_of_knowing/040_bell_positive_extensions_and_projection_residuals/axiom_census.json).
 
 ## OWE-3078 · Two local updates and their tapes
 

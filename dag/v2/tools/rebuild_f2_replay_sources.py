@@ -13,7 +13,7 @@ from dag.v2.tools.repair_evidence_paths import current_path, relocation_paths
 
 ROOT = Path(__file__).resolve().parents[3]
 LEAN_MOVES = "dag/derivations/lean_receipt_relocations.json"
-SOURCE_EDITIONS = {"f2_fundamental_calculus": 5, "f2_dyadic_schedules": 5, "f2_score_bounds": 6}
+SOURCE_EDITIONS = {"f2_fundamental_calculus": 6, "f2_dyadic_schedules": 6, "f2_score_bounds": 7}
 SUPPORT = "code/rust/checks/checks_g09/tests/support/current_custody.rs"
 
 
@@ -58,9 +58,7 @@ def build(family: str, baseline: str) -> dict:
     if len(names) != len(set(names)):
         raise ValueError(f"Duplicate replay inputs for {family}")
     prior = f"dag/v2/receipts/f2_replay_sources/v{SOURCE_EDITIONS[family] - 1}/{family}.json"
-    basis = "The current suite, mutation helper and Rust and Lean path maps used for the FM math layout."
-    if family == "f2_score_bounds":
-        basis = "The score-bounds suite and its root Lake configuration for the MUB package layout."
+    basis = "Current replay inputs bind the Lean path map for the renamed cognitive warfare archive."
     return {
         **original,
         "inputs": sorted(inputs, key=lambda entry: entry["path"]),

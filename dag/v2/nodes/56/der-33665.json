@@ -8,7 +8,7 @@
       "file": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.Agent2ProbeOwners",
-      "receipt_path": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
+      "receipt_path": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.archive-004.json",
       "role": "primary_lean_proof",
       "source_sha256": "a1fe5f314beeda7847ce8297f7014b80bda2570658eef62732f6d124a90f2457",
       "theorems": [
