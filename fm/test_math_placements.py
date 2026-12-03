@@ -29,15 +29,15 @@ class PlacementTests(unittest.TestCase):
         for command in [["git", "init", "-q"], ["git", "add", "."]]:
             subprocess.run(command, cwd=self.math, check=True)
         digest = placements.git_id(self.challenge.read_bytes().replace(b"\r\n", b"\n"))
-        catalog = {"Example.lean": ("OAI.Analysis.Example.Main", digest)}
+        catalog = {"Example.lean": ("OAI.Analysis.Example.Main", digest, ["statement"])}
         replacement = patch.object(placements, "comparator_catalog", return_value=catalog)
         replacement.start()
         self.addCleanup(replacement.stop)
 
     def test_placement_and_declared_solution(self):
         row, = placements.audit(self.math)
-        self.assertEqual(row[-1], "analysis/example/Main.lean")
-        self.assertEqual(row[1], "ComparatorChallenges/Example.lean")
+        self.assertEqual(row.solution_module_or_source_anchor, "analysis/example/Main.lean")
+        self.assertEqual(row.current_source, "ComparatorChallenges/Example.lean")
         self.solution.unlink()
         with self.assertRaisesRegex(ValueError, "missing local solution"):
             placements.audit(self.math)

@@ -9,10 +9,21 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+from typing import NamedTuple
 
 MATH = Path(__file__).resolve().parent / "lean" / "math"
 # lean/ComparatorChallenges at openai/math@3344da59991ed94f9ba711217b29c1d760badfa6
 COMPARATOR_TREE = "8e9a9d7f21bd11f470f7f97f9cc5ba04330db163"
+
+
+class Placement(NamedTuple):
+    decision: str
+    current_source: str
+    required_path: str
+    subject_home_or_candidate: str
+    related_topic: str
+    solution_module_or_source_anchor: str
+    comparator_theorems: str
 
 
 def git_id(data, kind="blob"):
@@ -23,6 +34,7 @@ def comparator_catalog(snapshot):
     """Bind the comparator configs and Lean object IDs to the published Git tree."""
     entries = json.loads(gzip.decompress(snapshot.read_bytes()))
     configs = {}
+    owners = {}
     tree = bytearray()
     for name in sorted(entries, key=lambda n: n + ("/" if entries[n][0] == "040000" else "")):
         mode, value = entries[name]
@@ -32,7 +44,11 @@ def comparator_catalog(snapshot):
             source = Path(name).with_suffix(".lean").name
             if config["challenge_module"] != "ComparatorChallenges." + Path(source).stem:
                 raise ValueError(f"{name}: unexpected challenge module")
-            configs[source] = (config["solution_module"], entries[source][1])
+            solution = config["solution_module"]
+            for theorem in config["theorem_names"]:
+                if owners.setdefault(theorem, solution) != solution:
+                    raise ValueError(f"{theorem}: conflicting comparator solution modules")
+            configs[source] = (solution, entries[source][1], config["theorem_names"])
         else:
             oid = value
         tree.extend(mode.lstrip("0").encode() + b" " + name.encode() + b"\0" + bytes.fromhex(oid))
@@ -112,10 +128,11 @@ def audit(math):
         owner = decision.get("owner_or_candidate", "")
         topic = decision.get("related_topic", "")
         anchor = decision.get("source_anchor", "")
+        theorems = []
         if name in catalog:
             if state not in {"place", "queue"} or owner:
                 raise ValueError(f"{name}: comparator requires place or queue")
-            module, upstream_oid = catalog[name]
+            module, upstream_oid, theorems = catalog[name]
             upstream_dir, _, stem = module.removeprefix("OAI.").replace(".", "/").rpartition("/")
             if not module.startswith("OAI.") or upstream_dir not in dirs:
                 raise ValueError(f"{name}: solution directory has no intake mapping for {module}")
@@ -156,7 +173,7 @@ def audit(math):
         copies = by_blob[git_id(lf)] | by_blob[git_id(lf.replace(b"\n", b"\r\n"))]
         if copies - {path}:
             raise ValueError(f"{path}: duplicate source at {sorted(copies - {path})}")
-        results.append((state, path, required, owner, topic, evidence))
+        results.append(Placement(state, path, required, owner, topic, evidence, ", ".join(theorems)))
     for actual, expected, location in [
         ({p for p in sources if "/" not in p}, expected_root, "math root"),
         ({p for p in sources if p.startswith("ComparatorChallenges/")}, expected_challenges, "comparator directory"),
@@ -177,11 +194,10 @@ def main():
         if not matched:
             parser.exit(1, "No matching placement\n")
         writer = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
-        writer.writerow(["decision", "current_source", "required_path", "subject_home_or_candidate",
-                         "related_topic", "solution_module_or_source_anchor"])
+        writer.writerow(Placement._fields)
         writer.writerows(matched)
     else:
-        counts = Counter(r[0] for r in rows)
+        counts = Counter(r.decision for r in rows)
         print(f"{len(rows)} sources: {counts['place']} placed challenges, {counts['queue']} queued challenges, "
               f"{counts['entry']} root entry points, {counts['review']} awaiting provenance")
 
