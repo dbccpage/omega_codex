@@ -740,18 +740,6 @@ fn zomega_omega_pow(exp: usize) -> (i64, i64) {
     }
 }
 
-fn zomega_mul(a: (i64, i64), b: (i64, i64)) -> (i64, i64) {
-    // (a0 + a1*w)(b0 + b1*w) = (a0*b0 - a1*b1) + (a0*b1 + a1*b0 - a1*b1)*w
-    let (a0, a1) = a;
-    let (b0, b1) = b;
-    (a0 * b0 - a1 * b1, a0 * b1 + a1 * b0 - a1 * b1)
-}
-
-fn zomega_conj(a: (i64, i64)) -> (i64, i64) {
-    // conj(a0 + a1*w) = a0 + a1*(-1 - w) = (a0 - a1) - a1*w
-    (a.0 - a.1, -a.1)
-}
-
 fn laurent4_add_term(poly: &mut Laurent4ZOmega, exp: (i8, i8, i8, i8), coeff: (i64, i64)) {
     if coeff == (0, 0) {
         return;
@@ -764,45 +752,31 @@ fn laurent4_add_term(poly: &mut Laurent4ZOmega, exp: (i8, i8, i8, i8), coeff: (i
     }
 }
 
-fn laurent4_sub(a: &Laurent4ZOmega, b: &Laurent4ZOmega) -> Laurent4ZOmega {
-    let mut out = a.clone();
-    for (&exp, &(c0, c1)) in b {
-        laurent4_add_term(&mut out, exp, (-c0, -c1));
-    }
-    out
+type Laurent4Product = BTreeMap<(i16, i16, i16, i16), (BigInt, BigInt)>;
+
+fn laurent4_terms(poly: &Laurent4ZOmega) -> impl Iterator<Item = (&(i8, i8, i8, i8), &(i64, i64))> {
+    poly.iter().filter(|(_, coefficient)| **coefficient != (0, 0))
 }
 
-fn laurent4_conj(a: &Laurent4ZOmega) -> Laurent4ZOmega {
-    let mut out = Laurent4ZOmega::new();
-    for (&(e0, e1, e2, e3), &coeff) in a {
-        laurent4_add_term(&mut out, (-e0, -e1, -e2, -e3), zomega_conj(coeff));
-    }
-    out
-}
-
-fn laurent4_mul(a: &Laurent4ZOmega, b: &Laurent4ZOmega) -> Laurent4ZOmega {
-    let mut out = Laurent4ZOmega::new();
-    for (&(a0, a1, a2, a3), &ca) in a {
-        for (&(b0, b1, b2, b3), &cb) in b {
-            laurent4_add_term(
-                &mut out,
-                (a0 + b0, a1 + b1, a2 + b2, a3 + b3),
-                zomega_mul(ca, cb),
-            );
+fn laurent4_inner_product(col_a: &[Laurent4ZOmega; 6], col_b: &[Laurent4ZOmega; 6]) -> Laurent4Product {
+    let mut product = Laurent4Product::new();
+    for (left, right) in col_a.iter().zip(col_b) {
+        for (&(ax, ay, az, aw), &(a0, a1)) in laurent4_terms(left) {
+            // Conjugate both the Laurent powers and the Z[omega] coefficient.
+            let a1 = BigInt::from(a1);
+            let a0 = BigInt::from(a0) - &a1;
+            let a1 = -a1;
+            for (&(bx, by, bz, bw), &(b0, b1)) in laurent4_terms(right) {
+                let powers = (i16::from(bx) - i16::from(ax), i16::from(by) - i16::from(ay),
+                              i16::from(bz) - i16::from(az), i16::from(bw) - i16::from(aw));
+                let (constant, omega) = product.entry(powers).or_default();
+                *constant += &a0 * b0 - &a1 * b1;
+                *omega += &a0 * b1 + &a1 * b0 - &a1 * b1;
+            }
         }
     }
-    out
-}
-
-fn laurent4_inner_product(col_a: &[Laurent4ZOmega; 6], col_b: &[Laurent4ZOmega; 6]) -> Laurent4ZOmega {
-    let mut acc = Laurent4ZOmega::new();
-    for r in 0..6 {
-        let prod = laurent4_mul(&laurent4_conj(&col_a[r]), &col_b[r]);
-        for (exp, coeff) in prod {
-            laurent4_add_term(&mut acc, exp, coeff);
-        }
-    }
-    acc
+    product.retain(|_, (constant, omega)| !constant.is_zero() || !omega.is_zero());
+    product
 }
 
 /// Build the exact symbolic unnormalized `F_6(x_k, y_k)` basis (`[col][row]`) in
@@ -844,13 +818,12 @@ pub fn check_f6_symbolic_laurent_obstruction(
     a: &[[Laurent4ZOmega; 6]; 6],
     b: &[[Laurent4ZOmega; 6]; 6],
 ) -> (bool, bool) {
-    let mut const_six = Laurent4ZOmega::new();
-    laurent4_add_term(&mut const_six, (0, 0, 0, 0), (6, 0));
+    let const_six = Laurent4Product::from([((0, 0, 0, 0), (BigInt::from(6), BigInt::from(0)))]);
 
     let mut shared_cols_identical = true;
     for c in 0..3 {
         for r in 0..6 {
-            if !laurent4_sub(&a[c][r], &b[c][r]).is_empty() {
+            if !laurent4_terms(&a[c][r]).eq(laurent4_terms(&b[c][r])) {
                 shared_cols_identical = false;
             }
         }
@@ -1333,6 +1306,20 @@ mod tests {
     }
 
     #[test]
+    fn f6_symbolic_laurent_accepts_the_full_integer_representation() {
+        let mut left = build_f6_chart_symbolic_laurent(false);
+        let mut right = build_f6_chart_symbolic_laurent(true);
+        left[0][0] = Laurent4ZOmega::from([((i8::MIN, 0, 0, 0), (i64::MIN, 0))]);
+        right[3][0] = Laurent4ZOmega::from([((i8::MAX, 0, 0, 0), (i64::MAX, 0))]);
+        let product = laurent4_inner_product(&left[0], &right[3]);
+        assert_eq!(product[&(255, 0, 0, 0)],
+                   (BigInt::from(i64::MIN) * BigInt::from(i64::MAX), BigInt::from(0)));
+        assert_eq!(check_f6_symbolic_laurent_obstruction(&left, &right), (false, false));
+        right[0][0].insert((0, 1, 2, 3), (0, 0));
+        assert_eq!(laurent4_terms(&right[0][0]).count(), 1);
+    }
+
+    #[test]
     fn f6_symbolic_laurent_negative_control_detects_lower_right_sign_perturbation() {
         let sym1 = build_f6_chart_symbolic_laurent(false);
         let mut sym2 = build_f6_chart_symbolic_laurent(true);
@@ -1351,8 +1338,8 @@ mod tests {
 
         // Confirm the exact nonzero symbolic Laurent residual is 2 * x_2 on <col_0(x_1,y_1), col_3(x_2,y_2)>.
         let residual = laurent4_inner_product(&sym1[0], &sym2[3]);
-        let mut expected = Laurent4ZOmega::new();
-        expected.insert((0, 0, 1, 0), (2, 0));
+        let expected =
+            Laurent4Product::from([((0, 0, 1, 0), (BigInt::from(2), BigInt::from(0)))]);
         assert_eq!(residual, expected);
 
         // Also verify perturbing a shared column entry breaks symbolic_shared_cols_identical.
