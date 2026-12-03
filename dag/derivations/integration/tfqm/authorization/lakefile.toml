@@ -9,7 +9,7 @@ roots = ["TapeControlAuthorizationModels", "TapeTransitionInvariantModels"]
 
 [[lean_lib]]
 name = "Computation"
-srcDir = "../../../../../fm/lean/math"
+srcDir = "../../../../../fm/lean/Math"
 roots = ["Computation.AuthorizationMachines"]
 globs = ["Computation.AuthorizationMachines"]
 
