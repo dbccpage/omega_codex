@@ -1,0 +1,280 @@
+{
+  "authority_effect": "None",
+  "schema_version": "dita-torus-replay-receipt/v2",
+  "target": "OWE-3528",
+  "owner": "DER-16572",
+  "replayed_date": "2026-12-03",
+  "branch": "codex/mub-derivations-m3-to-m7",
+  "previous_receipt": {
+    "path": "dag/derivations/integration/dita_torus_replay/replay.omega-mub.json",
+    "sha256": "acfe3cf89e2d155eb2593123c2e4310fb0b3a8bc24f2d091cf83e63d67f3446a"
+  },
+  "current_sources_edition": {
+    "path": "dag/derivations/integration/dita_torus_replay/current_sources.json",
+    "sha256": "07b7f2b714d3bcd9c8f822c9adf77068adbb0ec65fd32421ba89df87562bfd03",
+    "reconciled_drifted_inputs_since_2c60d83176": [
+      "code/rust/Cargo.lock",
+      "code/rust/sciences/physics/quantum_physics/mub/native/mub6_cover.rs",
+      "code/rust/math/number_theory/cyclotomic.rs"
+    ],
+    "earlier_reconciled_inputs_since_replay_omega_mub_json": [
+      "code/rust/math/number_theory/rational.rs",
+      "code/rust/tests/mub/test_dita_torus_replay.rs"
+    ]
+  },
+  "lean_verification": {
+    "relocated_receipt_path": "dag/derivations/integration/dita_torus_replay/DitaTorus.relocated.json",
+    "relocated_receipt_sha256": "07ec67620a292dc108833b3cd81d54bb0404c9329c01c3b19aaf5d5a835936a1",
+    "active_lean_root": "fm/lean/Math/DitaTorus.lean",
+    "files_verified": 17,
+    "all_17_sha256_matched_relocated_receipt": true,
+    "command": "lake build DitaTorus",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "theorems_checked": 6,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dependencies": {
+      "DitaTorus.gauge_cover_gap": [
+        "propext",
+        "Quot.sound"
+      ],
+      "DitaTorus.six_seed_neighborhood_gap": [
+        "propext",
+        "Quot.sound"
+      ],
+      "DitaTorus.six_seed_no_common_vector": [
+        "propext",
+        "Quot.sound"
+      ],
+      "DitaTorus.six_seed_centers": [
+        "propext",
+        "Quot.sound"
+      ],
+      "DitaTorus.rejects_missing_circle_boundary": [],
+      "DitaTorus.checks_leaf_column": []
+    },
+    "sources_sha256": {
+      "fm/lean/Math/DitaTorus.lean": "ccfe4d0e55c3cdda37bf927c7b78c572269c1fb1b4b57f9b789909cbe9bc857b",
+      "fm/lean/Math/DitaTorus/Algebra.lean": "44b7a6ff3643fca5d395dc0ad5b4765f9f24c259dced6d8e58856df5b036452c",
+      "fm/lean/Math/DitaTorus/Arithmetic.lean": "69a8172d33b3918b73f8b12655797527e14d797e8c093a65d52b13f193c3ef1a",
+      "fm/lean/Math/DitaTorus/Boxes.lean": "289d8d7cb4ed14a215ceb8119ffd658604e233b8a9c1d44d71c8e9c93f0fdb8a",
+      "fm/lean/Math/DitaTorus/Cover.lean": "4029d0d844f7dfd854ccac6ca2c9cbf47b900b08dd4e2a2f6bed9e09d9492df4",
+      "fm/lean/Math/DitaTorus/Encoding.lean": "f15c800cd318943fdbd2036b1c2713b01e7fe670a47c4e0ad10931c9446393c6",
+      "fm/lean/Math/DitaTorus/Frames.lean": "9a7003a2a230271bcb7ce4733f579a5c5b5d8c8f9f8a94b4d1314823bb23a325",
+      "fm/lean/Math/DitaTorus/Seeds.lean": "f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950",
+      "fm/lean/Math/DitaTorus/Soundness.lean": "a3c206cf043795f4611263e1993520a1f0e1747bd0d71164a76f0e223b072951",
+      "fm/lean/Math/DitaTorus/Tiles0.lean": "41c93f292306d00c3d275219c460f2869dee0fab5bcb84c4673d6d6fdacd8462",
+      "fm/lean/Math/DitaTorus/Tiles1.lean": "103e5ee7b8dc01bc1d7b5c6ba5e2948b1e822e2e39697accadeec5fa1408722b",
+      "fm/lean/Math/DitaTorus/Tiles2.lean": "fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac",
+      "fm/lean/Math/DitaTorus/Tiles3.lean": "ab7675f840acc154c721ae19d2036dd8b8b656f7608f22a0ce2d82f0ceadf0ce",
+      "fm/lean/Math/DitaTorus/Tiles4.lean": "694717dfaf5452722fd8347456727f8cdd4e50bd1350fe2f4337b119fa69d09c",
+      "fm/lean/Math/DitaTorus/Tiles5.lean": "a10cc8b1ea449692626b782f3fdd8af44761a274533f821e8b7a13279d11a3d9",
+      "fm/lean/Math/DitaTorus/Tiles6.lean": "211009966437f401f387fb1f949eedfc44801491c953af91829faced821b8e41",
+      "fm/lean/Math/DitaTorus/Tiles7.lean": "e2c30e4756ae090bdb0b5f3951f2e7e7c4d44b87744351508d88688432de5aa4"
+    }
+  },
+  "historical_source": {
+    "repository": "dbccpage/theory_of_finite_quantum_mechanics",
+    "commit": "e45ed2e133920aa3790af8c5e072ee9829898490",
+    "artifact_directory": "code/rust/tests/mub/artifacts",
+    "git_blobs": {
+      "dita_seed_f6_0_16_gauge_fixed_5_torus_presplit6_merged_complete.json": "37548528f0988c58e941d55e7c273955dd593c96",
+      "dita_seed_f6_0_16_neigh_delta_1_1000_gauge_fixed_5_torus_presplit6_merged_complete.json": "302c79b6464f05c9507a2e0250d2fd097931fa4b",
+      "dita_seed_f6_0_8_gauge_fixed_5_torus_presplit6_merged_complete.json": "13ab3677401d04f862e16bc0e1c6e2dcaecf0801",
+      "dita_seed_f6_0_8_neigh_delta_1_1000_gauge_fixed_5_torus_presplit6_merged_complete.json": "e3b1877a3ec906e6f27145bdee31c93836d461cb",
+      "dita_seed_f6_16_0_gauge_fixed_5_torus_presplit6_merged_complete.json": "8d435f4cfea56f91a8b7507f93d419179a181782",
+      "dita_seed_f6_16_0_neigh_delta_1_1000_gauge_fixed_5_torus_presplit6_merged_complete.json": "bbc879f2080458a2e00aa24d9a4d63ed9601a84f",
+      "dita_seed_f6_16_16_gauge_fixed_5_torus_presplit6_merged_complete.json": "03fc426d04f459feb11aefdf02d357c07c8c61f6",
+      "dita_seed_f6_16_16_neigh_delta_1_1000_gauge_fixed_5_torus_presplit6_merged_complete.json": "6c5bee181fb116f3b5d9675215f75904bb2db0b1",
+      "dita_seed_f6_8_0_gauge_fixed_5_torus_presplit6_merged_complete.json": "0d8b0c240133bef0437bc83e7c852bfbf6edba71",
+      "dita_seed_f6_8_0_neigh_delta_1_1000_gauge_fixed_5_torus_presplit6_merged_complete.json": "1c7ba95f01b4544c0c35ce1079fced4259eb62ff",
+      "dita_seed_f6_8_8_gauge_fixed_5_torus_presplit6_merged_complete.json": "57e68a06c71bde76f785c6a1d646b6e175560957",
+      "dita_seed_f6_8_8_neigh_delta_1_1000_gauge_fixed_5_torus_presplit6_merged_complete.json": "578e6d10f38522c0d92ae34e4499586c07d17231"
+    }
+  },
+  "command": "TFQM_GOVERNANCE=off cargo test --release --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --test dita_torus_replay -- --nocapture",
+  "executed_binary": "code/rust/target/release/build/omega_mub/372915d509e7f1ae/out/dita_torus_replay-372915d509e7f1ae --nocapture",
+  "tests_passed": 3,
+  "tests_failed": 0,
+  "elapsed_seconds": "21.10",
+  "scope_terms": {
+    "vector_grid_denominator": 160000,
+    "coefficient_grid_denominator": 1000000000000,
+    "gap_unit": "1/1000000000000 in squared overlap",
+    "minimum_required_gap": "1/40000 (25000000 ticks)",
+    "neighborhood_half_width": "1/1000 per real or imaginary component of bases 2 and 3",
+    "chunks_per_cover": 64
+  },
+  "holds_on_terms": [
+    "exact Cyc24 pairwise mutual unbiasedness of all 6 Dita seed triples",
+    "exact 128-bit integer interval arithmetic on denominator 160000 vector grid and 10^12 outward-rounded coefficient grid",
+    "arbitrary-precision BigRational cross-check of the weakest certified leaf in each of the 12 covers",
+    "scoped strictly to the 6 Dita centers and their Cartesian 1/1000 entrywise L_inf neighborhoods; does not discharge general MUB(6) nonexistence (IMG-05)"
+  ],
+  "sources_sha256": {
+    "code/rust/Cargo.lock": "3c1b1da63700f677ac1b1dbe9c60810f09bc8ed937827605501453d34067e7b7",
+    "code/rust/core/kernel/interval.rs": "8ef0038d21954d85580e75a863c3c5c212b05b234eba3470f0d28368334f10db",
+    "code/rust/sciences/physics/quantum_physics/mub/dita_torus_replay.rs": "87c4412f558aed886640672e7514b4b5f336dfd09211ada915a633694f8ee99d",
+    "code/rust/sciences/physics/quantum_physics/mub/native/d6_exact_curvature_cochain.rs": "6bc54bfe8df3a0d066eb37d010fa1a314576e4fd08a2e784d28a342fd6fdf287",
+    "code/rust/sciences/physics/quantum_physics/mub/native/mub6_cover.rs": "86dec653407fc9e7ade803935a28d9fe0b4598b5e3c4604a8c394d9ab22f37bc",
+    "code/rust/sciences/physics/quantum_physics/mub/native/mub6_cover_run.rs": "a680c4cc647bca1670653de347745f1a7f8a786154396eb549ec9065934ab8c8",
+    "code/rust/sciences/physics/quantum_physics/mub/native/mub6_cyclotomic_enclosure.rs": "200c6be44dbe22a3cf97944ff6a897fd761987b55e7b3b3df27709b7e205afe3",
+    "code/rust/sciences/physics/quantum_physics/mub/native/mub6_dita_seed_cover.rs": "6aeba7cef02e57a054c4d8235a679863e312d998be9abd0afb3b28b7af13b15d",
+    "code/rust/sciences/physics/quantum_physics/mub/native/mub6_f6_chart.rs": "ff7e0d77797de3d4879df1e8f750d80465c51767c1cee97d4534fcc4f94c980e",
+    "code/rust/sciences/physics/quantum_physics/mub/native/mub6_f6_external_b3.rs": "357a96d49668830e04689bc8c84399cf82c263c75f0974844b95f387f5fd10b8",
+    "code/rust/sciences/physics/quantum_physics/mub/native/mub6_field.rs": "20081e24e17de4bbb1f32ae9848fba869d20dc08f18c0dd5e67eee8c7646247f",
+    "code/rust/sciences/physics/quantum_physics/mub/native/mub6_interval_cover.rs": "48e28d6f97e0773f7848971a18347145d5620bb9de7434bfedd1280f3c165413",
+    "code/rust/math/number_theory/cyclotomic.rs": "2ea11a78b4b813b58ba968e046fc5cf51ba2176eaeba7177fab19e2036f5aebf",
+    "code/rust/math/number_theory/rational.rs": "4b5d33865abdeffafa0522164ca84eff6c3338ec729007edc4fcf50dca476069",
+    "code/rust/tests/mub/test_dita_torus_replay.rs": "6d5485864ec600e00b33ae01c9c8adf3c34089896466dd7e2e46eeebf207a4e3"
+  },
+  "claims": [
+    {
+      "dx": 0,
+      "dy": 8,
+      "qa": 1,
+      "scope": "point",
+      "certified": 1035821,
+      "off_torus": 858895,
+      "unresolved": 0,
+      "max_local_depth": 32,
+      "min_gap_ticks": 25458170
+    },
+    {
+      "dx": 0,
+      "dy": 8,
+      "qa": 1,
+      "scope": "neighborhood",
+      "certified": 1138055,
+      "off_torus": 954386,
+      "unresolved": 0,
+      "max_local_depth": 32,
+      "min_gap_ticks": 31931570
+    },
+    {
+      "dx": 0,
+      "dy": 16,
+      "qa": 2,
+      "scope": "point",
+      "certified": 1035821,
+      "off_torus": 858895,
+      "unresolved": 0,
+      "max_local_depth": 32,
+      "min_gap_ticks": 25458170
+    },
+    {
+      "dx": 0,
+      "dy": 16,
+      "qa": 2,
+      "scope": "neighborhood",
+      "certified": 1138055,
+      "off_torus": 954386,
+      "unresolved": 0,
+      "max_local_depth": 32,
+      "min_gap_ticks": 31931570
+    },
+    {
+      "dx": 8,
+      "dy": 0,
+      "qa": 1,
+      "scope": "point",
+      "certified": 1035821,
+      "off_torus": 858895,
+      "unresolved": 0,
+      "max_local_depth": 32,
+      "min_gap_ticks": 25458170
+    },
+    {
+      "dx": 8,
+      "dy": 0,
+      "qa": 1,
+      "scope": "neighborhood",
+      "certified": 1138055,
+      "off_torus": 954386,
+      "unresolved": 0,
+      "max_local_depth": 32,
+      "min_gap_ticks": 31931570
+    },
+    {
+      "dx": 8,
+      "dy": 8,
+      "qa": 2,
+      "scope": "point",
+      "certified": 1035821,
+      "off_torus": 858895,
+      "unresolved": 0,
+      "max_local_depth": 32,
+      "min_gap_ticks": 25458170
+    },
+    {
+      "dx": 8,
+      "dy": 8,
+      "qa": 2,
+      "scope": "neighborhood",
+      "certified": 1138055,
+      "off_torus": 954386,
+      "unresolved": 0,
+      "max_local_depth": 32,
+      "min_gap_ticks": 31931570
+    },
+    {
+      "dx": 16,
+      "dy": 0,
+      "qa": 2,
+      "scope": "point",
+      "certified": 1035821,
+      "off_torus": 858895,
+      "unresolved": 0,
+      "max_local_depth": 32,
+      "min_gap_ticks": 25458170
+    },
+    {
+      "dx": 16,
+      "dy": 0,
+      "qa": 2,
+      "scope": "neighborhood",
+      "certified": 1138055,
+      "off_torus": 954386,
+      "unresolved": 0,
+      "max_local_depth": 32,
+      "min_gap_ticks": 31931570
+    },
+    {
+      "dx": 16,
+      "dy": 16,
+      "qa": 1,
+      "scope": "point",
+      "certified": 1035821,
+      "off_torus": 858895,
+      "unresolved": 0,
+      "max_local_depth": 32,
+      "min_gap_ticks": 25458170
+    },
+    {
+      "dx": 16,
+      "dy": 16,
+      "qa": 1,
+      "scope": "neighborhood",
+      "certified": 1138055,
+      "off_torus": 954386,
+      "unresolved": 0,
+      "max_local_depth": 32,
+      "min_gap_ticks": 31931570
+    }
+  ],
+  "negative_controls": {
+    "test": "rejects_incomplete_partition_and_invalid_claims",
+    "checks_passed": 7,
+    "cases": [
+      "missing_chunk",
+      "duplicate_chunk",
+      "out_of_range_chunk",
+      "zero_gap",
+      "inflated_gap",
+      "tampered_certified_count",
+      "wrong_product_basis_qa"
+    ]
+  }
+}

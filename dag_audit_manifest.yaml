@@ -955,7 +955,7 @@ dag_files:
     - atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/computability_carrier_candidates.json
     - atlas/archive/quantum_like_files/fsp/docs/hamiltonian_origin.md
     - atlas/archive/quantum_like_files/fsp/the_problem_of_the_fermion_sign_claim_ledger.md
-    - atlas/archive/quantum_like_files/majorana/docs/majorana_problem_overview.md
+    - atlas/archive/006_quantum_mechanics_and_gravity/002_majorana/docs/majorana_problem_overview.md
     - experiments/mub_derivations/mub6/artifacts/mub6_finite_corner_20261011_receipt.json
     - experiments/mub_derivations/mub6/completion_supplement.md
     - experiments/mub_derivations/mub6/research/finite_corner_and_minor_20261011.md

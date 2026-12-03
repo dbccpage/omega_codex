@@ -67,12 +67,12 @@ def check_public(module, record, aliases):
     return len(names)
 
 
-def check_controls(label, client, digest, expected, also_reported=None):
+def check_controls(label, client, digest, expected, also_reported=None, role="independent"):
     check_hash(client.encode(), digest, label)
     reports = axiom_reports(run_lean(client))
     if reports != {**(also_reported or {}), **expected}:
         raise ValueError(f"Independent axiom reports differ for {label}: {reports}")
-    print(f"{label}: {len(expected)} independent controls")
+    print(f"{label}: {len(expected)} {role} controls")
     return len(expected)
 
 
@@ -134,13 +134,16 @@ run_cmd do
 def main():
     contact_bytes = (U1 / "contact_verification.json").read_bytes()
     contact = json.loads(contact_bytes)
-    fixed = json.loads((U1 / "fixed_cue_verification.json").read_bytes())
+    fixed_bytes = (U1 / "fixed_cue_verification.json").read_bytes()
+    fixed = json.loads(fixed_bytes)
+    bypass = json.loads((U1 / "bypass_contact_verification.json").read_bytes())
+    check_hash(fixed_bytes, bypass["previous_receipt"]["sha256"], "fixed_cue_verification.json")
     program = json.loads((U1 / "program_verification.json").read_bytes())
     check_hash(contact_bytes, fixed["previous_receipt"]["sha256"], "contact_verification.json")
     subprocess.run(["lake", "build", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks", "LegacyU1Imports",
                     "+Apartness", "+ObsDescent"],
                    cwd=PACKAGE, check=True)
-    public = {**contact["modules"], "FixedCueResponse": fixed["lean"], **program["modules"]}
+    public = {**contact["modules"], "FixedCueResponse": fixed["lean"], "BypassContact": bypass["lean"], **program["modules"]}
     manifest = json.loads((PACKAGE / "flat_sources.json").read_bytes())
     aliases = manifest["u1_import_aliases"]
     count = sum(check_public(name, record, aliases) for name, record in public.items())
@@ -154,9 +157,12 @@ def main():
                          for t in public[module]["theorems"]}
         controls += check_controls(row["control_file"], client, row["control_source_sha256"],
                                    expected, also_reported)
-    for row in fixed["independent_review"]["document"]["controls"]:
+    for row in fixed["independent_review"]["document"]["controls"] + bypass["independent_review"]["controls"]:
         expected = {name: sorted(deps) for name, deps in row["axioms"].items()}
         controls += check_controls(row["file"], row["lean_source"], row["sha256"], expected)
+    extra = bypass["supplemental_controls"]
+    supplemental = check_controls(extra["file"], extra["lean_source"], extra["sha256"], extra["axioms"],
+                                  role="supplemental")
     row = program["controls"]
     controls += check_controls(row["file"], row["lean_source"], row["sha256"], row["axioms"])
     review = json.loads((U1 / "program_review.json").read_bytes())
@@ -190,9 +196,9 @@ example : ¬ ∃ g : ObsQuotient collapseAllObs → Bool,
     # Both the public names and the present names support either import order.
     for first, second in [("Eschaton", "GenesisPrototype"), ("RelationFoundations", "FourStartingPoints")]:
         for a, b in [(first, second), (second, first)]:
-            run_lean(f"import {a}\nimport {b}\nimport FixedCueResponse\n")
+            run_lean(f"import {a}\nimport {b}\nimport BypassContact\n")
     print(f"Verified {count} public theorem types and axiom sets, {controls} independent controls, "
-          "and both import orders with current and published names.")
+          f"{supplemental} supplemental controls, and both import orders with current and published names.")
 
 
 if __name__ == "__main__":

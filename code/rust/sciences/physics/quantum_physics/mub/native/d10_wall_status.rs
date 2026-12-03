@@ -1,6 +1,13 @@
 
+use std::collections::BTreeMap;
+
 use crate::native::float_check::d10_gtfoc_cross_validation::{
     d10_gtfoc_cross_validation_report, D10GtfocCrossValidationReport, MatchStatus,
+};
+use crate::native::float_check::d10_phase_a::{
+    d10_pslq_bound_terms, polish_d10_critical_ray, replay_d10_phase_a, D10CriticalRaySummary,
+    D10PslqBoundTerm, PslqOutcome, D10_PSLQ_TARGETS, D10_PSLQ_TOLERANCE_OFFSET,
+    D10_RECORDED_460_RESIDUAL_REF,
 };
 use serde::Serialize;
 
@@ -252,6 +259,147 @@ pub fn d10_wall_status_from(validation: &D10GtfocCrossValidationReport) -> D10Wa
     }
 }
 
+#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+pub struct D10PslqConsolidation {
+    pub targets: Vec<&'static str>,
+    pub searches_per_target: usize,
+    pub total_bounded_searches: usize,
+    pub tolerance_exponent_offset: u32,
+    pub bound_terms: Vec<D10PslqBoundTerm>,
+    pub live_executed: bool,
+    pub candidates_found: usize,
+    pub outcomes_by_status: BTreeMap<String, usize>,
+    pub scope_note: &'static str,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+pub struct D10StabilizerConsolidation {
+    pub single_qudit_clifford_elements: usize,
+    pub nontrivial_unitary_fixers: usize,
+    pub antiunitary_fixers: usize,
+    pub antiunitary_involutions: usize,
+    pub trivial_stabilizer_claim_refuted: bool,
+    pub antiunitary_generator: &'static str,
+    pub antiunitary_generator_transport: MatchStatus,
+    pub real_fixed_locus_dimension: usize,
+    pub stabilizer_status: D10StabilizerStatus,
+    pub lean_companion_module: &'static str,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+pub struct D10ConsolidatedSummary {
+    pub authority_effect: &'static str,
+    pub target: &'static str,
+    pub global_optimum_status: &'static str,
+    pub holds_on_terms: Vec<&'static str>,
+    pub critical_ray: D10CriticalRaySummary,
+    pub pslq_exclusions: D10PslqConsolidation,
+    pub clifford_stabilizer: D10StabilizerConsolidation,
+    pub missing_obligations: Vec<String>,
+}
+
+/// Consolidate the live `dps`-digit projective Newton critical ray, explicit 77-search
+/// PSLQ degree/height bound terms (optionally executing all 77 live PSLQ searches when
+/// `run_pslq` is true), and the full 72,000-element `Cl(2) tensor Cl(5)` stabilizer census.
+pub fn consolidate_d10_summary(
+    dps: u32,
+    run_pslq: bool,
+) -> Result<D10ConsolidatedSummary, &'static str> {
+    let (critical_ray, polished_ray_census, live_executed, candidates_found, outcomes_by_status) =
+        if run_pslq {
+            let replay = replay_d10_phase_a(dps)?;
+            let mut outcomes_by_status: BTreeMap<String, usize> = BTreeMap::new();
+            let mut candidates_found = 0usize;
+            for family_map in replay.searches.values() {
+                for outcome in family_map.values() {
+                    let key = match outcome {
+                        PslqOutcome::Candidate { .. } => {
+                            candidates_found += 1;
+                            "candidate"
+                        }
+                        PslqOutcome::CoefficientLimit => "coefficient_limit",
+                        PslqOutcome::IterationLimit => "iteration_limit",
+                        PslqOutcome::PrecisionExhausted => "precision_exhausted",
+                    };
+                    *outcomes_by_status.entry(key.to_string()).or_insert(0) += 1;
+                }
+            }
+            let summary = D10CriticalRaySummary {
+                working_decimal_digits: replay.working_decimal_digits,
+                newton_steps: replay.newton_steps,
+                wall: replay.wall,
+                multiplier: replay.multiplier,
+                schmidt_plus: replay.schmidt_plus,
+                schmidt_minus: replay.schmidt_minus,
+                schmidt_determinant: replay.schmidt_determinant,
+                schmidt_discriminant: replay.schmidt_discriminant,
+                stationarity_residual: replay.stationarity_residual,
+                stationarity_bound_satisfied: true,
+                agrees_with_archived_precision: replay.agrees_with_archived_precision,
+                recorded_460_digit_residual_reference: D10_RECORDED_460_RESIDUAL_REF,
+            };
+            (
+                summary,
+                replay.polished_ray_census,
+                true,
+                candidates_found,
+                outcomes_by_status,
+            )
+        } else {
+            let (summary, census) = polish_d10_critical_ray(dps)?;
+            (summary, census, false, 0, BTreeMap::new())
+        };
+
+    let bound_terms = d10_pslq_bound_terms();
+    let searches_per_target = bound_terms.len();
+    let targets = D10_PSLQ_TARGETS.to_vec();
+    let total_bounded_searches = targets.len() * searches_per_target;
+
+    let mut missing_obligations = polished_ray_census.missing_obligations.clone();
+    if dps >= 460 && critical_ray.agrees_with_archived_precision {
+        missing_obligations.retain(|item| item != HIGH_PRECISION_REPLAY_OBLIGATION);
+    }
+
+    Ok(D10ConsolidatedSummary {
+        authority_effect: "None",
+        target: polished_ray_census.target,
+        global_optimum_status: "OPEN",
+        holds_on_terms: vec![
+            "fixed-precision BinaryPrecision projective Newton on the 30 exact product columns of build_d10_product_three_mubs()",
+            "stationarity residual < 10^(-dps) certifies a local critical ray only; global optimality over CP^9 remains OPEN",
+            "77 PSLQ relation searches exclude integer relations only within their declared degree, radical-basis, coefficient-cap, and 100000-iteration bounds",
+            "72000-element Cl(2) tensor Cl(5) scan uses f64 fixer alignment tolerance 1e-9; algebraic involution K^2 = I is proved separately in Lean MUB.DimensionTenStabilizer",
+        ],
+        critical_ray,
+        pslq_exclusions: D10PslqConsolidation {
+            targets,
+            searches_per_target,
+            total_bounded_searches,
+            tolerance_exponent_offset: D10_PSLQ_TOLERANCE_OFFSET,
+            bound_terms,
+            live_executed,
+            candidates_found,
+            outcomes_by_status,
+            scope_note: "Bounded PSLQ exclusions cover only the declared degree, radical-basis, coefficient-cap, and 100000-iteration terms; they do not prove nonexistence of an algebraic closed form.",
+        },
+        clifford_stabilizer: D10StabilizerConsolidation {
+            single_qudit_clifford_elements: polished_ray_census.single_qudit_clifford_elements,
+            nontrivial_unitary_fixers: polished_ray_census.nontrivial_unitary_fixers,
+            antiunitary_fixers: polished_ray_census.antiunitary_fixers,
+            antiunitary_involutions: polished_ray_census.antiunitary_involutions,
+            trivial_stabilizer_claim_refuted: polished_ray_census.nontrivial_unitary_fixers
+                + polished_ray_census.antiunitary_fixers
+                > 0,
+            antiunitary_generator: polished_ray_census.antiunitary_generator,
+            antiunitary_generator_transport: polished_ray_census.antiunitary_generator_transport,
+            real_fixed_locus_dimension: polished_ray_census.real_fixed_locus_dimension,
+            stabilizer_status: polished_ray_census.stabilizer_status,
+            lean_companion_module: "MUB.DimensionTenStabilizer",
+        },
+        missing_obligations,
+    })
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -368,5 +516,59 @@ mod tests {
             .missing_obligations
             .iter()
             .any(|obligation| obligation.contains("recorded dps=460 wall prefix")));
+    }
+
+    #[test]
+    fn consolidated_d10_summary_replays_460_digit_ray_and_clifford_stabilizer() {
+        let summary = consolidate_d10_summary(460, false).expect("460-digit d=10 summary");
+        assert_eq!(summary.authority_effect, "None");
+        assert_eq!(summary.global_optimum_status, "OPEN");
+        assert_eq!(summary.critical_ray.working_decimal_digits, 460);
+        assert!(summary.critical_ray.stationarity_bound_satisfied);
+        assert!(summary.critical_ray.agrees_with_archived_precision);
+        assert_eq!(summary.pslq_exclusions.targets.len(), 7);
+        assert_eq!(summary.pslq_exclusions.searches_per_target, 11);
+        assert_eq!(summary.pslq_exclusions.total_bounded_searches, 77);
+        assert_eq!(summary.pslq_exclusions.bound_terms.len(), 11);
+        assert!(!summary.pslq_exclusions.live_executed);
+        assert_eq!(summary.clifford_stabilizer.single_qudit_clifford_elements, 72_000);
+        assert_eq!(summary.clifford_stabilizer.nontrivial_unitary_fixers, 0);
+        assert_eq!(summary.clifford_stabilizer.antiunitary_fixers, 1);
+        assert_eq!(summary.clifford_stabilizer.antiunitary_involutions, 1);
+        assert!(summary.clifford_stabilizer.trivial_stabilizer_claim_refuted);
+        assert_eq!(summary.clifford_stabilizer.real_fixed_locus_dimension, 10);
+        assert_eq!(
+            summary.clifford_stabilizer.stabilizer_status,
+            D10StabilizerStatus::Z2AntiunitaryInvolution
+        );
+        assert_eq!(
+            summary.clifford_stabilizer.lean_companion_module,
+            "MUB.DimensionTenStabilizer"
+        );
+        assert!(summary
+            .missing_obligations
+            .iter()
+            .any(|m| m.contains("exact upper-bound certificate")));
+    }
+
+    #[test]
+    fn consolidated_d10_summary_executes_all_77_bounded_pslq_searches_at_80_digits() {
+        let summary = consolidate_d10_summary(80, true).expect("80-digit live PSLQ summary");
+        assert_eq!(summary.authority_effect, "None");
+        assert_eq!(summary.global_optimum_status, "OPEN");
+        assert!(summary.critical_ray.agrees_with_archived_precision);
+        assert!(summary.pslq_exclusions.live_executed);
+        assert_eq!(summary.pslq_exclusions.total_bounded_searches, 77);
+        let executed_total: usize = summary.pslq_exclusions.outcomes_by_status.values().sum();
+        assert_eq!(executed_total, 77);
+    }
+
+    #[test]
+    fn consolidated_d10_summary_rejects_out_of_range_precision() {
+        const EXPECTED_ERR: &str =
+            "Phase A working precision must be between 60 and 1000 decimal digits";
+        assert_eq!(consolidate_d10_summary(10, false), Err(EXPECTED_ERR));
+        assert_eq!(consolidate_d10_summary(59, false), Err(EXPECTED_ERR));
+        assert_eq!(consolidate_d10_summary(1001, false), Err(EXPECTED_ERR));
     }
 }
