@@ -18,7 +18,8 @@ except ModuleNotFoundError:  # Python 3.8–3.10
     import tomli as tomllib
 
 ROOT = Path(__file__).resolve().parents[3]
-PROJECT = Path("experiments/noah_invariant_systems_mub")
+PROJECT = Path("experiments/mub_derivations")
+LEGACY_PROJECT = Path("experiments/noah_invariant_systems_mub")
 PROGRAMS = ("0_mub_invariant_systems", "1_mub_omega_extension", "2_mub_invariant_systems_20261201", "mub6")
 PIN = "c5735d7fd1d9e916c67e27203b0d4b987fafcd92"
 PACKAGE = "code/rust/sciences/physics/quantum_physics/mub/"
@@ -48,9 +49,18 @@ def save(directory, name, contents):
     (directory / name).write_bytes(contents.encode())
 
 
+def relocate_project_path(path):
+    legacy_prefix = LEGACY_PROJECT.as_posix() + "/"
+    if path.startswith(legacy_prefix):
+        return PROJECT.as_posix() + "/" + path[len(legacy_prefix):]
+    return path
+
+
 def git_tree(revision, *paths):
     entries = {}
     for row in git("ls-tree", "-rz", revision, "--", *paths).decode().rstrip("\0").split("\0"):
+        if not row:
+            continue
         meta, path = row.split("\t", 1)
         entries[path] = meta.split()[2]
     return entries
@@ -65,7 +75,12 @@ def stream_digest(stream):
 
 def lfs_source(path, oid, size, extra):
     store = Path(git("rev-parse", "--git-common-dir").decode().strip())
-    locations = [ROOT / path, ROOT / store / "lfs/objects" / oid[:2] / oid[2:4] / oid, *extra]
+    locations = [
+        ROOT / path,
+        ROOT / relocate_project_path(path),
+        ROOT / store / "lfs/objects" / oid[:2] / oid[2:4] / oid,
+        *extra,
+    ]
     for candidate in locations:
         if candidate.is_file() and candidate.stat().st_size == size:
             with candidate.open("rb") as stream:
@@ -75,7 +90,13 @@ def lfs_source(path, oid, size, extra):
 
 
 def source_register(revision, archive_zip, lfs_objects):
-    paths = git_tree(revision, *((PROJECT / p).as_posix() for p in PROGRAMS))
+    project_in_rev = PROJECT
+    paths = git_tree(revision, *((project_in_rev / p).as_posix() for p in PROGRAMS))
+    if not paths:
+        project_in_rev = LEGACY_PROJECT
+        paths = git_tree(revision, *((project_in_rev / p).as_posix() for p in PROGRAMS))
+    project_prefix = PROJECT.as_posix() + "/"
+    rev_prefix = project_in_rev.as_posix() + "/"
     refs = collections.defaultdict(set)
     for doc in ("paper.md", "paper_claim_ledger.md", "paper_change_log.md", "system_inventory.md"):
         source = ROOT / PROJECT / doc
@@ -90,9 +111,11 @@ def source_register(revision, archive_zip, lfs_objects):
                 path = (source.parent / link).resolve().relative_to(ROOT).as_posix()
             else:
                 continue
+            if path not in paths and path.startswith(project_prefix) and project_in_rev != PROJECT:
+                path = rev_prefix + path[len(project_prefix):]
             if path in paths:
                 refs[path].add(doc)
-    kit = PROJECT / PROGRAMS[2] / "One_equator_three_axes_verification"
+    kit = project_in_rev / PROGRAMS[2] / "One_equator_three_axes_verification"
     manifest_path = (kit / "manifest.json").as_posix()
     manifest_bytes = git("cat-file", "blob", paths[manifest_path])
     integrity_path = "experiments/product_paper_ripper/one_equator_three_axes/evidence/integrity.json"
@@ -105,13 +128,16 @@ def source_register(revision, archive_zip, lfs_objects):
     for path in kit_inputs:
         used[path].add(manifest_path)
     # These Rust sources include particular archive members by their literal repository paths.
-    prefix = PROJECT.as_posix() + "/"
-    literal_path = re.compile(re.escape(prefix) + r'[^"\s)]+')
+    prefixes = {project_prefix, rev_prefix}
+    literal_path = re.compile("(?:" + "|".join(re.escape(p) for p in sorted(prefixes)) + r')[^"\s)]+')
     for path in working_rust():
         if path.startswith((PACKAGE, "code/rust/math/mub/")):
             for match in literal_path.finditer((ROOT / path).read_text(encoding="utf-8", errors="replace")):
-                if match[0] in paths:
-                    used[match[0]].add(path)
+                target = match[0]
+                if target not in paths and target.startswith(project_prefix) and project_in_rev != PROJECT:
+                    target = rev_prefix + target[len(project_prefix):]
+                if target in paths:
+                    used[target].add(path)
     copies = collections.Counter(paths.values())
     rows = []
     archive = ROOT / PROJECT / "archive"
@@ -129,7 +155,7 @@ def source_register(revision, archive_zip, lfs_objects):
                 hydrated[blob] = lfs_source(path, digest, size, lfs_objects)
         if path in kit_inputs:
             assert (digest, size) == (kit_inputs[path]["sha256"], kit_inputs[path]["bytes"]), path
-        program = Path(path).relative_to(PROJECT).parts[0]
+        program = Path(path).relative_to(project_in_rev).parts[0]
         disposition = "linked file" if refs[path] else "evidence input" if used[path] else "archive"
         rows.append((program, path, blob, "git-lfs" if pointer else "git", digest, size, copies[blob],
                      disposition, "|".join(sorted(refs[path])) or "-", "|".join(sorted(used[path])) or "-"))
@@ -269,8 +295,8 @@ def lean_map(revision):
                 status = "inspect owning target, callers and MUB declaration"
             # Locate historical sources by their original module path, independently
             # of the generated TSV. Every relocated byte must match the survey pin.
-            current = path
-            original = ROOT / path
+            current = relocate_project_path(path)
+            original = ROOT / current
             if path in intake:
                 intake.remove(path)
                 destination = ROOT / "fm/lean/math" if path in signed else form
@@ -291,7 +317,7 @@ def lean_map(revision):
                 else:
                     status = "historical package path retained; " + status
             if path not in signed and (not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest):
-                raise ValueError(f"MUB source missing or changed: {path}")
+                raise ValueError(f"MUB source missing or changed: {current}")
             rows.append((path, current, digest, role, status))
     if intake:
         raise ValueError(f"MUB intake absent from survey: {sorted(intake)}")

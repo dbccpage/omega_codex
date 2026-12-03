@@ -240,11 +240,11 @@ fn relocate(value: &str) -> String {
         ),
         (
             "omega_engine_atlas/coda_atlas/F004_papers/010_mub6/",
-            "experiments/noah_invariant_systems_mub/mub6/",
+            "experiments/mub_derivations/mub6/",
         ),
         (
             "atlas/archive/papers/core/mub6/",
-            "experiments/noah_invariant_systems_mub/mub6/",
+            "experiments/mub_derivations/mub6/",
         ),
         ("omega_engine/crates_rs/omega_mub/", "code/rust/sciences/physics/quantum_physics/mub"),
     ];

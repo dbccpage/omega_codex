@@ -7,7 +7,7 @@ A row marked `evidence input` identifies an exact source path consumed by a nati
 To create an independent offline archive, run the following at the repository root. It exports all four trees, including directly cited sources for context, and reopens the ZIP to verify every original file against its SHA-256. The deposited family-minimum ZIP is a 184,784,045-byte Git LFS object. The offline export requires its real bytes. Use a hydrated checkout, the local Git LFS object store, or pass `--lfs-object PATH` to a verified local copy. The manifest records both the Git pointer’s blob ID and the payload SHA-256.
 
 ```sh
-python3 experiments/noah_invariant_systems_mub/inventory/build.py --archive-zip mub-source-archive.zip
+python3 experiments/mub_derivations/inventory/build.py --archive-zip mub-source-archive.zip
 ```
 
 The two subsequently supplied classification papers have their own [versioned reading editions, original PDF hashes, licenses and evidence index](../../product_paper_ripper/mub6_classification/1_README.md). The working synthesis and its verification source travel separately from this archive of original inputs. An omitted source discovered during subsequent research should receive a pinned path or deposited copy, a reason for omission and a reference from the change log.

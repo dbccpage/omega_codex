@@ -1,6 +1,6 @@
 # Reviewing the two classifications of complex MUB triplets in dimension six
 
-Noah Erlwein's agreement calculation gives a floor for each member of a named family and a separate isolated triple. Passing to **every** complex triplet requires a classification. The two uploaded papers supply independent routes to that step. This review follows their respective arguments down to the finite records used in each, and identifies a result in Jaswal's paper that explicitly credits Jeremy Carroll's repository. [Synthesis](../../noah_invariant_systems_mub/paper.md) · [Review of Erlwein's paper](../one_equator_three_axes/1_README.md)
+Noah Erlwein's agreement calculation gives a floor for each member of a named family and a separate isolated triple. Passing to **every** complex triplet requires a classification. The two uploaded papers supply independent routes to that step. This review follows their respective arguments down to the finite records used in each, and identifies a result in Jaswal's paper that explicitly credits Jeremy Carroll's repository. [Synthesis](../../mub_derivations/paper.md) · [Review of Erlwein's paper](../one_equator_three_axes/1_README.md)
 
 | Uploaded paper | Read the paper | Read the review |
 | --- | --- | --- |
