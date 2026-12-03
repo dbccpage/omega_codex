@@ -8,7 +8,7 @@
   "theorem_count": 70,
   "inputs": [
     {
-      "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "path": "atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "previous_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "previous_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
@@ -25,7 +25,7 @@
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
-      "sha256": "25f4e9c2f3a164c35454f2c14f64d7aa414341dbdf824bf87d79e4fb3dd06db0",
+      "sha256": "37f79a5f56edc7fdc5355d1efdd523e5d6c6770582907badfb2000ed8cb4cf73",
       "previous_path": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
       "previous_sha256": "8ec7f8e6bed699bfd3599b680a5e2f5a8e0f651ebe17075ae61a59ab541116ff"
     },
@@ -69,7 +69,7 @@
     },
     {
       "path": "dag/derivations/lean_receipt_relocations.json",
-      "sha256": "705799617c385ce90eb2df47f38b8322bdc427b3b38146f79e9c69a4ce4ef9cb"
+      "sha256": "4a5ed9c8f16710c9a35b7d99245804a412059d65a317b551f51f8e5ae01dafdd"
     },
     {
       "path": "lean-toolchain",
@@ -157,12 +157,12 @@
   "completion_constructed": false,
   "integrated_base_commit": "763ced20af01ada5e7c3a9604e3a8d52e731e46f",
   "current_replay_sources": {
-    "baseline_revision": "4b752feb3262208c73a25ab9840d7d8349c091aa",
+    "baseline_revision": "863c65bfb27f581678bab4bb812b3cde0555fcb4",
     "canonical_manifest_path": "dag/derivations/09_information/f2_fundamental_calculus/sources.json",
     "canonical_manifest_sha256": "95396a246daa79efaf0878a6dc6b0822e1b515803d605a3c2f6b0cc1c6162c7d",
-    "basis": "The current F2 suite and Lean relocation map for fm/lean/Math.",
+    "basis": "Current replay inputs bind the manuscript in the renamed LGGR archive.",
     "execution_status": "Execution is recorded separately by the gated Rust replay receipt",
-    "previous_manifest_path": "dag/v2/receipts/f2_replay_sources/v5/f2_fundamental_calculus.json",
-    "previous_manifest_sha256": "d7fc10278f9fb78e80e805dcdbfc126b07b75afce91450c848ee8d78798ee474"
+    "previous_manifest_path": "dag/v2/receipts/f2_replay_sources/v6/f2_fundamental_calculus.json",
+    "previous_manifest_sha256": "f8955b2b97c2a35884bf998590e408a7e6a047ced4581e85aff7697f0550396d"
   }
 }

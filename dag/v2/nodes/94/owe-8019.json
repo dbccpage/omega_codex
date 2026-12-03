@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "Verification logs, release JSON, wheel logs, supplied-packet scripts, and dossier execution notes are host observations. A host log is not a checked absence of further cases. The stated numerals are DER-10534. Contextual checks stay at DER-10509. Institution checks stay at DER-209 and DER-10513. Relational checks stay at DER-154. The fibre criterion stays at DER-117.",
   "statement_sha256": "63966cb52de3646e0f4a0b42099d092df1b1692deb8b91e03b02f65e441dd444",

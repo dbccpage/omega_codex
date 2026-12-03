@@ -11,7 +11,7 @@
   "theorem_count": 92,
   "inputs": [
     {
-      "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "path": "atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "previous_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "previous_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
@@ -28,7 +28,7 @@
     },
     {
       "path": "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
-      "sha256": "6177a1d99a572d767a19b08004e3610c186bc5427afd7c4cadb5896c550a905e",
+      "sha256": "da66fb88363becf1f4b6f6531af2f3542498ce2a2eb0d6ba7dd618b94ce2d55e",
       "previous_path": "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
       "previous_sha256": "ee03629d13448498bac99c42ad8b7f0e3f37c2bee20d306423e13ae6fdc361f1"
     },
@@ -78,7 +78,7 @@
     },
     {
       "path": "dag/derivations/lean_receipt_relocations.json",
-      "sha256": "705799617c385ce90eb2df47f38b8322bdc427b3b38146f79e9c69a4ce4ef9cb"
+      "sha256": "4a5ed9c8f16710c9a35b7d99245804a412059d65a317b551f51f8e5ae01dafdd"
     },
     {
       "path": "lean-toolchain",
@@ -165,12 +165,12 @@
   "real_host_constructed": false,
   "completion_constructed": false,
   "current_replay_sources": {
-    "baseline_revision": "4b752feb3262208c73a25ab9840d7d8349c091aa",
+    "baseline_revision": "863c65bfb27f581678bab4bb812b3cde0555fcb4",
     "canonical_manifest_path": "dag/derivations/09_information/f2_dyadic_schedules/sources.json",
     "canonical_manifest_sha256": "409fb86c6140ca3274fe33873d5f6f1414ea7986b8a943addd69cfb4222f9240",
-    "basis": "The current F2 suite and Lean relocation map for fm/lean/Math.",
+    "basis": "Current replay inputs bind the manuscript in the renamed LGGR archive.",
     "execution_status": "Execution is recorded separately by the gated Rust replay receipt",
-    "previous_manifest_path": "dag/v2/receipts/f2_replay_sources/v5/f2_dyadic_schedules.json",
-    "previous_manifest_sha256": "aecd17e51cd7c9ef3f09baa6b210f5e4501e7d398abf9e26004f843d91ebc1c0"
+    "previous_manifest_path": "dag/v2/receipts/f2_replay_sources/v6/f2_dyadic_schedules.json",
+    "previous_manifest_sha256": "f2eec79777d722059ceab6d9ed61dc699e5d796455a6fbdbc43308b94468ac2e"
   }
 }
