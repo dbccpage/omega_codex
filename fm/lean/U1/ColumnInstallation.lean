@@ -1,4 +1,4 @@
-import GenesisPassage
+import PassageReadings
 
 /-!
 # Install a context table using Genesis events

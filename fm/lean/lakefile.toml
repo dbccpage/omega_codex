@@ -1,6 +1,6 @@
 name = "Eschaton"
 version = "0.1.0"
-defaultTargets = ["CosmosCheckpoint", "SpineReplays", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks"]
+defaultTargets = ["CosmosCheckpoint", "SpineReplays", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks", "LegacyU1Imports"]
 
 [[lean_lib]]
 name = "CosmosCheckpoint"
@@ -11,8 +11,6 @@ roots = [
   "Compression",
   "CorrectionCensus",
   "CorrectionOrigins",
-  "DerivationBasic",
-  "DiffInterface",
   "EncounterAttestation",
   "EncounterPerformance",
   "FixedReader",
@@ -20,8 +18,6 @@ roots = [
   "OccasionNameBinding",
   "PartnerNameWarrant",
   "PartnerOrbitCoverage",
-  "PrimDiff",
-  "PrimitiveCore",
   "DifferenceVocabulary",
   "PrimitiveVocabulary",
   "ReaderCorpusReuse",
@@ -47,17 +43,26 @@ roots = [
 [[lean_lib]]
 name = "GenesisFoundations"
 srcDir = "U1"
-roots = ["ComputationDescent", "EncounterAlignment", "EncounterCollision", "Eschaton", "PartialObservation", "ReciprocalHandoff",
-  "GenesisReadings", "GenesisPassage", "GenesisRealization", "GenesisRoster", "U1Genesis"]
+roots = [
+  "PrimDiff", "PrimitiveCore", "DerivationBasic", "DiffInterface", "RelationFoundations",
+  "ComputationDescent", "EncounterAlignment", "EncounterCollision", "PartialObservation", "ReciprocalHandoff",
+  "ContextReadings", "PassageReadings", "ColumnInstallation", "RosterPreparation", "ContextProgram",
+]
 
 [[lean_lib]]
 name = "GenesisPrototype"
 srcDir = "U1"
+roots = ["FourStartingPoints"]
 
 [[lean_lib]]
 name = "U1ContactChecks"
 srcDir = "U1"
 roots = ["LocalContactWarrant", "ContactHandoff", "FixedCueResponse"]
+
+[[lean_lib]]
+name = "LegacyU1Imports"
+srcDir = "LegacyImports"
+roots = ["Eschaton", "GenesisPrototype", "GenesisReadings", "GenesisPassage", "GenesisRealization", "GenesisRoster", "U1Genesis"]
 
 [[lean_lib]]
 name = "SpineReplays"

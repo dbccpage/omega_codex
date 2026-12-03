@@ -29,6 +29,20 @@ class CosmosAuditTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, error):
                         check_lake_roots(package, self.manifest)
 
+    def test_foundation_imports_resolve_beside_the_entry_point(self):
+        entry = PACKAGE / "U1/RelationFoundations.lean"
+        imports = [line.split()[1] for line in entry.read_text(encoding="utf-8").splitlines()
+                   if line.startswith("import ")]
+        self.assertCountEqual(imports, ["PrimDiff", "PrimitiveCore", "DerivationBasic", "DiffInterface"])
+        config = (PACKAGE / "lakefile.toml").read_text(encoding="utf-8")
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp)
+            misplaced = config.replace('  "PrimDiff", "PrimitiveCore",', '  "PrimitiveCore",')
+            misplaced = misplaced.replace('  "AttestationControls",', '  "AttestationControls", "PrimDiff",')
+            (package / "lakefile.toml").write_text(misplaced, encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "U1 foundation|U1 package roots"):
+                check_lake_roots(package, self.manifest)
+
     def test_u0_inventory_requires_its_registered_sources(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)

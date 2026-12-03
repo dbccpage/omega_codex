@@ -31,9 +31,18 @@ def axiom_reports(output):
             for name, deps in AXIOMS.findall(output)}
 
 
-def check_public(module, record):
-    source = U1 / (module + ".lean")
-    check_hash(source.read_bytes(), record["source_sha256"], source.name)
+def check_public(module, record, aliases):
+    current = aliases.get(module, module)
+    source = U1 / (current + ".lean")
+    # The signed-off sources used the earlier module names in import lines.
+    # Restore only those names for the historical byte check. Lean loads the live source.
+    previous = {new.encode(): old.encode() for old, new in aliases.items()}
+    raw = source.read_bytes()
+    header = re.match(rb"(?:import \w+\r?\n)*", raw)[0]
+    reviewed_header = re.sub(rb"(?m)^import (\w+)(?=\r?$)",
+                             lambda m: b"import " + previous.get(m[1], m[1]), header)
+    reviewed = reviewed_header + raw[len(header):]
+    check_hash(reviewed, record["source_sha256"], source.name)
     names = {}
     for row in record["theorems"]:
         name = row["name"]
@@ -41,7 +50,7 @@ def check_public(module, record):
             name = f"OmegaCodex.U1.{module}.{name}"
         names[name] = row
     commands = "".join(f"#check {name}\n#print axioms {name}\n" for name in names)
-    output = run_lean(f"import {module}\n" + commands)
+    output = run_lean(f"import {current}\n" + commands)
     if axiom_reports(output) != {name: sorted(row["axioms"]) for name, row in names.items()}:
         raise ValueError(f"Public axiom reports differ for {module}")
     # Each #check immediately precedes the axiom report for the same declaration.
@@ -67,12 +76,13 @@ def main():
     contact_bytes = (U1 / "contact_verification.json").read_bytes()
     contact = json.loads(contact_bytes)
     fixed = json.loads((U1 / "fixed_cue_verification.json").read_bytes())
-    program = json.loads((U1 / "genesis_program_verification.json").read_bytes())
+    program = json.loads((U1 / "program_verification.json").read_bytes())
     check_hash(contact_bytes, fixed["previous_receipt"]["sha256"], "contact_verification.json")
-    subprocess.run(["lake", "build", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks"],
+    subprocess.run(["lake", "build", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks", "LegacyU1Imports"],
                    cwd=PACKAGE, check=True)
     public = {**contact["modules"], "FixedCueResponse": fixed["lean"], **program["modules"]}
-    count = sum(check_public(name, record) for name, record in public.items())
+    aliases = json.loads((PACKAGE / "flat_sources.json").read_bytes())["u1_import_aliases"]
+    count = sum(check_public(name, record, aliases) for name, record in public.items())
     controls = 0
     for row in contact["independent_review"]["sources_and_controls"]:
         module = row["module"]
@@ -88,7 +98,7 @@ def main():
         controls += check_controls(row["file"], row["lean_source"], row["sha256"], expected)
     row = program["controls"]
     controls += check_controls(row["file"], row["lean_source"], row["sha256"], row["axioms"])
-    review = json.loads((U1 / "genesis_program_review.json").read_bytes())
+    review = json.loads((U1 / "program_review.json").read_bytes())
     report = review["receipt"]
     recorded = (json.dumps(report, ensure_ascii=False, indent=2) + "\n").encode()
     check_hash(recorded, review["receipt_sha256"], "independent Genesis review receipt")
@@ -100,10 +110,12 @@ def main():
     public_axioms = {t["name"]: sorted(t["axioms"]) for mod in program["modules"].values() for t in mod["theorems"]}
     controls += check_controls("JoinedGenesisReview.lean", review["lean_source"], report["review_source_sha256"],
                                reviewer, {n: public_axioms[n] for n in expected.keys() - reviewer.keys()})
-    for first, second in [("Eschaton", "GenesisPrototype"), ("GenesisPrototype", "Eschaton")]:
-        run_lean(f"import {first}\nimport {second}\nimport FixedCueResponse\n")
+    # Both the public names and the present names support either import order.
+    for first, second in [("Eschaton", "GenesisPrototype"), ("RelationFoundations", "FourStartingPoints")]:
+        for a, b in [(first, second), (second, first)]:
+            run_lean(f"import {a}\nimport {b}\nimport FixedCueResponse\n")
     print(f"Verified {count} public theorem types and axiom sets, {controls} independent controls, "
-          "and both Genesis import orders.")
+          "and both import orders with current and published names.")
 
 
 if __name__ == "__main__":
