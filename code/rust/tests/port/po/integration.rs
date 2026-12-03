@@ -241,6 +241,22 @@ fn relocated_receipt_accepts_the_registered_caqd_math_path() {
     let receipt = root.join("receipt.json");
     write(&receipt, receipt_json(recorded, &sha256_hex(&body), "").as_bytes());
     verify_lean_receipt_file(&receipt, root, false).unwrap();
+
+    // A physical source directory is not part of the public module name.
+    let retired_olean = root.join(".lake/build/lib/lean").join(Path::new(recorded).with_extension("olean"));
+    write(&retired_olean, b"retired layout");
+    let olean = root.join(".lake/build/lib/lean/ProjectionObstruction/CAQD/Core.olean");
+    let source_time = mtime(&root.join(current));
+    set_mtime(&retired_olean, source_time + Duration::from_secs(10));
+    assert!(verify_lean_receipt_file(&receipt, root, true).unwrap_err().message.contains("missing"));
+    write(&olean, b"public module");
+    set_mtime(&olean, source_time - Duration::from_secs(10));
+    assert!(verify_lean_receipt_file(&receipt, root, true).unwrap_err().message.contains("stale"));
+    set_mtime(&olean, source_time + Duration::from_secs(10));
+    verify_lean_receipt_file(&receipt, root, true).unwrap();
+
+    write(&receipt, receipt_json(current, &sha256_hex(&body), "").as_bytes());
+    verify_lean_receipt_file(&receipt, root, true).unwrap();
 }
 
 #[test]

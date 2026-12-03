@@ -20,7 +20,7 @@ python governance/lean/math_ownership/caqd/replay.py \
   --lean /workspace/.toolchains/lean-4.36.0/bin/lean
 ```
 
-The script checks the reviewed hashes of all six files and the direct and transitive import hashes in each earlier receipt. It copies those exact bytes into an empty directory for each compiler. Lean reads the module headers, compiles the chain from `Core` through `AxiomAudit`, and reports the dependencies of all fifteen theorems from the fresh compiled modules. `Init` is the only external import in that chain. [Original ownership reviews](../../../../../governance/lean/math_ownership/reviews/projection-obstruction.tsv) · [Core ownership review](../../../../../governance/lean/math_ownership/reviews.tsv)
+The script checks the reviewed hashes of all six files. It verifies the path and SHA-256 of each of the five historical receipts against the reviewed source edition before using its theorem list. It also checks each direct and transitive import hash. It copies those exact bytes into an empty directory for each compiler. Lean reads the module headers, compiles the chain from `Core` through `AxiomAudit`, and reports the dependencies of all fifteen theorems from the fresh compiled modules. `Init` is the only external import in that chain. [Original ownership reviews](../../../../../governance/lean/math_ownership/reviews/projection-obstruction.tsv) · [Core ownership review](../../../../../governance/lean/math_ownership/reviews.tsv)
 
 ## Physical ownership and toolchain migration
 
@@ -34,7 +34,7 @@ The root Lake package builds the five public math modules from this directory th
 | `ErrorBound` | [TFQ-0679](../../../../../dag/v2/nodes/c2/tfq-0679.json) |
 | `ShortTimeRate` | [TFQ-0681](../../../../../dag/v2/nodes/71/tfq-0681.json) |
 
-Each historical proof receipt records its original `lean4` path and SHA-256. The Rust reader follows that path’s direct relocation, checks the source bytes and, in strict mode, checks the public compiled module and its timestamp. To replay all five receipts in strict mode from the repository root, run the following commands. [Relocations](../../../../../dag/derivations/lean_receipt_relocations.json) · [Receipt reader](../../../../../code/rust/po/receipts.rs)
+Each historical proof receipt records its original `lean4` path and SHA-256. The Rust reader follows that path’s direct relocation, checks the source bytes and, in strict mode, checks the public compiled module and its timestamp. A receipt naming the Math source directly uses the same public module path. To replay all five receipts in strict mode from the repository root, run the following commands. [Relocations](../../../../../dag/derivations/lean_receipt_relocations.json) · [Receipt reader](../../../../../code/rust/po/receipts.rs)
 
 ```sh
 lake build ProjectionObstruction
