@@ -22,7 +22,7 @@
   },
   "estate_by_registration": {
     "atlas-archive/direct-reference": 35,
-    "atlas-archive/no-direct-reference": 8262,
+    "atlas-archive/no-direct-reference": 8014,
     "derivations/direct-reference": 2226,
     "derivations/no-direct-reference": 9060,
     "education/direct-reference": 60,
@@ -31,7 +31,7 @@
     "experiments/no-direct-reference": 3205,
     "lean/direct-reference": 1259,
     "lean/no-direct-reference": 2536,
-    "normal-forms/no-direct-reference": 369,
+    "normal-forms/no-direct-reference": 396,
     "rust/direct-reference": 1156,
     "rust/no-direct-reference": 4654
   },

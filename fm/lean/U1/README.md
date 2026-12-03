@@ -1,3 +1,43 @@
 # U1 — Pre-Genesis and Genesis
 
 This directory houses the Pre-Genesis and Genesis programs.
+
+The six original modules came from the Genesis reconstruction and retain their existing Lean import names. From the repository root run `lake -d fm/lean build GenesisFoundations`.
+
+| Source | Subject |
+| --- | --- |
+| [Eschaton](Eschaton.lean) | The maintained Genesis entry point |
+| [PartialObservation](PartialObservation.lean) | Partial observations and their readout |
+| [EncounterCollision](EncounterCollision.lean) | A collision at an encounter |
+| [ComputationDescent](ComputationDescent.lean) | When a computation survives the chosen report |
+| [ReciprocalHandoff](ReciprocalHandoff.lean) | Terms for handing an answer between parties |
+| [EncounterAlignment](EncounterAlignment.lean) | Matching the parties’ local encounter records |
+
+[GenesisPrototype.lean](GenesisPrototype.lean) publishes the lab’s independent four-root experiment. It has its own `GenesisPrototype` Lake target. The [original relocation receipt](relocation.json) identifies the archive, member and source hashes. In the importable copy, the seven old convenience names live under `Eschaton.PrototypeAliases`. That keeps the maintained `Eschaton.Irrefl` and `Eschaton.irrefl_witness_ne` available to clients of both modules. The seven definitions and all substantive proof namespaces retain their original bodies. Replacing `Eschaton.PrototypeAliases` with `Eschaton` recovers the original SHA-256 `109f153e8938d1493cbc19d857c7507f4903aadcff3a98efba7686e19983d1cf`. To build all ten U1 modules from the repository root, run `lake -d fm/lean build GenesisFoundations GenesisPrototype U1ContactChecks`.
+
+## The first U1 bridge
+
+Run `python fm/lean/U1/replay.py` from the repository root to build the ten U1 modules, compare the contact theorem types and axiom lists with the receipts, and run the four independent Lean clients.
+
+The [U1 work queue](WORK_QUEUE.md) follows the two-grip contact and fixed-cue choice tests. The [contact receipt](contact_verification.json) and [fixed-cue receipt](fixed_cue_verification.json) retain the kernel reports and independent Lean controls.
+
+Suppose a relation holds at the supplied pair `a, b`. One extra local term already separates the endpoints. If the same relation fails at `a, a`, identifying `b` with `a` gives a contradiction. The relation may still hold at other diagonal pairs. The [prototype](GenesisPrototype.lean) calls this result `Eschaton.Relation.ne_of_local_refusal`. Without the local refusal, the always-true relation on a one-point carrier accepts both directions.
+
+What did those two parties actually do on this occasion? Cosmos 2 tested a live encounter and a replay with both formal edges and both local records fixed. In the replay one party's act is absent. A sound decision from either unchanged record must give the same answer in both histories. Of the four Boolean readers available to each voice, two can attest the live-only family and zero can attest the live encounter across the enlarged family. The relevant rule is [`warrantsAt_iff`](../EncounterPerformance.lean). The next U1 construction must name what the parties can use to distinguish the replay, and who supplies that term.
+
+Counting *all* the parties costs another term. A second, disjoint pair can preserve every observation on the first pair. The [OWE-05 orbit proof and control](../../../dag/derivations/owe_05_occurrence_license/partner_orbit_coverage.md) identify exactly where coverage enters.
+
+### Sources for the joint reconstruction
+
+Cosmos 1 owns the next construction. Cosmos 2 tests what a second allowed history can preserve. Read the local rows under `_genesis_lean/_genesis_lean_files`. The repository rows are pinned to the reviewed commit.
+
+| Collection | Source | Starting declaration | SHA-256 |
+| --- | --- | --- | --- |
+| Local Genesis archive | `0_genesis_initial/PrimDiff.lean` | `irrefl_witness_ne` | `10d4659e3774a69695f4d37614c9f56c8e7e72b484204c68f0dd9baf98c8835e` |
+| Local Genesis archive | `0_genesis_initial/PrimitiveCore.lean` | `Setting` | `63e2d3b6263930769263504385604f8861c34f2684f171026d3b7491769d88ff` |
+| Local Genesis archive | `0_genesis_initial/DiffInterface.lean` | `ZeroRel` | `94432a5e2056634792ca7fc34a55540bc87494defd7d91048275b4a802f98da5` |
+| Local Genesis archive | `0_genesis_initial/Apartness.lean` | `IsApart` | `ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288` |
+| Local Genesis archive | `0_genesis_initial/ObsDescent.lean` | `descend` | `6595310b18fff4e55cea1d22f1c8d825d3b4ec4796be31cf292bfc4fd799f0ba` |
+| Local Genesis archive | `0_genesis_initial/Basic.lean` | `Inst` | `bcd7c7f9bbc6a0786fcdc504a6d8efce2dc1bafe0eaac44767dd2ef16a80c019` |
+| Omega Codex | [PrimitiveWitness.lean](https://github.com/dbccpage/omega_codex/blob/e8330182365631e8a07b30cfba5463dbd46d8bcb/lean4/OmegaCodexEschaton/PrimitiveWitness.lean) | `irrefl_witness_ne` | `5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3` |
+| Omega Codex | [PointedOccurrence.lean](https://github.com/dbccpage/omega_codex/blob/e8330182365631e8a07b30cfba5463dbd46d8bcb/lean4/OmegaCodexEschaton/PointedOccurrence.lean) | `PairOrbit` | `79638fafba3e35fad20b13532615e1373d3ffe84cfc50efcf8b19e777467125f` |
