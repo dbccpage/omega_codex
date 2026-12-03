@@ -1,4 +1,4 @@
-import FiniteHermitianization
+import WitnessedDifference.FiniteHermitianization
 
 /-!
 # A one-component nearest-neighbour walk cannot mix

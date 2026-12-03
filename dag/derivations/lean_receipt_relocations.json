@@ -1594,5 +1594,10 @@
   "lean4/ProjectionObstruction/CAQD/LocalDecomposition.lean": "fm/lean/Math/ProjectionObstruction/CAQD/LocalDecomposition.lean",
   "lean4/ProjectionObstruction/CAQD/ErrorBound.lean": "fm/lean/Math/ProjectionObstruction/CAQD/ErrorBound.lean",
   "lean4/ProjectionObstruction/CAQD/ShortTimeRate.lean": "fm/lean/Math/ProjectionObstruction/CAQD/ShortTimeRate.lean",
-  "lean4/ProjectionObstruction/CAQD/AxiomAudit.lean": "fm/lean/Math/ProjectionObstruction/CAQD/AxiomAudit.lean"
+  "lean4/ProjectionObstruction/CAQD/AxiomAudit.lean": "fm/lean/Math/ProjectionObstruction/CAQD/AxiomAudit.lean",
+  "fm/lean/PhaseKernels/QiMatrixCayley.lean": "fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
+  "lean4/PhaseKernels/QiMatrixCayley.lean": "fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
+  "fm/lean/CayleyStep.lean": "fm/lean/Math/PhaseKernels/CayleyStep.lean",
+  "lean4/PhaseKernels/CayleyStep.lean": "fm/lean/Math/PhaseKernels/CayleyStep.lean",
+  "fm/lean/FiniteHermitianization.lean": "fm/lean/WitnessedDifference/FiniteHermitianization.lean"
 }

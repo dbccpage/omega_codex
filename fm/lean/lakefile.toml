@@ -76,9 +76,8 @@ defaultFacets = ["extraDep"]
 name = "SpineReplays"
 roots = [
   "AdditiveTensorCompletion",
-  "CayleyStep",
   "DaggerObserverPairing",
-  "FiniteHermitianization",
+  "WitnessedDifference.FiniteHermitianization",
   "FiniteStateEffectReadout",
   "HappyMincut",
   "MatrixAdapter",
@@ -621,12 +620,13 @@ roots = [
   "Computation.SourceCoding",
   "Computation.TuringRewriting",
   "FiniteToContinuum.DyadicDualThreads",
+  "PhaseKernels.CayleyStep",
+  "PhaseKernels.QiMatrixCayley",
 ]
 
 [[lean_lib]]
 name = "CheckpointMathInputs"
 roots = [
-  "PhaseKernels.QiMatrixCayley",
   "WitnessedDifference.DyadicPresentation",
   "WitnessedDifference.F2.DyadicSchedules",
   "WitnessedDifference.ShadowPhaseBlindDescent",

@@ -707,7 +707,8 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
         "lean-toolchain", "lean4/**", "fm/lean/Math/DitaTorus.lean",
         "fm/lean/Math/BornObserver/**", "fm/lean/Math/Computation/**",
         "fm/lean/Math/DitaTorus/**", "fm/lean/Math/FiniteToContinuum/**",
-        "fm/lean/Math/NumberTheory/**", "fm/lean/Math/ProjectionObstruction/CAQD/**",
+        "fm/lean/Math/NumberTheory/**", "fm/lean/Math/PhaseKernels/**",
+        "fm/lean/Math/ProjectionObstruction/CAQD/**",
     ] {
         assert!(lean_paths.iter().any(|watched| watched == path), "unwatched root Lean input: {path}");
     }

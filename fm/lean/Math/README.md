@@ -12,6 +12,8 @@ The [placement register](Placement/README.md) covers the 453 original root sourc
 
 ## Omega Codex libraries
 
+The root project and FM checkpoint both import `PhaseKernels.QiMatrixCayley` and `PhaseKernels.CayleyStep` from this directory. Run `lake build PhaseKernels` at the repository root or `lake build +PhaseKernels.QiMatrixCayley` from `fm/lean`. The Math package registers the same sources in its `phase_kernels` library. [PhaseKernels sources](PhaseKernels)
+
 The root Lake project builds [DitaTorus](DitaTorus.lean), [Computation](Computation), [BornObserver](BornObserver), [NumberTheory](NumberTheory) and [FiniteToContinuum](FiniteToContinuum) directly from this directory with Lean 4.33.0. Their module names and proof bytes match revision `1d25e0c54c2da69c8f863c061ef705e0c9bd62cc`. Run `lake build DitaTorus Computation BornObserver NumberTheory FiniteToContinuum` at the repository root. The [receipt path map](../../../dag/derivations/lean_receipt_relocations.json) maps earlier receipt paths to these sources. Historical records retain the paths and hashes they reviewed. The [seven grade-one replays](../../../dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout) record the native Lean checks for this layout.
 
 In the nested math package, the corresponding Lake targets are `DitaTorus`, `computation`, `born_observer`, `+NumberTheory.FermatPrimes` and `finite_to_continuum`. Before the PascalCase move, a scoped build with its Lean 4.34.1 settings compiled all 103 source files and their 67 local dependencies.
