@@ -2,11 +2,6 @@ path	estate	tracked_files_below	referenced_files_below	dag_ids_linked_below	link
 atlas/archive	atlas-archive	8095	35	DER-341,DER-16001,DER-16002,DER-16003,DER-16004,DER-16005,DER-16006,DER-16007,DER-16008,DER-16009,DER-16010,DER-16011,DER-16012,DER-16013,DER-16014,DER-16015,DER-16016,DER-16017,DER-16018,DER-16019,DER-16020,DER-16021,DER-16022,DER-16023,DER-16024,DER-16025,DER-16026,DER-16027,DER-16028,DER-16029,DER-16030,DER-16031,DER-16032,DER-16033,DER-16034,DER-16035,DER-16036,DER-16037,DER-16038,DER-16309,DER-16310,DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340,DER-16356,DER-16358,OWE-8101,OWE-8102,OWE-8103,OWE-8104,OWE-8105,OWE-8106,OWE-8107,OWE-8108,OWE-8109,OWE-8110,OWE-8111,OWE-8112,OWE-8113,OWE-8114,OWE-8115,OWE-8116,OWE-8117,OWE-8118,OWE-8119,OWE-8120,OWE-8121,OWE-8122,OWE-8123,OWE-8124,OWE-8125,OWE-8126,OWE-8127,OWE-8128,OWE-8129,OWE-8130,OWE-8131,OWE-8132,TFQ-0600,TFQ-0609,TFQ-0611	algebraic-topology,category-theory,chain-complexes,contextuality,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,graph-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,model-theory,operator-theory,optimization,order-theory,probability,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,scheduling,sets-and-relations,statistics
 atlas/archive/000_genesis	atlas-archive	356	0		
 atlas/archive/000_genesis/000_u0_eschaton	atlas-archive	1	0		
-atlas/archive/000_genesis/paper	atlas-archive	3	0		
-atlas/archive/000_genesis/code	atlas-archive	4	0		
-atlas/archive/000_genesis/code/tests	atlas-archive	3	0		
-atlas/archive/000_genesis/docs	atlas-archive	4	0		
-atlas/archive/000_genesis/lean4	atlas-archive	4	0		
 atlas/archive/000_genesis/001_pregenesis_mssn	atlas-archive	71	0		
 atlas/archive/000_genesis/001_pregenesis_mssn/code	atlas-archive	24	0		
 atlas/archive/000_genesis/001_pregenesis_mssn/code/grammar	atlas-archive	7	0		
@@ -40,6 +35,11 @@ atlas/archive/000_genesis/003_u1_genesis/lean4/SecondRun	atlas-archive	3	0
 atlas/archive/000_genesis/003_u1_genesis/manifests	atlas-archive	5	0		
 atlas/archive/000_genesis/003_u1_genesis/scripts	atlas-archive	4	0		
 atlas/archive/000_genesis/003_u1_genesis/tools	atlas-archive	3	0		
+atlas/archive/000_genesis/code	atlas-archive	4	0		
+atlas/archive/000_genesis/code/tests	atlas-archive	3	0		
+atlas/archive/000_genesis/docs	atlas-archive	4	0		
+atlas/archive/000_genesis/lean4	atlas-archive	4	0		
+atlas/archive/000_genesis/paper	atlas-archive	3	0		
 atlas/archive/001_witnessed_difference_programme	atlas-archive	2349	3	DER-341,DER-16356	algebraic-topology,formal-verification,relational-structures,scheduling
 atlas/archive/001_witnessed_difference_programme/code	atlas-archive	1135	0		
 atlas/archive/001_witnessed_difference_programme/code/additive_tensor	atlas-archive	4	0		
@@ -795,6 +795,64 @@ atlas/archive/004_cognitive_warfare_and_limits_of_knowing/180_research/source_re
 atlas/archive/004_cognitive_warfare_and_limits_of_knowing/180_research/source_repo_support/quantum_relational_rsi	atlas-archive	16	0		
 atlas/archive/004_cognitive_warfare_and_limits_of_knowing/180_research/source_repo_support/quantum_relational_rsi/outputs	atlas-archive	9	0		
 atlas/archive/004_cognitive_warfare_and_limits_of_knowing/synthesis	atlas-archive	6	0		
+atlas/archive/005_local_green_global_red_lggr	atlas-archive	370	9	DER-16001,DER-16002,DER-16003,DER-16004,DER-16005,DER-16006,DER-16007,DER-16008,DER-16009,DER-16010,DER-16011,DER-16012,DER-16013,DER-16014,DER-16015,DER-16016,DER-16017,DER-16018,DER-16019,DER-16020,DER-16021,DER-16022,DER-16023,DER-16024,DER-16025,DER-16026,DER-16027,DER-16028,DER-16029,DER-16030,DER-16031,DER-16032,DER-16033,DER-16034,DER-16035,DER-16036,DER-16037,DER-16038,OWE-8101,OWE-8102,OWE-8103,OWE-8104,OWE-8105,OWE-8106,OWE-8107,OWE-8108,OWE-8109,OWE-8110,OWE-8111,OWE-8112,OWE-8113,OWE-8114,OWE-8115,OWE-8116,OWE-8117,OWE-8118,OWE-8119,OWE-8120,OWE-8121	algebraic-topology,category-theory,chain-complexes,contextuality,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,graph-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,model-theory,optimization,order-theory,probability,proof-theory,quantum-formalism,sets-and-relations,statistics
+atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels	atlas-archive	87	1	OWE-8114	
+atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/code	atlas-archive	11	0		
+atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/code/tests	atlas-archive	7	0		
+atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/docs	atlas-archive	9	0		
+atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks	atlas-archive	10	0		
+atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/lean4	atlas-archive	31	0		
+atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/public_export	atlas-archive	7	0		
+atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/scripts	atlas-archive	5	0		
+atlas/archive/005_local_green_global_red_lggr/020_lggr_ii_organizational_gluing	atlas-archive	50	1	OWE-8115	
+atlas/archive/005_local_green_global_red_lggr/020_lggr_ii_organizational_gluing/code	atlas-archive	6	0		
+atlas/archive/005_local_green_global_red_lggr/020_lggr_ii_organizational_gluing/code/tests	atlas-archive	4	0		
+atlas/archive/005_local_green_global_red_lggr/020_lggr_ii_organizational_gluing/docs	atlas-archive	8	0		
+atlas/archive/005_local_green_global_red_lggr/020_lggr_ii_organizational_gluing/jupyter_notebooks	atlas-archive	1	0		
+atlas/archive/005_local_green_global_red_lggr/020_lggr_ii_organizational_gluing/lean4	atlas-archive	13	0		
+atlas/archive/005_local_green_global_red_lggr/020_lggr_ii_organizational_gluing/public_export	atlas-archive	4	0		
+atlas/archive/005_local_green_global_red_lggr/020_lggr_ii_organizational_gluing/scripts	atlas-archive	4	0		
+atlas/archive/005_local_green_global_red_lggr/030_lggr_iii_epk_gtla_overlay	atlas-archive	53	1	OWE-8116	
+atlas/archive/005_local_green_global_red_lggr/030_lggr_iii_epk_gtla_overlay/code	atlas-archive	8	0		
+atlas/archive/005_local_green_global_red_lggr/030_lggr_iii_epk_gtla_overlay/code/tests	atlas-archive	5	0		
+atlas/archive/005_local_green_global_red_lggr/030_lggr_iii_epk_gtla_overlay/docs	atlas-archive	9	0		
+atlas/archive/005_local_green_global_red_lggr/030_lggr_iii_epk_gtla_overlay/jupyter_notebooks	atlas-archive	7	0		
+atlas/archive/005_local_green_global_red_lggr/030_lggr_iii_epk_gtla_overlay/lean4	atlas-archive	6	0		
+atlas/archive/005_local_green_global_red_lggr/030_lggr_iii_epk_gtla_overlay/public_export	atlas-archive	4	0		
+atlas/archive/005_local_green_global_red_lggr/030_lggr_iii_epk_gtla_overlay/scripts	atlas-archive	5	0		
+atlas/archive/005_local_green_global_red_lggr/040_lggr_iv_finite_presentations_completion_relative	atlas-archive	40	1	OWE-8117	
+atlas/archive/005_local_green_global_red_lggr/040_lggr_iv_finite_presentations_completion_relative/code	atlas-archive	8	0		
+atlas/archive/005_local_green_global_red_lggr/040_lggr_iv_finite_presentations_completion_relative/code/tests	atlas-archive	6	0		
+atlas/archive/005_local_green_global_red_lggr/040_lggr_iv_finite_presentations_completion_relative/docs	atlas-archive	6	0		
+atlas/archive/005_local_green_global_red_lggr/040_lggr_iv_finite_presentations_completion_relative/jupyter_notebooks	atlas-archive	1	0		
+atlas/archive/005_local_green_global_red_lggr/040_lggr_iv_finite_presentations_completion_relative/lean4	atlas-archive	6	0		
+atlas/archive/005_local_green_global_red_lggr/040_lggr_iv_finite_presentations_completion_relative/public_export	atlas-archive	2	0		
+atlas/archive/005_local_green_global_red_lggr/040_lggr_iv_finite_presentations_completion_relative/scripts	atlas-archive	4	0		
+atlas/archive/005_local_green_global_red_lggr/050_lggr_v_local_green_global_red	atlas-archive	56	1	OWE-8118	
+atlas/archive/005_local_green_global_red_lggr/050_lggr_v_local_green_global_red/code	atlas-archive	20	0		
+atlas/archive/005_local_green_global_red_lggr/050_lggr_v_local_green_global_red/docs	atlas-archive	2	0		
+atlas/archive/005_local_green_global_red_lggr/050_lggr_v_local_green_global_red/jupyter_notebooks	atlas-archive	3	0		
+atlas/archive/005_local_green_global_red_lggr/050_lggr_v_local_green_global_red/lean4	atlas-archive	10	0		
+atlas/archive/005_local_green_global_red_lggr/050_lggr_v_local_green_global_red/public_export	atlas-archive	1	0		
+atlas/archive/005_local_green_global_red_lggr/050_lggr_v_local_green_global_red/scripts	atlas-archive	2	0		
+atlas/archive/005_local_green_global_red_lggr/050_lggr_v_local_green_global_red/tools	atlas-archive	3	0		
+atlas/archive/005_local_green_global_red_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing	atlas-archive	45	1	OWE-8119	
+atlas/archive/005_local_green_global_red_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/code	atlas-archive	6	0		
+atlas/archive/005_local_green_global_red_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/code/tests	atlas-archive	4	0		
+atlas/archive/005_local_green_global_red_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/docs	atlas-archive	8	0		
+atlas/archive/005_local_green_global_red_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/figures	atlas-archive	4	0		
+atlas/archive/005_local_green_global_red_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/jupyter_notebooks	atlas-archive	2	0		
+atlas/archive/005_local_green_global_red_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4	atlas-archive	6	0		
+atlas/archive/005_local_green_global_red_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/scripts	atlas-archive	5	0		
+atlas/archive/005_local_green_global_red_lggr/070_lggr_vii_projection_residuals_and_witness_composition	atlas-archive	14	1	OWE-8120	
+atlas/archive/005_local_green_global_red_lggr/070_lggr_vii_projection_residuals_and_witness_composition/code	atlas-archive	2	0		
+atlas/archive/005_local_green_global_red_lggr/070_lggr_vii_projection_residuals_and_witness_composition/code/tests	atlas-archive	1	0		
+atlas/archive/005_local_green_global_red_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lean4	atlas-archive	6	0		
+atlas/archive/005_local_green_global_red_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing	atlas-archive	20	1	OWE-8121	
+atlas/archive/005_local_green_global_red_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/code	atlas-archive	2	0		
+atlas/archive/005_local_green_global_red_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/code/tests	atlas-archive	1	0		
+atlas/archive/005_local_green_global_red_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4	atlas-archive	6	0		
+atlas/archive/005_local_green_global_red_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/receipts	atlas-archive	5	0		
 atlas/archive/040_genesis_ongoing	atlas-archive	2022	0		
 atlas/archive/040_genesis_ongoing/.github	atlas-archive	1	0		
 atlas/archive/040_genesis_ongoing/.github/workflows	atlas-archive	1	0		
@@ -1120,64 +1178,6 @@ atlas/archive/080_simplex_normal_forms_source/lean4	atlas-archive	5	0
 atlas/archive/080_simplex_normal_forms_source/lean4/SimplexNf	atlas-archive	2	0		
 atlas/archive/080_simplex_normal_forms_source/normal_forms	atlas-archive	1	0		
 atlas/archive/080_simplex_normal_forms_source/scripts	atlas-archive	1	0		
-atlas/archive/100_lggr	atlas-archive	370	9	DER-16001,DER-16002,DER-16003,DER-16004,DER-16005,DER-16006,DER-16007,DER-16008,DER-16009,DER-16010,DER-16011,DER-16012,DER-16013,DER-16014,DER-16015,DER-16016,DER-16017,DER-16018,DER-16019,DER-16020,DER-16021,DER-16022,DER-16023,DER-16024,DER-16025,DER-16026,DER-16027,DER-16028,DER-16029,DER-16030,DER-16031,DER-16032,DER-16033,DER-16034,DER-16035,DER-16036,DER-16037,DER-16038,OWE-8101,OWE-8102,OWE-8103,OWE-8104,OWE-8105,OWE-8106,OWE-8107,OWE-8108,OWE-8109,OWE-8110,OWE-8111,OWE-8112,OWE-8113,OWE-8114,OWE-8115,OWE-8116,OWE-8117,OWE-8118,OWE-8119,OWE-8120,OWE-8121	algebraic-topology,category-theory,chain-complexes,contextuality,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,graph-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,model-theory,optimization,order-theory,probability,proof-theory,quantum-formalism,sets-and-relations,statistics
-atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels	atlas-archive	87	1	OWE-8114	
-atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/code	atlas-archive	11	0		
-atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/code/tests	atlas-archive	7	0		
-atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/docs	atlas-archive	9	0		
-atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks	atlas-archive	10	0		
-atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lean4	atlas-archive	31	0		
-atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/public_export	atlas-archive	7	0		
-atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/scripts	atlas-archive	5	0		
-atlas/archive/100_lggr/020_lggr_ii_organizational_gluing	atlas-archive	50	1	OWE-8115	
-atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/code	atlas-archive	6	0		
-atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/code/tests	atlas-archive	4	0		
-atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/docs	atlas-archive	8	0		
-atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/jupyter_notebooks	atlas-archive	1	0		
-atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lean4	atlas-archive	13	0		
-atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/public_export	atlas-archive	4	0		
-atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/scripts	atlas-archive	4	0		
-atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay	atlas-archive	53	1	OWE-8116	
-atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/code	atlas-archive	8	0		
-atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/code/tests	atlas-archive	5	0		
-atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/docs	atlas-archive	9	0		
-atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/jupyter_notebooks	atlas-archive	7	0		
-atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/lean4	atlas-archive	6	0		
-atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/public_export	atlas-archive	4	0		
-atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/scripts	atlas-archive	5	0		
-atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative	atlas-archive	40	1	OWE-8117	
-atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/code	atlas-archive	8	0		
-atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/code/tests	atlas-archive	6	0		
-atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/docs	atlas-archive	6	0		
-atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/jupyter_notebooks	atlas-archive	1	0		
-atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/lean4	atlas-archive	6	0		
-atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/public_export	atlas-archive	2	0		
-atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/scripts	atlas-archive	4	0		
-atlas/archive/100_lggr/050_lggr_v_local_green_global_red	atlas-archive	56	1	OWE-8118	
-atlas/archive/100_lggr/050_lggr_v_local_green_global_red/code	atlas-archive	20	0		
-atlas/archive/100_lggr/050_lggr_v_local_green_global_red/docs	atlas-archive	2	0		
-atlas/archive/100_lggr/050_lggr_v_local_green_global_red/jupyter_notebooks	atlas-archive	3	0		
-atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4	atlas-archive	10	0		
-atlas/archive/100_lggr/050_lggr_v_local_green_global_red/public_export	atlas-archive	1	0		
-atlas/archive/100_lggr/050_lggr_v_local_green_global_red/scripts	atlas-archive	2	0		
-atlas/archive/100_lggr/050_lggr_v_local_green_global_red/tools	atlas-archive	3	0		
-atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing	atlas-archive	45	1	OWE-8119	
-atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/code	atlas-archive	6	0		
-atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/code/tests	atlas-archive	4	0		
-atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/docs	atlas-archive	8	0		
-atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/figures	atlas-archive	4	0		
-atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/jupyter_notebooks	atlas-archive	2	0		
-atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4	atlas-archive	6	0		
-atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/scripts	atlas-archive	5	0		
-atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition	atlas-archive	14	1	OWE-8120	
-atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/code	atlas-archive	2	0		
-atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/code/tests	atlas-archive	1	0		
-atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lean4	atlas-archive	6	0		
-atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing	atlas-archive	20	1	OWE-8121	
-atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/code	atlas-archive	2	0		
-atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/code/tests	atlas-archive	1	0		
-atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4	atlas-archive	6	0		
-atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/receipts	atlas-archive	5	0		
 atlas/archive/quantum_like_files	atlas-archive	155	0		
 atlas/archive/quantum_like_files/code	atlas-archive	21	0		
 atlas/archive/quantum_like_files/fsp	atlas-archive	120	0		

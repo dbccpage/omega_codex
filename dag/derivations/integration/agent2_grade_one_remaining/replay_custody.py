@@ -16,8 +16,8 @@ def main():
             "operations": "operations",
             "code/rust/src": "code/rust/src",
             "code/rust/checks": "code/rust/src/checks",
-            "atlas/archive/040_lggr": "atlas/archive/100_lggr",
-            "atlas/archive/050_lggr_local_green_global_red": "atlas/archive/100_lggr",
+            "atlas/archive/040_lggr": "atlas/archive/005_local_green_global_red_lggr",
+            "atlas/archive/050_lggr_local_green_global_red": "atlas/archive/005_local_green_global_red_lggr",
         }
         for historical, current in aliases.items():
             link = view / historical

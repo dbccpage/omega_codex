@@ -105,12 +105,12 @@ fn every_archived_file_retains_its_bytes_and_path() {
     );
     assert!(
         !lggr_derivations::repo::omega_root()
-            .join("atlas/archive/100_lggr/source")
+            .join("atlas/archive/005_local_green_global_red_lggr/source")
             .exists()
     );
     assert!(
         !lggr_derivations::repo::omega_root()
-            .join("atlas/archive/100_lggr/_support")
+            .join("atlas/archive/005_local_green_global_red_lggr/_support")
             .exists()
     );
     for &(p, expected_bytes, expected_sha256) in COMBINED_CHORD_SQUARE_FILES {
