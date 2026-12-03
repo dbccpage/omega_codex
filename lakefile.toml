@@ -1169,8 +1169,13 @@ roots = ["PhaseKernels.CayleyStep", "PhaseKernels.QiMatrixCayley"]
 
 [[lean_lib]]
 name = "PhaseKernels"
+roots = []
+needs = ["PhaseKernelsCore", "PhaseKernelsMath"]
+defaultFacets = ["extraDep"]
+
+[[lean_lib]]
+name = "PhaseKernelsCore"
 srcDir = "lean4"
-needs = ["PhaseKernelsMath"]
 roots = [
   "PhaseKernels.QuadraticMassKeeping",
   "PhaseKernels.GaussNorm",
