@@ -1,5 +1,7 @@
 # Proposal Fidelity Protocol (PFP)
 
+Deposited into omega_codex at `experiments/pfp/` from `proposal_fidelity_protocol_pfp` commit `d8260ceb4013fd299fda11d4f4e5e809a658fde1`. The earlier omega_codex reconstruction that differed is in [`prior_omega_reconstruction/`](prior_omega_reconstruction/README.md). Record of the deposit: [`IMPORT.md`](IMPORT.md).
+
 **Verification, typed composition and prompt evolution for LLMs and agent systems.**
 
 PFP brings together a proposal/checking protocol, an operad system for composing
