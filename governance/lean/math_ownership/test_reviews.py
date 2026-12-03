@@ -5,7 +5,8 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit import REVIEW_COLUMNS, REVIEW_INPUT, check_review_evidence, load_reviews, review
+from audit import (FORMER_MUB_SOURCE_MAP, MUB_SOURCE_MAP, REVIEW_COLUMNS, REVIEW_INPUT,
+                   check_review_evidence, load_reviews, mub_evidence, review)
 from compare_moves import read_checkpoint
 
 
@@ -77,6 +78,37 @@ class ReviewLedgerTests(unittest.TestCase):
         self.assertEqual(review(path, "b" * 64, [row["canonical_path"]], decisions, {}, fixture)["status"], "stale")
         row["canonical_path"] = path
         self.assertEqual(review(path, row["sha256"], [], decisions, {})["status"], "reviewed")
+
+    def test_pinned_mub_maps_supply_the_reviewed_path_and_digest(self):
+        path = "lean4/Tfqm/Pairing.lean"
+        digest = "a" * 64
+        old = "fm/lean/mub/Tfqm/Pairing.lean"
+        new = "fm/lean/MUB/Pairing.lean"
+        decision = {"sha256": digest, "disposition": "reuse_existing_math_source",
+                    "canonical_path": old, "reason": "Reviewed reuse", "evidence": FORMER_MUB_SOURCE_MAP}
+        header = "original_path\tcurrent_path\tsha256\trole\tdisposition\n"
+        for reference, target in [(FORMER_MUB_SOURCE_MAP, old), (MUB_SOURCE_MAP, new)]:
+            with self.subTest(reference=reference):
+                data = (header + f"{path}\t{target}\t{digest}\tTFQM source\thistorical package path retained\n").encode()
+                with patch("audit.pinned_blobs", return_value=[(reference, data)]):
+                    matches = mub_evidence("snapshot", {path: digest})
+                    self.assertFalse(mub_evidence("snapshot", {path: "b" * 64}))
+                result = review(path, digest, [target], {path: decision}, matches)
+                self.assertEqual((result["status"], result["canonical_path"], result["evidence"]),
+                                 ("reviewed", target, reference))
+                self.assertEqual(review(path, digest, [], {path: decision}, matches)["status"], "stale")
+                self.assertEqual(review(path, digest, [target], {path: decision}, {})["status"], "stale")
+                self.assertEqual(review(path, "b" * 64, [target], {path: decision}, matches)["status"], "stale")
+                wrong = {**decision, "canonical_path": "fm/lean/mub/Other/Pairing.lean"}
+                self.assertEqual(review(path, digest, [target], {path: wrong}, matches)["status"], "stale")
+        self.assertEqual(decision["canonical_path"], old)
+        self.assertEqual(decision["evidence"], FORMER_MUB_SOURCE_MAP)
+
+    def test_rejects_ambiguous_or_missing_mub_source_maps(self):
+        for maps in ([], [(FORMER_MUB_SOURCE_MAP, b""), (MUB_SOURCE_MAP, b"")]):
+            with self.subTest(maps=maps), patch("audit.pinned_blobs", return_value=maps):
+                with self.assertRaisesRegex(ValueError, "Expected one MUB source map"):
+                    mub_evidence("snapshot", {})
 
     def test_rejects_broken_evidence_and_lake_targets(self):
         for ref, message in [("lakefile.toml#MissingOwnershipTarget", "Unknown Lake target"),
