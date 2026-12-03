@@ -6,6 +6,8 @@
 - **Primary DAG Claims**: 181 (`DERIVED`: 57, `OWED`: 124)
 - **Total Referencing DAG Claims**: 223
 
+[OWE-3568 on target-relative compression](owe_3568_relative_compression.md) is an open information-theory obligation. The DAG links it to [DER-109 on observer redundancy](der_109_seat_redundancy_robustness_threshold.md).
+
 ## 1. Naming Rule and Folder Structure
 
 - **Naming Rule**: Node-prefixed snake_case derivation page `der_<node_number>_<stage_or_domain_slug>_<subject_slug>.md` (for example, `der_100_coloured_window_capacity_local_strategy_class.md` in `09_information` identifies its DAG node ID and exact mathematical subject), paired with evidence receipts under `evidence/lean_receipts/<module>_verification.json` or subfolder packets `der_<id>_<slug>/`.
