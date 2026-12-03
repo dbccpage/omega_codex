@@ -6,7 +6,7 @@ The [twelve-slice warrant-to-quantum derivation](../../dag/derivations/owe_05_oc
 
 The [dependency spine](SPINE.md) explains the alternative roots, proved
 consequences, counterexamples, and open application bridges. The FM checkpoint indexes 562 Lean files. It builds 11 modules directly
-from `math/` and resolves their four namespaced checkpoint dependencies under
+from `Math/` and resolves their four namespaced checkpoint dependencies under
 `PhaseKernels/` and `WitnessedDifference/`. The remaining 547 modules are
 flat, including the four historical wrappers. Import a shared math module by
 its qualified name, for example `import Computation.CircuitCounting`.
@@ -23,6 +23,8 @@ The declared roots of these two libraries reach 82 flat modules and 2 shared imp
 on Lean 4.33.0. Use `lake -d fm/lean build +ModuleName` for one module. The
 [verification receipt](checkpoint_verification.json) records the larger scoped
 build covering 250 source paths and links its inputs to the [Lake transcript](verification/source_walk_build.log.gz).
+The receipt records 11 of those paths under the former `fm/lean/math/` directory.
+The source audit checks their bytes under `fm/lean/Math/` and uses their recorded names to reproduce the original digest.
 The [Lean axiom output](verification/checkpoint_axioms.txt) lists the dependencies
 of all 195 checkpoint theorems. Some of the wider graph requires an external
 Mathlib host. The [OWE-05 partner-name slice](../../dag/derivations/owe_05_occurrence_license/partner_name_warrant.md)
