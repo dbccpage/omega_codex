@@ -104,13 +104,13 @@
       ]
     },
     {
-      "content_sha256": "8fa9e47288002ca620f00e5118b2e92ad706285a9eecd353904f8b3be5bc143a",
+      "content_sha256": "03c7e4ce777ec24886749173965a1cb27795ca12c634e164335dd5e5747155fd",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44989_explicit_expander_family.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "bf828ed1106958fc5725f5f519023a619080e53437d52b9056c35e1df2bf3987",
+      "content_sha256": "880d000f304e298491d7e73b7e1255b944fdf37eb63a47797e3974867495a462",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
@@ -139,7 +139,7 @@
     "N01",
     "N21"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/ExplicitExpanderFamily.lean (core-only Lean 4.33.0, 61 public theorems, 16 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): mechanizes an explicit infinite constant-degree spectral expander family 100% over exact Int arithmetic (zero floats, zero Mathlib). Formalizes rotation-map graphs RotGraph N D, exact integer inner products and Cauchy-Schwarz (cauchy_schwarz, sq_finSum_le, weighted_sum_normSq_le), symmetric adjacency contraction (adjOp_symm, adjOp_contraction), integer spectral expansion SpectralBound G p q, Cheeger edge-expansion (cheeger_cutSize_ge), graph squaring and cubing (spectralBound_sq, spectralBound_cube), Reingold-Vadhan-Wigderson zig-zag product spectral bound (spectralBound_zigzag), and finite-field affine plane expanders H(F_Q) with lambda <= 1/sqrt(Q) (affineFieldGraph_spectralBound) instantiated concretely on F_37 (field37, baseH2_spectral: lambda <= 1/6) and F_37[sqrt(2)] = F_1369 (field1369, baseH1_spectral: lambda <= 1/36). Builds baseB = H1 (z) H2 and baseH4 = baseB (z) H2 (|V| = 37^8 = expanderD^2, deg = 37^2, lambda <= 101/300) and iterates G_0 = rotSq baseB, G_(t+1) = rotZigZag (rotSq (expanderG t)) baseH4 with fixed uniform degree expanderD = 37^4 = 1,874,161 (vertex incidence <= 3,748,322 independent of t, expanderG_bounded_degree), unbounded vertex count N_t = 37^(6 + 8t), and uniform SpectralBound (expanderG t) 3 5 for every t : Nat (expanderG_spectralBound). Derives linear bisection >= 370,000 * N_t (expanderG_bisection_linear) and [N_t/16, 15N_t/16] cut >= 87,850 * N_t (expanderG_balanced16_linear), lifting DER-44984's Petersen reversal witness (>= 5) to >= 370,000 * N_t simultaneous defects for every t : Nat (infinite_bounded_degree_expander_reversal_barrier) and instantiating DER-44988's read-once ContractionDeriv lower bound to peakArity >= N_t / 43 and totalEntries >= 2^(N_t / 43) (expander_contraction_lower_bound). Scope: charges single-port reversal defect and read-once contraction arity/entries without settling OWE-51.",
   "statement_sha256": "14515d5fa9841149852179d9ec6eb6b5ce4c164e5d1fb8aed70e1d887a2a8ba6",

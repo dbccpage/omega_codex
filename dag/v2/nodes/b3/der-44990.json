@@ -64,13 +64,13 @@
       ]
     },
     {
-      "content_sha256": "68b0ab434178b38ef48323f70506965eead5d6aaca08d54d4b9d051053cbd42a",
+      "content_sha256": "13ad2d5e8e0be1f7b48f0888fe45b303ebf668fb921f1fe2e37a12eec1ae655e",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44990_shortcuts_and_quantitative_erasure.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "bf828ed1106958fc5725f5f519023a619080e53437d52b9056c35e1df2bf3987",
+      "content_sha256": "880d000f304e298491d7e73b7e1255b944fdf37eb63a47797e3974867495a462",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
@@ -100,7 +100,7 @@
     "N01",
     "N21"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/ShortcutsAndQuantitativeErasure.lean (core-only Lean 4.33.0, 36 public theorems, 3 with zero axioms, 49 receipt-checked theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) constructs the duplicate-free exhaustive model list allGraphAssemblyModels edges of exact cardinality 2 ^ numComponents n edges (graphAssembly_models_count_eq_two_pow_components) and deduces expanderG_shortcut_beside_contraction (exact model count 2 via numComponents = 1 on expanderG t right beside ContractionDeriv's >= 2^(N_t / 43) lower bound), contrasted with unsatisfiable parity-frustrated triangleParityConflict_unsat; (2) establishes parallel_eq_compact_and_bit_flip_sensitive (k comparisons and 2k-wire single-bit sensitivity beside full-table 2^(2k)); and (3) separates the abstract graph-visit counter (solvePartialErasure_spec, paired with functional_closure_lookup_depth_counterexample exhibiting quadratic nested-closure lookup comparisons) from the linearly-threaded SizedArr indexed-array solver (bipartiteAdjCheckArr_spec, solvePartialErasureArr_spec, quantitative_erasure_regimes_arr), which charges every Array.replicate cell initialization, indexed Array read, Array.set write, frontier stack push/pop, edge check, and DFS cons step in <= 2^r * (13n + 21m + 7) store operations under unit-cost indexed-array access. Scope: separates representation-specific lower bounds from relation shortcuts; OWE-51 stays OPEN.",
   "statement_sha256": "e1b10fa7c7ed52bb904ee7c7c42b587e2e0bf0d73e2185ca23152b01325072b5",
