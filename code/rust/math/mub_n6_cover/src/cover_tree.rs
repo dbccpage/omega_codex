@@ -1898,6 +1898,25 @@ mod tests {
             ExactCoverTreeV1::build(valid_domain.clone(), min_margin.clone(), valid_leaf).unwrap();
         assert!(verify_cover_tree(&valid_cert).is_ok());
 
+        // Replay must reject a positive collar too small for the advertised target.
+        let target = crate::dita_torus_global::default_eps_target();
+        assert!(matches!(
+            crate::dita_torus_global::verify_dita_torus_tile_slice(&valid_cert, &target),
+            Err(CoverError::InvalidWitness {
+                tag: WitnessTag::QuartetBipartiteCliqueExclusion,
+                ..
+            })
+        ));
+
+        let mut malformed = valid_cert.clone();
+        malformed.tree = CoverNode::split(
+            2,
+            &BigRational::zero(),
+            valid_cert.tree.clone(),
+            valid_cert.tree.clone(),
+        );
+        assert!(crate::dita_torus_global::extract_lean_slice(&malformed).is_err());
+
         let overclaimed_leaf = CoverNode::leaf(
             valid_domain.clone(),
             WitnessTag::TriangleExterior,

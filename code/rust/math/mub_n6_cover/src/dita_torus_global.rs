@@ -1,6 +1,7 @@
 //! Theorem Slice 1: Full Compact Fourier-Dita 2-Torus & Positive-Radius Tubular Collar.
 //!
-//! Certifies direct 4-MUB quartet exclusion (`QuartetBipartiteCliqueExclusion`) over the entire
+//! A successful global replay certifies direct 4-MUB quartet exclusion
+//! (`QuartetBipartiteCliqueExclusion`) over the entire
 //! compact fundamental triangle `Omega_FT subset [-1/12, 0] x [0, 1/6]` of `F^T(2*pi*a, 2*pi*b)`
 //! (and hence all of `T^2` via `W`-symmetry `Terms` in `DESIGN.md` Section 3.3) together with an
 //! explicit positive-radius entrywise `L^inf` tubular collar `eps_cert > sqrt(2) * eps_target`.
@@ -1899,10 +1900,8 @@ pub fn verify_dita_torus_tile_slice(
     eps_cert: &ExactRat,
 ) -> Result<DitaCoverSummary, CoverError> {
     let eps_target = default_eps_target();
+    check_collar_transport_terms(eps_cert, &eps_target)?;
     let eps_rat = eps_cert.to_big_rational("eps_cert")?;
-    if !eps_rat.is_positive() {
-        return Err(CoverError::NonPositiveMinMargin(eps_rat.to_string()));
-    }
     let eps_sr = ScaleR::from_rational(&eps_rat).map_err(|e| CoverError::InvalidWitness {
         tag: WitnessTag::QuartetBipartiteCliqueExclusion,
         detail: e,
@@ -2113,6 +2112,7 @@ pub fn extract_lean_slice(cert: &ExactCoverTreeV1) -> Result<ExactCoverTreeV1, C
             actual: cert.domain.len(),
         });
     }
+    verify_cover_tree(cert)?;
     let bounds = [
         cert.domain[0].to_big_rationals(0)?,
         cert.domain[1].to_big_rationals(1)?,
@@ -2227,7 +2227,7 @@ mod tests {
     fn global_cover_or_slice_verifies_and_adversarial_mutations_fail_closed() {
         let eps = default_eps_cert();
         let cert_path = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .join("../../../fm/lean/MUBN6Full/certs/dita_torus_global_cover.json");
+            .join("../../../../fm/lean/MUBN6Full/certs/dita_torus_global_cover.json");
 
         // Verify the emitted certificate on disk if present; otherwise generate fresh.
         let cert = if cert_path.exists() {
