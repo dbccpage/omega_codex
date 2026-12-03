@@ -55,7 +55,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -79,7 +79,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "Plan actions 0 then 1 from state 0 spend 1 + 2 = 3 and stop at state 2 under budget 3. Budget 2, an unsafe successor, a missed goal, an unsupported action, an unsafe start, and action 9 each refuse. Recorded spend 0 does not equal 3. Clip of tick 3 by lag 5 yields 0. Skipping an incomplete tick yields no tick. Ticks 5 and 6 with lag 5 yield 0 and 1. The scaled profile pieces 44 - 40 and -1 - -2 are 4 and 1, and 4 + 1 = 5, which is below 40 and below 45. The cross identity 2 * 5 * 2 = 1 * 5 * 4 records the half cost. A zero factor gives cost 0. Unit distance matches the weight by 2 * 1 * 5 = 2 * 5 * 1. The identity partition is 0, 0, 1, 1. Adding the swap yields 0, 1, 2, 3. The two-action split yields 0, 1, 2, 3. Reports 3, 4, 3 with no update yield 0, 1, 0. The empty carrier stays empty. Two classes need one bit and four classes need two bits, since 1 < 2 = 2^1 and 2 < 4 = 2^2. A row of length 0 is not length 1, and index 1 is not strictly below 1. Intervention costs 2 + 4 = 6. Bound 9 is below 10, 10 is not below 10, and -1 is negative. Old evaluation of the first coordinate ignores the second. The standalone second coordinate evaluates to that bit, and a compound that still contains it does not. Sampled old questions ignore the second coordinate. Absolute gaps accept (0, 0) at tolerance 0, reject (0, 3) at tolerance 2, and accept (0, 3) at tolerance 4. Two copies of 2^200 sum to 2^201, and 2^201 - 1 is below 2^201. The empty observation list keeps both Boolean tables (false, true) and (true, false). Observation (false, true) keeps only (true, false). Retained weights 3 and 1 sit at index 1 of the lists 1, 3 and 3, 1. Target 0 accepts 0 and rejects the empty target. Duplicate answers on one mark collide, and one answer does not. Two of four width-2 tables set the high bit. Three equal roots have one distinct value. Across the sixteen presence masks, the all-present test and the always-false test are accepted and the always-true test is rejected. Tolerance -1 is negative and the empty pair list has length 0. On all 64 report-question pairs of width 3, a completing table exists exactly when the pairs do not collide. These are finite identities in CognitiveWarfare.GuardedQuery. Report-only acceptance stays at DER-153.",
   "statement_sha256": "7346b839864109e2d8b413f0d0932b24e718dea42cdc3f96163a02b1a2062455",

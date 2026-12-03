@@ -19,7 +19,7 @@
       ]
     },
     {
-      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "content_sha256": "2b1d65cf60defeb997e35e9e2f57ce88669ec3435f8013cae7a1699e9ce96850",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The finite cup-square calculation respects the six-vertex fold on the listed tests. Its constant-term modification fails the naturality test. On the supplied triangulation of the real projective plane, the listed cohomologous test cocycles give cohomologous cup squares.",
   "statement_sha256": "0ca809b9be7aee7ae81292f289554556e5c9081b0b06d994fbf55d6ce37516e8",
