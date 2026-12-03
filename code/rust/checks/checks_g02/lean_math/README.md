@@ -6,11 +6,12 @@ only `Init`. The translation receipt records both the compiler actually used
 and the source package's `fm/lean/math/lean-toolchain` when that file is present.
 For the first edition these are Lean 4.33.0 and 4.34.1, respectively. The
 exporter checks each declaration's module, type, safety, equations and axiom
-dependencies before emitting Rust. It verifies overloaded numerals against
-their natural-number values and rejects alternate runtime implementations. It supports a single
-natural-number input, natural literals through `u32::MAX`, addition,
-multiplication, exponentiation, calls to earlier registered definitions and
-structural recursion on the immediate predecessor.
+dependencies before emitting Rust. It accepts raw natural literals and the
+standard Lean Nat dictionaries for numerals, addition, multiplication and
+exponentiation. It also accepts the corresponding direct Nat operations.
+The fragment supports one natural-number input, literals through `u32::MAX`,
+calls to earlier registered definitions, and structural recursion on the
+immediate predecessor.
 
 The first group evaluates `fermatNum n = 2^(2^n) + 1` and
 `fermatProd 0 = 1`, `fermatProd (n+1) = fermatProd n * fermatNum n`.
@@ -31,7 +32,10 @@ cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 
 The generator emits the registered definitions in dependency order through
 the requested declaration. `values.tsv` contains the input, Fermat number
 and prefix product for each index from 0 through 11 when generating the
-whole group. `translation.json` binds the source path and SHA-256, Git
+whole group. Before recording each value, the generator asks the Lean kernel
+to check definitional equality between the source application and its compiled
+numerical result. This runtime comparison covers those twelve inputs for
+each declaration. `translation.json` binds the source path and SHA-256, Git
 revision, Lean compiler, elaborated equations, output bytes and sample data.
 
 The Rust unit tests compare both functions against the 24 Lean evaluations

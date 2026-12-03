@@ -25,14 +25,13 @@ fn export(dir: &Path, group: &Group, mappings: &[(&str, &str)]) -> Result<(Vec<V
         )?;
         writeln!(driver, "  IO.println record.compress")?;
     }
-    driver.push_str("\n#eval show IO Unit from do\n");
+    driver.push_str("\nopen Lean Elab Command in\n#eval show CommandElabM Unit from do\n");
     writeln!(driver, "  for index in [:{}] do", group.samples)?;
     let mut columns = vec!["toString index".to_owned()];
-    columns.extend(
-        mappings
-            .iter()
-            .map(|(name, _)| format!("toString ({name} index)")),
-    );
+    for (column, (name, _)) in mappings.iter().enumerate() {
+        writeln!(driver, "    let value{column} ← liftTermElabM (OmegaCodex.LeanMath.checkedSample `{name} index ({name} index))")?;
+        columns.push(format!("value{column}"));
+    }
     writeln!(
         driver,
         "    IO.println (String.intercalate \"\\t\" [{}])",

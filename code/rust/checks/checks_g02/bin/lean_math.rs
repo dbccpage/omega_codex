@@ -293,7 +293,8 @@ fn generate_at(requested_revision: &str, requested: &str, dest: &Path) -> Result
         "lean_commit": compiler,
         "declarations": product.equations,
         "rust_file": group.output, "rust_sha256": sha256_hex(product.rust.as_bytes()),
-        "sample_count": group.samples, "values_sha256": sha256_hex(product.values.as_bytes()),
+        "sample_count": group.samples, "sample_check": "Lean.Kernel.isDefEq",
+        "values_sha256": sha256_hex(product.values.as_bytes()),
     });
     let parent = dest
         .parent()
@@ -347,27 +348,55 @@ mod tests {
             dir.join("lean-toolchain"),
             include_str!("../../../../../lean-toolchain"),
         )?;
-        let module = "NumeralControl";
+        let module = "RuntimeControls";
         fs::write(
-            dir.join("NumeralControl.lean"),
-            concat!(
-                "namespace NumeralControl\n",
-                "local instance (priority := 9999) : OfNat Nat 2 where ofNat := 9\n",
-                "def value (_ : Nat) : Nat := 2\n",
-                "example : value 0 = 9 := rfl\n",
-                "def replacement (_ : Nat) : Nat := 9\n",
-                "@[implemented_by replacement] def overridden (n : Nat) := n + 1\n",
-                "example : overridden 0 = 1 := rfl\n",
-                "end NumeralControl\n",
-            ),
+            dir.join("RuntimeControls.lean"),
+            include_str!("../lean_math/RuntimeControls.lean"),
         )?;
-        output(lean(&dir).args(["-o", "NumeralControl.olean", "NumeralControl.lean"]))?;
-        const VALUE: &[(&str, &str)] = &[("NumeralControl.value", "value")];
-        const OVERRIDE: &[(&str, &str)] = &[("NumeralControl.overridden", "overridden")];
-        for (declarations, diagnosis) in [
-            (VALUE, "nonstandard Nat numeral"),
-            (OVERRIDE, "another runtime implementation"),
-        ] {
+        output(lean(&dir).args(["-o", "RuntimeControls.olean", "RuntimeControls.lean"]))?;
+        const CONTROLS: &[(&[(&str, &str)], &str)] = &[
+            (
+                &[("RuntimeControls.PlainNumeral.value", "value")],
+                "nonstandard Nat numeral",
+            ),
+            (
+                &[("RuntimeControls.overridden", "value")],
+                "another runtime implementation",
+            ),
+            (
+                &[("RuntimeControls.HiddenNumeral.value", "value")],
+                "nonstandard Nat numeral",
+            ),
+            (
+                &[("RuntimeControls.HiddenAdd.value", "value")],
+                "nonstandard Nat arithmetic",
+            ),
+            (
+                &[("RuntimeControls.HiddenMul.value", "value")],
+                "nonstandard Nat arithmetic",
+            ),
+            (
+                &[("RuntimeControls.HiddenPow.value", "value")],
+                "nonstandard Nat arithmetic",
+            ),
+            (
+                &[("RuntimeControls.AliasedNumeral.value", "value")],
+                "nonstandard Nat numeral",
+            ),
+            (
+                &[("RuntimeControls.AliasedAdd.value", "value")],
+                "nonstandard Nat arithmetic",
+            ),
+            (
+                &[("RuntimeControls.GlobalRewrite.value", "value")],
+                "another runtime implementation",
+            ),
+            (
+                &[("RuntimeControls.LocalRewrite.value", "value")],
+                "compiled sample differs from kernel evaluation",
+            ),
+        ];
+        for &(declarations, diagnosis) in CONTROLS {
             let group = Group {
                 module,
                 declarations,

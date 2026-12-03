@@ -12,10 +12,28 @@ private def checkNat (expr : Expr) : MetaM Unit := do
 
 private def checkedNatLiteral? (expr : Expr) : MetaM (Option Nat) := do
   let some n ← getNatValue? expr | return none
-  -- OfNat's index is syntax. A local instance can give that index another value.
-  unless ← isDefEq expr (mkNatLit n) do
+  -- A dictionary can reduce to the standard value yet run different compiled code.
+  unless expr == mkRawNatLit n || expr == mkNatLit n do
     throwError "nonstandard Nat numeral at {expr}"
   return some n
+
+-- Match elaborated operation heads, including the actual dictionaries, before any reduction.
+private def natOperation? (name : Name) : Option (String × Expr) := do
+  let nat := mkConst ``Nat
+  let overloaded := fun (op : Name) (dict : Expr) =>
+    mkApp4 (mkConst op [.zero, .zero, .zero]) nat nat nat dict
+  let homogeneous := fun (inst base : Name) =>
+    mkApp2 (mkConst inst [.zero]) nat (mkConst base)
+  match name with
+  | ``Nat.add => return ("add", mkConst name)
+  | ``Nat.mul => return ("mul", mkConst name)
+  | ``Nat.pow => return ("pow", mkConst name)
+  | ``HAdd.hAdd => return ("add", overloaded name (homogeneous ``instHAdd ``instAddNat))
+  | ``HMul.hMul => return ("mul", overloaded name (homogeneous ``instHMul ``instMulNat))
+  | ``HPow.hPow =>
+    let inst := mkApp2 (mkConst ``instPowNat [.zero]) nat (mkConst ``instNatPowNat)
+    return ("pow", overloaded name (mkApp3 (mkConst ``instHPow [.zero, .zero]) nat nat inst))
+  | _ => none
 
 private partial def compileExpr (input : Option Expr) (owner : Name) (step : Bool)
     (expr : Expr) : MetaM Json := do
@@ -27,16 +45,11 @@ private partial def compileExpr (input : Option Expr) (owner : Name) (step : Boo
   let fn := expr.getAppFn
   let args := expr.getAppArgs
   let .const name _ := fn | throwError "unsupported Nat expression {expr}"
-  let op := match name with
-    | ``Nat.add | ``HAdd.hAdd => some ("add", ``Nat.add)
-    | ``Nat.mul | ``HMul.hMul => some ("mul", ``Nat.mul)
-    | ``Nat.pow | ``HPow.hPow => some ("pow", ``Nat.pow)
-    | _ => none
-  if let some (tag, canonical) := op then
+  if let some (tag, canonical) := natOperation? name then
     unless args.size >= 2 do throwError "arithmetic application needs two operands"
     let a := args[args.size - 2]!
     let b := args.back!
-    unless ← isDefEq expr (mkApp2 (mkConst canonical) a b) do
+    unless expr == mkApp2 canonical a b do
       throwError "nonstandard Nat arithmetic at {expr}"
     return node tag [("left", ← compileExpr input owner step a), ("right", ← compileExpr input owner step b)]
   if name == ``Nat.succ && args.size == 1 then
@@ -79,7 +92,8 @@ def exportDefinition (name moduleName : Name) : MetaM Json := do
   let .defnInfo info ← getConstInfo name | throwError "{name} is not a definition"
   unless info.safety == .safe && (← isDefEq info.type (← mkArrow (mkConst ``Nat) (mkConst ``Nat))) do
     throwError "{name} must be a safe Nat → Nat definition"
-  if (Compiler.getImplementedBy? env name).isSome || (getExternAttrData? env name).isSome then
+  if (Compiler.getImplementedBy? env name).isSome || (getExternAttrData? env name).isSome ||
+      (← Compiler.CSimp.replaceConstant? env (mkConst name)).isSome then
     throwError "{name} has another runtime implementation"
   let some eqns ← getEqnsFor? name | throwError "no compiled equations for {name}"
   let fragments ← eqns.mapM (compileEquation name)
@@ -94,5 +108,12 @@ def exportDefinition (name moduleName : Name) : MetaM Json := do
     ("axioms", toJson (axioms.map toString)),
     ("equations", toJson (eqns.map toString)),
     ("bodies", Json.mkObj fragments.toList)]
+
+def checkedSample (name : Name) (index nativeValue : Nat) : MetaM String := do
+  let application := mkApp (mkConst name) (mkRawNatLit index)
+  match Kernel.isDefEq (← getEnv) {} application (mkRawNatLit nativeValue) with
+  | .ok true => return toString nativeValue
+  | .ok false => throwError "compiled sample differs from kernel evaluation for {name} at {index}"
+  | .error err => throwError "kernel failed to check {name} at {index}: {err.toMessageData (← getOptions)}"
 
 end OmegaCodex.LeanMath
