@@ -1,5 +1,7 @@
 //! Generate bounded exact Rust from the elaborated equations of reviewed Lean definitions.
 
+#[path = "../lean_math/catalog.rs"]
+mod catalog;
 #[path = "../lean_math/generate.rs"]
 mod generate;
 #[path = "../lean_math/scan.rs"]
@@ -25,6 +27,10 @@ struct Group {
     sources: &'static [SourceLocation],
     sha256: &'static str,
     output: &'static str,
+    rust_module: &'static str,
+    rust_path: &'static str,
+    values_path: &'static str,
+    receipts: &'static [&'static str],
     declarations: &'static [(&'static str, &'static str)],
     samples: u32,
 }
@@ -49,6 +55,13 @@ const REVIEWED: &[Group] = &[Group {
     ],
     sha256: "751e80e462ce04c46730ff31bf933b2318dc0b2587040fd4c29aadcf146176e2",
     output: "fermat.rs",
+    rust_module: "engine_number_theory::fermat",
+    rust_path: "code/rust/math/number_theory/fermat.rs",
+    values_path: "code/rust/math/number_theory/fermat_values.tsv",
+    receipts: &[
+        "code/rust/math/number_theory/fermat_translation.json",
+        "code/rust/math/number_theory/fermat_translation_v2.json",
+    ],
     declarations: &[
         (
             "OmegaCodex.NumberTheory.FermatPrimes.fermatNum",
@@ -214,11 +227,12 @@ fn run() -> Result<()> {
     let command = args.next();
     let options: &[&str] = match command.as_deref() {
         Some("generate") => &["--revision", "--decl", "--out"],
-        Some("scan") => &["--revision", "--path", "--check"],
+        Some("scan") => &["--revision", "--path", "--root", "--check", "--summary"],
         _ => {
             return Err(concat!(
             "usage: lean_math generate --revision REV --decl QUALIFIED_NAME --out NEW_DIRECTORY\n",
-            "       lean_math scan --revision REV --path REPO_PATH [--check INDEX.json]"
+            "       lean_math scan --revision REV --path REPO_PATH [--check INDEX.json]\n",
+            "       lean_math scan --revision REV --root DIR [--check CATALOG.jsonl] [--summary REPORT.json]"
         )
             .into())
         }
@@ -242,6 +256,20 @@ fn run() -> Result<()> {
             .ok_or_else(|| format!("missing {name}"))
     };
     if command.as_deref() == Some("scan") {
+        if let Some(root) = flags.get("--root") {
+            if flags.contains_key("--path") {
+                return Err("choose exactly one of --root and --path".into());
+            }
+            return catalog::run(
+                flag("--revision")?,
+                root,
+                flags.get("--check").map(Path::new),
+                flags.get("--summary").map(Path::new),
+            );
+        }
+        if flags.contains_key("--summary") {
+            return Err("--summary requires --root".into());
+        }
         return scan::run(
             flag("--revision")?,
             flag("--path")?,
@@ -268,6 +296,13 @@ struct Compiler {
     pin: String,
     version: String,
     commit: String,
+}
+
+impl Compiler {
+    fn record(&self) -> serde_json::Value {
+        serde_json::json!({"toolchain_path":"lean-toolchain", "pin":self.pin,
+            "version":self.version, "git_commit":self.commit})
+    }
 }
 
 fn compiler_at(revision: &str, dir: &Path) -> Result<Compiler> {
