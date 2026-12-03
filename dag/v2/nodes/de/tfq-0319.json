@@ -50,7 +50,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4ee7e6c4c2ecc211423af53cccf0328554fbb566b1af0d53916b66d433afaa8f",
+      "content_sha256": "c937e2f8c9839b5a71c46477bc82b8771b8479b5113de5ec242e25ac4a537c8b",
       "kind": "local_disk",
       "path": "code/rust/po/receipts.rs",
       "role": "tfq_primary_rust_module"
@@ -89,7 +89,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "If two states share a report projection but disagree on an independently declared validity bit, no report-level decider factors through the report projection alone.",
   "statement_sha256": "2525e092e2c3103b458dea0a8a6ab22d0c1bf0e09fa3ff99c67f9617e751c09c",

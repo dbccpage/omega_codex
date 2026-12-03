@@ -26,6 +26,8 @@ column records 967 matching historical passes, five standalone passes and
 | Retain as a verification fixture | 945 |
 | Preserve a historical source | 908 |
 
+The [Slice 2 closeout and three parallel work orders](PARALLEL_SLICES.md) reconcile these decisions with the current package layout and give the starting inputs for Slices 3–5.
+
 ## Run
 
 Run the audit from a checkout containing these tools and the pinned input
