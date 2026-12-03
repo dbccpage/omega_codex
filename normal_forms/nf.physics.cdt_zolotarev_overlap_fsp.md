@@ -10,7 +10,7 @@ The supplied coefficients and shifted solves produce an approximate operator on 
 
 Check shifted residuals and the Ginsparg–Wilson tolerance. A subcubic work claim also needs iteration and sparsity bounds as dimension grows.
 
-This operational contract has **active** status. The source contract lists verification as **executable**. The four-pillar assessment leaves relational true-normal-form qualification false. [FSP audit](../atlas/archive/quantum_like_files/fsp/docs/normal_form_audit.md)
+This operational contract has **active** status. The source contract lists verification as **executable**. The four-pillar assessment leaves relational true-normal-form qualification false. [FSP audit](../atlas/archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/docs/normal_form_audit.md)
 
 ## Terminal routes
 
