@@ -3,6 +3,7 @@ import argparse
 import csv
 import gzip
 import hashlib
+import io
 import json
 import os
 from collections import Counter, defaultdict
@@ -63,17 +64,20 @@ def comparator_catalog(snapshot):
 def source_index(math):
     """Read the complete index in sparse checkouts, including current local edits."""
     def git_paths(*args):
-        data = subprocess.check_output(["git", "ls-files", "-z", *args, "--", "*.lean"], cwd=math)
+        data = subprocess.check_output(["git", *args, "-z", "--", "*.lean"], cwd=math)
         return data.decode().split("\0")[:-1]
 
     tracked = {}
-    for row in git_paths("--stage"):
+    for row in git_paths("ls-files", "--stage"):
         meta, path = row.split("\t", 1)
         mode, oid, stage = meta.split()
         if stage != "0":
             raise ValueError(f"Conflicted math source: {path}")
         tracked[path] = oid if mode in {"100644", "100755"} else None
-    for name in git_paths("--modified", "--others", "--exclude-standard"):
+    # diff-files preloads tracked file metadata in parallel on large checkouts.
+    changed = git_paths("diff-files", "--relative", "--name-only", "--no-renames")
+    untracked = git_paths("ls-files", "--others", "--exclude-standard")
+    for name in changed + untracked:
         path = math / name
         if path.is_symlink():
             tracked[name] = None
@@ -97,13 +101,33 @@ def reviewed_solutions(path):
     return {r["upstream_module"]: (r["local_source"], r["local_git_blob"], r["local_lf_blob"]) for r in rows}
 
 
-def source_bytes(math, path):
+def sparse_blobs(math, paths, sources):
+    """Read only the indexed evidence omitted from the working tree, in one Git call."""
+    oids = sorted({sources[p] for p in paths if sources.get(p) and not os.path.lexists(math / p)})
+    if not oids:
+        return {}
+    output = subprocess.check_output(["git", "cat-file", "--batch"], cwd=math,
+                                     input=("\n".join(oids) + "\n").encode("ascii"))
+    stream = io.BytesIO(output)
+    blobs = {}
+    for oid in oids:
+        header = stream.readline().split()
+        if len(header) != 3 or header[:2] != [oid.encode("ascii"), b"blob"]:
+            raise ValueError(f"Missing indexed Lean source blob: {oid}")
+        data = stream.read(int(header[2]))
+        if stream.read(1) != b"\n" or git_id(data) != oid:
+            raise ValueError(f"Invalid indexed Lean source blob: {oid}")
+        blobs[oid] = data
+    return blobs
+
+
+def source_bytes(math, path, sources, sparse):
     file = math / path
     if os.path.lexists(file):
         if file.is_symlink() or not file.is_file():
             raise ValueError(f"{path}: expected a regular Lean source")
         return file.read_bytes()
-    return subprocess.check_output(["git", "show", ":./" + path], cwd=math)
+    return sparse[sources[path]]
 
 
 def challenge_digest(source, expected, original_dirs):
@@ -138,6 +162,10 @@ def audit(math):
             if r["kind"] == "directory"}
     original_dirs = {new: old for old, new in dirs.items()}
     sources = source_index(math)
+    names = catalog.keys() | decisions.keys()
+    evidence_paths = names | {"ComparatorChallenges/" + name for name in catalog}
+    evidence_paths.update(path for path, _, _ in owners.values())
+    sparse = sparse_blobs(math, evidence_paths, sources)
     by_blob = defaultdict(set)
     for path, oid in sources.items():
         by_blob[oid].add(path)
@@ -145,7 +173,7 @@ def audit(math):
     expected_root = {"lakefile.lean"}
     expected_challenges = set()
     results = []
-    for name in sorted(catalog.keys() | decisions.keys()):
+    for name in sorted(names):
         decision = decisions.get(name, {})
         state = decision.get("decision", "queue")
         owner = decision.get("owner_or_candidate", "")
@@ -167,11 +195,11 @@ def audit(math):
             indexed_oid = sources.get(evidence)
             if not indexed_oid:
                 raise ValueError(f"{name}: missing local solution module {evidence}")
-            # A genuinely sparse file can be identified from its staged Git blob.
-            if os.path.lexists(math / evidence) or indexed_oid not in {raw_oid, lf_oid}:
-                if git_id(source_bytes(math, evidence).replace(b"\r\n", b"\n")) != lf_oid:
-                    raise ValueError(f"{evidence}: solution source differs from the reviewed translation")
-            if copies := by_blob[sources[evidence]] - {evidence}:
+            lf = source_bytes(math, evidence, sources, sparse).replace(b"\r\n", b"\n")
+            if git_id(lf) != lf_oid:
+                raise ValueError(f"{evidence}: solution source differs from the reviewed translation")
+            copies = by_blob[indexed_oid] | by_blob[raw_oid] | by_blob[lf_oid] | by_blob[git_id(lf.replace(b"\n", b"\r\n"))]
+            if copies := copies - {evidence}:
                 raise ValueError(f"{evidence}: duplicate solution source at {sorted(copies)}")
             required = "ComparatorChallenges/" + name
             path = required if state == "place" else name
@@ -190,7 +218,7 @@ def audit(math):
             expected_root.add(name)
         if not sources.get(path):
             raise ValueError(f"{name}: expected a regular source at {path}")
-        raw = source_bytes(math, path)
+        raw = source_bytes(math, path, sources, sparse)
         if name in catalog:
             try:
                 challenge_digest(raw, upstream_oid, original_dirs)

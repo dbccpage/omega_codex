@@ -105,6 +105,37 @@ class PlacementTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate source"):
             placements.audit(self.math)
 
+    def test_solution_copy_with_other_line_endings(self):
+        subprocess.run(["git", "config", "core.autocrlf", "false"], cwd=self.math, check=True)
+        lf = self.solution.read_bytes().replace(b"\r\n", b"\n")
+        self.solution.write_bytes(lf)
+        owner = "analysis/example/Main.lean"
+        self.owners["OAI.Analysis.Example.Main"] = (owner, placements.git_id(lf), placements.git_id(lf))
+        subprocess.run(["git", "add", owner], cwd=self.math, check=True)
+        copy = "analysis/Elsewhere.lean"
+        (self.math / copy).write_bytes(lf.replace(b"\n", b"\r\n"))
+        with self.assertRaisesRegex(ValueError, "duplicate solution source.*Elsewhere"):
+            placements.audit(self.math)
+        subprocess.run(["git", "add", copy], cwd=self.math, check=True)
+        with self.assertRaisesRegex(ValueError, "duplicate solution source.*Elsewhere"):
+            placements.audit(self.math)
+        subprocess.run(["git", "update-index", "--skip-worktree", owner, copy], cwd=self.math, check=True)
+        self.solution.unlink()
+        (self.math / copy).unlink()
+        with self.assertRaisesRegex(ValueError, "duplicate solution source.*Elsewhere"):
+            placements.audit(self.math)
+
+    def test_changed_and_untracked_paths_are_relative_to_the_math_directory(self):
+        subdir = self.solution.parent
+        edited = b"-- edited tracked file\n"
+        added = b"-- new untracked file\n"
+        self.solution.write_bytes(edited)
+        (subdir / "New.lean").write_bytes(added)
+        self.assertEqual(placements.source_index(subdir),
+                         {"Main.lean": placements.git_id(edited), "New.lean": placements.git_id(added)})
+        self.solution.unlink()
+        self.assertEqual(placements.source_index(subdir), {"New.lean": placements.git_id(added)})
+
     def test_changed_source_and_unreviewed_root(self):
         (self.math / "Unsorted.lean").touch()
         with self.assertRaisesRegex(ValueError, "Unexpected math root inventory"):
