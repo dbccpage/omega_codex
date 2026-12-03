@@ -105,7 +105,7 @@ lake env lean --run fm/lean/MUB/Tests/CubeFibersOracle.lean > "$work/cube.tsv"
 cmp "$work/cube.tsv" code/rust/math/mub/tests/cube_fibers_lean.tsv
 OMEGA_REQUIRE_LEAN_ARTIFACTS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test port_po
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --test test_lean_receipts
-python3 -B -m dag.v2.tools.rebuild_f2_replay_sources --check
+python3 -B -m operations.dag.v2_tools.rebuild_f2_replay_sources --check
 ```
 
 For translation, use the public CLI from the checkout and the workspace’s configured target directory. Compare generated source and values at the candidate revision. The compiler tests separately reproduce receipts at their own Git revisions. [Generation and replay](../../../code/rust/checks/checks_g02/lean_math/README.md)
