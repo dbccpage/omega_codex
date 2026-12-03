@@ -567,7 +567,7 @@ def q11_two_ends() -> dict:
 
 
 def q12_refinement_maps() -> dict:
-    """Three positions. Separating 1 from 2 drops preservation of g."""
+    """The given coarse report separates 1 and 2 and fails to preserve g. The discrete partition does both."""
     report = {0: 0, 1: 0, 2: 1}
     g = {0: 0, 1: 2, 2: 1}
     separates_12 = report[1] != report[2]
@@ -607,6 +607,7 @@ def q12_refinement_maps() -> dict:
             check("separates_current", separates_12 and not preserves_g, "Reports of 1 and 2 differ, while 0 and 1 share a report and g sends them to 0 and 2."),
             check("only_equality_does_both", only_discrete and len(survivors) == 6, "The labelings that both separate 1,2 and preserve g are the six permutations of three singleton classes."),
         ],
+        # Keep the historical wording for exact replay. Its first sentence concerns only report=(0,0,1).
         "surviving": (
             "On this three-point table, separating 1 from 2 drops preservation of g. "
             "The labelings that do both are the six permutations of discrete labels."

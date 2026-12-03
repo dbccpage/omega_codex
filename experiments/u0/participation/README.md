@@ -16,7 +16,9 @@ $$
 
 Lean proves this for arbitrary functions meeting those terms. A bijective renaming with its inverse is one way to meet them. It follows that any question answerable from the old mark remains answerable from the recoded one. This is the same test of adequacy used below when Liv changes the question. The executable checks all four binary writers, four readers and two contact conditions. Coordinated recoding preserves **32/32** actions. An isolated flip changes **16/32**. A reader that always says “stop” is a counterexample to the claim that flipping any stored mark must change its use.
 
-**Give identification a job.** In the earlier two-light apparatus a learner sees which light its own motor controls. A rival sees only the number lit. With the other motor balanced during calibration, both can learn which command produces a requested bit. The count-only rival scores **16/16**. Now disconnect the motors, set the two lights independently and ask, “What value is showing at the port you previously controlled?” Across four wirings and four externally set pairs, the port learner answers **16/16**. For the count-only rival, one light lit fits both requested answers: exchanging the two lights preserves its entire calibration and current count. This new question gives retaining the port an observable use. It tests memory for an identified control relation. Attributing a felt sense of agency would require different evidence. [Original apparatus](../upper_paleolithic_transition/experiment.py)
+### The two port tests
+
+[Run the original motor test](../upper_paleolithic_transition/experiment.py) or [the external clamp test](example.py). In the earlier two-light apparatus a learner sees which light its own motor controls. A rival sees only the number lit. With the other motor balanced during calibration, both can learn which command produces a requested bit. The count-only rival scores **16/16**. Now disconnect the motors, set the two lights independently and ask, “What value is showing at the port you previously controlled?” Across four wirings and four externally set pairs, the port learner answers **16/16**. For the count-only rival, one light lit fits both requested answers: exchanging the two lights preserves its entire calibration and current count. This new question gives retaining the port an observable use. It tests memory for an identified control relation. Attributing a felt sense of agency would require different evidence. [Original apparatus](../upper_paleolithic_transition/experiment.py)
 
 ## 2. A concern the twins can introduce and revise
 
@@ -147,6 +149,8 @@ lake env lean fm/lean/U0/ConcernRetake.lean
 ```
 
 The new proof lives beside its imported module so the original participation source and its relocation receipt retain their bytes. In this investigation Lean 4.33.0 compiled `Participation.lean` to a fresh temporary object, then checked `ConcernRetake.lean` against it. The theorem `Participation.ConcernRetake.declared_landmark_changes_offer` reported no axioms. In a temporary copy, changing A to (10, 26) made the fixed-trial impossibility proof fail at the frame-24 equality. Python 3.12.10 ran the existing example with and without optimization; both runs produced identical output. It checked all four question/offer cells, reversed menu order, both fixed choices, exact and constant reports, refusal, withdrawal, revision, a spanning offer and frame errors of 0, 1 and 2. All outcomes here are constructed.
+
+The table records the earlier landmark check. To reproduce its one-theorem output, use the [pinned retake source](https://github.com/dbccpage/omega_codex/blob/a4c5b50041ee367cc05c75ca4813a2a1e2bf8a43/fm/lean/U0/ConcernRetake.lean). The current module also checks Liv’s added and replacement questions.
 
 | Replay input or output | SHA-256 |
 |---|---|
