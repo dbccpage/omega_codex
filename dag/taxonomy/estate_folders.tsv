@@ -1244,9 +1244,9 @@ atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/src/gr_l1
 atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/src/gr_l1/infrastructure/rust_bridge	atlas-archive	3	0		
 atlas/archive/quantum_like_files	atlas-archive	26	0		
 atlas/archive/quantum_like_files/code	atlas-archive	21	0		
-atlas/archive/006_quantum_mechanics_and_gravity/002_majorana	atlas-archive	9	0		
-atlas/archive/006_quantum_mechanics_and_gravity/002_majorana/docs	atlas-archive	4	0		
-atlas/archive/006_quantum_mechanics_and_gravity/002_majorana/lean4	atlas-archive	2	0		
+atlas/archive/006_quantum_mechanics_and_gravity/005_majorana	atlas-archive	9	0		
+atlas/archive/006_quantum_mechanics_and_gravity/005_majorana/docs	atlas-archive	4	0		
+atlas/archive/006_quantum_mechanics_and_gravity/005_majorana/lean4	atlas-archive	2	0		
 experiments/mub_derivations/mub6	experiments	220	0		
 experiments/mub_derivations/mub6/artifacts	experiments	61	0		
 experiments/mub_derivations/mub6/code	experiments	1	0		
