@@ -32,6 +32,9 @@ norms and their cross term. Its [successor record](stinespring_dot_successor.jso
 tracks finding `SCIENCES-76c7732b-e952-523a-b3a0-c4884fc30bb2-1` from the
 open row at census revision `747624995` through the tested caller and provider.
 The verifier also checks the supplied amplitude sum against the second norm.
+The [independent Rust 1.99 review](../../../operations/cicd/receipts/stinespring/stinespring_dot_successor_review.json)
+records which tests fail when the amplitude check is removed or the refusal
+order is reversed. The successor record above retains the Rust 1.100 run.
 
 The [quantum module-route prerequisite](QM_MODULE_ROUTES.md) repairs 34
 flattening-related paths and adds an explicit quantum-library check to CI.
