@@ -13,6 +13,9 @@ import sys
 from typing import NamedTuple
 
 MATH = Path(__file__).resolve().parent / "lean" / "math"
+# Bound Git's pack windows and delta cache when inspecting the math source index.
+INDEX_GIT = ["git", "-c", "core.packedGitWindowSize=8m", "-c", "core.packedGitLimit=24m",
+             "-c", "core.deltaBaseCacheLimit=16m"]
 # lean/ComparatorChallenges at openai/math@3344da59991ed94f9ba711217b29c1d760badfa6
 COMPARATOR_TREE = "8e9a9d7f21bd11f470f7f97f9cc5ba04330db163"
 # OpenAI solution blobs and local translations are documented in placement/README.md.
@@ -30,7 +33,9 @@ class Placement(NamedTuple):
 
 
 def git_id(data, kind="blob"):
-    return hashlib.sha1(f"{kind} {len(data)}\0".encode() + data).hexdigest()
+    digest = hashlib.sha1(f"{kind} {len(data)}\0".encode())
+    digest.update(data)
+    return digest.hexdigest()
 
 
 def comparator_catalog(snapshot):
@@ -60,28 +65,70 @@ def comparator_catalog(snapshot):
     return configs
 
 
+def index_mixed_blobs(math, paths_by_oid, copies):
+    """Normalize one indexed blob at a time, including blobs absent from a sparse checkout."""
+    if not paths_by_oid:
+        return
+    with subprocess.Popen([*INDEX_GIT, "cat-file", "--batch"], cwd=math,
+                          stdin=subprocess.PIPE, stdout=subprocess.PIPE) as git:
+        for oid, paths in paths_by_oid.items():
+            git.stdin.write(oid.encode("ascii") + b"\n")
+            git.stdin.flush()
+            header = git.stdout.readline().split()
+            if len(header) != 3 or header[:2] != [oid.encode("ascii"), b"blob"]:
+                raise ValueError(f"Cannot read indexed math source blob {oid}")
+            size = int(header[2])
+            raw = git.stdout.read(size)
+            if len(raw) != size or git.stdout.read(1) != b"\n":
+                raise ValueError(f"Incomplete indexed math source blob {oid}")
+            copies["lf", git_id(raw.replace(b"\r\n", b"\n"))].update(paths)
+        git.stdin.close()
+        if git.wait():
+            raise ValueError("Could not read indexed math source blobs")
+
+
 def source_index(math):
-    """Read the complete index in sparse checkouts, including current local edits."""
+    """Return current raw identities and copy lookups for both the index and working tree."""
     def git_paths(*args):
-        data = subprocess.check_output(["git", "ls-files", "-z", *args, "--", "*.lean"], cwd=math)
+        data = subprocess.check_output([*INDEX_GIT, "ls-files", "-z", *args, "--", "*.lean"], cwd=math)
         return data.decode().split("\0")[:-1]
 
     tracked = {}
-    for row in git_paths("--stage"):
+    copies = defaultdict(set)
+    mixed = defaultdict(list)
+    row_format = "%(objectmode) %(objectname) %(stage) %(eolinfo:index)%x09%(path)"
+    for row in git_paths("--format=" + row_format):
         meta, path = row.split("\t", 1)
-        mode, oid, stage = meta.split()
+        mode, oid, stage, eol = meta.split(" ", 3)
         if stage != "0":
             raise ValueError(f"Conflicted math source: {path}")
         tracked[path] = oid if mode in {"100644", "100755"} else None
-    for name in git_paths("--modified", "--others", "--exclude-standard"):
+        if tracked[path] is not None:
+            if eol in {"lf", "none"}:
+                copies["lf", oid].add(path)
+            elif eol == "crlf":
+                copies["crlf", oid].add(path)
+            else:
+                # Mixed and binary-classified data need the actual bytes (a lone CR is content).
+                mixed[oid].append(path)
+    index_mixed_blobs(math, mixed, copies)
+    local = set(git_paths("--modified", "--others", "--exclude-standard"))
+    # Git's modified list omits skip-worktree and assume-unchanged files, even when present and edited.
+    for row in git_paths("-v"):
+        flag, name = row.split(" ", 1)
+        if (flag == "S" or flag.islower()) and os.path.lexists(math / name):
+            local.add(name)
+    for name in local:
         path = math / name
         if path.is_symlink():
             tracked[name] = None
         elif path.is_file():
-            tracked[name] = git_id(path.read_bytes())
+            raw = path.read_bytes()
+            tracked[name] = git_id(raw)
+            copies["lf", git_id(raw.replace(b"\r\n", b"\n"))].add(name)
         else:
             tracked.pop(name, None)
-    return tracked
+    return tracked, copies
 
 
 def tsv(path):
@@ -106,9 +153,10 @@ def source_bytes(math, path, indexed_oid):
     return subprocess.check_output(["git", "cat-file", "blob", indexed_oid], cwd=math)
 
 
-def check_copies(path, raw_oid, lf, by_blob, description):
-    variants = {raw_oid, git_id(lf), git_id(lf.replace(b"\n", b"\r\n"))}
-    copies = set().union(*(by_blob[oid] for oid in variants)) - {path}
+def check_copies(path, lf, by_content, description):
+    # Only uniformly CRLF index entries use the encoded key. Every other key is normalized.
+    copies = by_content["lf", git_id(lf)] | by_content["crlf", git_id(lf.replace(b"\n", b"\r\n"))]
+    copies.discard(path)
     if copies:
         raise ValueError(f"{path}: duplicate {description} at {sorted(copies)}")
 
@@ -144,10 +192,7 @@ def audit(math):
     dirs = {r["old_path"]: r["new_path"] for r in tsv(math / "directory_moves.tsv")
             if r["kind"] == "directory"}
     original_dirs = {new: old for old, new in dirs.items()}
-    sources = source_index(math)
-    by_blob = defaultdict(set)
-    for path, oid in sources.items():
-        by_blob[oid].add(path)
+    sources, by_content = source_index(math)
     top_dirs = {p.split("/", 1)[0] for p in sources if "/" in p}
     expected_root = {"lakefile.lean"}
     expected_challenges = set()
@@ -180,7 +225,7 @@ def audit(math):
                 lf = source_bytes(math, evidence, indexed_oid).replace(b"\r\n", b"\n")
                 if git_id(lf) != lf_oid:
                     raise ValueError(f"{evidence}: solution source differs from the reviewed translation")
-                check_copies(evidence, indexed_oid, lf, by_blob, "solution source")
+                check_copies(evidence, lf, by_content, "solution source")
                 checked_solutions.add(solution_key)
             required = "ComparatorChallenges/" + name
             path = required if state == "place" else name
@@ -208,7 +253,7 @@ def audit(math):
         if anchor and anchor not in raw.decode("utf-8-sig"):
             raise ValueError(f"{path}: placement evidence absent: {anchor}")
         lf = raw.replace(b"\r\n", b"\n")
-        check_copies(path, sources[path], lf, by_blob, "source")
+        check_copies(path, lf, by_content, "source")
         results.append(Placement(state, path, required, owner, topic, evidence, ", ".join(theorems)))
     for actual, expected, location in [
         ({p for p in sources if "/" not in p}, expected_root, "math root"),

@@ -17,10 +17,11 @@ class PlacementTests(unittest.TestCase):
         self.math = Path(self.temp.name)
         for directory in ["ComparatorChallenges", "analysis/example", "placement"]:
             (self.math / directory).mkdir(parents=True)
+        (self.math / ".gitattributes").write_text("*.lean -text\n")
         self.challenge = self.math / "ComparatorChallenges/Example.lean"
-        self.challenge.write_bytes(b"theorem statement : True := by sorry\r\n")
+        self.challenge.write_bytes(b"-- comparator\r\n\r\ntheorem statement : True := by sorry\r\n")
         self.solution = self.math / "analysis/example/Main.lean"
-        self.solution.write_text("theorem statement : True := by trivial\n")
+        self.solution.write_bytes(b"-- solution\n\ntheorem statement : True := by trivial\n")
         (self.math / "lakefile.lean").touch()
         (self.math / "directory_moves.tsv").write_text(
             "kind\told_path\tnew_path\tnote\ndirectory\tAnalysis/Example\tanalysis/example\t\n")
@@ -124,6 +125,64 @@ class PlacementTests(unittest.TestCase):
         (self.math / "analysis/Alternate.lean").write_bytes(original.replace(b"\n", b"\r\n"))
         with self.assertRaisesRegex(ValueError, r"duplicate solution source.*Alternate\.lean"):
             placements.audit(self.math)
+
+    def test_first_newline_only_copy_in_untracked_and_dirty_files(self):
+        duplicate = self.math / "analysis/Alternate.lean"
+        for source, error in [(self.challenge, "duplicate source"), (self.solution, "duplicate solution source")]:
+            with self.subTest(source=source):
+                lf = source.read_bytes().replace(b"\r\n", b"\n")
+                mixed = lf.replace(b"\n", b"\r\n", 1)
+                duplicate.write_bytes(mixed)
+                with self.assertRaisesRegex(ValueError, error + r".*Alternate\.lean"):
+                    placements.audit(self.math)
+                duplicate.write_bytes(b"-- separate module\n")
+                self.git("add", "analysis/Alternate.lean")
+                duplicate.write_bytes(mixed)
+                with self.assertRaisesRegex(ValueError, error + r".*Alternate\.lean"):
+                    placements.audit(self.math)
+                for flag in ["skip-worktree", "assume-unchanged"]:
+                    self.git("update-index", "--" + flag, "analysis/Alternate.lean")
+                    with self.assertRaisesRegex(ValueError, error + r".*Alternate\.lean"):
+                        placements.audit(self.math)
+                    self.git("update-index", "--no-" + flag, "analysis/Alternate.lean")
+                # The second CR is content, even beside a line ending.
+                duplicate.write_bytes(lf.replace(b"\n", b"\r\r\n", 1))
+                self.assertEqual(len(placements.audit(self.math)), 1)
+                self.git("update-index", "--force-remove", "analysis/Alternate.lean")
+                duplicate.unlink()
+
+    def test_first_newline_only_copy_in_index_and_sparse_commit(self):
+        duplicate = self.math / "analysis/Alternate.lean"
+        for source, error in [(self.challenge, "duplicate source"), (self.solution, "duplicate solution source")]:
+            with self.subTest(source=source):
+                lf = source.read_bytes().replace(b"\r\n", b"\n")
+                duplicate.write_bytes(lf.replace(b"\n", b"\r\n", 1))
+                self.git("add", "analysis/Alternate.lean")
+                duplicate.write_bytes(b"-- working tree can differ from the next commit\n")
+                with self.assertRaisesRegex(ValueError, error + r".*Alternate\.lean"):
+                    placements.audit(self.math)
+                self.git("-c", "user.name=Test", "-c", "user.email=test@example.org", "commit", "-qm", "mixed copy")
+                self.git("update-index", "--skip-worktree", "analysis/Alternate.lean")
+                duplicate.unlink()
+                with self.assertRaisesRegex(ValueError, error + r".*Alternate\.lean"):
+                    placements.audit(self.math)
+                self.git("update-index", "--force-remove", "analysis/Alternate.lean")
+
+    def test_binary_classification_preserves_lone_cr_in_reviewed_source(self):
+        lf = b"-- embedded \r byte\n\ntheorem statement : True := by trivial\n"
+        self.solution.write_bytes(lf)
+        self.owners["OAI.Analysis.Example.Main"] = (
+            "analysis/example/Main.lean", placements.git_id(lf), placements.git_id(lf))
+        duplicate = self.math / "analysis/Alternate.lean"
+        duplicate.write_bytes(lf.replace(b"\n", b"\r\n", 1))
+        self.git("add", "analysis/Alternate.lean")
+        self.git("update-index", "--skip-worktree", "analysis/Alternate.lean")
+        duplicate.unlink()
+        with self.assertRaisesRegex(ValueError, r"duplicate solution source.*Alternate\.lean"):
+            placements.audit(self.math)
+
+    def git(self, *args):
+        subprocess.run(["git", *args], cwd=self.math, check=True, capture_output=True)
 
     def test_changed_source_and_unreviewed_root(self):
         (self.math / "Unsorted.lean").touch()
