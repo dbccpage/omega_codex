@@ -334,9 +334,12 @@ def main() -> int:
     )
     args = parser.parse_args()
     package = Path(args.package_path).resolve()
-    if not (package / "paper.md").is_file() and (
+    edition_paper = (
         (package.parent / "000_genesis/paper/paper.md").is_file()
         or (package.parent.name == "000_genesis" and (package.parent / "paper/paper.md").is_file())
+    )
+    if package.match("atlas/archive/000_genesis/003_u1_genesis") or (
+        edition_paper and not (package / "paper.md").is_file()
     ):
         print("This package was consolidated. Its README links to the historical release tree.")
         return 1

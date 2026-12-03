@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "84ca7ed285fa089a35c0cdab869712c4da3b293dbe0b1b0847d38f8192a62c56",
+      "bound_sha256": "27145be8c48a4042ec46c9ee5d02782c19ad2046369d97ad3c3956982910e38d",
       "crate": "checks_g02",
       "file": "code/rust/checks/checks_g02/bin/check_grade_two_receiver.rs",
       "kind": "rust_check",
@@ -52,7 +52,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The supplied quotient has unique fresh representatives. The divisor recurrence identifies Möbius μ and the coprime residue count identifies Euler φ on positive integers, preserving the historical classical nonclaim.",
   "statement_sha256": "50152f5d3be4d73662382f5d7880832db98b234177accd0c819be8161b5a1853",

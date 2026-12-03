@@ -40,7 +40,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f78874e60e629464860d140d6d9e805a4ad6d42d3db36c995501332b6eb3c993",
+      "content_sha256": "b18c521540ed044e5be56f9d3521b6831b034a1fe29e19da5b97081e8752bf8e",
       "kind": "local_disk",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/Window_Capacity.md",
       "role": "document_reference"
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For every natural B, a function sending every index below B+1 to a value below B takes equal values at two distinct indices below B+1. The proof uses the finite list length bound and requires no choice axiom.",
   "statement_sha256": "6aa143356ef47377f9a2e30fa5eab31cc1cda7f68a23463cdb599232f77fd0c8",
