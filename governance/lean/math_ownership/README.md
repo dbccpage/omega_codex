@@ -70,7 +70,7 @@ moving it. DAG index links identify existing records for review.
 Reviewed dispositions bind to source digests. The audit carries forward
 matching Diţă and historical-source decisions and verifies byte equality
 before recommending reuse. A changed reviewed digest is marked stale.
-[Original review ledger](reviews.tsv) · [Subject review ledgers](reviews) · [MUB source map](../../../fm/lean/mub/source_map.tsv)
+[Original review ledger](reviews.tsv) · [Subject review ledgers](reviews) · [MUB source map](../../../fm/lean/MUB/source_map.tsv)
 
 `check_duplicate` rows need a review of declaration identity, target
 ownership and consumers. `review_required` rows need a decision from the
@@ -211,10 +211,11 @@ and 12 finite-to-continuum sources that were pending at that checkpoint.
 [Verified move map](checkpoints/pr808-moves-83d637b6.json) · [Migration PR](https://github.com/dbccpage/omega_codex/pull/808)
 
 The 17 Diţă sources appear under `fm/lean/math` as `DitaTorus.lean` and
-`DitaTorus/` at the PR head. The six active `MUB.*` modules still live
-under `fm/lean/mub`. The consolidation plan calls for `fm/lean/math/mub`.
-Its folder taxonomy needs to account for the Diţă library's import path
-and preserve one physical home for each module.
+`DitaTorus/` at the PR head. At that revision the six active `MUB.*` modules
+lived under `fm/lean/mub`. The review proposed `fm/lean/math/mub` and
+called for preserving the Diţă library's import path and one physical
+home for each module.
+Their current home is [fm/lean/MUB](../../../fm/lean/MUB/README.md).
 [MUB source map at the compared revision](https://github.com/dbccpage/omega_codex/blob/83d637b6cc0268af58fe5efe0b4fdd2f242f7ea4/fm/lean/mub/source_map.tsv)
 
 ## Computation and finite-to-continuum review
@@ -279,7 +280,7 @@ character remains open in that file. The independent qubit result
 `mub2_three_bases_orthogonality_and_unbiasedness` uses explicit
 Gaussian-integer vectors in `WitnessedDifference.GaussianIntQuantumReadout`.
 The ledger identifies their extraction from the project-specific readout.
-[Odd-characteristic replay](../../../dag/derivations/integration/ready_intake_50/odd_characteristic/campaign_mub-prime-power-construction-odd_lean_replay.json) · [MUB source map](../../../fm/lean/mub/source_map.tsv) · [Qubit decision](reviews/witnessed-difference.tsv)
+[Odd-characteristic replay](../../../dag/derivations/integration/ready_intake_50/odd_characteristic/campaign_mub-prime-power-construction-odd_lean_replay.json) · [MUB source map](../../../fm/lean/MUB/source_map.tsv) · [Qubit decision](reviews/witnessed-difference.tsv)
 
 All 42 `ProjectionObstruction` sources have corresponding FM math files.
 Twenty are byte-identical. The remaining 22 have identical declaration
