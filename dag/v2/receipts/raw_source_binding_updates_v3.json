@@ -1,0 +1,26 @@
+{
+  "schema_version": "omega_codex.raw_source_binding_updates/1",
+  "authority_effect": "None",
+  "preserved_gate_status": "LEGACY_UNATTESTED",
+  "previous_revision": "a4c5b50041ee367cc05c75ca4813a2a1e2bf8a43",
+  "source_revision": "6ee3b0d5df0e9b242b152caa801777aaa589dac9",
+  "reason": "The primary Rust module now resolves registered historical Lean paths and verifies the original source digest. Both artifact slots cite the module as source code.",
+  "sources": [
+    {
+      "kind": "local_disk",
+      "file": "code/rust/po/receipts.rs",
+      "previous_sha256": "4ee7e6c4c2ecc211423af53cccf0328554fbb566b1af0d53916b66d433afaa8f",
+      "current_sha256": "05a93ea306ebc1e4d5de3ac226abfedfc0917fd4d601af2e57b2aa8adca009fa",
+      "bindings": [
+        {
+          "node_id": "TFQ-0319",
+          "artifact_index": 5
+        },
+        {
+          "node_id": "TFQ-0325",
+          "artifact_index": 5
+        }
+      ]
+    }
+  ]
+}
