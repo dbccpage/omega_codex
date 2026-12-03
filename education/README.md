@@ -20,14 +20,22 @@ in-repo copies under `atlas/`. That edit changed 379 files.
 identities, counts and inventory digest at import, and under `post_import_edits` the folder
 renames and each edited file with its original and current sha256.
 
-The [Eschaton reading path](000_eschaton/README.md) groups Pre-Genesis, S(n),
-and MSS-N ahead of Genesis and the Witnessed Difference Programme. The two
-Genesis folders numbered 6 and 7 moved here from `research/` on 2026-11-06.
+Pre-Genesis lives in [001_pregenesis](001_pregenesis/README.md). S(n) lives in
+[002_sn](002_sn/README.md). MSS-N lives in
+[003_mssn](003_mssn/README.md). The numbered
+homes [000_u0_eschaton](000_u0_eschaton/README.md) and
+[004_u1_genesis](004_u1_genesis/README.md)
+point at the U0 and U1 Lean homes. Those index homes were written here.
+The two Genesis folders numbered 6 and 7 moved here from `research/` on 2026-11-06.
 They were written in this repository. The counts below describe the imports.
 
 | Folder | Stage | Files |
 | --- | --- | ---: |
-| [000_eschaton](000_eschaton/README.md) | Pre-Genesis, S(n), MSS-N | 26 + 97 + 346 imported |
+| [000_u0_eschaton](000_u0_eschaton/README.md) | U0 eschaton index | 1, written here |
+| [001_pregenesis](001_pregenesis/README.md) | Pre-Genesis | 22 imported |
+| [002_sn](002_sn/README.md) | S(n) | 97 imported |
+| [003_mssn](003_mssn/README.md) | MSS-N | 346 imported |
+| [004_u1_genesis](004_u1_genesis/README.md) | U1 Genesis index | 1, written here |
 | [4_genesis_primitives](4_genesis_primitives/README.md) | Genesis | 158 imported |
 | [5_genesis_reading_notes](5_genesis_reading_notes/README.md) | Genesis | 77 imported |
 | [6_genesis_foundations](6_genesis_foundations/this_repo.md) | Genesis | 3, written here |
@@ -37,13 +45,22 @@ They were written in this repository. The counts below describe the imports.
 
 This destination import does not establish that the upstream files were deleted,
 that ownership transferred, or that all included mathematics or code is correct.
-The Eschaton reading path records the new locations of the three strands. The import manifest preserves their earlier locations and digests.
+The three strands came from the numbered folders in the
+[pre-move education tree](https://github.com/dbccpage/omega_codex/tree/8fde2d2793a6e77f1d27480f93fa16d904efc966/education).
+The import manifest preserves their earlier locations and digests.
 
 ## Dependencies and replay limits
 
 The folders retain executable source as well as prose: Python, Lean, Rust, SQL
-and notebooks. The [Eschaton grammar commands](000_eschaton/README.md) use the
-retained in-repo recognizer. Old test
+and notebooks. The three strand checkers are:
+
+```sh
+python education/001_pregenesis/code/check_pre_genesis.py
+python education/002_sn/code/check_sn.py
+python education/003_mssn/code/check_mssn.py
+```
+
+They use the retained in-repo recognizer. Old test
 receipts remain historical evidence at their recorded source and environment;
 they are not fresh QM test results. The five included Lean toolchain files all
 declare Lean 4.35.0, which is not a claim that those packages were rebuilt here.

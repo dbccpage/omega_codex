@@ -12,7 +12,7 @@ order. You do not need to finish one before peeking at another.
 
 Start with a toy below. Read the [Atlas](../../atlas/atlas.md) for the book, the [claim ledger](../../atlas/atlas_claim_ledger.md) for the evidence behind a claim, and the [change log](../../atlas/atlas_change_log.md) for the older papers and DOI inventory.
 
-The [Eschaton reading path](../000_eschaton/README.md) connects the first-mark exercises to the Pre-Genesis trials, S(n) presentations, and MSS-N.
+The first-mark exercises continue in the [Pre-Genesis trials](../001_pregenesis/README.md), the [S(n) presentations](../002_sn/README.md), and [MSS-N](../003_mssn/README.md).
 
 ## How to use a page
 

@@ -49,6 +49,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:605-609`
+  - `education/001_pregenesis/sources/analysis_derivation_v1.md:605-609`
   - `external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:132-149`
   - `external:sha256:e15c1002c287921ce12959d4de7d7a313402443ec53dcb1d8159a017eb8c0b0d:179-194`

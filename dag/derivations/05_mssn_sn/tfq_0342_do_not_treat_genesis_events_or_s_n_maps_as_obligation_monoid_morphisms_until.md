@@ -50,12 +50,12 @@ In accordance with strict constructive principles:
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean#L1257)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.traceObligation_append`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean#L39)
 - [`atlas/archive/030_genesis/lean4/Derivation/Inertia.lean::supply_no_op`](../../../atlas/archive/030_genesis/lean4/Derivation/Inertia.lean)
-- [`education/000_eschaton/symmetric_groups/lean4/SnCarrier.lean::BasePresentation`](../../../education/000_eschaton/symmetric_groups/lean4/SnCarrier.lean)
-- [`education/000_eschaton/symmetric_groups/lean4/SnCarrier.lean::RetractOutcome`](../../../education/000_eschaton/symmetric_groups/lean4/SnCarrier.lean)
-- [`education/000_eschaton/symmetric_groups/lean4/SnCarrier.lean::retractionDownMap`](../../../education/000_eschaton/symmetric_groups/lean4/SnCarrier.lean)
-- [`education/000_eschaton/symmetric_groups/lean4/SnCarrier.lean::sectionLift`](../../../education/000_eschaton/symmetric_groups/lean4/SnCarrier.lean)
-- [`education/000_eschaton/symmetric_groups/lean4/SnTheorems.lean::ground_carrier_empty`](../../../education/000_eschaton/symmetric_groups/lean4/SnTheorems.lean)
-- [`education/000_eschaton/symmetric_groups/lean4/SnTheorems.lean::old_image_base`](../../../education/000_eschaton/symmetric_groups/lean4/SnTheorems.lean)
+- [`education/002_sn/lean4/SnCarrier.lean::BasePresentation`](../../../education/002_sn/lean4/SnCarrier.lean)
+- [`education/002_sn/lean4/SnCarrier.lean::RetractOutcome`](../../../education/002_sn/lean4/SnCarrier.lean)
+- [`education/002_sn/lean4/SnCarrier.lean::retractionDownMap`](../../../education/002_sn/lean4/SnCarrier.lean)
+- [`education/002_sn/lean4/SnCarrier.lean::sectionLift`](../../../education/002_sn/lean4/SnCarrier.lean)
+- [`education/002_sn/lean4/SnTheorems.lean::ground_carrier_empty`](../../../education/002_sn/lean4/SnTheorems.lean)
+- [`education/002_sn/lean4/SnTheorems.lean::old_image_base`](../../../education/002_sn/lean4/SnTheorems.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:f153673a66e02df95e99c7d046cf7edd90d654f74547e54678f3b3ecb3008a8e::MssnFunctorBridge`

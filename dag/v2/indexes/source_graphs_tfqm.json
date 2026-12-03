@@ -15987,8 +15987,8 @@
         "rust": [],
         "source": [
           "dag/derivations/01_pregenesis/tfq_0417_pregenesis_grammar.md",
-          "education/000_eschaton/pregenesis/grammar/pre_genesis.ebnf:14-19",
-          "education/000_eschaton/pregenesis/grammar/pre_genesis.ebnf:26-28"
+          "education/001_pregenesis/grammar/pre_genesis.ebnf:14-19",
+          "education/001_pregenesis/grammar/pre_genesis.ebnf:26-28"
         ],
         "source_status": "000_oepregen grammar/pre_genesis.ebnf lines 1-37; 30 conformance cases PG_001-PG_030",
         "stage": "PREGENESIS",
@@ -16034,7 +16034,7 @@
         "source": [
           "dag/derivations/01_pregenesis/tfq_0421_observational_equivalence.md",
           "atlas/finite_obstruction_calculus/genesis/paper.md:107-116",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:177-215",
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:177-215",
           "external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:64-70"
         ],
         "source_status": "genesis paper.md section 4 definition; v1 Formalization B; 000_oepregen rewriting Definition 2.3",
@@ -16060,8 +16060,8 @@
         "rust": [],
         "source": [
           "dag/derivations/01_pregenesis/tfq_0422_presentation_not_expressive_lift.md",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:110-135",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:925-975",
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:110-135",
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:925-975",
           "external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:29-43"
         ],
         "source_status": "000_oepregen 03_results_and_arguments.md section 2 (statement 2, holds under one convention); v1 Derivation 3",
@@ -16094,7 +16094,7 @@
         "rust": [],
         "source": [
           "dag/derivations/01_pregenesis/tfq_0423_identity_convention_undecidable.md",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:731-737",
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:731-737",
           "external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:36-43",
           "external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:43-53",
           "dag/derivations/independent/pgw-identity-convention-undecidable.md:5",
@@ -16119,7 +16119,7 @@
         "source": [
           "dag/derivations/01_pregenesis/tfq_0424_absence_of_rule_not_identification.md",
           "atlas/finite_obstruction_calculus/genesis/paper.md:62-68",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:147-175",
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:147-175",
           "external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:55-60"
         ],
         "source_status": "v1 section 3 Formalization A (declared UNDECIDABLE status) beside Formalization B; 04_named_failure_modes.md premature relation",
@@ -16149,7 +16149,7 @@
         "source": [
           "dag/derivations/01_pregenesis/tfq_0425_forced_separation_lift_not_unique.md",
           "atlas/finite_obstruction_calculus/genesis/paper.md:118-133",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:283-305",
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:283-305",
           "external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:81-88"
         ],
         "source_status": "000_oepregen 03_results_and_arguments.md section 5 (statement 5, argument with proof); genesis paper.md Proposition 1; Lean Paper000.separation_not_on_quotient",
@@ -16175,7 +16175,7 @@
         ],
         "source": [
           "dag/derivations/01_pregenesis/tfq_0426_replay_necessity.md",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:1009-1047",
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:1009-1047",
           "external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:100-106",
           "external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:101-111"
         ],
@@ -16203,7 +16203,7 @@
         ],
         "source": [
           "dag/derivations/01_pregenesis/tfq_0427_context_fidelity.md",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:1065-1087",
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:1065-1087",
           "external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:127-134",
           "external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:120-130"
         ],
@@ -16227,7 +16227,7 @@
         "rust": [],
         "source": [
           "dag/derivations/01_pregenesis/tfq_0428_admission_before_distinction.md",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:605-609",
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:605-609",
           "external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:132-149",
           "external:sha256:e15c1002c287921ce12959d4de7d7a313402443ec53dcb1d8159a017eb8c0b0d:179-194"
         ],
@@ -18568,7 +18568,7 @@
         ],
         "lean": [],
         "rust": [
-          "education/000_eschaton/minimal_symbol_systems/code/rust/src/obstruction_detector.rs::evaluate_two_boxed_laws_gate"
+          "education/003_mssn/code/rust/src/obstruction_detector.rs::evaluate_two_boxed_laws_gate"
         ],
         "source": [
           "dag/derivations/05_mssn_sn/tfq_0510_sn_two_boxed_laws.md",
@@ -18925,7 +18925,7 @@
           "dag/derivations/05_mssn_sn/tfq_0522_sn_e08_weighted_l1_duality.md",
           "external:sha256:9edec90b2c87518d8a33cb78cbf439fe11ce6e4f33a3f613148b9137771649d6:19-29",
           "external:sha256:9edec90b2c87518d8a33cb78cbf439fe11ce6e4f33a3f613148b9137771649d6:40-44",
-          "education/000_eschaton/symmetric_groups/levels/README.md:20",
+          "education/002_sn/levels/README.md:20",
           "dag/derivations/independent/pgw-sn-e08-weighted-l1-duality.md:1-3"
         ],
         "source_status": "002_oesn levels/level_08 (declared construction); Lean WeightedL1Duality (Fourier-Motzkin LP strong duality over Q)",
@@ -18995,7 +18995,7 @@
         "imported_structure": [],
         "lean": [],
         "rust": [
-          "education/000_eschaton/minimal_symbol_systems/code/rust/src/smith_normal_form.rs::compute_integral_homology"
+          "education/003_mssn/code/rust/src/smith_normal_form.rs::compute_integral_homology"
         ],
         "source": [
           "dag/derivations/05_mssn_sn/tfq_0525_sn_e19_torsion_erased_over_q.md",
@@ -19087,7 +19087,7 @@
         "imported_structure": [],
         "lean": [],
         "rust": [
-          "education/000_eschaton/minimal_symbol_systems/code/rust/src/obstruction_detector.rs::CandidateLift"
+          "education/003_mssn/code/rust/src/obstruction_detector.rs::CandidateLift"
         ],
         "source": [
           "dag/derivations/05_mssn_sn/tfq_0529_mssn_ascent_triad.md",
@@ -19113,7 +19113,7 @@
         "rust": [],
         "source": [
           "dag/derivations/05_mssn_sn/tfq_0530_mssn_alphabet_declarations.md",
-          "education/000_eschaton/minimal_symbol_systems/grammar/mssn.ebnf:10-11",
+          "education/003_mssn/grammar/mssn.ebnf:10-11",
           "external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:42-43",
           "external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:44-48"
         ],
@@ -19135,7 +19135,7 @@
         "rust": [],
         "source": [
           "dag/derivations/05_mssn_sn/tfq_0531_mssn_many_readings.md",
-          "education/000_eschaton/minimal_symbol_systems/grammar/mssn.ebnf:3-4",
+          "education/003_mssn/grammar/mssn.ebnf:3-4",
           "external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:58-67",
           "atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/paper.md:679-680"
         ],
@@ -19209,8 +19209,8 @@
           "lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::no_scalar_potential_for_unit_flux"
         ],
         "rust": [
-          "education/000_eschaton/minimal_symbol_systems/code/rust/src/obstruction_detector.rs::verify_four_gate_factorization",
-          "education/000_eschaton/minimal_symbol_systems/code/rust/src/obstruction_detector.rs::audit_layer_2_circulation_flux"
+          "education/003_mssn/code/rust/src/obstruction_detector.rs::verify_four_gate_factorization",
+          "education/003_mssn/code/rust/src/obstruction_detector.rs::audit_layer_2_circulation_flux"
         ],
         "source": [
           "dag/derivations/05_mssn_sn/tfq_0534_mssn_circulation_obstruction.md",
@@ -74720,8 +74720,8 @@
         "output": "PGW-PREGENESIS-GRAMMAR",
         "source": [
           "dag/derivations/01_pregenesis/tfq_0417_pregenesis_grammar.md",
-          "education/000_eschaton/pregenesis/grammar/pre_genesis.ebnf:14-19",
-          "education/000_eschaton/pregenesis/grammar/pre_genesis.ebnf:26-28"
+          "education/001_pregenesis/grammar/pre_genesis.ebnf:14-19",
+          "education/001_pregenesis/grammar/pre_genesis.ebnf:26-28"
         ],
         "status": "DERIVED_PROSE"
       },
@@ -74746,7 +74746,7 @@
         "source": [
           "dag/derivations/01_pregenesis/tfq_0421_observational_equivalence.md",
           "atlas/finite_obstruction_calculus/genesis/paper.md:107-116",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:177-215"
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:177-215"
         ],
         "status": "DERIVED_PROSE"
       },
@@ -74758,8 +74758,8 @@
         "output": "PGW-PRESENTATION-NOT-EXPRESSIVE-LIFT",
         "source": [
           "dag/derivations/01_pregenesis/tfq_0422_presentation_not_expressive_lift.md",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:110-135",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:925-975"
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:110-135",
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:925-975"
         ],
         "status": "CONDITIONAL_ON_IMPORT"
       },
@@ -74771,7 +74771,7 @@
         "output": "PGW-IDENTITY-CONVENTION-UNDECIDABLE",
         "source": [
           "dag/derivations/01_pregenesis/tfq_0423_identity_convention_undecidable.md",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:731-737",
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:731-737",
           "external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:36-43"
         ],
         "status": "CONDITIONAL_ON_IMPORT"
@@ -74785,7 +74785,7 @@
         "source": [
           "dag/derivations/01_pregenesis/tfq_0424_absence_of_rule_not_identification.md",
           "atlas/finite_obstruction_calculus/genesis/paper.md:62-68",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:147-175"
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:147-175"
         ],
         "status": "DERIVED_PROSE"
       },
@@ -74799,7 +74799,7 @@
         "source": [
           "dag/derivations/01_pregenesis/tfq_0425_forced_separation_lift_not_unique.md",
           "atlas/finite_obstruction_calculus/genesis/paper.md:118-133",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:283-305"
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:283-305"
         ],
         "status": "DERIVED_LEAN"
       },
@@ -74813,7 +74813,7 @@
         "output": "PGW-REPLAY-NECESSITY",
         "source": [
           "dag/derivations/01_pregenesis/tfq_0426_replay_necessity.md",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:1009-1047",
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:1009-1047",
           "external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:100-106"
         ],
         "status": "DERIVED_LEAN"
@@ -74826,7 +74826,7 @@
         "output": "PGW-CONTEXT-FIDELITY",
         "source": [
           "dag/derivations/01_pregenesis/tfq_0427_context_fidelity.md",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:1065-1087",
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:1065-1087",
           "external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:127-134"
         ],
         "status": "GAP_NO_DERIVATION"
@@ -74840,7 +74840,7 @@
         "output": "PGW-ADMISSION-BEFORE-DISTINCTION",
         "source": [
           "dag/derivations/01_pregenesis/tfq_0428_admission_before_distinction.md",
-          "education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:605-609",
+          "education/001_pregenesis/sources/analysis_derivation_v1.md:605-609",
           "external:sha256:2e49c338376d7a78a6a89cdd340c9b3c351c485c20d4127e3c455b3fb1570428:132-149"
         ],
         "status": "DERIVED_PROSE"
@@ -76156,7 +76156,7 @@
         "output": "PGW-MSSN-ALPHABET-DECLARATIONS",
         "source": [
           "dag/derivations/05_mssn_sn/tfq_0530_mssn_alphabet_declarations.md",
-          "education/000_eschaton/minimal_symbol_systems/grammar/mssn.ebnf:10-11",
+          "education/003_mssn/grammar/mssn.ebnf:10-11",
           "external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:42-43"
         ],
         "status": "DERIVED_PROSE"
@@ -76169,7 +76169,7 @@
         "output": "PGW-MSSN-MANY-READINGS",
         "source": [
           "dag/derivations/05_mssn_sn/tfq_0531_mssn_many_readings.md",
-          "education/000_eschaton/minimal_symbol_systems/grammar/mssn.ebnf:3-4",
+          "education/003_mssn/grammar/mssn.ebnf:3-4",
           "external:sha256:ea610e33827464418f0f2786ff65c9af072659bf2884a9411900e07d482e9740:58-67"
         ],
         "status": "DERIVED_PROSE"

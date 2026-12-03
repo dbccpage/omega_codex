@@ -36,8 +36,8 @@ Where the toy stops matching: a pencil stroke is a physical thing with a place a
 | The formal host is supplied: Lean 4.33.0's type theory (types, functions, inductive types, equality, quotients, `propext`, `Quot.sound`) "is not derived from the initial mark". Code S0-HOST-SUBSTRATE. | ADMITTED (recorded as OWE-01) | `dag/derivation_dag.json`, node OWE-01 |
 | To turn `<>` into a concrete mark you must supply a type, a relation and an inhabited off-diagonal pair (two different items that are related). An empty or singleton carrier admits no such pair. Code S1. | ADMITTED (OWE-02). The fact about carriers is PROVED as `offdiag_nonempty_iff` in `lean4/TorsorAndOperations.lean`, receipt `dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json`. | `dag/derivation_dag.json`, node OWE-02 |
 | Symmetric closure, composition of operations, a retention bit and an additive cost target are explicit structural admissions (S2 to S5). | ADMITTED (OWE-03) | `dag/derivation_dag.json`, node OWE-03 |
-| The Pre-Genesis experiment: three recorded runs of one language model (Trial 1, Trial 2, a full-history replay) shown `<>`, then `<a>`, then a task about `<a>` and `<ab>`. | ARGUED. The strand keeps the analysis; no Lean proof. | `education/000_eschaton/pregenesis/` |
-| Replay necessity: if two histories look the same to an auditor but produce different states, no auditor seeing only that view can report the state correctly for every history. A short proof is given in prose. | ARGUED (the strand also records a listed-history Lean file, `ListedHistorySummary.lean`, described as a proposal) | `education/000_eschaton/pregenesis/03_results_and_arguments.md` |
+| The Pre-Genesis experiment: three recorded runs of one language model (Trial 1, Trial 2, a full-history replay) shown `<>`, then `<a>`, then a task about `<a>` and `<ab>`. | ARGUED. The strand keeps the analysis; no Lean proof. | `education/001_pregenesis/` |
+| Replay necessity: if two histories look the same to an auditor but produce different states, no auditor seeing only that view can report the state correctly for every history. A short proof is given in prose. | ARGUED (the strand also records a listed-history Lean file, `ListedHistorySummary.lean`, described as a proposal) | `education/001_pregenesis/03_results_and_arguments.md` |
 | The first Genesis discussion asked whether the word "judgment" already smuggles in a witness. The assistant agreed it might, and said the account of witnessing belongs inside the definition of judging. | ARGUED (a preserved chat, not a result) | `docs/genesis_discussion.md` |
 
 ## The Pre-Genesis experiment, in plain words
@@ -92,12 +92,12 @@ The names were given afterwards, as labels. None is a detector or a code inside 
 
 ## Where this lives
 
-- [Pre-Genesis strand README](../../000_eschaton/pregenesis/README.md)
-- [Experiment design](../../000_eschaton/pregenesis/01_experiment_design.md)
-- [Trial record](../../000_eschaton/pregenesis/02_trial_record.md)
-- [Results and arguments](../../000_eschaton/pregenesis/03_results_and_arguments.md)
-- [Named failure modes](../../000_eschaton/pregenesis/04_named_failure_modes.md)
-- [Method lessons](../../000_eschaton/pregenesis/05_method_lessons.md)
+- [Pre-Genesis strand README](../../001_pregenesis/README.md)
+- [Experiment design](../../001_pregenesis/01_experiment_design.md)
+- [Trial record](../../001_pregenesis/02_trial_record.md)
+- [Results and arguments](../../001_pregenesis/03_results_and_arguments.md)
+- [Named failure modes](../../001_pregenesis/04_named_failure_modes.md)
+- [Method lessons](../../001_pregenesis/05_method_lessons.md)
 - [Genesis discussion](../../../dag/derivations/01_pregenesis/foundation_notes/genesis_discussion.md)
 - [Seed audit README](../../../dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md)
 - [Research map](../../../dag/derivations/01_pregenesis/foundation_notes/research_map.md)

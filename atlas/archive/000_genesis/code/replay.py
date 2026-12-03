@@ -14,7 +14,7 @@ REPO = EDITION.parents[2]
 PRE = EDITION / "000_pregenesis_mssn"
 SN = EDITION / "001_sn_mssn"
 GENESIS = ARCHIVE / "030_genesis"
-EDUCATION = REPO / "education/000_eschaton/symmetric_groups/lean4"
+EDUCATION = REPO / "education/002_sn/lean4"
 FOUNDATION = REPO / "lean4"
 
 

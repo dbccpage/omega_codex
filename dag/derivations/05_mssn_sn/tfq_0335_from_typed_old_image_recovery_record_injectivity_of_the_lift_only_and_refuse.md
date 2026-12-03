@@ -40,9 +40,9 @@ In accordance with strict constructive principles:
 - [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
 - [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean::off_image_not_implied`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
 - [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean::old_image_injective`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
-- [`education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean::SnOffImage.accepted_only_from_section`](../../../education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean)
-- [`education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean::SnOffImage.nonDescent_iff_off_image`](../../../education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean)
-- [`education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean::SnOffImage.old_image_base'`](../../../education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean)
+- [`education/002_sn/lean4/SnOffImage.lean::SnOffImage.accepted_only_from_section`](../../../education/002_sn/lean4/SnOffImage.lean)
+- [`education/002_sn/lean4/SnOffImage.lean::SnOffImage.nonDescent_iff_off_image`](../../../education/002_sn/lean4/SnOffImage.lean)
+- [`education/002_sn/lean4/SnOffImage.lean::SnOffImage.old_image_base'`](../../../education/002_sn/lean4/SnOffImage.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_sn_off_image_refusal_witness`

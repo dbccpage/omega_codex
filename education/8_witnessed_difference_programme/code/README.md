@@ -36,19 +36,19 @@ All commands are pinned to Python 3.12 under Windows (`py -3.12`).
 
 ```bash
 # Run S(n) core models test suite
-py -3.12 -m pytest education/000_eschaton/symmetric_groups/code/tests/test_sn_core.py
+py -3.12 -m pytest education/002_sn/code/tests/test_sn_core.py
 
 # Run S(n) mathematical realizations test suite
-py -3.12 -m pytest education/000_eschaton/symmetric_groups/code/tests/test_sn_realizations.py
+py -3.12 -m pytest education/002_sn/code/tests/test_sn_realizations.py
 
 # Run downstream applications test suite
-py -3.12 -m pytest education/000_eschaton/symmetric_groups/code/tests/test_sn_applications.py
+py -3.12 -m pytest education/002_sn/code/tests/test_sn_applications.py
 
 # Run Layer 4 verification test suite
-py -3.12 -m pytest education/000_eschaton/symmetric_groups/code/tests/test_sn_verification.py
+py -3.12 -m pytest education/002_sn/code/tests/test_sn_verification.py
 
 # Run EBNF grammar conformance test suite
-py -3.12 -m pytest education/000_eschaton/symmetric_groups/code/tests/test_sn_grammar.py
+py -3.12 -m pytest education/002_sn/code/tests/test_sn_grammar.py
 ```
 
 ---

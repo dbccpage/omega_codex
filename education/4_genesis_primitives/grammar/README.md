@@ -11,7 +11,7 @@ cases in `genesis_conformance_cases.json` name their start, and
 [`../code/check_genesis.py`](../code/check_genesis.py) replays them.
 
 The regime before the first admission event is described by
-[`../../000_eschaton/pregenesis/grammar/pre_genesis.ebnf`](../../000_eschaton/pregenesis/grammar/pre_genesis.ebnf).
+[`../../001_pregenesis/grammar/pre_genesis.ebnf`](../../001_pregenesis/grammar/pre_genesis.ebnf).
 
 ```bash
 py -3.12 education/4_genesis_primitives/code/check_genesis.py

@@ -15,14 +15,14 @@ source_paths:
   - atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md
   - atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md
 prerequisites:
-  - ../000_eschaton/symmetric_groups/README.md
-  - ../000_eschaton/minimal_symbol_systems/README.md
+  - ../002_sn/README.md
+  - ../003_mssn/README.md
 aliases:
   - wdp
   - witnessed_difference_programme
 related:
-  - ../000_eschaton/symmetric_groups/README.md
-  - ../000_eschaton/minimal_symbol_systems/README.md
+  - ../002_sn/README.md
+  - ../003_mssn/README.md
   - ../4_genesis_primitives/README.md
   - ../004_oepfp/README.md
   - ../005_genesis_ongoing/README.md

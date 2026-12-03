@@ -28,7 +28,7 @@ Take two sheets of paper and a pencil. Head the first sheet "Open now" and the s
 
 | Symbol | What it is | Where it is used |
 |---|---|---|
-| S(n) | A stage label in the Genesis story, n = 0 to 6 in this folder. | [folder 2](../../000_eschaton/symmetric_groups/curriculum.md) |
+| S(n) | A stage label in the Genesis story, n = 0 to 6 in this folder. | [folder 2](../../002_sn/curriculum.md) |
 | S_n | The symmetric group: all rearrangements of n things. Standard mathematics. This folder is not about it. | not taught in this wiki; see the note under "What this does not say" |
 | S2 | The symmetric relation on two positions: each is different from the other, with no side marked. | [Two things, no names](02_two_things_no_names.md) |
 | D2 | The directed relation on two positions: one arrow from the first to the second. Page 3 draws it as the one-arrow card and cites it by the theorem name `d2_initial`. | [What is primitive](03_what_is_primitive.md) |
@@ -42,13 +42,13 @@ The folder is a reference import. Its statements are source text and were not re
 
 | Statement | Status | Where it lives |
 | --- | --- | --- |
-| S(n) is a stage label; the labels S(0) to S(6) are "a bookkeeping choice". | ARGUED (the folder's own wording) | [curriculum.md](../../000_eschaton/symmetric_groups/curriculum.md) |
-| Two design rules: stage n+1 may contain only structure forced by an unresolved obstruction at stage n, and a realization of a stage has no authority to extend it. The folder says no checker enforces them. | ARGUED (design rules, stated as such) | [curriculum.md](../../000_eschaton/symmetric_groups/curriculum.md), lesson 1 |
-| Each stage keeps an open set W_n with size s_n and a growing history H_n; at stage 4, s_4 = 0 while the history has five receipts. | ARGUED (the folder's bookkeeping) | [curriculum.md](../../000_eschaton/symmetric_groups/curriculum.md), lesson 3 |
-| The row (0,1,1,1,0,1,1) is one prescribed challenge history, "not a theorem". | ARGUED (the folder's own limit) | [curriculum.md](../../000_eschaton/symmetric_groups/curriculum.md), lesson 3 |
+| S(n) is a stage label; the labels S(0) to S(6) are "a bookkeeping choice". | ARGUED (the folder's own wording) | [curriculum.md](../../002_sn/curriculum.md) |
+| Two design rules: stage n+1 may contain only structure forced by an unresolved obstruction at stage n, and a realization of a stage has no authority to extend it. The folder says no checker enforces them. | ARGUED (design rules, stated as such) | [curriculum.md](../../002_sn/curriculum.md), lesson 1 |
+| Each stage keeps an open set W_n with size s_n and a growing history H_n; at stage 4, s_4 = 0 while the history has five receipts. | ARGUED (the folder's bookkeeping) | [curriculum.md](../../002_sn/curriculum.md), lesson 3 |
+| The row (0,1,1,1,0,1,1) is one prescribed challenge history, "not a theorem". | ARGUED (the folder's own limit) | [curriculum.md](../../002_sn/curriculum.md), lesson 3 |
 | If a relation never relates a thing to itself and it relates a to b, then a and b are different. | PROVED, `irrefl_witness_ne` | [lean4/PrimitiveDifference.lean](../../../lean4/PrimitiveDifference.lean) |
 | The directed two-point object is initial among pointed relations. | PROVED, `d2_initial` (DER-102). The folder cites the same fact from the source repository under the name `D2_initial_pointed`. | [lean4/WitnessedDifference/PointedInitiality.lean](../../../lean4/WitnessedDifference/PointedInitiality.lean) |
-| The folder's Lean and Python files check syntax, codec round trips and table facts, not the S(0) to S(6) ladder. | ARGUED (the folder's scope note; not rebuilt here) | [curriculum.md](../../000_eschaton/symmetric_groups/curriculum.md) |
+| The folder's Lean and Python files check syntax, codec round trips and table facts, not the S(0) to S(6) ladder. | ARGUED (the folder's scope note; not rebuilt here) | [curriculum.md](../../002_sn/curriculum.md) |
 
 ## What this does not say
 
@@ -76,53 +76,53 @@ The folder is a reference import. Its statements are source text and were not re
 
 ## Guided tour of the folder "S(n)" (22 level files)
 
-Read these as a library, not as results of this project. The folder says its first seven (S(0) to S(6)) follow Genesis; the rest (E07 to E21) are finite examples. The "plain sentence" column is a summary of the file's title or opening text. For depth, start with the [folder README](../../000_eschaton/symmetric_groups/README.md), the [curriculum](../../000_eschaton/symmetric_groups/curriculum.md) and the [lesson index](../../000_eschaton/symmetric_groups/levels/README.md).
+Read these as a library, not as results of this project. The folder says its first seven (S(0) to S(6)) follow Genesis; the rest (E07 to E21) are finite examples. The "plain sentence" column is a summary of the file's title or opening text. For depth, start with the [folder README](../../002_sn/README.md), the [curriculum](../../002_sn/curriculum.md) and the [lesson index](../../002_sn/levels/README.md).
 
 ### Start here
 
 | Level | Plain sentence | File |
 | --- | --- | --- |
-| S(0) | The starting mark `<>` is supplied; nothing has been admitted yet. | [level_00_ground.md](../../000_eschaton/symmetric_groups/levels/level_00_ground.md) |
-| S(1) | Supplying a mark and admitting it as data are different events. | [level_01_symbol_genesis.md](../../000_eschaton/symmetric_groups/levels/level_01_symbol_genesis.md) |
-| S(2) | Kept marks can look the same to an observer (a collapse). | [level_02_relational_pairings.md](../../000_eschaton/symmetric_groups/levels/level_02_relational_pairings.md) |
-| S(3) | Telling two marks apart costs something, and the folder counts that cost. | [level_03_abstract_simplices.md](../../000_eschaton/symmetric_groups/levels/level_03_abstract_simplices.md) |
+| S(0) | The starting mark `<>` is supplied; nothing has been admitted yet. | [level_00_ground.md](../../002_sn/levels/level_00_ground.md) |
+| S(1) | Supplying a mark and admitting it as data are different events. | [level_01_symbol_genesis.md](../../002_sn/levels/level_01_symbol_genesis.md) |
+| S(2) | Kept marks can look the same to an observer (a collapse). | [level_02_relational_pairings.md](../../002_sn/levels/level_02_relational_pairings.md) |
+| S(3) | Telling two marks apart costs something, and the folder counts that cost. | [level_03_abstract_simplices.md](../../002_sn/levels/level_03_abstract_simplices.md) |
 
 ### Middle
 
 | Level | Plain sentence | File |
 | --- | --- | --- |
-| S(4) | Following a stated rule can clear all current demands while the history stays. | [level_04_simplex_graph_expansions.md](../../000_eschaton/symmetric_groups/levels/level_04_simplex_graph_expansions.md) |
-| S(5) | Going further needs a recorded request for what to do next. | [level_05_regge_metric_simplices.md](../../000_eschaton/symmetric_groups/levels/level_05_regge_metric_simplices.md) |
-| S(6) | A bigger system can hold the smaller one and send old items back, refusing new ones. | [level_06_tower_extension_retraction.md](../../000_eschaton/symmetric_groups/levels/level_06_tower_extension_retraction.md) |
-| E07 | Finite symbolic dynamics (from the title only). | [level_07_transfer_operators_orbits.md](../../000_eschaton/symmetric_groups/levels/level_07_transfer_operators_orbits.md) |
-| E08 | Cochain optimisation and adjunctions (from the title only). | [level_08_monadic_adjunction_cochains.md](../../000_eschaton/symmetric_groups/levels/level_08_monadic_adjunction_cochains.md) |
-| E09 | A formal reversal of arrows (from the title only). | [level_09_dagger_monads_reversal.md](../../000_eschaton/symmetric_groups/levels/level_09_dagger_monads_reversal.md) |
-| E10 | The fewest extra labels that tell three look-alike marks apart: three values, or two yes-no coordinates. | [level_10_spectral_epistemic_quarantine.md](../../000_eschaton/symmetric_groups/levels/level_10_spectral_epistemic_quarantine.md) |
-| E11 | Two diverging rewrites, and the price of joining them again. | [level_11_polygraph_confluence_peaks.md](../../000_eschaton/symmetric_groups/levels/level_11_polygraph_confluence_peaks.md) |
-| E12 | On a triangle, each step has a local value but the loop as a whole cannot. | [level_12_observer_stack_dda.md](../../000_eschaton/symmetric_groups/levels/level_12_observer_stack_dda.md) |
+| S(4) | Following a stated rule can clear all current demands while the history stays. | [level_04_simplex_graph_expansions.md](../../002_sn/levels/level_04_simplex_graph_expansions.md) |
+| S(5) | Going further needs a recorded request for what to do next. | [level_05_regge_metric_simplices.md](../../002_sn/levels/level_05_regge_metric_simplices.md) |
+| S(6) | A bigger system can hold the smaller one and send old items back, refusing new ones. | [level_06_tower_extension_retraction.md](../../002_sn/levels/level_06_tower_extension_retraction.md) |
+| E07 | Finite symbolic dynamics (from the title only). | [level_07_transfer_operators_orbits.md](../../002_sn/levels/level_07_transfer_operators_orbits.md) |
+| E08 | Cochain optimisation and adjunctions (from the title only). | [level_08_monadic_adjunction_cochains.md](../../002_sn/levels/level_08_monadic_adjunction_cochains.md) |
+| E09 | A formal reversal of arrows (from the title only). | [level_09_dagger_monads_reversal.md](../../002_sn/levels/level_09_dagger_monads_reversal.md) |
+| E10 | The fewest extra labels that tell three look-alike marks apart: three values, or two yes-no coordinates. | [level_10_spectral_epistemic_quarantine.md](../../002_sn/levels/level_10_spectral_epistemic_quarantine.md) |
+| E11 | Two diverging rewrites, and the price of joining them again. | [level_11_polygraph_confluence_peaks.md](../../002_sn/levels/level_11_polygraph_confluence_peaks.md) |
+| E12 | On a triangle, each step has a local value but the loop as a whole cannot. | [level_12_observer_stack_dda.md](../../002_sn/levels/level_12_observer_stack_dda.md) |
 
 ### Advanced
 
 | Level | Plain sentence | File |
 | --- | --- | --- |
-| E13 | Telling a loop, a finished run and a stop for lack of budget apart. | [level_13_alternation_cycle_detection.md](../../000_eschaton/symmetric_groups/levels/level_13_alternation_cycle_detection.md) |
-| E14 | A witness for each input need not be one witness for all inputs. | [level_14_bounded_quantifier_grammar.md](../../000_eschaton/symmetric_groups/levels/level_14_bounded_quantifier_grammar.md) |
-| E15 | Proof scope and permission to change something are kept separate. | [level_15_rbg_authority_separation.md](../../000_eschaton/symmetric_groups/levels/level_15_rbg_authority_separation.md) |
-| E16 | Chaining several extensions and their partial inverses keeps old items recoverable. | [level_16_filtered_ind_objects.md](../../000_eschaton/symmetric_groups/levels/level_16_filtered_ind_objects.md) |
-| E17 | Exact round trips need different codes for different kinds of item. | [level_17_per_lift_dialects.md](../../000_eschaton/symmetric_groups/levels/level_17_per_lift_dialects.md) |
-| E18 | One obstruction on a triangle, measured two ways, gives two different best repairs. | [level_18_discrete_hodge_decomposition.md](../../000_eschaton/symmetric_groups/levels/level_18_discrete_hodge_decomposition.md) |
-| E19 | Allowing fractions can erase an obstruction without giving a whole-number repair. | [level_19_zeta_spectral_shadow.md](../../000_eschaton/symmetric_groups/levels/level_19_zeta_spectral_shadow.md) |
-| E20 | A hidden difference is recovered by adding exactly one measurement. | [level_20_autopoietic_reflection.md](../../000_eschaton/symmetric_groups/levels/level_20_autopoietic_reflection.md) |
-| E21 | Independent repairs remove a hole; repeating the same repair does not. | [level_21_discrete_4d_regge_curvature.md](../../000_eschaton/symmetric_groups/levels/level_21_discrete_4d_regge_curvature.md) |
+| E13 | Telling a loop, a finished run and a stop for lack of budget apart. | [level_13_alternation_cycle_detection.md](../../002_sn/levels/level_13_alternation_cycle_detection.md) |
+| E14 | A witness for each input need not be one witness for all inputs. | [level_14_bounded_quantifier_grammar.md](../../002_sn/levels/level_14_bounded_quantifier_grammar.md) |
+| E15 | Proof scope and permission to change something are kept separate. | [level_15_rbg_authority_separation.md](../../002_sn/levels/level_15_rbg_authority_separation.md) |
+| E16 | Chaining several extensions and their partial inverses keeps old items recoverable. | [level_16_filtered_ind_objects.md](../../002_sn/levels/level_16_filtered_ind_objects.md) |
+| E17 | Exact round trips need different codes for different kinds of item. | [level_17_per_lift_dialects.md](../../002_sn/levels/level_17_per_lift_dialects.md) |
+| E18 | One obstruction on a triangle, measured two ways, gives two different best repairs. | [level_18_discrete_hodge_decomposition.md](../../002_sn/levels/level_18_discrete_hodge_decomposition.md) |
+| E19 | Allowing fractions can erase an obstruction without giving a whole-number repair. | [level_19_zeta_spectral_shadow.md](../../002_sn/levels/level_19_zeta_spectral_shadow.md) |
+| E20 | A hidden difference is recovered by adding exactly one measurement. | [level_20_autopoietic_reflection.md](../../002_sn/levels/level_20_autopoietic_reflection.md) |
+| E21 | Independent repairs remove a hole; repeating the same repair does not. | [level_21_discrete_4d_regge_curvature.md](../../002_sn/levels/level_21_discrete_4d_regge_curvature.md) |
 
 Level file names (for example "regge" or "zeta") are old subject names kept so links keep working. The index says the names do not state proof status, and nothing in the files read for this page makes a Regge or zeta claim.
 
 ## Where this lives
 
 - [education/README.md](../../README.md) (the import limits)
-- [S(n) folder README](../../000_eschaton/symmetric_groups/README.md)
-- [S(n) curriculum](../../000_eschaton/symmetric_groups/curriculum.md)
-- [S(n) lesson index](../../000_eschaton/symmetric_groups/levels/README.md)
-- [S(n) source correspondence](../../000_eschaton/symmetric_groups/source_correspondence.md)
-- [S(n) grammar guide](../../000_eschaton/symmetric_groups/grammar/sn_guide.md)
+- [S(n) folder README](../../002_sn/README.md)
+- [S(n) curriculum](../../002_sn/curriculum.md)
+- [S(n) lesson index](../../002_sn/levels/README.md)
+- [S(n) source correspondence](../../002_sn/source_correspondence.md)
+- [S(n) grammar guide](../../002_sn/grammar/sn_guide.md)
 - [Review: recovery target for S(n) and MSS-N](../../../dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md)

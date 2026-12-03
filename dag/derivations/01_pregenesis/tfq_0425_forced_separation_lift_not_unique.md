@@ -55,5 +55,5 @@ In accordance with strict constructive principles:
 
 - **Cited Source Lines**:
   - [Source-edition lines 118–133](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L118-L133)
-  - `education/000_eschaton/pregenesis/sources/analysis_derivation_v1.md:283-305`
+  - `education/001_pregenesis/sources/analysis_derivation_v1.md:283-305`
   - `external:sha256:1713d12cc07cce5f295bb69922c49e278be2277c31d4fecee6b41ecb87d639bb:81-88`

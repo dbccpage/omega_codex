@@ -6,7 +6,7 @@ From the Omega Codex repository root, run the following command with Python 3 an
 python -B atlas/archive/000_genesis/code/replay.py
 ```
 
-Use `--python-only` for the six finite comparisons and axiom-report regression tests, or `--lean-only` for the formal examples. The script compiles each import in a fresh temporary directory and reads each version from its owner's `lean-toolchain`. It checks that the three S(n) source files in the [education strand](../../../../education/000_eschaton/symmetric_groups/lean4) match the [retained copies](../000_pregenesis_mssn/lean4), then compiles the education files for the [S(n) discharge](../001_sn_mssn/lean4/SnCarrierDischarge.lean).
+Use `--python-only` for the six finite comparisons and axiom-report regression tests, or `--lean-only` for the formal examples. The script compiles each import in a fresh temporary directory and reads each version from its owner's `lean-toolchain`. It checks that the three S(n) source files in the [education strand](../../../../education/002_sn/lean4) match the [retained copies](../000_pregenesis_mssn/lean4), then compiles the education files for the [S(n) discharge](../001_sn_mssn/lean4/SnCarrierDischarge.lean).
 
 | Question | Local Lean comparison | What is supplied |
 |---|---|---|
