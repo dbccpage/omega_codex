@@ -192,7 +192,7 @@ def build_receipt(
     std_path: Path | None = None,
     u0_dir: Path | None = None,
 ) -> dict[str, Any]:
-    std_path = std_path or REPO_ROOT.joinpath("fm", "lean", "math", "Computation", "StandardTapeClasses.lean")
+    std_path = std_path or REPO_ROOT.joinpath("fm", "lean", "Math", "Computation", "StandardTapeClasses.lean")
     u0_dir = u0_dir or COMP_DIR.joinpath("lean4", "FromU0ToComputation")
     u0_project_dir = u0_dir.parent
     ts_root = _resolve_threesum_root(threesum_root)

@@ -3,7 +3,7 @@
 
 Zero floats, zero true division, Python 3.12 standard library only.
 Inspects `dag/derivation_dag.json`, `dag/derivations/` Lean receipts,
-and `fm/lean/math/Computation/*.lean` to emit deterministic JSON census output.
+and `fm/lean/Math/Computation/*.lean` to emit deterministic JSON census output.
 """
 
 from __future__ import annotations
@@ -18,8 +18,9 @@ from typing import Any
 PACKAGE_DIR = Path(__file__).resolve().parents[1]
 REPO_ROOT = PACKAGE_DIR.parent.parent
 DEFAULT_OUTPUT_PATH = PACKAGE_DIR.joinpath("docs", "evidence", "dag_computation_census.json")
-CURRENT_COMPUTATION = "fm/lean/math/Computation/"
+CURRENT_COMPUTATION = "fm/lean/Math/Computation/"
 RECORDED_COMPUTATION = "lean4/Computation/"
+COMPUTATION_SOURCE_PREFIXES = (RECORDED_COMPUTATION, "fm/lean/math/Computation/", CURRENT_COMPUTATION)
 
 ALLOWED_CORE_AXIOMS = frozenset({"propext", "Quot.sound"})
 OTHER_COMPUTATION_RECEIPT_RELPATHS = (
@@ -345,10 +346,10 @@ def build_receipt(repo_root: Path = REPO_ROOT, *, schema_version: str = "2.0.0")
     r08_core_summary = summarize_core_group(r08_core_paths, repo_root)
 
     comp_08_modules = [
-        m for m in r08_core_summary["modules"] if m["source"].startswith((RECORDED_COMPUTATION, CURRENT_COMPUTATION))
+        m for m in r08_core_summary["modules"] if m["source"].startswith(COMPUTATION_SOURCE_PREFIXES)
     ]
     non_comp_08_modules = [
-        m for m in r08_core_summary["modules"] if not m["source"].startswith((RECORDED_COMPUTATION, CURRENT_COMPUTATION))
+        m for m in r08_core_summary["modules"] if not m["source"].startswith(COMPUTATION_SOURCE_PREFIXES)
     ]
     r08_core_summary["computation_receipt_count"] = len(comp_08_modules)
     r08_core_summary["computation_theorems"] = sum(m["theorems_checked"] for m in comp_08_modules)

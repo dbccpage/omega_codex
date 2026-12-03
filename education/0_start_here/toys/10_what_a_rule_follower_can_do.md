@@ -57,11 +57,11 @@ Count the settings of a 12-switch box and compare with a polynomial such as 12 c
 - **P and NP (here):** the classes defined inside a declared cost model, not yet shown equal to the standard ones.
 
 ## Where this lives
-- [Boole from difference](../../../fm/lean/math/Computation/BooleFromDifference.lean)
-- [Circuit counting](../../../fm/lean/math/Computation/CircuitCounting.lean)
-- [P and NP over a declared cost model](../../../fm/lean/math/Computation/PolyTimeClasses.lean)
-- [Tag colouring](../../../fm/lean/math/Computation/TagColouring.lean)
-- [Diagonal halting](../../../fm/lean/math/Computation/DiagonalHalting.lean)
+- [Boole from difference](../../../fm/lean/Math/Computation/BooleFromDifference.lean)
+- [Circuit counting](../../../fm/lean/Math/Computation/CircuitCounting.lean)
+- [P and NP over a declared cost model](../../../fm/lean/Math/Computation/PolyTimeClasses.lean)
+- [Tag colouring](../../../fm/lean/Math/Computation/TagColouring.lean)
+- [Diagonal halting](../../../fm/lean/Math/Computation/DiagonalHalting.lean)
 - [Wave report](../../../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 - [Review ledger](../../../dag/derivations/integration/computation_2026-11-11/REVIEW_LEDGER.md)
 - [Atlas README](../../../atlas/archive/090_computation_complexity_pvnp/README.md)
