@@ -77,8 +77,8 @@ def repeated_blocks(lines: dict[str, list[tuple[str, int]]]) -> dict:
 
 
 def module_name(file: str) -> str:
-    """Lean module corresponding to a checkpoint file in its flat or math source root."""
-    return ".".join(Path(file.removeprefix("math/")).with_suffix("").parts)
+    """Lean module corresponding to a checkpoint file in its registered flat, math or U1 source root."""
+    return ".".join(Path(file.removeprefix("math/").removeprefix("U1/")).with_suffix("").parts)
 
 
 def lake_sources(package: Path, libs: list[dict]) -> dict[str, Path]:
@@ -126,6 +126,14 @@ def check_lake_roots(package: Path, manifest: dict) -> None:
     if len(replays) != 6 or len(set(replays)) != 6 or set(replays) != cited:
         raise ValueError("Expected six distinct bridge replays matching the bridge records")
     required = {"CosmosCheckpoint": [roots["checkpoint"]], "SpineReplays": replays}
+    u1_targets = {"GenesisFoundations", "GenesisPrototype", "U1ContactChecks"}
+    u1_files = {"U1/" + name + ".lean" for lib in lake["lean_lib"] if lib["name"] in u1_targets
+                and lib.get("srcDir") == "U1" for name in lib.get("roots", [lib["name"]])}
+    if u1_files != set(roots["u1"]) or not u1_targets.issubset(lake["defaultTargets"]):
+        raise ValueError("U1 package roots differ from the registered sources")
+    for lib in lake["lean_lib"]:
+        if lib["name"] in u1_targets:
+            required[lib["name"]] = lib.get("roots", [lib["name"]])
     for target, filenames in required.items():
         libs = [lib for lib in lake["lean_lib"] if lib["name"] == target]
         if len(libs) != 1 or target not in lake["defaultTargets"]:
@@ -487,6 +495,7 @@ def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
     libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
     math = next(lib for lib in libs if lib["name"] == "CheckpointMath")
     required.update("+" + name for name in math["roots"])
+    required.update({"GenesisFoundations", "GenesisPrototype", "U1ContactChecks"})
     if missing := required.difference(cmd[2:]):
         raise ValueError(f"Scoped run omitted required targets: {sorted(missing)}")
     paths = scoped_sources(package, cmd[2:])
@@ -769,7 +778,7 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
     for name, path in sources.items():
         data = path.read_bytes()
         digest = hashlib.sha256(data).hexdigest()
-        if expected[name] != digest or not re.fullmatch(r"(?:math/)?(?:[A-Z][A-Za-z0-9]*/)*[A-Z][A-Za-z0-9]*\.lean", name):
+        if expected[name] != digest or not re.fullmatch(r"(?:(?:math|U1)/)?(?:[A-Z][A-Za-z0-9]*/)*[A-Z][A-Za-z0-9]*\.lean", name):
             raise ValueError(f"Filename or source hash mismatch: {name}")
         hashes[digest].append(name)
         code = without_comments(data.decode("utf-8-sig"))
@@ -830,6 +839,7 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
         if Path(file).stem not in manifest["kernel_spine"]["modules"]:
             raise ValueError(f"Missing kernel review source for {file}")
         roots.add(file)
+    roots.update(manifest["roots"]["u1"])
     for root in roots:
         visit(root)
     if seen != sources.keys():
