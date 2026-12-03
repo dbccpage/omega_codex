@@ -3,6 +3,7 @@ import csv
 import hashlib
 import json
 import tempfile
+import tomllib
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -52,6 +53,24 @@ class CosmosAuditTests(unittest.TestCase):
             )
             with self.assertRaisesRegex(ValueError, "Published pairing import differs"):
                 check_nested_sources(package)
+            published.write_bytes(flat.read_bytes())
+            (repo / "lakefile.toml").write_text("")
+            with self.assertRaisesRegex(ValueError, "Published pairing import differs"):
+                check_nested_sources(package)
+
+    def test_mapped_public_mub_source_needs_its_lake_root(self):
+        load_config = tomllib.loads
+
+        def without_cube_fibers(text):
+            config = load_config(text)
+            for lib in config["lean_lib"]:
+                if lib["name"] == "MUB":
+                    lib["roots"].remove("MUB.CubeFibers")
+            return config
+
+        with patch("audit_lean_sources.tomllib.loads", side_effect=without_cube_fibers):
+            with self.assertRaisesRegex(ValueError, "Active MUB sources differ.*CubeFibers"):
+                check_nested_sources(PACKAGE)
 
     def test_mub_map_rejects_duplicate_paths_and_incomplete_dita_registrations(self):
         with (PACKAGE / "MUB/source_map.tsv").open(encoding="utf-8", newline="") as stream:
@@ -67,6 +86,9 @@ class CosmosAuditTests(unittest.TestCase):
              "Unexpected case for current MUB source"),
             (rows + [dict(historical, current_path="history/Other.lean")], "Duplicate MUB original_path"),
             (rows + [dict(historical, original_path="other/Historical.lean")], "Duplicate MUB current_path"),
+            (rows + [dict(historical, original_path="other/Historical.lean",
+                          current_path=historical["current_path"].replace("experiments/", "Experiments/", 1))],
+             "Duplicate MUB current_path"),
             ([row for row in rows if row is not dita], "Missing shared Dita source registrations"),
             (swapped, "Shared Dita source registration differs"),
             ([dict(row, sha256="0" * 64) if row is dita else row for row in rows],
