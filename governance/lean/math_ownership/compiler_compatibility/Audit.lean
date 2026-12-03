@@ -1,4 +1,5 @@
 import Lean
+import BlackHoles.HappyThreeReadings
 import CheapPhases.EighthTurnBoundary
 import CognitiveWarfare.Source.BoundedLoss
 import CognitiveWarfare.Source.CheckedArchive
@@ -19,7 +20,7 @@ open Lean Elab Command
 
 #eval show CommandElabM Unit from do
   let env ← getEnv
-  let modNames : List Name := [`CheapPhases.EighthTurnBoundary, `CognitiveWarfare.Source.BoundedLoss, `CognitiveWarfare.Source.CheckedArchive, `CognitiveWarfare.Source.InterventionPlanning, `CognitiveWarfare.Source.LatencyEndpoints, `CognitiveWarfare.Source.ReportFibers, `Computation.ModularDigons, `Computation.WordRewriting, `Reasoning.EncounterTestimony, `WitnessedDifference.DyadicEncounterHandover, `WitnessedDifference.H3SeedBaseSecond, `WitnessedDifference.LorentzSprinklingObstruction, `WitnessedDifference.ResidueRefinement, `WitnessedDifference.ToricCodeSmallSurfaces, `WitnessedDifference.TseitinParity]
+  let modNames : List Name := [`BlackHoles.HappyThreeReadings, `CheapPhases.EighthTurnBoundary, `CognitiveWarfare.Source.BoundedLoss, `CognitiveWarfare.Source.CheckedArchive, `CognitiveWarfare.Source.InterventionPlanning, `CognitiveWarfare.Source.LatencyEndpoints, `CognitiveWarfare.Source.ReportFibers, `Computation.ModularDigons, `Computation.WordRewriting, `Reasoning.EncounterTestimony, `WitnessedDifference.DyadicEncounterHandover, `WitnessedDifference.H3SeedBaseSecond, `WitnessedDifference.LorentzSprinklingObstruction, `WitnessedDifference.ResidueRefinement, `WitnessedDifference.ToricCodeSmallSurfaces, `WitnessedDifference.TseitinParity]
   let owners ← modNames.mapM fun mod => do
     let some idx := env.getModuleIdx? mod | throwError "module {mod} missing"
     pure idx

@@ -1,11 +1,15 @@
 {
   "baseline": "365a377bea69e144fc0ebacd21646d61a21b590b",
-  "repair": "a4c90b6291ee9f1a863fa6395345eee72b9ed550",
+  "repair": "e1c6617d7c60dd20580032c64c765da95882ca80",
   "releases": {
     "4.33.0": "d8b18978322de05a8f3dba51ef03cf5461676c17",
     "4.36.0": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9"
   },
   "receipts": {
+    "BlackHoles.HappyThreeReadings": {
+      "path": "dag/derivations/12_black_holes/evidence/lean_receipts/happy_three_readings_verification.json",
+      "sha256": "9e9c50b8d196af3e039a82f6b897f599902ac6d052e8e295b6e3f85882805a6c"
+    },
     "CheapPhases.EighthTurnBoundary": {
       "path": "dag/derivations/10_finite_qm_core/cheap_phases/eighth_turn_boundary/evidence/lean.json",
       "sha256": "33286a8211433d0abbf6e6f8d7fcc2d8e198312ddb51a0f7425065b4f931f41b"
