@@ -51,7 +51,7 @@
     "code/rust/atpu/atpu_c5_protocol/lib.rs": "ab5744f228319823b39cbf2b4a993014ad04bcfc6ea4fbef3bee751fc2a4f4a1",
     "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv": "19ef28ea750b4da7c3da1974f604fbf2535dca0267e303aad49bb54dda1b3fab",
     "lake-manifest.json": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a",
-    "lakefile.toml": "0c7e6089888821fc91447f83d426cfd2c7515a7c368a3f43b3c0e224a0ed1b5f",
+    "lakefile.toml": "82824a91d5e44adaec82bf48d7f0950a729bea38dddff9ab4afef659e2c60fb5",
     "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
     "lean4/Atpu/AtpuC5Census.lean": "204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df",
     "lean4/Atpu/AtpuC5Circuit.lean": "65c86e2e7ff86d23cc3b15ffa39cf5cc86463ddc6dd66e914ef27c54a94a126f",
@@ -59,7 +59,7 @@
     "lean4/WitnessedDifference/EditableChordSquare.lean": "6be0daf36750e150c93b866a530ef062d05d06d2f81a250bf22cb03bda9fa64f",
     "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
     "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
-    "operations/cicd/gates.toml": "a8dd8f4130c8426b3b956c69f089203ea35f7e01eca271689e8ce041a31b5f86"
+    "operations/cicd/gates.toml": "aa2be44533d7dd46653943ffdc5a8c022901a8eb20439ec13d48ec451ed73509"
   },
   "theorems": {
     "AtpuC5Circuit.faces_eq": {

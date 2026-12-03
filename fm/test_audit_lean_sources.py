@@ -137,6 +137,33 @@ class CosmosAuditTests(unittest.TestCase):
                         check_nested_sources(package)
                     path.unlink()
 
+    def test_mub_full_bridge_uses_its_own_root_and_the_registered_shared_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "fm/lean"
+            shared = package / "MUB/Example.lean"
+            shared.parent.mkdir(parents=True)
+            shared.touch()
+            (repo / "lakefile.toml").write_text(
+                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean"\nroots = ["MUB.Example"]\n'
+            )
+            bridge = package / "MUBFullBridge"
+            local = bridge / "MUBFullBridge/Basic.lean"
+            local.parent.mkdir(parents=True)
+            local.touch()
+            manifest = bridge / "lakefile.toml"
+            config = ('[[lean_lib]]\nname = "MUBFullBridge"\nroots = ["MUBFullBridge.Basic"]\n'
+                      '[[lean_lib]]\nname = "MUBCore"\nsrcDir = ".."\nroots = ["MUB.Example"]\n')
+            manifest.write_text(config)
+            check_nested_sources(package)
+            manifest.write_text(config.replace('srcDir = ".."', 'srcDir = "."'))
+            with self.assertRaisesRegex(ValueError, "must reuse the registered source for MUB.Example"):
+                check_nested_sources(package)
+            manifest.write_text(config)
+            local.with_name("Unregistered.lean").touch()
+            with self.assertRaisesRegex(ValueError, "Unexpected nested source"):
+                check_nested_sources(package)
+
     def test_isolated_mub_sources_must_match_their_own_lake_roots(self):
         with tempfile.TemporaryDirectory() as tmp:
             package = Path(tmp) / "fm/lean"

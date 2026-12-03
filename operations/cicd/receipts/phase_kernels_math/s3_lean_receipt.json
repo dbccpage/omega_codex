@@ -44,7 +44,7 @@
     "code/rust/autop/autop_s2/value.rs": "95a9d1ad1a27fe90bd2c0b673b67f61effedb618c7a6daf77462bae57b44ac16",
     "dag/derivations/integration/omega_products_2026-11-13/s3/coverage.json": "b77c785182b923a8388e72f0ebb1f1df024141901384642efc05f6d767e6b33f",
     "lake-manifest.json": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a",
-    "lakefile.toml": "0c7e6089888821fc91447f83d426cfd2c7515a7c368a3f43b3c0e224a0ed1b5f",
+    "lakefile.toml": "82824a91d5e44adaec82bf48d7f0950a729bea38dddff9ab4afef659e2c60fb5",
     "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
     "lean4/AutoP/AutoPFinite/Boundary.lean": "71dcb619a7987f2a184b572f87045060b7a62d6fb0f77a235d37c82a25f66c17",
     "lean4/AutoP/AutoPFinite/Core.lean": "aef33c881c55632c93fdd7f35bb4cf743305c59faa816109035296478741e86f",
@@ -58,7 +58,7 @@
     "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
     "lean4/WitnessedDifference/HiddenChordSquare.lean": "ff87e437c049da12263b38e6db3939ee6664d94422d42750471fbfc25cd80190",
     "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
-    "operations/cicd/gates.toml": "a8dd8f4130c8426b3b956c69f089203ea35f7e01eca271689e8ce041a31b5f86"
+    "operations/cicd/gates.toml": "aa2be44533d7dd46653943ffdc5a8c022901a8eb20439ec13d48ec451ed73509"
   },
   "theorems": {
     "AutoPFinite.Boundary.accepted_repair_bound_and_minimum": {
