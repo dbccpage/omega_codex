@@ -28,6 +28,11 @@ code/rust/** -text
 dag/derivations/09_information/f2_fundamental_calculus/** -text
 dag/derivations/09_information/f2_fundamental_calculus/execution/*.txt whitespace=cr-at-eol,-blank-at-eof
 
+# Preserve the raw bytes used by F2 replay source manifests.
+/dag/derivation_layout.tsv -text
+/dag/derivations/lean_receipt_relocations.json -text
+/dag/v2/receipts/f2_replay_sources/**/*.json -text
+
 # Keep F2 dyadic proof, custody and replay fixtures byte-exact.
 /dag/derivations/09_information/f2_dyadic_schedules/** -text
 /dag/derivations/09_information/f2_score_bounds/** -text

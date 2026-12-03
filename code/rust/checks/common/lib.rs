@@ -126,26 +126,27 @@ pub fn read_json(rel: &str) -> Result<Value, String> {
     serde_json::from_str(&text).map_err(|e| format!("{}: {e}", p.display()))
 }
 
-fn relocated_lean_source(relative: &str) -> Option<&'static str> {
+/// The repository-relative path that currently owns the bytes of a Lean source.
+pub fn current_lean_source(relative: &str) -> &str {
     use std::collections::HashMap;
     use std::sync::OnceLock;
 
     static MOVES: OnceLock<HashMap<&str, &str>> = OnceLock::new();
     if !relative.ends_with(".lean") {
-        return None;
+        return relative;
     }
     let moves = MOVES.get_or_init(|| serde_json::from_str(include_str!(
         "../../../../dag/derivations/lean_receipt_relocations.json"
     )).expect("valid Lean receipt relocation map"));
     if relative.contains('\\') {
-        return moves.get(relative.replace('\\', "/").as_str()).copied();
+        return moves.get(relative.replace('\\', "/").as_str()).copied().unwrap_or(relative);
     }
-    moves.get(relative).copied()
+    moves.get(relative).copied().unwrap_or(relative)
 }
 
 /// A registered Lean move fixes the source used by both builds and receipt readers.
 pub fn recorded_lean_path(root: &Path, relative: &str) -> PathBuf {
-    root.join(relocated_lean_source(relative).unwrap_or(relative))
+    root.join(current_lean_source(relative))
 }
 
 /// Locate the current bytes of a repository-relative input named in an older receipt.
@@ -166,7 +167,8 @@ pub fn recorded_path(root: &Path, relative: impl AsRef<Path>) -> PathBuf {
             }
         }
     }
-    if let Some(target) = relocated_lean_source(&key) {
+    let target = current_lean_source(&key);
+    if target != key {
         return root.join(target);
     }
     if direct.exists() {

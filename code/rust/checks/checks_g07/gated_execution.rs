@@ -51,7 +51,7 @@
 
 use crate::pyjson::{Style, J};
 use crate::select_checks::{lex_rust, Piece, Repo};
-use codex_check_common::sha256_hex;
+use codex_check_common::{current_lean_source, sha256_hex};
 use serde_json::{json, Map, Value};
 use std::collections::{BTreeMap, BTreeSet};
 use std::io::Read;
@@ -201,7 +201,7 @@ pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
     }
 }
 
-const CURRENT_RECEIPT_EDITION: u8 = 8;
+const CURRENT_RECEIPT_EDITION: u8 = 9;
 
 fn new_current_receipt_path(check: &str, root: &Path) -> PathBuf {
     root.join(RECEIPT_DIR).join("current").join(format!("v{CURRENT_RECEIPT_EDITION}")).join(format!("{}.json", stem(check)))
@@ -297,8 +297,6 @@ pub fn lean_import_closure_files(root: &Path, module: &str) -> Vec<String> {
     out
 }
 
-/// The check, the Lean source and Lean receipt of every node that lists it, and every
-/// repository Lean source in the transitive import closure of each such node's module.
 fn current_f2_manifest(check: &str) -> Option<String> {
     let family = match check {
         "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => "f2_fundamental_calculus",
@@ -306,7 +304,7 @@ fn current_f2_manifest(check: &str) -> Option<String> {
         "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => "f2_score_bounds",
         _ => return None,
     };
-    Some(format!("dag/v2/receipts/f2_replay_sources/v4/{family}.json"))
+    Some(format!("dag/v2/receipts/f2_replay_sources/v5/{family}.json"))
 }
 
 fn safe_relative_path(path: &str) -> bool {
@@ -316,17 +314,20 @@ fn safe_relative_path(path: &str) -> bool {
         && Path::new(path).components().all(|part| matches!(part, std::path::Component::Normal(_)))
 }
 
+/// Current checkout paths for the check, its owners' Lean sources and receipts,
+/// their transitive imports, and any declared F2 replay inputs.
 pub fn bound_files(check: &str, owner_nodes: &[Value], root: &Path) -> Result<Vec<String>, String> {
     let mut files = BTreeSet::from([check.to_string()]);
     for node in owner_nodes {
         let arts = &node["artifacts"];
         for key in ["lean_file", "receipt_json"] {
             if let Some(s) = arts[key].as_str().filter(|s| !s.is_empty()) {
-                files.insert(s.to_string());
+                files.insert(current_lean_source(s).to_string());
             }
         }
         if let Some(m) = arts["lean_module"].as_str().filter(|s| !s.is_empty()) {
-            files.extend(lean_import_closure_files(root, m));
+            let imports = lean_import_closure_files(root, m);
+            files.extend(imports.iter().map(|rel| current_lean_source(rel).to_string()));
         }
     }
     if let Some(manifest) = current_f2_manifest(check) {
@@ -340,6 +341,9 @@ pub fn bound_files(check: &str, owner_nodes: &[Value], root: &Path) -> Result<Ve
                 .ok_or_else(|| format!("{manifest}: input path must be a safe repository-relative path"))?;
             let digest = input["sha256"].as_str().filter(|digest| digest.len() == 64 && digest.bytes().all(|b| b.is_ascii_hexdigit() && !b.is_ascii_uppercase()))
                 .ok_or_else(|| format!("{manifest}: input {path} must declare a lowercase SHA-256"))?;
+            if current_lean_source(path) != path {
+                return Err(format!("{manifest}: input {path} must name the current Lean source"));
+            }
             let actual = sha256_path(&root.join(path)).ok_or_else(|| format!("{manifest}: cannot read declared input {path}"))?;
             if actual != digest {
                 return Err(format!("{manifest}: declared input bytes differ for {path}"));
@@ -654,7 +658,7 @@ pub fn is_iso_time(s: &str) -> bool {
 fn digests(files: &[String], root: &Path) -> Result<BTreeMap<String, String>, String> {
     files
         .iter()
-        .map(|rel| sha256_path(&codex_check_common::recorded_lean_path(root, rel)).map(|d| (rel.clone(), d)).ok_or(format!("cannot read bound file {rel}")))
+        .map(|rel| sha256_path(&root.join(rel)).map(|d| (rel.clone(), d)).ok_or(format!("cannot read bound file {rel}")))
         .collect()
 }
 
@@ -682,8 +686,12 @@ pub fn build_receipt_with(check: &str, owner_nodes: &[Value], root: &Path, hooks
     let mut ids: Vec<String> = owner_nodes.iter().filter_map(|n| n["id"].as_str().map(str::to_string)).collect();
     ids.sort();
     let gate: Map<String, Value> = env_vars.iter().map(|v| (v.clone(), json!("1"))).collect();
-    let mut status_args = vec!["status", "--porcelain", "--"];
-    status_args.extend(files.iter().map(String::as_str));
+    let bound_files_clean = Command::new("git")
+        .args(["status", "--porcelain", "--"])
+        .args(&files)
+        .current_dir(root)
+        .output()
+        .is_ok_and(|status| status.status.success() && status.stdout.is_empty());
     Ok(json!({
         "schema": RECEIPT_SCHEMA,
         "check": check,
@@ -691,7 +699,7 @@ pub fn build_receipt_with(check: &str, owner_nodes: &[Value], root: &Path, hooks
         "command": expected_command(check),
         "environment": gate,
         "commit": git(root, &["rev-parse", "HEAD"]),
-        "worktree_clean_for_bound_files": git(root, &status_args).is_empty(),
+        "worktree_clean_for_bound_files": bound_files_clean,
         "lean_version": (hooks.lean_version)(),
         "rustc_version": (hooks.rustc_version)(),
         "platform": format!("{}-{}", std::env::consts::OS, std::env::consts::ARCH),
@@ -843,18 +851,19 @@ fn current_bound_files(
     expected: &BTreeSet<String>,
     historical_suite: Option<&str>,
     root: &Path,
-) -> Option<bool> {
+) -> Option<(bool, Map<String, Value>)> {
     let aliases: BTreeMap<String, String> = std::fs::read(
         root.join("dag/derivations/lean_receipt_relocations.json"),
     )
     .ok()
     .and_then(|bytes| serde_json::from_slice(&bytes).ok())
     .unwrap_or_default();
-    let mut resolved = BTreeSet::new();
+    let mut resolved = Map::new();
     let mut relocated = false;
     for (original, digest) in recorded {
-        let current = if expected.contains(original) {
-            original
+        let source = current_lean_source(original);
+        let current = if expected.contains(source) {
+            source
         } else {
             let target = aliases.get(original)?;
             if !target.starts_with("dag/derivations/")
@@ -865,21 +874,21 @@ fn current_bound_files(
             {
                 return None;
             }
-            relocated = true;
             target
         };
-        if !expected.contains(current) || !resolved.insert(current.clone()) {
+        relocated |= current != original;
+        if !expected.contains(current) || resolved.insert(current.to_owned(), digest.clone()).is_some() {
             return None;
         }
         let path = root.join(current);
-        if historical_suite == Some(current.as_str()) && !path.exists() {
+        if historical_suite == Some(current) && !path.exists() {
             continue;
         }
         if sha256_path(&path).as_deref() != digest.as_str() {
             return None;
         }
     }
-    (resolved == *expected).then_some(relocated)
+    (resolved.len() == expected.len()).then_some((relocated, resolved))
 }
 
 /// MATCH when the recorded commit holds the recorded bytes, MISMATCH when it does not,
@@ -1042,7 +1051,7 @@ fn classify_v1(check: &str, data: &Value, owner_nodes: &[Value], root: &Path, en
     expected.insert(py.clone());
     let recorded = data["bound_sha256"].as_object().cloned().unwrap_or_default();
     let py_present = root.join(&py).is_file();
-    let Some(relocated) = current_bound_files(&recorded, &expected, Some(&py), root) else {
+    let Some((relocated, _)) = current_bound_files(&recorded, &expected, Some(&py), root) else {
         return done(rec, STALE, None);
     };
     let binding = commit_binding(data, root);
@@ -1075,6 +1084,18 @@ fn classify_v1(check: &str, data: &Value, owner_nodes: &[Value], root: &Path, en
 
 /// Execution state of one check of a node, read from disk only (nothing is executed).
 pub fn classify(check: &str, owner_nodes: &[Value], root: &Path) -> Value {
+    classify_with_inputs(check, owner_nodes, root, None)
+}
+
+#[derive(Default)]
+struct ReplayInputs {
+    bound_sha256: Map<String, Value>,
+    environment: Value,
+}
+
+fn classify_with_inputs(
+    check: &str, owner_nodes: &[Value], root: &Path, verified_inputs: Option<&mut ReplayInputs>,
+) -> Value {
     let env_vars = gate_env(check, root);
     let mut rec = Map::new();
     rec.insert("check".into(), json!(check));
@@ -1126,7 +1147,7 @@ pub fn classify(check: &str, owner_nodes: &[Value], root: &Path) -> Value {
             return done(rec, MALFORMED, Some(vec!["duplicate test target digest".into()]));
         }
     }
-    let Some(relocated) = current_bound_files(&current_hashes, &expected, None, root) else {
+    let Some((relocated, inputs)) = current_bound_files(&current_hashes, &expected, None, root) else {
         return done(rec, STALE, None);
     };
     let binding = commit_binding(&data, root);
@@ -1147,6 +1168,10 @@ pub fn classify(check: &str, owner_nodes: &[Value], root: &Path) -> Value {
         done(rec, FAILED, None)
     } else {
         rec.insert("attestation".into(), json!(SELF_REPORTED));
+        if let Some(verified_inputs) = verified_inputs {
+            verified_inputs.bound_sha256 = inputs;
+            verified_inputs.environment = data["environment"].clone();
+        }
         done(rec, VERIFIED, None)
     }
 }
@@ -1162,9 +1187,20 @@ fn load_nodes(root: &Path) -> Result<Vec<Value>, String> {
 pub fn replay(check: &str, root: &Path) -> Result<Value, String> {
     let nodes = load_nodes(root)?;
     let owner_nodes = owners(check, &nodes);
-    let state = classify(check, &owner_nodes, root);
-    let fresh = build_receipt(check, &owner_nodes, root)?;
+    replay_with(check, &owner_nodes, root, || build_receipt(check, &owner_nodes, root))
+}
+
+fn replay_with(
+    check: &str, owner_nodes: &[Value], root: &Path, run: impl FnOnce() -> Result<Value, String>,
+) -> Result<Value, String> {
+    let mut recorded_inputs = ReplayInputs::default();
+    let state = classify_with_inputs(check, owner_nodes, root, Some(&mut recorded_inputs));
+    let fresh = run()?;
     let agrees = state["status"] == json!(VERIFIED)
+        && receipt_problems(&fresh, check, owner_nodes, root).is_empty()
+        && fresh["bound_sha256"].as_object() == Some(&recorded_inputs.bound_sha256)
+        && fresh["environment"] == recorded_inputs.environment
+        && commit_binding(&fresh, root) == "MATCH"
         && fresh["result"] == json!("PASS")
         && fresh["tests_run"] == state["tests_run"]
         && fresh["skipped"] == json!(0);
@@ -1445,6 +1481,59 @@ mod tests {
         std::fs::write(path, text).unwrap();
     }
 
+    #[test]
+    fn replay_requires_the_original_inputs_and_a_clean_index() {
+        let tmp = checks_g09::lean_mutation::TempDir::new("gated-replay-inputs");
+        let root = tmp.0.as_path();
+        let check = "code/rust/checks/checks_g07/tests/test_replay_fixture.rs";
+        let lean = "lean4/ReplayFixture.lean";
+        let source = "theorem observed : True := trivial\n";
+        let changed = "theorem changed : True := trivial\n";
+        fixture_write(root, check, r#"fn gate() { let _ = std::env::var("OMEGA_TEST_LEAN_MUTATIONS"); }"#);
+        fixture_write(root, "lean-toolchain", "leanprover/lean4:v4.33.0\n");
+        fixture_write(root, lean, source);
+        let git = |args: &[&str]| {
+            let output = Command::new("git").args(["-c", "user.name=test", "-c", "user.email=test@example.invalid"])
+                .args(args).current_dir(root).output().unwrap();
+            assert!(output.status.success(), "git {args:?}: {}", String::from_utf8_lossy(&output.stderr));
+        };
+        git(&["init", "-q"]);
+        git(&["add", "."]);
+        git(&["commit", "-qm", "original fixture"]);
+        let owners = [json!({"id": "DER-X", "artifacts": {"lean_module": "ReplayFixture", "lean_file": lean}})];
+        let hooks = Hooks {
+            lean_version: &|| "Lean (version 4.33.0, x86_64)".into(),
+            rustc_version: &|| "1.90.0".into(),
+            run: &|_, _, _| RunOutput {
+                exit_code: 0, stdout: "test result: ok. 1 passed; 0 failed; 0 ignored\n".into(), stderr: String::new(),
+            },
+        };
+        let run = || build_receipt_with(check, &owners, root, &hooks);
+        let receipt = run().unwrap();
+        fixture_write(root, &format!("{RECEIPT_DIR}/test_replay_fixture.json"), &receipt.to_string());
+        assert_eq!(replay_with(check, &owners, root, run).unwrap()["attestation"], REPLAYED);
+
+        fixture_write(root, lean, changed);
+        git(&["add", lean]);
+        fixture_write(root, lean, source);
+        let staged = replay_with(check, &owners, root, run).unwrap();
+        assert_eq!(staged["receipt_status"], VERIFIED);
+        assert_eq!(staged["replay_result"], "PASS");
+        assert!(staged["attestation"].is_null());
+        git(&["reset", "-q", "HEAD", "--", lean]);
+
+        let different_commit = replay_with(check, &owners, root, || {
+            fixture_write(root, lean, changed);
+            git(&["add", lean]);
+            git(&["commit", "-qm", "change the input after classification"]);
+            run()
+        }).unwrap();
+        assert_eq!(different_commit["receipt_status"], VERIFIED);
+        assert_eq!(different_commit["replay_tests_run"], receipt["tests_run"]);
+        assert_eq!(different_commit["replay_result"], "PASS");
+        assert!(different_commit["attestation"].is_null());
+    }
+
     fn current_fixture() -> checks_g09::lean_mutation::TempDir {
         let tmp = checks_g09::lean_mutation::TempDir::new("current-f2-recorder");
         fixture_write(&tmp.0, F2_CHECK, r#"fn gate() { let _ = std::env::var("OMEGA_TEST_LEAN_MUTATIONS"); }"#);
@@ -1498,6 +1587,26 @@ mod tests {
         let files = bound_files(F2_CHECK, &nodes, &tmp.0).unwrap();
         assert!(files.contains(&"Owner.lean".to_string()));
         assert!(files.contains(&"owner-receipt.json".to_string()));
+    }
+
+    #[test]
+    fn current_f2_manifest_requires_the_canonical_lean_path_even_for_matching_copies() {
+        let tmp = current_fixture();
+        let manifest = current_f2_manifest(F2_CHECK).unwrap();
+        let original = std::fs::read_to_string(tmp.0.join(&manifest)).unwrap();
+        let mut value: Value = serde_json::from_str(&original).unwrap();
+        let old = "lean4/Computation/BinaryCoding.lean";
+        let current = current_lean_source(old);
+        assert_ne!(old, current);
+        fixture_write(&tmp.0, old, "theorem attached : True := trivial");
+        fixture_write(&tmp.0, current, "theorem attached : True := trivial");
+        let digest = sha256_path(&tmp.0.join(current)).unwrap();
+        value["inputs"] = json!([{"path": old, "sha256": digest}]);
+        fixture_write(&tmp.0, &manifest, &value.to_string());
+        assert!(bound_files(F2_CHECK, &[], &tmp.0).unwrap_err().contains("current Lean source"));
+        value["inputs"][0]["path"] = json!(current);
+        fixture_write(&tmp.0, &manifest, &value.to_string());
+        assert!(bound_files(F2_CHECK, &[], &tmp.0).unwrap().iter().any(|p| p == current));
     }
 
     #[test]
@@ -1587,14 +1696,19 @@ mod tests {
         let seventh = format!("{RECEIPT_DIR}/current/v7/{}.json", stem(F2_CHECK));
         fixture_write(&tmp.0, &seventh, "v7 receipt bytes");
         assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&seventh));
+        let eighth = format!("{RECEIPT_DIR}/current/v8/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &eighth, "v8 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&eighth));
         let fresh = new_current_receipt_path(F2_CHECK, &tmp.0);
-        assert_eq!(fresh, tmp.0.join(format!("{RECEIPT_DIR}/current/v8/{}.json", stem(F2_CHECK))));
+        assert_eq!(fresh, tmp.0.join(format!("{RECEIPT_DIR}/current/v9/{}.json", stem(F2_CHECK))));
         assert_ne!(fresh, tmp.0.join(&third));
         assert_ne!(fresh, tmp.0.join(&original));
         assert_ne!(fresh, tmp.0.join(&prior));
         std::fs::create_dir_all(fresh.parent().unwrap()).unwrap();
         std::fs::write(&fresh, "fresh replay receipt bytes").unwrap();
         assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), fresh);
+        assert_eq!(std::fs::read_to_string(tmp.0.join(eighth)).unwrap(), "v8 receipt bytes");
+        assert_eq!(std::fs::read_to_string(tmp.0.join(seventh)).unwrap(), "v7 receipt bytes");
         assert_eq!(std::fs::read_to_string(tmp.0.join(sixth)).unwrap(), "v6 receipt bytes");
         assert_eq!(std::fs::read_to_string(tmp.0.join(fifth)).unwrap(), "v5 receipt bytes");
         assert_eq!(std::fs::read_to_string(tmp.0.join(fourth)).unwrap(), "v4 receipt bytes");

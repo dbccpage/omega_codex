@@ -3,10 +3,10 @@ import argparse
 import csv
 import gzip
 import hashlib
-import io
 import json
 import os
 from collections import Counter, defaultdict
+from contextlib import contextmanager, nullcontext
 from pathlib import Path
 import re
 import subprocess
@@ -14,6 +14,9 @@ import sys
 from typing import NamedTuple
 
 MATH = Path(__file__).resolve().parent / "lean" / "math"
+# Bound Git's pack windows and delta cache when inspecting the math source index.
+INDEX_GIT = ["git", "-c", "core.packedGitWindowSize=8m", "-c", "core.packedGitLimit=24m",
+             "-c", "core.deltaBaseCacheLimit=16m"]
 # lean/ComparatorChallenges at openai/math@3344da59991ed94f9ba711217b29c1d760badfa6
 COMPARATOR_TREE = "8e9a9d7f21bd11f470f7f97f9cc5ba04330db163"
 # OpenAI solution blobs and local translations are documented in placement/README.md.
@@ -30,8 +33,16 @@ class Placement(NamedTuple):
     comparator_theorems: str
 
 
+class SourceCopies(NamedTuple):
+    indexed_by_eol: dict
+    working_by_lf: dict
+    changed_paths: set
+
+
 def git_id(data, kind="blob"):
-    return hashlib.sha1(f"{kind} {len(data)}\0".encode() + data).hexdigest()
+    digest = hashlib.sha1(f"{kind} {len(data)}\0".encode())
+    digest.update(data)
+    return digest.hexdigest()
 
 
 def comparator_catalog(snapshot):
@@ -61,31 +72,81 @@ def comparator_catalog(snapshot):
     return configs
 
 
-def source_index(math):
-    """Read the complete index in sparse checkouts, including current local edits."""
+@contextmanager
+def indexed_blobs(math):
+    """Read requested index evidence a blob at a time through a single Git process."""
+    with subprocess.Popen([*INDEX_GIT, "cat-file", "--batch"], cwd=math,
+                          stdin=subprocess.PIPE, stdout=subprocess.PIPE) as git:
+        def read(oid):
+            git.stdin.write(oid.encode("ascii") + b"\n")
+            git.stdin.flush()
+            header = git.stdout.readline().split()
+            if len(header) != 3 or header[:2] != [oid.encode("ascii"), b"blob"]:
+                raise ValueError(f"Cannot read indexed math source blob {oid}")
+            size = int(header[2])
+            raw = git.stdout.read(size)
+            if len(raw) != size or git.stdout.read(1) != b"\n" or git_id(raw) != oid:
+                raise ValueError(f"Invalid indexed math source blob {oid}")
+            return raw
+
+        try:
+            yield read
+        finally:
+            git.stdin.close()
+        if git.wait():
+            raise ValueError("Could not read indexed math source blobs")
+
+
+def source_index(math, read_blob=None):
+    """Return current raw identities and copy lookups for both the index and working tree."""
     def git_paths(*args):
-        data = subprocess.check_output(["git", *args, "-z", "--", "*.lean"], cwd=math)
+        data = subprocess.check_output([*INDEX_GIT, *args, "-z", "--", "*.lean"], cwd=math)
         return data.decode().split("\0")[:-1]
 
     tracked = {}
-    for row in git_paths("ls-files", "--stage"):
+    indexed_by_eol = defaultdict(set)
+    mixed = defaultdict(list)
+    row_format = "%(objectmode) %(objectname) %(stage) %(eolinfo:index)%x09%(path)"
+    for row in git_paths("ls-files", "--format=" + row_format):
         meta, path = row.split("\t", 1)
-        mode, oid, stage = meta.split()
+        mode, oid, stage, eol = meta.split(" ", 3)
         if stage != "0":
             raise ValueError(f"Conflicted math source: {path}")
         tracked[path] = oid if mode in {"100644", "100755"} else None
-    # diff-files preloads tracked file metadata in parallel on large checkouts.
-    changed = git_paths("diff-files", "--relative", "--name-only", "--no-renames")
-    untracked = git_paths("ls-files", "--others", "--exclude-standard")
-    for name in changed + untracked:
+        if tracked[path] is not None:
+            if eol in {"lf", "none"}:
+                indexed_by_eol["lf", oid].add(path)
+            elif eol == "crlf":
+                indexed_by_eol["crlf", oid].add(path)
+            else:
+                # Mixed and binary-classified data need the actual bytes (a lone CR is content).
+                mixed[oid].append(path)
+    if mixed:
+        reader = indexed_blobs(math) if read_blob is None else nullcontext(read_blob)
+        with reader as read:
+            for oid, paths in mixed.items():
+                lf = read(oid).replace(b"\r\n", b"\n")
+                indexed_by_eol["lf", git_id(lf)].update(paths)
+    # diff-files preloads tracked file metadata in parallel. Request math-relative names.
+    local = set(git_paths("diff-files", "--relative", "--name-only", "--no-renames"))
+    local.update(git_paths("ls-files", "--others", "--exclude-standard"))
+    # Git's modified list omits skip-worktree and assume-unchanged files, even when present and edited.
+    for row in git_paths("ls-files", "-v"):
+        flag, name = row.split(" ", 1)
+        if (flag == "S" or flag.islower()) and os.path.lexists(math / name):
+            local.add(name)
+    working_by_lf = defaultdict(set)
+    for name in local:
         path = math / name
         if path.is_symlink():
             tracked[name] = None
         elif path.is_file():
-            tracked[name] = git_id(path.read_bytes())
+            raw = path.read_bytes()
+            tracked[name] = git_id(raw)
+            working_by_lf[git_id(raw.replace(b"\r\n", b"\n"))].add(name)
         else:
             tracked.pop(name, None)
-    return tracked
+    return tracked, SourceCopies(indexed_by_eol, working_by_lf, local)
 
 
 def tsv(path):
@@ -101,33 +162,27 @@ def reviewed_solutions(path):
     return {r["upstream_module"]: (r["local_source"], r["local_git_blob"], r["local_lf_blob"]) for r in rows}
 
 
-def sparse_blobs(math, paths, sources):
-    """Read only the indexed evidence omitted from the working tree, in one Git call."""
-    oids = sorted({sources[p] for p in paths if sources.get(p) and not os.path.lexists(math / p)})
-    if not oids:
-        return {}
-    output = subprocess.check_output(["git", "cat-file", "--batch"], cwd=math,
-                                     input=("\n".join(oids) + "\n").encode("ascii"))
-    stream = io.BytesIO(output)
-    blobs = {}
-    for oid in oids:
-        header = stream.readline().split()
-        if len(header) != 3 or header[:2] != [oid.encode("ascii"), b"blob"]:
-            raise ValueError(f"Missing indexed Lean source blob: {oid}")
-        data = stream.read(int(header[2]))
-        if stream.read(1) != b"\n" or git_id(data) != oid:
-            raise ValueError(f"Invalid indexed Lean source blob: {oid}")
-        blobs[oid] = data
-    return blobs
-
-
-def source_bytes(math, path, sources, sparse):
+def source_bytes(math, path, indexed_oid, read_blob):
     file = math / path
     if os.path.lexists(file):
         if file.is_symlink() or not file.is_file():
             raise ValueError(f"{path}: expected a regular Lean source")
         return file.read_bytes()
-    return sparse[sources[path]]
+    return read_blob(indexed_oid)
+
+
+def check_copies(path, lf, by_content, description):
+    # Only uniformly CRLF index entries use the encoded key. Every other key is normalized.
+    lf_oid = git_id(lf)
+    crlf_oid = git_id(lf.replace(b"\n", b"\r\n"))
+    indexed = by_content.indexed_by_eol["lf", lf_oid] | by_content.indexed_by_eol["crlf", crlf_oid]
+    current = (indexed - by_content.changed_paths) | by_content.working_by_lf[lf_oid]
+    copies = current - {path}
+    # A move can put the sole indexed copy and the sole working copy at different paths.
+    if len(indexed) > 1:
+        copies.update(indexed - {path})
+    if copies:
+        raise ValueError(f"{path}: duplicate {description} at {sorted(copies)}")
 
 
 def challenge_digest(source, expected, original_dirs):
@@ -148,6 +203,11 @@ def challenge_digest(source, expected, original_dirs):
 
 
 def audit(math):
+    with indexed_blobs(math) as read_blob:
+        return audit_placements(math, read_blob)
+
+
+def audit_placements(math, read_blob):
     catalog = comparator_catalog(math / "placement/openai_comparators.json.gz")
     owners = reviewed_solutions(math / "placement/solution_owners.tsv")
     if owners.keys() != {module for module, _, _ in catalog.values()}:
@@ -161,19 +221,13 @@ def audit(math):
     dirs = {r["old_path"]: r["new_path"] for r in tsv(math / "directory_moves.tsv")
             if r["kind"] == "directory"}
     original_dirs = {new: old for old, new in dirs.items()}
-    sources = source_index(math)
-    names = catalog.keys() | decisions.keys()
-    evidence_paths = names | {"ComparatorChallenges/" + name for name in catalog}
-    evidence_paths.update(path for path, _, _ in owners.values())
-    sparse = sparse_blobs(math, evidence_paths, sources)
-    by_blob = defaultdict(set)
-    for path, oid in sources.items():
-        by_blob[oid].add(path)
+    sources, by_content = source_index(math, read_blob)
     top_dirs = {p.split("/", 1)[0] for p in sources if "/" in p}
     expected_root = {"lakefile.lean"}
     expected_challenges = set()
+    checked_solutions = set()
     results = []
-    for name in sorted(names):
+    for name in sorted(catalog.keys() | decisions.keys()):
         decision = decisions.get(name, {})
         state = decision.get("decision", "queue")
         owner = decision.get("owner_or_candidate", "")
@@ -189,18 +243,19 @@ def audit(math):
                 raise ValueError(f"{name}: solution directory has no intake mapping for {module}")
             owner = dirs[upstream_dir]
             evidence = f"{owner}/{stem}.lean"
-            reviewed_path, raw_oid, lf_oid = owners[module]
+            reviewed_path, _, lf_oid = owners[module]
             if evidence != reviewed_path:
                 raise ValueError(f"{module}: expected reviewed solution {reviewed_path}, got {evidence}")
             indexed_oid = sources.get(evidence)
             if not indexed_oid:
                 raise ValueError(f"{name}: missing local solution module {evidence}")
-            lf = source_bytes(math, evidence, sources, sparse).replace(b"\r\n", b"\n")
-            if git_id(lf) != lf_oid:
-                raise ValueError(f"{evidence}: solution source differs from the reviewed translation")
-            copies = by_blob[indexed_oid] | by_blob[raw_oid] | by_blob[lf_oid] | by_blob[git_id(lf.replace(b"\n", b"\r\n"))]
-            if copies := copies - {evidence}:
-                raise ValueError(f"{evidence}: duplicate solution source at {sorted(copies)}")
+            solution_key = (evidence, lf_oid)
+            if solution_key not in checked_solutions:
+                lf = source_bytes(math, evidence, indexed_oid, read_blob).replace(b"\r\n", b"\n")
+                if git_id(lf) != lf_oid:
+                    raise ValueError(f"{evidence}: solution source differs from the reviewed translation")
+                check_copies(evidence, lf, by_content, "solution source")
+                checked_solutions.add(solution_key)
             required = "ComparatorChallenges/" + name
             path = required if state == "place" else name
             if state == "place":
@@ -218,7 +273,7 @@ def audit(math):
             expected_root.add(name)
         if not sources.get(path):
             raise ValueError(f"{name}: expected a regular source at {path}")
-        raw = source_bytes(math, path, sources, sparse)
+        raw = source_bytes(math, path, sources[path], read_blob)
         if name in catalog:
             try:
                 challenge_digest(raw, upstream_oid, original_dirs)
@@ -227,9 +282,7 @@ def audit(math):
         if anchor and anchor not in raw.decode("utf-8-sig"):
             raise ValueError(f"{path}: placement evidence absent: {anchor}")
         lf = raw.replace(b"\r\n", b"\n")
-        copies = by_blob[git_id(lf)] | by_blob[git_id(lf.replace(b"\n", b"\r\n"))]
-        if copies - {path}:
-            raise ValueError(f"{path}: duplicate source at {sorted(copies - {path})}")
+        check_copies(path, lf, by_content, "source")
         results.append(Placement(state, path, required, owner, topic, evidence, ", ".join(theorems)))
     for actual, expected, location in [
         ({p for p in sources if "/" not in p}, expected_root, "math root"),
