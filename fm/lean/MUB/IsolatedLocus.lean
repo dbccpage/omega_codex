@@ -6,7 +6,7 @@ Combinatorial bidegree dimensions, split-prime root witnesses, exact 72-element
 local symmetry group `G_72` invariance & uniform-average identities, and exact
 degree-propagation squeeze theorem for the isolated `T_0` equality locus (Feature F07).
 
-Core Lean 4.33.0 only (zero Mathlib, zero `sorry`, zero custom declarations).
+Lean 4.33.0 with Std.
 -/
 namespace MUB.IsolatedLocus
 

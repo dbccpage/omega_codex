@@ -4,7 +4,7 @@ import Std
 Exact rational perturbation bridge and quadratic-surd arithmetic for the `T_1`
 center-triple positive dyadic Gram certificate (Feature F06 — Target B1).
 
-Core Lean 4.33.0 only (zero Mathlib, zero `sorry`, zero custom declarations).
+Lean 4.33.0 with Std. The theorems below use rational scalars and quadratic surds.
 The concrete numerical inputs (conditioning bounds, map perturbation, target
 residual, and exact Bareiss positivity of the six dyadic blocks) are supplied by
 `omega_mub_math::t1_center_gram`.
@@ -29,9 +29,9 @@ theorem clock_invariant_monomial_count :
     (20 * 20 + 18 * 18 + 18 * 18 : Nat) = 1048 := by decide
 
 /-- From `||W||_2 <= 2`, `||R||_2 <= 4`, `||W A_0 R - I||_2 < 1/2`, and the
-submultiplicative lower bound `1 - ||W A_0 R - I||_2 <= ||W||_2 ||R||_2 sigma_min(A_0)`,
-deduce `sigma_min(A_0) > 1/16`. -/
-theorem sigma_min_lower_of_precondition
+submultiplicative lower bound `1 - ||W A_0 R - I||_2 <= ||W||_2 ||R||_2 sigma_916(A_0)`,
+deduce `sigma_916(A_0) > 1/16`. -/
+theorem sigma916_lower_of_precondition
     (normW normR condErr sigma0 : Rat)
     (_hW0 : 0 ≤ normW) (hW2 : normW ≤ 2)
     (hR0 : 0 ≤ normR) (hR4 : normR ≤ 4)
@@ -44,9 +44,9 @@ theorem sigma_min_lower_of_precondition
   have hProd := Rat.mul_nonneg (a := 8 - normW * normR) (b := sigma0) (by grind) (by grind)
   grind
 
-/-- Weyl singular-value perturbation: `sigma_min(A_0) > 1/16` and `||A - A_0|| < 1/32`
-force `sigma_min(A) > 1/32`. -/
-theorem sigma_min_exact_of_map_perturbation
+/-- Weyl singular-value perturbation: `sigma_916(A_0) > 1/16` and `||A - A_0|| < 1/32`
+force `sigma_916(A) > 1/32`. -/
+theorem sigma916_exact_of_map_perturbation
     (sigma0 mapErr sigmaExact : Rat)
     (hS0 : (1 / 16 : Rat) < sigma0)
     (hMap : mapErr < 1 / 32)
@@ -54,7 +54,7 @@ theorem sigma_min_exact_of_map_perturbation
     (1 / 32 : Rat) < sigmaExact := by
   grind
 
-/-- From `sigma_min(A) > 1/32` and `sigma_min(A) * ||Delta|| <= total`, deduce
+/-- For a least-norm preimage of a residual in the image, from `sigma_916(A) > 1/32` and `sigma_916(A) * ||Delta|| <= total`, deduce
 `||Delta|| < 1/1000` whenever `32 * total < 1/1000`. -/
 theorem preimage_norm_lt_one_thousandth
     (sigmaExact deltaNorm total : Rat)
@@ -88,8 +88,8 @@ theorem center_gram_bridge_positivity
     (hLam : (1 / 512 : Rat) < lambdaMin)
     (hPert : lambdaMin - hermNorm ≤ lambdaPert) :
     (61 / 64000 : Rat) < lambdaPert ∧ (0 : Rat) < lambdaPert := by
-  have hs0 := sigma_min_lower_of_precondition normW normR condErr sigma0 hW0 hW2 hR0 hR4 hS0 hSub hErr
-  have hsE := sigma_min_exact_of_map_perturbation sigma0 mapErr sigmaExact hs0 hMap hWeyl
+  have hs0 := sigma916_lower_of_precondition normW normR condErr sigma0 hW0 hW2 hR0 hR4 hS0 hSub hErr
+  have hsE := sigma916_exact_of_map_perturbation sigma0 mapErr sigmaExact hs0 hMap hWeyl
   have hDel := preimage_norm_lt_one_thousandth sigmaExact deltaNorm total hsE hDel0 hInv hTot
   grind
 
