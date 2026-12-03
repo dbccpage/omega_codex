@@ -43,6 +43,13 @@ pub mod binary_field;
 pub mod character_sums;
 pub mod certified_angles;
 pub mod circle_haar;
+pub mod fermat;
+mod lean_nat;
+pub use lean_nat::NatLimitError;
+
+#[cfg(test)]
+mod fermat_tests;
+
 pub mod cyclotomic;
 pub mod cyclotomic120;
 pub mod cyclotomic28;
