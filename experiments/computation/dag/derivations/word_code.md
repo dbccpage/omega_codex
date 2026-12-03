@@ -32,7 +32,7 @@ For this alphabet and width the five valid coefficients produce four possible pa
 
 ## Source / Evidence
 
-The paper and its upstream formalization are credited to Claude (Anthropic), distributed with Anthropic's Apache-2.0 notice. Compare equation (2.2) on page 6 and the circuit-polynomial construction in Appendix K with the conclusion and commentary on `lem_circuit_phi`. The local files reconstruct the input encoding and the finite witness using Lean's `Std` and a standalone Rust test program. [Pinned paper](https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/paper.pdf) · [Pinned theorem](https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Paper/CircuitPhi.lean#L175) · [Lean](../../lean/ComputationReview/WordCode.lean) · [Rust](../../rust/src/word_code.rs) · [Replay receipt](word_code.json)
+The paper and its upstream formalization are credited to Claude (Anthropic), distributed with Anthropic's Apache-2.0 notice. Compare equation (2.2) on page 6 and the circuit-polynomial construction in Appendix K with the conclusion and commentary on `lem_circuit_phi`. The local files reconstruct the input encoding and the finite witness using Lean's `Std` and a standalone Rust test program. [Pinned paper](https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/paper.pdf) · [Pinned theorem](https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Paper/CircuitPhi.lean#L175) · [Lean](../../lean4/WordCode.lean) · [Rust](../../code/src/word_code.rs) · [Replay receipt](word_code.json)
 
 | Upstream file | What it contributes |
 | --- | --- |

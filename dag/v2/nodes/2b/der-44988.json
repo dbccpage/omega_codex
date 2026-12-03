@@ -118,7 +118,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b50bb065d4c18c8503634db3bab11d568baf19a631ab8bda237d2b2acc9387dd",
+      "content_sha256": "bf828ed1106958fc5725f5f519023a619080e53437d52b9056c35e1df2bf3987",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
@@ -149,7 +149,7 @@
     "N01",
     "N21"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/CountDerivLowerBounds.lean (core-only Lean 4.33.0, 54 public theorems, 4 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) indexes ContractionDeriv rs L P by live ports P with hlive : x in P in project, establishing exact marginalization contractionDeriv_eval_eq_marginal, blocking the unguarded double-projection overcount 12 != 6 on NAE(0,1,2) (double_projection_guard_and_overcount_witness), and establishing the 1/3-2/3 balanced-separator lower bound contraction_lower_bound_of_balanced_boundary; (2) lifts bounded-degree cut expansion via ag23Ten_interior_connected vs constant-arity chains (peakArity <= 9); (3) establishes general CountDeriv factor-rank lower bounds peakArity >= 2k, totalEntries >= 2^(2k) on k-wire parallel equality via Int Gaussian elimination; and (4) establishes the positivity Boolean Shadow Theorem (countDeriv_shadow_eval, countDeriv_zero_refutation_iff_support_refutation) showing 0-port CountDeriv zero-refutations have identical minimum peakArity and totalEntries to 0-port SupportDeriv refutations, whereas signed addition breaks the shadow (signed_addition_breaks_shadow). Scope: OWE-51 stays OPEN.",
   "statement_sha256": "f5fdc5e48b3314537a8babe57a28f11c739b28fe0949b055794393cdf7d46a1b",

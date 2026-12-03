@@ -1,7 +1,6 @@
 # Keep the review code and recorded evidence stable on Windows and Unix.
 code/** text eol=lf
-lean/** text eol=lf
-rust/** text eol=lf
+lean4/** text eol=lf
 dag/derivations/** text eol=lf
 dag/computation_dag.json text eol=lf
 /*.json text eol=lf
@@ -11,12 +10,12 @@ dag/computation_dag.json text eol=lf
 sources/** -text
 docs/** -text
 # These recorded sources have CRLF bytes in their original receipts.
-lean/ComputationReview/CogenticOracleCost.lean -text whitespace=trailing-space,space-before-tab,cr-at-eol
+lean4/CogenticOracleCost.lean -text whitespace=trailing-space,space-before-tab,cr-at-eol
 dag/derivations/primitive_and_pointing_read.md -text whitespace=trailing-space,space-before-tab,cr-at-eol
 dag/derivations/readout_terms_read.md -text whitespace=trailing-space,space-before-tab,cr-at-eol
 dag/derivations/u0_first_read.md -text whitespace=trailing-space,space-before-tab,cr-at-eol
 # Preserve the formatting of the replayed Lean input and verbatim archival texts.
-lean/ComputationReview/BlindSquare.lean whitespace=-blank-at-eof,blank-at-eol,space-before-tab
+lean4/BlindSquare.lean whitespace=-blank-at-eof,blank-at-eol,space-before-tab
 sources/google_integer_factorization/paper_pages.jsonl whitespace=trailing-space,space-before-tab,cr-at-eol
 sources/google_integer_factorization/provenance.json whitespace=trailing-space,space-before-tab,cr-at-eol
 sources/snapshot_recovery/tier1_lean_spec_spotcheck_2026-11-26.md -whitespace

@@ -44,4 +44,4 @@ The inventory records the original sources, hashes and review ranges. The [verif
 
 The eight local modules reachable from C2 (including C2 itself) have now been read in full. Core types, propositions, quotient rules, finite enumeration, and decisions remain explicit host terms. C6 imports additional modules; their hashes are bound by the replay receipts and their outstanding semantic readings remain in the inventory.
 
-[Finite relation and readout controls](../../rust/src/primitive_controls.rs) · [Gate and rewriting controls](../../rust/src/binary_operations.rs) · [Atlas packet and source inventory](../../source_inventory.jsonl) · [Term and node links](../computation_dag.json)
+[Finite relation and readout controls](../../code/src/primitive_controls.rs) · [Gate and rewriting controls](../../code/src/binary_operations.rs) · [Atlas packet and source inventory](../../source_inventory.jsonl) · [Term and node links](../computation_dag.json)

@@ -21,7 +21,7 @@ SUPPORT_MAP = "experiments/computation/monograph_support.jsonl"
 SUPPORT_CODE = "experiments/computation/code/monograph_support.py"
 LIVE = "experiments/computation/paper.md"
 HISTORICAL = (
-    "experiments/computation/from_u0_to_computation/paper.md",
+    "experiments/computation/papers/paper.md",
     "experiments/computation/witnessed_difference_erasure/paper.md",
 )
 INTAKE = "experiments/computation/docs/"

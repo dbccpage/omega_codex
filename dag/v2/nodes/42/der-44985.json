@@ -43,7 +43,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b50bb065d4c18c8503634db3bab11d568baf19a631ab8bda237d2b2acc9387dd",
+      "content_sha256": "bf828ed1106958fc5725f5f519023a619080e53437d52b9056c35e1df2bf3987",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
@@ -78,7 +78,7 @@
     "N01",
     "N21"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/WitnessedOccurrenceCost.lean (core-only Lean 4.33.0, 22 public theorems, 11 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) zero-axiom equivalence pequalsnp_iff_second_end_erasure between PEqualsNP and polynomial decidability under bounded second-end erasure; (2) grammar_vs_output_length_charge_separation holding run charge fixed at output length while fnModel satisfies PEqualsNP and oOutLenModel diagOracle refutes it; and (3) three-target symmetry separation (FibreDecision, IsSection, IsEquivariantSection) distinguishing forgotten-base Bool -> Unit (2 sections, 0 swap-equivariant) from the actual punctured-Fano boundary projection (10 colorings -> {000, 111}, 0 fixed colorings, 25 sections, 5 global-flip-equivariant sections, fano_boundary_projection_equivariant_sections). Scope: leaves OWE-51 OPEN.",
   "statement_sha256": "26623efe0d51e889ad7e7b3ae45308cd321bc9f42d6603ffe0ade4d46f682835",

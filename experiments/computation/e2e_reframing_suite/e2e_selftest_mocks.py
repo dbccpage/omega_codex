@@ -27,6 +27,7 @@ from typing import Any
 
 from .e2e_common import (
     DEFAULT_SCRATCH_PARENT,
+    MONOGRAPH_PYTHON_FILES,
     MONOGRAPH_SHARED_WORKERS,
     PR611_FORBIDDEN_SEGMENT_TUPLES,
     E2EContext,
@@ -708,9 +709,9 @@ def _stage_mock_pass_repo(
         "dag/derivations/29_computation/der_191_poly_time_classes.md",
         "dag/derivations/29_computation/der_192_tag_colouring.md",
         "dag/derivations/29_computation/der_193_signed_sum_count.md",
-        "experiments/computation/from_u0_to_computation/lean4/lean-toolchain",
-        "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean",
-        "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean",
+        "experiments/computation/lean4/lean-toolchain",
+        "experiments/computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean",
+        "experiments/computation/lean4/FromU0ToComputation/CyclotomicQFT.lean",
         *("/".join(("experiments", "computation", "code", name)) for name in MONOGRAPH_SHARED_WORKERS),
         "experiments/computation/docs/evidence/quantum_bridge_receipt.json",
         "experiments/computation/docs/evidence/multiway_receipt.json",
@@ -778,7 +779,7 @@ def _stage_mock_pass_repo(
         newline="\n",
     )
     mock_repo.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "lean4", "lake-manifest.json"
+        "experiments", "computation", "lean4", "lake-manifest.json"
     ).write_text('{"version": 7, "packages": []}\n', encoding="utf-8", newline="\n")
 
     git_env = {
@@ -819,6 +820,132 @@ def _stage_mock_pass_repo(
         cwd=mock_repo,
         extra_env=git_env,
     )
+    # These shared-code fixtures belong to the base used by the path-change checks.
+    code_dir = mock_repo.joinpath("experiments", "computation", "code")
+    tests_dir = code_dir.joinpath("tests")
+    code_dir.joinpath("signed_tensor_reframing_replay.py").write_text(
+        "#!/usr/bin/env python3\n"
+        "from __future__ import annotations\n"
+        "import argparse\n"
+        "import json\n"
+        "from pathlib import Path\n"
+        "import sys\n\n"
+        "EVIDENCE_DIR = Path(__file__).resolve().parents[1].joinpath('docs', 'evidence')\n"
+        "DATA_PATH = EVIDENCE_DIR.joinpath('replay_source_data.json')\n"
+        "RECEIPT_PATH = EVIDENCE_DIR.joinpath('signed_tensor_reframing_receipt.json')\n\n"
+        "def reject_float(tok: str) -> None:\n"
+        "    raise ValueError(f'float forbidden: {tok}')\n\n"
+        "def main() -> int:\n"
+        "    p = argparse.ArgumentParser()\n"
+        "    p.add_argument('--json', action='store_true')\n"
+        "    p.add_argument('--write-receipt', action='store_true')\n"
+        "    p.add_argument('--check', action='store_true')\n"
+        "    args = p.parse_args()\n"
+        "    raw_src = DATA_PATH.read_bytes()\n"
+        "    obj = json.loads(raw_src.decode('utf-8'), parse_float=reject_float, parse_constant=reject_float)\n"
+        "    rendered = (json.dumps(obj, indent=2, sort_keys=True, ensure_ascii=False) + '\\n').encode('utf-8')\n"
+        "    if args.write_receipt:\n"
+        "        RECEIPT_PATH.write_bytes(rendered)\n"
+        "    if args.check:\n"
+        "        rec = RECEIPT_PATH.read_bytes()\n"
+        "        if b'\\r' in rec:\n"
+        "            raise SystemExit(1)\n"
+        "        json.loads(rec.decode('utf-8'), parse_float=reject_float, parse_constant=reject_float)\n"
+        "        if rec != rendered:\n"
+        "            raise SystemExit(1)\n"
+        "        return 0\n"
+        "    sys.stdout.buffer.write(rendered)\n"
+        "    return 0\n\n"
+        "if __name__ == '__main__':\n"
+        "    raise SystemExit(main())\n",
+        encoding="utf-8",
+        newline="\n",
+    )
+
+    code_dir.joinpath("check_computation_monograph.py").write_text(
+        "#!/usr/bin/env python3\n"
+        "from __future__ import annotations\n"
+        "import argparse\n"
+        "import hashlib\n"
+        "import json\n"
+        "from pathlib import Path\n"
+        "import re\n\n"
+        "HYPE = (\n"
+        "    ''.join(('pro', 'ves')),\n"
+        "    ''.join(('pro', 've')),\n"
+        "    ''.join(('pro', 'ving')),\n"
+        "    ''.join(('impos', 'sible')),\n"
+        "    ''.join(('univer', 'sal')),\n"
+        "    ''.join(('sim', 'ply')),\n"
+        "    ''.join(('mere', 'ly')),\n"
+        "    ''.join(('clear', 'ly')),\n"
+        "    ''.join(('obvi', 'ously')),\n"
+        ")\n"
+        "HYPE_RE = (''.join((r'\\bstate[- ]of[- ]the[- ]', r'art\\b')),)\n"
+        "LEGACY_RE = ''.join((r'\\bad', r'missions?\\b'))\n\n"
+        "def main() -> int:\n"
+        "    ap = argparse.ArgumentParser()\n"
+        "    ap.add_argument('--self-test', action='store_true')\n"
+        "    ap.parse_args()\n"
+        "    u0_dir = Path(__file__).resolve().parent.parent\n"
+        "    docs_dir = u0_dir.joinpath('docs')\n"
+        "    paper = u0_dir.joinpath('papers', 'paper.md')\n"
+        "    txt = paper.read_text(encoding='utf-8')\n"
+        "    low = txt.lower()\n"
+        "    for w in HYPE:\n"
+        "        if re.search(rf'\\b{re.escape(w)}\\b', low):\n"
+        "            raise SystemExit(1)\n"
+        "    for rx in HYPE_RE:\n"
+        "        if re.search(rx, low):\n"
+        "            raise SystemExit(1)\n"
+        "    if re.search(LEGACY_RE, txt, re.IGNORECASE):\n"
+        "        raise SystemExit(1)\n"
+        "    for m in re.finditer(r'(?<!!)\\[(?:\\[[^\\]]*\\]|[^\\[\\]])+\\]\\(([^)\\s]+)(?:\\s+\"[^\"]*\")?\\)', txt):\n"
+        "        href = m.group(1)\n"
+        "        if href.startswith(('http://', 'https://', 'mailto:')):\n"
+        "            continue\n"
+        "        rel_p, _, frag = href.partition('#')\n"
+        "        tgt = paper.parent.joinpath(rel_p).resolve() if rel_p else paper.resolve()\n"
+        "        if not tgt.exists():\n"
+        "            raise SystemExit(1)\n"
+        "        if frag and not re.match(r'^L\\d+(?:-L\\d+)?$', frag):\n"
+        "            t_txt = tgt.read_text(encoding='utf-8')\n"
+        "            slugs = {re.sub(r'[^\\w -]', '', h.lower()).replace(' ', '-') for h in re.findall(r'^#+\\s+(.+)$', t_txt, re.M)}\n"
+        "            if frag not in slugs:\n"
+        "                raise SystemExit(1)\n"
+        "    for man_name in ('SHA256_MANIFEST.json', 'ADDENDUM_SHA256_MANIFEST.json'):\n"
+        "        man = json.loads(docs_dir.joinpath(man_name).read_text(encoding='utf-8'))\n"
+        "        for f_ent in man.get('files', []):\n"
+        "            rel = Path(f_ent['relative_path']).relative_to('experiments/computation/from_u0_to_computation/sources')\n"
+        "            fp = docs_dir.joinpath(rel)\n"
+        "            if hashlib.sha256(fp.read_bytes()).hexdigest() != f_ent['sha256']:\n"
+        "                raise SystemExit(1)\n"
+        "    return 0\n\n"
+        "if __name__ == '__main__':\n"
+        "    raise SystemExit(main())\n",
+        encoding="utf-8",
+        newline="\n",
+    )
+
+    tests_dir.joinpath("test_signed_tensor_reframing.py").write_text(
+        "from __future__ import annotations\n"
+        "import json\n"
+        "from pathlib import Path\n"
+        "import unittest\n\n"
+        "class TestReframingMock(unittest.TestCase):\n"
+        "    def test_grouped_and_network_receipt(self) -> None:\n"
+        "        rec_p = Path(__file__).resolve().parents[2].joinpath('docs', 'evidence', 'signed_tensor_reframing_receipt.json')\n"
+        "        obj = json.loads(rec_p.read_text(encoding='utf-8'))\n"
+        "        self.assertIn('grouped_lambda6', obj)\n"
+        "        self.assertIn('surrounding_network', obj)\n"
+        "        sn_raw = obj['surrounding_network']\n"
+        "        sn = sn_raw['k1_frame'] if 'k1_frame' in sn_raw else sn_raw\n"
+        "        self.assertEqual(sn['branch_sum'] >> sn['k'], sn['z_direct'])\n",
+        encoding="utf-8",
+        newline="\n",
+    )
+
+    # Compliant M5 Markdown updates (preserving baseline historical files and appending clean sections)
     run_cmd(tmp_ctx, ["git", "add", "."], cwd=mock_repo, extra_env=git_env)
     run_cmd(
         tmp_ctx,
@@ -879,7 +1006,7 @@ def _stage_mock_pass_repo(
         newline="\n",
     )
     mock_repo.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "lean4", "lakefile.toml"
+        "experiments", "computation", "lean4", "lakefile.toml"
     ).write_text(
         'name = "from_u0_to_computation"\n[[lean_lib]]\nname = "FromU0ToComputation"\nroots = ["FromU0ToComputation.SignedTensorReframing"]\n',
         encoding="utf-8",
@@ -920,7 +1047,6 @@ def _stage_mock_pass_repo(
     u0_lean_file = mock_repo.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
         "lean4",
         "FromU0ToComputation",
         "SignedTensorReframing.lean",
@@ -993,11 +1119,9 @@ def _stage_mock_pass_repo(
     )
 
     # Python replay CLI, monograph verifier, road check, census check, and unit test
-    u0_dir = mock_repo.joinpath("experiments", "computation", "from_u0_to_computation")
-    code_dir = u0_dir.joinpath("code")
+    u0_dir = mock_repo.joinpath("experiments", "computation", "papers")
+    u0_dir.mkdir(parents=True, exist_ok=True)
     ev_dir = u0_dir.parent.joinpath("docs", "evidence")
-    tests_dir = code_dir.joinpath("tests")
-    tests_dir.mkdir(parents=True, exist_ok=True)
 
     replay_payload = _build_mock_replay_payload()
     ev_dir.joinpath("signed_tensor_reframing_receipt.json").write_bytes(
@@ -1010,129 +1134,6 @@ def _stage_mock_pass_repo(
         serialize_json_deterministic_lf({"schema_version": "1.0.0", "total_dag_nodes": 4802})
     )
 
-    code_dir.joinpath("signed_tensor_reframing_replay.py").write_text(
-        "#!/usr/bin/env python3\n"
-        "from __future__ import annotations\n"
-        "import argparse\n"
-        "import json\n"
-        "from pathlib import Path\n"
-        "import sys\n\n"
-        "EVIDENCE_DIR = Path(__file__).resolve().parents[2].joinpath('docs', 'evidence')\n"
-        "DATA_PATH = EVIDENCE_DIR.joinpath('replay_source_data.json')\n"
-        "RECEIPT_PATH = EVIDENCE_DIR.joinpath('signed_tensor_reframing_receipt.json')\n\n"
-        "def reject_float(tok: str) -> None:\n"
-        "    raise ValueError(f'float forbidden: {tok}')\n\n"
-        "def main() -> int:\n"
-        "    p = argparse.ArgumentParser()\n"
-        "    p.add_argument('--json', action='store_true')\n"
-        "    p.add_argument('--write-receipt', action='store_true')\n"
-        "    p.add_argument('--check', action='store_true')\n"
-        "    args = p.parse_args()\n"
-        "    raw_src = DATA_PATH.read_bytes()\n"
-        "    obj = json.loads(raw_src.decode('utf-8'), parse_float=reject_float, parse_constant=reject_float)\n"
-        "    rendered = (json.dumps(obj, indent=2, sort_keys=True, ensure_ascii=False) + '\\n').encode('utf-8')\n"
-        "    if args.write_receipt:\n"
-        "        RECEIPT_PATH.write_bytes(rendered)\n"
-        "    if args.check:\n"
-        "        rec = RECEIPT_PATH.read_bytes()\n"
-        "        if b'\\r' in rec:\n"
-        "            raise SystemExit(1)\n"
-        "        json.loads(rec.decode('utf-8'), parse_float=reject_float, parse_constant=reject_float)\n"
-        "        if rec != rendered:\n"
-        "            raise SystemExit(1)\n"
-        "        return 0\n"
-        "    sys.stdout.buffer.write(rendered)\n"
-        "    return 0\n\n"
-        "if __name__ == '__main__':\n"
-        "    raise SystemExit(main())\n",
-        encoding="utf-8",
-        newline="\n",
-    )
-
-    code_dir.joinpath("check_computation_monograph.py").write_text(
-        "#!/usr/bin/env python3\n"
-        "from __future__ import annotations\n"
-        "import argparse\n"
-        "import hashlib\n"
-        "import json\n"
-        "from pathlib import Path\n"
-        "import re\n\n"
-        "HYPE = (\n"
-        "    ''.join(('pro', 'ves')),\n"
-        "    ''.join(('pro', 've')),\n"
-        "    ''.join(('pro', 'ving')),\n"
-        "    ''.join(('impos', 'sible')),\n"
-        "    ''.join(('univer', 'sal')),\n"
-        "    ''.join(('sim', 'ply')),\n"
-        "    ''.join(('mere', 'ly')),\n"
-        "    ''.join(('clear', 'ly')),\n"
-        "    ''.join(('obvi', 'ously')),\n"
-        ")\n"
-        "HYPE_RE = (''.join((r'\\bstate[- ]of[- ]the[- ]', r'art\\b')),)\n"
-        "LEGACY_RE = ''.join((r'\\bad', r'missions?\\b'))\n\n"
-        "def main() -> int:\n"
-        "    ap = argparse.ArgumentParser()\n"
-        "    ap.add_argument('--self-test', action='store_true')\n"
-        "    ap.parse_args()\n"
-        "    u0_dir = Path(__file__).resolve().parent.parent\n"
-        "    docs_dir = u0_dir.parent.joinpath('docs')\n"
-        "    paper = u0_dir.joinpath('paper.md')\n"
-        "    txt = paper.read_text(encoding='utf-8')\n"
-        "    low = txt.lower()\n"
-        "    for w in HYPE:\n"
-        "        if re.search(rf'\\b{re.escape(w)}\\b', low):\n"
-        "            raise SystemExit(1)\n"
-        "    for rx in HYPE_RE:\n"
-        "        if re.search(rx, low):\n"
-        "            raise SystemExit(1)\n"
-        "    if re.search(LEGACY_RE, txt, re.IGNORECASE):\n"
-        "        raise SystemExit(1)\n"
-        "    for m in re.finditer(r'(?<!!)\\[(?:\\[[^\\]]*\\]|[^\\[\\]])+\\]\\(([^)\\s]+)(?:\\s+\"[^\"]*\")?\\)', txt):\n"
-        "        href = m.group(1)\n"
-        "        if href.startswith(('http://', 'https://', 'mailto:')):\n"
-        "            continue\n"
-        "        rel_p, _, frag = href.partition('#')\n"
-        "        tgt = paper.parent.joinpath(rel_p).resolve() if rel_p else paper.resolve()\n"
-        "        if not tgt.exists():\n"
-        "            raise SystemExit(1)\n"
-        "        if frag and not re.match(r'^L\\d+(?:-L\\d+)?$', frag):\n"
-        "            t_txt = tgt.read_text(encoding='utf-8')\n"
-        "            slugs = {re.sub(r'[^\\w -]', '', h.lower()).replace(' ', '-') for h in re.findall(r'^#+\\s+(.+)$', t_txt, re.M)}\n"
-        "            if frag not in slugs:\n"
-        "                raise SystemExit(1)\n"
-        "    for man_name in ('SHA256_MANIFEST.json', 'ADDENDUM_SHA256_MANIFEST.json'):\n"
-        "        man = json.loads(docs_dir.joinpath(man_name).read_text(encoding='utf-8'))\n"
-        "        for f_ent in man.get('files', []):\n"
-        "            rel = Path(f_ent['relative_path']).relative_to('experiments/computation/from_u0_to_computation/sources')\n"
-        "            fp = docs_dir.joinpath(rel)\n"
-        "            if hashlib.sha256(fp.read_bytes()).hexdigest() != f_ent['sha256']:\n"
-        "                raise SystemExit(1)\n"
-        "    return 0\n\n"
-        "if __name__ == '__main__':\n"
-        "    raise SystemExit(main())\n",
-        encoding="utf-8",
-        newline="\n",
-    )
-
-    tests_dir.joinpath("test_signed_tensor_reframing.py").write_text(
-        "from __future__ import annotations\n"
-        "import json\n"
-        "from pathlib import Path\n"
-        "import unittest\n\n"
-        "class TestReframingMock(unittest.TestCase):\n"
-        "    def test_grouped_and_network_receipt(self) -> None:\n"
-        "        rec_p = Path(__file__).resolve().parents[3].joinpath('docs', 'evidence', 'signed_tensor_reframing_receipt.json')\n"
-        "        obj = json.loads(rec_p.read_text(encoding='utf-8'))\n"
-        "        self.assertIn('grouped_lambda6', obj)\n"
-        "        self.assertIn('surrounding_network', obj)\n"
-        "        sn_raw = obj['surrounding_network']\n"
-        "        sn = sn_raw['k1_frame'] if 'k1_frame' in sn_raw else sn_raw\n"
-        "        self.assertEqual(sn['branch_sum'] >> sn['k'], sn['z_direct'])\n",
-        encoding="utf-8",
-        newline="\n",
-    )
-
-    # Compliant M5 Markdown updates (preserving baseline historical files and appending clean sections)
     u0_dir.joinpath("paper.md").write_text(
         "# From U0 to Computation\n\n"
         "## Ledger Bindings\n\n"
@@ -1217,7 +1218,7 @@ def _stage_mock_pass_repo(
     ch_file.write_text(
         "# Chalmers Capstone\n\n"
         "Links signed tensor reframing to `CS-01` and `DER-16579` computation and readout leg "
-        "([computation monograph](../computation/from_u0_to_computation/paper.md#common-tensor-mechanism)), "
+        "([computation monograph](../computation/papers/paper.md#common-tensor-mechanism)), "
         "while keeping shared matter and geometry dynamics (`SD-08D` backreaction) separate.\n",
         encoding="utf-8",
         newline="\n",
@@ -1617,7 +1618,6 @@ def _stage_mock_alt_compliant_repo(
     alt_repo.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
         "lean4",
         "FromU0ToComputation",
         "SignedTensorReframing.lean",
@@ -1706,10 +1706,11 @@ def run_hermetic_selftest(
     require_eq(validate_markdown_relative_links(real_repo_root, readme_p), [], "README.md links")
 
     u0_code_dir = real_repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "code"
+        "experiments", "computation", "code"
     )
     if u0_code_dir.is_dir():
-        for pf in sorted(p for p in u0_code_dir.rglob("*.py") if "__pycache__" not in p.parts):
+        for name in MONOGRAPH_PYTHON_FILES:
+            pf = u0_code_dir.joinpath(name)
             require_eq(scan_file_ast_exactness(pf), [], f"Existing u0 AST gate failed on {pf.name}")
 
     # 2. Verify all 5 Independent Mathematical Oracles A-E + baseline pinned artifacts
@@ -1918,7 +1919,7 @@ def run_hermetic_selftest(
             edge_mock.write_bytes(orig_edge)
 
         # 3. M_FI03: Remove lower-bound triple from [AKK22] prose in paper.md
-        paper_mock = mock_repo.joinpath("experiments", "computation", "from_u0_to_computation", "paper.md")
+        paper_mock = mock_repo.joinpath("experiments", "computation", "papers", "paper.md")
         orig_paper = paper_mock.read_bytes()
         try:
             txt_p = orig_paper.decode("utf-8").replace("comparison class", "model family")
@@ -2287,7 +2288,7 @@ def run_hermetic_selftest(
         # 30. M_ADV_A31_P03C_COMPANION_HYGIENE: forbidden hype + legacy term in companion M5 docs
         comp_targets = [
             mock_repo.joinpath("experiments", "computation", "p_vs_np_and_eth_from_genesis.md"),
-            mock_repo.joinpath("experiments", "computation", "from_u0_to_computation", "paper_change_log.md"),
+            mock_repo.joinpath("experiments", "computation", "papers", "paper_change_log.md"),
             mock_repo.joinpath("experiments", "computation", "COMPUTATION_EVIDENCE_INDEX.md"),
             mock_repo.joinpath("atlas", "external_lean_sources.md"),
         ]
@@ -2392,7 +2393,7 @@ def run_hermetic_selftest(
 
         # 36. M_ADV_P03J2_CARD_LEDGER_LINKS_AND_FLOAT: broken link in claim card/ledger + float in receipt
         ledger_mock = mock_repo.joinpath(
-            "experiments", "computation", "from_u0_to_computation", "paper_claim_ledger.md"
+            "experiments", "computation", "papers", "paper_claim_ledger.md"
         )
         rec_mock = mock_repo.joinpath(
             "experiments", "computation", "docs", "evidence", "signed_tensor_reframing_receipt.json"

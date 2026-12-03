@@ -24,8 +24,8 @@ from typing import Any
 
 SUITE_DIR = Path(__file__).resolve().parent
 CODE_DIR = SUITE_DIR.parent
-PACKAGE_DIR = CODE_DIR.parent.joinpath("from_u0_to_computation")
-DEFAULT_OUTPUT_PATH = PACKAGE_DIR.parent.joinpath("docs", "evidence", "python_suite_receipt.json")
+PACKAGE_DIR = CODE_DIR.parent
+DEFAULT_OUTPUT_PATH = PACKAGE_DIR.joinpath("docs", "evidence", "python_suite_receipt.json")
 
 WORKER_MODULES = (
     "ca_shortcut_and_hierarchy",
@@ -95,8 +95,6 @@ def load_sibling_module(module_name: str) -> Any:
 
 def receipt_path(path: Path) -> str:
     """Keep the original package-relative names in the published receipt."""
-    if path.is_relative_to(PACKAGE_DIR):
-        return path.relative_to(PACKAGE_DIR).as_posix()
     if path.parent == SUITE_DIR and path.name != "test_computation_road.py":
         return f"code/tests/{path.name}"
     return f"code/{path.name}"
@@ -104,10 +102,6 @@ def receipt_path(path: Path) -> str:
 
 def discover_code_py_files() -> list[Path]:
     files: list[Path] = []
-    for path in PACKAGE_DIR.joinpath("code").rglob("*.py"):
-        if "computation-suite-loader" in path.read_text(encoding="utf-8")[:240]:
-            continue
-        files.append(path)
     suite_modules = (
         *WORKER_MODULES,
         "signed_tensor_reframing_replay",
@@ -451,7 +445,7 @@ class TestClaimHygieneAndTerms(unittest.TestCase):
         self.assertTrue(scan_text_legacy_terms(bad_term))
 
     def test_source_manifests_byte_identical(self) -> None:
-        sources_dir = PACKAGE_DIR.parent.joinpath("docs")
+        sources_dir = PACKAGE_DIR.joinpath("docs")
         for manifest_name in ("SHA256_MANIFEST.json", "ADDENDUM_SHA256_MANIFEST.json"):
             manifest_path = sources_dir.joinpath(manifest_name)
             self.assertTrue(manifest_path.is_file(), f"Missing manifest {manifest_path}")

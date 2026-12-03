@@ -102,7 +102,7 @@ Items 17, 19 and 22. The old Atlas packets locate the exact `OWE-51` and `OWE-60
 
 ## Operational replay and custody
 
-- `python -B experiments/computation/code/exact_qi_circuit_replay.py --check` and `python -B experiments/computation/from_u0_to_computation/code/signed_tensor_reframing_replay.py --check` exited 0 and matched their saved receipts.
+- `python -B experiments/computation/code/exact_qi_circuit_replay.py --check` and `python -B experiments/computation/code/signed_tensor_reframing_replay.py --check` exited 0 and matched their saved receipts.
 - `python -B <checkout>/experiments/computation/code/erasure_census.py` ran from a temporary directory. Its fresh JSON matched the saved census byte for byte, including complete Fano count 0, agreeing punctured counts 5 and 5, and EQ₂ boundary counts 4 and 4.
 - At the tested draft revision, `python -B experiments/computation/code/tests/test_computation_road.py --check` exited 1 on receipt bytes. A fresh `--stdout` run passed all 14 unit tests and reproduced every worker twice. The sole suite receipt difference is the hash of `dag_computation_census`. The two census JSONs contain identical data after ordering the `spine_08_core.modules` list by source path. The historical receipt remains available for its original output ordering.
 - The circuit-length, reversal-cost, external complexity, ETH and quantum package validators were inspected at the tested revision. Their inputs are pinned Lean source bytes and import routes, the reversal fixture and related local checks, published ETH statement anchors, and recorded quantum artifacts and dependency lists, respectively. The full registry command `python -B experiments/computation/code/review_corpus.py validate` is blocked by the absent `formal-math` checkout, and the fetch-enabled attempt could not resolve the recorded guide revision `25f6b6b2db89bb77b968e6746528e0d95a805cb0`. These registry results are source inspections. The focused Lean and standalone replay results above were obtained independently.
@@ -111,7 +111,7 @@ Items 17, 19 and 22. The old Atlas packets locate the exact `OWE-51` and `OWE-60
 
 ## Lean declaration and dependency audit
 
-Lean 4.33.0 (`d8b18978322de05a8f3dba51ef03cf5461676c17`) built the selected modules and their imports. In each package, a probe imported its selected modules and ran `#check` and `#print axioms` on the linked names. The three private declarations were queried at the end of a scratch copy of the original module. To repeat the audit, use the module names in the table as `lake build +Module` targets in the root, `experiments/computation/lean` or `experiments/computation/from_u0_to_computation/lean4`, then feed the probe to `lake env lean --stdin` in the same package.
+Lean 4.33.0 (`d8b18978322de05a8f3dba51ef03cf5461676c17`) built the selected modules and their imports. In each package, a probe imported its selected modules and ran `#check` and `#print axioms` on the linked names. The three private declarations were queried at the end of a scratch copy of the original module. To repeat the audit, use the module names in the table as `lake build +Module` targets in the root, `experiments/computation/lean` or `experiments/computation/lean4`, then feed the probe to `lake env lean --stdin` in the same package.
 
 All 101 declaration queries completed. The dependency sets are empty for 26 declarations, `propext` alone for 16, and `propext` with `Quot.sound` for 58. The separate `infinitely_often` control adds `Classical.choice`. No query reported `sorryAx`.
 

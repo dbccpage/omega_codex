@@ -7,8 +7,8 @@ from custody import ROOT, digest, install, repositories, require
 def prepare(root=ROOT):
     manifest = json.loads((root / "code/native_sources.json").read_bytes())
     repo = repositories()["omega_codex"]
-    for lang, directory, suffix in (("lean", root / "lean/.lake/pinned", ".lean"),
-                                    ("rust", root / "rust/.pinned", ".rs")):
+    for lang, directory, suffix in (("lean", root / "lean4/.lake/pinned", ".lean"),
+                                    ("rust", root / "code/.pinned", ".rs")):
         for module, item in manifest[lang].items():
             path = directory / (module.replace(".", "/") + suffix)
             if path.is_file() and digest(path.read_bytes()) == item["sha256"]:

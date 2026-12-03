@@ -12,7 +12,7 @@ The source defines the exchange sign as negative when both \(u\) and \(v\) diffe
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Exchange sign | −1 | +1 | +1 | −1 | −1 |
 
-Choosing the “none” column is a section: it supplies a legal completion for either pole. The same recorded pole also admits the \(u\) column, with the opposite sign. Thus a replay that chooses the canonical completion can answer existence correctly and return the wrong sign for the original run. The unweighted sum of the five signs is \(-1\). Predicting that sum, predicting one hidden sign, and recovering all four hidden bits are three different tasks. [Source definitions](../../../../fm/lean/math/Computation/FanoRetractionAndMatchgates.lean) · [Lean calculation](../../lean/ComputationReview/FanoSection.lean) · [Rust enumeration](../../rust/src/fano_section.rs)
+Choosing the “none” column is a section: it supplies a legal completion for either pole. The same recorded pole also admits the \(u\) column, with the opposite sign. Thus a replay that chooses the canonical completion can answer existence correctly and return the wrong sign for the original run. The unweighted sum of the five signs is \(-1\). Predicting that sum, predicting one hidden sign, and recovering all four hidden bits are three different tasks. [Source definitions](../../../../fm/lean/math/Computation/FanoRetractionAndMatchgates.lean) · [Lean calculation](../../lean4/FanoSection.lean) · [Rust enumeration](../../code/src/fano_section.rs)
 
 ## Holds On (Terms)
 
