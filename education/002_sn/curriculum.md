@@ -7,7 +7,7 @@ stage labels S(0) to S(6) on the Genesis challenges, keeps two registers per
 stage, and then teaches a set of small exact examples. The labels are a
 bookkeeping choice; the examples are mathematics you can recompute.
 
-**Prerequisite:** [`genesis_primitives`](../4_genesis_primitives/curriculum.md).
+**Prerequisite:** [`genesis_primitives`](../004_u1_genesis/primitives/curriculum.md).
 **Next strand:** [`minimal_symbol_systems`](../003_mssn/README.md).
 **Read first:** the "Known divergences" section at the end of [`README.md`](README.md).
 

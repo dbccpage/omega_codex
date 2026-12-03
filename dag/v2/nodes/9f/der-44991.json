@@ -84,7 +84,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "bf828ed1106958fc5725f5f519023a619080e53437d52b9056c35e1df2bf3987",
+      "content_sha256": "64c70fb7ec8928ad96720e330f8088c167af4abd70dddb15006f71eb77c81077",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
@@ -114,7 +114,7 @@
     "N01",
     "N21"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/SparseCountingCompiler.lean (core-only Lean 4.33.0, 41 public theorems, 63 receipt-checked theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) establishes unpinned_count_even_on_nonempty, x_or_y_three_models_unpinned_impossible (x OR y has 3 models, obstructing raw unpinned x1 compilation), and finLinWire_unused_flag_doubles_witness (2^U unused-flag factor on (y OR NOT x) AND x); (2) constructs SparseWire V f allocating one deterministic prefix-OR flag .flag cIdx s per literal position s < |c| (|W| = |V| + sum |c| + 3, U = 0 unused padding flags, allSparseWires_length) with cnfToSparseDetSigned and occurrence-indexed compileLinearSparse / cnfToSparseLinearMonotone emitting 31 * cs.length <= 31 * (4 + |f| + 3 * sum |c|) strictly 3-uniform, strictly linear monotone reports satisfying pinnedSparseModelCount = #F and unpinnedSparseModelCount = 2 * #F (sparse_counting_compiler_main, or2Formula_sparse_counts, local_machine_sparse_counting); and (3) establishes elementary size/exponent arithmetic scaling eth_linear_vs_quadratic_exponent_transfer (not quantifying algorithms or ETH), self-delimiting binary report encoding bounds <= 6 * d + 6 per report when port + 1 < 2^d and <= m * (6 * d + 6) overall (encodeReportBin_length_le, encodeHypergraphBin_length_le, encodeReportBin_unit_example: 16 <= 18 bits on (0, 1, 2) at d = 2), array-backed coloring verification in |rs| report steps (verifyColoringLinear_spec), and unary vs binary clock bit-length accounting (clock_value_vs_bitlength). Scope: OWE-51 stays OPEN.",
   "statement_sha256": "826012239ecbee75be54e25fae8fcbe4ef3a9c741845182e2d4f15fbaf87cb21",

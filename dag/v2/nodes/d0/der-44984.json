@@ -72,7 +72,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "bf828ed1106958fc5725f5f519023a619080e53437d52b9056c35e1df2bf3987",
+      "content_sha256": "64c70fb7ec8928ad96720e330f8088c167af4abd70dddb15006f71eb77c81077",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
@@ -101,7 +101,7 @@
     "N01",
     "N21"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/ReplacementCostAndReversalBarrier.lean (core-only Lean 4.33.0, 26 public theorems, 3 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): formalizes two explicit local-replacement systems SupportDeriv (Boolean support) and CountDeriv (natural-number weights, positive on satisfying assignments; repeated projection can overcount) with declared peakArity and totalEntries cost measures (supportDeriv_sound, supportDeriv_refutation_sound, countDeriv_sound, countDeriv_refutation_sound, supportDeriv_local), separates them on single-edge NAE(0,1,2) (flat true vs (1,2,2,1) at peakArity 3 and totalEntries 12, singleEdge_support_vs_count, singleEdge_two_system_fixture), lifts DER-44979 hyperforest transparency into SupportDeriv blindness on any 3 non-edge boundary ports (supportDeriv_hyperforest_le3_trivial), and refutes fanoComplete at peakArity 7 and totalEntries 599 (fano_support_refutation). Checks all 5 Review526 witnesses (empty_context_counts, chain_route, hub_flip_cost, hub_sum, star_peak), upgrades all-length t-copy chain gluing to an inductive theorem for every t : Nat with simultaneous defect <= 2 (chain_reversal_peak_le_two), and establishes the bounded-degree graph/expander single-port reversal defect barrier (cross_edge_has_defect, graphDefect_ge_cutSize, graph_discrete_ivt, graph_expander_reversal_barrier), instantiated on the 3-regular Petersen graph (10 vertices, 15 edges, 150 reports, max occurrence degree <= 9, exhaustive bisection >= 5 over all 1024 cuts, forcing >= 5 simultaneous defects vs the 15-block chain's <= 2, petersen_3regular, petersen_bisection_ge_five, petersen_reversal_barrier). Scope: charges local table-replacement and single-flip reconfiguration costs without settling OWE-51.",
   "statement_sha256": "500033fd804bae71cbac9e8e160a4a56b167c54fac0bd7883cfcac455a80138e",

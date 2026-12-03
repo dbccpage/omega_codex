@@ -10772,9 +10772,9 @@
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
           "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
           "dag/derivations/integration/mark_i_mark_ii_witness/README.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Primitive_Witness.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness_compat.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Primitive_Witness.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/primitive_witness.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/primitive_witness_compat.json"
         ],
         "lean_module": "PrimitiveDifference",
         "lean_files": [
@@ -10965,9 +10965,9 @@
           "dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md",
           "dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Report_Collision.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision_compat.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Report_Collision.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/report_collision.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/report_collision_compat.json"
         ],
         "lean_module": "MirrorNonIdentification",
         "rust_modules": [
@@ -11089,14 +11089,14 @@
           "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
           "lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
           "lean4/DerivationSources/N09Information/LggrCarrierRecovery/Oracle.lean",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/obs_descent_bridge.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/coverage_ledger.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/observation.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/observation_compat.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/Stage_Refinement.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/stage_refinement.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/stage_refinement_compat.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/obs_descent_bridge.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Genesis_Reconstruction.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/coverage_ledger.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/observation.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/observation_compat.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Stage_Refinement.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/stage_refinement.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/stage_refinement_compat.json"
         ],
         "lean_module": "ZeroEquivalence",
         "rust_modules": [
@@ -11387,9 +11387,9 @@
           "dag/derivations/09_information/lggr_finite_decoder_recovery/recovery.json",
           "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/DecoderRecovery.lean",
           "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/Oracle.lean",
-          "education/4_genesis_primitives/omega_codex_eschaton/Factor_Domains.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains_compat.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Factor_Domains.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/factor_domains.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/factor_domains_compat.json"
         ],
         "lean_module": "RetentionAndRefusal",
         "lean_files": [
@@ -11672,8 +11672,8 @@
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Interpreter_Limits.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/interpreter_limits.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Interpreter_Limits.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/interpreter_limits.json"
         ],
         "lean_module": "InternalMetatheory",
         "lean_files": [
@@ -23652,7 +23652,7 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/06_wdp/tfq_0620_wdp_qs06_higher_order_interference_born_rule_difference.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md"
         ]
       }
     },
@@ -30500,8 +30500,8 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/der_91_eschaton_boundary_weights.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Boundary_Weights.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/boundary_weights.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Boundary_Weights.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/boundary_weights.json"
         ],
         "lean_files": [
           "lean4/OmegaCodexEschaton/BoundaryWeights.lean"
@@ -30644,7 +30644,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
           "dag/derivations/03_finite_obstruction/der_94_eschaton_shared_table.md"
         ]
       }
@@ -31416,9 +31416,9 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/der_102_pointed_initiality.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Pointed_Occurrence.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Pointed_Occurrence.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/pointed_occurrence.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json"
         ],
         "rust_modules": [
           "code/rust/math/information_theory/floor.rs"
@@ -32146,9 +32146,9 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/09_information/der_110_observer_visibility_unbounded_all_green_gap.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Observer_Visibility.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_4.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_4_support.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Observer_Visibility.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/research_readings/s6_4.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/research_readings/s6_4_support.json"
         ],
         "rust_modules": [
           "code/rust/math/information_theory/information/observer_coverage.rs"
@@ -32322,7 +32322,7 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md"
         ]
       }
     },
@@ -33598,8 +33598,8 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/integration/der_132_natural_section_fidelity.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Network_Fidelity.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/network_fidelity.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Network_Fidelity.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/network_fidelity.json"
         ],
         "lean_files": [
           "lean4/OmegaCodexEschaton/NetworkFidelity.lean"
@@ -33690,9 +33690,9 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/der_133_chord_square_transport.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Transport_and_Obstruction.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_3.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/transport_obstruction.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Transport_and_Obstruction.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/research_readings/s6_3.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/transport_obstruction.json"
         ],
         "lean_files": [
           "lean4/OmegaCodexEschaton/TransportObstruction.lean"
@@ -33783,9 +33783,9 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Succession_and_Duration.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_2.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/succession_duration.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Succession_and_Duration.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/research_readings/s6_2.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/succession_duration.json"
         ],
         "rust_modules": [
           "code/rust/math/information_theory/succession/rung_counts.rs"
@@ -37396,7 +37396,7 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Crossover_Questions.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Crossover_Questions.md",
           "dag/derivations/08_finite_to_continuum/der_177_eschaton_crossover_question.md"
         ],
         "rust_modules": [
@@ -48241,7 +48241,7 @@
         "rust_receipt_json": "dag/derivations/06_wdp/clock_comparison/evidence/rust_verification.json",
         "doc_refs": [
           "dag/derivations/06_wdp/clock_comparison/README.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Clock_and_Cone.md"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Clock_and_Cone.md"
         ]
       }
     },
@@ -67778,9 +67778,9 @@
         "doc_refs": [
           "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
           "dag/derivations/09_information/owe_3568_relative_compression.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Relative_Compression.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression_compat.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Relative_Compression.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/relative_compression.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/relative_compression_compat.json"
         ],
         "lean_files": [
           "lean4/OmegaCodexEschaton/RelativeCompression.lean",
@@ -109475,9 +109475,9 @@
         "doc_refs": [
           "dag/derivations/FILE_RECEIPTS.tsv",
           "dag/derivations/integration/owe_6191_reading_f_catalog.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Reading_F_Classes.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_1.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Reading_F_Classes.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/reading_f_classes.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/research_readings/s6_1.json"
         ],
         "lean_files": [
           "lean4/OmegaCodexEschaton/ReadingFClasses.lean"
@@ -133811,9 +133811,9 @@
         ],
         "doc_refs": [
           "dag/derivations/08_spine/der_14700_relativity_stage7.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Clock_and_Cone.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Clock_and_Cone.md",
           "dag/derivations/08_spine/der_14700_eschaton_calibration.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Crossover_Questions.md"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Crossover_Questions.md"
         ],
         "rust_correspondence": "Exhaustively scans all 6,561 integer 2x2 matrices on {-4..4}^4 over 361 reduced rational displacements, all 729 binary quadratic forms quad11 on {-4..4}^3, and the dilate(2) and t^4 - x^4 cone-only countermodels.",
         "rust_modules": [
@@ -141599,7 +141599,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_spine/obligation_derivations/computation.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md"
         ]
       }
     },
@@ -144474,9 +144474,9 @@
         "doc_refs": [
           "dag/derivations/integration/shortlist_44/README.md",
           "dag/derivations/integration/shortlist_44/der_16400_observer_descent.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Observer_Pairs.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs_compat.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Observer_Pairs.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/observer_pairs.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/observer_pairs_compat.json"
         ],
         "lean_files": [
           "lean4/OmegaCodexEschaton/ObserverPairs.lean",
@@ -144625,9 +144625,9 @@
         "doc_refs": [
           "dag/derivations/integration/shortlist_44/README.md",
           "dag/derivations/integration/shortlist_44/der_16405_common_refinement.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Closure_Continuation.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/closure_continuation.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Closure_Continuation.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/closure_continuation.json"
         ],
         "lean_files": [
           "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
@@ -151244,10 +151244,10 @@
           "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean",
           "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean",
           "dag/derivations/integration/parallel_50_4305_4354/der_16534_response_prices.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Response_Prices.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/response_prices.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/Reading_F_Classes.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Response_Prices.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/response_prices.json",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Reading_F_Classes.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/reading_f_classes.json"
         ],
         "lean_files": [
           "lean4/OmegaCodexEschaton/ResponsePrices.lean",
@@ -152797,8 +152797,8 @@
           "dag/derivations/integration/agent3_grade_one/RESULTS.md",
           "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean",
           "dag/derivations/integration/agent3_grade_one/der_24263_shared_window_capacity.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Window_Capacity.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/window_capacity.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Window_Capacity.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/window_capacity.json"
         ],
         "lean_files": [
           "lean4/OmegaCodexEschaton/WindowCapacity.lean"
@@ -161554,8 +161554,8 @@
         "doc_refs": [
           "dag/derivations/integration/grade_one_agent_1/paired/README.md",
           "dag/derivations/integration/grade_one_agent_1/paired/der_16822_supply_and_demand.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Supply_and_Demand.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/supply_and_demand.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Supply_and_Demand.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/supply_and_demand.json"
         ],
         "lean_file": "lean4/Reasoning/GradeOneRetained.lean",
         "lean_module": "Reasoning.GradeOneRetained",
@@ -163294,8 +163294,8 @@
           "dag/derivations/integration/agent4_source_readouts/README.md",
           "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/GraphGenesis.lean",
           "dag/derivations/integration/agent4_source_readouts/der_17119_passage_attachment.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Passage_Attachment.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Passage_Attachment.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/passage_attachment.json"
         ],
         "lean_files": [
           "lean4/OmegaCodexEschaton/PassageAttachment.lean"
@@ -174432,7 +174432,7 @@
         "doc_refs": [
           "dag/derivations/29_computation/der_44977_witnessed_difference_erasure.md",
           "experiments/computation/witnessed_difference_erasure/paper.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md"
         ]
       }
     },
@@ -174931,7 +174931,7 @@
         "doc_refs": [
           "dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
           "experiments/computation/witnessed_difference_erasure/paper.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md"
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md"
         ]
       }
     },
@@ -176355,7 +176355,7 @@
         ],
         "doc_refs": [
           "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
-          "education/4_genesis_primitives/omega_codex_eschaton/Campaign_Audit.md",
+          "education/004_u1_genesis/primitives/omega_codex_eschaton/Campaign_Audit.md",
           "dag/derivations/08_spine/der_16579_eschaton_readout.md"
         ]
       }

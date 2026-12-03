@@ -85,7 +85,7 @@ These rows are archived in the atlas. Omega still lacks a Lean statement. They a
 ## Files not opened
 
 - `paper/thirteenth` through `paper/twentyfifth`, `prompt/`, `evidence/`, `code/`, and `lean4/` of the legacy tree.
-- Omega education inventory `education/6_genesis_foundations/genesis_ongoing.md`, except the line that points at the H3V ledger. It was not used as a carrier.
+- Omega education inventory `education/004_u1_genesis/foundations/genesis_ongoing.md`, except the line that points at the H3V ledger. It was not used as a carrier.
 - Rust checks. No `derivation_dag.json` hit named `paper/fifth`, `paper/sixth`, `paper/seventh`, or `paper/eleventh`.
 
 ## Unresolved questions

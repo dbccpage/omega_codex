@@ -60,7 +60,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "bf828ed1106958fc5725f5f519023a619080e53437d52b9056c35e1df2bf3987",
+      "content_sha256": "64c70fb7ec8928ad96720e330f8088c167af4abd70dddb15006f71eb77c81077",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
@@ -90,7 +90,7 @@
     "N01",
     "N21"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/FanoRetractionAndMatchgates.lean (core-only Lean 4.33.0, 34 public theorems, 13 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): formalizes the dual-interface punctured-Fano cover (3^m rotated count), conditional fixed-target PEqualsNP equivalence, section vs failed DeltaCongruent sign descent, Walsh-Hadamard NAE table [6, 0, -2, 0], Pfaffian repair X = F + 50P, unit-wire double-crossing cancellation X_u o X_u = I (4 -> 1), two-term decomposition of a k-crossing single-wire fan into k nested non-crossing chords (1 + i, 2k + 1 - i) and 2 boundary pins at 0 and k + 1 whose local phasedWire pairs have fourPortResidual = 0 while the ordinary fan sum has fourPortResidual = 2 at k = 1 (planarFanChords_length, planarFanChords_planar_noncrossing, phasedWire_parallel_pfaffian_zero, planar_fan_ordinary_and_fermionic, unit_crossing_algebra), both weight-5 (1,562,500; +-390,625) and unit-weight (2,500; +-625) disjoint-crossing normalizations (disjoint_two_crossings_normalizations), and the exponential binary-affine-cover lower bound 3^m <= sectors.length * 2^m on the linearly decidable chain. Scope: general planar FKT contraction remains external; OWE-51 stays OPEN.",
   "statement_sha256": "efe631916a7f126d93c322d93c1177d0760a576f52a5260b37893558e3cb1fb0",

@@ -35,8 +35,8 @@
     {
       "kind": "local_disk",
       "role": "document_reference",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md",
-      "content_sha256": "94b39207019fe1712e0ee15c58992c4c823cfd31fc8f196edb9734fd28dac8b4"
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md",
+      "content_sha256": "daa611f5bc0761bfd6f6c7fef7210895fcd864a5dab30b4932253158b2d1c36d"
     }
   ],
   "bucket": "DERIVED",
@@ -61,7 +61,7 @@
     "N01",
     "N24"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Seven binary stacks suffice to prepare c times (length(x)+1) to the power d in unary credits while keeping the input and witness. Induction on the fixed exponent supplies a polynomial instruction bound and covers zero coefficient and zero exponent.",
   "statement_sha256": "d42a111dc6782138edbc2a8c6c355baa713b3e39872709053fcb58a095cbd79c",

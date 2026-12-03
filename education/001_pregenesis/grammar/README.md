@@ -15,7 +15,7 @@ The inscription alphabet is { `<`, `>`, `a`, `b` }. The list notation additional
 uses `{`, `}` and `,`. The delimiters and payload glyphs occur in
 the trial transcripts in [`../sources/`](../sources/README.md); `<b>` never occurs in them, and `b` occurs only inside `<ab>`.
 The Sigma36 glyphs, the directed cut `<a->b>` and the admission events belong
-to [`genesis.ebnf`](../../4_genesis_primitives/grammar/genesis.ebnf) and
+to [`genesis.ebnf`](../../004_u1_genesis/primitives/grammar/genesis.ebnf) and
 [`sn.ebnf`](../../002_sn/grammar/sn.ebnf).
 
 ## Four states kept apart
