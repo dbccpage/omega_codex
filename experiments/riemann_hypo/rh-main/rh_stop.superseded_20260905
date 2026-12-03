@@ -1,0 +1,63 @@
+# SUPERSEDED — this file is the archived text of the halt lifted on 2026-09-05.
+# Retained for provenance. It is NOT an active halt; see RH_OPERATOR_RESUME_20260905.md.
+OPERATOR HALT — derivation (amended OMEGA-RESEARCH-INTEGRITY-1)
+
+## Location
+
+omega_engine/research/ooutwire_docs/omega_engine_frontier_research/riemann_hypothesis/
+(live frontier package; not the retired playpen path).
+
+## Scope
+
+**Mathematical derivation halt remains ACTIVE.**
+
+Forbidden while this file is present:
+
+- A3-L2 / Q-U inequality packets
+- new RH lemmas marketed as progress toward RH
+- new Gram ladders / density "repairs" under old IDs
+- agent select / pivot / spawn of RH research packets
+
+## Allowed under current operator freeze
+
+Packet `OMEGA-RESEARCH-INTEGRITY-1` only (listed in
+`omega_integrity/operator_authority.yaml`):
+
+- defect ledger, semantic contract, receipt DAG, authority gate
+- regression tests encoding RHYPO failure classes
+- no claim of RH progress
+
+## Enforcement surface (honest ceiling)
+
+| Path | Status |
+|------|--------|
+| `rh_execute.py` SPOE | **ENFORCED** — fail-closed via disk authority |
+| `python experiments/exp_*.py` direct | **NOT_ENFORCED** (legacy); claim ceiling `GATE_LIBRARY_IMPLEMENTED_PARTIAL` |
+
+Authorization is loaded only from:
+
+1. this stop file (`rh_stop` / `RH_STOP`)
+2. `omega_integrity/operator_authority.yaml` (packet allowlists)
+3. `rh_night_state.md` (Active=yes for derivation)
+
+Callers cannot pass `authorized_packets` or mint allowlists in-process.
+
+## Authority dimensions
+
+| Dimension | Value |
+|-----------|--------|
+| ClaimAuthorityEffect | None |
+| ExecutionAuthority (RH derivation) | HALTED while this file exists |
+| ExecutionAuthority (OMEGA-RESEARCH-INTEGRITY-1) | AUTHORIZED via operator_authority.yaml |
+| Enforcement ceiling | GATE_LIBRARY_IMPLEMENTED_PARTIAL |
+
+## Resume of RH derivation (human-only)
+
+Requires all of:
+
+1. human removes or rewrites this file to allow derivation
+2. Active=yes in RH_NIGHT_STATE (derivation, not hygiene-only)
+3. derivation packet id listed in operator_authority.yaml
+4. run via `rh_execute.py` (not bare exp scripts)
+
+Integrity work must not clear this halt.

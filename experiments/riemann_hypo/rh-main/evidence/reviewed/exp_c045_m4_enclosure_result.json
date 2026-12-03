@@ -1,0 +1,138 @@
+{
+  "id": "EXP-C045-M4-ENCLOSURE-REVIEWED",
+  "historical_result": "experiments/exp_c045_m4_enclosure_result.json",
+  "reviewed_status": "CONDITIONAL_INTERVAL_M4_BOUND",
+  "claim_type": "CONDITIONAL_ANALYTIC_BOUND",
+  "authority_effect": "None",
+  "certificate_authority": false,
+  "packet": "RH-PATH-A-M4",
+  "N": 16,
+  "M": 3,
+  "d": 4,
+  "T0": 200.0,
+  "geometry": "h=log(N)/(2*(M+4)); centers=(k+2)*h; cubic B-spline symmetric pairs",
+  "norm_and_domain": "supremum of |(Psi*phi)^(4)| on [0,T0], only the listed nonnegative polarization directions",
+  "hypotheses": [
+    "|Psi(t)| <= log(t+2)+6 for t>=0",
+    "the displayed compactly supported cubic spline geometry",
+    "classical polygamma series majorants"
+  ],
+  "psi_majorant_upper": 11.308267697401206,
+  "enclosure_method": "interval_majorants_with_outward_float_export",
+  "directions": [
+    {
+      "index": 0,
+      "b": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "m4_enclosure": 541.3193610652085,
+      "m4_sampled": null
+    },
+    {
+      "index": 1,
+      "b": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "m4_enclosure": 668.6642426923771,
+      "m4_sampled": null
+    },
+    {
+      "index": 2,
+      "b": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "m4_enclosure": 828.8035385262082,
+      "m4_sampled": null
+    },
+    {
+      "index": 3,
+      "b": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "m4_enclosure": 1029.512631812597,
+      "m4_sampled": null
+    },
+    {
+      "index": 4,
+      "b": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "m4_enclosure": 2674.6569707695085,
+      "m4_sampled": null
+    },
+    {
+      "index": 5,
+      "b": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "m4_enclosure": 3315.2141541048327,
+      "m4_sampled": null
+    },
+    {
+      "index": 6,
+      "b": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "m4_enclosure": 4118.050527250388,
+      "m4_sampled": null
+    },
+    {
+      "index": 7,
+      "b": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "m4_enclosure": 3315.2141541048327,
+      "m4_sampled": null
+    },
+    {
+      "index": 8,
+      "b": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "m4_enclosure": 4118.050527250388,
+      "m4_sampled": null
+    },
+    {
+      "index": 9,
+      "b": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "m4_enclosure": 4118.050527250388,
+      "m4_sampled": null
+    }
+  ],
+  "max_m4_enclosure": 4118.050527250388,
+  "sample_status": "NOT_RUN",
+  "sample_points": 0,
+  "limitation": "No quadrature sum, arithmetic assembly, matrix perturbation, or eigensolver error is certified here."
+}

@@ -1,0 +1,64 @@
+{
+  "id": "EXP-C001-W5-M2",
+  "cycle": 1,
+  "type": "finite_W_N",
+  "N": 5,
+  "M": 2,
+  "hypothesis": "Arithmetic residual quadratic form H for F=g*g on hat basis has min eigenvalue as diagnostic of finite Weil positivity without archimedean term",
+  "method": "discrete convolution positive-type model; Jacobi eigenvalues; trap integration",
+  "result": {
+    "eigenvalues": [
+      0.011833869874279613,
+      0.6747352238674454,
+      3.208778853641856
+    ],
+    "min_eigenvalue": 0.011833869874279613,
+    "sign": "positive",
+    "H": [
+      [
+        1.0923316604349749,
+        1.267171227228625,
+        0.12311347982363602
+      ],
+      [
+        1.267171227228625,
+        2.163281052162585,
+        0.7834778748187512
+      ],
+      [
+        0.12311347982363602,
+        0.7834778748187512,
+        0.6397352347860216
+      ]
+    ],
+    "R_unit_vectors": [
+      1.0923316604349749,
+      2.163281052162585,
+      0.6397352347860216
+    ],
+    "mangoldt_terms": [
+      {
+        "n": 2,
+        "Lambda_over_sqrt": 0.49012907173427356
+      },
+      {
+        "n": 3,
+        "Lambda_over_sqrt": 0.634284100597564
+      },
+      {
+        "n": 4,
+        "Lambda_over_sqrt": 0.34657359027997264
+      },
+      {
+        "n": 5,
+        "Lambda_over_sqrt": 0.7197625155536004
+      }
+    ]
+  },
+  "exactness": "float64_numeric_no_W_infty",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Negative min eigenvalue without W_infty is NOT continuum RH falsification. Positive residual is NOT RH proof. Archimedean term omitted (obligation next).",
+  "producer_sha256": "1d2290393219950be79f498f89906b65e1c245f9d023a3022f98756b80a32dd0"
+}

@@ -1,0 +1,184 @@
+{
+  "id": "EXP-C019-G5-EXACT-APRIORI-REPLAY_CONDITIONAL",
+  "cycle": 19,
+  "type": "numerical_replay_conditional_majorant",
+  "N": 5,
+  "M": 2,
+  "recipe": "A",
+  "hypothesis": "With E01=E_arith=0 (exact poles+F), W_infty split majorant (if true) would imply lambda_min(G_5)>0 at practical n_t",
+  "method": "Exact poles (sinhc4); exact F/C(v); W_infty exact sinc4 phi; M2=1.25*max|(Psi phi)''|; R8 t^{-8} tail; Weyl eps=d*3*E_W",
+  "result": {
+    "geometry": {
+      "L_g": 0.8047189562170501,
+      "L_F": 1.6094379124341003,
+      "h": 0.13411982603617503,
+      "centers": [
+        0.26823965207235007,
+        0.4023594781085251,
+        0.5364793041447001
+      ],
+      "d": 3,
+      "t_star": 14.912038429430684,
+      "T0": 120.0
+    },
+    "M2_measured_max": 10.009477471279942,
+    "M2_declared": 12.511846839099928,
+    "measured_fpp": {
+      "[1.0, 0.0, 0.0]": 2.3842582772347383,
+      "[0.0, 1.0, 0.0]": 2.4537357947382454,
+      "[0.0, 0.0, 1.0]": 2.5510025549674085,
+      "[1.0, 1.0, 0.0]": 9.675988537771726,
+      "[1.0, 0.0, 1.0]": 9.870523932747899,
+      "[0.0, 1.0, 1.0]": 10.009477471279942
+    },
+    "K_tail": 703723508.5804284,
+    "R_T0": 6.189285588644895e-07,
+    "float_assembly": {
+      "T_arch": 400.0,
+      "n_t": 50000,
+      "G": [
+        [
+          0.03368675651093471,
+          -0.03301518976650743,
+          -0.005707689254276949
+        ],
+        [
+          -0.03301518976650743,
+          0.032939007321578104,
+          0.006648122547300989
+        ],
+        [
+          -0.005707689254276949,
+          0.006648122547300989,
+          0.004730782916674073
+        ]
+      ],
+      "W_units": [
+        0.03368675651093471,
+        0.032939007321578104,
+        0.004730782916674073
+      ],
+      "eigenvalues": [
+        0.00014683251261551032,
+        0.00366523576298101,
+        0.0675444784735904
+      ],
+      "lambda_min": 0.00014683251261551032
+    },
+    "target_eps_lmin_over_2": 7.341625630775516e-05,
+    "nt_star_eps_lt_target": 275821,
+    "nt_star_lower_bound_positive": 191151,
+    "E_W_at_nt_star": 8.15733208850098e-06,
+    "eps_at_nt_star": 7.341598879650882e-05,
+    "enclosure_at_nt_star": {
+      "lower": 7.34165238190015e-05,
+      "upper": 0.00022024850141201915
+    },
+    "practical_table": {
+      "5000": {
+        "n_t": 5000,
+        "E_W": 0.02294065149798368,
+        "eps_weyl": 0.20646586348185314,
+        "lower": -0.20631903096923762,
+        "upper": 0.20661269599446866,
+        "numerical_positivity_conditional_on_declared_m4": false,
+        "eps_lt_lmin_over_2": false
+      },
+      "50000": {
+        "n_t": 50000,
+        "E_W": 0.00023001925425311258,
+        "eps_weyl": 0.0020701732882780132,
+        "lower": -0.001923340775662503,
+        "upper": 0.0022170058008935236,
+        "numerical_positivity_conditional_on_declared_m4": false,
+        "eps_lt_lmin_over_2": false
+      },
+      "100000": {
+        "n_t": 100000,
+        "E_W": 5.7969009982426513e-05,
+        "eps_weyl": 0.0005217210898418387,
+        "lower": -0.00037488857722632835,
+        "upper": 0.000668553602457349,
+        "numerical_positivity_conditional_on_declared_m4": false,
+        "eps_lt_lmin_over_2": false
+      },
+      "200000": {
+        "n_t": 200000,
+        "E_W": 1.4956448914754996e-05,
+        "eps_weyl": 0.00013460804023279497,
+        "lower": 1.2224472382715352e-05,
+        "upper": 0.0002814405528483053,
+        "numerical_positivity_conditional_on_declared_m4": true,
+        "eps_lt_lmin_over_2": false
+      },
+      "336586": {
+        "n_t": 336586,
+        "E_W": 5.681159372085579e-06,
+        "eps_weyl": 5.113043434877021e-05,
+        "lower": 9.570207826674012e-05,
+        "upper": 0.00019796294696428052,
+        "numerical_positivity_conditional_on_declared_m4": true,
+        "eps_lt_lmin_over_2": true
+      },
+      "500000": {
+        "n_t": 500000,
+        "E_W": 2.912931815806971e-06,
+        "eps_weyl": 2.6216386342262738e-05,
+        "lower": 0.00012061612627324758,
+        "upper": 0.00017304889895777305,
+        "numerical_positivity_conditional_on_declared_m4": true,
+        "eps_lt_lmin_over_2": true
+      },
+      "1000000": {
+        "n_t": 1000000,
+        "E_W": 1.19242937310011e-06,
+        "eps_weyl": 1.073186435790099e-05,
+        "lower": 0.00013610064825760932,
+        "upper": 0.00015756437697341132,
+        "numerical_positivity_conditional_on_declared_m4": true,
+        "eps_lt_lmin_over_2": true
+      },
+      "2000000": {
+        "n_t": 2000000,
+        "E_W": 7.623037624233946e-07,
+        "eps_weyl": 6.860733861810551e-06,
+        "lower": 0.00013997177875369978,
+        "upper": 0.00015369324647732086,
+        "numerical_positivity_conditional_on_declared_m4": true,
+        "eps_lt_lmin_over_2": true
+      },
+      "275821": {
+        "n_t": 275821,
+        "E_W": 8.15733208850098e-06,
+        "eps_weyl": 7.341598879650882e-05,
+        "lower": 7.34165238190015e-05,
+        "upper": 0.00022024850141201915,
+        "numerical_positivity_conditional_on_declared_m4": true,
+        "eps_lt_lmin_over_2": true
+      },
+      "191151": {
+        "n_t": 191151,
+        "E_W": 1.6314635819400026e-05,
+        "eps_weyl": 0.00014683172237460023,
+        "lower": 7.902409100896991e-10,
+        "upper": 0.00029366423499011055,
+        "numerical_positivity_conditional_on_declared_m4": true,
+        "eps_lt_lmin_over_2": false
+      }
+    },
+    "compare_c10_nt": 336586,
+    "improvement_vs_c10": 1.2203059230442932,
+    "sanity_poles_trap_diff": 2.498001805406602e-16,
+    "sanity_arith_e0": 0.023854768718612838,
+    "E01": 0.0,
+    "E_arith": 0.0,
+    "verdict": "NUMERICAL_POSITIVITY_AT_N_T_5E5_CONDITIONAL",
+    "numerical_positivity_conditional_on_declared_m4": true
+  },
+  "exactness": "exact_poles_exact_F_declared_M2_envelope_analytic_t8_tail_float_lambda_min_witness",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Finite G_5 a priori enclosure only. Certified PSD at N=5 is NOT RH. M2 is 1.25x measured numerical envelope (declared majorant).",
+  "producer_sha256": "b0b8c6e1f0dc1fcf43c3460b08501d86f86b56a316adb8b72e048cbb5aaa146f"
+}

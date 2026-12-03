@@ -1,0 +1,109 @@
+{
+  "id": "EXP-C048-HS-DENSITY-REVIEWED",
+  "historical_result": "experiments/exp_c048_hs_density_result.json",
+  "reviewed_status": "DENSITY_NOT_ESTABLISHED",
+  "claim_type": "EXACT_RESTRICTED_FAMILY_IDENTITIES",
+  "authority_effect": "None",
+  "certificate_authority": false,
+  "packet": "EC-DENSITY-C2",
+  "density_status": "OPEN",
+  "steelman_clause3_evaluation": {
+    "family": "C035 sparse origin-plus-margin family: origin B3(x/h) plus symmetric margin translates with centers at least 2h; the translate at h is absent",
+    "nonzero_origin_ratio": "s''(0)/s(0) = -3/h^2",
+    "small_cell_identity": "8*s(h/2)-s(h) = (11/2)*s(0)",
+    "scope": "These identities do not apply to C038 EvenCardinalCubic, which also has a translate at h. They do not refute that family's C2 density obligation.",
+    "h_ratio_checks": [
+      {
+        "h": "1",
+        "s_0": "2/3",
+        "s_pp0": "-2",
+        "computed_ratio": "-3",
+        "expected_ratio": "-3",
+        "ratio_matches_locked_formula": true
+      },
+      {
+        "h": "1/2",
+        "s_0": "2/3",
+        "s_pp0": "-8",
+        "computed_ratio": "-12",
+        "expected_ratio": "-12",
+        "ratio_matches_locked_formula": true
+      },
+      {
+        "h": "1/4",
+        "s_0": "2/3",
+        "s_pp0": "-32",
+        "computed_ratio": "-48",
+        "expected_ratio": "-48",
+        "ratio_matches_locked_formula": true
+      },
+      {
+        "h": "1/10",
+        "s_0": "2/3",
+        "s_pp0": "-200",
+        "computed_ratio": "-300",
+        "expected_ratio": "-300",
+        "ratio_matches_locked_formula": true
+      },
+      {
+        "h": "1/20",
+        "s_0": "2/3",
+        "s_pp0": "-800",
+        "computed_ratio": "-1200",
+        "expected_ratio": "-1200",
+        "ratio_matches_locked_formula": true
+      }
+    ]
+  },
+  "full_cardinal_origin_mode": {
+    "family": "C038 EvenCardinalCubic, including the symmetric translate centered at h",
+    "mode": "e1(x)=B3(x/h-1)+B3(x/h+1)",
+    "source": "src/bspline_basis.py:EvenCardinalCubicBasis",
+    "h_ratio_checks": [
+      {
+        "h": "1",
+        "e1_0": "1/3",
+        "e1_pp0": "2",
+        "computed_ratio": "6",
+        "expected_ratio": "6",
+        "violates_sparse_origin_lock": true
+      },
+      {
+        "h": "1/2",
+        "e1_0": "1/3",
+        "e1_pp0": "8",
+        "computed_ratio": "24",
+        "expected_ratio": "24",
+        "violates_sparse_origin_lock": true
+      },
+      {
+        "h": "1/4",
+        "e1_0": "1/3",
+        "e1_pp0": "32",
+        "computed_ratio": "96",
+        "expected_ratio": "96",
+        "violates_sparse_origin_lock": true
+      }
+    ],
+    "C2_density_status": "PROOF_CANDIDATE_REFER_TO_EC_C2_GENERATOR_REVIEW",
+    "analytic_pointer": "proof/sl02_origin_density.md Section 9, EC-C2-GENERATOR-REVIEW",
+    "scope": "The sparse C035 origin lock is false on this larger carrier. The separately written analytic candidate proves C2 density for real-even C_c2 generators of fixed support by inward dilation and cardinal spline approximation; this experiment only checks the displayed origin mode. No broader weighted-norm completion or full-slice density is claimed."
+  },
+  "margin_only_C029": {
+    "family": "C029 margin-only translates centered at least 2h, with no origin mode",
+    "target": "g_star(x)=x^2*max(L_g^2-x^2,0)^3 for L_g>0",
+    "target_g0": "0",
+    "target_second_derivative_at_0": "2*L_g^6",
+    "family_second_derivative_at_0": "0",
+    "C2_density_status": "REFUTED_AS_STATED_FOR_G_N_ZERO_VALUE",
+    "scope": "Every approximant has g''(0)=0, but this compactly supported real-even C2 target has g(0)=0 and g''(0)>0. C2 convergence is impossible; no Hs-density conclusion follows solely from this jet."
+  },
+  "convergence_contrast": [],
+  "withdrawal": "The former hs_error fields were assigned powers of h, not errors of a constructed approximation. Unbounded second-derivative evaluation does not imply density.",
+  "remaining_obligations": [
+    "Name the actual carrier before any density claim",
+    "C038 full-cardinal C2 generator density has a separate analytic proof candidate EC-C2-GENERATOR-REVIEW, not a numerical certificate here",
+    "Any broader weighted-norm completion requires a separately specified target and support-preserving convergence proof"
+  ],
+  "small_cell_obstruction": "For h tending to zero, the displayed identity is incompatible with uniform convergence to a continuous function nonzero at the origin. No blanket Hs density is asserted."
+}
