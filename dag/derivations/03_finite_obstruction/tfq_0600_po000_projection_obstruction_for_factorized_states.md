@@ -34,7 +34,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # [TFQ-0600] po000-projection-obstruction-for-factorized-states
 
-This derivation checks the Boolean retraction model in the linked Lean source. The [archived projection-obstruction paper](../../../atlas/archive/060_projection_obstruction/010_projection_obstruction/projection_obstruction.md) supplies the broader motivation involving product-state dynamics. Its analytic claims about density operators, derivatives, normal velocity, and Hamiltonian flow are outside this model. The frontmatter's port oracle and test tiers identify the legacy port retained for the paper audit. The DAG links the direct Boolean check separately. [Action and projection research brief](evidence/action_projection_research/research_brief.md)
+This derivation checks the Boolean retraction model in the linked Lean source. The [archived projection-obstruction paper](../../../atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md) supplies the broader motivation involving product-state dynamics. Its analytic claims about density operators, derivatives, normal velocity, and Hamiltonian flow are outside this model. The frontmatter's port oracle and test tiers identify the legacy port retained for the paper audit. The DAG links the direct Boolean check separately. [Action and projection research brief](evidence/action_projection_research/research_brief.md)
 
 > **Stage**: `03_finite_obstruction` | **Status**: `PROVED_LEAN`  
 > **UUID**: `fe3dd9fd-544b-50d3-9ce9-1bb8703fc783`  

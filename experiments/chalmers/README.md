@@ -34,7 +34,7 @@ Per [`../README.md`](../README.md), `experiments/chalmers/` is an **experimental
 | **Preserved v1, Reunion & action-phase sources** | [`verify_paper.py`](code/python/verify_paper.py) · [`correction_carriers.py`](code/python/correction_carriers.py) · [`classical_control.py`](code/python/classical_control.py) · [`correction_carriers.md`](docs/correction_carriers.md) · [`Chalmers_condensed.md`](docs/Chalmers_condensed.md) · [`paper_v1.md`](sources/chalmers_v1/paper_v1.md) · [`reunion/README.md`](sources/gerunds_reunion_astra/README.md) · [`qm_path_integral_projection/paper.md`][src-pi] · [`task2_answer.md`](sources/qualia_qm_gr_probe/task2_answer.md) · [`dossier_v2.md`](sources/qualia_qm_gr_probe/thought_experience_research_dossier_v2.md) |
 | **Offline package gate & master receipt** | [`check_unified_package.py`](code/python/check_unified_package.py) · [`unified_package_receipt.json`][rcpt-pkg] |
 
-**Relocated Archival Link Adapter ([`sources/qm_path_integral_projection/paper.md`][src-pi]):** Kept byte-identical to `cb6c5f298`; its two pre-relocation links map to [`projection_obstruction.md`](../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md) (line 46) and [`paper.md`][paper] (line 62; see [`sustained_witnessed_difference_program.md`][doc-sd] §2.2).
+**Relocated Archival Link Adapter ([`sources/qm_path_integral_projection/paper.md`][src-pi]):** Kept byte-identical to `cb6c5f298`; its two pre-relocation links map to [`projection_obstruction.md`](../../atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md) (line 46) and [`paper.md`][paper] (line 62; see [`sustained_witnessed_difference_program.md`][doc-sd] §2.2).
 
 ---
 

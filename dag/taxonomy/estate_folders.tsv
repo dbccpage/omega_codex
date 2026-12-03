@@ -543,6 +543,92 @@ atlas/archive/002_finite_obstruction_calculus/190_authority_firewall_and_verific
 atlas/archive/002_finite_obstruction_calculus/190_authority_firewall_and_verification_limits/lean4	atlas-archive	4	0		
 atlas/archive/002_finite_obstruction_calculus/190_authority_firewall_and_verification_limits/scripts	atlas-archive	1	0		
 atlas/archive/002_finite_obstruction_calculus/190_authority_firewall_and_verification_limits/tools	atlas-archive	1	0		
+atlas/archive/003_projection_obstruction	atlas-archive	835	11	DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340,TFQ-0600,TFQ-0609,TFQ-0611	category-theory,chain-complexes,contextuality,enumeration,finite-state-behavior,inequalities,operator-theory,order-theory,probability,quantum-formalism,rings-and-algebras,sets-and-relations
+atlas/archive/003_projection_obstruction/010_projection_obstruction	atlas-archive	249	9	TFQ-0600,TFQ-0609,TFQ-0611	contextuality,finite-state-behavior,inequalities,operator-theory,probability,quantum-formalism,sets-and-relations
+atlas/archive/003_projection_obstruction/010_projection_obstruction/code	atlas-archive	118	1	TFQ-0600,TFQ-0609,TFQ-0611	contextuality,finite-state-behavior,inequalities,operator-theory,probability,quantum-formalism,sets-and-relations
+atlas/archive/003_projection_obstruction/010_projection_obstruction/code/republication	atlas-archive	15	0		
+atlas/archive/003_projection_obstruction/010_projection_obstruction/code/rust	atlas-archive	3	1	TFQ-0600,TFQ-0609,TFQ-0611	contextuality,finite-state-behavior,inequalities,operator-theory,probability,quantum-formalism,sets-and-relations
+atlas/archive/003_projection_obstruction/010_projection_obstruction/code/tests	atlas-archive	52	0		
+atlas/archive/003_projection_obstruction/010_projection_obstruction/dist	atlas-archive	3	0		
+atlas/archive/003_projection_obstruction/010_projection_obstruction/docs	atlas-archive	53	5	TFQ-0600,TFQ-0609,TFQ-0611	contextuality,finite-state-behavior,inequalities,operator-theory,probability,quantum-formalism,sets-and-relations
+atlas/archive/003_projection_obstruction/010_projection_obstruction/docs/physical_review_a	atlas-archive	7	1	TFQ-0600,TFQ-0611	contextuality,finite-state-behavior,probability,sets-and-relations
+atlas/archive/003_projection_obstruction/010_projection_obstruction/docs/proof_artifacts	atlas-archive	1	0		
+atlas/archive/003_projection_obstruction/010_projection_obstruction/docs/republication_evidence	atlas-archive	25	3	TFQ-0600,TFQ-0609,TFQ-0611	contextuality,finite-state-behavior,inequalities,operator-theory,probability,quantum-formalism,sets-and-relations
+atlas/archive/003_projection_obstruction/010_projection_obstruction/docs/residual_error_budget	atlas-archive	10	0		
+atlas/archive/003_projection_obstruction/010_projection_obstruction/jupyter_notebooks	atlas-archive	7	0		
+atlas/archive/003_projection_obstruction/010_projection_obstruction/lean4	atlas-archive	38	0		
+atlas/archive/003_projection_obstruction/010_projection_obstruction/lean4/projection_vendor	atlas-archive	2	0		
+atlas/archive/003_projection_obstruction/010_projection_obstruction/scripts	atlas-archive	9	0		
+atlas/archive/003_projection_obstruction/010_projection_obstruction/tools	atlas-archive	2	0		
+atlas/archive/003_projection_obstruction/020_coordinate_wise_additivity	atlas-archive	62	0		
+atlas/archive/003_projection_obstruction/020_coordinate_wise_additivity/code	atlas-archive	15	0		
+atlas/archive/003_projection_obstruction/020_coordinate_wise_additivity/code/tests	atlas-archive	8	0		
+atlas/archive/003_projection_obstruction/020_coordinate_wise_additivity/docs	atlas-archive	7	0		
+atlas/archive/003_projection_obstruction/020_coordinate_wise_additivity/jupyter_notebooks	atlas-archive	3	0		
+atlas/archive/003_projection_obstruction/020_coordinate_wise_additivity/lean4	atlas-archive	11	0		
+atlas/archive/003_projection_obstruction/020_coordinate_wise_additivity/public_export	atlas-archive	4	0		
+atlas/archive/003_projection_obstruction/020_coordinate_wise_additivity/scripts	atlas-archive	8	0		
+atlas/archive/003_projection_obstruction/030_m_compatible_gauge_classification	atlas-archive	67	0		
+atlas/archive/003_projection_obstruction/030_m_compatible_gauge_classification/code	atlas-archive	22	0		
+atlas/archive/003_projection_obstruction/030_m_compatible_gauge_classification/code/tests	atlas-archive	9	0		
+atlas/archive/003_projection_obstruction/030_m_compatible_gauge_classification/docs	atlas-archive	5	0		
+atlas/archive/003_projection_obstruction/030_m_compatible_gauge_classification/jupyter_notebooks	atlas-archive	4	0		
+atlas/archive/003_projection_obstruction/030_m_compatible_gauge_classification/lean4	atlas-archive	17	0		
+atlas/archive/003_projection_obstruction/030_m_compatible_gauge_classification/public_export	atlas-archive	4	0		
+atlas/archive/003_projection_obstruction/030_m_compatible_gauge_classification/scripts	atlas-archive	2	0		
+atlas/archive/003_projection_obstruction/040_so_k_invariant_gauge_classification	atlas-archive	86	0		
+atlas/archive/003_projection_obstruction/040_so_k_invariant_gauge_classification/code	atlas-archive	27	0		
+atlas/archive/003_projection_obstruction/040_so_k_invariant_gauge_classification/code/tests	atlas-archive	15	0		
+atlas/archive/003_projection_obstruction/040_so_k_invariant_gauge_classification/docs	atlas-archive	19	0		
+atlas/archive/003_projection_obstruction/040_so_k_invariant_gauge_classification/docs/validation	atlas-archive	9	0		
+atlas/archive/003_projection_obstruction/040_so_k_invariant_gauge_classification/jupyter_notebooks	atlas-archive	2	0		
+atlas/archive/003_projection_obstruction/040_so_k_invariant_gauge_classification/lean4	atlas-archive	14	0		
+atlas/archive/003_projection_obstruction/040_so_k_invariant_gauge_classification/public_export	atlas-archive	4	0		
+atlas/archive/003_projection_obstruction/040_so_k_invariant_gauge_classification/scripts	atlas-archive	6	0		
+atlas/archive/003_projection_obstruction/050_vector_and_quantum_observer_geometries	atlas-archive	68	0		
+atlas/archive/003_projection_obstruction/050_vector_and_quantum_observer_geometries/code	atlas-archive	19	0		
+atlas/archive/003_projection_obstruction/050_vector_and_quantum_observer_geometries/code/tests	atlas-archive	8	0		
+atlas/archive/003_projection_obstruction/050_vector_and_quantum_observer_geometries/docs	atlas-archive	6	0		
+atlas/archive/003_projection_obstruction/050_vector_and_quantum_observer_geometries/docs/witnesses	atlas-archive	1	0		
+atlas/archive/003_projection_obstruction/050_vector_and_quantum_observer_geometries/jupyter_notebooks	atlas-archive	3	0		
+atlas/archive/003_projection_obstruction/050_vector_and_quantum_observer_geometries/lean4	atlas-archive	18	0		
+atlas/archive/003_projection_obstruction/050_vector_and_quantum_observer_geometries/public_export	atlas-archive	7	0		
+atlas/archive/003_projection_obstruction/050_vector_and_quantum_observer_geometries/scripts	atlas-archive	2	0		
+atlas/archive/003_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves	atlas-archive	106	2	DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340	category-theory,chain-complexes,enumeration,order-theory,rings-and-algebras
+atlas/archive/003_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code	atlas-archive	53	2	DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340	category-theory,chain-complexes,enumeration,order-theory,rings-and-algebras
+atlas/archive/003_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests	atlas-archive	24	0		
+atlas/archive/003_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/docs	atlas-archive	6	0		
+atlas/archive/003_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/jupyter_notebooks	atlas-archive	1	0		
+atlas/archive/003_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4	atlas-archive	26	0		
+atlas/archive/003_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/scripts	atlas-archive	6	0		
+atlas/archive/003_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics	atlas-archive	103	0		
+atlas/archive/003_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code	atlas-archive	28	0		
+atlas/archive/003_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell	atlas-archive	8	0		
+atlas/archive/003_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/tests	atlas-archive	13	0		
+atlas/archive/003_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/docs	atlas-archive	20	0		
+atlas/archive/003_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/docs/residual_error_budget	atlas-archive	10	0		
+atlas/archive/003_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/jupyter_notebooks	atlas-archive	1	0		
+atlas/archive/003_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/lean4	atlas-archive	24	0		
+atlas/archive/003_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/lean4/HigherCell	atlas-archive	4	0		
+atlas/archive/003_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/lean4/projection_vendor	atlas-archive	2	0		
+atlas/archive/003_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/public_export	atlas-archive	1	0		
+atlas/archive/003_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/scripts	atlas-archive	7	0		
+atlas/archive/003_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/tools	atlas-archive	6	0		
+atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics	atlas-archive	57	0		
+atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/code	atlas-archive	20	0		
+atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/code/caqd	atlas-archive	6	0		
+atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/code/tests	atlas-archive	13	0		
+atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/jupyter_notebooks	atlas-archive	1	0		
+atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/lean4	atlas-archive	12	0		
+atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/lean4/CAQD	atlas-archive	6	0		
+atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/scripts	atlas-archive	5	0		
+atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/tools	atlas-archive	1	0		
+atlas/archive/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy	atlas-archive	18	0		
+atlas/archive/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/code	atlas-archive	6	0		
+atlas/archive/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/code/tests	atlas-archive	4	0		
+atlas/archive/003_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/scripts	atlas-archive	3	0		
+atlas/archive/003_projection_obstruction/100_end_to_end_verification_suite	atlas-archive	19	0		
+atlas/archive/003_projection_obstruction/100_end_to_end_verification_suite/checks	atlas-archive	6	0		
 atlas/archive/040_genesis_ongoing	atlas-archive	2022	0		
 atlas/archive/040_genesis_ongoing/.github	atlas-archive	1	0		
 atlas/archive/040_genesis_ongoing/.github/workflows	atlas-archive	1	0		
@@ -829,92 +915,6 @@ atlas/archive/040_genesis_ongoing/research/twentyfourth	atlas-archive	12	0
 atlas/archive/040_genesis_ongoing/research/twentysecond	atlas-archive	8	0		
 atlas/archive/040_genesis_ongoing/research/twentythird	atlas-archive	6	0		
 atlas/archive/040_genesis_ongoing/tests	atlas-archive	168	0		
-atlas/archive/080_projection_obstruction	atlas-archive	835	11	DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340,TFQ-0600,TFQ-0609,TFQ-0611	category-theory,chain-complexes,contextuality,enumeration,finite-state-behavior,inequalities,operator-theory,order-theory,probability,quantum-formalism,rings-and-algebras,sets-and-relations
-atlas/archive/080_projection_obstruction/010_projection_obstruction	atlas-archive	249	9	TFQ-0600,TFQ-0609,TFQ-0611	contextuality,finite-state-behavior,inequalities,operator-theory,probability,quantum-formalism,sets-and-relations
-atlas/archive/080_projection_obstruction/010_projection_obstruction/code	atlas-archive	118	1	TFQ-0600,TFQ-0609,TFQ-0611	contextuality,finite-state-behavior,inequalities,operator-theory,probability,quantum-formalism,sets-and-relations
-atlas/archive/080_projection_obstruction/010_projection_obstruction/code/republication	atlas-archive	15	0		
-atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust	atlas-archive	3	1	TFQ-0600,TFQ-0609,TFQ-0611	contextuality,finite-state-behavior,inequalities,operator-theory,probability,quantum-formalism,sets-and-relations
-atlas/archive/080_projection_obstruction/010_projection_obstruction/code/tests	atlas-archive	52	0		
-atlas/archive/080_projection_obstruction/010_projection_obstruction/dist	atlas-archive	3	0		
-atlas/archive/080_projection_obstruction/010_projection_obstruction/docs	atlas-archive	53	5	TFQ-0600,TFQ-0609,TFQ-0611	contextuality,finite-state-behavior,inequalities,operator-theory,probability,quantum-formalism,sets-and-relations
-atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a	atlas-archive	7	1	TFQ-0600,TFQ-0611	contextuality,finite-state-behavior,probability,sets-and-relations
-atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/proof_artifacts	atlas-archive	1	0		
-atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence	atlas-archive	25	3	TFQ-0600,TFQ-0609,TFQ-0611	contextuality,finite-state-behavior,inequalities,operator-theory,probability,quantum-formalism,sets-and-relations
-atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/residual_error_budget	atlas-archive	10	0		
-atlas/archive/080_projection_obstruction/010_projection_obstruction/jupyter_notebooks	atlas-archive	7	0		
-atlas/archive/080_projection_obstruction/010_projection_obstruction/lean4	atlas-archive	38	0		
-atlas/archive/080_projection_obstruction/010_projection_obstruction/lean4/projection_vendor	atlas-archive	2	0		
-atlas/archive/080_projection_obstruction/010_projection_obstruction/scripts	atlas-archive	9	0		
-atlas/archive/080_projection_obstruction/010_projection_obstruction/tools	atlas-archive	2	0		
-atlas/archive/080_projection_obstruction/020_coordinate_wise_additivity	atlas-archive	62	0		
-atlas/archive/080_projection_obstruction/020_coordinate_wise_additivity/code	atlas-archive	15	0		
-atlas/archive/080_projection_obstruction/020_coordinate_wise_additivity/code/tests	atlas-archive	8	0		
-atlas/archive/080_projection_obstruction/020_coordinate_wise_additivity/docs	atlas-archive	7	0		
-atlas/archive/080_projection_obstruction/020_coordinate_wise_additivity/jupyter_notebooks	atlas-archive	3	0		
-atlas/archive/080_projection_obstruction/020_coordinate_wise_additivity/lean4	atlas-archive	11	0		
-atlas/archive/080_projection_obstruction/020_coordinate_wise_additivity/public_export	atlas-archive	4	0		
-atlas/archive/080_projection_obstruction/020_coordinate_wise_additivity/scripts	atlas-archive	8	0		
-atlas/archive/080_projection_obstruction/030_m_compatible_gauge_classification	atlas-archive	67	0		
-atlas/archive/080_projection_obstruction/030_m_compatible_gauge_classification/code	atlas-archive	22	0		
-atlas/archive/080_projection_obstruction/030_m_compatible_gauge_classification/code/tests	atlas-archive	9	0		
-atlas/archive/080_projection_obstruction/030_m_compatible_gauge_classification/docs	atlas-archive	5	0		
-atlas/archive/080_projection_obstruction/030_m_compatible_gauge_classification/jupyter_notebooks	atlas-archive	4	0		
-atlas/archive/080_projection_obstruction/030_m_compatible_gauge_classification/lean4	atlas-archive	17	0		
-atlas/archive/080_projection_obstruction/030_m_compatible_gauge_classification/public_export	atlas-archive	4	0		
-atlas/archive/080_projection_obstruction/030_m_compatible_gauge_classification/scripts	atlas-archive	2	0		
-atlas/archive/080_projection_obstruction/040_so_k_invariant_gauge_classification	atlas-archive	86	0		
-atlas/archive/080_projection_obstruction/040_so_k_invariant_gauge_classification/code	atlas-archive	27	0		
-atlas/archive/080_projection_obstruction/040_so_k_invariant_gauge_classification/code/tests	atlas-archive	15	0		
-atlas/archive/080_projection_obstruction/040_so_k_invariant_gauge_classification/docs	atlas-archive	19	0		
-atlas/archive/080_projection_obstruction/040_so_k_invariant_gauge_classification/docs/validation	atlas-archive	9	0		
-atlas/archive/080_projection_obstruction/040_so_k_invariant_gauge_classification/jupyter_notebooks	atlas-archive	2	0		
-atlas/archive/080_projection_obstruction/040_so_k_invariant_gauge_classification/lean4	atlas-archive	14	0		
-atlas/archive/080_projection_obstruction/040_so_k_invariant_gauge_classification/public_export	atlas-archive	4	0		
-atlas/archive/080_projection_obstruction/040_so_k_invariant_gauge_classification/scripts	atlas-archive	6	0		
-atlas/archive/080_projection_obstruction/050_vector_and_quantum_observer_geometries	atlas-archive	68	0		
-atlas/archive/080_projection_obstruction/050_vector_and_quantum_observer_geometries/code	atlas-archive	19	0		
-atlas/archive/080_projection_obstruction/050_vector_and_quantum_observer_geometries/code/tests	atlas-archive	8	0		
-atlas/archive/080_projection_obstruction/050_vector_and_quantum_observer_geometries/docs	atlas-archive	6	0		
-atlas/archive/080_projection_obstruction/050_vector_and_quantum_observer_geometries/docs/witnesses	atlas-archive	1	0		
-atlas/archive/080_projection_obstruction/050_vector_and_quantum_observer_geometries/jupyter_notebooks	atlas-archive	3	0		
-atlas/archive/080_projection_obstruction/050_vector_and_quantum_observer_geometries/lean4	atlas-archive	18	0		
-atlas/archive/080_projection_obstruction/050_vector_and_quantum_observer_geometries/public_export	atlas-archive	7	0		
-atlas/archive/080_projection_obstruction/050_vector_and_quantum_observer_geometries/scripts	atlas-archive	2	0		
-atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves	atlas-archive	106	2	DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340	category-theory,chain-complexes,enumeration,order-theory,rings-and-algebras
-atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code	atlas-archive	53	2	DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340	category-theory,chain-complexes,enumeration,order-theory,rings-and-algebras
-atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/tests	atlas-archive	24	0		
-atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/docs	atlas-archive	6	0		
-atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/jupyter_notebooks	atlas-archive	1	0		
-atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4	atlas-archive	26	0		
-atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/scripts	atlas-archive	6	0		
-atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics	atlas-archive	103	0		
-atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code	atlas-archive	28	0		
-atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/coda_higher_cell	atlas-archive	8	0		
-atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/tests	atlas-archive	13	0		
-atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/docs	atlas-archive	20	0		
-atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/docs/residual_error_budget	atlas-archive	10	0		
-atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/jupyter_notebooks	atlas-archive	1	0		
-atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/lean4	atlas-archive	24	0		
-atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/lean4/HigherCell	atlas-archive	4	0		
-atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/lean4/projection_vendor	atlas-archive	2	0		
-atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/public_export	atlas-archive	1	0		
-atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/scripts	atlas-archive	7	0		
-atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/tools	atlas-archive	6	0		
-atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics	atlas-archive	57	0		
-atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/code	atlas-archive	20	0		
-atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/code/caqd	atlas-archive	6	0		
-atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/code/tests	atlas-archive	13	0		
-atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/jupyter_notebooks	atlas-archive	1	0		
-atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/lean4	atlas-archive	12	0		
-atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/lean4/CAQD	atlas-archive	6	0		
-atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/scripts	atlas-archive	5	0		
-atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/tools	atlas-archive	1	0		
-atlas/archive/080_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy	atlas-archive	18	0		
-atlas/archive/080_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/code	atlas-archive	6	0		
-atlas/archive/080_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/code/tests	atlas-archive	4	0		
-atlas/archive/080_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/scripts	atlas-archive	3	0		
-atlas/archive/080_projection_obstruction/100_end_to_end_verification_suite	atlas-archive	19	0		
-atlas/archive/080_projection_obstruction/100_end_to_end_verification_suite/checks	atlas-archive	6	0		
 atlas/archive/080_simplex_normal_forms_source	atlas-archive	124	0		
 atlas/archive/080_simplex_normal_forms_source/.github	atlas-archive	1	0		
 atlas/archive/080_simplex_normal_forms_source/.github/workflows	atlas-archive	1	0		
