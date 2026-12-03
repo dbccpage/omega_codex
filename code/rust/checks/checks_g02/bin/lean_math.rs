@@ -428,26 +428,30 @@ mod tests {
     #[ignore = "invokes the Lean compiler pinned at the receipt revision"]
     fn replay_fermat_translation() -> Result<()> {
         let checked = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../math/number_theory");
-        let receipt = fs::read(checked.join("fermat_translation.json"))?;
-        let data: serde_json::Value = serde_json::from_slice(&receipt)?;
-        let temp = TempDir::new("lean-math-replay-")?;
-        let dest = temp.path().join("generated");
-        generate_at(
-            data["revision"]
-                .as_str()
-                .ok_or("missing receipt revision")?,
-            "OmegaCodex.NumberTheory.FermatPrimes.fermatProd",
-            &dest,
-        )?;
-        assert_eq!(
-            fs::read(dest.join("fermat.rs"))?,
-            fs::read(checked.join("fermat.rs"))?
-        );
-        assert_eq!(
-            fs::read(dest.join("values.tsv"))?,
-            fs::read(checked.join("fermat_values.tsv"))?
-        );
-        assert_eq!(fs::read(dest.join("translation.json"))?, receipt);
+        for name in ["fermat_translation.json", "fermat_translation_v2.json"] {
+            let receipt = fs::read(checked.join(name))?;
+            let data: serde_json::Value = serde_json::from_slice(&receipt)?;
+            let temp = TempDir::new("lean-math-replay-")?;
+            let dest = temp.path().join("generated");
+            generate_at(
+                data["revision"]
+                    .as_str()
+                    .ok_or("missing receipt revision")?,
+                "OmegaCodex.NumberTheory.FermatPrimes.fermatProd",
+                &dest,
+            )?;
+            assert_eq!(
+                fs::read(dest.join("fermat.rs"))?,
+                fs::read(checked.join("fermat.rs"))?,
+                "{name}"
+            );
+            assert_eq!(
+                fs::read(dest.join("values.tsv"))?,
+                fs::read(checked.join("fermat_values.tsv"))?,
+                "{name}"
+            );
+            assert_eq!(fs::read(dest.join("translation.json"))?, receipt, "{name}");
+        }
         Ok(())
     }
 }
