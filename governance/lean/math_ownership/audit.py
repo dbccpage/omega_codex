@@ -25,6 +25,7 @@ MATH = "fm/lean/Math/"
 FORMER_MATH = "fm/lean/math/"
 MATH_HOMES = (MATH, FORMER_MATH)
 DAG_INDEX = "dag/v2/indexes/lean_inventory.json"
+RECEIPT_RELOCATIONS = "dag/derivations/lean_receipt_relocations.json"
 MUB_HOME = "fm/lean/MUB/"
 FORMER_MUB_HOME = "fm/lean/mub/"
 MUB_SOURCE_MAP = MUB_HOME + "source_map.tsv"
@@ -225,6 +226,8 @@ def mub_evidence(revision: str, digests: dict[str, str]) -> dict:
 def evidence_by_path(revision: str, digests: dict[str, str], toolchains: dict[str, str]):
     index = defaultdict(list)
     receipt_paths = set()
+    maps = dict(pinned_blobs(revision, {RECEIPT_RELOCATIONS}, allow_missing=True))
+    relocations = json.loads(maps.get(RECEIPT_RELOCATIONS, b"{}"))
     for entry in json.loads(pinned(revision, DAG_INDEX)):
         if entry.get("source") in digests:
             index[entry["source"]].append({key: entry[key] for key in ("module", "receipt")})
@@ -243,14 +246,12 @@ def evidence_by_path(revision: str, digests: dict[str, str], toolchains: dict[st
         direct = receipt.get("direct_imports", {})
         if not isinstance(closure, dict) or not isinstance(direct, dict):
             continue
-        # Some scoped receipts bind dependencies in a pinned archive.
+        # Scoped receipts may retain an archived or relocated dependency's original path.
         for dep in (closure.keys() | direct.keys()) - dependency_digests.keys():
-            blob = subprocess.run(
-                ["git", "show", f"{revision}:{dep}"], cwd=REPO, capture_output=True,
-            )
-            dependency_digests[dep] = (
-                hashlib.sha256(blob.stdout).hexdigest() if blob.returncode == 0 else None
-            )
+            destination = relocations.get(dep, dep)
+            blobs = dict(pinned_blobs(revision, {dep, destination}, allow_missing=True))
+            data = blobs.get(dep, blobs.get(destination))
+            dependency_digests[dep] = hashlib.sha256(data).hexdigest() if data is not None else None
         if (all(isinstance(sha, str) and dependency_digests[dep] == sha
                 for dep, sha in chain(closure.items(), direct.items()))
                 and any(entry["receipt"] == receipt_path for entry in index[path])):
