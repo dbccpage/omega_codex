@@ -30,7 +30,7 @@
     {
       "content_sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
       "kind": "local_disk",
-      "path": "fm/lean/mub/Tfqm/Mub4GaloisFieldContextuality.lean",
+      "path": "fm/lean/MUB/Mub4GaloisFieldContextuality.lean",
       "role": "document_reference"
     }
   ],
@@ -54,7 +54,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The source ZI and IX labels are nonzero and have symplectic product zero. They occur on lines zero and one respectively. None of the five source lines contains both.",
   "statement_sha256": "3e943a953131dd92472fa75e3f5f2cd9c30c1e72923ad38b3434bcbbce717c00",

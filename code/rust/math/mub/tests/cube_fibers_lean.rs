@@ -1,6 +1,6 @@
 //! From the repository root, regenerate the fixture with:
 //! `lake build MUB.CubeFibers`, then
-//! `lake env lean --run fm/lean/mub/tests/CubeFibersOracle.lean > code/rust/math/mub/tests/cube_fibers_lean.tsv`.
+//! `lake env lean --run fm/lean/MUB/Tests/CubeFibersOracle.lean > code/rust/math/mub/tests/cube_fibers_lean.tsv`.
 
 use engine_combinatorics::enumeration::weak_compositions;
 use engine_number_theory::{cyclotomic::Cyc12, rational::ri};
@@ -84,8 +84,8 @@ fn check_oracle(table: &str) -> Result<(), String> {
 #[test]
 fn source_bound_lean_moments_match_the_rust_census() {
     // Hash LF text so the check also works in a CRLF checkout.
-    let module = include_str!("../../../../../fm/lean/mub/MUB/CubeFibers.lean");
-    let oracle = include_str!("../../../../../fm/lean/mub/tests/CubeFibersOracle.lean");
+    let module = include_str!("../../../../../fm/lean/MUB/CubeFibers.lean");
+    let oracle = include_str!("../../../../../fm/lean/MUB/Tests/CubeFibersOracle.lean");
     for (source, expected) in [
         (module, "2ae886b605b4739fb8e4e9aeb6eec681a4af9e8059da5187a5f5fd36f5cf74d8"),
         (oracle, "2e08c622bcbc37b5b01dec9add6791641996f84ba0875cfa65d330557c4c044b"),

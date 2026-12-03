@@ -71,6 +71,34 @@ fn retired_lean_copy_cannot_supply_a_relocated_receipt() {
 }
 
 #[test]
+fn mub_import_closure_uses_the_public_pairing_source() {
+    let scratch = TempDir::new("omega-mub-pairing-").unwrap();
+    let root = scratch.path();
+    let active = "fm/lean/MUB/TwoCirculant.lean";
+    let pairing = "lean4/Tfqm/SzollosiLaurentPairing.lean";
+    for (relative, source) in [
+        (active, "import Tfqm.SzollosiLaurentPairing\n"),
+        (pairing, "import Std\n"),
+        ("fm/lean/MUB/SzollosiLaurentPairing.lean", "-- reference copy\n"),
+        ("fm/lean/mub/Tfqm/SzollosiLaurentPairing.lean", "-- retired pairing\n"),
+        ("lean4/MUB/TwoCirculant.lean", "import Tfqm.SzollosiLaurentPairing\n"),
+    ] {
+        let path = root.join(relative);
+        std::fs::create_dir_all(path.parent().unwrap()).unwrap();
+        std::fs::write(path, source).unwrap();
+    }
+    assert_eq!(module_source_rel("MUB.TwoCirculant"), active);
+    assert_eq!(module_source_rel("Tfqm.SzollosiLaurentPairing"), pairing);
+    assert_ne!(module_source_rel("MUB.SzollosiLaurentPairing"),
+               "fm/lean/MUB/SzollosiLaurentPairing.lean");
+    assert_eq!(module_source_rel("DitaTorus"), "fm/lean/mub/DitaTorus.lean");
+    assert_eq!(import_closure(root, "MUB.TwoCirculant"),
+               BTreeMap::from([(pairing.to_owned(), sha256_hex(b"import Std\n"))]));
+    std::fs::remove_file(root.join(active)).unwrap();
+    assert!(import_closure(root, "MUB.TwoCirculant").is_empty());
+}
+
+#[test]
 fn test_platform_text_and_dependency_order_do_not_change_contract() {
     let (config, receipt) = zero_equivalence();
     let mut linux = receipt.clone();

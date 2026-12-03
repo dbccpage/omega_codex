@@ -92,6 +92,28 @@ def lake_sources(package: Path, libs: list[dict]) -> dict[str, Path]:
     return owners
 
 
+def lake_glob_matches(glob: str, module: str) -> bool:
+    """Lake 4.33 Glob.ofString? reads the wildcard immediately after the name."""
+    wildcard = re.search(r"\.([*+])", glob)
+    if wildcard is None:
+        return module == glob
+    prefix = glob[:wildcard.start()]
+    return module.startswith(prefix + ".") or (wildcard[1] == "*" and module == prefix)
+
+
+def lake_builds_module(lib: dict, module: str) -> bool:
+    """LeanLibConfig.isBuildableModule on the public dotted module names."""
+    roots = lib.get("roots", [lib["name"]])
+    ancestors = [root for root in roots if module == root or module.startswith(root + ".")]
+    if "globs" not in lib:
+        return bool(ancestors)  # Lake defaults to an exact glob for each root.
+    globs = lib["globs"]
+    if isinstance(globs, str):
+        globs = [globs]
+    candidates = {module, *ancestors}
+    return any(lake_glob_matches(glob, name) for glob in globs for name in candidates)
+
+
 def scoped_sources(package: Path, targets: list[str]) -> set[str]:
     """Follow the selected libraries and their actual imports through every local source root."""
     repository = package.parents[1].resolve()
@@ -656,7 +678,7 @@ def check_declaration_view(package: Path, manifest: dict) -> None:
             raise ValueError(f"Research declaration absent from elaborated index: {row['declaration']}")
 
 
-def check_mub_source_map(package: Path, mapping: Path) -> set[Path]:
+def check_mub_source_map(package: Path, mapping: Path) -> tuple[set[Path], set[Path]]:
     """Verify map identities and the MUB sources shared with the math package."""
     root = package.parents[1]
     # The inventory source revision c5735d7f records the root and its 16 imports
@@ -676,6 +698,7 @@ def check_mub_source_map(package: Path, mapping: Path) -> set[Path]:
 
     identities = {"original_path": set(), "current_path": set()}
     registered = set()
+    active = set()
     with mapping.open(encoding="utf-8", newline="") as stream:
         for row in csv.DictReader(stream, delimiter="\t"):
             for field, seen in identities.items():
@@ -684,11 +707,14 @@ def check_mub_source_map(package: Path, mapping: Path) -> set[Path]:
                 if (not value or path.is_absolute() or ".." in path.parts or ":" in value
                         or "\\" in value or path.as_posix() != value or path.suffix != ".lean"):
                     raise ValueError(f"Invalid MUB {field}: {value}")
-                if path in seen:
+                key = value.casefold() if field == "current_path" else value
+                if key in seen:
                     raise ValueError(f"Duplicate MUB {field}: {value}")
-                seen.add(path)
+                seen.add(key)
             original, current, digest = row["original_path"], row["current_path"], row["sha256"]
             path = Path(current)
+            if row["role"] == "active Omega MUB library":
+                active.add(root / path)
             shared = (path == Path("fm/lean/math/DitaTorus.lean")
                       or path.is_relative_to("fm/lean/math/DitaTorus"))
             if original in expected_dita:
@@ -696,7 +722,9 @@ def check_mub_source_map(package: Path, mapping: Path) -> set[Path]:
                     raise ValueError(f"Shared Dita source registration differs for {original}: {current}")
             elif shared:
                 raise ValueError(f"Unexpected shared Dita source registration: {original} -> {current}")
-            if shared or path.is_relative_to("fm/lean/mub"):
+            if current.casefold().startswith("fm/lean/mub/") and not current.startswith("fm/lean/MUB/"):
+                raise ValueError(f"Unexpected case for current MUB source: {current}")
+            if shared or path.is_relative_to("fm/lean/MUB"):
                 source = root / path
                 if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest() != digest:
                     raise ValueError(f"MUB source missing or changed: {path}")
@@ -704,19 +732,45 @@ def check_mub_source_map(package: Path, mapping: Path) -> set[Path]:
                     registered.add(path.relative_to("fm/lean"))
     if expected_dita:
         raise ValueError(f"Missing shared Dita source registrations: {sorted(expected_dita)}")
-    return registered
+    return registered, active
 
 
 def check_nested_sources(package: Path) -> None:
     """Check the roots and source-bound intake of the separate MUB package."""
     registered = set()
     repository_lake = package.parents[1] / "lakefile.toml"
-    if repository_lake.is_file():
-        config = tomllib.loads(repository_lake.read_text(encoding="utf-8"))
-        for lib in config.get("lean_lib", []):
-            if lib.get("srcDir") == "fm/lean/mub":
-                registered.update(Path("mub", *module.split(".")).with_suffix(".lean")
-                                  for module in lib.get("roots", [lib["name"]]))
+    config = tomllib.loads(repository_lake.read_text(encoding="utf-8")) if repository_lake.is_file() else {}
+    root_src_dir = repository_lake.parent / config.get("srcDir", ".")
+    libs = config.get("lean_lib", [])
+    mub_libs = [lib for lib in libs if lib["name"] == "MUB"]
+    pairing_libs = [lib for lib in libs if lib["name"] == "MUBPairingSource"]
+    for declarations in (mub_libs, pairing_libs):
+        if len(declarations) > 1:
+            raise ValueError(f"Multiple Lake libraries named {declarations[0]['name']}")
+    mub_sources = lake_sources(root_src_dir, mub_libs)
+    public_owners = dict.fromkeys(mub_sources, "MUB")
+    for name, source in mub_sources.items():
+        if not source.is_relative_to(package / "MUB"):
+            raise ValueError(f"Lake MUB source outside its package: {source}")
+        relative = source.relative_to(package)
+        expected = module_name(relative.as_posix())
+        if name != expected:
+            raise ValueError(f"Expected public MUB import {expected} for {relative}, found {name}")
+        registered.add(relative)
+    flat = package / "MUB/SzollosiLaurentPairing.lean"
+    if pairing_libs or flat.is_file():
+        pairing = "Tfqm.SzollosiLaurentPairing"
+        source = repository_lake.parent / "lean4/Tfqm/SzollosiLaurentPairing.lean"
+        if (lake_sources(root_src_dir, pairing_libs) != {pairing: source}
+                or not source.is_file() or not flat.is_file() or source.read_bytes() != flat.read_bytes()):
+            raise ValueError(f"Published pairing import differs from the flat MUB source: {pairing}")
+        public_owners[pairing] = "MUBPairingSource"
+    for module, expected_owner in public_owners.items():
+        owners = [lib["name"] for lib in libs if lake_builds_module(lib, module)]
+        if expected_owner not in owners:
+            raise ValueError(f"Lake library {expected_owner} cannot build its public import {module}")
+        if len(owners) > 1:
+            raise ValueError(f"Multiple Lake registrations for {module}: {', '.join(owners)}")
     config_file = package / "lakefile.toml"
     if config_file.is_file():
         libs = tomllib.loads(config_file.read_text())["lean_lib"]
@@ -725,9 +779,13 @@ def check_nested_sources(package: Path) -> None:
                 rel = path.resolve().relative_to(package.resolve())
                 if len(rel.parts) > 1 and rel.parts[0] != "math":
                     registered.add(rel)
-    mapping = package / "mub" / "source_map.tsv"
+    mapping = package / "MUB" / "source_map.tsv"
     if mapping.is_file():
-        registered.update(check_mub_source_map(package, mapping))
+        mapped, active = check_mub_source_map(package, mapping)
+        mub_roots = set(mub_sources.values())
+        if active != mub_roots:
+            raise ValueError(f"Active MUB sources differ from their Lake roots: {sorted(active ^ mub_roots)}")
+        registered.update(mapped)
     # The Genesis math collection is a separate Lake package with its own intake map.
     math = package / "math"
     separate_math = (math / "lakefile.lean").is_file() and (math / "directory_moves.tsv").is_file()

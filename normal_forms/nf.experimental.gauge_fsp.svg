@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 356" role="img" aria-labelledby="title desc">
+  <title id="title">Experimental gauge predicates — terminal routes</title>
+  <desc id="desc">Each row connects a local FSP disposition to the canonical terminal recorded in the contract.</desc>
+  <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8" fill="#46637d"/></marker></defs>
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <g font-family="sans-serif" fill="#142d46"><text x="22" y="31" font-size="20" font-weight="bold">Experimental gauge predicates</text>
+    <g font-size="14" font-weight="bold"><text x="24" y="65">Local FSP disposition</text><text x="543" y="65">Canonical terminal</text></g>
+    <g font-size="15"><text x="24" y="94">Preserve</text><path d="M382 89h142" stroke="#46637d" marker-end="url(#arrow)"/><text x="543" y="94">Preserve</text></g>
+    <g font-size="15"><text x="24" y="126">Lift</text><path d="M382 121h142" stroke="#46637d" marker-end="url(#arrow)"/><text x="543" y="126">Lift</text></g>
+    <g font-size="15"><text x="24" y="158">Escalate</text><path d="M382 153h142" stroke="#46637d" marker-end="url(#arrow)"/><text x="543" y="158">Escalate</text></g>
+    <g font-size="15"><text x="24" y="190">Unsupported</text><path d="M382 185h142" stroke="#46637d" marker-end="url(#arrow)"/><text x="543" y="190">Unsupported</text></g>
+    <g font-size="15"><text x="24" y="222">ClosureFailure</text><path d="M382 217h142" stroke="#46637d" marker-end="url(#arrow)"/><text x="543" y="222">ClosureFailure</text></g>
+    <g font-size="15"><text x="24" y="254">BudgetUnknown</text><path d="M382 249h142" stroke="#46637d" marker-end="url(#arrow)"/><text x="543" y="254">Escalate</text></g>
+    <g font-size="15"><text x="24" y="286">Quarantine</text><path d="M382 281h142" stroke="#46637d" marker-end="url(#arrow)"/><text x="543" y="286">Quarantine</text></g>
+    <g font-size="15"><text x="24" y="318">Refuse</text><path d="M382 313h142" stroke="#46637d" marker-end="url(#arrow)"/><text x="543" y="318">Refuse</text></g>
+  </g>
+</svg>
