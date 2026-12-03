@@ -1080,7 +1080,7 @@ pub fn verify_third_basis_6_clique_exclusion(
 
 /// Visit complete cliques in increasing vertex order and stop at the first match.
 /// Each recursive candidate is adjacent to every vertex already chosen.
-fn any_six_clique(
+pub(crate) fn any_six_clique(
     candidates: &[usize],
     adjacent: &[Vec<bool>],
     chosen: &mut Vec<usize>,
@@ -1104,17 +1104,6 @@ fn any_six_clique(
         }
     }
     false
-}
-
-// The search collects candidate cliques. Certificate replay uses the
-// short-circuiting traversal directly so dense graphs need no collection.
-pub(crate) fn enumerate_6_cliques(m: usize, adjacent: &[Vec<bool>]) -> Vec<[usize; 6]> {
-    let mut cliques = Vec::new();
-    any_six_clique(&(0..m).collect::<Vec<_>>(), adjacent, &mut Vec::new(), &mut |chosen| {
-        cliques.push(chosen.try_into().expect("complete six-clique"));
-        false
-    });
-    cliques
 }
 
 fn has_bipartite_6_clique(m: usize, ortho_adj: &[Vec<bool>], unb_adj: &[Vec<bool>]) -> bool {
