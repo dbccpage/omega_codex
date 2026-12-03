@@ -2,7 +2,7 @@
 
 U1 is the home of **Genesis** and **Genesis Ongoing**. We are building a cosmology from the distinctions the parties can make and testing how far its terms carry into mathematics and physics. The separate U0 program is where Jeremy is exploring possible starting terms and qualia.
 
-Start with [RelationFoundations](RelationFoundations.lean). The four sources it imports are [PrimDiff](PrimDiff.lean), [PrimitiveCore](PrimitiveCore.lean), [DerivationBasic](DerivationBasic.lean), and [DiffInterface](DiffInterface.lean). In a client, use `import RelationFoundations` for those foundations and `import ContextProgram` for the compiled two-party program. The earlier public import names forward through [LegacyImports](../LegacyImports). To review the endpoint and contact proofs alongside U0’s marks and attributed decisions, start with the [joint reading and build guide](../U0/README.md#review-u0-with-u1-genesis).
+Start with [RelationFoundations](RelationFoundations.lean). The four sources it imports are [PrimDiff](PrimDiff.lean), [PrimitiveCore](PrimitiveCore.lean), [DerivationBasic](DerivationBasic.lean), and [DiffInterface](DiffInterface.lean). In a client, use `import RelationFoundations` for those foundations and `import ContextProgram` for the compiled two-party program. The seven earlier public imports also live in this folder. For example, [Eschaton](Eschaton.lean) forwards to the relation foundations and [U1Genesis](U1Genesis.lean) forwards to the compiled program. To review the endpoint and contact proofs alongside U0’s marks and attributed decisions, start with the [joint reading and build guide](../U0/README.md#review-u0-with-u1-genesis).
 
 ## Run the joined Genesis program
 
@@ -65,3 +65,5 @@ The earlier joint review tested which records a second allowed history could pre
 | Local Genesis archive | `0_genesis_initial/Basic.lean` | `Inst` | `bcd7c7f9bbc6a0786fcdc504a6d8efce2dc1bafe0eaac44767dd2ef16a80c019` |
 | Omega Codex | [PrimitiveWitness.lean](https://github.com/dbccpage/omega_codex/blob/e8330182365631e8a07b30cfba5463dbd46d8bcb/lean4/OmegaCodexEschaton/PrimitiveWitness.lean) | `irrefl_witness_ne` | `5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3` |
 | Omega Codex | [PointedOccurrence.lean](https://github.com/dbccpage/omega_codex/blob/e8330182365631e8a07b30cfba5463dbd46d8bcb/lean4/OmegaCodexEschaton/PointedOccurrence.lean) | `PairOrbit` | `79638fafba3e35fad20b13532615e1373d3ffe84cfc50efcf8b19e777467125f` |
+
+[BypassContact](BypassContact.lean) tests when a quiet bypass contact warrants a contribution from the named peer at the switched sample. The [work queue](WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here) gives the wiring terms and replay and servo counterexamples. The [review receipt](bypass_contact_verification.json) records the eight public theorems and nine controls.
