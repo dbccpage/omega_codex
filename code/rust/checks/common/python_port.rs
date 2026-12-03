@@ -37,12 +37,34 @@ fn find_unique(root: &Path, candidates: impl Iterator<Item = String>) -> Result<
     }
 }
 
-pub fn check_crates(root: &Path) -> Vec<String> {
-    let mut crates: Vec<String> = std::fs::read_dir(root.join("code/rust/checks"))
+fn crate_names(directory: &Path) -> Vec<String> {
+    let mut crates: Vec<String> = std::fs::read_dir(directory)
         .map(|rd| rd.filter_map(|e| e.ok()).filter(|e| e.path().is_dir()).map(|e| e.file_name().to_string_lossy().into_owned()).collect())
         .unwrap_or_default();
     crates.sort();
     crates
+}
+
+const CHECKS: &str = "code/rust/checks";
+const FORMER_CHECKS: &str = "code/rust/src/checks";
+
+pub fn check_crates(root: &Path) -> Vec<String> {
+    crate_names(&root.join(CHECKS))
+}
+
+fn map_repo_test(root: &Path, name: &str) -> Result<Option<String>, String> {
+    let lookup = |directory: &str| {
+        let crates = crate_names(&root.join(directory));
+        find_unique(root, crates.iter().map(|c| format!("{directory}/{c}/tests/{name}.rs")))
+    };
+    if !root.join(CHECKS).is_dir() {
+        return lookup(FORMER_CHECKS);
+    }
+    let Some(current) = lookup(CHECKS)? else { return Ok(None) };
+    if let Some(retired) = lookup(FORMER_CHECKS)? {
+        return Err(format!("more than one Rust file could replace it: {current}, {retired}"));
+    }
+    Ok(Some(current))
 }
 
 /// The kernel package of a `code/python/src/` path and the rest of the path.
@@ -130,12 +152,12 @@ pub fn map_check(root: &Path, py: &str) -> Result<Option<String>, String> {
 
 /// The Rust file that replaced a root Python script, test or library of this repository.
 pub fn map_repo_python(root: &Path, py: &str) -> Result<Option<String>, String> {
-    let crates = check_crates(root);
     let parts: Vec<&str> = py.split('/').collect();
     let stem = |f: &str| f.strip_suffix(".py").map(str::to_string);
     match parts.as_slice() {
         ["scripts", file] => {
             let Some(name) = stem(file) else { return Ok(None) };
+            let crates = check_crates(root);
             let bin = find_unique(root, crates.iter().map(|c| format!("code/rust/src/checks/{c}/src/bin/{name}.rs")))?;
             match bin {
                 Some(b) => Ok(Some(b)),
@@ -145,7 +167,7 @@ pub fn map_repo_python(root: &Path, py: &str) -> Result<Option<String>, String> 
         }
         ["tests", file] => {
             let Some(name) = stem(file) else { return Ok(None) };
-            find_unique(root, crates.iter().map(|c| format!("code/rust/src/checks/{c}/tests/{name}.rs")))
+            map_repo_test(root, &name)
         }
         ["code", "trotter_characteristic_polynomials.py"] => map_repo_python(root, "scripts/trotter_characteristic_polynomials.py"),
         ["code", "python", ..] => Ok(map_kernel_source(root, py)),
