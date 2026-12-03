@@ -596,9 +596,13 @@ def _raw_source_updates(root: Path) -> dict:
             raise ValueError("Invalid raw source binding record")
         for source in record["sources"]:
             file = _inside(root.resolve(), source["file"])
-            if (file.suffix != ".rs" or not isinstance(source.get("bindings"), list)
-                    or not source["bindings"]
-                    or not all(isinstance(source.get(k), str) and source[k] for k in ("crate", "target"))):
+            kind = source.get("kind", "rust_check")
+            if kind == "rust_check":
+                valid_identity = all(isinstance(source.get(k), str) and source[k] for k in ("crate", "target"))
+            else:
+                valid_identity = kind == "local_disk" and source["file"].startswith("code/rust/")
+            if (file.suffix != ".rs" or not valid_identity
+                    or not isinstance(source.get("bindings"), list) or not source["bindings"]):
                 raise ValueError(f"Invalid raw source binding: {file}")
             for binding in source["bindings"]:
                 node_id, index = binding["node_id"], binding["artifact_index"]
@@ -613,16 +617,22 @@ def _raw_source_updates(root: Path) -> dict:
 def _verify_raw_source_update(root: Path, node: dict, artifact: dict, entry: dict, source: dict) -> None:
     """A raw source successor carries no execution or review authority."""
     identity = f"{node['id']}[{entry['artifact_index']}]"
-    if (node["gate_status"] != "LEGACY_UNATTESTED" or entry["kind"] != "rust_check"
-            or entry["hash_field"] != "bound_sha256" or artifact.get("kind") != "rust_check"
-            or artifact.get("role") != "rust_check" or "receipt_path" in artifact
+    if source.get("kind", "rust_check") == "local_disk":
+        expected = {"kind": "local_disk", "role": "tfq_primary_rust_module", "path": source["file"]}
+        hash_field = "content_sha256"
+    else:
+        expected = {"kind": "rust_check", "role": "rust_check",
+                    **{k: source[k] for k in ("file", "crate", "target")}}
+        hash_field = "bound_sha256"
+    if (node["gate_status"] != "LEGACY_UNATTESTED" or entry["kind"] != expected["kind"]
+            or entry["hash_field"] != hash_field or "receipt_path" in artifact
             or entry["hash_path"] != entry["current_path"] or entry["current_path"] != source["file"]
-            or any(artifact.get(key) != source[key] for key in ("file", "crate", "target"))):
+            or any(artifact.get(key) != value for key, value in expected.items())):
         raise ValueError(f"Raw source identity or review status differs for {identity}")
     if source["previous_sha256"] != entry["current_sha256"]:
         raise ValueError(f"Raw source predecessor differs for {identity}")
     current = source["current_sha256"]
-    if (current == source["previous_sha256"] or current != artifact["bound_sha256"]
+    if (current == source["previous_sha256"] or current != artifact[hash_field]
             or current != _physical_digest(_inside(root.resolve(), source["file"]))):
         raise ValueError(f"Raw source successor differs for {identity}")
 
@@ -632,6 +642,8 @@ def check(root: Path) -> dict:
     record = load(root / RECORD)
     updates = _receipt_updates(root)
     raw_sources = _raw_source_updates(root)
+    moves_file = root / "dag/derivations/lean_receipt_relocations.json"
+    lean_moves = load(moves_file) if moves_file.is_file() else {}
     nodes = {node["id"]: node for path in (root / "dag/v2/nodes").glob("*/*.json") for node in [load(path)]}
     for node in nodes.values():
         expected = hashlib.sha256(node["statement"].encode("utf-8")).hexdigest()
@@ -642,6 +654,11 @@ def check(root: Path) -> dict:
             if kind not in {"rust_check", "local_disk", "lean_decl"}:
                 continue
             path = artifact["path" if kind == "local_disk" else "file"]
+            if kind == "lean_decl" and path in lean_moves:
+                destination = lean_moves[path]
+                if Path(path).suffix != ".lean" or _inside(root.resolve(), destination).suffix != ".lean":
+                    raise ValueError(f"Invalid registered Lean source: {destination}")
+                path = destination
             bound = artifact.get("receipt_path") if kind == "rust_check" else None
             key = {"rust_check": "bound_sha256", "local_disk": "content_sha256", "lean_decl": "source_sha256"}[kind]
             if not (root / path).is_file() or digest(root / (bound or path)) != artifact.get(key):

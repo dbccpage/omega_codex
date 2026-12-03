@@ -1,5 +1,5 @@
 //! Lean receipt file checks: the receipt is a JSON object marked verified,
-//! its `source` file exists and hashes to `source_sha256`, an optional
+//! its original or registered replacement source hashes to `source_sha256`, an optional
 //! compiled `.olean` exists and is not older than the source, and no listed
 //! axiom set contains `Classical.choice` or `sorryAx` or exceeds the receipt's
 //! own `allowed_axioms`.
@@ -23,7 +23,7 @@
 
 use std::collections::BTreeMap;
 use std::fs;
-use std::path::{Component, Path, PathBuf};
+use std::path::{Path, PathBuf};
 
 use super::core_types::{Outcome, RefusalCode, Refused};
 
@@ -357,14 +357,84 @@ fn scope(msg: impl Into<String>) -> Refused {
     Refused::new(RefusalCode::ScopeViolation, msg)
 }
 
-/// `(resolved .olean path, primary expected path)` for a `lean4/...` source:
+/// `(resolved .olean path, primary expected path)` for a public module source:
 /// `.lake/build/lib/lean/<rel>.olean`, else `.lake/build/lib/<rel>.olean`.
 pub fn olean_path(repo_root: &Path, src_rel: &str) -> (PathBuf, PathBuf) {
     let p = Path::new(src_rel);
-    let rel = p.strip_prefix("lean4").unwrap_or(p).with_extension("olean");
+    let module = p.strip_prefix("lean4").or_else(|_| p.strip_prefix("fm/lean/Math")).unwrap_or(p);
+    let rel = module.with_extension("olean");
     let c1 = repo_root.join(".lake").join("build").join("lib").join("lean").join(&rel);
     let c2 = repo_root.join(".lake").join("build").join("lib").join(&rel);
     (if c1.is_file() { c1.clone() } else { c2 }, c1)
+}
+
+/// Normalize repository separators on both Unix and Windows before looking up a recorded path.
+fn relative_source(value: &str) -> Outcome<String> {
+    let path = value.replace('\\', "/");
+    if path.starts_with('/') || path.contains([':', '\0']) || path.split('/').any(|part| part == "..") {
+        return Err(scope(format!("Receipt source must be a relative path inside the repository: {value}")));
+    }
+    let parts: Vec<_> = path.split('/').filter(|part| !part.is_empty() && *part != ".").collect();
+    Ok(parts.join("/"))
+}
+
+fn repository_file(root: &Path, path: &Path) -> Outcome<PathBuf> {
+    let resolved = path.canonicalize().map_err(|e| {
+        if e.kind() == std::io::ErrorKind::NotFound {
+            invalid(format!("Referenced file missing: {}", path.display()))
+        } else {
+            invalid(format!("Cannot resolve {}: {e}", path.display()))
+        }
+    })?;
+    let base = root.canonicalize().map_err(|e| invalid(format!("Cannot resolve repository root: {e}")))?;
+    if !resolved.starts_with(&base) {
+        return Err(scope(format!("File resolves outside the repository: {}", path.display())));
+    }
+    if !resolved.is_file() {
+        return Err(invalid(format!("Expected a regular file: {}", path.display())));
+    }
+    Ok(resolved)
+}
+
+/// Return the checked file and the logical source path that identifies its public module.
+fn receipt_source(root: &Path, relative: String) -> Outcome<(PathBuf, String)> {
+    let original = root.join(&relative);
+    match fs::symlink_metadata(&original) {
+        Ok(_) => return Ok((repository_file(root, &original)?, relative)),
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => {}
+        Err(e) => return Err(invalid(format!("Cannot inspect source {relative}: {e}"))),
+    }
+    let missing = || invalid(format!("Referenced source file missing: {relative}"));
+    if !relative.ends_with(".lean") {
+        return Err(missing());
+    }
+    // Frozen receipts refer to the relocation registry of the checkout being verified.
+    let registry = root.join("dag/derivations/lean_receipt_relocations.json");
+    let exists = registry.try_exists().map_err(|e| invalid(format!("Cannot inspect Lean relocation registry: {e}")))?;
+    if !exists {
+        return Err(missing());
+    }
+    let text = fs::read_to_string(repository_file(root, &registry)?)
+        .map_err(|e| invalid(format!("Cannot read Lean relocation registry: {e}")))?;
+    let entries = parse_json(&text).map_err(|e| invalid(format!("Malformed Lean relocation registry: {e}")))?;
+    let Json::Object(moves) = entries else {
+        return Err(invalid("Lean relocation registry must be an object"));
+    };
+    let registered = moves.get(&relative).ok_or_else(missing)?;
+    let target = registered.as_str().ok_or_else(|| invalid("Lean relocation must be a path string"))?;
+    let target = relative_source(target)?;
+    if !target.ends_with(".lean") {
+        return Err(scope(format!("Registered destination for {relative} must be a Lean source")));
+    }
+    let source = repository_file(root, &root.join(&target))?;
+    // A lean4 receipt already names its public module. For an older physical
+    // math layout, the registered destination supplies the canonical casing.
+    let module_source = if !relative.starts_with("lean4/") && target.starts_with("fm/lean/Math/") {
+        target
+    } else {
+        relative
+    };
+    Ok((source, module_source))
 }
 
 fn sorted_forbidden<'a>(names: impl Iterator<Item = &'a str>) -> Vec<&'a str> {
@@ -392,17 +462,8 @@ pub fn verify_lean_receipt_file(receipt_path: &Path, repo_root: &Path, require_o
         Some(Json::String(s)) if !s.is_empty() => s.as_str(),
         _ => return Err(invalid("Receipt missing 'source' field")),
     };
-    let src_p = Path::new(src_rel);
-    if !src_p
-        .components()
-        .all(|c| matches!(c, Component::Normal(_) | Component::CurDir))
-    {
-        return Err(scope(format!("Receipt source must be a relative path inside the repository: {src_rel}")));
-    }
-    let src_path = repo_root.join(src_p);
-    if !src_path.is_file() {
-        return Err(invalid(format!("Referenced source file missing: {src_rel}")));
-    }
+    let recorded_path = relative_source(src_rel)?;
+    let (src_path, module_source) = receipt_source(repo_root, recorded_path)?;
     let bytes = fs::read(&src_path).map_err(|e| invalid(format!("Unreadable source {src_rel}: {e}")))?;
     let actual = sha256_hex(&bytes);
     let claimed = data.get("source_sha256").and_then(Json::as_str);
@@ -414,7 +475,7 @@ pub fn verify_lean_receipt_file(receipt_path: &Path, repo_root: &Path, require_o
     }
 
     if require_olean {
-        let (olean, c1) = olean_path(repo_root, src_rel);
+        let (olean, c1) = olean_path(repo_root, &module_source);
         if !olean.is_file() {
             let shown = c1.strip_prefix(repo_root).unwrap_or(&c1).display().to_string();
             return Err(mismatch(format!(
