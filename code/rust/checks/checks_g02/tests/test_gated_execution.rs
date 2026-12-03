@@ -262,6 +262,60 @@ mod gated_execution {
     }
 
     #[test]
+    fn relocated_lean_sources_bind_each_receipt_to_its_own_commit() {
+        let mut fx = Fixture::new();
+        let root = fx.root().to_owned();
+        let old = "lean4/Computation/BinaryCoding.lean";
+        let new = "fm/lean/math/Computation/BinaryCoding.lean";
+        let old_dep = "lean4/Computation/SignedSumCount.lean";
+        let new_dep = "fm/lean/math/Computation/SignedSumCount.lean";
+        let moves = [(old, new), (old_dep, new_dep)];
+        std::fs::create_dir_all(root.join(old).parent().unwrap()).unwrap();
+        fx.write(old, "import Computation.SignedSumCount\n");
+        fx.write(old_dep, "theorem dep : True := trivial\n");
+        fx.nodes[0]["artifacts"]["lean_file"] = json!(old);
+        fx.nodes[0]["artifacts"]["lean_module"] = json!("Computation.BinaryCoding");
+        fx.commit();
+        let head = Command::new("git").args(["rev-parse", "HEAD"]).current_dir(&root).output().unwrap();
+        assert!(head.status.success());
+        let original_commit = String::from_utf8(head.stdout).unwrap();
+
+        std::fs::create_dir_all(root.join(new).parent().unwrap()).unwrap();
+        for (before, after) in moves {
+            git(&root, &["mv", before, after]);
+        }
+        git(&root, &["commit", "-qm", "route both Lean modules to FM math"]);
+        let current = fx.build(Suite::Clean);
+        assert_eq!(current["worktree_clean_for_bound_files"], true);
+        fx.store(&current.to_string());
+        assert_eq!(fx.status(), ge::VERIFIED);
+        let mut historical = current.clone();
+        historical["commit"] = json!(original_commit.trim());
+        let hashes = historical["bound_sha256"].as_object_mut().unwrap();
+        for (before, after) in moves {
+            assert!(!hashes.contains_key(before));
+            let digest = hashes.remove(after).unwrap();
+            hashes.insert(before.to_string(), digest);
+        }
+        fx.store(&historical.to_string());
+        assert_eq!(fx.status(), ge::VERIFIED);
+        fx.store(&with_field(&historical, "commit", current["commit"].clone()));
+        assert_eq!(fx.status(), ge::MALFORMED);
+        fx.store(&with_field(&historical, "commit", json!("0".repeat(40))));
+        assert_eq!(fx.status(), ge::STALE);
+
+        fx.store(&historical.to_string());
+        fx.write(CHECK, &(gated_suite() + "// different executed suite\n"));
+        assert_eq!(fx.status(), ge::STALE);
+        fx.write(CHECK, &gated_suite());
+        std::fs::create_dir_all(root.join(old_dep).parent().unwrap()).unwrap();
+        fx.write(old_dep, "theorem dep : True := trivial\n");
+        fx.write(new_dep, "theorem changed : True := trivial\n");
+        assert_eq!(fx.status(), ge::STALE);
+        assert_eq!(fx.build(Suite::Clean)["worktree_clean_for_bound_files"], false);
+    }
+
+    #[test]
     fn relocated_rust_target_requires_its_original_command_commit_and_current_bytes() {
         let mut fx = Fixture::new();
         let old = "code/rust/checks/fake/tests/test_fake_mutations.rs";

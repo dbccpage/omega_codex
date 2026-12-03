@@ -51,7 +51,7 @@
 
 use crate::pyjson::{Style, J};
 use crate::select_checks::{lex_rust, Piece, Repo};
-use codex_check_common::sha256_hex;
+use codex_check_common::{current_lean_source, sha256_hex};
 use serde_json::{json, Map, Value};
 use std::collections::{BTreeMap, BTreeSet};
 use std::io::Read;
@@ -297,8 +297,6 @@ pub fn lean_import_closure_files(root: &Path, module: &str) -> Vec<String> {
     out
 }
 
-/// The check, the Lean source and Lean receipt of every node that lists it, and every
-/// repository Lean source in the transitive import closure of each such node's module.
 fn current_f2_manifest(check: &str) -> Option<String> {
     let family = match check {
         "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => "f2_fundamental_calculus",
@@ -316,17 +314,20 @@ fn safe_relative_path(path: &str) -> bool {
         && Path::new(path).components().all(|part| matches!(part, std::path::Component::Normal(_)))
 }
 
+/// Current checkout paths for the check, its owners' Lean sources and receipts,
+/// their transitive imports, and any declared F2 replay inputs.
 pub fn bound_files(check: &str, owner_nodes: &[Value], root: &Path) -> Result<Vec<String>, String> {
     let mut files = BTreeSet::from([check.to_string()]);
     for node in owner_nodes {
         let arts = &node["artifacts"];
         for key in ["lean_file", "receipt_json"] {
             if let Some(s) = arts[key].as_str().filter(|s| !s.is_empty()) {
-                files.insert(s.to_string());
+                files.insert(current_lean_source(s).to_string());
             }
         }
         if let Some(m) = arts["lean_module"].as_str().filter(|s| !s.is_empty()) {
-            files.extend(lean_import_closure_files(root, m));
+            let imports = lean_import_closure_files(root, m);
+            files.extend(imports.iter().map(|rel| current_lean_source(rel).to_string()));
         }
     }
     if let Some(manifest) = current_f2_manifest(check) {
@@ -340,11 +341,12 @@ pub fn bound_files(check: &str, owner_nodes: &[Value], root: &Path) -> Result<Ve
                 .ok_or_else(|| format!("{manifest}: input path must be a safe repository-relative path"))?;
             let digest = input["sha256"].as_str().filter(|digest| digest.len() == 64 && digest.bytes().all(|b| b.is_ascii_hexdigit() && !b.is_ascii_uppercase()))
                 .ok_or_else(|| format!("{manifest}: input {path} must declare a lowercase SHA-256"))?;
-            let actual = sha256_path(&root.join(path)).ok_or_else(|| format!("{manifest}: cannot read declared input {path}"))?;
+            let current = current_lean_source(path);
+            let actual = sha256_path(&root.join(current)).ok_or_else(|| format!("{manifest}: cannot read declared input {path}"))?;
             if actual != digest {
                 return Err(format!("{manifest}: declared input bytes differ for {path}"));
             }
-            if !declared.insert(path.to_string()) {
+            if !declared.insert(current.to_string()) {
                 return Err(format!("{manifest}: duplicate input {path}"));
             }
         }
@@ -654,7 +656,7 @@ pub fn is_iso_time(s: &str) -> bool {
 fn digests(files: &[String], root: &Path) -> Result<BTreeMap<String, String>, String> {
     files
         .iter()
-        .map(|rel| sha256_path(&codex_check_common::recorded_lean_path(root, rel)).map(|d| (rel.clone(), d)).ok_or(format!("cannot read bound file {rel}")))
+        .map(|rel| sha256_path(&root.join(rel)).map(|d| (rel.clone(), d)).ok_or(format!("cannot read bound file {rel}")))
         .collect()
 }
 
@@ -682,8 +684,12 @@ pub fn build_receipt_with(check: &str, owner_nodes: &[Value], root: &Path, hooks
     let mut ids: Vec<String> = owner_nodes.iter().filter_map(|n| n["id"].as_str().map(str::to_string)).collect();
     ids.sort();
     let gate: Map<String, Value> = env_vars.iter().map(|v| (v.clone(), json!("1"))).collect();
-    let mut status_args = vec!["status", "--porcelain", "--"];
-    status_args.extend(files.iter().map(String::as_str));
+    let bound_files_clean = Command::new("git")
+        .args(["status", "--porcelain", "--"])
+        .args(&files)
+        .current_dir(root)
+        .output()
+        .is_ok_and(|status| status.status.success() && status.stdout.is_empty());
     Ok(json!({
         "schema": RECEIPT_SCHEMA,
         "check": check,
@@ -691,7 +697,7 @@ pub fn build_receipt_with(check: &str, owner_nodes: &[Value], root: &Path, hooks
         "command": expected_command(check),
         "environment": gate,
         "commit": git(root, &["rev-parse", "HEAD"]),
-        "worktree_clean_for_bound_files": git(root, &status_args).is_empty(),
+        "worktree_clean_for_bound_files": bound_files_clean,
         "lean_version": (hooks.lean_version)(),
         "rustc_version": (hooks.rustc_version)(),
         "platform": format!("{}-{}", std::env::consts::OS, std::env::consts::ARCH),
@@ -853,8 +859,9 @@ fn current_bound_files(
     let mut resolved = BTreeSet::new();
     let mut relocated = false;
     for (original, digest) in recorded {
-        let current = if expected.contains(original) {
-            original
+        let source = current_lean_source(original);
+        let current = if expected.contains(source) {
+            source
         } else {
             let target = aliases.get(original)?;
             if !target.starts_with("dag/derivations/")
@@ -865,14 +872,14 @@ fn current_bound_files(
             {
                 return None;
             }
-            relocated = true;
             target
         };
-        if !expected.contains(current) || !resolved.insert(current.clone()) {
+        relocated |= current != original;
+        if !expected.contains(current) || !resolved.insert(current.to_owned()) {
             return None;
         }
         let path = root.join(current);
-        if historical_suite == Some(current.as_str()) && !path.exists() {
+        if historical_suite == Some(current) && !path.exists() {
             continue;
         }
         if sha256_path(&path).as_deref() != digest.as_str() {
