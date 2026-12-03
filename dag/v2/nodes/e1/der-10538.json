@@ -35,7 +35,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "The fifteen status numerals in the source ledger header sum to 40781. The source-claim review numeral 27109 differs from 40781. The finite Rust replay numeral 1 differs from 40781. The Lean replay numeral 599 and the source-bound receipt numeral 725 sum to 1324. The change log has 111 section headings, and 111 differs from 40781. The state-pair numeral 2^16 equals 65536, and adaptive depth 2 is below panel size 3. These are arithmetic identities of the stated numerals in CognitiveWarfare.AtlasSpineLinks. They are not a replay of the 40781 rows. Individual rows stay at OWE-8022. Relational checks stay at DER-154.",
   "statement_sha256": "250cb556085b6777b674657bfe81f1a2b7b7532792f8b6c8af1b8eefba615489",

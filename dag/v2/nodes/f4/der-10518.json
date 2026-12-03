@@ -38,7 +38,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "For Bool labels, the number of disagreeing edges on a 5-cycle is even and at most 4, and the labels false, true, false, true, false attain 4. Five disagreements at once are empty. A 4-cycle and a 6-cycle attain a disagreement on every edge. A 7-cycle is even and at most 6, and one labeling attains 6. The 3-window form remains at DER-52. These are finite Bool counts in CognitiveWarfare.Paper003Bell, not a real ratio.",
   "statement_sha256": "1e4d65dc268157f3583fb2dd150582d5ae0a50b9db0cae111a4ce26c09de111d",

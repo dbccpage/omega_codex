@@ -38,7 +38,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "On a list of Nat pairs, consistency means a repeated first component carries the same second component. The tail of a consistent cons is consistent, a stored answer agrees with the head, and the head lookup returns that answer. Nat.beq is reflexive. A total decoder cannot send one compression to two answers. The rows [(2, 0), (2, 1)] are inconsistent. The bit triples (true, false, false) and (false, true, false) have the same sum and distinct packs. A two-question profile is stable on a compression exactly when each question is. The fixed-bit side bound and the 216-case count remain at DER-209. This node does not restate that bound.",
   "statement_sha256": "6f9e97d4fb2a9dd45cb09542e0e0b49f30e6da6f6cda61fa51da1322b93cd3ab",

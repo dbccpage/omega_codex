@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "The static fibre criterion remains at DER-117 and TFQ-0626, the query budget remains at DER-152, and the contract reading remains at DER-153. Statistical and institutional readings of those files stay owed because they are not finite theorems in CognitiveWarfare.Paper001Contextual.",
   "statement_sha256": "2adb0eafec445f0faa1eeff3bd9148b8b1e5a2ac1bed5b56c7598ffcfea32478",

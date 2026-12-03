@@ -39,7 +39,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -65,7 +65,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "An append of Bool pairs is accepted only when the extended rows stay label-compatible, and an accepted append retains the previous rows. A recall returns the candidate only when some row matches the label and the candidate and every row with that label carries the same second bit. The conflicting append of (false, true) after (false, false) is refused, and the stale recall of false after those two rows is refused.",
   "statement_sha256": "a324f4d66277c59f507574658dd0d3d3acaa328f795f2c009d2d2e09ec82d00a",

@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Seeded labels, sealed hashes, frozen rows, host clocks, actor names, and topic prose of the synthetic trials and the repository audit are not finite Bool or Nat identities in CognitiveWarfare.SyntheticTrials. They stay owed. Card numerals are DER-10563. Fibre numerals are DER-10564. Query numerals are DER-10565. Reserve and order numerals are DER-10566. Growth-word and ranking numerals are DER-10567. The fibre criterion stays at DER-117.",
   "statement_sha256": "29ef73723a75a3e21409f2fb8fc857ad651b6ccad0057bce6e804f41deb6aad4",
