@@ -10,7 +10,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim WDP-P000-009](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#wdp-p000-009).
+[Eschaton claim WDP-P000-009](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#wdp-p000-009).
 
 S(4) applies a supplied pair-separation closure policy. The sealed source derives no object-language endogenous demand generator; under the declared policy, which reads admitted structure and automorphism orbits and issues one requirement per orbit, the fixed finite datum set reaches the all-pairs-separated fixpoint, and a closed run from an empty requirement store makes at most n(n−1)/2 rounds (closedRun_round_bound_from_empty). At that terminal state the active separation-demand set is empty, so W₄ = ∅ and s₄ = 0, while the retained history H₄ stays nonempty. A complete graph K_m records the separated pairs of m data; for m ≥ 1 it is connected with cycle-space dimension m(m−1)/2 − m + 1.
 
@@ -40,7 +40,7 @@ In accordance with strict constructive principles:
 - [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.complete_graph_cycle_rank_identity`](../../../atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
 - [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.sn4_terminal_demand_empty_with_retained_history`](../../../atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
 - [`lean4/Imported/GenesisDerivation/Derivation/Rounds.lean::closedRun_round_bound_from_empty`](../../../atlas/archive/030_genesis/lean4/Derivation/Rounds.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::dual_ledger_independence_at_stage_4`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/SnTheorems.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::dual_ledger_independence_at_stage_4`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/SnTheorems.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of the S(4) ledger or of K_m cycle-space dimension`

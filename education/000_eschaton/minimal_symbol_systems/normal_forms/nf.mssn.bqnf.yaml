@@ -141,7 +141,7 @@ failure_modes:
   diagnosis: undeclared boundary enlargement
   terminal: Unsupported
 references:
-- atlas/archive/000_eschaton/paper.md
+- atlas/archive/000_genesis/paper/paper.md
 - ../../../ow/omega_engine_pfp_v0.2/grammar/cycle_repair.ebnf
 - ../../../ow/omega_engine_pfp_v0.2/grammar/README.md
 - ../../014_normal_forms/contracts_normal_forms/nf.change.bqnf.yaml

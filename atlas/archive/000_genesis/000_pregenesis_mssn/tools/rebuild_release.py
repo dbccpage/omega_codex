@@ -331,7 +331,7 @@ def main() -> int:
     args = parser.parse_args()
     package = Path(args.package_path).resolve()
     if (package / "RELEASE_RETIRED").is_file() or (
-        (package.parent / "000_eschaton/paper.md").is_file()
+        (package.parent / "000_genesis/paper/paper.md").is_file()
         and not (package / "paper.md").is_file()
     ):
         print("This package was consolidated. Its README links to the historical release tree.")

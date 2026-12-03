@@ -15,7 +15,7 @@ REPO = HERE.parents[3]
 SN_EBNF_PATH = HERE.parent / "grammar" / "sn.ebnf"
 CASES_PATH = HERE.parent / "grammar" / "sn_conformance_cases.json"
 
-GRAMMAR_DIR = REPO / "atlas/archive/000_eschaton/sources/pregenesis_and_mss/code/grammar"
+GRAMMAR_DIR = REPO / "atlas/archive/000_genesis/000_pregenesis_mssn/code/grammar"
 sys.path.insert(0, str(GRAMMAR_DIR))
 from check_grammars import Grammar
 

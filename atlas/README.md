@@ -8,7 +8,7 @@ To rebuild this edition and its offline ZIP from the repository root, run
 `python3 -B apps/codex_search/atlas/refresh_wall_atlas.py --zip omega-codex-wall-atlas.zip`.
 Use `--revision COMMIT` to select another committed DAG edition. The build uses Python, Git, Playwright with Chromium, and Inkscape.
 
-The [Eschaton archive](archive/000_eschaton/README.md) brings the unified manuscript together with its Pre-Genesis, S(n), and MSS-N sources. The [education companion](../education/000_eschaton/README.md) gives a guided route through the material.
+The [Genesis archive](archive/000_genesis/README.md) holds the Genesis monograph with its Pre-Genesis and S(n) sources. The [education companion](../education/000_eschaton/README.md) gives a guided route through the material.
 
 The [cognitive-warfare archive](archive/100_cognitive_warfare/README.md) holds the paper library and its source editions. The integrated [TFQM book](atlas.md#tfqm-edition), [ledger](atlas_claim_ledger.md#tfqm-edition), and [change log](atlas_change_log.md#tfqm-edition) keep the landed text. The archive copies under `archive/tfqm/` are removed.
 

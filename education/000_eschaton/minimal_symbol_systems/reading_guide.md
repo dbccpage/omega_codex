@@ -4,7 +4,7 @@ AuthorityEffect: None. The MSS atlas has entries 0–100. An entry is a
 specification with a carrier, grammar, evaluator and lift obligations; its
 presence does not certify that Genesis derived that stage.
 
-Read [the foundational monograph](../../../atlas/archive/000_eschaton/paper.md) alongside the
+Read [the foundational monograph](../../../atlas/archive/000_genesis/paper/paper.md) alongside the
 [levels index](levels/README.md). Start with [extension and retraction](levels/level_06_tower_extension_retraction.md)
 before using higher entries. The former frontier laboratories (retired 2026-10-06)
 explored particular finite examples; a hardcoded status or count in a notebook

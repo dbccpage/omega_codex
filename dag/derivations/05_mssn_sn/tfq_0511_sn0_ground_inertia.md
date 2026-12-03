@@ -10,7 +10,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim SN-C02](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#sn-c02).
+[Eschaton claim SN-C02](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#sn-c02).
 
 S(0) supplies the literal <> as one opaque token: one presentation-token slot and two ASCII bytes, and neither count is the number of admitted data. In the sealed Genesis model nothing is derivable at genesis (genesis_underivable) and a bare supply leaves every regime unchanged (supply_no_op). The sealed Challenge 0 computation records admitted data empty in reading L and the single opaque datum in reading F, with no internal observables in either reading. The local S(n) Lean model has carrierCard 0 = 0 beside the two-character wire form of the ground token (ground_presentation_vs_carrier), and Carrier 0 has no inhabitant (ground_carrier_empty).
 
@@ -39,8 +39,8 @@ In accordance with strict constructive principles:
 ### Lean 4 Theorems
 - [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::genesis_underivable`](../../../atlas/archive/030_genesis/lean4/Derivation/Inertia.lean)
 - [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::supply_no_op`](../../../atlas/archive/030_genesis/lean4/Derivation/Inertia.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_carrier_empty`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/SnTheorems.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_presentation_vs_carrier`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/SnTheorems.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_carrier_empty`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/SnTheorems.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_presentation_vs_carrier`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/SnTheorems.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of the S(0) ground in the S(n) strand`

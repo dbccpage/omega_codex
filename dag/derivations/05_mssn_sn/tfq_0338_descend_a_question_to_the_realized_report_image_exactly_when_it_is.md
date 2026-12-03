@@ -10,7 +10,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim WDP-P001-018](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#wdp-p001-018).
+[Eschaton claim WDP-P001-018](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#wdp-p001-018).
 
 WDP-P001-018 records that a question descends uniquely to the realized report image exactly when it is constant on report fibers. The ledger names Lean symbols exists_descent_of_constant and descent_unique, and Python fiber_descent. It says Paper 002 develops the calculus and that no automatic cross-repository derivation follows. This is the handoff from the S(n) ledger into the Witnessed Difference Programme, not a completed import of every WDP chapter. WDP-P001-017 stays withdrawn and is not reactivated.
 
@@ -37,7 +37,7 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`Paper001.lean` in the Omega archive](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
+- [`Paper001.lean` in the Omega archive](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
 
 ### Sovereign Rust Certifiers
 *Computational witness tracked under `theory_of_finite_qm` crate.*

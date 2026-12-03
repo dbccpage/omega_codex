@@ -10,7 +10,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim WDP-P001-012](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#wdp-p001-012).
+[Eschaton claim WDP-P001-012](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#wdp-p001-012).
 
 WDP-P001-012 records that a chain-map retraction forces homology injectivity, and that the two-point edge and the filled triangle admit no chain-map retraction fixing the original complex. WDP-P001-011 records that on the two-point graph, H0 counts undirected components and loops do not lower that count. WDP-P001-013 is a definition: chains, cochains, homology, homotopy, and directed reachability are distinct, and a vanishing homology class is not a homotopy contraction. DAG node PG-CHAIN-RETRACTION cites Pre-Genesis lines 493-519 and the Paper001.lean homology symbols. AuthorityEffect is None.
 
@@ -38,12 +38,12 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean#L1257)
-- [`atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Homology.lean::induced_homology_injective`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Homology.lean)
-- [`atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean::chain_retraction_cannot_kill`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean)
-- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
-- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean::homology_injective_of_chain_retraction`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
-- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean::triangle_retraction_impossible`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
-- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean::two_point_retraction_impossible`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
+- [`atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Homology.lean::induced_homology_injective`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Homology.lean)
+- [`atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean::chain_retraction_cannot_kill`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean)
+- [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
+- [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean::homology_injective_of_chain_retraction`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
+- [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean::triangle_retraction_impossible`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
+- [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean::two_point_retraction_impossible`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:11c6f3bb8f50e1cc3ffb444f3699282bcbac16b6207a5ecfde9f1a590e26dc33::CertifiedChainMap`

@@ -16,7 +16,7 @@ lift_status: unproved
 source_provenance: external_mss_atlas
 authority_effect: "None"
 source_paths:
-  - atlas/archive/000_eschaton/paper.md
+  - atlas/archive/000_genesis/paper/paper.md
 ---
 
 # MSS-N Level 90: Natural language fidelity

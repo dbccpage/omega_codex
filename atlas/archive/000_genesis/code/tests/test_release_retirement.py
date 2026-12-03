@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 EDITION = Path(__file__).resolve().parents[2]
-SOURCE = EDITION / "sources/pregenesis_and_mss"
+SOURCE = EDITION / "000_pregenesis_mssn"
 COMMANDS = ("scripts/regen_sha256sums.py", "tools/rebuild_release.py")
 MESSAGE = "This package was consolidated. Its README links to the historical release tree."
 
@@ -44,15 +44,17 @@ class ReleaseRetirement(unittest.TestCase):
 
     def test_relocated_package_refuses_release_commands(self):
         with TemporaryDirectory() as scratch:
-            edition = Path(scratch) / "000_eschaton"
+            edition = Path(scratch) / "000_genesis"
             edition.mkdir()
-            (edition / "paper.md").touch()
-            self.check_refusal(edition / "sources/pregenesis_and_mss", marked=True)
+            (edition / "paper").mkdir()
+            (edition / "paper" / "paper.md").touch()
+            self.check_refusal(edition / "000_pregenesis_mssn", marked=True)
 
     def test_former_sibling_layout_still_refused(self):
         with TemporaryDirectory() as scratch:
             archive = Path(scratch)
-            edition = archive / "000_eschaton"
+            edition = archive / "000_genesis"
             edition.mkdir()
-            (edition / "paper.md").touch()
+            (edition / "paper").mkdir()
+            (edition / "paper" / "paper.md").touch()
             self.check_refusal(archive / "010_pregenesis_to_minimal_symbol_systems", marked=False)
