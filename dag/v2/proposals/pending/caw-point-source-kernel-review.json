@@ -147,7 +147,7 @@
           "kind": "local_disk",
           "role": "review_evidence",
           "path": "atlas/archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/paper.md",
-          "content_sha256": "9e48a307f1541466f9eb4ac1f7555815243b2558fc7152e273b88410a660704b"
+          "content_sha256": "fdea80bc13ad38e2b2552c0054782a2b60b3bad1fdd9d2e3a90b3bc71ea82794"
         },
         {
           "kind": "local_disk",

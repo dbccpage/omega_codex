@@ -626,8 +626,14 @@ roots = [
 
 [[lean_lib]]
 name = "CheckpointMathInputs"
+srcDir = "ImportAliases"
+roots = ["WitnessedDifference.F2.DyadicSchedules"]
+needs = ["CheckpointMathSources"]
+
+[[lean_lib]]
+name = "CheckpointMathSources"
 roots = [
   "WitnessedDifference.DyadicPresentation",
-  "WitnessedDifference.F2.DyadicSchedules",
+  "WitnessedDifference.DyadicSchedules",
   "WitnessedDifference.ShadowPhaseBlindDescent",
 ]

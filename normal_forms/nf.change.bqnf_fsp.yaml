@@ -146,7 +146,7 @@ extensions:
     kind: operational_contract
     claim_scope: Operational evidence contract; no canonical representative, idempotence, or equivalence
       completeness is established by its route predicates.
-    evidence: ../atlas/archive/quantum_like_files/fsp/docs/normal_form_audit.md
+    evidence: ../atlas/archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/docs/normal_form_audit.md
 definition:
   formal_statement: Route a write against the declared boundary of a cached select-project-join-aggregate
     query. A witness for ω = d₀α licenses an additive repair.

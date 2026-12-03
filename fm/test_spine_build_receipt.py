@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit_lean_sources import PACKAGE, check_scoped_build, current_checkpoint_path, inspect
+from audit_lean_sources import CHECKPOINT_SOURCE_MOVES, PACKAGE, check_scoped_build, current_checkpoint_path, inspect
 
 
 class SpineBuildReceiptTests(unittest.TestCase):
@@ -29,7 +29,10 @@ class SpineBuildReceiptTests(unittest.TestCase):
             destination = root / relative
             destination.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(PACKAGE.parent.parent / relative, destination)
-        for name in ("lakefile.toml", "lake-manifest.json", "lean-toolchain"):
+        config_files = ["lakefile.toml", "lake-manifest.json", "lean-toolchain"]
+        forwarders = ["ImportAliases/" + old for old in CHECKPOINT_SOURCE_MOVES]
+        for name in config_files + forwarders:
+            (cls.package / name).parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(PACKAGE / name, cls.package / name)
         (cls.package / "verification").mkdir()
 
@@ -84,6 +87,26 @@ class SpineBuildReceiptTests(unittest.TestCase):
         self.run["scoped_source_paths"].sort()
         with self.assertRaisesRegex(ValueError, "Build configuration changed: lakefile.toml"):
             self.check()
+
+    def test_relocated_dyadic_proof_and_published_import_are_bound(self):
+        old = "WitnessedDifference/F2/DyadicSchedules.lean"
+        new = "WitnessedDifference/DyadicSchedules.lean"
+        self.assertIn("fm/lean/" + new, self.run["scoped_source_paths"])
+        self.assertIn("fm/lean/ImportAliases/" + old, self.run["scoped_source_paths"])
+        self.assertEqual(current_checkpoint_path("fm/lean/" + old), "fm/lean/" + new)
+        self.assertFalse((self.package / old).exists())
+        for path, error in (
+            (self.package / new, "Scoped build source digest differs"),
+            (self.package / "ImportAliases" / old, "compatibility import differs"),
+        ):
+            with self.subTest(path=path):
+                original = path.read_bytes()
+                try:
+                    path.write_bytes(original + b"\n-- edited import or proof\n")
+                    with self.assertRaisesRegex(ValueError, error):
+                        self.check()
+                finally:
+                    path.write_bytes(original)
 
     def test_only_the_recorded_checkpoint_math_root_may_move(self):
         lakefile = self.package / "lakefile.toml"

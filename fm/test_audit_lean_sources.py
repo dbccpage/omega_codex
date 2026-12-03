@@ -29,6 +29,10 @@ class CosmosAuditTests(unittest.TestCase):
                 for old in (old_root, "fm/lean/" + checkpoint_path):
                     self.assertEqual(moves[old], canonical)
                     self.assertFalse((root / old).exists(), old)
+                if name == "QiMatrixCayley":
+                    self.assertEqual(moves["fm/lean/QiMatrixCayley.lean"], canonical)
+                    self.assertFalse((PACKAGE / "QiMatrixCayley.lean").exists())
+                    self.assertFalse((PACKAGE / "ImportAliases" / checkpoint_path).exists())
                 for package in (root, PACKAGE):
                     libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
                     owners = [lib for lib in libs if lake_builds_module(lib, module)]

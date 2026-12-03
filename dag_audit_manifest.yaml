@@ -950,11 +950,11 @@ dag_files:
     - atlas/archive/005_local_green_global_red_lggr/local_green_global_red_monograph_index.md
     - atlas/archive/quantum_like_files/finite_quantum_mechanics.md
     - atlas/archive/quantum_like_files/finite_quantum_mechanics_claim_ledger.md
-    - atlas/archive/quantum_like_files/fsp/authorization_incompleteness/README.md
-    - atlas/archive/quantum_like_files/fsp/authorization_incompleteness/RECOVERY_NOTES.md
-    - atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/computability_carrier_candidates.json
-    - atlas/archive/quantum_like_files/fsp/docs/hamiltonian_origin.md
-    - atlas/archive/quantum_like_files/fsp/the_problem_of_the_fermion_sign_claim_ledger.md
+    - experiments/authorization_incompleteness/README.md
+    - experiments/authorization_incompleteness/RECOVERY_NOTES.md
+    - experiments/authorization_incompleteness/evidence/original/computability_carrier_candidates.json
+    - atlas/archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/docs/hamiltonian_origin.md
+    - atlas/archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/the_problem_of_the_fermion_sign_claim_ledger.md
     - atlas/archive/006_quantum_mechanics_and_gravity/002_majorana/docs/majorana_problem_overview.md
     - experiments/mub_derivations/mub6/artifacts/mub6_finite_corner_20261011_receipt.json
     - experiments/mub_derivations/mub6/completion_supplement.md
@@ -1424,7 +1424,7 @@ dag_files:
     - atlas/archive/004_cognitive_warfare_and_limits_of_knowing/papers_009_011.md
     - atlas/archive/GENESIS.md
     - atlas/archive/quantum_like_files/finite_quantum_mechanics.md
-    - atlas/archive/quantum_like_files/fsp/authorization_incompleteness/RECOVERY_NOTES.md
+    - experiments/authorization_incompleteness/RECOVERY_NOTES.md
     - atlas/archive/quantum_like_files/references.md
     - atlas/atlas.md
     - atlas/atlas_change_log.md

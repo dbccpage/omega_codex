@@ -1599,5 +1599,6 @@
   "lean4/PhaseKernels/QiMatrixCayley.lean": "fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
   "fm/lean/CayleyStep.lean": "fm/lean/Math/PhaseKernels/CayleyStep.lean",
   "lean4/PhaseKernels/CayleyStep.lean": "fm/lean/Math/PhaseKernels/CayleyStep.lean",
-  "fm/lean/FiniteHermitianization.lean": "fm/lean/WitnessedDifference/FiniteHermitianization.lean"
+  "fm/lean/FiniteHermitianization.lean": "fm/lean/WitnessedDifference/FiniteHermitianization.lean",
+  "fm/lean/QiMatrixCayley.lean": "fm/lean/Math/PhaseKernels/QiMatrixCayley.lean"
 }

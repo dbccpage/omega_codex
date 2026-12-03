@@ -78,7 +78,7 @@
     },
     {
       "path": "dag/derivations/lean_receipt_relocations.json",
-      "sha256": "6282fa32b8036e901428069931efef4519b872f7e785f03e13c4a244716bf47d"
+      "sha256": "1845cdc5f6014ce4ad0f80b7a309df975cc11b781830cd47dad11a1fd2e7d76a"
     },
     {
       "path": "lean-toolchain",

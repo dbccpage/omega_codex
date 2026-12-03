@@ -96,11 +96,11 @@
     },
     {
       "path": "dag/derivations/lean_receipt_relocations.json",
-      "sha256": "6282fa32b8036e901428069931efef4519b872f7e785f03e13c4a244716bf47d"
+      "sha256": "1845cdc5f6014ce4ad0f80b7a309df975cc11b781830cd47dad11a1fd2e7d76a"
     },
     {
       "path": "lakefile.toml",
-      "sha256": "c2102c6c8c7b4ee879e7fa22e936c95e51a929e0b25c35db01683ac97decb9c4",
+      "sha256": "0c7e6089888821fc91447f83d426cfd2c7515a7c368a3f43b3c0e224a0ed1b5f",
       "previous_path": "lakefile.toml",
       "previous_sha256": "c78a8082baf6b8317a797ed36b049f469c7d3acf47169a07b378941d89f1c37b"
     },
