@@ -8,9 +8,11 @@ from pathlib import Path
 import sys
 
 # Reuse the two-port apparatus when running this file directly from its own folder.
-if not __package__:
+if __package__:
+    from ..upper_paleolithic_transition.experiment import compatible_controls, contacts
+else:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from upper_paleolithic_transition.experiment import compatible_controls, contacts
+    from upper_paleolithic_transition.experiment import compatible_controls, contacts
 
 
 BITS = (0, 1)
@@ -171,6 +173,8 @@ class Request:
     partner_move: Cues | Pass
 
     def trial_available(self):
+        if not self.opening:
+            return False
         wants_trial = self.opening[-1].next_take(self.aim) == "stretch the lean"
         return wants_trial and isinstance(self.partner_move, Cues)
 
@@ -230,7 +234,8 @@ def retake_task():
 
     # Refusals, an already met aim, and withdrawn requests give no trial.
     withdrawal = replace(opening[-1], performer_words=None)
-    for unavailable in (replace(request, partner_move=Pass.DECLINED), replace(request, aim=Delivery.HECKLING),
+    for unavailable in (replace(request, opening=()), replace(request, partner_move=Pass.DECLINED),
+                        replace(request, aim=Delivery.HECKLING),
                         replace(request, opening=opening + (withdrawal,))):
         check(unavailable.predictions() is None, "no offered test")
         try:

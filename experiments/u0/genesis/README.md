@@ -8,7 +8,7 @@ Two retakes can both be recorded as “later” even when “Who?” came at dif
 | Does a recorded contact tell us who witnessed whom, or how many times? | [Finite checks Q02 and Q10](refutation_queue_receipt.json), with the [executable checker](refutations.py). Read `idea:witness` and the parked proposal `F16`. | A directed witnessed pair plus refusal on its diagonal forces unequal endpoints on the stated model. The converse relation needs further terms. Recording presence discards multiplicity. Neither result establishes how an encounter felt. |
 | Could another history give the same report? | Idea records `annex:08` and `lab:handout:01`, alongside Q07 in the finite receipt. | A compatible reconstruction can exhibit a possibility. Selecting one leaves open which history supplied the twins’ record. Preserve each participant’s words before playback and keep later revisions separately. |
 
-The source Lean module is the lab’s standalone four-root prototype. It differs from the [maintained Genesis module](../../../fm/lean/Eschaton.lean). The preview of the joke, the two response laws and a rule for reading the record each supply terms. The modeled success of that rule leaves the source of felt presence open.
+The source Lean module is the lab’s standalone four-root prototype. It differs from the [maintained Genesis module](../../../fm/lean/U1/Eschaton.lean). The preview of the joke, the two response laws and a rule for reading the record each supply terms. The modeled success of that rule leaves the source of felt presence open.
 
 ## Reading and replay
 
