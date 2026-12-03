@@ -1730,8 +1730,8 @@
       "LegacyU1Imports"
     ],
     "exit_code": 0,
-    "jobs": 274,
-    "log_sha256": "542a1590929bb2e4e81fd5f3a3fdbb4d79f275a666edeb97d7e7958bcda5d152",
+    "jobs": 275,
+    "log_sha256": "f6161e4d3d066eb443a44b8d93e789d521cfbcac23308430f4f20ad3491a519d",
     "scoped_source_paths": [
       "fm/lean/AcceptanceLawCollision.lean",
       "fm/lean/ActivationScore.lean",
@@ -1960,6 +1960,7 @@
       "fm/lean/TwoMoves.lean",
       "fm/lean/TwoSidedCorrection.lean",
       "fm/lean/TwoSidedCorrectionControls.lean",
+      "fm/lean/U1/BypassContact.lean",
       "fm/lean/U1/ColumnInstallation.lean",
       "fm/lean/U1/ComputationDescent.lean",
       "fm/lean/U1/ContactHandoff.lean",
@@ -2001,15 +2002,15 @@
       "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
       "lean4/Tfqm/LggrFiniteResults.lean"
     ],
-    "source_list_sha256": "152bf78aae834994fd583c404d1653e2d5dd53761fdd5ce8d4d89f1cacf83e42",
+    "source_list_sha256": "c5c8dd3d99bacd9bb477bc0d290feb77c19015f807d1c1d1a34d39c946b189ed",
     "source_list_algorithm": "UTF-8 sorted repo path, tab, lowercase SHA-256 of raw source, LF, then SHA-256 of the concatenation",
-    "lakefile_sha256": "8e5f1769cef8dc5d020c892d2e86ad4ca41441fffc404e25c7eb7e25d6ac2b1e",
+    "lakefile_sha256": "176af354d89cfa0a7ece00549f5752b896bc7313ba422259c77bf07c3a6ed6a7",
     "lake_manifest_sha256": "f9932fa4bbde79e95652098090940d98e20a0d32171186bdad6f507df61f5b2c",
     "checkpoint_axiom_sets_rechecked": 195,
     "axiom_sets": "public_checkpoint_theorem_axioms",
     "axiom_check": "lake env lean on an import Checkpoint file with #print axioms for every key; compared all names and sets",
     "flat_audit": {
-      "source_files": 579,
+      "source_files": 580,
       "raw_duplicate_groups": 0,
       "whole_token_duplicate_groups": 0,
       "source_walk_root_count": 36,
