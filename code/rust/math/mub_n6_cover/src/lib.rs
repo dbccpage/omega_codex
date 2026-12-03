@@ -7,6 +7,7 @@
 #![deny(clippy::float_arithmetic)]
 
 pub mod cover_tree;
+pub mod dita_torus_global;
 pub mod hadamard;
 pub mod interval;
 

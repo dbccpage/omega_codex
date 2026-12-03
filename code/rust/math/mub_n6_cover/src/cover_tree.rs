@@ -658,7 +658,7 @@ fn verify_node(
                 });
             }
 
-            verify_leaf_witness(*tag, witness)?;
+            verify_leaf_witness(*tag, witness, &actual_box, &m)?;
 
             match observed_min_margin {
                 Some(cur) if &m < cur => *cur = m,
@@ -721,7 +721,12 @@ fn verify_node(
     }
 }
 
-fn verify_leaf_witness(tag: WitnessTag, witness: &CertWitness) -> Result<(), CoverError> {
+fn verify_leaf_witness(
+    tag: WitnessTag,
+    witness: &CertWitness,
+    expected_box: &[(BigRational, BigRational)],
+    leaf_margin: &BigRational,
+) -> Result<(), CoverError> {
     match (tag, witness) {
         (
             WitnessTag::QuartetBipartiteCliqueExclusion,
@@ -810,11 +815,45 @@ fn verify_leaf_witness(tag: WitnessTag, witness: &CertWitness) -> Result<(), Cov
             Ok(())
         }
         (
+            WitnessTag::TriangleExterior,
+            CertWitness::ResidualBound { summary },
+        ) => {
+            if summary.trim().is_empty() {
+                return Err(CoverError::InvalidWitness {
+                    tag,
+                    detail: "ResidualBound summary must not be empty".to_string(),
+                });
+            }
+            if expected_box.len() != 2 {
+                return Err(CoverError::InvalidWitness {
+                    tag,
+                    detail: format!(
+                        "TriangleExterior requires 2D box, got {}D",
+                        expected_box.len()
+                    ),
+                });
+            }
+            let (ref a0, ref a1) = expected_box[0];
+            let (ref b0, ref b1) = expected_box[1];
+            let sixth = BigRational::new(BigInt::one(), BigInt::from(6u32));
+            let cond1 = -(a1 + b1) >= *leaf_margin;
+            let cond2 = (b0 - a1) - &sixth >= *leaf_margin;
+            let cond3 = a0 >= leaf_margin;
+            if !(cond1 || cond2 || cond3) {
+                return Err(CoverError::InvalidWitness {
+                    tag,
+                    detail: format!(
+                        "box [{a0}, {a1}] x [{b0}, {b1}] is not strictly exterior to Omega_FT with margin >= {leaf_margin}"
+                    ),
+                });
+            }
+            Ok(())
+        }
+        (
             WitnessTag::OverlapGap
             | WitnessTag::HadamardOrthogonalityDefect
             | WitnessTag::KrawczykContraction
             | WitnessTag::StrictSeedNegativeR
-            | WitnessTag::TriangleExterior
             | WitnessTag::CauchyBinetMinor
             | WitnessTag::FourierChargeObstruction,
             CertWitness::ResidualBound { summary },
@@ -1023,7 +1062,7 @@ pub fn verify_third_basis_6_clique_exclusion(
     Ok(())
 }
 
-fn enumerate_6_cliques(m: usize, adj: &[Vec<bool>]) -> Vec<[usize; 6]> {
+pub fn enumerate_6_cliques(m: usize, adj: &[Vec<bool>]) -> Vec<[usize; 6]> {
     let mut out = Vec::new();
     if m < 6 {
         return out;
@@ -1089,7 +1128,7 @@ fn enumerate_6_cliques(m: usize, adj: &[Vec<bool>]) -> Vec<[usize; 6]> {
     out
 }
 
-fn has_bipartite_6_clique(m: usize, ortho_adj: &[Vec<bool>], unb_adj: &[Vec<bool>]) -> bool {
+pub fn has_bipartite_6_clique(m: usize, ortho_adj: &[Vec<bool>], unb_adj: &[Vec<bool>]) -> bool {
     if m < 12 {
         return false;
     }
@@ -1838,6 +1877,99 @@ mod tests {
         assert!(matches!(
             verify_third_basis_6_clique_exclusion(&[bad_label], &[]),
             Err(CoverError::NonCanonicalRational { .. })
+        ));
+    }
+
+    #[test]
+    fn triangle_exterior_replay_positive_and_forged_negative_controls() {
+        // Forged TriangleExterior overlapping Omega_FT:
+        // [-1/12, -1/24] x [0, 1/12] satisfies a1 + b0 = -1/24 < 0 (false positive for unsound rule),
+        // yet contains (-1/24, 1/12) in Omega_FT and has a1 + b1 = +1/24 > 0, b0 - a1 = 1/24 < 1/6, a0 = -1/12 < 0.
+        let forged_domain = vec![iv(-1, 12, -1, 24), iv(0, 1, 1, 12)];
+        let min_margin = ExactRat::from_i64(1, 1000).unwrap();
+        let forged_leaf = CoverNode::leaf(
+            forged_domain.clone(),
+            WitnessTag::TriangleExterior,
+            ExactRat::from_i64(1, 24).unwrap(),
+            CertWitness::ResidualBound {
+                summary: "forged exterior using unsound a1 + b0 < 0".to_string(),
+            },
+        );
+        let forged_cert =
+            ExactCoverTreeV1::build(forged_domain, min_margin.clone(), forged_leaf).unwrap();
+        assert!(matches!(
+            verify_cover_tree(&forged_cert),
+            Err(CoverError::InvalidWitness {
+                tag: WitnessTag::TriangleExterior,
+                ..
+            })
+        ));
+
+        // Strictly exterior box [-1/12, -1/24] x [0, 1/48] has -(a1 + b1) = 1/48 > 0:
+        // passes with margin = 1/48, fails closed if claimed margin = 1/24 > 1/48.
+        let valid_domain = vec![iv(-1, 12, -1, 24), iv(0, 1, 1, 48)];
+        let valid_leaf = CoverNode::leaf(
+            valid_domain.clone(),
+            WitnessTag::TriangleExterior,
+            ExactRat::from_i64(1, 48).unwrap(),
+            CertWitness::ResidualBound {
+                summary: "a1 + b1 <= -1/48".to_string(),
+            },
+        );
+        let valid_cert =
+            ExactCoverTreeV1::build(valid_domain.clone(), min_margin.clone(), valid_leaf).unwrap();
+        assert!(verify_cover_tree(&valid_cert).is_ok());
+
+        let overclaimed_leaf = CoverNode::leaf(
+            valid_domain.clone(),
+            WitnessTag::TriangleExterior,
+            ExactRat::from_i64(1, 24).unwrap(),
+            CertWitness::ResidualBound {
+                summary: "overclaimed margin 1/24 > 1/48".to_string(),
+            },
+        );
+        let overclaimed_cert =
+            ExactCoverTreeV1::build(valid_domain, min_margin.clone(), overclaimed_leaf).unwrap();
+        assert!(matches!(
+            verify_cover_tree(&overclaimed_cert),
+            Err(CoverError::InvalidWitness {
+                tag: WitnessTag::TriangleExterior,
+                ..
+            })
+        ));
+
+        // Second condition: b0 - a1 - 1/6 >= margin, e.g. [-1/12, -1/24] x [7/48, 1/6]:
+        // b0 - a1 = 7/48 + 1/24 = 9/48 = 3/16; 3/16 - 1/6 = 1/48.
+        let upper_domain = vec![iv(-1, 12, -1, 24), iv(7, 48, 1, 6)];
+        let upper_leaf = CoverNode::leaf(
+            upper_domain.clone(),
+            WitnessTag::TriangleExterior,
+            ExactRat::from_i64(1, 48).unwrap(),
+            CertWitness::ResidualBound {
+                summary: "b0 - a1 - 1/6 >= 1/48".to_string(),
+            },
+        );
+        let upper_cert =
+            ExactCoverTreeV1::build(upper_domain, min_margin.clone(), upper_leaf).unwrap();
+        assert!(verify_cover_tree(&upper_cert).is_ok());
+
+        // 1D box tagged TriangleExterior must fail closed
+        let dim1_domain = vec![iv(1, 4, 1, 2)];
+        let dim1_leaf = CoverNode::leaf(
+            dim1_domain.clone(),
+            WitnessTag::TriangleExterior,
+            ExactRat::from_i64(1, 4).unwrap(),
+            CertWitness::ResidualBound {
+                summary: "wrong dim".to_string(),
+            },
+        );
+        let dim1_cert = ExactCoverTreeV1::build(dim1_domain, min_margin, dim1_leaf).unwrap();
+        assert!(matches!(
+            verify_cover_tree(&dim1_cert),
+            Err(CoverError::InvalidWitness {
+                tag: WitnessTag::TriangleExterior,
+                ..
+            })
         ));
     }
 }
