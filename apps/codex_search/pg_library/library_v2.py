@@ -1,4 +1,4 @@
-"""omega_library_v2 load, embed queue, and the read path for an agent.
+"""omega_library load, embed queue, and the read path for an agent.
 
 The book number is the key. Text lives in text_body. A vector lives in
 embedding and is never null. Unfinished texts are rows in embed_job.
@@ -110,7 +110,7 @@ def apply_schema(uri: str | None = None) -> None:
     sql = SCHEMA_PATH.read_text(encoding="utf-8")
     with _connect(uri or local_uri(), autocommit=True) as conn:
         conn.execute(sql)
-    print("APPLIED omega_library_v2", flush=True)
+    print("APPLIED omega_library", flush=True)
 
 
 def _cards(catalog: Path) -> list[dict[str, Any]]:
@@ -168,7 +168,7 @@ def import_library(library: Path = DEFAULT_LIBRARY, uri: str | None = None) -> d
 def _insert_work(conn: Any, card: dict[str, Any], book: int, filename: str, byte_size: int) -> None:
     conn.execute(
         """
-        INSERT INTO omega_library_v2.work (
+        INSERT INTO omega_library.work (
             book, byte_sha, title, slug, kind,
             floor_code, floor_name, rack_code, rack_name, shelf_code, shelf_name,
             filename, copy_ord, byte_size
@@ -205,7 +205,7 @@ def _insert_names(conn: Any, card: dict[str, Any], book: int, filename: str) -> 
     with conn.cursor() as cur:
         cur.executemany(
             """
-            INSERT INTO omega_library_v2.work_name (book, name_kind, name)
+            INSERT INTO omega_library.work_name (book, name_kind, name)
             VALUES (%s, %s, %s)
             ON CONFLICT DO NOTHING
             """,
@@ -237,7 +237,7 @@ def _insert_windows(conn: Any, book: int, windows: Iterable[dict[str, Any]]) -> 
     with conn.cursor() as cur:
         cur.executemany(
             """
-            INSERT INTO omega_library_v2.text_body (text_sha, body)
+            INSERT INTO omega_library.text_body (text_sha, body)
             VALUES (%s, %s)
             ON CONFLICT (text_sha) DO NOTHING
             """,
@@ -245,7 +245,7 @@ def _insert_windows(conn: Any, book: int, windows: Iterable[dict[str, Any]]) -> 
         )
         cur.executemany(
             """
-            INSERT INTO omega_library_v2.span (
+            INSERT INTO omega_library.span (
                 span_id, book, ordinal, line_start, line_end, text_sha, word_count
             ) VALUES (%s, %s, %s, %s, %s, %s, %s)
             ON CONFLICT (span_id) DO NOTHING
@@ -254,10 +254,10 @@ def _insert_windows(conn: Any, book: int, windows: Iterable[dict[str, Any]]) -> 
         )
         cur.executemany(
             """
-            INSERT INTO omega_library_v2.embed_job (text_sha)
+            INSERT INTO omega_library.embed_job (text_sha)
             SELECT %s
             WHERE NOT EXISTS (
-                SELECT 1 FROM omega_library_v2.embedding e
+                SELECT 1 FROM omega_library.embedding e
                 WHERE e.text_sha = %s AND e.model_id = 1
             )
             ON CONFLICT DO NOTHING
@@ -274,7 +274,7 @@ def build_gin(uri: str | None = None) -> None:
         conn.execute(
             """
             CREATE INDEX IF NOT EXISTS text_body_fts
-                ON omega_library_v2.text_body
+                ON omega_library.text_body
                 USING GIN (to_tsvector('english', body))
             """
         )
@@ -289,7 +289,7 @@ def build_hnsw(uri: str | None = None) -> None:
         conn.execute(
             """
             CREATE INDEX IF NOT EXISTS embedding_hnsw
-                ON omega_library_v2.embedding
+                ON omega_library.embedding
                 USING hnsw (vec halfvec_cosine_ops)
                 WITH (m = 12, ef_construction = 64)
             """
@@ -300,12 +300,12 @@ def build_hnsw(uri: str | None = None) -> None:
 def _requeue_claims(conn: Any) -> None:
     conn.execute(
         """
-        INSERT INTO omega_library_v2.embed_job (text_sha)
-        SELECT text_sha FROM omega_library_v2.embed_claim
+        INSERT INTO omega_library.embed_job (text_sha)
+        SELECT text_sha FROM omega_library.embed_claim
         ON CONFLICT DO NOTHING
         """
     )
-    conn.execute("DELETE FROM omega_library_v2.embed_claim")
+    conn.execute("DELETE FROM omega_library.embed_claim")
     conn.commit()
 
 
@@ -327,17 +327,17 @@ def embed_jobs(
                 """
                 WITH grabbed AS (
                     SELECT text_sha
-                      FROM omega_library_v2.embed_job
+                      FROM omega_library.embed_job
                      LIMIT %s
                        FOR UPDATE SKIP LOCKED
                 ),
                 moved AS (
-                    DELETE FROM omega_library_v2.embed_job j
+                    DELETE FROM omega_library.embed_job j
                     USING grabbed g
                     WHERE j.text_sha = g.text_sha
                     RETURNING j.text_sha
                 )
-                INSERT INTO omega_library_v2.embed_claim (text_sha)
+                INSERT INTO omega_library.embed_claim (text_sha)
                 SELECT text_sha FROM moved
                 RETURNING text_sha
                 """,
@@ -349,7 +349,7 @@ def embed_jobs(
             hashes = [row[0] for row in grabbed]
             bodies = dict(
                 conn.execute(
-                    "SELECT text_sha, body FROM omega_library_v2.text_body WHERE text_sha = ANY(%s)",
+                    "SELECT text_sha, body FROM omega_library.text_body WHERE text_sha = ANY(%s)",
                     (hashes,),
                 ).fetchall()
             )
@@ -370,7 +370,7 @@ def embed_jobs(
             with conn.transaction():
                 conn.execute(
                     """
-                    INSERT INTO omega_library_v2.embedding (text_sha, model_id, vec)
+                    INSERT INTO omega_library.embedding (text_sha, model_id, vec)
                     SELECT h, %s, e::halfvec(384)
                       FROM unnest(%s::text[], %s::text[]) AS u(h, e)
                     ON CONFLICT (text_sha, model_id) DO NOTHING
@@ -378,7 +378,7 @@ def embed_jobs(
                     (MODEL_ID, ordered, halfvecs),
                 )
                 conn.execute(
-                    "DELETE FROM omega_library_v2.embed_claim WHERE text_sha = ANY(%s)",
+                    "DELETE FROM omega_library.embed_claim WHERE text_sha = ANY(%s)",
                     (ordered,),
                 )
             write_s = time.perf_counter() - t_write
@@ -397,12 +397,12 @@ def census(uri: str | None = None) -> dict[str, int]:
         row = conn.execute(
             """
             SELECT
-                (SELECT count(*) FROM omega_library_v2.work),
-                (SELECT count(*) FROM omega_library_v2.span),
-                (SELECT count(*) FROM omega_library_v2.text_body),
-                (SELECT count(*) FROM omega_library_v2.embedding),
-                (SELECT count(*) FROM omega_library_v2.embed_job),
-                (SELECT count(*) FROM omega_library_v2.embed_claim)
+                (SELECT count(*) FROM omega_library.work),
+                (SELECT count(*) FROM omega_library.span),
+                (SELECT count(*) FROM omega_library.text_body),
+                (SELECT count(*) FROM omega_library.embedding),
+                (SELECT count(*) FROM omega_library.embed_job),
+                (SELECT count(*) FROM omega_library.embed_claim)
             """
         ).fetchone()
     keys = ("works", "spans", "texts", "embeddings", "jobs", "claims")
@@ -419,14 +419,14 @@ def search(query: str, limit: int = 8, uri: str | None = None) -> list[dict[str,
     with _connect(uri, autocommit=True) as conn:
         lexical = conn.execute(
             "SELECT book, title, span_id, line_start, line_end, filename, call_number, score "
-            "FROM omega_library_v2.search_lexical(%s, %s)",
+            "FROM omega_library.search_lexical(%s, %s)",
             (query, max(limit * 4, limit)),
         ).fetchall()
         indexed = conn.execute(
             """
             SELECT 1
               FROM pg_indexes
-             WHERE schemaname = 'omega_library_v2'
+             WHERE schemaname = 'omega_library'
                AND indexname = 'embedding_hnsw'
             """
         ).fetchone()
@@ -441,7 +441,7 @@ def search(query: str, limit: int = 8, uri: str | None = None) -> list[dict[str,
             )
             semantic = conn.execute(
                 "SELECT book, title, span_id, line_start, line_end, filename, call_number, distance "
-                "FROM omega_library_v2.search_semantic(%s::halfvec(384), %s)",
+                "FROM omega_library.search_semantic(%s::halfvec(384), %s)",
                 (_format_halfvec(vecs[0]), max(limit * 4, limit)),
             ).fetchall()
     scores: dict[str, float] = {}
@@ -479,7 +479,7 @@ def fetch_span(span_id: str, uri: str | None = None) -> dict[str, Any] | None:
     with _connect(uri or local_uri(), autocommit=True) as conn:
         row = conn.execute(
             "SELECT book, title, span_id, line_start, line_end, filename, body "
-            "FROM omega_library_v2.fetch_span(%s)",
+            "FROM omega_library.fetch_span(%s)",
             (span_id,),
         ).fetchone()
     if row is None:
@@ -501,7 +501,7 @@ def intersections(book: int, limit: int = 8, uri: str | None = None) -> list[dic
         anchors = conn.execute(
             """
             SELECT span_id
-              FROM omega_library_v2.span
+              FROM omega_library.span
              WHERE book = %s
              ORDER BY ordinal
             """,
@@ -516,7 +516,7 @@ def intersections(book: int, limit: int = 8, uri: str | None = None) -> list[dic
             rows = conn.execute(
                 """
                 SELECT book, title, span_id, line_start, line_end, filename, distance
-                  FROM omega_library_v2.intersect_span(%s, %s)
+                  FROM omega_library.intersect_span(%s, %s)
                 """,
                 (span_id, 5),
             ).fetchall()
@@ -552,7 +552,7 @@ def accept_neighbor(src_span: str, dst_span: str, uri: str | None = None) -> Non
     with _connect(uri or local_uri()) as conn:
         conn.execute(
             """
-            INSERT INTO omega_library_v2.neighbor (src_span, dst_span, model_id)
+            INSERT INTO omega_library.neighbor (src_span, dst_span, model_id)
             VALUES (%s, %s, %s)
             ON CONFLICT DO NOTHING
             """,
