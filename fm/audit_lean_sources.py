@@ -125,10 +125,22 @@ def scoped_sources(package: Path, targets: list[str]) -> set[str]:
     """Follow the selected libraries and their actual imports through every local source root."""
     repository = package.parents[1].resolve()
     libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
-    by_name = {lib["name"]: lib.get("roots", [lib["name"]]) for lib in libs}
+    by_name = {lib["name"]: lib for lib in libs}
     owners = lake_sources(package, libs)
-    todo = [owners[name] for target in targets
-            for name in ([target[1:]] if target.startswith("+") else by_name[target])]
+    pending = list(targets)
+    visited = set()
+    todo = []
+    while pending:
+        target = pending.pop()
+        if target in visited:
+            continue
+        visited.add(target)
+        if target.startswith("+"):
+            todo.append(owners[target[1:]])
+        else:
+            lib = by_name[target]
+            todo.extend(owners[name] for name in lib.get("roots", [target]))
+            pending.extend(lib.get("needs", []))
     paths = set()
     while todo:
         source = todo.pop().resolve(strict=True)
@@ -155,7 +167,7 @@ def check_lake_roots(package: Path, manifest: dict) -> None:
     if len(replays) != 6 or len(set(replays)) != 6 or set(replays) != cited:
         raise ValueError("Expected six distinct bridge replays matching the bridge records")
     required = {"CosmosCheckpoint": [roots["checkpoint"]], "SpineReplays": replays}
-    u1_targets = {"GenesisFoundations", "GenesisPrototype", "U1ContactChecks"}
+    u1_targets = {"U1Foundations", "U1ContactChecks"}
     u1_files = {"U1/" + name + ".lean" for lib in lake["lean_lib"] if lib["name"] in u1_targets
                 and lib.get("srcDir") == "U1" for name in lib.get("roots", [lib["name"]])}
     if u1_files != set(roots["u1"]) or not u1_targets.issubset(lake["defaultTargets"]):
@@ -169,7 +181,9 @@ def check_lake_roots(package: Path, manifest: dict) -> None:
         if (owners.get(old) != package / "LegacyImports" / (old + ".lean")
                 or "U1/" + new + ".lean" not in u1_files):
             raise ValueError(f"Invalid U1 import alias: {old} -> {new}")
-    required["LegacyU1Imports"] = list(aliases)
+    required["GenesisFoundations"] = [name for name in aliases if name != "GenesisPrototype"]
+    required["GenesisPrototype"] = ["GenesisPrototype"]
+    required["LegacyU1Imports"] = []
     for lib in lake["lean_lib"]:
         if lib["name"] in u1_targets:
             required[lib["name"]] = lib.get("roots", [lib["name"]])
@@ -181,6 +195,11 @@ def check_lake_roots(package: Path, manifest: dict) -> None:
         facets = lib.get("defaultFacets", ["leanArts"])
         if isinstance(facets, str):
             facets = [facets]
+        if target == "LegacyU1Imports":
+            if (lib.get("roots") != [] or "extraDep" not in facets
+                    or set(lib.get("needs", [])) != {"GenesisFoundations", "GenesisPrototype"}):
+                raise ValueError("LegacyU1Imports must build both published libraries")
+            continue
         if "leanArts" not in facets:
             raise ValueError(f"{target} defaultFacets must include leanArts")
         needed = {Path(name).stem for name in filenames}
