@@ -1,6 +1,6 @@
 ---
 name: github
-description: "Git and GitHub work: commits, pushes, pulls, branches, PRs, PR reviews, guardrail hooks, conflicts, stash, and sync."
+description: "Use for Git and GitHub work. Commits, pushes, pulls, branches, PRs, PR red-team reviews, git guardrails/safety hooks, conflicts, stash, sync flows."
 invocation: discipline
 operad_source_colours: ["State"]
 operad_target_colour: "State"

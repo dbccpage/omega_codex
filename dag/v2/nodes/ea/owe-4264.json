@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): AIT-G3: concrete SHA-256 replay packet with 23 unit cases and 21 rejected mutations Read in dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/authorization_incompleteness_theory_claim_ledger.md (sha256 2f6a9075292e), Ledger row AIT-G3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6336153bbf58468c3332d1a9c4ed5f9a42248b6e4ab25ac86aa688743775fe69",

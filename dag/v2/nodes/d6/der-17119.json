@@ -78,7 +78,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Internal response blocks preserve the graph stores and all control fields other than observation and budget. A supplied attachment grows them under the source validity and liveness hypotheses. A proposal on a halted state has no effect, and the blind-pair example resolves obstruction internally without growing the stores.",
   "statement_sha256": "e0200f95213fd2c59e8454ddc2badba1282e09596d1ea4a4664f53b16f9810f8",

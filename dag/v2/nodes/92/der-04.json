@@ -144,7 +144,7 @@
     "N12",
     "N33"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Under swap-equivariant access on S2Bool, internal observation-only procedures give identical outputs on both slots, whereas external referent-indexed identity queries distinguish them; symmetry-preserving multi-element offers avoid single-choice collapse on Fin 3.",
   "statement_sha256": "1b1065951736c3e47f19a69e5e96863a268533131fc4ae021367703053f67a3d",

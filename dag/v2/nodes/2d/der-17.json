@@ -109,7 +109,7 @@
     "N12",
     "N24"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Worlds agreeing on operational support replay to identical support and identical violation/quiescence verdicts, whereas panel re-entry grows the represented view store by the re-entered panel size (effectual_outside_dichotomy); panel signature agreement is an equivalence relation; no internal evaluator eval : Code -> Code -> Bool represents its own diagonal negation diagNeg, and for any finite code list cs : List C and evaluator ev : C -> World -> Event -> World, diagEvent cs ev differs from every c in cs at (genesis, note 0), while Option ConstitutionDesc provides a typed refusal extension evalOpt. The diagonal world diagEvent cs ev w e changes only the notes field of w, which lies outside supp; tower_persists therefore exhibits a support-invisible difference (in notes length) from every listed code, not a semantic incompleteness of the operational support.",
   "statement_sha256": "044937d6628657f4684841f35768d27963dec9b487e779270eab23b5c6d17992",

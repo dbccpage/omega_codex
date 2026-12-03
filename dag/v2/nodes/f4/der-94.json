@@ -127,7 +127,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/CabelloParity.lean (core-only reconstruction of 19L57G1@217130a:research/p208b_contextuality_nonlocality/lean/ContextualityNonlocality.lean; structural obstruction over the class of Nat valuations, finite combinatorics only, not a Born-rule or Gleason result): on one supplied table of 18 rays in {-1,0,1}^4 and 9 contexts, every context is four distinct pairwise orthogonal rays under the integer dot product and every ray lies in exactly two contexts (contexts_distinct, all_contexts_orthogonal, all_rays_degree_two, decided); a double-counting identity for any context table (double_count) with degree two gives total context sum = 2 * ray sum (total_eq_twice_ray_sum), so no v : Fin 18 -> Nat gives every context the sum 1 (cabello_valuation_obstruction). The parity step reads the same table the orthogonality and degree checks read, which the source did not. Negative fixtures, decided: deleting context 8 leaves ray 6 at degree 1 (dropped_context_breaks_degree) and admits an explicit valuation with all eight remaining context sums 1 (dropped_context_valuation). Ray indices are reconciled with atlas WDP quantum.py:H020 by the coordinate map (x,y,z,w) -> (w,y,x,z) up to sign (h020_reconciliation, h020Index_injective).",
   "statement_sha256": "86c1f477d1250939cd2f43a16c658481bbf7b7dd708d1804bbf25e7962230bfb",

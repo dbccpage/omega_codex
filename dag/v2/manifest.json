@@ -29,7 +29,7 @@
   },
   "description": "Directed acyclic graph recording the initial mark '<>' with R1 led by the supplied U0 orbit and the oriented floor retained for comparison, classifying each node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "lean_inventory_ref": "indexes/lean_inventory.json",
-  "migrated_from_v1_sha256": "bb97b4b7673a418d3377dfebe04e80c9327f4c9cbbdb11332341e60dbfca8177",
+  "migrated_from_v1_sha256": "646d5dd1eabfa49dd69dc5606f64167dfe07bfcaf57dff146fb2fc1d618c3f7d",
   "review_checkpoints": [
     {
       "artifacts": [
@@ -471,7 +471,7 @@
     "max_stem_chars": 80,
     "prefix_hex_chars": 2
   },
-  "snapshot_seq": 28,
+  "snapshot_seq": 30,
   "source_graphs_ref": "indexes/source_graphs_tfqm.json",
   "subject_systems_ref": "dag/taxonomy/subject_systems.json",
   "terms_catalog_ref": "indexes/terms_catalog.json",

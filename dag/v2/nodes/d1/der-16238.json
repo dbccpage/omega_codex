@@ -61,7 +61,7 @@
     "N01",
     "N24"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Seven binary stacks suffice to prepare c times (length(x)+1) to the power d in unary credits while keeping the input and witness. Induction on the fixed exponent supplies a polynomial instruction bound and covers zero coefficient and zero exponent.",
   "statement_sha256": "d42a111dc6782138edbc2a8c6c355baa713b3e39872709053fcb58a095cbd79c",

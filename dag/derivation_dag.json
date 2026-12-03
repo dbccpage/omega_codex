@@ -67777,7 +67777,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
-          "atlas/eschaton/owe_3568_relative_compression.md",
+          "dag/derivations/09_information/owe_3568_relative_compression.md",
           "education/004_u1_genesis/primitives/omega_codex_eschaton/Relative_Compression.md",
           "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/relative_compression.json",
           "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/relative_compression_compat.json"

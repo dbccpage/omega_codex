@@ -92,7 +92,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp qs06 higher order interference born rule difference formalizes exact relations verified by Lean theorems sorkin_I2_cross, sorkin_I3_biadditive over declared finite carriers.",
   "statement_sha256": "45601c7f12c8771b8dda8819712e1d79210f7dbf992decba7dbf0267a0a2e5d4",

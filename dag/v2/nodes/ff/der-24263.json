@@ -71,7 +71,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "For every natural B, a function sending every index below B+1 to a value below B takes equal values at two distinct indices below B+1. The proof uses the finite list length bound and requires no choice axiom.",
   "statement_sha256": "6aa143356ef47377f9a2e30fa5eab31cc1cda7f68a23463cdb599232f77fd0c8",

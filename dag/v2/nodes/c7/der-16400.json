@@ -81,7 +81,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Delta descends on the two residual-quotient arguments with output modulo S exactly when delta is congruent modulo S. Two pairs of equivalent representatives whose deltas are unrelated by S refute any such factor.",
   "statement_sha256": "39db748f18044aa6844c1c81555508d9b32c1cccf9b5d79a5bc5d045d075daf8",

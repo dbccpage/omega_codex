@@ -84,7 +84,7 @@
     "N01",
     "N21"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/LocalReplacementObstructions.lean (core-only Lean 4.33.0, 17 public theorems, 7 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): punctured-Fano replacement misses Fano-free unsatisfiable cores, witnessed by non-linear K_5^(3) (k5_unsat) and the strictly linear 9-vertex 12-line affine plane AG(2,3) / STS(9) (ag23_uniform_and_linear, ag23_unsat, ag23_eleven_impossible), in which every 7-vertex subset spans at most 5 lines (ag23_no_7v_6e_subpatch). Deleting two intersecting lines of AG(2,3) yields a 10-line linear Fano-free patch ag23TenPatch forcing a = b = c with unique interior realization (a, !a, !a, a, !a, !a) and exact x1 parsimonious counting compression on boundary-agreeing ambient assignments (empty-context countModels 9 ag23TenPatch = 2) (ten_forces_agreement, ten_realizes_agreement, ten_boundary_iff, ten_interior_unique, ten_extension_count, countModels_ten_parsimonious). On Boolean support (excluding a boundary assignment when the boundary contains no whole hyperedge), every finite 3-uniform hyperforest is satisfiable and 3-boundary transparent on any 3 distinct non-edge ports (hyperforest_distinct_ports, hyperforest_three_boundary_transparent, hyperforest_sat, hyperforest_forces_no_binary_relation, hyperforest_forces_no_nonedge_ternary_relation), fixing |B| = 4 as the exact threshold for acyclic Boolean-support exclusion (whereas exact multiplicity already detects structure at |B| = 2, DER-44984). Scope: high-girth 3-chromatic hypergraph existence is imported; OWE-51 stays open.",
   "statement_sha256": "159244b5ad337e07c05372db3f8ecaa2a271995a5c103e40690a033180e27ccb",

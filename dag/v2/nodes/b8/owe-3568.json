@@ -19,9 +19,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "d9ae300e40de8b6936283a4238dc64650e7d22708be3011a13d0dd007da667fe",
+      "content_sha256": "7f837d62fba7bcad137830560bb34fd05bb285ab9542be4b079dcddccb05252d",
       "kind": "local_disk",
-      "path": "atlas/eschaton/owe_3568_relative_compression.md",
+      "path": "dag/derivations/09_information/owe_3568_relative_compression.md",
       "role": "document_reference"
     },
     {
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Compression: absolute adequacy iff injective on D; signature quotient pQ is exact, adequate and coarsest; chain class-count bound (chain_bounded). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Compression row. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Compression.lean:absolute_adequacy_iff_injective, pQ_coarsest) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ab874d1cb073d225b17e326ee4b9ffa096e2749e7f4b8ca842c314fb70dc7ff9",

@@ -1,0 +1,29 @@
+{
+  "schema": "pfp.native-sidecar.availability.v1",
+  "status": "AVAILABLE_SOURCE_EXTRACTED_NATIVE",
+  "scope": "Standalone source-extracted exact characteristic-polynomial arithmetic; not full PFP/OPERADS/EIS/PCIV host.",
+  "retained_original_binary": {
+    "status": "UNEXECUTED_PROVENANCE_UNBOUND",
+    "initial_receipt": "dag\\benchmark\\native_sidecar_host\\initial_retained_binary_availability.json",
+    "initial_receipt_sha256": "d511e9e107c934e8f543d4b388a8f3569ec2c5316dd007e89279304a0620a6e2"
+  },
+  "native_wrapper": {
+    "path": "dag\\benchmark\\native_sidecar_host\\target\\debug\\pfp-native-sidecar-host.exe",
+    "sha256": "718052d6d149466f8661ba759475d0edc3f7f792973a24014ebcfa57431dee2f",
+    "bytes": 705536
+  },
+  "build_receipt_sha256": "3fe84e42cd950f27f612241079d73fff375c59747c6b6d7a5f9ebb589e7d1ada",
+  "smoke_receipt_sha256": "0c6e457c7ae213df01ed68484818c16393da2f48830668192377e7ef0a517027",
+  "smoke_status": "PASS",
+  "tests_run": 15,
+  "validation_sha256": "e3701556a0c36a16f52401576a3afcb87b6423fb860fa7919371de51998795bc",
+  "provider_calls": 0,
+  "lock_preservation": {
+    "policy": "preserved_existing",
+    "before_sha256": "5de9bfeed47fb8733629520805b0c861befe28eccd3e65268927c97ef7a83c20",
+    "after_sha256": "5de9bfeed47fb8733629520805b0c861befe28eccd3e65268927c97ef7a83c20",
+    "generate_lockfile_called": false,
+    "checkpoint_index": "dag\\benchmark\\native_sidecar_host\\lock_preservation_checkpoint\\snapshot_index.json",
+    "checkpoint_index_sha256": "1d425c52c01f63e7b0926ce480204b11ffca64f8ec02c8f5d361018e8a962400"
+  }
+}

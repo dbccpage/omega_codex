@@ -118,7 +118,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Given local clock observers with registered succession, retained rational readouts on a common scale, and declared event matches on a finite connected bidirected graph with antisymmetric comparison offsets, a global additive correction fits all offsets exactly when every closed walk has sum zero. The potential is unique up to a common additive constant, and independent clock-origin changes preserve closed sums and exactness. A three-clock example has pairwise satisfiable offsets 1/2, 1/3 and 1/4 with nonzero cycle sum 13/12. This is a synchronization result for supplied comparisons. Elapsed time on a physical history requires a separate clock law.",
   "statement_sha256": "418ba1577387dcb99913efd43fb8ffe9674e399416d891e9ae9c126a0d42d0dd",

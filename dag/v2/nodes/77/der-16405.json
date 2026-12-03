@@ -77,7 +77,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On finite D, let b witness an internal symmetry break between p and q. Every common refinement r splits b’s witness pair, loses that symmetry, has more represented classes than p, and leaves neither a directional residual nor the specified symmetry break from r to q.",
   "statement_sha256": "72fd6d28c37fe15882983c309f00cd4faa4e7cc02d5cea5bb05b17d1c88d1ddb",

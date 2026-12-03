@@ -74,7 +74,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Every bare supply returns the same regime. In the empty genesis regime neither an instance nor an applicable rule supplies a derivation.",
   "statement_sha256": "0a6e51bc45e915dc053c899fef526849c391bedff776aa428e5a6ec92c0d41e1",
