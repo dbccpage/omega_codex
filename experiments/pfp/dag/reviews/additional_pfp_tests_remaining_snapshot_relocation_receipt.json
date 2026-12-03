@@ -1,0 +1,20 @@
+{
+  "reason": "Avoid duplicate auto-import of historical report arrays in additional_*.json shared DAG glob",
+  "snapshots": [
+    {
+      "old": "dag/reviews/additional_pfp_tests_remaining_checkpoint11_report.json",
+      "preserved_at": "dag/reviews/additional_pfp_tests_remaining_checkpoint11_report.json.snapshot",
+      "sha256": "ee69bb0235ab0763b2857192a19caf0ed0d2a703a352afa00522d90f69fd9b40"
+    },
+    {
+      "old": "dag/reviews/additional_pfp_tests_remaining_checkpoint14_report.json",
+      "preserved_at": "dag/reviews/additional_pfp_tests_remaining_checkpoint14_report.json.snapshot",
+      "sha256": "1342b2d09788fd11e4ce62309f96ffdf85cf5f2147c845b5a5712534435608cb"
+    },
+    {
+      "old": "dag/reviews/additional_pfp_tests_remaining_checkpoint15_report.json",
+      "preserved_at": "dag/reviews/additional_pfp_tests_remaining_checkpoint15_report.json.snapshot",
+      "sha256": "72c27e763a39c78a0c81a7f9689969221164dc97b6c665d5a1a7c0abdb52e1dc"
+    }
+  ]
+}
