@@ -3957,9 +3957,10 @@ def verify_frozen_sources_manifests(repo_root: Path) -> dict[str, Any]:
             rel_p = entry.get("relative_path") or (
                 f"experiments/computation/from_u0_to_computation/sources/{entry['name']}"
             )
-            fpath = sources_dir / Path(rel_p).relative_to(
+            relative_source = Path(rel_p).relative_to(
                 "experiments/computation/from_u0_to_computation/sources"
             )
+            fpath = sources_dir.joinpath(relative_source)
             require(fpath.is_file(), f"Missing frozen source file {fpath}")
             raw = fpath.read_bytes()
             require(b"\r" not in raw, f"Frozen file {rel_p} contains CRLF")

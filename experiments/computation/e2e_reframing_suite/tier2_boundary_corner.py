@@ -110,7 +110,8 @@ def _stage_u0_mini_tree_in_scratch(ctx: E2EContext, label: str) -> Path:
     dst_u0 = scratch_dir.joinpath("experiments", "computation", "from_u0_to_computation")
     dst_u0.parent.mkdir(parents=True, exist_ok=True)
     shutil.copytree(
-        src_u0.parent / "docs", dst_u0.parent / "docs",
+        src_u0.parent.joinpath("docs"),
+        dst_u0.parent.joinpath("docs"),
         ignore=shutil.ignore_patterns("_encyclopedia_intake", "pfp_classical_computation"),
     )
     for sub_name in ("code", "lean4"):
