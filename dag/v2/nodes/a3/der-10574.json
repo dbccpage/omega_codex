@@ -77,7 +77,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
+      "content_sha256": "6d6027ded1e0f83bfbbd1bbc733a261def4b8e140fad3ac198600bbb98de0dcd",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
