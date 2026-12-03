@@ -308,8 +308,10 @@ dependencies = [
  "num-integer",
  "num-rational",
  "num-traits",
+ "rustix",
  "serde_json",
  "sha2 0.10.9",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
