@@ -1999,7 +1999,23 @@ pub fn write_compact_cover_json(
     Ok((report, sha))
 }
 
-/// Parse and independently validate a compact cover JSON byte payload.
+fn json_interval_ratio(
+    interval: &crate::archive_io::JsonValue,
+    numerator: &str,
+    denominator: &str,
+) -> Result<BigRational, String> {
+    let num = interval.get(numerator)?.as_bigint()?;
+    let den = interval.get(denominator)?.as_bigint()?;
+    if !den.is_positive() {
+        return Err(format!("{denominator} must be positive"));
+    }
+    Ok(BigRational::new(num, den))
+}
+
+/// Check canonical JSON, the stored interval partition and the declared bound inequalities.
+///
+/// Exact interval witnesses are checked during generation by
+/// [certify_v_eq_iu_full_s1_cover]. This payload contains their summaries.
 pub fn verify_compact_cover_json_bytes(
     json_bytes: &[u8],
 ) -> Result<CompactCoverJsonSummary, String> {
@@ -2043,18 +2059,9 @@ pub fn verify_compact_cover_json_bytes(
 
         let mut subs = Vec::with_capacity(subs_v.len());
         for s_v in subs_v {
-            let t_lo_r = BigRational::new(
-                s_v.get("t_lo_num")?.as_bigint()?,
-                s_v.get("t_lo_den")?.as_bigint()?,
-            );
-            let t_hi_r = BigRational::new(
-                s_v.get("t_hi_num")?.as_bigint()?,
-                s_v.get("t_hi_den")?.as_bigint()?,
-            );
-            let t_mid_r = BigRational::new(
-                s_v.get("t_mid_num")?.as_bigint()?,
-                s_v.get("t_mid_den")?.as_bigint()?,
-            );
+            let t_lo_r = json_interval_ratio(s_v, "t_lo_num", "t_lo_den")?;
+            let t_hi_r = json_interval_ratio(s_v, "t_hi_num", "t_hi_den")?;
+            let t_mid_r = json_interval_ratio(s_v, "t_mid_num", "t_mid_den")?;
             let depth = s_v.get("depth")?.as_usize()?;
             let rank = s_v.get("rank")?.as_usize()?;
             let k_dim = s_v.get("k_dim")?.as_usize()?;
@@ -2443,6 +2450,18 @@ mod tests {
             err.contains("Cubic bound failed") || err.contains("Quadratic obstruction failed"),
             "unexpected bad L err: {err}"
         );
+    }
+
+    #[test]
+    fn zero_or_negative_json_interval_denominator_is_refused() {
+        let malformed: [&[u8]; 2] = [br#"{"n":"1","d":"0"}"#, br#"{"n":"1","d":"-1"}"#];
+        for raw in malformed {
+            let interval = parse_json(raw).expect("well-formed JSON");
+            assert_eq!(
+                json_interval_ratio(&interval, "n", "d").unwrap_err(),
+                "d must be positive",
+            );
+        }
     }
 
     #[test]
