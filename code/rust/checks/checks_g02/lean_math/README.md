@@ -1,9 +1,13 @@
 # Checked Lean definitions in Rust
 
-`lean_math generate` reads a reviewed math source and its Lean toolchain pin
-from a Git commit. It compiles those bytes in a fresh module directory using
-only `Init`. The exporter checks each declaration's module, type, safety,
-equations and axiom dependencies before emitting Rust. It supports a single
+`lean_math generate` reads a reviewed math source from a Git commit and compiles
+those bytes in a fresh module directory using the root `lean-toolchain` and
+only `Init`. The translation receipt records both the compiler actually used
+and the source package's `fm/lean/math/lean-toolchain` when that file is present.
+For the first edition these are Lean 4.33.0 and 4.34.1, respectively. The
+exporter checks each declaration's module, type, safety, equations and axiom
+dependencies before emitting Rust. It verifies overloaded numerals against
+their natural-number values and rejects alternate runtime implementations. It supports a single
 natural-number input, natural literals through `u32::MAX`, addition,
 multiplication, exponentiation, calls to earlier registered definitions and
 structural recursion on the immediate predecessor.
@@ -31,7 +35,8 @@ whole group. `translation.json` binds the source path and SHA-256, Git
 revision, Lean compiler, elaborated equations, output bytes and sample data.
 
 The Rust unit tests compare both functions against the 24 Lean evaluations
-and exercise exact limit boundaries. The compiler replay regenerates all
+and check the exact bit thresholds through index 14 against independent bit shifts.
+The compiler replay regenerates all
 three checked-in files at the receipt revision. That commit must be available
 in the checkout.
 

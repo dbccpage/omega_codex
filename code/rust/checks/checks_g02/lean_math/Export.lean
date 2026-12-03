@@ -10,12 +10,19 @@ private def checkNat (expr : Expr) : MetaM Unit := do
   unless ← isDefEq (← inferType expr) (mkConst ``Nat) do
     throwError "expected a Nat expression, got {expr}"
 
+private def checkedNatLiteral? (expr : Expr) : MetaM (Option Nat) := do
+  let some n ← getNatValue? expr | return none
+  -- OfNat's index is syntax. A local instance can give that index another value.
+  unless ← isDefEq expr (mkNatLit n) do
+    throwError "nonstandard Nat numeral at {expr}"
+  return some n
+
 private partial def compileExpr (input : Option Expr) (owner : Name) (step : Bool)
     (expr : Expr) : MetaM Json := do
   let expr := expr.consumeMData
   checkNat expr
   if input == some expr then return node "input"
-  if let some n ← getNatValue? expr then
+  if let some n ← checkedNatLiteral? expr then
     return node "literal" [("value", toJson n)]
   let fn := expr.getAppFn
   let args := expr.getAppArgs
@@ -54,7 +61,7 @@ private def compileEquation (owner eqn : Name) : MetaM (String × Json) := do
       throwError "equation {eqn} has an unsupported left side"
     unless ← isDefEq lhs rhs do throwError "Lean did not reduce the two sides of {eqn} to the same expression"
     let arg := args[0]!
-    if binders.isEmpty && (← getNatValue? arg) == some 0 then
+    if binders.isEmpty && (← checkedNatLiteral? arg) == some 0 then
       return ("base", ← compileExpr none owner false rhs)
     if binders.size == 1 then
       checkNat binders[0]!
@@ -72,6 +79,8 @@ def exportDefinition (name moduleName : Name) : MetaM Json := do
   let .defnInfo info ← getConstInfo name | throwError "{name} is not a definition"
   unless info.safety == .safe && (← isDefEq info.type (← mkArrow (mkConst ``Nat) (mkConst ``Nat))) do
     throwError "{name} must be a safe Nat → Nat definition"
+  if (Compiler.getImplementedBy? env name).isSome || (getExternAttrData? env name).isSome then
+    throwError "{name} has another runtime implementation"
   let some eqns ← getEqnsFor? name | throwError "no compiled equations for {name}"
   let fragments ← eqns.mapM (compileEquation name)
   let kinds := fragments.map Prod.fst

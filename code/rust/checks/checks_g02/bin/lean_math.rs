@@ -15,6 +15,7 @@ type Result<T> = std::result::Result<T, Box<dyn std::error::Error>>;
 struct Group {
     module: &'static str,
     sources: &'static [&'static str],
+    source_toolchain: &'static str,
     sha256: &'static str,
     output: &'static str,
     declarations: &'static [(&'static str, &'static str)],
@@ -29,6 +30,7 @@ const REVIEWED: &[Group] = &[Group {
         "fm/lean/math/number_theory/FermatPrimes.lean",
         "fm/lean/math/NumberTheory/FermatPrimes.lean",
     ],
+    source_toolchain: "fm/lean/math/lean-toolchain",
     sha256: "751e80e462ce04c46730ff31bf933b2318dc0b2587040fd4c29aadcf146176e2",
     output: "fermat.rs",
     declarations: &[
@@ -111,6 +113,79 @@ fn lean(dir: &Path) -> Command {
     cmd
 }
 
+fn publish_new(stage: &Path, dest: &Path) -> std::io::Result<()> {
+    #[cfg(any(
+        target_os = "linux",
+        target_os = "android",
+        target_vendor = "apple",
+        target_os = "redox"
+    ))]
+    {
+        use rustix::fs::{renameat_with, RenameFlags, CWD};
+        Ok(renameat_with(
+            CWD,
+            stage,
+            CWD,
+            dest,
+            RenameFlags::NOREPLACE,
+        )?)
+    }
+    #[cfg(windows)]
+    {
+        use std::os::windows::ffi::OsStrExt;
+        use windows_sys::Win32::Storage::FileSystem::MoveFileExW;
+        let invalid_path = || std::io::Error::from(std::io::ErrorKind::InvalidInput);
+        let parent = dest
+            .parent()
+            .filter(|p| !p.as_os_str().is_empty())
+            .unwrap_or(Path::new("."));
+        // Canonical parents retain Windows' extended-length path prefix.
+        let dest = fs::canonicalize(parent)?.join(dest.file_name().ok_or_else(invalid_path)?);
+        let wide = |path: &Path| -> std::io::Result<Vec<u16>> {
+            let mut units: Vec<_> = path.as_os_str().encode_wide().collect();
+            if units.contains(&0) {
+                return Err(invalid_path());
+            }
+            units.push(0);
+            Ok(units)
+        };
+        let source = wide(&fs::canonicalize(stage)?)?;
+        let target = wide(&dest)?;
+        // Both buffers are NUL-terminated and live through the call. Zero flags refuse replacement.
+        if unsafe { MoveFileExW(source.as_ptr(), target.as_ptr(), 0) } == 0 {
+            Err(std::io::Error::last_os_error())
+        } else {
+            Ok(())
+        }
+    }
+    #[cfg(not(any(
+        windows,
+        target_os = "linux",
+        target_os = "android",
+        target_vendor = "apple",
+        target_os = "redox"
+    )))]
+    {
+        // Reserve the new name exclusively. Link the complete receipt last so
+        // observers can recognize a complete output on these platforms as well.
+        let mut names: Vec<_> = fs::read_dir(stage)?
+            .map(|entry| entry.map(|e| e.file_name()))
+            .collect::<std::io::Result<_>>()?;
+        names.sort_by_key(|name| name == "translation.json");
+        fs::create_dir(dest)?;
+        for (count, name) in names.iter().enumerate() {
+            if let Err(error) = fs::hard_link(stage.join(name), dest.join(name)) {
+                for installed in &names[..count] {
+                    let _ = fs::remove_file(dest.join(installed));
+                }
+                let _ = fs::remove_dir(dest);
+                return Err(error);
+            }
+        }
+        Ok(())
+    }
+}
+
 fn run() -> Result<()> {
     let mut args = std::env::args().skip(1);
     if args.next().as_deref() != Some("generate") {
@@ -163,6 +238,22 @@ fn generate_at(requested_revision: &str, requested: &str, dest: &Path) -> Result
         .strip_prefix("leanprover/lean4:v")
         .ok_or("expected an official Lean release pin")?;
     let (path, source) = source_at(&revision, group)?;
+    let source_pin_path = text(git(&[
+        "ls-tree",
+        "--full-tree",
+        "--name-only",
+        &revision,
+        "--",
+        &format!(":(top,literal){}", group.source_toolchain),
+    ])?)?;
+    let source_pin = if source_pin_path.is_empty() {
+        None
+    } else {
+        Some(text(git(&[
+            "show",
+            &format!("{revision}:{source_pin_path}"),
+        ])?)?)
+    };
 
     let scratch = TempDir::new("lean-math-elaborate-")?;
     let dir = scratch.path().canonicalize()?;
@@ -197,7 +288,9 @@ fn generate_at(requested_revision: &str, requested: &str, dest: &Path) -> Result
     let product = generate::translate(&dir, group, requested)?;
     let receipt = serde_json::json!({
         "revision": revision, "source": path, "source_sha256": group.sha256,
-        "module": group.module, "toolchain": pin, "lean_commit": compiler,
+        "module": group.module, "toolchain": pin, "toolchain_path": "lean-toolchain",
+        "source_toolchain": source_pin, "source_toolchain_path": group.source_toolchain,
+        "lean_commit": compiler,
         "declarations": product.equations,
         "rust_file": group.output, "rust_sha256": sha256_hex(product.rust.as_bytes()),
         "sample_count": group.samples, "values_sha256": sha256_hex(product.values.as_bytes()),
@@ -213,7 +306,7 @@ fn generate_at(requested_revision: &str, requested: &str, dest: &Path) -> Result
         stage.path().join("translation.json"),
         serde_json::to_string_pretty(&receipt)? + "\n",
     )?;
-    fs::rename(stage.path(), dest)?;
+    publish_new(stage.path(), dest)?;
     Ok(())
 }
 
@@ -227,6 +320,66 @@ fn main() {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn publication_preserves_an_empty_destination_created_during_generation() -> Result<()> {
+        let temp = TempDir::new("lean-math-publish-")?;
+        let stage = temp.path().join("stage");
+        let dest = temp.path().join("requested");
+        fs::create_dir(&stage)?;
+        fs::write(stage.join("translation.json"), "complete")?;
+        fs::create_dir(&dest)?;
+        assert!(publish_new(&stage, &dest).is_err());
+        assert!(fs::read_dir(&dest)?.next().is_none());
+        assert_eq!(
+            fs::read_to_string(stage.join("translation.json"))?,
+            "complete"
+        );
+        Ok(())
+    }
+
+    #[test]
+    #[ignore = "checks rejection with the real Lean compiler"]
+    fn rejects_nonstandard_numerals_and_runtime_overrides() -> Result<()> {
+        let temp = TempDir::new("lean-math-numeral-")?;
+        let dir = temp.path().canonicalize()?;
+        fs::write(
+            dir.join("lean-toolchain"),
+            include_str!("../../../../../lean-toolchain"),
+        )?;
+        let module = "NumeralControl";
+        fs::write(
+            dir.join("NumeralControl.lean"),
+            concat!(
+                "namespace NumeralControl\n",
+                "local instance (priority := 9999) : OfNat Nat 2 where ofNat := 9\n",
+                "def value (_ : Nat) : Nat := 2\n",
+                "example : value 0 = 9 := rfl\n",
+                "def replacement (_ : Nat) : Nat := 9\n",
+                "@[implemented_by replacement] def overridden (n : Nat) := n + 1\n",
+                "example : overridden 0 = 1 := rfl\n",
+                "end NumeralControl\n",
+            ),
+        )?;
+        output(lean(&dir).args(["-o", "NumeralControl.olean", "NumeralControl.lean"]))?;
+        const VALUE: &[(&str, &str)] = &[("NumeralControl.value", "value")];
+        const OVERRIDE: &[(&str, &str)] = &[("NumeralControl.overridden", "overridden")];
+        for (declarations, diagnosis) in [
+            (VALUE, "nonstandard Nat numeral"),
+            (OVERRIDE, "another runtime implementation"),
+        ] {
+            let group = Group {
+                module,
+                declarations,
+                ..REVIEWED[0]
+            };
+            let error = generate::translate(&dir, &group, declarations[0].0)
+                .err()
+                .ok_or("export unexpectedly accepted the control")?;
+            assert!(error.to_string().contains(diagnosis), "{error}");
+        }
+        Ok(())
+    }
 
     #[test]
     #[ignore = "invokes the Lean compiler pinned at the receipt revision"]

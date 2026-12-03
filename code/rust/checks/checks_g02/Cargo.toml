@@ -16,6 +16,12 @@ checks_g03 = { path = "../checks_g03" }
 checks_g05 = { path = "../checks_g05" }
 checks_g07 = { path = "../checks_g07" }
 
+[target.'cfg(any(target_os = "linux", target_os = "android", target_vendor = "apple", target_os = "redox"))'.dependencies]
+rustix = { version = "1", features = ["fs"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Storage_FileSystem"] }
+
 [lib]
 path = "lib.rs"
 

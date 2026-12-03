@@ -88,12 +88,11 @@ impl Body<'_> {
                     .previous_reads
                     .checked_sub(1)
                     .ok_or("unexpected recursive call")?;
-                return Ok(if self.previous_reads == 0 {
-                    "previous"
-                } else {
-                    "previous.clone()"
+                if self.previous_reads == 0 {
+                    return Ok("previous".into());
                 }
-                .into());
+                // Bind the clone before a later subtree can consume the original.
+                ("previous", "previous.clone()".into())
             }
             "literal" => {
                 let value = expr["value"]
@@ -250,8 +249,9 @@ mod tests {
     }
 
     #[test]
-    fn repeated_recursive_result_can_be_used_by_value() {
-        let term = json!({"kind":"mul","left":{"kind":"previous"},"right":{"kind":"previous"}});
+    fn nested_recursive_results_clone_before_the_last_use() {
+        let term = json!({"kind":"mul","left":{"kind":"previous"},
+            "right":{"kind":"add","left":{"kind":"previous"},"right":{"kind":"literal","value":1}}});
         let mut rust = String::new();
         let value = render_expression(
             &mut rust,
@@ -262,7 +262,14 @@ mod tests {
             true,
         )
         .unwrap();
-        assert_eq!(value, "product_1");
-        assert!(rust.contains("lean_nat::mul(previous.clone(), previous, max_bits)?"));
+        assert_eq!(value, "product_3");
+        assert_eq!(
+            rust,
+            concat!(
+                "    let previous_1 = previous.clone();\n",
+                "    let sum_2 = lean_nat::add(previous, nat(1)?, max_bits)?;\n",
+                "    let product_3 = lean_nat::mul(previous_1, sum_2, max_bits)?;\n",
+            )
+        );
     }
 }

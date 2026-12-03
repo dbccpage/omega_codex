@@ -42,3 +42,20 @@ fn exact_bit_limits_and_large_rejected_indices() {
     assert_eq!(fermat_product(11, 2047), Err(NatLimitError::Bits));
     assert_eq!(fermat_product(u32::MAX, 16), Err(NatLimitError::Bits));
 }
+
+#[test]
+fn threshold_results_agree_with_independent_bit_shifts() {
+    let one = BigUint::from(1u32);
+    for index in 0..=14 {
+        let exponent = 1u32 << index;
+        let center = &one << exponent;
+        let product_bits = u64::from(exponent);
+        assert_eq!(fermat_product(index, product_bits), Ok(&center - &one));
+        assert_eq!(
+            fermat_product(index, product_bits - 1),
+            Err(NatLimitError::Bits)
+        );
+        assert_eq!(fermat_num(index, product_bits + 1), Ok(&center + &one));
+        assert_eq!(fermat_num(index, product_bits), Err(NatLimitError::Bits));
+    }
+}
