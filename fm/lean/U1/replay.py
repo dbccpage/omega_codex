@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import tomllib
 
 U1 = Path(__file__).resolve().parent
 PACKAGE = U1.parent
@@ -37,6 +38,9 @@ def check_public(module, record, aliases):
     # The signed-off sources used the earlier module names in import lines.
     # Restore only those names for the historical byte check. Lean loads the live source.
     previous = {new.encode(): old.encode() for old, new in aliases.items()}
+    if current == "ContextReadings":
+        # The reviewed header used the full module that now imports the four U1 declarations.
+        previous[b"UnaryDescent"] = b"ObsDescent"
     raw = source.read_bytes()
     header = re.match(rb"(?:import \w+\r?\n)*", raw)[0]
     reviewed_header = re.sub(rb"(?m)^import (\w+)(?=\r?$)",
@@ -72,16 +76,73 @@ def check_controls(label, client, digest, expected, also_reported=None):
     return len(expected)
 
 
+def check_descent_use(manifest):
+    """Trace every declaration of the U1 clients, excluding the new provider itself."""
+    roots = sorted(Path(p).stem for p in manifest["roots"]["u1"] if p != "U1/UnaryDescent.lean")
+    libs = tomllib.loads((PACKAGE / "lakefile.toml").read_text(encoding="utf-8"))["lean_lib"]
+    modules = sorted({m for lib in libs for m in lib.get("roots", [lib["name"]])})
+    imports = "".join(f"import {m}\n" for m in [*roots, "Apartness", "ObsDescent", "Lean"])
+    client = """open Lean Elab Command
+private def refs (e : Expr) : NameSet := runST fun s => do
+  let seen : ST.Ref s NameSet ← ST.mkRef ({} : NameSet)
+  e.forEach (ω := s) (m := ST s) fun node => do
+    match node with
+    | .const n _ | .proj n _ _ => seen.modify (·.insert n)
+    | _ => pure ()
+  seen.get
+
+private def deps (ci : ConstantInfo) : NameSet := Id.run do
+  let mut names := refs ci.type
+  if let some value := ci.value? true then names := names ++ refs value
+  match ci with
+  | .inductInfo family => names := names ++ .ofList family.ctors
+  | .recInfo recursor =>
+    for rule in recursor.rules do names := (names.insert rule.ctor) ++ refs rule.rhs
+  | _ => pure ()
+  return names
+
+run_cmd do
+  let env ← getEnv
+  let owner (n : Name) := (env.getModuleIdxFor? n).bind fun i => env.header.moduleNames[i.toNat]?
+  let clients : Std.HashSet String := .ofList (CLIENTS.splitOn " ")
+  let project : Std.HashSet String := .ofList (PROJECT.splitOn " ")
+  let mut todo := #[]
+  for (n, _) in env.constants.toList do
+    let some m := owner n | continue
+    if clients.contains m.toString then todo := todo.push n
+  let mut seen : NameSet := {}
+  let mut found : NameSet := {}
+  while !todo.isEmpty do
+    let n := todo.back!
+    todo := todo.pop
+    if seen.contains n then continue
+    seen := seen.insert n
+    let some m := owner n | continue
+    unless project.contains m.toString do continue
+    if [`UnaryDescent, `ObsDescent, `Apartness].contains m then found := found.insert n
+    let some ci := env.find? n | throwError "missing declaration {n}"
+    todo := todo ++ (deps ci).toList.toArray
+  let expected := [``ObsDescent.ClassConstant, ``ObsDescent.descend,
+                   ``ObsDescent.descend_exists_iff, ``ObsDescent.descend_unique]
+  unless found.toList.length == expected.length && expected.all (fun n =>
+      found.contains n && owner n == some `UnaryDescent) do
+    throwError "changed U1 source use: {found.toList}"
+"""
+    run_lean(imports + client.replace("CLIENTS", json.dumps(" ".join(roots))).replace("PROJECT", json.dumps(" ".join(modules))))
+
+
 def main():
     contact_bytes = (U1 / "contact_verification.json").read_bytes()
     contact = json.loads(contact_bytes)
     fixed = json.loads((U1 / "fixed_cue_verification.json").read_bytes())
     program = json.loads((U1 / "program_verification.json").read_bytes())
     check_hash(contact_bytes, fixed["previous_receipt"]["sha256"], "contact_verification.json")
-    subprocess.run(["lake", "build", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks", "LegacyU1Imports"],
+    subprocess.run(["lake", "build", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks", "LegacyU1Imports",
+                    "+Apartness", "+ObsDescent"],
                    cwd=PACKAGE, check=True)
     public = {**contact["modules"], "FixedCueResponse": fixed["lean"], **program["modules"]}
-    aliases = json.loads((PACKAGE / "flat_sources.json").read_bytes())["u1_import_aliases"]
+    manifest = json.loads((PACKAGE / "flat_sources.json").read_bytes())
+    aliases = manifest["u1_import_aliases"]
     count = sum(check_public(name, record, aliases) for name, record in public.items())
     controls = 0
     for row in contact["independent_review"]["sources_and_controls"]:
@@ -110,6 +171,22 @@ def main():
     public_axioms = {t["name"]: sorted(t["axioms"]) for mod in program["modules"].values() for t in mod["theorems"]}
     controls += check_controls("JoinedGenesisReview.lean", review["lean_source"], report["review_source_sha256"],
                                reviewer, {n: public_axioms[n] for n in expected.keys() - reviewer.keys()})
+    check_descent_use(manifest)
+    # The published modules still provide both the migrated results and their other proofs.
+    run_lean("""import Apartness
+import ObsDescent
+open DiffInterface ObsDescent
+#check Apartness.indist_equivalence
+#check Apartness.symm_without_cotrans_breaks_trans
+#check descend_mk
+#check descend_unique
+example : ∃ g : ObsQuotient collapseAllObs → Bool,
+    ∀ x, g (ObsQuotient.mk collapseAllObs x) = true :=
+  (descend_exists_iff collapseAllObs (fun _ => true)).2 (fun _ _ _ => rfl)
+example : ¬ ∃ g : ObsQuotient collapseAllObs → Bool,
+    ∀ x, g (ObsQuotient.mk collapseAllObs x) = x :=
+  collapseAllObs_no_view_descend
+""")
     # Both the public names and the present names support either import order.
     for first, second in [("Eschaton", "GenesisPrototype"), ("RelationFoundations", "FourStartingPoints")]:
         for a, b in [(first, second), (second, first)]:

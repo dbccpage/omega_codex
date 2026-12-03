@@ -47,7 +47,7 @@ roots = [
   "PrimDiff", "PrimitiveCore", "DerivationBasic", "DiffInterface", "RelationFoundations",
   "ComputationDescent", "EncounterAlignment", "EncounterCollision", "PartialObservation", "ReciprocalHandoff",
   "ContextReadings", "PassageReadings", "ColumnInstallation", "RosterPreparation", "ContextProgram",
-  "FourStartingPoints",
+  "FourStartingPoints", "UnaryDescent",
 ]
 
 [[lean_lib]]
