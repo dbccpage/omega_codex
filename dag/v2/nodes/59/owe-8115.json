@@ -32,7 +32,7 @@
     "LGGR",
     "LGGR-PII"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Preserved byte-locked archive package for Paper II (020_lggr_ii_organizational_gluing), containing 50 files and 19 source claims retained as unverified historical source records.",
   "statement_sha256": "afe00cb5b680d694468e154e6f4188efe256e94c88cc8c2aaae274a2315fda46",

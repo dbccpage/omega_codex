@@ -39,7 +39,7 @@
     "LGGR",
     "LGGR-O01"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16600. derive the finite-table dichotomy (LGGR-C02) constructively in Lean for every finite carrier, not only as the classical pair alternative.",
   "statement_sha256": "013c7d485efde3125311d15861fe98ea1372527b4b2862e3351b654677d139d0",

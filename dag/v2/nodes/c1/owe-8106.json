@@ -31,7 +31,7 @@
     "LGGR",
     "LGGR-E06"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The serial live pilot produced real failures and recoveries but did not show an LGGR advantage over complete-contract checking.",
   "statement_sha256": "ef9e5c61ebe72702bcf08fbc3f100863222b58a683bf1c4eb26bbffa4ed0c449",

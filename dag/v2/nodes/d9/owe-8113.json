@@ -32,7 +32,7 @@
     "LGGR",
     "LGGR-L-CHOICE"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Declarations in lean4/LGGR relying on Classical.choice or non-constructive pair alternatives are retained as unported host admissions pending constructive reconstruction.",
   "statement_sha256": "b7fe4ad4f9d6400fa301d570ba77abf409342a2af4e748eed2b6249d9753449a",

@@ -35,7 +35,7 @@
     "LGGR",
     "LGGR-E01"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "At 4 verification units, C - B = +0.268 correct decisions per (instance, draw), 95% CI [0.225, 0.309], p < 1e-4 (cap-sensitivity rerun: +0.271).",
   "statement_sha256": "25344c4c4a4509d941cf5efdebb40f4709d1949a852b9595a6070153c02e72fe",

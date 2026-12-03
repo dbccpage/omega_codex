@@ -16,15 +16,17 @@ INPUTS = [
 ARCHIVE = PurePosixPath("atlas/archive/004_cognitive_warfare_and_limits_of_knowing")
 RECORDED_ARCHIVE = PurePosixPath("atlas/archive/100_cognitive_warfare")
 FORMER_SOURCES = PurePosixPath("atlas/sources/cognitive_warfare")
+LGGR_ARCHIVE = PurePosixPath("atlas/archive/005_local_green_global_red_lggr")
+RECORDED_LGGR = PurePosixPath("atlas/archive/100_lggr")
 OWED_EDITION = ARCHIVE / "lean4_owed_OWE-8032"
 OWED_SOURCES = PurePosixPath("dag/derivations/cw_migration/source/lean4_owed_OWE-8032")
 
 
 def edition_path(name):
     path = PurePosixPath(name)
-    for old in (FORMER_SOURCES, RECORDED_ARCHIVE):
+    for old, current in ((FORMER_SOURCES, ARCHIVE), (RECORDED_ARCHIVE, ARCHIVE), (RECORDED_LGGR, LGGR_ARCHIVE)):
         if path.is_relative_to(old):
-            path = ARCHIVE / path.relative_to(old)
+            path = current / path.relative_to(old)
             break
     if path.is_relative_to(OWED_EDITION):
         return OWED_SOURCES / path.relative_to(OWED_EDITION)
@@ -38,6 +40,11 @@ def git(*args):
     return subprocess.check_output(["git",*args],cwd=ROOT)
 def sha(raw): return hashlib.sha256(raw).hexdigest()
 def git_file(rev, name): return git("show",rev+":"+name)
+
+
+def recorded_lggr_packages():
+    names = git("ls-tree", "-d", "--name-only", f"{BASE}:{RECORDED_LGGR}").decode().splitlines()
+    return [str(RECORDED_LGGR / name) for name in names if PurePosixPath(name).match("0[1-8]0_*")]
 
 
 def git_blob(rev, path):
@@ -89,6 +96,8 @@ def resolve_at(rev, path, expected=None):
         candidates.insert(0, current)
     elif PurePosixPath(path).is_relative_to(ARCHIVE):
         candidates.insert(0, (RECORDED_ARCHIVE / PurePosixPath(path).relative_to(ARCHIVE)).as_posix())
+    elif PurePosixPath(path).is_relative_to(LGGR_ARCHIVE):
+        candidates.insert(0, (RECORDED_LGGR / PurePosixPath(path).relative_to(LGGR_ARCHIVE)).as_posix())
     for alt in candidates:
         alt_data = git_blob(rev, alt)
         if alt_data is not None and sha(alt_data) == expected:
@@ -123,8 +132,7 @@ def record():
         n=b[k]; src=n["artifacts"]["lean_file"];p=git_file(NAMED,src)
         blobs[k]=dict(title=n["title"],statement=n["statement"],lean_file=src,
                       lean_declarations=n["artifacts"]["lean_theorems"],sha256=sha(p),assessment=notes[k])
-    packages=sorted(p for p in (ROOT/"atlas/archive/100_lggr").glob("0[1-8]0_*") if p.is_dir())
-    required=[p.relative_to(ROOT).as_posix() for p in packages]+["atlas/archive/100_cognitive_warfare","experiments/institutional_dark_age","lean4/Reasoning","lean4/CognitiveWarfare","code/cognitive_warfare"]
+    required=recorded_lggr_packages()+["atlas/archive/100_cognitive_warfare","experiments/institutional_dark_age","lean4/Reasoning","lean4/CognitiveWarfare","code/cognitive_warfare"]
     same=[]
     for d in required:
         x,y=(git("rev-parse",rev+":"+d).decode().strip() for rev in [BASE,NAMED])

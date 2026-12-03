@@ -1,6 +1,22 @@
 path	estate	name_style	dag_registration	referencing_dag_ids	linked_reviewed_subjects
 atlas/archive/000_genesis/.gitkeep	atlas-archive		no-direct-reference		
 atlas/archive/000_genesis/000_u0_eschaton/.gitkeep	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/README.md	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/code/replay.py	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/code/tests/test_axiom_reports.py	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/code/tests/test_eschaton.py	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/code/tests/test_release_retirement.py	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/docs/portable_keys.md	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/docs/replay.md	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/docs/source_coverage.md	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/docs/sources.md	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/lean4/FiniteGenesis.lean	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/lean4/History.lean	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/lean4/ObservedPair.lean	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/lean4/Presentation.lean	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/paper/paper.md	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/paper/paper_change_log.md	atlas-archive		no-direct-reference		
+atlas/archive/000_genesis/paper/paper_claim_ledger.md	atlas-archive		no-direct-reference		
 atlas/archive/000_genesis/001_pregenesis_mssn/README.md	atlas-archive		no-direct-reference		
 atlas/archive/000_genesis/001_pregenesis_mssn/RELEASE_RETIRED	atlas-archive		no-direct-reference		
 atlas/archive/000_genesis/001_pregenesis_mssn/code/__init__.py	atlas-archive		no-direct-reference		
@@ -339,22 +355,6 @@ atlas/archive/000_genesis/003_u1_genesis/tools/rebuild_release.py	atlas-archive	
 atlas/archive/000_genesis/003_u1_genesis/tools/replay_lean_axiom_census.py	atlas-archive		no-direct-reference		
 atlas/archive/000_genesis/003_u1_genesis/verify_deposit.py	atlas-archive		no-direct-reference		
 atlas/archive/000_genesis/003_u1_genesis/zenodo_metadata.json	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/README.md	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/code/replay.py	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/code/tests/test_axiom_reports.py	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/code/tests/test_eschaton.py	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/code/tests/test_release_retirement.py	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/docs/portable_keys.md	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/docs/replay.md	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/docs/source_coverage.md	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/docs/sources.md	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/lean4/FiniteGenesis.lean	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/lean4/History.lean	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/lean4/ObservedPair.lean	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/lean4/Presentation.lean	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/paper/paper.md	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/paper/paper_change_log.md	atlas-archive		no-direct-reference		
-atlas/archive/000_genesis/paper/paper_claim_ledger.md	atlas-archive		no-direct-reference		
 atlas/archive/001_witnessed_difference_programme/CONTENTS.md	atlas-archive		no-direct-reference		
 atlas/archive/001_witnessed_difference_programme/LICENSE	atlas-archive		no-direct-reference		
 atlas/archive/001_witnessed_difference_programme/LICENSE-CODE	atlas-archive		no-direct-reference		
@@ -20438,6 +20438,9 @@ dag/derivations/integration/verification/evidence/gated_execution_receipts/curre
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v11/test_f2_dyadic_schedules.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v11/test_f2_fundamental_calculus.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v11/test_f2_score_bounds.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v12/test_f2_dyadic_schedules.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v12/test_f2_fundamental_calculus.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v12/test_f2_score_bounds.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_engine_certificate_boundary.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_f2_dyadic_schedules.json	derivations		direct-reference	DER-9703	numerical-analysis,ordered-fields,real-analysis
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_f2_fundamental_calculus.json	derivations		direct-reference	DER-9702	metric-completion,numerical-analysis,real-analysis

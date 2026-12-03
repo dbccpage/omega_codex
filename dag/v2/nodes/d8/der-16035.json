@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "bound_sha256": "ee573b5084e6ef83e2dcd3236b0eac989ce905f68069b1ceb918ab725892e53e",
       "crate": "lggr_derivations",
       "file": "code/rust/tests/lggr/archive_review.rs",
       "kind": "rust_check",
@@ -45,7 +45,7 @@
     "LGGR",
     "LGGR-C35"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For the 11 receipts in dag/derivations/08_recorded_receipts/ that have a matching example, the Rust kernels reproduce the recorded status.",
   "statement_sha256": "f5b03f9a0340df458e746b7042f546bc919c55624adfcf25491309a3e335ecc9",

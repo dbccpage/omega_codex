@@ -38,7 +38,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.WholeFiberAcceptance, 3 theorems check the following. Accepting a report when every state with that report is correct is sound, every sound report-only acceptor accepts only such reports, and a report that no state has is accepted. No theorem uses an axiom. The Rust port code/rust/src/cognitive_warfare/src/whole_fiber.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/whole_fiber.rs (2 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "02600bf14eda9555888af545243968ae7db23585e62be6e6b7676d60e1091cc5",

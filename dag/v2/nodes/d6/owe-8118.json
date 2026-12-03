@@ -32,7 +32,7 @@
     "LGGR",
     "LGGR-PV"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Preserved byte-locked archive package for Paper V (050_lggr_v_local_green_global_red), containing 56 files and 18 source claims retained as unverified historical source records.",
   "statement_sha256": "108624a298d17ee6805d871a16a4c0e3693ec91e0664260e3c9740c63dc97f03",

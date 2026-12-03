@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "bound_sha256": "ee573b5084e6ef83e2dcd3236b0eac989ce905f68069b1ceb918ab725892e53e",
       "crate": "lggr_derivations",
       "file": "code/rust/tests/lggr/archive_review.rs",
       "kind": "rust_check",
@@ -39,7 +39,7 @@
     "LGGR",
     "LGGR-C13"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Every witness's policy_sha256 equals SHA-256 of the canonical JSON of the example policy.",
   "statement_sha256": "8f6f6cd4517882baa03663e674b8a5ff65f238edb91481b9dd1d290c370c1960",

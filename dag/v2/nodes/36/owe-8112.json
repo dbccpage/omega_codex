@@ -32,7 +32,7 @@
     "LGGR",
     "LGGR-O05"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The retired Python codebase monitors have preserved Lean instance audits and historical workflow receipts, but their full mathematical/runtime replay has no Rust replacement. Source is pinned at c3d1ee80c5f902dfe55d0f20a9ea5190bdabf035 in the retirement inventory; selective kernel extraction does not close this obligation.",
   "statement_sha256": "c3dc9e6045a509a3c25961264d50595c8bbc8a036c716f9f93f760f331f1e06b",

@@ -32,7 +32,7 @@
     "LGGR",
     "LGGR-PIV"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Preserved byte-locked archive package for Paper IV (040_lggr_iv_finite_presentations_completion_relative), containing 40 files and 26 source claims retained as unverified historical source records.",
   "statement_sha256": "5f4c75c72d725ebbff351e6774c73d6032b9a227a6c3684482832b42fd377bd3",

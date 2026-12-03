@@ -31,7 +31,7 @@
     "LGGR",
     "LGGR-O03"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "47 Lean theorems here depend on Classical.choice (see lean_inventory). Omega Codex admits only propext and Quot.sound; removing Classical.choice is open.",
   "statement_sha256": "29bad9cd4434ef2d20f63b13a584e444db8064fd431e1fd957827d0ba8593800",

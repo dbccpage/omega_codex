@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "bound_sha256": "ee573b5084e6ef83e2dcd3236b0eac989ce905f68069b1ceb918ab725892e53e",
       "crate": "lggr_derivations",
       "file": "code/rust/tests/lggr/archive_review.rs",
       "kind": "rust_check",
@@ -43,7 +43,7 @@
     "LGGR",
     "LGGR-C30"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "If two locally passing traces share a report but disagree on the global oracle, at least one branch has Delta_E = -1.",
   "statement_sha256": "4baeea9534474bfc0e06214c0945e4faa2183be3ba2f23b0af1bbe8f3ca432b1",

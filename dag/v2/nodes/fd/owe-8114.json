@@ -32,7 +32,7 @@
     "LGGR",
     "LGGR-PI"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Preserved byte-locked archive package for Paper I (010_lggr_i_evaluated_path_kernels), containing 87 files and 62 source claims retained as unverified historical source records.",
   "statement_sha256": "8dcf7dca7bd04c37a58ccfab87594b1ebf2fb133754d7925b762dad7bc90dd12",

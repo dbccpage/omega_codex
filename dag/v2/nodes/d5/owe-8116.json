@@ -32,7 +32,7 @@
     "LGGR",
     "LGGR-PIII"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Preserved byte-locked archive package for Paper III (030_lggr_iii_epk_gtla_overlay), containing 53 files and 33 source claims retained as unverified historical source records.",
   "statement_sha256": "3137eca3aef00f866a2b5a183990c5c77279ff2da55a989f2382cf56b0ab310e",

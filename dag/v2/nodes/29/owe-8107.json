@@ -35,7 +35,7 @@
     "LGGR",
     "LGGR-E07"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In constructed 3- and 4-module codebases every module passes its own unit tests while integration fails (Delta_E = -1); on several single seeds the LGGR directive arm resolved in fewer waves (e.g. seed 6102: 1 wave vs 2).",
   "statement_sha256": "91ddc59a456fed74923692248bf3aaff3243913a18ea42029e3682cd98c2177f",

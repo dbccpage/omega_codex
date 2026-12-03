@@ -32,7 +32,7 @@
     "LGGR",
     "LGGR-E04"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "v2 system passes: source-bound memory 40/90 (44.4%) vs plain 36/90 (40.0%); paired sign test p = 0.29.",
   "statement_sha256": "e55b416244a9ea52d0493ba73031af7f18fd64b7c8c731806e406ed9fd28fec1",

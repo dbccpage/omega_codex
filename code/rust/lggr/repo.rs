@@ -14,7 +14,7 @@ use std::path::{Path, PathBuf};
 const MAP: [(&str, &str); 15] = [
     ("dag/derivation_dag.json", "dag/derivations/lggr/derivation_dag.json"),
     ("dag/derivations", "dag/derivations/lggr"),
-    ("atlas/archive/papers", "atlas/archive/005_local_green_global_red_lggr"),
+    ("atlas/archive/papers", LGGR_ARCHIVE),
     ("atlas/retired_code", "atlas/archive/120_lggr_retired_code"),
     ("atlas", "atlas"),
     ("lean4", "lean4/LGGR"),
@@ -59,10 +59,11 @@ const PEA_PAPERS: &[(&str, &str)] = &[
     ("030_authority_firewall_and_verification_limits", "190_authority_firewall_and_verification_limits"),
 ];
 
+pub const LGGR_ARCHIVE: &str = "atlas/archive/005_local_green_global_red_lggr";
 pub const PEA_ARCHIVE: &str = "atlas/archive/002_finite_obstruction_calculus";
 
 const PAPER_COLLECTIONS: [(&str, &[(&str, &str)]); 2] = [
-    ("atlas/archive/005_local_green_global_red_lggr", LGGR_PAPERS),
+    (LGGR_ARCHIVE, LGGR_PAPERS),
     (PEA_ARCHIVE, PEA_PAPERS),
 ];
 
@@ -174,10 +175,11 @@ mod tests {
         let relocated = "lean4/DerivationSources/Lggr/N11ArchivePapers/VolumeI/ReuseExamples.lean";
         assert_eq!(map(lean), relocated);
         assert_eq!(unmap(relocated), lean);
-        assert_eq!(map("atlas/archive/papers"), "atlas/archive/005_local_green_global_red_lggr");
+        assert_eq!(map("atlas/archive/papers"), LGGR_ARCHIVE);
         assert_eq!(map("dag/derivations_other"), "dag/derivations_other");
 
-        let papers = omega_root().join("atlas/archive/005_local_green_global_red_lggr");
+        let papers = omega_root().join(LGGR_ARCHIVE);
+        assert!(!omega_root().join("atlas/archive/100_lggr").exists());
         assert!(!papers.join("papers").exists(), "legacy papers/ wrapper must stay removed");
         assert!(!papers.join("source").exists(), "retired source/ wrapper must stay removed");
         assert!(

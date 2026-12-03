@@ -32,7 +32,7 @@
     "LGGR",
     "LGGR-PVI"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Preserved byte-locked archive package for Paper VI (060_lggr_vi_nonlinear_aggregation_and_adjoint_probing), containing 45 files and 14 source claims retained as unverified historical source records.",
   "statement_sha256": "8cd98ee3dddac712f46d065de7def793fea38094a3eeb0e29957ab65bf1ef73e",
