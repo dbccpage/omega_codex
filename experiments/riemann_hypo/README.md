@@ -7,6 +7,7 @@
 | [Python laboratory](code/python) | The reference implementations, 48 experiment entry points, tests, and the inputs and receipts they resolve by relative path. |
 | [Rust kernels](code/rust/src/lib.rs) and [integration tests](code/rust/tests) | The first translations from the Python library, with direct comparisons against its outputs. |
 | [Upstream Lean project](lean4/riemann-hypothesis/README.md) | The GRH source snapshot, build configuration, and its own attribution. |
+| [Borrowed code, Lean and MIT verification](docs/grh-sources.md) | Reproduce the Schoenfeld finite certificate and trace the original GRH proof, shorter editions, and community tools to their sources. |
 | [Laboratory Lean project](lean4/rh-main/lakefile.lean) | The elementary and Sobolev-cutoff modules with their original Lake configuration. |
 
 ## Run the checks
@@ -24,7 +25,7 @@ For the laboratory's read-only status report, run `python code/python/rh_program
 
 ## Source records
 
-The upstream snapshot contains all 807 Lean files listed at revision `911eecbf3d94d59345d2fbe809df5cd652c37239`. The source folder supplied 839 of the 856 upstream files in its manifest. The 17 absent paths are Python tools and tests under `scripts/`. [Source manifest](lean4/riemann-hypothesis/genesis-import.json) · [Upstream revision](https://github.com/leanprover-community/riemann-hypothesis/tree/911eecbf3d94d59345d2fbe809df5cd652c37239)
+All 856 upstream files at `911eecbf3d94d59345d2fbe809df5cd652c37239` are now accounted for. The original import supplied 839, including all 807 Lean files. The 17 Python tools and tests are under the experiment's Python tree. [Recovered scripts](code/python/community/scripts) · [Source manifest](lean4/riemann-hypothesis/genesis-import.json) · [Upstream revision](https://github.com/leanprover-community/riemann-hypothesis/tree/911eecbf3d94d59345d2fbe809df5cd652c37239)
 
 The Python laboratory keeps its experiment scripts, outputs, claim ledger, and reviewed replay bindings together so the recorded paths and hashes can still be checked. The Rust tests compare numerical and scheduling behavior. The laboratory tracks its mathematical obligations in the claim ledger. [Replay bindings](code/python/evidence/reviewed_replay_bindings.json) · [Claim ledger](code/python/rh_claim_ledger.md)
 
