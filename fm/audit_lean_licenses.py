@@ -1,6 +1,8 @@
 """Check retained notice bytes and the local source lines that carry attribution."""
 import csv
-from hashlib import sha1
+from hashlib import sha1, sha256
+from io import StringIO
+from os.path import lexists
 from pathlib import Path
 import subprocess
 import sys
@@ -9,12 +11,34 @@ LEAN = Path(__file__).resolve().parent / "lean"
 LICENSES = LEAN / "licenses"
 
 
+# These fingerprints cover the reviewed provider assignments, locator/blob pairs,
+# scope and row membership. See lean/licenses/README.md for their source evidence.
+REVIEWED_TABLES = {
+    "source_notices.tsv": "dff6cb94b5cfdd80904c3ceed9ccba7048b9519c4fb50aeff1d3df35cd5b08b0",
+    "upstream_notices.tsv": "c23d5de8dd4fea948498d96c186fe0d73eeb795dd420eaf2a7fa5688f0c54c79",
+    "patch_headers.tsv": "c75450350c5600b2530d82e34c7f296dcf3d3efdba114b0e42d09c415aebc7fc",
+}
+
+
 def rows(name):
-    with (LICENSES / name).open(encoding="utf-8", newline="") as stream:
-        return list(csv.DictReader(stream, delimiter="\t"))
+    data = (LICENSES / name).read_bytes().replace(b"\r\n", b"\n")
+    if sha256(data).hexdigest() != REVIEWED_TABLES[name]:
+        raise ValueError(f"{name}: contents differ from the reviewed attribution register")
+    return list(csv.DictReader(StringIO(data.decode("utf-8")), delimiter="\t"))
+
+
+def check_source_passage(row, lines):
+    numbers = [int(part) for part in row["notice_line"].split(",")]
+    name = row["source_relative_to_fm_lean"]
+    if any(number < 1 or number > len(lines) for number in numbers):
+        raise ValueError(f"{name}:{row['notice_line']}: a registered attribution line is missing")
+    excerpts = [lines[number - 1].decode("utf-8").strip() for number in numbers]
+    if " | ".join(excerpts) != row["notice_excerpt"]:
+        raise ValueError(f"{name}:{row['notice_line']}: the registered attribution passage has changed")
 
 
 def verify():
+    headers = rows("patch_headers.tsv")
     notices = rows("upstream_notices.tsv")
     for row in notices:
         path = LICENSES / row["retained_file"]
@@ -33,8 +57,10 @@ def verify():
     missing = []
     for name in paths:
         path = LEAN / name
-        if path.is_file():
+        if path.is_file() and not path.is_symlink():
             lines[name] = path.read_bytes().splitlines()
+        elif lexists(path):
+            raise ValueError(f"Expected a regular credited source: {name}")
         elif name in sparse:
             missing.append(name)
         else:
@@ -59,10 +85,11 @@ def verify():
         if key in registered or not (LICENSES / provider / "README.md").is_file():
             raise ValueError(f"Duplicate entry or missing provider record: {provider} {name}")
         registered.add(key)
-        n = int(row["notice_line"])
-        if not 1 <= n <= len(lines[name]) or lines[name][n - 1].decode().strip() != row["notice_excerpt"]:
-            raise ValueError(f"{name}:{n}: the registered attribution line has changed")
-    print(f"Verified {len(notices)} upstream notice records and {len(sources)} credits in {len(paths)} files.")
+        check_source_passage(row, lines[name])
+    print(
+        f"Matched {len(notices)} retained notice records and {len(sources)} attribution passages "
+        f"in {len(paths)} local files. Checked the reviewed register of {len(headers)} upstream patch headers."
+    )
 
 
 if __name__ == "__main__":
