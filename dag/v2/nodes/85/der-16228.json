@@ -44,13 +44,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
+      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "219ab255469801925cdc97597e2a99adbdc76d2d7808498adc4175e778ff02ab",
+      "content_sha256": "7fd6ed979b71007410ac235f23a57e017d3449e344e1867b7795fd5fd226cd46",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16228_canonical_start_word.md",
       "role": "document_reference"
@@ -84,7 +84,7 @@
     "N21",
     "N16"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "The finite positional word names are injective for injective bounded digit tags. An explicit Kleene program computes the marked bottom cell and reversed binary input at every argument. The four interpreter conditions for ordinary computable predicates follow from the remaining fixed machine simulation equality. The Rust census checks that for n from 0 through 32 the bit list is empty at 0 and otherwise the least bit, odd as true, followed by the bits of n/2, and reading those bits as binary recovers n, that the configuration word is lend, state, bottom, the reversed bit marks, and rend for the six marks with base 8 and its name equals base times render of the three-mark head plus the rend tag, that render of 0 is the head and render of a positive n is base times render of n/2 plus the digit tag of the low bit, and that after n updates the remaining component is 0 and finish equals that render, and that for base 2 and tags 0 and 1 all 127 words of length 0 through 6 have distinct names, while two different symbols that both have tag 0 are not an injective-tag row, base 1 is not a row, a word of length 7 is not a row, an argument above 32 is not a canonical row, and the census does not quantify over every numbering or every machine, does not simulate the interpreter, and does not decide self-halting.",
   "statement_sha256": "f7233097691d39674d98931dcd62f4d7ede3fc096a310e5eecba745c17ba2796",

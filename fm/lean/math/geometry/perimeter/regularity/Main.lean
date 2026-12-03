@@ -1,7 +1,0 @@
-import geometry.perimeter.regularity.C1Graph
-import geometry.perimeter.regularity.ClosedFilledLineInvariantOfFrontier
-import geometry.perimeter.regularity.ConeLinkIntersection
-import geometry.perimeter.regularity.IsConeMemPosTangentCone
-import geometry.perimeter.regularity.PhaseSupportBlownUpSet
-import geometry.perimeter.regularity.SmoothSheet
-import geometry.perimeter.regularity.WholeBoundarySublevelMeasureStep

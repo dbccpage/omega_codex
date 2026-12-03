@@ -77,7 +77,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -101,7 +101,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "code/rust/src/cognitive_warfare/tests/m23_programme_protocols.rs reads all twelve M23 Markdown documents under dag/derivations/cw_migration/source/documentation/ and checks their byte lengths, SHA-256 digests, first H1 headings, crosswalk and unit-taxonomy row keys, and literal path bindings in economics_benchmark/files.rs, longitudinal/archive.rs, and ranking_campaign/archive.rs (4 distinct native archive inputs vs 8 documents outside those archive lists), with corruption, truncation, heading, and missing-reference controls. CognitiveWarfare.Source.ProgrammeProtocols checks the 3+3+6 document partition, 4-input archive subset, byte-identity vs prose-truth separation, bijective 8-key crosswalk indexing, class-sum conservation under arbitrary supplied labelings, and non-interference with DER-10535 across 18 theorems. These checks establish raw-byte custody and manifest bindings; sentence-level experimental claims stay open, and atlas spine numerals remain at DER-10535.",
   "statement_sha256": "c539e9aac4c61e34ae064e8d98d7082c991b3780bb36f9a154e1add0f6cd8399",

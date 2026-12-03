@@ -15,7 +15,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "fd685c7f9b1bb51145fb3cefffb2c250ef45ef5e3ceec4059bc38de554c6de51",
+      "content_sha256": "9c6785196d06b9cacb8f11c52bfb304095ea2200a79931b4a33e827ebc240ac1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "A rational planar rotation (c,s) has a rational rotation half-step exactly when (1+c)/2 is a rational square. The rotation (3/5,4/5) fails. The rational commutant candidate calculation also excludes a general rational matrix root for that example.",
   "statement_sha256": "920d01f6ca52ad79090c052f921182d02fdb7493d2a3c26103e0ce021d72220e",

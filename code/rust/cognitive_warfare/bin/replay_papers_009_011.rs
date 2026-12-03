@@ -22,7 +22,7 @@ use inquiry_boundary::{
 use serde_json::{json, Map, Value};
 use std::{fs, path::Path, process::ExitCode};
 
-const ARCHIVE: &str = "atlas/archive/100_cognitive_warfare";
+const ARCHIVE: &str = "atlas/archive/004_cognitive_warfare_and_limits_of_knowing";
 const P9: &str = "100_compressed_assertions_and_epistemic_integrity";
 const P10: &str = "110_situated_inquiry_coupling_feedback_and_retained_distinctions";
 const P11: &str = "120_institutions_shared_warrant_and_suppression_of_correction";

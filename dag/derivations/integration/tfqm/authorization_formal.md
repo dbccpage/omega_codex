@@ -24,7 +24,7 @@ Lean checked the signatures and printed the axioms of all 84 explicit theorems i
 | `propext`, `Quot.sound` | 5 |
 | `propext`, `Classical.choice`, `Quot.sound` | 4 |
 
-The four theorems in the last row are exactly the four Mathlib bridge theorems. Omega's existing diagonal result quantifies over a supplied program system and decision class. Its transport result takes closure under precomposition as a term. The migrated Mathlib proof instantiates the program code and obtains closure from computability of the map. [Omega diagonal and transport results](../../../../fm/lean/math/Computation/DiagonalHalting.lean)
+The four theorems in the last row are exactly the four Mathlib bridge theorems. Omega's existing diagonal result quantifies over a supplied program system and decision class. Its transport result takes closure under precomposition as a term. The migrated Mathlib proof instantiates the program code and obtains closure from computability of the map. [Omega diagonal and transport results](../../../../fm/lean/Math/Computation/DiagonalHalting.lean)
 
 ## Comparison on Omega's toolchain
 

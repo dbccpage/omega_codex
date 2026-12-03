@@ -29,15 +29,15 @@ pub const CONTRACT_SCHEMA: &str = "coda.authorization_incompleteness.transition-
 pub const POLICY_SCHEMA: &str = "coda.authorization_incompleteness.terminal-policy.v1";
 
 pub const ORIGINAL_PREFIX: &str = "coda_university/coda_research/authorization_an_incompleteness_theory/";
-pub const EVIDENCE_REL: &str = "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/";
+pub const EVIDENCE_REL: &str = "experiments/authorization_incompleteness/evidence/";
 pub const DEFAULT_MANIFEST: &str =
     "coda_university/coda_research/authorization_an_incompleteness_theory/code/replay_packet/packet_manifest.json";
 pub const DEFAULT_TOOLCHAIN: &str = "leanprover/lean4:v4.35.0";
 
 /// Original repository-relative prefix, then the path relative to this repository's root.
 pub const PREFIX_MAP: [(&str, &str); 2] = [
-    (ORIGINAL_PREFIX, "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/"),
-    ("lean4/genx/lean-toolchain", "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/reconstructed/lean-toolchain"),
+    (ORIGINAL_PREFIX, "experiments/authorization_incompleteness/evidence/original/"),
+    ("lean4/genx/lean-toolchain", "experiments/authorization_incompleteness/evidence/reconstructed/lean-toolchain"),
 ];
 
 /// Licensed (role, path suffix after ORIGINAL_PREFIX or full path, kind), in manifest order.

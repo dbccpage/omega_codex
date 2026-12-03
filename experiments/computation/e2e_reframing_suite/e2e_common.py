@@ -3296,7 +3296,7 @@ def verify_fi07_evidence(ctx: E2EContext, payload: dict[str, Any]) -> dict[str, 
     """Validate grouped replay records for the t=2 crossing."""
     validate_no_boolean_on_numeric_keys(payload, "fi07")
 
-    lean_p = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean")
+    lean_p = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedTensorCrossing.lean")
     rust_p = ctx.repo_root.joinpath("code", "rust", "math", "information_theory", "signed_tensor_crossing.rs")
     paper_p = ctx.repo_root.joinpath("experiments", "computation", "papers", "paper.md")
     require(lean_p.is_file(), f"Missing {lean_p}")
@@ -3505,7 +3505,7 @@ def verify_fi08_evidence(ctx: E2EContext, payload: dict[str, Any]) -> dict[str, 
     """Validate the reported network scalars against their signed branches."""
     validate_no_boolean_on_numeric_keys(payload, "fi08")
 
-    lean_p = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean")
+    lean_p = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedTensorCrossing.lean")
     rust_p = ctx.repo_root.joinpath("code", "rust", "math", "information_theory", "signed_tensor_crossing.rs")
     require(lean_p.is_file(), f"Missing {lean_p}")
     require(rust_p.is_file(), f"Missing {rust_p}")

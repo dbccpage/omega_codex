@@ -15,7 +15,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "fd685c7f9b1bb51145fb3cefffb2c250ef45ef5e3ceec4059bc38de554c6de51",
+      "content_sha256": "9c6785196d06b9cacb8f11c52bfb304095ea2200a79931b4a33e827ebc240ac1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The exact characteristic-polynomial, square-free factorization and Sturm routines enclose the eigenvalues of Gaussian-rational Hermitian matrices with multiplicities. The Heisenberg bond has spectrum −3,1,1,1, operator norm 3 and trace norm 6.",
   "statement_sha256": "322ef7f9cabeb6645b81d9cf37f8425caafc9da6e6723a4d61ae6292c7641b66",

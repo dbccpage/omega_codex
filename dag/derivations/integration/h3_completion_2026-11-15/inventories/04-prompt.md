@@ -28,7 +28,7 @@ All 25 `seed_prompt.md` files are SHA-256 identical to the archive path. All 25 
 
 Archive prefix `P` = `atlas/archive/040_genesis_ongoing/prompt/`.
 Lean prefix `L` = `lean4/WitnessedDifference/`.
-Education ledger opened for every seed’s one-line paraphrase: `education/6_genesis_foundations/genesis_ongoing.md` lines 72–99 (and line 122 for twenty-first).
+Education ledger opened for every seed’s one-line paraphrase: `education/004_u1_genesis/foundations/genesis_ongoing.md` lines 72–99 (and line 122 for twenty-first).
 
 | source path | what the seed changes | status | omega path opened | DAG ids | destination | deletion blocker |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -85,7 +85,7 @@ Education ledger opened for every seed’s one-line paraphrase: `education/6_gen
 
 ## Which seeds have no Omega quotation at all
 
-None. Every `seed_prompt.md` is byte-identical in the archive, and `education/6_genesis_foundations/genesis_ongoing.md` paraphrases every change.
+None. Every `seed_prompt.md` is byte-identical in the archive, and `education/004_u1_genesis/foundations/genesis_ongoing.md` paraphrases every change.
 
 No opened file outside that archive reproduces the changed sentence of these eleven seeds. Their status is reference-only: fifth, sixth, seventh, eighth, eleventh, thirteenth, fourteenth, fifteenth, eighteenth, nineteenth, twentyfirst. Twenty-first is the exception inside that list: the education ledger quotes the refusal sentence and marks it prose only. Eighth is cited by `TwoRelationChangeCost.lean` only as an additivity shape; OWE-42 is the uncarried given-pair form.
 

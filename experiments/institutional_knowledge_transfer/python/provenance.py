@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 
 from corpus import ROOT, OUT, digest, write
-from editions import edition_path, BASE, NAMED, INPUTS, git
+from editions import edition_path, recorded_lggr_packages, BASE, NAMED, INPUTS, git
 
 def rel(p):return p.relative_to(ROOT).as_posix()
 def load(p):return json.loads(p.read_text("utf-8-sig"))
@@ -42,7 +42,7 @@ def make(g):
             ("Rust kernels","code/rust/src"),("cognitive-warfare Rust crate","code/cognitive_warfare/src"),
             ("institutional experiment and edition history","experiments/institutional_dark_age"),
             ("cognitive warfare, communication, RSI and Bell archives","atlas/archive/100_cognitive_warfare")]
-    for p in sorted((ROOT/"atlas/archive/100_lggr").glob("0[1-8]0_*")):scopes.append(("explicitly supplied LGGR paper",rel(p)))
+    scopes.extend(("explicitly supplied LGGR paper", path) for path in recorded_lggr_packages())
     dirs=[]
     for purpose,p in scopes:
         tree=git("rev-parse",BASE+":"+p).decode().strip()

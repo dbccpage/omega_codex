@@ -15,17 +15,17 @@ class PlacementTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.math = Path(self.temp.name)
-        for directory in ["ComparatorChallenges", "analysis/example", "placement"]:
+        for directory in ["ComparatorChallenges", "Analysis/Example", "Placement"]:
             (self.math / directory).mkdir(parents=True)
         (self.math / ".gitattributes").write_text("*.lean -text\n")
         self.challenge = self.math / "ComparatorChallenges/Example.lean"
         self.challenge.write_bytes(b"-- comparator\r\n\r\ntheorem statement : True := by sorry\r\n")
-        self.solution = self.math / "analysis/example/Main.lean"
+        self.solution = self.math / "Analysis/Example/Main.lean"
         self.solution.write_bytes(b"-- solution\n\ntheorem statement : True := by trivial\n")
         (self.math / "lakefile.lean").touch()
         (self.math / "directory_moves.tsv").write_text(
             "kind\told_path\tnew_path\tnote\ndirectory\tAnalysis/Example\tanalysis/example\t\n")
-        (self.math / "placement/decisions.tsv").write_text(
+        (self.math / "Placement/decisions.tsv").write_text(
             "file\tdecision\towner_or_candidate\trelated_topic\tsource_anchor\nExample.lean\tplace\t\t\t\n")
         for command in [["git", "init", "-q"], ["git", "add", "."]]:
             subprocess.run(command, cwd=self.math, check=True)
@@ -35,7 +35,7 @@ class PlacementTests(unittest.TestCase):
         replacement.start()
         self.addCleanup(replacement.stop)
         self.owners = {"OAI.Analysis.Example.Main": (
-            "analysis/example/Main.lean", placements.git_id(self.solution.read_bytes()),
+            "Analysis/Example/Main.lean", placements.git_id(self.solution.read_bytes()),
             placements.git_id(self.solution.read_bytes().replace(b"\r\n", b"\n")),
         )}
         owners = patch.object(placements, "reviewed_solutions", return_value=self.owners)
@@ -44,23 +44,53 @@ class PlacementTests(unittest.TestCase):
 
     def test_placement_and_declared_solution(self):
         row, = placements.audit(self.math)
-        self.assertEqual(row.solution_module_or_source_anchor, "analysis/example/Main.lean")
+        self.assertEqual(row.solution_module_or_source_anchor, "Analysis/Example/Main.lean")
         self.assertEqual(row.current_source, "ComparatorChallenges/Example.lean")
         self.solution.unlink()
         with self.assertRaisesRegex(ValueError, "missing local solution"):
             placements.audit(self.math)
 
-    def test_local_directory_map_cannot_assign_another_owner(self):
-        other = self.math / "analysis/elsewhere/Main.lean"
-        other.parent.mkdir()
-        other.write_bytes(b"theorem unrelated : True := True.intro\n")
+    def test_historical_snake_case_destination_cannot_redirect_a_solution(self):
         mapping = self.math / "directory_moves.tsv"
         mapping.write_bytes(mapping.read_bytes().replace(b"analysis/example", b"analysis/elsewhere"))
-        with self.assertRaisesRegex(ValueError, "expected reviewed solution analysis/example/Main.lean"):
+        row, = placements.audit(self.math)
+        self.assertEqual(row.solution_module_or_source_anchor, "Analysis/Example/Main.lean")
+        mapping.write_bytes(mapping.read_bytes().replace(b"Analysis/Example", b"Analysis/Elsewhere"))
+        with self.assertRaisesRegex(ValueError, "no intake mapping"):
             placements.audit(self.math)
 
+    def test_solution_imports_reproduce_the_upstream_blob(self):
+        local = "import Mathlib.Data.Nat.Basic\nimport Analysis.Example.Lemma₁\n".encode() + self.solution.read_bytes()
+        upstream = local.replace(b"import Analysis.", b"import OAI.Analysis.")
+        module = "OAI.Analysis.Example.Main"
+        path = "Analysis/Example/Main.lean"
+        self.solution.write_bytes(local.replace(b"\n", b"\r\n"))
+        self.owners[module] = (path, placements.git_id(upstream), placements.git_id(local))
+        self.assertEqual(len(placements.audit(self.math)), 1)
+        # Refreshing the local fingerprint must still leave the original source binding intact.
+        for changed in [local.replace(b"Lemma", b"Other"), local.replace(b"trivial", b"True.intro")]:
+            with self.subTest(changed=changed):
+                self.solution.write_bytes(changed)
+                self.owners[module] = (path, placements.git_id(upstream), placements.git_id(changed))
+                with self.assertRaisesRegex(ValueError, "differs from its pinned upstream blob"):
+                    placements.audit(self.math)
+
+    def test_comparator_import_uses_the_original_module_case(self):
+        body = self.challenge.read_bytes().replace(b"\r\n", b"\n")
+        upstream = b"import OAI.Analysis.Example.Lemma\n" + body
+        catalog = placements.comparator_catalog(self.math)
+        module, _, theorems = catalog[self.challenge.name]
+        catalog[self.challenge.name] = (module, placements.git_id(upstream), theorems)
+        self.challenge.write_bytes(b"import Analysis.Example.Lemma\n" + body)
+        self.assertEqual(len(placements.audit(self.math)), 1)
+        for stale in [b"import analysis.example.Lemma\n" + body, upstream]:
+            with self.subTest(stale=stale):
+                self.challenge.write_bytes(stale)
+                with self.assertRaisesRegex(ValueError, "differs from the pinned comparator"):
+                    placements.audit(self.math)
+
     def test_exchanging_two_configured_solution_sources_fails(self):
-        other = self.math / "analysis/other/Main.lean"
+        other = self.math / "Analysis/Other/Main.lean"
         other.parent.mkdir()
         original = self.solution.read_bytes()
         second = b"theorem another : True := True.intro\n"
@@ -72,7 +102,7 @@ class PlacementTests(unittest.TestCase):
         module = "OAI.Analysis.Other.Main"
         current = placements.comparator_catalog(self.math)
         current[challenge.name] = (module, placements.git_id(challenge.read_bytes()), ["another"])
-        self.owners[module] = ("analysis/other/Main.lean", placements.git_id(second), placements.git_id(second))
+        self.owners[module] = ("Analysis/Other/Main.lean", placements.git_id(second), placements.git_id(second))
         self.assertEqual(len(placements.audit(self.math)), 2)
         self.solution.write_bytes(second)
         other.write_bytes(original)
@@ -82,13 +112,13 @@ class PlacementTests(unittest.TestCase):
     def test_owner_accepts_crlf_or_sparse_index_bytes(self):
         self.solution.write_bytes(self.solution.read_bytes().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n"))
         self.assertEqual(len(placements.audit(self.math)), 1)
-        subprocess.run(["git", "update-index", "--skip-worktree", "analysis/example/Main.lean"],
+        subprocess.run(["git", "update-index", "--skip-worktree", "Analysis/Example/Main.lean"],
                        cwd=self.math, check=True)
         self.solution.unlink()
         self.assertEqual(len(placements.audit(self.math)), 1)
 
     def test_sparse_index_does_not_hide_an_owner_directory(self):
-        subprocess.run(["git", "update-index", "--skip-worktree", "analysis/example/Main.lean"],
+        subprocess.run(["git", "update-index", "--skip-worktree", "Analysis/Example/Main.lean"],
                        cwd=self.math, check=True)
         self.solution.unlink()
         self.solution.mkdir()
@@ -101,7 +131,7 @@ class PlacementTests(unittest.TestCase):
             placements.audit(self.math)
 
     def test_a_single_unstaged_comparator_move_is_not_a_copy(self):
-        decisions = self.math / "placement/decisions.tsv"
+        decisions = self.math / "Placement/decisions.tsv"
         placed = decisions.read_bytes()
         queued = self.math / self.challenge.name
         self.challenge.rename(queued)
@@ -115,7 +145,7 @@ class PlacementTests(unittest.TestCase):
         self.assertEqual(row.current_source, "ComparatorChallenges/Example.lean")
 
     def test_extra_copy_with_other_line_endings(self):
-        (self.math / "analysis/Elsewhere.lean").write_bytes(
+        (self.math / "Analysis/Elsewhere.lean").write_bytes(
             self.challenge.read_bytes().replace(b"\r\n", b"\n"))
         with self.assertRaisesRegex(ValueError, "duplicate source"):
             placements.audit(self.math)
@@ -123,7 +153,7 @@ class PlacementTests(unittest.TestCase):
     def test_solution_copy_with_other_line_endings(self):
         lf = self.solution.read_bytes()
         crlf = lf.replace(b"\n", b"\r\n")
-        duplicate = self.math / "analysis/Alternate.lean"
+        duplicate = self.math / "Analysis/Alternate.lean"
         for original, copy in [(lf, crlf), (crlf, lf)]:
             with self.subTest(original=original):
                 self.solution.write_bytes(original)
@@ -133,16 +163,16 @@ class PlacementTests(unittest.TestCase):
 
     def test_sparse_solution_copy_uses_the_index_and_detects_crlf(self):
         original = self.solution.read_bytes()
-        subprocess.run(["git", "update-index", "--skip-worktree", "analysis/example/Main.lean"],
+        subprocess.run(["git", "update-index", "--skip-worktree", "Analysis/Example/Main.lean"],
                        cwd=self.math, check=True)
         self.solution.unlink()
-        (self.math / "analysis/Alternate.lean").write_bytes(original.replace(b"\n", b"\r\n"))
+        (self.math / "Analysis/Alternate.lean").write_bytes(original.replace(b"\n", b"\r\n"))
         with self.assertRaisesRegex(ValueError, r"duplicate solution source.*Alternate\.lean"):
             placements.audit(self.math)
 
     def test_staged_crlf_solution_copy_with_both_paths_sparse(self):
-        owner = "analysis/example/Main.lean"
-        copy = "analysis/Elsewhere.lean"
+        owner = "Analysis/Example/Main.lean"
+        copy = "Analysis/Elsewhere.lean"
         (self.math / copy).write_bytes(self.solution.read_bytes().replace(b"\n", b"\r\n"))
         for stage in (False, True):
             if stage:
@@ -169,11 +199,11 @@ class PlacementTests(unittest.TestCase):
         self.assertEqual(sources, {"New.lean": placements.git_id(added)})
 
     def test_sparse_evidence_and_mixed_index_blobs_share_one_batch(self):
-        mixed = "analysis/Mixed.lean"
+        mixed = "Analysis/Mixed.lean"
         mixed_bytes = b"-- unrelated\r\n\n"
         (self.math / mixed).write_bytes(mixed_bytes)
         self.git("add", mixed)
-        self.git("update-index", "--skip-worktree", mixed, "analysis/example/Main.lean",
+        self.git("update-index", "--skip-worktree", mixed, "Analysis/Example/Main.lean",
                  "ComparatorChallenges/Example.lean")
         for path in [self.math / mixed, self.solution, self.challenge]:
             path.unlink()
@@ -187,7 +217,7 @@ class PlacementTests(unittest.TestCase):
         self.assertIn("--batch", readers[0])
 
     def test_first_newline_only_copy_in_untracked_and_dirty_files(self):
-        duplicate = self.math / "analysis/Alternate.lean"
+        duplicate = self.math / "Analysis/Alternate.lean"
         for source, error in [(self.challenge, "duplicate source"), (self.solution, "duplicate solution source")]:
             with self.subTest(source=source):
                 lf = source.read_bytes().replace(b"\r\n", b"\n")
@@ -196,47 +226,47 @@ class PlacementTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, error + r".*Alternate\.lean"):
                     placements.audit(self.math)
                 duplicate.write_bytes(b"-- separate module\n")
-                self.git("add", "analysis/Alternate.lean")
+                self.git("add", "Analysis/Alternate.lean")
                 duplicate.write_bytes(mixed)
                 with self.assertRaisesRegex(ValueError, error + r".*Alternate\.lean"):
                     placements.audit(self.math)
                 for flag in ["skip-worktree", "assume-unchanged"]:
-                    self.git("update-index", "--" + flag, "analysis/Alternate.lean")
+                    self.git("update-index", "--" + flag, "Analysis/Alternate.lean")
                     with self.assertRaisesRegex(ValueError, error + r".*Alternate\.lean"):
                         placements.audit(self.math)
-                    self.git("update-index", "--no-" + flag, "analysis/Alternate.lean")
+                    self.git("update-index", "--no-" + flag, "Analysis/Alternate.lean")
                 # The second CR is content, even beside a line ending.
                 duplicate.write_bytes(lf.replace(b"\n", b"\r\r\n", 1))
                 self.assertEqual(len(placements.audit(self.math)), 1)
-                self.git("update-index", "--force-remove", "analysis/Alternate.lean")
+                self.git("update-index", "--force-remove", "Analysis/Alternate.lean")
                 duplicate.unlink()
 
     def test_first_newline_only_copy_in_index_and_sparse_commit(self):
-        duplicate = self.math / "analysis/Alternate.lean"
+        duplicate = self.math / "Analysis/Alternate.lean"
         for source, error in [(self.challenge, "duplicate source"), (self.solution, "duplicate solution source")]:
             with self.subTest(source=source):
                 lf = source.read_bytes().replace(b"\r\n", b"\n")
                 duplicate.write_bytes(lf.replace(b"\n", b"\r\n", 1))
-                self.git("add", "analysis/Alternate.lean")
+                self.git("add", "Analysis/Alternate.lean")
                 duplicate.write_bytes(b"-- working tree can differ from the next commit\n")
                 with self.assertRaisesRegex(ValueError, error + r".*Alternate\.lean"):
                     placements.audit(self.math)
                 self.git("-c", "user.name=Test", "-c", "user.email=test@example.org", "commit", "-qm", "mixed copy")
-                self.git("update-index", "--skip-worktree", "analysis/Alternate.lean")
+                self.git("update-index", "--skip-worktree", "Analysis/Alternate.lean")
                 duplicate.unlink()
                 with self.assertRaisesRegex(ValueError, error + r".*Alternate\.lean"):
                     placements.audit(self.math)
-                self.git("update-index", "--force-remove", "analysis/Alternate.lean")
+                self.git("update-index", "--force-remove", "Analysis/Alternate.lean")
 
     def test_binary_classification_preserves_lone_cr_in_reviewed_source(self):
         lf = b"-- embedded \r byte\n\ntheorem statement : True := by trivial\n"
         self.solution.write_bytes(lf)
         self.owners["OAI.Analysis.Example.Main"] = (
-            "analysis/example/Main.lean", placements.git_id(lf), placements.git_id(lf))
-        duplicate = self.math / "analysis/Alternate.lean"
+            "Analysis/Example/Main.lean", placements.git_id(lf), placements.git_id(lf))
+        duplicate = self.math / "Analysis/Alternate.lean"
         duplicate.write_bytes(lf.replace(b"\n", b"\r\n", 1))
-        self.git("add", "analysis/Alternate.lean")
-        self.git("update-index", "--skip-worktree", "analysis/Alternate.lean")
+        self.git("add", "Analysis/Alternate.lean")
+        self.git("update-index", "--skip-worktree", "Analysis/Alternate.lean")
         duplicate.unlink()
         with self.assertRaisesRegex(ValueError, r"duplicate solution source.*Alternate\.lean"):
             placements.audit(self.math)
@@ -255,17 +285,17 @@ class PlacementTests(unittest.TestCase):
 
 class CatalogTests(unittest.TestCase):
     def test_reviewed_owner_table_rejects_a_reassigned_path(self):
-        table = (placements.MATH / "placement/solution_owners.tsv").read_bytes()
-        original = b"analysis/mutually_unbiased/Main.lean"
+        table = (placements.MATH / "Placement/solution_owners.tsv").read_bytes()
+        original = b"Analysis/MutuallyUnbiased/Main.lean"
         self.assertIn(original, table)
         with tempfile.TemporaryDirectory() as tmp:
             altered = Path(tmp) / "solution_owners.tsv"
-            altered.write_bytes(table.replace(original, b"analysis/unrelated/Main.lean", 1))
+            altered.write_bytes(table.replace(original, b"Analysis/unrelated/Main.lean", 1))
             with self.assertRaisesRegex(ValueError, "reviewed digest"):
                 placements.reviewed_solutions(altered)
 
     def test_pinned_catalog_rejects_a_different_solution(self):
-        snapshot = placements.MATH / "placement/openai_comparators.json.gz"
+        snapshot = placements.MATH / "Placement/openai_comparators.json.gz"
         entries = json.loads(gzip.decompress(snapshot.read_bytes()))
         entries["MUBSix.json"][1] = entries["MUBSix.json"][1].replace("MutuallyUnbiased", "Other")
         with tempfile.TemporaryDirectory() as tmp:

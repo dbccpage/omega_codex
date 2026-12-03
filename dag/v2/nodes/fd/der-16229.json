@@ -32,7 +32,7 @@
       ]
     },
     {
-      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
+      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -59,7 +59,7 @@
     "N01",
     "N24"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "A thirty-state binary machine compacts the first component of each valid pair, clears its workspace and restores the head. Its polynomial clock is 320 times the square of one plus the input length on all words, including malformed ones. It supplies the first-projection field and the P-to-NP inclusion for this cost model.",
   "statement_sha256": "03ca2cc7d827f187a61f03c10ae9f48f436305fefe8e32ca0a99816751a95c7d",

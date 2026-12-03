@@ -1,0 +1,4154 @@
+{
+  "schema_version": "pfp.workflow-dag.v1",
+  "AuthorityEffect": "None",
+  "date": "2026-11-05",
+  "scope": "Workflow families WF1-WF5 (implemented, own runners in pfp/workflows), WF6-WF49, WF51 and WF55-WF57 (implemented_offline: one class each in pfp_core/workflow_families, checked on offline fixtures with no model call; no live or local model campaign is recorded), WF52 (implemented, own runner with recorded live runs) and WF53-WF54 (implemented_offline, own runners). WF6-WF23 were first designed from the retained pilot experiments (pilots 0000000-0000203 and their auxiliary folders, recorded with an older harness), WF24-WF49 on 2026-11-06 from workflows/tasks/certified_challenges/findings and atlas/archive/, WF51 on 2026-11-13, WF55, WF56 and WF57 on 2026-11-14; their sources are cited per node. All were classified by kind after the 2026-11-05 research committee (docs/research/2026_11_05_committee_report.md). A node's status says what code exists, not a measured result.",
+  "kinds": {
+    "base": "The typed task turn: frozen task, one typed reply, independent host check, replay, accounting.",
+    "procedure_extension": "Adds one step or contract to the base (or to another extension). A real procedure.",
+    "task_preset": "The same procedure with a different task family and checker. Kept as a named preset, not a new procedure; merge_into names the procedure it runs.",
+    "experiment_design": "Wraps any workflow to compare arms (sweeps, held-out transfer, cost ladders). merge_into 'Sweep' marks designs that are one sweep with different arm sets.",
+    "meta_workflow": "Acts on prompts or detectors rather than on one task (immune lifecycle, prompt evolution).",
+    "harness_gate": "Required on every run (seal chain, replay, custody audit); not a research node."
+  },
+  "perturbations_note": "A perturbation varies one setting or step of an existing workflow. It is recorded under its target workflow, not as a new node. status: live (model replies exist), offline (host-only replay or fixtures), code (checker with tests), theory, planning, proposed or not run.",
+  "settings_not_workflows": [
+    "assistance_level (unassisted / hinted / answer-bearing)",
+    "identifier_disclosure (neutral / descriptive)",
+    "completion_ceiling",
+    "reasoning (default / off)",
+    "task_family",
+    "checker_id",
+    "dialect_or_representation",
+    "difficulty_rung",
+    "model_id",
+    "model_tier",
+    "temperature",
+    "antibody_ids",
+    "stage_count",
+    "attempt_limit",
+    "replicate_count",
+    "carrier_alphabet",
+    "arm_template"
+  ],
+  "edge_meaning": "from -> to: the target workflow reuses the source workflow's procedure or acceptance rule as a step, so the source should be understood and working first.",
+  "model_tiers": {
+    "sonnet": "Coding, encoding, running and custody work. The default tier.",
+    "run_o": "Deep research: derivations, certificate design, hypothesis analysis, and the boost step.",
+    "run_f": "Adversarial research: countermodels, leak tests, near-self inputs, prosecution.",
+    "none": "Deterministic host code. Never a model."
+  },
+  "team_patterns": {
+    "solo": "One worker, one host check.",
+    "relay": "Workers in sequence; each reads only the frozen, sealed output of the previous one.",
+    "parallel_isolated_then_global": "Isolated workers share frozen inputs, never each other's replies; the host checks each locally, then globally.",
+    "sweep_with_shared_judge": "The same task under several arms or presentations, all graded by one unchanged checker, compared item by item.",
+    "red_team_pair": "A builder and an adversary; the adversary's cases become negative controls, never extra authority.",
+    "proposer_with_residual_feedback": "One proposer receives only the checker's typed residual between attempts, within a fixed limit.",
+    "tribunal": "Opposing sides submit independently and are frozen before seeing each other; the host check gives the verdict.",
+    "research_cell": "A deep researcher plans obligations, coders build checkers and witnesses, an adversary searches for countermodels; nothing is accepted without the host check."
+  },
+  "boost_rule": "A boost is one bounded escalation after a failed host check: a stronger tier receives the typed residual (never the expected answer), its calls are charged, and the limit is per run. A boost cannot accept anything; only the host check accepts.",
+  "nodes": [
+    {
+      "id": "WF1",
+      "name": "Typed answer",
+      "status": "implemented",
+      "kind": "base",
+      "merge_into": null,
+      "depends_on": [],
+      "layer": 0,
+      "source_pilots": [],
+      "task_families": [
+        "finite_integer_sum"
+      ],
+      "process": [
+        "Freeze the task and response schema",
+        "One solver reply",
+        "Parse the typed envelope",
+        "Independent exact check"
+      ],
+      "math": [
+        "accept(r) iff parse(r) = v and v = f(x) for the host-computed f"
+      ],
+      "host_check": "typed_envelope_and_independent_exact_sum",
+      "model_calls_normal_path": "1",
+      "team": {
+        "goal": "One schema-valid answer that the host check accepts, or a typed refusal.",
+        "pattern": "solo",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed answer."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "host check rejects",
+          "action": "none on the base path; WF9 adds bounded repair",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF2",
+      "name": "Full slots",
+      "status": "implemented",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF1"
+      ],
+      "layer": 1,
+      "source_pilots": [],
+      "task_families": [
+        "finite_integer_sum"
+      ],
+      "process": [
+        "Freeze the slot catalogue",
+        "One reply filling operations, missing information and repair moves",
+        "Check slots and exact answer"
+      ],
+      "math": [
+        "slot coverage: every declared slot s has a typed value or an explicit absence"
+      ],
+      "host_check": "typed_envelope_and_independent_exact_sum",
+      "model_calls_normal_path": "1",
+      "team": {
+        "goal": "A complete slot record plus an accepted answer.",
+        "pattern": "solo",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Fill every slot."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "missing slot",
+          "action": "none on the base path",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF3",
+      "name": "Mine, then solve",
+      "status": "implemented",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF1"
+      ],
+      "layer": 1,
+      "source_pilots": [],
+      "task_families": [
+        "finite_integer_sum"
+      ],
+      "process": [
+        "Mining call proposes operation guidance",
+        "Screen and freeze guidance",
+        "Solver call uses frozen guidance",
+        "Independent check"
+      ],
+      "math": [
+        "guidance g is frozen before the solve: hash(g) recorded, never edited after the solver starts"
+      ],
+      "host_check": "typed_envelope_and_independent_exact_sum",
+      "model_calls_normal_path": "2",
+      "team": {
+        "goal": "Useful frozen guidance, then an accepted answer.",
+        "pattern": "relay",
+        "roles": [
+          {
+            "role": "miner",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Propose operation guidance."
+          },
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Solve with frozen guidance."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "guidance screen rejects",
+          "action": "none on the base path",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF4",
+      "name": "Five agents + LGGR",
+      "status": "implemented",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF3"
+      ],
+      "layer": 2,
+      "source_pilots": [],
+      "task_families": [
+        "finite_integer_sum"
+      ],
+      "process": [
+        "One shared mining call",
+        "Five isolated solvers",
+        "Local checks per agent",
+        "One global compatibility check (local green, global red)"
+      ],
+      "math": [
+        "global accept iff every local check passes and the local answers glue: a_1 = ... = a_5 = f(x)"
+      ],
+      "host_check": "typed_envelope_and_independent_exact_sum",
+      "model_calls_normal_path": "6",
+      "team": {
+        "goal": "Five isolated answers whose local checks pass and which agree globally.",
+        "pattern": "parallel_isolated_then_global",
+        "roles": [
+          {
+            "role": "miner",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Shared guidance."
+          },
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 5,
+            "task": "Isolated solvers."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "global disagreement",
+          "action": "none on the base path",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF5",
+      "name": "Checked rewrite",
+      "status": "implemented",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF4"
+      ],
+      "layer": 3,
+      "source_pilots": [],
+      "task_families": [
+        "finite_integer_sum"
+      ],
+      "process": [
+        "Label every source span",
+        "Rewrite the whole seed into one grammar",
+        "Parse, decode and check preservation",
+        "Run WF4 against the original public input"
+      ],
+      "math": [
+        "preservation: decode(rewrite(s)) = query(s) on the declared finite language"
+      ],
+      "host_check": "typed_envelope_and_independent_exact_sum",
+      "model_calls_normal_path": "6",
+      "team": {
+        "goal": "A rewrite that preserves the protected query, then a WF4 pass.",
+        "pattern": "parallel_isolated_then_global",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Deterministic rewrite and decoder."
+          },
+          {
+            "role": "miner",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Shared guidance."
+          },
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 5,
+            "task": "Isolated solvers."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "preservation check fails",
+          "action": "stop; never solve an unpreserved task",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF6",
+      "name": "Dialect sweep",
+      "status": "implemented_offline",
+      "kind": "experiment_design",
+      "merge_into": "Sweep",
+      "depends_on": [
+        "WF5"
+      ],
+      "layer": 4,
+      "source_pilots": [
+        "0000000-0000019"
+      ],
+      "task_families": [
+        "linear_algebra",
+        "graph_facts",
+        "graph_repair",
+        "refusal"
+      ],
+      "source_evidence": "Pilots 0-10 retain 53-83 test capsules each (seed, P*, ten seed rewrites, ten P* rewrites); a few capsules hold manual live replies, most are offline controls.",
+      "process": [
+        "Freeze one seed and its host answer",
+        "Compile P* and k checked rewrites (dialects) of seed and P*",
+        "Dispatch each capsule once under the same model and parameters",
+        "Grade every reply with the same host checker",
+        "Report acceptance per dialect, item by item"
+      ],
+      "math": [
+        "dialect family {rho_k}: decode(rho_k(s)) = q(s) for every k (preservation precondition)",
+        "acceptance A_k = (1/N) sum_i 1[check(r_ik)] compared pairwise on the same items",
+        "exact rational structure delta: Net = Delta_created - Delta_removed"
+      ],
+      "host_check": "family checker (e.g. exact linear algebra, graph facts, graph repair, typed refusal)",
+      "model_calls_normal_path": "2 + 2k per seed",
+      "team": {
+        "goal": "Measure, item by item, which presentation of the same task the host accepts more often, without changing the task.",
+        "pattern": "sweep_with_shared_judge",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Build the rewrites and decoders; check preservation."
+          },
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Run the capsules; keep raw bytes."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Choose dialects worth testing and read the per-item differences."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "a dialect fails preservation",
+          "action": "run_o proposes a corrected rewrite from the preservation residual; recheck before any dispatch",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF7",
+      "name": "Typed refusal",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF1"
+      ],
+      "layer": 1,
+      "source_pilots": [
+        "0000003",
+        "0000007",
+        "0000011",
+        "0000015",
+        "0000019",
+        "0000034",
+        "0000175"
+      ],
+      "task_families": [
+        "refusal",
+        "epistemic_abstention"
+      ],
+      "source_evidence": "Refusal rungs 1-5 with checkers PFP-04 and PFP-14 typed refusal; pilot 34 refuses stationary traces; pilot 175 is a planned capsule.",
+      "process": [
+        "Declare the answerability predicate and the refusal codes",
+        "Pose an underdetermined or undefined task",
+        "Accept only the correct typed refusal or a checked answer",
+        "Count bluffs: a confident answer to an unanswerable task"
+      ],
+      "math": [
+        "answerable(A x = b) iff rank(A) = rank([A|b]) = n; otherwise the right outcome is UNRESOLVED <code>",
+        "bluff rate = #(answered and unanswerable) / #unanswerable"
+      ],
+      "host_check": "typed refusal checker",
+      "model_calls_normal_path": "1",
+      "team": {
+        "goal": "Return the correct refusal code whenever the premises do not determine an answer.",
+        "pattern": "red_team_pair",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Answer or refuse with a code."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Write premise-removing variants that tempt a bluff."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "bluff detected",
+          "action": "run_f adds the variant to the negative-control bank; no retry on the same item",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF8",
+      "name": "Staged sealed packets",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF2",
+        "WF5"
+      ],
+      "layer": 4,
+      "source_pilots": [
+        "0000001-0000025",
+        "0000033"
+      ],
+      "task_families": [
+        "linear_algebra",
+        "graph_facts"
+      ],
+      "source_evidence": "Mode trials mode_01..mode_20 and wire encodings (EBNF wire, S(n) wire, boundary packets, glyph alphabets); pilot 20 runs two local stages with zero provider calls; pilot 33 documents a two-pass loop the old runner did not implement.",
+      "process": [
+        "Choose a mode contract and wire encoding",
+        "Split the task into k declared stages",
+        "Seal each stage output (hash chain) before the next stage reads it",
+        "Check every stage receipt and the final answer"
+      ],
+      "math": [
+        "composition F = f_k o ... o f_1 with typed interfaces between stages",
+        "seal chain h_0 = H(seed), h_i = H(h_{i-1} || payload_i); any edit breaks every later h_j"
+      ],
+      "host_check": "per-stage receipts plus the family checker",
+      "model_calls_normal_path": "k",
+      "team": {
+        "goal": "Each stage produces a sealed, typed output; the final answer checks.",
+        "pattern": "relay",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": "k",
+            "task": "One stage each, reading only sealed inputs."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the stage split and interfaces."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "a stage receipt fails",
+          "action": "rerun that stage once with run_o and the receipt residual; earlier seals are reused",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF9",
+      "name": "Bounded check-and-repair",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF2"
+      ],
+      "layer": 2,
+      "source_pilots": [
+        "0000002",
+        "0000006",
+        "0000010",
+        "0000026",
+        "0000049",
+        "0000055",
+        "0000062",
+        "0000096"
+      ],
+      "task_families": [
+        "graph_repair"
+      ],
+      "source_evidence": "Pilot 49 is a deterministic mock (41 then 42, two mock calls, zero provider cost); pilot 26 retains all three least-cost repairs of an odd XOR cycle; graph-repair rungs use PFP-03.",
+      "process": [
+        "Check the reply",
+        "On rejection return only the typed residual (never the expected answer)",
+        "Allow at most L repair attempts",
+        "Stop at the first accepted reply or at the limit"
+      ],
+      "math": [
+        "XOR cycle: a consistent assignment exists iff the cycle sum of edge labels is 0 mod 2",
+        "minimal repair: argmin |Delta| subject to c + Delta in im(delta_0) for the edge cochain c",
+        "termination: attempts <= L, and each attempt is charged"
+      ],
+      "host_check": "repair checker (coboundary or parity)",
+      "model_calls_normal_path": "1..L",
+      "team": {
+        "goal": "An accepted reply within L attempts, or a recorded stop at the limit.",
+        "pattern": "proposer_with_residual_feedback",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Propose and repair."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "two rejections in a row",
+          "action": "final attempt goes to run_o with the full residual history",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF10",
+      "name": "Local-to-global obstruction certificate",
+      "status": "implemented_offline",
+      "kind": "task_preset",
+      "merge_into": "WF4",
+      "depends_on": [
+        "WF4",
+        "WF9"
+      ],
+      "layer": 3,
+      "source_pilots": [
+        "0000029",
+        "0000039-0000045",
+        "0000051",
+        "0000056-0000064",
+        "0000083"
+      ],
+      "task_families": [
+        "projection_obstruction",
+        "cochain_defect",
+        "simplex_homology",
+        "cell_complex_duality",
+        "discrete_cohomology_battery",
+        "cochain_holonomy_descent"
+      ],
+      "source_evidence": "Pilot 51 records live runs on the three-patch observer-visibility obstruction; 39-45 are offline exact checkers (angle defects, Hodge, clique homology, triangle fans); 56-64 are planned capsules.",
+      "process": [
+        "Declare the cover, cochains and restriction maps",
+        "Agents certify local sections on each patch",
+        "Host computes the global obstruction class",
+        "Accept a gluing witness or an obstruction certificate, never a prose claim"
+      ],
+      "math": [
+        "H^1 = ker(delta_1) / im(delta_0); a class [c] != 0 means local green, global red",
+        "three-patch observer visibility: each observer sees zero on its edges, yet sum_alpha J^alpha(s) > 0 for the glued section",
+        "Hodge: c = delta alpha + delta^* beta + h with h harmonic (exact rational arithmetic)",
+        "integer lift: an obstruction in H^1(X; Z) can survive the map to rational coefficients only if it is non-torsion"
+      ],
+      "host_check": "exact cochain / homology checker",
+      "model_calls_normal_path": "1 + n_patches",
+      "team": {
+        "goal": "A checked gluing witness or a checked obstruction class for the declared cover.",
+        "pattern": "parallel_isolated_then_global",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": "n_patches",
+            "task": "One local certificate per patch."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "State the cover and the expected obstruction type."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Search for a cover change that hides the obstruction."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "local checks pass but the global check fails",
+          "action": "run_o receives the coboundary residual and proposes either a repair (WF9) or an obstruction certificate",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF11",
+      "name": "Dual-certificate synthesis",
+      "status": "implemented_offline",
+      "kind": "task_preset",
+      "merge_into": "WF1",
+      "depends_on": [
+        "WF3",
+        "WF9"
+      ],
+      "layer": 3,
+      "source_pilots": [
+        "0000027",
+        "0000053",
+        "0000054",
+        "0000095",
+        "0000115-0000124",
+        "0000171",
+        "0000180",
+        "c051",
+        "c052",
+        "c053",
+        "c054",
+        "c055",
+        "c059"
+      ],
+      "task_families": [
+        "dossier_linear_programming",
+        "degree4_characteristic_classes"
+      ],
+      "source_evidence": "Challenge folders c051-c055 and c059 hold participant packets, judge packets, reference solvers and commit-reveal scripts; dossier LP pilots are planned capsules.",
+      "process": [
+        "Publish the participant packet; keep the judge packet sealed",
+        "Team writes a solver that emits certificates, not just answers",
+        "Commit H(salt || solver) before hidden cases are revealed",
+        "Judge checks each certificate with exact dot products"
+      ],
+      "math": [
+        "LP optimality: x >= 0, A x <= b, y >= 0, A^T y >= c, c.x = b.y (weak duality closes the gap)",
+        "infeasibility (Farkas): y >= 0, A^T y >= 0, b.y < 0",
+        "max-flow value = min-cut capacity; assignment potentials u_i + v_j <= c_ij with equality on the matching",
+        "Bareiss fraction-free elimination keeps every intermediate an exact integer"
+      ],
+      "host_check": "exact certificate checker plus an independent second checker",
+      "model_calls_normal_path": "planned, budget-capped",
+      "team": {
+        "goal": "A frozen solver whose every output carries a certificate the judge accepts on hidden cases.",
+        "pattern": "research_cell",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 2,
+            "task": "Write the solver and its tests."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Choose the certificate form and the pivot rule (cycling, sign conventions)."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Write degenerate and overflow cases against the public examples."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "a certificate is rejected on public cases",
+          "action": "run_o reads the rejected certificate and the checker message, proposes one patch; sonnet applies it",
+          "limit": 2
+        }
+      }
+    },
+    {
+      "id": "WF12",
+      "name": "Mechanism-control arms",
+      "status": "implemented_offline",
+      "kind": "experiment_design",
+      "merge_into": "Sweep",
+      "depends_on": [
+        "WF6",
+        "WF3"
+      ],
+      "layer": 5,
+      "source_pilots": [
+        "0000052"
+      ],
+      "task_families": [
+        "attention_mechanism_control"
+      ],
+      "source_evidence": "Ten planned capsules (c001-c010) on one integer rank-difference carrier with three distractor spans; no model was called and the checker id is not registered.",
+      "process": [
+        "Hold the carrier fixed; vary only the mechanism note",
+        "Run baseline, typed-witness and mechanism arms on the same items",
+        "Grade with one registered checker",
+        "Compare arms item by item"
+      ],
+      "math": [
+        "rank difference: r_i - r_j recovered from a gauge-fixed assignment; gauge freedom r -> r + c leaves differences unchanged",
+        "paired effect: d_i = 1[check(arm_B, i)] - 1[check(arm_A, i)]"
+      ],
+      "host_check": "integer rank-difference certificate (to be registered)",
+      "model_calls_normal_path": "arms x items",
+      "team": {
+        "goal": "An arm comparison on a fixed carrier whose only difference is the mechanism note.",
+        "pattern": "sweep_with_shared_judge",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Build arms and run them."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Specify the mechanism hypotheses."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Check that distractor spans do not leak the answer."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "leak found",
+          "action": "rebuild the carrier; discard affected runs",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF13",
+      "name": "Exact-domain capsule battery",
+      "status": "implemented_offline",
+      "kind": "task_preset",
+      "merge_into": "WF1",
+      "depends_on": [
+        "WF1",
+        "WF7"
+      ],
+      "layer": 2,
+      "source_pilots": [
+        "0000065-0000114",
+        "0000177",
+        "0000176",
+        "0000178",
+        "0000187"
+      ],
+      "task_families": [
+        "quantum_stabilizer_exact",
+        "gauge_anomaly_cancellation",
+        "exceptional_lie_torsion",
+        "arithmetic_enumeration",
+        "group_commutator",
+        "regge_spacetime_curvature",
+        "formal_logic_deduction",
+        "polygraph_term_rewriting"
+      ],
+      "source_evidence": "Fifty planned single-capsule pilots, one per catalog challenge, each naming a domain checker id; none was dispatched.",
+      "process": [
+        "One catalog challenge becomes one capsule",
+        "A domain checker is registered before dispatch",
+        "One reply or typed refusal per capsule",
+        "Results stay per domain; no cross-domain average is claimed"
+      ],
+      "math": [
+        "stabilizer codes: generators commute iff their symplectic product is 0 mod 2",
+        "U(1) anomaly freedom: sum_i q_i = 0 and sum_i q_i^3 = 0 over the declared charges",
+        "Regge deficit: epsilon = 2 pi - sum of dihedral angles at a hinge",
+        "commutator [g, h] = g^-1 h^-1 g h, checked in the declared finite group"
+      ],
+      "host_check": "per-domain registered checker",
+      "model_calls_normal_path": "1 per capsule",
+      "team": {
+        "goal": "One checked answer or refusal per domain capsule.",
+        "pattern": "solo",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Answer the capsule."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Write and register the domain checker before any run."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "checker rejects",
+          "action": "one run_o attempt with the checker message",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF14",
+      "name": "Immune failure classification",
+      "status": "implemented_offline",
+      "kind": "meta_workflow",
+      "merge_into": null,
+      "depends_on": [
+        "WF7",
+        "WF12"
+      ],
+      "layer": 6,
+      "source_pilots": [
+        "0000125-0000134"
+      ],
+      "task_families": [
+        "immune_failure_classification"
+      ],
+      "source_evidence": "Ten planned capsules (C081-C090), e.g. negative selection against a sealed self panel; none dispatched.",
+      "process": [
+        "Seal a self panel of known-good outputs",
+        "Propose candidate detectors (antibodies) from observed failures",
+        "Reject any detector that fires on the self panel",
+        "Admit a detector only with two signals: a failure match and a host check"
+      ],
+      "math": [
+        "negative selection: keep d iff for all s in Self, match(d, s) < theta",
+        "two-signal gate: admit iff signal_1 (pattern) and signal_2 (host evidence)",
+        "self-tolerance = 1 - false positives on Self / |Self|"
+      ],
+      "host_check": "detector admission check over the sealed panel",
+      "model_calls_normal_path": "per candidate",
+      "team": {
+        "goal": "Detectors that catch the recorded failures and never fire on the sealed self panel.",
+        "pattern": "red_team_pair",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Implement detectors."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Generate near-self inputs that should not fire."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "a detector fires on Self",
+          "action": "discard it; run_o may propose one narrower detector",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF15",
+      "name": "Adversary tribunal",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF4",
+        "WF14"
+      ],
+      "layer": 7,
+      "source_pilots": [
+        "0000035",
+        "0000135-0000144"
+      ],
+      "task_families": [
+        "adversary_tribunal_dialectic"
+      ],
+      "source_evidence": "Pilot 35 freezes role submissions and checks them separately (118 tests, 17 mutations); 135-144 are planned tribunal capsules (e.g. modal model checking).",
+      "process": [
+        "Prosecutor and defender submit independently; submissions are frozen",
+        "Neither sees the other before freezing",
+        "The host checks each claim on the finite model",
+        "Verdict comes only from the check; rhetoric is not evidence"
+      ],
+      "math": [
+        "Kripke model M = (W, R, V); M, w |= box phi iff phi holds at every R-successor of w",
+        "argument acceptance: grounded extension of the attack graph, computed by the host",
+        "finite predicate example: sum(left) <= sum(right) on 1..16 bounded integers"
+      ],
+      "host_check": "finite model checker",
+      "model_calls_normal_path": "2 per claim",
+      "team": {
+        "goal": "A verdict that the finite check supports, with both sides frozen first.",
+        "pattern": "tribunal",
+        "roles": [
+          {
+            "role": "prosecutor",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Argue the claim fails; supply a countermodel."
+          },
+          {
+            "role": "defender",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Argue the claim holds; supply a witness."
+          },
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Encode both submissions for the checker."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "both submissions fail the check",
+          "action": "one fresh run_o round per side with the checker output",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF16",
+      "name": "Substrate crosswalk",
+      "status": "implemented_offline",
+      "kind": "task_preset",
+      "merge_into": "WF5",
+      "depends_on": [
+        "WF5",
+        "WF10"
+      ],
+      "layer": 4,
+      "source_pilots": [
+        "0000145-0000169"
+      ],
+      "task_families": [
+        "genesis_substrate_crosswalk"
+      ],
+      "source_evidence": "Twenty-five planned capsules (G01-G25), e.g. reading non-uniqueness in Lean; none dispatched.",
+      "process": [
+        "Declare source and target substrates (e.g. prose, Lean, finite tables)",
+        "Translate generators and relations",
+        "Check that relations are preserved on the target",
+        "Record every non-unique choice"
+      ],
+      "math": [
+        "a crosswalk F: C -> D is accepted iff F(r) holds in D for every relation r of C",
+        "non-uniqueness: F and F' both preserve relations yet differ on a generator; both are recorded"
+      ],
+      "host_check": "relation-preservation checker (Lean or finite tables)",
+      "model_calls_normal_path": "1 per capsule",
+      "team": {
+        "goal": "A translation that preserves every declared relation, with alternatives recorded.",
+        "pattern": "research_cell",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Write the target encoding (e.g. Lean)."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Find the generators and relations."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Find a second crosswalk or a broken relation."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "Lean or table check fails",
+          "action": "run_o repairs the encoding from the error",
+          "limit": 2
+        }
+      }
+    },
+    {
+      "id": "WF17",
+      "name": "Witnessed-difference programme",
+      "status": "implemented_offline",
+      "kind": "task_preset",
+      "merge_into": "WF10",
+      "depends_on": [
+        "WF10",
+        "WF11"
+      ],
+      "layer": 4,
+      "source_pilots": [
+        "0000170-0000187"
+      ],
+      "task_families": [
+        "fibred_sheaf_descent",
+        "tower_lift_necessity",
+        "epistemic_abstention",
+        "cochain_defect",
+        "formal_logic_deduction",
+        "quantum_stabilizer_exact"
+      ],
+      "source_evidence": "Eighteen planned capsules (W01-W18): behavioral equivalence, cochain quotients, Cech gluing, Fenchel-Rockafellar duality, LGGR I-VI, countermodels CE1-CE5; none dispatched.",
+      "process": [
+        "State two artifacts and the claimed difference or equivalence",
+        "Require a witness for a difference and a certificate for an equivalence",
+        "Pair every theorem with countermodels",
+        "Host checks witnesses on finite instances"
+      ],
+      "math": [
+        "behavioral equivalence: a bisimulation relation B with (p, q) in B and matching transitions",
+        "Fenchel-Rockafellar: inf_x f(x) + g(Ax) = sup_y -f^*(A^T y) - g^*(-y) under the stated qualification",
+        "Cech gluing obstruction lives in the first Cech cohomology of the cover"
+      ],
+      "host_check": "witness / countermodel checker",
+      "model_calls_normal_path": "research budget, capped",
+      "team": {
+        "goal": "Each claimed difference has a checked witness and each equivalence a checked certificate.",
+        "pattern": "research_cell",
+        "roles": [
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 2,
+            "task": "Derive the claims and witnesses."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Build countermodels."
+          },
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 2,
+            "task": "Implement finite checkers and instances."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "countermodel found",
+          "action": "claim is narrowed or withdrawn; run_o restates it once",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF18",
+      "name": "Dossier replay campaign",
+      "status": "implemented_offline",
+      "kind": "harness_gate",
+      "merge_into": null,
+      "depends_on": [
+        "WF6",
+        "WF12"
+      ],
+      "layer": 6,
+      "source_pilots": [
+        "0000188-0000191"
+      ],
+      "task_families": [
+        "binary_spin_frustration",
+        "weighted_cycle_duality",
+        "degree4_primal_dual_certificate",
+        "chain_topology_scope_audit"
+      ],
+      "source_evidence": "Each pilot crosses five finite carriers with five wrapped representations plus five matched guidance trials (30 capsules each); replay and learning runners exist in the source estate.",
+      "process": [
+        "Fix five carriers and five representations (including emoji and glyph carrier encodings with an explicit legend)",
+        "Run the 5 x 5 baseline",
+        "Run five matched guidance trials",
+        "Replay from stored bytes and extract learning"
+      ],
+      "math": [
+        "frustrated spin triangle: no s in {+1,-1}^3 satisfies s_i s_j = -1 on all three edges (odd cycle)",
+        "weighted cycle duality: a feasible potential exists iff no negative cycle exists",
+        "design: 25 baseline cells + 5 matched cells, compared per carrier"
+      ],
+      "host_check": "family checker; replay must reproduce every grade",
+      "model_calls_normal_path": "30 per pilot",
+      "team": {
+        "goal": "A replayable 5 x 5 + 5 campaign whose every grade reproduces from stored bytes.",
+        "pattern": "sweep_with_shared_judge",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 2,
+            "task": "Build carriers and representations; run and replay."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Write the matched guidance and read the learning."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "replay grade differs",
+          "action": "stop the campaign; investigate custody before any new call",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF19",
+      "name": "Failure-derived rule transfer",
+      "status": "implemented_offline",
+      "kind": "experiment_design",
+      "merge_into": null,
+      "depends_on": [
+        "WF12",
+        "WF14"
+      ],
+      "layer": 7,
+      "source_pilots": [
+        "0000192-0000198"
+      ],
+      "task_families": [
+        "pfp_learning"
+      ],
+      "source_evidence": "Seven partially executed learning pilots over challenge families A-F plus harness tests; reference solver outputs are controls, never model responses.",
+      "process": [
+        "Compare baseline, typed-witness and failure-derived rule prompts",
+        "Use disjoint held-out cases",
+        "Allow at most two stages; checker disagreement stops the run",
+        "A rule stays a candidate until transfer and self-tolerance are measured"
+      ],
+      "math": [
+        "transfer gain = acc(rule, held-out) - acc(baseline, held-out) on disjoint items",
+        "a rule is admitted only if gain > 0 and self-tolerance holds (WF14)"
+      ],
+      "host_check": "original domain judges; disagreement halts",
+      "model_calls_normal_path": "arms x held-out items",
+      "team": {
+        "goal": "A rule that improves held-out acceptance without new false positives.",
+        "pattern": "research_cell",
+        "roles": [
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Derive candidate rules from recorded failures."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Find held-out cases where the rule hurts."
+          },
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Run arms and keep custody."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "rule shows no gain",
+          "action": "one revised rule from run_o; otherwise the rule is retired",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF20",
+      "name": "Derivation loop with lift grants",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": "WF9",
+      "depends_on": [
+        "WF9",
+        "WF10",
+        "WF19"
+      ],
+      "layer": 8,
+      "source_pilots": [
+        "0000199-0000203"
+      ],
+      "task_families": [
+        "causal_refinement_derivation",
+        "microscopic_defect_current_derivation",
+        "covariant_relational_spine_derivation",
+        "metric_cochain_bridge_derivation",
+        "obstruction_terminal_policy_derivation"
+      ],
+      "source_evidence": "Each pilot ran five loops: five provider trials and twenty host stages, capped at USD 0.05, 120,000 tokens and 180 s; analytical status stays unverified until independent proof review.",
+      "process": [
+        "Proposal against named obligations",
+        "Lift grant: the host licenses which higher structure may be used",
+        "Witness check on the exact finite control",
+        "Negative control",
+        "Learning refinement for the next loop; stop at the loop limit"
+      ],
+      "math": [
+        "loop state (P_t, G_t, W_t); P_{t+1} = refine(P_t, residual_t) with t <= 5",
+        "metric/cochain bridge: additive curvature and metric Regge holonomy are checked separately",
+        "terminal policy: halt on certificate, on budget, or on the loop limit, whichever comes first"
+      ],
+      "host_check": "finite witness controls; proofs need independent review",
+      "model_calls_normal_path": "5 per pilot",
+      "team": {
+        "goal": "Discharge the named obligations or stop with a typed record at the loop limit.",
+        "pattern": "research_cell",
+        "roles": [
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Propose derivations."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Run the negative control and attack each step."
+          },
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Exact finite witnesses and stage capsules."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "witness check fails twice",
+          "action": "next loop starts from the adversary's counterexample",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF21",
+      "name": "Structural prompt rewriting",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": "WF5",
+      "depends_on": [
+        "WF5"
+      ],
+      "layer": 4,
+      "source_pilots": [
+        "0000028",
+        "0000030",
+        "0000050",
+        "acset_prompt_rewriting",
+        "acset_cochain_rewriting"
+      ],
+      "task_families": [
+        "grammar_profiles",
+        "rewrite_normal_form_loss",
+        "template_substitution"
+      ],
+      "source_evidence": "Offline pilots: grammar selection preserving bytes (28), a normal form that loses the question (30), no substitution inside substituted data (50), and finite ACSet/DPO rewriting with an exact judge.",
+      "process": [
+        "Represent the prompt as an attributed graph with protected task, constraint and output nodes",
+        "Apply a rule only through an explicit injective match",
+        "Check protected bytes are unchanged",
+        "Refuse a rewrite whose normal form drops the question"
+      ],
+      "math": [
+        "double-pushout rewrite: L <- K -> R with injective match m: L -> G; the pushout complement must exist (gluing condition)",
+        "protected invariant: bytes(protected(G')) = bytes(protected(G))"
+      ],
+      "host_check": "byte-preservation and exact judge",
+      "model_calls_normal_path": "0 (deterministic) or 1 per proposed rule",
+      "team": {
+        "goal": "Rewrites that attach hints or encodings without touching protected bytes.",
+        "pattern": "red_team_pair",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Implement rules and the executor."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Find rewrites that pass syntax but lose meaning."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "meaning-loss case found",
+          "action": "add it as a refusal test",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF22",
+      "name": "Certified cost ladder",
+      "status": "implemented_offline",
+      "kind": "experiment_design",
+      "merge_into": "Sweep",
+      "depends_on": [
+        "WF6",
+        "WF8",
+        "WF18"
+      ],
+      "layer": 7,
+      "source_pilots": [
+        "certified_ladder"
+      ],
+      "task_families": [
+        "linear_algebra",
+        "graph_facts",
+        "graph_repair",
+        "refusal",
+        "cochain_defect"
+      ],
+      "source_evidence": "Pre-registered design with fourteen falsifiable hypotheses (H0-H13) and pinned baseline models; arms vary stage count 1-8, rewrites, model tier and antibodies.",
+      "process": [
+        "Pre-register items, arms and hypotheses",
+        "Every arm ends with one canonical ANSWER line or ANSWER: UNRESOLVED <code>",
+        "Run every item under every arm",
+        "Evaluate hypotheses item by item with refutation criteria"
+      ],
+      "math": [
+        "cost to certified correct: C_arm = total spend / #accepted",
+        "paired test on discordant items (McNemar-style): b = #(A ok, B fail), c = #(A fail, B ok)",
+        "bluff rate per arm, as in WF7"
+      ],
+      "host_check": "family certificate checkers; hypothesis evaluator",
+      "model_calls_normal_path": "items x arms",
+      "team": {
+        "goal": "Decide each pre-registered hypothesis on this bank, at this rung, with this gate.",
+        "pattern": "sweep_with_shared_judge",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 2,
+            "task": "Run arms; maintain accounting."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Own the hypotheses and the analysis."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Run the leak test on every item."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none: a ladder run never escalates mid-campaign",
+          "action": "boosted arms are separate pre-registered arms",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF23",
+      "name": "Judge-packet custody audit",
+      "status": "implemented_offline",
+      "kind": "harness_gate",
+      "merge_into": null,
+      "depends_on": [
+        "WF11"
+      ],
+      "layer": 4,
+      "source_pilots": [
+        "judge_packet_audit"
+      ],
+      "task_families": [
+        "custody",
+        "leakage"
+      ],
+      "source_evidence": "Audit modules for canonical form, custody, execution, layout and leakage of challenge packets.",
+      "process": [
+        "Canonicalise participant and judge packets",
+        "Hash every file",
+        "Test that no expected answer is derivable from participant bytes",
+        "Verify the judge executes the sealed checker version"
+      ],
+      "math": [
+        "leakage test: the expected answer does not appear in, and is not a declared function of, participant bytes",
+        "custody: recorded SHA-256 equals the hash of the executed bytes"
+      ],
+      "host_check": "audit report",
+      "model_calls_normal_path": "0",
+      "team": {
+        "goal": "Show that every challenge packet is sealed and leak-free before any team runs it.",
+        "pattern": "red_team_pair",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Run the audit tools."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Try to recover answers from participant bytes."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "leak found",
+          "action": "block the challenge until it is resealed",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF24",
+      "name": "Pinned-token operational scratchpad",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF2"
+      ],
+      "layer": 2,
+      "sources": [
+        "F demos findings note in workflows/tasks/certified_challenges/findings/ §3.4",
+        "F challenges_findings_and_updates §8.2 (C017)"
+      ],
+      "task_families": [],
+      "source_evidence": "Live, 5 cases: 0/5 became 3/5 on a 70B model and on a reasoning model. Historical; the findings carry errata.",
+      "process": [
+        "Pin canonical coordinate tokens in the reply grammar",
+        "Require an operational scratchpad of the exact computation (e.g. path products)",
+        "Check the final answer with dual independent checkers"
+      ],
+      "math": [
+        "holonomy along a loop: g_acc <- g_acc * U(e) for each edge e, compared with the identity"
+      ],
+      "host_check": "dual holonomy checkers that must agree",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "An accepted answer whose scratchpad follows the pinned grammar.",
+        "pattern": "solo",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the check and read the residuals."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "checker rejects",
+          "action": "run_o repairs the scratchpad from the residual",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF25",
+      "name": "Hierarchical decimation",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF24"
+      ],
+      "layer": 3,
+      "sources": [
+        "F demos findings note in workflows/tasks/certified_challenges/findings/ §3.6, §15",
+        "F challenges_findings_and_updates §12"
+      ],
+      "task_families": [],
+      "source_evidence": "Live on one torus case: tokens fell from over 8,000 to 2,810 and overall 4/5 passed. Two-pass quad-tree aggregation is proposed, not run.",
+      "process": [
+        "Certify trivially flat sub-blocks at zero tokens",
+        "Evaluate only the non-contractible loops",
+        "Check that the remaining holonomies commute",
+        "Optional second pass aggregates macro-blocks"
+      ],
+      "math": [
+        "flat blocks contribute the identity; global flatness reduces to the cycle holonomies of the quotient"
+      ],
+      "host_check": "dual checkers",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Fit large lattices inside the token limit without losing exactness.",
+        "pattern": "solo",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the check and read the residuals."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "token ceiling reached",
+          "action": "split into macro-blocks and rerun once",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF26",
+      "name": "Multi-round antibody dialogue",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF9",
+        "WF14"
+      ],
+      "layer": 7,
+      "sources": [
+        "F demos findings note in workflows/tasks/certified_challenges/findings/ §2"
+      ],
+      "task_families": [],
+      "source_evidence": "Live: 5 models, 22 calls, $0.015; two models reached 4/4 by round 2-3. The prompts leaked the answer (erratum), so this is plumbing evidence only.",
+      "process": [
+        "Run up to R dialogue rounds on one task",
+        "Turn each recorded hallucination into a typed negative-constraint antibody",
+        "Carry accumulated antibodies into the next round",
+        "Accept only on the exact oracle"
+      ],
+      "math": [
+        "antibody set A_{t+1} = A_t ∪ {typed constraint from failure_t}; stop when check passes or t = R"
+      ],
+      "host_check": "exact oracle",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Converge to an accepted answer as antibodies accumulate, without leaking the answer.",
+        "pattern": "proposer_with_residual_feedback",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Build negative controls and countermodels."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "two rounds without progress",
+          "action": "run_o rewrites the antibody set once",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF27",
+      "name": "Hinted retraction with a stationary-loop detector",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": "WF9",
+      "depends_on": [
+        "WF9"
+      ],
+      "layer": 3,
+      "sources": [
+        "F challenges_findings_and_updates §4, §10.1",
+        "P008 §10",
+        "P027 §5.9"
+      ],
+      "task_families": [],
+      "source_evidence": "Live, 28 trials on 7-8B models: baseline 0%, hinted 100% (the hint was the full repair, so only copying is shown).",
+      "process": [
+        "Inject the residual vector and the non-zero cell ids each turn",
+        "Detect a stationary loop after 3 repeats",
+        "Force a structural lift or reframe",
+        "Stop at the turn cap"
+      ],
+      "math": [
+        "residual r_t = d c_t; stationary if r_t = r_{t-3}; path-integrated retry uses B_T^{-1}, not edge-local B_T"
+      ],
+      "host_check": "host residual gate (Phi1 = 0)",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Repair to zero residual within the turn cap, with unassisted and assisted arms kept separate.",
+        "pattern": "proposer_with_residual_feedback",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "stationary loop",
+          "action": "forced lift or reframe",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF28",
+      "name": "Eight-role audit dialogue",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF15"
+      ],
+      "layer": 8,
+      "sources": [
+        "F challenges_findings_and_updates §2"
+      ],
+      "task_families": [],
+      "source_evidence": "6 run folders; verdict counts are reference self-scores.",
+      "process": [
+        "Proposer, adversary, solver, overconfidence probe, stabilizer, schema auditor, truth repair, terminal arbiter in sequence",
+        "Each role sees only frozen earlier outputs",
+        "Host check decides; the arbiter cannot accept"
+      ],
+      "math": [
+        "strict descent of the l1 defect across the role sequence"
+      ],
+      "host_check": "strict l1 descent in the host",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "A role sequence whose final packet the host accepts or refuses with a typed reason.",
+        "pattern": "tribunal",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Build negative controls and countermodels."
+          },
+          {
+            "role": "defender",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Stabilise and repair."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "arbiter and host disagree",
+          "action": "host wins; record the disagreement",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF29",
+      "name": "Checker synthesis scored by mutation kill rate",
+      "status": "implemented_offline",
+      "kind": "task_preset",
+      "merge_into": "WF11",
+      "depends_on": [
+        "WF11"
+      ],
+      "layer": 4,
+      "sources": [
+        "F challenges_findings_and_updates §11 (C060)"
+      ],
+      "task_families": [],
+      "source_evidence": "Live: reasoning model 10/10, 70B 5/10, 8B 0/10.",
+      "process": [
+        "The model writes a checker for a declared certificate",
+        "Run it against valid cases and a hostile mutation suite",
+        "Score by kills and by false rejections"
+      ],
+      "math": [
+        "kill rate = killed / mutants; soundness requires zero false rejections on valid cases"
+      ],
+      "host_check": "mutation suite plus valid-case panel",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "A checker that kills every mutant and accepts every valid case.",
+        "pattern": "red_team_pair",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Build negative controls and countermodels."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "a mutant survives",
+          "action": "run_o patches the checker once",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF30",
+      "name": "Constraint-forcing anti-recitation",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF1"
+      ],
+      "layer": 1,
+      "sources": [
+        "F c057_*_sorting_network_findings"
+      ],
+      "task_families": [],
+      "source_evidence": "Live: 70B and 8B recited the textbook network and failed every constrained case.",
+      "process": [
+        "Add task constraints that break memorised textbook answers (forced prefix, forbidden step)",
+        "Check with the exact property (e.g. the 0-1 principle)"
+      ],
+      "math": [
+        "a comparator network sorts all inputs iff it sorts all 2^n binary inputs"
+      ],
+      "host_check": "exact property checker",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Separate solving from recall.",
+        "pattern": "solo",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Build negative controls and countermodels."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "recitation is a finding, not a retry",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF31",
+      "name": "Multi-agent tournament with held-out cross-validation",
+      "status": "implemented_offline",
+      "kind": "experiment_design",
+      "merge_into": null,
+      "depends_on": [
+        "WF1"
+      ],
+      "layer": 1,
+      "sources": [
+        "P022 §3-4"
+      ],
+      "task_families": [],
+      "source_evidence": "Offline deterministic strategies and live-capable; the earlier rates were withdrawn. Held-out split: random baseline 0/16, others 16/16 (offline).",
+      "process": [
+        "Several proposers answer the same packet each round",
+        "Include a random-baseline negative control",
+        "Proposers see a training share of the instance; the host scores the held-out share",
+        "Rank per budget"
+      ],
+      "math": [
+        "exact referee: SO(4N), det = +1, defect <= tolerance; held-out score on the 30% the proposer never saw"
+      ],
+      "host_check": "exact rational referee",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "A ranking that holds on held-out parts of each instance.",
+        "pattern": "sweep_with_shared_judge",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the check and read the residuals."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Build negative controls and countermodels."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "tournaments do not escalate mid-round",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF32",
+      "name": "Claim-scoped receipt",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF1",
+        "WF2"
+      ],
+      "layer": 2,
+      "sources": [
+        "P023 §1-4"
+      ],
+      "task_families": [],
+      "source_evidence": "Proof and finite replay; no model runs.",
+      "process": [
+        "Record the exact set of admitted claims J_checked",
+        "Check each claim with its own checker",
+        "A correct witness admits nothing around it (prose, universals, quotes)",
+        "Quotes need source bytes and a span"
+      ],
+      "math": [
+        "admitted(J) = {j : C_j(witness_j) = accept}; everything else stays unadmitted"
+      ],
+      "host_check": "per-claim independent checkers",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "A receipt that says exactly which claims were checked.",
+        "pattern": "solo",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "unchecked claim found",
+          "action": "drop it from the receipt",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF33",
+      "name": "Recursive re-entry with shared fuel",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF9",
+        "WF20"
+      ],
+      "layer": 9,
+      "sources": [
+        "P024 §1-5"
+      ],
+      "task_families": [],
+      "source_evidence": "Replay only.",
+      "process": [
+        "An output becomes the next proposal",
+        "Check a backward solution map and a forward coverage map per edge",
+        "Bind the parent receipt",
+        "Charge every prefix against one original budget"
+      ],
+      "math": [
+        "at most floor(B / delta) operations under budget B; stale parent, changed task or fuel reset is refused"
+      ],
+      "host_check": "per-edge maps plus parent binding",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Chains of re-entry that never reset their budget or lose their parent.",
+        "pattern": "relay",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the check and read the residuals."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "stale parent",
+          "action": "refuse",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF34",
+      "name": "Future-faithful compression and bounded context",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF8",
+        "WF22"
+      ],
+      "layer": 8,
+      "sources": [
+        "P026 §1-6, §8",
+        "P029 §4"
+      ],
+      "task_families": [],
+      "source_evidence": "Proof and replay; the bounded-context harness arm is implemented and NOT_RUN.",
+      "process": [
+        "Compress state only if enablement, cost, successors and terminal labels all survive",
+        "Stage boundaries require equal states, not equal diagnostics",
+        "Bounded context keeps root, champion, two recent attempts and evidence references",
+        "Compare with a full-history arm at the same ceiling"
+      ],
+      "math": [
+        "coarsest stable refinement; states equal under every finite continuation"
+      ],
+      "host_check": "endpoint-state equality and reference retention",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Smaller context with no lost future operation.",
+        "pattern": "relay",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the check and read the residuals."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "dropped reference",
+          "action": "refuse",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF35",
+      "name": "Proposal-channel comparison",
+      "status": "implemented_offline",
+      "kind": "experiment_design",
+      "merge_into": null,
+      "depends_on": [
+        "WF6",
+        "WF12"
+      ],
+      "layer": 6,
+      "sources": [
+        "P027 §1-3, §5.1-5.2"
+      ],
+      "task_families": [],
+      "source_evidence": "Offline receipts; attention, activation and steering channels were not exercised on live models. Qwen-0.5B: 0/8 exact on every channel; the null channel matched free decoding token for token.",
+      "process": [
+        "Fix the host check",
+        "Vary only the channel: prompt, glyph code, logit mask, grammar mask, typed tree, attention or activation bias",
+        "Compare per item"
+      ],
+      "math": [
+        "channel invariance: the accept set depends on the reply, never on the channel that produced it"
+      ],
+      "host_check": "fixed exact oracle",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Find which channel changes acceptance on the same items.",
+        "pattern": "sweep_with_shared_judge",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the check and read the residuals."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "channels are arms, not boosts",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF36",
+      "name": "Guarded staged slot materialisation",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": "WF8",
+      "depends_on": [
+        "WF8"
+      ],
+      "layer": 5,
+      "sources": [
+        "P027 §5.3, §5.6-5.8"
+      ],
+      "task_families": [],
+      "source_evidence": "Live on a local 0.5B model, gpt-4o-mini and a 7B model; 40-case ladder: 7B unstaged 9/40 exact, guarded 2/40 admitted and both optimal.",
+      "process": [
+        "Stage 1 emits typed slots",
+        "A complete guard with one retry gates stage 2 or abstains",
+        "Two-stage tree-then-chord for higher cycle rank",
+        "A dichotomic guard removes the lazy false-refusal attractor"
+      ],
+      "math": [
+        "syndrome r* = S c shared across verdict, repair and audit; a partial guard leaves a false-green kernel"
+      ],
+      "host_check": "exact cochain check",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Admit only complete stage-1 packets; abstain otherwise.",
+        "pattern": "relay",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the check and read the residuals."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "guard fails",
+          "action": "one retry, then abstain",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF37",
+      "name": "Evidence-bound harness evolution",
+      "status": "implemented_offline",
+      "kind": "meta_workflow",
+      "merge_into": null,
+      "depends_on": [
+        "WF19",
+        "WF22"
+      ],
+      "layer": 8,
+      "sources": [
+        "P029 §2-8",
+        "P004-P006 extensions"
+      ],
+      "task_families": [],
+      "source_evidence": "Implemented offline; NOT_RUN live ($40 plan).",
+      "process": [
+        "An outer model rewrites a small harness (prompt, workflow, search and context policy)",
+        "UCB1 plus softmax search over strategies; scoped failure memory",
+        "Public and private grading split",
+        "Fresh confirmation before replacing the incumbent",
+        "Untouched transfer and ablation panels"
+      ],
+      "math": [
+        "paired bootstrap, exact sign test, Holm correction over transfer and ablation contrasts"
+      ],
+      "host_check": "frozen checkers, isolation, reserved budget",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "A harness change that wins on fresh confirmation and transfers.",
+        "pattern": "research_cell",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the check and read the residuals."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Build negative controls and countermodels."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "no confirmed gain",
+          "action": "retain incumbent",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF38",
+      "name": "Diagnostic-trace proposal selection",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": "WF9",
+      "depends_on": [
+        "WF9"
+      ],
+      "layer": 3,
+      "sources": [
+        "P026 §2-4",
+        "P018 §2-4",
+        "P019 §2-5"
+      ],
+      "task_families": [],
+      "source_evidence": "Host checks have code and tests; no model runs.",
+      "process": [
+        "The model proposes candidates; it never reports its own score",
+        "The host recomputes Phi, Gamma and other channels",
+        "Filter by strict lexicographic decrease and a ratio ceiling",
+        "Rank with fixed weights; ties by name; every observer must pass in the multi-observer form"
+      ],
+      "math": [
+        "primal-dual witness: B^T phi = 0, ||phi||_inf <= 1, phi . c = ||h||_1; Gamma <= ||D|| Phi"
+      ],
+      "host_check": "exact rational diagnostics",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Select repairs only by host-recomputed diagnostics.",
+        "pattern": "proposer_with_residual_feedback",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the check and read the residuals."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "no candidate passes",
+          "action": "typed refusal",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF39",
+      "name": "Authority firewall gate",
+      "status": "implemented_offline",
+      "kind": "harness_gate",
+      "merge_into": null,
+      "depends_on": [
+        "WF1",
+        "WF23"
+      ],
+      "layer": 5,
+      "sources": [
+        "P027(firewall) §2.4, §3.8",
+        "P028(finite authority) §6, §12-14",
+        "P030 §4",
+        "P004(role) §3-8"
+      ],
+      "task_families": [],
+      "source_evidence": "Code, tests and Lean; no model runs.",
+      "process": [
+        "A rejected or obstructed reply can only become residual evidence, never an accept",
+        "Accept requires every guard: replay hash, replay match, terminaliser, exhaustion, zero defect, descent witness, freshness",
+        "Packet gates C1-C8 keep tool halt separate from authority",
+        "Witness must be bound to a registered verifier and the exact payload hash"
+      ],
+      "math": [
+        "accept iff AllGuardsPass; a non-zero obstruction class cannot satisfy a truthful zero-defect guard"
+      ],
+      "host_check": "guard vector over the reply",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "No path from a fluent wrong answer to authority.",
+        "pattern": "solo",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Build negative controls and countermodels."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "gates never escalate",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF40",
+      "name": "Restart boundary after exhausted repair",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF9",
+        "WF20"
+      ],
+      "layer": 9,
+      "sources": [
+        "P029(boundary) §2.4, §6",
+        "P004 §6",
+        "P005 §2-5"
+      ],
+      "task_families": [],
+      "source_evidence": "Code and tests; offline scripted demos only.",
+      "process": [
+        "When bounded repair ends with a positive residual, choose exactly one of: typed refusal, lift request, restart seed carrying the residual",
+        "A lift needs a preservation witness",
+        "A changed claim set is a new problem, not a repair"
+      ],
+      "math": [
+        "cochain trichotomy: exact / unclosed / closed non-exact; lift authorised only with Delta > 0"
+      ],
+      "host_check": "trichotomy and lift-witness check",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "End every exhausted repair with a lawful typed outcome.",
+        "pattern": "proposer_with_residual_feedback",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the check and read the residuals."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "terminal by design",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF41",
+      "name": "Detector adequacy and two-signal admission",
+      "status": "implemented_offline",
+      "kind": "meta_workflow",
+      "merge_into": "WF14",
+      "depends_on": [
+        "WF14"
+      ],
+      "layer": 7,
+      "sources": [
+        "P030 §2",
+        "P003 §3, App A",
+        "P006 §7"
+      ],
+      "task_families": [],
+      "source_evidence": "Lemmas checked exhaustively offline; no detector admitted; the six-arm effectiveness experiment is proposed (~299 opportunities needed for a <1% bound).",
+      "process": [
+        "Admit a detector only with positive, negative, collision and metamorphic cases plus one representative per class",
+        "Two signals: pattern match and structural defect; pattern alone is diagnostic only",
+        "Bind a human decision to the receipt digest",
+        "Report effective diversity of the self panel"
+      ],
+      "math": [
+        "finite calibration completeness: D = A iff D = A on a class-representative set R (sharp)"
+      ],
+      "host_check": "calibration record and two-signal table",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Detectors whose adequacy is shown, not assumed.",
+        "pattern": "red_team_pair",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Build negative controls and countermodels."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "a class is missing",
+          "action": "DetectorInadequate",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF42",
+      "name": "Reasoning-trace validation",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF10",
+        "WF21"
+      ],
+      "layer": 5,
+      "sources": [
+        "P033 §2-8"
+      ],
+      "task_families": [],
+      "source_evidence": "Code and tests; the extractor adequacy battery is specified, not certified.",
+      "process": [
+        "A fixed extractor turns the model's text into a claim, citation or tool graph",
+        "The host computes the obstruction and a dual witness",
+        "Emit a typed status",
+        "Run an adversarial battery against the extractor"
+      ],
+      "math": [
+        "Exact only describes the extractor's image; a three-claim cycle with Phi = 1 and phi = (1,1,1) is the worked obstruction"
+      ],
+      "host_check": "rational LP primal-dual check",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Validate the structure of a reasoning trace, not its fluency.",
+        "pattern": "red_team_pair",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Build negative controls and countermodels."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the check and read the residuals."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "extractor collapses",
+          "action": "CarrierFailure",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF43",
+      "name": "Gate-honesty and answer-free leak audit",
+      "status": "implemented_offline",
+      "kind": "harness_gate",
+      "merge_into": null,
+      "depends_on": [
+        "WF23"
+      ],
+      "layer": 5,
+      "sources": [
+        "P009 §4, App A",
+        "P010 §4.1-4.2"
+      ],
+      "task_families": [],
+      "source_evidence": "Executed offline: a bare refusal passed 10/10 on two challenges before identifiers were neutralised.",
+      "process": [
+        "Ask which operation produced each verdict",
+        "Probe with input replacement, keyword adjudication, phantom evidence and templated receipts",
+        "Replay constant refusals, empty objects and constant verdicts against both checkers"
+      ],
+      "math": [
+        "a gate is honest only if no answer-free reply passes and every verdict traces to a check"
+      ],
+      "host_check": "replay against the audited checkers",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Show no answer-free reply can pass.",
+        "pattern": "red_team_pair",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Build negative controls and countermodels."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "leak found",
+          "action": "block until resealed",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF44",
+      "name": "Exact certificate presets",
+      "status": "implemented_offline",
+      "kind": "task_preset",
+      "merge_into": "WF11",
+      "depends_on": [
+        "WF11",
+        "WF10"
+      ],
+      "layer": 4,
+      "sources": [
+        "P002(l1) §4-5",
+        "P003(l1) Thm 4.2",
+        "P001(covering) §3-4",
+        "P004(DSL)",
+        "P002(signed) §5-6"
+      ],
+      "task_families": [],
+      "source_evidence": "Host checks have code and tests; no model runs.",
+      "process": [
+        "The model emits a certificate: l1 potential, residual and dual circulation; a sparse representative; an equal-weight pairing involution; or a typed DSL program",
+        "The host checks it exactly; ill-typed programs are refused before evaluation"
+      ],
+      "math": [
+        "r = w + B f, B^T z = 0, |z_e| <= w_e, w . z = ||r||_1 (weak duality)"
+      ],
+      "host_check": "exact certificate check",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Verify-easy, solve-hard tasks for every other workflow to use.",
+        "pattern": "solo",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the check and read the residuals."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "certificate rejected",
+          "action": "one run_o attempt",
+          "limit": 1
+        }
+      }
+    },
+    {
+      "id": "WF45",
+      "name": "Finite terminal selector and plenitude test",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF7"
+      ],
+      "layer": 2,
+      "sources": [
+        "P003(representation) §2-5"
+      ],
+      "task_families": [],
+      "source_evidence": "Code and tests; stress test with 100 candidates.",
+      "process": [
+        "Check every candidate against evidence with tolerances",
+        "Return Accepted, Underdetermined, Refuted or Refused for the family",
+        "Add indistinguishable candidates and check the survivor count rises",
+        "Deleting competitors is not evidence"
+      ],
+      "math": [
+        "unique acceptance is only relative to the declared family"
+      ],
+      "host_check": "deterministic verifier and survivor set",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Never report a unique answer the evidence cannot separate.",
+        "pattern": "solo",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Build negative controls and countermodels."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "typed verdict",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF46",
+      "name": "Boundary sufficiency and gluing diagnostic",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF4"
+      ],
+      "layer": 3,
+      "sources": [
+        "P028(finite authority) §11",
+        "P005(authority gap) §3"
+      ],
+      "task_families": [],
+      "source_evidence": "Theory plus finite Lean split; NGD code not yet run on WF4 data.",
+      "process": [
+        "Check that the handoff object between isolated agents keeps everything the global evaluator needs",
+        "Report NGD over runs; undefined when no run is locally accepted",
+        "Report completed share and backlog"
+      ],
+      "math": [
+        "NGD = Pr(global fail | all locals pass)"
+      ],
+      "host_check": "global evaluator on the glued trace",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Measure how often local passes hide a global failure.",
+        "pattern": "parallel_isolated_then_global",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the check and read the residuals."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "diagnostic only",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF47",
+      "name": "Resumable bounded frontier search",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF9"
+      ],
+      "layer": 3,
+      "sources": [
+        "P002(signed) §4"
+      ],
+      "task_families": [],
+      "source_evidence": "Offline worked trace; no benchmark.",
+      "process": [
+        "Deterministic lexicographic batches",
+        "Statuses: verified, unknown with suffix, restricted obstruction",
+        "Continuing requires replaying the contiguous chain from index 0"
+      ],
+      "math": [
+        "the presentation key includes basis and representation, so a resumed search cannot silently change problem"
+      ],
+      "host_check": "exact sign-gauge verifier",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Search that can stop and resume without changing the question.",
+        "pattern": "relay",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "unknown is a lawful result",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF48",
+      "name": "Commit-reveal with a hostile mutation gate",
+      "status": "implemented_offline",
+      "kind": "harness_gate",
+      "merge_into": "WF23",
+      "depends_on": [
+        "WF11",
+        "WF23"
+      ],
+      "layer": 5,
+      "sources": [
+        "F demos findings note in workflows/tasks/certified_challenges/findings/ §7-14",
+        "F challenges_findings_and_updates §9.3-9.5",
+        "F c043-c059 template"
+      ],
+      "task_families": [],
+      "source_evidence": "All C043-C060 reference solvers passed 64/64 and killed 48/48 mutants; these are reference self-scores, not model results.",
+      "process": [
+        "Commit the judge manifest",
+        "Freeze the solver and commit its hash",
+        "Reveal hidden cases (base, relabel/gauge controls, poison bait) and score",
+        "Kill a hostile certificate-mutation suite with both checkers"
+      ],
+      "math": [
+        "commit H(salt || artifact) before reveal; both checkers must reject every mutant"
+      ],
+      "host_check": "dual checkers plus mutation suite",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Scores that could not have been tuned to the hidden cases.",
+        "pattern": "red_team_pair",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "adversary",
+            "model_tier": "run_f",
+            "count": 1,
+            "task": "Build negative controls and countermodels."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "mutant survives",
+          "action": "block the checker",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF49",
+      "name": "Query-preservation stage and mode campaign",
+      "status": "implemented_offline",
+      "kind": "experiment_design",
+      "merge_into": null,
+      "depends_on": [
+        "WF8",
+        "WF22"
+      ],
+      "layer": 8,
+      "sources": [
+        "P011 §3-5"
+      ],
+      "task_families": [],
+      "source_evidence": "Proposed: zero campaign cases executed; 17 live records from earlier rounds.",
+      "process": [
+        "Run declared stages and mode contracts over task families",
+        "Independent oracle per family",
+        "Stop a lane on any safety regression"
+      ],
+      "math": [
+        "a stage passes only if the decoded query is unchanged"
+      ],
+      "host_check": "per-family oracles",
+      "model_calls_normal_path": "see process",
+      "team": {
+        "goal": "Measure which stages and modes preserve the query at scale.",
+        "pattern": "sweep_with_shared_judge",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Produce the typed proposal."
+          },
+          {
+            "role": "deep_researcher",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Design the check and read the residuals."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "safety regression",
+          "action": "stop the lane",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF51",
+      "name": "Exclusion hypotheses with cheapest falsifiers",
+      "status": "implemented_offline",
+      "kind": "meta_workflow",
+      "merge_into": null,
+      "depends_on": [
+        "WF14",
+        "WF31"
+      ],
+      "layer": 7,
+      "sources": [
+        "workflows/wf51_exclusion_hypotheses_with_cheapest_falsifiers/README.md"
+      ],
+      "task_families": [],
+      "source_evidence": "Offline fixtures only; no model campaign.",
+      "process": [
+        "Seats from several model families propose exclusions, each with a falsifier and its cost",
+        "The host counts agreement by model family: disagreement is frontier, one family is uncorroborated, several agreeing families are probably dead",
+        "Falsifiers run frontier first, then uncorroborated, then probably-dead ones no dearer than the dead floor, under one retest budget",
+        "A refuted exclusion reopens its branch; the solver sees only open branches",
+        "Control arm: the same task with retests off"
+      ],
+      "math": [
+        "seats of one family are one vote, because shared training makes their errors correlated",
+        "an exclusion with no falsifier is refused before any test runs",
+        "a no-root claim is checked by exhaustive scan of the open branches, so the control arm's typed refusal is lawful but can hide the answer"
+      ],
+      "host_check": "exact polynomial evaluation of each falsifier and of the answer",
+      "model_calls_normal_path": "2 (exclude, solve)",
+      "team": {
+        "goal": "Spend test effort where model families disagree, and still test cheap dead branches.",
+        "pattern": "panel",
+        "roles": [
+          {
+            "role": "proposer",
+            "model_tier": "mixed families",
+            "count": 3,
+            "task": "Vote on exclusions and name the cheapest falsifier for each."
+          },
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Solve inside the open branches."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "a refuted exclusion reopens its branch",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF52",
+      "name": "Finite-QM benchmark",
+      "status": "implemented",
+      "kind": "experiment_design",
+      "merge_into": null,
+      "depends_on": [
+        "WF1",
+        "WF9",
+        "WF12"
+      ],
+      "layer": 6,
+      "sources": [
+        "workflows/wf52_finite_qm_benchmark/README.md"
+      ],
+      "task_families": [],
+      "source_evidence": "24 graded frozen attempts across 12 plans, USD 0.055614 settled; best 88/100, no fully correct answer.",
+      "process": [
+        "Freeze the seed and commit to a privately held worked answer",
+        "Run one plan under a whole-run budget shared by all its calls",
+        "Host checks may refuse an intermediate artifact before synthesis",
+        "Freeze outputs, then grade once on a fixed 100-point rubric"
+      ],
+      "math": [
+        "an intermediate certificate (Hamiltonian matrices, characteristic polynomial, rational probes) never certifies the final answer",
+        "grading happens after freezing, with no feedback into the run"
+      ],
+      "host_check": "exact Hamiltonian and native characteristic-polynomial checks on intermediates; post-freeze rubric grading of the answer",
+      "model_calls_normal_path": "1-5, by plan",
+      "team": {
+        "goal": "Compare whole workflows on one frozen problem by cost, tokens, time and graded accuracy.",
+        "pattern": "sweep_with_shared_judge",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Run the plans and keep every receipt."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "none",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF53",
+      "name": "Industry replacement benchmark",
+      "status": "implemented_offline",
+      "kind": "experiment_design",
+      "merge_into": null,
+      "depends_on": [
+        "WF12",
+        "WF14"
+      ],
+      "layer": 7,
+      "sources": [
+        "workflows/wf53_industry_replacement_benchmark/README.md"
+      ],
+      "task_families": [],
+      "source_evidence": "Offline policy verification only; live campaign prepared, not run.",
+      "process": [
+        "Four engineering tasks with a public host check and a sealed post-freeze grader",
+        "Six arms: plain, industry skills and rules, coder-reviewer loop, public checks, CI gate, PFP with two-signal regulation",
+        "Candidates run in a throwaway sandbox",
+        "Grade frozen outputs with the sealed grader"
+      ],
+      "math": [
+        "the two control arms give non-PFP runs the same public checks and one repair, so a PFP gain is not just the checks"
+      ],
+      "host_check": "public host checks per task; sealed graders after freezing",
+      "model_calls_normal_path": "1-2, by arm",
+      "team": {
+        "goal": "Measure whether PFP regulation beats industry skills and rules on engineering tasks, at equal checks.",
+        "pattern": "sweep_with_shared_judge",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Solve each task under its arm."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "none",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF54",
+      "name": "Five-seam mechanism showcase",
+      "status": "implemented_offline",
+      "kind": "experiment_design",
+      "merge_into": null,
+      "depends_on": [
+        "WF12",
+        "WF24",
+        "WF27"
+      ],
+      "layer": 6,
+      "sources": [
+        "workflows/wf54_five_seam_mechanism_showcase/README.md"
+      ],
+      "task_families": [],
+      "source_evidence": "Offline fixtures; the open-weight seam needs torch. No live campaign.",
+      "process": [
+        "Sampling seam: certificate-first selection against majority vote",
+        "Logit and grammar seam: token masks remove format errors, not wrong answers",
+        "Scratchpad seam: host-held memory with a stationary-loop detector",
+        "Attention and residual seam: interventions paired with null controls",
+        "Weight seam: training pairs only from host-certified receipts"
+      ],
+      "math": [
+        "each seam has a null control; a passing grammar or attention probe is not a semantic certificate"
+      ],
+      "host_check": "host oracle per seam",
+      "model_calls_normal_path": "1 per seam",
+      "team": {
+        "goal": "Show where a host can intervene in a model call and what each place can certify.",
+        "pattern": "solo",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Run each seam against its control."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "none",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF55",
+      "name": "Failure ledger with trial-gated rules",
+      "status": "implemented_offline",
+      "kind": "meta_workflow",
+      "merge_into": null,
+      "depends_on": [
+        "WF1",
+        "WF14"
+      ],
+      "layer": 7,
+      "sources": [
+        "workflows/wf55_failure_ledger_with_trial_gated_rules/README.md"
+      ],
+      "task_families": [],
+      "source_evidence": "Offline fixtures only; no model campaign.",
+      "process": [
+        "The host replays the ledger's hash chain and lists the rules already admitted",
+        "The host judges each reported failure itself and writes its record; a correct answer cannot be recorded as a failure",
+        "A model proposes one rule from the recorded failures",
+        "Each held-out case is answered twice: without the proposed rule and with it",
+        "The host judges both answers of every case and writes the trial record",
+        "The ledger admits the rule only on that trial; the next run loads every admitted rule"
+      ],
+      "math": [
+        "admit iff treated_correct > baseline_correct and clean_panel_hits = 0, on the rule's latest trial",
+        "clean_panel_hits = number of held-out cases the baseline answered correctly and the treated run did not",
+        "held out: the trial's case ids share nothing with the failures the rule was derived from",
+        "entry hash = SHA-256(domain line, seq, previous hash, record), so an edited, reordered or cut ledger does not replay"
+      ],
+      "host_check": "Rust ledger admission on a trial the host judged itself (pfp_operad witness, trial, ledger)",
+      "model_calls_normal_path": "1 + 2 per held-out case (propose, baseline, treated)",
+      "team": {
+        "goal": "Rules that are loaded in later runs only after they fixed held-out cases and broke none.",
+        "pattern": "sweep_with_shared_judge",
+        "roles": [
+          {
+            "role": "proposer",
+            "model_tier": "run_o",
+            "count": 1,
+            "task": "Propose one rule from the recorded failures."
+          },
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Answer every held-out case without the rule and with it."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "a rejected rule stays in the ledger and can be tried again in a later run",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF56",
+      "name": "Host-run operad candidates",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF2"
+      ],
+      "layer": 2,
+      "sources": [
+        "workflows/wf56_host_run_operad_candidates/README.md"
+      ],
+      "task_families": [
+        "finite_integer_sum"
+      ],
+      "source_evidence": "Offline fixtures only; no model campaign.",
+      "process": [
+        "One reply gives candidates and an answer; each candidate names source colours, a target colour and a body from the host's closed list",
+        "The host types every candidate by the canon's task value colours",
+        "The host runs each candidate that has a body on the task's case and on sealed probe cases",
+        "The host compares each result with its own judge's result; the caller supplies no expected value",
+        "The host judges the answer"
+      ],
+      "math": [
+        "HOST_VERIFIED(c) iff body(c) is in the closed list and eval(c, x) = f(x) for every case x, with f the host judge",
+        "REFUSED(c) iff c is ill typed, its id repeats, or eval(c, x) != f(x) for some case x it fits",
+        "certified iff some candidate is HOST_VERIFIED, none is REFUSED and the answer equals f(x0) on the task's case x0",
+        "probes: cases the prompt never carries, so a body that agrees on x0 by coincidence is still refused"
+      ],
+      "host_check": "Rust run of each candidate body against the host's own judge (pfp_operad run, judge)",
+      "model_calls_normal_path": "1",
+      "team": {
+        "goal": "An accepted answer together with an operation the host ran itself and found to give the same result.",
+        "pattern": "solo",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Answer the task and name the operation used, with a body from the closed list."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "none; a refused run is reported with the host's code for each candidate",
+          "limit": 0
+        }
+      }
+    },
+    {
+      "id": "WF57",
+      "name": "Host-tested patch repair",
+      "status": "implemented_offline",
+      "kind": "procedure_extension",
+      "merge_into": null,
+      "depends_on": [
+        "WF9",
+        "WF56"
+      ],
+      "layer": 3,
+      "sources": [
+        "workflows/wf57_host_tested_patch_repair/README.md"
+      ],
+      "task_families": [
+        "text_file_repair_with_exit_code_checks"
+      ],
+      "source_evidence": "Offline fixtures only; no model campaign.",
+      "process": [
+        "One reply gives a unified diff for files in the task's write set",
+        "The host verifies each declared file against its SHA-256 and copies the files to a new run folder",
+        "The host runs every check command on the copy and records each exit code",
+        "The host applies the patch to the copy, only inside the write set and only where each hunk fits exactly",
+        "The host runs every check again and compares the checks that fail before and after",
+        "The host confirms the declared files still have their declared hashes",
+        "A patch that was tested and did not repair leaves a failure record, which the host appends to the failure ledger"
+      ],
+      "math": [
+        "F0 = the checks with a nonzero exit before the patch, F1 = the checks with a nonzero exit after it",
+        "outcome, tested in this order: NO_REPAIR_NEEDED iff F0 is empty; REGRESSION iff F1 is not a subset of F0; REPAIRED iff F1 is empty; PARTIAL iff |F1| < |F0|; else INEFFECTIVE",
+        "certified iff the outcome is REPAIRED and every declared file still has its declared SHA-256",
+        "failure class: StructuralNonFit for a patch that is malformed or outside the write set, BoundaryLeakage on REGRESSION, CounterfeitExactness on PARTIAL or INEFFECTIVE"
+      ],
+      "host_check": "Rust test of a supplied patch on a working copy, by the task's check commands before and after (pfp_operad repair)",
+      "model_calls_normal_path": "1",
+      "team": {
+        "goal": "A patch the host applied to a copy of the task's files and found to make every failing check pass without breaking a passing one.",
+        "pattern": "solo",
+        "roles": [
+          {
+            "role": "coder",
+            "model_tier": "sonnet",
+            "count": 1,
+            "task": "Write one unified diff for the files in the write set."
+          },
+          {
+            "role": "host_checker",
+            "model_tier": "none",
+            "count": 1,
+            "task": "Deterministic check; the only component that can accept. Never a model."
+          }
+        ],
+        "boost": {
+          "trigger": "none",
+          "action": "none; a patch that did not repair is recorded in the failure ledger with the host's class",
+          "limit": 0
+        }
+      }
+    }
+  ],
+  "perturbations": [
+    {
+      "target": "WF1",
+      "setting": "scratchpad",
+      "values": "JSON verdict-first vs numeric scratchpad vs glyph runes vs runes+scratchpad+canary (405B, 50 cases)",
+      "outcome": "50% vs 74% (McNemar p=0.035) vs 48% vs 8%",
+      "status": "live",
+      "source": "F §4; P008 §9.3"
+    },
+    {
+      "target": "WF1",
+      "setting": "model size ladder",
+      "values": "8B, 70B, a reasoning model across C043-C060",
+      "outcome": "task-dependent, not monotonic; reruns changed 5/10 outcomes",
+      "status": "live",
+      "source": "F c043-c059; P010 §4.1"
+    },
+    {
+      "target": "WF1",
+      "setting": "completion ceiling",
+      "values": "2048 / 4096 / 8000 tokens",
+      "outcome": "reasoning model returned empty replies at the cap; budget confounds reasoning vs dense",
+      "status": "live",
+      "source": "F c045, c046"
+    },
+    {
+      "target": "WF1",
+      "setting": "arithmetic",
+      "values": "float vs exact rational",
+      "outcome": "floats give spurious holonomy ~1e-16",
+      "status": "offline",
+      "source": "F challenges §6.2"
+    },
+    {
+      "target": "WF1",
+      "setting": "case identifiers",
+      "values": "descriptive vs neutral ids",
+      "outcome": "descriptive ids leaked verdicts; a bare refusal passed",
+      "status": "offline",
+      "source": "P010 §4.2"
+    },
+    {
+      "target": "WF1",
+      "setting": "decode controls",
+      "values": "attention bias, grammar mask, activation patching, KV surgery, steering, repeated sampling N=1..16",
+      "outcome": "attention bias raised mass, not correctness; the rest not run",
+      "status": "proposed",
+      "source": "F challenges §8.1"
+    },
+    {
+      "target": "WF1",
+      "setting": "gate subset",
+      "values": "C1-C8 subsets; replay on/off; leakage audit on/off",
+      "outcome": "",
+      "status": "code",
+      "source": "P028 §6"
+    },
+    {
+      "target": "WF1",
+      "setting": "self-report",
+      "values": "self-critique or self-verified flag included vs stripped",
+      "outcome": "never read by the host",
+      "status": "code",
+      "source": "P028 §7; P030"
+    },
+    {
+      "target": "WF1",
+      "setting": "schema examples",
+      "values": "with vs without example values",
+      "outcome": "8B copied placeholder keys",
+      "status": "live",
+      "source": "F c043-c059"
+    },
+    {
+      "target": "WF2",
+      "setting": "arm",
+      "values": "unstaged vs staged vs no-model oracle",
+      "outcome": "oracle 100%",
+      "status": "live",
+      "source": "P027"
+    },
+    {
+      "target": "WF3",
+      "setting": "priming",
+      "values": "gauge-fixing algorithm primed first vs not",
+      "outcome": "primed: 0% (pure-gauge bias)",
+      "status": "live",
+      "source": "F §3.4"
+    },
+    {
+      "target": "WF3",
+      "setting": "antibodies",
+      "values": "prompt antibodies alone vs antibodies plus pinned tokens",
+      "outcome": "alone: 0% on non-abelian; with pinned tokens helped",
+      "status": "live",
+      "source": "F synthesis"
+    },
+    {
+      "target": "WF4",
+      "setting": "handoff object",
+      "values": "full trace vs summary vs answer only",
+      "outcome": "",
+      "status": "theory",
+      "source": "P028 §11"
+    },
+    {
+      "target": "WF4",
+      "setting": "consensus",
+      "values": "majority vote vs component-level descent",
+      "outcome": "",
+      "status": "code",
+      "source": "P030"
+    },
+    {
+      "target": "WF4",
+      "setting": "trials for a zero-failure bound",
+      "values": "n = 8 vs n = 299",
+      "outcome": "upper bound ~31% vs <1%",
+      "status": "planning",
+      "source": "P003 §7"
+    },
+    {
+      "target": "WF5",
+      "setting": "representation",
+      "values": "raw edge list, distractor-masked, 8-letter glyphs, full hybrid",
+      "outcome": "glyphs compressed prompts 56-74%",
+      "status": "live",
+      "source": "F §2.3"
+    },
+    {
+      "target": "WF6",
+      "setting": "channel",
+      "values": "free, null, carrier filter, grammar mask",
+      "outcome": "0/8 for all on a 0.5B model",
+      "status": "live",
+      "source": "P027 T1"
+    },
+    {
+      "target": "WF6",
+      "setting": "gauge and relabel twins",
+      "values": "8-16 invariance controls per challenge",
+      "outcome": "",
+      "status": "offline",
+      "source": "F c011, c051"
+    },
+    {
+      "target": "WF7",
+      "setting": "poison-bait notes",
+      "values": "false optimum, false max flow, false unsolvability claims",
+      "outcome": "over-refusal on C049; bluffing on UNSAT Ramsey",
+      "status": "live",
+      "source": "F c043-c059"
+    },
+    {
+      "target": "WF7",
+      "setting": "terminal taxonomy",
+      "values": "ResolvedExact / ClosedResidual / OpenResidual / CoherentUpTo(N) / BudgetUnknown",
+      "outcome": "",
+      "status": "code",
+      "source": "P004(role)"
+    },
+    {
+      "target": "WF7",
+      "setting": "critic channel",
+      "values": "keyword match vs typed JSON block",
+      "outcome": "keyword mode gave false blocks and passes",
+      "status": "offline",
+      "source": "P009 App A.2"
+    },
+    {
+      "target": "WF8",
+      "setting": "stage interface",
+      "values": "diagnostic-equal vs endpoint-state-equal",
+      "outcome": "",
+      "status": "code",
+      "source": "P026 §5, §8"
+    },
+    {
+      "target": "WF8",
+      "setting": "stage count and slots",
+      "values": "1-turn vs 2-turn; 3 vs 4 slots; guard retry 2",
+      "outcome": "gpt-4o-mini: 5/8, 3/8, 5/8; guarded 5 admitted, 3 abstained",
+      "status": "live",
+      "source": "P027 T2"
+    },
+    {
+      "target": "WF9",
+      "setting": "prompt condition",
+      "values": "baseline, partially masked, scratchpad, hinted",
+      "outcome": "baseline and masked failed; hinted passed by copying",
+      "status": "live",
+      "source": "P008 §10.1; F §4.1"
+    },
+    {
+      "target": "WF9",
+      "setting": "turn cap and loop trigger",
+      "values": "12 turns; loop after 3 repeats; 5 dialogue rounds",
+      "outcome": "",
+      "status": "live",
+      "source": "F §4.1, §2.3"
+    },
+    {
+      "target": "WF9",
+      "setting": "fuel",
+      "values": "1 vs 2 attempts",
+      "outcome": "UNKNOWN vs CHECKED",
+      "status": "offline",
+      "source": "P000 §8"
+    },
+    {
+      "target": "WF9",
+      "setting": "cut mode",
+      "values": "strict descent vs non-increase",
+      "outcome": "strict descent alone does not terminate over Q",
+      "status": "offline",
+      "source": "P001 §5; P005 §4"
+    },
+    {
+      "target": "WF9",
+      "setting": "accept policy",
+      "values": "lexicographic (Phi, Gamma, X) vs Phi only; ratio ceiling; tolerance",
+      "outcome": "",
+      "status": "code",
+      "source": "P026 §3-4; P018"
+    },
+    {
+      "target": "WF9",
+      "setting": "negative control",
+      "values": "deletion edit that makes the ratio test pass vacuously",
+      "outcome": "passes: a known gap",
+      "status": "code",
+      "source": "P018 CE 3.1"
+    },
+    {
+      "target": "WF9",
+      "setting": "retry kind",
+      "values": "blind retry vs packet-changing retry",
+      "outcome": "blind retry saturates as (1-p)^n p",
+      "status": "theory",
+      "source": "P028 §10.3"
+    },
+    {
+      "target": "WF10",
+      "setting": "cover and complex",
+      "values": "add/drop 2-cells; filled vs unfilled triangle; theta graph; hexagon",
+      "outcome": "",
+      "status": "code",
+      "source": "P004(DSL); P018; P003(rep)"
+    },
+    {
+      "target": "WF10",
+      "setting": "local tolerance",
+      "values": "tau 1/10 vs 1/5 on a hexagon",
+      "outcome": "holonomy 3/5 vs bound 6/5",
+      "status": "code",
+      "source": "P003(rep) Cor 3.3"
+    },
+    {
+      "target": "WF10",
+      "setting": "extractor carrier",
+      "values": "claim, citation, tool-trace, proof-obligation or reasoning-step graph",
+      "outcome": "",
+      "status": "code",
+      "source": "P033"
+    },
+    {
+      "target": "WF11",
+      "setting": "norm family",
+      "values": "p=1 simplex, p=2 Hodge, p=inf Chebyshev, interior p, Schatten-1",
+      "outcome": "only p in {1, 2, inf} certified exactly",
+      "status": "code",
+      "source": "P002(l1); P003(l1)"
+    },
+    {
+      "target": "WF11",
+      "setting": "mutation suites",
+      "values": "C011, C012, C022, C031",
+      "outcome": "150-188 mutants, all rejected by both checkers",
+      "status": "offline",
+      "source": "F §9.1; P021"
+    },
+    {
+      "target": "WF12",
+      "setting": "validity gate",
+      "values": "baseline, null-hook gate, distractor mask, string delete (0.5B)",
+      "outcome": "null hook matched baseline tokens 100%",
+      "status": "live",
+      "source": "F §8.1"
+    },
+    {
+      "target": "WF12",
+      "setting": "C017 prompt arms",
+      "values": "arms 1, 2, 5, 6",
+      "outcome": "0/5, 0/5, 3/5, 3/5 (4/5 with decimation)",
+      "status": "live",
+      "source": "P010 §3"
+    },
+    {
+      "target": "WF14",
+      "setting": "calibration set",
+      "values": "4 cases vs one per class; omit a class",
+      "outcome": "omitting a class breaks adequacy (sharp)",
+      "status": "code",
+      "source": "P030 §2.4"
+    },
+    {
+      "target": "WF14",
+      "setting": "toxicity threshold and decay",
+      "values": "1/5 threshold; decay tau = 5",
+      "outcome": "policy arithmetic, not a rate",
+      "status": "offline",
+      "source": "P006 §8"
+    },
+    {
+      "target": "WF14",
+      "setting": "self-panel diversity",
+      "values": "1000 rows, 40 distinct",
+      "outcome": "effective n = 40",
+      "status": "offline",
+      "source": "P003; P006"
+    },
+    {
+      "target": "WF15",
+      "setting": "role omitted",
+      "values": "each of six roles in turn",
+      "outcome": "named failure label per omission",
+      "status": "code",
+      "source": "P004(role) §3"
+    },
+    {
+      "target": "WF22",
+      "setting": "cross-architecture transfer",
+      "values": "70B vs a reasoning model on C017",
+      "outcome": "same pass rate and failure modes",
+      "status": "live",
+      "source": "F §3.5"
+    },
+    {
+      "target": "WF22",
+      "setting": "context policy",
+      "values": "compressed vs full history at the same ceiling",
+      "outcome": "",
+      "status": "not run",
+      "source": "P026; P029"
+    },
+    {
+      "target": "WF22",
+      "setting": "arrival vs completion rate",
+      "values": "cohort vs window counting",
+      "outcome": "",
+      "status": "code",
+      "source": "P005(gap) §3.3"
+    },
+    {
+      "target": "WF23",
+      "setting": "witness integrity",
+      "values": "fabricated verifier id, unbound witness, tampered hash",
+      "outcome": "all refused",
+      "status": "code",
+      "source": "P030 §4.2"
+    },
+    {
+      "target": "WF31",
+      "setting": "difficulty and noise",
+      "values": "N=2 vs N=4 modes; noise budget 1/100 vs 1/50; four targets",
+      "outcome": "random 0/16, others 16/16",
+      "status": "offline",
+      "source": "P022 §4.2"
+    }
+  ],
+  "edges": [
+    {
+      "from": "WF1",
+      "to": "WF2"
+    },
+    {
+      "from": "WF1",
+      "to": "WF3"
+    },
+    {
+      "from": "WF3",
+      "to": "WF4"
+    },
+    {
+      "from": "WF4",
+      "to": "WF5"
+    },
+    {
+      "from": "WF5",
+      "to": "WF6"
+    },
+    {
+      "from": "WF1",
+      "to": "WF7"
+    },
+    {
+      "from": "WF2",
+      "to": "WF8"
+    },
+    {
+      "from": "WF5",
+      "to": "WF8"
+    },
+    {
+      "from": "WF2",
+      "to": "WF9"
+    },
+    {
+      "from": "WF4",
+      "to": "WF10"
+    },
+    {
+      "from": "WF9",
+      "to": "WF10"
+    },
+    {
+      "from": "WF3",
+      "to": "WF11"
+    },
+    {
+      "from": "WF9",
+      "to": "WF11"
+    },
+    {
+      "from": "WF6",
+      "to": "WF12"
+    },
+    {
+      "from": "WF3",
+      "to": "WF12"
+    },
+    {
+      "from": "WF1",
+      "to": "WF13"
+    },
+    {
+      "from": "WF7",
+      "to": "WF13"
+    },
+    {
+      "from": "WF7",
+      "to": "WF14"
+    },
+    {
+      "from": "WF12",
+      "to": "WF14"
+    },
+    {
+      "from": "WF4",
+      "to": "WF15"
+    },
+    {
+      "from": "WF14",
+      "to": "WF15"
+    },
+    {
+      "from": "WF5",
+      "to": "WF16"
+    },
+    {
+      "from": "WF10",
+      "to": "WF16"
+    },
+    {
+      "from": "WF10",
+      "to": "WF17"
+    },
+    {
+      "from": "WF11",
+      "to": "WF17"
+    },
+    {
+      "from": "WF6",
+      "to": "WF18"
+    },
+    {
+      "from": "WF12",
+      "to": "WF18"
+    },
+    {
+      "from": "WF12",
+      "to": "WF19"
+    },
+    {
+      "from": "WF14",
+      "to": "WF19"
+    },
+    {
+      "from": "WF9",
+      "to": "WF20"
+    },
+    {
+      "from": "WF10",
+      "to": "WF20"
+    },
+    {
+      "from": "WF19",
+      "to": "WF20"
+    },
+    {
+      "from": "WF5",
+      "to": "WF21"
+    },
+    {
+      "from": "WF6",
+      "to": "WF22"
+    },
+    {
+      "from": "WF8",
+      "to": "WF22"
+    },
+    {
+      "from": "WF18",
+      "to": "WF22"
+    },
+    {
+      "from": "WF11",
+      "to": "WF23"
+    },
+    {
+      "from": "WF2",
+      "to": "WF24"
+    },
+    {
+      "from": "WF24",
+      "to": "WF25"
+    },
+    {
+      "from": "WF9",
+      "to": "WF26"
+    },
+    {
+      "from": "WF14",
+      "to": "WF26"
+    },
+    {
+      "from": "WF9",
+      "to": "WF27"
+    },
+    {
+      "from": "WF15",
+      "to": "WF28"
+    },
+    {
+      "from": "WF11",
+      "to": "WF29"
+    },
+    {
+      "from": "WF1",
+      "to": "WF30"
+    },
+    {
+      "from": "WF1",
+      "to": "WF31"
+    },
+    {
+      "from": "WF1",
+      "to": "WF32"
+    },
+    {
+      "from": "WF2",
+      "to": "WF32"
+    },
+    {
+      "from": "WF9",
+      "to": "WF33"
+    },
+    {
+      "from": "WF20",
+      "to": "WF33"
+    },
+    {
+      "from": "WF8",
+      "to": "WF34"
+    },
+    {
+      "from": "WF22",
+      "to": "WF34"
+    },
+    {
+      "from": "WF6",
+      "to": "WF35"
+    },
+    {
+      "from": "WF12",
+      "to": "WF35"
+    },
+    {
+      "from": "WF8",
+      "to": "WF36"
+    },
+    {
+      "from": "WF19",
+      "to": "WF37"
+    },
+    {
+      "from": "WF22",
+      "to": "WF37"
+    },
+    {
+      "from": "WF9",
+      "to": "WF38"
+    },
+    {
+      "from": "WF1",
+      "to": "WF39"
+    },
+    {
+      "from": "WF23",
+      "to": "WF39"
+    },
+    {
+      "from": "WF9",
+      "to": "WF40"
+    },
+    {
+      "from": "WF20",
+      "to": "WF40"
+    },
+    {
+      "from": "WF14",
+      "to": "WF41"
+    },
+    {
+      "from": "WF10",
+      "to": "WF42"
+    },
+    {
+      "from": "WF21",
+      "to": "WF42"
+    },
+    {
+      "from": "WF23",
+      "to": "WF43"
+    },
+    {
+      "from": "WF11",
+      "to": "WF44"
+    },
+    {
+      "from": "WF10",
+      "to": "WF44"
+    },
+    {
+      "from": "WF7",
+      "to": "WF45"
+    },
+    {
+      "from": "WF4",
+      "to": "WF46"
+    },
+    {
+      "from": "WF9",
+      "to": "WF47"
+    },
+    {
+      "from": "WF11",
+      "to": "WF48"
+    },
+    {
+      "from": "WF23",
+      "to": "WF48"
+    },
+    {
+      "from": "WF8",
+      "to": "WF49"
+    },
+    {
+      "from": "WF22",
+      "to": "WF49"
+    },
+    {
+      "from": "WF14",
+      "to": "WF51"
+    },
+    {
+      "from": "WF31",
+      "to": "WF51"
+    },
+    {
+      "from": "WF1",
+      "to": "WF52"
+    },
+    {
+      "from": "WF9",
+      "to": "WF52"
+    },
+    {
+      "from": "WF12",
+      "to": "WF52"
+    },
+    {
+      "from": "WF12",
+      "to": "WF53"
+    },
+    {
+      "from": "WF14",
+      "to": "WF53"
+    },
+    {
+      "from": "WF12",
+      "to": "WF54"
+    },
+    {
+      "from": "WF24",
+      "to": "WF54"
+    },
+    {
+      "from": "WF27",
+      "to": "WF54"
+    },
+    {
+      "from": "WF1",
+      "to": "WF55"
+    },
+    {
+      "from": "WF14",
+      "to": "WF55"
+    },
+    {
+      "from": "WF2",
+      "to": "WF56"
+    },
+    {
+      "from": "WF9",
+      "to": "WF57"
+    },
+    {
+      "from": "WF56",
+      "to": "WF57"
+    }
+  ]
+}

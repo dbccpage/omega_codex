@@ -35587,7 +35587,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json`, `atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json`
+  - **Dossier / source references**: `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json`, `atlas/archive/004_cognitive_warfare_and_limits_of_knowing/040_bell_positive_extensions_and_projection_residuals/axiom_census.json`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -35608,7 +35608,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json`, `atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json`
+  - **Dossier / source references**: `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json`, `atlas/archive/004_cognitive_warfare_and_limits_of_knowing/040_bell_positive_extensions_and_projection_residuals/axiom_census.json`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 
@@ -36574,7 +36574,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g08/tests/test_ready_followup_evidence.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json`, `atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json`
+  - **Dossier / source references**: `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json`, `atlas/archive/004_cognitive_warfare_and_limits_of_knowing/040_bell_positive_extensions_and_projection_residuals/axiom_census.json`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 

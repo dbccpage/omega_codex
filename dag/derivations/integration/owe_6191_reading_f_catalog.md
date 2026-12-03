@@ -8,7 +8,7 @@
 
 - **Counterexamples / Excluded Scope** The same item count can pay for unary, binary or ternary forms.
 
-- **Lean / Rust / Receipt Pointers** [New proof text](../../../lean4/OmegaCodexEschaton/ReadingFClasses.lean) · [Compiler receipt](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json) · [Lesson](../../../education/4_genesis_primitives/omega_codex_eschaton/Reading_F_Classes.md). The archived five-way source under `atlas/eschaton/sources/` is no longer in the tree, and that proof file is not a Lake target. The classified placements in the classroom exercise use Python.
+- **Lean / Rust / Receipt Pointers** [New proof text](../../../lean4/OmegaCodexEschaton/ReadingFClasses.lean) · [Compiler receipt](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/verification/reading_f_classes.json) · [Lesson](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/Reading_F_Classes.md). The archived five-way source under `atlas/eschaton/sources/` is no longer in the tree, and that proof file is not a Lake target. The classified placements in the classroom exercise use Python.
 
 countermodel: Add a form of arity 3 and the instance (1,1,1). The context (□,1,1) accepts 1 and rejects 2. Every named representative has a single form of arity one or two.
 

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "bound_sha256": "ee573b5084e6ef83e2dcd3236b0eac989ce905f68069b1ceb918ab725892e53e",
       "crate": "lggr_derivations",
       "file": "code/rust/tests/lggr/archive_review.rs",
       "kind": "rust_check",
@@ -17,7 +17,7 @@
     {
       "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
       "kind": "local_disk",
-      "path": "atlas/archive/100_lggr/README.md",
+      "path": "atlas/archive/005_local_green_global_red_lggr/README.md",
       "role": "document_reference"
     }
   ],
@@ -44,7 +44,7 @@
     "LGGR",
     "LGGR-C32"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "If the true hypothesis is in the declared space and every observation is faithful, the host rule (accept iff every surviving hypothesis passes) never accepts a failing system and never rejects a passing one.",
   "statement_sha256": "174c264b8f3ed653d827cddc8af8e5047ea0ca9522b538a3222bd851b6ce062d",

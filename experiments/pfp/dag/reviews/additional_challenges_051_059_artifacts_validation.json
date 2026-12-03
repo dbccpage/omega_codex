@@ -1,0 +1,23 @@
+{
+  "status": "custody_and_bounded_controls_pass",
+  "scope": 1138,
+  "full_body_readings": 23,
+  "bounded_prior_record_dispositions": 1115,
+  "pending_dispositions": 0,
+  "owner_source_pins": 102,
+  "controls": 9,
+  "prior_check_rule_counts": {
+    "problem_case_replay": 604,
+    "mutation_or_case_envelope": 432,
+    "public_case_expected_output": 98,
+    "metadata_declaration": 3,
+    "case_identifier_mapping": 1
+  },
+  "nonstandard_json_files": [
+    "workflows/tasks/certified_challenges/c057_sorting_network_synthesis/judge_packet/hostile_mutations/mut_41_network_contains_nan.json",
+    "workflows/tasks/certified_challenges/c057_sorting_network_synthesis/judge_packet/hostile_mutations/mut_42_network_contains_inf.json"
+  ],
+  "report_sha256": "d4e7021cdb550f914765a1544149eed4923105bd9f65134e6d9d34b916659fa9",
+  "prior_report_sha256": "8175357110053b873a866103d05292d9e0f3e1f02025104662e741819ef5d305",
+  "limits": "Pin checks and selected exact arithmetic only; no broad source-soundness or empirical benchmark certification."
+}

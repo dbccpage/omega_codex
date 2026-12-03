@@ -1,9 +1,0 @@
-import dynamics.entropy_counterexample.SphereCharts
-import dynamics.entropy_counterexample.SphereInfinityChart
-import dynamics.entropy_counterexample.SphereDoubling
-import dynamics.entropy_counterexample.SphereDoublingCharts
-import dynamics.entropy_counterexample.SphereTranslation
-import dynamics.entropy_counterexample.SphereMainUpdate
-import dynamics.entropy_counterexample.TranslationC1
-import dynamics.entropy_counterexample.SphereChartLimits
-import dynamics.entropy_counterexample.SphereSquareFiber

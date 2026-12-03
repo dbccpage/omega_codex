@@ -26,7 +26,7 @@ For the register introduced at `dd26a6ffd783d9a2edf093575314c440c8d3ef66`, the 3
 
 The audit pins the three TSV files to preserve the reviewed associations among providers, paths, passages, credits and scope. Registers use SHA-256 with LF line endings. To revise a row, compare the affected passage or notice with its source, inspect the register diff and update its fingerprint in [the checker](../../audit_lean_licenses.py) in the same change.
 
-The first review searched the tracked Lean sources and patches under `fm/lean` for copyright, author, license, adaptation and proof-assistance notices. It also followed the [27 dependency patches](../math/patches/) to the revisions in the [Lake manifest](../math/lake-manifest.json). Files with no identifying notice can still have a third-party origin. The [Genesis intake record](../math/README.md) explains which revisions were missing when the sources arrived.
+The first review searched the tracked Lean sources and patches under `fm/lean` for copyright, author, license, adaptation and proof-assistance notices. It also followed the [27 dependency patches](../Math/Patches/) to the revisions in the [Lake manifest](../Math/lake-manifest.json). Files with no identifying notice can still have a third-party origin. The [Genesis intake record](../Math/README.md) explains which revisions were missing when the sources arrived.
 
 ## Adding a discovery
 

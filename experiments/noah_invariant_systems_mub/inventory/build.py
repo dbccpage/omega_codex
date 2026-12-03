@@ -273,7 +273,7 @@ def lean_map(revision):
             original = ROOT / path
             if path in intake:
                 intake.remove(path)
-                destination = ROOT / "fm/lean/math" if path in signed else form
+                destination = ROOT / "fm/lean/Math" if path in signed else form
                 relative = Path(path).relative_to("lean4")
                 if relative.parts[0] == "Tfqm":
                     # Challenge and Solution use the same filenames in the historical package.
@@ -287,7 +287,7 @@ def lean_map(revision):
                 if not candidate.is_file() or hashlib.sha256(candidate.read_bytes()).hexdigest() != digest:
                     raise ValueError(f"Relocated MUB source missing or changed: {current}")
                 if path in signed:
-                    status = "registered under fm/lean/math; " + status
+                    status = "registered under fm/lean/Math; " + status
                 else:
                     status = "historical package path retained; " + status
             if path not in signed and (not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest):

@@ -1,6 +1,6 @@
 ---
 name: oeops-evidence-receipt-harness
-description: "Generate live receipts only at caller-selected paths and keep historical outputs under explicit receipt custody."
+description: "Generate live receipts only at caller-selected paths and keep committed historical outputs under explicit receipt custody."
 
 operad_source_colours: ["State"]
 operad_target_colour: "State"

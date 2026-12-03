@@ -594,7 +594,7 @@ roots = ["Tfqm.LggrFiniteResults"]
 
 [[lean_lib]]
 name = "CheckpointMath"
-srcDir = "math"
+srcDir = "Math"
 roots = [
   "BornObserver.DiagonalRetraction",
   "Computation.BinaryCoding",

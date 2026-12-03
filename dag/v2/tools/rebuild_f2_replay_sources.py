@@ -13,7 +13,8 @@ from dag.v2.tools.repair_evidence_paths import current_path, relocation_paths
 
 ROOT = Path(__file__).resolve().parents[3]
 LEAN_MOVES = "dag/derivations/lean_receipt_relocations.json"
-SOURCE_EDITIONS = {"f2_fundamental_calculus": 5, "f2_dyadic_schedules": 5, "f2_score_bounds": 6}
+SOURCE_EDITION = 9
+PREVIOUS_SOURCE_EDITIONS = {"f2_fundamental_calculus": 7, "f2_dyadic_schedules": 7, "f2_score_bounds": 8}
 SUPPORT = "code/rust/checks/checks_g09/tests/support/current_custody.rs"
 
 
@@ -26,7 +27,7 @@ def resolve(path: str, moves: dict[str, str]) -> str:
     if not (ROOT / candidate).is_file() and path.startswith("code/rust/checks/"):
         alias = path.replace("code/rust/checks/", "code/rust/src/checks/", 1)
         candidate = current_path(alias, moves)
-    candidate = candidate.replace("atlas/archive/040_lggr/", "atlas/archive/100_lggr/", 1)
+    candidate = candidate.replace("atlas/archive/040_lggr/", "atlas/archive/005_local_green_global_red_lggr/", 1)
     if not (ROOT / candidate).is_file():
         with (ROOT / "dag/derivation_layout.tsv").open(encoding="utf-8", newline="") as stream:
             layout = {row["previous_path"]: row["current_path"] for row in csv.DictReader(stream, delimiter="\t")}
@@ -57,10 +58,8 @@ def build(family: str, baseline: str) -> dict:
     names = [entry["path"] for entry in inputs]
     if len(names) != len(set(names)):
         raise ValueError(f"Duplicate replay inputs for {family}")
-    prior = f"dag/v2/receipts/f2_replay_sources/v{SOURCE_EDITIONS[family] - 1}/{family}.json"
-    basis = "The current suite, mutation helper and Rust and Lean path maps used for the FM math layout."
-    if family == "f2_score_bounds":
-        basis = "The score-bounds suite and its root Lake configuration for the MUB package layout."
+    prior = f"dag/v2/receipts/f2_replay_sources/v{PREVIOUS_SOURCE_EDITIONS[family]}/{family}.json"
+    basis = "The F2 suite binds the Math package and archive relocations, including the LGGR manuscript."
     return {
         **original,
         "inputs": sorted(inputs, key=lambda entry: entry["path"]),
@@ -70,6 +69,14 @@ def build(family: str, baseline: str) -> dict:
             "canonical_manifest_sha256": sha256(ROOT / canonical),
             "basis": basis,
             "execution_status": "Execution is recorded separately by the gated Rust replay receipt",
+            "parallel_math_edition": {
+                "revision": "2a21af10aa10c8e7bb68300fa1820e046a291d4c",
+                "source_manifest_path": f"dag/v2/receipts/f2_replay_sources/v7/{family}.json",
+                "execution_receipt_path": (
+                    "dag/derivations/integration/verification/evidence/gated_execution_receipts/"
+                    f"current/v11/test_{family}.json"
+                ),
+            },
             "previous_manifest_path": prior,
             "previous_manifest_sha256": sha256(ROOT / prior),
         },
@@ -81,8 +88,8 @@ def main() -> int:
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     current = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip()
-    for family, edition in SOURCE_EDITIONS.items():
-        relative = f"dag/v2/receipts/f2_replay_sources/v{edition}/{family}.json"
+    for family in PREVIOUS_SOURCE_EDITIONS:
+        relative = f"dag/v2/receipts/f2_replay_sources/v{SOURCE_EDITION}/{family}.json"
         path = ROOT / relative
         existing = path.read_bytes() if path.is_file() else None
         previous = json.loads(existing) if existing is not None else None
