@@ -1,7 +1,7 @@
 # Design Specification: Zero-Float Certified Cover for Complex MUB(6) (`mub_n6_cover` + `MUBN6Full`)
 
 **Branch:** `codex/mub-wave-b-zero-float-n6-cover` (base `origin/codex/mub-derivations-monograph` @ `3e315d2c061d42d55333759564ad58db2520adf6`)  
-**Scope:** Standalone zero-float 256-bit integer/rational interval engine (`code/rust/math/mub_n6_cover/`) paired with an isolated Mathlib-enabled Lean 4 reflection kernel (`fm/lean/MUBN6Full/`).
+**Scope:** Standalone zero-float 256-bit integer/rational interval engine (`code/rust/math/mub_n6_cover/`) paired with an isolated Mathlib-enabled Lean 4 smoke test (`fm/lean/MUBN6Full/`).
 
 ---
 
@@ -18,7 +18,7 @@ Three independent computer-assisted approaches to complex $N(6) = 3$ and MUB(6) 
 
 ### Why Spine B Is Selected
 
-A single-run attempt to re-verify 3.29 GB of external 4D seed-tree tarballs or 8,630 30D horizontal records would either block on absent external binary archives or risk an all-or-nothing frontier. **Spine B** orders the work into three phased, independently verifiable Theorem Slices, each closing a genuine zero-float mathematical domain and emitting machine-checkable `ExactCoverTreeV1` certificates:
+A single-run attempt to re-verify 3.29 GB of external 4D seed-tree tarballs or 8,630 30D horizontal records would either block on absent external binary archives or risk an all-or-nothing frontier. **Spine B** orders the work into three phased, independently verifiable Theorem Slices, with the following proposed targets. B0+B1 implements arithmetic, partition and supplied-label checks. The full-domain exclusions below remain open:
 
 1. **Theorem Slice 1 — Full Fourier–Diţă 2-Torus $\Omega_{\mathrm{FT}}$ + Positive-Radius Tubular Collar (Direct Quartet Exclusion):**
    - Parameterizes the entire 2-parameter Fourier–Diţă family $F^T(\alpha, \beta)$ on the compact fundamental triangle $\Omega_{\mathrm{FT}} \subset \mathbb{T}^2$, transports across all of $\mathbb{T}^2$ under explicit `Terms` (Section 3), and encloses a positive-radius entrywise $L^\infty$ tubular collar $\mathcal{H}(B, \varepsilon)$ around the entire continuous 2D manifold.
@@ -146,21 +146,26 @@ All rational numbers are serialized as exact reduced integer pairs `{"num": "<in
 }
 ```
 
-#### Mandatory Cover Invariants (Fail-Closed in Rust and Lean)
+#### What the Rust receipt checks
+
+The `PartitionAndSuppliedWitnessData` receipt records an exact partition of the given domain. Its minimum is taken from the declared leaf margins. A residual summary supplies text. For a clique witness the checker recomputes pairwise interval overlap and searches the graph on the supplied labels. The ray-cover leaf count is a declaration. A parameter-box exclusion still requires a replay covering every candidate ray for that box and deriving the stated residual margin or the complete list of surviving labels.
+
 1. **Domain & dimension match:** `domain.len() == dimension > 0`, and every interval satisfies `lo < hi` (`lo_num * hi_den < hi_num * lo_den`, `den > 0`).
 2. **Exact split gluing (zero gaps, zero overlaps):** Every `Split { dim, cut, left, right }` satisfies `dim < dimension`, `lo[dim] < cut < hi[dim]` strictly, `left` has exact bounding box with `hi[dim] = cut`, and `right` has exact bounding box with `lo[dim] = cut`.
 3. **Volume conservation & pairwise interior disjointness:** Checked independently over the flattened leaf list (`sum(vol(leaf)) == vol(domain)` in exact `BigRational`, plus pairwise disjoint interiors).
 4. **Strict positive margin:** Every `Leaf` satisfies `margin > 0` (`num > 0`, `den > 0`) and `margin >= min_margin > 0`. Boundary equality (`margin == 0`) is rejected.
-5. **Typed witness completeness & custody:** Every `Leaf` carries a recognized witness tag (`OverlapGap`, `HadamardOrthogonalityDefect`, `QuartetBipartiteCliqueExclusion`, `NoThirdBasis6Clique`, `KrawczykContraction`, `StrictSeedNegativeR`, `TriangleExterior`), zero empty leaf lists are accepted, and `sha256_manifest` commits deterministically to the canonical header, domain, margins, and pre-order leaf sequence.
+5. **Witness format and manifest:** Every `Leaf` carries a recognized witness tag (`OverlapGap`, `HadamardOrthogonalityDefect`, `QuartetBipartiteCliqueExclusion`, `NoThirdBasis6Clique`, `KrawczykContraction`, `StrictSeedNegativeR`, `TriangleExterior`), zero empty leaf lists are accepted, and `sha256_manifest` commits deterministically to the canonical header, domain, margins, and pre-order leaf sequence.
 6. **Adversarial mutation suite:** Every certificate loader/verifier ships negative tests mutating a margin to `0`, dropping a leaf, shifting a split coordinate out of `(lo, hi)`, overflowing parent bounds, and altering a witness tag/column, asserting each mutation fails closed.
 
-### 5.2 Lean 4 Reflection Kernel Boundary (`fm/lean/MUBN6Full/`)
+### 5.2 Planned Lean 4 Reflection Kernel (`fm/lean/MUBN6Full/`)
 
 `fm/lean/MUBN6Full/` is an isolated Lake package on `leanprover/lean4:v4.34.1` pinning **only** `mathlib4` @ `d13f23b723b8a846827a245b89c10fc7d3f11612` (`autoImplicit = false`, zero edits to root `lakefile.toml`, `fm/lean/MUB/*`, or `fm/lean/math/*`):
+
+At B0+B1, the package proves only `Complex.normSq (1 : ℂ) = 1` by simplification. The following modules and their theorems are planned.
 
 1. **`MUBN6Full/Model.lean`:** Defines `IsMUBFamily`, `Attainable`, `MatrixMUBFamily`, establishes `attainable_iff` (matching `MUB.OpenAIBridge`), and constructs **`attainable_three : Attainable 3`** ($N(6) \ge 3$) via the tensor product of qubit and qutrit MUB triples with zero `sorryAx`.
 2. **`MUBN6Full/IntervalSoundness.lean`:** Defines `RatInterval` (`lo ≤ hi : ℚ`) and `ComplexRatBox`, establishes soundness of interval arithmetic against `ℝ` and `ℂ`, establishes certified rational Taylor polynomial enclosures for $\cos(2\pi\theta)$ and $\sin(2\pi\theta)$ with explicit rational remainder bounds, and establishes strict box-exclusion soundness ($U < 1/6 \lor 1/6 < L \implies |\langle h_j, v\rangle|^2 \neq 1/6$).
 3. **`MUBN6Full/CoverTreeSoundness.lean`:** Defines inductive `CoverTree` matching `ExactCoverTreeV1`, establishes zero-gap topological gluing (`checkTree B tree = true → ∀ x ∈ B, ... → False`), and establishes soundness of the 12-label bipartite 6-clique quartet-exclusion check (and 6-clique 3rd-basis exclusion check).
 4. **`MUBN6Full/ReflectedSlices.lean`:** Uses **pure Lean kernel reduction (`decide` — NEVER `native_decide`)** to kernel-check emitted exact rational `ExactCoverTreeV1` certificate slices from `fm/lean/MUBN6Full/certs/`, paired with a `#print axioms` census confirming dependencies strictly within `{propext, Classical.choice, Quot.sound}` (zero `sorryAx`, zero `Lean.ofReduceBool`, zero custom axioms).
 
-**Trust boundary statement:** Theorems reflected in `ReflectedSlices.lean` depend only on Lean's kernel (`{propext, Classical.choice, Quot.sound}`) and the mathematical statement proved in `Model.lean` / `IntervalSoundness.lean` / `CoverTreeSoundness.lean`. Certificate slices checked only by the Rust `mub_n6_cover` engine (before or beyond Lean kernel memory budgets) are recorded separately in `FRONTIER_LEDGER.md` as zero-float 256-bit Rust-verified certificates, never conflated with Lean-reflected theorems.
+**Planned reflection.** Each future reflected slice needs a kernel-checked theorem linking its data to the MUB statement and a printed axiom census. Rust partition receipts and local graph results alone leave this obligation open.

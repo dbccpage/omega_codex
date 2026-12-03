@@ -390,12 +390,21 @@ pub struct ExactCoverTreeV1 {
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub enum CoverReceiptScope {
+    PartitionAndSuppliedWitnessData,
+}
+
+/// Records the partition and checks on the supplied witness data. The margins
+/// are declarations. Ray-cover completeness and residual bounds require a
+/// separate replay against the leaf's parameter box.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub struct CoverReceipt {
+    pub scope: CoverReceiptScope,
     pub schema: String,
     pub dimension: usize,
     pub leaf_count: usize,
     pub total_volume: ExactRat,
-    pub observed_min_margin: ExactRat,
+    pub minimum_declared_leaf_margin: ExactRat,
     pub sha256_manifest: String,
 }
 
@@ -531,7 +540,10 @@ fn hash_node(hasher: &mut Sha256, node: &CoverNode, dimension: usize) -> Result<
     }
 }
 
-/// Verify all fail-closed invariants of an [`ExactCoverTreeV1`] certificate.
+/// Check the exact partition, declared margins, manifest, and witness payloads.
+/// Clique checks apply to the supplied labels. Residual summaries are text.
+/// A geometric exclusion additionally requires evidence linking each payload
+/// and margin to the entire corresponding leaf.
 pub fn verify_cover_tree(cert: &ExactCoverTreeV1) -> Result<CoverReceipt, CoverError> {
     if cert.schema != SCHEMA_EXACT_COVER_TREE_V1 {
         return Err(CoverError::InvalidSchema(cert.schema.clone()));
@@ -561,7 +573,7 @@ pub fn verify_cover_tree(cert: &ExactCoverTreeV1) -> Result<CoverReceipt, CoverE
     }
 
     let mut leaves: Vec<Vec<(BigRational, BigRational)>> = Vec::new();
-    let mut observed_min_margin: Option<BigRational> = None;
+    let mut minimum_declared_leaf_margin: Option<BigRational> = None;
 
     verify_node(
         &cert.tree,
@@ -569,7 +581,7 @@ pub fn verify_cover_tree(cert: &ExactCoverTreeV1) -> Result<CoverReceipt, CoverE
         cert.dimension,
         &declared_min_margin,
         &mut leaves,
-        &mut observed_min_margin,
+        &mut minimum_declared_leaf_margin,
     )?;
 
     if leaves.is_empty() {
@@ -604,13 +616,14 @@ pub fn verify_cover_tree(cert: &ExactCoverTreeV1) -> Result<CoverReceipt, CoverE
         });
     }
 
-    let min_m = observed_min_margin.expect("non-empty tree must yield min margin");
+    let min_m = minimum_declared_leaf_margin.expect("non-empty tree must yield min margin");
     Ok(CoverReceipt {
+        scope: CoverReceiptScope::PartitionAndSuppliedWitnessData,
         schema: cert.schema.clone(),
         dimension: cert.dimension,
         leaf_count: leaves.len(),
         total_volume: ExactRat::from_big_rational(&actual_vol),
-        observed_min_margin: ExactRat::from_big_rational(&min_m),
+        minimum_declared_leaf_margin: ExactRat::from_big_rational(&min_m),
         sha256_manifest: computed_sha,
     })
 }
@@ -621,7 +634,7 @@ fn verify_node(
     dimension: usize,
     declared_min_margin: &BigRational,
     leaves: &mut Vec<Vec<(BigRational, BigRational)>>,
-    observed_min_margin: &mut Option<BigRational>,
+    minimum_declared_leaf_margin: &mut Option<BigRational>,
 ) -> Result<(), CoverError> {
     match node {
         CoverNode::Leaf {
@@ -660,9 +673,9 @@ fn verify_node(
 
             verify_leaf_witness(*tag, witness)?;
 
-            match observed_min_margin {
+            match minimum_declared_leaf_margin {
                 Some(cur) if &m < cur => *cur = m,
-                None => *observed_min_margin = Some(m),
+                None => *minimum_declared_leaf_margin = Some(m),
                 _ => {}
             }
             leaves.push(actual_box);
@@ -706,7 +719,7 @@ fn verify_node(
                 dimension,
                 declared_min_margin,
                 leaves,
-                observed_min_margin,
+                minimum_declared_leaf_margin,
             )?;
             verify_node(
                 right,
@@ -714,7 +727,7 @@ fn verify_node(
                 dimension,
                 declared_min_margin,
                 leaves,
-                observed_min_margin,
+                minimum_declared_leaf_margin,
             )?;
             Ok(())
         }
@@ -1243,8 +1256,9 @@ mod tests {
         let cert = build_valid_2d_cover();
         let receipt = verify_cover_tree(&cert).unwrap();
         assert_eq!(receipt.leaf_count, 2);
+        assert_eq!(serde_json::to_value(&receipt).unwrap()["scope"], "PartitionAndSuppliedWitnessData");
         assert_eq!(receipt.total_volume, ExactRat::from_i64(1, 1).unwrap());
-        assert_eq!(receipt.observed_min_margin, ExactRat::from_i64(1, 500).unwrap());
+        assert_eq!(receipt.minimum_declared_leaf_margin, ExactRat::from_i64(1, 500).unwrap());
 
         let json = cert.to_json_pretty().unwrap();
         let parsed = ExactCoverTreeV1::from_json(&json).unwrap();
