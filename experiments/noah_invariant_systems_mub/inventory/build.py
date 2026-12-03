@@ -299,6 +299,10 @@ def lean_map(revision):
                 "FramePotential.lean": "new module; the Rust census supplies the ensemble potential",
             }.get(file.name, "new module; the Rust census supplies the checked counts")
             rows.append((current, current, digest, "active Omega MUB library", note))
+    oracle = form / "tests" / "CubeFibersOracle.lean"
+    current = oracle.relative_to(ROOT).as_posix()
+    rows.append((current, current, hashlib.sha256(oracle.read_bytes()).hexdigest(),
+                 "MUB conformance test", "standalone Lean replay of both moments over six-entry histograms"))
     save(form, "source_map.tsv", tsv(("original_path", "current_path", "sha256", "role", "disposition"), rows))
 
 
