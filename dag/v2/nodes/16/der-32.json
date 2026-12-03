@@ -57,7 +57,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -95,7 +95,7 @@
     "N12",
     "N16"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/GenesisConstruction.lean, establishes that every accepted multi-event replay trace yields a typed transition history Path (accepted_replay_has_typed_history), replay commutes across appended event lists and characterizes step refusal vs. exact terminal state (replay_commutes, replay_refusal_iff, replay_exact_result_iff), and the literal root construction over LiteralGenesis replays supplyEvents to rootState with exact event preservation of the initial mark '<>' (rootedHistory_events, literal_supply_replay, literal_root_construction).",
   "statement_sha256": "9ee6a6f7558ed82cc029145938e0997ee87ada3e5601b337f09231a27b881456",

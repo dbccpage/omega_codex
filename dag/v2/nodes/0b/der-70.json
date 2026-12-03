@@ -57,7 +57,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -105,7 +105,7 @@
     "N28",
     "OQ-08"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.AdmissionCount (12 theorems, zero sorry, zero Classical.choice) on aggregate totals (n, r, s, l) with potential n + r + s + 2l and mass r + s + l: every one of the eight aggregate steps raises the potential by at most 1 (every_step_potential_upper) and never lowers the mass (every_step_mass_monotone); runs compose additively (runs_compose) and inherit both bounds (every_run_potential_upper, every_run_mass_monotone). Exact minimum (potential_is_exact_aggregate_minimum): task = reach a target totals record from empty; comparison class = all finite Run traces of the eight aggregate steps; cost = number of steps; the explicit trace build_target attains the potential and from_empty_lower_bound bounds every run below. No budget identity or budget conservation law is stated in this module.",
   "statement_sha256": "cb55430b9bb8c9005371c0cc4d74d464ec703366f79c36246ff040a7b73991bb",

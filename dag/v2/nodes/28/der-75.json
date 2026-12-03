@@ -58,7 +58,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -104,7 +104,7 @@
     "N33",
     "OQ-08"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch13 (13 theorems, zero sorry, zero Classical.choice): completes the Batch 9-13 synthesis chain across distinction floor, retention choice, tree gauge normalization, simplicial cohomology, and Gaussian-integer quantum readout invariants.",
   "statement_sha256": "ab6381ac56be03388b7af6d8070a4e705240461b3a1347011d56a0ac588f6ce6",

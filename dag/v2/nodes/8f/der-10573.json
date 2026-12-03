@@ -160,7 +160,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -184,7 +184,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "code/rust/src/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs reads all 28 copied M22 README files under dag/derivations/cw_migration/source/ and checks byte lengths, SHA-256 digests, nonempty headings, exact archived destination links across nine Lean names (PairwiseGlobalObstruction at DER-10577, ContextGraphBoundary at DER-10578, CapBoundedElimination at DER-10587, and FiniteSupportGluing at DER-10593 ported across 5 notes, plus 5 core-Rat names absent from lean4/CognitiveWarfare/Source/ and owed at OWE-8032 across 23 notes), 17 Rust source files, and 11 Rust test files, alongside ledger case counts and independent corruption, truncation, heading, and link controls. CognitiveWarfare.Source.GluingCycleRepairNotes checks the manifest partition, note-reading separation, triangle and odd-cycle Boolean obstructions, integer coboundary path telescoping and closed-cycle sums, junction-tree running-intersection gluing, and two-support gluing decomposition across 17 theorems. The crate tests code/rust/src/cognitive_warfare/tests/archived_born_support.rs (3 tests), code/rust/src/cognitive_warfare/tests/biased_cycle.rs (4 tests), code/rust/src/cognitive_warfare/tests/binary_cycle_feasibility.rs (8 tests), code/rust/src/cognitive_warfare/tests/cochain_exactness.rs (9 tests), code/rust/src/cognitive_warfare/tests/constraint_triangle.rs (2 tests), code/rust/src/cognitive_warfare/tests/context_graph_boundary.rs (5 tests), code/rust/src/cognitive_warfare/tests/finite_support_gluing.rs (9 tests), code/rust/src/cognitive_warfare/tests/odd_cycle_repair.rs (5 tests), code/rust/src/cognitive_warfare/tests/one_click_gluing.rs (7 tests), code/rust/src/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests), and code/rust/src/cognitive_warfare/tests/rational_chsh_gluing.rs (4 tests) passed on 2026-11-17. Those 88 historical cases did not read the notes. Existing Lean modules stay at DER-10577, DER-10578, DER-10587, and DER-10593, and missing core-Rat ports stay at OWE-8032.",
   "statement_sha256": "da84e3cf86479cfb0fd2d64ee8cc541230f85580fc238dc2fc8fb5a6348cf9b6",

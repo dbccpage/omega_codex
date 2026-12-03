@@ -76,7 +76,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -130,7 +130,7 @@
     "N15",
     "N16"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "For total labelled actions and exact readout equality, BehavioralEq is the greatest readout-respecting action-invariant relation. Bounded word agreement equals BehavioralEq at any supplied stable depth. The behavioral quotient preserves word readouts, is observable, and receives a unique surjective comparison preserving readouts and actions from every compatible quotient of the same machine. This covers the greatest-relation and minimal-quotient clauses of WDP-CH03-O01. The finite termination bound and the two-machine classification by quotient isomorphism are separate Lean obligations.",
   "statement_sha256": "3e077d825a276c9fded246974fcf97cc5a236b4b1ef88d7eeacb2ec3e3650259",

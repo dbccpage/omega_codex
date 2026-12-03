@@ -40,7 +40,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -64,7 +64,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner, 5 theorems check the following. A guarded run from a safe state stays safe. A budgeted word spends at most its budget. An accepted certificate records the initial state, a safe final state, the goal, and the budget. A refusal returns the initial state. Bellman rows with strictly positive charges reach the goal under guarded execution. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/certified_guarded_transition_planner.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/certified_guarded_transition_planner.rs (5 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "de378ad30d2021488701f5d12ae00552f62a2b56a4982ca7bc636a9364be028e",

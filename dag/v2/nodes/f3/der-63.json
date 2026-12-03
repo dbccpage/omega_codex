@@ -59,7 +59,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -97,7 +97,7 @@
     "N29",
     "RT-04"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.ComplexTensorBalancing (14 theorems, zero sorry, zero Classical.choice): formalizes the bilinear tensor balancing quotient where opposite cyclic phase shifts on left and right factors identify tensor pairs, establishing well-definedness of composite norm readouts.",
   "statement_sha256": "097d4a56ba1ac00efeaaf3abfc00dd54142d80d774531db122f6432af41fbf79",

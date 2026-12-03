@@ -72,7 +72,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -128,7 +128,7 @@
     "N26",
     "N29"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.MarkedGaugeTransport (19 theorems, zero sorry, zero Classical.choice): combines RootGaugeNormalization and Source25PairTransport to establish that marked gauge transformations annihilate tree-edge potentials while preserving fundamental cycle holonomies and identifying marked balance records.",
   "statement_sha256": "186cbd8bcdddad585a4c6d18b92d437c63f943e3cb65ef4c5cd7604ba7f42385",

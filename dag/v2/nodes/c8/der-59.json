@@ -78,7 +78,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -119,7 +119,7 @@
     "N15",
     "OQ-06"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.ObserverAdapterCompleteness (27 theorems, zero sorry, zero Classical.choice): replaces non-constructive classical choice sections with explicit section witnesses to establish that an observer readout factors through a candidate adapter if and only if the adapter kernel refines the observer kernel, with concrete finite witness models.",
   "statement_sha256": "8a2ef985bca15eea20568c3ac3a5c22e7771e3c98456022c21602eedd6535b2c",
