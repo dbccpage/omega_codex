@@ -1,8 +1,8 @@
 """File register for the one live computation monograph.
 
 One row per tracked file under ``experiments/computation`` and ``experiments/z_jhc``.
-The z_jhc bytes live at ``experiments/computation/intake/z_jhc``.
-``experiments/z_jhc/README.md`` points there.
+The z_jhc bytes live at ``experiments/computation/docs``.
+The source inventory keeps its recorded paths.
 ``DUPLICATE`` is allowed only with byte-identity evidence or a supersession record.
 AuthorityEffect: None.
 """
@@ -24,13 +24,13 @@ HISTORICAL = (
     "experiments/computation/from_u0_to_computation/paper.md",
     "experiments/computation/witnessed_difference_erasure/paper.md",
 )
-INTAKE = "experiments/computation/intake/z_jhc/"
+INTAKE = "experiments/computation/docs/"
 POINTER = "experiments/z_jhc/README.md"
 CHAPTER_SOURCE = {
     "experiments/computation/COMPUTATION_REVIEW.md",
-    "experiments/computation/from_u0_to_computation/sources/u0_to_a_bit.md",
-    "experiments/computation/from_u0_to_computation/sources/what_is_a_classical_computation.md",
-    "experiments/computation/from_u0_to_computation/sources/what_is_classical_computation.md",
+    "experiments/computation/docs/u0_to_a_bit.md",
+    "experiments/computation/docs/what_is_a_classical_computation.md",
+    "experiments/computation/docs/what_is_classical_computation.md",
     INTAKE + "fugu.md",
     INTAKE + "pfp_classical_computation/what_is_computation.md",
     INTAKE + "witnessed_internal_transition.md",
@@ -42,12 +42,12 @@ WORDING_PRESSURE = {
     INTAKE + "gemini_carbon_high.md",
 }
 EXTERNAL_NOTES = {
-    "experiments/computation/from_u0_to_computation/sources/p_vs_np_and_eth_from_genesis.md",
+    "experiments/computation/docs/p_vs_np_and_eth_from_genesis.md",
     "experiments/computation/p_vs_np_and_eth_from_genesis.md",
     "experiments/computation/sources/google_cogentic_release.json",
 }
 AXIOM_AUDITS = {
-    "experiments/computation/from_u0_to_computation/evidence/lean_axiom_audit.json",
+    "experiments/computation/docs/evidence/lean_axiom_audit.json",
     "experiments/computation/witnessed_difference_erasure/evidence/lean_axiom_audit.json",
     INTAKE + "pfp_classical_computation/evidence/lean_axiom_audit.json",
 }

@@ -8,7 +8,7 @@ For an unknown permutation of an explicitly enumerated \(n\)-element set, a dete
 
 ## Holds On (Terms)
 
-The carrier, the meaning and direction of the map, its bijectivity, equality of complete output names, and the ability to query selected inputs are supplied. Size zero and size one both need zero queries. The host proof uses a type, forward and inverse maps with their two laws, decidable equality and decidable membership of the observed subset. The mathematical characterization works without a finite enumeration. The numerical query count additionally uses that enumeration. The starting atlas packet distinguishes the supplied off-diagonal witness and the formal host. Neither that witness nor the inscription chooses a relabeling interface. [Atlas packet](../../from_u0_to_computation/packets/from_u0_to_computation_packet.json) · [Binary names relative to an endpoint](cmp-004.md)
+The carrier, the meaning and direction of the map, its bijectivity, equality of complete output names, and the ability to query selected inputs are supplied. Size zero and size one both need zero queries. The host proof uses a type, forward and inverse maps with their two laws, decidable equality and decidable membership of the observed subset. The mathematical characterization works without a finite enumeration. The numerical query count additionally uses that enumeration. The starting atlas packet distinguishes the supplied off-diagonal witness and the formal host. Neither that witness nor the inscription chooses a relabeling interface. [Atlas packet](../../docs/packets/from_u0_to_computation_packet.json) · [Binary names relative to an endpoint](cmp-004.md)
 
 ## Discharges / Extends
 

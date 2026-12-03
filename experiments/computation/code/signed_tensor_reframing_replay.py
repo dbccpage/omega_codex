@@ -32,7 +32,7 @@ if CODE_DIR.parent.name == "from_u0_to_computation":
     PACKAGE_DIR = CODE_DIR.parent
 else:
     PACKAGE_DIR = CODE_DIR.parent.joinpath("from_u0_to_computation")
-DEFAULT_RECEIPT_PATH = PACKAGE_DIR.joinpath("evidence", "signed_tensor_reframing_receipt.json")
+DEFAULT_RECEIPT_PATH = PACKAGE_DIR.parent.joinpath("docs", "evidence", "signed_tensor_reframing_receipt.json")
 
 
 # ---------------------------------------------------------------------------

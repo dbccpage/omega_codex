@@ -213,13 +213,13 @@ let stations = [
     #{
         id: "u0-mark",
         title: "U0 and the first mark",
-        roots: "lean4/WitnessedDifference; lean4/Research/UnnamedStructure; experiments/computation/from_u0_to_computation/sources/u0_to_a_bit.md; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation.lean",
+        roots: "lean4/WitnessedDifference; lean4/Research/UnnamedStructure; experiments/computation/docs/u0_to_a_bit.md; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation.lean",
         ask: "Propose how a supplied U0 occurrence becomes a mark the parties can hand over. Stay inside the witnessed-difference and unnamed-structure sources.",
     },
     #{
         id: "bit-to-machine",
         title: "From a bit to a classical machine",
-        roots: "experiments/computation/from_u0_to_computation/paper.md; experiments/computation/from_u0_to_computation/sources/what_is_a_classical_computation.md; lean4/Computation/KleeneArithmetic.lean; lean4/Computation/KleeneDeciders.lean; lean4/Computation/BooleFromDifference.lean; lean4/Computation/BinaryCoding.lean; experiments/computation/code/claims/foundation.py; experiments/computation/code/claims/kleene_interpreter.py",
+        roots: "experiments/computation/from_u0_to_computation/paper.md; experiments/computation/docs/what_is_a_classical_computation.md; lean4/Computation/KleeneArithmetic.lean; lean4/Computation/KleeneDeciders.lean; lean4/Computation/BooleFromDifference.lean; lean4/Computation/BinaryCoding.lean; experiments/computation/code/claims/foundation.py; experiments/computation/code/claims/kleene_interpreter.py",
         ask: "Propose the steps from a bit and a witnessed difference to a classical machine. Kleene, Boolean difference, and binary coding are the Lean anchors.",
     },
     #{

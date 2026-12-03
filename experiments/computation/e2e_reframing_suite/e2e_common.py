@@ -2085,7 +2085,7 @@ def load_committed_receipt_json(ctx: E2EContext) -> tuple[dict[str, Any], bytes]
     rec_path = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
+        "docs",
         "evidence",
         "signed_tensor_reframing_receipt.json",
     )
@@ -3922,7 +3922,7 @@ def extract_hadamard_ccz_bridge_summary(payload: dict[str, Any]) -> dict[str, An
 
 def verify_frozen_sources_manifests(repo_root: Path) -> dict[str, Any]:
     sources_dir = repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "sources"
+        "experiments", "computation", "docs"
     )
     m1_path = sources_dir.joinpath("SHA256_MANIFEST.json")
     m2_path = sources_dir.joinpath("ADDENDUM_SHA256_MANIFEST.json")
@@ -3957,7 +3957,10 @@ def verify_frozen_sources_manifests(repo_root: Path) -> dict[str, Any]:
             rel_p = entry.get("relative_path") or (
                 f"experiments/computation/from_u0_to_computation/sources/{entry['name']}"
             )
-            fpath = repo_root.joinpath(*rel_p.split("/"))
+            relative_source = Path(rel_p).relative_to(
+                "experiments/computation/from_u0_to_computation/sources"
+            )
+            fpath = sources_dir.joinpath(relative_source)
             require(fpath.is_file(), f"Missing frozen source file {fpath}")
             raw = fpath.read_bytes()
             require(b"\r" not in raw, f"Frozen file {rel_p} contains CRLF")

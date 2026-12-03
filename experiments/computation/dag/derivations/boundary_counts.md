@@ -23,7 +23,7 @@ The multiplicity table characterizes **all** distinctions observable by a counti
 
 ## Counterexamples / Excluded Scope
 
-A time bound needs a separate account of the work to construct, store and combine the tables. The paper's signed crossing terms can cancel. The positive-support argument above uses natural counts. In the archived signed four-node fixture the two integer contractions are −2 and −24 and their sum is twice −13. Reading positivity of each signed term as existence would change the task. The OWE-51 packet keeps P versus NP open and names the machine, cost and class-equivalence terms. [Packet](../../from_u0_to_computation/packets/owe_51_packet.json) · [Machine and encoding review](external_complexity.md)
+A time bound needs a separate account of the work to construct, store and combine the tables. The paper's signed crossing terms can cancel. The positive-support argument above uses natural counts. In the archived signed four-node fixture the two integer contractions are −2 and −24 and their sum is twice −13. Reading positivity of each signed term as existence would change the task. The OWE-51 packet keeps P versus NP open and names the machine, cost and class-equivalence terms. [Packet](../../docs/packets/owe_51_packet.json) · [Machine and encoding review](external_complexity.md)
 
 The archived review makes several claims more broadly than its checker establishes.
 

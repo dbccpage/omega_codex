@@ -139,14 +139,14 @@ class ZjhcIntake(unittest.TestCase):
             self.assertEqual(found, intake)
 
     def test_packet_and_attributes_use_the_intake_tree(self) -> None:
-        packet = ROOT / "experiments/computation/intake/z_jhc/pfp_classical_computation"
+        packet = ROOT / "experiments/computation/docs/pfp_classical_computation"
         self.assertEqual(check_packet.ROOT, packet)
         self.assertEqual(PKG_ROOT, packet)
         self.assertTrue((packet / "packet.yaml").is_file())
         self.assertFalse((ROOT / "experiments/z_jhc/pfp_classical_computation/packet.yaml").is_file())
         rules = (ROOT / ".gitattributes").read_text(encoding="utf-8")
         for name in ESSAYS:
-            self.assertIn(f"/experiments/computation/intake/z_jhc/{name} -text\n", rules)
+            self.assertIn(f"/experiments/computation/docs/{name} -text\n", rules)
             self.assertNotIn(f"/experiments/z_jhc/{name} -text", rules)
 
 
