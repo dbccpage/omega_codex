@@ -371,15 +371,19 @@ fn historical_paths_are_explicit_and_not_guessed() {
     );
     assert_eq!(
         relocate("omega_engine_atlas/coda_atlas/F004_papers/010_mub6/artifacts/a.json"),
-        "experiments/noah_invariant_systems_mub/mub6/artifacts/a.json"
+        "experiments/mub_derivations/mub6/artifacts/a.json"
     );
     assert_eq!(
         relocate("omega_engine/crates_rs/omega_mub/fixtures/a.json"),
-        "code/rust/src/sciences/physics/quantum_physics/mub/fixtures/a.json"
+        "code/rust/sciences/physics/quantum_physics/mub/fixtures/a.json"
     );
     assert_eq!(
-        relocate("code/rust/src/sciences/physics/quantum_physics/mub/fixtures/a.json"),
-        "code/rust/src/sciences/physics/quantum_physics/mub/fixtures/a.json"
+        relocate("code/rust/sciences/physics/quantum_physics/mub/fixtures/a.json"),
+        "code/rust/sciences/physics/quantum_physics/mub/fixtures/a.json"
+    );
+    assert_eq!(
+        relocate("omega_engine/crates_rs/omega_mub/fixtures/omega_mub_verify_all.json"),
+        "code/rust/sciences/physics/quantum_physics/mub/fixtures/mub_verify_all.json"
     );
     assert_eq!(relocate("unrelated/a.json"), "unrelated/a.json");
 }
