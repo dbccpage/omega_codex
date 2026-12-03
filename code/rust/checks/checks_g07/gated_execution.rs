@@ -849,14 +849,14 @@ fn current_bound_files(
     expected: &BTreeSet<String>,
     historical_suite: Option<&str>,
     root: &Path,
-) -> Option<bool> {
+) -> Option<(bool, Map<String, Value>)> {
     let aliases: BTreeMap<String, String> = std::fs::read(
         root.join("dag/derivations/lean_receipt_relocations.json"),
     )
     .ok()
     .and_then(|bytes| serde_json::from_slice(&bytes).ok())
     .unwrap_or_default();
-    let mut resolved = BTreeSet::new();
+    let mut resolved = Map::new();
     let mut relocated = false;
     for (original, digest) in recorded {
         let source = current_lean_source(original);
@@ -875,7 +875,7 @@ fn current_bound_files(
             target
         };
         relocated |= current != original;
-        if !expected.contains(current) || !resolved.insert(current.to_owned()) {
+        if !expected.contains(current) || resolved.insert(current.to_owned(), digest.clone()).is_some() {
             return None;
         }
         let path = root.join(current);
@@ -886,7 +886,7 @@ fn current_bound_files(
             return None;
         }
     }
-    (resolved == *expected).then_some(relocated)
+    (resolved.len() == expected.len()).then_some((relocated, resolved))
 }
 
 /// MATCH when the recorded commit holds the recorded bytes, MISMATCH when it does not,
@@ -1049,7 +1049,7 @@ fn classify_v1(check: &str, data: &Value, owner_nodes: &[Value], root: &Path, en
     expected.insert(py.clone());
     let recorded = data["bound_sha256"].as_object().cloned().unwrap_or_default();
     let py_present = root.join(&py).is_file();
-    let Some(relocated) = current_bound_files(&recorded, &expected, Some(&py), root) else {
+    let Some((relocated, _)) = current_bound_files(&recorded, &expected, Some(&py), root) else {
         return done(rec, STALE, None);
     };
     let binding = commit_binding(data, root);
@@ -1082,6 +1082,18 @@ fn classify_v1(check: &str, data: &Value, owner_nodes: &[Value], root: &Path, en
 
 /// Execution state of one check of a node, read from disk only (nothing is executed).
 pub fn classify(check: &str, owner_nodes: &[Value], root: &Path) -> Value {
+    classify_with_inputs(check, owner_nodes, root, None)
+}
+
+#[derive(Default)]
+struct ReplayInputs {
+    bound_sha256: Map<String, Value>,
+    environment: Value,
+}
+
+fn classify_with_inputs(
+    check: &str, owner_nodes: &[Value], root: &Path, verified_inputs: Option<&mut ReplayInputs>,
+) -> Value {
     let env_vars = gate_env(check, root);
     let mut rec = Map::new();
     rec.insert("check".into(), json!(check));
@@ -1133,7 +1145,7 @@ pub fn classify(check: &str, owner_nodes: &[Value], root: &Path) -> Value {
             return done(rec, MALFORMED, Some(vec!["duplicate test target digest".into()]));
         }
     }
-    let Some(relocated) = current_bound_files(&current_hashes, &expected, None, root) else {
+    let Some((relocated, inputs)) = current_bound_files(&current_hashes, &expected, None, root) else {
         return done(rec, STALE, None);
     };
     let binding = commit_binding(&data, root);
@@ -1154,6 +1166,10 @@ pub fn classify(check: &str, owner_nodes: &[Value], root: &Path) -> Value {
         done(rec, FAILED, None)
     } else {
         rec.insert("attestation".into(), json!(SELF_REPORTED));
+        if let Some(verified_inputs) = verified_inputs {
+            verified_inputs.bound_sha256 = inputs;
+            verified_inputs.environment = data["environment"].clone();
+        }
         done(rec, VERIFIED, None)
     }
 }
@@ -1169,9 +1185,20 @@ fn load_nodes(root: &Path) -> Result<Vec<Value>, String> {
 pub fn replay(check: &str, root: &Path) -> Result<Value, String> {
     let nodes = load_nodes(root)?;
     let owner_nodes = owners(check, &nodes);
-    let state = classify(check, &owner_nodes, root);
-    let fresh = build_receipt(check, &owner_nodes, root)?;
+    replay_with(check, &owner_nodes, root, || build_receipt(check, &owner_nodes, root))
+}
+
+fn replay_with(
+    check: &str, owner_nodes: &[Value], root: &Path, run: impl FnOnce() -> Result<Value, String>,
+) -> Result<Value, String> {
+    let mut recorded_inputs = ReplayInputs::default();
+    let state = classify_with_inputs(check, owner_nodes, root, Some(&mut recorded_inputs));
+    let fresh = run()?;
     let agrees = state["status"] == json!(VERIFIED)
+        && receipt_problems(&fresh, check, owner_nodes, root).is_empty()
+        && fresh["bound_sha256"].as_object() == Some(&recorded_inputs.bound_sha256)
+        && fresh["environment"] == recorded_inputs.environment
+        && commit_binding(&fresh, root) == "MATCH"
         && fresh["result"] == json!("PASS")
         && fresh["tests_run"] == state["tests_run"]
         && fresh["skipped"] == json!(0);
@@ -1450,6 +1477,59 @@ mod tests {
         let path = root.join(relative);
         std::fs::create_dir_all(path.parent().unwrap()).unwrap();
         std::fs::write(path, text).unwrap();
+    }
+
+    #[test]
+    fn replay_requires_the_original_inputs_and_a_clean_index() {
+        let tmp = checks_g09::lean_mutation::TempDir::new("gated-replay-inputs");
+        let root = tmp.0.as_path();
+        let check = "code/rust/checks/checks_g07/tests/test_replay_fixture.rs";
+        let lean = "lean4/ReplayFixture.lean";
+        let source = "theorem observed : True := trivial\n";
+        let changed = "theorem changed : True := trivial\n";
+        fixture_write(root, check, r#"fn gate() { let _ = std::env::var("OMEGA_TEST_LEAN_MUTATIONS"); }"#);
+        fixture_write(root, "lean-toolchain", "leanprover/lean4:v4.33.0\n");
+        fixture_write(root, lean, source);
+        let git = |args: &[&str]| {
+            let output = Command::new("git").args(["-c", "user.name=test", "-c", "user.email=test@example.invalid"])
+                .args(args).current_dir(root).output().unwrap();
+            assert!(output.status.success(), "git {args:?}: {}", String::from_utf8_lossy(&output.stderr));
+        };
+        git(&["init", "-q"]);
+        git(&["add", "."]);
+        git(&["commit", "-qm", "original fixture"]);
+        let owners = [json!({"id": "DER-X", "artifacts": {"lean_module": "ReplayFixture", "lean_file": lean}})];
+        let hooks = Hooks {
+            lean_version: &|| "Lean (version 4.33.0, x86_64)".into(),
+            rustc_version: &|| "1.90.0".into(),
+            run: &|_, _, _| RunOutput {
+                exit_code: 0, stdout: "test result: ok. 1 passed; 0 failed; 0 ignored\n".into(), stderr: String::new(),
+            },
+        };
+        let run = || build_receipt_with(check, &owners, root, &hooks);
+        let receipt = run().unwrap();
+        fixture_write(root, &format!("{RECEIPT_DIR}/test_replay_fixture.json"), &receipt.to_string());
+        assert_eq!(replay_with(check, &owners, root, run).unwrap()["attestation"], REPLAYED);
+
+        fixture_write(root, lean, changed);
+        git(&["add", lean]);
+        fixture_write(root, lean, source);
+        let staged = replay_with(check, &owners, root, run).unwrap();
+        assert_eq!(staged["receipt_status"], VERIFIED);
+        assert_eq!(staged["replay_result"], "PASS");
+        assert!(staged["attestation"].is_null());
+        git(&["reset", "-q", "HEAD", "--", lean]);
+
+        let different_commit = replay_with(check, &owners, root, || {
+            fixture_write(root, lean, changed);
+            git(&["add", lean]);
+            git(&["commit", "-qm", "change the input after classification"]);
+            run()
+        }).unwrap();
+        assert_eq!(different_commit["receipt_status"], VERIFIED);
+        assert_eq!(different_commit["replay_tests_run"], receipt["tests_run"]);
+        assert_eq!(different_commit["replay_result"], "PASS");
+        assert!(different_commit["attestation"].is_null());
     }
 
     fn current_fixture() -> checks_g09::lean_mutation::TempDir {
