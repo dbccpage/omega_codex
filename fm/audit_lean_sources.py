@@ -77,15 +77,18 @@ def repeated_blocks(lines: dict[str, list[tuple[str, int]]]) -> dict:
 
 
 def current_checkpoint_path(recorded: str) -> str:
-    """Locate the same checkpoint source after the math package directory rename."""
-    if recorded.startswith(("math/", "fm/lean/math/")):
-        return recorded.replace("math/", "Math/", 1)
+    """Resolve source roots recorded by earlier FM checkpoint layouts."""
+    for prefix in ("", "fm/lean/"):
+        for old, new in (("math/", "Math/"), ("LegacyImports/", "U1/")):
+            if recorded.startswith(prefix + old):
+                return prefix + new + recorded.removeprefix(prefix + old)
     return recorded
 
 
 def module_name(file: str) -> str:
-    """Lean module corresponding to a checkpoint file in its registered flat, math or U1 source root."""
-    return ".".join(Path(current_checkpoint_path(file).removeprefix("Math/").removeprefix("U1/").removeprefix("LegacyImports/")).with_suffix("").parts)
+    """Lean module name relative to its registered checkpoint source root."""
+    relative = current_checkpoint_path(file).removeprefix("Math/").removeprefix("U1/")
+    return ".".join(Path(relative).with_suffix("").parts)
 
 
 def lake_sources(package: Path, libs: list[dict]) -> dict[str, Path]:
@@ -178,7 +181,7 @@ def check_lake_roots(package: Path, manifest: dict) -> None:
         if owners.get(name) != package / "U1" / (name + ".lean"):
             raise ValueError(f"U1 foundation registered outside U1: {name}")
     for old, new in aliases.items():
-        if (owners.get(old) != package / "LegacyImports" / (old + ".lean")
+        if (owners.get(old) != package / "U1" / (old + ".lean")
                 or "U1/" + new + ".lean" not in u1_files):
             raise ValueError(f"Invalid U1 import alias: {old} -> {new}")
     required["GenesisFoundations"] = [name for name in aliases if name != "GenesisPrototype"]
@@ -538,8 +541,16 @@ def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
     if any(line.startswith(("error:", "✖ ", "Some required targets logged failures:", "Build failed",
                             "Build completed successfully (")) for line in lines[1:-1]):
         raise ValueError("Scoped build transcript contains a failed or additional build")
-    # Earlier receipts retain the original lowercase Math root. New receipts bind the live configuration exactly.
+    # Reconstruct just the source roots used by this receipt. All other Lake bytes remain bound.
     config = (package / "lakefile.toml").read_bytes()
+    recorded = run["scoped_source_paths"]
+    historical_aliases = any(path.startswith("fm/lean/LegacyImports/") for path in recorded)
+    if historical_aliases:
+        for library in ("GenesisFoundations", "GenesisPrototype"):
+            header = f'name = "{library}"\nsrcDir = '.encode()
+            if config.count(header + b'"U1"') != 1:
+                raise ValueError("Build configuration changed: lakefile.toml")
+            config = config.replace(header + b'"U1"', header + b'"LegacyImports"', 1)
     current_root = b'name = "CheckpointMath"\nsrcDir = "Math"'
     recorded_root = b'name = "CheckpointMath"\nsrcDir = "math"'
     historical_math = hashlib.sha256(config).hexdigest() != run["lakefile_sha256"]
@@ -564,7 +575,10 @@ def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
     if missing := required.difference(cmd[2:]):
         raise ValueError(f"Scoped run omitted required targets: {sorted(missing)}")
     paths = scoped_sources(package, cmd[2:])
-    recorded = run["scoped_source_paths"]
+    if historical_aliases:
+        former = {f"fm/lean/U1/{name}.lean": f"fm/lean/LegacyImports/{name}.lean"
+                  for name in manifest["u1_import_aliases"]}
+        paths = {former.get(path, path) for path in paths}
     if historical_math:
         paths = {p.replace("fm/lean/Math/", "fm/lean/math/", 1) for p in paths}
     if recorded != sorted(paths):
@@ -964,7 +978,7 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
         roots.add(file)
     roots.update(manifest["roots"]["u1"])
     for old, new in manifest["u1_import_aliases"].items():
-        alias = f"LegacyImports/{old}.lean"
+        alias = recorded_names[f"U1/{old}.lean"]
         if sources[alias].read_text(encoding="utf-8").strip() != f"import {new}":
             raise ValueError(f"Published import {old} must forward to {new}")
         roots.add(alias)
