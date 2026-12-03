@@ -19,6 +19,10 @@ for module in "${modules[@]}"; do
 done
 ```
 
+## Mutation checks on Lean 4.33.0
+
+The five native suites checked the repaired Word Rewriting, Cheap Phases, HaPPY Three Readings, Lorentz Sprinkling Obstruction and Residue Refinement sources at `91128d1b770a91b03fa6c8f3ecf936981ba6b78c`. All 13 tests passed with zero skips. The suites compiled the original sources and required Lean to reject 51 deliberate mutations. The [binding ledger](../../../../dag/v2/receipts/receipt_binding_updates_v14.json) identifies all 16 DAG artifact slots, their earlier receipts, and the five execution records with their commands, source hashes and test counts.
+
 ## Reproduce the comparison
 
 Use clean worktrees for the `baseline` and `repair` revisions in `inputs.json`. Run the block below at the root of each with the indicated compiler's `bin` directory first on `PATH`. Set `AUDIT_DIR` to the absolute directory containing this README from the audit commit. Set `OUTPUT` to a different absolute JSON Lines path for each run. The three runs are baseline on 4.33.0, repair on 4.33.0, and repair on 4.36.0. Use separate build directories or worktrees for the two toolchains. Check `lean --version` against the compiler commits in the inputs before each run.

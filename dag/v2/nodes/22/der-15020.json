@@ -123,11 +123,11 @@
       "target": "test:test_residue_refinement"
     },
     {
-      "bound_sha256": "2418ee2c1472cf3f16a84a8f80625cd55465d3fa77902d3558e69b1d042bb4c8",
+      "bound_sha256": "2582c3a73d427e757cf59e974a1aaf4968445a02e8af9e6e10f976f4628ab4cd",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_residue_refinement_mutations.json",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_residue_refinement_mutations.json",
       "role": "rust_check",
       "target": "test:test_residue_refinement_mutations"
     },
@@ -173,7 +173,7 @@
     "N28",
     "N32"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/ResidueRefinement.lean (Wave 2 Test 1c, claim_version v1; imports Reasoning.ReportClosure, Reasoning.ReportDescent, Reasoning.SummarySufficiency, and WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): defines ordered conflicting-pair count residueCount F a, constructive inhabited-class count classCount F, maximum fibre readout cardinality maxFibreValues F a, and binary transcript bound minBits d; establishes zero-residue equivalence and boundary cases (residueCount_eq_zero_iff_recoverable, boundary_cases_residue_and_class), monotone non-increase and strict separating-step drop R' + 2 <= R with class increment c + 1 <= c' <= n (residueCount_append_le, classCount_append_ge, separatingStep_progress, firstConflictIndicator_separating), continuation-policy termination in at most n - classCount F_0 steps matched sharply at t = n - 1 by singletonPrefix (continuation_policy_terminates_le_n_sub_classCount, singletonPrefix_residueCount, singletonPrefix_sharp_n_sub_one), and the exact binary transcript lower bound minBits(maxFibreValues F a) <= b (transcript_lower_bound); constructs decreasing-multiplicity alternatingBit achieving simultaneous pair-halving 2*R' <= R and fibre-cardinality halving 2*D' <= D + 1 (alternatingBit_simultaneous_halving), exponential decay 2^t * R_t <= R_0, normalized rational rate R_t / n^2 <= 1 / 2^t <= 1 / t (iterAlternating_residue_exp_decay, iterAlternating_normalized_rate_q), and exact optimal termination at t = minBits D (iterAlternating_exact_optimal_termination); and certifies the n = 20 multiplicity-imbalance countercheck (4,4,4,4,1,1,1,1) where naive heavy/light splitting yields 204 > 166 while alternatingBit yields 132 <= 166 (mult20_countercheck_certified). Scoped explicitly as labelled-table coding on fixed Fin n rather than unseen-label statistical learning. Replayed in exact Rust integer and BigRational arithmetic with killed Lean mutations M01..M03.",
   "statement_sha256": "590926bfb28c82a28f415d256846599861cb3153b05498d475dbae36271dfdfb",

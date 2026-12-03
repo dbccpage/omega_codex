@@ -1,0 +1,40 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/checks/checks_g09/tests/test_word_rewriting_mutations.rs",
+  "nodes": [
+    "DER-186"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_word_rewriting_mutations",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.100.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-12-03T22:34:40+00:00",
+  "exit_code": 0,
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/checks/checks_g09/tests/test_word_rewriting_mutations.rs": "116c193dc0581e5be6a4cb75e41088203032118b522c4711fc1f737c6ffbf3c8",
+    "dag/derivations/29_computation/evidence/lean_receipts/computation_word_rewriting_verification.json": "d6cd69f72e6f24ecdb932d4cc0dd74287453068c4f9b66570243bb606252bcea",
+    "fm/lean/Math/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+    "fm/lean/Math/Computation/WordRewriting.lean": "2e85e0f849a63cd34152732cb5fecb30cc8f1dc35866c68d82caef0044d26eea"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}
