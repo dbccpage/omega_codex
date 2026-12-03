@@ -10,7 +10,7 @@ Conditioning the supplied joint state gives a system state at a clock reading wi
 
 Inspect the amplitudes, state norm and Hamiltonian residual at the declared tolerance. This is an instance check on the submitted state.
 
-This operational contract has **active** status. The source contract lists verification as **executable**. The four-pillar assessment leaves relational true-normal-form qualification false. [FSP audit](../atlas/archive/quantum_like_files/fsp/docs/normal_form_audit.md)
+This operational contract has **active** status. The source contract lists verification as **executable**. The four-pillar assessment leaves relational true-normal-form qualification false. [FSP audit](../atlas/archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/docs/normal_form_audit.md)
 
 ## Terminal routes
 
