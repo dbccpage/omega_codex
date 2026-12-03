@@ -1,13 +1,13 @@
 """Recompute every recoverable claim of the recovered Authorization-Incompleteness corpus.
 
-Run from the repository root:  python -I -X utf8 atlas/archive/papers/foundations/authorization_incompleteness/evidence/tools/recompute.py
+Run from the repository root:  python -I -X utf8 experiments/authorization_incompleteness/evidence/tools/recompute.py
 It writes evidence/replay_results/recompute_report.json and prints a one-line verdict per check.
 
 Nothing here executes the recovered PowerShell. The checks are:
   1. SHA-256 of every recovered file listed in formal_binding_manifest.md and in packet_manifest.json;
   2. the Rust port of the replay packet (verified, terminal open, countertraces, control-only inadequate);
   3. the Rust port of the carrier-candidate validator (non-strict: lists unrecovered evidence).
-  Checks 2 and 3 run the binary auth_incompleteness_replay of code/rust/src/auth_incompleteness;
+  Checks 2 and 3 run the binary auth_incompleteness_replay of code/rust/auth_incompleteness;
   4. the ported Lean axiom report (evidence/axiom_reports/ported_axioms.json) against the axiom ceilings
      recorded in the source README / manifest.
 
@@ -22,8 +22,8 @@ import re
 import subprocess
 from pathlib import Path
 
-REPO = Path(__file__).resolve().parents[5]
-EVIDENCE = REPO / "atlas/archive/papers/foundations/authorization_incompleteness/evidence"
+EVIDENCE = Path(__file__).resolve().parents[1]
+REPO = EVIDENCE.parents[2]
 
 
 def sha(path: Path) -> str:
