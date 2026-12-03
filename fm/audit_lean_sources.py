@@ -739,6 +739,26 @@ def check_declaration_view(package: Path, manifest: dict) -> None:
             raise ValueError(f"Research declaration absent from elaborated index: {row['declaration']}")
 
 
+def consolidated_mub_pair(first: dict, second: dict, root: Path) -> bool:
+    """Two historical editions of the same export may share a byte-identical destination."""
+    current = Path(first["current_path"])
+    canonical = Path("experiments/mub_derivations/1_mub_omega_extension/public-export/lean")
+    if not current.is_relative_to(canonical):
+        return False
+    suffix = Path("public-export/lean") / current.relative_to(canonical)
+    archive = Path("experiments/noah_invariant_systems_mub")
+    originals = {(archive / edition / suffix).as_posix()
+                 for edition in ("0_mub_invariant_systems", "1_mub_omega_extension")}
+    if {first["original_path"], second["original_path"]} != originals:
+        return False
+    if (first["current_path"] != second["current_path"]
+            or first["sha256"] != second["sha256"]
+            or any(row["role"] != "historical or evidence" for row in (first, second))):
+        return False
+    source = root / current
+    return source.is_file() and hashlib.sha256(source.read_bytes()).hexdigest() == first["sha256"]
+
+
 def check_mub_source_map(package: Path, mapping: Path) -> tuple[set[Path], set[Path]]:
     """Verify map identities and the MUB sources shared with the math package."""
     root = package.parents[1]
@@ -757,22 +777,25 @@ def check_mub_source_map(package: Path, mapping: Path) -> tuple[set[Path], set[P
             raise ValueError(f"Shared Dita relocation differs for {original}: expected {current}")
         expected_dita[original] = (current, digest)
 
-    identities = {"original_path": set(), "current_path": set()}
+    original_paths = set()
+    current_rows = {}
     registered = set()
     active = set()
     with mapping.open(encoding="utf-8", newline="") as stream:
         for row in csv.DictReader(stream, delimiter="\t"):
-            for field, seen in identities.items():
+            for field in ("original_path", "current_path"):
                 value = row[field]
                 path = Path(value or "")
                 if (not value or path.is_absolute() or ".." in path.parts or ":" in value
                         or "\\" in value or path.as_posix() != value or path.suffix != ".lean"):
                     raise ValueError(f"Invalid MUB {field}: {value}")
-                key = value.casefold() if field == "current_path" else value
-                if key in seen:
-                    raise ValueError(f"Duplicate MUB {field}: {value}")
-                seen.add(key)
             original, current, digest = row["original_path"], row["current_path"], row["sha256"]
+            if original in original_paths:
+                raise ValueError(f"Duplicate MUB original_path: {original}")
+            original_paths.add(original)
+            prior = current_rows.setdefault(current.casefold(), row)
+            if prior is not row and not consolidated_mub_pair(prior, row, root):
+                raise ValueError(f"Duplicate MUB current_path: {current}")
             path = Path(current)
             if row["role"] == "active Omega MUB library":
                 active.add(root / path)
