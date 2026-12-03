@@ -1,6 +1,6 @@
 {
   "base_revision": "30f151150780ac0669f06fff0af41d65627da3ae",
-  "tested_revision": "1272a123e240f5510201eb8987974ec31e05f098",
+  "tested_revision": "7d3788351dc1a3b6fca227b1ac94fc2f6c88d6f9",
   "predecessor": {
     "ledger": "governance/rust/math_ownership/ownership.jsonl",
     "file_id": "rust:76c7732b-e952-523a-b3a0-c4884fc30bb2",
@@ -15,7 +15,7 @@
   },
   "caller": {
     "path": "code/rust/sciences/physics/quantum_physics/verification/campaigns/stinespring.rs",
-    "sha256": "762afcd91c68fb6056a1596e6d2d9c2dbb4660dedea7ef4098ea4f4f79fe8f1f"
+    "sha256": "26f11c100e90f55e3a99869f3b8441c42be13782fb8f7b0d24e70c0e1b969845"
   },
   "provider": {
     "path": "code/rust/math/linear_algebra/exact_field/matrix.rs",
@@ -44,11 +44,11 @@
       "status": "verified",
       "destination": "code/rust/math/linear_algebra/exact_field/matrix.rs",
       "callers": [
-        "engine_quantum_physics::campaigns::stinespring::verify_gram_identity"
+        "engine_quantum_physics::campaigns::stinespring::verify_columns"
       ],
       "preserved_contracts": [
         "Evaluate g00, g11 and g01 in that order. Both column norms must be one and their inner product must be zero.",
-        "The public verifier separately compares g11 with the sum of the two squared amplitudes. Gram failure, amplitude disagreement and zero denominators retain their original errors."
+        "After the Gram identity holds, the verifier compares the separately computed amplitude squares with g11. Gram failure, amplitude disagreement and zero denominators retain their original errors."
       ],
       "tests": [
         "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p engine_quantum_physics --lib campaigns::stinespring::",
@@ -70,6 +70,7 @@
         "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p engine_quantum_physics --lib campaigns::stinespring::",
         "passed_tests": [
           "campaigns::stinespring::tests::fixture_gram_matches_prior_dot_and_amplitude_squares",
+          "campaigns::stinespring::tests::rejects_disagreeing_squares_after_checking_the_gram",
           "campaigns::stinespring::tests::rejects_either_nonunit_column_and_nonorthogonal_unit_columns",
           "campaigns::stinespring::tests::rejects_zero_denominator",
           "campaigns::stinespring::tests::signed_products_and_exact_cancellation_match_prior_dot"
@@ -82,7 +83,7 @@
         ]
       }
     ],
-    "governance_warning": "The build hook reports MISSING_COMPANION for the caller. At the common base its contract-score record still uses governance/rust/records/src/quantum_physics/src/campaigns/stinespring.rs/record.contract.score.yaml.",
+    "governance_warning": "This focused replay used a sparse checkout without the governance policy. The original replay at 1272a123e240f5510201eb8987974ec31e05f098 reported MISSING_COMPANION at the caller path.",
     "scope": "Focused local library tests for this finding. The combined workspace build belongs to the coordinator."
   }
 }
