@@ -1,0 +1,364 @@
+{
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "lean_version": "4.33.0",
+  "schema": "omega.autop.s3.lean.v1",
+  "source_hashes_lf_sha256": {
+    "code/rust/Cargo.lock": "3c1b1da63700f677ac1b1dbe9c60810f09bc8ed937827605501453d34067e7b7",
+    "code/rust/Cargo.toml": "516e9774bd8fe55ae03a76f9aac87a6fc5461936168bbc487b7542b971a1dd7a",
+    "code/rust/autop/autop_s1/Cargo.toml": "8f5b7d2bf272caef0d840e59b9ef8187a97fdeabd513e711004940b8cbbc573e",
+    "code/rust/autop/autop_s1/contract.json": "1dc65d4064d9ad8c45c8f15619411151a2b81a45d6df85338d48c7b3fe1a404c",
+    "code/rust/autop/autop_s1/kernel.rs": "2f80fc9198cb10da52cc61f76794e4eb5162a1a02cbb5c9372a798208fdbc367",
+    "code/rust/autop/autop_s1/lib.rs": "63c85375b3aa37e19a052a8b87353a2104a118f72b2c3974bb96f5db1aba66db",
+    "code/rust/autop/autop_s1/main.rs": "42969da7c6e3143597d2877ff379bf4a2cda89cc1403e525b1812b80b7a2624b",
+    "code/rust/autop/autop_s1/profile.rs": "99d7119016487046a7c9a12d3643d79fe23d7e4bb0a373c7bc383135adc1bd95",
+    "code/rust/autop/autop_s1/runtime.rs": "4adbae16d5219f7dcf0fc8beb5d7b6935dc34277502ae7239ef874830631a4d1",
+    "code/rust/autop/autop_s1/tests/cli.rs": "0ffe17d212bfcce180e99a2d290845774d2580470ecd11ab2b2834ecf02eef6d",
+    "code/rust/autop/autop_s1/tests/product_evidence.rs": "0e301e34018fc6871c6a258d1477f1a99e024ac6962d2516c62b291bca039036",
+    "code/rust/autop/autop_s1/tests/s1.rs": "7ac743408793346072e0583a5bb2365d66d0e5025b575a9a16d297cb8eb37fe2",
+    "code/rust/autop/autop_s1/verify.rs": "9597dd61ed049300644f247bcda797e863f79d1a34fee432f38de9eff187f0bc",
+    "code/rust/autop/autop_s2/Cargo.toml": "3283781b8ef67f5ae97e6ab1d69d6ffbdd7e050593e1884bcd957b06f2efec4a",
+    "code/rust/autop/autop_s2/bridge.rs": "21fd6dd646f007381dd22a303ead7bbddd65e0863db3099003bf00eed500b3d1",
+    "code/rust/autop/autop_s2/contract.json": "3cf6c0f6e9a3d81cc14d2157de35931c2e44ac643e67f823119ea388560fcb9b",
+    "code/rust/autop/autop_s2/eval.rs": "6a221c769dccca068ea61d844a9ec87c416d391fb4451b5071b6cbe6979c4fcb",
+    "code/rust/autop/autop_s2/examples/board.json": "ac1e0d27b049dcf76573e9b6d910b50a0ef4fe30f08c67a2a51fa3d251593bf0",
+    "code/rust/autop/autop_s2/examples/fixture-one.json": "25445cb59e85b53e03d867fa154c48c3a47383d3ff5b6bc9ea5c04b95574311c",
+    "code/rust/autop/autop_s2/examples/fixture-zero.json": "16ab2a60ec09f7eaa05ebbcdb5f9b033b093b95ae55560c953166493a9dfc0f9",
+    "code/rust/autop/autop_s2/examples/relations.autop": "eb5eaaa696305aeab998674d2b536d885ad25f0499a69a6fe4225cd26637908c",
+    "code/rust/autop/autop_s2/examples/relations.json": "bcc64cbd80a0b1af79d8d4a31278207b3dc6ba432217844bdc741d268be3d267",
+    "code/rust/autop/autop_s2/examples/resolve.autop": "9db5a06990402c92acac0562f24062fa6194a10a9ab56808cefdb780c5e547dc",
+    "code/rust/autop/autop_s2/formal.rs": "b773f0bb5308e7bffd44057309801baa0b8aa36612c7e38399f01b2a7bdebfd3",
+    "code/rust/autop/autop_s2/lib.rs": "73cb126ec8d9cf7bd587a699d993eae256250c76e1772c611627df7d39157b93",
+    "code/rust/autop/autop_s2/main.rs": "139dec6b32799a4279f96f7ced51dbfe4f186b0ab20e0fb15dd5b865b3da71ca",
+    "code/rust/autop/autop_s2/syntax.rs": "341b150340fe8cc870ae346f7efcdfa43809fd9c631fa0ca5b45cf267c4dd865",
+    "code/rust/autop/autop_s2/tests/c5.rs": "5af1d83030c3f3ba9f0e108307ddb22aaf36edbe71002cf956fc40106464c25e",
+    "code/rust/autop/autop_s2/tests/cli.rs": "99915a44e6389107fd34fd71c5d553d82d048d01d4244e544a844521018ceb8d",
+    "code/rust/autop/autop_s2/tests/resources.rs": "05d8d51e6bf4c494fb46c1102207d950a30e4b81b071b101ae20a0866d24bf96",
+    "code/rust/autop/autop_s2/tests/review_regressions.rs": "d3ed8acdb1cd13f07c588acfa6d838f7bb5426175f6816502a027dcdad9146c8",
+    "code/rust/autop/autop_s2/tests/s3_conformance.rs": "b71d4339d2105a57206e5efab8d5ad21b2f24697f27f6e41ee737afdbd103e3e",
+    "code/rust/autop/autop_s2/tests/s3_support/mod.rs": "54ac766698a78de3dedafd1fcb452ff34ba2e9233aeeb9015b9f4ff3916e44da",
+    "code/rust/autop/autop_s2/tests/semantics.rs": "fde85015f5a1a57ee3316a2268361627b57acf2ed3c71f9b816188954b684e37",
+    "code/rust/autop/autop_s2/types.rs": "305657ccbe5f90d1b8abf46382ec92bba275820d70d4bad0244ed215332c50a6",
+    "code/rust/autop/autop_s2/value.rs": "95a9d1ad1a27fe90bd2c0b673b67f61effedb618c7a6daf77462bae57b44ac16",
+    "dag/derivations/integration/omega_products_2026-11-13/s3/coverage.json": "b77c785182b923a8388e72f0ebb1f1df024141901384642efc05f6d767e6b33f",
+    "lake-manifest.json": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a",
+    "lakefile.toml": "83edab56f171702e40d9953529da29ccb396e598bec22c5fac7f521f75423789",
+    "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "lean4/AutoP/AutoPFinite/Boundary.lean": "71dcb619a7987f2a184b572f87045060b7a62d6fb0f77a235d37c82a25f66c17",
+    "lean4/AutoP/AutoPFinite/Core.lean": "aef33c881c55632c93fdd7f35bb4cf743305c59faa816109035296478741e86f",
+    "lean4/AutoP/AutoPFinite/Relations.lean": "a325278f76757753753f767eba28f805f4955e88889ba6e9ee0bce8623d454e6",
+    "lean4/AutoP/AutoPFinite/Semantics.lean": "60db99dd5b7f3e1ee02d8e0c8d2da3f8276aada1c4c33542de2286651b91c961",
+    "lean4/AutoP/AutoPFinite/Values.lean": "a36d25d0161c21ef305d165533b3156c2bce586b4087c255f4ca53019047ef01",
+    "lean4/AutoP/AutoPFiniteCensus.lean": "1d1d0106b42d6b75687d31a05eef11a155165688f47cbd3ebf17b81d5f623f86",
+    "lean4/AutoP/AutoPFiniteCore.lean": "6d79a489f284700eb4fd72f882b449ce0cf95ea1a742325b8ebfa8157bffdad4",
+    "lean4/WitnessedDifference/ChordSquareRepairPrice.lean": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
+    "lean4/WitnessedDifference/EditableChordSquare.lean": "6be0daf36750e150c93b866a530ef062d05d06d2f81a250bf22cb03bda9fa64f",
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "lean4/WitnessedDifference/HiddenChordSquare.lean": "ff87e437c049da12263b38e6db3939ee6664d94422d42750471fbfc25cd80190",
+    "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
+    "operations/cicd/gates.toml": "1995ac6efb57a964aacd22487fe38b05d35d8f523ab5428c1e5a3a907dd20bef"
+  },
+  "theorems": {
+    "AutoPFinite.Boundary.accepted_repair_bound_and_minimum": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "AutoPFinite.Boundary.accepted_repair_bound_and_minimum : ∀ (expected actual : AutoPFinite.Boundary.Context)\n  (ledger : List.{0} AutoPFinite.Boundary.Reading) (reading : AutoPFinite.Boundary.Reading) (hidden : Bool)\n  (edit : Fin 32),\n  Eq.{1} (AutoPFinite.Boundary.acceptRepair expected actual ledger reading hidden edit) Bool.true →\n    Eq.{1} actual expected ∧\n      Membership.mem.{0, 0} ledger reading ∧\n        WitnessedDifference.HiddenChordSquare.MinimumEdit\n          (AutoPFinite.Boundary.edges expected.publicRequest.board.editable)\n          (WitnessedDifference.HiddenChordSquare.complete (AutoPFinite.Boundary.outer expected.publicRequest.board)\n            hidden)\n          (AutoPFinite.Boundary.edges edit)"
+    },
+    "AutoPFinite.Boundary.evidence_binding": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "AutoPFinite.Boundary.evidence_binding : ∀ (expected actual : AutoPFinite.Boundary.Context)\n  (ledger : List.{0} AutoPFinite.Boundary.Reading) (reading : AutoPFinite.Boundary.Reading),\n  Eq.{1} (AutoPFinite.Boundary.checkEvidence expected actual ledger reading) Bool.true →\n    Eq.{1} actual expected ∧\n      Eq.{1} reading.context expected ∧\n        Membership.mem.{0, 0} expected.publicRequest.offers reading.offer ∧ Membership.mem.{0, 0} ledger reading"
+    },
+    "AutoPFinite.Boundary.finite_repair_correct": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "AutoPFinite.Boundary.finite_repair_correct : ∀ (b : AutoPFinite.Boundary.Board) (hidden : Bool) (edit : Fin 32),\n  Eq.{1} (AutoPFinite.Boundary.checkFiniteRepair b hidden edit) Bool.true →\n    WitnessedDifference.HiddenChordSquare.MinimumEdit (AutoPFinite.Boundary.edges b.editable)\n      (WitnessedDifference.HiddenChordSquare.complete (AutoPFinite.Boundary.outer b) hidden)\n      (AutoPFinite.Boundary.edges edit)"
+    },
+    "AutoPFinite.Boundary.offer_scope_preserved": {
+      "axioms": [],
+      "statement": "AutoPFinite.Boundary.offer_scope_preserved : ∀ (b : AutoPFinite.Boundary.Board)\n  (os : List.{0} AutoPFinite.Boundary.Offer) (budget : AutoPFinite.Cell AutoPFinite.Scalar.nat)\n  (r : AutoPFinite.Boundary.Request),\n  Eq.{1} (AutoPFinite.Boundary.prepare b os budget) (Except.ok.{0, 0} r) →\n    ∀ (o : AutoPFinite.Boundary.Offer), Membership.mem.{0, 0} r.offers o ↔ Membership.mem.{0, 0} os o"
+    },
+    "AutoPFinite.Boundary.preparation_has_no_read": {
+      "axioms": [],
+      "statement": "AutoPFinite.Boundary.preparation_has_no_read : ∀ (b : AutoPFinite.Boundary.Board)\n  (os : List.{0} AutoPFinite.Boundary.Offer) (budget : AutoPFinite.Cell AutoPFinite.Scalar.nat),\n  Eq.{1} (AutoPFinite.Boundary.preparationTrace (AutoPFinite.Boundary.prepare b os budget)) List.nil.{0}"
+    },
+    "AutoPFinite.Boundary.preparation_preserves": {
+      "axioms": [],
+      "statement": "AutoPFinite.Boundary.preparation_preserves : ∀ (b : AutoPFinite.Boundary.Board)\n  (os : List.{0} AutoPFinite.Boundary.Offer) (budget : AutoPFinite.Cell AutoPFinite.Scalar.nat)\n  (r : AutoPFinite.Boundary.Request),\n  Eq.{1} (AutoPFinite.Boundary.prepare b os budget) (Except.ok.{0, 0} r) →\n    Eq.{1} r.board b ∧ Eq.{1} r.offers os ∧ Eq.{1} r.budget budget"
+    },
+    "AutoPFinite.Boundary.unissued_reading_rejected": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "AutoPFinite.Boundary.unissued_reading_rejected : ∀ (expected actual : AutoPFinite.Boundary.Context)\n  (ledger : List.{0} AutoPFinite.Boundary.Reading) (reading : AutoPFinite.Boundary.Reading),\n  ¬Membership.mem.{0, 0} ledger reading →\n    Eq.{1} (AutoPFinite.Boundary.checkEvidence expected actual ledger reading) Bool.false"
+    },
+    "AutoPFinite.add_value": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "AutoPFinite.add_value : ∀ (a b v : AutoPFinite.Cell AutoPFinite.Scalar.nat),\n  Eq.{1} (AutoPFinite.runOp AutoPFinite.Op.add (AutoPFinite.Env.cons a (AutoPFinite.Env.cons b AutoPFinite.Env.nil)))\n      (Except.ok.{0, 0} v) →\n    Eq.{1} (↑v) (HAdd.hAdd.{0, 0, 0} ↑a ↑b) ∧ LT.lt.{0} (HAdd.hAdd.{0, 0, 0} ↑a ↑b) (HPow.hPow.{0, 0, 0} 2 64)"
+    },
+    "AutoPFinite.argsProof": {
+      "axioms": [],
+      "statement": "@AutoPFinite.argsProof : ∀ {ctx : List.{0} AutoPFinite.Ty} {es : List.{0} AutoPFinite.Raw}\n  {ts : List.{0} AutoPFinite.Ty} (a : AutoPFinite.Args ctx es ts), AutoPFinite.TypedArgs ctx es ts"
+    },
+    "AutoPFinite.bool_cell_roundtrip": {
+      "axioms": [],
+      "statement": "AutoPFinite.bool_cell_roundtrip : ∀ (b : Bool), Eq.{1} (AutoPFinite.cellBool (AutoPFinite.boolCell b)) b"
+    },
+    "AutoPFinite.canonical_membership": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "@AutoPFinite.canonical_membership.{u_1} : ∀ {α : Type u_1} [inst : DecidableEq.{u_1 + 1} α] (a : α) (xs : List.{u_1} α),\n  Membership.mem.{u_1, u_1} (AutoPFinite.canonical.{u_1} xs) a ↔ Membership.mem.{u_1, u_1} xs a"
+    },
+    "AutoPFinite.canonical_nodup": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "@AutoPFinite.canonical_nodup.{u_1} : ∀ {α : Type u_1} [inst : DecidableEq.{u_1 + 1} α] (xs : List.{u_1} α),\n  List.Nodup.{u_1} (AutoPFinite.canonical.{u_1} xs)"
+    },
+    "AutoPFinite.cells_data_injective": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "@AutoPFinite.cells_data_injective : ∀ {fs : AutoPFinite.Heading} {xs ys : AutoPFinite.Cells fs},\n  Eq.{1} xs.data ys.data → Eq.{1} xs ys"
+    },
+    "AutoPFinite.cells_read_data": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "@AutoPFinite.cells_read_data : ∀ {fs : AutoPFinite.Heading} (xs : AutoPFinite.Cells fs),\n  Eq.{1} (AutoPFinite.Cells.read fs xs.data) (Option.some.{0} xs)"
+    },
+    "AutoPFinite.cells_valid": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "@AutoPFinite.cells_valid : ∀ {fs : AutoPFinite.Heading} (xs : AutoPFinite.Cells fs), AutoPFinite.CellsValid fs xs.data"
+    },
+    "AutoPFinite.checked_nat_success": {
+      "axioms": [],
+      "statement": "@AutoPFinite.checked_nat_success : ∀ {n : Nat} {v : AutoPFinite.Cell AutoPFinite.Scalar.nat},\n  Eq.{1} (AutoPFinite.checkedNat n) (Except.ok.{0, 0} v) → Eq.{1} (↑v) n ∧ LT.lt.{0} n (HPow.hPow.{0, 0, 0} 2 64)"
+    },
+    "AutoPFinite.checker_sound": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "@AutoPFinite.checker_sound : ∀ {fuel : Nat} {ctx : List.{0} AutoPFinite.Ty} {e : AutoPFinite.Raw} {t : AutoPFinite.Ty}\n  {d : AutoPFinite.Deriv ctx e t},\n  Eq.{1} (AutoPFinite.check fuel ctx e) (Option.some.{0} (Sigma.mk.{0, 0} t d)) → AutoPFinite.Typed ctx e t"
+    },
+    "AutoPFinite.collect_spec": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "@AutoPFinite.collect_spec.{u_1,\n    u_2} : ∀ {α : Type u_1} {β : Type u_2} (f : α → AutoPFinite.Result.{u_2} (List.{u_2} β)) (g : α → List.{u_2} β)\n  (xs : List.{u_1} α),\n  (∀ (x : α), Membership.mem.{u_1, u_1} xs x → Eq.{u_2 + 1} (f x) (Except.ok.{0, u_2} (g x))) →\n    Eq.{u_2 + 1} (AutoPFinite.collect.{u_1, u_2} f xs) (Except.ok.{0, u_2} (List.flatMap.{u_1, u_2} g xs))"
+    },
+    "AutoPFinite.count_empty": {
+      "axioms": [],
+      "statement": "@AutoPFinite.count_empty.{u_1} : ∀ {α : Type u_1},\n  Eq.{1} (AutoPFinite.checkedCount.{u_1} List.nil.{u_1}) (Except.ok.{0, 0} ⟨0, ⋯⟩)"
+    },
+    "AutoPFinite.count_success": {
+      "axioms": [],
+      "statement": "@AutoPFinite.count_success.{u_1} : ∀ {α : Type u_1} (xs : List.{u_1} α) (v : AutoPFinite.Cell AutoPFinite.Scalar.nat),\n  Eq.{1} (AutoPFinite.checkedCount.{u_1} xs) (Except.ok.{0, 0} v) →\n    Eq.{1} (↑v) (List.length.{u_1} xs) ∧ LT.lt.{0} (List.length.{u_1} xs) (HPow.hPow.{0, 0, 0} 2 64)"
+    },
+    "AutoPFinite.distinct_minimum_keys": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "@AutoPFinite.distinct_minimum_keys.{u_1} : ∀ {α : Type u_1} (xs : List.{u_1} (Prod.{0, u_1} (List.{0} Nat) α)) (v : α),\n  Eq.{u_1 + 1} (AutoPFinite.chooseMin.{u_1} xs) (Except.ok.{0, u_1} (Option.some.{u_1} v)) →\n    List.Pairwise.{u_1} (fun a b => Ne.{1} (Prod.fst.{0, u_1} a) (Prod.fst.{0, u_1} b)) xs"
+    },
+    "AutoPFinite.equijoin_membership": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "@AutoPFinite.equijoin_membership.{u_1, u_2,\n    u_3} : ∀ {γ : Type u_1} {α : Type u_2} {β : Type u_3} [inst : DecidableEq.{u_1 + 1} γ] (c : γ) (on : α → β → Bool)\n  (project : α → β → γ) (xs : List.{u_2} α) (ys : List.{u_3} β),\n  Membership.mem.{u_1, u_1} (AutoPFinite.equijoin.{u_1, u_2, u_3} on project xs ys) c ↔\n    Exists.{u_2 + 1} fun x =>\n      Membership.mem.{u_2, u_2} xs x ∧\n        Exists.{u_3 + 1} fun y =>\n          Membership.mem.{u_3, u_3} ys y ∧ Eq.{1} (on x y) Bool.true ∧ Eq.{u_1 + 1} (project x y) c"
+    },
+    "AutoPFinite.erase_value_typed": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "AutoPFinite.erase_value_typed : ∀ (t : AutoPFinite.Ty) (v : AutoPFinite.Val t),\n  AutoPFinite.ValueTyped t (AutoPFinite.eraseVal t v)"
+    },
+    "AutoPFinite.execute_success_typed": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "@AutoPFinite.execute_success_typed : ∀ {cf ef : Nat} {e : AutoPFinite.Raw} {t : AutoPFinite.Ty}\n  {data : AutoPFinite.Data},\n  Eq.{1} (AutoPFinite.execute cf ef e) (Except.ok.{0, 0} (Prod.mk.{0, 0} t data)) →\n    AutoPFinite.Typed List.nil.{0} e t ∧ AutoPFinite.ValueTyped t data"
+    },
+    "AutoPFinite.join_execution": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "@AutoPFinite.join_execution.{u_1,\n    u_2} : ∀ {α : Type u_1} {β : Type u_2} {fs : AutoPFinite.Heading} (predicate : α → β → AutoPFinite.Result.{0} Bool)\n  (project : α → β → AutoPFinite.Result.{0} (AutoPFinite.Cells fs)) (p : α → β → Bool)\n  (g : α → β → AutoPFinite.Cells fs) (left : List.{u_1} α) (right : List.{u_2} β),\n  (∀ (a : α),\n      Membership.mem.{u_1, u_1} left a →\n        ∀ (b : β), Membership.mem.{u_2, u_2} right b → Eq.{1} (predicate a b) (Except.ok.{0, 0} (p a b))) →\n    (∀ (a : α),\n        Membership.mem.{u_1, u_1} left a →\n          ∀ (b : β),\n            Membership.mem.{u_2, u_2} right b →\n              Eq.{1} (p a b) Bool.true → Eq.{1} (project a b) (Except.ok.{0, 0} (g a b))) →\n      Eq.{1} (AutoPFinite.joinM.{u_1, u_2} predicate project left right)\n        (Except.ok.{0, 0}\n          (AutoPFinite.rowsCanonical\n            (List.flatMap.{u_1, 0}\n              (fun a =>\n                List.flatMap.{u_2, 0}\n                  (fun b => ite.{1} (Eq.{1} (p a b) Bool.true) (List.cons.{0} (g a b) List.nil.{0}) List.nil.{0}) right)\n              left)))"
+    },
+    "AutoPFinite.join_result_membership": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "@AutoPFinite.join_result_membership.{u_1,\n    u_2} : ∀ {α : Type u_1} {β : Type u_2} {fs : AutoPFinite.Heading} (p : α → β → Bool)\n  (g : α → β → AutoPFinite.Cells fs) (left : List.{u_1} α) (right : List.{u_2} β) (v : AutoPFinite.Cells fs),\n  Membership.mem.{0, 0}\n      (AutoPFinite.rowsCanonical\n        (List.flatMap.{u_1, 0}\n          (fun a =>\n            List.flatMap.{u_2, 0}\n              (fun b => ite.{1} (Eq.{1} (p a b) Bool.true) (List.cons.{0} (g a b) List.nil.{0}) List.nil.{0}) right)\n          left))\n      v ↔\n    Exists.{u_1 + 1} fun a =>\n      Membership.mem.{u_1, u_1} left a ∧\n        Exists.{u_2 + 1} fun b => Membership.mem.{u_2, u_2} right b ∧ Eq.{1} (p a b) Bool.true ∧ Eq.{1} (g a b) v"
+    },
+    "AutoPFinite.key_guard_success": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "@AutoPFinite.key_guard_success : ∀ {fs : AutoPFinite.Heading} (indices : List.{0} Nat)\n  (rows result : List.{0} (AutoPFinite.Cells fs)),\n  Eq.{1} (AutoPFinite.keyGuard indices rows) (Except.ok.{0, 0} result) → Eq.{1} result rows"
+    },
+    "AutoPFinite.minimum_empty": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "@AutoPFinite.minimum_empty.{u_1} : ∀ {α : Type u_1},\n  Eq.{u_1 + 1} (AutoPFinite.chooseMin.{u_1} List.nil.{u_1}) (Except.ok.{0, u_1} Option.none.{u_1})"
+    },
+    "AutoPFinite.minimum_rejects_duplicate_key": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "@AutoPFinite.minimum_rejects_duplicate_key.{u_1} : ∀ {α : Type u_1} (xs : List.{u_1} (Prod.{0, u_1} (List.{0} Nat) α)),\n  Eq.{1} (AutoPFinite.keysDistinct.{u_1} xs) Bool.false →\n    Eq.{u_1 + 1} (AutoPFinite.chooseMin.{u_1} xs) (Except.error.{0, u_1} AutoPFinite.Fault.refused)"
+    },
+    "AutoPFinite.minimum_success": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "@AutoPFinite.minimum_success.{u_1} : ∀ {α : Type u_1} (xs : List.{u_1} (Prod.{0, u_1} (List.{0} Nat) α)) (v : α),\n  Eq.{u_1 + 1} (AutoPFinite.chooseMin.{u_1} xs) (Except.ok.{0, u_1} (Option.some.{u_1} v)) →\n    Eq.{1} (AutoPFinite.keysDistinct.{u_1} xs) Bool.true ∧\n      Exists.{1} fun key =>\n        Membership.mem.{u_1, u_1} xs (Prod.mk.{0, u_1} key v) ∧\n          ∀ (row : Prod.{0, u_1} (List.{0} Nat) α),\n            Membership.mem.{u_1, u_1} xs row → Eq.{1} (AutoPFinite.keyLE key (Prod.fst.{0, u_1} row)) Bool.true"
+    },
+    "AutoPFinite.multiply_value": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "AutoPFinite.multiply_value : ∀ (a b v : AutoPFinite.Cell AutoPFinite.Scalar.nat),\n  Eq.{1} (AutoPFinite.runOp AutoPFinite.Op.mul (AutoPFinite.Env.cons a (AutoPFinite.Env.cons b AutoPFinite.Env.nil)))\n      (Except.ok.{0, 0} v) →\n    Eq.{1} (↑v) (HMul.hMul.{0, 0, 0} ↑a ↑b) ∧ LT.lt.{0} (HMul.hMul.{0, 0, 0} ↑a ↑b) (HPow.hPow.{0, 0, 0} 2 64)"
+    },
+    "AutoPFinite.projection_membership": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "@AutoPFinite.projection_membership.{u_1,\n    u_2} : ∀ {β : Type u_1} {α : Type u_2} [inst : DecidableEq.{u_1 + 1} β] (b : β) (f : α → β) (xs : List.{u_2} α),\n  Membership.mem.{u_1, u_1} (AutoPFinite.projection.{u_1, u_2} f xs) b ↔\n    Exists.{u_2 + 1} fun a => Membership.mem.{u_2, u_2} xs a ∧ Eq.{u_1 + 1} (f a) b"
+    },
+    "AutoPFinite.projection_nodup": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "@AutoPFinite.projection_nodup.{u_1,\n    u_2} : ∀ {β : Type u_1} {α : Type u_2} [inst : DecidableEq.{u_1 + 1} β] (f : α → β) (xs : List.{u_2} α),\n  List.Nodup.{u_1} (AutoPFinite.projection.{u_1, u_2} f xs)"
+    },
+    "AutoPFinite.pure_has_no_observations": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "AutoPFinite.pure_has_no_observations : ∀ (cf ef : Nat) (e : AutoPFinite.Raw),\n  Eq.{1} (AutoPFinite.runPure cf ef e).reads List.nil.{0} ∧ Eq.{1} (AutoPFinite.runPure cf ef e).readPrice 0"
+    },
+    "AutoPFinite.query_execution": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "@AutoPFinite.query_execution.{u_1} : ∀ {α : Type u_1} {fs : AutoPFinite.Heading}\n  (predicate : α → AutoPFinite.Result.{0} Bool) (project : α → AutoPFinite.Result.{0} (AutoPFinite.Cells fs))\n  (p : α → Bool) (g : α → AutoPFinite.Cells fs) (rows : List.{u_1} α),\n  (∀ (x : α), Membership.mem.{u_1, u_1} rows x → Eq.{1} (predicate x) (Except.ok.{0, 0} (p x))) →\n    (∀ (x : α),\n        Membership.mem.{u_1, u_1} rows x → Eq.{1} (p x) Bool.true → Eq.{1} (project x) (Except.ok.{0, 0} (g x))) →\n      Eq.{1} (AutoPFinite.queryM.{u_1} predicate project rows)\n        (Except.ok.{0, 0}\n          (AutoPFinite.rowsCanonical\n            (List.flatMap.{u_1, 0}\n              (fun x => ite.{1} (Eq.{1} (p x) Bool.true) (List.cons.{0} (g x) List.nil.{0}) List.nil.{0}) rows)))"
+    },
+    "AutoPFinite.query_result_membership": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "@AutoPFinite.query_result_membership.{u_1} : ∀ {α : Type u_1} {fs : AutoPFinite.Heading} (p : α → Bool)\n  (g : α → AutoPFinite.Cells fs) (rows : List.{u_1} α) (v : AutoPFinite.Cells fs),\n  Membership.mem.{0, 0}\n      (AutoPFinite.rowsCanonical\n        (List.flatMap.{u_1, 0}\n          (fun x => ite.{1} (Eq.{1} (p x) Bool.true) (List.cons.{0} (g x) List.nil.{0}) List.nil.{0}) rows))\n      v ↔\n    Exists.{u_1 + 1} fun x => Membership.mem.{u_1, u_1} rows x ∧ Eq.{1} (p x) Bool.true ∧ Eq.{1} (g x) v"
+    },
+    "AutoPFinite.receiver_lowering": {
+      "axioms": [],
+      "statement": "AutoPFinite.receiver_lowering : ∀ (receiver : AutoPFinite.Raw) (args : List.{0} AutoPFinite.Raw)\n  (body : AutoPFinite.Raw),\n  Eq.{1} (AutoPFinite.receiverCall receiver args body) (AutoPFinite.explicitCall (List.cons.{0} receiver args) body)"
+    },
+    "AutoPFinite.receiver_value_preservation": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "AutoPFinite.receiver_value_preservation : ∀ (cf ef : Nat) (receiver : AutoPFinite.Raw) (args : List.{0} AutoPFinite.Raw)\n  (body : AutoPFinite.Raw),\n  Eq.{1} (AutoPFinite.execute cf ef (AutoPFinite.receiverCall receiver args body))\n    (AutoPFinite.execute cf ef (AutoPFinite.explicitCall (List.cons.{0} receiver args) body))"
+    },
+    "AutoPFinite.rows_canonical_membership": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "@AutoPFinite.rows_canonical_membership : ∀ {fs : AutoPFinite.Heading} (x : AutoPFinite.Cells fs)\n  (xs : List.{0} (AutoPFinite.Cells fs)),\n  Membership.mem.{0, 0} (AutoPFinite.rowsCanonical xs) x ↔ Membership.mem.{0, 0} xs x"
+    },
+    "AutoPFinite.rows_canonical_nodup": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "@AutoPFinite.rows_canonical_nodup : ∀ {fs : AutoPFinite.Heading} (xs : List.{0} (AutoPFinite.Cells fs)),\n  List.Nodup.{0} (AutoPFinite.rowsCanonical xs)"
+    },
+    "AutoPFinite.selection_membership": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "@AutoPFinite.selection_membership.{u_1} : ∀ {α : Type u_1} (a : α) (p : α → Bool) (xs : List.{u_1} α),\n  Membership.mem.{u_1, u_1} (AutoPFinite.selection.{u_1} p xs) a ↔\n    Membership.mem.{u_1, u_1} xs a ∧ Eq.{1} (p a) Bool.true"
+    },
+    "AutoPFinite.sequential_keys_value": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "@AutoPFinite.sequential_keys_value : ∀ {α : Type} (key : α → AutoPFinite.Result.{0} (List.{0} Nat))\n  (g : α → List.{0} Nat) (rows : List.{0} α) (acc result : List.{0} (Prod.{0, 0} (List.{0} Nat) α)),\n  (∀ (x : α), Membership.mem.{0, 0} rows x → Eq.{1} (key x) (Except.ok.{0, 0} (g x))) →\n    Eq.{1} (AutoPFinite.keysM key rows acc) (Except.ok.{0, 0} result) →\n      Eq.{1} result (HAppend.hAppend.{0, 0, 0} acc (List.map.{0, 0} (fun x => Prod.mk.{0, 0} (g x) x) rows))"
+    },
+    "AutoPFinite.sequential_sum_value": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "@AutoPFinite.sequential_sum_value.{u_1} : ∀ {α : Type u_1}\n  (key : α → AutoPFinite.Result.{0} (AutoPFinite.Cell AutoPFinite.Scalar.nat))\n  (g : α → AutoPFinite.Cell AutoPFinite.Scalar.nat) (rows : List.{u_1} α)\n  (acc v : AutoPFinite.Cell AutoPFinite.Scalar.nat),\n  (∀ (x : α), Membership.mem.{u_1, u_1} rows x → Eq.{1} (key x) (Except.ok.{0, 0} (g x))) →\n    Eq.{1} (AutoPFinite.sumM.{u_1} key rows acc) (Except.ok.{0, 0} v) →\n      Eq.{1} (↑v) (HAdd.hAdd.{0, 0, 0} (↑acc) (List.sum.{0} (List.map.{u_1, 0} (fun x => ↑(g x)) rows)))"
+    },
+    "AutoPFinite.subtract_value": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "AutoPFinite.subtract_value : ∀ (a b v : AutoPFinite.Cell AutoPFinite.Scalar.nat),\n  Eq.{1} (AutoPFinite.runOp AutoPFinite.Op.sub (AutoPFinite.Env.cons a (AutoPFinite.Env.cons b AutoPFinite.Env.nil)))\n      (Except.ok.{0, 0} v) →\n    LE.le.{0} ↑b ↑a ∧ Eq.{1} (↑v) (HSub.hSub.{0, 0, 0} ↑a ↑b)"
+    },
+    "AutoPFinite.successful_evaluation_preserves_type": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "@AutoPFinite.successful_evaluation_preserves_type : ∀ {fuel : Nat} {ctx : List.{0} AutoPFinite.Ty} {e : AutoPFinite.Raw}\n  {t : AutoPFinite.Ty} (d : AutoPFinite.Deriv ctx e t) (env : AutoPFinite.Env ctx) (v : AutoPFinite.Val t),\n  Eq.{1} (AutoPFinite.evaluate fuel d env) (Except.ok.{0, 0} v) →\n    AutoPFinite.Typed ctx e t ∧ AutoPFinite.ValueTyped t (AutoPFinite.eraseVal t v)"
+    },
+    "AutoPFinite.sum_empty": {
+      "axioms": [],
+      "statement": "AutoPFinite.sum_empty : Eq.{1} (AutoPFinite.checkedSum List.nil.{0}) (Except.ok.{0, 0} ⟨0, ⋯⟩)"
+    },
+    "AutoPFinite.sum_success": {
+      "axioms": [],
+      "statement": "AutoPFinite.sum_success : ∀ (xs : List.{0} Nat) (v : AutoPFinite.Cell AutoPFinite.Scalar.nat),\n  Eq.{1} (AutoPFinite.checkedSum xs) (Except.ok.{0, 0} v) →\n    Eq.{1} (↑v) (List.sum.{0} xs) ∧ LT.lt.{0} (List.sum.{0} xs) (HPow.hPow.{0, 0, 0} 2 64)"
+    },
+    "AutoPFinite.typingProof": {
+      "axioms": [],
+      "statement": "@AutoPFinite.typingProof : ∀ {ctx : List.{0} AutoPFinite.Ty} {e : AutoPFinite.Raw} {t : AutoPFinite.Ty}\n  (a : AutoPFinite.Deriv ctx e t), AutoPFinite.Typed ctx e t"
+    },
+    "AutoPFinite.union_membership": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "@AutoPFinite.union_membership.{u_1} : ∀ {α : Type u_1} [inst : DecidableEq.{u_1 + 1} α] (a : α) (xs ys : List.{u_1} α),\n  Membership.mem.{u_1, u_1} (AutoPFinite.union.{u_1} xs ys) a ↔\n    Membership.mem.{u_1, u_1} xs a ∨ Membership.mem.{u_1, u_1} ys a"
+    }
+  },
+  "transport_outside_proof_library": {
+    "AutoPFinite.Wire.line": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "statement": "AutoPFinite.Wire.line : String → Lean.Json"
+    }
+  }
+}

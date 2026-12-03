@@ -1410,15 +1410,19 @@ roots = [
 ]
 
 [[lean_lib]]
-name = "CompositionalAssurance"
-srcDir = "lean4"
+name = "CompositionalAssuranceMath"
+srcDir = "fm/lean/Math"
 roots = [
   "CompositionalAssurance.Basic",
   "CompositionalAssurance.EvaluatedPathKernel",
   "CompositionalAssurance.CarrierCollision",
   "CompositionalAssurance.MasterSoundness",
-  "CompositionalAssurance.AgentComposition"
 ]
+
+[[lean_lib]]
+name = "CompositionalAssurance"
+srcDir = "lean4"
+roots = ["CompositionalAssurance.AgentComposition"]
 
 [[lean_lib]]
 name = "EschatonObsDescent"

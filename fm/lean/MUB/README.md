@@ -1,6 +1,6 @@
 # MUB formal mathematics
 
-Run `lake build MUB` from the Omega Codex repository root with Lean 4.33.0. The MUB library has ten registered root modules. The archived pairing still resolves from the same TFQM module. [Lake package](../../../lakefile.toml) · [Paper](../../../experiments/mub_derivations/paper.md) · [Rust verifier](../../../code/rust/math/mub/README.md)
+Run `lake build MUB` from the Omega Codex repository root with Lean 4.33.0. The MUB library has thirteen registered root modules. The archived pairing still resolves from the same TFQM module. [Lake package](../../../lakefile.toml) · [Paper](../../../experiments/mub_derivations/paper.md) · [Rust verifier](../../../code/rust/math/mub/README.md)
 
 | Active source | Statement | Dependencies reported by Lean |
 | --- | --- | --- |
@@ -19,10 +19,12 @@ The 125 public theorems across these four modules use at most `propext`, `Classi
 
 ## Locating the rest of the system
 
+The three additional roots cover the [dimension-ten stabilizer](DimensionTenStabilizer.lean), the [Fourier and Tao corner counts](ExceptionalCorners.lean), and the [finite MUB lower bound and conditional upper bounds](OpenAIFiniteBridge.lean). The [December replay table](../../../experiments/mub_derivations/paper.md#exact-replays-added-on-3-december) gives the inputs and conclusions.
+
 The [path map](source_map.tsv) indexes the four relocated modules, the new center-locus count module, the new frame-potential count module, these four certificate modules, the [cube-fiber replay](Tests/CubeFibersOracle.lean), and 305 historical candidate paths. For each it gives the physical source, digest and why its current location matters. It covers active candidates, historical project copies, source-bound proofs, challenge/solution pairs, and shared code whose relevance needs review. The [discovery inventory](../../../lean4/MUB/inventory.tsv) includes search criteria and first hits. The [search guide](../../../lean4/MUB/source_guide.md) gives Windows commands and exact upstream theorem paths.
 
 The six-seed Diţă result already has a source-bound, 17-file Lean receipt. The [odd-characteristic prime-power construction](MubPrimePowerOddCharacteristic.lean) retains its original Mathlib imports. The 33 challenge and solution pairs use the filename prefixes `Challenge` and `Solution` to preserve both versions in this directory. The [Grok handoff](../../../experiments/mub_derivations/grok_research_prompt.md) sets out how to review each remaining migration against imports, scope and original source hashes. [Diţă theorem](../Math/DitaTorus.lean) · [TFQM source guide](../../../lean4/Tfqm/README.md) · [Historical MUB umbrella](../../../lean4/Mub6.lean) · [Archived column pairing](SzollosiLaurentPairing.lean)
 
-The repository builds all ten `MUB.*` modules here with their published names. The Diţă replay reads its sources from `../Math`. The pairing target builds the byte-identical [published TFQM source](../../../lean4/Tfqm/SzollosiLaurentPairing.lean) to preserve the import `Tfqm.SzollosiLaurentPairing`. The other historical sources in this directory are byte-identical copies for reference. Their original package paths remain available for imports and receipt replay. The [source map](source_map.tsv) records both paths.
+The repository builds all thirteen `MUB.*` modules here with their published names. The Diţă replay reads its sources from `../Math`. The pairing target builds the byte-identical [published TFQM source](../../../lean4/Tfqm/SzollosiLaurentPairing.lean) to preserve the import `Tfqm.SzollosiLaurentPairing`. The other historical sources in this directory are byte-identical copies for reference. Their original package paths remain available for imports and receipt replay. The [source map](source_map.tsv) records both paths.
 
 The [receipt path map](../../../dag/derivations/lean_receipt_relocations.json) resolves the paths recorded by both Diţă receipts. The [current receipt](../../../dag/derivations/integration/dita_torus_replay/DitaTorus.relocated.json) identifies the same 17 source blobs under `../Math`.

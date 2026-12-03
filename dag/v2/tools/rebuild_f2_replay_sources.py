@@ -15,9 +15,9 @@ ROOT = Path(__file__).resolve().parents[3]
 LEAN_MOVES = "dag/derivations/lean_receipt_relocations.json"
 # Each family advances when its own inputs change. Keep the preceding edition for provenance.
 SOURCE_EDITIONS = {
-    "f2_fundamental_calculus": (14, 13),
-    "f2_dyadic_schedules": (14, 13),
-    "f2_score_bounds": (14, 13),
+    "f2_fundamental_calculus": (15, 14),
+    "f2_dyadic_schedules": (15, 14),
+    "f2_score_bounds": (16, 15),
 }
 SUPPORT = "code/rust/checks/checks_g09/tests/support/current_custody.rs"
 
@@ -63,9 +63,9 @@ def build(family: str, baseline: str) -> dict:
     if len(names) != len(set(names)):
         raise ValueError(f"Duplicate replay inputs for {family}")
     prior = f"dag/v2/receipts/f2_replay_sources/v{SOURCE_EDITIONS[family][1]}/{family}.json"
-    basis = "The F2 suite binds the relocation registry for the five CAQD proofs and their shared axiom audit."
+    basis = "The F2 suite binds the combined relocation registry for the Cayley and compositional assurance math modules."
     if family == "f2_score_bounds":
-        basis += " The score replay also binds the root Lake configuration that builds the shared audit from Math."
+        basis += " The score replay also binds the root Lake configuration for the shared math libraries and the dimension-ten MUB targets."
     return {
         **original,
         "inputs": sorted(inputs, key=lambda entry: entry["path"]),

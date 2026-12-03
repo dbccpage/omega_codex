@@ -40,7 +40,7 @@ why = "rust_build compiles libraries and binaries, not integration tests. This c
 id = "lean_build"
 disposition = "REQUIRED"
 run = ["lake", "build"]
-paths = ["lean4/**", "fm/lean/Math/DitaTorus.lean", "fm/lean/Math/BornObserver/**", "fm/lean/Math/Computation/**", "fm/lean/Math/DitaTorus/**", "fm/lean/Math/FiniteToContinuum/**", "fm/lean/Math/NumberTheory/**", "fm/lean/Math/PhaseKernels/**", "fm/lean/Math/ProjectionObstruction/CAQD/**", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
+paths = ["lean4/**", "fm/lean/Math/DitaTorus.lean", "fm/lean/Math/BornObserver/**", "fm/lean/Math/CompositionalAssurance/**", "fm/lean/Math/Computation/**", "fm/lean/Math/DitaTorus/**", "fm/lean/Math/FiniteToContinuum/**", "fm/lean/Math/NumberTheory/**", "fm/lean/Math/PhaseKernels/**", "fm/lean/Math/ProjectionObstruction/CAQD/**", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
 timeout = 3600
 why = "Every default Lean target builds with the pinned toolchain (lean-toolchain); incremental via .lake."
 

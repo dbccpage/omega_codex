@@ -705,7 +705,8 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     let lean_paths = list_of(by_id("lean_build"), "paths");
     for path in [
         "lean-toolchain", "lean4/**", "fm/lean/Math/DitaTorus.lean",
-        "fm/lean/Math/BornObserver/**", "fm/lean/Math/Computation/**",
+        "fm/lean/Math/BornObserver/**", "fm/lean/Math/CompositionalAssurance/**",
+        "fm/lean/Math/Computation/**",
         "fm/lean/Math/DitaTorus/**", "fm/lean/Math/FiniteToContinuum/**",
         "fm/lean/Math/NumberTheory/**", "fm/lean/Math/PhaseKernels/**",
         "fm/lean/Math/ProjectionObstruction/CAQD/**",
