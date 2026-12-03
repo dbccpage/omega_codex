@@ -20,7 +20,7 @@ Those lessons cite the [maintained Lean modules](../../lean4/OmegaCodexEschaton/
 and their scoped replay commands.
 
 The three grammar checkers share the
-[archive's EBNF recognizer](../../atlas/archive/000_genesis/000_pregenesis_mssn/code/grammar/check_grammars.py).
+[archive's EBNF recognizer](../../atlas/archive/000_genesis/001_pregenesis_mssn/code/grammar/check_grammars.py).
 Run these commands from the repository root to check the declared grammar cases.
 
 ```sh

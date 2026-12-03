@@ -52,7 +52,7 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/030_genesis/docs/sources/continuation.txt:259`
-  - `atlas/archive/030_genesis/docs/sources/continuation.txt:1067-1070`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/continuation.txt:259`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/continuation.txt:1067-1070`
   - `dag/derivations/independent/pgw-stream-at-four-items.md:5`
   - `dag/derivations/evidence/lean_receipts/campaign_pgw-stream-at-four-items_lean_replay.json:6`

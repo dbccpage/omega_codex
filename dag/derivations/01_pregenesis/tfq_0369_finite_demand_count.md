@@ -32,9 +32,9 @@ In accordance with strict constructive principles:
 ### Lean 4 Theorems
 - [`declaration obligation: demand_accounting, hypotheses kept in the statement rather than dropped`](../../code/lean4/)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition`](../../code/lean4/)
-- [`atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean)
-- [`atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean::demand_accounting`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean)
-- [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean::demand_accounting`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
+- [`atlas/archive/000_genesis/001_pregenesis_mssn/lean4/Paper.lean`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/Paper.lean)
+- [`atlas/archive/000_genesis/001_pregenesis_mssn/lean4/Paper.lean::demand_accounting`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/Paper.lean)
+- [`atlas/archive/000_genesis/002_sn_mssn/lean4/Paper001.lean::demand_accounting`](../../../atlas/archive/000_genesis/002_sn_mssn/lean4/Paper001.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`missing obligation: the same cardinality step in crate pre_mssn_preservation, with the two hypotheses as fields`](../../code/rust/src/)

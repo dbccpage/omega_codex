@@ -37,10 +37,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::genesis_underivable`](../../../atlas/archive/030_genesis/lean4/Derivation/Inertia.lean)
-- [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::supply_no_op`](../../../atlas/archive/030_genesis/lean4/Derivation/Inertia.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_carrier_empty`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/SnTheorems.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_presentation_vs_carrier`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/SnTheorems.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::genesis_underivable`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::supply_no_op`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_carrier_empty`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/SnTheorems.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::ground_presentation_vs_carrier`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/SnTheorems.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of the S(0) ground in the S(n) strand`
@@ -56,6 +56,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:218-221`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:218-221`
   - `external:sha256:46be6e64c1b376af4f99e0cf78752dbf88d38bac87e33e5d82079c639f54b582:19-22`
   - `external:sha256:7cd90f66662c2628f0fcc5d8fb3154cfa6b0c4274de439fb73be21b2eb5673f7:44-45`

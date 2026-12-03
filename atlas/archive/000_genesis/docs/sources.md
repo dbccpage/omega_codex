@@ -10,10 +10,10 @@ The source edition is Omega Codex at [290860dae465](https://github.com/dbccpage/
 
 | Material | How to read it |
 |---|---|
-| Three recorded Pre-Genesis trials | [Experiment design](../../030_genesis/docs/sources/pre_genesis/01_experiment_design.txt) · [Trial record](../../030_genesis/docs/sources/pre_genesis/02_trial_record.txt) · [Full replay transcript](../../030_genesis/docs/sources/pre_genesis/sources/full_replay_transcript.txt). These are dated observations. |
-| Genesis source and engineering | [Source manifest](../../030_genesis/manifests/cited_sources.json) · [Coverage and correspondence](source_coverage.md) · [Portable keys](portable_keys.md). The manifest identifies the acquired bytes. |
-| Proofs and implementations | [010 formal sources](../000_pregenesis_mssn/lean4) · [020 formal sources](../001_sn_mssn/lean4) · [030 formal sources](../../030_genesis/lean4) · [Edition replay](replay.md). Historical theorem inventories have their own toolchain and scope. |
-| MSS and S(n) grammars | [MSS productions](../001_sn_mssn/code/grammar/mssn.ebnf) · [S(n) productions](../001_sn_mssn/code/grammar/sn.ebnf). Source bibliography includes Hatcher, Algebraic Topology (2002), and Mac Lane, Categories for the Working Mathematician (1971). |
+| Three recorded Pre-Genesis trials | [Experiment design](../003_u1_genesis/docs/sources/pre_genesis/01_experiment_design.txt) · [Trial record](../003_u1_genesis/docs/sources/pre_genesis/02_trial_record.txt) · [Full replay transcript](../003_u1_genesis/docs/sources/pre_genesis/sources/full_replay_transcript.txt). These are dated observations. |
+| Genesis source and engineering | [Source manifest](../003_u1_genesis/manifests/cited_sources.json) · [Coverage and correspondence](source_coverage.md) · [Portable keys](portable_keys.md). The manifest identifies the acquired bytes. |
+| Proofs and implementations | [010 formal sources](../001_pregenesis_mssn/lean4) · [020 formal sources](../002_sn_mssn/lean4) · [030 formal sources](../003_u1_genesis/lean4) · [Edition replay](replay.md). Historical theorem inventories have their own toolchain and scope. |
+| MSS and S(n) grammars | [MSS productions](../002_sn_mssn/code/grammar/mssn.ebnf) · [S(n) productions](../002_sn_mssn/code/grammar/sn.ebnf). Source bibliography includes Hatcher, Algebraic Topology (2002), and Mac Lane, Categories for the Working Mathematician (1971). |
 | Handover to WDP | [Witnessed Difference Programme](../../070_witnessed_difference_programme/witnessed_difference_programme.md). Follow a specified protected question, repair image and handover map. |
 | Package, checksum and provenance records | The original [010 instructions](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/010_pregenesis_to_minimal_symbol_systems/README.md), [020 instructions](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/README.md) and [030 instructions](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/README.md) describe their earlier editions. Historical package-manifest checks require those historical files. |
 | S(n) and MSS-N predecessors | [Corrected claim register](../paper/paper_claim_ledger.md) · [Six attributed change logs](../paper/paper_change_log.md). The two archived copies of the S(n) claim ledger have identical content. |
@@ -207,12 +207,12 @@ The finite graph construction also treats cochain pullback, signed words and abe
 
 | Topic | Source owner |
 |---|---|
-| Component totals, constructive union and retraction | [UnionComponents.lean](../000_pregenesis_mssn/lean4/UnionComponents.lean) |
-| Integral quotient groups and chain representatives | [Homology.lean](../000_pregenesis_mssn/lean4/Homology.lean) |
-| Wedges, words and nonabelian data | [WedgeHomology.lean](../000_pregenesis_mssn/lean4/WedgeHomology.lean) |
-| Bell mixtures and finite readouts | [BellMixture.lean](../000_pregenesis_mssn/lean4/BellMixture.lean) |
-| Token-aware erasure | [Erasure.lean](../../030_genesis/lean4/Derivation/Erasure.lean) |
-| Extensional comparison | [Ext.lean](../../030_genesis/lean4/Derivation/Ext.lean) |
-| Canonicalization | [PaperCanonical.lean](../../030_genesis/lean4/PaperCanonical.lean) |
-| Portable key serialization | [PaperWire.lean](../../030_genesis/lean4/PaperWire.lean) |
-| Search and replay | [PaperSearchReplay.lean](../../030_genesis/lean4/PaperSearchReplay.lean) |
+| Component totals, constructive union and retraction | [UnionComponents.lean](../001_pregenesis_mssn/lean4/UnionComponents.lean) |
+| Integral quotient groups and chain representatives | [Homology.lean](../001_pregenesis_mssn/lean4/Homology.lean) |
+| Wedges, words and nonabelian data | [WedgeHomology.lean](../001_pregenesis_mssn/lean4/WedgeHomology.lean) |
+| Bell mixtures and finite readouts | [BellMixture.lean](../001_pregenesis_mssn/lean4/BellMixture.lean) |
+| Token-aware erasure | [Erasure.lean](../003_u1_genesis/lean4/Derivation/Erasure.lean) |
+| Extensional comparison | [Ext.lean](../003_u1_genesis/lean4/Derivation/Ext.lean) |
+| Canonicalization | [PaperCanonical.lean](../003_u1_genesis/lean4/PaperCanonical.lean) |
+| Portable key serialization | [PaperWire.lean](../003_u1_genesis/lean4/PaperWire.lean) |
+| Search and replay | [PaperSearchReplay.lean](../003_u1_genesis/lean4/PaperSearchReplay.lean) |

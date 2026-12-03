@@ -33,14 +33,14 @@ In accordance with strict constructive principles:
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_gen_rewriting_commutation_and_obstruction_persistence`](../../code/lean4/)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_root_coproduct_inert_diamond_and_six_operation_separation`](../../code/lean4/)
 - [`missing declaration obligation: no MSS-0 name was seen in the opened Inertia.lean header`](../../code/lean4/)
-- [`atlas/archive/030_genesis/lean4/Derivation/Inertia.lean`](../../../atlas/archive/030_genesis/lean4/Derivation/Inertia.lean)
+- [`atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`missing obligation: an MSS-0 symbol was not confirmed in wire_primitives`](../../code/rust/src/)
 - [`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_genesis_rewriting_and_sameness_witness`](../../code/rust/src/)
 - [`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche11_admitted_primitives_definitions_and_imported_assumptions_witness`](../../code/rust/src/)
 - [`external:sha256:2252c69f4bba9c28eb9ab8a435a9a62ed96fb8314f053e8de431be4b50ed2526::GenesisConstruction`](../../code/rust/src/)
-- [`atlas/archive/030_genesis/code/rust/src/profile.rs`](../../../atlas/archive/030_genesis/code/rust/src/profile.rs)
+- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/profile.rs`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/profile.rs)
 
 ---
 

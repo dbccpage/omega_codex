@@ -51,4 +51,4 @@ In accordance with strict constructive principles:
 - **Cited Source Lines**:
   - [Source-edition lines 456–467](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L456-L467)
   - `lean4/Imported/GenesisDerivation/Derivation/QuotientRetention.lean:27-31`
-  - `atlas/archive/030_genesis/code/fixtures/historical_claim_ledger.md:31`
+  - `atlas/archive/000_genesis/003_u1_genesis/code/fixtures/historical_claim_ledger.md:31`

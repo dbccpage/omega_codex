@@ -4,7 +4,7 @@
 
 `pre_genesis.ebnf` is later host notation for the recorded inscriptions and lists of them.
 It was not a grammar tested by the original trials. It is written in the EBNF subset of
-[`check_grammars.py`](../../../../atlas/archive/000_genesis/000_pregenesis_mssn/code/grammar/check_grammars.py):
+[`check_grammars.py`](../../../../atlas/archive/000_genesis/001_pregenesis_mssn/code/grammar/check_grammars.py):
 `=`, `;`, `,`, `|`, `{ }`, `[ ]`, `( )`, `(* *)` comments and double-quoted
 terminals; lowercase rule names; exact full-length matching with no whitespace
 skipping; no nullable repetition.
