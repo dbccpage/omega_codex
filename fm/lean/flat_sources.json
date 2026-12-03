@@ -3425,6 +3425,26 @@
     "U1/FixedCueResponse.lean": {
       "flat_sha256": "592b92c949cf0eb4d102bc6f6edaa984e88acf284268595621f676ecdecf5b7a",
       "origin": "U1 fixed-cue choice and servo control"
+    },
+    "U1/GenesisReadings.lean": {
+      "flat_sha256": "c19d20699943d178e0149c372ae8f335d4057e94d5e3f510b034c87cd636cc01",
+      "origin": "U1 compilation of finite Genesis contexts and a returned separating context"
+    },
+    "U1/GenesisPassage.lean": {
+      "flat_sha256": "3e017d6ec132533272ed30f861c66f5ac0c61b8d3a52ed7b5ad297f2b247e31e",
+      "origin": "U1 local reading before and after the archived singleton repair"
+    },
+    "U1/GenesisRealization.lean": {
+      "flat_sha256": "f26f68de9e30fe11e1244da2eb8a1bb5a7869168b8e7ab1a6df9533310de7146",
+      "origin": "U1 realization of a supplied bounded column table by passage replay"
+    },
+    "U1/GenesisRoster.lean": {
+      "flat_sha256": "a66c59f578e7cd9d70e3fd892197ddd9fb245c8bae5ddbfe843b93a3c062049a",
+      "origin": "U1 event preparation of a finite roster and its directed demands"
+    },
+    "U1/U1Genesis.lean": {
+      "flat_sha256": "316ee08b429897b545945a98a98fedf0029635b59ae57e4e81a977da5f192a9b",
+      "origin": "U1 program from Genesis regimes to local warrants and the servo countermodel"
     }
   },
   "reading_order": [
@@ -5077,10 +5097,15 @@
       "U1/EncounterCollision.lean",
       "U1/Eschaton.lean",
       "U1/FixedCueResponse.lean",
+      "U1/GenesisPassage.lean",
       "U1/GenesisPrototype.lean",
+      "U1/GenesisReadings.lean",
+      "U1/GenesisRealization.lean",
+      "U1/GenesisRoster.lean",
       "U1/LocalContactWarrant.lean",
       "U1/PartialObservation.lean",
-      "U1/ReciprocalHandoff.lean"
+      "U1/ReciprocalHandoff.lean",
+      "U1/U1Genesis.lean"
     ]
   },
   "local_imports": {
@@ -6833,6 +6858,30 @@
     "U1/FixedCueResponse.lean": [
       "CorrectionOrigins.lean",
       "U1/ContactHandoff.lean"
+    ],
+    "U1/GenesisReadings.lean": [
+      "EncounterPerformance.lean",
+      "Ignition.lean",
+      "ObsDescent.lean",
+      "PrimitivePassage.lean",
+      "U1/GenesisPrototype.lean"
+    ],
+    "U1/GenesisPassage.lean": [
+      "TraceAlgebra.lean",
+      "U1/GenesisReadings.lean"
+    ],
+    "U1/GenesisRealization.lean": [
+      "U1/GenesisPassage.lean"
+    ],
+    "U1/GenesisRoster.lean": [
+      "U1/GenesisRealization.lean"
+    ],
+    "U1/U1Genesis.lean": [
+      "PrimitiveVocabulary.lean",
+      "ReaderCorpusReuse.lean",
+      "U1/EncounterAlignment.lean",
+      "U1/FixedCueResponse.lean",
+      "U1/GenesisRoster.lean"
     ]
   },
   "host_imports": {
@@ -7283,11 +7332,11 @@
     ]
   },
   "coverage": {
-    "current_files": 566,
+    "current_files": 571,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
-    "distinct_development_roots": 141,
-    "reachable_files": 566,
+    "distinct_development_roots": 146,
+    "reachable_files": 571,
     "unreached_files": []
   },
   "source_walk": {
