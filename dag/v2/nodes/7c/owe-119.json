@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "fd685c7f9b1bb51145fb3cefffb2c250ef45ef5e3ceec4059bc38de554c6de51",
+      "content_sha256": "9c6785196d06b9cacb8f11c52bfb304095ea2200a79931b4a33e827ebc240ac1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -35,7 +35,7 @@
     "N01",
     "N21"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16300. OPEN: when a family of presentations of a problem is admitted, is the hardness of the search over the family ever lower than the hardness of the unpresented problem? Neither derived nor refuted here, and no node of this DAG depends on its answer. The question is not yet a mathematical statement: answering it needs a declared problem, a declared family of presentations, a cost model and a comparison class, and none of these is fixed. One worked case is recorded in dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md: for a tensor fit with an admitted basis U the remaining fit is linear in G = w w^T with a convex relaxation (instances checked exactly in DER-363), and the reported float64 measurements show a loss of fit quality after one quantisation of U, without measuring its search cost. That is one example with one model family; it is not evidence for a general law in either direction, and the cost of finding U in that case is named and not measured. Separate from OWE-51: fixing a presentation changes the problem, so an answer here in either direction would not by itself bear on P versus NP. Source: the proposal of 2026-11-13, section 6 item 4, as entered in the atlas page, section 8. Discharge: a stated instance of the question (problem, family, cost model, comparison class) together with a derivation or a refutation for that instance; a general answer is not expected.",
   "statement_sha256": "d0755306c37334ed27fbd277fa12532d9ce39cf55141418e13ff00b718f07b7b",

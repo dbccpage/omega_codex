@@ -54,7 +54,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6cb79fe0d659d64eecfc65f550eb9195b9b219c4f61f67746bef1a746ff18b26",
+      "content_sha256": "01653fb8207caf3d41628f86e177bc1e90f6447a730b469f6970c8e8b1b425e6",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md",
       "role": "document_reference"
@@ -84,21 +84,21 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a6889db776838a5e3db7d12d1c03341af4a43e2cbad2a51efe7f3f6fb0461dc2",
+      "content_sha256": "885afcdecdb5a7f071769f90170ce9dbd1723d1d48def94bb41ade5e4a25868d",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Factor_Domains.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Factor_Domains.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "acf8e609ab37ea5b18440e7d42d4b0376cd89f5ae145481dfc17dfd39925d9cb",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/factor_domains.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "07912eae3bfbaff3d94ce117a8cac521bdc9a465e56dd9f52764ebc73365b401",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains_compat.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/factor_domains_compat.json",
       "role": "document_reference"
     },
     {
@@ -135,7 +135,7 @@
     "RT-05",
     "RT-10"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Over any finite history list H : List Hist with DecidableEq V, state factors through report on H iff state is constant on report-fibers, realized constructively by first-match lookup decodeFin without Classical.choice (OQ-06); on the report image of H, decodeFin is invariant under list reordering/duplication and fallback default changes, while off-image queries return defaultS (RT-10); global UnaryCongruent S phi is equivalent to fiber constancy across all finite lists D : List alpha, whereas fiber constancy on a single fixed list D = [false] is strictly weaker (RT-05).",
   "statement_sha256": "f4681fd57585656712dba3c593d87055b139f44a9cb771ee549ec18bc21776e1",

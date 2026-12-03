@@ -27,7 +27,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "45d6c694dd060ee90750137fa26fc9b80b340104039d561819e5c57e8de1c427",
+      "content_sha256": "95646bc006ae272075ddaea5becaedd5c1b30872dbe64e6ddfd06a4fcf8aedae",
       "kind": "local_disk",
       "path": "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "On the 27 synthetic submissions generated at seed 20261115, the warrant audit and the independently implemented source-checking verdict rule use the same trusted receipt registry and the same metered probe schedule per case. The warrant audit selects the schedule and the control reissues it. Both produce 3 supported, 12 refuted, 11 unresolved, and 1 scope or inconsistency refusal with 0 wrong decisions at 19 probe units each. Decision coverage matches in both the calibration and held-out splits. The fixture labels grade the decisions. The result applies to verdicts on these observations. Independently chosen schedules, probe acquisition outside the model, and attribution fall outside the comparison.",
   "statement_sha256": "edf86aec22137d047461da67d6ca11cc5f16ca90e7b9a3cdfa17295f58a415d0",

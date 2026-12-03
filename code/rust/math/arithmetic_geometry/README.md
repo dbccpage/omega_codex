@@ -1,1 +1,1 @@
-Name match for `fm/lean/math/arithmetic_geometry`. Not a Cargo package.
+Name match for `fm/lean/Math/ArithmeticGeometry`. Not a Cargo package.

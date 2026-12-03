@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "fd685c7f9b1bb51145fb3cefffb2c250ef45ef5e3ceec4059bc38de554c6de51",
+      "content_sha256": "9c6785196d06b9cacb8f11c52bfb304095ea2200a79931b4a33e827ebc240ac1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Exact Rust result registered at DER-16346. Native Lean discharge remains open. Recovered claim (high value): Peres 33 rays: 72 orthogonal pairs, 16 triads, no Kochen-Specker 0/1 colouring Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md (sha256 d420865fda68), ks row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "fddd500c6984e2c0aebfa2b2cc0576183c556873920aa0ce93b78f245c86e4f5",

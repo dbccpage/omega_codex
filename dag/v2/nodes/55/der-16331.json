@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "8667f484857e4394a5e1bceff2afc9bb9cb3adaf8f253a00d7e0935c8fc0767c",
+      "bound_sha256": "8944e95dc8ad75e5838b2f0db1138f8e7d07c022ccbfb41cee4e7f04e0829d46",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_ready_intake_receipts.rs",
       "kind": "rust_check",
@@ -9,7 +9,7 @@
       "target": "test:test_ready_intake_receipts"
     },
     {
-      "content_sha256": "fd685c7f9b1bb51145fb3cefffb2c250ef45ef5e3ceec4059bc38de554c6de51",
+      "content_sha256": "9c6785196d06b9cacb8f11c52bfb304095ea2200a79931b4a33e827ebc240ac1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The original Lean host records the following theorem. Internal differentiation b obeys graded Leibniz for the overlapping cup with the shifted cochain degree. The Rust check binds the declaration and its recorded dependencies to the archived source and successful elaboration.",
   "statement_sha256": "6e49ab1b9163b861f8616138103927aece401b86db5f20bf0c3570345db6f402",

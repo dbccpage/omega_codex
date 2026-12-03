@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-10900 is the historical obligation discharged on its stated terms by the Lean module. This note records the finite census. It does not replace `pairs_append`, `trace_budget`, `short_certificate`, or `reachable_has_short_witness`.
 - **Counterexamples / Excluded Scope** countermodel: a word of length 5 or greater. obstructs: reading the census as every word. countermodel: a letter other than 0 or 1. obstructs: reading the census as every alphabet. countermodel: a move that deletes a one, and any rule list other than the single zero-deletion rule. obstructs: a certificate for a pair the rule does not reach, and a bound for a different rule list. countermodel: concatenation of two arbitrary traces. obstructs: reading these rows as a check of `pairs_append` on every pair of move lists.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/math/Computation/ErasingReach.lean) · [Rust census](../../../code/rust/src/spine/succession/erasing_reach.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/ErasingReach.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/ErasingReach.lean) · [Rust census](../../../code/rust/src/spine/succession/erasing_reach.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/ErasingReach.json)
 
 ## Census
 

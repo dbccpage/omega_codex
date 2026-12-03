@@ -51,7 +51,8 @@ fn retired_lean_copy_cannot_supply_a_relocated_receipt() {
     let scratch = TempDir::new("omega-relocated-lean-").unwrap();
     let root = scratch.path();
     let recorded = "lean4/Computation/SignedSumCount.lean";
-    let canonical = root.join("fm/lean/math/Computation/SignedSumCount.lean");
+    let former = "fm/lean/math/Computation/SignedSumCount.lean";
+    let canonical = root.join("fm/lean/Math/Computation/SignedSumCount.lean");
     let retired = root.join(recorded);
     std::fs::create_dir_all(retired.parent().unwrap()).unwrap();
     std::fs::create_dir_all(canonical.parent().unwrap()).unwrap();
@@ -61,11 +62,14 @@ fn retired_lean_copy_cannot_supply_a_relocated_receipt() {
 
     assert_eq!(recorded_path(root, &retired), canonical);
     assert_eq!(recorded_lean_path(root, &recorded.replace('/', "\\")), canonical);
+    assert_eq!(recorded_lean_path(root, former), canonical);
+    assert_eq!(recorded_path(root, former.replace('/', "\\")), canonical);
     let closure = import_closure(root, "ReceiptConsumer");
     assert_eq!(closure.get(recorded), Some(&sha256_hex(b"-- changed\n")));
 
     std::fs::remove_file(&canonical).unwrap();
     assert_eq!(recorded_path(root, recorded), canonical);
+    assert_eq!(recorded_lean_path(root, former), canonical);
     assert_eq!(recorded_lean_path(root, recorded), canonical);
     assert!(!import_closure(root, "ReceiptConsumer").contains_key(recorded));
 }
@@ -202,10 +206,10 @@ fn test_every_receipt_records_its_current_closure() {
 fn copy_lean_sources(root: &Path) {
     copy_tree(&repo_path("lean4"), &root.join("lean4")).unwrap();
     for name in ["Computation", "FiniteToContinuum", "BornObserver", "NumberTheory", "DitaTorus"] {
-        let rel = format!("fm/lean/math/{name}");
+        let rel = format!("fm/lean/Math/{name}");
         copy_tree(&repo_path(&rel), &root.join(&rel)).unwrap();
     }
-    let entry = "fm/lean/math/DitaTorus.lean";
+    let entry = "fm/lean/Math/DitaTorus.lean";
     std::fs::copy(repo_path(entry), root.join(entry)).unwrap();
 }
 

@@ -117,7 +117,7 @@
       "target": "test:test_wave1_wave2_mutations"
     },
     {
-      "content_sha256": "376b0c123cb97e65d5a377321f0c7b25c0751d54fbaf61cba5fb5fb1c6cbdd4d",
+      "content_sha256": "3a0408c3f6789501d0f9c56d2231bd1d11183e7050e129b1aa6fb2d11e560cce",
       "kind": "local_disk",
       "path": "dag/derivations/11_registered_modules/fermat_primes/README.md",
       "role": "document_reference"
@@ -143,7 +143,7 @@
   "research_map_refs": [
     "N24"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/NumberTheory/FermatPrimes.lean (HYP-N2-M0 and HYP-N2-M1; Init only). (1) With F_n = 2^(2^n) + 1, the product of F_0 to F_(k-1) plus 2 is F_k, every F_n is odd and at least 3, and distinct Fermat numbers are coprime (fermatNum_pos, fermatProd_add_one, fermatProd_add_two, fermatNum_ge_three, fermatNum_mod_two, not_two_dvd_fermatNum, fermatNum_dvd_fermatProd, fermat_coprime). (2) Elementary machinery: primes, Euclid's lemma, binomial coefficients, the Pascal expansion of (a + 1)^n and Fermat's little theorem (dvd_mul_left_of_dvd, dvd_mul_right_of_dvd, isPrime_ge_two, isPrime_dvd, euclid_prime_dvd_mul, binom_eq_zero_of_lt, binom_self, binom_mul_fact, prime_not_dvd_fact, prime_dvd_binom, natSum_add, natSum_mul_left, natSum_dvd, natSum_shift, add_one_pow, pow_prime_succ_mod, pow_prime_mod_eq, mod_add_cancel_dvd, fermat_little_one). (3) The 2-adic order of 2 modulo a prime divisor and the congruences: a prime p dividing F_n has 2^(n+1) dividing p - 1, and 2^(n+2) for n >= 2 (exists_pow_two_mul_odd, pow_mod_eq_one, pow_odd_of_sq_mod_eq_one, order_pow_two_dvd, fermat_prime_ge_three, mod_pred_of_dvd_succ, sq_pred_mod, pow_mod_congr, fermat_factor_euler, fermat_factor_lucas, fermat_factor_lucas_mod). (4) Kernel evaluations: F_0 to F_4 are prime, 641 is prime, divides F_5 and is 1 modulo 128 (noDivFuel_sound, isPrime_of_bounded, fermat_0_prime, fermat_1_prime, fermat_2_prime, fermat_3_prime, fermat_4_prime, fermat_coprime_3_5, prime_641, dvd_641_fermat5, lucas_641_mod_128). (5) Every number at least 2 has a least prime divisor, and Pepin's test: F_n for n >= 1 is prime exactly when 3^((F_n - 1)/2) is -1 modulo F_n (firstDiv_dvd, firstDiv_ge_two, firstDiv_no_lt_dvd, exists_prime_dvd, fermatNum_half_exp, pepin_sufficient, fermatNum_mod_12, pepin_necessary, pepin_iff, pepin_fermat_1). The module has 27 further private lemmas that the receipt does not census.",
   "statement_sha256": "22fc2877d938cc8ab49138c565fe02d649b3d64c1d6878273927a5aae4364caf",

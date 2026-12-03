@@ -17,7 +17,7 @@ aliases:
 - 000_pre_genesis
 - 001_pregenesis
 related:
-- ../4_genesis_primitives/README.md
+- ../004_u1_genesis/primitives/README.md
 - ../002_sn/README.md
 - ../003_mssn/README.md
 - ../000_eschaton/004_oepfp/README.md

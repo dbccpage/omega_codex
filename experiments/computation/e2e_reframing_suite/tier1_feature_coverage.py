@@ -136,7 +136,7 @@ def _t1_fi01_03(ctx: E2EContext) -> dict[str, Any]:
 
 
 def _t1_fi01_04(ctx: E2EContext) -> dict[str, Any]:
-    ssc = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedSumCount.lean")
+    ssc = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedSumCount.lean")
     require(ssc.exists(), f"Missing {ssc}")
     raw = ssc.read_bytes()
     require_eq(len(raw), PINNED_SIGNED_SUM_COUNT_BYTES, "SignedSumCount.lean byte count")
@@ -376,7 +376,7 @@ def _t1_fi03_05(ctx: E2EContext) -> dict[str, Any]:
         "Computation.SignedTensorCrossing" in root_lake,
         "Root lakefile.toml must register Computation.SignedTensorCrossing",
     )
-    lean_file = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean")
+    lean_file = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedTensorCrossing.lean")
     require(lean_file.exists(), f"Missing {lean_file}")
 
     lake_bin = str(ctx.tool("lake"))
@@ -459,7 +459,7 @@ def _t1_fi04_04(ctx: E2EContext) -> dict[str, Any]:
     )
     require(probe["decl_count"] >= 5, "SignedTensorCrossing declarations present")
     require(probe["theorem_count"] >= 1, "SignedTensorCrossing theorems present")
-    lean_txt = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean").read_text(
+    lean_txt = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedTensorCrossing.lean").read_text(
         encoding="utf-8"
     )
     require("sigma" in lean_txt or "phi" in lean_txt, "Octonion sign/phase defined in Lean")
@@ -525,7 +525,7 @@ def _t1_fi05_03(ctx: E2EContext) -> dict[str, Any]:
 
 
 def _t1_fi05_04(ctx: E2EContext) -> dict[str, Any]:
-    lean_path = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean")
+    lean_path = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedTensorCrossing.lean")
     txt = lean_path.read_text(encoding="utf-8")
     require(
         "CountDerivLowerBounds" in txt and "ConstructiveRationalHost" in txt,
@@ -584,7 +584,7 @@ def _t1_fi06_02(ctx: E2EContext) -> dict[str, Any]:
 
 def _t1_fi06_03(ctx: E2EContext) -> dict[str, Any]:
     payload, _ = load_replay_json(ctx)
-    lean_txt = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean").read_text(
+    lean_txt = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedTensorCrossing.lean").read_text(
         encoding="utf-8"
     )
     raw_json = json.dumps(payload, sort_keys=True).lower()
@@ -605,7 +605,7 @@ def _t1_fi06_04(ctx: E2EContext) -> dict[str, Any]:
     payload, _ = load_replay_json(ctx)
     oa = oracle_a_crossing3_summary()
     require_eq(oa["ranks_f2"]["row"], (64, 8, 8), "Oracle A F2 rank collapse")
-    lean_txt = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean").read_text(
+    lean_txt = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedTensorCrossing.lean").read_text(
         encoding="utf-8"
     )
     raw_json = json.dumps(payload, sort_keys=True).lower()
@@ -721,7 +721,7 @@ def _t1_fi08_02(ctx: E2EContext) -> dict[str, Any]:
 
 
 def _t1_fi08_03(ctx: E2EContext) -> dict[str, Any]:
-    lean_path = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean")
+    lean_path = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedTensorCrossing.lean")
     require(lean_path.is_file(), f"Missing {lean_path}")
     lean_raw = lean_path.read_text(encoding="utf-8")
     require(scan_lean_bypass_hazards(lean_raw)["is_core_clean"], "Lean bypass scan clean")
@@ -852,7 +852,7 @@ def _t1_fi09_04(ctx: E2EContext) -> dict[str, Any]:
 
 
 def _t1_fi09_05(ctx: E2EContext) -> dict[str, Any]:
-    lean_txt = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean").read_text(
+    lean_txt = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedTensorCrossing.lean").read_text(
         encoding="utf-8"
     )
     rust_txt = ctx.repo_root.joinpath("code", "rust", "math", "information_theory", "signed_tensor_crossing.rs").read_text(
@@ -1086,7 +1086,7 @@ def _t1_fi13_01(ctx: E2EContext) -> dict[str, Any]:
     require_eq(db["mixed"]["models"], 3, "mixed models == 3")
     require_eq(db["mixed"]["signed_sum"], -2, "mixed S == -2")
     require_eq(
-        sha256_file(ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedSumCount.lean")),
+        sha256_file(ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedSumCount.lean")),
         PINNED_SIGNED_SUM_COUNT_SHA256,
         "SignedSumCount.lean untouched",
     )
@@ -1350,7 +1350,7 @@ def _t1_fi15_05(ctx: E2EContext) -> dict[str, Any]:
 
 
 def _t1_fi16_01(ctx: E2EContext) -> dict[str, Any]:
-    p_root = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean")
+    p_root = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedTensorCrossing.lean")
     p_u0 = ctx.repo_root.joinpath(
         "experiments",
         "computation",

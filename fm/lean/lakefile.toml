@@ -47,7 +47,8 @@ roots = [
 [[lean_lib]]
 name = "GenesisFoundations"
 srcDir = "U1"
-roots = ["ComputationDescent", "EncounterAlignment", "EncounterCollision", "Eschaton", "PartialObservation", "ReciprocalHandoff"]
+roots = ["ComputationDescent", "EncounterAlignment", "EncounterCollision", "Eschaton", "PartialObservation", "ReciprocalHandoff",
+  "GenesisReadings", "GenesisPassage", "GenesisRealization", "GenesisRoster", "U1Genesis"]
 
 [[lean_lib]]
 name = "GenesisPrototype"
@@ -594,7 +595,7 @@ roots = ["Tfqm.LggrFiniteResults"]
 
 [[lean_lib]]
 name = "CheckpointMath"
-srcDir = "math"
+srcDir = "Math"
 roots = [
   "BornObserver.DiagonalRetraction",
   "Computation.BinaryCoding",

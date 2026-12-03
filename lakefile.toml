@@ -74,7 +74,7 @@ defaultTargets = [
 
 [[lean_lib]]
 name = "DitaTorus"
-srcDir = "fm/lean/math"
+srcDir = "fm/lean/Math"
 
 [[lean_lib]]
 name = "PrimitiveDifference"
@@ -881,7 +881,7 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "FiniteToContinuum"
-srcDir = "fm/lean/math"
+srcDir = "fm/lean/Math"
 roots = [
   "FiniteToContinuum.Owe10FiniteTerms",
   "FiniteToContinuum.FiniteCyclicDuality",
@@ -903,7 +903,7 @@ roots = [
 # Computation wave (atlas/archive/090_computation_complexity_pvnp, TFQM@fdf9bbd6); core only, no Mathlib.
 [[lean_lib]]
 name = "Computation"
-srcDir = "fm/lean/math"
+srcDir = "fm/lean/Math"
 roots = [
   "Computation.Rewriting",
   "Computation.BooleFromDifference",
@@ -1012,7 +1012,7 @@ roots = ["MUB.AgreementMargin", "MUB.CenterLocus", "MUB.CubeFibers", "MUB.FrameP
 # Track N2 (HYP-N2-M0 / HYP-N2-M1): Fermat numbers, Goldbach coprimality, Euler-Lucas congruence; core only.
 [[lean_lib]]
 name = "NumberTheory"
-srcDir = "fm/lean/math"
+srcDir = "fm/lean/Math"
 roots = [
   "NumberTheory.FermatPrimes"
 ]
@@ -1207,7 +1207,7 @@ roots = ["BlackHoles.ReportFibre", "BlackHoles.FibreSizeInvariance", "BlackHoles
 
 [[lean_lib]]
 name = "BornObserver"
-srcDir = "fm/lean/math"
+srcDir = "fm/lean/Math"
 roots = [
   # Diagonal retraction on Z[i] matrices (DER-12400); core only.
   "BornObserver.DiagonalRetraction"
@@ -1658,3 +1658,8 @@ roots = ["OmegaCodexEschaton.SuccessionDuration"]
 name = "EschatonTransportObstruction"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.TransportObstruction"]
+
+[[lean_lib]]
+name = "U0Studies"
+srcDir = "fm/lean/U0"
+roots = ["U0Beginning", "CueWindows", "Participation", "ConcernRetake", "KeepEndorsement"]

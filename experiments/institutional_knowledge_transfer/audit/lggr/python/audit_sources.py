@@ -15,7 +15,9 @@ from selected import PROMOTIONS
 
 OUTPUT = Path(__file__).resolve().parents[1]
 ROOT = next(parent for parent in OUTPUT.parents if (parent / "dag/derivation_dag.json").is_file())
-BASE = Path("atlas/archive/100_lggr")
+RECORDED_ARCHIVE = Path("atlas/archive/100_lggr")
+CURRENT_ARCHIVE = Path("atlas/archive/005_local_green_global_red_lggr")
+BASE = RECORDED_ARCHIVE
 SUB = Path("dag/derivations/lggr")
 ROMAN = ("I", "II", "III", "IV", "V", "VI", "VII", "VIII")
 LEDGER_COUNT = (56, 16, 24, 16, 12, 7, 14, 14)
@@ -698,8 +700,12 @@ def run():
             "raw_dependencies.json":raw_graph(sub,canonical,registered), "finite_receipt.json":finite_replay(packages[7])}
 
 
+def archive_in(checkout):
+    return CURRENT_ARCHIVE if (checkout / CURRENT_ARCHIVE).is_dir() else RECORDED_ARCHIVE
+
+
 def main():
-    global ROOT
+    global ROOT, BASE
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check",action="store_true",help="Compare results to the saved records without writing.")
     parser.add_argument("--compare-checkout",type=Path,help="Also compare all supplied package bytes in a second local checkout.")
@@ -722,7 +728,7 @@ def main():
         import io, tarfile, tempfile
         raw = subprocess.check_output(
             ["git", "-c", "core.autocrlf=false", "archive", "--format=tar", PIN,
-             "atlas/archive/100_lggr", "dag/derivations/lggr", "dag/derivation_dag.json",
+             str(RECORDED_ARCHIVE), "dag/derivations/lggr", "dag/derivation_dag.json",
              "lean4/LGGR",
              "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
              "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
@@ -737,11 +743,14 @@ def main():
     elif args.source_checkout is None:
         args.source_checkout = repo
     ROOT = args.source_checkout.resolve()
+    BASE = archive_in(ROOT)
     out=run()
     files=[f for p in out["sources.json"]["packages"] for f in p["archive_files"]]
     if args.compare_checkout:
+        comparison_archive = args.compare_checkout / archive_in(args.compare_checkout)
         for item in files:
-            require(digest((args.compare_checkout/item["path"]).read_bytes())==item["sha256"], f"alternate checkout differs: {item['path']}")
+            relative = Path(item["path"]).relative_to(BASE)
+            require(digest((comparison_archive / relative).read_bytes())==item["sha256"], f"alternate checkout differs: {item['path']}")
         head = subprocess.check_output(["git","-C",str(args.compare_checkout),"rev-parse","HEAD"],text=True).strip()
         out["comparison_receipt.json"]={"audited_worktree_revision":PIN,"comparison_revision":head,"repository":"omega_codex",
             "relative_source_directory":BASE.as_posix(),"package_file_count":len(files),"matched_raw_sha256_count":len(files),

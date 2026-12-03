@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "toolchain": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "source_revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+  "reconstruction_base": "6e27b5acbc7066593bca88a88be6c0fb3b639051",
+  "modules": {
+    "GenesisReadings": {
+      "source_sha256": "c19d20699943d178e0149c372ae8f335d4057e94d5e3f510b034c87cd636cc01",
+      "theorems": [
+        {
+          "name": "OmegaCodex.U1.GenesisReadings.reading_eq_iff",
+          "type": "OmegaCodex.U1.GenesisReadings.reading_eq_iff (cols : List (List Nat)) (i j : Nat) : OmegaCodex.U1.GenesisReadings.columnReading cols i = OmegaCodex.U1.GenesisReadings.columnReading cols j ↔ ∀ (c : List Nat), c ∈ cols → (i ∈ c ↔ j ∈ c)",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.GenesisReadings.zero_iff_reading",
+          "type": "OmegaCodex.U1.GenesisReadings.zero_iff_reading (cols : List (List Nat)) (i j : Nat) : PrimitivePassage.zeroP cols i j = true ↔ OmegaCodex.U1.GenesisReadings.columnReading cols i = OmegaCodex.U1.GenesisReadings.columnReading cols j",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.GenesisReadings.mem_contextColumn",
+          "type": "OmegaCodex.U1.GenesisReadings.mem_contextColumn (r : Derivation.Regime) (c : Derivation.Ctx) (d : Fin r.data) : ↑d ∈ OmegaCodex.U1.GenesisReadings.contextColumn r c ↔ Derivation.derivable r (Derivation.plug c ↑d)",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.GenesisReadings.collapsed_iff_zero",
+          "type": "OmegaCodex.U1.GenesisReadings.collapsed_iff_zero (r : Derivation.Regime) (i j : Fin r.data) : Derivation.collapsed r ↑i ↑j ↔ PrimitivePassage.zeroP (OmegaCodex.U1.GenesisReadings.contextColumns r) ↑i ↑j = true",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.GenesisReadings.returned_context_sound",
+          "type": "OmegaCodex.U1.GenesisReadings.returned_context_sound {r : Derivation.Regime} {i j : Fin r.data} {c : Derivation.Ctx} (found : OmegaCodex.U1.GenesisReadings.separatingContext r i j = some c) : Derivation.wfCtx r c ∧ ¬(Derivation.derivable r (Derivation.plug c ↑i) ↔ Derivation.derivable r (Derivation.plug c ↑j))",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.GenesisReadings.separatingContext_spec",
+          "type": "OmegaCodex.U1.GenesisReadings.separatingContext_spec (r : Derivation.Regime) (i j : Fin r.data) : (OmegaCodex.U1.GenesisReadings.separatingContext r i j).isSome = true ↔ Derivation.separable r ↑i ↑j",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.GenesisReadings.collapsed_iff_view",
+          "type": "OmegaCodex.U1.GenesisReadings.collapsed_iff_view (r : Derivation.Regime) (i j : Fin r.data) : Derivation.collapsed r ↑i ↑j ↔ OmegaCodex.U1.GenesisReadings.contextView r i = OmegaCodex.U1.GenesisReadings.contextView r j",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.GenesisReadings.separated_positions",
+          "type": "OmegaCodex.U1.GenesisReadings.separated_positions {r : Derivation.Regime} {i j : Fin r.data} (h : Derivation.separable r ↑i ↑j) : i ≠ j",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.GenesisReadings.readout_descends_iff",
+          "type": "OmegaCodex.U1.GenesisReadings.readout_descends_iff (r : Derivation.Regime) {Y : Type} (f : Fin r.data → Y) : (∃ g, ∀ (i : Fin r.data), g (DiffInterface.ObsQuotient.mk (DiffInterface.kernelObs (OmegaCodex.U1.GenesisReadings.contextView r)) i) = f i) ↔ ∀ (i j : Fin r.data), Derivation.collapsed r ↑i ↑j → f i = f j",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.GenesisReadings.context_warrant_iff",
+          "type": "OmegaCodex.U1.GenesisReadings.context_warrant_iff (r : Derivation.Regime) (claim : Fin r.data → Prop) (here : Fin r.data) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.GenesisReadings.contextView r) claim here ↔ ∀ (i : Fin r.data), Derivation.collapsed r ↑i ↑here → claim i",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    "GenesisPassage": {
+      "source_sha256": "3e017d6ec132533272ed30f861c66f5ac0c61b8d3a52ed7b5ad297f2b247e31e",
+      "theorems": [
+        {
+          "name": "OmegaCodex.U1.GenesisPassage.obstruction_before",
+          "type": "OmegaCodex.U1.GenesisPassage.obstruction_before (events : List PrimitivePassage.PEvent) (i j : Fin (PrimitivePassage.replayP events PrimitivePassage.genesisP).occ.length) (active : PrimitivePassage.obstP (PrimitivePassage.replayP events PrimitivePassage.genesisP) ↑i ↑j = true) : have s := PrimitivePassage.replayP events PrimitivePassage.genesisP; (↑i, ↑j) ∈ s.wit ∧ (↑i, ↑j) ∈ s.asserted ∧ i ≠ j ∧ ¬OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.GenesisPassage.positionView s) (fun k => k = i) i",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.GenesisPassage.identifies_of_singleton",
+          "type": "OmegaCodex.U1.GenesisPassage.identifies_of_singleton {n : Nat} (s : PrimitivePassage.PState) (i : Fin n) {cols : List (List Nat)} (obs : s.obs = some cols) (member : [↑i] ∈ cols) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.GenesisPassage.positionView s) (fun k => k = i) i",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.GenesisPassage.repair_identifies",
+          "type": "OmegaCodex.U1.GenesisPassage.repair_identifies (events : List PrimitivePassage.PEvent) (i j : Fin (PrimitivePassage.replayP events PrimitivePassage.genesisP).occ.length) (active : PrimitivePassage.obstP (PrimitivePassage.replayP events PrimitivePassage.genesisP) ↑i ↑j = true) (live : (PrimitivePassage.replayP events PrimitivePassage.genesisP).halted = false) (license : (PrimitivePassage.replayP events PrimitivePassage.genesisP).licensed = true) : have s := PrimitivePassage.replayP events PrimitivePassage.genesisP; have block := [PrimitivePassage.PEvent.setBudget 1, PrimitivePassage.PEvent.addCol [↑i]]; have after := PrimitivePassage.replayP block s; block ∈ PrimitivePassage.nextFamilyP s ∧ after.occ = s.occ ∧ after.budget = 0 ∧ PrimitivePassage.obstP after ↑i ↑j = false ∧ (∃ cols, s.obs = some cols ∧ after.obs = some (cols ++ [[↑i]])) ∧ OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.GenesisPassage.positionView after) (fun k => k = i) i",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.GenesisPassage.trace_reading",
+          "type": "OmegaCodex.U1.GenesisPassage.trace_reading {n : Nat} (s : PrimitivePassage.PState) (records : List TraceAlgebra.TRecord) (aligned : TraceAlgebra.Aligned s records) (i : Fin n) : OmegaCodex.U1.GenesisPassage.positionView (TraceAlgebra.endState s records) i = OmegaCodex.U1.GenesisPassage.positionView (PrimitivePassage.replayP (TraceAlgebra.eraseTrace records) s) i",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    "GenesisRealization": {
+      "source_sha256": "f26f68de9e30fe11e1244da2eb8a1bb5a7869168b8e7ab1a6df9533310de7146",
+      "theorems": [
+        {
+          "name": "OmegaCodex.U1.GenesisRealization.install_exact",
+          "type": "OmegaCodex.U1.GenesisRealization.install_exact {n : Nat} {s : PrimitivePassage.PState} (terms : OmegaCodex.U1.GenesisRealization.Prepared n s) {old : List (List Nat)} (obs : s.obs = some old) (cs : List (List Nat)) (bounds : ∀ (c : List Nat), c ∈ cs → ∀ (p : Nat), p ∈ c → p < n) : have t := PrimitivePassage.replayP (OmegaCodex.U1.GenesisRealization.columnEvents cs) s; OmegaCodex.U1.GenesisRealization.Prepared n t ∧ ∃ out, t.obs = some out ∧ ∀ (i j : Fin n), PrimitivePassage.zeroP out ↑i ↑j = true ↔ PrimitivePassage.zeroP old ↑i ↑j = true ∧ PrimitivePassage.zeroP cs ↑i ↑j = true",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.GenesisRealization.realize_regime",
+          "type": "OmegaCodex.U1.GenesisRealization.realize_regime (r : Derivation.Regime) {s : PrimitivePassage.PState} (terms : OmegaCodex.U1.GenesisRealization.Prepared r.data s) (empty : s.obs = some []) : have t := PrimitivePassage.replayP (OmegaCodex.U1.GenesisRealization.columnEvents (OmegaCodex.U1.GenesisReadings.contextColumns r)) s; ∃ out, t.obs = some out ∧ ∀ (i j : Fin r.data), PrimitivePassage.zeroP out ↑i ↑j = true ↔ Derivation.collapsed r ↑i ↑j",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    "GenesisRoster": {
+      "source_sha256": "a66c59f578e7cd9d70e3fd892197ddd9fb245c8bae5ddbfe843b93a3c062049a",
+      "theorems": [
+        {
+          "name": "OmegaCodex.U1.GenesisRoster.prepare_from_genesis",
+          "type": "OmegaCodex.U1.GenesisRoster.prepare_from_genesis (n : Nat) : have s := PrimitivePassage.replayP (OmegaCodex.U1.GenesisRoster.prepareEvents n) PrimitivePassage.genesisP; OmegaCodex.U1.GenesisRealization.Prepared n s ∧ s.obs = some []",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ]
+    },
+    "U1Genesis": {
+      "source_sha256": "316ee08b429897b545945a98a98fedf0029635b59ae57e4e81a977da5f192a9b",
+      "theorems": [
+        {
+          "name": "OmegaCodex.U1.Genesis.compiled_same_iff",
+          "type": "OmegaCodex.U1.Genesis.compiled_same_iff (r : Derivation.Regime) {s : PrimitivePassage.PState} (terms : OmegaCodex.U1.GenesisRealization.Prepared r.data s) (empty : s.obs = some []) (i j : Fin r.data) : OmegaCodex.U1.Genesis.compiledView r s i = OmegaCodex.U1.Genesis.compiledView r s j ↔ Derivation.collapsed r ↑i ↑j",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.Genesis.compiled_warrant_iff",
+          "type": "OmegaCodex.U1.Genesis.compiled_warrant_iff (r : Derivation.Regime) {s : PrimitivePassage.PState} (terms : OmegaCodex.U1.GenesisRealization.Prepared r.data s) (empty : s.obs = some []) (claim : Fin r.data → Prop) (here : Fin r.data) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.Genesis.compiledView r s) claim here ↔ ∀ (k : Fin r.data), Derivation.collapsed r ↑k ↑here → claim k",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.Genesis.from_genesis",
+          "type": "OmegaCodex.U1.Genesis.from_genesis (r : Derivation.Regime) : ∃ cols, (PrimitivePassage.replayP (OmegaCodex.U1.Genesis.program r) PrimitivePassage.genesisP).obs = some cols ∧ ∀ (i j : Fin r.data), PrimitivePassage.zeroP cols ↑i ↑j = true ↔ Derivation.collapsed r ↑i ↑j",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.Genesis.same_from_genesis",
+          "type": "OmegaCodex.U1.Genesis.same_from_genesis (r : Derivation.Regime) (i j : Fin r.data) : OmegaCodex.U1.GenesisPassage.positionView (PrimitivePassage.replayP (OmegaCodex.U1.Genesis.program r) PrimitivePassage.genesisP) i = OmegaCodex.U1.GenesisPassage.positionView (PrimitivePassage.replayP (OmegaCodex.U1.Genesis.program r) PrimitivePassage.genesisP) j ↔ Derivation.collapsed r ↑i ↑j",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.Genesis.warrant_from_genesis",
+          "type": "OmegaCodex.U1.Genesis.warrant_from_genesis (r : Derivation.Regime) (claim : Fin r.data → Prop) (here : Fin r.data) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.GenesisPassage.positionView (PrimitivePassage.replayP (OmegaCodex.U1.Genesis.program r) PrimitivePassage.genesisP)) claim here ↔ ∀ (k : Fin r.data), Derivation.collapsed r ↑k ↑here → claim k",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.Genesis.compiled_fixed_reader",
+          "type": "OmegaCodex.U1.Genesis.compiled_fixed_reader (r : Derivation.Regime) {s : PrimitivePassage.PState} (terms : OmegaCodex.U1.GenesisRealization.Prepared r.data s) (empty : s.obs = some []) (bit : Fin r.data → Bool) (constant : ∀ (i j : Fin r.data), Derivation.collapsed r ↑i ↑j → bit i = bit j) : have O := DiffInterface.kernelObs (OmegaCodex.U1.Genesis.compiledView r s); ∃ reader, (∀ (i : Fin r.data), reader (DiffInterface.ObsQuotient.mk O i) = bit i) ∧ (∀ (other : DiffInterface.ObsQuotient O → Bool), (∀ (i : Fin r.data), other (DiffInterface.ObsQuotient.mk O i) = bit i) → other = reader) ∧ ∀ (claim : Fin r.data → Prop) (here : Fin r.data), OmegaCodex.Cosmos.EncounterPerformance.ReaderWarrantsAt id (fun i => bit i = true) claim here ↔ OmegaCodex.Cosmos.EncounterPerformance.ReaderWarrantsAt (DiffInterface.ObsQuotient.mk O) (fun q => reader q = true) claim here",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.Genesis.reciprocal_iff",
+          "type": "OmegaCodex.U1.Genesis.reciprocal_iff {H L R V W : Type} (left : H → V) (right : H → W) (leftIndex : H → L) (rightIndex : H → R) (pairing : L → R → Prop) (leftAct rightAct : H → Prop) (here : H) : have aligned := fun k => Eschaton.Encounter.RecognizedAt pairing (leftIndex k) (rightIndex k); OmegaCodex.Cosmos.PrimitiveVocabulary.Witness left leftAct (fun k => aligned k ∧ rightAct k) here ∧ OmegaCodex.Cosmos.PrimitiveVocabulary.Witness right rightAct (fun k => aligned k ∧ leftAct k) here ↔ ∀ (k : H), left k = left here ∨ right k = right here → aligned k ∧ leftAct k ∧ rightAct k",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.Genesis.reciprocal_from_genesis_iff",
+          "type": "OmegaCodex.U1.Genesis.reciprocal_from_genesis_iff {H L R : Type} (l r : Derivation.Regime) (leftPos : H → Fin l.data) (rightPos : H → Fin r.data) (leftIndex : H → L) (rightIndex : H → R) (pairing : L → R → Prop) (leftAct rightAct : H → Prop) (here : H) : have left := fun k => OmegaCodex.U1.GenesisPassage.positionView (PrimitivePassage.replayP (OmegaCodex.U1.Genesis.program l) PrimitivePassage.genesisP) (leftPos k); have right := fun k => OmegaCodex.U1.GenesisPassage.positionView (PrimitivePassage.replayP (OmegaCodex.U1.Genesis.program r) PrimitivePassage.genesisP) (rightPos k); have aligned := fun k => Eschaton.Encounter.RecognizedAt pairing (leftIndex k) (rightIndex k); OmegaCodex.Cosmos.PrimitiveVocabulary.Witness left leftAct (fun k => aligned k ∧ rightAct k) here ∧ OmegaCodex.Cosmos.PrimitiveVocabulary.Witness right rightAct (fun k => aligned k ∧ leftAct k) here ↔ ∀ (k : H), Derivation.collapsed l ↑(leftPos k) ↑(leftPos here) ∨ Derivation.collapsed r ↑(rightPos k) ↑(rightPos here) → aligned k ∧ leftAct k ∧ rightAct k",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.Genesis.replay_cannot_identify_sender",
+          "type": "OmegaCodex.U1.Genesis.replay_cannot_identify_sender {V : Type} (receiver tester : OmegaCodex.U1.LocalContactWarrant.Port) (cue slot : Bool) (encode : (OmegaCodex.U1.FixedCueResponse.Grip Bool × OmegaCodex.U1.FixedCueResponse.Grip Bool) × OmegaCodex.U1.FixedCueResponse.Grip Bool × OmegaCodex.U1.FixedCueResponse.Grip Bool → List PrimitivePassage.PEvent) (read : PrimitivePassage.PState → V) : ¬OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (fun run => read (PrimitivePassage.replayP (encode (OmegaCodex.U1.FixedCueResponse.pool tester cue run)) PrimitivePassage.genesisP)) (fun run => OmegaCodex.U1.FixedCueResponse.driverAtPeer receiver (OmegaCodex.U1.FixedCueResponse.inSlot run slot) = OmegaCodex.Cosmos.TwoSidedCorrection.Driver.person) (OmegaCodex.U1.FixedCueResponse.genuine cue)",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.Genesis.Example.preparedTwo",
+          "type": "OmegaCodex.U1.Genesis.Example.preparedTwo : OmegaCodex.U1.GenesisRealization.Prepared 2 (PrimitivePassage.replayP OmegaCodex.U1.Genesis.Example.setup PrimitivePassage.genesisP)",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.Genesis.Example.unary_run",
+          "type": "OmegaCodex.U1.Genesis.Example.unary_run : OmegaCodex.U1.Genesis.Example.unary.wf ∧ OmegaCodex.U1.GenesisReadings.contextColumns OmegaCodex.U1.Genesis.Example.unary = [[0]] ∧ (OmegaCodex.U1.GenesisReadings.separatingContext OmegaCodex.U1.Genesis.Example.unary 0 1).isSome = true ∧ OmegaCodex.U1.Genesis.compiledView OmegaCodex.U1.Genesis.Example.unary (PrimitivePassage.replayP OmegaCodex.U1.Genesis.Example.setup PrimitivePassage.genesisP) 0 = some [true] ∧ OmegaCodex.U1.Genesis.compiledView OmegaCodex.U1.Genesis.Example.unary (PrimitivePassage.replayP OmegaCodex.U1.Genesis.Example.setup PrimitivePassage.genesisP) 1 = some [false]",
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "name": "OmegaCodex.U1.Genesis.Example.pool_only",
+          "type": "OmegaCodex.U1.Genesis.Example.pool_only : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (fun c => (OmegaCodex.U1.LocalContactWarrant.ownContact OmegaCodex.U1.LocalContactWarrant.Port.left c, OmegaCodex.U1.LocalContactWarrant.ownContact OmegaCodex.U1.LocalContactWarrant.Port.right c)) OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live ∧ ¬OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.LocalContactWarrant.ownContact OmegaCodex.U1.LocalContactWarrant.Port.left) OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live ∧ ¬OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.LocalContactWarrant.ownContact OmegaCodex.U1.LocalContactWarrant.Port.right) OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live",
+          "axioms": []
+        }
+      ]
+    }
+  },
+  "controls": {
+    "file": "U1ProgramControls.lean",
+    "lean_source": "import U1Genesis\n\nnamespace U1ProgramControls\n\nopen Derivation PrimitivePassage\nopen OmegaCodex.U1.GenesisReadings OmegaCodex.U1.GenesisPassage\nopen OmegaCodex.U1.GenesisRealization OmegaCodex.U1.GenesisRoster OmegaCodex.U1.Genesis\nopen OmegaCodex.Cosmos.EncounterPerformance OmegaCodex.U1.FixedCueResponse\n\nprivate def bare (n : Nat) : Regime := ⟨n, [], [], [], []⟩\nprivate def run (r : Regime) := replayP (program r) genesisP\n\ntheorem empty_roster : (run (bare 0)).occ = [] ∧ (run (bare 0)).obs = some [] := ⟨rfl, rfl⟩\n\ntheorem absent_and_declared :\n    positionView genesisP (0 : Fin 2) = none ∧\n    positionView (run (bare 2)) (0 : Fin 2) = some [] ∧\n    positionView (run (bare 2)) (1 : Fin 2) = some [] ∧\n    separatingContext (bare 2) (0 : Fin 2) (1 : Fin 2) = none := ⟨rfl, rfl, rfl, rfl⟩\n\ntheorem two_blind_positions :\n    ¬ WarrantsAt (positionView (n := 2) (run (bare 2))) (fun k => k = 0) 0 := by\n  intro yes\n  have rival := (warrantsAt_iff _ _ _).mp yes (1 : Fin 2) rfl\n  exact (by decide : (1 : Fin 2) ≠ 0) rival\n\ntheorem form_instance_and_rule :\n    let noInstance : Regime := {Example.unary with insts := []}\n    let allTuples : Regime := {noInstance with rules := [0]}\n    contextColumns noInstance = [[]] ∧ contextColumns allTuples = [[0, 1]] ∧\n    (run noInstance).obs = some [] ∧ (run allTuples).obs = some [] ∧\n    (run Example.unary).obs = some [[0]] := ⟨rfl, rfl, rfl, rfl, rfl⟩\n\nprivate def three : Regime := ⟨3, [1], [(0, [0])], [], []⟩\n\ntheorem actual_context :\n    separatingContext three (0 : Fin 3) (1 : Fin 3) = some ⟨0, [none]⟩ ∧ separatingContext three (1 : Fin 3) (2 : Fin 3) = none ∧\n    positionView (run three) (0 : Fin 3) = some [true] ∧\n    positionView (run three) (1 : Fin 3) = positionView (run three) (2 : Fin 3) :=\n  ⟨rfl, rfl, rfl, rfl⟩\n\nprivate def lastOnly : Regime := ⟨3, [1], [(0, [2])], [], []⟩\nprivate def leftView (k : Fin 3) := positionView (run three) k\nprivate def rightView (k : Fin 3) := positionView (run lastOnly) k\n\ntheorem two_compiled_readers :\n    WarrantsAt (fun k => (leftView k, rightView k)) (fun k => k = 1) 1 ∧\n    ¬ WarrantsAt leftView (fun k => k = 1) 1 ∧ ¬ WarrantsAt rightView (fun k => k = 1) 1 := by\n  refine ⟨(warrantsAt_iff _ _ _).mpr (by decide), ?_, ?_⟩\n  · intro yes\n    exact (by decide : (2 : Fin 3) ≠ 1) ((warrantsAt_iff _ _ _).mp yes 2 rfl)\n  · intro yes\n    exact (by decide : (0 : Fin 3) ≠ 1) ((warrantsAt_iff _ _ _).mp yes 0 rfl)\n\nprivate def before := replayP Example.setup genesisP\n\ntheorem redundant_columns :\n    let t := replayP (columnEvents [[0], [0], [1], []]) before\n    t.obs = some [[0]] ∧ t.budget = 1 ∧ (zeroP [[0]] 0 1 = false) := ⟨rfl, rfl, rfl⟩\n\ntheorem withheld_terms :\n    (step before (.addCol [0])).obs = some [] ∧\n    (replayP (columnEvents [[0]]) (step before (.setLicense false))).obs = some [] ∧\n    (replayP (columnEvents [[0]]) before).obs = some [[0]] := ⟨rfl, rfl, rfl⟩\n\nprivate def encode (record : (Grip Bool × Grip Bool) × (Grip Bool × Grip Bool)) :=\n  if record.1.1.force != record.1.2.force then program Example.unary else program (bare 2)\n\nprivate def rival := replaceAt .left false true .standIn\nprivate def received (h : Run) := positionView (replayP (encode (pool .left false h)) genesisP) (0 : Fin 2)\n\ntheorem same_repaired_record :\n    pool .left false rival = pool .left false (genuine false) ∧\n    received (genuine false) = some [true] ∧ received rival = some [true] ∧\n    (inSlot rival true).leftMoved = true ∧ (inSlot rival true).rightMoved = true ∧\n    driverAtPeer .left (inSlot (genuine false) true) = .person ∧\n    driverAtPeer .left (inSlot rival true) = .standIn := ⟨rfl, rfl, rfl, rfl, rfl, rfl, rfl⟩\n\ntheorem position_and_cause :\n    WarrantsAt (positionView (n := 2) (run Example.unary)) (fun k => k = 0) 0 ∧\n    ¬ WarrantsAt received (fun h => driverAtPeer .left (inSlot h true) = .person) (genuine false) := by\n  refine ⟨identifies_of_singleton _ _ (cols := [[0]]) rfl (by simp), ?_⟩\n  intro yes\n  have falseCause := (warrantsAt_iff _ _ _).mp yes rival (same_repaired_record.2.2.1.trans same_repaired_record.2.1.symm)\n  exact OmegaCodex.Cosmos.TwoSidedCorrection.Driver.noConfusion falseCause\n\n-- Enumerate the eight possible columns on three positions. Compare every ordered\n-- pair after each two-column program against direct membership in its input.\nprivate def masks : List (List Nat) := [[], [0], [1], [2], [0,1], [0,2], [1,2], [0,1,2]]\nprivate def allTables : Bool := Id.run do\n  let start := replayP (prepareEvents 3) genesisP\n  for c in masks do\n    for d in masks do\n      let some stored := (replayP (columnEvents [c,d]) start).obs | return false\n      for i in List.range 3 do\n        for j in List.range 3 do\n          let agrees := (c.contains i == c.contains j) && (d.contains i == d.contains j)\n          if zeroP stored i j != agrees then return false\n  return true\n\n#guard masks.length = 8\n#guard allTables\n\nend U1ProgramControls\n\n#print axioms U1ProgramControls.empty_roster\n#print axioms U1ProgramControls.absent_and_declared\n#print axioms U1ProgramControls.two_blind_positions\n#print axioms U1ProgramControls.form_instance_and_rule\n#print axioms U1ProgramControls.actual_context\n#print axioms U1ProgramControls.two_compiled_readers\n#print axioms U1ProgramControls.redundant_columns\n#print axioms U1ProgramControls.withheld_terms\n#print axioms U1ProgramControls.same_repaired_record\n#print axioms U1ProgramControls.position_and_cause\n",
+    "sha256": "441c6d7fdb69d3b690bae04f24161d26c39293d1501dffba6f4fbc54474cae42",
+    "axioms": {
+      "U1ProgramControls.empty_roster": [
+        "Quot.sound",
+        "propext"
+      ],
+      "U1ProgramControls.absent_and_declared": [
+        "Quot.sound",
+        "propext"
+      ],
+      "U1ProgramControls.two_blind_positions": [
+        "Quot.sound",
+        "propext"
+      ],
+      "U1ProgramControls.form_instance_and_rule": [
+        "Quot.sound",
+        "propext"
+      ],
+      "U1ProgramControls.actual_context": [
+        "Quot.sound",
+        "propext"
+      ],
+      "U1ProgramControls.two_compiled_readers": [
+        "Quot.sound",
+        "propext"
+      ],
+      "U1ProgramControls.redundant_columns": [
+        "Quot.sound",
+        "propext"
+      ],
+      "U1ProgramControls.withheld_terms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "U1ProgramControls.same_repaired_record": [
+        "Quot.sound",
+        "propext"
+      ],
+      "U1ProgramControls.position_and_cause": [
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "finite_check": "All ordered pairs of the eight canonical subset columns on three positions, nine ordered position comparisons per table. The client compares the interpreter with direct membership for all 576 cases. Arbitrary bounded list columns, including repeated entries, are covered by install_exact."
+}

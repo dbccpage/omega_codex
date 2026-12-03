@@ -105,7 +105,9 @@ class S4bUpdateCheck(unittest.TestCase):
 
     def test_checker_source_does_not_import_the_solver(self) -> None:
         source = (
-            Path(__file__).resolve().parents[3]
+            Path(__file__).resolve().parents[4]
+            / "atlas"
+            / "archive"
             / "general_relativity"
             / "src"
             / "gr_l1"

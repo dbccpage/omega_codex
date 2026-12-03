@@ -1,1 +1,1 @@
-Name match for `fm/lean/math/topology`. Not a Cargo package.
+Name match for `fm/lean/Math/Topology`. Not a Cargo package.

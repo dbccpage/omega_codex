@@ -1,6 +1,6 @@
 ---
 name: auto-oe-autop
-description: "Finish each Adversary run with scoped IDE learning and practical repairs. Run estate maintenance only when requested."
+description: "Finish each Adversary run with scoped IDE learning and practical repairs; run the full estate-maintenance pipeline only when explicitly requested."
 invocation: entry
 operad_source_colours: ["State", "Audit"]
 operad_target_colour: "Contract"

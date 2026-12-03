@@ -21,7 +21,7 @@
       ]
     },
     {
-      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "content_sha256": "2b1d65cf60defeb997e35e9e2f57ce88669ec3435f8013cae7a1699e9ce96850",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Switch off each of six guards in turn. Deduplication, requirement, acceptance, budget, license and refusal each have a probe that changes from true to false.",
   "statement_sha256": "3c148c9f979e747c14fa84f13d4bfc4b6440cde9002ec494a4c0d9655c2bfd7c",

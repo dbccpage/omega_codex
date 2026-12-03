@@ -113,7 +113,7 @@ checks the source-bound theorem receipt, and rejects semantic definition mutants
 The ordinary workspace test run deliberately ignores the Lean integration test;
 the `autop_s3` gate explicitly enables it. `lake build` also builds the core.
 The S3 and S4 gates compare their Lean results with the
-[MUB Lean layout receipts](operations/cicd/receipts/mub_lean_layout/).
+[Lean math layout receipts](operations/cicd/receipts/fm_lean_math_layout/).
 S4 checks the Arm image against the [MUB math workspace firmware bundle](operations/cicd/receipts/mub_math_workspace/firmware/).
 For a new edition, select a fresh receipt directory in the tests and gate catalog,
 then run both Lean comparisons with `OMEGA_S4_REVIEW_RECORD_RECEIPTS=1`.

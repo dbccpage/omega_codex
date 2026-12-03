@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
+      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -36,7 +36,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "OWED: qubit systems, an efficiently specified finite gate set, ancillas, computational-basis measurement with the Born rule, uniform polynomial-size circuit families, and BQP (accept with probability at least 2/3 on yes instances, at most 1/3 on no instances), with an error metric (operator norm) under which L gates each within epsilon/L give total error at most epsilon by telescoping. Carried today: the reversible embedding (x, y) to (x, y xor f x) is a self-inverse bijection (Computation.BooleFromDifference), so a classical reversible circuit is a permutation; a permutation matrix is unitary under the standard inner product, which is a further step not carried. Phases, superposition, tensor products and the probability rule are new premises (IMG-04), not forced by the classical route. Neither a finite gate simulation nor a factoring algorithm decides whether NP is in BQP or whether P = NP. Source: atlas from_first_mark_to_quantum_computing.md sections 5-6. Discharge: after IMG-04, a declared finite gate model with exact Q(i) matrices and a rational operator-norm bound for the telescoping lemma. Reconstruction: DER-16211 checks the following result. For actual rational-complex matrices, two-sided unitaries preserve the rational unit ball. Dual-pairing error bounds add under composition and telescope for every finite circuit. The companion Rust model checks exact finite gates, basis probabilities and Frobenius certificates.",
   "statement_sha256": "1dfab987da9e55ef9622c8e9b6671b31705760f69023bb4b1111182005c725de",

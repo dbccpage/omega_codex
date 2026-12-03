@@ -1,0 +1,34 @@
+file	decision	owner_or_candidate	related_topic	source_anchor
+23.lean	review	QuantumInfo		namespace OpenQuantumProblem23
+AbhyankarSathaye.lean	place		algebra	exists_noncoordinate_polynomial
+AlmostOrthogonality.lean	review	Analysis		public import Carleson.ForestOperator.QuantativeEstimate
+AmplitudeDamping.lean	place		quantum_info	main
+Analysis.lean	entry	Analysis		import Analysis.Calculus
+Approximation.lean	review	Analysis		public import Carleson.Classical.Basic
+Basic.lean	review	CategoryTheory		class PreInfinityCosmos
+BrownianMotion.lean	review	Probability		namespace ProbabilityTheory
+CirculantHadamard.lean	place			exists_iff_order_one_or_four
+Computation.lean	review	QuantumInfo		import Quantumlib.Basic
+DitaTorus.lean	entry	DitaTorus	mub	theorem six_seed_neighborhood_gap
+FermatsLastTheorem.lean	review	NumberTheory		theorem PNat.pow_add_pow_ne_pow
+FoldRevFderiv.lean	review	Analysis		import SciLean
+Geometry.lean	entry	Geometry		import Geometry.Kakeya.Quadratic.CompactExample
+HadamardCubeFiber.lean	place		mub	rowRatio_cubeFiber_sum_zero
+HasRevFDeriv.lean	review	Analysis		import SciLean.Analysis.Calculus.HasFDeriv
+Horn.lean	review	AlgebraicTopology		namespace SSet
+InverseLimit.lean	review	CategoryTheory		theorem nonempty_inverseLimit_of_finite
+Isofibrations.lean	review	CategoryTheory		namespace InfinityCosmos
+Kron.lean	review	LinearAlgebra		def kron
+LinearAlgebra.lean	entry	LinearAlgebra		import LinearAlgebra.
+MUBSix.lean	place		mub	fourier_and_family_bound
+MainTheorem.lean	review	Analysis		theorem discrete_carleson
+MeasureTheory.lean	entry	MeasureTheory		import MeasureTheory.
+OAI.lean	entry	.		import Algebra.AffineCancellation.Main
+Operator.lean	review	QuantumInfo		namespace StabilizerCode
+ProjectiveLimit.lean	review	Probability		public import BrownianMotion.Auxiliary.MeasureTheory
+PvsNP.lean	review	Computability		theorem P_ne_NP
+RevFDeriv.lean	review	Analysis		namespace revFDeriv
+RiemannHypothesis.lean	review	NumberTheory		namespace RiemannHypothesis
+RiemannZetaAbelContinuation.lean	review	NumberTheory		theorem zetaAbelContinuationReLower_pos
+Unitary.lean	review	QuantumInfo		lemma hadamard_isUnitary
+ZetaBounds.lean	review	NumberTheory		theorem analyticAt_riemannZeta

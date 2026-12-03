@@ -1,6 +1,0 @@
-import dynamics.entropy_counterexample.Embedding
-import dynamics.entropy_counterexample.C1Coordinates
-import dynamics.entropy_counterexample.ClockCharts
-import dynamics.entropy_counterexample.ClockLocalExtension
-import dynamics.entropy_counterexample.C1CoordinatePullback
-import dynamics.entropy_counterexample.C1Retraction

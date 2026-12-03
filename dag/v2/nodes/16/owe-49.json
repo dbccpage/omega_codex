@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f57e91220b492fbde5abea4edf8a2aecac80593f30ccb0237e850052fa501c59",
+      "content_sha256": "bd320371d5ffaf533624dc439cce560de6c410dfa93443d09f2cd98b47b83954",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/algebra.md",
       "role": "document_reference"
@@ -40,7 +40,7 @@
     "N23",
     "OQ-05"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "OWED: DER-176 takes a primitive 2^n-th root at each level as a hypothesis, and over the integers no level n >= 2 has one (no_integer_dyadic_root). Owed: one exact scalar ring without zero divisors carrying a compatible family zeta_n with zeta_(n+1)^2 = zeta_n, primitive at every level. A constructive route: the cyclotomic quotients Z[x]/(x^(2^(n-1)) + 1) with x as zeta_n, and their direct limit, with the absence of zero divisors shown for each quotient. Discharge: a core-only Lean construction meeting the PrimitiveRoot structure of DER-176 at every n. Admission: primitive_dyadic_root_tower_terms. Reconstruction: The derivation records the mathematical argument, its domain, and the remaining formal requirements. Reconstruction: DER-16216 checks the following result. Starting in the five-element field, adjoining successive square roots of an anisotropic parameter doubles the order at each stage. The constructive direct limit of the injective extensions is one commutative scalar domain and satisfies the PrimitiveRoot and DyadicRoots interfaces of DER-176 at every level.",
   "statement_sha256": "104e7366b8ed8cf3c7188cd0815e238cd8a3d034c95b427fa2478d3d6bfce55d",

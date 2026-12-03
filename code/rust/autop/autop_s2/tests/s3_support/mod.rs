@@ -12,7 +12,7 @@ use std::{
 
 const LEAN: &str = "lean4/AutoP";
 const RECEIPT: &str = concat!(
-    "operations/cicd/receipts/mub_lean_layout/",
+    "operations/cicd/receipts/u0_studies/",
     "s3_lean_receipt.json",
 );
 const MODULES: &[&str] = &["Values", "Relations", "Core", "Boundary", "Semantics"];

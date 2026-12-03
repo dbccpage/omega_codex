@@ -23,11 +23,15 @@ class DependencyException:
 
 @dataclass(frozen=True)
 class ArchitectureConfig:
-    # Generic roots only. ci, coda_atlas, and operations are not trees here.
+    # Retargeted for CODA. Upstream listed operations,
+    # engine and governance; none of those exist here.
     source_roots: tuple[str, ...] = (
         "src",
         "app",
         "scripts",
+        "ci",
+        "coda_atlas",
+        "operations",
     )
     layers: dict[str, tuple[str, ...]] = field(
         default_factory=lambda: {

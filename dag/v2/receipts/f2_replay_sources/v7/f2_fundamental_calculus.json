@@ -1,0 +1,168 @@
+{
+  "schema": "omega_codex.f2_fundamental_calculus_sources/1",
+  "omega_parent_commit": "bc63c8707b54d93cf05c54ca6444547be3dc56e3",
+  "lggr_i_source_revision": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "claim": "Uniform-control FTC conditional on supplied ordered-field, completion and cofinal finite schedules",
+  "hash_mode": "SHA256 of raw bytes; committed input paths preserved by Git attributes",
+  "formal_import": "WitnessedDifference.F2.IntervalDomain",
+  "theorem_count": 70,
+  "inputs": [
+    {
+      "path": "atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "previous_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "previous_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/lean_mutation.rs",
+      "sha256": "ba77ec87e37b3ecc38c12198bad829a74626addb45fdc43d346cf463905b2c20",
+      "previous_path": "code/rust/checks/checks_g09/src/lean_mutation.rs",
+      "previous_sha256": "741c95f9d335315fab81f7c3fbb15bd72ef5b86c75712cbe5f6fdc28521ec13e"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/support/current_custody.rs",
+      "sha256": "98b35cf0278c85fae34e48ee615c10fa753ed4d45d9de78d308d38db3159d553"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+      "sha256": "37f79a5f56edc7fdc5355d1efdd523e5d6c6770582907badfb2000ed8cb4cf73",
+      "previous_path": "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
+      "previous_sha256": "8ec7f8e6bed699bfd3599b680a5e2f5a8e0f651ebe17075ae61a59ab541116ff"
+    },
+    {
+      "path": "code/rust/checks/common/lib.rs",
+      "sha256": "dc5306de02de53264c69934583e01cbd1d3ee4c7c59f7b788afc1c801c81364c",
+      "previous_path": "code/rust/checks/common/src/lib.rs",
+      "previous_sha256": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550"
+    },
+    {
+      "path": "code/rust/math/directory_moves.tsv",
+      "sha256": "f30194aebc6c83c8ec10e5faa6a6e798c3132669f3a7f0308c0119e5be69b24f"
+    },
+    {
+      "path": "dag/derivation_layout.tsv",
+      "sha256": "c9eef4ac134cc1f8122cef7a4d1c0b9022e4907f23b927d9d50c93915dbe4233"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/axioms.txt",
+      "sha256": "0d0331fda4221f5181147d09fe118aeeaac671fdeea0586b4d0fc99bd7cd3d8a",
+      "previous_path": "dag/derivations/09_information/f2_fundamental_calculus/axioms.txt",
+      "previous_sha256": "0d0331fda4221f5181147d09fe118aeeaac671fdeea0586b4d0fc99bd7cd3d8a"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/comparison.tsv",
+      "sha256": "6cb2f9150bffe966248994610fbcdb8b68ad206da990618d856b175ed15c0a95",
+      "previous_path": "dag/derivations/09_information/f2_fundamental_calculus/comparison.tsv",
+      "previous_sha256": "6cb2f9150bffe966248994610fbcdb8b68ad206da990618d856b175ed15c0a95"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_fundamental_calculus/theorem_types.txt",
+      "sha256": "e48331ff8c1b40e92ecb9b32072eefa324f911c7562631342cae6ee24859c5a6",
+      "previous_path": "dag/derivations/09_information/f2_fundamental_calculus/theorem_types.txt",
+      "previous_sha256": "e48331ff8c1b40e92ecb9b32072eefa324f911c7562631342cae6ee24859c5a6"
+    },
+    {
+      "path": "dag/derivations/09_information/f2_interval_domain/sources.json",
+      "sha256": "47f2aabeaf80fecf0de9d6b9af754b82590d5c7254eb10ed365dd7dad1c17397",
+      "previous_path": "dag/derivations/09_information/f2_interval_domain/sources.json",
+      "previous_sha256": "d1ecc0d81ff298e3e6cc2228789297c7b2e6478b91f33334e8f99e11d1c152f5"
+    },
+    {
+      "path": "dag/derivations/lean_receipt_relocations.json",
+      "sha256": "4a5ed9c8f16710c9a35b7d99245804a412059d65a317b551f51f8e5ae01dafdd"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "previous_path": "lean-toolchain",
+      "previous_sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean",
+      "sha256": "a950bc0e91569440d4fe07f6d798328949cd067f8a50dd2532251f54b265cb39",
+      "previous_path": "dag/derivations/09_information/f2_fundamental_calculus/OracleSuffix.lean",
+      "previous_sha256": "a950bc0e91569440d4fe07f6d798328949cd067f8a50dd2532251f54b265cb39"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
+      "previous_path": "lean4/WitnessedDifference/ActivationScore.lean",
+      "previous_sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09"
+    },
+    {
+      "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+      "previous_path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "previous_sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+      "previous_path": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "previous_sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+      "previous_path": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "previous_sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+      "previous_path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "previous_sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+    },
+    {
+      "path": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean",
+      "sha256": "9eab0d71d8b3c2363763718a2c07d19d455005019222fe686375b725079eef10",
+      "previous_path": "lean4/WitnessedDifference/DiscreteGaussBonnet.lean",
+      "previous_sha256": "9eab0d71d8b3c2363763718a2c07d19d455005019222fe686375b725079eef10"
+    },
+    {
+      "path": "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
+      "sha256": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb",
+      "previous_path": "lean4/WitnessedDifference/F2/FundamentalCalculus.lean",
+      "previous_sha256": "cd0fb187e21cf5b29b72288da98f64c50816ea90c51a5d506fe1c8635a6afefb"
+    },
+    {
+      "path": "lean4/WitnessedDifference/F2/IntervalDomain.lean",
+      "sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16",
+      "previous_path": "lean4/WitnessedDifference/F2/IntervalDomain.lean",
+      "previous_sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+      "previous_path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "previous_sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2",
+      "previous_path": "lean4/WitnessedDifference/LocalCalculus.lean",
+      "previous_sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
+    },
+    {
+      "path": "lean4/WitnessedDifference/PathAction.lean",
+      "sha256": "d3ad10104b7fd291e82ede0f2494351109a897ca4670f3c7f24a7a3332a3ded3",
+      "previous_path": "lean4/WitnessedDifference/PathAction.lean",
+      "previous_sha256": "d3ad10104b7fd291e82ede0f2494351109a897ca4670f3c7f24a7a3332a3ded3"
+    }
+  ],
+  "registered_der_node": null,
+  "complete_f2_import": false,
+  "lggr_deletion_eligible": false,
+  "real_host_constructed": false,
+  "completion_constructed": false,
+  "integrated_base_commit": "763ced20af01ada5e7c3a9604e3a8d52e731e46f",
+  "current_replay_sources": {
+    "baseline_revision": "863c65bfb27f581678bab4bb812b3cde0555fcb4",
+    "canonical_manifest_path": "dag/derivations/09_information/f2_fundamental_calculus/sources.json",
+    "canonical_manifest_sha256": "95396a246daa79efaf0878a6dc6b0822e1b515803d605a3c2f6b0cc1c6162c7d",
+    "basis": "Current replay inputs bind the manuscript in the renamed LGGR archive.",
+    "execution_status": "Execution is recorded separately by the gated Rust replay receipt",
+    "previous_manifest_path": "dag/v2/receipts/f2_replay_sources/v6/f2_fundamental_calculus.json",
+    "previous_manifest_sha256": "f8955b2b97c2a35884bf998590e408a7e6a047ced4581e85aff7697f0550396d"
+  }
+}

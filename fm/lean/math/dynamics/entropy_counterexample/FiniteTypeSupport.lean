@@ -1,3 +1,0 @@
-import geometry.singular_homology.FiniteGoodCoverHomology
-import geometry.singular_homology.HomologyEmpty
-import geometry.singular_homology.FiniteCoverHomologyRawBase
