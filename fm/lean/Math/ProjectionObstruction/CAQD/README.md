@@ -24,7 +24,7 @@ The script checks the reviewed hashes of all six files. It verifies the path and
 
 ## Physical ownership and toolchain migration
 
-The root Lake package builds the five public math modules and their audit fixture from this directory through `ProjectionObstructionCAQDMath`. The root umbrella and the standalone Math package both import the same `ProjectionObstruction.CAQD.AxiomAudit` source and run its eleven queries. [Root configuration](../../../../../lakefile.toml) · [Umbrella](../../../../../lean4/ProjectionObstruction.lean) · [Audit fixture](AxiomAudit.lean)
+The root Lake package builds the five public math modules and their audit fixture from this directory through `ProjectionObstructionCAQDMath`. The root umbrella imports `ProjectionObstruction.CAQD.AxiomAudit`. The standalone Math package includes that same source in its `projection_obstruction` library. Compiling the fixture runs its eleven queries. [Root configuration](../../../../../lakefile.toml) · [Umbrella](../../../../../lean4/ProjectionObstruction.lean) · [Audit fixture](AxiomAudit.lean)
 
 | Public module under `ProjectionObstruction.CAQD` | Live DAG binding |
 | --- | --- |
@@ -42,4 +42,4 @@ OMEGA_REQUIRE_LEAN_ARTIFACTS=1 cargo test --offline --locked --manifest-path cod
   -p omega_codex_kernels --test port_po canonical_caqd_sources_verify_the_historical_receipts
 ```
 
-The root package pins Lean 4.33.0. The nested math package pins Lean 4.34.1 and has its own external dependencies and patches. Its full build remains unverified by this replay. This replay establishes 4.36.0 compatibility for the six core-only CAQD modules. A shared 4.36.0 pin still requires compatible dependency revisions and package-level checks for the remaining libraries, their consumers and their receipts. [Root pin](../../../../../lean-toolchain) · [Math package pin](../../lean-toolchain)
+The placement replay at `d43b81f91093` compiled all six modules on the root package’s Lean 4.33.0 and on the standalone Math package’s Lean 4.34.1 with `autoImplicit=false`. Both reported the same 15 axiom sets. The standalone package’s external dependencies and patches require a separate full build. This replay establishes 4.36.0 compatibility for the six core-only CAQD modules. A shared 4.36.0 pin still requires compatible dependency revisions and package-level checks for the remaining libraries, their consumers and their receipts. [Root pin](../../../../../lean-toolchain) · [Math package pin](../../lean-toolchain)
