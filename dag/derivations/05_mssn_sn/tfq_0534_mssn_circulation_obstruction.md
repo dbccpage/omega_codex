@@ -40,11 +40,11 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::circulation_flux_obstruction`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/MssnObstructionDetector.lean)
-- [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::cycle_circulation_coboundary_vanishes`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/MssnObstructionDetector.lean)
-- [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::no_scalar_potential_for_unit_flux`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/MssnObstructionDetector.lean)
-- [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::obstP_factors`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/MssnObstructionDetector.lean)
-- [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::obst_of_gates`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/MssnObstructionDetector.lean)
+- [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::circulation_flux_obstruction`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/MssnObstructionDetector.lean)
+- [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::cycle_circulation_coboundary_vanishes`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/MssnObstructionDetector.lean)
+- [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::no_scalar_potential_for_unit_flux`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/MssnObstructionDetector.lean)
+- [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::obstP_factors`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/MssnObstructionDetector.lean)
+- [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::obst_of_gates`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/MssnObstructionDetector.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `education/000_eschaton/minimal_symbol_systems/code/rust/src/obstruction_detector.rs::audit_layer_2_circulation_flux` (private upstream source, not in this repository)

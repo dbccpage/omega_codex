@@ -4,7 +4,7 @@ defaultTargets = ["DemandAndRecovery"]
 
 [[lean_lib]]
 name = "Paper001"
-srcDir = "../../../../../atlas/archive/000_genesis/001_sn_mssn/lean4"
+srcDir = "../../../../../atlas/archive/000_genesis/002_sn_mssn/lean4"
 
 [[lean_lib]]
 name = "DemandAndRecovery"

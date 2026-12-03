@@ -1,6 +1,6 @@
 # Portable canonical keys, version 1
 
-Paths in the historical specification below are relative to the [030 source directory](../../030_genesis/).
+Paths in the historical specification below are relative to the [030 source directory](../003_u1_genesis/).
 
 The frozen Python and current Rust refined local keys choose color-class
 orders by different conventions. Their equality classifications can agree

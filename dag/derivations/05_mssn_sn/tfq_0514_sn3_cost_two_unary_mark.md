@@ -37,12 +37,12 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/Imported/GenesisDerivation/Derivation/Minimality.lean::cost1_insufficient_general`](../../../atlas/archive/030_genesis/lean4/Derivation/Minimality.lean)
-- [`lean4/Imported/GenesisDerivation/Derivation/Minimality.lean::mu2_unique`](../../../atlas/archive/030_genesis/lean4/Derivation/Minimality.lean)
-- [`lean4/Imported/GenesisDerivation/Derivation/MinimalityF.lean::mu2_unique_F`](../../../atlas/archive/030_genesis/lean4/Derivation/MinimalityF.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/Minimality.lean::cost1_insufficient_general`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/Minimality.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/Minimality.lean::mu2_unique`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/Minimality.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/MinimalityF.lean::mu2_unique_F`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/MinimalityF.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/030_genesis/code/rust/src/minima.rs::min_responses`](../../../atlas/archive/030_genesis/code/rust/src/minima.rs)
+- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/minima.rs::min_responses`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/minima.rs)
 
 ---
 
@@ -56,6 +56,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:332-339`
-  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:305-313`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:332-339`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:305-313`
   - `external:sha256:217d5f5c9cdc03ec3787cd9e1c38bfca51fa068ca55f96b61ce4c1c61d34b3fb:28-36`

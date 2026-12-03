@@ -35,7 +35,7 @@ In accordance with strict constructive principles:
 - [`lean4/PregenesisContextFidelity.lean::stale_not_transferred`](../../../lean4/PregenesisContextFidelity.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/030_genesis/code/rust/src/certification.rs::certifies`](../../../atlas/archive/030_genesis/code/rust/src/certification.rs)
+- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/certification.rs::certifies`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/certification.rs)
 
 ---
 

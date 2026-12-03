@@ -39,8 +39,8 @@ In accordance with strict constructive principles:
 ### Lean 4 Theorems
 - [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.complete_graph_cycle_rank_identity`](../../../atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
 - [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.sn4_terminal_demand_empty_with_retained_history`](../../../atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
-- [`lean4/Imported/GenesisDerivation/Derivation/Rounds.lean::closedRun_round_bound_from_empty`](../../../atlas/archive/030_genesis/lean4/Derivation/Rounds.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::dual_ledger_independence_at_stage_4`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/SnTheorems.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/Rounds.lean::closedRun_round_bound_from_empty`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/Rounds.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::dual_ledger_independence_at_stage_4`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/SnTheorems.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of the S(4) ledger or of K_m cycle-space dimension`
@@ -57,6 +57,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:531-537`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:531-537`
   - `external:sha256:2e70889e739a5d0f329fc639a8a0a4b2e80e6a83d5232a9f2e92ae029c31fcca:24-27`
   - `external:sha256:2e70889e739a5d0f329fc639a8a0a4b2e80e6a83d5232a9f2e92ae029c31fcca:35-37`

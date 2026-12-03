@@ -36,7 +36,7 @@ In accordance with strict constructive principles:
 - `missing obligation: no Lean statement of the closure policy; Lean states the selection-free transition relation and its transport (TFQ-0444)`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/030_genesis/code/rust/src/closure.rs::closure_challenge_orbits`](../../../atlas/archive/030_genesis/code/rust/src/closure.rs)
+- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/closure.rs::closure_challenge_orbits`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/closure.rs)
 
 ---
 
@@ -49,6 +49,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:174-185`
-  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:186-190`
-  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:357-362`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:174-185`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:186-190`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:357-362`

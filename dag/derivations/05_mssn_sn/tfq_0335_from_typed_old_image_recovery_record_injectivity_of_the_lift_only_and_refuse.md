@@ -36,10 +36,10 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean#L1257)
-- [`atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean::old_image_injective`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean)
-- [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
-- [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean::off_image_not_implied`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
-- [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean::old_image_injective`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
+- [`atlas/archive/000_genesis/001_pregenesis_mssn/lean4/Paper.lean::old_image_injective`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/Paper.lean)
+- [`atlas/archive/000_genesis/002_sn_mssn/lean4/Paper001.lean`](../../../atlas/archive/000_genesis/002_sn_mssn/lean4/Paper001.lean)
+- [`atlas/archive/000_genesis/002_sn_mssn/lean4/Paper001.lean::off_image_not_implied`](../../../atlas/archive/000_genesis/002_sn_mssn/lean4/Paper001.lean)
+- [`atlas/archive/000_genesis/002_sn_mssn/lean4/Paper001.lean::old_image_injective`](../../../atlas/archive/000_genesis/002_sn_mssn/lean4/Paper001.lean)
 - [`education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean::SnOffImage.accepted_only_from_section`](../../../education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean)
 - [`education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean::SnOffImage.nonDescent_iff_off_image`](../../../education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean)
 - [`education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean::SnOffImage.old_image_base'`](../../../education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean)

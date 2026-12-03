@@ -49,7 +49,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             )?
         } else {
             let dir = if module.starts_with("Derivation.") {
-                "atlas/archive/030_genesis/lean4"
+                "atlas/archive/000_genesis/003_u1_genesis/lean4"
             } else {
                 "lean4/Reasoning/GradeTwo/ReceiverSource"
             };
