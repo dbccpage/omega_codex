@@ -10,7 +10,7 @@ The graded counts reconstruct the proposed index on the declared finite model. T
 
 Evaluate the listed temperatures, determinant, average sign and residual. Agreement at sampled temperatures leaves the full temperature range open.
 
-This operational contract has **active** status. The source contract lists verification as **executable**. The four-pillar assessment leaves relational true-normal-form qualification false. [FSP audit](../atlas/archive/quantum_like_files/fsp/docs/normal_form_audit.md)
+This operational contract has **active** status. The source contract lists verification as **executable**. The four-pillar assessment leaves relational true-normal-form qualification false. [FSP audit](../atlas/archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/docs/normal_form_audit.md)
 
 ## Terminal routes
 
