@@ -15,7 +15,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "f367b9bad0f3b8a20e1000899faf490db32875da762f83a938b2c7b5a7bc3d8b",
+      "content_sha256": "f3527e40f4ac7a6de4f8c33b61b9a118a39565cd426458ea6b7f04de1c1ae061",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Expand the open-chain Hamiltonian in Majorana bilinears. At μ = 0 and t = Δ the on-site and opposite-orientation bond coefficients vanish. The surviving bonds run from mode 2j to 2j+1. Neither boundary generator occurs, so each commutes past the two factors of every bond and commutes with H. The sparse operator and its generator action agree with independently constructed Fock matrices on two and three sites. The zero wire has additional isolated modes.",
   "statement_sha256": "a413b95a6bf5de717354e1e77ca05f5bcf3e763f5bd5376a28a6922d95ee2136",

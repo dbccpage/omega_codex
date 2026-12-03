@@ -34,7 +34,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "The flight record starts at threshold 1. After levels 1, then 1 and 2, then 1, 2, and 3, the threshold is 2, 3, and 4. Each step is at least the previous threshold. A history does not lower the threshold. The top residual on signals 3, 3, 0 is 0, 0, 0, then 3 at those four records. The identity channel on levels 0 through 3 is order-preserving and does not raise a level. These are finite identities in CognitiveWarfare.PerceptionDivergence. The fibre criterion stays at DER-117.",
   "statement_sha256": "84d8714aa41af35d36ba755cb8a522aa03bd38165509ad3bdefc076bc21d1496",

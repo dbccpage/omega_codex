@@ -15,7 +15,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "f367b9bad0f3b8a20e1000899faf490db32875da762f83a938b2c7b5a7bc3d8b",
+      "content_sha256": "f3527e40f4ac7a6de4f8c33b61b9a118a39565cd426458ea6b7f04de1c1ae061",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "For each positive probability x put z=(x−1)/(x+1). The first M≥1 terms of 2Σ z^(2j+1)/(2j+1) give s. All omitted terms are nonpositive and their absolute sum is bounded by T=2|z|^(2M+1)/((2M+1)(1−z²)). Hence −Σxs ≤ S ≤ −Σxs+ΣxT. A zero mass contributes zero. Exact power sums give purity Σx², equal to one exactly for a point mass of a normalized nonnegative spectrum.",
   "statement_sha256": "a1938ed996a5fc338c0c1d511b0b46494d897df34aeb0e5ae4a44cb190d78fb0",

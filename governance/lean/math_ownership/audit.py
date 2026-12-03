@@ -21,8 +21,11 @@ import tfqm_contracts
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
-MATH = "fm/lean/math/"
+MATH = "fm/lean/Math/"
+FORMER_MATH = "fm/lean/math/"
+MATH_HOMES = (MATH, FORMER_MATH)
 DAG_INDEX = "dag/v2/indexes/lean_inventory.json"
+RECEIPT_RELOCATIONS = "dag/derivations/lean_receipt_relocations.json"
 MUB_HOME = "fm/lean/MUB/"
 FORMER_MUB_HOME = "fm/lean/mub/"
 MUB_SOURCE_MAP = MUB_HOME + "source_map.tsv"
@@ -66,7 +69,7 @@ def inventory_inputs(revision: str):
     }
     toolchains = {".": pinned(revision, "lean-toolchain").strip()}
     for path, mode, kind, oid in chain(lean4, tree(revision, "fm/lean")):
-        if path.startswith(MATH):
+        if path.startswith(MATH_HOMES):
             if path.endswith(".lean") and oid in lean4_oids and mode in ("100644", "100755"):
                 copies[oid].append(path)
             continue
@@ -223,6 +226,8 @@ def mub_evidence(revision: str, digests: dict[str, str]) -> dict:
 def evidence_by_path(revision: str, digests: dict[str, str], toolchains: dict[str, str]):
     index = defaultdict(list)
     receipt_paths = set()
+    maps = dict(pinned_blobs(revision, {RECEIPT_RELOCATIONS}, allow_missing=True))
+    relocations = json.loads(maps.get(RECEIPT_RELOCATIONS, b"{}"))
     for entry in json.loads(pinned(revision, DAG_INDEX)):
         if entry.get("source") in digests:
             index[entry["source"]].append({key: entry[key] for key in ("module", "receipt")})
@@ -241,14 +246,12 @@ def evidence_by_path(revision: str, digests: dict[str, str], toolchains: dict[st
         direct = receipt.get("direct_imports", {})
         if not isinstance(closure, dict) or not isinstance(direct, dict):
             continue
-        # Some scoped receipts bind dependencies in a pinned archive.
+        # Scoped receipts may retain an archived or relocated dependency's original path.
         for dep in (closure.keys() | direct.keys()) - dependency_digests.keys():
-            blob = subprocess.run(
-                ["git", "show", f"{revision}:{dep}"], cwd=REPO, capture_output=True,
-            )
-            dependency_digests[dep] = (
-                hashlib.sha256(blob.stdout).hexdigest() if blob.returncode == 0 else None
-            )
+            destination = relocations.get(dep, dep)
+            blobs = dict(pinned_blobs(revision, {dep, destination}, allow_missing=True))
+            data = blobs.get(dep, blobs.get(destination))
+            dependency_digests[dep] = hashlib.sha256(data).hexdigest() if data is not None else None
         if (all(isinstance(sha, str) and dependency_digests[dep] == sha
                 for dep, sha in chain(closure.items(), direct.items()))
                 and any(entry["receipt"] == receipt_path for entry in index[path])):
@@ -287,9 +290,9 @@ def load_reviews(directory: Path, input_paths: set[str] | None = None) -> dict[s
                 if not (repo_path(dest) and dest.endswith(".lean")):
                     raise ValueError(f"{ledger}:{reader.line_num}: invalid canonical path {dest!r}")
                 if disposition == "relocate_math":
-                    correct_home = dest.startswith(MATH)
+                    correct_home = dest.startswith(MATH_HOMES)
                 elif disposition == "reuse_existing_math_source":
-                    correct_home = dest.startswith((MATH, MUB_HOME, FORMER_MUB_HOME))
+                    correct_home = dest.startswith((*MATH_HOMES, MUB_HOME, FORMER_MUB_HOME))
                 elif disposition == "retain_shared_implementation":
                     correct_home = dest == path or dest.startswith("fm/lean/")
                 else:
@@ -304,6 +307,39 @@ def load_reviews(directory: Path, input_paths: set[str] | None = None) -> dict[s
                     raise ValueError(f"{ledger}:{reader.line_num}: multiple review decisions for {path}")
                 decisions[path] = row
     return decisions
+
+
+def math_review_destinations(revision: str, decisions: dict) -> dict:
+    """Render reviewed destinations against the directory spellings of the selected Git edition."""
+    paths = git("ls-tree", "-rdz", "--name-only", revision, "--", MATH.rstrip("/")).decode().split("\0")
+    if MATH.rstrip("/") not in paths:
+        return decisions
+    directories = defaultdict(set)
+    for path in paths:
+        if path.startswith(MATH):
+            relative = path.removeprefix(MATH)
+            key = relative.replace("_", "").casefold()
+            directories[key].add(relative)
+    result = dict(decisions)
+    for source, row in decisions.items():
+        old = row["canonical_path"]
+        if not old.startswith(FORMER_MATH):
+            continue
+        *parents, name = old.removeprefix(FORMER_MATH).split("/")
+        owner = []
+        for part in parents:
+            key = "/".join([*owner, part]).replace("_", "").casefold()
+            matches = directories.get(key, set())
+            if len(matches) > 1:
+                raise ValueError(f"Ambiguous math directory spellings: {sorted(matches)}")
+            if matches:
+                owner = next(iter(matches)).split("/")
+            else:
+                # Proposed homes can be outside the existing forest. Preserve acronyms.
+                spelling = "".join(word[:1].upper() + word[1:] for word in part.split("_"))
+                owner.append("MUB" if part == "mub" else spelling)
+        result[source] = {**row, "canonical_path": MATH + "/".join([*owner, name])}
+    return result
 
 
 def check_review_evidence(revision: str, decisions: dict):
@@ -467,6 +503,7 @@ def write_catalog(revision: str, lean: str, out: Path) -> dict:
     decisions = load_reviews(HERE, set(paths) if revision == REVIEW_INPUT else None)
     if revision == REVIEW_INPUT:
         check_review_evidence(revision, decisions)
+    decisions = math_review_destinations(revision, decisions)
     scanned = scan(lean, paths)
     cross_package_headers = scan(lean, sorted(sources.keys() - scanned.keys()), headers=True)
     targets, module_paths, package_pins = lake_routes(revision, sources, toolchains)
@@ -531,7 +568,7 @@ def write_catalog(revision: str, lean: str, out: Path) -> dict:
             "lake_package_toolchains": package_pins,
             "paths_in_dag_index": sum(bool(index[path]) for path in paths),
             "paths_with_math_copy": sum(
-                any(peer.startswith(MATH) for peer in copies[sources[path]]) for path in paths
+                any(peer.startswith(MATH_HOMES) for peer in copies[sources[path]]) for path in paths
             ),
             "related_header_paths": len(cross_package_headers),
             "related_header_diagnostics": sum(

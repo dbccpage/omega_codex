@@ -2823,7 +2823,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
   - **Lean verification receipt**: `see discharging node(s) `DER-16205`, `DER-16014`, `DER-16022``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-16205`, `DER-16014`, `DER-16022`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`, `dag/derivations/08_spine/obligation_derivations/repair.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/005_local_green_global_red_lggr/README.md`, `dag/derivations/08_spine/obligation_derivations/repair.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-16205`, `DER-16014`, `DER-16022`. Retrieve `DER-16205`, `DER-16014`, `DER-16022` for its exact statement, terms, and evidence.
 

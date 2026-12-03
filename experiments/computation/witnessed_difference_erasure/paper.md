@@ -328,7 +328,7 @@ Slice 5 (`DER-44981`) and Slice 9 (`DER-44985`) established independence of `Pol
 
 **Counterexamples / Excluded Scope** *Countermodel:* `bgsCollapseOracle` (`OraclePEqualsNP bgsCollapseOracle`) paired with `bgsOracle` (`¬ OraclePEqualsNP bgsOracle`). *Obstructs:* Any proof strategy for or against `OWE-51` (`StandardP` vs `StandardNP`) whose steps relativize unchanged to arbitrary oracle-tape machines `OTMProgram`.
 
-**Lean / Rust / Receipt Pointers** [`lean4/Computation/OracleTapeBGS.lean`](../../../fm/lean/math/Computation/OracleTapeBGS.lean), [`der_44987_oracle_tape_bgs.md`](../../../dag/derivations/29_computation/der_44987_oracle_tape_bgs.md), [`computation_oracle_tape_bgs_verification.json`](../../../dag/derivations/29_computation/evidence/lean_receipts/computation_oracle_tape_bgs_verification.json).
+**Lean / Rust / Receipt Pointers** [`lean4/Computation/OracleTapeBGS.lean`](../../../fm/lean/Math/Computation/OracleTapeBGS.lean), [`der_44987_oracle_tape_bgs.md`](../../../dag/derivations/29_computation/der_44987_oracle_tape_bgs.md), [`computation_oracle_tape_bgs_verification.json`](../../../dag/derivations/29_computation/evidence/lean_receipts/computation_oracle_tape_bgs_verification.json).
 
 ---
 
@@ -355,7 +355,7 @@ In `lean4/Computation/CountDerivLowerBounds.lean` (`54` public theorems, `4` zer
 
 **Counterexamples / Excluded Scope** *Countermodel:* `signed_addition_breaks_shadow` (`sigmaInt (1 + (-1)) = false ≠ (sigmaInt 1 || sigmaInt (-1))`). *Obstructs:* Extending the Boolean shadow equivalence to signed (`ℤ`), modular (`𝔽_2`), or Gaussian-integer (`ℤ[i]`) derivation systems where opposite-sign paths cancel.
 
-**Lean / Rust / Receipt Pointers** [`lean4/Computation/CountDerivLowerBounds.lean`](../../../fm/lean/math/Computation/CountDerivLowerBounds.lean), [`review_bridges_check.py`](../code/review_bridges_check.py), [`computation_count_deriv_lower_bounds_verification.json`](../../../dag/derivations/29_computation/evidence/lean_receipts/computation_count_deriv_lower_bounds_verification.json).
+**Lean / Rust / Receipt Pointers** [`lean4/Computation/CountDerivLowerBounds.lean`](../../../fm/lean/Math/Computation/CountDerivLowerBounds.lean), [`review_bridges_check.py`](../code/review_bridges_check.py), [`computation_count_deriv_lower_bounds_verification.json`](../../../dag/derivations/29_computation/evidence/lean_receipts/computation_count_deriv_lower_bounds_verification.json).
 
 ---
 
@@ -404,7 +404,7 @@ To demonstrate explicitly that the exponential lower bounds of §§11–12 are *
 
 **Counterexamples / Excluded Scope** *Countermodel:* `expanderG_shortcut_beside_contraction` (`2` models via component collapse vs `≥ 2^{N_t/43}` entries in `ContractionDeriv`), `triangleParityConflict_unsat` (`0` models when one negated `(0, 4)` block closes an odd parity loop), and `functional_closure_lookup_depth_counterexample` (`28` nested-closure comparisons vs `17` visits on `8` edgeless vertices; `34` vs `22` on `[(6, 7)]`). *Obstructs:* Inferring Turing-machine intractability from explicit truth-table contraction (`ContractionDeriv` / `CountDeriv`) or single-port `FlipWalk` defect alone, or interpreting an abstract functional visit counter as operational lookup cost without an indexed store (`SizedArr`).
 
-**Lean / Rust / Receipt Pointers** [`lean4/Computation/ShortcutsAndQuantitativeErasure.lean`](../../../fm/lean/math/Computation/ShortcutsAndQuantitativeErasure.lean), [`review_bridges_check.py`](../code/review_bridges_check.py), [`computation_shortcuts_and_quantitative_erasure_verification.json`](../../../dag/derivations/29_computation/evidence/lean_receipts/computation_shortcuts_and_quantitative_erasure_verification.json).
+**Lean / Rust / Receipt Pointers** [`lean4/Computation/ShortcutsAndQuantitativeErasure.lean`](../../../fm/lean/Math/Computation/ShortcutsAndQuantitativeErasure.lean), [`review_bridges_check.py`](../code/review_bridges_check.py), [`computation_shortcuts_and_quantitative_erasure_verification.json`](../../../dag/derivations/29_computation/evidence/lean_receipts/computation_shortcuts_and_quantitative_erasure_verification.json).
 
 ---
 
@@ -430,7 +430,7 @@ Section 4 (`x_or_y_three_models_unpinned_impossible`) ruled out raw `×1` `#P` p
 
 **Counterexamples / Excluded Scope** *Countermodel:* `or2Formula` / `x_or_y_three_models_unpinned_impossible` (`#F = 3`, ruled out as an unpinned monotone NAE count) and `finLinWire_unused_flag_doubles_witness` (`U = 1` unused rectangular flag doubling `2` models to `4`). *Obstructs:* Claiming raw unpinned `×1` `#P` parsimony on odd-count formulas, claiming parsimony on `FinLinWire` without eliminating unused rectangular flags (`U = 0`), or reading `eth_linear_vs_quadratic_exponent_transfer` as a formalized complexity-theoretic ETH reduction theorem.
 
-**Lean / Rust / Receipt Pointers** [`lean4/Computation/SparseCountingCompiler.lean`](../../../fm/lean/math/Computation/SparseCountingCompiler.lean), [`review_bridges_check.py`](../code/review_bridges_check.py), [`computation_sparse_counting_compiler_verification.json`](../../../dag/derivations/29_computation/evidence/lean_receipts/computation_sparse_counting_compiler_verification.json).
+**Lean / Rust / Receipt Pointers** [`lean4/Computation/SparseCountingCompiler.lean`](../../../fm/lean/Math/Computation/SparseCountingCompiler.lean), [`review_bridges_check.py`](../code/review_bridges_check.py), [`computation_sparse_counting_compiler_verification.json`](../../../dag/derivations/29_computation/evidence/lean_receipts/computation_sparse_counting_compiler_verification.json).
 
 ---
 
@@ -468,7 +468,7 @@ In `lean4/Computation/BoundaryProjectionBridge.lean` (`13` public theorems, `2` 
 
 **Counterexamples / Excluded Scope** *Countermodel:* `ordered_list_pushforward_noncomm_counterexample` (`[0, 1, 2] ≠ [0, 2, 1]` under grouped ordered concatenation), `diamond_schedule_vs_class_counts` (`2 ≠ 1` between schedule count and causal-class count), and `fibre_descent_vs_fibre_aggregation` (`w = [1, 2]` on a single 2-point fibre has pushforward `3` while `¬ DescendsAlong q w`). *Obstructs:* Extending `CommAddMonoid` grouped-composition laws to ordered `List` concatenation without permutation/multiset quotienting, identifying multiway schedule counts with causal-class counts, or confusing fibrewise descent (`w = wBar ∘ q`) with fibrewise summation (`q_* w`).
 
-**Lean / Rust / Receipt Pointers** [`lean4/Computation/BoundaryProjectionBridge.lean`](../../../fm/lean/math/Computation/BoundaryProjectionBridge.lean), [`FromU0ToComputation/BoundaryProjectionBridge.lean`](../lean4/FromU0ToComputation/BoundaryProjectionBridge.lean), [`multiway_causal_check.py`](../code/multiway_causal_check.py), [`computation_boundary_projection_bridge_verification.json`](../../../dag/derivations/29_computation/evidence/lean_receipts/computation_boundary_projection_bridge_verification.json).
+**Lean / Rust / Receipt Pointers** [`lean4/Computation/BoundaryProjectionBridge.lean`](../../../fm/lean/Math/Computation/BoundaryProjectionBridge.lean), [`FromU0ToComputation/BoundaryProjectionBridge.lean`](../lean4/FromU0ToComputation/BoundaryProjectionBridge.lean), [`multiway_causal_check.py`](../code/multiway_causal_check.py), [`computation_boundary_projection_bridge_verification.json`](../../../dag/derivations/29_computation/evidence/lean_receipts/computation_boundary_projection_bridge_verification.json).
 
 ---
 
@@ -476,7 +476,7 @@ In `lean4/Computation/BoundaryProjectionBridge.lean` (`13` public theorems, `2` 
 
 An LF-SHA-256 audit of all 42 files in `C:\.ana\authorization_an_incompleteness_theory` against the pinned Omega Codex revision (`evidence/auth_incompleteness_audit.json`) found:
 
-- **All 11 `.lean` files (79 theorems) are already present in Omega Codex:** 10/11 are LF-SHA-256 identical verbatim under `atlas/archive/quantum_like_files/fsp/authorization_incompleteness/` and `dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/`; the 11th (`formal/primitive_difference_p0_bridge.lean`) differs only by the namespace rename `GrokPdNight20260814` $\to$ `ProjectionFiber`. All 79 theorems are already core-reconstructed in `DER-188` (`DiagonalHalting.lean`), `DER-189` (`AuthorizationBoundary.lean`), and `DER-190` (`AuthorizationMachines.lean`). No theorem was missing or needed re-import.
+- **All 11 `.lean` files (79 theorems) are already present in Omega Codex:** 10/11 are LF-SHA-256 identical verbatim under `experiments/authorization_incompleteness/` and `dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/`; the 11th (`formal/primitive_difference_p0_bridge.lean`) differs only by the namespace rename `GrokPdNight20260814` $\to$ `ProjectionFiber`. All 79 theorems are already core-reconstructed in `DER-188` (`DiagonalHalting.lean`), `DER-189` (`AuthorizationBoundary.lean`), and `DER-190` (`AuthorizationMachines.lean`). No theorem was missing or needed re-import.
 - **25/42 files** are LF-SHA-256 identical; **13/42** differ only by recovery banners, namespace rename, or directory prefix rename (`projection_obstruction/` $\to$ `002_projection_obstruction/`); **4/42** are non-theorem support logs containing no claims beyond the archived v0.14 ledger.
 - **Concrete Rust defect repaired & explicit Lean 4.35.0 formal replay recorded (`code/rust/src/auth_incompleteness/`):** Updating the four Rust files to `atlas/archive/quantum_like_files/fsp/authorization_incompleteness/` and restoring the exact LF `evidence/reconstructed/lean-toolchain` (`leanprover/lean4:v4.32.2\n`, SHA-256 `2bdc48adfa58d0017e538a0ad117c5d73d35deec879978f909406a80c8037273`) restored **32/32 offline tests passing** (`carrier_candidates`: 8/8; `replay_packet`: 24/24). Because `replay_packet.rs:382` returns early if `elan` is absent, we additionally executed `auth_incompleteness_replay --formal-replay` directly with `elan 4.1.2 (58e8d545e 2025-05-26)` and `leanprover/lean4:v4.35.0` and archived the CLI report with `elan_version` and `formal_replay_toolchain` added as run metadata at `evidence/auth_incompleteness_formal_replay.json` (`"verification_status": "verified"`, `"formal_replay": "pass"`, `"terminal": "open"`). Under `validate_derivation_dag` (`validate.rs:860`), `OWE-4264` stays open in the DAG with its Rust repair and explicit formal-replay receipt documented in `dag/derivations/29_computation/owe_4264_auth_incompleteness_replay_audit.md`.
 

@@ -4,7 +4,7 @@ AuthorityEffect None
 
 ## Statement
 
-In the affine graph on pairs over a finite field \(F\) of size \(Q\), each point \((x,y)\) has a port for every slope \(a\). The port leads to \((a,ax-y)\) and carries \(x\) as its return label. For an integer-valued signal \(f\) on the points with total sum zero, the adjacency operator \(Af(x,y)=\sum_a f(a,ax-y)\) satisfies \(\|Af\|^2\le Q\|f\|^2\). Here \(\|f\|^2\) sums the squared signal over all \(Q^2\) points. The source uses this bound to start an explicit family with a lower bound on one type of table contraction. [Lean source](../../../../fm/lean/math/Computation/ExplicitExpanderFamily.lean) · [Cost statement on CMP-017](cmp-017.md)
+In the affine graph on pairs over a finite field \(F\) of size \(Q\), each point \((x,y)\) has a port for every slope \(a\). The port leads to \((a,ax-y)\) and carries \(x\) as its return label. For an integer-valued signal \(f\) on the points with total sum zero, the adjacency operator \(Af(x,y)=\sum_a f(a,ax-y)\) satisfies \(\|Af\|^2\le Q\|f\|^2\). Here \(\|f\|^2\) sums the squared signal over all \(Q^2\) points. The source uses this bound to start an explicit family with a lower bound on one type of table contraction. [Lean source](../../../../fm/lean/Math/Computation/ExplicitExpanderFamily.lean) · [Cost statement on CMP-017](cmp-017.md)
 
 ## Holds On (Terms)
 
@@ -18,15 +18,15 @@ Write \(S_a=\sum_u f(a,u)\). Expanding the square gives one sum for every pair o
    \|Af\|^2=Q\|f\|^2+\Big(\sum_a S_a\Big)^2-\sum_a S_a^2 .
 \]
 
-For a zero-sum input the middle term vanishes. The source proves the resulting inequality using integer arithmetic. Its zig-zag product separates sums within each group of ports from fluctuations with zero sum in that group. The rotation preserves squared norm, and weighted Cauchy–Schwarz combines the two estimates. Squaring the outer graph and taking the zig-zag product gives the uniform ratio \(3/5\) used by the family. The file also proves a cubing bound. The family recurrence uses squaring. [Full construction](../../../../fm/lean/math/Computation/ExplicitExpanderFamily.lean)
+For a zero-sum input the middle term vanishes. The source proves the resulting inequality using integer arithmetic. Its zig-zag product separates sums within each group of ports from fluctuations with zero sum in that group. The rotation preserves squared norm, and weighted Cauchy–Schwarz combines the two estimates. Squaring the outer graph and taking the zig-zag product gives the uniform ratio \(3/5\) used by the family. The file also proves a cubing bound. The family recurrence uses squaring. [Full construction](../../../../fm/lean/Math/Computation/ExplicitExpanderFamily.lean)
 
 The cut calculation uses the centered integer function \(N\mathbf{1}_S-k\), where \(k=|S|\). The edge list has one entry per port. Its cut counts crossings with multiplicity in both directions. With positive vertex count \(N\), positive degree \(D\), and spectral ratio \(p/q\) with \(0\le p\le q\) and \(q>0\), the source obtains \(qN\,\mathrm{cut}\ge2(q-p)Dk(N-k)\). The cost conclusion additionally needs the source's single-port walk or complete read-once contraction rules. [Graph and cost terms](cmp-017.md)
 
 ## Counterexamples / Excluded Scope
 
-The contraction theorem measures the largest live-port list and the total number of dense Boolean table entries in a derivation. Each leaf absorbs one report occurrence. A combination joins disjoint sets of occurrences. A projection can sum over a port only while it is live and every report mentioning it has already been absorbed. For a complete derivation on at least two reports, the binary tree contains a subtree with between one third and two thirds of the reports. Every port shared across that cut is still live. If every such cut has at least \(b\) distinct shared ports, the derivation reaches arity at least \(b\) and charges at least \(2^b\) entries. [Contraction rules and separator proof](../../../../fm/lean/math/Computation/CountDerivLowerBounds.lean)
+The contraction theorem measures the largest live-port list and the total number of dense Boolean table entries in a derivation. Each leaf absorbs one report occurrence. A combination joins disjoint sets of occurrences. A projection can sum over a port only while it is live and every report mentioning it has already been absorbed. For a complete derivation on at least two reports, the binary tree contains a subtree with between one third and two thirds of the reports. Every port shared across that cut is still live. If every such cut has at least \(b\) distinct shared ports, the derivation reaches arity at least \(b\) and charges at least \(2^b\) entries. [Contraction rules and separator proof](../../../../fm/lean/Math/Computation/CountDerivLowerBounds.lean)
 
-The liveness term has an exact counting consequence. A single Boolean “not all equal” report on three ports has six satisfying assignments. Summing over its third port gives the boundary table \((1,2,2,1)\). Allowing a second projection of that same port doubles the table to \((2,4,4,2)\) and changes the total to twelve. The source proves all eight entries and both totals in `double_projection_guard_and_overcount_witness`. [Projection witness](../../../../fm/lean/math/Computation/CountDerivLowerBounds.lean#L520)
+The liveness term has an exact counting consequence. A single Boolean “not all equal” report on three ports has six satisfying assignments. Summing over its third port gives the boundary table \((1,2,2,1)\). Allowing a second projection of that same port doubles the table to \((2,4,4,2)\) and changes the total to twelve. The source proves all eight entries and both totals in `double_projection_guard_and_overcount_witness`. [Projection witness](../../../../fm/lean/Math/Computation/CountDerivLowerBounds.lean#L520)
 
 On the labels \(0,1,2,3\), compare \(\mathbb F_4=\mathbb F_2[t]/(t^2+t+1)\) in the order \(0,1,t,t+1\) with \(\mathbb Z/4\mathbb Z\) in residue order. Both affine rotations reverse at their return port. With slopes 0 and 2 over the ring, the two points \((0,0)\) and \((2,0)\) give the same pair \((u,v)=(0,0)\). Division by their slope difference is unavailable.
 
@@ -37,7 +37,7 @@ Use row \((1,-1,1,-1)\) at labels 0 and 2 and the zero row at labels 1 and 3. Th
 | Field of four elements | 32 | 32 |
 | Residues modulo four | 64 | 32 |
 
-This input rules out deriving the field estimate from cardinality and reversibility alone. At the other end of the proof, the infinite graph assemblies have exactly two models. Their cost for a complete read-once contraction gives a concrete example of why the class of allowed algorithms matters. [Connectedness and model count](../../../../fm/lean/math/Computation/ShortcutsAndQuantitativeErasure.lean)
+This input rules out deriving the field estimate from cardinality and reversibility alone. At the other end of the proof, the infinite graph assemblies have exactly two models. Their cost for a complete read-once contraction gives a concrete example of why the class of allowed algorithms matters. [Connectedness and model count](../../../../fm/lean/Math/Computation/ShortcutsAndQuantitativeErasure.lean)
 
 ## Lean / Rust / Receipt Pointers
 

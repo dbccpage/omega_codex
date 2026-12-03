@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f367b9bad0f3b8a20e1000899faf490db32875da762f83a938b2c7b5a7bc3d8b",
+      "content_sha256": "f3527e40f4ac7a6de4f8c33b61b9a118a39565cd426458ea6b7f04de1c1ae061",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16359. Recovered claim (high value): For two-locus product programs under any schedule, consecutive observed entries keep one coordinate fixed (obs_one_locus); the square does not lift: two orders, same datum, different tapes. Legacy source: research/coherent_process_limits/lean/TwoLoci.lean:obs_one_locus. Listed in the legacy claim map legacy_2026-11-09/L57-research-03.map.json as L57-research-03/two-locus-one-moves; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f380351c41de30151f13e0e20dbf18d08386ad1e045585a05299b978c540a4c0",

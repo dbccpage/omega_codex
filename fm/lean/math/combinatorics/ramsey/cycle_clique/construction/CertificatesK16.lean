@@ -1,8 +1,0 @@
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK16Part000
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK16Part001
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK16Part002
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK16Part003
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK16Part004
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK16Part005
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK16Part006
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK16Part007

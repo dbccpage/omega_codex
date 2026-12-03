@@ -4,7 +4,7 @@ M01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 202
 
 ## Paper source locations
 
-The [paper collection](../../../atlas/archive/100_cognitive_warfare/README.md) now separates manuscripts from [source editions](../../../atlas/archive/100_cognitive_warfare/reading_guide.md). Earlier receipt paths under the old numbered paper directories identify the same files within those source editions. The five [OWE-8032 Lean references](source/lean4_owed_OWE-8032) are stored here with the migration evidence. Their port remains owed.
+The [paper collection](../../../atlas/archive/004_cognitive_warfare_and_limits_of_knowing/README.md) now separates manuscripts from [source editions](../../../atlas/archive/004_cognitive_warfare_and_limits_of_knowing/reading_guide.md). Earlier receipt paths under the old numbered paper directories identify the same files within those source editions. The five [OWE-8032 Lean references](source/lean4_owed_OWE-8032) are stored here with the migration evidence. Their port remains owed.
 
 ## Rust workspace relocation
 

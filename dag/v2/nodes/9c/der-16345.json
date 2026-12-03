@@ -15,7 +15,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "fd685c7f9b1bb51145fb3cefffb2c250ef45ef5e3ceec4059bc38de554c6de51",
+      "content_sha256": "9c6785196d06b9cacb8f11c52bfb304095ea2200a79931b4a33e827ebc240ac1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "On all rational unit-ray representatives generated at box bound 5, third-coordinate parity sums to one on every enumerated orthogonal triple. Six rays give an inconsistent system for any symmetric quadratic realization.",
   "statement_sha256": "153a6cca8dc0df738ef19f11f1eaa5651bcb99b6e008ba3b90271003788fc6d1",

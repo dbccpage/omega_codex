@@ -8,7 +8,7 @@
 
 - **Counterexamples / Excluded Scope** Opposite face defects can cancel on the outer loop. The family alone supplies neither its own origin nor a performed measurement. A budget for inspecting edges, a restriction on editable edges, and a spacetime metric each require additional terms.
 
-- **Lean / Rust / Receipt Pointers** [Chord-square owner](../../../lean4/WitnessedDifference/ChordSquareRepairPrice.lean) · [LGGR owner](../../../lean4/LGGR/PrimitiveDifference.lean) · [S6.3 bridge](../../../lean4/OmegaCodexEschaton/TransportObstruction.lean) · [Scoped compiler receipt](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/transport_obstruction.json) · [Three-position dial exercise](../../../education/4_genesis_primitives/omega_codex_eschaton/Transport_and_Obstruction.md). The primary node lists its existing Rust checks. The bridge uses Lean and its classroom census uses Python.
+- **Lean / Rust / Receipt Pointers** [Chord-square owner](../../../lean4/WitnessedDifference/ChordSquareRepairPrice.lean) · [LGGR owner](../../../lean4/LGGR/PrimitiveDifference.lean) · [S6.3 bridge](../../../lean4/OmegaCodexEschaton/TransportObstruction.lean) · [Scoped compiler receipt](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/verification/transport_obstruction.json) · [Three-position dial exercise](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/Transport_and_Obstruction.md). The primary node lists its existing Rust checks. The bridge uses Lean and its classroom census uses Python.
 
 countermodel: On the three-position dial all-zero edge labels admit a section. Giving edge 1→3 label 1 and edge 3→2 label 2 keeps the outer sum zero. The two paths from 0 to 3 then disagree, so no section exists.
 

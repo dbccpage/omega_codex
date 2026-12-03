@@ -15,7 +15,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "f367b9bad0f3b8a20e1000899faf490db32875da762f83a938b2c7b5a7bc3d8b",
+      "content_sha256": "f3527e40f4ac7a6de4f8c33b61b9a118a39565cd426458ea6b7f04de1c1ae061",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "A choice of x₀ forces the other bits by xᵢ₊₁=xᵢ xor tᵢ. The two arc solutions matching on the shared path glue around the closing edge exactly when xor(t)=0. In that case the two global assignments with weights ½ reproduce each uniform edge law and NCF=1. For odd parity every deterministic assignment hits a zero cell, so every feasible packing coefficient vanishes and NCF=0. The checks enumerate all 8+16+32 targets and verify the packing values.",
   "statement_sha256": "47f5f260e25fad49a9d574eb2ad5c6c09423d5e23365086178fb21fd1024014a",

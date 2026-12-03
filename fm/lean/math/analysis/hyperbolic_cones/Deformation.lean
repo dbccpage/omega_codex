@@ -1,1 +1,0 @@
-import analysis.hyperbolic_cones.QuadraticDeformation

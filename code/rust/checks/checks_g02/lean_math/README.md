@@ -3,7 +3,8 @@
 `lean_math generate` reads a reviewed math source from a Git commit and compiles
 those bytes in a fresh module directory using the root `lean-toolchain` and
 only `Init`. The translation receipt records both the compiler actually used
-and the source package's `fm/lean/math/lean-toolchain` when that file is present.
+and the source package’s `lean-toolchain` at the requested revision when that file is present.
+The current source package is `fm/lean/Math`. Older revisions use `fm/lean/math`.
 For the first edition these are Lean 4.33.0 and 4.34.1, respectively. The
 exporter checks each declaration's module, type, safety, equations and axiom
 dependencies before emitting Rust. It accepts raw natural literals and the
@@ -40,9 +41,9 @@ revision, Lean compiler, elaborated equations, output bytes and sample data.
 
 The Rust unit tests compare both functions against the 24 Lean evaluations
 and check the exact bit thresholds through index 14 against independent bit shifts.
-The compiler replay regenerates all
-three checked-in files at the receipt revision. That commit must be available
-in the checkout.
+The compiler replay checks both translation receipts at their recorded Git revisions.
+Both revisions produce the same Rust source and the same twelve rows of reference values.
+The two source commits must be available in the checkout.
 
 ```sh
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p engine_number_theory --lib fermat_tests
@@ -54,4 +55,4 @@ The exporter and bounded arithmetic adapt the generator prototype at
 values come from the pinned source used for this edition. The sample
 comparison covers indices 0–11. A theorem relating evaluation of the Rust
 implementation to Lean for all representable inputs remains open.
-[Generated Rust](../../../math/number_theory/fermat.rs) · [Translation receipt](../../../math/number_theory/fermat_translation.json)
+[Generated Rust](../../../math/number_theory/fermat.rs) · [First translation](../../../math/number_theory/fermat_translation.json) · [Math package translation](../../../math/number_theory/fermat_translation_v2.json)
