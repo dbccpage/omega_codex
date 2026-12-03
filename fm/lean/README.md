@@ -5,9 +5,9 @@ The [third-party licenses and attributions](licenses/README.md) identify the ups
 The [twelve-slice warrant-to-quantum derivation](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum.md) follows the local verdict through its acceptance law, binary channels and rational matrix readouts. The [bridge comparison](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum_bridges.json) records the checked instances under their original edge IDs.
 
 The [dependency spine](SPINE.md) explains the alternative roots, proved
-consequences, counterexamples, and open application bridges. The FM checkpoint indexes 578 Lean sources. Of these, 19 live in
-[U1](U1/README.md), including its four relation and observation foundations.
-Seven [compatibility imports](LegacyImports) keep earlier clients working. The
+consequences, counterexamples, and open application bridges. The FM checkpoint indexes 579 Lean sources. Of these, 27 live in
+[U1](U1/README.md), including its four relation and observation foundations
+and the seven forwarding modules for earlier clients. The
 package also builds 11 modules from `Math/` and resolves four namespaced
 dependencies under `PhaseKernels/` and `WitnessedDifference/`. The other
 537 modules live in this directory. Import a shared math module by

@@ -66,6 +66,25 @@ class SpineBuildReceiptTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Scoped source closure differs"):
             self.check()
 
+    def test_legacy_import_receipt_binds_the_forwarder_now_in_u1(self):
+        recorded = "fm/lean/LegacyImports/Eschaton.lean"
+        active = "fm/lean/U1/Eschaton.lean"
+        self.assertIn(recorded, self.run["scoped_source_paths"])
+        self.assertEqual(current_checkpoint_path(recorded), active)
+        source = self.package.parents[1] / active
+        original = source.read_bytes()
+        try:
+            source.write_bytes(b"import ContextProgram\n")
+            with self.assertRaisesRegex(ValueError, "Scoped build source digest differs"):
+                self.check()
+        finally:
+            source.write_bytes(original)
+        self.run["scoped_source_paths"].remove(recorded)
+        self.run["scoped_source_paths"].append(active)
+        self.run["scoped_source_paths"].sort()
+        with self.assertRaisesRegex(ValueError, "Scoped source closure differs"):
+            self.check()
+
     def test_only_the_recorded_checkpoint_math_root_may_move(self):
         lakefile = self.package / "lakefile.toml"
         original = lakefile.read_bytes()
