@@ -4,13 +4,15 @@ The local Genesis collection at `_genesis_lean_files/external/math` supplied 189
 
 The Lean subject directories under `fm/lean/Math` use their original names, such as `Analysis/MutuallyUnbiased`. The historical [directory map](directory_moves.tsv) records both those names (`old_path`) and the snake_case destinations used at intake (`new_path`). The 35 corresponding directories in `code/rust/math` use snake_case and contain README files for locating future Rust work. The source collection has its own Lake package. Its default target is the `OAI.lean` aggregate. The parent FM checkpoint has a separate source census.
 
+The [directory move](https://github.com/dbccpage/omega_codex/commit/566657d0f9a7eaa196091982afb66006a837f82f) preserved the Git contents and modes of all 189,541 files. The [import update](https://github.com/dbccpage/omega_codex/commit/e93595c34fda9ff242470dc219742c7b0dec0e16) changed 434,276 module references in 179,404 Lean sources. Across all 189,504 sources, every import that previously resolved inside the collection still reaches its corresponding file.
+
 ## Finding a file by subject
 
 The [placement register](Placement/README.md) covers the 453 original root sources and pairs comparator challenges with their implementation modules. From the repository root, run `python fm/audit_math_placements.py --find mub` to see how related sources have different owners, or use `--list` for the full inventory.
 
 ## Omega Codex libraries
 
-The root Lake project builds [DitaTorus](DitaTorus.lean), [Computation](Computation), [BornObserver](BornObserver), [NumberTheory](NumberTheory) and [FiniteToContinuum](FiniteToContinuum) directly from this directory with Lean 4.33.0. Their module names and proof bytes match revision `1d25e0c54c2da69c8f863c061ef705e0c9bd62cc`. Run `lake build DitaTorus Computation BornObserver NumberTheory FiniteToContinuum` at the repository root. The [receipt path map](../../../dag/derivations/lean_receipt_relocations.json) maps earlier receipt paths to these sources. Historical records retain the paths and hashes they reviewed. Seven scoped replays use the current [grade-one Lake configuration and receipts](../../../dag/derivations/integration/agent2_grade_one_remaining/math_layout).
+The root Lake project builds [DitaTorus](DitaTorus.lean), [Computation](Computation), [BornObserver](BornObserver), [NumberTheory](NumberTheory) and [FiniteToContinuum](FiniteToContinuum) directly from this directory with Lean 4.33.0. Their module names and proof bytes match revision `1d25e0c54c2da69c8f863c061ef705e0c9bd62cc`. Run `lake build DitaTorus Computation BornObserver NumberTheory FiniteToContinuum` at the repository root. The [receipt path map](../../../dag/derivations/lean_receipt_relocations.json) maps earlier receipt paths to these sources. Historical records retain the paths and hashes they reviewed. The [seven grade-one replays](../../../dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout) record the native Lean checks for this layout.
 
 In the nested math package, the corresponding Lake targets are `DitaTorus`, `computation`, `born_observer`, `+NumberTheory.FermatPrimes` and `finite_to_continuum`. Before the PascalCase move, a scoped build with its Lean 4.34.1 settings compiled all 103 source files and their 67 local dependencies.
 
