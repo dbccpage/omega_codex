@@ -260,6 +260,27 @@ fn relocated_receipt_accepts_the_registered_caqd_math_path() {
 }
 
 #[test]
+fn canonical_caqd_sources_verify_the_historical_receipts() {
+    let root = repo_root();
+    let require_olean = std::env::var("OMEGA_REQUIRE_LEAN_ARTIFACTS").as_deref() == Ok("1");
+    let receipts = root.join("dag/derivations/03_finite_obstruction/evidence/lean_receipts");
+    for (module, receipt_name) in [
+        ("Core", "core"),
+        ("Duhamel", "duhamel"),
+        ("LocalDecomposition", "local_decomposition"),
+        ("ErrorBound", "error_bound"),
+        ("ShortTimeRate", "short_time_rate"),
+    ] {
+        let relative = format!("ProjectionObstruction/CAQD/{module}.lean");
+        assert!(!root.join("lean4").join(&relative).exists(), "{module} has two source owners");
+        assert!(root.join("fm/lean/Math").join(&relative).is_file(), "{module} has no source owner");
+        let receipt = receipts.join(format!("po_caqd_{receipt_name}_verification.json"));
+        verify_lean_receipt_file(&receipt, &root, require_olean)
+            .unwrap_or_else(|error| panic!("{module}: {error:?}"));
+    }
+}
+
+#[test]
 fn receipt_relocation_requires_a_registered_repository_lean_source() {
     let tmp = TempDir::new("lean_move_scope");
     let root = &tmp.0;

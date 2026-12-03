@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/ProjectionObstruction/CAQD/ErrorBound.lean",
+      "file": "fm/lean/Math/ProjectionObstruction/CAQD/ErrorBound.lean",
       "kind": "lean_decl",
       "module": "ProjectionObstruction.CAQD.ErrorBound",
       "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_caqd_error_bound_verification.json",
@@ -85,7 +85,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Certified Adaptive Quantum Dynamics (CAQD) step error accumulation bounds and monotonic refinement certificates over finite discrete time grids. Constructively formalized in Lean 4.33.0 module ProjectionObstruction.CAQD.ErrorBound across 3 checked declaration(s).",
   "statement_sha256": "827841556787b505ad32eadbb8cf2c0d2575b3877d87472522dbb8e166667938",

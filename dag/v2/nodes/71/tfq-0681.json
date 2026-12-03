@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/ProjectionObstruction/CAQD/ShortTimeRate.lean",
+      "file": "fm/lean/Math/ProjectionObstruction/CAQD/ShortTimeRate.lean",
       "kind": "lean_decl",
       "module": "ProjectionObstruction.CAQD.ShortTimeRate",
       "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_caqd_short_time_rate_verification.json",
@@ -86,7 +86,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Short-time linear rate alignment between single-step trajectory residuals and summed local edge defect rates. Constructively formalized in Lean 4.33.0 module ProjectionObstruction.CAQD.ShortTimeRate across 3 checked declaration(s).",
   "statement_sha256": "5e1e37c9407a0afbc1143ba1f5142129e25f9051247416576e002e8448220f92",
