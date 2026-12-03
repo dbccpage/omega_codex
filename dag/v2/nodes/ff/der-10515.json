@@ -38,7 +38,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Every Bool triple fails the three constraints of equality on the first pair, equality on the second pair, and inequality on the closing pair. The witnesses are (false, false, false), (false, false, true), and (false, true, true). An equality cycle a = b, b = c, and c different from a is empty. Membership in every supplied Nat list implies membership in the head list. Token 0 sits in both [[0, 1], [0, 2]] and token 1 does not. The lists [[0], [1]] share neither token. The shared token does not identify reason codes 1 and 2. The relations [(0, 0), (1, 1)] and [(0, 1), (1, 0)] hit both 0 and 1 on each axis. These are finite Bool and Nat checks, not a claim about institutional authority.",
   "statement_sha256": "ad8db8f70b2a691a7b9ca1956444cba8860dba4a7dbb01cbba0a54e138dc8168",

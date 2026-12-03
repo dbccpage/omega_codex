@@ -39,7 +39,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Seven diagnostic codes, from a wrong snapshot through checker failure, are the numbers 0 through 6. Changed bytes are not checker failure. A contradictory record is not an unsupported record. A packet can match its own bytes while its claim bit stays false, and two packets can differ in bytes while sharing that false bit. An inconsistent board state is not the supported state. An execution-failure state is not the refuted state. Marking an obligation waived leaves a missing record unsupported. A precaution bit can be true while a misconduct bit stays false. A triple of a true self-report, completion 0, and error count 1 keeps 0 distinct from 1. These are finite checks in CognitiveWarfare.ResearchDossiers. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349 and OWE-121.",
   "statement_sha256": "7fa488fb2679c1f24f24b3c375f156156309e4531dc7b9d69cb4cbc312f42a73",

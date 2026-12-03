@@ -44,7 +44,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -68,7 +68,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Eight graphs are the three Bool edge bits. Edge count takes each value 0, 1, 2, and 3. Connectedness, defined as count at least 2, takes two values. Count refines connectedness, and connectedness leaves two different counts in one class. The labelled edge 01 takes two values. Equal counts can split that edge, and equal values of that edge can split the count. Parity of the count takes two values. Count refines parity, and parity leaves two different counts in one class. Two graphs have equal count if and only if one is among the six bit permutations of the other. A readout constant on equal counts and on equal edge 01 is constant on all eight graphs. On distinct graphs the size of the pairwise difference is 1, 2, or 3, and each value occurs. That size leaves the signed count change free, and it fixes the parity of that change. These are Bool counts in CognitiveWarfare.Papers004to008. The kernel join on Fin 3 stays at DER-158.",
   "statement_sha256": "9ab5e441048bda4c3330afe7525ed92ef36ff658c5cf11c7e5982cbdb2579f24",

@@ -72,7 +72,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -96,7 +96,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ReplaySituatedPractice specifies N-SIT-01 through N-SIT-15 and U-SIT-01 through U-SIT-15, each with manuscript.md, positive.json, and negative.json: 45 N paths and 45 U paths, across 25 theorems concerning the manifest and the stated cadence, transfer, role, CHSH, and receipt models. code/rust/src/cognitive_warfare/tests/m33_replay_situated_practice.rs reads the 90 copied files, checks the exact names, lengths, SHA-256 digests and record formats, and tests five selected positive/negative data contrasts. This is not a run of the original attempt scripts or of replay_observer_context.rs, which reads edition fixtures. The paper 009 to 014 warrant numerals stay at DER-10525.",
   "statement_sha256": "77b182b42bb378bf46bd58cffedc5815729d6ae004dbfbd2df6a898ca4640f9a",
