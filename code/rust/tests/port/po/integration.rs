@@ -21,7 +21,7 @@ use omega_codex_kernels::gauge_selection::gs003_observer_geometries::{
 use omega_codex_kernels::po::core_types::{q, qr, qv, RationalMatrix};
 use omega_codex_kernels::po::dual_certifier::{solve_projection_obstruction, verify_dual_witness_certificate};
 use omega_codex_kernels::po::higher_cell::HigherCellOperatorSpace;
-use omega_codex_kernels::po::receipts::{compiled_artifact_failures, sha256_hex, verify_lean_receipt_file};
+use omega_codex_kernels::po::receipts::{compiled_artifact_failures, olean_path, sha256_hex, verify_lean_receipt_file};
 use omega_codex_kernels::po::simplicial::SimplicialComplex;
 
 use super::unit::repo_root;
@@ -263,6 +263,12 @@ fn relocated_receipt_accepts_the_registered_caqd_math_path() {
 fn canonical_caqd_sources_verify_the_historical_receipts() {
     let root = repo_root();
     let require_olean = std::env::var("OMEGA_REQUIRE_LEAN_ARTIFACTS").as_deref() == Ok("1");
+    let audit = "ProjectionObstruction/CAQD/AxiomAudit.lean";
+    assert!(!root.join("lean4").join(audit).exists(), "duplicate CAQD audit fixture");
+    assert!(root.join("fm/lean/Math").join(audit).is_file());
+    if require_olean {
+        assert!(olean_path(&root, audit).0.is_file(), "missing compiled CAQD audit fixture");
+    }
     let receipts = root.join("dag/derivations/03_finite_obstruction/evidence/lean_receipts");
     for (module, receipt_name) in [
         ("Core", "core"),
