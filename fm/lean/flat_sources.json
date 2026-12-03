@@ -295,7 +295,7 @@
       "file": "ObsDescent.lean",
       "original_sha256": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/atlas/archive/030_genesis/lean4/Derivation/ObsDescent.lean",
-      "flat_sha256": "bc2e2567b5ae8af7518cfcaeb90faf8c8546b93158fff3f938fa2308126ad5cb"
+      "flat_sha256": "a827d172eee624df48248734d006e343c697ed0298dd90cb0a4711d78725d447"
     },
     "spine/sources/atlas/archive/030_genesis/lean4/Derivation/PresentationDescent.lean": {
       "file": "PresentationDescent.lean",
@@ -3431,7 +3431,7 @@
       "origin": "U1 fixed-cue choice and servo control"
     },
     "U1/ContextReadings.lean": {
-      "flat_sha256": "fc97ac17c4013ac203bb3c65a0f7f2943dd02cec2e7be456a81ac94f8f42bab7",
+      "flat_sha256": "e7038b86ebe649a9ee523846d69c290ed22c693cc390188a7e447eebfaab29bf",
       "origin": "U1 compilation of finite Genesis contexts and a returned separating context"
     },
     "U1/PassageReadings.lean": {
@@ -3477,6 +3477,10 @@
     "LegacyImports/U1Genesis.lean": {
       "flat_sha256": "471c55d2c3efc44d846a7f0dd50b5a45bc4b6395ce58e9925179dade57c6fcd6",
       "origin": "Published import for U1/ContextProgram.lean"
+    },
+    "U1/UnaryDescent.lean": {
+      "origin": "Four declarations used by U1 from the frozen Derivation/ObsDescent.lean",
+      "flat_sha256": "ad17a7449bcfc053fea1f9d1e5f412b02e910ba0ce21596e6a5a8d9a480018e3"
     }
   },
   "reading_order": [
@@ -5141,7 +5145,8 @@
       "U1/PrimitiveCore.lean",
       "U1/ReciprocalHandoff.lean",
       "U1/RelationFoundations.lean",
-      "U1/RosterPreparation.lean"
+      "U1/RosterPreparation.lean",
+      "U1/UnaryDescent.lean"
     ]
   },
   "local_imports": {
@@ -6052,7 +6057,7 @@
     ],
     "ObsDescent.lean": [
       "Compression.lean",
-      "U1/DiffInterface.lean"
+      "U1/UnaryDescent.lean"
     ],
     "ObsDescentBridge.lean": [
       "ObsDescent.lean",
@@ -6898,9 +6903,9 @@
     "U1/ContextReadings.lean": [
       "EncounterPerformance.lean",
       "Ignition.lean",
-      "ObsDescent.lean",
       "PrimitivePassage.lean",
-      "U1/FourStartingPoints.lean"
+      "U1/FourStartingPoints.lean",
+      "U1/UnaryDescent.lean"
     ],
     "U1/PassageReadings.lean": [
       "TraceAlgebra.lean",
@@ -6939,6 +6944,9 @@
     ],
     "LegacyImports/U1Genesis.lean": [
       "U1/ContextProgram.lean"
+    ],
+    "U1/UnaryDescent.lean": [
+      "U1/DiffInterface.lean"
     ]
   },
   "host_imports": {
@@ -7389,11 +7397,11 @@
     ]
   },
   "coverage": {
-    "current_files": 578,
+    "current_files": 579,
     "direct_graph_citations": 96,
-    "current_closure_of_citations": 460,
-    "distinct_development_roots": 154,
-    "reachable_files": 578,
+    "current_closure_of_citations": 461,
+    "distinct_development_roots": 155,
+    "reachable_files": 579,
     "unreached_files": []
   },
   "source_walk": {
@@ -11296,10 +11304,10 @@
   },
   "declaration_view": {
     "file": "spine_declarations.json.gz",
-    "sha256": "6733aab70b51a773cc3cf346634887a98d7db148956a4ef0cc694066d2b00afd",
-    "uncompressed_sha256": "a11e3d845c4762560c4e31a4d58926721b91ad35021037ac6ae6c37c53c5cbed",
-    "compressed_bytes": 715160,
-    "uncompressed_bytes": 9605908,
+    "sha256": "c774fe7911ff2b5e18c2c4f67b2a607d1c0002cd7104937a91b55b38ebbc0040",
+    "uncompressed_sha256": "d4512a0a1b713d1aac60e8707686037e709c34321181de9cdedeba47c139e695",
+    "compressed_bytes": 715172,
+    "uncompressed_bytes": 9605912,
     "modules": 55,
     "declarations": 5637,
     "named_endpoints": 7353,
