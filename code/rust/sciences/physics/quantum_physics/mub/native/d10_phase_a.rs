@@ -22,6 +22,23 @@ const REAL_D: usize = 2 * D;
 const ITERATIONS: usize = 10;
 const RELATION_STEPS: usize = 100_000;
 
+/// Ordered targets evaluated by the 7 x 11 = 77 bounded PSLQ relation searches.
+pub const D10_PSLQ_TARGETS: [&str; 7] = [
+    "W",
+    "one_minus_W",
+    "mu",
+    "lam_plus",
+    "lam_minus",
+    "schmidt_det",
+    "schmidt_disc",
+];
+
+/// Decimal-digit margin subtracted from working precision `dps` for PSLQ tolerance `10^-(dps - 30)`.
+pub const D10_PSLQ_TOLERANCE_OFFSET: u32 = 30;
+
+/// Recorded historical 460-digit stationarity residual reference.
+pub const D10_RECORDED_460_RESIDUAL_REF: &str = "4.6721e-462";
+
 type RealVector = [BigInt; REAL_D];
 type Projections = Vec<(RealVector, RealVector)>;
 
@@ -45,6 +62,115 @@ impl From<RelationSearch> for PslqOutcome {
             RelationSearch::PrecisionExhausted => Self::PrecisionExhausted,
         }
     }
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+pub struct D10PslqBoundTerm {
+    pub family: &'static str,
+    pub basis_description: &'static str,
+    pub max_degree: usize,
+    pub coefficient_cap: u64,
+    pub max_iterations: usize,
+}
+
+/// Explicit degree, radical-basis, coefficient-cap, and iteration terms for each of the
+/// 11 PSLQ search templates applied to every target in `D10_PSLQ_TARGETS` (7 x 11 = 77 total).
+pub fn d10_pslq_bound_terms() -> Vec<D10PslqBoundTerm> {
+    vec![
+        D10PslqBoundTerm {
+            family: "minpoly_deg2",
+            basis_description: "1, x, x^2",
+            max_degree: 2,
+            coefficient_cap: 10u64.pow(14),
+            max_iterations: RELATION_STEPS,
+        },
+        D10PslqBoundTerm {
+            family: "minpoly_deg4",
+            basis_description: "1, x, ..., x^4",
+            max_degree: 4,
+            coefficient_cap: 10u64.pow(10),
+            max_iterations: RELATION_STEPS,
+        },
+        D10PslqBoundTerm {
+            family: "minpoly_deg8",
+            basis_description: "1, x, ..., x^8",
+            max_degree: 8,
+            coefficient_cap: 10u64.pow(6),
+            max_iterations: RELATION_STEPS,
+        },
+        D10PslqBoundTerm {
+            family: "minpoly_deg16",
+            basis_description: "1, x, ..., x^16",
+            max_degree: 16,
+            coefficient_cap: 10u64.pow(4),
+            max_iterations: RELATION_STEPS,
+        },
+        D10PslqBoundTerm {
+            family: "linear_sqrt[2, 5, 10]",
+            basis_description: "x, 1, sqrt(2), sqrt(5), sqrt(10)",
+            max_degree: 1,
+            coefficient_cap: 10u64.pow(12),
+            max_iterations: RELATION_STEPS,
+        },
+        D10PslqBoundTerm {
+            family: "linear_sqrt[2, 5, 10, 6, 15, 30]",
+            basis_description: "x, 1, sqrt(2), sqrt(5), sqrt(10), sqrt(6), sqrt(15), sqrt(30)",
+            max_degree: 1,
+            coefficient_cap: 10u64.pow(10),
+            max_iterations: RELATION_STEPS,
+        },
+        D10PslqBoundTerm {
+            family: "linear_sqrt[5]",
+            basis_description: "x, 1, sqrt(5)",
+            max_degree: 1,
+            coefficient_cap: 10u64.pow(14),
+            max_iterations: RELATION_STEPS,
+        },
+        D10PslqBoundTerm {
+            family: "linear_sqrt[2]",
+            basis_description: "x, 1, sqrt(2)",
+            max_degree: 1,
+            coefficient_cap: 10u64.pow(14),
+            max_iterations: RELATION_STEPS,
+        },
+        D10PslqBoundTerm {
+            family: "quad_over_sqrt2",
+            basis_description: "x^2, x, 1, sqrt(2)*x^2, sqrt(2)*x, sqrt(2)",
+            max_degree: 2,
+            coefficient_cap: 10u64.pow(8),
+            max_iterations: RELATION_STEPS,
+        },
+        D10PslqBoundTerm {
+            family: "quad_over_sqrt5",
+            basis_description: "x^2, x, 1, sqrt(5)*x^2, sqrt(5)*x, sqrt(5)",
+            max_degree: 2,
+            coefficient_cap: 10u64.pow(8),
+            max_iterations: RELATION_STEPS,
+        },
+        D10PslqBoundTerm {
+            family: "quad_over_sqrt10",
+            basis_description: "x^2, x, 1, sqrt(10)*x^2, sqrt(10)*x, sqrt(10)",
+            max_degree: 2,
+            coefficient_cap: 10u64.pow(8),
+            max_iterations: RELATION_STEPS,
+        },
+    ]
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+pub struct D10CriticalRaySummary {
+    pub working_decimal_digits: u32,
+    pub newton_steps: usize,
+    pub wall: String,
+    pub multiplier: String,
+    pub schmidt_plus: String,
+    pub schmidt_minus: String,
+    pub schmidt_determinant: String,
+    pub schmidt_discriminant: String,
+    pub stationarity_residual: String,
+    pub stationarity_bound_satisfied: bool,
+    pub agrees_with_archived_precision: bool,
+    pub recorded_460_digit_residual_reference: &'static str,
 }
 
 #[derive(Debug, Serialize)]
@@ -346,9 +472,21 @@ fn hunt(
     results
 }
 
-/// Reproduce the numerical Phase A on the declared three product bases.
-/// A bounded relation search records evidence about the supplied candidate.
-pub fn replay_d10_phase_a(dps: u32) -> Result<D10PhaseAReplay, &'static str> {
+struct PolishedD10Ray {
+    precision: BinaryPrecision,
+    wall: BigInt,
+    one_minus: BigInt,
+    mu: BigInt,
+    plus: BigInt,
+    minus: BigInt,
+    determinant: BigInt,
+    discriminant: BigInt,
+    summary: D10CriticalRaySummary,
+    fixer_alignment_tolerance: f64,
+    polished_ray_census: D10WallStatusReport,
+}
+
+fn polish_d10_critical_ray_internal(dps: u32) -> Result<PolishedD10Ray, &'static str> {
     if !(60..=1000).contains(&dps) {
         return Err("Phase A working precision must be between 60 and 1000 decimal digits");
     }
@@ -407,62 +545,110 @@ pub fn replay_d10_phase_a(dps: u32) -> Result<D10PhaseAReplay, &'static str> {
     let plus = (&one + &split) >> 1;
     let minus = (&one - &split) >> 1;
     let one_minus = &one - &wall;
-    let tolerance = precision.from_ratio(&BigRational::new(BigInt::one(), pow10(dps - 30)));
-    let searches = [
-        ("W", &wall),
-        ("one_minus_W", &one_minus),
-        ("mu", &mu),
-        ("lam_plus", &plus),
-        ("lam_minus", &minus),
-        ("schmidt_det", &determinant),
-        ("schmidt_disc", &discriminant),
-    ]
-    .into_iter()
-    .map(|(name, x)| (name, hunt(&precision, x, &tolerance)))
-    .collect();
-    let wall = display(&precision, &wall, dps.min(120));
-    let multiplier = display(&precision, &mu, dps.min(120));
-    let schmidt_plus = display(&precision, &plus, dps.min(80));
-    let schmidt_minus = display(&precision, &minus, dps.min(80));
-    let schmidt_determinant = display(&precision, &determinant, dps.min(80));
-    let schmidt_discriminant = display(&precision, &discriminant, dps.min(80));
-    let agrees_with_archived_precision = wall
+
+    let wall_str = display(&precision, &wall, dps.min(120));
+    let multiplier_str = display(&precision, &mu, dps.min(120));
+    let schmidt_plus_str = display(&precision, &plus, dps.min(80));
+    let schmidt_minus_str = display(&precision, &minus, dps.min(80));
+    let schmidt_determinant_str = display(&precision, &determinant, dps.min(80));
+    let schmidt_discriminant_str = display(&precision, &discriminant, dps.min(80));
+    let agrees_with_archived_precision = wall_str
         .starts_with("0.97755431851875490276454704693251647853249812917200196063501")
-        && multiplier.starts_with("0.02020111333312058751190765776073516932075168374519823542848")
-        && schmidt_plus
+        && multiplier_str
+            .starts_with("0.02020111333312058751190765776073516932075168374519823542848")
+        && schmidt_plus_str
             .starts_with("0.60467883175566703560017752773725510572955992452263803168336")
-        && schmidt_minus
+        && schmidt_minus_str
             .starts_with("0.39532116824433296439982247226274489427044007547736196831663");
     let mut rounded = Vec::with_capacity(D);
     for k in 0..D {
-        let re = precision
+        let re_f = precision
             .to_ratio(&state[k])
             .to_f64()
             .ok_or("d=10 ray real component out of range")?;
-        let im = precision
+        let im_f = precision
             .to_ratio(&state[k + D])
             .to_f64()
             .ok_or("d=10 ray imaginary component out of range")?;
-        rounded.push(C64::new(re, im));
+        rounded.push(C64::new(re_f, im_f));
     }
     let fixer_alignment_tolerance = 1e-9;
     let polished_ray_census = d10_wall_status_from(&evaluate_d10_candidate(
         &CVector::from_vec(rounded),
         fixer_alignment_tolerance,
     ));
-    Ok(D10PhaseAReplay {
+    let summary = D10CriticalRaySummary {
         working_decimal_digits: dps,
         newton_steps,
-        wall,
-        multiplier,
-        schmidt_plus,
-        schmidt_minus,
-        schmidt_determinant,
-        schmidt_discriminant,
+        wall: wall_str,
+        multiplier: multiplier_str,
+        schmidt_plus: schmidt_plus_str,
+        schmidt_minus: schmidt_minus_str,
+        schmidt_determinant: schmidt_determinant_str,
+        schmidt_discriminant: schmidt_discriminant_str,
         stationarity_residual: display(&precision, &stationarity, 5),
+        stationarity_bound_satisfied: true,
         agrees_with_archived_precision,
-        searches,
+        recorded_460_digit_residual_reference: D10_RECORDED_460_RESIDUAL_REF,
+    };
+    Ok(PolishedD10Ray {
+        precision,
+        wall,
+        one_minus,
+        mu,
+        plus,
+        minus,
+        determinant,
+        discriminant,
+        summary,
         fixer_alignment_tolerance,
         polished_ray_census,
+    })
+}
+
+/// Polish the d=10 canonical-triple critical ray to `dps` decimal digits and evaluate its
+/// full 72,000-element `Cl(2) tensor Cl(5)` stabilizer census without executing the 77 PSLQ loops.
+pub fn polish_d10_critical_ray(
+    dps: u32,
+) -> Result<(D10CriticalRaySummary, D10WallStatusReport), &'static str> {
+    let polished = polish_d10_critical_ray_internal(dps)?;
+    Ok((polished.summary, polished.polished_ray_census))
+}
+
+/// Reproduce the numerical Phase A on the declared three product bases.
+/// A bounded relation search records evidence about the supplied candidate.
+pub fn replay_d10_phase_a(dps: u32) -> Result<D10PhaseAReplay, &'static str> {
+    let polished = polish_d10_critical_ray_internal(dps)?;
+    let tolerance = polished.precision.from_ratio(&BigRational::new(
+        BigInt::one(),
+        pow10(dps - D10_PSLQ_TOLERANCE_OFFSET),
+    ));
+    let targets = [
+        (D10_PSLQ_TARGETS[0], &polished.wall),
+        (D10_PSLQ_TARGETS[1], &polished.one_minus),
+        (D10_PSLQ_TARGETS[2], &polished.mu),
+        (D10_PSLQ_TARGETS[3], &polished.plus),
+        (D10_PSLQ_TARGETS[4], &polished.minus),
+        (D10_PSLQ_TARGETS[5], &polished.determinant),
+        (D10_PSLQ_TARGETS[6], &polished.discriminant),
+    ];
+    let searches = targets
+        .into_iter()
+        .map(|(name, x)| (name, hunt(&polished.precision, x, &tolerance)))
+        .collect();
+    Ok(D10PhaseAReplay {
+        working_decimal_digits: polished.summary.working_decimal_digits,
+        newton_steps: polished.summary.newton_steps,
+        wall: polished.summary.wall,
+        multiplier: polished.summary.multiplier,
+        schmidt_plus: polished.summary.schmidt_plus,
+        schmidt_minus: polished.summary.schmidt_minus,
+        schmidt_determinant: polished.summary.schmidt_determinant,
+        schmidt_discriminant: polished.summary.schmidt_discriminant,
+        stationarity_residual: polished.summary.stationarity_residual,
+        agrees_with_archived_precision: polished.summary.agrees_with_archived_precision,
+        searches,
+        fixer_alignment_tolerance: polished.fixer_alignment_tolerance,
+        polished_ray_census: polished.polished_ray_census,
     })
 }

@@ -132,3 +132,23 @@ Two different, labeled returns rule out any single fixed response to this cue. A
 ## What remains open
 
 To credit **this person** with answering **this choice here**, each grip needs an observation that distinguishes the genuine history from the opposite-side servo history, together with terms linking that observation to the person, choice, and occasion. Both contact samples can establish an endpoint change. The tab switch shows how the delivered correction varies under the stated stable rule. The named person’s authorship and intentional answer remain open under these terms. [OWE-05 ledger](../../../dag/derivations/owe_05_occurrence_license/CLAIM_LEDGER.md)
+
+## Can my grip tell that you answered this choice here?
+
+At my grip I feel the expected opposing correction and check a second contact on the bypass. If it stays slack, the correction had to use the selected strand. To credit you, we need terms for whose hand can load that strand, which selection releases it and when the stroke occurs.
+
+```text
+selected strand ──────────────┐
+                              ├── ordinary return at my grip
+bypass ── local load contact ─┘
+```
+
+| Claim field | Result |
+| --- | --- |
+| Statement | At the genuine switched sample, one extra Boolean reading at either grip suffices for a positive warrant that the named peer contributed the requested correction. The cost is the number of distinct extra values realized among histories sharing that grip’s original record. Two values are necessary and attained. |
+| Holds on | Either person may change tab. Each port has one identified selection in each labeled sample. Every matching correction has a contributing path. Any contribution on the bypass raises the local contact. Only the named peer’s stroke at this sample, released by this port’s selection at this sample, can contribute along the selected strand. |
+| Discharges or extends | Extends the two-sample [fixed-cue result](FixedCueResponse.lean) with one local reading. At any particular history the exact test is whether every allowed history with the same complete local view contains the peer’s answer. A raised contact allows a real contribution alongside a bypass load, as well as a servo acting alone. |
+| Counterexamples and excluded inference | A recording can repeat both the expected pressure and an earlier quiet reading. A motor connected to the selected strand gives the same pressure with a genuinely quiet bypass while both people move. The named person can also stroke now because of a public cue, or answer the previous selection when the same tab was chosen twice. Each history defeats attribution if allowed at the grip. |
+| Lean and receipt | [BypassContact.lean](BypassContact.lean) and the [verification receipt](bypass_contact_verification.json) give the exact claims, proof dependencies and checks. |
+
+The two-valued minimum prices the extra local observation at this successful stroke. How we establish the routing, the name binding and the identity of this selection between us remains open. Each direction concerns the contribution to that receiver’s choice.
