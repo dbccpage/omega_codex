@@ -17,7 +17,7 @@ from typing import Any
 
 PACKAGE_DIR = Path(__file__).resolve().parents[1].joinpath("from_u0_to_computation")
 REPO_ROOT = PACKAGE_DIR.parent.parent.parent
-DEFAULT_OUTPUT_PATH = PACKAGE_DIR.joinpath("evidence", "dag_computation_census.json")
+DEFAULT_OUTPUT_PATH = PACKAGE_DIR.parent.joinpath("docs", "evidence", "dag_computation_census.json")
 
 ALLOWED_CORE_AXIOMS = frozenset({"propext", "Quot.sound"})
 OTHER_COMPUTATION_RECEIPT_RELPATHS = (

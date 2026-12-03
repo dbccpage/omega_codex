@@ -653,8 +653,8 @@ lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean text eol=lf
 /dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv text eol=lf
 
 # Preserve exact bytes of Reader E supplemental-pin sources across checkouts.
-/experiments/computation/intake/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md -text
-/experiments/computation/intake/z_jhc/classical_computation_definitions.md -text
-/experiments/computation/intake/z_jhc/deepseek.md -text
-/experiments/computation/intake/z_jhc/fugu.md -text
-/experiments/computation/intake/z_jhc/gemini_carbon_high.md -text
+/experiments/computation/docs/chatgpt_vs_jeremy_what_is_a_computation.md -text
+/experiments/computation/docs/classical_computation_definitions.md -text
+/experiments/computation/docs/deepseek.md -text
+/experiments/computation/docs/fugu.md -text
+/experiments/computation/docs/gemini_carbon_high.md -text

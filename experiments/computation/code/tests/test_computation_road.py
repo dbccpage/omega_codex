@@ -25,7 +25,7 @@ from typing import Any
 SUITE_DIR = Path(__file__).resolve().parent
 CODE_DIR = SUITE_DIR.parent
 PACKAGE_DIR = CODE_DIR.parent.joinpath("from_u0_to_computation")
-DEFAULT_OUTPUT_PATH = PACKAGE_DIR.joinpath("evidence", "python_suite_receipt.json")
+DEFAULT_OUTPUT_PATH = PACKAGE_DIR.parent.joinpath("docs", "evidence", "python_suite_receipt.json")
 
 WORKER_MODULES = (
     "ca_shortcut_and_hierarchy",
@@ -444,8 +444,7 @@ class TestClaimHygieneAndTerms(unittest.TestCase):
         self.assertTrue(scan_text_legacy_terms(bad_term))
 
     def test_source_manifests_byte_identical(self) -> None:
-        repo_root = PACKAGE_DIR.parent.parent.parent
-        sources_dir = PACKAGE_DIR.joinpath("sources")
+        sources_dir = PACKAGE_DIR.parent.joinpath("docs")
         for manifest_name in ("SHA256_MANIFEST.json", "ADDENDUM_SHA256_MANIFEST.json"):
             manifest_path = sources_dir.joinpath(manifest_name)
             self.assertTrue(manifest_path.is_file(), f"Missing manifest {manifest_path}")
@@ -453,7 +452,10 @@ class TestClaimHygieneAndTerms(unittest.TestCase):
             entries = manifest.get("files", [])
             self.assertGreaterEqual(len(entries), 1)
             for entry in entries:
-                target = repo_root.joinpath(entry["relative_path"])
+                rel = Path(entry["relative_path"]).relative_to(
+                    "experiments/computation/from_u0_to_computation/sources"
+                )
+                target = sources_dir.joinpath(rel)
                 self.assertTrue(target.is_file(), f"Missing source {target}")
                 raw = target.read_bytes()
                 self.assertEqual(len(raw), entry["bytes"], f"Byte count drift on {target}")

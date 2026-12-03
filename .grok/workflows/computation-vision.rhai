@@ -132,7 +132,7 @@ fn allowed_path(p) {
         }
     }
     starts_with(path, "experiments/computation/")
-        || starts_with(path, "lean4/Computation/")
+        || starts_with(path, "fm/lean/math/Computation/")
         || starts_with(path, "lean4/WitnessedDifference/")
         || starts_with(path, "lean4/Research/UnnamedStructure/")
         || starts_with(path, "lean4/ProjectionObstruction/")
@@ -213,49 +213,49 @@ let stations = [
     #{
         id: "u0-mark",
         title: "U0 and the first mark",
-        roots: "lean4/WitnessedDifference; lean4/Research/UnnamedStructure; experiments/computation/from_u0_to_computation/sources/u0_to_a_bit.md; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation.lean",
+        roots: "lean4/WitnessedDifference; lean4/Research/UnnamedStructure; experiments/computation/docs/u0_to_a_bit.md; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation.lean",
         ask: "Propose how a supplied U0 occurrence becomes a mark the parties can hand over. Stay inside the witnessed-difference and unnamed-structure sources.",
     },
     #{
         id: "bit-to-machine",
         title: "From a bit to a classical machine",
-        roots: "experiments/computation/from_u0_to_computation/paper.md; experiments/computation/from_u0_to_computation/sources/what_is_a_classical_computation.md; lean4/Computation/KleeneArithmetic.lean; lean4/Computation/KleeneDeciders.lean; lean4/Computation/BooleFromDifference.lean; lean4/Computation/BinaryCoding.lean; experiments/computation/code/claims/foundation.py; experiments/computation/code/claims/kleene_interpreter.py",
+        roots: "experiments/computation/from_u0_to_computation/paper.md; experiments/computation/docs/what_is_a_classical_computation.md; fm/lean/math/Computation/KleeneArithmetic.lean; fm/lean/math/Computation/KleeneDeciders.lean; fm/lean/math/Computation/BooleFromDifference.lean; fm/lean/math/Computation/BinaryCoding.lean; experiments/computation/code/claims/foundation.py; experiments/computation/code/claims/kleene_interpreter.py",
         ask: "Propose the steps from a bit and a witnessed difference to a classical machine. Kleene, Boolean difference, and binary coding are the Lean anchors.",
     },
     #{
         id: "machines-cost",
         title: "Machines, rewriting, and cost",
-        roots: "lean4/Computation/StandardTapeClasses.lean; lean4/Computation/StackMachineSimulation.lean; lean4/Computation/Rewriting.lean; lean4/Computation/WordRewriting.lean; lean4/Computation/CheckSearchCost.lean; experiments/computation/code/claims/complexity.py; experiments/computation/code/claims/reversal_costs.py",
+        roots: "fm/lean/math/Computation/StandardTapeClasses.lean; fm/lean/math/Computation/StackMachineSimulation.lean; fm/lean/math/Computation/Rewriting.lean; fm/lean/math/Computation/WordRewriting.lean; fm/lean/math/Computation/CheckSearchCost.lean; experiments/computation/code/claims/complexity.py; experiments/computation/code/claims/reversal_costs.py",
         ask: "Propose how tapes, stacks, rewriting, and a named cost measure sit on the same terms. A lower bound must name its task, comparison class, and cost measure.",
     },
     #{
         id: "circuits-barriers",
         title: "Circuits, counting, and barriers",
-        roots: "lean4/Computation/CircuitCounting.lean; lean4/Computation/ErasureCountingAndBarriers.lean; lean4/Computation/SortingNetworkObstructions.lean; lean4/Computation/CountDerivLowerBounds.lean; experiments/computation/lean/ComputationReview/CircuitLengths.lean; experiments/computation/code/claims/circuit_lengths.py; experiments/computation/dag/derivations/circuit_lengths.md",
+        roots: "fm/lean/math/Computation/CircuitCounting.lean; fm/lean/math/Computation/ErasureCountingAndBarriers.lean; fm/lean/math/Computation/SortingNetworkObstructions.lean; fm/lean/math/Computation/CountDerivLowerBounds.lean; experiments/computation/lean/ComputationReview/CircuitLengths.lean; experiments/computation/code/claims/circuit_lengths.py; experiments/computation/dag/derivations/circuit_lengths.md",
         ask: "Propose circuit, counting, erasure, and sorting claims that the existing Lean can carry. Record an obstruction when the sources already show one.",
     },
     #{
         id: "complexity-scope",
         title: "Complexity scope",
-        roots: "experiments/computation/p_vs_np_and_eth_from_genesis.md; lean4/Computation/PolyTimeClasses.lean; lean4/Computation/SATGraphGadgets.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean; experiments/computation/code/claims/query_and_sat.py; experiments/computation/code/claims/eth_statements.py",
+        roots: "experiments/computation/p_vs_np_and_eth_from_genesis.md; fm/lean/math/Computation/PolyTimeClasses.lean; fm/lean/math/Computation/SATGraphGadgets.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean; experiments/computation/code/claims/query_and_sat.py; experiments/computation/code/claims/eth_statements.py",
         ask: "Propose only scoped complexity statements. P versus NP and ETH stay open unless a Lean theorem you open already settles that exact statement. Do not upgrade a prose hope into a theorem.",
     },
     #{
         id: "information-erasure",
         title: "Information and erasure",
-        roots: "lean4/Computation/SourceCoding.lean; lean4/Computation/WitnessedDifferenceErasure.lean; lean4/Computation/UnaryWitnessBudget.lean; experiments/computation/witnessed_difference_erasure/paper.md; experiments/computation/code/erasure_census.py",
+        roots: "fm/lean/math/Computation/SourceCoding.lean; fm/lean/math/Computation/WitnessedDifferenceErasure.lean; fm/lean/math/Computation/UnaryWitnessBudget.lean; experiments/computation/witnessed_difference_erasure/paper.md; experiments/computation/code/erasure_census.py",
         ask: "Propose how source coding, witness budget, and witnessed erasure keep a record the next step can still use.",
     },
     #{
         id: "quantum-bridge",
         title: "Quantum bridge",
-        roots: "experiments/computation/from_first_mark_to_quantum_computing.md; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean; lean4/Computation/FanoRetractionAndMatchgates.lean; lean4/Computation/SignedTensorCrossing.lean; experiments/computation/code/claims/quantum_package.py; experiments/computation/code/exact_qi_circuit_replay.py",
+        roots: "experiments/computation/from_first_mark_to_quantum_computing.md; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean; fm/lean/math/Computation/FanoRetractionAndMatchgates.lean; fm/lean/math/Computation/SignedTensorCrossing.lean; experiments/computation/code/claims/quantum_package.py; experiments/computation/code/exact_qi_circuit_replay.py",
         ask: "Propose the bridge from classical computation to a finite quantum circuit, including the cyclotomic Fourier transform, reversible basis, matchgates, and signed tensors. Cite axiom lists you read. Do not call a choice-free file a physics derivation.",
     },
     #{
         id: "beyond-quantum",
         title: "Beyond the quantum bridge",
-        roots: "experiments/computation/paper.md; experiments/computation/README.md; experiments/computation/comp_merge_epic_plan.md; experiments/computation/COMPUTATION_EVIDENCE_INDEX.md; experiments/computation/computation_proofs.md; lean4/Computation/AuthorizationBoundary.lean; lean4/Computation/AuthorizationMachines.lean; lean4/Computation/FaultToleranceRecurrences.lean; lean4/Computation/CertificateVerifier.lean; lean4/ProjectionObstruction; lean4/TfqmFiniteHilbert",
+        roots: "experiments/computation/paper.md; experiments/computation/README.md; experiments/computation/comp_merge_epic_plan.md; experiments/computation/COMPUTATION_EVIDENCE_INDEX.md; experiments/computation/computation_proofs.md; fm/lean/math/Computation/AuthorizationBoundary.lean; fm/lean/math/Computation/AuthorizationMachines.lean; fm/lean/math/Computation/FaultToleranceRecurrences.lean; fm/lean/math/Computation/CertificateVerifier.lean; lean4/ProjectionObstruction; lean4/TfqmFiniteHilbert",
         ask: "Propose the next obligations after the quantum bridge: authorization, certificates, fault-tolerance recurrences, projection, and program meaning. State what this program does not claim about physics.",
     },
 ];

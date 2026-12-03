@@ -115,7 +115,7 @@ Lean 4.33.0 (`d8b18978322de05a8f3dba51ef03cf5461676c17`) built the selected modu
 
 All 101 declaration queries completed. The dependency sets are empty for 26 declarations, `propext` alone for 16, and `propext` with `Quot.sound` for 58. The separate `infinitely_often` control adds `Classical.choice`. No query reported `sorryAx`.
 
-All eight source hashes in the [From-U0 audit](from_u0_to_computation/evidence/lean_axiom_audit.json) match the tested files. All 12 queried declarations covered by that audit have matching dependencies. The five other From-U0 declarations come from the fresh probe, including the cancellation theorem in a module already listed by the older audit.
+All eight source hashes in the [From-U0 audit](docs/evidence/lean_axiom_audit.json) match the tested files. All 12 queried declarations covered by that audit have matching dependencies. The five other From-U0 declarations come from the fresh probe, including the cancellation theorem in a module already listed by the older audit.
 
 | Item | Imported module | Source declarations | Axioms |
 | --- | --- | --- | --- |
