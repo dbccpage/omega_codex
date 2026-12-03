@@ -57,16 +57,17 @@ fn retired_lean_copy_cannot_supply_a_relocated_receipt() {
     std::fs::create_dir_all(canonical.parent().unwrap()).unwrap();
     std::fs::write(&retired, b"-- original\n").unwrap();
     std::fs::write(&canonical, b"-- changed\n").unwrap();
+    std::fs::write(root.join("lean4/ReceiptConsumer.lean"), b"import Computation.SignedSumCount\n").unwrap();
 
     assert_eq!(recorded_path(root, &retired), canonical);
     assert_eq!(recorded_lean_path(root, &recorded.replace('/', "\\")), canonical);
-    let closure = import_closure(root, "Computation.SignedSumCount");
+    let closure = import_closure(root, "ReceiptConsumer");
     assert_eq!(closure.get(recorded), Some(&sha256_hex(b"-- changed\n")));
 
     std::fs::remove_file(&canonical).unwrap();
     assert_eq!(recorded_path(root, recorded), canonical);
     assert_eq!(recorded_lean_path(root, recorded), canonical);
-    assert!(!import_closure(root, "Computation.SignedSumCount").contains_key(recorded));
+    assert!(!import_closure(root, "ReceiptConsumer").contains_key(recorded));
 }
 
 #[test]
