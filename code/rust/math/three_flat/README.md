@@ -1,1 +1,1 @@
-Name match for `fm/lean/math/three_flat`. Not a Cargo package.
+Name match for `fm/lean/Math/ThreeFlat`. Not a Cargo package.

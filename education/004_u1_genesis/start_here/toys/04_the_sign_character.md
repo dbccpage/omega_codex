@@ -63,7 +63,7 @@ The paper loops show the same pattern at larger scale. Small neighbourhoods all 
 
 ## Where this lives
 - [TorsorAndOperations.lean](../../../../lean4/TorsorAndOperations.lean)
-- [CharacterOrthogonality.lean](../../../../fm/lean/math/FiniteToContinuum/CharacterOrthogonality.lean)
+- [CharacterOrthogonality.lean](../../../../fm/lean/Math/FiniteToContinuum/CharacterOrthogonality.lean)
 - [LocalGlobalObstruction.lean](../../../../lean4/LocalGlobalObstruction.lean)
 - [SignedGraphBalance.lean](../../../../lean4/WitnessedDifference/SignedGraphBalance.lean)
 - [InvolutionCancellation.lean](../../../../lean4/WitnessedDifference/InvolutionCancellation.lean) (a separate result: a sign-reversing pairing cancels a signed sum)

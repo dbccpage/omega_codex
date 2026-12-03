@@ -12,10 +12,15 @@ use std::process::Command;
 
 type Result<T> = std::result::Result<T, Box<dyn std::error::Error>>;
 
+#[derive(Debug)]
+struct SourceLocation {
+    path: &'static str,
+    toolchain: &'static str,
+}
+
 struct Group {
     module: &'static str,
-    sources: &'static [&'static str],
-    source_toolchain: &'static str,
+    sources: &'static [SourceLocation],
     sha256: &'static str,
     output: &'static str,
     declarations: &'static [(&'static str, &'static str)],
@@ -27,10 +32,19 @@ struct Group {
 const REVIEWED: &[Group] = &[Group {
     module: "NumberTheory.FermatPrimes",
     sources: &[
-        "fm/lean/math/number_theory/FermatPrimes.lean",
-        "fm/lean/math/NumberTheory/FermatPrimes.lean",
+        SourceLocation {
+            path: "fm/lean/math/number_theory/FermatPrimes.lean",
+            toolchain: "fm/lean/math/lean-toolchain",
+        },
+        SourceLocation {
+            path: "fm/lean/math/NumberTheory/FermatPrimes.lean",
+            toolchain: "fm/lean/math/lean-toolchain",
+        },
+        SourceLocation {
+            path: "fm/lean/Math/NumberTheory/FermatPrimes.lean",
+            toolchain: "fm/lean/Math/lean-toolchain",
+        },
     ],
-    source_toolchain: "fm/lean/math/lean-toolchain",
     sha256: "751e80e462ce04c46730ff31bf933b2318dc0b2587040fd4c29aadcf146176e2",
     output: "fermat.rs",
     declarations: &[
@@ -68,7 +82,7 @@ fn text(bytes: Vec<u8>) -> Result<String> {
     Ok(String::from_utf8(bytes)?.trim_end().to_owned())
 }
 
-fn source_at<'a>(revision: &str, group: &'a Group) -> Result<(&'a str, Vec<u8>)> {
+fn source_at<'a>(revision: &str, group: &'a Group) -> Result<(&'a SourceLocation, Vec<u8>)> {
     let mut args = vec![
         "ls-tree",
         "-r",
@@ -81,30 +95,30 @@ fn source_at<'a>(revision: &str, group: &'a Group) -> Result<(&'a str, Vec<u8>)>
     let paths: Vec<_> = group
         .sources
         .iter()
-        .map(|p| format!(":(top,literal){p}"))
+        .map(|source| format!(":(top,literal){}", source.path))
         .collect();
     args.extend(paths.iter().map(String::as_str));
     let found = text(git(&args)?)?;
     let candidates: Vec<_> = group
         .sources
         .iter()
-        .copied()
-        .filter(|path| found.lines().any(|file| file == *path))
+        .filter(|source| found.lines().any(|file| file == source.path))
         .collect();
-    let [path] = candidates.as_slice() else {
+    let [source] = candidates.as_slice() else {
         return Err(format!(
             "expected one registered source for {} at {revision}, found {candidates:?}",
             group.module
         )
         .into());
     };
+    let path = source.path;
     let bytes = git(&["show", &format!("{revision}:{path}")])?;
     if sha256_hex(&bytes) != group.sha256 {
         return Err(
             format!("source digest for {path} differs from its reviewed definition").into(),
         );
     }
-    Ok((*path, bytes))
+    Ok((*source, bytes))
 }
 
 fn lean(dir: &Path) -> Command {
@@ -237,14 +251,14 @@ fn generate_at(requested_revision: &str, requested: &str, dest: &Path) -> Result
     let version = pin
         .strip_prefix("leanprover/lean4:v")
         .ok_or("expected an official Lean release pin")?;
-    let (path, source) = source_at(&revision, group)?;
+    let (location, source) = source_at(&revision, group)?;
     let source_pin_path = text(git(&[
         "ls-tree",
         "--full-tree",
         "--name-only",
         &revision,
         "--",
-        &format!(":(top,literal){}", group.source_toolchain),
+        &format!(":(top,literal){}", location.toolchain),
     ])?)?;
     let source_pin = if source_pin_path.is_empty() {
         None
@@ -287,9 +301,9 @@ fn generate_at(requested_revision: &str, requested: &str, dest: &Path) -> Result
     )?;
     let product = generate::translate(&dir, group, requested)?;
     let receipt = serde_json::json!({
-        "revision": revision, "source": path, "source_sha256": group.sha256,
+        "revision": revision, "source": location.path, "source_sha256": group.sha256,
         "module": group.module, "toolchain": pin, "toolchain_path": "lean-toolchain",
-        "source_toolchain": source_pin, "source_toolchain_path": group.source_toolchain,
+        "source_toolchain": source_pin, "source_toolchain_path": location.toolchain,
         "lean_commit": compiler,
         "declarations": product.equations,
         "rust_file": group.output, "rust_sha256": sha256_hex(product.rust.as_bytes()),
@@ -414,26 +428,30 @@ mod tests {
     #[ignore = "invokes the Lean compiler pinned at the receipt revision"]
     fn replay_fermat_translation() -> Result<()> {
         let checked = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../math/number_theory");
-        let receipt = fs::read(checked.join("fermat_translation.json"))?;
-        let data: serde_json::Value = serde_json::from_slice(&receipt)?;
-        let temp = TempDir::new("lean-math-replay-")?;
-        let dest = temp.path().join("generated");
-        generate_at(
-            data["revision"]
-                .as_str()
-                .ok_or("missing receipt revision")?,
-            "OmegaCodex.NumberTheory.FermatPrimes.fermatProd",
-            &dest,
-        )?;
-        assert_eq!(
-            fs::read(dest.join("fermat.rs"))?,
-            fs::read(checked.join("fermat.rs"))?
-        );
-        assert_eq!(
-            fs::read(dest.join("values.tsv"))?,
-            fs::read(checked.join("fermat_values.tsv"))?
-        );
-        assert_eq!(fs::read(dest.join("translation.json"))?, receipt);
+        for name in ["fermat_translation.json", "fermat_translation_v2.json"] {
+            let receipt = fs::read(checked.join(name))?;
+            let data: serde_json::Value = serde_json::from_slice(&receipt)?;
+            let temp = TempDir::new("lean-math-replay-")?;
+            let dest = temp.path().join("generated");
+            generate_at(
+                data["revision"]
+                    .as_str()
+                    .ok_or("missing receipt revision")?,
+                "OmegaCodex.NumberTheory.FermatPrimes.fermatProd",
+                &dest,
+            )?;
+            assert_eq!(
+                fs::read(dest.join("fermat.rs"))?,
+                fs::read(checked.join("fermat.rs"))?,
+                "{name}"
+            );
+            assert_eq!(
+                fs::read(dest.join("values.tsv"))?,
+                fs::read(checked.join("fermat_values.tsv"))?,
+                "{name}"
+            );
+            assert_eq!(fs::read(dest.join("translation.json"))?, receipt, "{name}");
+        }
         Ok(())
     }
 }

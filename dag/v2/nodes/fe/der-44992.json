@@ -32,19 +32,19 @@
       ]
     },
     {
-      "content_sha256": "219552b567f2a56d6ab73c978ecd21833b011398c8ddde841c364e6354684a62",
+      "content_sha256": "4c09d609ee6e5bcf81e5c272cf0b536d28d5dd9604e958c8e899fadf6d52966e",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44992_boundary_projection_bridge.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "64c70fb7ec8928ad96720e330f8088c167af4abd70dddb15006f71eb77c81077",
+      "content_sha256": "880d000f304e298491d7e73b7e1255b944fdf37eb63a47797e3974867495a462",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c8d56d22527a6dcc454a928b718ee85009a6e6bd68d5da97cb0a8f39e5e9738e",
+      "content_sha256": "6921f993888fd592cf79161e6505e38e760b495f2f239b438a2739ce86e39e86",
       "kind": "local_disk",
       "path": "experiments/computation/papers/paper.md",
       "role": "document_reference"
@@ -74,7 +74,7 @@
     "N01",
     "N21"
   ],
-  "revision": 6,
+  "revision": 7,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/BoundaryProjectionBridge.lean (core-only Lean 4.33.0, 13 public theorems, 2 with zero axioms, 17 receipt-checked theorems, mirrored in FromU0ToComputation.BoundaryProjectionBridge, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) formalizes pushforward M carrier q w over CommAddMonoid targets Bool (boolOrMonoid), Nat (natAddMonoid), Int (intAddMonoid), and Z[i] (giAddMonoid), establishing pushforward_comp, pushforward_hom, and support_pushforward_commutes (sigmaNat), while separating order-preserving pathListPushforward (pathListPushforward_length_eq_nat) and exhibiting ordered_list_pushforward_noncomm_counterexample ([0, 1, 2] vs [0, 2, 1] under grouped concatenation, both length 3); (2) establishes signed_and_phased_cancellation_break_support over Int and Z[i], schedule_vs_quotient_class_multiplicity, and diamond_schedule_vs_class_counts (2 schedules vs 1 causal class); and (3) establishes fibre_descent_vs_fibre_aggregation separating fibre-constant descent (w = wBar o q) from fibre summation (q_* w). Scope: finite carriers with decidable boundary equality; OWE-51 stays OPEN.",
   "statement_sha256": "101ff2be4e871ae6aa08ba9fe11ff31234c0bcbfe134db602c042d8723cb756b",

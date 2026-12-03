@@ -1,5 +1,0 @@
-import representation_theory.vertex_algebra.CutoffPowerControl
-import representation_theory.vertex_algebra.DiffeomorphismStressSmooth
-import representation_theory.vertex_algebra.LoweringNormSq
-import representation_theory.vertex_algebra.StressPropagatorPath
-import representation_theory.vertex_algebra.VirasoroLinearEnergy

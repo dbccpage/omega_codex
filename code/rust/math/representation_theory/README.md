@@ -1,1 +1,1 @@
-Name match for `fm/lean/math/representation_theory`. Not a Cargo package.
+Name match for `fm/lean/Math/RepresentationTheory`. Not a Cargo package.

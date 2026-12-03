@@ -699,7 +699,16 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
         assert!(fisher_paths.iter().any(|watched| watched == path), "unwatched Fisher input: {path}");
     }
     assert_eq!(list_of(by_id("lean_build"), "run").join(" "), "lake build");
-    assert!(list_of(by_id("lean_build"), "paths").contains(&"lean-toolchain".to_string()));
+    let lean_paths = list_of(by_id("lean_build"), "paths");
+    for path in [
+        "lean-toolchain", "lean4/**", "fm/lean/Math/DitaTorus.lean",
+        "fm/lean/Math/BornObserver/**", "fm/lean/Math/Computation/**",
+        "fm/lean/Math/DitaTorus/**", "fm/lean/Math/FiniteToContinuum/**",
+        "fm/lean/Math/NumberTheory/**",
+    ] {
+        assert!(lean_paths.iter().any(|watched| watched == path), "unwatched root Lean input: {path}");
+    }
+    assert!(list_of(by_id("math_placements"), "paths").iter().any(|path| path == "fm/lean/Math/**"));
     let autop = by_id("autop_s1");
     assert_eq!(
         list_of(autop, "run").join(" "),
@@ -717,10 +726,9 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     let s3 = by_id("autop_s3");
     assert_eq!(list_of(s3, "run").join(" "),
         "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1");
-    for path in ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "operations/cicd/gates.toml", "lakefile.toml", "lean-toolchain", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/s3/**", "operations/cicd/receipts/mub_lean_layout/s3_lean_receipt.json"] {
+    for path in ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "operations/cicd/gates.toml", "lakefile.toml", "lean-toolchain", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/s3/**", "operations/cicd/receipts/fm_lean_math_layout/s3_lean_receipt.json"] {
         assert!(list_of(s3, "paths").contains(&path.to_string()), "unwatched S3 dependency: {path}");
     }
-    assert!(list_of(by_id("lean_build"), "paths").contains(&"lean4/**".to_string()));
     let s4 = by_id("atpu_s4");
     let firmware = by_id("atpu_s4_firmware");
     assert_eq!(list_of(s4, "run").join(" "), "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5 -- --include-ignored --test-threads=1");
@@ -734,7 +742,7 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     }
     let s4_paths = list_of(s4, "paths");
     for path in ["code/rust/atpu/atpu_c5/**", "code/rust/autop/autop_s1/**", "code/rust/autop/autop_s2/**",
-                 "operations/cicd/receipts/mub_lean_layout/s4_circuit_lean_receipt.json",
+                 "operations/cicd/receipts/fm_lean_math_layout/s4_circuit_lean_receipt.json",
                  "operations/cicd/receipts/mub_math_workspace/firmware/**"] {
         assert!(s4_paths.iter().any(|watched| watched == path), "unwatched S4 input: {path}");
     }

@@ -1,3 +1,0 @@
-import Mathlib
-import analysis.riesz_rectifiability.surfaces.MatchedSurfaceBallDepthCharts
-import analysis.riesz_rectifiability.surfaces.SurfaceBallOriginalMass

@@ -24,7 +24,7 @@
       ]
     },
     {
-      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
+      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -52,7 +52,7 @@
     "N01",
     "N24"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "A deterministic one-head binary tape decides each language by its final control state with unrestricted head position and work tape. Its polynomial time class agrees in both directions with InP of the clean cost model. The same equivalence holds for polynomially bounded witnesses and one uniform state-accepting verifier on paired words. A normalization compiler and the reverse state-based output tester provide the two directions.",
   "statement_sha256": "c0522193d257e7d6d613daf7bcd0a158f57b74e525599590a60cf0bf983dda19",

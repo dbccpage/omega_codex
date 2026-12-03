@@ -4,14 +4,15 @@ defaultTargets = ["TransitionCorrespondence"]
 
 [[lean_lib]]
 name = "RecoveredAuthorization"
-srcDir = "../../../../../atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal"
+srcDir = "../../../../../lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal"
 roots = ["TapeControlAuthorizationModels", "TapeTransitionInvariantModels"]
 
 [[lean_lib]]
 name = "Computation"
-srcDir = "../../../../../fm/lean/math"
+srcDir = "../../../../../fm/lean/Math"
 roots = ["Computation.AuthorizationMachines"]
 globs = ["Computation.AuthorizationMachines"]
 
 [[lean_lib]]
 name = "TransitionCorrespondence"
+srcDir = "../../../../../lean4/DerivationSources/Integration/Tfqm/Authorization"
