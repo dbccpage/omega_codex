@@ -1,0 +1,135 @@
+{
+  "id": "EXP-C045-M4-ENCLOSURE",
+  "claim_type": "EXACT FINITE ALGEBRA",
+  "authority_effect": "None",
+  "enclosure_method": "interval_polygamma_majorants",
+  "N": 16,
+  "M": 3,
+  "d": 4,
+  "T0": 200.0,
+  "directions": [
+    {
+      "index": 0,
+      "b": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "m4_sampled": 125.76393804533022,
+      "m4_enclosure": 535.4517070518493,
+      "enclosure_ge_sampled_max": true
+    },
+    {
+      "index": 1,
+      "b": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "m4_sampled": 132.22981098158306,
+      "m4_enclosure": 654.3389155113244,
+      "enclosure_ge_sampled_max": true
+    },
+    {
+      "index": 2,
+      "b": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "m4_sampled": 141.80568051075636,
+      "m4_enclosure": 799.0985400835777,
+      "enclosure_ge_sampled_max": true
+    },
+    {
+      "index": 3,
+      "b": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "m4_sampled": 154.99381714257066,
+      "m4_enclosure": 974.4804549138656,
+      "enclosure_ge_sampled_max": true
+    },
+    {
+      "index": 4,
+      "b": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "m4_sampled": 515.8689173997562,
+      "m4_enclosure": 2617.355662045298,
+      "enclosure_ge_sampled_max": true
+    },
+    {
+      "index": 5,
+      "b": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "m4_sampled": 534.4629105192839,
+      "m4_enclosure": 3196.394160334311,
+      "enclosure_ge_sampled_max": true
+    },
+    {
+      "index": 6,
+      "b": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "m4_sampled": 559.4705811743263,
+      "m4_enclosure": 3897.9218196554625,
+      "enclosure_ge_sampled_max": true
+    },
+    {
+      "index": 7,
+      "b": [
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "m4_sampled": 547.8424712693405,
+      "m4_enclosure": 3196.394160334311,
+      "enclosure_ge_sampled_max": true
+    },
+    {
+      "index": 8,
+      "b": [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "m4_sampled": 573.2686597903054,
+      "m4_enclosure": 3897.9218196554625,
+      "enclosure_ge_sampled_max": true
+    },
+    {
+      "index": 9,
+      "b": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "m4_sampled": 593.2298309340244,
+      "m4_enclosure": 3897.9218196554625,
+      "enclosure_ge_sampled_max": true
+    }
+  ],
+  "max_m4_sampled": 593.2298309340244,
+  "max_m4_enclosure": 3897.9218196554625,
+  "producer_sha256": "f5f092d42102bc1190bb5f7ae2fff8c6411b532f0bc7be517a5dfc500d4a2b80"
+}

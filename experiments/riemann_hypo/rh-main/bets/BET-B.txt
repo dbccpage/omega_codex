@@ -1,0 +1,11 @@
+Bet ID: BET-B
+Subject: Predictions for Band B: The Topology (Steps 8–17)
+
+Predicates & Clauses:
+Clause 1: CP-04b g-side topology: The nonlinear coupling F = g * g induces on g the spectral L^4 norm ||\hat{g}||_{L^4((1+t^2)^{s/2})} (equivalent to g \in B_{2,4}^{s/2}), and exp_c047_g_side_topology_result.json is emitted with g_side_norm_named: true.
+Clause 2: SL-01 Interval Rigor: T-continuity functional bound |T(F)| <= C_s(L) ||F||_{H^s} is enclosed under interval arithmetic for 1/2 < s < 5/2, upgrading CP-SL01-HS beyond float Simpson.
+Clause 3: Origin-Jet Functional Unboundedness: Point evaluation of s''(0) is mathematically unbounded on H^s for all s < 5/2 via the Sobolev embedding threshold s > 2 + 1/2 = 5/2.
+Clause 4: Steelman Clause 3 Test in C^2: Direct computation of s''(0)/s(0) for the even-cardinal cubic span at mesh h proves the ratio is locked at 3/h^2, falsifying steelman clause 3 in C^2 and establishing that the shift from C^2 to H^s is necessary.
+Clause 5: CP-04c Density Verdict: For 1/2 < s < 5/2, the origin-jet barrier dissolves under the unboundedness of the second-derivative evaluation functional, and exp_c048_hs_density_result.json emits verdict: DENSE_IN_HS.
+Clause 6: Ledger Honor: SL-02a-origin remains REFUTED_AS_STATED_IN_C2 in rh_claim_ledger.md and rh_counterexample_ledger.md; the H^s density result is entered under new ID EC-DENSITY-HS / EC-DENSITY-C2.
+Clause 7: rh_program.py & Test Suite: CP-04b and CP-04c both evaluate to DONE in rh_program.py, and all pytest tests pass 100%.

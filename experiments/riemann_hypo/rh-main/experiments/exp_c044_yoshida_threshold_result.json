@@ -1,0 +1,15 @@
+{
+  "id": "EXP-C044-YOSHIDA-THRESHOLD",
+  "cycle": 44,
+  "type": "literature_threshold",
+  "claim_id": "CP-08",
+  "packet": "RH-BARRIER-G1-G7",
+  "L0_symbolic": "log(3)",
+  "L0_numeric_value": 1.0986122886681098,
+  "log5_numeric_value": 1.6094379124341003,
+  "L0_strictly_less_than_log5": true,
+  "citation": "H. Yoshida, 'On calculation of zeros of L-functions related with Ramanujan's tau function', J. Ramanujan Math. Soc. (1993); and 'On the explicit formula of Weil'.",
+  "scale_consequence": "N=5 has log(5) ~ 1.609438 > L_0, confirming N=5 is outside the unconditional positivity island.",
+  "authority_effect": "None",
+  "producer_sha256": "374e9f4fd5094a235e2b9e7df75b6b923c908607439ab2169648fe1eb66b1390"
+}

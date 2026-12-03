@@ -1,0 +1,3 @@
+# Preserve the original bytes in both research snapshots on every checkout.
+riemann-hypothesis/** -text -whitespace
+rh-main/** -text -whitespace

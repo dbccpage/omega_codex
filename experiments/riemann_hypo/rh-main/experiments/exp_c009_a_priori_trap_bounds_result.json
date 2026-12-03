@@ -1,0 +1,88 @@
+{
+  "id": "EXP-C009-A-PRIORI-TRAP",
+  "cycle": 9,
+  "type": "numerical_replay_conditional_majorant",
+  "N": 5,
+  "M": 2,
+  "hypothesis": "A priori trap bounds + analytic C_phi + exact sinc4 phi give non-comparative residual budget for lambda_min(G_5)",
+  "method": "Exact hatg_cos via 2h cos(tc) sinc^4; composite trap (T) for poles/arith; t-trap with f=Psi*phi majorants; R_T from Cycle-8 C_phi; Weyl eps=d*delta",
+  "result": {
+    "geometry": {
+      "L_g": 0.8047189562170501,
+      "h": 0.13411982603617503,
+      "B1": 2.0,
+      "n_x": 2400,
+      "Delta_x": 0.0006705991301808751,
+      "T": 400.0,
+      "n_t": 5000,
+      "Delta_t": 0.08
+    },
+    "spline_majorants": {
+      "g_inf": 1.3333333333333333,
+      "gp_inf": 9.941358952953788,
+      "gpp_inf": 222.36889012081753
+    },
+    "E_pole": 2.0982272881947636e-05,
+    "E01": 0.0001801057629928542,
+    "Sigma_Lam": 2.1907492781654105,
+    "E_arith": 0.00020894073747656591,
+    "cphi_pol": 274.89199553922987,
+    "R_T": 3.793889613601524e-06,
+    "Psi_num_max": {
+      "Psi": 5.3721834192256654,
+      "dPsi": 5.281826412977367,
+      "d2Psi": 30.93744066397478
+    },
+    "Psi_majorants_used": {
+      "M_Psi": 8.996452088619021,
+      "M_dPsi": 7.92273961946605,
+      "M_d2Psi": 46.40616099596217
+    },
+    "K_sinc": 4.0,
+    "max_ratio_dhat": 0.651030345929045,
+    "phi_bounds": {
+      "hat_bound": 0.5364793041447001,
+      "dhat_bound": 2.3024803502046534,
+      "d2hat_bound": 0.1970312801802265,
+      "phi_bound": 0.28781004377558167,
+      "dphi_bound": 2.4704661121692757,
+      "d2phi_bound": 10.814237934328741
+    },
+    "M2_f": 149.79165216968298,
+    "E_W_trap": 10.171768267394935,
+    "E_W5": 10.172161107785017,
+    "delta_entry": 30.516483323355054,
+    "eps_weyl": 91.54944997006515,
+    "lambda_min_h": 0.00014707951946021605,
+    "enclosure": [
+      -91.54930289054569,
+      91.54959704958462
+    ],
+    "numerical_positivity_conditional_on_declared_m4_at_budget": false,
+    "verdict": "INCONCLUSIVE_A_PRIORI_BUDGET",
+    "cycle8_eps_comparative": 1.2548468461403704e-05,
+    "budget_breakdown_fraction": {
+      "E01_over_E_W5": 1.7705752109550706e-05,
+      "E_arith_over_E_W5": 2.0540447134351636e-05,
+      "E_W_trap_over_E_W5": 0.9999613808328516,
+      "R_T_over_E_W5": 3.729679045977715e-07
+    },
+    "non_comparative": true,
+    "notes_on_G_h": "lambda_min_h from Cycle-7 float G (trap-based phi); budget designed to cover trap vs exact (E) discrepancy as well",
+    "thresholds_for_eps_lt_lmin_over_2": {
+      "target_eps": 7.353975973010802e-05,
+      "E_W5_need_lt": 8.171084414456447e-06,
+      "n_x_poles_ge": 26660.0,
+      "n_x_arith_ge": 28720.0,
+      "n_t_ge": 13200000.0,
+      "interpretation": "Under stated majorants, practical n_t=5000 is far from conclusive; bottleneck is t-trap f=Psi*phi"
+    },
+    "success_criterion": "honest_inconclusive_at_current_grids"
+  },
+  "exactness": "a_priori_trap_plus_analytic_cphi_declared_Psi_majorants",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Non-comparative residual budget. Psi derivative majorants are declared envelopes with 1.5x numerical margin. Not RH.",
+  "producer_sha256": "d5a7a44e8859f6125b25c2f37abf42b6c9d5da6fa6e087e735ef7928bb02e9f0"
+}

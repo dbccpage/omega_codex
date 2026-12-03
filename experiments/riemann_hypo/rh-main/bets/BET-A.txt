@@ -1,0 +1,11 @@
+Bet ID: BET-A
+Subject: Predictions for Band A: Freeze the Ground (Steps 1–7)
+
+Predicates & Clauses:
+Clause 1: OMEGA-0 claim graph reconciliation: rh_theorem_graph.yaml matches rh_claim_ledger.md and rh_counterexample_ledger.md with all FALSE/REFUTED nodes carrying refuting artifacts.
+Clause 2: Experiment inventory drift closure: claim_graph_current.yaml updated to scripts: 38 and result_json: 38, with automated test guard test_claim_graph_inventory_matches_the_tree in tests/test_work_program.py passing.
+Clause 3: CP-08 Yoshida threshold: A literature reference (Yoshida 1993, "On the explicit formula of Weil") provides explicit numerical threshold L_0 < log 5 (~1.609438), confirming that N=5 is outside the unconditional positivity island. Generated exp_c044_yoshida_threshold_result.json satisfies all CP-08 acceptance predicates in rh_work_program.yaml.
+Clause 4: Omega-2 receipt binding: All 38 experiment receipts are validated against receipt_dag.py.
+Clause 5: Omega-3 gate routing: Legacy entrypoints are either routed through rh_execute.py or cataloged in defect_ledger.yaml.
+Clause 6: Omega-4 regression guards: Regression suite tests/test_omega_research_integrity.py passes and enforces ban on sampled M4 certificates, SL-02a resurrection, bare PROVEN, and unconditioned Gram claims.
+Clause 7: rh_program.py evaluation: OMEGA-0 and CP-08 both evaluate to DONE, bringing DONE count to at least 4.

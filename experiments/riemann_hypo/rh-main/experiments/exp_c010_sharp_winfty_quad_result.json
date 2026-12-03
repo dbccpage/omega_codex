@@ -1,0 +1,80 @@
+{
+  "id": "EXP-C010-SHARP-WINFTY-QUAD",
+  "cycle": 10,
+  "type": "numerical_replay_conditional_majorant",
+  "N": 5,
+  "M": 2,
+  "hypothesis": "Split trap on [0,T0] with measured M2 envelope + t^{-8} analytic tail yields practical a priori n_t or proves n_t still large",
+  "method": "Exact sinc4 phi; R8 tail int (logt+C0)/t^8; composite trap M2=1.25*max|(Psi phi)''| on polarization dirs; Weyl eps=3*d*E_W5 with scaled Cycle-9 pole/arith",
+  "result": {
+    "h": 0.13411982603617503,
+    "t_star": 14.912038429430684,
+    "B1": 2.0,
+    "K_t8": 703723508.5804284,
+    "T0": 120.0,
+    "measured_max_fpp": {
+      "[1.0, 0.0, 0.0]": 2.3842582772347383,
+      "[0.0, 1.0, 0.0]": 2.4537357947382454,
+      "[0.0, 0.0, 1.0]": 2.5510025549674085,
+      "[1.0, 1.0, 0.0]": 9.675988537771726,
+      "[1.0, 0.0, 1.0]": 9.870523932747899,
+      "[0.0, 1.0, 1.0]": 10.009477471279942
+    },
+    "max_measured_fpp": 10.009477471279942,
+    "M2_declared": 12.511846839099928,
+    "R8_table": {
+      "40": 0.001139021986166858,
+      "60": 7.12992863383704e-05,
+      "80": 9.956278079933565e-06,
+      "100": 2.159389470553757e-06,
+      "120": 6.189285588644895e-07,
+      "150": 1.33977989235872e-07,
+      "200": 1.8603114821928593e-08
+    },
+    "R_T0": 6.189285588644895e-07,
+    "nt_for_E_W_trap_targets": {
+      "E_W_trap_1e-6": 757299,
+      "E_W_trap_5e-6": 338675,
+      "E_W_trap_1e-5": 239479
+    },
+    "nt_for_eps_lt_lmin_over_2": 336586,
+    "budget_n_t_5000": {
+      "n_t": 5000,
+      "E_W_trap": 0.022940032569424815,
+      "E_W5": 0.022943141395586685,
+      "eps_weyl": 0.20648827256028016
+    },
+    "budget_n_t_1e5": {
+      "n_t": 100000,
+      "E_W_trap": 5.735008142356202e-05,
+      "E_W5": 6.04589075854308e-05,
+      "eps_weyl": 0.0005441301682688772
+    },
+    "budget_n_t_threshold_5e-6_trap": {
+      "n_t": 338675,
+      "E_W_trap": 4.999974159809468e-06,
+      "E_W5": 8.108800321678247e-06,
+      "eps_weyl": 7.297920289510422e-05
+    },
+    "E01_scaled_nx_3e4": 1.152676883154267e-06,
+    "E_arith_scaled_nx_3e4": 1.3372207198500219e-06,
+    "lambda_min_h": 0.00014707951946021605,
+    "target_eps_lmin_over_2": 7.353975973010802e-05,
+    "aim_n_t_le_1e5": false,
+    "n_t_1e5_eps": 0.0005441301682688772,
+    "n_t_1e5_conclusive": false,
+    "improvement_vs_cycle9_nt": {
+      "cycle9_nt_ge": 13200000.0,
+      "cycle10_nt_ge": 336586.0,
+      "ratio": 39.21731741664834
+    },
+    "verdict": "N_T_STILL_GE_1E5_SHARP_SPLIT",
+    "numerical_positivity_conditional_on_declared_m4_at_n_t_1e5": false
+  },
+  "exactness": "a_priori_split_t8_tail_M2_envelope_1.25x_measured",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Sharp split improves n_t by ~40x vs Cycle 9 but still n_t>=~3e5 for eps<lmin/2. Not RH. M2 is numerical envelope not closed form.",
+  "producer_sha256": "293d4c11b4aba110f129e673592623e69735141cb7313c075d04de2ca5069800"
+}
