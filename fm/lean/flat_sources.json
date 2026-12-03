@@ -3481,6 +3481,10 @@
     "U1/UnaryDescent.lean": {
       "origin": "Four declarations used by U1 from the frozen Derivation/ObsDescent.lean",
       "flat_sha256": "ad17a7449bcfc053fea1f9d1e5f412b02e910ba0ce21596e6a5a8d9a480018e3"
+    },
+    "U1/BypassContact.lean": {
+      "flat_sha256": "ec4e76b8496de5711b83e7c65d69a4708e45990f9fb5007d4bb40777459ed5d2",
+      "origin": "U1 bypass contact, local replay and servo controls"
     }
   },
   "reading_order": [
@@ -5127,6 +5131,7 @@
       "PresentationNaturality.lean"
     ],
     "u1": [
+      "U1/BypassContact.lean",
       "U1/ColumnInstallation.lean",
       "U1/ComputationDescent.lean",
       "U1/ContactHandoff.lean",
@@ -6947,6 +6952,9 @@
     ],
     "U1/UnaryDescent.lean": [
       "U1/DiffInterface.lean"
+    ],
+    "U1/BypassContact.lean": [
+      "U1/FixedCueResponse.lean"
     ]
   },
   "host_imports": {
@@ -7397,11 +7405,11 @@
     ]
   },
   "coverage": {
-    "current_files": 579,
+    "current_files": 580,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 461,
-    "distinct_development_roots": 155,
-    "reachable_files": 579,
+    "distinct_development_roots": 156,
+    "reachable_files": 580,
     "unreached_files": []
   },
   "source_walk": {

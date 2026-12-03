@@ -254,6 +254,8 @@ class CosmosAuditTests(unittest.TestCase):
             (rows + [dict(historical, original_path="other/Historical.lean",
                           current_path=historical["current_path"].replace("experiments/", "Experiments/", 1))],
              "Duplicate MUB current_path"),
+            ([dict(row, sha256="0" * 64) if row is historical else row for row in rows],
+             "Duplicate MUB current_path"),
             ([row for row in rows if row is not dita], "Missing shared Dita source registrations"),
             (swapped, "Shared Dita source registration differs"),
             ([dict(row, sha256="0" * 64) if row is dita else row for row in rows],
