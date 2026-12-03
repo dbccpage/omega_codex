@@ -38,13 +38,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "bf828ed1106958fc5725f5f519023a619080e53437d52b9056c35e1df2bf3987",
+      "content_sha256": "64c70fb7ec8928ad96720e330f8088c167af4abd70dddb15006f71eb77c81077",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d58239c36a2970d1526d5fa2c73cf465b3124a42f57667b0c60629c8addc4fa0",
+      "content_sha256": "c8d56d22527a6dcc454a928b718ee85009a6e6bd68d5da97cb0a8f39e5e9738e",
       "kind": "local_disk",
       "path": "experiments/computation/papers/paper.md",
       "role": "document_reference"
