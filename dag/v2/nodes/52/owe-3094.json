@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f367b9bad0f3b8a20e1000899faf490db32875da762f83a938b2c7b5a7bc3d8b",
+      "content_sha256": "f3527e40f4ac7a6de4f8c33b61b9a118a39565cd426458ea6b7f04de1c1ae061",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Rust result registered at DER-16375. Native Lean discharge remains open. Recovered claim (medium value): If |t - x| <= r and a stage realises y = (a + da)t + b + db + e with |da| <= alpha, |db| <= beta and |e| <= eta, then |y - (ax + b)| <= (|a| + alpha) r + alpha|x| + beta + eta. Applying this stage by stage gives an enclosure for any chain, even with adversarially correlated errors. For a nominal update the exact supremum of |(a' - a)t + (b' - b)| over |t - x| <= r is |(a' - a)x + (b' - b)| + |a' - a| r. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/affine-calibration-error; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0d8b19b6865096f0fc4cd6ca728132874209ecb7967acb74cda239e54c5dc2f8",

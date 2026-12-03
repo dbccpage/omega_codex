@@ -1585,5 +1585,8 @@
   "fm/lean/math/tensor/TensorProductImport.lean": "fm/lean/Math/Tensor/TensorProductImport.lean",
   "fm/lean/math/tensor/TensorReachability.lean": "fm/lean/Math/Tensor/TensorReachability.lean",
   "fm/lean/math/tensor/TensorSchmidt.lean": "fm/lean/Math/Tensor/TensorSchmidt.lean",
-  "fm/lean/math/tensor/TensorTomography.lean": "fm/lean/Math/Tensor/TensorTomography.lean"
+  "fm/lean/math/tensor/TensorTomography.lean": "fm/lean/Math/Tensor/TensorTomography.lean",
+  "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean",
+  "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean",
+  "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/RsiImpossible.lean": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/RsiImpossible.lean"
 }

@@ -67,7 +67,7 @@ fn record_ok(v: &Value, role: &str, needs_failure: bool) -> bool {
 // Keep positive evidence for which reader this is. Absence of a path literal
 // is a source regression check, not whole-program file-access analysis.
 fn edition_source_ok(s: &str) -> bool {
-    s.contains("\"atlas/archive/100_cognitive_warfare\"")
+    s.contains("\"atlas/archive/004_cognitive_warfare_and_limits_of_knowing\"")
         && s.contains("dag/derivations/cw_migration/source/atlas/archive")
         && !s.replace('\\', "/").contains("attempts/replay")
         && !s.contains("N-SIT-") && !s.contains("U-SIT-")

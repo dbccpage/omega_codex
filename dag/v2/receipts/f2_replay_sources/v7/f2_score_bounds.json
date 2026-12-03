@@ -96,11 +96,11 @@
     },
     {
       "path": "dag/derivations/lean_receipt_relocations.json",
-      "sha256": "705799617c385ce90eb2df47f38b8322bdc427b3b38146f79e9c69a4ce4ef9cb"
+      "sha256": "4a5ed9c8f16710c9a35b7d99245804a412059d65a317b551f51f8e5ae01dafdd"
     },
     {
       "path": "lakefile.toml",
-      "sha256": "ee5de95810dc58228dea0673765141e4f3a4a83de7b5a30108f47e9cc21318de",
+      "sha256": "6d5cd7cbffe4b22d97506bfa06682e0d45e5b951915b14b293d968dad467af73",
       "previous_path": "lakefile.toml",
       "previous_sha256": "c78a8082baf6b8317a797ed36b049f469c7d3acf47169a07b378941d89f1c37b"
     },
@@ -202,10 +202,10 @@
   "real_host_constructed": false,
   "completion_constructed": false,
   "current_replay_sources": {
-    "baseline_revision": "4b752feb3262208c73a25ab9840d7d8349c091aa",
+    "baseline_revision": "2f4053d534aa9cf6b3931049f993163727b7d861",
     "canonical_manifest_path": "dag/derivations/09_information/f2_score_bounds/sources.json",
     "canonical_manifest_sha256": "67d7ad3fa90ad3ec679bb9597a7e2199a4c4319cd72020b6b0f8decd97b526cf",
-    "basis": "The current F2 suite and Lean relocation map for fm/lean/Math.",
+    "basis": "Current replay inputs bind the Lean path map for the renamed cognitive warfare archive.",
     "execution_status": "Execution is recorded separately by the gated Rust replay receipt",
     "previous_manifest_path": "dag/v2/receipts/f2_replay_sources/v6/f2_score_bounds.json",
     "previous_manifest_sha256": "d506206ff20fa107e0d6b350ebd4c9cc330828928784c85a2fd12f40078b68f4"

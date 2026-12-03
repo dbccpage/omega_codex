@@ -298,13 +298,13 @@ pub fn lean_import_closure_files(root: &Path, module: &str) -> Vec<String> {
 }
 
 fn current_f2_manifest(check: &str) -> Option<String> {
-    let family = match check {
-        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => "f2_fundamental_calculus",
-        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs" => "f2_dyadic_schedules",
-        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => "f2_score_bounds",
+    let (edition, family) = match check {
+        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => (6, "f2_fundamental_calculus"),
+        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs" => (6, "f2_dyadic_schedules"),
+        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => (7, "f2_score_bounds"),
         _ => return None,
     };
-    Some(format!("dag/v2/receipts/f2_replay_sources/v7/{family}.json"))
+    Some(format!("dag/v2/receipts/f2_replay_sources/v{edition}/{family}.json"))
 }
 
 fn safe_relative_path(path: &str) -> bool {
@@ -1675,25 +1675,54 @@ mod tests {
     #[test]
     fn recording_a_current_replay_keeps_the_previous_current_receipt_frozen() {
         let tmp = checks_g09::lean_mutation::TempDir::new("current-receipt-path");
-        let family = stem(F2_CHECK);
-        let first = format!("{RECEIPT_DIR}/current/{family}.json");
-        fixture_write(&tmp.0, &first, "historical receipt bytes");
-        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&first));
-        let mut historical = vec![(first, String::from("historical receipt bytes"))];
-        for edition in 2..=10 {
-            let path = format!("{RECEIPT_DIR}/current/v{edition}/{family}.json");
-            let content = format!("receipt from edition {edition}");
-            fixture_write(&tmp.0, &path, &content);
-            assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&path));
-            historical.push((path, content));
-        }
-        let new = format!("{RECEIPT_DIR}/current/v11/{family}.json");
-        assert_eq!(new_current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&new));
-        fixture_write(&tmp.0, &new, "fresh replay receipt bytes");
-        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&new));
-        for (path, content) in historical {
-            assert_eq!(std::fs::read_to_string(tmp.0.join(path)).unwrap(), content);
-        }
+        let original = format!("{RECEIPT_DIR}/current/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &original, "historical receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&original));
+        let prior = format!("{RECEIPT_DIR}/current/v2/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &prior, "previous versioned receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&prior));
+        let third = format!("{RECEIPT_DIR}/current/v3/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &third, "v3 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&third));
+        let fourth = format!("{RECEIPT_DIR}/current/v4/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &fourth, "v4 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&fourth));
+        let fifth = format!("{RECEIPT_DIR}/current/v5/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &fifth, "v5 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&fifth));
+        let sixth = format!("{RECEIPT_DIR}/current/v6/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &sixth, "v6 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&sixth));
+        let seventh = format!("{RECEIPT_DIR}/current/v7/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &seventh, "v7 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&seventh));
+        let eighth = format!("{RECEIPT_DIR}/current/v8/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &eighth, "v8 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&eighth));
+        let ninth = format!("{RECEIPT_DIR}/current/v9/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &ninth, "v9 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&ninth));
+        let tenth = format!("{RECEIPT_DIR}/current/v10/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &tenth, "v10 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&tenth));
+        let fresh = new_current_receipt_path(F2_CHECK, &tmp.0);
+        assert_eq!(fresh, tmp.0.join(format!("{RECEIPT_DIR}/current/v11/{}.json", stem(F2_CHECK))));
+        assert_ne!(fresh, tmp.0.join(&third));
+        assert_ne!(fresh, tmp.0.join(&original));
+        assert_ne!(fresh, tmp.0.join(&prior));
+        std::fs::create_dir_all(fresh.parent().unwrap()).unwrap();
+        std::fs::write(&fresh, "fresh replay receipt bytes").unwrap();
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), fresh);
+        assert_eq!(std::fs::read_to_string(tmp.0.join(tenth)).unwrap(), "v10 receipt bytes");
+        assert_eq!(std::fs::read_to_string(tmp.0.join(ninth)).unwrap(), "v9 receipt bytes");
+        assert_eq!(std::fs::read_to_string(tmp.0.join(eighth)).unwrap(), "v8 receipt bytes");
+        assert_eq!(std::fs::read_to_string(tmp.0.join(seventh)).unwrap(), "v7 receipt bytes");
+        assert_eq!(std::fs::read_to_string(tmp.0.join(sixth)).unwrap(), "v6 receipt bytes");
+        assert_eq!(std::fs::read_to_string(tmp.0.join(fifth)).unwrap(), "v5 receipt bytes");
+        assert_eq!(std::fs::read_to_string(tmp.0.join(fourth)).unwrap(), "v4 receipt bytes");
+        assert_eq!(std::fs::read_to_string(tmp.0.join(third)).unwrap(), "v3 receipt bytes");
+        assert_eq!(std::fs::read_to_string(tmp.0.join(original)).unwrap(), "historical receipt bytes");
+        assert_eq!(std::fs::read_to_string(tmp.0.join(prior)).unwrap(), "previous versioned receipt bytes");
     }
 
     #[test]
