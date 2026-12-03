@@ -921,13 +921,13 @@ def check_nested_sources(package: Path) -> None:
                 rel = path.resolve().relative_to(package.resolve())
                 if len(rel.parts) > 1 and rel.parts[0] != "Math":
                     registered.add(rel)
-    isolated = package / "MUBN6Full"
+    isolated = package / "MUB" / "MUBN6Full"
     manifest = isolated / "lakefile.toml"
     if manifest.is_file():
         libs = tomllib.loads(manifest.read_text(encoding="utf-8"))["lean_lib"]
         for source in lake_sources(isolated, libs).values():
             rel = source.resolve().relative_to(isolated.resolve())
-            registered.add(Path(isolated.name) / rel)
+            registered.add(isolated.relative_to(package) / rel)
     mapping = package / "MUB" / "source_map.tsv"
     if mapping.is_file():
         mapped, active = check_mub_source_map(package, mapping)

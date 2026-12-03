@@ -118,15 +118,22 @@ class CosmosAuditTests(unittest.TestCase):
     def test_isolated_mub_sources_must_match_their_own_lake_roots(self):
         with tempfile.TemporaryDirectory() as tmp:
             package = Path(tmp) / "fm/lean"
-            isolated = package / "MUBN6Full"
+            isolated = package / "MUB" / "MUBN6Full"
             isolated.mkdir(parents=True)
             (isolated / "lakefile.toml").write_text('[[lean_lib]]\nname = "Example"\n')
             with self.assertRaisesRegex(ValueError, "Example.lean"):
                 check_nested_sources(package)
             (isolated / "Example.lean").touch()
             check_nested_sources(package)
-            (isolated / "Extra.lean").touch()
+            extra = isolated / "Extra.lean"
+            extra.touch()
             with self.assertRaisesRegex(ValueError, "Extra.lean"):
+                check_nested_sources(package)
+            extra.unlink()
+            stray = package / "MUBN6Full" / "Example.lean"
+            stray.parent.mkdir(parents=True)
+            stray.touch()
+            with self.assertRaisesRegex(ValueError, "MUBN6Full/Example.lean"):
                 check_nested_sources(package)
 
     def test_flat_mub_pairing_matches_its_published_import(self):

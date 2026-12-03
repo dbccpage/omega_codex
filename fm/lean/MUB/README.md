@@ -26,3 +26,5 @@ The six-seed Diţă result already has a source-bound, 17-file Lean receipt. The
 The repository builds all ten `MUB.*` modules here with their published names. The Diţă replay reads its sources from `../Math`. The pairing target builds the byte-identical [published TFQM source](../../../lean4/Tfqm/SzollosiLaurentPairing.lean) to preserve the import `Tfqm.SzollosiLaurentPairing`. The other historical sources in this directory are byte-identical copies for reference. Their original package paths remain available for imports and receipt replay. The [source map](source_map.tsv) records both paths.
 
 The [receipt path map](../../../dag/derivations/lean_receipt_relocations.json) resolves the paths recorded by both Diţă receipts. The [current receipt](../../../dag/derivations/integration/dita_torus_replay/DitaTorus.relocated.json) identifies the same 17 source blobs under `../Math`.
+
+The nested [`MUBN6Full`](MUBN6Full/lakefile.toml) directory is an isolated Lean `v4.34.1` Mathlib sub-package excluded from the core-only `v4.33.0` `MUB` roots and checked against its own Lake manifest by [`fm/audit_lean_sources.py`](../../audit_lean_sources.py).
