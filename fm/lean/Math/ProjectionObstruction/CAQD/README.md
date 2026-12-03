@@ -24,7 +24,7 @@ The script checks the reviewed hashes of all six files. It verifies the path and
 
 ## Physical ownership and toolchain migration
 
-The root Lake package builds the five public math modules from this directory through `ProjectionObstructionCAQDMath`. The `ProjectionObstruction` umbrella imports the root audit fixture at `lean4/ProjectionObstruction/CAQD/AxiomAudit.lean`. The copy of the fixture here exercises the standalone Math package. [Root configuration](../../../../../lakefile.toml) · [Umbrella](../../../../../lean4/ProjectionObstruction.lean) · [Root audit](../../../../../lean4/ProjectionObstruction/CAQD/AxiomAudit.lean)
+The root Lake package builds the five public math modules and their audit fixture from this directory through `ProjectionObstructionCAQDMath`. The root umbrella and the standalone Math package both import the same `ProjectionObstruction.CAQD.AxiomAudit` source and run its eleven queries. [Root configuration](../../../../../lakefile.toml) · [Umbrella](../../../../../lean4/ProjectionObstruction.lean) · [Audit fixture](AxiomAudit.lean)
 
 | Public module under `ProjectionObstruction.CAQD` | Live DAG binding |
 | --- | --- |

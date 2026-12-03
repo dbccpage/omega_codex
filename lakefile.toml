@@ -794,6 +794,7 @@ roots = [
   "ProjectionObstruction.CAQD.LocalDecomposition",
   "ProjectionObstruction.CAQD.ErrorBound",
   "ProjectionObstruction.CAQD.ShortTimeRate",
+  "ProjectionObstruction.CAQD.AxiomAudit",
 ]
 
 # Enumerate disjoint module families so the umbrella imports CAQD from Math.
@@ -804,7 +805,6 @@ srcDir = "lean4"
 roots = []
 globs = [
   "ProjectionObstruction",
-  "ProjectionObstruction.CAQD.AxiomAudit",
   "ProjectionObstruction.Curvature.+",
   "ProjectionObstruction.DualWitness.+",
   "ProjectionObstruction.Factorization.+",

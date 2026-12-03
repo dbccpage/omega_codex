@@ -220,6 +220,10 @@ fn copy_lean_sources(root: &Path) {
 fn scratch_caqd_module_keeps_its_reviewed_import_closure() {
     let scratch = TempDir::new("omega-caqd-closure-").unwrap();
     copy_lean_sources(scratch.path());
+    let audit = "ProjectionObstruction/CAQD/AxiomAudit.lean";
+    let canonical = scratch.path().join("fm/lean/Math").join(audit);
+    assert!(canonical.is_file());
+    assert_eq!(recorded_lean_path(scratch.path(), &format!("lean4/{audit}")), canonical);
     let module = "ProjectionObstruction.CAQD.ShortTimeRate";
     let receipt = reviewed(&module_config(module).unwrap());
     assert_eq!(closure_value(scratch.path(), module), receipt["import_closure"]);
