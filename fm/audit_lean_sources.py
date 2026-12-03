@@ -687,7 +687,9 @@ def check_mub_source_map(package: Path, mapping: Path) -> set[Path]:
                     raise ValueError(f"Shared Dita source registration differs for {original}: {current}")
             elif shared:
                 raise ValueError(f"Unexpected shared Dita source registration: {original} -> {current}")
-            if shared or path.is_relative_to("fm/lean/mub"):
+            if current.casefold().startswith("fm/lean/mub/") and not current.startswith("fm/lean/MUB/"):
+                raise ValueError(f"Unexpected case for current MUB source: {current}")
+            if shared or path.is_relative_to("fm/lean/MUB"):
                 source = root / path
                 if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest() != digest:
                     raise ValueError(f"MUB source missing or changed: {path}")
@@ -704,10 +706,19 @@ def check_nested_sources(package: Path) -> None:
     repository_lake = package.parents[1] / "lakefile.toml"
     if repository_lake.is_file():
         config = tomllib.loads(repository_lake.read_text(encoding="utf-8"))
-        for lib in config.get("lean_lib", []):
-            if lib.get("srcDir") == "fm/lean/mub":
-                registered.update(Path("mub", *module.split(".")).with_suffix(".lean")
-                                  for module in lib.get("roots", [lib["name"]]))
+        mub_libs = [lib for lib in config.get("lean_lib", []) if lib["name"] == "MUB"]
+        for source in lake_sources(repository_lake.parent, mub_libs).values():
+            if not source.is_relative_to(package / "MUB"):
+                raise ValueError(f"Lake MUB source outside its package: {source}")
+            registered.add(source.relative_to(package))
+        pairing_libs = [lib for lib in config.get("lean_lib", []) if lib["name"] == "MUBPairingSource"]
+        if pairing_libs:
+            pairing = "Tfqm.SzollosiLaurentPairing"
+            source = repository_lake.parent / "lean4/Tfqm/SzollosiLaurentPairing.lean"
+            flat = package / "MUB/SzollosiLaurentPairing.lean"
+            if (lake_sources(repository_lake.parent, pairing_libs) != {pairing: source}
+                    or not source.is_file() or not flat.is_file() or source.read_bytes() != flat.read_bytes()):
+                raise ValueError(f"Published pairing import differs from the flat MUB source: {pairing}")
     config_file = package / "lakefile.toml"
     if config_file.is_file():
         libs = tomllib.loads(config_file.read_text())["lean_lib"]
@@ -716,7 +727,7 @@ def check_nested_sources(package: Path) -> None:
                 rel = path.resolve().relative_to(package.resolve())
                 if len(rel.parts) > 1 and rel.parts[0] != "math":
                     registered.add(rel)
-    mapping = package / "mub" / "source_map.tsv"
+    mapping = package / "MUB" / "source_map.tsv"
     if mapping.is_file():
         registered.update(check_mub_source_map(package, mapping))
     # The Genesis math collection is a separate Lake package with its own intake map.
