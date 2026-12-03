@@ -1,0 +1,63 @@
+{
+  "catalog_sha256": "dbc07c19bf8b43b0cbef6acb67b1533395ff9b29ec98f98a4ebb339e39ba12bf",
+  "declarations": 94453,
+  "dispositions": {
+    "check_duplicate": 206,
+    "extract_math": 1,
+    "preserve_historical": 68,
+    "relocate_math": 3,
+    "retain_shared_implementation": 4,
+    "retain_verification_fixture": 548,
+    "retain_with_application": 2,
+    "reuse_existing_math_source": 63,
+    "review_required": 2807
+  },
+  "elaboration_status": {
+    "not_run": 2730,
+    "performed_pass": 5,
+    "recorded_pass": 967
+  },
+  "lake_package_toolchains": {
+    "dag/derivations/integration/tfqm/authorization/lakefile.toml": "leanprover/lean4:v4.33.0",
+    "fm/lean/lakefile.toml": "leanprover/lean4:v4.33.0",
+    "lakefile.toml": "leanprover/lean4:v4.33.0",
+    "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/lakefile.toml": "leanprover/lean4:v4.33.0",
+    "lean4/TfqmAuth/Omega/lakefile.toml": "leanprover/lean4:v4.33.0",
+    "lean4/TfqmAuth/lakefile.toml": "leanprover/lean4:v4.35.0",
+    "lean4/TfqmBornReadout/lakefile.toml": "leanprover/lean4:v4.35.0",
+    "lean4/TfqmChshNorm/lakefile.toml": "leanprover/lean4:v4.35.0",
+    "lean4/TfqmEverettSources/lakefile.toml": "leanprover/lean4:v4.35.0",
+    "lean4/TfqmFiniteHilbert/lakefile.toml": "leanprover/lean4:v4.35.0",
+    "lean4/TfqmL1Emergence/lakefile.toml": "leanprover/lean4:v4.35.0",
+    "lean4/TfqmStage08Imports/lakefile.toml": "leanprover/lean4:v4.35.0",
+    "lean4/TfqmStage08Laws/lakefile.toml": "leanprover/lean4:v4.35.0",
+    "lean4/TfqmTensor/lakefile.toml": "leanprover/lean4:v4.35.0"
+  },
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "parser_toolchain": "leanprover/lean4:v4.33.0",
+  "paths": 3702,
+  "paths_in_dag_index": 967,
+  "paths_with_math_copy": 48,
+  "related_header_diagnostics": 0,
+  "related_header_paths": 744,
+  "review_status": {
+    "pending": 3013,
+    "reviewed": 689
+  },
+  "revision": "37ca8550acf142eed9ef6b0f68d6805dc4382019",
+  "syntax_status": {
+    "parsed": 3063,
+    "stock_diagnostics": 639
+  },
+  "tfqm_contract_fixtures": {
+    "group_pairs": 7,
+    "paired_statements": 1492,
+    "pairs": 301,
+    "source_files": 616
+  },
+  "tfqm_import_provenance": {
+    "digest_differs": 1,
+    "matches_import": 335,
+    "path_absent": 9
+  }
+}
