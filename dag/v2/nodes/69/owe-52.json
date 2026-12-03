@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -34,7 +34,7 @@
   "research_map_refs": [
     "N01"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "IMPORTED (Cook 1971; Levin 1973), not derived here: every language in NP reduces in polynomial time to SAT, by a tableau with polynomially many variables and clauses encoding configurations and local transition constraints at the stated time bound, and SAT is in NP. The Omega route needs it only to read the tag, max-cut and signed-sum results against NP-completeness; none of those theorems depends on it. Also imported: step-bounded string rewriting with a unary step bound is NP-complete for suitable fixed rule lists (Book and Otto 1993), which needs the nondeterministic machine simulation that is not formalized here; length-bounded reach is PSPACE-complete for suitable rule lists. Source: atlas from_first_mark_to_quantum_computing.md section 3; p_vs_np_and_eth_from_genesis.md Prop 2.2. Discharge: a core Lean tableau reduction from a declared nondeterministic step-counted machine to CNF satisfiability with a polynomial size bound. Reconstruction: DER-16200 checks the following result. For any bounded-tap Boolean tape, the compiled CNF has a model iff a branch sequence accepts after the declared clock. Its clause count is at most w+t*w*2^(k+1)+1 with gate clauses of width at most k+2.",
   "statement_sha256": "2ea576b82f761c468a4b3a48694fe3a18ee9eaff1e285ac22e8f8999fcf211fd",

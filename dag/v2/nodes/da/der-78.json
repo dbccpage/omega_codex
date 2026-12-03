@@ -53,7 +53,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -88,7 +88,7 @@
     "N20",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingFailure (Slice S3, 2 theorems, zero placeholders, zero Classical.choice): shows that under the two-sector counting cost, presentation [1,0] is independent of probe [1,-1] across all rational scalings p/q with q > 0 (independent_of_probe), whereas [1,-1] fails reverse independence at t = -1 (independence_not_symmetric).",
   "statement_sha256": "bb2929337a57fd83238dafbfc28dadaa2476d8ad380aec16a37d3a8cc9b4839d",

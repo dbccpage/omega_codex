@@ -75,7 +75,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -125,7 +125,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.TwoMoves (Slices S7-S8, 24 theorems, zero placeholders, zero Classical.choice): conditional on presentation-observation reciprocity (OWE-14), witness capacity conservation (OWE-15), and quadratic-surd scalar action (OWE-16), derives full capacity conservation from its upper half (upper_implies_law), bi-additivity and integer homogeneity of the polarised pairing (polar_additive, polar_additive_right, polar_int_homogeneous, polar_int_homogeneous_right, four_N_linear_comb), the discrete integer Cauchy-Schwarz capacity bound polar(u,v)^2 <= 16*N(u)*N(v) (law_implies_capacity_bound), presentation-observation reciprocity (law_implies_reciprocity), and uniqueness of the polarised readout on the integer carrier (polar_is_the_readout).",
   "statement_sha256": "7e9105efa929994e10cd230dc6adde677078a61e85e7fe9b3360322329f75b04",

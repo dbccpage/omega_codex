@@ -64,7 +64,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -117,7 +117,7 @@
     "N30",
     "RT-04"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch12 (19 theorems, zero sorry, zero Classical.choice): the 144-member engine declaration census has capability counts between 6 and 10 and no member is included in its opposite-measure partner, so the class has no initial member (engineCapCount1_bounds, engine_not_subset_opposite_measure, c1_engine_class_144_and_no_initial), with rule observable counts read from the WdpBatch9 table ruleObservables and the three tie counts 16, 32 and 16 of the census decided (engine_census_tie_counts); a scoped finite bridge slice in which symmetrised pair defect is not a directed-step certificate while identity adjacency is, and diamond schedule totals agree iff the price curl vanishes (bridgePairDefect_false_iff, bridgeIdAdj_is_cert, bridgePairDefect_not_directed_step_cert, diamond_price_curl_zero_iff, pg_wdp_genesis_bridge_scoped_finite_slice); a uniform rule erases separation without return (tfq_0385_uniform_rule_erases_separation_and_no_return); preservation-reflection maps compose and a cost collision refutes preservation-reflection (o02_preservation_reflection_comp, o02_collision_refutes_preservation_reflection, wdp_bridge_o02_scoped_preservation_reflection_characterization); exact Gaussian-integer 2x2 Born Gram-trace numerator identity with a diagonal-readout countermodel (int_sq_nonneg, gintNormSq_nonneg, gmatFrobSq_nonneg, gintMul_conj_left_re, gmat_born_numerator_identity, wdp_bridge_o04_scoped_operational_readout_and_countermodel). No simplicial Bianchi, curvature-holonomy or Gauss-Bonnet statement appears in this module.",
   "statement_sha256": "36b843d5f4b4331ca19efb17e1ac46f6e0124f2c16d77c26b45af83e7ab20ce6",

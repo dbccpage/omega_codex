@@ -4,6 +4,7 @@ import csv
 import gzip
 import hashlib
 import json
+import os
 from collections import Counter, defaultdict
 from pathlib import Path
 import re
@@ -14,6 +15,8 @@ from typing import NamedTuple
 MATH = Path(__file__).resolve().parent / "lean" / "math"
 # lean/ComparatorChallenges at openai/math@3344da59991ed94f9ba711217b29c1d760badfa6
 COMPARATOR_TREE = "8e9a9d7f21bd11f470f7f97f9cc5ba04330db163"
+# OpenAI solution blobs and local translations are documented in placement/README.md.
+SOLUTION_OWNERS_SHA256 = "20b782571d67444ebf165282d991074e47e98b512ffa9b090392159a7aee57f1"
 
 
 class Placement(NamedTuple):
@@ -86,6 +89,23 @@ def tsv(path):
         return list(csv.DictReader(stream, delimiter="\t"))
 
 
+def reviewed_solutions(path):
+    raw = path.read_bytes().replace(b"\r\n", b"\n")
+    if hashlib.sha256(raw).hexdigest() != SOLUTION_OWNERS_SHA256:
+        raise ValueError("Solution owner evidence differs from its reviewed digest")
+    rows = csv.DictReader(raw.decode("utf-8").splitlines(), delimiter="\t")
+    return {r["upstream_module"]: (r["local_source"], r["local_git_blob"], r["local_lf_blob"]) for r in rows}
+
+
+def source_bytes(math, path):
+    file = math / path
+    if os.path.lexists(file):
+        if file.is_symlink() or not file.is_file():
+            raise ValueError(f"{path}: expected a regular Lean source")
+        return file.read_bytes()
+    return subprocess.check_output(["git", "show", ":./" + path], cwd=math)
+
+
 def challenge_digest(source, expected, original_dirs):
     lf = source.replace(b"\r\n", b"\n")
     if git_id(lf) == expected:
@@ -105,6 +125,9 @@ def challenge_digest(source, expected, original_dirs):
 
 def audit(math):
     catalog = comparator_catalog(math / "placement/openai_comparators.json.gz")
+    owners = reviewed_solutions(math / "placement/solution_owners.tsv")
+    if owners.keys() != {module for module, _, _ in catalog.values()}:
+        raise ValueError("Reviewed solution owners differ from the comparator configurations")
     decisions = {}
     for row in tsv(math / "placement/decisions.tsv"):
         name = row["file"]
@@ -138,8 +161,16 @@ def audit(math):
                 raise ValueError(f"{name}: solution directory has no intake mapping for {module}")
             owner = dirs[upstream_dir]
             evidence = f"{owner}/{stem}.lean"
-            if not sources.get(evidence):
+            reviewed_path, raw_oid, lf_oid = owners[module]
+            if evidence != reviewed_path:
+                raise ValueError(f"{module}: expected reviewed solution {reviewed_path}, got {evidence}")
+            indexed_oid = sources.get(evidence)
+            if not indexed_oid:
                 raise ValueError(f"{name}: missing local solution module {evidence}")
+            # A genuinely sparse file can be identified from its staged Git blob.
+            if os.path.lexists(math / evidence) or indexed_oid not in {raw_oid, lf_oid}:
+                if git_id(source_bytes(math, evidence).replace(b"\r\n", b"\n")) != lf_oid:
+                    raise ValueError(f"{evidence}: solution source differs from the reviewed translation")
             if copies := by_blob[sources[evidence]] - {evidence}:
                 raise ValueError(f"{evidence}: duplicate solution source at {sorted(copies)}")
             required = "ComparatorChallenges/" + name
@@ -159,9 +190,7 @@ def audit(math):
             expected_root.add(name)
         if not sources.get(path):
             raise ValueError(f"{name}: expected a regular source at {path}")
-        file = math / path
-        raw = file.read_bytes() if file.exists() else subprocess.check_output(
-            ["git", "show", ":./" + path], cwd=math)
+        raw = source_bytes(math, path)
         if name in catalog:
             try:
                 challenge_digest(raw, upstream_oid, original_dirs)

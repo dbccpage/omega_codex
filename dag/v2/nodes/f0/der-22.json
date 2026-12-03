@@ -46,7 +46,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -87,7 +87,7 @@
     "N19",
     "N20"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "DERIVED_CONDITIONALLY: Under the supplied 10-slot carrier Stick10 = Fin 10 -> Bool, spatial index reversal reflectIndex10(i) = 9 - i, configuration reversal reflect10, Hamming distance hamming10, and reflection-quotient residual reflResidual10(s, t) = min(hamming10 s t, hamming10 s (reflect10 t)), the 1-stick indicator configurations stickLeft (i = 0) and stickRight (i = 9) satisfy reflect10 stickLeft = stickRight, raw Hamming distance 2, and reflection residual 0 (stickLeft_stickRight_raw_vs_reflResidual), whereas stickLeft and stickMid (i = 1) have positive reflection residual 2 (stickLeft_stickMid_reflResidual_pos). Under the supplied 4-state carrier Fin 4 with cyclic step4 and parity readout proj2 : Fin 4 -> Bool, proj2 intertwines step4 with counterpart (proj2_intertwines_counterpart), step4 has exact period 4 (step4_period_four), and two steps project to identity on Bool while flipping the hidden sheet (step4_two_projects_to_id_but_flips_sheet); however, trivial_two_step_lift_also_intertwines shows on Bool x Bool via step4Triv that a 2-step lift also intertwines counterpart. Together with the exact two-sheet holonomy characterization and minimal n = 3 1-stick threshold in DER-25, endogenous forcing of non-trivial sheet-flip holonomy over trivial holonomy and the unforced choice of carrier size 10 over minimal n = 3 remain open in OWE-08.",
   "statement_sha256": "a916420d02d2259fb75f74760339e958f6e765003a9109061a111acebc0ab588",

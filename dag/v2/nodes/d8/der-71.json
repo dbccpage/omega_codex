@@ -71,7 +71,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -113,7 +113,7 @@
     "N26",
     "N29"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.BalancePreservingEdits (10 theorems, zero sorry, zero Classical.choice): shows that vertex-potential coboundary edits preserve closed-walk circulation sums and form an abelian group action on the space of edge cochains.",
   "statement_sha256": "4235f498490bf3690ba9be2465737462718680efac7cea30846f042771537322",

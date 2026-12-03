@@ -76,7 +76,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -136,7 +136,7 @@
     "N30",
     "OQ-02"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/DiscreteGaussBonnet.lean, constructs the Classical.choice-free Lean-core port of CochainCurvatureReggeDeficit and discrete Gauss-Bonnet combinatorial identities: verifies tetrahedral cochain curvature d1(d0 phi) = 0, gauge invariance, linear scaling, and the oriented Bianchi identity bianchiCycleSum(d1 omega) = 0 (cochain2_ext, cochain_curvature_of_coboundary_zero, cochain_curvature_gauge_invariant, cochain_curvature_linear_scaling, tetrahedral_bianchi_identity), establishes the OBL-R03 split between scale-linear cochain curvature and scale-invariant Regge vertex deficit (obl_r03_scaling_dichotomy_cochain_vs_regge, obl_r03_flat_hinge_with_arbitrary_cochain_curvature, obl_r03_zero_cochain_curvature_with_positive_regge_deficit, obl_r03_gauss_bonnet_vs_bianchi_sum_contrast), derives the combinatorial discrete Gauss-Bonnet theorem 6*V - sumK = 6*(V - E + F) for closed triangulated surfaces and Platonic solids (discrete_gauss_bonnet_triangulated_surface, platonic_triangulated_gauss_bonnet), and formalizes OBL-R01 lattice light-cone spacing calibration and Manhattan vs. Euclidean anisotropy (obl_r01_any_light_cone_slope_by_spacing_calibration, obl_r01_spacing_calibration_injective, obl_r01_causal_character_depends_on_uncalibrated_spacing, obl_r01_manhattan_vs_euclidean_light_cone_anisotropy).",
   "statement_sha256": "8bf116488d7fe222bfb4c99a80cbd32344cd3a041b578a57da0eaf7754a20395",

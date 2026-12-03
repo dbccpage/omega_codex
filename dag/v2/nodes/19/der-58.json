@@ -63,7 +63,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -111,7 +111,7 @@
     "N23",
     "OQ-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.FoundationalBridges (18 theorems, zero sorry, zero Classical.choice): formalizes substrate admission boundary certificates for OWE-01 through OWE-06 and OWE-09 through OWE-10, showing that single-element carriers support zero non-trivial distinctions, monotone bounded refinement chains terminate within N steps, and transitive automorphism actions force uniform L1 cochain edge weights.",
   "statement_sha256": "0b7e8afe15c8ebea033018ffcd0d95f156f074a0a663694eab97bdc244495244",

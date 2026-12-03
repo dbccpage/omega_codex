@@ -78,7 +78,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -122,7 +122,7 @@
     "N18",
     "N19"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/RelationalRetention.lean, establishes report-respecting strong bisimulation closure under identity, converse, and relational composition (identity_bisimulation, converse_bisimulation, composite_bisimulation, bisimilar_refl, bisimilar_symm, bisimilar_trans, greatest_bisimulation), quotient transition representative independence and unique comparison factorization from any equivalence bisimulation (quotient_successor_representative_independence, quotient_step_from_representative, comparison_unique), descending approximation refinement and stabilization to Bisimilar (refinement_fixed_point_is_bisimulation, refinement_fixed_point_below_bisimilar, refinement_preserves_equivalence, approximation_equivalence, bisimilar_below_approximation, stabilized_approximation_iff_bisimilar), and generated reachability acyclicity vs. swapping-symmetry orientation obstruction (reachability_strict_iff_acyclic, cycle_refutes_any_strict_extension, swapping_symmetry_forbids_asymmetric_pair).",
   "statement_sha256": "29bb2c420e600e78e441b32e371fb32183d341ff434754d53ea8b7eb095decc0",

@@ -76,7 +76,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -116,7 +116,7 @@
     "N16",
     "OQ-03"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/RetentionChoices.lean, establishes Cartesian independence of retention packet fields (every_packet_reassembles, independently_combined_projections), all-word forward compatibility as the greatest forward-compatible relation (word_compatible_is_forward_compatible, greatest_forward_relation, word_compatible_reflexive, word_compatible_symmetric, comparison_transitive_implies_word_compatible_transitive), the exact transitivity criterion for equivalence quotient formation (word_compatible_equivalence_iff_transitive), necessary and sufficient constant-on-classes condition for raw readout descent (raw_readout_descends_iff), fixed-point-free output symmetry refutation of invariant readouts (fixed_point_free_output_symmetry_refutes_readout), forward approximation stabilization (word_compatible_below_every_approximation, approximation_respects_reports, stabilized_approximation_iff_word_compatible), and the 3-report nontransitive tolerance countermodel under identity updates (run_identity, identity_updates_word_compatible_iff, declared_tolerance_reflexive_symmetric, static_tolerance_nontransitive_countermodel).",
   "statement_sha256": "a8cd8afbb3449cb9c006b74caa5e8d93fbe054e92cc486997b6936a062469f3d",

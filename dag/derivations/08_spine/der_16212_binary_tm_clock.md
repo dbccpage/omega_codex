@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-54 is the historical obligation extended on its stated terms by the Lean module. This note records the finite census. It does not replace `output_initial`, `count_cons`, `output_length`, `step_size`, `clock_sound`, or `binary_size_law`. It does not claim every machine. It does not close DER-16223.
 - **Counterexamples / Excluded Scope** countermodel: a second state. obstructs: reading the census as every machine. countermodel: a word of length 3. obstructs: reading every input length as a row. countermodel: a budget of 4. obstructs: reading every budget as a row. countermodel: a program that writes blank. obstructs: reading every statement on a cell as a row. countermodel: the sequencing composition DER-16223. obstructs: reading the census as that composition.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/Computation/BinaryTMClock.lean) · [step](../../../lean4/Computation/TuringRewriting.lean) · [Rust census](../../../code/rust/src/spine/succession/binary_tm_clock.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/BinaryTMClock.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/math/Computation/BinaryTMClock.lean) · [step](../../../fm/lean/math/Computation/TuringRewriting.lean) · [Rust census](../../../code/rust/src/spine/succession/binary_tm_clock.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/BinaryTMClock.json)
 
 ## Census
 

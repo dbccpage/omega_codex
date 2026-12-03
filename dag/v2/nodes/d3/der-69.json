@@ -70,7 +70,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -115,7 +115,7 @@
     "OQ-06",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.FunctionalClassification (11 theorems, zero sorry, zero Classical.choice): uses DecidableEq conditionals over BehavioralQuotient to show that zero-tolerance observers are faithful and that every single-frame blind spot is resolved by a linked continuation observer.",
   "statement_sha256": "f479bea3d22864727dadd0ca8d0f2c0a98d778bbfe4be35ccb3970a77781d96f",

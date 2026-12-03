@@ -35,7 +35,7 @@ This package serves as a synthesis, audit, and standalone formal/executable brid
 
 | Artifact Group | Scope & Counts | Verification / Provenance |
 |---|---|---|
-| Registered root computation & quantum corpus (`dag/derivation_dag.json`) | `87` core modules (`2,461` receipt-checked theorems: `34` `29_computation` / `1,548` including `16` [`witnessed_difference_erasure`](../witnessed_difference_erasure/README.md) modules / `744` receipt [`470` public]; `25` `08_spine` comp / `254`; `4` other comp / `175`; `19` `BookedPhase` / `405`; `5` `CheapPhases` / `79`) + `3` `ExternalHosts` modules (`26` theorems, `22` `Classical.choice`) + `6` unregistered `lean4/Computation/*.lean` files | [`../docs/evidence/dag_computation_census.json`](../docs/evidence/dag_computation_census.json), [`dag/derivations/29_computation/README.md`](../../../dag/derivations/29_computation/README.md), [`dag/derivations/08_spine/obligation_derivations/computation.md`](../../../dag/derivations/08_spine/obligation_derivations/computation.md) |
+| Registered root computation & quantum corpus (`dag/derivation_dag.json`) | `87` core modules (`2,461` receipt-checked theorems: `34` `29_computation` / `1,548` including `16` [`witnessed_difference_erasure`](../witnessed_difference_erasure/README.md) modules / `744` receipt [`470` public]; `25` `08_spine` comp / `254`; `4` other comp / `175`; `19` `BookedPhase` / `405`; `5` `CheapPhases` / `79`) + `3` `ExternalHosts` modules (`26` theorems, `22` `Classical.choice`) + `6` unregistered `fm/lean/math/Computation/*.lean` files | [`../docs/evidence/dag_computation_census.json`](../docs/evidence/dag_computation_census.json), [`dag/derivations/29_computation/README.md`](../../../dag/derivations/29_computation/README.md), [`dag/derivations/08_spine/obligation_derivations/computation.md`](../../../dag/derivations/08_spine/obligation_derivations/computation.md) |
 | M2+v0.9 Lean 4.33.0 `FromU0ToComputation.*` (`8` modules) | `387` public theorems (`92` zero-axiom `[]`, `103` `["propext"]`, `3` `["Quot.sound"]`, `189` `["Quot.sound", "propext"]`; zero `Classical.choice`, zero `sorryAx`, zero Mathlib) | [`../docs/evidence/lean_axiom_audit.json`](../docs/evidence/lean_axiom_audit.json) (`all_clean: true`, `NC1`/`NC2` pass) |
 | M3 deterministic zero-float Python suite (`6` workers + `test_computation_road.py`) | `multiway_causal_check` (including `boundary_projection_bridge`), `ca_shortcut_and_hierarchy`, `prefix_complexity_census`, `toffoli_and_ski_check`, `exact_qi_circuit_replay`, `dag_computation_census` | [`../docs/evidence/python_suite_receipt.json`](../docs/evidence/python_suite_receipt.json) (`14/14` `unittest` pass, `6/6` double-run byte-identical, `0` float/AST violations) |
 | M1 cleanup & Perplexity `2026-11-23` dossier | M1 safety-gated cleanup ledger + `Q1`–`Q15` external search receipt (`pequalnp.com`, Oct 2026 ETH `REPORTED / UNCHECKED`) | [`../docs/evidence/cleanup_ledger.md`](../docs/evidence/cleanup_ledger.md), [`../docs/perplexity_p_np_2026_11_23_receipt.md`](../docs/perplexity_p_np_2026_11_23_receipt.md) |
@@ -53,6 +53,9 @@ lake -d experiments/computation/from_u0_to_computation/lean4 build
 py -3.12 experiments/computation/code/tests/test_computation_road.py --check
 py -3.12 -O experiments/computation/code/tests/test_computation_road.py --check
 py -3.12 -m unittest discover -s experiments/computation/code/tests -p "test_computation_road_suite.py"
+
+# Print the live census with current source paths. The archived v1 receipt keeps its recorded paths.
+py -3.12 experiments/computation/code/dag_computation_census.py --stdout
 
 # 3. Verify each of the 6 worker scripts independently in check mode
 py -3.12 experiments/computation/code/multiway_causal_check.py --check

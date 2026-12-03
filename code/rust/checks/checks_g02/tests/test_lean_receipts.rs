@@ -22,7 +22,7 @@ use checks_g02::lean_checker::{
     theorem_full_names, verify_receipt, ModuleConfig,
 };
 use checks_g02::tempdir::{copy_tree, TempDir};
-use codex_check_common::{read_json, recorded_lean_path, repo_path, repo_root, sha256_hex};
+use codex_check_common::{read_json, recorded_lean_path, recorded_path, repo_path, repo_root, sha256_hex};
 use serde_json::{json, Value};
 use std::collections::{BTreeMap, BTreeSet};
 use std::path::Path;
@@ -45,6 +45,29 @@ fn closure_value(root: &Path, module: &str) -> Value {
 // ---------------------------------------------------------------------------------------
 // ReceiptTests
 // ---------------------------------------------------------------------------------------
+
+#[test]
+fn retired_lean_copy_cannot_supply_a_relocated_receipt() {
+    let scratch = TempDir::new("omega-relocated-lean-").unwrap();
+    let root = scratch.path();
+    let recorded = "lean4/Computation/SignedSumCount.lean";
+    let canonical = root.join("fm/lean/math/Computation/SignedSumCount.lean");
+    let retired = root.join(recorded);
+    std::fs::create_dir_all(retired.parent().unwrap()).unwrap();
+    std::fs::create_dir_all(canonical.parent().unwrap()).unwrap();
+    std::fs::write(&retired, b"-- original\n").unwrap();
+    std::fs::write(&canonical, b"-- changed\n").unwrap();
+
+    assert_eq!(recorded_path(root, &retired), canonical);
+    assert_eq!(recorded_lean_path(root, &recorded.replace('/', "\\")), canonical);
+    let closure = import_closure(root, "Computation.SignedSumCount");
+    assert_eq!(closure.get(recorded), Some(&sha256_hex(b"-- changed\n")));
+
+    std::fs::remove_file(&canonical).unwrap();
+    assert_eq!(recorded_path(root, recorded), canonical);
+    assert_eq!(recorded_lean_path(root, recorded), canonical);
+    assert!(!import_closure(root, "Computation.SignedSumCount").contains_key(recorded));
+}
 
 #[test]
 fn test_platform_text_and_dependency_order_do_not_change_contract() {

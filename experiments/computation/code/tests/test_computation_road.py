@@ -279,6 +279,13 @@ class TestModuleFunctionalInvariants(unittest.TestCase):
         self.assertTrue(census["computation_29"]["all_verified"])
         self.assertEqual(census["computation_29"]["disallowed_axioms"], [])
         self.assertGreater(census["combined_computation_quantum_totals"]["total_theorems"], 2400)
+        self.assertEqual(receipt["schema_version"], "2.0.0")
+        files = receipt["lean_source_directories"]["lean4_Computation"]["without_dag_receipt_files"]
+        self.assertEqual(len(files), 6)
+        for path in files:
+            self.assertTrue(path.startswith("fm/lean/math/Computation/") and mod.REPO_ROOT.joinpath(path).is_file(), path)
+        archived = mod.render_json(mod.build_receipt(schema_version="1.0.0")).encode("utf-8")
+        self.assertEqual(archived, mod.DEFAULT_OUTPUT_PATH.read_bytes())
 
     def test_multiway_causal_check_invariants(self) -> None:
         mod = load_sibling_module("multiway_causal_check")

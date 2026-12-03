@@ -33,6 +33,13 @@ class PlacementTests(unittest.TestCase):
         replacement = patch.object(placements, "comparator_catalog", return_value=catalog)
         replacement.start()
         self.addCleanup(replacement.stop)
+        self.owners = {"OAI.Analysis.Example.Main": (
+            "analysis/example/Main.lean", placements.git_id(self.solution.read_bytes()),
+            placements.git_id(self.solution.read_bytes().replace(b"\r\n", b"\n")),
+        )}
+        owners = patch.object(placements, "reviewed_solutions", return_value=self.owners)
+        owners.start()
+        self.addCleanup(owners.stop)
 
     def test_placement_and_declared_solution(self):
         row, = placements.audit(self.math)
@@ -40,6 +47,51 @@ class PlacementTests(unittest.TestCase):
         self.assertEqual(row.current_source, "ComparatorChallenges/Example.lean")
         self.solution.unlink()
         with self.assertRaisesRegex(ValueError, "missing local solution"):
+            placements.audit(self.math)
+
+    def test_local_directory_map_cannot_assign_another_owner(self):
+        other = self.math / "analysis/elsewhere/Main.lean"
+        other.parent.mkdir()
+        other.write_bytes(b"theorem unrelated : True := True.intro\n")
+        mapping = self.math / "directory_moves.tsv"
+        mapping.write_bytes(mapping.read_bytes().replace(b"analysis/example", b"analysis/elsewhere"))
+        with self.assertRaisesRegex(ValueError, "expected reviewed solution analysis/example/Main.lean"):
+            placements.audit(self.math)
+
+    def test_exchanging_two_configured_solution_sources_fails(self):
+        other = self.math / "analysis/other/Main.lean"
+        other.parent.mkdir()
+        original = self.solution.read_bytes()
+        second = b"theorem another : True := True.intro\n"
+        other.write_bytes(second)
+        challenge = self.math / "Another.lean"
+        challenge.write_bytes(b"theorem another : True := by sorry\n")
+        with (self.math / "directory_moves.tsv").open("a") as stream:
+            stream.write("directory\tAnalysis/Other\tanalysis/other\t\n")
+        module = "OAI.Analysis.Other.Main"
+        current = placements.comparator_catalog(self.math)
+        current[challenge.name] = (module, placements.git_id(challenge.read_bytes()), ["another"])
+        self.owners[module] = ("analysis/other/Main.lean", placements.git_id(second), placements.git_id(second))
+        self.assertEqual(len(placements.audit(self.math)), 2)
+        self.solution.write_bytes(second)
+        other.write_bytes(original)
+        with self.assertRaisesRegex(ValueError, "solution source differs from the reviewed translation"):
+            placements.audit(self.math)
+
+    def test_owner_accepts_crlf_or_sparse_index_bytes(self):
+        self.solution.write_bytes(self.solution.read_bytes().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n"))
+        self.assertEqual(len(placements.audit(self.math)), 1)
+        subprocess.run(["git", "update-index", "--skip-worktree", "analysis/example/Main.lean"],
+                       cwd=self.math, check=True)
+        self.solution.unlink()
+        self.assertEqual(len(placements.audit(self.math)), 1)
+
+    def test_sparse_index_does_not_hide_an_owner_directory(self):
+        subprocess.run(["git", "update-index", "--skip-worktree", "analysis/example/Main.lean"],
+                       cwd=self.math, check=True)
+        self.solution.unlink()
+        self.solution.mkdir()
+        with self.assertRaisesRegex(ValueError, "regular Lean source|missing local solution"):
             placements.audit(self.math)
 
     def test_wrong_folder(self):
@@ -63,6 +115,16 @@ class PlacementTests(unittest.TestCase):
 
 
 class CatalogTests(unittest.TestCase):
+    def test_reviewed_owner_table_rejects_a_reassigned_path(self):
+        table = (placements.MATH / "placement/solution_owners.tsv").read_bytes()
+        original = b"analysis/mutually_unbiased/Main.lean"
+        self.assertIn(original, table)
+        with tempfile.TemporaryDirectory() as tmp:
+            altered = Path(tmp) / "solution_owners.tsv"
+            altered.write_bytes(table.replace(original, b"analysis/unrelated/Main.lean", 1))
+            with self.assertRaisesRegex(ValueError, "reviewed digest"):
+                placements.reviewed_solutions(altered)
+
     def test_pinned_catalog_rejects_a_different_solution(self):
         snapshot = placements.MATH / "placement/openai_comparators.json.gz"
         entries = json.loads(gzip.decompress(snapshot.read_bytes()))

@@ -63,7 +63,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "6c1c68567544dcd02c17f0d5fa4b463a35edf3e4c07629f4aa3f156f4faa5c84",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -110,7 +110,7 @@
     "N30",
     "OQ-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.MeronThermoLimitConstants (18 theorems, zero sorry, zero Classical.choice): formalizes exact cleared-denominator rational bounds for lattice plaquette frustration, meron half-flux action deficits, and extensive thermodynamic scaling constants. Scope: all 18 theorems are closed integer equalities and inequalities among supplied constants; no lattice, plaquette, series, meron or thermodynamic object is defined in Lean, and the bounds these constants support are the written proof.",
   "statement_sha256": "c2c7eefe1ac1970b3be7bb565c9c79d36325f75a6d64a412822b7373998eac86",

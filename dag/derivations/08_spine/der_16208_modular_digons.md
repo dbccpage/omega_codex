@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-58 is the historical obligation extended on its stated terms by the Lean module. This note records the finite census. It does not replace `digon_cost`, `complex_cost`, `reduction_size`, `colouring_reduction`, or `binary_cut_cost`. It does not close the rational dual certificate in DER-12910.
 - **Counterexamples / Excluded Scope** countermodel: modulus 1, or modulus 5 or greater. obstructs: reading the census as every modulus. countermodel: vertex count 4 or greater. obstructs: reading the census as every graph. countermodel: an edge list of length 3 or greater. obstructs: reading the census as every edge list. countermodel: an endpoint equal to the vertex count. obstructs: reading an index outside the vertex set as an endpoint. countermodel: a label equal to the modulus, or an assignment whose length is not the vertex count. obstructs: reading that assignment as a row. countermodel: the rational dual certificate. obstructs: reading this census as a close of DER-12910.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/Computation/ModularDigons.lean) · [Rust census](../../../code/rust/src/spine/succession/modular_digons.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/ModularDigons.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/math/Computation/ModularDigons.lean) · [Rust census](../../../code/rust/src/spine/succession/modular_digons.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/ModularDigons.json)
 
 ## Census
 

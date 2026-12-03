@@ -3,7 +3,7 @@
 
 Zero floats, zero true division, Python 3.12 standard library only.
 Inspects `dag/derivation_dag.json`, `dag/derivations/` Lean receipts,
-and `lean4/Computation/*.lean` to emit deterministic JSON census output.
+and `fm/lean/math/Computation/*.lean` to emit deterministic JSON census output.
 """
 
 from __future__ import annotations
@@ -18,6 +18,8 @@ from typing import Any
 PACKAGE_DIR = Path(__file__).resolve().parents[1].joinpath("from_u0_to_computation")
 REPO_ROOT = PACKAGE_DIR.parent.parent.parent
 DEFAULT_OUTPUT_PATH = PACKAGE_DIR.parent.joinpath("docs", "evidence", "dag_computation_census.json")
+CURRENT_COMPUTATION = "fm/lean/math/Computation/"
+RECORDED_COMPUTATION = "lean4/Computation/"
 
 ALLOWED_CORE_AXIOMS = frozenset({"propext", "Quot.sound"})
 OTHER_COMPUTATION_RECEIPT_RELPATHS = (
@@ -325,7 +327,9 @@ def summarize_dag(dag: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def build_receipt(repo_root: Path = REPO_ROOT) -> dict[str, Any]:
+def build_receipt(repo_root: Path = REPO_ROOT, *, schema_version: str = "2.0.0") -> dict[str, Any]:
+    if schema_version not in {"1.0.0", "2.0.0"}:
+        raise ValueError(f"Unsupported computation census schema {schema_version!r}")
     dag_path = repo_root.joinpath("dag", "derivation_dag.json")
     dag_data = load_json(dag_path)
     dag_part = summarize_dag(dag_data)
@@ -341,10 +345,10 @@ def build_receipt(repo_root: Path = REPO_ROOT) -> dict[str, Any]:
     r08_core_summary = summarize_core_group(r08_core_paths, repo_root)
 
     comp_08_modules = [
-        m for m in r08_core_summary["modules"] if m["source"].startswith("lean4/Computation/")
+        m for m in r08_core_summary["modules"] if m["source"].startswith((RECORDED_COMPUTATION, CURRENT_COMPUTATION))
     ]
     non_comp_08_modules = [
-        m for m in r08_core_summary["modules"] if not m["source"].startswith("lean4/Computation/")
+        m for m in r08_core_summary["modules"] if not m["source"].startswith((RECORDED_COMPUTATION, CURRENT_COMPUTATION))
     ]
     r08_core_summary["computation_receipt_count"] = len(comp_08_modules)
     r08_core_summary["computation_theorems"] = sum(m["theorems_checked"] for m in comp_08_modules)
@@ -364,14 +368,19 @@ def build_receipt(repo_root: Path = REPO_ROOT) -> dict[str, Any]:
     cp_paths = sorted(cp_root.glob("*/evidence/lean.json"))
     cp_summary = summarize_core_group(cp_paths, repo_root)
 
-    lean_comp_dir = repo_root.joinpath("fm", "lean", "math", "Computation")
-    lean_comp_files = sorted("lean4/Computation/" + p.name for p in lean_comp_dir.glob("*.lean"))
+    lean_comp_dir = repo_root.joinpath(CURRENT_COMPUTATION)
+    lean_comp_files = sorted(rel_posix(p, repo_root) for p in lean_comp_dir.glob("*.lean"))
+    moves = load_json(repo_root.joinpath("dag", "derivations", "lean_receipt_relocations.json"))
 
     sources_in_29 = {m["source"] for m in r29_summary["modules"]}
     sources_in_08 = {m["source"] for m in comp_08_modules}
     sources_in_other = {m["source"] for m in other_comp_summary["modules"]}
-    covered_sources = sources_in_29 | sources_in_08 | sources_in_other
+    covered_sources = {moves.get(p, p) for p in sources_in_29 | sources_in_08 | sources_in_other}
     without_receipt = sorted(f for f in lean_comp_files if f not in covered_sources)
+    directory = CURRENT_COMPUTATION
+    if schema_version == "1.0.0":
+        directory = RECORDED_COMPUTATION
+        without_receipt = [directory + p.removeprefix(CURRENT_COMPUTATION) for p in without_receipt]
 
     comp_receipt_modules = len(sources_in_29) + len(sources_in_08) + len(sources_in_other)
     comp_receipt_theorems = (
@@ -423,6 +432,7 @@ def build_receipt(repo_root: Path = REPO_ROOT) -> dict[str, Any]:
                 "sources": [m["source"] for m in cp_summary["modules"]],
             },
             "lean4_Computation": {
+                **({"directory": directory} if schema_version != "1.0.0" else {}),
                 "lean_file_count": len(lean_comp_files),
                 "with_receipt_elsewhere": len(sources_in_other),
                 "with_receipt_in_08_spine": len(sources_in_08),
@@ -432,7 +442,7 @@ def build_receipt(repo_root: Path = REPO_ROOT) -> dict[str, Any]:
             },
         },
         "module": "dag_computation_census",
-        "schema_version": "1.0.0",
+        "schema_version": schema_version,
         "scope_fence": {
             "does_not_support": "Re-running Lean kernel elaboration or Rust test suites; reports committed DAG and receipt JSON metadata only.",
             "narrowest_claim": "Tallies node counts, edge counts, status distributions, and committed Lean receipt totals across dag/derivation_dag.json and dag/derivations/.",
@@ -440,7 +450,7 @@ def build_receipt(repo_root: Path = REPO_ROOT) -> dict[str, Any]:
         },
         "target_node_groups": dag_part["target_node_groups"],
         "terms": [
-            "Reads committed dag/derivation_dag.json, dag/derivations/ receipts, and lean4/Computation/*.lean relative to REPO_ROOT.",
+            f"Reads committed dag/derivation_dag.json, dag/derivations/ receipts, and {directory}*.lean relative to REPO_ROOT.",
             "Zero floats and zero wall-clock metadata; deterministic UTF-8 JSON.",
         ],
         "zero_float_mode": True,
@@ -453,24 +463,35 @@ def render_json(payload: dict[str, Any]) -> str:
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Emit deterministic DAG computation census JSON.")
-    parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT_PATH, help="Output JSON receipt path.")
-    parser.add_argument("--stdout", action="store_true", help="Print JSON to stdout without writing disk.")
-    parser.add_argument("--check", action="store_true", help="Verify --output matches regenerated JSON byte-for-byte.")
+    parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT_PATH, help="Output receipt. The archived default retains its v1 source labels. A new path receives the current edition.")
+    parser.add_argument("--stdout", action="store_true", help="Print the current census with paths that open in this checkout.")
+    parser.add_argument("--check", action="store_true", help="Regenerate the stored schema and compare the complete receipt byte-for-byte.")
     return parser.parse_args(argv)
 
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
-    rendered = render_json(build_receipt())
     if args.stdout:
-        sys.stdout.buffer.write(rendered.encode("utf-8"))
+        sys.stdout.buffer.write(render_json(build_receipt()).encode("utf-8"))
         sys.stdout.buffer.flush()
         return 0
     out_path: Path = args.output
-    if args.check:
-        if not out_path.is_file():
-            sys.stderr.write(f"Missing receipt for --check: {out_path}\n")
+    if args.check and not out_path.is_file():
+        sys.stderr.write(f"Missing receipt for --check: {out_path}\n")
+        return 1
+    version = "2.0.0"
+    if out_path.resolve() == DEFAULT_OUTPUT_PATH.resolve():
+        version = "1.0.0"
+    elif args.check:
+        try:
+            version = load_json(out_path)["schema_version"]
+            if version not in ("1.0.0", "2.0.0"):
+                raise ValueError(f"unknown schema version {version!r}")
+        except (ValueError, TypeError, KeyError) as exc:
+            sys.stderr.write(f"Invalid census receipt at {out_path}: {exc}\n")
             return 1
+    rendered = render_json(build_receipt(schema_version=version))
+    if args.check:
         existing = out_path.read_bytes()
         expected = rendered.encode("utf-8")
         if existing != expected:

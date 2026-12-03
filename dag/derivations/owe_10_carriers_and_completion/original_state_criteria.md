@@ -2,7 +2,7 @@
 
 ## Rank 1 · A constructive finite search
 
-For a fixed thread t, supply a finite list covering its actual depth-N fibre and evidence that every finite prefix of t occurs. The additional input is a comparison on each listed state. It gives either agreement at every coordinate or a specific index j where its readout differs. The parties providing the readout must authorize that comparison. A routine that tests the next finite coordinate supplies only one direction of it. [Earlier classical proof and integer escape](../../../lean4/FiniteToContinuum/SourceRealizationBoundary.lean) · [New kernel proof](../../../lean4/FiniteToContinuum/OriginalStateCriteria.lean)
+For a fixed thread t, supply a finite list covering its actual depth-N fibre and evidence that every finite prefix of t occurs. The additional input is a comparison on each listed state. It gives either agreement at every coordinate or a specific index j where its readout differs. The parties providing the readout must authorize that comparison. A routine that tests the next finite coordinate supplies only one direction of it. [Earlier classical proof and integer escape](../../../fm/lean/math/FiniteToContinuum/SourceRealizationBoundary.lean) · [New kernel proof](../../../fm/lean/math/FiniteToContinuum/OriginalStateCriteria.lean)
 
 `listedSurvivor` returns an element of X carrying proofs of list membership and equality of its readout to t. It scans at most the length of the list, counting one supplied comparison per visited entry. The cost of obtaining a comparison is extra. If all entries report a mismatch, their maximum reported depth together with N contradicts finite realizability. In the two-candidate replay the first state differs at depth 1 and the result reduces to the second state by `rfl`. On the integer readout, every finite prefix fibre escapes every proposed finite list, including the fibres of the inverse-of-three thread.
 
@@ -23,7 +23,7 @@ PC-1 extends a protected query to the completion of its presentation image when 
 | Prefix metric, with balls given by agreement modulo 2ᵏ | Readings are continuous and fibres shrink. The representatives of the inverse of three are Cauchy. An integer limit m would force 3m = 1, so completeness fails. |
 | Discrete metric | Cauchy streams are eventually constant and the readings are continuous. At each depth n the states 0 and 2ⁿ give the same reading at distance one, so shrinking fails. |
 
-**OWE-10 remains open.** Its finite-stage congruences leave the actual source metric, its completeness and an operational comparison or reconstruction rule unspecified. Neither branch establishes the permitted growth of the carrier or the selection of the tower. [OWE-10 source and terms](../08_finite_to_continuum/owe_10_n23_n26_profile_preorder_and_continuum_admission.md) · [Integer controls](../../../lean4/FiniteToContinuum/OriginalStateCriteria.lean)
+**OWE-10 remains open.** Its finite-stage congruences leave the actual source metric, its completeness and an operational comparison or reconstruction rule unspecified. Neither branch establishes the permitted growth of the carrier or the selection of the tower. [OWE-10 source and terms](../08_finite_to_continuum/owe_10_n23_n26_profile_preorder_and_continuum_admission.md) · [Integer controls](../../../fm/lean/math/FiniteToContinuum/OriginalStateCriteria.lean)
 
 ## Replay
 
@@ -33,4 +33,4 @@ With the pinned Lean 4.33.0 and its cached imports, the following command passed
 lake env lean lean4/FiniteToContinuum/OriginalStateCriteria.lean
 ```
 
-`cauchy_from_readings` has no axiom dependencies. `listedSurvivor`, `identity_query_stream`, `identity_query_metric` and both integer controls use `propext` and `Quot.sound`. Only `identity_query_prefixes` also uses `Classical.choice`. [Declarations and axiom reports](../../../lean4/FiniteToContinuum/OriginalStateCriteria.lean)
+`cauchy_from_readings` has no axiom dependencies. `listedSurvivor`, `identity_query_stream`, `identity_query_metric` and both integer controls use `propext` and `Quot.sound`. Only `identity_query_prefixes` also uses `Classical.choice`. [Declarations and axiom reports](../../../fm/lean/math/FiniteToContinuum/OriginalStateCriteria.lean)

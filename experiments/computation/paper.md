@@ -201,7 +201,7 @@ The register classes, and the rule for this edition, are these.
 
 These trees stay appendices. A chapter may cite a witness in them. It does not absorb the tree.
 
-- Lean witnesses under [lean](lean), [from_u0_to_computation/lean4](from_u0_to_computation/lean4), and [docs/pfp_classical_computation/lean4](docs/pfp_classical_computation/lean4), together with the repository host [lean4/Computation](../../lean4/Computation). That host stays cited and is not copied.
+- Lean witnesses under [lean](lean), [from_u0_to_computation/lean4](from_u0_to_computation/lean4), and [docs/pfp_classical_computation/lean4](docs/pfp_classical_computation/lean4), together with the repository host [lean4/Computation](../../fm/lean/math/Computation). That host stays cited and is not copied.
 - Rust witnesses under [rust](rust).
 - Python checks under [code](code).
 - Cogentic comparison files under [sources/google_cogentic](sources/google_cogentic) and [sources/google_integer_factorization](sources/google_integer_factorization).
