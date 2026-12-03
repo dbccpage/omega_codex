@@ -52,5 +52,5 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `education/000_eschaton/pregenesis/grammar/pre_genesis.ebnf:14-19`
-  - `education/000_eschaton/pregenesis/grammar/pre_genesis.ebnf:26-28`
+  - `education/001_pregenesis/grammar/pre_genesis.ebnf:14-19`
+  - `education/001_pregenesis/grammar/pre_genesis.ebnf:26-28`

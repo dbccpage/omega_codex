@@ -31,10 +31,10 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`missing declaration obligation: off-image non-descent inside this package, not an unread education module`](../../code/lean4/)
-- [`education/000_eschaton/symmetric_groups/lean4/SnCarrier.lean`](../../code/lean4/)
-- [`education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean::SnOffImage.accepted_only_from_section`](../../code/lean4/)
-- [`education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean::SnOffImage.nonDescent_iff_off_image`](../../code/lean4/)
-- [`education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean::SnOffImage.old_image_base'`](../../code/lean4/)
+- [`education/002_sn/lean4/SnCarrier.lean`](../../code/lean4/)
+- [`education/002_sn/lean4/SnOffImage.lean::SnOffImage.accepted_only_from_section`](../../code/lean4/)
+- [`education/002_sn/lean4/SnOffImage.lean::SnOffImage.nonDescent_iff_off_image`](../../code/lean4/)
+- [`education/002_sn/lean4/SnOffImage.lean::SnOffImage.old_image_base'`](../../code/lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`missing obligation: section-retraction refusal in crate pre_mssn_preservation for points outside the section image`](../../code/rust/src/)
@@ -66,6 +66,6 @@ In accordance with strict constructive principles:
 - **Finite Shadow Exact Witness (`M4`)**: `stage_route_shadow_invariant(PG-SN-OFF-IMAGE-REFUSAL): 4*idx(47) + 3*stage_rank(1) + route_degree(2) == 193` ($\text{value} = 193$)
 - **Finite Countermodel / Obstruction Witness (`M3/M4`)**: `quotient_reduced_countermodel_defect(PG-SN-OFF-IMAGE-REFUSAL): R_raw(99) - G_cob(49) - S_decoy(1) == 49 (annihilating coboundary gauge shift G_cob and boundary sign double-count S_decoy under Congruence Ideal I)` ($\text{value} = 49$)
 - **Unpaid External Imports Refused from Unconditional Promotion**: `0` (`unconditional_promotion_refused = true`)
-- **Lean 4 Theorem Anchor**: `education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean::SnOffImage.old_image_base'`
+- **Lean 4 Theorem Anchor**: `education/002_sn/lean4/SnOffImage.lean::SnOffImage.old_image_base'`
 - **Sovereign Rust Witness Anchor**: `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness`
 - **Verified Model & Gate Receipt**: `deepseek/deepseek-v4.1-flash` | `status = PASS` | `receipt_sha256 = 8d6d5d053ab2b9a671bbc4aaf2a937bf15ec0d50223cd3bde06e0aed78422f65`

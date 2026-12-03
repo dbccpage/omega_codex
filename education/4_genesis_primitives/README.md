@@ -16,9 +16,9 @@ prerequisites: []
 aliases:
 - 001_genesis
 related:
-- ../000_eschaton/pregenesis/README.md
-- ../000_eschaton/symmetric_groups/README.md
-- ../000_eschaton/minimal_symbol_systems/README.md
+- ../001_pregenesis/README.md
+- ../002_sn/README.md
+- ../003_mssn/README.md
 - ../004_oepfp/README.md
 - ../5_genesis_reading_notes/README.md
 - ./primitives/README.md
@@ -107,8 +107,8 @@ contracts; labels, flags and diagram titles do not establish executable proofs.
 
 The canonical documentation architecture comprises:
 
-0. **[`../000_eschaton/symmetric_groups`](../000_eschaton/symmetric_groups):** The symbolic presentation ($S(n)$) and survivor series ($s_n$) carrier history strand.
-1. **[`../000_eschaton/minimal_symbol_systems`](../000_eschaton/minimal_symbol_systems):** The Minimal Symbol System (MSS-0 to MSS-100) normative specifications, stage verifiers, and schematics.
+0. **[`../002_sn`](../002_sn):** The symbolic presentation ($S(n)$) and survivor series ($s_n$) carrier history strand.
+1. **[`../003_mssn`](../003_mssn):** The Minimal Symbol System (MSS-0 to MSS-100) normative specifications, stage verifiers, and schematics.
 2. **`genesis_primitives/`:** The Genesis foundational primitives, seed configurations, and primordial carrier specifications.
 3. **[`../004_oepfp`](../004_oepfp):** The proposer-host evaluation protocol, Proposal Fidelity Protocol (PFP), and runtime execution gates.
 4. **[`../005_genesis_ongoing`](../005_genesis_ongoing):** Active research trajectories, post-closure ascent extensions, and open frontiers.
@@ -131,7 +131,7 @@ The canonical documentation architecture comprises:
 Convention shared with `pregenesis_empty_mark`, `symmetric_group_presentations` and `minimal_symbol_systems`:
 a strand directory is `NNN_<snake_case_slug>`; its grammar is `grammar/<slug>.ebnf`
 beside `grammar/<slug>_conformance_cases.json`; its checker is `code/check_<slug>.py`
-with tests in `code/tests/`. The shared S(n) models live once, in `../000_eschaton/symmetric_groups/code/`.
+with tests in `code/tests/`. The shared S(n) models live once, in `../002_sn/code/`.
 The empty placeholder directories `contracts/`, `domains/`, `lean4/`, `papers/`,
 `prompts/` and `wire_representations/` were removed on 2026-10-06; they return when
 they have content. The `curriculum/` lesson tree was removed the same day.

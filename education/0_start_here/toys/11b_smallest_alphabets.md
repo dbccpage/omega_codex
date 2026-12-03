@@ -31,11 +31,11 @@ Where the toy stops matching: your marks are drawn on paper and have shapes. In 
 
 | Statement | Status | Where it lives |
 | --- | --- | --- |
-| MSS-N is an externally designed atlas of 101 capability specifications. A row number does not identify a stage in the Genesis derivation ("MSS-2 is not S(2)"). | ARGUED (the folder's own text; not re-run here) | [README.md](../../000_eschaton/minimal_symbol_systems/README.md), [levels/README.md](../../000_eschaton/minimal_symbol_systems/levels/README.md) |
-| No sequence of licensed lifts from MSS-0 up to MSS-100 has been shown. Licensed depth is 0, and the atlas counts coverage (rows specified), not depth. | ARGUED (the folder's curriculum) | [curriculum.md](../../000_eschaton/minimal_symbol_systems/curriculum.md) |
-| Free monoids on 2 and on 10 generators are not isomorphic, by an indecomposable-elements argument. | ARGUED (proof by hand in the folder; its codec tests are finite checks, not an all-input proof) | [alphabet note](../../000_eschaton/minimal_symbol_systems/levels/level_insert_38_symbol_ladder_and_transfinite_forms.md) |
-| The code x_k to 1^k 0 is prefix-free, so it decodes, which shows a fixed alphabet can carry unlimited distinctions in longer words with a declared decoder. | ARGUED (the alphabet note, as summarised in the review) | [alphabet note](../../000_eschaton/minimal_symbol_systems/levels/level_insert_38_symbol_ladder_and_transfinite_forms.md), [review](../../../dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md) |
-| The folder's 22 grammar start rules and 39 conformance cases were replayed by its own checker. | ARGUED (the folder's own words; the checker was not re-run here) | [README.md](../../000_eschaton/minimal_symbol_systems/README.md), [grammar/README.md](../../000_eschaton/minimal_symbol_systems/grammar/README.md) |
+| MSS-N is an externally designed atlas of 101 capability specifications. A row number does not identify a stage in the Genesis derivation ("MSS-2 is not S(2)"). | ARGUED (the folder's own text; not re-run here) | [README.md](../../003_mssn/README.md), [levels/README.md](../../003_mssn/levels/README.md) |
+| No sequence of licensed lifts from MSS-0 up to MSS-100 has been shown. Licensed depth is 0, and the atlas counts coverage (rows specified), not depth. | ARGUED (the folder's curriculum) | [curriculum.md](../../003_mssn/curriculum.md) |
+| Free monoids on 2 and on 10 generators are not isomorphic, by an indecomposable-elements argument. | ARGUED (proof by hand in the folder; its codec tests are finite checks, not an all-input proof) | [alphabet note](../../003_mssn/levels/level_insert_38_symbol_ladder_and_transfinite_forms.md) |
+| The code x_k to 1^k 0 is prefix-free, so it decodes, which shows a fixed alphabet can carry unlimited distinctions in longer words with a declared decoder. | ARGUED (the alphabet note, as summarised in the review) | [alphabet note](../../003_mssn/levels/level_insert_38_symbol_ladder_and_transfinite_forms.md), [review](../../../dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md) |
+| The folder's 22 grammar start rules and 39 conformance cases were replayed by its own checker. | ARGUED (the folder's own words; the checker was not re-run here) | [README.md](../../003_mssn/README.md), [grammar/README.md](../../003_mssn/grammar/README.md) |
 | The original obstruction-driven tower, as the author recalls it: fix a vocabulary and grammar, meet an obstruction the resources cannot resolve, extend the symbols or grammar by the least amount needed. | OWED (a recovery target, stated as recollection, not newly proved) | [recovery target review](../../../dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md) |
 | The May 2026 tower document's table (counts 2,3,4,5,7,9,10,12,13,15,16 for n = 0 to 10) agrees with its own printed increments. Its proposed closed formula does not: at n = 5 it gives 10 where the table gives 9. | ARGUED (counter-check recorded in a review; data in a JSON file) | [tower findings](../../../dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md), [arithmetic_checks.json](../../../dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/arithmetic_checks.json) |
 | The rewriting rules and the exhaustive minimum search that would force each row of that table. | OWED (the findings note says the table "does not provide" them and names recovering them as the next search task) | [tower findings](../../../dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md) |
@@ -74,34 +74,34 @@ How it is organised, from the folder README: a reading guide with worked questio
 
 | Part | What it is | Link |
 | --- | --- | --- |
-| README | What MSS-N is and is not, and the three kinds of index (Genesis source, S(n) presentation, MSS atlas). | [README.md](../../000_eschaton/minimal_symbol_systems/README.md) |
-| Curriculum | Eight short lessons: atlas versus derivation, the 38-mark alphabet, one string read many ways, syntax versus decoding, free monoids, retraction, cycles and holes, packet languages. | [curriculum.md](../../000_eschaton/minimal_symbol_systems/curriculum.md) |
-| Reading guide | Worked questions about grammar, evaluation, preservation and permission. | [reading_guide.md](../../000_eschaton/minimal_symbol_systems/reading_guide.md) |
-| Alphabet note | The 38-mark alphabet, how adding a mark extends old words, the free-monoid result and the decodable code. Closest to the toy above. | [alphabet note](../../000_eschaton/minimal_symbol_systems/levels/level_insert_38_symbol_ladder_and_transfinite_forms.md) |
-| Levels 00 to 06 | The ground and the first extensions: the empty ground, a binary cut, directed pairings, simplices, context checks, deficit obstructions, and routing between towers. | [level_00](../../000_eschaton/minimal_symbol_systems/levels/level_00_ground.md), [level_06](../../000_eschaton/minimal_symbol_systems/levels/level_06_tower_extension_retraction.md) |
-| Levels 07 to 21 | Finite structures with the same titles as the S(n) examples E07 to E21 (orbits, cochains, reversal, confluence, authority, hodge, reflection and more). | [levels/README.md](../../000_eschaton/minimal_symbol_systems/levels/README.md) |
-| Levels 22 to 46 | Structure and logic: dependent contexts, sheaves, topos, operads, homotopy, spectral pages, Markov kernels, causal and game ideas, linear resources, session protocols, proof kernel, self-description. | [level_22](../../000_eschaton/minimal_symbol_systems/levels/level_22_fibred_dependent_contexts.md), [level_46](../../000_eschaton/minimal_symbol_systems/levels/level_46_self_host_and_termination.md) |
-| Levels 47 to 65 | Finite quantum-style and discrete-geometry specifications: exact complex scalars, finite state spaces, observables, tensor products, error correction, gauge, discrete gravity. Read with the physics cleanup note. | [level_47](../../000_eschaton/minimal_symbol_systems/levels/level_47_exact_complex_scalars.md), [level_65](../../000_eschaton/minimal_symbol_systems/levels/level_65_quantum_gravity_interface.md) |
-| Levels 66 to 73 | Numbers and limits: signed sums, interval arithmetic, algebraic reals, finite spectra, limit fences, mesh approximation. | [level_66](../../000_eschaton/minimal_symbol_systems/levels/level_66_signed_sum_models.md), [level_73](../../000_eschaton/minimal_symbol_systems/levels/level_73_continuum_approximation.md) |
-| Levels 74 to 83 | Data: queries, views, receipts, event logs, replicated data, authorisation, privacy, provenance, lineage. | [level_74](../../000_eschaton/minimal_symbol_systems/levels/level_74_relational_query_mapping.md), [level_83](../../000_eschaton/minimal_symbol_systems/levels/level_83_data_lineage.md) |
-| Levels 84 to 93 | Agents and translation: tool calls, task routing, traces, audit, sandboxes, error accounting, language fidelity, typed translation, proof extraction, compilers. | [level_84](../../000_eschaton/minimal_symbol_systems/levels/level_84_llm_tool_calls.md), [level_93](../../000_eschaton/minimal_symbol_systems/levels/level_93_compiler_preservation.md) |
-| Levels 94 to 100 | Testing and release: protocol composition, performance receipts, benchmarks, mutation suites, differential checks, property tests, release. | [level_94](../../000_eschaton/minimal_symbol_systems/levels/level_94_protocol_composition.md), [level_100](../../000_eschaton/minimal_symbol_systems/levels/level_100_open_horizon_and_release.md) |
-| Grammar | The grammar file and its conformance cases. | [grammar/README.md](../../000_eschaton/minimal_symbol_systems/grammar/README.md) |
-| Code | Grammar checker, codecs and test commands. Commands use the old upstream layout; see the import limits. | [code/README.md](../../000_eschaton/minimal_symbol_systems/code/README.md) |
-| Domains | Index of six example packages. | [domains/README.md](../../000_eschaton/minimal_symbol_systems/domains/README.md) |
-| Publication review | Corrections, scope of the review, remaining obligations. | [publication_review.md](../../000_eschaton/minimal_symbol_systems/publication_review.md) |
-| Physics cleanup | A dated review that removed physics claims. | [physics_claim_cleanup.md](../../000_eschaton/minimal_symbol_systems/physics_claim_cleanup.md) |
+| README | What MSS-N is and is not, and the three kinds of index (Genesis source, S(n) presentation, MSS atlas). | [README.md](../../003_mssn/README.md) |
+| Curriculum | Eight short lessons: atlas versus derivation, the 38-mark alphabet, one string read many ways, syntax versus decoding, free monoids, retraction, cycles and holes, packet languages. | [curriculum.md](../../003_mssn/curriculum.md) |
+| Reading guide | Worked questions about grammar, evaluation, preservation and permission. | [reading_guide.md](../../003_mssn/reading_guide.md) |
+| Alphabet note | The 38-mark alphabet, how adding a mark extends old words, the free-monoid result and the decodable code. Closest to the toy above. | [alphabet note](../../003_mssn/levels/level_insert_38_symbol_ladder_and_transfinite_forms.md) |
+| Levels 00 to 06 | The ground and the first extensions: the empty ground, a binary cut, directed pairings, simplices, context checks, deficit obstructions, and routing between towers. | [level_00](../../003_mssn/levels/level_00_ground.md), [level_06](../../003_mssn/levels/level_06_tower_extension_retraction.md) |
+| Levels 07 to 21 | Finite structures with the same titles as the S(n) examples E07 to E21 (orbits, cochains, reversal, confluence, authority, hodge, reflection and more). | [levels/README.md](../../003_mssn/levels/README.md) |
+| Levels 22 to 46 | Structure and logic: dependent contexts, sheaves, topos, operads, homotopy, spectral pages, Markov kernels, causal and game ideas, linear resources, session protocols, proof kernel, self-description. | [level_22](../../003_mssn/levels/level_22_fibred_dependent_contexts.md), [level_46](../../003_mssn/levels/level_46_self_host_and_termination.md) |
+| Levels 47 to 65 | Finite quantum-style and discrete-geometry specifications: exact complex scalars, finite state spaces, observables, tensor products, error correction, gauge, discrete gravity. Read with the physics cleanup note. | [level_47](../../003_mssn/levels/level_47_exact_complex_scalars.md), [level_65](../../003_mssn/levels/level_65_quantum_gravity_interface.md) |
+| Levels 66 to 73 | Numbers and limits: signed sums, interval arithmetic, algebraic reals, finite spectra, limit fences, mesh approximation. | [level_66](../../003_mssn/levels/level_66_signed_sum_models.md), [level_73](../../003_mssn/levels/level_73_continuum_approximation.md) |
+| Levels 74 to 83 | Data: queries, views, receipts, event logs, replicated data, authorisation, privacy, provenance, lineage. | [level_74](../../003_mssn/levels/level_74_relational_query_mapping.md), [level_83](../../003_mssn/levels/level_83_data_lineage.md) |
+| Levels 84 to 93 | Agents and translation: tool calls, task routing, traces, audit, sandboxes, error accounting, language fidelity, typed translation, proof extraction, compilers. | [level_84](../../003_mssn/levels/level_84_llm_tool_calls.md), [level_93](../../003_mssn/levels/level_93_compiler_preservation.md) |
+| Levels 94 to 100 | Testing and release: protocol composition, performance receipts, benchmarks, mutation suites, differential checks, property tests, release. | [level_94](../../003_mssn/levels/level_94_protocol_composition.md), [level_100](../../003_mssn/levels/level_100_open_horizon_and_release.md) |
+| Grammar | The grammar file and its conformance cases. | [grammar/README.md](../../003_mssn/grammar/README.md) |
+| Code | Grammar checker, codecs and test commands. Commands use the old upstream layout; see the import limits. | [code/README.md](../../003_mssn/code/README.md) |
+| Domains | Index of six example packages. | [domains/README.md](../../003_mssn/domains/README.md) |
+| Publication review | Corrections, scope of the review, remaining obligations. | [publication_review.md](../../003_mssn/publication_review.md) |
+| Physics cleanup | A dated review that removed physics claims. | [physics_claim_cleanup.md](../../003_mssn/physics_claim_cleanup.md) |
 
 This page was written from the index, the curriculum, one level and part of the alphabet note. The one-line descriptions of the other levels come from the catalogue titles, so what is inside them was not checked.
 
 ## Where this lives
 
 - [education/README.md](../../README.md) (import limits and counts)
-- [MSS-N README](../../000_eschaton/minimal_symbol_systems/README.md)
-- [MSS-N curriculum](../../000_eschaton/minimal_symbol_systems/curriculum.md)
-- [MSS-N levels catalogue](../../000_eschaton/minimal_symbol_systems/levels/README.md)
-- [Alphabet note](../../000_eschaton/minimal_symbol_systems/levels/level_insert_38_symbol_ladder_and_transfinite_forms.md)
-- [Domains index](../../000_eschaton/minimal_symbol_systems/domains/README.md)
+- [MSS-N README](../../003_mssn/README.md)
+- [MSS-N curriculum](../../003_mssn/curriculum.md)
+- [MSS-N levels catalogue](../../003_mssn/levels/README.md)
+- [Alphabet note](../../003_mssn/levels/level_insert_38_symbol_ladder_and_transfinite_forms.md)
+- [Domains index](../../003_mssn/domains/README.md)
 - [Review: S(n) and MSS-N recovery target](../../../dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md)
 - [Review: three recovered MSS tower sources](../../../dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md)
 - [Recovered tower sources and arithmetic checks](../../../dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/manifest.json)

@@ -46484,7 +46484,7 @@ claims:
     claim_name: 'Off-image retraction for S_n: old_image_base'', nonDescent_iff_off_image (PFP-57)'
     claim_text: 'Recovered claim (medium value): Off-image retraction for S_n: old_image_base'', nonDescent_iff_off_image
       (PFP-57) Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), PFP-57.
-      A check exists (education/000_eschaton/symmetric_groups/lean4/SnOffImage.lean (outside lean4/; no node)) but no
+      A check exists (education/002_sn/lean4/SnOffImage.lean (outside lean4/; no node)) but no
       node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.'
     ledger_kind: node_entry
     ledger_lines: 15291-15295

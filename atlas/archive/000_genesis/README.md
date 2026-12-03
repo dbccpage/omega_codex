@@ -17,8 +17,10 @@ editions.
 
 Use the [edition replay](docs/replay.md) for the finite examples and Lean
 comparisons. The [maintained Eschaton Lean modules](../../../lean4/OmegaCodexEschaton/README.md)
-have their own build targets and receipts. The [education companion](../../../education/000_eschaton/README.md)
-offers a reading path through the same material.
+have their own build targets and receipts. The education strands are
+[Pre-Genesis](../../../education/001_pregenesis/README.md),
+[S(n)](../../../education/002_sn/README.md), and
+[MSS-N](../../../education/003_mssn/README.md).
 
 This folder was `atlas/archive/000_eschaton`. The monograph files now live in
 `paper/`. The three source packages listed above sit beside that folder. Their
