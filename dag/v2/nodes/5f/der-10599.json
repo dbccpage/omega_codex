@@ -38,7 +38,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.FiberMinimax, 3 theorems check the following. With twice a prediction and twice an error allowance, a value between lo and hi is within hi - lo of the centre lo + hi, two endpoints within a radius force hi - lo at most the radius, and when every fibre has width at most the radius and one fibre attains it, the midpoint decoder meets the radius and every decoder needs an allowance of at least the radius. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/fiber_minimax.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/fiber_minimax.rs (3 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "7bd09842b3227ed418f1670bd08685b60afa97ef8b117e67d34000257240e7e2",

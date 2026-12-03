@@ -97,7 +97,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -121,7 +121,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "code/rust/src/cognitive_warfare/tests/m20_query_intervention_notes.rs reads all 18 copied M20 READMEs under dag/derivations/cw_migration/source/ and checks their byte lengths, SHA-256 digests, nonempty headings, exact archived destination links across six Lean modules, six Rust source files, and six Rust test targets (11, 2, 2, 1, 1, and 1 note bindings), ported target existence, and the planner results.json sibling, with byte-corruption, truncation, and per-role link controls. CognitiveWarfare.Source.QueryInterventionNotes checks the 18-note partition, separation between citation and note reading, finite-prefix budget bounds, guarded-word safety and transactional rollback, strict open-margin deadlines and enclosure thresholds, query indistinguishability obstruction, and closed-set intervention refusal across every finite horizon. The six cited historical targets passed 65 fixture cases on 2026-11-17 without reading the notes. Existing module registrations remain at DER-10575, DER-10588, DER-10590, DER-10591, DER-10594, and DER-10595. The adaptive query budget stays at DER-152.",
   "statement_sha256": "224bb988a5d2666efa2e90c63b449a250a360a8685bdaab7ee7b6b1fb39e0336",

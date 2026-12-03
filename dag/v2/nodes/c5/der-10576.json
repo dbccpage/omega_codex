@@ -294,7 +294,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -320,7 +320,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.BoundedLoss, 135 theorems check the following. For a balanced integer difference, twice its positive mass equals its absolute mass, and for any loss with values from 0 through scale the paired sum of difference and loss lies within plus or minus the positive mass times the scale, attained by a threshold loss. Integer simulation kernels keep nonnegativity and row mass, compose, and transfer risk. Scaled weak duality and a zero gap certify replayed linear-program candidates. The module also checks deficiency event, binary erasure, prior-weighted, and least-favourable bounds, report recovery and compression bounds, erasure overlap and refill bounds, priced recovery columns, and recovery segment and perturbation bounds, under the names in the receipt. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/bounded_loss.rs, code/rust/src/cognitive_warfare/src/deficiency_lp.rs, code/rust/src/cognitive_warfare/src/deficiency_lp/compression.rs, code/rust/src/cognitive_warfare/src/deficiency_lp/decision.rs, code/rust/src/cognitive_warfare/src/deficiency_lp/least_favorable.rs, code/rust/src/cognitive_warfare/src/deficiency_lp/simplex.rs, and code/rust/src/cognitive_warfare/src/deficiency_lp/support_erasure.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/bounded_loss.rs (7 tests), code/rust/src/cognitive_warfare/tests/deficiency.rs (3 tests), code/rust/src/cognitive_warfare/tests/deficiency_composition.rs (3 tests), code/rust/src/cognitive_warfare/tests/primal_slacks.rs (3 tests), code/rust/src/cognitive_warfare/tests/deficiency_decision.rs (3 tests), code/rust/src/cognitive_warfare/tests/deficiency_lp.rs (3 tests), code/rust/src/cognitive_warfare/tests/deficiency_simplex.rs (4 tests), code/rust/src/cognitive_warfare/tests/least_favorable.rs (3 tests), code/rust/src/cognitive_warfare/tests/prior_deficiency.rs (3 tests), and code/rust/src/cognitive_warfare/tests/task_compression.rs (39 tests) passed on 2026-11-17. These crate tests are this node's Rust checks. The weighted profile defect Lean of the same milestone is OWE-8032.",
   "statement_sha256": "402e6ea436f26d6357e53bbe8a96ac26abae154b64304941de9fcecd651dc635",

@@ -33,7 +33,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -57,7 +57,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "With base equal to the negation of 2^150, the values base plus 112 and base plus 143 differ by 31 and sum to 2 times base plus 255. On rows (0, 1), (0, 4), and (1, 8), the width is 3 and the twice-midpoints are 5 and 16. The empty row list has width 0 and no midpoint. A witness that pairs different labels fails the same-label test, and 4 minus 1 equals 3, which is not 4. Across counts 0 through 4 and each base-6 code, the fibre radius equals the same-label gap. The band size is 1 + 6 + 36 + 216 + 1296 = 1555. These are finite identities in CognitiveWarfare.ReportFibers. The unshifted width-31 midpoint stays at DER-219.",
   "statement_sha256": "1226218faad33520993d7bc71956e4b73e1f084d4107c49aced1ec08b93868d7",

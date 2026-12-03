@@ -38,7 +38,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.PairwiseGlobalObstruction, 3 theorems check the following. On points with three Bool coordinates and the constraints a = b, b = c, and c different from a, each pair of constraints has a common point, each constraint has points with every single-coordinate value, and no point meets all three. No theorem uses an axiom. The Rust port code/rust/src/cognitive_warfare/src/constraint_triangle.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/constraint_triangle.rs (2 tests) passed on 2026-11-17. These crate tests are this node's Rust checks. The binary cycle, CHSH gluing, and one-click Lean of the same milestone is OWE-8032.",
   "statement_sha256": "70788f5efb7c0d775b8ca7e20153bc16d937b140077916722f128850842fc6e4",

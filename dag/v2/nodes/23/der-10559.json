@@ -33,7 +33,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "Equal labels with equal values keep the ordered concatenation of length 5 on labels 0, 1, and 2. Conflicting values 1 and 2 on label 0 are rejected in either side and across the join. Recall of label 0 at value 1 succeeds, and recall of 0 at 2, of 1 at 1, of a missing label, and of the empty archive fails. Across lengths 0, 1, and 2 and each code below 4 to that length, the conflict scan agrees with pairwise compatibility and recall agrees with the specification. The band size is 1 + 4 + 16 = 21. These are finite identities in CognitiveWarfare.ReportFibers. Report-only acceptance stays at DER-153.",
   "statement_sha256": "46508688aab2b5a1d9d27fc98a5027cf2d4566a5166fa16385293a538105d42e",

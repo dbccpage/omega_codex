@@ -45,7 +45,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -69,7 +69,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "A zero residual requires equal pooled exponents on equal reports. On signals 3, 3, 0 the threshold-1 residual is 0 and the threshold-4 residual is 3, with institutional exponent 5 and pooled exponent 2. With threshold 1 the residual is 0 on every triple of levels. For every threshold below 6 the residual is at least 0. The flight record ends at 4, and reclassifying twice at 4 agrees with once. No map from a level to an integer makes every reclassified residual zero. Every triple reports 0 after reclassification at 4. Belief exponents on the four levels differ by at most 3, the pair 0 and 3 differs by 3, and (3+1)/2 = 2. Signals (0,0,0) and (1,0,0) both report 0 with exponents 5 and 4. Declaring 3 against a record of 4 is the one mismatch among the six edge comparisons, while the empty record stays at 1. The coarsened channel sends 3 to 2 and leaves residual 1, and each of its two fibres has spread 1. Three actors at four levels are within 2^22 assignments, and twelve actors are not. The walk 4 to 5 to 6 returns when 6 points at 4. These are finite identities in CognitiveWarfare.PerceptionDivergence. Report-only acceptance stays at DER-153.",
   "statement_sha256": "000495ec2e03cf7ea934c1e5f94a4ba57f57cadaa1aa8878345c71999f293b98",
