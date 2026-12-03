@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f367b9bad0f3b8a20e1000899faf490db32875da762f83a938b2c7b5a7bc3d8b",
+      "content_sha256": "f3527e40f4ac7a6de4f8c33b61b9a118a39565cd426458ea6b7f04de1c1ae061",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Rust result registered at DER-16354. Native Lean discharge remains open. Recovered claim (high value): Kitaev chain: sparse H equals Fock matrix (2-3 sites); at mu=0, t=delta the edge Majoranas g_1 and g_2N are isolated and commute with H (sparse_kitaev.rs). Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_12_functional_gr_lggr_majorana.md (sha256 54f1f8b869c4), slice_12 sparse_kitaev.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "906f80b420eab25cb0a181b679a6849506e1ff076050132b04d7ba2d67dc79b9",

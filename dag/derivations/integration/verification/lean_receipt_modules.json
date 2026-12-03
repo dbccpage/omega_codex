@@ -87,7 +87,7 @@
         "Reasoning.AgentFour.Legacy.Chains",
         "ReviewCountermodels"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.archive-004.json",
       "scoped_project": true
     },
     {

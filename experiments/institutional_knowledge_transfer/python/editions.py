@@ -13,7 +13,8 @@ INPUTS = [
     {"input":"Key document with export header", "filename":"Pasted text.txt", "sha256":"e01afd2d6ac81293091708b90b885a38ffdd6b68528354e2743786ce03c698da"}
 ]
 
-ARCHIVE = PurePosixPath("atlas/archive/100_cognitive_warfare")
+ARCHIVE = PurePosixPath("atlas/archive/004_cognitive_warfare_and_limits_of_knowing")
+RECORDED_ARCHIVE = PurePosixPath("atlas/archive/100_cognitive_warfare")
 FORMER_SOURCES = PurePosixPath("atlas/sources/cognitive_warfare")
 OWED_EDITION = ARCHIVE / "lean4_owed_OWE-8032"
 OWED_SOURCES = PurePosixPath("dag/derivations/cw_migration/source/lean4_owed_OWE-8032")
@@ -21,8 +22,10 @@ OWED_SOURCES = PurePosixPath("dag/derivations/cw_migration/source/lean4_owed_OWE
 
 def edition_path(name):
     path = PurePosixPath(name)
-    if path.is_relative_to(FORMER_SOURCES):
-        path = ARCHIVE / path.relative_to(FORMER_SOURCES)
+    for old in (FORMER_SOURCES, RECORDED_ARCHIVE):
+        if path.is_relative_to(old):
+            path = ARCHIVE / path.relative_to(old)
+            break
     if path.is_relative_to(OWED_EDITION):
         return OWED_SOURCES / path.relative_to(OWED_EDITION)
     return path
@@ -81,6 +84,11 @@ def resolve_at(rev, path, expected=None):
     if expected is None:
         return {"status": "missing", "revision": rev, "path": path, "expected": None}
     candidates = evidence_candidates(path)
+    current = edition_path(path).as_posix()
+    if current != path:
+        candidates.insert(0, current)
+    elif PurePosixPath(path).is_relative_to(ARCHIVE):
+        candidates.insert(0, (RECORDED_ARCHIVE / PurePosixPath(path).relative_to(ARCHIVE)).as_posix())
     for alt in candidates:
         alt_data = git_blob(rev, alt)
         if alt_data is not None and sha(alt_data) == expected:

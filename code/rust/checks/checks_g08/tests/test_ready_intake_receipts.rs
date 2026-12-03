@@ -13,7 +13,7 @@ const INCIDENCE_DIGEST: &str = "8bc5ffb291611f94a67d1f06cf4e8b4bfdd842626c773345
 
 fn file(path: &str) -> Vec<u8> {
     let source = match path.strip_prefix("atlas/sources/cognitive_warfare/") {
-        Some(relative) => repo_root().join("atlas/archive/100_cognitive_warfare").join(relative),
+        Some(relative) => repo_root().join("atlas/archive/004_cognitive_warfare_and_limits_of_knowing").join(relative),
         None => repo_root().join(path),
     };
     fs::read(source).unwrap_or_else(|e| panic!("{path}: {e}"))
