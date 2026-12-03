@@ -50,7 +50,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4ee7e6c4c2ecc211423af53cccf0328554fbb566b1af0d53916b66d433afaa8f",
+      "content_sha256": "05a93ea306ebc1e4d5de3ac226abfedfc0917fd4d601af2e57b2aa8adca009fa",
       "kind": "local_disk",
       "path": "code/rust/po/receipts.rs",
       "role": "tfq_primary_rust_module"
@@ -89,7 +89,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The Primitive Difference walk tracks minimal carrier state transitions, whereas Paper PO-000 establishes the factorized state projection obstruction calculus.",
   "statement_sha256": "94b2ffcca54482f9f24725e93d9d6b16451c2d2eeec8dc91822f80a349bce8d8",

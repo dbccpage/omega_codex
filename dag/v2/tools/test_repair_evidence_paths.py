@@ -316,13 +316,15 @@ def test_receipt_replacement_requires_old_bytes_and_clean_complete_execution(tmp
     ("later_edition", None),
     ("missing_record", "Missing unique receipt replacement"),
 ])
-def test_raw_source_binding_transition(tmp_path, change, error):
+@pytest.mark.parametrize("kind", ["rust_check", "local_disk"])
+def test_raw_source_binding_transition(tmp_path, change, error, kind):
     import hashlib
 
     from dag.v2.tools import repair_evidence_paths as repair
 
-    file = "wrapper.rs"
+    file = "code/rust/wrapper.rs"
     wrapper = tmp_path / file
+    wrapper.parent.mkdir(parents=True)
     wrapper.write_bytes(b"// moved module path\n")
     old = hashlib.sha256(b"// original module path\n").hexdigest()
     new = hashlib.sha256(wrapper.read_bytes()).hexdigest()
@@ -336,6 +338,13 @@ def test_raw_source_binding_transition(tmp_path, change, error):
              "review_status": "SOURCE_CHANGED_RE_REVIEW_REQUIRED"}
     source = {"file": file, "crate": artifact["crate"], "target": artifact["target"],
               "previous_sha256": old, "current_sha256": new, "bindings": [slot]}
+    if kind == "local_disk":
+        node["artifacts"][0] = artifact = {"kind": kind, "role": "tfq_primary_rust_module",
+                                           "path": file, "content_sha256": new}
+        entry.update(kind=kind, hash_field="content_sha256")
+        source.pop("crate")
+        source.pop("target")
+        source["kind"] = kind
     if change == "predecessor":
         source["previous_sha256"] = "0" * 64
     elif change == "successor":
@@ -347,7 +356,10 @@ def test_raw_source_binding_transition(tmp_path, change, error):
     elif change == "receipt":
         artifact["receipt_path"] = file
     elif change == "target":
-        artifact["target"] = "test:other"
+        if kind == "local_disk":
+            artifact["role"] = "document_reference"
+        else:
+            artifact["target"] = "test:other"
     elif change == "duplicate":
         source["bindings"].append(slot.copy())
     elif change == "extra_slot":
@@ -375,3 +387,36 @@ def test_raw_source_binding_transition(tmp_path, change, error):
             repair.check(tmp_path)
     else:
         assert repair.check(tmp_path)["entries"] == [entry]
+
+
+def test_historical_lean_binding_reads_the_registered_file(tmp_path):
+    from dag.v2.tools import repair_evidence_paths as repair
+
+    old = "lean4/Example.lean"
+    current = "fm/lean/Math/Example.lean"
+    source = tmp_path / current
+    source.parent.mkdir(parents=True)
+    source.write_bytes(b"def x := 1\n")
+    node = {"id": "DER-T", "statement": "", "statement_sha256": repair._sha(b""),
+            "artifacts": [{"kind": "lean_decl", "file": old, "source_sha256": repair._sha(source.read_bytes())}]}
+    node_file = tmp_path / "dag/v2/nodes/01/der-t.json"
+    node_file.parent.mkdir(parents=True)
+    repair.write(node_file, node)
+    record = tmp_path / repair.RECORD
+    record.parent.mkdir()
+    repair.write(record, {"entries": []})
+    registry = tmp_path / "dag/derivations/lean_receipt_relocations.json"
+    registry.parent.mkdir()
+    repair.write(registry, {old: current})
+    assert repair.check(tmp_path)["entries"] == []
+
+    # A matching stale copy must not hide drift in the registered implementation.
+    stale = tmp_path / old
+    stale.parent.mkdir()
+    stale.write_bytes(source.read_bytes())
+    source.write_bytes(b"def x := 2\n")
+    with pytest.raises(ValueError, match="Evidence binding differs"):
+        repair.check(tmp_path)
+    repair.write(registry, {old: "../outside.lean"})
+    with pytest.raises(ValueError, match="Invalid repair path"):
+        repair.check(tmp_path)
