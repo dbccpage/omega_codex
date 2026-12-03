@@ -4,6 +4,8 @@ This is the home of the Metatheory Genesis program. Its aim is to develop a new 
 
 [U0Beginning.lean](U0Beginning.lean) gives small models of denial on an occasion, reciprocal marks and wetness. [Participation.lean](Participation.lean) tests how a participant’s question changes what a rehearsal can establish. Read the [running explanation](../../../experiments/u0/U0_CURRENT.md) or [try the rehearsal](../../../experiments/u0/participation/README.md).
 
+[KeepEndorsement.lean](KeepEndorsement.lean) records each person’s dated endorsement for one take and use. Either can retract their own entry. Two different histories give the same joint answer and different answers about Tom. [Work through the example](../../../experiments/u0/participation/README.md#if-liv-withdraws-her-keep-tomorrow)
+
 From the repository root run `lake build U0Studies`.
 
 ## Did “Who?” follow the lean or the beat?

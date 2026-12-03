@@ -24,7 +24,7 @@ The first context offers one question to either person: “Did the room laugh?�
 
 | Move | What stays fixed | What becomes possible |
 | --- | --- | --- |
-| The room laughs. | This take and its recorded audience response. | Under the initial rehearsal rule the pair keeps it. |
+| The room laughs. | This take and its recorded audience response. | The laughter rule recommends keeping it. Each twin can separately say whether they endorse that recommendation. |
 | Liv names the concern and says *heckling*. | The room still laughed. | Under her stated aim she requests a longer lean for another take. Tom may still say he heard a baffled machine. |
 | Tom offers to stretch the lean while keeping the beat. | The earlier laugh, Liv’s objection and Tom’s own hearing. | If she tracks his body, “Who?” should arrive later. If she tracks the beat, its timing should stay put. |
 | Tom offers to delay both cues, or passes. | Liv’s objection can still matter to her. | Delaying both makes both timing accounts predict a later reply. Passing leaves no jointly offered test. |
@@ -90,6 +90,24 @@ Liv asks about 24 and they play B. Suppose she enters at 26. Her “yes” fits 
 - **Duan, COSMOGENESIS.** In the distributed `cosmogenesis_v01_20260803/src/cosmogenesis/experiments.py`, `constraint_life`, lines 72–85, a scheduled scalar increase changes the options at the designated shocks. We checked the code as an illustration of a supplied change. That motivated keeping both declarations possible at the *same* decision point. Source SHA-256 begins `798e179db5bb`. [Project and delivery archive](https://github.com/YucongDuan/COSMOGENESIS)
 - **Duan, ARCHEFIELD 6.1.1.** In `src/dikwp_archefield611/experiments.py`, `hidden_law_experiment`, lines 409–425, the context-aware accuracy calculation uses the recorded generating rule. Computing an answer with that information is easier than inferring the rule from observations. Here selection takes only the declared comparison, public history, aim and offers. The scorer compares the reported answer to both public predictions. Source SHA-256 begins `061dcd54e0de`. [Project and delivery archive](https://github.com/YucongDuan/DIKWP-ARCHEFIELD-6.1.1)
 
+## If Liv withdraws her “keep” tomorrow
+
+Suppose the twins agree to select take K for **private review** only while both of their own endorsements stand. Yesterday Liv said “keep K” and Tom said “keep K.” Today Liv retracts yesterday’s entry. The sheet can answer three different questions.
+
+| Question about K | Yesterday | After Liv’s withdrawal |
+| --- | --- | --- |
+| Which entries can we read back from yesterday? | Liv’s keep and Tom’s keep | The same two dated entries |
+| What has each person last said about this use? | Both said keep | Liv withdrew her keep. Tom’s last entry is his keep from yesterday. |
+| May we select K for private review under their rule? | Yes | No |
+
+There is no new statement from Tom. A different agreement could allow keeping a historical rehearsal copy. Release would require its own terms. Liv might still love the performance, or she might hear it differently today. Her withdrawal alone gives us no answer to that question.
+
+The [executable endorsement record](../../../fm/lean/U0/KeepEndorsement.lean) uses a stable name, take and proposed use for each question. An endorsement can be renewed. A withdrawal must name the still-standing entry it retracts. Either twin can do this, including if they switch performer and partner roles. The example takes their identities and the attribution of each filing as given. Its filing order and supplied day let a reader distinguish yesterday’s agreement from what stands now. The older retake example uses “withdraw” to drop a concern or close a request.
+
+Try one more change. Suppose Tom subsequently withdraws too. The joint answer was already **no** and stays **no**. Yet the answer to “Does Tom’s keep still stand?” changes. Lean checks that no reader of the joint answer alone can recover Tom’s standing endorsement on both histories. The older decoder theorem explains the general rule on a supplied finite list of labels: whenever two cases yield the same report, they must agree on the answer that the reader wants to recover. [Finite decoder theorem](../../../fm/lean/Compression.lean)
+
+At rehearsal, ask each twin privately, **“What did ‘keep’ mean to you then? What, if anything, would you like to change about the entry or its use?”** Let each name a felt difference, correct the take or frame, say they cannot find the words, or pass. If someone identifies the wrong clip or onset on the sheet, revisit the timing calculation with that correction. The original timing proof held the clip and frame fixed.
+
 ## What the experience claims rest on
 
 | Claim | Grounds and limit |
@@ -114,6 +132,10 @@ python -B -O example.py
 ```
 
 Lean 4.33.0 checks 19 theorems. Each reports an empty axiom list. The Python example checks the binary marks and ports, all 18 named rehearsal states, and six illustrative responses on the split-cue trial. Normal and optimized runs produce the same output. In two temporary Lean controls, moving the “later” threshold from 12 to 24 broke the offer theorem, and making timing fit depend on the performer accepting the take broke the independence theorem.
+
+### Replaying the endorsement record
+
+Run `lean fm/lean/U0/KeepEndorsement.lean` from the repository root. Lean 4.33.0 checked four statements with empty axiom lists. Every accepted filing retains the previous entries. A withdrawal names the keep currently standing for that person, take and use. A filing preserves the latest entry for every other question. Two histories built from an empty sheet defeat any rule for reading Tom’s stance from the joint answer alone. Eleven executable checks cover the worked trace, renewal and rejected withdrawals. In temporary copies, merging Liv and Tom’s entries failed the Liv-only withdrawal check, and accepting any reference failed the check against Tom withdrawing Liv’s keep.
 
 ### Replaying the landmark result
 

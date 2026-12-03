@@ -1662,4 +1662,4 @@ roots = ["OmegaCodexEschaton.TransportObstruction"]
 [[lean_lib]]
 name = "U0Studies"
 srcDir = "fm/lean/U0"
-roots = ["U0Beginning", "CueWindows", "Participation", "ConcernRetake"]
+roots = ["U0Beginning", "CueWindows", "Participation", "ConcernRetake", "KeepEndorsement"]
