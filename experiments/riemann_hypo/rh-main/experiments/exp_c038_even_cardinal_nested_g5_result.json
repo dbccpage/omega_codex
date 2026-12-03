@@ -1,0 +1,192 @@
+{
+  "id": "EXP-C038-EVEN-CARDINAL-NESTED-G5",
+  "cycle": 38,
+  "type": "even_cardinal_nested_model",
+  "N": 5,
+  "hypothesis": "True even cardinal cubic S_h^even is nested under dyadic refinement; float Gram PSD at j=0,1,2",
+  "method": "EvenCardinalCubicBasis two-lobe; analytic two-scale inclusion; exact poles+F; Simpson W_infty T0=200.0 n_t=100000",
+  "result": {
+    "grammar": {
+      "change": "EvenCardinalCubicBasis (two-lobe even cardinal)",
+      "allopoiesis": true,
+      "vs_C37": "abs-lobe NestedDyadicEvenBasis failed nesting; two-lobe should nest"
+    },
+    "levels": {
+      "0": {
+        "j": 0,
+        "h": 0.20117973905426254,
+        "dim": 3,
+        "max_abs_e0": 0.6666666666666666
+      },
+      "1": {
+        "j": 1,
+        "h": 0.10058986952713127,
+        "dim": 7,
+        "max_abs_e0": 0.6666666666666666
+      },
+      "2": {
+        "j": 2,
+        "h": 0.050294934763565634,
+        "dim": 15,
+        "max_abs_e0": 0.6666666666666666
+      }
+    },
+    "nesting": {
+      "0->1": {
+        "analytic_max_rel": 1.7376111640263619e-16,
+        "analytic_mean_rel": 1.4721739736074776e-16,
+        "analytic_nested": true,
+        "lstsq_max_rel": 1.7018246601611393e-15,
+        "lstsq_nested": true,
+        "analytic_residuals": [
+          1.2741763708156166e-16,
+          1.4047343859804544e-16,
+          1.7376111640263619e-16
+        ]
+      },
+      "1->2": {
+        "analytic_max_rel": 3.3643060347234873e-16,
+        "analytic_mean_rel": 2.4271621216211906e-16,
+        "analytic_nested": true,
+        "lstsq_max_rel": 1.2203304379958357e-15,
+        "lstsq_nested": true,
+        "analytic_residuals": [
+          1.260797399340784e-16,
+          1.3790662249587288e-16,
+          1.7071125861915252e-16,
+          3.1407357549546085e-16,
+          2.9327401787703444e-16,
+          3.205376672408857e-16,
+          3.3643060347234873e-16
+        ]
+      }
+    },
+    "grams": {
+      "0": {
+        "j": 0,
+        "dim": 3,
+        "h": 0.20117973905426254,
+        "lambda_min": 4.849626285015929e-07,
+        "lambda_max": 0.03279801112191569,
+        "cond": 67629.97640303322,
+        "eigenvalues": [
+          4.849626285015929e-07,
+          0.00018022982757038932,
+          0.03279801112191569
+        ],
+        "W_units": [
+          0.0044936532035742965,
+          0.016259063959542686,
+          0.012226008748997597
+        ],
+        "elapsed_s": 0.6363372802734375,
+        "float_psd": true
+      },
+      "1": {
+        "j": 1,
+        "dim": 7,
+        "h": 0.10058986952713127,
+        "lambda_min": 1.2134195730102741e-09,
+        "lambda_max": 0.1324698255439128,
+        "cond": 109170668.15996642,
+        "eigenvalues": [
+          1.2134195730102741e-09,
+          1.8453546141724034e-07,
+          2.5495600170709062e-05,
+          0.01692973383912997,
+          0.032328664375821305,
+          0.04401474130529902,
+          0.1324698255439128
+        ],
+        "W_units": [
+          0.017787046493757258,
+          0.015442676075079778,
+          0.045725887821211425,
+          0.029244475193495725,
+          0.04258580602175549,
+          0.03351633997779384,
+          0.04146641483012124
+        ],
+        "elapsed_s": 6.255348443984985,
+        "float_psd": true
+      },
+      "2": {
+        "j": 2,
+        "dim": 15,
+        "h": 0.050294934763565634,
+        "lambda_min": 5.640033628543614e-12,
+        "lambda_max": 0.13921751119311343,
+        "cond": 24683808707.9035,
+        "eigenvalues": [
+          5.640033628543614e-12,
+          7.154291328060263e-10,
+          3.6792302286556924e-07,
+          0.0034202282695451635,
+          0.01026368468271582,
+          0.012921033560019978,
+          0.016177558937053246,
+          0.02410808446404394,
+          0.03428040097275461,
+          0.04299146089479151,
+          0.04862943861325677,
+          0.06333066832920198,
+          0.0912252549866141,
+          0.10665171956643867,
+          0.13921751119311343
+        ],
+        "W_units": [
+          0.021164632590369614,
+          0.024920695233173,
+          0.03808810516652249,
+          0.04279988744458277,
+          0.04510362046590109,
+          0.04653474901326343,
+          0.04528271163917325,
+          0.025499232782636137,
+          0.048499396841312624,
+          0.049652310827408286,
+          0.047754775568665794,
+          0.020701293985163037,
+          0.05042379683582973,
+          0.04902116375698175,
+          0.0377710409626582
+        ],
+        "elapsed_s": 51.84604024887085,
+        "float_psd": true
+      }
+    },
+    "pullback": {
+      "0->1": {
+        "max_abs_G_err": 4.142519660632615e-15,
+        "rel_max_abs_G_err": 2.5478217386563074e-13,
+        "pullback_lambda_min": 4.849626260237301e-07,
+        "coarse_lambda_min": 4.849626285015929e-07,
+        "fine_lambda_min": 1.2134195730102741e-09,
+        "fine_psd_implies_pullback_psd": true
+      },
+      "1->2": {
+        "max_abs_G_err": 1.4016565685892601e-15,
+        "rel_max_abs_G_err": 3.065345771020889e-14,
+        "pullback_lambda_min": 1.2134196940697052e-09,
+        "coarse_lambda_min": 1.2134195730102741e-09,
+        "fine_lambda_min": 5.640033628543614e-12,
+        "fine_psd_implies_pullback_psd": true
+      }
+    },
+    "all_nested_analytic": true,
+    "all_float_psd": true,
+    "pullback_psd_ok": true,
+    "pullback_G_identity_tight": true,
+    "compare_C37_lobe_res": 0.0193,
+    "compare_C36_recipeA_lmin_M12": 5.2e-10,
+    "recommend_A3_pivot": true,
+    "verdict": "EVEN_SPLINE_NESTED_OK",
+    "fail_reason": null
+  },
+  "exactness": "float64_exact_poles_F_simpson_analytic_two_scale",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Nested true even space. Not numerical margin (conditional majorants). Not B1a-forall-M. Not RH. If lmin collapses, A3 pivot recommended.",
+  "producer_sha256": "d3522507fda289e374696bb97aa634be4558b5057070c18ea929832621032834"
+}

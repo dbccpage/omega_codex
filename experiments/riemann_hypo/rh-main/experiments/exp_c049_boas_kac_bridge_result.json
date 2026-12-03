@@ -1,0 +1,192 @@
+{
+  "id": "EXP-C049-BOAS-KAC-BRIDGE",
+  "cycle": 49,
+  "type": "boas_kac_bridge_derivation",
+  "claim_id": "CP-06",
+  "packet": "RH-SQUARE-TO-SLICE",
+  "authority_effect": "None",
+  "claim_type": "OPEN",
+  "bridge_status": "OPEN",
+  "hypotheses_checked_against_playpen_conventions": true,
+  "regularity_gap_stated": true,
+  "theorems_imported": [
+    {
+      "name": "Krein / Boas-Kac Factorization Theorem",
+      "citations": [
+        "M. G. Krein, Dokl. Akad. Nauk SSSR 44 (1944), 219-222",
+        "R. P. Boas and M. Kac, Duke Math. J. 12 (1945), 189-193"
+      ],
+      "statement": "Every continuous real function F of positive type with supp F subset [-L, L] admits an entire factor G of exponential type L/2 such that hat(F)(t) = |G(t)|^2. Crucially, G is not guaranteed to be even when F is even."
+    }
+  ],
+  "hypothesis_audit": {
+    "positive_type": {
+      "playpen_convention": "phi(t) = hat(F)(1/2 + it) = 2 int_0^inf F(x) cos(tx) dx >= 0",
+      "boas_kac_requirement": "hat(F)(t) >= 0 on R",
+      "verdict": "PERFECT_MATCH",
+      "detail": "For real even F, standard Fourier transform equals spectral transform phi(t) >= 0."
+    },
+    "evenness_and_reality": {
+      "playpen_convention": "F(-x) = F(x) in R",
+      "boas_kac_requirement": "F real even <=> hat(F) real even non-negative",
+      "verdict": "OBSTRUCTION",
+      "detail": "Boas-Kac guarantees hat(F) = |G|^2 for some entire G of exponential type L/2, but does NOT guarantee G can be chosen even. If hat(F) has simple zeros off R (e.g. at +-i as in F = f*f - f'*f'), any holomorphic square root has branch points, so hat(F) cannot equal hat(g)^2 with hat(g) entire and even. Representing F = g*g with g even is obstructed."
+    },
+    "support_and_exponential_type": {
+      "playpen_convention": "supp F subset [-L, L], L = log N",
+      "boas_kac_requirement": "hat(F) entire of exponential type L <=> hat(g) of exponential type L/2 <=> supp g subset [-L/2, L/2]",
+      "verdict": "PERFECT_MATCH",
+      "detail": "Paley-Wiener theorem bijectively relates L^2 compact support and exponential type in L^2(R)."
+    }
+  },
+  "simple_root_counterexample": {
+    "definition": "F = f * f - f' * f' with hat(F)(t) = (1 + t^2) hat(f)(t)^2",
+    "properties": "Real, even, positive type, supported in [-L, L]",
+    "zeros": "Simple zeros at z = +-i in C",
+    "obstruction": "No entire square root hat(g) can exist; F in A_N^slice \\ A_N^square."
+  },
+  "exact_residue": {
+    "boas_kac_delivery": "g in L^2([-L_g, L_g]), yielding F = g * g in C_0(R)",
+    "gram_formulation_requirement": "g in C^2([-L_g, L_g]) (specifically cubic splines in S_h^{even})",
+    "stated_residue": "Dual residue: (1) Algebraic multiplicity barrier: Boas-Kac does not guarantee an even root; simple non-real zeros prevent F = g*g with g even. (2) Regularity gap: Boas-Kac delivers an L^2 factor, not a C^2 spline factor."
+  },
+  "regularity_gap_resolution": {
+    "c2_barrier": "In C^2, the gap cannot close due to origin-jet lock CX_ORIGIN_JET_C2: s''(0)/s(0) = -3/h^2 for even cardinal splines, falsifying Steelman Clause 3 in C^2.",
+    "hs_dissolution": "In H^s for 1/2 < s < 5/2, point evaluation of s''(0) is mathematically unbounded via the Sobolev embedding threshold s > 2 + 1/2 = 5/2. The origin-jet barrier dissolves.",
+    "bridge_status_evaluation": "While the origin-jet barrier dissolves in H^s, the algebraic multiplicity barrier (simple zeros off R preventing an entire square root) remains open. The square-to-slice bridge remains UNPROVED / OPEN."
+  },
+  "lemma_a3_2_restatement": "Because the square-to-slice bridge remains OPEN due to simple non-real roots, finite positivity W_N >= 0 on A_N^square does not automatically extend to all of A_N^slice. Extension remains conditional / unproved.",
+  "numerical_checks": {
+    "fejer_factorization": [
+      {
+        "t": 0.1,
+        "hat_g": 1.4118577179998828,
+        "hat_F": 1.993342215875837,
+        "hat_g_squared": 1.9933422158758365,
+        "abs_err": 4.440892098500626e-16,
+        "non_negative": true
+      },
+      {
+        "t": 0.5,
+        "hat_g": 1.3560201976841793,
+        "hat_F": 1.8387907765274412,
+        "hat_g_squared": 1.8387907765274405,
+        "abs_err": 6.661338147750939e-16,
+        "non_negative": true
+      },
+      {
+        "t": 1.0,
+        "hat_g": 1.1900196790587718,
+        "hat_F": 1.4161468365471424,
+        "hat_g_squared": 1.4161468365471424,
+        "abs_err": 0.0,
+        "non_negative": true
+      },
+      {
+        "t": 2.0,
+        "hat_g": 0.642970376623918,
+        "hat_F": 0.413410905215903,
+        "hat_g_squared": 0.41341090521590296,
+        "abs_err": 5.551115123125783e-17,
+        "non_negative": true
+      },
+      {
+        "t": 5.0,
+        "hat_g": -0.27122474290347864,
+        "hat_F": 0.0735628611630581,
+        "hat_g_squared": 0.07356286116305809,
+        "abs_err": 1.3877787807814457e-17,
+        "non_negative": true
+      },
+      {
+        "t": 10.0,
+        "hat_g": -0.0769362033237024,
+        "hat_F": 0.00591917938186608,
+        "hat_g_squared": 0.005919179381866077,
+        "abs_err": 2.6020852139652106e-18,
+        "non_negative": true
+      }
+    ],
+    "bspline_factorization": [
+      {
+        "t": 0.1,
+        "hat_b1": 0.9991669443948467,
+        "hat_b3": 0.9983345827713349,
+        "hat_b1_squared": 0.9983345827713346,
+        "abs_err": 3.3306690738754696e-16,
+        "non_negative": true
+      },
+      {
+        "t": 0.5,
+        "hat_b1": 0.9793395048770184,
+        "hat_b3": 0.9591058658127634,
+        "hat_b1_squared": 0.9591058658127635,
+        "abs_err": 1.1102230246251565e-16,
+        "non_negative": true
+      },
+      {
+        "t": 1.0,
+        "hat_b1": 0.9193953882637206,
+        "hat_b3": 0.8452878799605975,
+        "hat_b1_squared": 0.8452878799605975,
+        "abs_err": 0.0,
+        "non_negative": true
+      },
+      {
+        "t": 2.0,
+        "hat_b1": 0.7080734182735712,
+        "hat_b3": 0.5013679656656197,
+        "hat_b1_squared": 0.5013679656656197,
+        "abs_err": 0.0,
+        "non_negative": true
+      },
+      {
+        "t": 5.0,
+        "hat_b1": 0.05730702516294189,
+        "hat_b3": 0.0032840951330260545,
+        "hat_b1_squared": 0.0032840951330260545,
+        "abs_err": 0.0,
+        "non_negative": true
+      },
+      {
+        "t": 10.0,
+        "hat_b1": 0.036781430581529044,
+        "hat_b3": 0.0013528736356238403,
+        "hat_b1_squared": 0.00135287363562384,
+        "abs_err": 4.336808689942018e-19,
+        "non_negative": true
+      }
+    ],
+    "hs_norm_checks": [
+      {
+        "s": 0.75,
+        "int_F_sq": 5.546399886855147,
+        "int_g_4": 5.546399886855146,
+        "abs_diff": 8.881784197001252e-16,
+        "rel_diff": 1.6013602297322444e-16
+      },
+      {
+        "s": 1.0,
+        "int_F_sq": 7.200719269205381,
+        "int_g_4": 7.200719269205381,
+        "abs_diff": 0.0,
+        "rel_diff": 0.0
+      },
+      {
+        "s": 1.5,
+        "int_F_sq": 13.353356559590466,
+        "int_g_4": 13.353356559590466,
+        "abs_diff": 0.0,
+        "rel_diff": 0.0
+      },
+      {
+        "s": 2.0,
+        "int_F_sq": 28.138003526104615,
+        "int_g_4": 28.13800352610461,
+        "abs_diff": 3.552713678800501e-15,
+        "rel_diff": 1.262603324185571e-16
+      }
+    ]
+  },
+  "producer_sha256": "ad10418aa132355a903919bd20c434d574e51da9f3bf7a8ceec7630ef2100d5a"
+}

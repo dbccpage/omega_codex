@@ -1,0 +1,69 @@
+{
+  "id": "EXP-C051-CERT-LADDER-REVIEWED",
+  "historical_result": "experiments/exp_c051_cert_ladder_result.json",
+  "reviewed_status": "NOT_CERTIFIED",
+  "claim_type": "HISTORICAL_MATRIX_FLOAT_DIAGNOSTIC",
+  "authority_effect": "None",
+  "certificate_authority": false,
+  "packet": "RH-CERT-LADDER",
+  "rungs": [
+    {
+      "rung": "G16",
+      "N": 16,
+      "M": 3,
+      "d": 4,
+      "historical_input": "experiments/exp_c024_simpson_g16_assembly_result.json",
+      "historical_input_sha256": "3ea114bbfe5234fcd0da57351707836d6a155602a7ffd0344ad4bf8837645458",
+      "historical_matrix_key": "result.assemblies.500000.G",
+      "historical_nt_panels": 500000,
+      "recorded_float_eigenvalue": 1.8814028052502284e-07,
+      "recomputed_float_eigenvalue": 1.8814028052502284e-07,
+      "absolute_replay_difference": 0.0,
+      "matrix_entries_recomputed": false,
+      "certified_lambda_min_lower_bound": null,
+      "is_positive_definite": null,
+      "reviewed_status": "NOT_CERTIFIED"
+    },
+    {
+      "rung": "G32",
+      "N": 32,
+      "M": 3,
+      "d": 4,
+      "historical_input": "experiments/exp_c025_simpson_g32_cert_result.json",
+      "historical_input_sha256": "ddc3ea4137821aa703c7b43ea6027764ff4bb20ee91942357befc2663dbbee88",
+      "historical_matrix_key": "result.configs.N32_M3.assemblies.500000.G",
+      "historical_nt_panels": 500000,
+      "recorded_float_eigenvalue": 1.504054549131759e-07,
+      "recomputed_float_eigenvalue": 1.504054549131759e-07,
+      "absolute_replay_difference": 0.0,
+      "matrix_entries_recomputed": false,
+      "certified_lambda_min_lower_bound": null,
+      "is_positive_definite": null,
+      "reviewed_status": "NOT_CERTIFIED"
+    },
+    {
+      "rung": "G64",
+      "N": 64,
+      "M": 3,
+      "d": 4,
+      "historical_input": "experiments/exp_c026_simpson_g64_cert_result.json",
+      "historical_input_sha256": "dcfd3355851441134ecb41b3840d7e568a1a2ddff95b3910aec724efc26d1d00",
+      "historical_matrix_key": "result.config.assemblies.500000.G",
+      "historical_nt_panels": 500000,
+      "recorded_float_eigenvalue": 2.8277818955377214e-08,
+      "recomputed_float_eigenvalue": 2.8277818955377214e-08,
+      "absolute_replay_difference": 0.0,
+      "matrix_entries_recomputed": false,
+      "certified_lambda_min_lower_bound": null,
+      "is_positive_definite": null,
+      "reviewed_status": "NOT_CERTIFIED"
+    }
+  ],
+  "all_rungs_certified_psd": false,
+  "remaining_obligations": [
+    "recompute and enclose the matrix entries for the stated geometry and actual grid",
+    "bound all non-quadrature arithmetic and the finite quadrature evaluation",
+    "validate the eigensolver residual and total operator perturbation"
+  ],
+  "withdrawal": "Changing a declared panel count and subtracting an error allowance from rounded historical eigenvalues does not create a new matrix certificate. Hash association identifies the input; it does not validate the historical mathematics."
+}

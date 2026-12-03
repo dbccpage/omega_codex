@@ -1,0 +1,15 @@
+Bet ID: BET-HOUSE-002
+Author: Steelman (authored by Claude)
+Sealed Hash: 149569f96c9536a3a2c9967995422d21e0a058e9dbd43d447cc68913c80a9e0b
+Discrepancy Status: DISCREPANCY_EXPLAINED (Sealed hash 149569f9... is the campaign specification hash for the headline from ORIGINAL_REQUEST.md §4; this plaintext file contains the full multi-clause expansion)
+Subject: Prediction on the Hinge and Continuum Bridge: Programme Alive
+
+Headline:
+The programme is alive and was abandoned one step early. I_N > 0 at fixed N; the observed collapse is a discretization artifact of the square subclass conflated with the slice class; EC-DENSITY-C2 holds in C^2 without any change of topology; A3-L2 exists for N = 5.
+
+Predicates & Clauses:
+Clause 1: Positive Infimum at Fixed N: At fixed N (specifically N = 5), the true normalized continuum infimum I_5 = inf { W_5(F) : F in A_5^slice, ||g||_{L^2} = 1 } is strictly positive: I_5 > 0, bounded below by an analytic uniform spectral gap eta_5 > 0.
+Clause 2: Discretization Artifact Hypothesis: The observed collapse of lambda_min(G_N) and divergence of condition number kappa(G_N) are discretization artifacts of the finite B-spline mesh and the restriction to the square subclass A_N^square rather than intrinsic continuum properties.
+Clause 3: C^2 Density Without Topology Change: EC-DENSITY-C2 holds in the classical C^2 topology; the origin-jet lock is avoidable without switching to Sobolev spaces H^s.
+Clause 4: Finite Positive Certificate A3-L2 at N = 5: An unconditional finite certificate A3-L2 exists for N = 5, proving positivity of W_5 on A_5^slice.
+Clause 5: Terminal Outcome: The finite positivity programme closes and establishes RH via finite certificates and classical imports (Outcome 1).

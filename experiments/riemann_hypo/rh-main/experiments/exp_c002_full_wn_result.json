@@ -1,0 +1,112 @@
+{
+  "id": "EXP-C002-W5-M2-FULL",
+  "cycle": 2,
+  "type": "finite_W_N",
+  "N": 5,
+  "M": 2,
+  "hypothesis": "Full finite Weil matrix G=H+G^infty (arch spectral Psi) at N=5,M=2 has min eigenvalue as diagnostic of finite positivity including W_infty",
+  "method": "cycle-1 convolution hat model + spectral W_infty via Psi(t)=Re digamma(1/4+it/2)-log(pi); polarization for G^infty",
+  "result": {
+    "eigenvalues_H": [
+      0.011833869874279613,
+      0.6747352238674454,
+      3.208778853641856
+    ],
+    "min_eigenvalue_H": 0.011833869874279613,
+    "eigenvalues_G_infty": [
+      -3.6717038451833948,
+      -0.46471596977095214,
+      -0.096128507972956
+    ],
+    "min_eigenvalue_G_infty": -3.6717038451833948,
+    "W_infty_unit_vectors": [
+      -1.092028871568163,
+      -2.586720393994731,
+      -0.5537990573644082
+    ],
+    "eigenvalues_G": [
+      -0.49037984812905205,
+      -0.09079482547686162,
+      0.24397429806219278
+    ],
+    "min_eigenvalue_G": -0.49037984812905205,
+    "sign_G": "negative",
+    "H": [
+      [
+        1.0923316604349749,
+        1.267171227228625,
+        0.12311347982363602
+      ],
+      [
+        1.267171227228625,
+        2.163281052162585,
+        0.7834778748187512
+      ],
+      [
+        0.12311347982363602,
+        0.7834778748187512,
+        0.6397352347860216
+      ]
+    ],
+    "G_infty": [
+      [
+        -1.092028871568163,
+        -1.350915488574824,
+        -0.3153906960827952
+      ],
+      [
+        -1.350915488574824,
+        -2.586720393994731,
+        -0.9130662636034408
+      ],
+      [
+        -0.3153906960827952,
+        -0.9130662636034408,
+        -0.5537990573644082
+      ]
+    ],
+    "G": [
+      [
+        0.0003027888668118983,
+        -0.08374426134619894,
+        -0.19227721625915917
+      ],
+      [
+        -0.08374426134619894,
+        -0.42343934183214627,
+        -0.1295883887846896
+      ],
+      [
+        -0.19227721625915917,
+        -0.1295883887846896,
+        0.08593617742161341
+      ]
+    ],
+    "T_arch": 300.0,
+    "n_t": 4000,
+    "mangoldt_terms": [
+      {
+        "n": 2,
+        "Lambda_over_sqrt": 0.49012907173427356
+      },
+      {
+        "n": 3,
+        "Lambda_over_sqrt": 0.634284100597564
+      },
+      {
+        "n": 4,
+        "Lambda_over_sqrt": 0.34657359027997264
+      },
+      {
+        "n": 5,
+        "Lambda_over_sqrt": 0.7197625155536004
+      }
+    ]
+  },
+  "exactness": "float64_H_plus_mpmath_spectral_W_infty_no_interval_cert",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Full G includes W_infty; still finite discrete model. Positive lambda_min is NOT RH. Negative would be finite obstruction only unless continuum admissibility + validated enclosure (not claimed). Tail R(T) of spectral integral not rigorously bounded (QA-04 open).",
+  "producer_sha256": "6bb2ac7106d9a9b5f24991e16e331c11be731ca2f6da72ab20edec343c663ec3"
+}

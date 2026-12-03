@@ -1,0 +1,11 @@
+Bet ID: BET-E
+Subject: Predictions for Band E: Certification (Steps 38–44)
+
+Predicates & Clauses:
+Clause 1: CP-02 Path-A-M4 Enclosure: Derivation script experiments/c045_m4_enclosure.py runs under authorized packet RH-PATH-A-M4 via rh_execute.py, emitting experiments/exp_c045_m4_enclosure_result.json with enclosure_method containing interval and enclosure_ge_sampled_max: true across all directions, turning CP-02 to DONE in rh_program.py.
+Clause 2: M4 Epistemic Fence Preservation: tests/test_m4_sampled_is_not_supremum.py satisfies the test_sampled_m4_underestimates_between_nodes test guard and continues to pass, confirming that the M4 epistemic fence outlives its discharge and sampled M4 remains prohibited as a supremum certificate.
+Clause 3: CP-03 Path-A-arith Validation: Derivation script experiments/c046_path_a_arith.py runs under authorized packet RH-PATH-A-ARITH via rh_execute.py, emitting experiments/exp_c046_path_a_arith_result.json validating all 5 non-quadrature stages (stages_covered: 5, all validated: true), turning CP-03 to DONE in rh_program.py.
+Clause 4: Total Perturbation Inequality Formulation: The complete rigorous perturbation inequality combining M4 interval quadrature error and non-quadrature floating/interval propagation is mathematically formulated in proof/total_perturbation_inequality.md.
+Clause 5: RH-CERT-LADDER Genuine Certificates: Derivation script experiments/c051_cert_ladder.py runs under authorized packet RH-CERT-LADDER via rh_execute.py, emitting experiments/exp_c051_cert_ladder_result.json with sampled_m4_used: false across all ladder rungs (G16, G32, G64), turning RH-CERT-LADDER to DONE in rh_program.py while adhering to tests/test_path_b_no_false_certificate_keys.py.
+Clause 6: RH-LEAN-ELEMENTARY Mechanization: The elementary tier (A3-1, A3-poles, TW-01, SIMP-01, BDG-01) is mechanized in lean4/ and verified with clean build and policy-compliant axioms, emitting evidence/lean_replay_rh.json with lake_build_exit_code: 0, sorry_count: 0, true_stub_count: 0, and axioms_within_policy: true, turning RH-LEAN-ELEMENTARY to DONE in rh_program.py.
+Clause 7: rh_program.py & Test Suite Status: Total DONE steps in rh_program.py reaches at least 13 (clearing all 4 ready/unblocked Band E steps), python rh_program.py --check exits with 0 failures, and all pytest tests pass 100%.

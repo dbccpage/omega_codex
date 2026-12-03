@@ -1,0 +1,11 @@
+Bet ID: BET-F
+Subject: Predictions for Band F: The Bridge & The Verdict (Steps 45–50)
+
+Predicates & Clauses:
+Clause 1: CP-05 & CP-07 Compact-Support Weil & Admissibility: Compact-support form of Weil's criterion imported in proof/weil_criterion_finite_wn.md with text 'compact-support form imported', and admissibility hypotheses pinned in proof/archimedean_w_infty.md with text 'admissibility hypotheses', turning both CP-05 and CP-07 to DONE in rh_program.py.
+Clause 2: RH-BRIDGE-THEOREM Single Statement: The finite-to-continuum bridge is stated as a single unified theorem over one object in proof/bridge_b1_skeleton.md with text 'Bridge theorem, single statement', and derivation script experiments/c052_bridge_statement.py executes under packet RH-BRIDGE-THEOREM via rh_execute.py, emitting experiments/exp_c052_bridge_statement_result.json with all imports named and cited, turning RH-BRIDGE-THEOREM to DONE in rh_program.py.
+Clause 3: Standing Bets Refereeing: Standing bets BET-CLAUDE-002 and BET-HOUSE-002 are formally evaluated in bets/STANDING_BETS_RESOLUTION.md against the Band D decisive result (I_5 = 0): BET-CLAUDE-002 is evaluated as HIT (barrier theorem, I_N = 0, G4/G5 consequences), and BET-HOUSE-002 is evaluated as MISS (I_5 > 0 refuted, C^2 density refuted).
+Clause 4: Post-Mortem for Missed Clauses: A comprehensive mathematical post-mortem for BET-HOUSE-002 is compiled in bets/POST_MORTEM_BET_HOUSE_002.md, analyzing the failure modes of the C^2 density premise and the positive infimum conjecture.
+Clause 5: RH-TERMINAL-VERDICT Decisive Outcome: Derivation script experiments/c053_terminal_verdict.py executes under packet RH-BRIDGE-THEOREM via rh_execute.py, emitting experiments/exp_c053_terminal_verdict_result.json with outcome: 'ROUTE_BARRIER_PROVED' (Outcome 2), defended in proof/terminal_verdict_defense.md, establishing the sharp negative barrier theorem and turning RH-TERMINAL-VERDICT to DONE in rh_program.py.
+Clause 6: CLAIM-RH Ledger Row Preservation: In rh_claim_ledger.md, CLAIM-RH maintains its permanent row as OPEN under AuthorityEffect: None with zero unwarranted promotions.
+Clause 7: 100% Program Completion & Suite Pass: All 17 steps in rh_program.py evaluate to DONE (DONE = 17, BLOCKED_BY_DEPS = 0, READY = 0), python rh_program.py --check exits with 0 failures, and all pytest tests pass 100%.

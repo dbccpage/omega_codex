@@ -1,0 +1,102 @@
+{
+  "id": "EXP-C005-RECIPE-A-W5-M2",
+  "cycle": 5,
+  "type": "finite_W_N",
+  "N": 5,
+  "M": 2,
+  "recipe": "A",
+  "hypothesis": "Valid W_5 Gram under Recipe A (g on [-L_F/2,L_F/2], arith n<=5, hatF from hatg product, W_infty from |hatg|^2) has experimental sign(lambda_min)",
+  "method": "even cubic B-spline C2 on L_g=log(5)/2; polarization of W_5; no FFT-F path",
+  "result": {
+    "meta": {
+      "N": 5,
+      "M": 2,
+      "L_F": 1.6094379124341003,
+      "L_g": 0.8047189562170501,
+      "h_basis": 0.13411982603617503,
+      "centers": [
+        0.26823965207235007,
+        0.4023594781085251,
+        0.5364793041447001
+      ],
+      "dim": 3,
+      "recipe": "A",
+      "T_arch": 300.0,
+      "n_g": 1601,
+      "n_t": 4000,
+      "W_unit_vectors": [
+        0.0336866903079253,
+        0.032938922428978265,
+        0.0047311599297646945
+      ]
+    },
+    "G": [
+      [
+        0.0336866903079253,
+        -0.03301501572321704,
+        -0.00570777505540964
+      ],
+      [
+        -0.03301501572321704,
+        0.032938922428978265,
+        0.006647883706391279
+      ],
+      [
+        -0.00570777505540964,
+        0.006647883706391279,
+        0.0047311599297646945
+      ]
+    ],
+    "eigenvalues": [
+      0.00014703455284389066,
+      0.0036655265244795033,
+      0.06754421158934489
+    ],
+    "min_eigenvalue": 0.00014703455284389066,
+    "sign": "positive",
+    "min_eigenvector": [
+      0.6689834580664842,
+      0.7148266446785174,
+      -0.2036762158207528
+    ],
+    "W_unit_vectors": [
+      0.0336866903079253,
+      0.032938922428978265,
+      0.0047311599297646945
+    ],
+    "zero_side_e0": {
+      "T": 0.0336866903079253,
+      "zero_sum_K": 0.03368672521553096,
+      "K": 30,
+      "residual": -3.490760566021711e-08,
+      "phi_min": 2.3262224928536327e-23
+    },
+    "zero_side_min_eigen": {
+      "T": 0.00014703455284387212,
+      "zero_sum_K": 0.00014681620980174152,
+      "K": 30,
+      "residual": 2.1834304213060756e-07,
+      "phi_min": 2.911849213809004e-23
+    },
+    "zero_side_all_ones": {
+      "T": 0.0072069585221974375,
+      "zero_sum_K": 0.007207014608871099,
+      "K": 30,
+      "residual": -5.608667366131803e-08,
+      "phi_min": 7.286747234601026e-25
+    },
+    "recipe_A_compliance": {
+      "L_g_equals_half_log_N": true,
+      "arith_cutoff_N": 5,
+      "hatF_via_hatg_product": true,
+      "phi_via_abs_hatg_sq": true,
+      "no_fft_F_path": true
+    }
+  },
+  "exactness": "float64_trap_mpmath_Psi_no_interval_cert",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Valid finite W_5 discrete Gram under support law Recipe A. Positive lambda_min is NOT RH. Negative would be finite obstruction only with further admissibility/interval work. Zero-side residual diagnoses assembly.",
+  "producer_sha256": "46d655551169fbbc720ca488026d091bdf11b32600f914b643dfdcf01cb70ef8"
+}

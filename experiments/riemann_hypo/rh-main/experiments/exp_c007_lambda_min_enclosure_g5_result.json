@@ -1,0 +1,136 @@
+{
+  "id": "EXP-C007-LMIN-ENCLOSURE-G5",
+  "cycle": 7,
+  "type": "numerical_replay_conditional_majorant",
+  "N": 5,
+  "M": 2,
+  "recipe": "A",
+  "hypothesis": "Residual budget + Weyl encloses lambda_min(G_5)",
+  "method": "Fine vs coarse Recipe A G; entrywise delta_grid; arch tail via C_phi=max(phi t^4) on [40,T] * safety 1.25 * integral (logt+2)/t^4; eps=d*delta_entry; Weyl",
+  "result": {
+    "G_h": [
+      [
+        0.033686665807263996,
+        -0.033014948026220035,
+        -0.00570773607952603
+      ],
+      [
+        -0.033014948026220035,
+        0.03293896178102981,
+        0.006647924430165993
+      ],
+      [
+        -0.00570773607952603,
+        0.006647924430165993,
+        0.004731004673166075
+      ]
+    ],
+    "G_coarse": [
+      [
+        0.03368652086061867,
+        -0.033014559093019875,
+        -0.005707797986920796
+      ],
+      [
+        -0.033014559093019875,
+        0.03293890173392314,
+        0.006647632405151337
+      ],
+      [
+        -0.005707797986920796,
+        0.006647632405151337,
+        0.004731242027795721
+      ]
+    ],
+    "eigenvalues_h": [
+      0.00014707951946021605,
+      0.0036654032125410588,
+      0.06754414952945861
+    ],
+    "lambda_min_h": 0.00014707951946021605,
+    "min_eigenvector": [
+      0.6689775052717736,
+      0.7148248710695729,
+      -0.20370199100824332
+    ],
+    "delta_grid_entry_max": 3.889332001599799e-07,
+    "diff_op_norm": 5.330118656596513e-07,
+    "delta_T_tight": 4.987820703282145e-07,
+    "tail_info": [
+      {
+        "dir": "e0",
+        "Cphi": 7.277543439616604,
+        "tail_bound": 1.255502020617907e-07,
+        "num_tail_est": 5.044958932637673e-10
+      },
+      {
+        "dir": "e1",
+        "Cphi": 7.236219369384781,
+        "tail_bound": 1.2483729043018465e-07,
+        "num_tail_est": 5.01640106029323e-10
+      },
+      {
+        "dir": "e2",
+        "Cphi": 7.219193562769288,
+        "tail_bound": 1.2454356584048262e-07,
+        "num_tail_est": 5.005250246792939e-10
+      },
+      {
+        "dir": "e0+e1",
+        "Cphi": 2.761260007491952,
+        "tail_bound": 4.7636507395965466e-08,
+        "num_tail_est": 1.9170133906565513e-10
+      },
+      {
+        "dir": "e0+e2",
+        "Cphi": 28.912005907636786,
+        "tail_bound": 4.987820703282145e-07,
+        "num_tail_est": 2.0007768350548734e-09
+      },
+      {
+        "dir": "e1+e2",
+        "Cphi": 3.0046501676668886,
+        "tail_bound": 5.183540830852735e-08,
+        "num_tail_est": 2.084395762714184e-10
+      },
+      {
+        "dir": "bmin",
+        "Cphi": 2.747174141548779,
+        "tail_bound": 4.7393501863940245e-08,
+        "num_tail_est": 1.905628084594265e-10
+      }
+    ],
+    "delta_rnd": 6.706397897764218e-15,
+    "delta_entry": 8.877152771945923e-07,
+    "eps_weyl_entrywise": 2.6631458315837767e-06,
+    "eps_hybrid_op_plus_tail": 2.0293580967634884e-06,
+    "enclosure_entrywise": [
+      0.00014441637362863226,
+      0.00014974266529179983
+    ],
+    "enclosure_hybrid": [
+      0.00014505016136345255,
+      0.00014910887755697954
+    ],
+    "numerical_positivity_entrywise_budget_conditional": true,
+    "numerical_positivity_hybrid_budget_conditional": true,
+    "gershgorin_min_lower": -0.007624655836525947,
+    "T_arch_fine": 400.0,
+    "n_g_fine": 2401,
+    "n_t_fine": 5000,
+    "cycle5_ref": 0.00014703455284389066,
+    "verdict": "NUMERICAL_POSITIVITY_CONDITIONAL_ON_DECLARED_BUDGET",
+    "formal_gaps": [
+      "C_phi estimated on finite t-grid with 1.25 safety, not a closed-form spline bound",
+      "delta_grid is fine-vs-coarse proxy, not a priori trapezoid constant",
+      "Psi growth uses C0=2, not Arb enclosure",
+      "log p float64"
+    ]
+  },
+  "exactness": "semi_rigorous_residual_budget_tight_tail",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Entrywise budget indicates lambda_min>0 if lower>0 under stated *declared* controls (not a formal enclosure). Not a formal Arb enclosure certificate. Not RH.",
+  "producer_sha256": "041d395660d325df888e56e1a0234fa2f0b7484aa5c9d0e72106c702100aea25"
+}

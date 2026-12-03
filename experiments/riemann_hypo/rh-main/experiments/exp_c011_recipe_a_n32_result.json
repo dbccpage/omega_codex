@@ -1,0 +1,162 @@
+{
+  "id": "EXP-C011-RECIPE-A-W32-M3",
+  "cycle": 11,
+  "type": "finite_W_N",
+  "N": 32,
+  "M": 3,
+  "recipe": "A",
+  "hypothesis": "Recipe A W_32 Gram (C2 B-spline dim>=4, exact sinc4 phi) experimental sign(lambda_min) with residual floor",
+  "method": "Recipe A L_g=log(32)/2; B-spline M=3; hatg product poles; arith n<=32; W_infty via exact 2h cos(tc) sinc^4 phi * Psi trap",
+  "result": {
+    "meta": {
+      "N": 32,
+      "M": 3,
+      "L_F": 3.4657359027997265,
+      "L_g": 1.7328679513998633,
+      "h": 0.24755256448569476,
+      "centers": [
+        0.49510512897138953,
+        0.7426576934570843,
+        0.9902102579427791,
+        1.2377628224284738
+      ],
+      "dim": 4,
+      "recipe": "A",
+      "phi": "exact_sinc4",
+      "T_arch": 500.0,
+      "n_g": 2501,
+      "n_t": 5000,
+      "W_unit_details": [
+        {
+          "unit": 0,
+          "T": 0.002804440896785443,
+          "poles": 0.5235878055771114,
+          "arith": 0.1876467697983856,
+          "W_infty": -0.33313659488194036
+        },
+        {
+          "unit": 1,
+          "T": 0.0011254759894922528,
+          "poles": 0.5638941673971968,
+          "arith": 0.2569205950381977,
+          "W_infty": -0.30584809636950683
+        },
+        {
+          "unit": 2,
+          "T": 9.981534810449277e-05,
+          "poles": 0.6237578467443454,
+          "arith": 0.3333014169437392,
+          "W_infty": -0.2903566144525017
+        },
+        {
+          "unit": 3,
+          "T": 0.00023146578619254177,
+          "poles": 0.7068661991537416,
+          "arith": 0.4270363254223924,
+          "W_infty": -0.27959840794515667
+        }
+      ]
+    },
+    "G": [
+      [
+        0.002804440896785443,
+        -0.001774303919369974,
+        0.0005214324492232303,
+        0.0007957465748597292
+      ],
+      [
+        -0.001774303919369974,
+        0.0011254759894922528,
+        -0.0003309619708795619,
+        -0.0005042281929093506
+      ],
+      [
+        0.0005214324492232303,
+        -0.0003309619708795619,
+        9.981534810449277e-05,
+        0.0001448899459688402
+      ],
+      [
+        0.0007957465748597292,
+        -0.0005042281929093506,
+        0.0001448899459688402,
+        0.00023146578619254177
+      ]
+    ],
+    "eigenvalues": [
+      2.500817697502834e-07,
+      2.3787131173010633e-06,
+      7.554137684437382e-06,
+      0.004251015088003243
+    ],
+    "min_eigenvalue": 2.500817697502834e-07,
+    "sign": "positive",
+    "min_eigenvector": [
+      0.0017937448058892376,
+      0.44278361763330576,
+      0.7521084347748253,
+      0.48813149127637373
+    ],
+    "W_unit_vectors": [
+      0.002804440896785443,
+      0.0011254759894922528,
+      9.981534810449277e-05,
+      0.00023146578619254177
+    ],
+    "zero_side_e0": {
+      "T": 0.002804440896785443,
+      "zero_sum_K": 0.0028039156609260046,
+      "K": 50,
+      "residual": 5.252358594382348e-07,
+      "phi_min": 6.550430853004428e-39,
+      "rel_residual": 0.0001872871915540385
+    },
+    "zero_side_min_eigen": {
+      "T": 2.50081769737065e-07,
+      "zero_sum_K": 2.9857479146611463e-07,
+      "K": 50,
+      "residual": -4.8493021729049655e-08,
+      "phi_min": 1.8594019265232173e-38,
+      "rel_residual": -0.1939086634744909
+    },
+    "zero_side_all_ones": {
+      "T": 0.0019663477943598906,
+      "zero_sum_K": 0.00196775199312039,
+      "K": 50,
+      "residual": -1.4041987604993672e-06,
+      "phi_min": 1.0480649632004946e-37,
+      "rel_residual": -0.0007141151552777463
+    },
+    "residual_floor": 1.4041987604993672e-06,
+    "grid_sensitivity": {
+      "coarse_n_g": 1201,
+      "coarse_T_arch": 300.0,
+      "coarse_n_t": 2500,
+      "coarse_min_eigenvalue": 5.125172371982562e-07,
+      "coarse_eigenvalues": [
+        5.125172371982562e-07,
+        2.4482005596924568e-06,
+        7.325270544415014e-06,
+        0.004251918479069351
+      ],
+      "max_abs_G_diff": 1.409658332174324e-06,
+      "min_eigen_fine_minus_coarse": -2.6243546744797284e-07
+    },
+    "compare_N5_min": 0.00014703455284389066,
+    "compare_N16_min": 7.314768680464152e-08,
+    "finite_obstruction_candidate": false,
+    "recipe_A_compliance": {
+      "L_g_equals_half_log_N": true,
+      "arith_cutoff_N": 32,
+      "hatF_via_hatg_product": true,
+      "phi_exact_sinc4": true,
+      "dim_ge_4": true
+    }
+  },
+  "exactness": "float64_exact_sinc4_phi_trap_poles_arith_no_interval_cert",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Finite W_32 probe only. Positive lambda_min is NOT RH. Obstruction only if negative with residual << |lambda_min|.",
+  "producer_sha256": "f3fcc553742699c3c7615f8f1c238d34d3b22dabea8f1d19a5d39008d79f1eb0"
+}
