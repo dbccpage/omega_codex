@@ -102,7 +102,7 @@ Suppose the twins agree to select take K for **private review** only while both 
 
 There is no new statement from Tom. A different agreement could allow keeping a historical rehearsal copy. Release would require its own terms. Liv might still love the performance, or she might hear it differently today. Her withdrawal alone gives us no answer to that question.
 
-The [executable endorsement record](../../../fm/lean/U0/KeepEndorsement.lean) uses a stable name, take and proposed use for each question. An endorsement can be renewed. A withdrawal must name the still-standing entry it retracts. Either twin can do this, including if they switch performer and partner roles. The example takes their identities and the attribution of each filing as given. Its filing order and supplied day let a reader distinguish yesterday’s agreement from what stands now. The older retake example uses “withdraw” to drop a concern or close a request.
+The [executable endorsement record](../../../fm/lean/U0/KeepEndorsement.lean) uses a stable name, take and proposed use for each question. An endorsement can be renewed. A withdrawal must name the still-standing entry it retracts. Either twin can do this, including if they switch performer and partner roles. The example takes their identities and the attribution of each filing as given. The latest filing determines what stands. For example, a withdrawal filed after a keep can carry an earlier day number and still take effect. A conclusion about calendar order needs a rule connecting those supplied dates to filing order. The older retake example uses “withdraw” to drop a concern or close a request.
 
 Try one more change. Suppose Tom subsequently withdraws too. The joint answer was already **no** and stays **no**. Yet the answer to “Does Tom’s keep still stand?” changes. Lean checks that no reader of the joint answer alone can recover Tom’s standing endorsement on both histories. The older decoder theorem explains the general rule on a supplied finite list of labels: whenever two cases yield the same report, they must agree on the answer that the reader wants to recover. [Finite decoder theorem](../../../fm/lean/Compression.lean)
 
@@ -153,5 +153,7 @@ The new proof lives beside its imported module so the original participation sou
 | Original `Participation.lean` | `8b7b55833e79a31ec0d17e38a8a6e0e345c2f12f22440c9da6d92e69ed02c1ab` |
 | New `ConcernRetake.lean` | `954d19c195647f793ea09582fd0fa6aaac8e1c1af59040fbc7f193cd49a80a8e` |
 | New theorem output | `50a28e48be721e1a960784b47e6bad32efcae33bdb5acff47ad4ae3bdf938577` |
-| Python example | `da38ff4126261e2a9dde48862039c69cc2cff0f856e718af946f4550adb2d3ee` |
-| Output of either Python replay | `d55ff06dfc8bf7973d9e9bd4e111f0be73bceb95468d6c5740b0269bc7bac0b6` |
+| Python example at [the original replay revision](https://github.com/dbccpage/omega_codex/blob/120b96c46328d656c1025d4510653c1a7b88d8f8/experiments/u0/participation/example.py) | `da38ff4126261e2a9dde48862039c69cc2cff0f856e718af946f4550adb2d3ee` |
+| Original Python output (CRLF) | `d55ff06dfc8bf7973d9e9bd4e111f0be73bceb95468d6c5740b0269bc7bac0b6` |
+
+The package entry point `python -B -m experiments.u0.participation.example` also runs from the repository root. A request with an empty opening offers no trial. Direct and package execution give the same 18 output lines under ordinary and optimized Python. The SHA-256 of the UTF-8 output with LF line endings is `37a32d0ad6c6b0049f65c9aad7f9e5eef5c06a143529783f74c00702df3e621a`.
