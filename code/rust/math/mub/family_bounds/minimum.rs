@@ -2,8 +2,8 @@
 //! complete zero-float streaming 8-stage verifier for the continuous-family global
 //! minimum `E_-` over all complex pure states and all triples in the fundamental sector.
 //!
-//! Uses a shared ZIP reader + `std::thread::scope`
-//! + streaming per-worker `.json.gz` decompression so peak RSS stays well under 60 MB.
+//! Uses `ZipFileArchive` (cross-platform positioned reads: `pread` on Unix, `seek_read` on Windows)
+//! + `std::thread::scope` + streaming per-worker `.json.gz` decompression so peak RSS stays well under 60 MB.
 //!
 //! Stages F1-F8:
 //! - F1: Fixed `alpha = 1` global proof (`verify_fixed_alpha_core`) + `tight-gram.json.gz`

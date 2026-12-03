@@ -45,7 +45,7 @@ class CosmosAuditTests(unittest.TestCase):
 
     def test_standalone_targets_build_their_published_imports(self):
         aliases = self.manifest["u1_import_aliases"]
-        sources = {name: f"fm/lean/LegacyImports/{name}.lean" for name in aliases}
+        sources = {name: f"fm/lean/U1/{name}.lean" for name in aliases}
         prototype = {sources["GenesisPrototype"]}
         foundations = scoped_sources(PACKAGE, ["GenesisFoundations"])
         prototype_sources = scoped_sources(PACKAGE, ["GenesisPrototype"])
@@ -253,6 +253,8 @@ class CosmosAuditTests(unittest.TestCase):
             (rows + [dict(historical, original_path="other/Historical.lean")], "Duplicate MUB current_path"),
             (rows + [dict(historical, original_path="other/Historical.lean",
                           current_path=historical["current_path"].replace("experiments/", "Experiments/", 1))],
+             "Duplicate MUB current_path"),
+            ([dict(row, sha256="0" * 64) if row is historical else row for row in rows],
              "Duplicate MUB current_path"),
             ([row for row in rows if row is not dita], "Missing shared Dita source registrations"),
             (swapped, "Shared Dita source registration differs"),

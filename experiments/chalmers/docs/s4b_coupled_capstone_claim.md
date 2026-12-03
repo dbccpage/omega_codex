@@ -34,7 +34,7 @@ The subintervals `[1/12, 1/8]` and `[1/6, 1/4]` contain the historical offsets `
 
 The sector-wise flat limit is spin `-1`: the cosines `3/5` and `4/5` are complementary, the third cosine is `0`, and the short-arc half-angle sum is `π`. The earlier `stepLift` flat value is `(1, 0)` in `lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean`. An outward enclosure of the spin product at offset `0` contains `-1` and excludes `+1`. Offset `3` is refused before a Lorentzian complex is built. Offset `1/10` still builds.
 
-Executable check: `py -3.12 -m pytest code/tests/test_s4b_branch_certificate.py` from `atlas/archive/general_relativity` (9 passed) and `mypy --strict` on `s4b_branch_certificate.py` (no issues). The `stepLift` line is a source inspection. No Lean file in this certificate was edited. [Certificate](../../../atlas/archive/general_relativity/src/gr_l1/domain/regge/s4b_branch_certificate.py) · [Test](../../../atlas/archive/general_relativity/code/tests/test_s4b_branch_certificate.py)
+Executable check: `py -3.12 -m pytest code/tests/test_s4b_branch_certificate.py` from `atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity` (9 passed) and `mypy --strict` on `s4b_branch_certificate.py` (no issues). The `stepLift` line is a source inspection. No Lean file in this certificate was edited. [Certificate](../../../atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/src/gr_l1/domain/regge/s4b_branch_certificate.py) · [Test](../../../atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/code/tests/test_s4b_branch_certificate.py)
 
 ## Inlet solve scope against OWE-10711
 
@@ -54,9 +54,9 @@ The same checker refuses proposed offset `3` with `STEP_OUTSIDE_BRANCH`, sheet `
 
 Base revision `c216f621531ccee9e616b44c738758c76a24adf9`.
 
-Executable checks, from the worktree: `py -3.12 -m pytest code/tests/test_regge_update_checker.py` in `atlas/archive/general_relativity` (4 passed) and `py -3.12 -m unittest discover -s experiments/chalmers/code/python -p test_s4b_update_check.py` with `PYTHONPATH=atlas/archive/general_relativity/src` (4 passed). `mypy --strict` on `regge_update_checker.py` reported no issues. `ruff check` on the checker and its synthetic test reported no issues.
+Executable checks, from the worktree: `py -3.12 -m pytest code/tests/test_regge_update_checker.py` in `atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity` (4 passed) and `py -3.12 -m unittest discover -s experiments/chalmers/code/python -p test_s4b_update_check.py` with `PYTHONPATH=atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/src` (4 passed). `mypy --strict` on `regge_update_checker.py` reported no issues. `ruff check` on the checker and its synthetic test reported no issues.
 
-Source inspection: `regge_update_checker.py` contains neither `solve_edge_for_inlet` nor `evaluate_regge_equation_step` nor `s4b_coupled_capstone`, and it does not call `verify_quadratic_1d_fixture`. [Checker](../../../atlas/archive/general_relativity/src/gr_l1/domain/regge/regge_update_checker.py) · [Synthetic test](../../../atlas/archive/general_relativity/code/tests/test_regge_update_checker.py) · [S4b consumer](../code/python/test_s4b_update_check.py)
+Source inspection: `regge_update_checker.py` contains neither `solve_edge_for_inlet` nor `evaluate_regge_equation_step` nor `s4b_coupled_capstone`, and it does not call `verify_quadratic_1d_fixture`. [Checker](../../../atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/src/gr_l1/domain/regge/regge_update_checker.py) · [Synthetic test](../../../atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/code/tests/test_regge_update_checker.py) · [S4b consumer](../code/python/test_s4b_update_check.py)
 
 ## Capstone status against G1–G8
 

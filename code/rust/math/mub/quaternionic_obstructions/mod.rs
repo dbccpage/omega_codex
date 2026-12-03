@@ -8,6 +8,7 @@
 //! AuthorityEffect: None.
 
 pub mod circles;
+pub mod circles_compact_cover;
 pub mod fixed_pair;
 pub mod pairs;
 pub(crate) mod pluecker_kernel;

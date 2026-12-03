@@ -1594,5 +1594,9 @@
   "lean4/ProjectionObstruction/CAQD/LocalDecomposition.lean": "fm/lean/Math/ProjectionObstruction/CAQD/LocalDecomposition.lean",
   "lean4/ProjectionObstruction/CAQD/ErrorBound.lean": "fm/lean/Math/ProjectionObstruction/CAQD/ErrorBound.lean",
   "lean4/ProjectionObstruction/CAQD/ShortTimeRate.lean": "fm/lean/Math/ProjectionObstruction/CAQD/ShortTimeRate.lean",
-  "lean4/ProjectionObstruction/CAQD/AxiomAudit.lean": "fm/lean/Math/ProjectionObstruction/CAQD/AxiomAudit.lean"
+  "lean4/ProjectionObstruction/CAQD/AxiomAudit.lean": "fm/lean/Math/ProjectionObstruction/CAQD/AxiomAudit.lean",
+  "lean4/CompositionalAssurance/Basic.lean": "fm/lean/Math/CompositionalAssurance/Basic.lean",
+  "lean4/CompositionalAssurance/EvaluatedPathKernel.lean": "fm/lean/Math/CompositionalAssurance/EvaluatedPathKernel.lean",
+  "lean4/CompositionalAssurance/CarrierCollision.lean": "fm/lean/Math/CompositionalAssurance/CarrierCollision.lean",
+  "lean4/CompositionalAssurance/MasterSoundness.lean": "fm/lean/Math/CompositionalAssurance/MasterSoundness.lean"
 }
