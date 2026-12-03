@@ -15,6 +15,8 @@ Its classifications and dirty flags are in [ownership.jsonl](ownership.jsonl);
 reviews stay separate
 from discovery so unreviewed files cannot become implicitly clean.
 
+Slice 5 traces those file and finding IDs through later Rust moves and tested successors. The two replayable checkpoints retain 1,516 open findings in the historical cohort. [Reconciliation and per-ID reports](reconciliation/README.md)
+
 Slice 3 has begun with [one rational dot-product routine](SLICE_3_DOT.md).
 The [batch receipt](slice3_dot_receipt.json) records the original source and
 finding, the replacement caller, checks and artifact hashes. Resolved findings
