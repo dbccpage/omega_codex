@@ -1,0 +1,495 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/ResidueRefinement.lean",
+  "source_sha256": "44b3cba1d20e75465aefa98e79d90c4f92c060ad3eda486e072756a54a756f2a",
+  "direct_imports": {
+    "lean4/Reasoning/ReportClosure.lean": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+    "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+    "lean4/Reasoning/SummarySufficiency.lean": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+  },
+  "import_closure": {
+    "lean4/Reasoning/ReportClosure.lean": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+    "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+    "lean4/Reasoning/SummarySufficiency.lean": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e",
+    "lean4/Reasoning/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 134,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "perm_sum_map": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_map_le_sum_map": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_map_eq_sum_map": [],
+    "sum_map_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_map_const": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_map_mul_left": [
+      "propext"
+    ],
+    "sum_map_eq_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_map_strict_drop_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sum_map_strict_drop_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_length_le_of_imp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_length_lt_of_imp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_length_add_not": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_eq_of_pred_eq": [
+      "propext"
+    ],
+    "filter_length_eq_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldl_max_ge_init": [
+      "propext"
+    ],
+    "foldl_max_ge_mem": [
+      "propext"
+    ],
+    "foldl_max_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_get_inj": [
+      "propext"
+    ],
+    "perm_cons_eraseFirst": [],
+    "perm_of_nodup_mem_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_length_le_of_subset": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_flatMap_of_disjoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "find?_some_spec": [
+      "propext"
+    ],
+    "find?_none_spec": [],
+    "nat_le_two_pow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "same_appendReport_iff": [],
+    "sameBool_eq_true_iff": [
+      "propext"
+    ],
+    "same_refl": [],
+    "same_symm": [],
+    "same_trans": [],
+    "mem_fibreOf_iff": [
+      "propext"
+    ],
+    "fibreOf_eq_of_same": [
+      "propext"
+    ],
+    "isClassRep_eq_true_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residueCount_eq_zero_iff_recoverable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundary_cases_residue_and_class": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residueCount_append_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "classCount_le_n": [
+      "propext"
+    ],
+    "classCount_append_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "findLeastFrom_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "leastInPred_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separatingStep_progress": [
+      "propext",
+      "Quot.sound"
+    ],
+    "firstConflictPair_some_of_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "firstConflictIndicator_separating": [
+      "propext",
+      "Quot.sound"
+    ],
+    "continuation_policy_terminates_le_n_sub_classCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "singletonPrefix_same_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finRange_ge_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "singletonPrefix_residueCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "singletonPrefix_sharp_n_sub_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "distinctValsIn_aux_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "distinctValsIn_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_distinctValsIn_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "find_range'_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_two_pow_minBits": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minBits_le_of_le_two_pow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minBits_small_values": [],
+    "bitsToFin_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "findRecordWithVal_spec": [],
+    "transcript_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "insertByDesc_perm": [],
+    "sortByDesc_perm": [],
+    "insertByDesc_sorted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sortByDesc_sorted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evenSub_nil": [],
+    "oddSub_nil": [],
+    "evenSub_singleton": [],
+    "oddSub_singleton": [],
+    "evenSub_cons_cons": [],
+    "oddSub_cons_cons": [],
+    "list_two_step_ind": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evenSub_map": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oddSub_map": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evenSub_oddSub_lengths": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evenSub_oddSub_perm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "alternating_sum_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "headD_sq_le_sum_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nat_parallelogram_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "indexIn_even_iff_mem_evenSub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "valWeight_cons": [
+      "propext"
+    ],
+    "sum_valWeight_eq_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "listResidue_add_sumSq_eq_len_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "single_fibre_alternating_halving": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residueCount_eq_sum_classReps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "alternatingBit_simultaneous_halving": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iterAlternating_residue_exp_decay": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iterAlternating_maxFibreValues_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recoverable_of_maxFibreValues_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iterAlternating_exact_optimal_termination": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mult20_countercheck_certified": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_refl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_le_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_add_le_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_le_mul_of_nonneg_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_le_mul_of_nonneg_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "natToQ_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residueCount_le_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iterAlternating_normalized_rate_q": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qPow_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sampleDecode_sound": [
+      "propext"
+    ],
+    "sampleDecode_visited_exact": [
+      "propext"
+    ],
+    "unvisitedCount_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "distinct_draws_cover_all_fibres": [
+      "propext",
+      "Quot.sound"
+    ],
+    "distinct_draws_sharp_of_min_fibre": [
+      "propext",
+      "Quot.sound"
+    ],
+    "distinct_draws_worst_case_sharp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_filter_true": [],
+    "distinct_draws_single_fibre_sharp": [
+      "propext"
+    ],
+    "nat_bernoulli_inv_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_one_sub_pow_mul_le_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_one_sub_pow_le_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "named_fibre_miss_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expected_missing_mass_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_fibre_union_miss_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_equiprobable_fibres_refutes_unscaled_all_fibre_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fact_pos": [],
+    "fallFact_eq_zero_of_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fallFact_succ_recurrence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "choose_mul_fact_eq_fallFact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "without_replacement_binomial_le_iid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "record_append_residue_law": [
+      "propext",
+      "Quot.sound"
+    ],
+    "duplicate_channel_stall": [
+      "propext",
+      "Quot.sound"
+    ],
+    "drift_return_family_quadratic_residue": [
+      "propext",
+      "Quot.sound"
+    ],
+    "drift_return_refutes_every_polynomial_decay": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fixed_capacity_modulo_collision": [
+      "propext",
+      "Quot.sound"
+    ],
+    "findContinuation_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "continuation_descends_iff_fibre_constant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recoversContinuation_iff_joint_fibre_constant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "continuation_channel_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twoState_continuation_recovery_exact_min": [
+      "propext",
+      "Quot.sound"
+    ],
+    "threeState_continuation_recovery_exact_min": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

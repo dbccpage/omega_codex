@@ -8,9 +8,9 @@
       "file": "lean4/WitnessedDifference/ResidueRefinement.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ResidueRefinement",
-      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.json",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.compat-4.33.json",
       "role": "primary_lean_proof",
-      "source_sha256": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08",
+      "source_sha256": "44b3cba1d20e75465aefa98e79d90c4f92c060ad3eda486e072756a54a756f2a",
       "theorems": [
         "qPow_succ",
         "qPow_nonneg",
@@ -98,7 +98,7 @@
     "N28",
     "N32"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/ResidueRefinement.lean (Wave 2 Test 1c, claim_version v1; imports Reasoning.ReportClosure, Reasoning.ReportDescent, Reasoning.SummarySufficiency, and WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): separates fixed-population sampling under a fibre-constant report (Regime B) from row-preserving record growth under fixed channels (Regime C). For Regime B, constructs Option Int sampleDecode with soundness, visited exactness, unvisitedCount monotonicity, and sharp n - w_min + 1 distinct-draw coverage (sampleDecode_sound, sampleDecode_visited_exact, unvisitedCount_mono, distinct_draws_cover_all_fibres, distinct_draws_worst_case_sharp); establishes the division-free Bernoulli core (v - u)^N (v + N u) <= v^(N + 1) (nat_bernoulli_inv_bound) and exact rational bound (1 - p)^N <= 1 / (1 + N p) (q_one_sub_pow_le_inv) across three explicitly separated miss measures -- named-fibre miss, expected missing mass, and c-scaled all-fibre union miss (named_fibre_miss_bound, expected_missing_mass_bound, all_fibre_union_miss_bound) -- with the c = 2 equiprobable countercheck refuting the unscaled 1 / (1 + N p_min) all-fibre claim (two_equiprobable_fibres_refutes_unscaled_all_fibre_bound), plus without-replacement binomial domination C(n - w, N) * n^N <= C(n, N) * (n - w)^N (without_replacement_binomial_le_iid). For Regime C, establishes the exact one-record residue accounting law R_{N+1} = R_N + 2 * conflictsWithLast (record_append_residue_law), duplicate-channel stall R_t = 2 (duplicate_channel_stall), quadratic drift return family R_N = N(N - 1) refuting every C / N^k (k >= 1) polynomial decay bound (drift_return_family_quadratic_residue, drift_return_refutes_every_polynomial_decay), and fixed-capacity b-bit modulo collision for n > 2^b (fixed_capacity_modulo_collision). Replayed in exact BigInt/BigRational Rust across 818 without-replacement grid points with killed Lean mutations M04..M05.",
   "statement_sha256": "67ac356a66355237291d55169c7f905ea2679fb7a8f91827d3c295bd4b816b83",
