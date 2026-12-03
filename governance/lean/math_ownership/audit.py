@@ -8,6 +8,7 @@ import hashlib
 import io
 import json
 import posixpath
+import re
 import subprocess
 import tempfile
 import tomllib
@@ -30,6 +31,10 @@ TFQM_MANIFESTS = (
 )
 STANDALONE_RECEIPT = "standalone_elaboration.json"
 REVIEW_COLUMNS = ("path", "sha256", "disposition", "canonical_path", "reason", "evidence")
+REVIEW_DISPOSITIONS = {
+    "extract_math", "preserve_historical", "relocate_math", "retain_shared_implementation",
+    "retain_verification_fixture", "retain_with_application", "reuse_existing_math_source",
+}
 
 
 def git(*args: str) -> bytes:
@@ -239,8 +244,12 @@ def load_reviews(directory: Path) -> dict[str, dict[str, str]]:
             if tuple(reader.fieldnames or ()) != REVIEW_COLUMNS:
                 raise ValueError(f"{ledger}: unexpected review columns")
             for row in reader:
-                if None in row or not all(row.values()):
+                if None in row or not all(value and value.strip() for value in row.values()):
                     raise ValueError(f"{ledger}:{reader.line_num}: incomplete or extra review field")
+                if re.fullmatch(r"[0-9a-f]{64}", row["sha256"]) is None:
+                    raise ValueError(f"{ledger}:{reader.line_num}: invalid SHA-256")
+                if row["disposition"] not in REVIEW_DISPOSITIONS:
+                    raise ValueError(f"{ledger}:{reader.line_num}: unknown disposition {row['disposition']!r}")
                 path = row["path"]
                 if path in decisions:
                     raise ValueError(f"{ledger}:{reader.line_num}: multiple review decisions for {path}")

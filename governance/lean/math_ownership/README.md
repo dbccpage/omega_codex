@@ -8,11 +8,23 @@ toolchain pin, the stock parser result, and a separate elaboration status.
 It also includes current Lake routes, possible importers, DAG index
 references and byte-identical paths.
 
-The 754-path checkpoint covered 53 computation and 12 finite-to-continuum
-modules and reached 47 of the 48 original files with an exact copy under
-`fm/lean/math`. The subject ledgers extend that checkpoint using the same
-input revision and record the decision on the FQCD file below.
-[Subject ledgers](reviews) · [754-path checkpoint](checkpoints/computation-finite-to-continuum-summary.json) · [689-path checkpoint](checkpoints/summary.json)
+All **3,702 original files have an ownership decision**. The final 2,948
+extend the 754-path checkpoint. All 48 files with an exact copy under
+`fm/lean/math` have been reviewed. The stock parser recovered 94,453
+named declarations and issued diagnostics for 639 files. The elaboration
+column records 967 matching historical passes, five standalone passes and
+2,730 files without a matching run.
+[Complete checkpoint](checkpoints/complete-ownership-summary.json) · [Subject ledgers](reviews) · [754-path checkpoint](checkpoints/computation-finite-to-continuum-summary.json)
+
+| Ownership decision | Original files |
+| --- | ---: |
+| Move the whole mathematical source | 1,187 |
+| Extract specified math from a mixed file | 214 |
+| Reuse a byte-identical source | 64 |
+| Retain a shared implementation | 62 |
+| Retain with its application | 322 |
+| Retain as a verification fixture | 945 |
+| Preserve a historical source | 908 |
 
 ## Run
 
@@ -26,7 +38,7 @@ Lean version pinned by the input revision are sufficient.
 ```sh
 python3 -B governance/lean/math_ownership/audit.py \
   --revision 37ca8550acf142eed9ef6b0f68d6805dc4382019 \
-  --out ../omega-math-ownership-slice-2-computation-report
+  --out ../omega-math-ownership-parallel-report
 ```
 
 Use `--lean /path/to/lean` to select an installed compiler. The run writes
@@ -185,8 +197,8 @@ copies. The review status in each row belongs to the original checkpoint.
 
 ```sh
 python3 -B governance/lean/math_ownership/compare_moves.py \
-  --checkpoint ../omega-math-ownership-slice-2-computation-report \
-  --target ce5a7ec0b081cc89b55a7c600d788efd843e4e15
+  --checkpoint ../omega-math-ownership-parallel-report \
+  --target dd26a6ffd783d9a2edf093575314c440c8d3ef66
 ```
 
 At the earlier 689-decision checkpoint, all 3,702 original paths and blobs
@@ -247,7 +259,8 @@ The other 3,599 baseline sources still match at their original paths.
 Each TSV row binds an original path and SHA-256 to an ownership decision,
 its proposed owner and the evidence used to identify its current role.
 The audit reads the original ledger and every `reviews/*.tsv` file. It
-rejects duplicate paths across ledgers and damaged rows. A changed source
+rejects duplicate paths across ledgers, damaged rows, malformed digests and
+unrecognized dispositions. A changed source
 makes its decision stale. For `extract_math`, read the reason for the
 specific declarations and the caller that keeps the remainder. Proposed
 owners need their public imports, package routes and replay consumers
@@ -274,3 +287,37 @@ import resolution and elaboration are still required before unifying the
 routes. The stricter `reuse_existing_math_source` decision requires exact
 bytes.
 [Projection decisions](reviews/projection-obstruction.tsv)
+
+The TFQM review traced bare `Imported.LegacyTopLevel.*` imports through the
+Grade One replay as well as the package-qualified names. This identified
+six live dependencies that the stock import-name index did not resolve.
+The Reasoning ledger records 56 pinned upstream sources and 38 forwarding
+modules that call 254 named proofs. The 15 rejected
+`Research/UnnamedStructure/C1` mutants stay paired with their refutations
+and the recorded failure of each attempted proof.
+[TFQM decisions](reviews/tfqm.tsv) · [Reasoning and OWE-200 decisions](reviews/reasoning-owe200.tsv) · [C1 counterexample decisions](reviews/research-fixtures.tsv)
+
+## Routes for the first moves
+
+At `efdbf01f3cab`, all original files retained their paths and bytes on
+`main`. At `dd26a6ffd783` in #808, 103 had exactly one location at their
+registered destination and the other 3,599 retained their original paths
+and bytes. Sixty-five proposed paths match the registered destination.
+The table below lists the 38 that differ. Sixteen change only the
+capitalization of `Computation`. Use the registered routes for that
+revision. The proposed homes for `QcConcatenation` and `QcRepairQueue`
+use the same uppercase package directory.
+[38 earlier aliases and their registered destinations](checkpoints/pr808-aliases.tsv) · [Registration at the checked revision](https://github.com/dbccpage/omega_codex/blob/dd26a6ffd783d9a2edf093575314c440c8d3ef66/dag/derivations/lean_receipt_relocations.json)
+
+Applying those registrations, 1,467 distinct proposed FM file destinations
+and 103 directory prefixes have consistent spelling under case folding.
+The two identical `Core` sources reuse one existing implementation. Two
+mixed engine files propose one extraction into `FiniteTableDecision.lean`.
+`EngineObstructionGate` supplies `Factor` and `lookupRow`, and
+`EngineCertificateBoundary` supplies `RowsValid` and the conversions.
+For 12 tensor sources and 20 projection-obstruction sources, the existing
+FM versions contain the same declaration and proof bytes outside their
+import directives. The 42 rewritten imports resolved across 45 module
+pairs. A physical migration should keep those FM imports. Its acceptance
+still requires package and caller builds under the selected pin.
+[Tensor decisions](reviews/quantum-libraries.tsv) · [Projection decisions](reviews/projection-obstruction.tsv) · [Mixed engine decisions](reviews/witnessed-difference.tsv)

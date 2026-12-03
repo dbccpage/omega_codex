@@ -35,7 +35,10 @@ class ReviewLedgerTests(unittest.TestCase):
     def test_refuses_damaged_subject_rows(self):
         cases = [("path\treason\n", "unexpected review columns"),
                  (self.header + "lean4/B.lean\n", "incomplete or extra"),
-                 (self.header + self.row.rstrip("\n") + "\textra\n", "incomplete or extra")]
+                 (self.header + self.row.rstrip("\n") + "\textra\n", "incomplete or extra"),
+                 (self.header + self.row.replace("Finite sum", "  "), "incomplete or extra"),
+                 (self.header + self.row.replace("a" * 64, "z" * 64), "invalid SHA-256"),
+                 (self.header + self.row.replace("relocate_math", "relcoate_math"), "unknown disposition")]
         for contents, message in cases:
             with self.subTest(message=message):
                 self.subject.write_text(contents, encoding="utf-8")
