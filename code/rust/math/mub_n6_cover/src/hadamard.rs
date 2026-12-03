@@ -218,11 +218,9 @@ impl ComplexMatrix6 {
     /// Maximum deviation of `|H_{jk}|^2 - 1` across all 36 entries (outward enclosure of `max | |H_{jk}|^2 - 1 |`).
     pub fn unit_modulus_defect(&self) -> ScaleR {
         let mut max_dev = ScaleR::ZERO;
-        for j in 0..6 {
-            for k in 0..6 {
-                let dev = (self.entries[j][k].norm_sq() - ScaleR::ONE).abs();
-                max_dev = ScaleR::from_raw(max_dev.lo.max(dev.lo), max_dev.hi.max(dev.hi));
-            }
+        for entry in self.entries.iter().flatten() {
+            let dev = (entry.norm_sq() - ScaleR::ONE).abs();
+            max_dev = ScaleR::from_raw(max_dev.lo.max(dev.lo), max_dev.hi.max(dev.hi));
         }
         max_dev
     }
