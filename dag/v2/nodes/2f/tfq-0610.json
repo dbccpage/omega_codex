@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/ProjectionObstruction/CAQD/Duhamel.lean",
+      "file": "fm/lean/Math/ProjectionObstruction/CAQD/Duhamel.lean",
       "kind": "lean_decl",
       "module": "ProjectionObstruction.CAQD.Duhamel",
       "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_caqd_duhamel_verification.json",
@@ -90,7 +90,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "For a DiscreteTrajectory over an abstract OperatorSpace whose pairing satisfies the Holder property and whose adjoint propagators are contractive, |stepPairing K| <= op_norm(O) * sum_k trace_norm(R_k) (duhamel_observable_bound, from abs_stepPairing_le_sumAbs, single_step_holder_bound and sumAbsPairing_le_bound), where stepPairing is the defined sum of Tr(T_adj(O) R_k). Not established here: the Pythagorean rate law nu_global^2 = sum nu_e^2, any decomposition across cuts, or the identification of stepPairing with a TDVP projection error.",
   "statement_sha256": "83b278400810bf491958a0dc3ea838abf0e0b90463e7efe39a40a79d7b5fafac",

@@ -24,24 +24,22 @@ The script checks the reviewed hashes of all six files and the direct and transi
 
 ## Physical ownership and toolchain migration
 
-At the checked edition, the six files here are byte-identical to their counterparts in `lean4/ProjectionObstruction/CAQD`. The math package exposes this directory through its `projection_obstruction` library. The repository’s default `ProjectionObstruction` target still routes the public module names through `lean4`, and its umbrella imports the audit fixture. [Math package](../../lakefile.lean) · [Root package](../../../../../lakefile.toml) · [Umbrella imports](../../../../../lean4/ProjectionObstruction.lean)
+The root Lake package builds the five public math modules from this directory through `ProjectionObstructionCAQDMath`. The `ProjectionObstruction` umbrella imports the root audit fixture at `lean4/ProjectionObstruction/CAQD/AxiomAudit.lean`. The copy of the fixture here exercises the standalone Math package. [Root configuration](../../../../../lakefile.toml) · [Umbrella](../../../../../lean4/ProjectionObstruction.lean) · [Root audit](../../../../../lean4/ProjectionObstruction/CAQD/AxiomAudit.lean)
 
-The Rust PO receipt reader checks the original file first. When that file is missing, it resolves an explicit Lean-source registration and checks the replacement against the original SHA-256. For a receipt naming `lean4/ProjectionObstruction/CAQD/Core.lean`, strict verification still looks up `ProjectionObstruction/CAQD/Core.olean` and compares its timestamp with the selected source. The relocation map currently registers the former snake_case math paths. [Rust receipt reader](../../../../../code/rust/po/receipts.rs) · [Relocation map](../../../../../dag/derivations/lean_receipt_relocations.json)
+| Public module under `ProjectionObstruction.CAQD` | Live DAG binding |
+| --- | --- |
+| `Core` | [TFQ-0606](../../../../../dag/v2/nodes/8a/tfq-0606.json) |
+| `Duhamel` | [TFQ-0610](../../../../../dag/v2/nodes/2f/tfq-0610.json) |
+| `LocalDecomposition` | [TFQ-0680](../../../../../dag/v2/nodes/d3/tfq-0680.json) |
+| `ErrorBound` | [TFQ-0679](../../../../../dag/v2/nodes/c2/tfq-0679.json) |
+| `ShortTimeRate` | [TFQ-0681](../../../../../dag/v2/nodes/71/tfq-0681.json) |
 
-The five reviewed math modules are `Core`, `Duhamel`, `LocalDecomposition`, `ErrorBound` and `ShortTimeRate`. Before retiring their `lean4` copies, register each old path against its byte-identical file here, route those original module names through the root Lake target, and rebind the five live DAG artifacts for TFQ-0606, TFQ-0610, TFQ-0679, TFQ-0680 and TFQ-0681. Verify that the umbrella and audit import the same declarations and that the frozen receipts pass with the old source files absent and the public compiled modules present. The existing ownership review retains `lean4/ProjectionObstruction/CAQD/AxiomAudit.lean` as the root verification fixture. Its caller must continue to reach all eleven checks when the five math implementations move. [Ownership decisions](../../../../../governance/lean/math_ownership/reviews/projection-obstruction.tsv) · [Core decision](../../../../../governance/lean/math_ownership/reviews.tsv) · [DAG source bindings](../../../../../dag/taxonomy/lean_source_bindings.tsv)
+Each historical proof receipt records its original `lean4` path and SHA-256. The Rust reader follows that path’s direct relocation, checks the source bytes and, in strict mode, checks the public compiled module and its timestamp. To replay all five receipts in strict mode from the repository root, run the following commands. [Relocations](../../../../../dag/derivations/lean_receipt_relocations.json) · [Receipt reader](../../../../../code/rust/po/receipts.rs)
 
-An isolated root Lake trial at `a7b6f5933d93a77d310c03d0774361175982d5d1` omitted the five original math files. A separate `ProjectionObstructionCAQDMath` library with `srcDir = "fm/lean/Math"` registered exactly `Core`, `Duhamel`, `LocalDecomposition`, `ErrorBound` and `ShortTimeRate` under their public `ProjectionObstruction.CAQD` names. The original `ProjectionObstruction` library used `roots = []` and the following globs.
-
-```toml
-globs = [
-  "ProjectionObstruction", "ProjectionObstruction.CAQD.AxiomAudit",
-  "ProjectionObstruction.Curvature.+", "ProjectionObstruction.DualWitness.+",
-  "ProjectionObstruction.Factorization.+", "ProjectionObstruction.GaugeRigidity.+",
-  "ProjectionObstruction.HigherCell.+", "ProjectionObstruction.OperatorNorm.+",
-  "ProjectionObstruction.Presheaf.+"
-]
+```sh
+lake build ProjectionObstruction
+OMEGA_REQUIRE_LEAN_ARTIFACTS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml \
+  -p omega_codex_kernels --test port_po canonical_caqd_sources_verify_the_historical_receipts
 ```
-
-With Lean 4.33.0, `lake query +ProjectionObstruction.CAQD.Core:lean` and the five analogous queries returned all five math paths under `fm/lean/Math` and the audit under `lean4`. A fresh `lake build ProjectionObstruction` completed all 49 jobs. A control retaining the old broad `ProjectionObstruction` root selected the five missing paths even after their explicit entries were removed. This trial supplies the Lake routing for the coordinated migration described above. The live root configuration still selects the original files.
 
 The root package pins Lean 4.33.0. The nested math package pins Lean 4.34.1 and has its own external dependencies and patches. Its full build remains unverified by this replay. This replay establishes 4.36.0 compatibility for the six core-only CAQD modules. A shared 4.36.0 pin still requires compatible dependency revisions and package-level checks for the remaining libraries, their consumers and their receipts. [Root pin](../../../../../lean-toolchain) · [Math package pin](../../lean-toolchain)
