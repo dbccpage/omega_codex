@@ -7,7 +7,7 @@
 
 ---
 
-The signed crossing provides a companion example of erasure. An exterior integer weight can read the reconstructed scalar after summing the row and column contributions. A request for either individual contribution requires retaining the branch label and sign. [Signed crossing and cost examples](../papers/paper.md#49-signed-tensor-reframing)
+The signed crossing provides a companion example of erasure. An exterior integer weight can read the reconstructed scalar after summing the row and column contributions. A request for either individual contribution requires retaining the branch label and sign. [Signed crossing and cost examples](from_u0_to_computation_paper.md#49-signed-tensor-reframing)
 
 ## Abstract
 

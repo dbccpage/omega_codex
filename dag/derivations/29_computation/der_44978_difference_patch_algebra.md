@@ -52,7 +52,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** `DER-44977` feeds this derivation via `negGadget`. It feeds `DER-44979`, `DER-44980`, and `DER-44982` (which upgrades this to strictly 3-uniform linear `×1` parsimonious realization), and motivates a bridge to `OWE-51`.
 - **Counterexamples / Excluded Scope** countermodel: Any relation breaking pole-flip symmetry (`R (!b) ≠ R b`) is excluded from `BoundaryRealized` (`boundaryRealized_poleFlip_invariant`); `twoEdgeTree` shows that even a 2-edge acyclic patch on 4 boundary ports yields non-uniform interior counts (`0`, `1`, and `2`); `BoundaryRealized` here permits repeated ports and non-unit multiplicities (strict linearity and `×1` parsimony are established separately in `DER-44982`). obstructs: Uniform constant-factor counting compression does not hold across arbitrary boundary patches, and realizing arbitrary pole-flip-invariant relations does not fix minimum patch size.
-- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/DifferencePatchAlgebra.lean) · [Lean receipt](evidence/lean_receipts/computation_difference_patch_algebra_verification.json) · [Working paper](../../../experiments/computation/witnessed_difference_erasure/paper.md)
+- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/DifferencePatchAlgebra.lean) · [Lean receipt](evidence/lean_receipts/computation_difference_patch_algebra_verification.json) · [Working paper](../../../experiments/computation/papers/witnessed_difference_erasure_paper.md)
 
 ## §1. Formal Content
 

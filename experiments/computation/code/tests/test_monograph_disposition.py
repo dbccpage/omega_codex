@@ -41,14 +41,14 @@ class MonographDisposition(unittest.TestCase):
         self.assertEqual(len(audits), 3)
         self.assertTrue(all(row["class"] == "CHECK" for row in audits))
         self.assertFalse(any(row["class"] == "DUPLICATE" for row in rows))
-        papers = [row for row in rows if row["path"].rsplit("/", 1)[-1] == "paper.md"]
+        papers = [row for row in rows if row["path"] in (disposition.LIVE, *disposition.HISTORICAL)]
         self.assertEqual(
             sorted((row["path"], row["class"]) for row in papers),
-            [
+            sorted([
                 (disposition.LIVE, "LIVE_MANUSCRIPT"),
                 (disposition.HISTORICAL[0], "HISTORICAL_MANUSCRIPT"),
                 (disposition.HISTORICAL[1], "HISTORICAL_MANUSCRIPT"),
-            ],
+            ]),
         )
 
     def test_second_live_manuscript_fails(self) -> None:

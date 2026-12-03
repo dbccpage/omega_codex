@@ -1,6 +1,6 @@
 # Claim-to-Evidence Ledger: Witnessed-Difference Erasure
 
-Every substantive claim in [`paper.md`](paper.md) is bound below to its epistemic status (`DERIVED`, `COUNTERMODEL`, `IMPORTED`, `OPEN`, `READING`), exact Lean 4.33.0 module and theorem names, axiom footprint, DAG node ID, and reproducible evidence artifact.
+Every substantive claim in [`paper.md`](witnessed_difference_erasure_paper.md) is bound below to its epistemic status (`DERIVED`, `COUNTERMODEL`, `IMPORTED`, `OPEN`, `READING`), exact Lean 4.33.0 module and theorem names, axiom footprint, DAG node ID, and reproducible evidence artifact.
 
 | Claim ID | Section | Claim Summary | Status | DAG Node | Formal / Executable Witness | Axioms / Checks |
 |---|---|---|---|---|---|---|

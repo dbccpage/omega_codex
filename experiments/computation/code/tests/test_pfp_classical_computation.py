@@ -725,7 +725,7 @@ class TestPfpClassicalComputation(unittest.TestCase):
 
     def test_textbook_audit_and_lean_axiom_receipt(self) -> None:
         """Lexical gap audit detects >=5 gaps; Lean axiom audit verifies >=50 clean theorems with zero Choice/sorry."""
-        tb = audit_textbook_definitions(PKG_ROOT.parent / "classical_computation_definitions.md")
+        tb = audit_textbook_definitions(PKG_ROOT.parents[1] / "papers" / "classical_computation_definitions.md")
         self.assertEqual(tb["audit_kind"], "lexical_substring_gap_audit")
         self.assertGreaterEqual(tb["smuggled_terms_detected"], 5)
         lean_audit_path = PKG_ROOT / "evidence" / "lean_axiom_audit.json"
@@ -1647,7 +1647,7 @@ class TestPfpClassicalComputation(unittest.TestCase):
             rel = entry["canonical_path"]
             self.assertTrue(rel.startswith("experiments/z_jhc/"), rel)
             self.assertIn(f"/blob/{pin_sha}/{rel}", entry["blob"])
-            p = REPO_ROOT / "experiments/computation/docs" / rel.removeprefix("experiments/z_jhc/")
+            p = REPO_ROOT / "experiments/computation/papers" / rel.removeprefix("experiments/z_jhc/")
             self.assertTrue(p.is_file(), f"Missing pinned file {rel}")
             raw = p.read_bytes()
             self.assertEqual(entry["byte_length"], len(raw))

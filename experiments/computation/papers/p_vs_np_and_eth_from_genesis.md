@@ -15,7 +15,7 @@ new DAG route. This manuscript has not received a fresh complete proof audit.
 
 </div>
 
-For a degree-three Boolean phase, the local bridge passes a parsimonious width-three formula and its bit length to a supplied counting procedure. The external time estimate also requires an implementation and a machine-cost argument. OWE-51 remains open. [Compiler, scaling and time terms](papers/paper.md#49-signed-tensor-reframing)
+For a degree-three Boolean phase, the local bridge passes a parsimonious width-three formula and its bit length to a supplied counting procedure. The external time estimate also requires an implementation and a machine-cost argument. OWE-51 remains open. [Compiler, scaling and time terms](from_u0_to_computation_paper.md#49-signed-tensor-reframing)
 
 ## Introduction
 
@@ -25,7 +25,7 @@ marks carries a universal machine, and that halting and normal-form reach are un
 ([computation proofs](computation_proofs.md), §1). The fermion-sign stage records
 signed sums, switching normal forms and an imported NP-hardness reduction
 (the historical fermion-sign source). The present Codex formalization of the
-integer signed-sum calculation is [DER-193](../../dag/derivations/29_computation/der_193_signed_sum_count.md). This note asks what lies
+integer signed-sum calculation is [DER-193](../../../dag/derivations/29_computation/der_193_signed_sum_count.md). This note asks what lies
 between those two facts: where, in the passage from the empty mark $\langle\rangle$ to a universal
 machine, the gap between finding and checking appears, why a sign appears as early as it does, and
 what the reported refutation of the Exponential Time Hypothesis would and would not change.
@@ -135,15 +135,15 @@ The exponential clock is one explicit terminating program with constant
 empty output and at least 2^|x| executed transitions. This establishes
 a program-level lower bound. A separation of language classes would
 require a bound against every permitted decider for a language. That
-question remains [OWE-51](../../atlas/atlas_claim_ledger.md#owe-51). The broader bridge remains [OWE-54](../../atlas/atlas_claim_ledger.md#owe-54).
-[DER-191](../../dag/derivations/29_computation/der_191_poly_time_classes.md) · [Multi-tape transport](../../lean4/OmegaCodex/WitnessedPackageComposition.lean#L8332) · [Exponential clock](../../lean4/OmegaCodex/WitnessedPackageComposition.lean#L8650)
+question remains [OWE-51](../../../atlas/atlas_claim_ledger.md#owe-51). The broader bridge remains [OWE-54](../../../atlas/atlas_claim_ledger.md#owe-54).
+[DER-191](../../../dag/derivations/29_computation/der_191_poly_time_classes.md) · [Multi-tape transport](../../../lean4/OmegaCodex/WitnessedPackageComposition.lean#L8332) · [Exponential clock](../../../lean4/OmegaCodex/WitnessedPackageComposition.lean#L8650)
 
 ## 3. The P/NP boundary inside a Genesis operation
 
 The Genesis refinement step adds a tag to a report to resolve conflicting pairs
 (the legacy Genesis proofs §1.4, `PG-REFINE-SEPARATES`, *Lean* for the
 separation; the colouring criterion is *Prose* there). A tag with values in $\{0,1\}^b$ resolves a
-conflict set $C$ exactly when the conflict graph $(A,C)$ has a proper colouring with $2^b$ colours. The current finite colouring correspondence is registered in [DER-192](../../dag/derivations/29_computation/der_192_tag_colouring.md).
+conflict set $C$ exactly when the conflict graph $(A,C)$ has a proper colouring with $2^b$ colours. The current finite colouring correspondence is registered in [DER-192](../../../dag/derivations/29_computation/der_192_tag_colouring.md).
 
 **Proposition 3.1** (*Prose* + *Imported*). Let the conflict graph have $n$ vertices and $m$ edges.
 
