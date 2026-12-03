@@ -42,4 +42,4 @@ The QCV companion credits Shor, Aharonov and Ben-Or, Kitaev, Knill–Laflamme–
 
 The authorization series credits Rice for the external theorem. Its finite-code examples, conditional decision-transport result and a Mathlib halting instance added during recovery have different scopes. TFQ-1333 still needs the general input-request parser, input convention and evaluation agreement. TFQ-1364 still needs the simulation from finite input tapes into its comparison machine. TFQ-1326 still needs measured or otherwise independently justified noise, ancilla supply, control and overhead for a named system.
 
-Carroll’s paper is attributed under CC BY 4.0. The local recurrence comparison, noise schedule and accepted-parser converse are additions in this review. [Original paper](../../../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md)
+Carroll’s paper is attributed under CC BY 4.0. The local recurrence comparison, noise schedule and accepted-parser converse are additions in this review. [Original paper](../../../../atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md)

@@ -26,7 +26,7 @@ The distinction can be tested on paper. Draw two points connected both ways. Era
 
 On three elements a single directed edge $a\to b$ is witnessed and irreflexive. Its two named ends miss the third element. A free involution on four elements can exchange two disjoint pairs, so choosing one orbit still misses two elements. Adding a fresh point via an injection can preserve every old relation while destroying full endpoint coverage. In the pointed construction grammar, permitting arbitrary constant output models would make every two satisfiable predicates mutually interpretable. Each limitation belongs to the stated class of maps.
 
-The unnamed exchange, a named data representation and a performed observation are separate obligations. The quantum manuscript additionally supplies states, interactions, a preparation and a measurement. None of the five modules supplies those physical terms. [Carroll’s manuscript](../../../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md)
+The unnamed exchange, a named data representation and a performed observation are separate obligations. The quantum manuscript additionally supplies states, interactions, a preparation and a measurement. None of the five modules supplies those physical terms. [Carroll’s manuscript](../../../../atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md)
 
 ## Lean / Rust / Receipt Pointers
 

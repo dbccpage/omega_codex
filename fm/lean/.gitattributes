@@ -20,3 +20,7 @@
 
 # Preserve the Creative Commons legal code as published, including its trailing blank line.
 /licenses/lemmata/CC-BY-4.0.txt -text whitespace=-blank-at-eof
+
+# U1 receipts retain the exact reviewed byte streams.
+/U1/*verification.json -text
+/U1/relocation.json -text whitespace=cr-at-eol

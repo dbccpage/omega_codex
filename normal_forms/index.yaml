@@ -1,6 +1,13 @@
 schema_version: smplx.nf.contract.index.v0
 contracts:
   active:
+  - nf.physics.cdt_fermion_sign_fsp
+  - nf.physics.cdt_kd_doubling_fsp
+  - nf.physics.cdt_overlap_fermions_fsp
+  - nf.physics.cdt_susy_witten_fsp
+  - nf.physics.cdt_topological_charge_fsp
+  - nf.physics.cdt_zolotarev_overlap_fsp
+  - nf.physics.wdwnf_fsp
   - nf.experimental.qm_classical
   - nf.change.bqnf_fermion_sign
   - nf.change.rational_quotient
@@ -27,6 +34,8 @@ contracts:
   - nf.ddc.trace_merkle
   - nf.operational.schema-totality
   draft:
+  - nf.change.bqnf_fsp
+  - nf.experimental.gauge_fsp
   - nf.ai.ascnf
   - nf.bridge.wir_relvar
   - nf.change.bqnf

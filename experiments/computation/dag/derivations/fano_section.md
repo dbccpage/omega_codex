@@ -16,7 +16,7 @@ Choosing the “none” column is a section: it supplies a legal completion for 
 
 ## Holds On (Terms)
 
-The parties stipulate the six report triples, equality of the three visible bits, a named order of hidden ports, and this particular sign function. A global flip of all bits preserves the sign. That symmetry still permits opposite signs among completions of the same pole. Jeremy H. Carroll's *Projection Obstruction for Factorized States*, §§7.5–7.6, similarly fixes a retained record and asks what a requested readout can do over its allowed completions. The Fano calculation uses Boolean reports and integer signs. The paper's phase and dynamics calculations supply their own state spaces and observables. [Carroll’s manuscript](../../../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md) · [Computation applications](projection_obstruction.md)
+The parties stipulate the six report triples, equality of the three visible bits, a named order of hidden ports, and this particular sign function. A global flip of all bits preserves the sign. That symmetry still permits opposite signs among completions of the same pole. Jeremy H. Carroll's *Projection Obstruction for Factorized States*, §§7.5–7.6, similarly fixes a retained record and asks what a requested readout can do over its allowed completions. The Fano calculation uses Boolean reports and integer signs. The paper's phase and dynamics calculations supply their own state spaces and observables. [Carroll’s manuscript](../../../../atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md) · [Computation applications](projection_obstruction.md)
 
 ## Discharges / Extends
 

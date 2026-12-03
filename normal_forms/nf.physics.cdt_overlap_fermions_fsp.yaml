@@ -1,12 +1,14 @@
 schema_version: smplx.nf.contract.v0
+schema_ref: ./_golden_nfs/normal_form_contract_schema.yaml
 contract_kind: form_contract
 identity:
-  id: nf.physics.cdt_overlap_fermions
-  name: 4D CDT Ginsparg-Wilson & Overlap Dirac Operator Normal Form
+  id: nf.physics.cdt_overlap_fermions_fsp
+  name: Overlap fermions and chiral residuals (FSP)
   short_name: CDT-OVERLAP-NF
   version: v0
   theory_status: proposed
   contract_status: active
+  status: active
   verification_status: executable
   family: physics
 classification:
@@ -68,20 +70,6 @@ terminal_route_map:
   GinspargWilsonLocalityObstruction: Escalate
   GinspargWilsonRelationBreach: Escalate
   ChiralInvarianceViolation: Escalate
-normalization:
-  kind: operational_contract
-  claim_scope: Operational evidence contract; no canonical representative, idempotence, or equivalence
-    completeness is established by its route predicates.
-  evidence: ../docs/normal_form_audit.md
-  withdrawal: The former verified label was unsupported as certification of normalization laws. Executable
-    means local diagnostic code exists, not that its physical assumptions or exactness are proved.
-  legacy_claim_boundary: Named physics identities and tolerance-based routes below are model declarations
-    or numerical diagnostics, not certified normal-form laws or general physical theorems.
-route_predicates:
-  gapped_chiral_preserved: ExactChiralOverlapPreserved
-  gapless_locality_obstruction: GinspargWilsonLocalityObstruction
-  gw_relation_breach: GinspargWilsonRelationBreach
-  chiral_violation: ChiralInvarianceViolation
 certification:
   certificate_required: false
   certificate_kind: null
@@ -92,3 +80,41 @@ certification:
 authorization:
   authorized_by: null
   certified_implies_authorized: false
+authority_effect: None
+extensions:
+  normalization:
+    kind: operational_contract
+    claim_scope: Operational evidence contract; no canonical representative, idempotence, or equivalence
+      completeness is established by its route predicates.
+    evidence: ../atlas/archive/quantum_like_files/fsp/docs/normal_form_audit.md
+    withdrawal: The former verified label was unsupported as certification of normalization laws. Executable
+      means local diagnostic code exists, not that its physical assumptions or exactness are proved.
+    legacy_claim_boundary: Named physics identities and tolerance-based routes below are model declarations
+      or numerical diagnostics, not certified normal-form laws or general physical theorems.
+  route_predicates:
+    gapped_chiral_preserved: ExactChiralOverlapPreserved
+    gapless_locality_obstruction: GinspargWilsonLocalityObstruction
+    gw_relation_breach: GinspargWilsonRelationBreach
+    chiral_violation: ChiralInvarianceViolation
+definition:
+  formal_statement: Measure the Ginsparg–Wilson residual, change in fermionic action, spectral gap and
+    index of a declared finite overlap operator.
+  quadrilateral:
+    qualifies_as_true_normal_form: false
+    anomaly_exclusion: un-isolated fermion doublers, broken Ginsparg-Wilson relation, violated Lüscher
+      chiral invariance, non-integer index traces, and long-range non-local couplings caused by closing
+      spectral gaps
+    lossless_join:
+      status: protected_invariant_only
+      reconstruction_target: protected_invariant
+      statement: The overlap construction supplies a finite operator whose chiral residual and index
+        can be measured. A measured residual does not reconstruct the input geometry.
+    dependency_preservation:
+      status: scoped_to_declared_inputs
+      statement: Chiral consistency, the gap, locality and the index depend on the same supplied operator.
+        Each uses its own criterion.
+    syntactic_decision:
+      status: instance_evidence_required
+      decision_subject: instance_constraint_check
+      statement: Compare the finite operator residual and action change with their tolerances and inspect
+        the gap and index diagnostics.

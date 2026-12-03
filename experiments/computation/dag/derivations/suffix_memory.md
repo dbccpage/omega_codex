@@ -16,7 +16,7 @@ Let $F$ be the required output and $r$ the record after a prefix. Deterministic 
 
 $$r(u)=r(v)\quad\Longrightarrow\quad F(uz)=F(vz)\quad\text{for every suffix }z.$$
 
-Jeremy H. Carroll's *Projection Obstruction for Factorized States* motivates the choice of test. On the five-site Ising ring one can retain every pair marginal and lose a three-site prediction. Here one can retain the correct answer at the current stopping point and still lack a sufficient state for the next input. The physical preparation and observable in the ring have their own terms. [Carroll, §7.8](../../../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md) · [Exact ring calculation](stack_projection.md#exact-check-on-the-ising-cycle)
+Jeremy H. Carroll's *Projection Obstruction for Factorized States* motivates the choice of test. On the five-site Ising ring one can retain every pair marginal and lose a three-site prediction. Here one can retain the correct answer at the current stopping point and still lack a sufficient state for the next input. The physical preparation and observable in the ring have their own terms. [Carroll, §7.8](../../../../atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md) · [Exact ring calculation](stack_projection.md#exact-check-on-the-ising-cycle)
 
 ## Discharges / Extends
 

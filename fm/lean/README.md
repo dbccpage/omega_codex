@@ -5,9 +5,9 @@ The [third-party licenses and attributions](licenses/README.md) identify the ups
 The [twelve-slice warrant-to-quantum derivation](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum.md) follows the local verdict through its acceptance law, binary channels and rational matrix readouts. The [bridge comparison](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum_bridges.json) records the checked instances under their original edge IDs.
 
 The [dependency spine](SPINE.md) explains the alternative roots, proved
-consequences, counterexamples, and open application bridges. The FM checkpoint indexes 562 Lean files. It builds 11 modules directly
+consequences, counterexamples, and open application bridges. The FM checkpoint indexes 566 Lean files. It builds 11 modules directly
 from `Math/` and resolves their four namespaced checkpoint dependencies under
-`PhaseKernels/` and `WitnessedDifference/`. The remaining 547 modules are
+`PhaseKernels/` and `WitnessedDifference/`. Ten modules belong to the [U1 Genesis program](U1/README.md). The remaining 541 modules are
 flat, including the four historical wrappers. Import a shared math module by
 its qualified name, for example `import Computation.CircuitCounting`.
 The original declaration namespaces are
@@ -19,10 +19,10 @@ Run this command from the repository root.
 lake -d fm/lean build CosmosCheckpoint SpineReplays
 ```
 
-The declared roots of these two libraries reach 82 flat modules and 2 shared implementations (84 source files)
+The two libraries reach 84 source files, including six under `U1/` and two shared implementations
 on Lean 4.33.0. Use `lake -d fm/lean build +ModuleName` for one module. The
 [verification receipt](checkpoint_verification.json) records the larger scoped
-build covering 250 source paths and links its inputs to the [Lake transcript](verification/source_walk_build.log.gz).
+build covering 254 source paths and links its inputs to the [Lake transcript](verification/source_walk_build.log.gz).
 The receipt records 11 of those paths under the former `fm/lean/math/` directory.
 The source audit checks their bytes under `fm/lean/Math/` and uses their recorded names to reproduce the original digest.
 The [Lean axiom output](verification/checkpoint_axioms.txt) lists the dependencies
@@ -151,6 +151,6 @@ From this directory, `lake build SpineReplays` rechecks the six bridge examples.
 
 ### Opening question for the debate
 
-Start at `B_PERFORMANCE`. Give each party the same view in a live exchange and in an exchange with one replayed answer. [EncounterPerformance](EncounterPerformance.lean) characterizes exactly which claims each can warrant from that view. [EncounterAlignment](EncounterAlignment.lean) asks what identifies the encounter the local entries refer to. At `B_RECIPROCAL`, the parties still have to say what binds an act they can both recognize to what each did here. `F2` supplies the separate mathematical comparison with a free, single-orbit partner.
+Start at `B_PERFORMANCE`. Give each party the same view in a live exchange and in an exchange with one replayed answer. [EncounterPerformance](EncounterPerformance.lean) characterizes exactly which claims each can warrant from that view. [EncounterAlignment](U1/EncounterAlignment.lean) asks what identifies the encounter the local entries refer to. At `B_RECIPROCAL`, the parties still have to say what binds an act they can both recognize to what each did here. `F2` supplies the separate mathematical comparison with a free, single-orbit partner.
 
 The [opening argument at B_RECIPROCAL](../../dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/B_RECIPROCAL.md) gives the shared-pencil example, the separate test for each voice, and the two one-sided replays.

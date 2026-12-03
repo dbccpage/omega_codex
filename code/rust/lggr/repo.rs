@@ -59,7 +59,7 @@ const PEA_PAPERS: &[(&str, &str)] = &[
     ("030_authority_firewall_and_verification_limits", "190_authority_firewall_and_verification_limits"),
 ];
 
-pub const PEA_ARCHIVE: &str = "atlas/archive/070_pea";
+pub const PEA_ARCHIVE: &str = "atlas/archive/002_finite_obstruction_calculus";
 
 const PAPER_COLLECTIONS: [(&str, &[(&str, &str)]); 2] = [
     ("atlas/archive/100_lggr", LGGR_PAPERS),
@@ -205,6 +205,7 @@ mod tests {
                 .unwrap_or_else(|err| panic!("read {}: {err}", directory.display()))
                 .map(|entry| entry.unwrap())
                 .filter(|entry| entry.file_type().unwrap().is_dir())
+                .filter(|entry| Root.relative(&entry.path()).starts_with("atlas/archive/papers/"))
                 .map(|entry| entry.file_name().to_string_lossy().into_owned())
                 .filter(|name| name != "_support")
                 .collect();

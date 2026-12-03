@@ -1,12 +1,14 @@
 schema_version: smplx.nf.contract.v0
+schema_ref: ./_golden_nfs/normal_form_contract_schema.yaml
 contract_kind: form_contract
 identity:
-  id: nf.physics.cdt_kd_doubling
-  name: 4D CDT Kähler-Dirac Fermion Doubling Resolution & Topological Spin Normal Form
+  id: nf.physics.cdt_kd_doubling_fsp
+  name: Kähler–Dirac projection and doubling (FSP)
   short_name: CDT-KD-DOUBLING-NF
   version: v0
   theory_status: proposed
   contract_status: active
+  status: active
   verification_status: executable
   family: physics
 classification:
@@ -66,20 +68,6 @@ terminal_route_map:
   KahlerDiracIndexObstruction: Escalate
   BoundaryNilpotenceBreach: Escalate
   NonIdempotentProjection: Escalate
-normalization:
-  kind: operational_contract
-  claim_scope: Operational evidence contract; no canonical representative, idempotence, or equivalence
-    completeness is established by its route predicates.
-  evidence: ../docs/normal_form_audit.md
-  withdrawal: The former verified label was unsupported as certification of normalization laws. Executable
-    means local diagnostic code exists, not that its physical assumptions or exactness are proved.
-  legacy_claim_boundary: Named physics identities and tolerance-based routes below are model declarations
-    or numerical diagnostics, not certified normal-form laws or general physical theorems.
-route_predicates:
-  flat_minimal_spinor: MinimalSpinorRecovered
-  curved_topological_obstruction: KahlerDiracIndexObstruction
-  nilpotence_breach: BoundaryNilpotenceBreach
-  non_idempotent: NonIdempotentProjection
 certification:
   certificate_required: false
   certificate_kind: null
@@ -90,3 +78,41 @@ certification:
 authorization:
   authorized_by: null
   certified_implies_authorized: false
+authority_effect: None
+extensions:
+  normalization:
+    kind: operational_contract
+    claim_scope: Operational evidence contract; no canonical representative, idempotence, or equivalence
+      completeness is established by its route predicates.
+    evidence: ../atlas/archive/quantum_like_files/fsp/docs/normal_form_audit.md
+    withdrawal: The former verified label was unsupported as certification of normalization laws. Executable
+      means local diagnostic code exists, not that its physical assumptions or exactness are proved.
+    legacy_claim_boundary: Named physics identities and tolerance-based routes below are model declarations
+      or numerical diagnostics, not certified normal-form laws or general physical theorems.
+  route_predicates:
+    flat_minimal_spinor: MinimalSpinorRecovered
+    curved_topological_obstruction: KahlerDiracIndexObstruction
+    nilpotence_breach: BoundaryNilpotenceBreach
+    non_idempotent: NonIdempotentProjection
+definition:
+  formal_statement: Test a finite Kähler–Dirac complex, its orientifold and its spinor projector against
+    the declared nilpotence, trace and commutator conditions.
+  quadrilateral:
+    qualifies_as_true_normal_form: false
+    anomaly_exclusion: un-isolated fermion species proliferation, broken boundary nilpotence d^2 !=
+      0, non-idempotent spinor projections, and conflation of flat-space flavor reduction with curved-space
+      topological spin geometry
+    lossless_join:
+      status: protected_invariant_only
+      reconstruction_target: protected_invariant
+      statement: The image of the supplied projector retains its selected spinor components. Components
+        in the kernel cannot be recovered from that image.
+    dependency_preservation:
+      status: scoped_to_declared_inputs
+      statement: Nilpotence, rank, idempotence and commutation with the Dirac operator each require
+        a check on the supplied matrices.
+    syntactic_decision:
+      status: instance_evidence_required
+      decision_subject: instance_constraint_check
+      statement: Evaluate the matrix residuals and trace at the stated tolerances. Flat and curved complexes
+        have distinct commutator routes.

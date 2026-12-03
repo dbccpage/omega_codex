@@ -1,6 +1,6 @@
 name = "Eschaton"
 version = "0.1.0"
-defaultTargets = ["CosmosCheckpoint", "SpineReplays"]
+defaultTargets = ["CosmosCheckpoint", "SpineReplays", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks"]
 
 [[lean_lib]]
 name = "CosmosCheckpoint"
@@ -9,19 +9,14 @@ roots = [
   "BinaryCoordinates",
   "Checkpoint",
   "Compression",
-  "ComputationDescent",
   "CorrectionCensus",
   "CorrectionOrigins",
   "DerivationBasic",
   "DiffInterface",
-  "EncounterAlignment",
   "EncounterAttestation",
-  "EncounterCollision",
   "EncounterPerformance",
-  "Eschaton",
   "FixedReader",
   "ObsDescent",
-  "PartialObservation",
   "OccasionNameBinding",
   "PartnerNameWarrant",
   "PartnerOrbitCoverage",
@@ -30,7 +25,6 @@ roots = [
   "DifferenceVocabulary",
   "PrimitiveVocabulary",
   "ReaderCorpusReuse",
-  "ReciprocalHandoff",
   "ReportReader",
   "TwoSidedCorrection",
   "TwoSidedCorrectionControls",
@@ -49,6 +43,20 @@ roots = [
   "DiagonalErasure",
   "SquareGramRepair",
 ]
+
+[[lean_lib]]
+name = "GenesisFoundations"
+srcDir = "U1"
+roots = ["ComputationDescent", "EncounterAlignment", "EncounterCollision", "Eschaton", "PartialObservation", "ReciprocalHandoff"]
+
+[[lean_lib]]
+name = "GenesisPrototype"
+srcDir = "U1"
+
+[[lean_lib]]
+name = "U1ContactChecks"
+srcDir = "U1"
+roots = ["LocalContactWarrant", "ContactHandoff", "FixedCueResponse"]
 
 [[lean_lib]]
 name = "SpineReplays"

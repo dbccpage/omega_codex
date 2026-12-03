@@ -1,12 +1,14 @@
 schema_version: smplx.nf.contract.v0
+schema_ref: ./_golden_nfs/normal_form_contract_schema.yaml
 contract_kind: form_contract
 identity:
-  id: nf.physics.cdt_fermion_sign
-  name: 4D CDT Fermionic Grassmann Path Integrals & BQNF Sign Normal Form
+  id: nf.physics.cdt_fermion_sign_fsp
+  name: Finite determinant signs and cancellation (FSP)
   short_name: CDT-FSIGN-NF
   version: v0
   theory_status: proposed
   contract_status: active
+  status: active
   verification_status: executable
   family: physics
 classification:
@@ -33,7 +35,7 @@ purpose:
   - discrete_dirac_operator
   - grassmann_determinant_signs
   - bqnf_cochain_involution_witness
-  - banach_quotient_norm_bounds
+  - banach_quotient_norm_diagnostic
   - fermionic_partition_functions
   erased_structure:
   - continuous_spinor_manifolds
@@ -46,10 +48,10 @@ purpose:
 declarations_required:
 - dirac_operator: "anti-Hermitian discrete or K\xE4hler-Dirac operator D[T] on simplicial complex"
 - grassmann_path_integral: Berezin integral over Grassmann variables yielding det(D[T])
-- fermion_sign: sign of real part of determinant sgn(Re(det(D))) in {-1, 1}
+- fermion_sign: sign of a nonzero real determinant in {-1, 1}; a zero determinant has zero weight
 - bqnf_involution_witness: pairing involution Xi satisfying involutive, fixed-point-free, sign-reversing,
     and weight-preserving conditions
-- banach_quotient_norm: Phi_1 = inf_alpha ||c_1 - d_0 alpha||_1 bounding average sign <Sign>
+- banach_quotient_norm: Phi_1 = inf_alpha ||c_1 - d_0 alpha||_1 as a separate quotient diagnostic
 validation_criteria:
 - dirac_antihermitian: discrete Dirac operator satisfies D^dagger = -D or (gamma^5 D)^dagger = gamma^5
     D
@@ -68,25 +70,6 @@ terminal_route_map:
   OpenSignObstruction: Escalate
   InvalidInvolutionWitness: Refuse
   DivergentSignDecay: Escalate
-normalization:
-  kind: operational_contract
-  claim_scope: Operational evidence contract; no canonical representative, idempotence, or equivalence
-    completeness is established by its route predicates.
-  evidence: ../docs/normal_form_audit.md
-  withdrawal: The former verified label was unsupported as certification of normalization laws. Executable
-    means local diagnostic code exists, not that its physical assumptions or exactness are proved.
-  legacy_claim_boundary: Named physics identities and tolerance-based routes below are model declarations
-    or numerical diagnostics, not certified normal-form laws or general physical theorems.
-  withdrawn_claims:
-  - The proposed bound average_sign >= 1 - Phi_1 / norm(c1) is false without a model-specific bridge;
-    d0=identity and signs=(+1,-1) with equal magnitudes gives Phi_1=0 and average_sign=0.
-  - Taking sign(Re(det(D))) does not represent a complex determinant phase; restrict the sign formulation
-    to real determinants.
-route_predicates:
-  exact_involution: ExactCancellation
-  bounded_obstruction: OpenSignObstruction
-  invalid_witness: InvalidInvolutionWitness
-  divergent_decay: DivergentSignDecay
 certification:
   certificate_required: false
   certificate_kind: null
@@ -97,3 +80,46 @@ certification:
 authorization:
   authorized_by: null
   certified_implies_authorized: false
+authority_effect: None
+extensions:
+  normalization:
+    kind: operational_contract
+    claim_scope: Operational evidence contract; no canonical representative, idempotence, or equivalence
+      completeness is established by its route predicates.
+    evidence: ../atlas/archive/quantum_like_files/fsp/docs/normal_form_audit.md
+    withdrawal: The former verified label was unsupported as certification of normalization laws. Executable
+      means local diagnostic code exists, not that its physical assumptions or exactness are proved.
+    legacy_claim_boundary: Named physics identities and tolerance-based routes below are model declarations
+      or numerical diagnostics, not certified normal-form laws or general physical theorems.
+    withdrawn_claims:
+    - The proposed bound average_sign >= 1 - Phi_1 / norm(c1) is false without a model-specific bridge;
+      d0=identity and signs=(+1,-1) with equal magnitudes gives Phi_1=0 and average_sign=0.
+    - Taking sign(Re(det(D))) does not represent a complex determinant phase; restrict the sign formulation
+      to real determinants.
+  route_predicates:
+    exact_involution: ExactCancellation
+    bounded_obstruction: OpenSignObstruction
+    invalid_witness: InvalidInvolutionWitness
+    divergent_decay: DivergentSignDecay
+definition:
+  formal_statement: For a finite model with a real determinant, a supplied fixed-point-free involution
+    cancels opposite-sign rows of equal weight.
+  quadrilateral:
+    qualifies_as_true_normal_form: false
+    anomaly_exclusion: un-isolated sign problem divergences, unverified determinant sign flips, unbounded
+      fermion sign fluctuations, and conflation of statistical sign cancellation with topological pairing
+      invariants
+    lossless_join:
+      status: protected_invariant_only
+      reconstruction_target: protected_invariant
+      statement: Adding the surviving signed rows recovers the original signed sum once all pairs pass
+        the involution check.
+    dependency_preservation:
+      status: scoped_to_declared_inputs
+      statement: Cancellation depends on both the sign and the weight of each pair. The quotient distance
+        alone places no lower bound on the average sign.
+    syntactic_decision:
+      status: instance_evidence_required
+      decision_subject: instance_constraint_check
+      statement: Check that the supplied pairing is an involution without fixed points and compare the
+        signs and weights of its pairs.
