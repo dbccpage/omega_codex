@@ -2,7 +2,7 @@ import csv
 import unittest
 from unittest.mock import patch
 
-from experiments.noah_invariant_systems_mub.inventory import build
+from experiments.mub_derivations.inventory import build
 
 
 class LeanInventoryTests(unittest.TestCase):
@@ -31,3 +31,13 @@ class LeanInventoryTests(unittest.TestCase):
         for original, flat in expected.items():
             with self.subTest(original=original):
                 self.assertEqual(rows[original], "fm/lean/MUB/" + flat)
+        relocated_experiment = [
+            (orig, curr)
+            for orig, curr in rows.items()
+            if orig.startswith(build.LEGACY_PROJECT.as_posix() + "/")
+        ]
+        self.assertEqual(len(relocated_experiment), 14)
+        for orig, curr in relocated_experiment:
+            with self.subTest(original=orig):
+                self.assertEqual(curr, build.relocate_project_path(orig))
+                self.assertTrue((build.ROOT / curr).is_file())
