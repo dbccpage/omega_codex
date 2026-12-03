@@ -5,57 +5,8 @@ use crate::native::exact::d6_exact_curvature_cochain::{
 use engine_number_theory::cyclotomic::Cyc24;
 use serde::Serialize;
 
-type GammaVec = [i64; 6];
-
-pub fn gamma1_permutations() -> Vec<GammaVec> {
-    let base = [1i64, 1, 1, -1, -1, -1];
-    let mut perms = Vec::new();
-    for_each_perm_of_multiset(&base, &mut perms);
-    perms.sort();
-    perms.dedup();
-    perms
-}
-
-pub fn gamma2_permutations() -> Vec<GammaVec> {
-    let base = [3i64, 3, 3, -3, -3, -3];
-    let mut perms = Vec::new();
-    for_each_perm_of_multiset(&base, &mut perms);
-    perms.sort();
-    perms.dedup();
-    perms
-}
-
-fn for_each_perm_of_multiset(base: &[i64; 6], out: &mut Vec<GammaVec>) {
-    let mut arr = *base;
-    arr.sort();
-    loop {
-        out.push(arr);
-        if !next_permutation(&mut arr) {
-            break;
-        }
-    }
-}
-
-fn next_permutation(arr: &mut [i64; 6]) -> bool {
-    let n = arr.len();
-    if n <= 1 {
-        return false;
-    }
-    let mut i = n - 1;
-    while i > 0 && arr[i - 1] >= arr[i] {
-        i -= 1;
-    }
-    if i == 0 {
-        return false;
-    }
-    let mut j = n - 1;
-    while arr[j] <= arr[i - 1] {
-        j -= 1;
-    }
-    arr.swap(i - 1, j);
-    arr[i..].reverse();
-    true
-}
+use omega_mub_math::balanced_words::GammaVec;
+pub use omega_mub_math::balanced_words::{gamma1_permutations, gamma2_permutations};
 
 fn cyc_int_pow(entry: &Cyc24, exp: i64) -> Cyc24 {
     let mut prod = Cyc24::one();

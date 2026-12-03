@@ -8,6 +8,7 @@ members = [
     "math/category_theory",
     "math/linear_algebra",
     "math/number_theory",
+    "math/mub",
     "math/homotopy_type_theory",
     "fusion_categories",
     "functional",

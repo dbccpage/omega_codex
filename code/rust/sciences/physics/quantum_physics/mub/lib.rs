@@ -5,18 +5,10 @@
 //! exact crate-level invariants on terms of explicit algebraic identities over `Q(zeta_24)`.
 
 extern crate self as omega_mub;
-#[path = "../../../../math/mub/agreement.rs"]
-pub mod agreement;
-#[path = "../../../../math/mub/center_locus.rs"]
-pub mod center_locus;
-#[path = "../../../../math/mub/cube_fibers.rs"]
-pub mod cube_fibers;
-#[path = "../../../../math/mub/frame_potential.rs"]
-pub mod frame_potential;
-#[path = "../../../../math/mub/quaternionic_quartet.rs"]
-pub mod quaternionic_quartet;
-#[path = "../../../../math/mub/two_circulant.rs"]
-pub mod two_circulant;
+pub use omega_mub_math::{
+    agreement, center_locus, cube_fibers, frame_potential, quaternionic_quartet, two_circulant,
+};
+
 pub mod deep_run;
 pub mod dita_torus_replay;
 pub mod invariant_systems;
@@ -254,6 +246,18 @@ pub fn verify_mub_crate_invariants() -> Result<(), String> {
 #[cfg(test)]
 mod crate_tests {
     use super::*;
+
+    #[test]
+    fn canonical_frame_potential_matches_the_math_library() {
+        use crate::native::exact::mub6_frame_potential::{
+            canonical_candidate_bases, compute_total_frame_potential,
+        };
+        let bases = canonical_candidate_bases();
+        let experiment = compute_total_frame_potential(&bases);
+        let math = omega_mub_math::frame_potential::certify_frame_potential(Default::default())
+            .expect("finite exact frame potential");
+        assert_eq!(experiment.to_string(), math.total);
+    }
 
     #[test]
     fn test_mub_crate_invariants() {

@@ -2314,6 +2314,7 @@ dependencies = [
  "num-integer",
  "num-rational",
  "num-traits",
+ "omega_mub_math",
  "proc-macro2",
  "pyo3",
  "serde",
@@ -2321,6 +2322,19 @@ dependencies = [
  "sha2 0.10.9",
  "syn 2.0.119",
  "thiserror",
+]
+
+[[package]]
+name = "omega_mub_math"
+version = "0.1.0"
+dependencies = [
+ "engine_number_theory",
+ "flate2",
+ "num-bigint",
+ "num-rational",
+ "num-traits",
+ "serde",
+ "sha2 0.10.9",
 ]
 
 [[package]]

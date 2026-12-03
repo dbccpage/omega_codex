@@ -20,6 +20,7 @@ python = ["dep:pyo3"]
 extension-module = ["python", "pyo3/extension-module"]
 
 [dependencies]
+omega_mub_math = { path = "../../../../math/mub" }
 engine_policy = { path = "../../../../core/policy" }
 engine_kernel = { path = "../../../../core/kernel" }
 nalgebra = "0.33"

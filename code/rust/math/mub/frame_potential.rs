@@ -225,13 +225,6 @@ mod tests {
         assert!(report.welch_bound_satisfied);
         assert!(report.bases_orthonormal);
         assert!(!report.nonexistence_established);
-        let native_bases =
-            crate::native::exact::mub6_frame_potential::canonical_candidate_bases();
-        let native_total =
-            crate::native::exact::mub6_frame_potential::compute_total_frame_potential(
-                &native_bases,
-            );
-        assert_eq!(native_total, BigRational::from_integer(45.into()));
     }
 
     #[test]
