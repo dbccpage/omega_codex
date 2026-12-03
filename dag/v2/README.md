@@ -13,7 +13,7 @@ This directory holds the sharded, doubly-linked, fail-closed Derivation DAG v2 s
 - `terms_docs/<hh>/<doc_slug>.json`: Standalone `EdgeTermsDoc` evidence records referenced by `edge_terms_docs[]`.
 - `proposals/pending/` and `proposals/rejected/`: Staged `QUARANTINED_UNVERIFIED` or rejected proposals.
 - `receipts/gates/` and `receipts/migration_v1_to_v2_receipt.json`: Sovereign `GateReceipt` and migration audit receipts.
-- `tools/migrate_v1_to_v2.py` and `tools/test_migrate_v1_to_v2.py`: Deterministic v1-to-v2 migrator and unit tests.
+- Companion Python tooling & tests live under [`operations/dag/v2_tools/`](../../operations/dag/README.md) (`migrate_v1_to_v2.py`, `repair_evidence_paths.py`, `rebuild_f2_replay_sources.py`, and their test suites).
 
 ## Core Invariants
 

@@ -20,7 +20,13 @@ from apps.codex_search.atlas.use_cases.build_dag_v2_reader import (
 )
 from apps.codex_search.atlas.use_cases.render_pilot_pages import RenderPilotPagesUseCase
 
-PILOT_MANIFEST = "plans/dag_v2/pilot_current_manifest.json"
+PILOT_MANIFEST = "apps/codex_search/atlas/pilot_manifests/pilot_current_manifest.json"
+PILOT_MANIFEST_CANDIDATES = (
+    PILOT_MANIFEST,
+    "apps/codex_search/atlas/pilot_manifests/pilot_source_manifest.json",
+    "plans/dag_v2/pilot_current_manifest.json",
+    "plans/dag_v2/pilot_source_manifest.json",
+)
 READING_GUIDES = "apps/codex_search/atlas/reading_guides"
 
 
@@ -99,9 +105,12 @@ def build_reader_site(repo: Path, revision: str, out: Path, *, site_root: bool =
         mode, _, name = entry.partition("\t")
         if mode.startswith("100"):
             atlas_files.append(f"atlas/{name}")
-    pilot_manifest = PILOT_MANIFEST
-    if not _git(repo, "ls-tree", commit, "--", pilot_manifest):
-        pilot_manifest = "plans/dag_v2/pilot_source_manifest.json"
+    pilot_manifest = next(
+        (candidate for candidate in PILOT_MANIFEST_CANDIDATES if _git(repo, "ls-tree", commit, "--", candidate)),
+        None,
+    )
+    if pilot_manifest is None:
+        raise FileNotFoundError(f"No pilot manifest found at revision {commit}")
     manifest = json.loads(_git(repo, "show", f"{commit}:{pilot_manifest}"))
     paths = {"dag/v2/nodes", "dag/v2/edges", pilot_manifest, *atlas_files}
     for page in manifest["pages"]:

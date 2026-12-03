@@ -1,0 +1,84 @@
+# 03 — Subject Taxonomy, Multi-Domain Extensions & Estate Crosswalks
+
+- **AuthorityEffect:** None.
+- **Primary sources:** [`dag/taxonomy/README.md`](../../dag/taxonomy/README.md), [`operations/dag/taxonomy/catalogue.py`](../../operations/dag/taxonomy/catalogue.py), [`dag/taxonomy/subject_systems.json`](../../dag/taxonomy/subject_systems.json), [`dag/taxonomy/vocabulary.json`](../../dag/taxonomy/vocabulary.json), [`dag/taxonomy/summary.json`](../../dag/taxonomy/summary.json), [`dag/v2/schemas/taxonomy_extension.schema.json`](../../dag/v2/schemas/taxonomy_extension.schema.json).
+
+---
+
+## 1. Purpose: Subject Classification Without Folder Silos
+
+[`dag/taxonomy/`](../../dag/taxonomy/README.md) stores the controlled-vocabulary topic registries, statement review ledgers, and generated TSV crosswalks across `dag/derivation_dag.json` and the physical repository—without requiring physical folders to mirror every subject hierarchy (a single claim can span mathematics, physics, and computer science, and one Lean/Rust file can support multiple DAG nodes). Its executable Python generator, comparison script, and unit tests live in [`operations/dag/taxonomy/`](../../operations/dag/README.md).
+
+Every generated taxonomy table is bound to the LF-normalized SHA-256 of `dag/derivation_dag.json` (`dag_sha256_lf`: `646d5dd1eabfa49dd69dc5606f64167dfe07bfcaf57dff146fb2fc1d618c3f7d` at `HEAD`). If a reviewed node statement changes, `operations/dag/taxonomy/catalogue.py generate` / `check` fails on that claim ID until a new statement review is recorded.
+
+---
+
+## 2. Pluggable Subject Systems & Vocabulary Extensions
+
+[`subject_systems.json`](../../dag/taxonomy/subject_systems.json) and [`vocabulary_extensions/*.json`](../../dag/taxonomy/vocabulary_extensions/) conform to [`dag/v2/schemas/taxonomy_extension.schema.json`](../../dag/v2/schemas/taxonomy_extension.schema.json). Seven subject systems are registered:
+
+| `system` | `domain` | `code_pattern` | `cross_domain_default_edge` | Vocabulary Coverage |
+|---|---|---|---|---|
+| `MSC2020` | Mathematics | `^[0-9]{2}(?:[A-Z](?:[0-9]{2})?)?$` | `derives` | `76` entries in `vocabulary.json` |
+| `PhySH` | Physics | `^[0-9a-f-]{36}$` | `motivates_bridge` | `7` entries in `vocabulary.json` |
+| `PhilPapers` | Philosophy | `^[a-z0-9-]+$` | `motivates_bridge` | `6` entries in `vocabulary.json` |
+| `ACM_CCS` | ComputerScience | `^[0-9]{8}$` | `derives` | `3` entries in `vocabulary_extensions/cs_acm_ccs.json` |
+| `IEEE` | Engineering | `^[A-Za-z0-9._:/-]+$` | `motivates_bridge` | `3` entries in `vocabulary_extensions/engineering_ieee.json` |
+| `MeSH` | Medicine | `^(?:[DCGM][0-9]{6,9}\|[A-Z][0-9]{2}(?:\.[0-9]{3})*)$` | `motivates_bridge` | `3` entries in `vocabulary_extensions/medicine_mesh.json` |
+| `ATLA` | Theology | `^[A-Za-z0-9._:/-]+$` | `motivates_bridge` | `3` entries in `vocabulary_extensions/theology_atla.json` |
+
+Each node carries one **primary** subject and zero or more **secondary** subjects, plus a **claim_role** (e.g., construction, characterization, impossibility result, countermodel, verification procedure, open obligation) and a **descriptive_slug** (`^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$`). Notice the distinction between **subject** and **method**: using Lean 4 to verify a Gauss–Bonnet identity makes Lean the evidence method for a geometry claim, whereas proving soundness of a finite proof checker belongs under mechanization of proofs (`MSC2020 68V15` / `03B35`).
+
+---
+
+## 3. Review Governance & Comparison Bases
+
+[`dag/taxonomy/summary.json`](../../dag/taxonomy/summary.json) records exact review coverage across all `4,802` canonical nodes:
+
+- **`topic_review` states:**
+  - `statement-reviewed` (`4,433`): Direct human/source review of the claim statement, binding `reviewed_statement_sha256`, primary/secondary subjects, descriptive slug, and rationale in [`reviews.json`](../../dag/taxonomy/reviews.json).
+  - `identical-claim-text` (`335`): Inherits classification along an unqualified affirmative discharge edge whose source, target, normalized text, and edge-note SHA-256 are pinned in [`inherited_discharges.json`](../../dag/taxonomy/inherited_discharges.json).
+  - `reviewed-catalogue-record` (`34`): Bundled or diffuse registration with no single primary subject, keeping its intake role and rationale.
+- **`review_comparison` bases (`reviewed_against`):**
+  1. `recorded-discharge` (`674`): Requires an affirmative discharge link and binds the edge note's SHA-256.
+  2. `shared-lean-declarations` (`72`): Shares registered Lean file, module, and declaration set while classifying each statement on its own terms (`OWE-7115` vs. `DER-16203`).
+  3. `original-host-replay` (`36`): Links an open native obligation (`OWE-4595`) to a classical-host replay (`DER-24595`) without closing the native obligation.
+  4. `priced-obligation-counterexample` (`12`): Links a priced obligation (`OWE-4603`) to a checked countermodel.
+  5. `recorded-correction` (`2`): Preserves primary-source corrections (`OWE-6037`, `OWE-6091`) beside historical intake wording.
+
+### Naming Conventions Checked by `catalogue.py`
+
+- **Derivations:** `der_<number>_<topic>.md` or `owe_<number>_<topic>.md` (or a folder of the same stem with `README.md`).
+- **Lean 4:** `PascalCase` filenames and import directories (`lean4/...`).
+- **Rust:** `snake_case` module filenames and `UpperCamelCase` types (`code/rust/...`).
+
+---
+
+## 4. Inventory & Crosswalk Files in `dag/taxonomy/`
+
+| File | Key & Purpose |
+|---|---|
+| [`dag_subjects.tsv`](../../dag/taxonomy/dag_subjects.tsv) | Claim-first master table (`4,802` rows): joins `dag_id` to `bucket`, `status_detail`, `dag_layer`, `source_stage`, `claim_role`, `topic_review`, `primary`, `secondary`, `descriptive_slug`, `reviewed_against`, `review_comparison`, and `rationale`. |
+| [`subject_claims.tsv`](../../dag/taxonomy/subject_claims.tsv) | Subject-first reverse index: keyed by `(system, code, subject_key)` listing each assigned claim's role, descriptive derivation stem, and registered `document_references`, `lean_sources`, `rust_sources`, `rust_checks`, and `registered_receipts`. |
+| [`artifact_references.tsv`](../../dag/taxonomy/artifact_references.tsv) | Every directly registered or relocated artifact (`4,774` tracked references) with `artifact_role`, `resolution`, `current_path`, `id_count`, and `dag_ids`. |
+| [`file_estate.tsv`](../../dag/taxonomy/file_estate.tsv) & [`estate_folders.tsv`](../../dag/taxonomy/estate_folders.tsv) | Full file and folder inventory across the 7 `ESTATE_ROOTS` (`dag/derivations`, `code/rust`, `lean4`, `atlas/archive`, `experiments`, `normal_forms`, `education`), classifying files as `direct-reference`, `verified-relocation`, or `no-direct-reference` plus `name_style` and `linked_reviewed_subjects`. |
+| [`derivation_folders.tsv`](../../dag/taxonomy/derivation_folders.tsv) | Derivation-only folder rollup (`tracked_files_below`, `referenced_files_below`, `dag_ids_linked_below`). |
+| [`source_ids.tsv`](../../dag/taxonomy/source_ids.tsv) & [`source_stage_topics.json`](../../dag/taxonomy/source_stage_topics.json) | Tracks the pinned embedded TFQM source graph (`1,026` source nodes, `609` with stage context) and maps TFQM stage names to controlled subjects without equating raw ID collisions with claim identity. |
+| [`lean_source_bindings.tsv`](../../dag/taxonomy/lean_source_bindings.tsv) & [`lean_migration_binding_audit.tsv`](../../dag/taxonomy/lean_migration_binding_audit.tsv) | Compares every registered Lean source path and SHA-256 (`968` active matches) against its verification receipt and pre-migration commit history. |
+| [`normal_form_sources.tsv`](../../dag/taxonomy/normal_form_sources.tsv) | Binds normal-form retirement obligations to source YAML and archived JSON SHA-256 hashes under `normal_forms/`. |
+| [`atlas_relocations.tsv`](../../dag/taxonomy/atlas_relocations.tsv) | Audits the `33` Atlas summaries relocated into `dag/derivations/.../atlas_summaries/` with identical Git blobs. |
+| [`inventory_comparison.json`](../../dag/taxonomy/inventory_comparison.json) & [`inventory_path_differences.tsv`](../../dag/taxonomy/inventory_path_differences.tsv) | Path reconciliation against historical directory inventories (`compare_inventory.py`). |
+
+---
+
+## 5. How Taxonomy Flows Into `dag/v2/`, PostgreSQL & Queries
+
+1. **Migration (`migrate_v1_to_v2.py`):** Embeds each claim's `subjects[]`, `claim_role`, and `taxonomy_review` (including `reviewed_statement_sha256` and `slug`) directly into every `DagNodeV2` JSON file under `dag/v2/nodes/`.
+2. **Rust gate (`dag_v2_gate`):** Check #9 (`TAXONOMY_REVIEW_CURRENT`) validates every `SubjectRef` against `subject_systems.json` + `vocabulary_extensions/*.json` patterns and verifies `reviewed_statement_sha256 == node.statement_sha256` whenever a statement review is present.
+3. **PostgreSQL ingestion (`PostgresGitDagSync`):**
+   - Populates `omega_memory.subject_systems` from `dag/taxonomy/subject_systems.json` (failing closed if existing metadata differs without explicit versioning).
+   - Populates `omega_memory.claim_versions` (`primary_subject_key`, `primary_subject_code`, `claim_role`, `descriptive_slug`, `subject_taxonomy` JSONB) and updates the stored weighted `fts_doc` `TSVECTOR` (giving weight `A` to `claim_id`, `code`, `primary_subject_code`, `descriptive_slug`, and `title`).
+   - Populates `omega_memory.claim_subjects` with every `primary` and `secondary` subject row, indexed by `(subject_key, claim_version)` and `(subject_code, claim_version)`.
+4. **Subject-scoped retrieval (`omega_memory.py`):**
+   - `get-result <descriptive_slug>` resolves a claim directly by its taxonomy slug.
+   - `search <query> --subject <filter>` and `work-queue --subject <filter>` call `omega_memory.hybrid_search_claims_filtered(...)` (or the `eligible_claims` CTE in `PostgresResearchMemoryStore`), which filters by `descriptive_slug`, `primary_subject_key/code`, `claim_subjects` key/system/code/label substring, or hierarchical code prefixes (`MSC2020`, `ACM_CCS`, `MeSH`) **inside** both `fts` and `vec` CTEs before `LIMIT` so higher-ranked results in unrelated fields never crowd out matches in the requested subject.
