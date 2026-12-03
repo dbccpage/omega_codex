@@ -1,6 +1,6 @@
 ---
 name: techne-deep-paper-composition-hasher
-description: "Hash normalized Markdown formulas and prose claims. Record a TeX match only when that digest is equal."
+description: "Extract Markdown formulas and prose claims, hash their normalized text, and record a TeX match only when that digest is equal. PDF text presence and zip membership are separate checks."
 operad_source_colours: ["Paper", "Code", "Proof"]
 operad_target_colour: "Receipt"
 operad_arity: 3
