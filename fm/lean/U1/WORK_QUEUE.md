@@ -1,6 +1,24 @@
 # U1 work queue
 
-The [fixed-cue choice test](#fixed-cue-choice-test) records the latest result. The [Genesis source map](#where-the-five-genesis-sources-live) locates the five historical modules and their maintained counterparts.
+Start with the [joined Genesis program](#joined-genesis-program). The [fixed-cue choice test](#fixed-cue-choice-test) gives the experiment behind its attribution counterexample. The [Genesis source map](#where-the-five-genesis-sources-live) locates the five historical modules and their maintained counterparts.
+
+## Joined Genesis program
+
+| Claim field | Result |
+| --- | --- |
+| Statement | For any finite `Derivation.Regime`, replaying `program` from `genesisP` produces a declared table. Two registered positions have the same reading exactly when every well-formed original context gives equivalent derivability judgments. A person with the reading can warrant precisely the claims true at every position sharing it. |
+| Holds on | The regime supplies the data count, form arities, explicit instances and rules. The original interpreter starts live and licensed. The program registers `0 … n−1`, declares an empty table, asserts, retains and protects every distinct ordered pair, and sets a budget of one before every proposed column. Position and reading must refer to the same roster. |
+| Discharges or extends | Joins the archive’s [definition of contextual collapse](../DerivationBasic.lean), the [research enumerator](../Ignition.lean), the [passage interpreter](../PrimitivePassage.lean), [typed trace erasure](../TraceAlgebra.lean) and [quotient reader](../ReaderCorpusReuse.lean). `returned_context_sound` verifies the particular separating context returned to a reader. `compiled_fixed_reader` transports one supplied class-constant bit through the quotient for every claim and pointed history. |
+| Counterexample and excluded inference | The reachable singleton repair identifies a formal position. At a switched tab, both humans can move while a servo supplies the peer’s correction. Both complete grip records and a repaired reading agree with the manual run, while the force source differs. Any deterministic event encoding and subsequent readout of the pooled record inherits this collision. |
+| Lean and receipt | [Program and examples](U1Genesis.lean), [preparation](GenesisRoster.lean), [column installation](GenesisRealization.lean), [singleton repair](GenesisPassage.lean), [context search](GenesisReadings.lean), and the [replayable receipt](genesis_program_verification.json). |
+
+**Where the two voices enter.** Give each person their own reading and encounter index. Supply a pairing rule and say what each act means. For either person to warrant the whole sentence, the index pair must match uniquely in both directions and both acts must hold at every history that looks the same to **either** speaker. Pooling considers only histories that look the same to **both**. With two closed contacts the pool distinguishes both-closed, while each honest own-contact indication also fits a one-contact history. `reciprocal_from_genesis_iff` states this for the two actual compiled regimes. With three positions, one form distinguishing position 0 and another distinguishing position 2, the pooled readings identify position 1 while neither local reading can. The receipt checks the two distinct rivals.
+
+**Independent review.** Swap the registration order of labels 7 and 11. Each instrument still warrants “this is index 0” on its own roster, while across the two rosters the reading cannot establish “this label is 7.” A separate control makes both acts true and changes the encounter pairing in a history Left cannot distinguish. Right can then warrant the aligned reading and Left cannot. Ten proofs replay from the [Cosmos 1 review](genesis_program_review.json).
+
+**Open at this point.** What available observation ties the returned correction to this particular person, responding to this choice on this occasion? The historical simulator takes the roster and relation-building events from its program. Their interpretation as a performed encounter and the origin of the regime remain open. The occurrence-license obligation keeps its original scope. [OWE-05 ledger](../../../dag/derivations/owe_05_occurrence_license/CLAIM_LEDGER.md)
+
+## Current contact and exchange
 
 **Checked at the two grips.** At one supplied sample, each of us can establish that both contacts are closed if my grip reads my contact accurately and distinguishes “we are both closed” from “only my contact is closed.” One extra bit at each grip can do that. Whether either of us made a fresh movement, and whether it answered the other person, are further questions.
 
@@ -26,7 +44,7 @@ The originals are in `19L57G1/lean4/Derivation`. Omega Codex keeps all five unde
 
 The five filenames also exist in `C:\Users\a343o\source\repos\_genesis_lean\_genesis_lean_files\0_genesis_initial`. That working archive carries retirement notes in place of two `PrimDiff` proofs and one `ObsDescent` proof. The proofs live in the maintained modules linked above. The U1 entry point directly imports `PrimDiff`, `PrimitiveCore` and `DerivationBasic`. [U1 entry point](Eschaton.lean) · [Consumer of the descent proof](../ReaderCorpusReuse.lean)
 
-The U1 proofs, both checkpoint receipts and this queue live together in `fm/lean/u1`.
+The U1 proofs, verification receipts and this queue live together in `fm/lean/u1`.
 
 ## The extra bit
 

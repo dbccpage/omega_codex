@@ -1,4 +1,4 @@
-"""Replay the two U1 checkpoints using the local Lake package and committed receipts."""
+"""Replay the U1 checkpoints using the local Lake package and committed receipts."""
 import hashlib
 import json
 from pathlib import Path
@@ -67,10 +67,11 @@ def main():
     contact_bytes = (U1 / "contact_verification.json").read_bytes()
     contact = json.loads(contact_bytes)
     fixed = json.loads((U1 / "fixed_cue_verification.json").read_bytes())
+    program = json.loads((U1 / "genesis_program_verification.json").read_bytes())
     check_hash(contact_bytes, fixed["previous_receipt"]["sha256"], "contact_verification.json")
     subprocess.run(["lake", "build", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks"],
                    cwd=PACKAGE, check=True)
-    public = {**contact["modules"], "FixedCueResponse": fixed["lean"]}
+    public = {**contact["modules"], "FixedCueResponse": fixed["lean"], **program["modules"]}
     count = sum(check_public(name, record) for name, record in public.items())
     controls = 0
     for row in contact["independent_review"]["sources_and_controls"]:
@@ -85,6 +86,20 @@ def main():
     for row in fixed["independent_review"]["document"]["controls"]:
         expected = {name: sorted(deps) for name, deps in row["axioms"].items()}
         controls += check_controls(row["file"], row["lean_source"], row["sha256"], expected)
+    row = program["controls"]
+    controls += check_controls(row["file"], row["lean_source"], row["sha256"], row["axioms"])
+    review = json.loads((U1 / "genesis_program_review.json").read_bytes())
+    report = review["receipt"]
+    recorded = (json.dumps(report, ensure_ascii=False, indent=2) + "\n").encode()
+    check_hash(recorded, review["receipt_sha256"], "independent Genesis review receipt")
+    if report["exit"] != 0 or report["modules"] != {m: r["source_sha256"] for m, r in program["modules"].items()}:
+        raise ValueError("Independent Genesis review belongs to different proof sources")
+    check_hash(report["output"].encode(), report["output_sha256"], "independent Genesis review output")
+    expected = axiom_reports(report["output"])
+    reviewer = {n: deps for n, deps in expected.items() if n.startswith("CosmosOneGenesisReview.")}
+    public_axioms = {t["name"]: sorted(t["axioms"]) for mod in program["modules"].values() for t in mod["theorems"]}
+    controls += check_controls("JoinedGenesisReview.lean", review["lean_source"], report["review_source_sha256"],
+                               reviewer, {n: public_axioms[n] for n in expected.keys() - reviewer.keys()})
     for first, second in [("Eschaton", "GenesisPrototype"), ("GenesisPrototype", "Eschaton")]:
         run_lean(f"import {first}\nimport {second}\nimport FixedCueResponse\n")
     print(f"Verified {count} public theorem types and axiom sets, {controls} independent controls, "
