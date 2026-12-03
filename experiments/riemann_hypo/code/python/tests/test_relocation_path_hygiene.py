@@ -14,11 +14,6 @@ import sys
 from pathlib import Path
 
 PACKET = Path(__file__).resolve().parents[1]
-REPO = next(
-    p
-    for p in [PACKET, *PACKET.parents]
-    if (p / "omega_engine").is_dir() and (p / ".git").exists()
-)
 
 MANIFESTS = (
     PACKET / "_cycles_manifest.md",
