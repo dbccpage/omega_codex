@@ -1,12 +1,12 @@
 # Lean 4.33 to 4.36 proof compatibility
 
-The thirteen modules rejected by the first Lean 4.36 root build now compile individually on both compilers. Three additional registered consumers import those sources. The receipts for these sixteen modules name 1,304 theorems. The baseline and repaired runs on 4.33 reproduce all 1,304 axiom sets and printed theorem types. Fifteen private compatibility lemmas moved into their module's namespace. Every public name was preserved.
+The thirteen modules rejected by the first Lean 4.36 root build now compile individually on both compilers. Three additional registered consumers import those sources. The historical receipts for these sixteen modules name 1,304 theorems. The baseline and repaired runs on 4.33 reproduce all 1,304 axiom sets and printed theorem types. Fifteen private compatibility lemmas moved into their module's namespace. Every public name was preserved.
 
 On the same repaired sources, 178 theorem proofs acquire `Classical.choice` on Lean 4.36. Six also acquire `Quot.sound`. Three printed kernel types change, including two that select a different `BEq Int` instance. The comparison records these type changes by SHA-256 and the private name changes in full. The compiler switch and its axiom limits remain open. The HaPPY source comes from Jeremy Carroll’s earlier local port at `6a035d8c7118522320e2481fd8010c80833bda14`. The recovered file and its 19 imported source hashes match the compiled 4.36 artifact. A fresh 4.33 build preserved all 308 reports from this module. They account for 126 of the 178 differences. The larger run and this one-module run covered disjoint sets of declarations. The aggregate audit can reproduce both sets in one invocation. [Historical inputs](inputs.json) · [Theorem differences](verification.json)
 
 ## Replay the active 4.33 receipts
 
-The [module registry](../../../../dag/derivations/integration/verification/lean_receipt_modules.json) selects the sixteen successor receipts. Each binds the repaired source and its imports on Lean 4.33.0. The native checker reports 1,306 declarations, including the two new private HaPPY helpers. The historical comparison covers the original 1,304 entries. The 23 affected DAG nodes cite the same named theorem lists as before the repair.
+The [module registry](../../../../dag/derivations/integration/verification/lean_receipt_modules.json) selects the sixteen successor receipts. Each binds the repaired source and its imports on Lean 4.33.0. The native checker reports 1,306 declarations, including the two new private HaPPY helpers. The historical comparison covers the original 1,304 entries. The 23 affected DAG nodes retain their historical theorem names. DER-15040 also owns the two new private lemmas used in its signed Pauli multiplication proof, `spMulFast_components` and `phase_mod_four`.
 
 Run this from the repository root with Lean 4.33.0 on `PATH`.
 
