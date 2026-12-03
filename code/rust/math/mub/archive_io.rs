@@ -2,7 +2,7 @@
 //!
 //! Designed strictly within `omega_mub_math`'s locked dependency closure (`flate2`, `sha2`,
 //! `num-bigint`, `num-rational`, `num-traits`) so `Cargo.lock` stays byte-identical.
-//! Supports both in-memory and streaming Central-Directory ZIP
+//! Supports both in-memory and streaming cross-platform positioned-read Central-Directory ZIP
 //! reading, Git LFS pointer detection, NumPy `.npy` v1.0 `<i8` 2D decoding, and verbatim
 //! RFC 8259 JSON parsing with zero floating-point conversions.
 //!
@@ -13,8 +13,7 @@
 
 use std::collections::BTreeMap;
 use std::fs::File;
-use std::io::{Read, Seek, SeekFrom};
-use std::sync::Mutex;
+use std::io::{self, Read};
 use std::path::Path;
 
 use flate2::read::{DeflateDecoder, GzDecoder};
@@ -118,7 +117,7 @@ pub(crate) fn gunzip_bytes(bytes: &[u8]) -> Result<Vec<u8>, String> {
 }
 
 // ---------------------------------------------------------------------------
-// Central-Directory ZIP readers (in-memory & positioned reads)
+// Central-Directory ZIP readers (in-memory & streaming positioned reads)
 // ---------------------------------------------------------------------------
 
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -410,22 +409,120 @@ impl<'a> ZipBytesArchive<'a> {
     }
 }
 
-/// Readers share a cursor only for the seek/read pair. Inflation and proof work run in parallel.
+/// Fill `buf` completely starting at `offset` using a positioned-read primitive
+/// `read_at(dst, off) -> io::Result<usize>` that may return short reads or `Interrupted`.
+///
+/// Advances `offset.checked_add(filled as u64)` explicitly on every iteration so
+/// concurrent workers sharing `&File` never rely on an implicit cursor.
+pub(crate) fn read_exact_at_loop<F>(
+    mut buf: &mut [u8],
+    offset: u64,
+    mut read_at: F,
+) -> io::Result<()>
+where
+    F: FnMut(&mut [u8], u64) -> io::Result<usize>,
+{
+    let mut filled: usize = 0;
+    while !buf.is_empty() {
+        let current_offset = offset.checked_add(filled as u64).ok_or_else(|| {
+            io::Error::new(
+                io::ErrorKind::InvalidInput,
+                "positioned read offset overflow",
+            )
+        })?;
+        match read_at(buf, current_offset) {
+            Ok(0) => {
+                return Err(io::Error::new(
+                    io::ErrorKind::UnexpectedEof,
+                    "failed to fill whole buffer during positioned read",
+                ));
+            }
+            Ok(n) => {
+                if n > buf.len() {
+                    return Err(io::Error::new(
+                        io::ErrorKind::InvalidData,
+                        "positioned read returned more bytes than buffer length",
+                    ));
+                }
+                filled = filled.checked_add(n).ok_or_else(|| {
+                    io::Error::new(
+                        io::ErrorKind::InvalidInput,
+                        "positioned read filled byte count overflow",
+                    )
+                })?;
+                buf = &mut buf[n..];
+            }
+            Err(err) if err.kind() == io::ErrorKind::Interrupted => continue,
+            Err(err) => return Err(err),
+        }
+    }
+    Ok(())
+}
+
+#[cfg(unix)]
+fn read_file_exact_at(file: &File, buf: &mut [u8], offset: u64) -> io::Result<()> {
+    use std::os::unix::fs::FileExt;
+    file.read_exact_at(buf, offset)
+}
+
+#[cfg(windows)]
+fn read_file_exact_at(file: &File, buf: &mut [u8], offset: u64) -> io::Result<()> {
+    use std::os::windows::fs::FileExt;
+    read_exact_at_loop(buf, offset, |dst, off| file.seek_read(dst, off))
+}
+
+#[cfg(not(any(unix, windows)))]
+fn read_file_exact_at(
+    file: &File,
+    io_lock: &std::sync::Mutex<()>,
+    buf: &mut [u8],
+    offset: u64,
+) -> io::Result<()> {
+    use std::io::{Seek, SeekFrom};
+    let _guard = io_lock
+        .lock()
+        .map_err(|_| io::Error::other("positioned-read fallback lock poisoned"))?;
+    read_exact_at_loop(buf, offset, |dst, off| {
+        let mut f = file;
+        f.seek(SeekFrom::Start(off))?;
+        f.read(dst)
+    })
+}
+
+/// Streaming Central-Directory ZIP reader backed by cross-platform positioned reads
+/// (`pread` on Unix, `seek_read` loop on Windows, mutex-serialized `Seek + Read` elsewhere).
+///
+/// Shares safely across `std::thread::scope` workers (`File` is `Sync` on Unix and Windows)
+/// and keeps peak memory low even on 184+ MiB archives such as `family-minimum.zip`.
 pub(crate) struct ZipFileArchive {
-    file: Mutex<File>,
+    file: File,
+    #[cfg(not(any(unix, windows)))]
+    io_lock: std::sync::Mutex<()>,
     file_len: u64,
     entries: Vec<ZipEntry>,
     index: BTreeMap<String, usize>,
 }
 
 impl ZipFileArchive {
+    #[cfg(any(unix, windows))]
+    fn read_at_exact(&self, buf: &mut [u8], offset: u64) -> io::Result<()> {
+        read_file_exact_at(&self.file, buf, offset)
+    }
+
+    #[cfg(not(any(unix, windows)))]
+    fn read_at_exact(&self, buf: &mut [u8], offset: u64) -> io::Result<()> {
+        read_file_exact_at(&self.file, &self.io_lock, buf, offset)
+    }
+
     pub(crate) fn open(path: &Path) -> Result<Self, String> {
         let file = File::open(path)
             .map_err(|err| format!("failed to open ZIP {}: {err}", path.display()))?;
         Self::from_file(file, path)
     }
 
-    pub(crate) fn from_file(mut file: File, path: &Path) -> Result<Self, String> {
+    pub(crate) fn from_file(file: File, path: &Path) -> Result<Self, String> {
+        #[cfg(not(any(unix, windows)))]
+        let io_lock = std::sync::Mutex::new(());
         let file_len = file
             .metadata()
             .map_err(|err| format!("failed to stat ZIP {}: {err}", path.display()))?
@@ -436,27 +533,30 @@ impl ZipFileArchive {
         let tail_len = file_len.min(65_557) as usize;
         let tail_off = file_len - tail_len as u64;
         let mut tail = vec![0u8; tail_len];
-        file.seek(SeekFrom::Start(tail_off)).and_then(|_| file.read_exact(&mut tail))
-            .map_err(|err| format!("failed reading EOCD of {}: {err}", path.display()))?;
+        #[cfg(any(unix, windows))]
+        let tail_res = read_file_exact_at(&file, &mut tail, tail_off);
+        #[cfg(not(any(unix, windows)))]
+        let tail_res = read_file_exact_at(&file, &io_lock, &mut tail, tail_off);
+        tail_res.map_err(|err| format!("failed reading EOCD of {}: {err}", path.display()))?;
         let eocd = parse_eocd(&tail, file_len)?;
         let mut cd_bytes = vec![0u8; eocd.cd_size as usize];
-        file.seek(SeekFrom::Start(eocd.cd_offset)).and_then(|_| file.read_exact(&mut cd_bytes))
-            .map_err(|err| format!("failed reading central directory of {}: {err}", path.display()))?;
+        #[cfg(any(unix, windows))]
+        let cd_res = read_file_exact_at(&file, &mut cd_bytes, eocd.cd_offset);
+        #[cfg(not(any(unix, windows)))]
+        let cd_res = read_file_exact_at(&file, &io_lock, &mut cd_bytes, eocd.cd_offset);
+        cd_res.map_err(|err| {
+            format!("failed reading central directory of {}: {err}", path.display())
+        })?;
         let (entries, index) =
             parse_central_directory(&cd_bytes, eocd.total_entries, file_len)?;
         Ok(Self {
-            file: Mutex::new(file),
+            file,
+            #[cfg(not(any(unix, windows)))]
+            io_lock,
             file_len,
             entries,
             index,
         })
-    }
-
-    fn read_at(&self, offset: u64, buffer: &mut [u8]) -> std::io::Result<()> {
-        let mut file = self.file.lock()
-            .map_err(|_| std::io::Error::other("ZIP reader lock poisoned"))?;
-        file.seek(SeekFrom::Start(offset))?;
-        file.read_exact(buffer)
     }
 
     pub(crate) fn entries(&self) -> &[ZipEntry] {
@@ -469,7 +569,7 @@ impl ZipFileArchive {
 
     pub(crate) fn read_member_entry(&self, entry: &ZipEntry) -> Result<Vec<u8>, String> {
         let mut local_hdr = [0u8; 30];
-        self.read_at(entry.local_header_offset, &mut local_hdr)
+        self.read_at_exact(&mut local_hdr, entry.local_header_offset)
             .map_err(|err| format!("failed reading local header for {}: {err}", entry.name))?;
         if &local_hdr[0..4] != b"PK\x03\x04" {
             return Err(format!(
@@ -492,7 +592,7 @@ impl ZipFileArchive {
             return Err(format!("ZIP member {} payload extends past EOF", entry.name));
         }
         let mut comp = vec![0u8; entry.comp_size as usize];
-        self.read_at(data_start, &mut comp)
+        self.read_at_exact(&mut comp, data_start)
             .map_err(|err| format!("failed reading payload for {}: {err}", entry.name))?;
         decompress_entry_payload(entry, &comp)
     }
@@ -1410,5 +1510,161 @@ mod tests {
                 "error for {label} should mention ZIP64, got: {err}"
             );
         }
+    }
+
+    #[test]
+    fn read_exact_at_loop_handles_short_reads_and_interrupted_retries() {
+        let source: Vec<u8> = (0u8..40).collect();
+        let mut out = vec![0u8; 23];
+        let mut seen_offsets = Vec::new();
+        let mut call_idx = 0usize;
+        let plan: [Result<usize, io::ErrorKind>; 6] = [
+            Err(io::ErrorKind::Interrupted),
+            Ok(3),
+            Ok(5),
+            Err(io::ErrorKind::Interrupted),
+            Ok(2),
+            Ok(13),
+        ];
+
+        read_exact_at_loop(&mut out, 7, |dst, off| {
+            seen_offsets.push(off);
+            let step = plan[call_idx];
+            call_idx += 1;
+            match step {
+                Ok(n) => {
+                    let start = off as usize;
+                    dst[..n].copy_from_slice(&source[start..start + n]);
+                    Ok(n)
+                }
+                Err(kind) => Err(io::Error::new(kind, "simulated transient error")),
+            }
+        })
+        .expect("short-read and Interrupted loop should succeed");
+
+        assert_eq!(call_idx, 6);
+        assert_eq!(seen_offsets, vec![7, 7, 10, 15, 15, 17]);
+        assert_eq!(out, source[7..30]);
+    }
+
+    #[test]
+    fn read_exact_at_loop_returns_unexpected_eof_on_zero_byte_short_read() {
+        let mut out = vec![0u8; 10];
+        let mut calls = 0usize;
+        let err = read_exact_at_loop(&mut out, 5, |dst, off| {
+            calls += 1;
+            if calls == 1 {
+                assert_eq!(off, 5);
+                dst[..4].copy_from_slice(&[1, 2, 3, 4]);
+                Ok(4)
+            } else {
+                assert_eq!(off, 9);
+                Ok(0)
+            }
+        })
+        .expect_err("premature Ok(0) must return UnexpectedEof");
+        assert_eq!(err.kind(), io::ErrorKind::UnexpectedEof);
+        assert_eq!(calls, 2);
+    }
+
+    #[test]
+    fn read_exact_at_loop_propagates_non_interrupted_errors() {
+        let mut out = vec![0u8; 8];
+        let mut calls = 0usize;
+        let err = read_exact_at_loop(&mut out, 0, |_dst, _off| {
+            calls += 1;
+            Err(io::Error::new(
+                io::ErrorKind::PermissionDenied,
+                "access denied",
+            ))
+        })
+        .expect_err("non-Interrupted error must propagate immediately");
+        assert_eq!(err.kind(), io::ErrorKind::PermissionDenied);
+        assert_eq!(calls, 1);
+    }
+
+    #[test]
+    fn read_exact_at_loop_rejects_offset_overflow() {
+        let mut out = [0u8; 3];
+        let mut calls = 0usize;
+        let err = read_exact_at_loop(&mut out, u64::MAX - 1, |dst, off| {
+            calls += 1;
+            assert_eq!(off, u64::MAX - 1);
+            dst[..2].copy_from_slice(&[0xaa, 0xbb]);
+            Ok(2)
+        })
+        .expect_err("offset overflow past u64::MAX must fail with InvalidInput");
+        assert_eq!(err.kind(), io::ErrorKind::InvalidInput);
+        assert_eq!(calls, 1);
+
+        let mut out2 = [0u8; 2];
+        let err2 = read_exact_at_loop(&mut out2, u64::MAX, |dst, off| {
+            assert_eq!(off, u64::MAX);
+            dst[0] = 0xcc;
+            Ok(1)
+        })
+        .expect_err("offset u64::MAX + 1 must fail with InvalidInput");
+        assert_eq!(err2.kind(), io::ErrorKind::InvalidInput);
+    }
+
+    #[test]
+    fn read_exact_at_loop_rejects_oversized_return() {
+        let mut out = [0u8; 4];
+        let err = read_exact_at_loop(&mut out, 12, |dst, off| {
+            assert_eq!(off, 12);
+            Ok(dst.len() + 1)
+        })
+        .expect_err("oversized byte count must fail with InvalidData");
+        assert_eq!(err.kind(), io::ErrorKind::InvalidData);
+    }
+
+    #[test]
+    fn read_exact_at_loop_empty_buffer_succeeds_without_calls() {
+        let mut calls = 0usize;
+        read_exact_at_loop(&mut [], 12345, |_dst, _off| {
+            calls += 1;
+            Ok(0)
+        })
+        .expect("empty buffer should succeed with zero calls");
+        assert_eq!(calls, 0);
+    }
+
+    #[test]
+    fn zip_file_archive_concurrent_positioned_reads_under_thread_scope() {
+        let kit = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .nth(4)
+            .expect("repo root")
+            .join("experiments/mub_derivations/2_mub_invariant_systems_20261201/One_equator_three_axes_verification/kits/isolated-equality.zip");
+        let raw = std::fs::read(&kit).expect("read kit bytes");
+        let in_mem = ZipBytesArchive::from_bytes(&raw).expect("open bytes zip");
+        let streamed = ZipFileArchive::open(&kit).expect("open file zip");
+        let entries = streamed.entries();
+        assert!(!entries.is_empty());
+
+        std::thread::scope(|scope| {
+            let mut handles = Vec::new();
+            for worker in 0..4usize {
+                let archive_ref = &streamed;
+                let mem_ref = &in_mem;
+                handles.push(scope.spawn(move || {
+                    for round in 0..4usize {
+                        for idx in 0..entries.len() {
+                            let target_idx = (idx + worker + round) % entries.len();
+                            let entry = &entries[target_idx];
+                            let got = archive_ref
+                                .read_member_entry(entry)
+                                .expect("concurrent positioned read");
+                            let expected =
+                                mem_ref.read_member(&entry.name).expect("reference read");
+                            assert_eq!(got, expected);
+                        }
+                    }
+                }));
+            }
+            for h in handles {
+                h.join().expect("worker panicked");
+            }
+        });
     }
 }

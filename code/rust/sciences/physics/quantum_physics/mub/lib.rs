@@ -6,7 +6,9 @@
 
 extern crate self as omega_mub;
 pub use omega_mub_math::{
-    agreement, center_locus, cube_fibers, frame_potential, quaternionic_quartet, two_circulant,
+    agreement, center_locus, cube_fibers, exceptional_corners, family_bounds, frame_potential,
+    isolated_locus, isolated_wall, jaswal_appendix_a2, openai_bridge, published_ratios,
+    quaternionic_obstructions, quaternionic_quartet, t1_center_gram, two_circulant,
 };
 
 pub mod deep_run;
