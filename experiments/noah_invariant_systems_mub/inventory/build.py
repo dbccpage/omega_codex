@@ -7,11 +7,15 @@ import hashlib
 import json
 import re
 import subprocess
-import tomllib
 import zipfile
 from io import StringIO
 from pathlib import Path
 from urllib.parse import unquote
+
+try:
+    import tomllib
+except ModuleNotFoundError:  # Python 3.8–3.10
+    import tomli as tomllib
 
 ROOT = Path(__file__).resolve().parents[3]
 PROJECT = Path("experiments/noah_invariant_systems_mub")
