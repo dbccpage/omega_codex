@@ -32,7 +32,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "For each length from 0 through 8 and each bit word of that length, the programs 1, 1, 0 and 1, 0 and 0 remove the first 1 of the input and spend the program length. The inputs checked number 1 + 2 + 4 + ... + 2^8 = 511. On the adopted trace, program 1, 1, 0 on input 1, 1, 0 returns 1, 0 at cost 3, program 1, 0 on 1, 0 returns 0 at cost 2, and program 0 on 0 returns 0 at cost 1. A program without 0 returns its input and spends its length: 1, 1 on 1, 0, 1 returns 1, 0, 1 at cost 2, and the empty program on the empty input costs 0. Program 0, 1 on 1, 1 returns 1 at cost 1. These are finite identities in CognitiveWarfare.SyntheticTrials. The relational no-go stays at DER-154.",
   "statement_sha256": "bb5d9f96066c9efad40d53a357c7a6bf5499edd45f33523dfa79593728b36532",

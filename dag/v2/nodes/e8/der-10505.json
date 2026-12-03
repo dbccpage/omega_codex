@@ -33,7 +33,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "When a step is kept only if the successor is marked safe, a safe state stays safe after one gated step and after a gated word. On Bool pairs, safe means the two bits are not both true. Overwriting (false, false) with (true, true) stays at (false, false), and every gated word from (false, false) stays safe.",
   "statement_sha256": "710e6dcb0090765f39e45dcd8a011baec3a8306191c6f6649a7289e675ae6edf",
