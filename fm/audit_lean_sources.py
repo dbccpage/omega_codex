@@ -17,6 +17,9 @@ PACKAGE = Path(__file__).resolve().parent / "lean"
 IMPORT = re.compile(r"^\s*(?:(?:public|private|protected|meta|all)\s+)*import\s+(.+)$")
 STAMP = re.compile(r"^(?:import |namespace |section$|end(?: |$)|open |#)")
 WINDOW = 8
+DYADIC_SOURCE = "WitnessedDifference/DyadicSchedules.lean"
+FORMER_DYADIC_SOURCE = "WitnessedDifference/F2/DyadicSchedules.lean"
+DYADIC_FORWARDER = "ImportAliases/" + FORMER_DYADIC_SOURCE
 
 
 def without_comments(source: str) -> str:
@@ -79,6 +82,8 @@ def repeated_blocks(lines: dict[str, list[tuple[str, int]]]) -> dict:
 def current_checkpoint_path(recorded: str) -> str:
     """Resolve source roots recorded by earlier FM checkpoint layouts."""
     for prefix in ("", "fm/lean/"):
+        if recorded == prefix + FORMER_DYADIC_SOURCE:
+            return prefix + DYADIC_SOURCE
         for old, new in (("math/", "Math/"), ("LegacyImports/", "U1/")):
             if recorded.startswith(prefix + old):
                 return prefix + new + recorded.removeprefix(prefix + old)
@@ -544,6 +549,20 @@ def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
     # Reconstruct just the source roots used by this receipt. All other Lake bytes remain bound.
     config = (package / "lakefile.toml").read_bytes()
     recorded = run["scoped_source_paths"]
+    forwarder = package / DYADIC_FORWARDER
+    if not forwarder.is_file() or forwarder.read_bytes() != b"import WitnessedDifference.DyadicSchedules\n":
+        raise ValueError("DyadicSchedules compatibility import differs")
+    historical_dyadic = "fm/lean/" + FORMER_DYADIC_SOURCE in recorded
+    if historical_dyadic:
+        old_header = b'name = "CheckpointMathInputs"\n'
+        alias_header = (old_header + b'srcDir = "ImportAliases"\n'
+                        b'roots = ["WitnessedDifference.F2.DyadicSchedules"]\n'
+                        b'needs = ["CheckpointMathSources"]\n\n[[lean_lib]]\nname = "CheckpointMathSources"\n')
+        current_entry = b'  "WitnessedDifference.DyadicSchedules",\n'
+        if config.count(alias_header) != 1 or config.count(current_entry) != 1:
+            raise ValueError("Build configuration changed: lakefile.toml")
+        config = config.replace(alias_header, old_header, 1).replace(
+            current_entry, b'  "WitnessedDifference.F2.DyadicSchedules",\n', 1)
     historical_aliases = any(path.startswith("fm/lean/LegacyImports/") for path in recorded)
     if historical_aliases:
         for library in ("GenesisFoundations", "GenesisPrototype"):
@@ -575,6 +594,12 @@ def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
     if missing := required.difference(cmd[2:]):
         raise ValueError(f"Scoped run omitted required targets: {sorted(missing)}")
     paths = scoped_sources(package, cmd[2:])
+    if historical_dyadic:
+        # The historical build reached the same proof directly via its former module name.
+        dyadic_paths = {"fm/lean/" + DYADIC_SOURCE, "fm/lean/" + DYADIC_FORWARDER}
+        if not dyadic_paths <= paths:
+            raise ValueError("Scoped source closure differs from the recorded build")
+        paths = (paths - dyadic_paths) | {"fm/lean/" + FORMER_DYADIC_SOURCE}
     if historical_aliases:
         former = {f"fm/lean/U1/{name}.lean": f"fm/lean/LegacyImports/{name}.lean"
                   for name in manifest["u1_import_aliases"]}
@@ -906,8 +931,11 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
         path = path.resolve()
         if path.is_relative_to(package.resolve()) and path.parent != package.resolve():
             relative = path.relative_to(package.resolve()).as_posix()
-            sources[recorded_names.get(relative, relative)] = path
+            if relative != DYADIC_FORWARDER:
+                sources[recorded_names.get(relative, relative)] = path
     modules = {module_name(file): file for file in sources}
+    # Project the checked one-line forwarder onto its proof in the historical import graph.
+    modules["WitnessedDifference.F2.DyadicSchedules"] = modules["WitnessedDifference.DyadicSchedules"]
     if expected.keys() != sources.keys():
         raise ValueError(f"Unexpected source inventory: {expected.keys() ^ sources.keys()}")
     imports, lines, hashes, token_hashes = {}, {}, defaultdict(list), defaultdict(list)

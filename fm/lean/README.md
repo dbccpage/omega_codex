@@ -12,8 +12,12 @@ package also builds 11 modules from `Math/` and resolves four namespaced
 dependencies under `PhaseKernels/` and `WitnessedDifference/`. The other
 537 modules live in this directory. Import a shared math module by
 its qualified name, for example `import Computation.CircuitCounting`.
-The original declaration namespaces are
-preserved.
+The original declaration namespaces are preserved.
+
+Import the [dyadic schedules proof](WitnessedDifference/DyadicSchedules.lean)
+with `import WitnessedDifference.DyadicSchedules`. The earlier
+`WitnessedDifference.F2.DyadicSchedules` import reaches the same proof through
+a [one-line forwarding module](ImportAliases/WitnessedDifference/F2/DyadicSchedules.lean).
 
 Run this command from the repository root.
 

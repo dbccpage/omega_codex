@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit_lean_sources import PACKAGE, check_scoped_build, current_checkpoint_path, inspect
+from audit_lean_sources import DYADIC_FORWARDER, PACKAGE, check_scoped_build, current_checkpoint_path, inspect
 
 
 class SpineBuildReceiptTests(unittest.TestCase):
@@ -29,7 +29,8 @@ class SpineBuildReceiptTests(unittest.TestCase):
             destination = root / relative
             destination.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(PACKAGE.parent.parent / relative, destination)
-        for name in ("lakefile.toml", "lake-manifest.json", "lean-toolchain"):
+        for name in ("lakefile.toml", "lake-manifest.json", "lean-toolchain", DYADIC_FORWARDER):
+            (cls.package / name).parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(PACKAGE / name, cls.package / name)
         (cls.package / "verification").mkdir()
 
@@ -84,6 +85,25 @@ class SpineBuildReceiptTests(unittest.TestCase):
         self.run["scoped_source_paths"].sort()
         with self.assertRaisesRegex(ValueError, "Scoped source closure differs"):
             self.check()
+
+    def test_dyadic_receipt_binds_the_flat_proof_and_the_published_import(self):
+        recorded = "fm/lean/WitnessedDifference/F2/DyadicSchedules.lean"
+        current = "fm/lean/WitnessedDifference/DyadicSchedules.lean"
+        self.assertIn(recorded, self.run["scoped_source_paths"])
+        self.assertEqual(current_checkpoint_path(recorded), current)
+        self.assertFalse((self.package / "WitnessedDifference/F2").exists())
+        for path, extra_source, error in (
+            (self.package.parents[1] / current, b"\n-- changed proof bytes\n", "Scoped build source digest differs"),
+            (self.package / DYADIC_FORWARDER, b"import FundamentalCalculus\n", "compatibility import differs"),
+        ):
+            with self.subTest(path=path):
+                original = path.read_bytes()
+                try:
+                    path.write_bytes(original + extra_source)
+                    with self.assertRaisesRegex(ValueError, error):
+                        self.check()
+                finally:
+                    path.write_bytes(original)
 
     def test_only_the_recorded_checkpoint_math_root_may_move(self):
         lakefile = self.package / "lakefile.toml"
