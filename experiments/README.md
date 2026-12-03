@@ -16,6 +16,7 @@ Rules for this folder:
 
 | Folder | What it is | Landed |
 |---|---|---|
+| [Authorization as an Incompleteness Theory](authorization_incompleteness/README.md) | Recovered research prospectus, formal sources, and replay evidence. | [Recovery notes](authorization_incompleteness/RECOVERY_NOTES.md) and [replay audit](../dag/derivations/29_computation/owe_4264_auth_incompleteness_replay_audit.md). |
 | [MUB invariant systems](noah_invariant_systems_mub/README.md) | Noah Erlwein’s original work and December supplement, the Omega extension, and the MUB(6) archive. | [Native MUB crate](../code/rust/sciences/physics/quantum_physics/mub/) |
 | [Grade 5 campaign](grade5_campaign/README.md) | Resumable proof search across five open obligations. | [Proofs, countermodels and provider receipts](../dag/derivations/integration/grade5_directed_search/campaign_evidence/README.md) |
 | [Finite to continuum](finite_to_continuum/README.md) | Authoring home of the [monograph](finite_to_continuum/paper.md) on finite readings, their limits, and the states that realize them. | The [finite-to-continuum DAG entry](../dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md) and the manuscript's claim ledger identify the results and their terms. |
