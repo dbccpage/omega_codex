@@ -52,7 +52,7 @@ Enforcement ceiling: **GATE_LIBRARY_IMPLEMENTED_PARTIAL** (`rh_execute.py` SPOE
 fail-closed; legacy `exp_*.py` direct still not enforced).  
 Authority is disk-bound (`operator_authority.yaml` + `rh_stop` + night state).  
 Ω4 = fail-closed stub only; Ω5+ and derivation remain **STOPPED**.  
-See `_reviews/omega_research_integrity_1.md`.
+See the [research integrity review](../../docs/reviews/omega_research_integrity_1.md).
 
 ## Supersedes
 

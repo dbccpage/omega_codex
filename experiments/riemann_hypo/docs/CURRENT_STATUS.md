@@ -3,10 +3,9 @@
 **AuthorityEffect: None.** Current review supersedes the PR #204 campaign's
 completion and bet-scoring headlines.
 
-The current package is `coda_all_universe/1_the_tower/riemann_hypothesis/`.
-Historical relocation records are retained; they are not current path authority.
+The [Python laboratory](../code/python) holds the execution records. Its two Lean modules are in the [laboratory Lake project](../lean4/rh-main). Historical receipts retain the paths used for their original checks.
 
-`mssn_tower_arithmetic_research/` holds quarantined MSS-N arithmetic/zeta/RH
+The [MSS-N research notes](mssn_tower_arithmetic_research/README.md) hold quarantined MSS-N arithmetic/zeta/RH
 research notes. They do not determine CLAIM-RH and are not laboratory
 certificates.
 
@@ -16,14 +15,14 @@ certificates.
   spectral consequences have not been determined by the finite experiments.
 - The claimed real-even square-to-slice factorization and fixed-support H^s
   density are refuted by the explicit simple-nonreal-Fourier-zero example in
-  `proof/a_n_controlling_definition.md`. This is an analytic argument,
+  [the controlling definition](../code/python/proof/a_n_controlling_definition.md). This is an analytic argument,
   not a Lean-mechanized theorem or a result about every possible RH route.
 - Sparse origin/margin carriers and the full even-cardinal carrier are distinct.
   The former origin-jet obstruction cannot be transferred to the latter.
   A separate analytic proof candidate now establishes C2 density in the
   declared C2 generator class (EC-C2-GENERATOR-REVIEW); the weighted-Fourier
   completion and transfer to the full positive-type slice are not thereby proved.
-- Corrected numerical outputs live under `evidence/reviewed/`. They distinguish
+- Corrected numerical outputs are in [reviewed evidence](../code/python/evidence/reviewed). They distinguish
   interval or finite diagnostics from absent validated matrix/eigensign
   computations. No finite PSD certificate is currently claimed by that repair.
 - Historical experiment outputs are preserved with separate snapshot custody;
@@ -40,10 +39,10 @@ the disk-authorized execution route with explicit packet selection, STOP and
 Active checks. This is cooperative command-line routing, not a sandbox against
 arbitrary Python or edits to source. The operator authority file is unchanged.
 
-`python -m pytest -n 8 tests` is the local test command. Test coverage of the
+From [the Python laboratory](../code/python), `python -m pytest tests` runs the regression suite. Test coverage of the
 legacy numerical bodies remains partial and must be reported separately from
 the number of passing tests. The independent review and final evidence are
-recorded in `evidence/PR204_REVIEW.md`.
+recorded in [the PR 204 review](../code/python/evidence/PR204_REVIEW.md).
 
 `python rh_program.py --check` is expected to remain nonzero while current
 evidence fails mathematical acceptance. That is not a reason to weaken those

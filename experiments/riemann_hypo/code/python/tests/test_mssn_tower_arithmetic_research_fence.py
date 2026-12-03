@@ -7,7 +7,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-NOTES = Path(__file__).resolve().parents[1] / "mssn_tower_arithmetic_research"
+NOTES = Path(__file__).resolve().parents[3] / "docs" / "mssn_tower_arithmetic_research"
 
 NOTE_FILES = (
     "03_mssn_and_arithmetic.md",
