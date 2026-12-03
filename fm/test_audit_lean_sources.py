@@ -1,4 +1,5 @@
 """Regression controls for audit claims about the Cosmos Lean package."""
+import csv
 import hashlib
 import json
 import tempfile
@@ -6,7 +7,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit_lean_sources import PACKAGE, check_lake_roots, check_nested_sources, check_research_spine, check_review_inputs, check_source_walk, scoped_sources, verify_upstream
+from audit_lean_sources import PACKAGE, check_lake_roots, check_mub_source_map, check_nested_sources, check_research_spine, check_review_inputs, check_source_walk, scoped_sources, verify_upstream
 
 
 class CosmosAuditTests(unittest.TestCase):
@@ -35,6 +36,37 @@ class CosmosAuditTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, "Unexpected nested source"):
                         check_nested_sources(package)
                     path.unlink()
+
+    def test_mub_map_rejects_duplicate_paths_and_incomplete_dita_registrations(self):
+        with (PACKAGE / "mub/source_map.tsv").open(encoding="utf-8", newline="") as stream:
+            rows = list(csv.DictReader(stream, delimiter="\t"))
+        core = next(row for row in rows if row["current_path"] == "fm/lean/mub/MUB/CubeFibers.lean")
+        historical = next(row for row in rows if row["current_path"].startswith("experiments/"))
+        dita = next(row for row in rows if row["original_path"] == "lean4/DitaTorus/Algebra.lean")
+        other = next(row for row in rows if row["original_path"] == "lean4/DitaTorus/Arithmetic.lean")
+        switched = {dita["original_path"]: other["original_path"], other["original_path"]: dita["original_path"]}
+        swapped = [dict(row, original_path=switched.get(row["original_path"], row["original_path"])) for row in rows]
+        cases = [
+            (rows + [dict(historical, current_path="history/Other.lean")], "Duplicate MUB original_path"),
+            (rows + [dict(historical, original_path="other/Historical.lean")], "Duplicate MUB current_path"),
+            ([row for row in rows if row is not dita], "Missing shared Dita source registrations"),
+            (swapped, "Shared Dita source registration differs"),
+            ([dict(row, sha256="0" * 64) if row is dita else row for row in rows],
+             "Shared Dita source registration differs"),
+        ]
+        for module in [core, *(row for row in rows if row["role"] == "MUB conformance test")]:
+            cases.append((rows + [dict(module, role="historical source")], "Duplicate MUB original_path"))
+            cases.append((rows + [dict(module, original_path="lean4/Other.lean")], "Duplicate MUB current_path"))
+        with tempfile.TemporaryDirectory() as tmp:
+            mapping = Path(tmp) / "source_map.tsv"
+            for changed, error in cases:
+                with self.subTest(error=error):
+                    with mapping.open("w", encoding="utf-8", newline="") as stream:
+                        writer = csv.DictWriter(stream, fieldnames=rows[0].keys(), delimiter="\t")
+                        writer.writeheader()
+                        writer.writerows(changed)
+                    with self.assertRaisesRegex(ValueError, error):
+                        check_mub_source_map(PACKAGE, mapping)
 
     def test_checkpoint_imports_resolve_from_the_registered_math_root(self):
         with tempfile.TemporaryDirectory() as tmp:

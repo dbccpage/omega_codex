@@ -3,3 +3,5 @@
 29_computation/tfq_*_qc_*.md -text whitespace=-blank-at-eol,cr-at-eol
 29_computation/genesis_to_universal_computation.md -text whitespace=-blank-at-eol,cr-at-eol
 13_finite_qm_information/quantum_information.md -text whitespace=-blank-at-eol,cr-at-eol
+# The MUB source audit reads the original Diţă receipt as raw bytes.
+/integration/dita_torus_replay/DitaTorus.json -text
