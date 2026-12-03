@@ -24,7 +24,7 @@ renames and each edited file with its original and current sha256.
 
 | Folder | Stage | Files |
 | --- | --- | ---: |
-| [000_u0_eschaton](000_u0_eschaton/README.md) | U0 eschaton index | 1, written here |
+| [000_u0_eschaton](000_u0_eschaton/README.md) | U0 first-person experience | 1 guide and 3 lessons, written here |
 | [001_pregenesis](001_pregenesis/README.md) | Pre-Genesis | 22 imported |
 | [002_sn](002_sn/README.md) | S(n) | 97 imported |
 | [003_mssn](003_mssn/README.md) | MSS-N | 346 imported |
