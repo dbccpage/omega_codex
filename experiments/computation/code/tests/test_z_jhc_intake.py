@@ -93,6 +93,7 @@ class ZjhcIntake(unittest.TestCase):
                     continue
             snap = _snapshot(row)
             if snap is not None:
+                snap = custody.intake_snapshot(ROOT, snap)
                 blob = custody.revision_bytes(graph, snap["revision"], snap["path"])
                 self.assertEqual(len(blob), row["size_bytes"], path)
                 self.assertEqual(custody.digest(blob), row["sha256"], path)
@@ -124,6 +125,12 @@ class ZjhcIntake(unittest.TestCase):
             Path(fugu["location"]).resolve(),
             (ROOT / custody.intake_alias(fugu["path"])).resolve(),
         )
+
+    def test_replay_commit_refuses_a_different_blob(self) -> None:
+        row = next(row for row in _recorded_rows() if row["path"].endswith("/editor_collation.md"))
+        snap = dict(_snapshot(row), blob="0" * 40)
+        self.assertEqual(custody.intake_snapshot(ROOT, snap), snap)
+        self.assertNotEqual(custody.blob_at(ROOT, snap["revision"], snap["path"]), snap["blob"])
 
     def test_an_edited_copy_is_not_the_recorded_source(self) -> None:
         row = next(item for item in _recorded_rows() if item["path"].endswith("/fugu.md"))

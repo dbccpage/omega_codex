@@ -122,6 +122,24 @@ def blob_at(repo, revision, path):
     return bind_paths(repo, revision, [path])[path]
 
 
+# These public commits contain the original z_jhc intake paths. Each fallback
+# must match the recorded Git blob before any bytes can be restored.
+INTAKE_REPLAY_COMMITS = {
+    "5add6bb4b7d4dc2872e14464e8fa3b6159fc0d6a": "ccdba1245885bbf97ef62c53ee836cb9117d2472",
+    "bf95a156dba2ba3562804493cdadbfbf789a7317": "32e16bdf8d0dc67c46508057cf59d5d110b4aec1",
+}
+
+
+def intake_snapshot(repo, snap):
+    alternate = INTAKE_REPLAY_COMMITS.get(snap["revision"])
+    path = snap["path"]
+    if (alternate and snap["repository"] == "omega_codex" and path.startswith(Z_JHC_RECORDED)
+            and blob_at(repo, snap["revision"], path) is None
+            and blob_at(repo, alternate, path) == snap["blob"]):
+        return dict(snap, revision=alternate)
+    return snap
+
+
 def restore_group(repo, entries):
     with subprocess.Popen(["git", "-C", str(repo), "cat-file", "--batch"],
                           stdin=subprocess.PIPE, stdout=subprocess.PIPE) as proc:
@@ -246,6 +264,7 @@ def resolve_sources(rows, root=ROOT):
         dest = cache / row["sha256"] / logical
         require(re.fullmatch(r"[0-9a-f]{64}", row["sha256"]) and dest.resolve().is_relative_to(cache), logical)
         if snap:
+            snap = intake_snapshot(repos[snap["repository"]], snap)
             require(re.fullmatch(r"[0-9a-f]{40}", snap["blob"]) and
                     blob_at(repos[snap["repository"]], snap["revision"], snap["path"]) == snap["blob"],
                     f"unbound revision, path or blob for {row['id']}")
