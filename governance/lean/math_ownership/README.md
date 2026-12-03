@@ -28,6 +28,8 @@ column records 967 matching historical passes, five standalone passes and
 
 The [Slice 2 closeout and three parallel work orders](PARALLEL_SLICES.md) reconcile these decisions with the current package layout and give the starting inputs for Slices 3–5.
 
+Use the [five-slice acceptance checklist](ROADMAP_CHECKLIST.md) to compare a candidate revision with the original roadmap, replay its Lean and Rust pilots, and identify the remaining ownership and translation work.
+
 ## Run
 
 Run the audit from a checkout containing these tools and the pinned input

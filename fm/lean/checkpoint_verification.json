@@ -1731,7 +1731,7 @@
     ],
     "exit_code": 0,
     "jobs": 273,
-    "log_sha256": "936e4a5c5a8e0ac89e01923bbf5da362fc5df701c4f64a140032a80a15d36e3d",
+    "log_sha256": "06560369156da83d198038422027ee40a8fe1b0350b8856be9bca31a27bb7975",
     "scoped_source_paths": [
       "fm/lean/AcceptanceLawCollision.lean",
       "fm/lean/ActivationScore.lean",
@@ -2002,7 +2002,7 @@
     ],
     "source_list_sha256": "4003da71170153d38046556ff95ef8479f0892cd09acf51eab7e77af7c510a3e",
     "source_list_algorithm": "UTF-8 sorted repo path, tab, lowercase SHA-256 of raw source, LF, then SHA-256 of the concatenation",
-    "lakefile_sha256": "3f1fc698e3a4d5ba28d0012d3dde099bf95160391dc3420190879fb8af74dfe3",
+    "lakefile_sha256": "153fecccfeabb86290ff88a00b4f2d9225a35958f2fc1741c023da6ce6168b26",
     "lake_manifest_sha256": "f9932fa4bbde79e95652098090940d98e20a0d32171186bdad6f507df61f5b2c",
     "checkpoint_axiom_sets_rechecked": 195,
     "axiom_sets": "public_checkpoint_theorem_axioms",

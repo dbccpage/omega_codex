@@ -24,7 +24,7 @@ Run `python fm/lean/U1/replay.py` from the repository root with the package tool
 
 ## Earlier modules
 
-The table gives the current filenames for the six original modules. Clients can also use their published import names. From the repository root run `lake -d fm/lean build GenesisFoundations`.
+From the repository root, `lake -d fm/lean build GenesisFoundations` prepares both `import RelationFoundations` and the earlier `import Eschaton`. It also builds the earlier program imports through `U1Genesis`. The table lists the six original modules under their current filenames.
 
 | Source | Subject |
 | --- | --- |
@@ -35,7 +35,7 @@ The table gives the current filenames for the six original modules. Clients can 
 | [ReciprocalHandoff](ReciprocalHandoff.lean) | Terms for handing an answer between parties |
 | [EncounterAlignment](EncounterAlignment.lean) | Matching the parties’ local encounter records |
 
-[FourStartingPoints.lean](FourStartingPoints.lean) publishes the lab’s independent four-root experiment. It has its own `GenesisPrototype` Lake target. The [original relocation receipt](relocation.json) identifies the archive, member and source hashes. In the importable copy, the seven old convenience names live under `Eschaton.PrototypeAliases`. That keeps the maintained `Eschaton.Irrefl` and `Eschaton.irrefl_witness_ne` available to clients of both modules. The seven definitions and all substantive proof namespaces retain their original bodies. Replacing `Eschaton.PrototypeAliases` with `Eschaton` recovers the original SHA-256 `109f153e8938d1493cbc19d857c7507f4903aadcff3a98efba7686e19983d1cf`. To build the complete U1 package from the repository root, run `lake -d fm/lean build GenesisFoundations GenesisPrototype U1ContactChecks LegacyU1Imports`.
+[FourStartingPoints.lean](FourStartingPoints.lean) publishes the lab’s independent four-root experiment. For the prototype alone, `lake -d fm/lean build GenesisPrototype` prepares both `import FourStartingPoints` and `import GenesisPrototype`. The [original relocation receipt](relocation.json) identifies the archive, member and source hashes. In the importable copy, the seven old convenience names live under `Eschaton.PrototypeAliases`. That keeps the maintained `Eschaton.Irrefl` and `Eschaton.irrefl_witness_ne` available to clients of both modules. The seven definitions and all substantive proof namespaces retain their original bodies. Replacing `Eschaton.PrototypeAliases` with `Eschaton` recovers the original SHA-256 `109f153e8938d1493cbc19d857c7507f4903aadcff3a98efba7686e19983d1cf`. To build all the published U1 imports and the contact checks together, run `lake -d fm/lean build LegacyU1Imports U1ContactChecks`.
 
 ## The first U1 bridge
 
