@@ -1,0 +1,867 @@
+{
+  "baseline": "365a377bea69e144fc0ebacd21646d61a21b590b",
+  "repair": "a4c90b6291ee9f1a863fa6395345eee72b9ed550",
+  "receipt_modules": 15,
+  "theorems": 996,
+  "source_repair_on_4_33": {
+    "axioms": [],
+    "printed_types": [],
+    "names": [
+      {
+        "module": "CognitiveWarfare.Source.BoundedLoss",
+        "receipt_name": "dite_eq_left",
+        "before": "dite_eq_left",
+        "after": "BoundedLoss.dite_eq_left",
+        "private": true
+      },
+      {
+        "module": "CognitiveWarfare.Source.BoundedLoss",
+        "receipt_name": "ite_eq_left",
+        "before": "ite_eq_left",
+        "after": "BoundedLoss.ite_eq_left",
+        "private": true
+      },
+      {
+        "module": "CognitiveWarfare.Source.BoundedLoss",
+        "receipt_name": "ite_eq_right",
+        "before": "ite_eq_right",
+        "after": "BoundedLoss.ite_eq_right",
+        "private": true
+      },
+      {
+        "module": "CognitiveWarfare.Source.CheckedArchive",
+        "receipt_name": "dite_eq_left",
+        "before": "dite_eq_left",
+        "after": "CheckedArchive.dite_eq_left",
+        "private": true
+      },
+      {
+        "module": "CognitiveWarfare.Source.CheckedArchive",
+        "receipt_name": "ite_eq_left",
+        "before": "ite_eq_left",
+        "after": "CheckedArchive.ite_eq_left",
+        "private": true
+      },
+      {
+        "module": "CognitiveWarfare.Source.CheckedArchive",
+        "receipt_name": "ite_eq_right",
+        "before": "ite_eq_right",
+        "after": "CheckedArchive.ite_eq_right",
+        "private": true
+      },
+      {
+        "module": "CognitiveWarfare.Source.InterventionPlanning",
+        "receipt_name": "dite_eq_left",
+        "before": "dite_eq_left",
+        "after": "InterventionPlanning.dite_eq_left",
+        "private": true
+      },
+      {
+        "module": "CognitiveWarfare.Source.InterventionPlanning",
+        "receipt_name": "ite_eq_left",
+        "before": "ite_eq_left",
+        "after": "InterventionPlanning.ite_eq_left",
+        "private": true
+      },
+      {
+        "module": "CognitiveWarfare.Source.InterventionPlanning",
+        "receipt_name": "ite_eq_right",
+        "before": "ite_eq_right",
+        "after": "InterventionPlanning.ite_eq_right",
+        "private": true
+      },
+      {
+        "module": "CognitiveWarfare.Source.LatencyEndpoints",
+        "receipt_name": "dite_eq_left",
+        "before": "dite_eq_left",
+        "after": "LatencyEndpoints.dite_eq_left",
+        "private": true
+      },
+      {
+        "module": "CognitiveWarfare.Source.LatencyEndpoints",
+        "receipt_name": "ite_eq_left",
+        "before": "ite_eq_left",
+        "after": "LatencyEndpoints.ite_eq_left",
+        "private": true
+      },
+      {
+        "module": "CognitiveWarfare.Source.LatencyEndpoints",
+        "receipt_name": "ite_eq_right",
+        "before": "ite_eq_right",
+        "after": "LatencyEndpoints.ite_eq_right",
+        "private": true
+      },
+      {
+        "module": "CognitiveWarfare.Source.ReportFibers",
+        "receipt_name": "dite_eq_left",
+        "before": "dite_eq_left",
+        "after": "ReportFibers.dite_eq_left",
+        "private": true
+      },
+      {
+        "module": "CognitiveWarfare.Source.ReportFibers",
+        "receipt_name": "ite_eq_left",
+        "before": "ite_eq_left",
+        "after": "ReportFibers.ite_eq_left",
+        "private": true
+      },
+      {
+        "module": "CognitiveWarfare.Source.ReportFibers",
+        "receipt_name": "ite_eq_right",
+        "before": "ite_eq_right",
+        "after": "ReportFibers.ite_eq_right",
+        "private": true
+      }
+    ],
+    "visibility": []
+  },
+  "compiler_change_to_4_36": {
+    "axioms": [
+      {
+        "module": "Computation.ModularDigons",
+        "receipt_name": "binary_cut_cost",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "Computation.ModularDigons",
+        "receipt_name": "colouring_reduction",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "Computation.ModularDigons",
+        "receipt_name": "complex_cost",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "Computation.ModularDigons",
+        "receipt_name": "digon_cost",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "Computation.ModularDigons",
+        "receipt_name": "mismatch_interval",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": true
+      },
+      {
+        "module": "Computation.WordRewriting",
+        "receipt_name": "canonicalRegime_four_pairwise_decide",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "Computation.WordRewriting",
+        "receipt_name": "two_data_without_forms_collapsed",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.DyadicEncounterHandover",
+        "receipt_name": "dyadic_handover_coord_vs_stalk",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.DyadicEncounterHandover",
+        "receipt_name": "dyadic_public_insufficiency",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.DyadicEncounterHandover",
+        "receipt_name": "dyadic_sealed_descends_and_needs_two_bits",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.DyadicEncounterHandover",
+        "receipt_name": "hostile_drop_no_signalling",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.DyadicEncounterHandover",
+        "receipt_name": "hostile_drop_verdict_certificate_dark_twin",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.H3SeedBaseSecond",
+        "receipt_name": "build_answer",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.H3SeedBaseSecond",
+        "receipt_name": "build_answer_reverse",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.H3SeedBaseSecond",
+        "receipt_name": "build_gives_back",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.H3SeedBaseSecond",
+        "receipt_name": "build_gives_back_listed",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.H3SeedBaseSecond",
+        "receipt_name": "build_needs_term_and_assertion",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.H3SeedBaseSecond",
+        "receipt_name": "build_reverse_gives_back",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.H3SeedBaseSecond",
+        "receipt_name": "build_reverse_gives_back_listed",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.H3SeedBaseSecond",
+        "receipt_name": "dedup_cons_fresh",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": true
+      },
+      {
+        "module": "WitnessedDifference.H3SeedBaseSecond",
+        "receipt_name": "remove_answer_one_way",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.H3SeedBaseSecond",
+        "receipt_name": "remove_answer_two_way",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.H3SeedBaseSecond",
+        "receipt_name": "remove_obstruction_first_or_last",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ResidueRefinement",
+        "receipt_name": "alternatingBit_simultaneous_halving",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ResidueRefinement",
+        "receipt_name": "distinctValsIn_aux_spec",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": true
+      },
+      {
+        "module": "WitnessedDifference.ResidueRefinement",
+        "receipt_name": "distinctValsIn_nodup",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ResidueRefinement",
+        "receipt_name": "iterAlternating_exact_optimal_termination",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ResidueRefinement",
+        "receipt_name": "iterAlternating_maxFibreValues_le_one",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ResidueRefinement",
+        "receipt_name": "iterAlternating_normalized_rate_q",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ResidueRefinement",
+        "receipt_name": "iterAlternating_residue_exp_decay",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ResidueRefinement",
+        "receipt_name": "mem_distinctValsIn_iff",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ResidueRefinement",
+        "receipt_name": "mult20_countercheck_certified",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ResidueRefinement",
+        "receipt_name": "recoverable_of_maxFibreValues_le_one",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ResidueRefinement",
+        "receipt_name": "single_fibre_alternating_halving",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": true
+      },
+      {
+        "module": "WitnessedDifference.ResidueRefinement",
+        "receipt_name": "transcript_lower_bound",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ToricCodeSmallSurfaces",
+        "receipt_name": "flux_sector_empty_of_odd",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ToricCodeSmallSurfaces",
+        "receipt_name": "gauss_sector_empty_of_odd_charge",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ToricCodeSmallSurfaces",
+        "receipt_name": "rp2_rows_are_wdp_tables_mod_two",
+        "before": [
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ToricCodeSmallSurfaces",
+        "receipt_name": "rp2_single_flux_obstruction",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ToricCodeSmallSurfaces",
+        "receipt_name": "star_column_xor_false",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.TseitinParity",
+        "receipt_name": "count_even",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.TseitinParity",
+        "receipt_name": "handshake_total_even",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.TseitinParity",
+        "receipt_name": "handshake_xor",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.TseitinParity",
+        "receipt_name": "head_count",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.TseitinParity",
+        "receipt_name": "incidence_allEven",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.TseitinParity",
+        "receipt_name": "multi_edge_odd_unsat",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.TseitinParity",
+        "receipt_name": "self_loop_odd_unsat",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.TseitinParity",
+        "receipt_name": "tseitin_c3_odd_unsat",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.TseitinParity",
+        "receipt_name": "tseitin_c4_odd_unsat",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.TseitinParity",
+        "receipt_name": "tseitin_c5_odd_unsat",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.TseitinParity",
+        "receipt_name": "tseitin_k4_odd_unsat",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.TseitinParity",
+        "receipt_name": "tseitin_odd_unsat",
+        "before": [
+          "Quot.sound",
+          "propext"
+        ],
+        "after": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "private": false
+      }
+    ],
+    "printed_types": [
+      {
+        "module": "WitnessedDifference.DyadicEncounterHandover",
+        "receipt_name": "hostile_drop_no_signalling",
+        "before": "62050540bdd947a57f6159e03ccfefce80fbc04d110bcf1d0b934814d5e6e4db",
+        "after": "3daf5607a9b50d855d7565173d35f5aa6d0be9d392c0e6a3f1aec17a95ae7c28",
+        "private": false
+      },
+      {
+        "module": "WitnessedDifference.ResidueRefinement",
+        "receipt_name": "distinctValsIn_aux_spec",
+        "before": "0bbd4ed8a30fdccd241e04a16abe2e059517857514670eb5bf6c8dae22bf8510",
+        "after": "90490f9ef545420e5f1bc645d02854fc314b8ad9494d5e34993425f6eeb094ab",
+        "private": true
+      }
+    ],
+    "names": [],
+    "visibility": []
+  }
+}

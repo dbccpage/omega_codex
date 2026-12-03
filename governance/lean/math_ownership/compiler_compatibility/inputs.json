@@ -1,0 +1,70 @@
+{
+  "baseline": "365a377bea69e144fc0ebacd21646d61a21b590b",
+  "repair": "a4c90b6291ee9f1a863fa6395345eee72b9ed550",
+  "releases": {
+    "4.33.0": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+    "4.36.0": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9"
+  },
+  "receipts": {
+    "CheapPhases.EighthTurnBoundary": {
+      "path": "dag/derivations/10_finite_qm_core/cheap_phases/eighth_turn_boundary/evidence/lean.json",
+      "sha256": "33286a8211433d0abbf6e6f8d7fcc2d8e198312ddb51a0f7425065b4f931f41b"
+    },
+    "CognitiveWarfare.Source.BoundedLoss": {
+      "path": "dag/derivations/cw_migration/evidence/lean_receipts/bounded_loss_verification.json",
+      "sha256": "4aa710686c07a964aeb290a548a9972615d2857f3c1d8f47c626ac60f295304a"
+    },
+    "CognitiveWarfare.Source.CheckedArchive": {
+      "path": "dag/derivations/cw_migration/evidence/lean_receipts/checked_archive_verification.json",
+      "sha256": "1aa4800e489423b1427abb52e0d22a721dba6c88d7a9258c28a76a94b1ace8fd"
+    },
+    "CognitiveWarfare.Source.InterventionPlanning": {
+      "path": "dag/derivations/cw_migration/evidence/lean_receipts/intervention_planning_verification.json",
+      "sha256": "4e5addb5576b8145b22c5ef4996018543340227388935bbac25e96e0428f568d"
+    },
+    "CognitiveWarfare.Source.LatencyEndpoints": {
+      "path": "dag/derivations/cw_migration/evidence/lean_receipts/latency_endpoints_verification.json",
+      "sha256": "c2e4c63357e64d78816ee5b6d4a2ede0adef1537444397363cb3545cc8b91158"
+    },
+    "CognitiveWarfare.Source.ReportFibers": {
+      "path": "dag/derivations/cw_migration/evidence/lean_receipts/report_fibers_verification.json",
+      "sha256": "84c4e0b7b287ae40e3e85f942c8d771f62edca8026f32ff00246ba144a5cf0de"
+    },
+    "Computation.ModularDigons": {
+      "path": "dag/derivations/08_spine/obligation_derivations/evidence/ModularDigons.json",
+      "sha256": "c0e35c55349b7cf701b09bb4041e91c6ac716989e8594f311cfd486b35b12dfd"
+    },
+    "Computation.WordRewriting": {
+      "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_word_rewriting_verification.json",
+      "sha256": "d6cd69f72e6f24ecdb932d4cc0dd74287453068c4f9b66570243bb606252bcea"
+    },
+    "Reasoning.EncounterTestimony": {
+      "path": "dag/derivations/integration/encounter_and_replay/evidence/EncounterTestimony.json",
+      "sha256": "6b44d305ead51ea2411be1f2e5815f692cbb0ec4baa2d3a50720672c74b4e1e7"
+    },
+    "WitnessedDifference.DyadicEncounterHandover": {
+      "path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_encounter_handover_verification.json",
+      "sha256": "9582c6374ecfc39038d4711d71278dd330d0f5261b4689507affa9bc2add9a29"
+    },
+    "WitnessedDifference.H3SeedBaseSecond": {
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_base_second.json",
+      "sha256": "91ee0c23648c05058fac627b0d26a715d7472ce1241aee1ec44c481cfa0db433"
+    },
+    "WitnessedDifference.LorentzSprinklingObstruction": {
+      "path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
+      "sha256": "8957286fb53233a7c06254d39c5158f68b3fdfd62e1b1576ef9109dd69476283"
+    },
+    "WitnessedDifference.ResidueRefinement": {
+      "path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.json",
+      "sha256": "9b54a30f68dedc40deb1f27d08ddc12151f64709112973da02405ca389ebf8e2"
+    },
+    "WitnessedDifference.ToricCodeSmallSurfaces": {
+      "path": "dag/derivations/integration/evidence/lean_receipts/wdp_toric_code_small_surfaces_verification.json",
+      "sha256": "d42a5678b184bfc652df14234492707093fd5ef9ed1bcc68c820d5696b472619"
+    },
+    "WitnessedDifference.TseitinParity": {
+      "path": "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.json",
+      "sha256": "f407a12efb17be873904476e008975bc678464cf31598a38c6b81157960f2348"
+    }
+  }
+}
