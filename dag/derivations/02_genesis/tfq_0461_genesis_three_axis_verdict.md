@@ -35,7 +35,7 @@ In accordance with strict constructive principles:
 - [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9Rep.lean::WitnessedDifference.WdpBatch9Rep.rep_genesis_three_axis_verdict`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9Rep.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/030_genesis/code/rust/src/bin/genesis_replay.rs::run`](../../../atlas/archive/030_genesis/code/rust/src/bin/genesis_replay.rs)
+- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/bin/genesis_replay.rs::run`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/bin/genesis_replay.rs)
 
 ---
 
@@ -48,6 +48,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/030_genesis/docs/sources/closeout.txt:582-592`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/closeout.txt:582-592`
   - [Source-edition lines 585–591](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L585-L591)
   - [Source-edition lines 593–601](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L593-L601)

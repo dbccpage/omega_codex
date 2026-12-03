@@ -47,7 +47,7 @@ In accordance with strict constructive principles:
 - [`lean4/PregenesisKItemDeltaGrammar.lean::well_formed_singles_are`](../../../lean4/PregenesisKItemDeltaGrammar.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/030_genesis/code/rust/src/enumeration.rs::iter_cost2_deltas`](../../../atlas/archive/030_genesis/code/rust/src/enumeration.rs)
+- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/enumeration.rs::iter_cost2_deltas`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/enumeration.rs)
 
 ---
 
@@ -60,6 +60,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/030_genesis/docs/sources/continuation.txt:1081-1084`
-  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:414-433`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/continuation.txt:1081-1084`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:414-433`
   - `external:sha256:0d098004a566c40656af6035d6e66ff13f7e873b11966677df080686a1b29cf9:1101`

@@ -54,5 +54,5 @@ In accordance with strict constructive principles:
 
 - **Cited Source Lines**:
   - [Source-edition lines 535–540](https://github.com/dbccpage/omega_codex/blob/290860dae46550b83032aef2add49f019ffae328/atlas/archive/030_genesis/paper.md#L535-L540)
-  - `atlas/archive/030_genesis/docs/sources/incidence_construction.txt:31-44`
-  - `atlas/archive/030_genesis/docs/sources/incidence_construction.txt:57-64`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/incidence_construction.txt:31-44`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/incidence_construction.txt:57-64`

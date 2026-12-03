@@ -34,8 +34,8 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::R2F_collapsed`](../../../atlas/archive/030_genesis/lean4/Derivation/Inertia.lean)
-- [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::R2L_collapsed`](../../../atlas/archive/030_genesis/lean4/Derivation/Inertia.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::R2F_collapsed`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::R2L_collapsed`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of opaque collapse in the S(n) strand`
@@ -51,6 +51,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:243-248`
-  - `atlas/archive/030_genesis/docs/sources/genesis_source.txt:531-533`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:243-248`
+  - `atlas/archive/000_genesis/003_u1_genesis/docs/sources/genesis_source.txt:531-533`
   - `external:sha256:75489b76e5af44bcf0edfd71b8b4e127881c8275ecc8b3bfb767d121d38f6d9b:33-35`

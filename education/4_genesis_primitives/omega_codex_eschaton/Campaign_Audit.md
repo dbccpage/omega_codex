@@ -12,7 +12,7 @@ At turns 0 and 2 the partner receives exactly the same report. Any decoder must 
 
 The compiler lists no axioms for the four-traversal identity or the general collision argument. It lists `propext` and `Quot.sound` for the concrete readouts, the collision and both Boolean-width bounds. The [receipt](../../../dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json) gives the list for each declaration.
 
-Try the same question with two words, `a` and `ab`. Suppose `a` is an old letter and `b` is new. Erasing new letters sends both words to `a`. Asking instead “can I recover the entire word in the old alphabet?” succeeds on `a` and refuses `ab`. The archived proof characterizes refusal exactly as being outside the embedding's image. This is a source reading with a runnable example. The ledger records its historical revision separately from the compiled spin proof. [Archived WordRecovery](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/WordRecovery.lean)
+Try the same question with two words, `a` and `ab`. Suppose `a` is an old letter and `b` is new. Erasing new letters sends both words to `a`. Asking instead “can I recover the entire word in the old alphabet?” succeeds on `a` and refuses `ab`. The archived proof characterizes refusal exactly as being outside the embedding's image. This is a source reading with a runnable example. The ledger records its historical revision separately from the compiled spin proof. [Archived WordRecovery](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/WordRecovery.lean)
 
 ## The little DAG
 
@@ -52,7 +52,7 @@ Open the root Lake configuration and look up `RecoveryRegime`. There are three d
 | Recovered source directory used by Lake | 75 | Every file yields the upstream Git blob after CRLF is normalized to LF. This accounts for all 75 differing raw blob IDs. |
 | Registered roots of `RecoveryRegime` | 48 | All local imports of those roots stay within the same 48. The other 27 are outside this target. |
 
-For example, `Derivation.ObsDescent` belongs to the 48. `Derivation.InterpreterBoundary` is among the 27 and has a separate Eschaton bridge and compiler evidence in S5.3. A source can be preserved, used in a theorem, and compiled by a different target. To check a particular result, follow its registration and receipt. [Lake configuration](../../../lakefile.toml) · [Historical source](../../../atlas/archive/030_genesis/lean4/Derivation/InterpreterBoundary.lean) · [Interpreter lesson](Interpreter_Limits.md)
+For example, `Derivation.ObsDescent` belongs to the 48. `Derivation.InterpreterBoundary` is among the 27 and has a separate Eschaton bridge and compiler evidence in S5.3. A source can be preserved, used in a theorem, and compiled by a different target. To check a particular result, follow its registration and receipt. [Lake configuration](../../../lakefile.toml) · [Historical source](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/InterpreterBoundary.lean) · [Interpreter lesson](Interpreter_Limits.md)
 
 ## What the sky-map papers ask
 

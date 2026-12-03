@@ -37,8 +37,8 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/Imported/PreGenesisToMssn/Cochain.lean::triangle_repair_exact_iff`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Cochain.lean)
-- [`lean4/Imported/PreGenesisToMssn/Cochain.lean::triangle_repair_invariant`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Cochain.lean)
+- [`lean4/Imported/PreGenesisToMssn/Cochain.lean::triangle_repair_exact_iff`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/Cochain.lean)
+- [`lean4/Imported/PreGenesisToMssn/Cochain.lean::triangle_repair_invariant`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/Cochain.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of the converse potential (0, x_ab, x_ab + x_bc); the MSS-N circulation audit is recorded under TFQ-0534`

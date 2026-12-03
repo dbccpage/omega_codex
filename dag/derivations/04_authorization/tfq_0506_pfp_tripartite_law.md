@@ -36,7 +36,7 @@ In accordance with strict constructive principles:
 - `missing obligation: no Lean statement of the tripartite law; PrimitivePassage.two_rule is the sealed passage-system analogue on a different carrier`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/archive/030_genesis/code/rust/src/license.rs::License`](../../../atlas/archive/030_genesis/code/rust/src/license.rs)
+- [`atlas/archive/000_genesis/003_u1_genesis/code/rust/src/license.rs::License`](../../../atlas/archive/000_genesis/003_u1_genesis/code/rust/src/license.rs)
 
 ---
 

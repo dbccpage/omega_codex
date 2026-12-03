@@ -37,10 +37,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::D2_initial_pointed`](../../../atlas/archive/030_genesis/lean4/Derivation/PrimDiff.lean)
-- [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::irrefl_witness_ne`](../../../atlas/archive/030_genesis/lean4/Derivation/PrimDiff.lean)
-- [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::single_oriented_witness_consistent`](../../../atlas/archive/030_genesis/lean4/Derivation/PrimDiff.lean)
-- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::irrefl_witness_distinct`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/SnTheorems.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::D2_initial_pointed`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/PrimDiff.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::irrefl_witness_ne`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/PrimDiff.lean)
+- [`lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean::single_oriented_witness_consistent`](../../../atlas/archive/000_genesis/003_u1_genesis/lean4/Derivation/PrimDiff.lean)
+- [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::irrefl_witness_distinct`](../../../atlas/archive/000_genesis/001_pregenesis_mssn/lean4/SnTheorems.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust check of the endpoint lemma in the S(n) strand`
