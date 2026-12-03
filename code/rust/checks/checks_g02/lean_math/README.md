@@ -1,0 +1,48 @@
+# Checked Lean definitions in Rust
+
+`lean_math generate` reads a reviewed math source and its Lean toolchain pin
+from a Git commit. It compiles those bytes in a fresh module directory using
+only `Init`. The exporter checks each declaration's module, type, safety,
+equations and axiom dependencies before emitting Rust. It supports a single
+natural-number input, natural literals through `u32::MAX`, addition,
+multiplication, exponentiation, calls to earlier registered definitions and
+structural recursion on the immediate predecessor.
+
+The first group evaluates `fermatNum n = 2^(2^n) + 1` and
+`fermatProd 0 = 1`, `fermatProd (n+1) = fermatProd n * fermatNum n`.
+Both Lean definitions have type `Nat → Nat` and an empty axiom list.
+The Rust functions take a `u32` index and a caller-supplied bit limit.
+They return an exact `BigUint` or a `NatLimitError`. Multiplication
+and exponentiation check lower bounds on result size before allocating
+a large product or power.
+
+From the repository, with the pinned Lean compiler on PATH, write the
+three generated files to a fresh directory.
+
+```sh
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin lean_math -- \
+  generate --revision HEAD --decl OmegaCodex.NumberTheory.FermatPrimes.fermatProd --out target/lean-math-fermat
+```
+
+The generator emits the registered definitions in dependency order through
+the requested declaration. `values.tsv` contains the input, Fermat number
+and prefix product for each index from 0 through 11 when generating the
+whole group. `translation.json` binds the source path and SHA-256, Git
+revision, Lean compiler, elaborated equations, output bytes and sample data.
+
+The Rust unit tests compare both functions against the 24 Lean evaluations
+and exercise exact limit boundaries. The compiler replay regenerates all
+three checked-in files at the receipt revision. That commit must be available
+in the checkout.
+
+```sh
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p engine_number_theory --lib fermat_tests
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin lean_math -- --include-ignored
+```
+
+The exporter and bounded arithmetic adapt the generator prototype at
+`12dc27d70cc8b210c75d0b3f26a78f5042226d59`. The receipt and reference
+values come from the pinned source used for this edition. The sample
+comparison covers indices 0–11. A theorem relating evaluation of the Rust
+implementation to Lean for all representable inputs remains open.
+[Generated Rust](../../../math/number_theory/fermat.rs) · [Translation receipt](../../../math/number_theory/fermat_translation.json)

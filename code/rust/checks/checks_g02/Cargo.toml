@@ -58,3 +58,7 @@ path = "bin/trotter_characteristic_polynomials.rs"
 [[bin]]
 name = "omega_comparator"
 path = "bin/omega_comparator.rs"
+
+[[bin]]
+name = "lean_math"
+path = "bin/lean_math.rs"
