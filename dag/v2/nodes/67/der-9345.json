@@ -8,9 +8,9 @@
       "file": "lean4/WitnessedDifference/H3SeedBaseSecond.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3SeedBaseSecond",
-      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_base_second.json",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_base_second.compat-4.33.json",
       "role": "primary_lean_proof",
-      "source_sha256": "9965fa8244d082d4f4e9e0f371f58fa4298654c81c495529dafd3dd698bed066",
+      "source_sha256": "52cb51969bb30739708825c731637d46b68b8f392a5bd01eb78120569bb2638b",
       "theorems": [
         "given_distinct",
         "bra_not_refuted",
@@ -212,7 +212,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Live modules cited and not edited: IdentificationObstruction (DER-87), ObstructionReadings, AdditiveReachContainment, CarryingMapObstruction (DER-147). Each theorem carries one layer in its docstring. A lower bound states its task, comparison class, and cost measure in the comment immediately above the theorem. The orbit census, the explored-round cost check, the answer totals, and the bound-3 pair search are performed witnessing in code/rust/src/checks/checks_g10/src/h3_close_base_second.rs, called from code/rust/src/checks/checks_g10/tests/h3_seed_base_second.rs. Lean module WitnessedDifference.H3SeedBaseSecond at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the base seed (DER-9303; row partial), the second seed (DER-9304; row partial). It does not change any seed row.",
   "statement_sha256": "14d6bf014d0663fb7fab24cfce7b9262a66fd64466d31d56baf3d53251fd0e10",

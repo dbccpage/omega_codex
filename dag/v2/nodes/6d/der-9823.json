@@ -8,9 +8,9 @@
       "file": "lean4/CheapPhases/EighthTurnBoundary.lean",
       "kind": "lean_decl",
       "module": "CheapPhases.EighthTurnBoundary",
-      "receipt_path": "dag/derivations/10_finite_qm_core/cheap_phases/eighth_turn_boundary/evidence/lean.json",
+      "receipt_path": "dag/derivations/10_finite_qm_core/cheap_phases/eighth_turn_boundary/evidence/lean.compat-4.33.json",
       "role": "primary_lean_proof",
-      "source_sha256": "f0b226175bdef6b88bf690ff35f9f20561979d1e4aa9a14aa6bd89707205ccf3",
+      "source_sha256": "92b24c49f4855d51cb1f20db765aeef14374944007b8438f12292aded12e02bf",
       "theorems": [
         "t_sq_eq_p",
         "txt_not_pauli",
@@ -52,11 +52,11 @@
       "target": "test:test_cheap_phases"
     },
     {
-      "bound_sha256": "1c367459f93b16b67ae5d85e666f27718a53f2132c366e35e844c18c966a9f28",
+      "bound_sha256": "caef7eae20d1d01bed3699e445b43754e0dc3af0b96ffa0a5340cdaa2d0b54a3",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cheap_phases_mutations.json",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_cheap_phases_mutations.json",
       "role": "rust_check",
       "target": "test:test_cheap_phases_mutations"
     },
@@ -88,7 +88,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 2,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/CheapPhases/EighthTurnBoundary.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Over Z[zeta8] (the Z8 carrier of DER-262) the eighth turn T = diag(1, zeta8) squares to the quarter turn P, T X T^H is not proportional to I, X, Y or Z (while P X P^H = Y), and with M = sqrt2 H T = [[1, z], [1, -z]] no power M^(n+1) has a zero lower-left entry, so no power of H T is scalar (ht_never_scalar), for every n. The proof writes the lower-left entry as t^n g_n with t = 1 - z and g_n odd under the ring map z -> 1, using 2z = t^2 r and the injectivity of multiplication by t; by contrast (sqrt2 H P)^3 is scalar. Known results (T is outside the Clifford group; H T has infinite order); no novelty is claimed. The complexity reading past the boundary is conditional and only cited. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
   "statement_sha256": "681f625fba3c98bd5a1d7a5756549e16e10a851059d71b67820992bc1ed25005",

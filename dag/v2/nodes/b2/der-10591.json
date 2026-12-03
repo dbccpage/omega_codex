@@ -8,9 +8,9 @@
       "file": "lean4/CognitiveWarfare/Source/InterventionPlanning.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.InterventionPlanning",
-      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/intervention_planning_verification.json",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/intervention_planning_verification.compat-4.33.json",
       "role": "primary_lean_proof",
-      "source_sha256": "caf7c8a190d6a85a3ece9fb5fd3d34914cfaba9d354dba7945e83ddf6d45c91d",
+      "source_sha256": "73481c858adb9375e95343d8abf9602e302bc6534dd7601bbfdea133a0706df2",
       "theorems": [
         "feasible_iff_plan",
         "successor_in_child",
@@ -106,7 +106,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 7,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.InterventionPlanning, 43 theorems check the following. Feasibility under state-changing interventions is equivalent to a bounded plan. An action with no outcome on a believed state is not permitted. Refusal sets closed under successors refuse every budget, and ranked cost labels bound and match feasibility. Feasibility transfers under support restriction, abstraction, and exact quotients, exact quotients refine every split round, and a value or outcome difference excludes an exact merge. The intervention window is equivalent to a deadline. Enclosure feasibility is equivalent to an enclosed plan and is monotone in time. For a monotone acceptance test accepted at the upper end and refused below the lower end, the bisection returns a first deadline no later than the upper end. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/intervention_planning.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/intervention_planning.rs (19 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "0673f3adbbad193a24f2e503b74a7e455378dea31a4664a799f397fc3ba25261",

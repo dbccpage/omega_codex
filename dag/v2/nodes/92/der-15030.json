@@ -8,9 +8,9 @@
       "file": "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LorentzSprinklingObstruction",
-      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.compat-4.33.json",
       "role": "primary_lean_proof",
-      "source_sha256": "c1bb13e47f80a94d29681bc703c0d54fefb8ab093cf888c54d44343bbd1ef75a",
+      "source_sha256": "fc00b1b91546d06125643c02bfdd8284d3e28bea2b8745e004e0a47a9bf1df24",
       "theorems": [
         "nat_lt_of_mul_lt_mul_right",
         "nodup_range_core",
@@ -128,11 +128,11 @@
       "target": "test:test_lorentz_sprinkling_obstruction"
     },
     {
-      "bound_sha256": "821e3a85c14682ac4766db1efcad4f740179677e25de77de0c1848c429204824",
+      "bound_sha256": "c639e030f1d7285bb5ce7af03f6398670c268553996f8b72df2937d3652d5722",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_lorentz_sprinkling_obstruction_mutations.json",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_lorentz_sprinkling_obstruction_mutations.json",
       "role": "rust_check",
       "target": "test:test_lorentz_sprinkling_obstruction_mutations"
     },
@@ -175,7 +175,7 @@
     "N25",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/LorentzSprinklingObstruction.lean (Wave 1 Test 2, claim_version v1; imports WitnessedDifference.CausalOrder and WitnessedDifference.MyrheimMeyer; explicit (t, x) coordinate convention boost a b (t, x) = (a*t - b*x, a*x - b*t) with u = t - x scaling by k = a + b and v = t + x scaling by k^(-1) = a - b; dependencies within propext and Quot.sound): establishes finite_boost_closed_subset_origin showing that for any normalized boost (a^2 - b^2 = 1) with positive nontrivial Doppler factor k = a + b > 0, k != 1, every finite list S : List Event closed under forward boost application (forall e in S, boostEvent a b e in S) satisfies forall e in S, e = (0, 0), via S.length + 1 distinct iterates along whichever null coordinate u = t - x or v = t + x is nonzero. Replayed exactly in Rust with zero floats and verified by killed Lean statement mutation M01.",
   "statement_sha256": "b40601bfb3c258f457edbc377d0ef0f0e86034db589e6051002cab10351114d4",

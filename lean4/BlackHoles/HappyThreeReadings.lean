@@ -1040,8 +1040,9 @@ private theorem popBoolList_natToBools_20 (x : Nat) (hx : x < 1048576) :
 
 private theorem pop24_lt_2_20 (x : Nat) (hx : x < 1048576) : pop24 x = pop20 x := by
   have hs : x >>> 20 = 0 := by rw [Nat.shiftRight_eq_div_pow]; exact Nat.div_eq_of_lt hx
-  dsimp only [pop24, pop20]
-  rw [hs]; rfl
+  change pop20 x + pop4 ((x >>> 20) &&& 15) = pop20 x
+  have hp : pop4 (0 &&& 15) = 0 := by decide
+  rw [hs, hp, Nat.add_zero]
 
 private theorem and_beq1_eq (a b : Nat) : ((a &&& b) % 2 == 1) = ((a % 2 == 1) && (b % 2 == 1)) := by
   rw [testBit_zero_eq (a &&& b), testBit_zero_eq a, testBit_zero_eq b, Nat.testBit_and]
@@ -1129,12 +1130,22 @@ private theorem spMulAuxFast_natToBools (n ax az bx bz acc : Nat) :
             rw [Nat.add_comm acc dBit, Nat.add_assoc, Nat.add_mod, h0, Nat.zero_add, Nat.mod_mod]
           rw [hmod]; dsimp only [k1, k2, k3, k4]; simp only [Nat.add_assoc]
 
+private theorem spMulFast_components (a b : SignedPauli) :
+    let res := spMulAuxFast a.x a.z b.x b.z (a.ph.val + b.ph.val)
+    spMulFast a b = ⟨max a.nq b.nq, res.1, res.2.1, ⟨res.2.2 % 4, Nat.mod_lt _ (by decide)⟩⟩ := by
+  dsimp only [spMulFast]
+
+private theorem phase_mod_four (a b p q r s : Nat) :
+    (a % 4 + b % 4 + p + q + 2 * r + 3 * s) % 4 =
+    ((a + b + (p + q + 2 * r + 3 * s)) % 4) % 4 := by
+  rw [Nat.mod_mod]
+  have hab : (a % 4 + b % 4) % 4 = (a + b) % 4 := (Nat.add_mod a b 4).symm
+  omega
+
 private theorem spMulFast_unpack (a b : Nat × Nat × Nat)
     (ha1 : a.1 < 1048576) (ha2 : a.2.1 < 1048576) (hb1 : b.1 < 1048576) (_hb2 : b.2.1 < 1048576) :
     spMulFast (unpackSP 20 a) (unpackSP 20 b) = unpackSP 20 (spnMul a b) := by
   have ⟨hx, hz, hph⟩ := spMulAuxFast_natToBools 20 a.1 a.2.1 b.1 b.2.1 (a.2.2 % 4 + b.2.2 % 4)
-  dsimp only [spMulFast, unpackSP, spnMul]
-  rw [nzPop24_eq, nzPop24_eq, nzPop24_eq, nzPop24_eq]
   have h1 : (a.1 &&& a.2.1) < 1048576 := Nat.lt_of_le_of_lt Nat.and_le_left ha1
   have h2 : (b.1 &&& b.2.1) < 1048576 := Nat.lt_of_le_of_lt Nat.and_le_left hb1
   have h3 : (a.2.1 &&& b.1) < 1048576 := Nat.lt_of_le_of_lt Nat.and_le_left ha2
@@ -1142,17 +1153,13 @@ private theorem spMulFast_unpack (a b : Nat × Nat × Nat)
   have h4 : ((a.1 ^^^ b.1) &&& (a.2.1 ^^^ b.2.1)) < 1048576 := Nat.lt_of_le_of_lt Nat.and_le_left hcx
   rw [popBoolList_natToBools_20 _ h1, popBoolList_natToBools_20 _ h2,
       popBoolList_natToBools_20 _ h3, popBoolList_natToBools_20 _ h4] at hph
+  have hval := hph.trans (phase_mod_four a.2.2 b.2.2 _ _ _ _)
+  rw [spMulFast_components]
+  dsimp only [unpackSP, spnMul]
+  rw [Nat.max_self, hx, hz, nzPop24_eq, nzPop24_eq, nzPop24_eq, nzPop24_eq]
   rw [pop24_lt_2_20 _ h1, pop24_lt_2_20 _ h2, pop24_lt_2_20 _ h3, pop24_lt_2_20 _ h4]
-  have hfin : (spMulAuxFast (natToBools 20 a.1) (natToBools 20 a.2.1) (natToBools 20 b.1) (natToBools 20 b.2.1)
-      (a.2.2 % 4 + b.2.2 % 4)).2.2 % 4 =
-      ((a.2.2 + b.2.2 + (pop20 (a.1 &&& a.2.1) + pop20 (b.1 &&& b.2.1) +
-        2 * pop20 (a.2.1 &&& b.1) + 3 * pop20 ((a.1 ^^^ b.1) &&& (a.2.1 ^^^ b.2.1)))) % 4) % 4 := by
-    rw [hph, Nat.mod_mod]
-    have hm1 : (a.2.2 % 4 + b.2.2 % 4) % 4 = (a.2.2 + b.2.2) % 4 := (Nat.add_mod a.2.2 b.2.2 4).symm
-    omega
-  have hm : max 20 20 = 20 := rfl
-  rw [hm, hx, hz]
-  exact congrArg (SignedPauli.mk 20 (natToBools 20 (a.1 ^^^ b.1)) (natToBools 20 (a.2.1 ^^^ b.2.1)) ·) (Fin.ext hfin)
+  exact congrArg (SignedPauli.mk 20 (natToBools 20 (a.1 ^^^ b.1)) (natToBools 20 (a.2.1 ^^^ b.2.1)) ·)
+    (Fin.ext hval)
 
 private theorem boolAt_natToBools : ∀ (n q x : Nat), q < n →
     boolAt (natToBools n x) q = (((x >>> q) &&& 1) == 1)
