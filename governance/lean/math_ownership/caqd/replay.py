@@ -19,6 +19,14 @@ PACKAGE = Path("ProjectionObstruction/CAQD")
 NAMESPACE = "ProjectionObstruction.CAQD."
 MODULES = ("Core", "Duhamel", "LocalDecomposition", "ErrorBound", "ShortTimeRate", "AxiomAudit")
 HISTORY = ROOT / "dag/derivations/03_finite_obstruction/evidence/lean_receipts"
+# SHA-256 of the five historical receipt files at 30f151150780ac0669f06fff0af41d65627da3ae.
+RECEIPT_SHA256 = {
+    "po_caqd_core_verification.json": "138600d315d76caae310ac5163b53f00c57e6618f20002c254c1da3db0451be9",
+    "po_caqd_duhamel_verification.json": "0cf67056999440b01794828b75fa6148c18ab971d2fb0dbecf9de3e09d644363",
+    "po_caqd_local_decomposition_verification.json": "fc7fd2ea1e0bcf41fd7eeab30f91eeb999b4cd3e700361dfabb7699689d7b123",
+    "po_caqd_error_bound_verification.json": "d423e6db086c3b3cea616b028ef9b6b9ab99d1f2ffff4278c4577e879a95fa02",
+    "po_caqd_short_time_rate_verification.json": "13845cb1d34ba306d89aed9c4aac5af1e340cbf6547351142f70fc3d57f4b8b3",
+}
 
 
 def reviewed_sources():
@@ -51,13 +59,16 @@ def reviewed_sources():
         if prior.parent != HISTORY:
             raise ValueError(f"{path} has no CAQD theorem receipt")
         body = prior.read_bytes()
+        receipt_sha = hashlib.sha256(body).hexdigest()
+        if receipt_sha != RECEIPT_SHA256.get(prior.name):
+            raise ValueError(f"Historical receipt differs from its pinned evidence: {prior.name}")
         receipt = json.loads(body)
         if (receipt["verified"] is not True or receipt["source"] != old_path
                 or receipt["source_sha256"] != digest or receipt["import_closure"] != closure
                 or receipt["direct_imports"] != direct or receipt["theorems_checked"] != len(receipt["dependencies"])):
             raise ValueError(f"Source or import evidence does not match {prior.name}")
         evidence[module]["earlier_receipt"] = row["evidence"]
-        evidence[module]["earlier_receipt_sha256"] = hashlib.sha256(body).hexdigest()
+        evidence[module]["earlier_receipt_sha256"] = receipt_sha
         prefix = NAMESPACE + ("OperatorSpace." if module == "Core" else "")
         for name, axioms in receipt["dependencies"].items():
             if not set(axioms) <= set(receipt["allowed_axioms"]):
