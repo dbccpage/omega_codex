@@ -8,9 +8,9 @@
       "file": "lean4/BlackHoles/HappyThreeReadings.lean",
       "kind": "lean_decl",
       "module": "BlackHoles.HappyThreeReadings",
-      "receipt_path": "dag/derivations/12_black_holes/evidence/lean_receipts/happy_three_readings_verification.json",
+      "receipt_path": "dag/derivations/12_black_holes/evidence/lean_receipts/happy_three_readings_verification.compat-4.33.json",
       "role": "primary_lean_proof",
-      "source_sha256": "40985534f0be7be5c6ae175dbf10db2f91ddd3ea60ea68d866b45400a336f408",
+      "source_sha256": "aead2f0d92c057f5d69df1547ff7f89575bb237939dc30f567b31746db581fce",
       "theorems": [
         "allIntervalsChunk_s_lt_20",
         "mem_of_contains_true",
@@ -67,11 +67,11 @@
       "target": "test:test_happy_three_readings"
     },
     {
-      "bound_sha256": "97519b7faf8bc1f37219b09b459fc3ef650a3737d99cd3e73a8a45f8071866de",
+      "bound_sha256": "5d0648b3eb9427769c7857e20151da2c1e22c15209b9b869bf9208750ae45691",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_happy_three_readings_mutations.json",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_happy_three_readings_mutations.json",
       "role": "rust_check",
       "target": "test:test_happy_three_readings_mutations"
     },
@@ -116,7 +116,7 @@
     "N28",
     "N31"
   ],
-  "revision": 3,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "In lean4/BlackHoles/HappyThreeReadings.lean (Wave 2 Test 3 slice 3/3, claim_version v1; imports BlackHoles.HappyMincut, WitnessedDifference.LocalGlobalObstructionSchema, and WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): classifies strict S_QM < c_grav deficits across four mechanisms showing Mechanism A (missing Z-probe domain c_grav - dim E = 1) paired with Mechanism C (feasible cut-assignment E-probe collision d_0_e = 1) while Mechanism B (dim ker f = 0), Mechanism D (symplectic t = 0), and global collision d_0_all = 0 vanish across all 8 Lean orbit representatives and all 70/70 Rust deficit pairs (happy_witness_identities_ties_and_mechanisms); enforces the strict F_2 cohomology gate verifying H^1(star_6; F_2) = 0 (d0 surjects onto all 32 1-cochains, zero valid (z, w) witnesses) contrasted with positive C_3 and twoLoopOneFace witnesses (cohomology_gate_star6_trivial_vs_c3_witness); certifies |D_5| = 10 stabilizer invariance, orbit sizes in {5, 10}, 5 deficit orbits [10, 10, 5, 10, 5], covariance on orbit images, and the reflection off-by-one negative control (happy_d5_orbits_and_covariance_reps, bad_reflection_off_by_one_breaks_deficit); and ports the core-compatible Renyi defect algebra ((n - 1)/(2n)) S_1, orthogonal code codimensions, and disconnected mutual-information witnesses from TFQM@8938928218 over Q together with Gate 0 W_6 Regge-to-cut squared-area separation 9/8 vs 3/2 (tfqm_renyi_defect_formula, tfqm_renyi_defect_pos_of_gt_one, tfqm_exact_renyi_defects_one_fourth_one_third_three_eighths, tfqm_code_orthogonal_codimensions, happy_disconnected_mutual_information_witnesses, gate0_regge_to_cut_scope_separation). Replayed in exact Rust with killed Lean mutations M04..M05.",
   "statement_sha256": "3c321093d86eea070b8ce768b66fd3e666b95ed3975a47b98bf8dc442500f544",

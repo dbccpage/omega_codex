@@ -62,6 +62,7 @@ def prop8 (A B : M2 Z8) : Bool :=
   (List.range 4).all fun k => (List.range 4).all fun l =>
     x.getD k z0 * y.getD l z0 == x.getD l z0 * y.getD k z0
 
+set_option maxHeartbeats 800000 in
 theorem txt_not_pauli :
     [iG8, xG8, yG8, zG8].all (fun Q => !prop8 (tG * xG8 * adj8 tG) Q) = true := by decide
 

@@ -1,0 +1,570 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/BoundedLoss.lean",
+  "source_sha256": "1265980f185807c5d0396d6e8a9c50cd5bb94833c56531043fed7c2d968ee4f2",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 151,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "ite_eq_left": [],
+    "ite_eq_right": [],
+    "dite_eq_left": [],
+    "total_mono": [
+      "propext"
+    ],
+    "total_scale": [
+      "propext"
+    ],
+    "positive_sub_negative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balanced_mass_is_half_l1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bounded_loss": [
+      "propext",
+      "Quot.sound"
+    ],
+    "attaining_loss": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "simulation_nonnegative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "simulation_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "simulation_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "simulation_risk_transfer": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_zero": [],
+    "weighted_simulation_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deficiency_event_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matching_deficiency_bound": [
+      "propext"
+    ],
+    "binary_erasure_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "binary_erasure_attainment": [],
+    "absolute_slack_le_iff": [
+      "propext"
+    ],
+    "simulation_slack_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "simulation_slack_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nonnegative_surplus_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "standard_weak_duality_scaled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "standard_zero_gap_optimal_scaled": [
+      "propext"
+    ],
+    "replayed_candidate_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pivot_budget_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "simulation_error_le_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compose_kernel_stochastic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "simulation_composes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "simulation_contracts_positive_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "positiveMass_add_scaled_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "composed_error_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dual_prices_bounded_payoff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "common_mass_payoff_shift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decision_payoff_gap_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "decision_dual_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prior_slack_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prior_error_le_uniform": [
+      "propext"
+    ],
+    "fixed_prior_payoff_range": [
+      "propext",
+      "Quot.sound"
+    ],
+    "binary_prior_mass_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "binary_prior_mass_attains": [
+      "propext",
+      "Quot.sound"
+    ],
+    "least_favorable_dual_columns": [
+      "propext",
+      "Quot.sound"
+    ],
+    "least_favorable_primal_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "least_favorable_zero_gap": [
+      "propext"
+    ],
+    "report_task_recovers": [],
+    "compression_nonconstant_task": [
+      "propext"
+    ],
+    "point_recovery_forces_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compression_reverse_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compression_recovery_stochastic": [
+      "propext"
+    ],
+    "compression_reverse_attains": [
+      "propext",
+      "Quot.sound"
+    ],
+    "point_variation_eq_missing_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "point_fiber_error_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uniform_fiber_point_error": [
+      "propext"
+    ],
+    "smaller_fiber_error_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "largest_fiber_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_fiber_error_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_fiber_error_attains": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_point_recovery_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fiber_positive_mass_gap": [
+      "propext"
+    ],
+    "balanced_fiber_cancels": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_excludes_fiber_loss": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conditional_row_replays": [
+      "propext"
+    ],
+    "recovery_forces_conditional_proportionality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_recovery_contracts_back": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shared_recovery_forces_proportionality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "positiveMass_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signed_recovery_error_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_gap_le_residual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "report_pair_gap_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conditional_residual_scaled": [
+      "propext"
+    ],
+    "conditional_fiber_upper": [
+      "propext"
+    ],
+    "balanced_reverse_error": [
+      "propext",
+      "Quot.sound"
+    ],
+    "uniform_error_iff_fold_max": [
+      "propext",
+      "Quot.sound"
+    ],
+    "positive_part_segment_linear": [
+      "propext"
+    ],
+    "report_gap_segment_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "report_gap_endpoint_max": [
+      "propext"
+    ],
+    "report_gap_sign_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "binary_testing_mixture_bound": [
+      "propext"
+    ],
+    "binary_payoff_increment_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "binary_envelope_prefix": [
+      "propext"
+    ],
+    "total_swap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "binary_envelope_gap_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "classification_indicator_sum": [
+      "propext"
+    ],
+    "classification_pooling_le": [
+      "propext"
+    ],
+    "classification_gap_le_recovery": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangle_classification_gap_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangle_recovery_error_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangle_uniform_recovery_attains": [],
+    "erasure_omission_le_positive_part": [
+      "propext"
+    ],
+    "balanced_support_incidence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balanced_erasure_weighted_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balanced_erasure_uniform_coordinate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balanced_erasure_uniform_attains": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balanced_erasure_optimal_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "erasure_residual_from_overlap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "erasure_refill_coordinate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "erasure_refill_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "capped_erasure_error": [
+      "propext",
+      "Quot.sound"
+    ],
+    "erasure_refill_support_overlap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prior_support_overlap_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "top_support_overlap_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "top_support_overlap_attains": [
+      "propext",
+      "Quot.sound"
+    ],
+    "erasure_layer_overlap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "erasure_layer_weighted_overlap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "erasure_marginal_allocation_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "erasure_layer_repacking": [
+      "propext",
+      "Quot.sound"
+    ],
+    "erasure_refill_at_coordinate_max": [
+      "propext"
+    ],
+    "erasure_error_from_overlap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "erasure_dual_overlap_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "erasure_row_prices_certify": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fiber_conditional_error_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prior_fiber_error_decomposes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prior_fiber_optima_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fiber_overlap_prices_bound": [
+      "propext"
+    ],
+    "fiber_normalization_price_bound": [
+      "propext"
+    ],
+    "fiber_overlap_allowance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cross_fiber_repaired_column": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cross_fiber_column_repair_minimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cross_fiber_recovery_price_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "priced_zero_extension_row": [
+      "propext"
+    ],
+    "priced_violated_column_is_missing": [
+      "propext"
+    ],
+    "priced_full_dual_feasible": [
+      "propext"
+    ],
+    "priced_master_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_payoff_clipping": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_clipped_score_le": [
+      "propext"
+    ],
+    "recovery_payoff_identity_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_decision_gap_le_weighted_error": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_prior_support_attains": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_prior_optimal_of_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "total_nonnegative_zero_at": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_report_slack_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_optimal_output_score": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_residual_payoff_tight": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_variation_tight_at": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_optimality_squeeze": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_segment_residual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_segment_crossing_up": [
+      "propext"
+    ],
+    "recovery_segment_crossing_down": [
+      "propext"
+    ],
+    "recovery_segment_piece_affine": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_segment_row_convex": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_segment_piece_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_perturbation_row_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_perturbation_weighted": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_perturbation_decision_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_perturbation_bracket": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_payoff_oscillation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_report_optimum_change": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recovery_directional_gap_bound": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

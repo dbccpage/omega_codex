@@ -1,4 +1,7 @@
 /-! Sharp finite loss transfer using exact integer units. -/
+
+namespace BoundedLoss
+
 -- Lean 4.33 port shim (omega_codex, 2026-11-17): 4.35 names for if_pos/if_neg/dif_pos.
 private theorem ite_eq_left {α : Sort _} {c : Prop} [Decidable c] {a b : α} (h : c) :
     (if c then a else b) = a := if_pos h
@@ -6,9 +9,6 @@ private theorem ite_eq_right {α : Sort _} {c : Prop} [Decidable c] {a b : α} (
     (if c then a else b) = b := if_neg h
 private theorem dite_eq_left {α : Sort _} {c : Prop} [Decidable c] {a : c → α} {b : ¬c → α}
     (h : c) : dite c a b = a h := dif_pos h
-
-
-namespace BoundedLoss
 
 def total {I : Type} (rows : List I) (value : I → Int) : Int :=
   (rows.map value).sum

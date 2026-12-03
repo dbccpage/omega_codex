@@ -8,9 +8,9 @@
       "file": "lean4/WitnessedDifference/ResidueRefinement.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ResidueRefinement",
-      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.json",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.compat-4.33.json",
       "role": "primary_lean_proof",
-      "source_sha256": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08",
+      "source_sha256": "44b3cba1d20e75465aefa98e79d90c4f92c060ad3eda486e072756a54a756f2a",
       "theorems": [
         "findContinuation_spec",
         "continuation_descends_iff_fibre_constant",
@@ -29,11 +29,11 @@
       "target": "test:test_residue_refinement"
     },
     {
-      "bound_sha256": "2418ee2c1472cf3f16a84a8f80625cd55465d3fa77902d3558e69b1d042bb4c8",
+      "bound_sha256": "2582c3a73d427e757cf59e974a1aaf4968445a02e8af9e6e10f976f4628ab4cd",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_residue_refinement_mutations.json",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_residue_refinement_mutations.json",
       "role": "rust_check",
       "target": "test:test_residue_refinement_mutations"
     },
@@ -77,7 +77,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 3,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/ResidueRefinement.lean (Wave 2 Test 1c exploratory operational slice, claim_version v1; imports Reasoning.ReportClosure and Reasoning.ReportDescent; dependencies within propext and Quot.sound): isolates a strictly finite operational report-descent question with zero interpretive or experiential claims, leaving OWE-11004 completely open. Given transmitted : Fin n -> K and allowed : Fin n -> (Fin k -> Bool), defines ContinuationEquiv, ContinuationDescends, and RecoversContinuation; establishes constructive descent equivalence via bounded lookup findContinuation (findContinuation_spec, continuation_descends_iff_fibre_constant) and joint supplementary recovery equivalence (recoversContinuation_iff_joint_fibre_constant); establishes the exact pigeonhole cardinality lower bound j <= m for any supplementary channel supp : Fin n -> Fin m separating j distinct continuation profiles inside one transmitted fibre (continuation_channel_lower_bound); and exhibits concrete minimal-cardinality witnesses at n = 2 (m_min = 2) and n = 3 (m_min = 3) (twoState_continuation_recovery_exact_min, threeState_continuation_recovery_exact_min). Replayed in exact Rust with exhaustive falsification of all 2^3 = 8 binary channels at n = 3 and killed Lean mutation M06.",
   "statement_sha256": "511d03723f2c0074defaf8d16336730090f0c9c625ec6c27778748f0c93ba504",
