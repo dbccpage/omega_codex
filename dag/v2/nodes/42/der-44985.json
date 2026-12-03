@@ -37,19 +37,19 @@
       ]
     },
     {
-      "content_sha256": "d65b765094db809196832d22e15b0160dc5e9c4d6be2c74ec4d56a642bee0215",
+      "content_sha256": "bdb0ef39ca7ffde48ee33ea821466d33735bb973d6b1ec409696597f98f4d34e",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "64c70fb7ec8928ad96720e330f8088c167af4abd70dddb15006f71eb77c81077",
+      "content_sha256": "880d000f304e298491d7e73b7e1255b944fdf37eb63a47797e3974867495a462",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "daa611f5bc0761bfd6f6c7fef7210895fcd864a5dab30b4932253158b2d1c36d",
+      "content_sha256": "fd76a91ecf36dc2c5a5953760893ee12111ce74b2b5f61b4fe289a878c1aabb0",
       "kind": "local_disk",
       "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md",
       "role": "document_reference"
@@ -78,7 +78,7 @@
     "N01",
     "N21"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/WitnessedOccurrenceCost.lean (core-only Lean 4.33.0, 22 public theorems, 11 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) zero-axiom equivalence pequalsnp_iff_second_end_erasure between PEqualsNP and polynomial decidability under bounded second-end erasure; (2) grammar_vs_output_length_charge_separation holding run charge fixed at output length while fnModel satisfies PEqualsNP and oOutLenModel diagOracle refutes it; and (3) three-target symmetry separation (FibreDecision, IsSection, IsEquivariantSection) distinguishing forgotten-base Bool -> Unit (2 sections, 0 swap-equivariant) from the actual punctured-Fano boundary projection (10 colorings -> {000, 111}, 0 fixed colorings, 25 sections, 5 global-flip-equivariant sections, fano_boundary_projection_equivariant_sections). Scope: leaves OWE-51 OPEN.",
   "statement_sha256": "26623efe0d51e889ad7e7b3ae45308cd321bc9f42d6603ffe0ade4d46f682835",
