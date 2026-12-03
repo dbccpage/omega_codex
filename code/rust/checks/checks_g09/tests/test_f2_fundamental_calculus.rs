@@ -81,7 +81,7 @@ const MUTANTS: &[Mutation] = &[
     ),
 ];
 
-const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v13/f2_fundamental_calculus.json";
+const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v14/f2_fundamental_calculus.json";
 const ORACLE_SOURCE: &str = "lean4/DerivationSources/N09Information/F2FundamentalCalculus/OracleSuffix.lean";
 
 fn oracle_source(root: &std::path::Path) -> Result<String, String> {
