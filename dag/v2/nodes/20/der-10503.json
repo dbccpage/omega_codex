@@ -30,7 +30,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "If a memory map commutes with a supplied step on every state and action, then the memory of a whole run word equals the run of the memory update. The equality is the local runWord recursion in CognitiveWarfare.Paper000Relational.",
   "statement_sha256": "7535fec65726d5f85a0c92f37f980e9629aecc16b12ecfd0016405bfa06d17e8",

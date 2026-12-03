@@ -127,7 +127,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -151,7 +151,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "code/rust/src/cognitive_warfare/tests/m19_report_memory_notes.rs reads all 26 copied M19 READMEs under dag/derivations/cw_migration/source/ and checks their byte lengths, SHA-256 digests, nonempty headings, exact Lean/Rust/test link bindings (10 distinct Lean modules, 11 Rust source files, and 14 cited Rust test targets), and ported target paths. CognitiveWarfare.Source.ReportMemoryHorizonNotes checks the three row partitions, the strict grounded comparison bound with failure at a source tick k<N for N+1 covered observations, both A,B,A order fixtures, binary closed-walk parity for two and three edges, and the distinction between citing a test and reading a note. The 14 historical targets passed their finite cases on 2026-11-17 without reading the notes. Existing module registrations remain at DER-10575, DER-10576, DER-10579, DER-10589, DER-10591, DER-10592, DER-10594, DER-10595, DER-10596, and DER-10597. Report-only acceptance stays at DER-153.",
   "statement_sha256": "97f0a3ffebc54235c3847b9049e8de51654218007cebd75651be6a124e1bfa92",

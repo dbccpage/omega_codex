@@ -65,7 +65,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "eb1b671560ebe9b0f377a858ad0da1d524043741f218e27c3b4018a5fb33030e",
+      "content_sha256": "f57e91220b492fbde5abea4edf8a2aecac80593f30ccb0237e850052fa501c59",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/algebra.md",
       "role": "document_reference"
@@ -104,7 +104,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "A nonzero, nonnegative zero-normalized integer readout with rational multiplier p/q exists exactly at sign-orthogonal matrices. For every keeping readout p=Nq and the sectors agree on one positive semidefinite quadratic form. The two Sylvester examples also pass direct kernel reduction. The Rust census checks every column dot of all 16 sign matrices of order 2 and all 512 of order 3, finding 8 and 0 orthogonal, checks on each orthogonal matrix that the image dot equals n times the dot for every pair of vectors with coordinates in {-1, 0, 1} and that the squared first coordinate keeps weight at multiplier (n, 1) on every state with coordinates in {-1, 0, 1} times {-1, 0, 1}, exhibits one non-orthogonal sign matrix with a wrong column dot and one state in that box where this readout fails without ruling out every other readout, checks the inequalities 0 ≤ a, 0 ≤ c, and d*d ≤ 4*a*c together with the quadratic form at (1, 0), (0, 1), and (d, -2*a) for each of the 125 coefficient triples in {-2, -1, 0, 1, 2}, and recomputes every column dot of lowThreeSigns 4 and lowThreeSigns 8, both orthogonal, while leaving every readout, every n ≥ 2, and every integer state in Lean.",
   "statement_sha256": "1b2fe5acf7feb0af1f2893fc3024780801426e31ba3fcef88f8c75a727939458",

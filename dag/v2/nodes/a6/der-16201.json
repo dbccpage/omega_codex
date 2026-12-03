@@ -33,7 +33,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -74,7 +74,7 @@
     "N30",
     "RT-04"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "At both plain genesis readings the E1/HALT declaration is initial in the run-prefix preorder on all 144 declarations for each supplied stake and responder host. The Rust census finds minEngineE1 among those 144, with continuation neither growth nor switch, and for both separated bits demand at genesis mode false fails, so the only prefix is the empty trace and reflexivity is the identity on those 144; that census does not list every host's event traces and does not check simulation_trans on every triple.",
   "statement_sha256": "5c3273cf2f3633a8a8494f0b50e34ddcfead651d2fe4823672aab7da1d515633",

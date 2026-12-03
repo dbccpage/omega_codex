@@ -4,7 +4,7 @@ Give a partner a whole number m. They keep only its remainder modulo 2, 4, 8, 16
 
 Cover the sixth reading. The number 11 accounts for all five visible readings. Uncover it. The number 43 accounts for all six. This works for **any finite prefix**: the last entry reproduces every earlier one when reduced to the smaller modulus. Does one ordinary integer produce the entire thread?
 
-If it did, then every power of two would divide 3m−1. The only integer divisible by all those powers is zero, and 3m=1 has no integer solution. Lean proves both claims: every finite prefix has an ordinary representative, and the whole compatible thread has none. The source type here is explicitly the integers. The thread *is* an element of the supplied inverse limit. A different source type changes the realization question. Each of the three cited results uses `propext` and `Quot.sound`. [Compiler receipt](../../../dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json). [Dyadic thread proof](../../../lean4/FiniteToContinuum/DyadicDualThreads.lean)
+If it did, then every power of two would divide 3m−1. The only integer divisible by all those powers is zero, and 3m=1 has no integer solution. Lean proves both claims: every finite prefix has an ordinary representative, and the whole compatible thread has none. The source type here is explicitly the integers. The thread *is* an element of the supplied inverse limit. A different source type changes the realization question. Each of the three cited results uses `propext` and `Quot.sound`. [Compiler receipt](../../../dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json). [Dyadic thread proof](../../../fm/lean/math/FiniteToContinuum/DyadicDualThreads.lean)
 
 | Terms supplied | What follows |
 |---|---|
@@ -46,18 +46,18 @@ flowchart LR
 
 | Source and theorem | What to look for |
 |---|---|
-| [C4ReachableLifts](../../../lean4/FiniteToContinuum/C4ReachableLifts.lean) · `no_factor_through_settings` | The local eight-valued phase on the constructed local states has no decoder from settings alone. |
-| [CharacterOrthogonality](../../../lean4/FiniteToContinuum/CharacterOrthogonality.lean) · `group_ring_cancellation_fails` | A group-ring example exhibits failure of a cancellation step needed for character orthogonality. |
-| [CochainSymmetry](../../../lean4/FiniteToContinuum/CochainSymmetry.lean) · `noncommuting_map_breaks_cocycle` | A map violating the coboundary compatibility can destroy a cocycle. |
-| [CyclotomicCharts](../../../lean4/FiniteToContinuum/CyclotomicCharts.lean) · `galois_readouts` | Transports predicates between the stated cyclotomic charts under the given inverse conditions. |
-| [DyadicCharacterStabilization](../../../lean4/FiniteToContinuum/DyadicCharacterStabilization.lean) · `dyadic_normalized_stabilization` | Gives stabilization at sufficiently high levels under the stated scalar and frequency conditions. |
-| [DyadicDualThreads](../../../lean4/FiniteToContinuum/DyadicDualThreads.lean) · `third_not_integer` | The compatible inverse-of-three readings have no single integer representative. |
-| [DyadicTower](../../../lean4/FiniteToContinuum/DyadicTower.lean) · `exact_tower` | Constructs compatible primitive dyadic roots in the specified exact scalar domain. |
-| [EnclosureAlgebra](../../../lean4/FiniteToContinuum/EnclosureAlgebra.lean) · `neville_wrong_power` | Records how choosing the wrong extrapolation power affects an exact arithmetic law. |
-| [FiniteCyclicDuality](../../../lean4/FiniteToContinuum/FiniteCyclicDuality.lean) · `index2_injective` | Distinct in-range pairs of indices induce distinguishable characters under the given period conditions. |
-| [OriginalStateCriteria](../../../lean4/FiniteToContinuum/OriginalStateCriteria.lean) · `integer_discrete_metric` | Compares completeness, continuity of readings and shrinking fibers on the integer source for a second metric. |
-| [Owe10FiniteTerms](../../../lean4/FiniteToContinuum/Owe10FiniteTerms.lean) · `finite_prefixes_do_not_select_integer` | Expresses the finite-prefix / single-integer quantifier distinction directly. |
-| [Owe10TowerSelection](../../../lean4/FiniteToContinuum/Owe10TowerSelection.lean) · `stable_coordinates_have_limit` | Coordinate stabilization with a given time per coordinate produces a compatible limit. |
-| [ReachableDyadicGrowth](../../../lean4/FiniteToContinuum/ReachableDyadicGrowth.lean) · `competing_bond_at_order_four` | Two candidate restriction rules at order four differ, even when elementary coverage checks agree. |
-| [RetainedSourceRepair](../../../lean4/FiniteToContinuum/RetainedSourceRepair.lean) · `inverse_three_excludes_integer_repair` | The inverse-of-three limit obstructs a repair within the integer source. |
-| [SourceRealizationBoundary](../../../lean4/FiniteToContinuum/SourceRealizationBoundary.lean) · `arc_fails_to_isolate_union` | An arc isolating zero at a finite stage fails to isolate it on the union. |
+| [C4ReachableLifts](../../../fm/lean/math/FiniteToContinuum/C4ReachableLifts.lean) · `no_factor_through_settings` | The local eight-valued phase on the constructed local states has no decoder from settings alone. |
+| [CharacterOrthogonality](../../../fm/lean/math/FiniteToContinuum/CharacterOrthogonality.lean) · `group_ring_cancellation_fails` | A group-ring example exhibits failure of a cancellation step needed for character orthogonality. |
+| [CochainSymmetry](../../../fm/lean/math/FiniteToContinuum/CochainSymmetry.lean) · `noncommuting_map_breaks_cocycle` | A map violating the coboundary compatibility can destroy a cocycle. |
+| [CyclotomicCharts](../../../fm/lean/math/FiniteToContinuum/CyclotomicCharts.lean) · `galois_readouts` | Transports predicates between the stated cyclotomic charts under the given inverse conditions. |
+| [DyadicCharacterStabilization](../../../fm/lean/math/FiniteToContinuum/DyadicCharacterStabilization.lean) · `dyadic_normalized_stabilization` | Gives stabilization at sufficiently high levels under the stated scalar and frequency conditions. |
+| [DyadicDualThreads](../../../fm/lean/math/FiniteToContinuum/DyadicDualThreads.lean) · `third_not_integer` | The compatible inverse-of-three readings have no single integer representative. |
+| [DyadicTower](../../../fm/lean/math/FiniteToContinuum/DyadicTower.lean) · `exact_tower` | Constructs compatible primitive dyadic roots in the specified exact scalar domain. |
+| [EnclosureAlgebra](../../../fm/lean/math/FiniteToContinuum/EnclosureAlgebra.lean) · `neville_wrong_power` | Records how choosing the wrong extrapolation power affects an exact arithmetic law. |
+| [FiniteCyclicDuality](../../../fm/lean/math/FiniteToContinuum/FiniteCyclicDuality.lean) · `index2_injective` | Distinct in-range pairs of indices induce distinguishable characters under the given period conditions. |
+| [OriginalStateCriteria](../../../fm/lean/math/FiniteToContinuum/OriginalStateCriteria.lean) · `integer_discrete_metric` | Compares completeness, continuity of readings and shrinking fibers on the integer source for a second metric. |
+| [Owe10FiniteTerms](../../../fm/lean/math/FiniteToContinuum/Owe10FiniteTerms.lean) · `finite_prefixes_do_not_select_integer` | Expresses the finite-prefix / single-integer quantifier distinction directly. |
+| [Owe10TowerSelection](../../../fm/lean/math/FiniteToContinuum/Owe10TowerSelection.lean) · `stable_coordinates_have_limit` | Coordinate stabilization with a given time per coordinate produces a compatible limit. |
+| [ReachableDyadicGrowth](../../../fm/lean/math/FiniteToContinuum/ReachableDyadicGrowth.lean) · `competing_bond_at_order_four` | Two candidate restriction rules at order four differ, even when elementary coverage checks agree. |
+| [RetainedSourceRepair](../../../fm/lean/math/FiniteToContinuum/RetainedSourceRepair.lean) · `inverse_three_excludes_integer_repair` | The inverse-of-three limit obstructs a repair within the integer source. |
+| [SourceRealizationBoundary](../../../fm/lean/math/FiniteToContinuum/SourceRealizationBoundary.lean) · `arc_fails_to_isolate_union` | An arc isolating zero at a finite stage fails to isolate it on the union. |

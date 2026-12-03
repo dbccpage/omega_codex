@@ -69,7 +69,7 @@ impl StoreReader for FsStoreReader {
 
     fn read_repo_bytes(&self, rel: &str) -> Result<Vec<u8>, GateError> {
         validate_safe_rel_path(rel)?;
-        let full = self.repo_root.join(rel);
+        let full = codex_check_common::recorded_lean_path(&self.repo_root, rel);
         std::fs::read(&full).map_err(|e| GateError::Io {
             path_hint: rel.to_string(),
             detail: e.to_string(),
@@ -80,7 +80,7 @@ impl StoreReader for FsStoreReader {
         if validate_safe_rel_path(rel).is_err() {
             return false;
         }
-        self.repo_root.join(rel).is_file()
+        codex_check_common::recorded_lean_path(&self.repo_root, rel).is_file()
     }
 
     fn list_repo_json_files(&self, subdir: &str) -> Result<Vec<String>, GateError> {

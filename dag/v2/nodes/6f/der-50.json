@@ -64,7 +64,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -115,7 +115,7 @@
     "N29",
     "N30"
   ],
-  "revision": 2,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/WdpBatch9.lean, synthesizes primal-dual cochain repair bounds with quotient descent stability, showing that gauge-equivalent 1-cochains share identical cycle holonomy charges, dual witness pairings lower-bound every repaired residual across the gauge class, and matching primal-dual witnesses certify exact minimum repair cost.",
   "statement_sha256": "bb966a46cdb3a02697892286e9c0f11751463e32c013da34af01141f6c2489ce",

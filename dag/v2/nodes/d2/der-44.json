@@ -69,7 +69,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -109,7 +109,7 @@
     "N16",
     "N21"
   ],
-  "revision": 2,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/OriginalGenesisObserver.lean, formalizes the six-field observer signature (initial, update, profile, context, Grammar, terminal) over unbounded finite-word histories (history_update_empty, history_update_append, history_update_snoc, history_extension_unique), shows that the typed-layer adapter recovers exact source fields without inventing missing evaluator or policy layers (original_adapter_recovers_exact_source_fields, original_adapter_preserves_all_histories, original_adapter_does_not_invent_missing_layers), establishes the exact StateContextCompatible iff characterization for context descent to the constructive reachable-memory quotient Reachable (reach_presentation_onto, unique_reachable_context_adapter_iff), and shows that O1Criterion and O2Criterion depend only on (initial, update, profile, context) and are invariant under grammar/terminal replacement together with parity-observer O1/O2 witnesses and countermodels.",
   "statement_sha256": "bb480e5cbd7d50928b18fecfadb6bf4c6de87eb94427792cde1e1886ede86466",

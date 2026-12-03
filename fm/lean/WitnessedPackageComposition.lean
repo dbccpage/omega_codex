@@ -1,10 +1,10 @@
 import Presentation
-import ReachCertificate
+import Computation.ReachCertificate
 import GeneralCertificate
-import CircuitCounting
+import Computation.CircuitCounting
 import BehavioralQuotient
-import TuringRewriting
-import PolyTimeClasses
+import Computation.TuringRewriting
+import Computation.PolyTimeClasses
 import ProbeAcquisition
 
 /-!

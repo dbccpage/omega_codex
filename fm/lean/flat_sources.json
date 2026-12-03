@@ -88,7 +88,7 @@
     "spine/replays/matrix_adapter.lean": {
       "file": "MatrixAdapter.lean",
       "original_sha256": "74b06af5ca8b24ba520870ebc3934a2385274c62db833131ec500dd0df83964d",
-      "flat_sha256": "6c9e44ed6f7305ee7b4f7754b60622a7bffc40ee2b4250a1ecc4a869a5cfaa9b"
+      "flat_sha256": "afaf2e1b6f7c2cea7399ae8e6f8c97594f0c55c866fa045311b5fd241d42e436"
     },
     "spine/replays/patch_interval.lean": {
       "file": "PatchInterval.lean",
@@ -1791,10 +1791,11 @@
       "flat_sha256": "9d76112b91323c8481b5a25597337e2922b6987bf34b460f22d5a23019968d17"
     },
     "spine/sources/lean4/BornObserver/DiagonalRetraction.lean": {
-      "file": "DiagonalRetraction.lean",
+      "file": "math/BornObserver/DiagonalRetraction.lean",
       "original_sha256": "b9380ed95399d0aaa336c0c88505950b05a332026eacb6d742c77736f3f513a2",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/BornObserver/DiagonalRetraction.lean",
-      "flat_sha256": "bf3ba77efaf78b3ad9a8ec25994045318951bc95383f6f5f9ab47b6b59e3bd37"
+      "flat_sha256": "b9380ed95399d0aaa336c0c88505950b05a332026eacb6d742c77736f3f513a2",
+      "baseline_file": "DiagonalRetraction.lean"
     },
     "spine/sources/lean4/CHSHNormAdmission.lean": {
       "file": "CHSHNormAdmission.lean",
@@ -1803,34 +1804,39 @@
       "flat_sha256": "d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700"
     },
     "spine/sources/lean4/Computation/BinaryCoding.lean": {
-      "file": "BinaryCoding.lean",
+      "file": "math/Computation/BinaryCoding.lean",
       "original_sha256": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/Computation/BinaryCoding.lean",
-      "flat_sha256": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702"
+      "flat_sha256": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
+      "baseline_file": "BinaryCoding.lean"
     },
     "spine/sources/lean4/Computation/BooleFromDifference.lean": {
-      "file": "BooleFromDifference.lean",
+      "file": "math/Computation/BooleFromDifference.lean",
       "original_sha256": "11680da14303a3570ea4f3b79786c6d9431186681975f39c12f5055c727aefb7",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/Computation/BooleFromDifference.lean",
-      "flat_sha256": "11680da14303a3570ea4f3b79786c6d9431186681975f39c12f5055c727aefb7"
+      "flat_sha256": "11680da14303a3570ea4f3b79786c6d9431186681975f39c12f5055c727aefb7",
+      "baseline_file": "BooleFromDifference.lean"
     },
     "spine/sources/lean4/Computation/CircuitCounting.lean": {
-      "file": "CircuitCounting.lean",
+      "file": "math/Computation/CircuitCounting.lean",
       "original_sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/Computation/CircuitCounting.lean",
-      "flat_sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea"
+      "flat_sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea",
+      "baseline_file": "CircuitCounting.lean"
     },
     "spine/sources/lean4/Computation/RationalCircuitError.lean": {
-      "file": "RationalCircuitError.lean",
+      "file": "math/Computation/RationalCircuitError.lean",
       "original_sha256": "86b6a83c8a45777c5640be85294752e67ce8f329643e21159357fe2ed8ded20d",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/Computation/RationalCircuitError.lean",
-      "flat_sha256": "660b8f7a4f51d8732c52759ae2153dfd2c239e30e2d49c54353d9c7652c17915"
+      "flat_sha256": "86b6a83c8a45777c5640be85294752e67ce8f329643e21159357fe2ed8ded20d",
+      "baseline_file": "RationalCircuitError.lean"
     },
     "spine/sources/lean4/Computation/SourceCoding.lean": {
-      "file": "SourceCoding.lean",
+      "file": "math/Computation/SourceCoding.lean",
       "original_sha256": "dec0844f6b214b0e5605dd67d14ba62e99da342a049386ca7a45dbcff1bcdde4",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/Computation/SourceCoding.lean",
-      "flat_sha256": "9ad89eaa22e4a06346b7f2032b49d56df6b17a75de7837d1bdd975e2dec0a12b"
+      "flat_sha256": "dec0844f6b214b0e5605dd67d14ba62e99da342a049386ca7a45dbcff1bcdde4",
+      "baseline_file": "SourceCoding.lean"
     },
     "spine/sources/lean4/ContinuumDerivationSpine.lean": {
       "file": "ContinuumDerivationSpine.lean",
@@ -1863,10 +1869,11 @@
       "flat_sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726"
     },
     "spine/sources/lean4/FiniteToContinuum/DyadicDualThreads.lean": {
-      "file": "DyadicDualThreads.lean",
+      "file": "math/FiniteToContinuum/DyadicDualThreads.lean",
       "original_sha256": "1b139ffd8177a4aaf80dac3ca112f917669b527b95d28e1ecd095db6f3924ef6",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/FiniteToContinuum/DyadicDualThreads.lean",
-      "flat_sha256": "4ddf25b0ba9c5b0d51d13ce61d67e4b85694c43a0ebba3f1dc09a8f7ed8ec3f2"
+      "flat_sha256": "1b139ffd8177a4aaf80dac3ca112f917669b527b95d28e1ecd095db6f3924ef6",
+      "baseline_file": "DyadicDualThreads.lean"
     },
     "spine/sources/lean4/GleasonBornCompletion.lean": {
       "file": "GleasonBornCompletion.lean",
@@ -2007,10 +2014,11 @@
       "flat_sha256": "78db1778e63b492124ccc31a5483eea6b62d167e7c95e939043ac69976e97887"
     },
     "spine/sources/lean4/PhaseKernels/QiMatrixCayley.lean": {
-      "file": "QiMatrixCayley.lean",
+      "file": "PhaseKernels/QiMatrixCayley.lean",
       "original_sha256": "0dd608cc620a4a0c57549ff267263cadf7aa91989c4800ca197f0040567b8604",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/PhaseKernels/QiMatrixCayley.lean",
-      "flat_sha256": "c7bce28d7c4e3b9678042c7e2c67f530bf6a13bc926b637178f5c2c5262d3a90"
+      "flat_sha256": "c7bce28d7c4e3b9678042c7e2c67f530bf6a13bc926b637178f5c2c5262d3a90",
+      "baseline_file": "QiMatrixCayley.lean"
     },
     "spine/sources/lean4/PrimitiveDifference.lean": {
       "file": "PrimitiveDifference.lean",
@@ -2112,7 +2120,7 @@
       "file": "QuantumFork.lean",
       "original_sha256": "ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/Research/UnnamedStructure/C4/QuantumFork.lean",
-      "flat_sha256": "20bd2cb5010f2f71c26cf98d18d04e3cbc4a62b8fc6034eba28f7df12003c04e"
+      "flat_sha256": "bda1d0f1356031b1905f5f2219714af3ae5b00376efbc301909c5d6b01e8e267"
     },
     "spine/sources/lean4/Research/UnnamedStructure/C6/Rebuild.lean": {
       "file": "Rebuild.lean",
@@ -2256,7 +2264,7 @@
       "file": "BornReadoutCharacterization.lean",
       "original_sha256": "c602574983680e7e234d0f1e89d90359194f14d4df2eb8d0f3db0e1372026396",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/BornReadoutCharacterization.lean",
-      "flat_sha256": "c37ca06fb1d445009f480c83bf0a23512441b08c67aa5b5e3e094c0cab556ee8"
+      "flat_sha256": "74d42450aafd0529dc872cd8b9c6bcb1f89a7286d083cf66529ba7534541f81b"
     },
     "spine/sources/lean4/WitnessedDifference/BoundaryReceipt.lean": {
       "file": "BoundaryReceipt.lean",
@@ -2415,16 +2423,17 @@
       "flat_sha256": "387d9498c266a5fef90b8af68ae87f807c09143db68253625e49c13268232c98"
     },
     "spine/sources/lean4/WitnessedDifference/DyadicPresentation.lean": {
-      "file": "DyadicPresentation.lean",
+      "file": "WitnessedDifference/DyadicPresentation.lean",
       "original_sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/DyadicPresentation.lean",
-      "flat_sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
+      "flat_sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55",
+      "baseline_file": "DyadicPresentation.lean"
     },
     "spine/sources/lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean": {
       "file": "DyadicThreadTopologyPrices.lean",
       "original_sha256": "26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
-      "flat_sha256": "f48ed76b57f074bc117afb2ac7917390b79c878714eff779045d8822b1ef1a65"
+      "flat_sha256": "26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7"
     },
     "spine/sources/lean4/WitnessedDifference/EdgeWithoutNodes.lean": {
       "file": "EdgeWithoutNodes.lean",
@@ -2451,10 +2460,11 @@
       "flat_sha256": "092e60f591080afbaf27f28d5ebaf5a753ab94eac718ba7f184aaf9da9c18e81"
     },
     "spine/sources/lean4/WitnessedDifference/F2/DyadicSchedules.lean": {
-      "file": "DyadicSchedules.lean",
+      "file": "WitnessedDifference/F2/DyadicSchedules.lean",
       "original_sha256": "bc8d7f9e3fab34dfa9ef08f138706ec613e7b5764631a7c0dfe84e6e5aafb388",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/F2/DyadicSchedules.lean",
-      "flat_sha256": "70c254926dc1f546d5af526cea3285ab0d67e4736dbfe470abf86b9fd2900e63"
+      "flat_sha256": "15bd6911dd849dc3fcc570ea131beb3a9f11c8ccffe162f394ee4bbe37ddd3b8",
+      "baseline_file": "DyadicSchedules.lean"
     },
     "spine/sources/lean4/WitnessedDifference/F2/FundamentalCalculus.lean": {
       "file": "FundamentalCalculus.lean",
@@ -2622,7 +2632,7 @@
       "file": "McMillanBound.lean",
       "original_sha256": "809ff389df0db0a52e70b99fb2f2f439c914130c6f2723df8782030ae75d8136",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/McMillanBound.lean",
-      "flat_sha256": "f663fad6cd804fec047c7fc5d858891cc597b07ca2af8903b96e29c747264bcd"
+      "flat_sha256": "809ff389df0db0a52e70b99fb2f2f439c914130c6f2723df8782030ae75d8136"
     },
     "spine/sources/lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean": {
       "file": "MetricInducedReggeHolonomy.lean",
@@ -2799,10 +2809,11 @@
       "flat_sha256": "468abb68ee0869f76f9be66110df0196aaea9806de4d02c9bb1bb5171eb57f2b"
     },
     "spine/sources/lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean": {
-      "file": "ShadowPhaseBlindDescent.lean",
+      "file": "WitnessedDifference/ShadowPhaseBlindDescent.lean",
       "original_sha256": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
-      "flat_sha256": "d5e7d7f34f49abdce3115806aa4762033136c04bce7a1ccc5fb822c8a347acf2"
+      "flat_sha256": "d5e7d7f34f49abdce3115806aa4762033136c04bce7a1ccc5fb822c8a347acf2",
+      "baseline_file": "ShadowPhaseBlindDescent.lean"
     },
     "spine/sources/lean4/WitnessedDifference/Succession.lean": {
       "file": "Succession.lean",
@@ -2926,30 +2937,30 @@
       "upstream_revision": "b22e001fd996014edbd541f32450516130f83bb3",
       "upstream_sha256": "f39db06dcd56bdf3ff92fcb74c53439199f4b4bd7a8d387a3389a86a22a5bc7f"
     },
-    "PolyTimeClasses.lean": {
+    "math/Computation/PolyTimeClasses.lean": {
       "origin": "Computation.PolyTimeClasses",
-      "flat_sha256": "0445fa8d6e093f4592b30eed2908f7290856a4b3654da24fba00d2ac7ee266b1",
+      "flat_sha256": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
       "upstream_path": "lean4/Computation/PolyTimeClasses.lean",
       "upstream_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",
       "upstream_sha256": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135"
     },
-    "ReachCertificate.lean": {
+    "math/Computation/ReachCertificate.lean": {
       "origin": "Computation.ReachCertificate",
-      "flat_sha256": "e3ca56690c01d77c6d2d943882718ce97bc3da0aac73505615ccb7d2403dc297",
+      "flat_sha256": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
       "upstream_path": "lean4/Computation/ReachCertificate.lean",
       "upstream_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",
       "upstream_sha256": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f"
     },
-    "Rewriting.lean": {
+    "math/Computation/Rewriting.lean": {
       "origin": "Computation.Rewriting",
       "flat_sha256": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
       "upstream_path": "lean4/Computation/Rewriting.lean",
       "upstream_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",
       "upstream_sha256": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
     },
-    "TuringRewriting.lean": {
+    "math/Computation/TuringRewriting.lean": {
       "origin": "Computation.TuringRewriting",
-      "flat_sha256": "f4e691217948cffd121c880f7a99725e20163380c4aadec1c8543c70aeb4d04c",
+      "flat_sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
       "upstream_path": "lean4/Computation/TuringRewriting.lean",
       "upstream_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",
       "upstream_sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970"
@@ -3145,7 +3156,7 @@
     },
     "WitnessedPackageComposition.lean": {
       "origin": "OmegaCodex.WitnessedPackageComposition",
-      "flat_sha256": "256400650a5b138c553eb9c449dc8730a2dc3e1739c1ca2bd016c439bccd3d81",
+      "flat_sha256": "cc6eb1e72f18d3c661df451cce50a7e49b72540caacb99fde556e74eba4b8218",
       "upstream_path": "lean4/OmegaCodex/WitnessedPackageComposition.lean",
       "upstream_revision": "a295bb3d22a709dad391843f05fa8f059b03f6b7",
       "upstream_sha256": "420eac5eb23d9d5bb1805d69794ef4bd2f8efca7719b82e6e5a6bbeee3b184a9"
@@ -3607,7 +3618,7 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "BooleFromDifference.lean"
+        "math/Computation/BooleFromDifference.lean"
       ]
     },
     "F1": {
@@ -3631,7 +3642,7 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "QiMatrixCayley.lean"
+        "PhaseKernels/QiMatrixCayley.lean"
       ]
     },
     "D1": {
@@ -3660,7 +3671,7 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "SourceCoding.lean"
+        "math/Computation/SourceCoding.lean"
       ]
     },
     "D3": {
@@ -3805,7 +3816,7 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "BooleFromDifference.lean",
+        "math/Computation/BooleFromDifference.lean",
         "SuccessionNaturals.lean"
       ]
     },
@@ -3855,7 +3866,7 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "SourceCoding.lean"
+        "math/Computation/SourceCoding.lean"
       ]
     },
     "D6": {
@@ -4029,7 +4040,7 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "SourceCoding.lean",
+        "math/Computation/SourceCoding.lean",
         "InnerSeparabilityCountermodel.lean"
       ]
     },
@@ -4074,7 +4085,7 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "QiMatrixCayley.lean",
+        "PhaseKernels/QiMatrixCayley.lean",
         "FiniteHermitianization.lean",
         "FiniteStateEffectReadout.lean"
       ]
@@ -4133,7 +4144,7 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "ShadowPhaseBlindDescent.lean"
+        "WitnessedDifference/ShadowPhaseBlindDescent.lean"
       ]
     },
     "Q22": {
@@ -4144,7 +4155,7 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "RationalCircuitError.lean"
+        "math/Computation/RationalCircuitError.lean"
       ]
     },
     "Q20": {
@@ -5134,13 +5145,13 @@
       "LipschitzArclengthBounds.lean",
       "PathOccupation.lean"
     ],
-    "BinaryCoding.lean": [
+    "math/Computation/BinaryCoding.lean": [
       "ProfilePreorderAndGenerator.lean"
     ],
     "BlockOperators.lean": [
       "Definitions.lean"
     ],
-    "BooleFromDifference.lean": [
+    "math/Computation/BooleFromDifference.lean": [
       "PrimitiveDifference.lean"
     ],
     "BornGaussianFiniteModel.lean": [
@@ -5179,11 +5190,11 @@
       "BornEffectValuation.lean"
     ],
     "BornReadoutCharacterization.lean": [
-      "DiagonalRetraction.lean",
       "InnerSeparability.lean",
       "InnerSeparabilityCountermodel.lean",
       "ReportDescent.lean",
-      "UnitCalibration.lean"
+      "UnitCalibration.lean",
+      "math/BornObserver/DiagonalRetraction.lean"
     ],
     "BoundaryBumping.lean": [
       "CollapseRelation.lean"
@@ -5476,8 +5487,8 @@
     "DaggerObserverPairing.lean": [
       "AdditiveTensorCompletion.lean"
     ],
-    "DiagonalRetraction.lean": [
-      "ShadowPhaseBlindDescent.lean"
+    "math/BornObserver/DiagonalRetraction.lean": [
+      "WitnessedDifference/ShadowPhaseBlindDescent.lean"
     ],
     "DiscreteSchrodingerRefinement.lean": [
       "ConstructiveOrderedField.lean",
@@ -5500,8 +5511,8 @@
     "DyadicCircleCharacters.lean": [
       "DyadicThreadTopologyPrices.lean"
     ],
-    "DyadicDualThreads.lean": [
-      "DyadicPresentation.lean"
+    "math/FiniteToContinuum/DyadicDualThreads.lean": [
+      "WitnessedDifference/DyadicPresentation.lean"
     ],
     "DyadicEncounterHandover.lean": [
       "ChalmersCoreBridge.lean",
@@ -5524,12 +5535,12 @@
       "IncreasingMeasureLimit.lean",
       "PhysicalDyadicMonotone.lean"
     ],
-    "DyadicSchedules.lean": [
-      "DyadicPresentation.lean",
-      "FundamentalCalculus.lean"
+    "WitnessedDifference/F2/DyadicSchedules.lean": [
+      "FundamentalCalculus.lean",
+      "WitnessedDifference/DyadicPresentation.lean"
     ],
     "DyadicThreadTopologyPrices.lean": [
-      "DyadicDualThreads.lean"
+      "math/FiniteToContinuum/DyadicDualThreads.lean"
     ],
     "DyadicTimeLength.lean": [
       "DyadicPhysicalOccupation.lean",
@@ -5856,11 +5867,11 @@
     ],
     "MatrixAdapter.lean": [
       "FiniteStateEffectReadout.lean",
-      "QiMatrixCayley.lean"
+      "PhaseKernels/QiMatrixCayley.lean"
     ],
     "McMillanBound.lean": [
-      "CircuitCounting.lean",
-      "SourceCoding.lean"
+      "math/Computation/CircuitCounting.lean",
+      "math/Computation/SourceCoding.lean"
     ],
     "MeanVisits.lean": [
       "MomentLawBounds.lean",
@@ -6118,8 +6129,8 @@
       "NineReadings.lean",
       "PointedInitiality.lean"
     ],
-    "PolyTimeClasses.lean": [
-      "Rewriting.lean"
+    "math/Computation/PolyTimeClasses.lean": [
+      "math/Computation/Rewriting.lean"
     ],
     "PositivePhysicalCost.lean": [
       "CountablePhysicalCost.lean"
@@ -6234,7 +6245,7 @@
     "Purification.lean": [
       "SpectralEntropy.lean"
     ],
-    "QiMatrixCayley.lean": [
+    "PhaseKernels/QiMatrixCayley.lean": [
       "CayleyStep.lean",
       "FiniteHermitianization.lean"
     ],
@@ -6250,8 +6261,8 @@
     ],
     "QuantumFork.lean": [
       "DropOneImports.lean",
-      "ShadowPhaseBlindDescent.lean",
-      "UnnamedStructure.lean"
+      "UnnamedStructure.lean",
+      "WitnessedDifference/ShadowPhaseBlindDescent.lean"
     ],
     "QuantumReadouts.lean": [
       "CoupledRelationalProjectors.lean",
@@ -6270,15 +6281,15 @@
     "QuotientTopology.lean": [
       "MooreReduction.lean"
     ],
-    "RationalCircuitError.lean": [
-      "DyadicSchedules.lean",
-      "QiMatrixCayley.lean"
+    "math/Computation/RationalCircuitError.lean": [
+      "PhaseKernels/QiMatrixCayley.lean",
+      "WitnessedDifference/F2/DyadicSchedules.lean"
     ],
     "RationalTimeIntervals.lean": [
       "ResidualConstraints.lean"
     ],
-    "ReachCertificate.lean": [
-      "Rewriting.lean"
+    "math/Computation/ReachCertificate.lean": [
+      "math/Computation/Rewriting.lean"
     ],
     "ReaderCorpusReuse.lean": [
       "BinaryCoordinates.lean",
@@ -6481,7 +6492,7 @@
     "SeparationCapacity.lean": [
       "Generator.lean"
     ],
-    "ShadowPhaseBlindDescent.lean": [
+    "WitnessedDifference/ShadowPhaseBlindDescent.lean": [
       "ClassicalCorner.lean"
     ],
     "SheafGluing.lean": [
@@ -6516,8 +6527,8 @@
     "SobolevRepresentative.lean": [
       "Witnesses.lean"
     ],
-    "SourceCoding.lean": [
-      "BinaryCoding.lean"
+    "math/Computation/SourceCoding.lean": [
+      "math/Computation/BinaryCoding.lean"
     ],
     "SpectralBins.lean": [
       "HilbertSchmidt.lean"
@@ -6646,8 +6657,8 @@
     "TriangleFactor.lean": [
       "FiniteStateEffectReadout.lean"
     ],
-    "TuringRewriting.lean": [
-      "Rewriting.lean"
+    "math/Computation/TuringRewriting.lean": [
+      "math/Computation/Rewriting.lean"
     ],
     "TwoMoves.lean": [
       "CountingCost.lean",
@@ -6702,13 +6713,13 @@
     ],
     "WitnessedPackageComposition.lean": [
       "BehavioralQuotient.lean",
-      "CircuitCounting.lean",
       "GeneralCertificate.lean",
-      "PolyTimeClasses.lean",
       "Presentation.lean",
       "ProbeAcquisition.lean",
-      "ReachCertificate.lean",
-      "TuringRewriting.lean"
+      "math/Computation/CircuitCounting.lean",
+      "math/Computation/PolyTimeClasses.lean",
+      "math/Computation/ReachCertificate.lean",
+      "math/Computation/TuringRewriting.lean"
     ],
     "Witnesses.lean": [
       "WeakDerivatives.lean"
@@ -7290,31 +7301,31 @@
       "Computation.CircuitCounting": {
         "path": "lean4/Computation/CircuitCounting.lean",
         "source_sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea",
-        "file": "CircuitCounting.lean",
+        "file": "math/Computation/CircuitCounting.lean",
         "disposition": "previously indexed"
       },
       "Computation.PolyTimeClasses": {
         "path": "lean4/Computation/PolyTimeClasses.lean",
         "source_sha256": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
-        "file": "PolyTimeClasses.lean",
+        "file": "math/Computation/PolyTimeClasses.lean",
         "disposition": "adapted"
       },
       "Computation.ReachCertificate": {
         "path": "lean4/Computation/ReachCertificate.lean",
         "source_sha256": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
-        "file": "ReachCertificate.lean",
+        "file": "math/Computation/ReachCertificate.lean",
         "disposition": "adapted"
       },
       "Computation.Rewriting": {
         "path": "lean4/Computation/Rewriting.lean",
         "source_sha256": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
-        "file": "Rewriting.lean",
+        "file": "math/Computation/Rewriting.lean",
         "disposition": "adapted"
       },
       "Computation.TuringRewriting": {
         "path": "lean4/Computation/TuringRewriting.lean",
         "source_sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
-        "file": "TuringRewriting.lean",
+        "file": "math/Computation/TuringRewriting.lean",
         "disposition": "adapted"
       },
       "Derivation.Apartness": {
@@ -7941,10 +7952,10 @@
     },
     "root_import_mapping": {
       "AutonomousStepping": "AutonomousStepping",
-      "Computation.CircuitCounting": "CircuitCounting",
-      "Computation.PolyTimeClasses": "PolyTimeClasses",
-      "Computation.ReachCertificate": "ReachCertificate",
-      "Computation.TuringRewriting": "TuringRewriting",
+      "Computation.CircuitCounting": "Computation.CircuitCounting",
+      "Computation.PolyTimeClasses": "Computation.PolyTimeClasses",
+      "Computation.ReachCertificate": "Computation.ReachCertificate",
+      "Computation.TuringRewriting": "Computation.TuringRewriting",
       "Derivation.Apartness": "Apartness",
       "Derivation.BoundaryCancellation": "BoundaryCancellation",
       "Derivation.Breaking": "Breaking",
@@ -11134,10 +11145,10 @@
   },
   "declaration_view": {
     "file": "spine_declarations.json.gz",
-    "sha256": "ef732a776151abb8cc3f629805fd14f188f25bf0cce24f908a6f476bf937cfc2",
-    "uncompressed_sha256": "e85af730ae3a6b401f87ce72a1574f06a0bf665bc6185dd4b6bea6e8e82dc5af",
-    "compressed_bytes": 734394,
-    "uncompressed_bytes": 9604737,
+    "sha256": "71e5bd01b12e9dafbf0aa7e49ef6dbdeaa18cfacfee94852402591a49c25a362",
+    "uncompressed_sha256": "4fd308c158e076082e25dc1512cfc1c7b97ae9aee2a1a873620b86494e08cd67",
+    "compressed_bytes": 734776,
+    "uncompressed_bytes": 9605805,
     "modules": 55,
     "declarations": 5637,
     "named_endpoints": 7353,

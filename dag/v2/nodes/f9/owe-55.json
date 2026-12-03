@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -42,7 +42,7 @@
   "research_map_refs": [
     "N21"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "OWED host admission: a single TM0 machine M0 over one finite mark set that halts on the encoded pair of a program c and input n exactly when evaluation of c on n terminates. TFQM@fdf9bbd6 lean4/GenesisCompUniv.lean obtains it from Mathlib's Kleene evaluator (Nat.Partrec.Code), the ToPartrec code and the TM2 to TM1 to TM0 compilers (univCode_eval, tm2_computes_eval, halts_iff_eval_dom, card_G1 = 1250 tape marks, used_state_marks_finite); none of this is core Lean, so Omega does not carry it. Computation.DiagonalHalting (DER-188) states the obstruction relative to a declared class of allowed deciders: the predicate fixed_interpreter_in_rewriting_model bundles Realises, negation closure, the simulation iff and start-map closure for that class. Meeting the bundle for some class is not ordinary undecidability: bool_fixed_interpreter_fixture meets it with the class of constant deciders while normal-form reach of that rule is decided by isEmpty outside the class (loop_rules_nfReach_decided_outside_class). The discharge must therefore instantiate the bundle for the concrete interpreter M0 with the class of computable predicates; the passage to non-computability is the separate obligation OWE-63, and no result of DER-188 may be quoted as unconditional undecidability before both are met. Source: atlas computation_proofs.md sections 1.7, 1.8. Discharge: a core Lean interpreter for a declared program language compiled to TM0, or an explicit import boundary to Mathlib's computability library. Reconstruction: The pinned TFQM interpreter, compiler, output and computability statements and the remaining concrete premises are identified in the import record. Reconstruction: DER-16226 checks the following result. A finite evaluation derivation defines the ordinary partial-recursive instruction semantics. The true inputs of every total Boolean decider form the halting domain of a program, negation and computable precomposition preserve the class, and no member decides self-halting. Reconstruction: DER-16228 checks the following result. The finite positional word names are injective for injective bounded digit tags. An explicit Kleene program computes the marked bottom cell and reversed binary input at every argument. The four interpreter conditions for ordinary computable predicates follow from the remaining fixed machine simulation equality. Reconstruction: The explicit external host restricts the pinned M0 to its closed finite support, checks the canonical start and simulates both tape models in both directions. The four premises of fixed_interpreter_in_rewriting_model hold for ordinary Kleene-computable Boolean predicates.",
   "statement_sha256": "9dcf140c2fb2a85443546fe8a9aadd072c0792330f0bd8e32c078f4fa649d6fc",

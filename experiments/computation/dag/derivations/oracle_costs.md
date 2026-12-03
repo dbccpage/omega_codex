@@ -8,7 +8,7 @@ On the Omega Codex oracle tape, deciding whether any of the \(2^n\) binary words
 
 ## Holds On (Terms)
 
-The caller fixes a finite program, initial work-tape input, clock, verdict function and target width **before** varying the oracle. A write appends one bit to the pending address. A query consumes one transition, returns one Boolean and clears that buffer. A tape move and an explicit clear each cost a transition. The oracle's internal computation is supplied. The bound counts only the caller's transitions. The Lean statement permits the verdict to read the entire terminal configuration, with a fixed verdict on timeout. [Oracle instructions and bounded trace](../../../../lean4/Computation/OracleTapeBGS.lean) · [Cost terms](cmp-013.md)
+The caller fixes a finite program, initial work-tape input, clock, verdict function and target width **before** varying the oracle. A write appends one bit to the pending address. A query consumes one transition, returns one Boolean and clears that buffer. A tape move and an explicit clear each cost a transition. The oracle's internal computation is supplied. The bound counts only the caller's transitions. The Lean statement permits the verdict to read the entire terminal configuration, with a fixed verdict on timeout. [Oracle instructions and bounded trace](../../../../fm/lean/math/Computation/OracleTapeBGS.lean) · [Cost terms](cmp-013.md)
 
 ## Discharges / Extends
 

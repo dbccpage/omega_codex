@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Live-memory trial files, native gateway logs, numerical completion logs, and pre-integration campaign rows are host observations or unchecked history. They are not finite theorems in CognitiveWarfare.Paper000Relational.",
   "statement_sha256": "50b22d8e1e3837996cd27bd14c0bec5120e06ff8c00549ab12ea0e7d4e1ea548",

@@ -38,13 +38,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "569a5f299f48f870b0ffe6914ffb40494f0ea6d56e95f1edcf7e6890edf11c3b",
+      "content_sha256": "627186447bbd30925f153cd00ec359193e4fbaf0e21f07f8fe39ec9ea41ffd54",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16224_tm_class_correspondence.md",
       "role": "document_reference"
@@ -78,7 +78,7 @@
     "N01",
     "N24"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "For each language of binary words, the P and NP predicates of the clean tape model agree in both directions with polynomially clocked finite tape deciders and verifiers in the same terminal convention. A deterministic clock recovers the program and the number of transitions. The Rust census checks ready output for every word of length 0 through 6 and every left and right pad from 0 through 3, checks fstMachine from the unpadded ready configuration and every left and right pad in 0 through 2 on every word of length 0 through 4 under budget 3|w|+1 for a shared output word and transition count, and on the 127 unpadded words of length 0 through 6 records whether the output equals the one-bit list true and that the observed count is at most 3(|w|+1), without placing a language in P or NP, while a word of length 7 is not a row, a pad of 4 is not a row, a second machine is not a row, and every language, every program, and DER-16223 stay in Lean.",
   "statement_sha256": "f0060ed33052ba55a8d0caaa95b9d2f37463461d95c391f8bcdf0bee6342e173",

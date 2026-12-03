@@ -189,7 +189,7 @@ def _rw_03(ctx: E2EContext) -> dict[str, Any]:
 def _rw_04(ctx: E2EContext) -> dict[str, Any]:
     """Sovereign Lean core axiom, anti-bypass & mutation-sensitivity audit (Track A vs external)."""
     # Step 1: Verify SignedSumCount.lean byte-exact SHA-256
-    ssc = ctx.repo_root.joinpath("lean4", "Computation", "SignedSumCount.lean")
+    ssc = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedSumCount.lean")
     require_eq(sha256_file(ssc), PINNED_SIGNED_SUM_COUNT_SHA256, "Step 1 SignedSumCount pin")
 
     # Step 2: Build both Lean targets sequentially behind single-build lock
@@ -213,7 +213,7 @@ def _rw_04(ctx: E2EContext) -> dict[str, Any]:
     require_eq((b1.returncode, b2.returncode), (0, 0), "Step 2 both Lake builds")
 
     # Step 3: Lexical bypass + kernel Lean.collectAxioms audit
-    p1 = ctx.repo_root.joinpath("lean4", "Computation", "SignedTensorCrossing.lean")
+    p1 = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean")
     p2 = u0_lean_dir.joinpath("FromU0ToComputation", "SignedTensorReframing.lean")
     require(scan_lean_bypass_hazards(p1.read_text(encoding="utf-8"))["is_core_clean"], "Root bypass")
     require(scan_lean_bypass_hazards(p2.read_text(encoding="utf-8"))["is_core_clean"], "U0 bypass")
@@ -467,7 +467,7 @@ def _rw_10(ctx: E2EContext) -> dict[str, Any]:
             PINNED_SHA256_MANIFEST_DIGEST,
         ),
         "ssc": (
-            ctx.repo_root.joinpath("lean4", "Computation", "SignedSumCount.lean"),
+            ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedSumCount.lean"),
             PINNED_SIGNED_SUM_COUNT_SHA256,
         ),
         "wde": (

@@ -33,7 +33,7 @@ fn check_worksheet(root: &std::path::Path, config: &ModuleConfig, worksheet_rece
             return Err(format!("Invalid or repeated original-host worksheet row: {owe}"));
         }
     }
-    let source = fs::read_to_string(root.join(module_source_rel(&config.module))).map_err(|e| e.to_string())?;
+    let source = fs::read_to_string(codex_check_common::recorded_path(root, module_source_rel(&config.module))).map_err(|e| e.to_string())?;
     let mut actual: BTreeMap<String, BTreeSet<String>> = BTreeMap::new();
     for section in source.split("\n-- OWE-").skip(1) {
         let (id, body) = section.split_once('\n').ok_or("Unterminated obligation marker")?;

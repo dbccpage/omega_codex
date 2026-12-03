@@ -76,6 +76,47 @@ def repeated_blocks(lines: dict[str, list[tuple[str, int]]]) -> dict:
             for k, v in matches.items()}
 
 
+def module_name(file: str) -> str:
+    """Lean module corresponding to a checkpoint file in its flat or math source root."""
+    return ".".join(Path(file.removeprefix("math/")).with_suffix("").parts)
+
+
+def lake_sources(package: Path, libs: list[dict]) -> dict[str, Path]:
+    owners = {}
+    for lib in libs:
+        directory = package / lib.get("srcDir", ".")
+        for name in lib.get("roots", [lib["name"]]):
+            if name in owners:
+                raise ValueError(f"Multiple Lake registrations for {name}")
+            owners[name] = (directory / Path(*name.split("."))).with_suffix(".lean")
+    return owners
+
+
+def scoped_sources(package: Path, targets: list[str]) -> set[str]:
+    """Follow the selected libraries and their actual imports through every local source root."""
+    repository = package.parents[1].resolve()
+    libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
+    by_name = {lib["name"]: lib.get("roots", [lib["name"]]) for lib in libs}
+    owners = lake_sources(package, libs)
+    todo = [owners[name] for target in targets
+            for name in ([target[1:]] if target.startswith("+") else by_name[target])]
+    paths = set()
+    while todo:
+        source = todo.pop().resolve(strict=True)
+        rel = source.relative_to(repository).as_posix()
+        if rel in paths:
+            continue
+        paths.add(rel)
+        for line in without_comments(source.read_text(encoding="utf-8-sig")).splitlines():
+            if match := IMPORT.match(line):
+                for dep in match[1].split():
+                    if dep in owners:
+                        todo.append(owners[dep])
+                    elif dep.split(".")[0] not in {"Init", "Lean", "Std"}:
+                        raise ValueError(f"Unregistered scoped import {dep} in {rel}")
+    return paths
+
+
 def check_lake_roots(package: Path, manifest: dict) -> None:
     with (package / "lakefile.toml").open("rb") as stream:
         lake = tomllib.load(stream)
@@ -191,10 +232,12 @@ def check_source_walk(package: Path, manifest: dict) -> dict[str, list[str]]:
     lib, = [lib for lib in lake["lean_lib"] if lib["name"] == "SourceWalkShared"]
     if set(lib["roots"]) != shared or lib["srcDir"] != "../../lean4":
         raise ValueError("The shared-source Lake roots do not match the source walk")
+    registered = lake_sources(package, lake["lean_lib"])
     result = {}
     for name, row in sources.items():
         file = row["file"]
-        if Path(file).name != file or not (package / file).is_file():
+        if (registered.get(module_name(file)) != package / file
+                or not (package / file).is_file()):
             raise ValueError(f"Unresolved flat module: {name} -> {file}")
         if not re.fullmatch(r"[a-f0-9]{64}", row["source_sha256"]):
             raise ValueError(f"Invalid upstream digest: {name}")
@@ -232,7 +275,7 @@ def verify_upstream(package: Path, manifest: dict) -> int:
     if expected != {walk["sources"][n]["path"] for n in walk["roots"]}:
         raise ValueError("Walk does not cover the pinned upstream directories")
     roots = set(walk["roots"])
-    translations = {name: Path(row["file"]).stem for name, row in walk["sources"].items()}
+    translations = {name: module_name(row["file"]) for name, row in walk["sources"].items()}
     translations.update(walk["root_import_mapping"])
     def imports(text: str) -> list[str]:
         return [dep for line in without_comments(text).splitlines()
@@ -441,46 +484,12 @@ def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
         "+PresentationNaturality", "+PresentationIdentity", "+PrimitiveVocabulary",
         "+PrimitiveCore", "+PrimitiveCats", "+PrimitivePassage", "+FiniteQM", "+DerivationDagQMClosure",
     })
+    libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
+    math = next(lib for lib in libs if lib["name"] == "CheckpointMath")
+    required.update("+" + name for name in math["roots"])
     if missing := required.difference(cmd[2:]):
         raise ValueError(f"Scoped run omitted required targets: {sorted(missing)}")
-    libs = tomllib.loads((package / "lakefile.toml").read_text(encoding="utf-8"))["lean_lib"]
-    by_name = {lib["name"]: lib.get("roots", [lib["name"]]) for lib in libs}
-    todo = [n + ".lean" for target in cmd[2:] for n in ([target[1:]] if target.startswith("+") else by_name[target])]
-    seen = set()
-    while todo:
-        name = todo.pop()
-        if name not in seen:
-            seen.add(name)
-            todo.extend(manifest["local_imports"].get(name, []))
-    paths = {"fm/lean/" + file for file in seen}
-    paths.update(row["path"] for row in walk["sources"].values()
-                 if row["disposition"] == "shared implementation" and row["file"] in seen)
-    # Follow imports supplied by the package's other local Lake source roots.
-    # Shared-source shims above preserve their original module mappings.
-    repository = package.parent.parent.resolve()
-    owners = {
-        module: (package / lib["srcDir"]).resolve()
-        for lib in libs if "srcDir" in lib
-        for module in lib.get("roots", [lib["name"]])
-    }
-    outside_flat = {module for name in seen for module in manifest["host_imports"].get(name, [])}
-    todo_shared = [(owners[m], m) for m in outside_flat if m in owners]
-    visited_shared = set()
-    while todo_shared:
-        directory, module = todo_shared.pop()
-        source = (directory / Path(*module.split("."))).with_suffix(".lean").resolve(strict=True)
-        relative = source.relative_to(repository).as_posix()
-        if relative in visited_shared:
-            continue
-        visited_shared.add(relative)
-        paths.add(relative)
-        for line in without_comments(source.read_text(encoding="utf-8-sig")).splitlines():
-            match = IMPORT.match(line)
-            if match:
-                for dependency in match[1].split():
-                    base = owners.get(dependency, directory)
-                    if (base / Path(*dependency.split("."))).with_suffix(".lean").is_file():
-                        todo_shared.append((base, dependency))
+    paths = scoped_sources(package, cmd[2:])
     if sorted(paths) != run["scoped_source_paths"]:
         raise ValueError("Scoped source closure differs from the recorded build")
     root = package.parent.parent
@@ -647,12 +656,22 @@ def check_nested_sources(package: Path) -> None:
             if lib.get("srcDir") == "fm/lean/mub":
                 registered.update(Path("mub", *module.split(".")).with_suffix(".lean")
                                   for module in lib.get("roots", [lib["name"]]))
+    config_file = package / "lakefile.toml"
+    if config_file.is_file():
+        libs = tomllib.loads(config_file.read_text())["lean_lib"]
+        for path in lake_sources(package, libs).values():
+            if path.resolve().is_relative_to(package.resolve()):
+                rel = path.resolve().relative_to(package.resolve())
+                if len(rel.parts) > 1 and rel.parts[0] != "math":
+                    registered.add(rel)
     mapping = package / "mub" / "source_map.tsv"
     if mapping.is_file():
         with mapping.open(encoding="utf-8", newline="") as stream:
             for row in csv.DictReader(stream, delimiter="\t"):
                 path = Path(row["current_path"])
-                if not path.is_relative_to("fm/lean/mub"):
+                shared_dita = (path == Path("fm/lean/math/DitaTorus.lean")
+                               or path.is_relative_to("fm/lean/math/DitaTorus"))
+                if not (shared_dita or path.is_relative_to("fm/lean/mub")):
                     continue
                 if ".." in path.parts or path.suffix != ".lean":
                     raise ValueError(f"Invalid nested MUB source: {path}")
@@ -660,7 +679,8 @@ def check_nested_sources(package: Path) -> None:
                 source = package / relative
                 if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest() != row["sha256"]:
                     raise ValueError(f"MUB source missing or changed: {path}")
-                registered.add(relative)
+                if not shared_dita:
+                    registered.add(relative)
     # The Genesis math collection is a separate Lake package with its own intake map.
     math = package / "math"
     separate_math = (math / "lakefile.lean").is_file() and (math / "directory_moves.tsv").is_file()
@@ -698,6 +718,12 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
     expected.update({name: row["flat_sha256"] for name, row in manifest["added"].items()})
     check_nested_sources(package)
     sources = {p.name: p for p in sorted(package.glob("*.lean"))}
+    libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
+    for path in lake_sources(package, libs).values():
+        path = path.resolve()
+        if path.is_relative_to(package.resolve()) and path.parent != package.resolve():
+            sources[path.relative_to(package.resolve()).as_posix()] = path
+    modules = {module_name(file): file for file in sources}
     if expected.keys() != sources.keys():
         raise ValueError(f"Unexpected source inventory: {expected.keys() ^ sources.keys()}")
     imports, lines, hashes, token_hashes = {}, {}, defaultdict(list), defaultdict(list)
@@ -705,7 +731,7 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
     for name, path in sources.items():
         data = path.read_bytes()
         digest = hashlib.sha256(data).hexdigest()
-        if expected[name] != digest or not re.fullmatch(r"[A-Z][A-Za-z0-9]*\.lean", name):
+        if expected[name] != digest or not re.fullmatch(r"(?:math/)?(?:[A-Z][A-Za-z0-9]*/)*[A-Z][A-Za-z0-9]*\.lean", name):
             raise ValueError(f"Filename or source hash mismatch: {name}")
         hashes[digest].append(name)
         code = without_comments(data.decode("utf-8-sig"))
@@ -720,8 +746,8 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
                         continue
                     if term in shared:
                         local.update(n + ".lean" for n in shared[term])
-                    elif term + ".lean" in sources:
-                        local.add(term + ".lean")
+                    elif term in modules:
+                        local.add(modules[term])
                     else:
                         host.add(term)
             line = " ".join(raw.split())

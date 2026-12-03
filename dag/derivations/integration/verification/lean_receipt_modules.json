@@ -10125,7 +10125,7 @@
         "WitnessedDifference.IdentificationUndo",
         "WitnessedDifference.CancellationCertificate"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/RegimeControls.replay-2026-11-24.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_layout/RegimeControls.json",
       "scoped_project": true
     },
     {
@@ -10138,7 +10138,7 @@
       "imports": [
         "AtpuC5Circuit"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/OperationalCensus.replay-2026-11-24.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_layout/OperationalCensus.json",
       "scoped_project": true
     },
     {
@@ -10219,7 +10219,7 @@
         "MinimaxRecovery",
         "Handoffs.LggrForest.ForestAcyclicity"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ArchivedGradeOne.replay-2026-11-24.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_layout/ArchivedGradeOne.json",
       "scoped_project": true
     },
     {
@@ -10484,7 +10484,7 @@
         "WitnessedDifference.ConstructiveRationalHost",
         "WitnessedDifference.LocalCalculus"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ExactRationalReplays.replay-2026-11-24.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_layout/ExactRationalReplays.json",
       "scoped_project": true
     },
     {
@@ -10497,7 +10497,7 @@
       "imports": [
         "WitnessedDifference.ConstructiveOrderedField"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/OrderedPolynomialControls.replay-2026-11-24.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_layout/OrderedPolynomialControls.json",
       "scoped_project": true
     },
     {
@@ -10510,7 +10510,7 @@
       "imports": [
         "WitnessedDifference.FiniteHermitianization"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/PhaseAndAmplitude.replay-2026-11-24.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_layout/PhaseAndAmplitude.json",
       "scoped_project": true
     },
     {
@@ -10523,7 +10523,7 @@
       "imports": [
         "WitnessedDifference.ConstructiveOrderedField"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/DiagonalResidualCounterexample.replay-2026-11-24.json",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_layout/DiagonalResidualCounterexample.json",
       "scoped_project": true
     },
     {

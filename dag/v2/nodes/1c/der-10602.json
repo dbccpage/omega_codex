@@ -40,7 +40,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -64,7 +64,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.ProofKnowledgeObligations, 5 theorems check the following. A reserve a from 0 through 120 is compatible with observations of b when each observed b equals 100 - a, and the target asks 0 at most a and 0 at most 100 - a. An empty compatible set is never supported, the observation 20 supports the target, the observation -20 leaves compatible values that all miss the target, the observations 20 and -20 together leave none, and release without a mandate is refused. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/proof_obligations.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/proof_obligations.rs (2 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "4745ba5f6d0ea5925bd50e36262c1de0a90b22b1420108d3ba12f2523e049c6a",

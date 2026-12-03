@@ -8,7 +8,7 @@ Give seven tokens the names **a, b, c, u, v, w, z**. Turn each token to black or
 | (b,u,w), (b,v,z) | |
 | (c,u,z), (c,v,w) | (a,b,c) |
 
-Try a=b=c=black and all four other tokens white. Six rows pass. Now flip any **one** of the four white tokens. Six still pass. Those are the five possible completions for a black boundary. Exchanging black and white gives five for a white boundary. No other boundary works. Uncover the seventh row. Every one of the ten solutions now fails. [Six-row characterization and counts](../../../lean4/Computation/WitnessedDifferenceErasure.lean)
+Try a=b=c=black and all four other tokens white. Six rows pass. Now flip any **one** of the four white tokens. Six still pass. Those are the five possible completions for a black boundary. Exchanging black and white gives five for a white boundary. No other boundary works. Uncover the seventh row. Every one of the ten solutions now fails. [Six-row characterization and counts](../../../fm/lean/math/Computation/WitnessedDifferenceErasure.lean)
 
 ### Two kinds of forgetting
 
@@ -34,7 +34,7 @@ The complete Fano coloring itself is never fixed by flipping every token. Its bo
 | Input word length n, coefficient c, fixed exponent d, seven stack slots, and unit stack instructions. | The unary preparation program leaves x and the stored witness word intact, writes exactly **c(n+1)ᵈ** credit tokens and keeps n+1 unit tokens. Its instruction count is polynomial in n for fixed c and d. With n=2, c=2 and d=2, it prepares 18 credits. |
 | Charge each run by its output length, with the program grammar still to be specified. | The all-functions grammar and the separate diagonal-oracle grammar give opposite answers to the model’s `PEqualsNP` question while both obey that charge. The grammar changes which operations are available. |
 
-Preparing a length allowance supplies neither an accepting witness nor a search procedure to find one. The equivalence above leaves ordinary P versus NP open. [Seven-stack program](../../../lean4/Computation/UnaryWitnessBudget.lean) · [Cost-model comparison](../../../lean4/Computation/WitnessedOccurrenceCost.lean)
+Preparing a length allowance supplies neither an accepting witness nor a search procedure to find one. The equivalence above leaves ordinary P versus NP open. [Seven-stack program](../../../fm/lean/math/Computation/UnaryWitnessBudget.lean) · [Cost-model comparison](../../../fm/lean/math/Computation/WitnessedOccurrenceCost.lean)
 
 ```mermaid
 flowchart TD
