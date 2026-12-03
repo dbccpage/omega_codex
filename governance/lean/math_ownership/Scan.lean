@@ -16,15 +16,45 @@ private def diagnostic (ctx : Parser.InputContext) (cmd : Syntax) (msg : String)
   let pos := ctx.fileMap.toPosition (cmd.getPos?.getD 0)
   Json.mkObj [("line", toJson pos.line), ("column", toJson pos.column), ("message", toJson msg)]
 
+private structure CommandIndex where
+  scopes : List (Name × Array String)
+  rows : Array Json := #[]
+  gaps : Array Json := #[]
+  deriving Inhabited
+
 /-- Collect source-level names; parsing does not execute the commands being indexed. -/
-private partial def declarations (ctx : Parser.InputContext) (original : FileMap) (ns : Name)
-    (command : Syntax) (index : Bool) (sectionMods : Array String)
-    : Array Json × Array Json := Id.run do
+private partial def declarations (ctx : Parser.InputContext) (original : FileMap)
+    (scopes : List (Name × Array String)) (command : Syntax) (index : Bool) : CommandIndex := Id.run do
+  let (ns, sectionMods) := scopes.headD (.anonymous, #[])
   if command.isOfKind ``Parser.Command.mutual then
-    let children := command[1].getArgs.map fun c => declarations ctx original ns c index sectionMods
-    return (children.flatMap Prod.fst, children.flatMap Prod.snd)
+    let children := command[1].getArgs.map fun c => declarations ctx original scopes c index
+    return { scopes, rows := children.flatMap (·.rows), gaps := children.flatMap (·.gaps) }
   if command.isOfKind ``Parser.Command.in then
-    return declarations ctx original ns command[2] index sectionMods
+    if !index then
+      let body := declarations ctx original scopes command[2] false
+      return { body with scopes := scopes }
+    -- Lean expands this to an unnamed section enclosing both commands and a final end.
+    let leftStep := declarations ctx original ((ns, sectionMods) :: scopes) command[0] true
+    let body := declarations ctx original leftStep.scopes command[2] true
+    return { scopes := body.scopes.drop 1, rows := leftStep.rows ++ body.rows, gaps := leftStep.gaps ++ body.gaps }
+  if command.isOfKind ``Parser.Command.namespace then
+    let name := command[1].getId
+    let mut entered := scopes
+    for part in (if index then name.components else [name]) do
+      let parent := (entered.headD (.anonymous, #[])).1
+      entered := (parent ++ part, sectionMods) :: entered
+    return { scopes := entered }
+  if command.isOfKind ``Parser.Command.section then
+    let flags := command[0].getArgs.flatMap fun opt => opt.getArgs.filterMap fun flag =>
+      if flag.isAtom && #["public", "noncomputable", "meta", "expose"].contains flag.getAtomVal then
+        some flag.getAtomVal else none
+    let depth := if index then max 1 command[2][0].getId.getNumParts else 1
+    return { scopes := List.replicate depth (ns, sectionMods ++ flags) ++ scopes }
+  if command.isOfKind ``Parser.Command.end then
+    let depth := match command with
+      | `(end $[$name $[.%$_$_]?]?) => name.map (·.getId.getNumParts) |>.getD 1
+      | _ => 1
+    return { scopes := scopes.drop (if index then depth else 1) }
   if command.isOfKind ``Parser.Command.declaration then
     let decl := command[1]
     if let some name := declarationId? decl index then
@@ -42,15 +72,14 @@ private partial def declarations (ctx : Parser.InputContext) (original : FileMap
         fields := fields ++ [("start_byte", toJson (original.ofPosition start).byteIdx),
           ("end_byte", toJson (original.ofPosition stop).byteIdx), ("modifiers", toJson flags),
           ("section_modifiers", toJson sectionMods)]
-      return (#[Json.mkObj fields], #[])
-    if decl.isOfKind ``Parser.Command.example then return (#[], #[])
+      return { scopes, rows := #[Json.mkObj fields] }
+    if decl.isOfKind ``Parser.Command.example then return { scopes }
   -- Other commands may introduce names through elaboration or custom syntax.
-  if index && !#[``Parser.Command.namespace, ``Parser.Command.section, ``Parser.Command.end,
-      ``Parser.Command.open, ``Parser.Command.variable, ``Parser.Command.universe,
+  if index && !#[``Parser.Command.open, ``Parser.Command.variable, ``Parser.Command.universe,
       ``Parser.Command.check, ``Parser.Command.print, ``Parser.Command.printAxioms,
       ``Parser.Command.set_option, ``Parser.Command.moduleDoc].contains command.getKind then
-    return (#[], #[diagnostic ctx command s!"unindexed command: {command.getKind}"])
-  return (#[], #[])
+    return { scopes, gaps := #[diagnostic ctx command s!"unindexed command: {command.getKind}"] }
+  return { scopes }
 
 private def scan (env : Environment) (path : String) (parseCommands : Bool) (index := false) : IO Json := do
   let source ← IO.FS.readFile path
@@ -70,7 +99,7 @@ private def scan (env : Environment) (path : String) (parseCommands : Bool) (ind
   let mut items := #[]
   let mut gaps := #[]
   while parseCommands do
-    let (ns, mods) := scopes.headD (.anonymous, #[])
+    let ns := (scopes.headD (.anonymous, #[])).1
     let (cmd, next, log) := Parser.parseCommand ctx {env, options := {}, currNamespace := ns} state messages
     messages := log
     if Parser.isTerminalCommand cmd then
@@ -81,25 +110,10 @@ private def scan (env : Environment) (path : String) (parseCommands : Bool) (ind
       gaps := gaps.push (diagnostic ctx cmd "parser stopped before end of input")
       break
     state := next
-    if cmd.isOfKind ``Parser.Command.namespace then
-      let name := cmd[1].getId
-      for part in (if index then name.components else [name]) do
-        let parent := (scopes.headD (.anonymous, #[])).1
-        scopes := (parent ++ part, mods) :: scopes
-    else if cmd.isOfKind ``Parser.Command.section then
-      let flags := cmd[0].getArgs.flatMap fun opt => opt.getArgs.filterMap fun flag =>
-        if flag.isAtom && #["public", "noncomputable", "meta", "expose"].contains flag.getAtomVal then
-          some flag.getAtomVal else none
-      let depth := if index then max 1 cmd[2][0].getId.getNumParts else 1
-      scopes := List.replicate depth (ns, mods ++ flags) ++ scopes
-    else if cmd.isOfKind ``Parser.Command.end then
-      let depth := match cmd with
-        | `(end $[$name $[.%$_$_]?]?) => name.map (·.getId.getNumParts) |>.getD 1
-        | _ => 1
-      scopes := scopes.drop (if index then depth else 1)
-    let (rows, missing) := declarations ctx original ns cmd index mods
-    items := items ++ rows
-    gaps := gaps ++ missing
+    let step := declarations ctx original scopes cmd index
+    scopes := step.scopes
+    items := items ++ step.rows
+    gaps := gaps ++ step.gaps
   let errors := messages.toList.filter (·.severity == .error)
   let diagnostics ← (errors.take 5).mapM fun error => do
     return Json.mkObj [

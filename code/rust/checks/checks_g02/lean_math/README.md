@@ -26,7 +26,9 @@ source name, parser kind, explicit keyword and enclosing section modifiers,
 one-based lines and a half-open UTF-8 byte span in the original blob.
 
 The stock Lean parser indexes named source commands, including named instances
-and declarations inside `mutual`. A `partial` result carries the parser error
+and declarations inside `mutual`. In `command₁ in command₂`, it examines both
+commands in source order and carries the first command’s scope into the second.
+A `partial` result carries the parser error
 count, up to five sample diagnostics, and positions for unindexed commands.
 Zero rows can accompany a partial parse. A complete syntax scan can still
 contain declarations that require elaboration or have no Rust translation.

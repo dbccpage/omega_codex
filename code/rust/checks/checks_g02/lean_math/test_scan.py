@@ -77,6 +77,48 @@ class ScanTest(unittest.TestCase):
         self.assertEqual(names[PREFIX + "fact"]["translation"]["status"], "unreviewed")
         self.assertEqual(names[PREFIX + "instDecidableIsPrime"]["translation"]["status"], "unsupported")
 
+    def test_both_commands_in_a_scoped_declaration(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            run("git", "init", "-q", cwd=repo)
+            run("git", "config", "core.autocrlf", "false", cwd=repo)
+            (repo / "lean-toolchain").write_bytes(run("git", "show", f"{BASE}:lean-toolchain"))
+            scoped = repo / "Scoped.lean"
+            scoped.write_bytes(b"namespace N\ndef first := 7 in\ndef second := first + 1\n"
+                               b"example : second = 8 := rfl\nend N\n")
+            missing = repo / "Anonymous.lean"
+            missing.write_text(
+                "local instance : Inhabited Nat := ⟨23⟩ in\n"
+                "def fromDefault : Nat := default\nexample : fromDefault = 23 := rfl\n",
+                encoding="utf-8",
+            )
+            section = repo / "Section.lean"
+            section.write_text(
+                "noncomputable section in\n"
+                "def choice := Classical.choice (inferInstance : Nonempty Nat)\n"
+                "def ordinary := 2\n",
+                encoding="utf-8",
+            )
+            commit(repo, "index each operand of in")
+            for source in [scoped, missing, section]:
+                run("lean", source.name, cwd=repo)
+            complete = json.loads(run(*scan_args("HEAD", scoped.name), cwd=repo))
+            self.assertEqual(complete["parse"]["status"], "complete")
+            rows = complete["declarations"]
+            self.assertEqual([r["name"] for r in rows], ["N.first", "N.second"])
+            content = scoped.read_bytes()
+            self.assertEqual([content[r["start_byte"]:r["end_byte"]] for r in rows],
+                             [b"def first := 7", b"def second := first + 1"])
+            partial = json.loads(run(*scan_args("HEAD", missing.name), cwd=repo))
+            self.assertEqual(partial["parse"]["status"], "partial")
+            self.assertEqual(partial["parse"]["error_count"], 0)
+            self.assertEqual([r["line"] for r in partial["parse"]["unindexed_commands"]], [1])
+            self.assertEqual([r["name"] for r in partial["declarations"]], ["fromDefault"])
+            nested = json.loads(run(*scan_args("HEAD", section.name), cwd=repo))
+            self.assertEqual(nested["parse"]["status"], "complete")
+            self.assertEqual([(r["name"], r["section_modifiers"]) for r in nested["declarations"]],
+                             [("choice", ["noncomputable"]), ("ordinary", [])])
+
     def test_single_byte_change_to_reviewed_fermat(self):
         content = run("git", "show", f"{BASE}:{FERMAT}")
         original = b"def fermatNum (n : Nat) : Nat := 2 ^ (2 ^ n) + 1"
