@@ -1,6 +1,6 @@
 name = "Eschaton"
 version = "0.1.0"
-defaultTargets = ["CosmosCheckpoint", "SpineReplays", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks"]
+defaultTargets = ["CosmosCheckpoint", "SpineReplays", "U1Foundations", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks", "LegacyU1Imports"]
 
 [[lean_lib]]
 name = "CosmosCheckpoint"
@@ -11,8 +11,6 @@ roots = [
   "Compression",
   "CorrectionCensus",
   "CorrectionOrigins",
-  "DerivationBasic",
-  "DiffInterface",
   "EncounterAttestation",
   "EncounterPerformance",
   "FixedReader",
@@ -20,8 +18,6 @@ roots = [
   "OccasionNameBinding",
   "PartnerNameWarrant",
   "PartnerOrbitCoverage",
-  "PrimDiff",
-  "PrimitiveCore",
   "DifferenceVocabulary",
   "PrimitiveVocabulary",
   "ReaderCorpusReuse",
@@ -45,18 +41,36 @@ roots = [
 ]
 
 [[lean_lib]]
+name = "U1Foundations"
+srcDir = "U1"
+roots = [
+  "PrimDiff", "PrimitiveCore", "DerivationBasic", "DiffInterface", "RelationFoundations",
+  "ComputationDescent", "EncounterAlignment", "EncounterCollision", "PartialObservation", "ReciprocalHandoff",
+  "ContextReadings", "PassageReadings", "ColumnInstallation", "RosterPreparation", "ContextProgram",
+  "FourStartingPoints", "UnaryDescent",
+]
+
+[[lean_lib]]
 name = "GenesisFoundations"
 srcDir = "U1"
-roots = ["ComputationDescent", "EncounterAlignment", "EncounterCollision", "Eschaton", "PartialObservation", "ReciprocalHandoff"]
+roots = ["Eschaton", "GenesisReadings", "GenesisPassage", "GenesisRealization", "GenesisRoster", "U1Genesis"]
 
 [[lean_lib]]
 name = "GenesisPrototype"
 srcDir = "U1"
+roots = ["GenesisPrototype"]
 
 [[lean_lib]]
 name = "U1ContactChecks"
 srcDir = "U1"
 roots = ["LocalContactWarrant", "ContactHandoff", "FixedCueResponse"]
+
+[[lean_lib]]
+# Each historical library builds its public import modules. This target builds both.
+name = "LegacyU1Imports"
+roots = []
+needs = ["GenesisFoundations", "GenesisPrototype"]
+defaultFacets = ["extraDep"]
 
 [[lean_lib]]
 name = "SpineReplays"
@@ -594,7 +608,7 @@ roots = ["Tfqm.LggrFiniteResults"]
 
 [[lean_lib]]
 name = "CheckpointMath"
-srcDir = "math"
+srcDir = "Math"
 roots = [
   "BornObserver.DiagonalRetraction",
   "Computation.BinaryCoding",

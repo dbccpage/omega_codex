@@ -5,10 +5,12 @@ The [third-party licenses and attributions](licenses/README.md) identify the ups
 The [twelve-slice warrant-to-quantum derivation](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum.md) follows the local verdict through its acceptance law, binary channels and rational matrix readouts. The [bridge comparison](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum_bridges.json) records the checked instances under their original edge IDs.
 
 The [dependency spine](SPINE.md) explains the alternative roots, proved
-consequences, counterexamples, and open application bridges. The FM checkpoint indexes 566 Lean files. It builds 11 modules directly
-from `math/` and resolves their four namespaced checkpoint dependencies under
-`PhaseKernels/` and `WitnessedDifference/`. Ten modules belong to the [U1 Genesis program](U1/README.md). The remaining 541 modules are
-flat, including the four historical wrappers. Import a shared math module by
+consequences, counterexamples, and open application bridges. The FM checkpoint indexes 579 Lean sources. Of these, 27 live in
+[U1](U1/README.md), including its four relation and observation foundations
+and the seven forwarding modules for earlier clients. The
+package also builds 11 modules from `Math/` and resolves four namespaced
+dependencies under `PhaseKernels/` and `WitnessedDifference/`. The other
+537 modules live in this directory. Import a shared math module by
 its qualified name, for example `import Computation.CircuitCounting`.
 The original declaration namespaces are
 preserved.
@@ -19,10 +21,11 @@ Run this command from the repository root.
 lake -d fm/lean build CosmosCheckpoint SpineReplays
 ```
 
-The two libraries reach 84 source files, including six under `U1/` and two shared implementations
-on Lean 4.33.0. Use `lake -d fm/lean build +ModuleName` for one module. The
+Both libraries use the pinned Lean 4.33.0 toolchain. Use `lake -d fm/lean build +ModuleName` for one module. The
 [verification receipt](checkpoint_verification.json) records the larger scoped
-build covering 254 source paths and links its inputs to the [Lake transcript](verification/source_walk_build.log.gz).
+build and links its exact source paths to the [Lake transcript](verification/source_walk_build.log.gz).
+The receipt records 11 of those paths under the former `fm/lean/math/` directory.
+The source audit checks their bytes under `fm/lean/Math/` and uses their recorded names to reproduce the original digest.
 The [Lean axiom output](verification/checkpoint_axioms.txt) lists the dependencies
 of all 195 checkpoint theorems. Some of the wider graph requires an external
 Mathlib host. The [OWE-05 partner-name slice](../../dag/derivations/owe_05_occurrence_license/partner_name_warrant.md)
@@ -51,7 +54,7 @@ reviewed interface. For the original flat edition, recover the prior source at
 the filename recorded for commit `71bfd31da1fc5502cee350fd7ea3906e099fddbd` .
 The later walk records its own revisions under `source_walk` . The three
 historical files called `Basic.lean` are
-[DerivationBasic](DerivationBasic.lean) , [SingularBasic](SingularBasic.lean)
+[DerivationBasic](U1/DerivationBasic.lean) , [SingularBasic](SingularBasic.lean)
 , and [EntangledGamesBasic](EntangledGamesBasic.lean) .
 
 | Earlier filename | Current module and subject |
@@ -93,7 +96,7 @@ Jeremy described nonbeing as what happens “when these things collapse to one a
 
 Refuting Somethingness proves exactly that, for each offered comparison from `x`, a refutation of zero leads to contradiction. To infer Nothingness we also need an offered alternative and stability, meaning that double negation of each such zero verdict suffices to establish it. With only `x` offered, the zero verdict can still be an arbitrary proposition `P`. Refuting a witness then gives `¬¬P`. A search that stopped supplies no such proof. An empty range refutes both readings. An always-false zero predicate even lets a one-point carrier exhibit Somethingness at its self-pair. [Constructive proofs](PrimitiveVocabulary.lean)
 
-The frozen `PrimitiveCore.W` supplies a proof of the relation at its designated pair. One explicit connection to a zero verdict uses `ContactKernel.ofSetting`, which takes `D := r` and `Z := Not`. Nonzero then means `¬¬r a b`. Reading positive `r a b` back from that verdict takes stability there. The archive gives decidability as a sufficient term. The later `raisedPair` example also shows how changing the rule can change a nothing verdict on a fixed state. [Frozen relation](PrimitiveCore.lean) · [Frozen encoding](ContactKernel.lean) · [Later example](../../atlas/archive/040_genesis_ongoing/lean4_core/Twentythird/Nothing.lean)
+The frozen `PrimitiveCore.W` supplies a proof of the relation at its designated pair. One explicit connection to a zero verdict uses `ContactKernel.ofSetting`, which takes `D := r` and `Z := Not`. Nonzero then means `¬¬r a b`. Reading positive `r a b` back from that verdict takes stability there. The archive gives decidability as a sufficient term. The later `raisedPair` example also shows how changing the rule can change a nothing verdict on a fixed state. [Frozen relation](U1/PrimitiveCore.lean) · [Frozen encoding](ContactKernel.lean) · [Later example](../../atlas/archive/040_genesis_ongoing/lean4_core/Twentythird/Nothing.lean)
 
 ### What can a party say from a displayed label?
 
@@ -110,7 +113,7 @@ The frozen `PrimitiveCore.W` supplies a proof of the relation at its designated 
 | Same occurrence, other true content | Left can warrant the other content. Even combining that attestation with the true requested claim fails to establish that Left attested to the requested content. |
 | Add a copy with the correct occurrence and content | At live both parties still warrant that the tag is present. Left never acted in the copy and sees the same thing there. Right still warrants its own act. Neither can warrant that both acted. |
 
-From `fm/lean`, run `lake build +AttestationControls` to check all four §1 modules through their imports. The four modules contain 37 named public theorems. Lean 4.33.0 reported no axiom dependencies for 34. Only `fixed_input_zero_can_separate_alternatives`, `transcript_cannot_witness_both`, and `bystander_blocks_apartness` list `propext` (propositional extensionality). The frozen source comparison used revision `b22e001fd996014edbd541f32450516130f83bb3`. PostgreSQL’s `eschaton_lean.decl` indexes the frozen declarations and atlas card `DER-01` records the three-point obstruction. [Zero laws](DiffInterface.lean) · [All-zero observer](ObsDescent.lean) · [Apartness laws](Apartness.lean)
+From `fm/lean`, run `lake build +AttestationControls` to check all four §1 modules through their imports. The four modules contain 37 named public theorems. Lean 4.33.0 reported no axiom dependencies for 34. Only `fixed_input_zero_can_separate_alternatives`, `transcript_cannot_witness_both`, and `bystander_blocks_apartness` list `propext` (propositional extensionality). The frozen source comparison used revision `b22e001fd996014edbd541f32450516130f83bb3`. PostgreSQL’s `eschaton_lean.decl` indexes the frozen declarations and atlas card `DER-01` records the three-point obstruction. [Zero laws](U1/DiffInterface.lean) · [All-zero observer](ObsDescent.lean) · [Apartness laws](Apartness.lean)
 
 ## §1 · I witness you, and you witness me
 

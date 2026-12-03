@@ -1,0 +1,128 @@
+{
+  "id": "EXP-C017-EXACT-POLES-BSPLINE",
+  "cycle": 17,
+  "type": "exact_formula",
+  "N": 64,
+  "M": 3,
+  "recipe": "A",
+  "hypothesis": "Closed-form hatg(0)=hatg(1) via 2h cosh(c/2) sinhc(h/4)^4 kills E_01; update MAJ-N64 schedule",
+  "method": "Analytic continuation of FT(B_3)=sinc^4 to cosh/sinhc; even extension => 2h cosh(a c) sinhc(a h/2)^4; verify vs trap 5e4 panels",
+  "result": {
+    "formula": {
+      "hat_psi_s": "2*h*cosh((s-1/2)*c)*sinhc((s-1/2)*h/2)^4",
+      "hatg_0_eq_hatg_1": true,
+      "sinhc": "sinh(z)/z",
+      "poles": "2*hatg(0)*hatg(1) = 2*hatg(0)^2 for even g"
+    },
+    "geometry": {
+      "L_g": 2.0794415416798357,
+      "h": 0.29706307738283366,
+      "centers": [
+        0.5941261547656673,
+        0.891189232148501,
+        1.1882523095313346,
+        1.4853153869141682
+      ],
+      "sinhc4_h_over_4": 1.0036830263088246
+    },
+    "verification": {
+      "max_abs_diff_hatg0_vs_trap": 4.440892098500626e-16,
+      "max_abs_diff_hatg1_vs_trap": 4.440892098500626e-16,
+      "max_rel_diff_hatg0": 5.347725821240925e-16,
+      "max_rel_diff_hatg1": 3.5651505474939504e-16,
+      "max_abs_hatg0_minus_hatg1_exact": 0.0,
+      "formula_ok_rel_lt_1e-10": true,
+      "n_x_trap": 50001,
+      "unit_check": [
+        {
+          "k": 0,
+          "pred": 0.6228197153725051,
+          "got": 0.6228197153725051,
+          "absdiff": 0.0
+        },
+        {
+          "k": 1,
+          "pred": 0.6565008526686169,
+          "got": 0.6565008526686169,
+          "absdiff": 0.0
+        },
+        {
+          "k": 2,
+          "pred": 0.7046921079733752,
+          "got": 0.7046921079733752,
+          "absdiff": 0.0
+        },
+        {
+          "k": 3,
+          "pred": 0.7684586144067358,
+          "got": 0.7684586144067358,
+          "absdiff": 0.0
+        }
+      ],
+      "sample_count": 10
+    },
+    "E01_killed": true,
+    "schedule_update_vs_tau": {
+      "tau": 6.409609875152896e-08,
+      "lmin_ultra": -1.281921975030579e-07,
+      "E_arith_at_nx_ultra_5000": 0.0010306654835780464,
+      "E_T_at_ultra_with_E01_zero": 0.05802800906560451,
+      "nx_for_E_arith_le_tau_over_2": 896661,
+      "nt_for_EW_le_tau_over_2": 16294306,
+      "nx_for_weyl_eps_le_tau": 3106124,
+      "nt_for_weyl_eps_le_tau": 73101083,
+      "c16_nx_with_E01": 1180035,
+      "c16_nt_with_E01": 16294306,
+      "nx_reduction_factor": 1.3160324805026649,
+      "still_E_arith_dominates_at_ultra": true,
+      "ultra_still_inconclusive": true
+    },
+    "samples_head": [
+      {
+        "b": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hatg0_exact": 0.6228197153725051,
+        "hatg1_exact": 0.6228197153725051,
+        "hatg0_trap": 0.6228197153725055,
+        "hatg1_trap": 0.6228197153725054,
+        "poles_exact": 0.7758087957133766
+      },
+      {
+        "b": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "hatg0_exact": 0.6565008526686169,
+        "hatg1_exact": 0.6565008526686169,
+        "hatg0_trap": 0.656500852668617,
+        "hatg1_trap": 0.6565008526686171,
+        "poles_exact": 0.8619867391092421
+      },
+      {
+        "b": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "hatg0_exact": 0.7046921079733752,
+        "hatg1_exact": 0.7046921079733752,
+        "hatg0_trap": 0.7046921079733752,
+        "hatg1_trap": 0.7046921079733752,
+        "poles_exact": 0.9931819340799183
+      }
+    ]
+  },
+  "exactness": "closed_form_sinhc4_analytic_continuation_float_verified",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Exact poles kill E_01 only. E_arith and E_W still force large grids at N=64. Not RH.",
+  "producer_sha256": "dae83f9068effb50599521dea5d2ebd0d8dc06928282d671b9327b0d84215819"
+}

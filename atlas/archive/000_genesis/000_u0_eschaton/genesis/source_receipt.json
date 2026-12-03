@@ -1,0 +1,66 @@
+{
+  "archive": "genesis-714b18feb4bf.zip",
+  "archive_sha256": "714b18feb4bf711073b825444191583bb75e568800cf3f5f5c175d7745f60762",
+  "archive_bytes": 160498782,
+  "uncompressed_bytes": 2575021222,
+  "regular_files": {
+    "ideas": 5,
+    "code": 27,
+    "grok_research_lab": 642
+  },
+  "directories": 110,
+  "directory_links": {
+    "grok_research_lab/runs/2026-11-29-r2/upstream/grh-lean": "\\\\?\\C:\\grh-lean"
+  },
+  "postgres_feeds": {
+    "external": {
+      "path": "grok_research_lab/runs/2026-11-29-r1/declarations/declarations_external.jsonl",
+      "sha256": "0f645c7e4d076659a63999df0c92f52e3a192ddf40e6c3ed6d46797b85377e95",
+      "rows": 3984687
+    },
+    "internal": {
+      "path": "grok_research_lab/runs/2026-11-29-r1/declarations/declarations.jsonl",
+      "sha256": "8b40e6ea3fee18e51b4ce522f5f13a26eb3eade09dda6cde661e3e177496160d",
+      "rows": 133706
+    },
+    "inventory": {
+      "path": "grok_research_lab/runs/2026-11-29-r1/inventory/lean_hashes.jsonl",
+      "sha256": "b6c0bab628661f6e75580c2fa62b5984c439564c7f40058f877e8f40ad530ed8",
+      "rows": 195860
+    }
+  },
+  "original_members": {
+    "Eschaton.lean": "grok_research_lab/runs/genesis-round-001/eschaton_poc/Eschaton.lean",
+    "refutation_queue_receipt.json": "grok_research_lab/verification/refutation_queue_receipt.json",
+    "refutations.py": "code/eschaton.py::_SOURCES['checks/refutation_queue.py']"
+  },
+  "portable_ideas": {
+    "file": "ideas.zip",
+    "sha256": "511a247d70c3cf07ca2e2cd1af848172c344e724bfa415ccb4307d239580241d",
+    "members": [
+      "ideas/grok_design_ideas.md",
+      "ideas/ideas.json",
+      "ideas/ideas_next.json",
+      "ideas/ideas_next_summary.md",
+      "ideas/ideas_summary.md"
+    ]
+  },
+  "scoped_verification": {
+    "lean_version": "4.33.0 @ d8b18978322de05a8f3dba51ef03cf5461676c17",
+    "command": "lean Eschaton.lean",
+    "source_sha256": "109f153e8938d1493cbc19d857c7507f4903aadcff3a98efba7686e19983d1cf",
+    "exit": 0,
+    "axiom_reports": 79,
+    "selected_axiom_reports": [
+      "'Eschaton.Evidence.no_query_decoder' does not depend on any axioms",
+      "'Eschaton.Evidence.factors_iff_constant' does not depend on any axioms",
+      "'Eschaton.Controls.evidence_bool_query_not_recovered' does not depend on any axioms",
+      "'Eschaton.Controls.one_input_still_blocks_decoder' does not depend on any axioms"
+    ],
+    "finite_replay": {
+      "queue_items": 13,
+      "additional": 2,
+      "optimized_and_normal_match_historical": true
+    }
+  }
+}

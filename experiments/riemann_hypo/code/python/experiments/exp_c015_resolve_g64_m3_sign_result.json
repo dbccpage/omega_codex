@@ -1,0 +1,256 @@
+{
+  "id": "EXP-C015-RESOLVE-G64-M3-SIGN",
+  "cycle": 15,
+  "type": "finite_W_N_sign_resolution",
+  "N": 64,
+  "M": 3,
+  "recipe": "A",
+  "hypothesis": "Finer grids resolve whether C14 float lambda_min(G_64^{M=3})<0 is a finite obstruction or residual-floor noise",
+  "method": "Recipe A exact sinc4 phi; grids c14_fine/mid/ultra; zero residual K=100 via mpmath zetazero",
+  "result": {
+    "grids": {
+      "c14_fine": {
+        "grid": {
+          "n_g": 2501,
+          "T_arch": 500.0,
+          "n_t": 6000
+        },
+        "meta": {
+          "L_g": 2.0794415416798357,
+          "L_F": 4.1588830833596715,
+          "h": 0.29706307738283366,
+          "dim": 4,
+          "centers": [
+            0.5941261547656673,
+            0.891189232148501,
+            1.1882523095313346,
+            1.4853153869141682
+          ]
+        },
+        "eigenvalues": [
+          -6.125613661491731e-07,
+          3.108040014366109e-07,
+          1.4060109641348823e-06,
+          0.0010304847347273037
+        ],
+        "min_eigenvalue": -6.125613661491731e-07,
+        "sign": "negative",
+        "min_eigenvector": [
+          0.0648167548903548,
+          0.5998612871876899,
+          0.581828491716291,
+          0.5453813625768278
+        ],
+        "W_unit_vectors": [
+          0.00015760490641320013,
+          0.0005786144473473587,
+          0.00012522958566851816,
+          0.000170140048897649
+        ],
+        "zero_side_e0": {
+          "T": 0.00015760490641320013,
+          "zero_sum_K": 0.00015776993253628337,
+          "K": 100,
+          "residual": -1.650261230832389e-07,
+          "phi_min": 7.385951951137151e-38,
+          "rel_residual": -0.001047087472331491,
+          "sum_phi": 7.888496626814168e-05
+        },
+        "zero_side_min_eigen": {
+          "T": -6.125613651875028e-07,
+          "zero_sum_K": 3.031019061446215e-08,
+          "K": 100,
+          "residual": -6.428715558019649e-07,
+          "phi_min": 2.3714357727713954e-37,
+          "rel_residual": -1.0494810680807207,
+          "sum_phi": 1.5155095307231075e-08
+        },
+        "zero_side_all_ones": {
+          "T": 0.00015966198056727166,
+          "zero_sum_K": 0.00016225687066956127,
+          "K": 100,
+          "residual": -2.5948901022896135e-06,
+          "phi_min": 1.1817160433933754e-36,
+          "rel_residual": -0.01625239830465643,
+          "sum_phi": 8.112843533478063e-05
+        },
+        "residual_floor": 2.5948901022896135e-06,
+        "residual_over_abs_lmin": 1.049481066433123
+      },
+      "mid": {
+        "grid": {
+          "n_g": 4001,
+          "T_arch": 650.0,
+          "n_t": 8000
+        },
+        "meta": {
+          "L_g": 2.0794415416798357,
+          "L_F": 4.1588830833596715,
+          "h": 0.29706307738283366,
+          "dim": 4,
+          "centers": [
+            0.5941261547656673,
+            0.891189232148501,
+            1.1882523095313346,
+            1.4853153869141682
+          ]
+        },
+        "eigenvalues": [
+          -2.3232558483332924e-07,
+          3.6075471177043744e-07,
+          1.4647673087981337e-06,
+          0.001030718516079542
+        ],
+        "min_eigenvalue": -2.3232558483332924e-07,
+        "sign": "negative",
+        "min_eigenvector": [
+          0.00645318600563017,
+          0.583353331542282,
+          0.5090175200750283,
+          0.6328968409034487
+        ],
+        "W_unit_vectors": [
+          0.00015785136141149847,
+          0.0005785934052169872,
+          0.0001249424822308276,
+          0.0001709244636559637
+        ],
+        "zero_side_e0": {
+          "T": 0.00015785136141149847,
+          "zero_sum_K": 0.00015776993253628337,
+          "K": 100,
+          "residual": 8.142887521510106e-08,
+          "phi_min": 7.385951951137151e-38,
+          "rel_residual": 0.0005158579215723475,
+          "sum_phi": 7.888496626814168e-05
+        },
+        "zero_side_min_eigen": {
+          "T": -2.3232558477026544e-07,
+          "zero_sum_K": 4.240402150143729e-08,
+          "K": 100,
+          "residual": -2.7472960627170273e-07,
+          "phi_min": 2.2148493094200715e-37,
+          "rel_residual": -1.1825198096170442,
+          "sum_phi": 2.1202010750718644e-08
+        },
+        "zero_side_all_ones": {
+          "T": 0.00016136885594164596,
+          "zero_sum_K": 0.00016225687066956127,
+          "K": 100,
+          "residual": -8.880147279153076e-07,
+          "phi_min": 1.1817160433933754e-36,
+          "rel_residual": -0.005503011858970052,
+          "sum_phi": 8.112843533478063e-05
+        },
+        "residual_floor": 8.880147279153076e-07,
+        "residual_over_abs_lmin": 1.182519809296054
+      },
+      "ultra": {
+        "grid": {
+          "n_g": 5001,
+          "T_arch": 800.0,
+          "n_t": 12000
+        },
+        "meta": {
+          "L_g": 2.0794415416798357,
+          "L_F": 4.1588830833596715,
+          "h": 0.29706307738283366,
+          "dim": 4,
+          "centers": [
+            0.5941261547656673,
+            0.891189232148501,
+            1.1882523095313346,
+            1.4853153869141682
+          ]
+        },
+        "eigenvalues": [
+          -1.281921975030579e-07,
+          2.0795152202185072e-07,
+          1.3627267722550071e-06,
+          0.0010308389335786
+        ],
+        "min_eigenvalue": -1.281921975030579e-07,
+        "sign": "negative",
+        "min_eigenvector": [
+          0.06526075444727937,
+          0.601096634550554,
+          0.5673502433649222,
+          0.5590505980810085
+        ],
+        "W_unit_vectors": [
+          0.00015775834733866567,
+          0.0005786710157290598,
+          0.00012482388303136638,
+          0.00017102817357628197
+        ],
+        "zero_side_e0": {
+          "T": 0.00015775834733866567,
+          "zero_sum_K": 0.00015776993253628337,
+          "K": 100,
+          "residual": -1.1585197617696667e-08,
+          "phi_min": 7.385951951137151e-38,
+          "rel_residual": -7.343635258061049e-05,
+          "sum_phi": 7.888496626814168e-05
+        },
+        "zero_side_min_eigen": {
+          "T": -1.2819219707971286e-07,
+          "zero_sum_K": 3.120229919838186e-08,
+          "K": 100,
+          "residual": -1.593944962780947e-07,
+          "phi_min": 2.373739515700193e-37,
+          "rel_residual": -1.243402483998145,
+          "sum_phi": 1.560114959919093e-08
+        },
+        "zero_side_all_ones": {
+          "T": 0.00016167320195314971,
+          "zero_sum_K": 0.00016225687066956127,
+          "K": 100,
+          "residual": -5.836687164115543e-07,
+          "phi_min": 1.1817160433933754e-36,
+          "rel_residual": -0.0036101760177960234,
+          "sum_phi": 8.112843533478063e-05
+        },
+        "residual_floor": 5.836687164115543e-07,
+        "residual_over_abs_lmin": 1.2434024798919021
+      }
+    },
+    "grid_sensitivity": {
+      "max_abs_G_ultra_minus_c14_fine": 8.881246786329733e-07,
+      "max_abs_G_ultra_minus_mid": 3.391659287865778e-07,
+      "min_eigenvalues": {
+        "c14_fine": -6.125613661491731e-07,
+        "mid": -2.3232558483332924e-07,
+        "ultra": -1.281921975030579e-07
+      },
+      "signs": {
+        "c14_fine": "negative",
+        "mid": "negative",
+        "ultra": "negative"
+      },
+      "sign_stable_across_grids": true
+    },
+    "ultra_residual_over_abs_lmin": 1.2434024798919021,
+    "finite_obstruction_candidate": false,
+    "cleared_as_residual_floor_noise": true,
+    "verdict": "CLEARED_AS_RESIDUAL_FLOOR_NOISE",
+    "compare_cycle14": {
+      "c14_reported_min": -6.125613661491731e-07,
+      "c14_reported_residual_min": -6.428677920147353e-07,
+      "c14_reported_delta_G": 4.967755838469756e-06
+    },
+    "recipe_A_compliance": {
+      "L_g_equals_half_log_N": true,
+      "arith_cutoff_N": 64,
+      "phi_exact_sinc4": true,
+      "M": 3,
+      "dim": 4,
+      "K_zeros": 100
+    }
+  },
+  "exactness": "float64_exact_sinc4_phi_trap_poles_arith_no_interval_cert",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Finite W_64 sign audit only. Not RH. Obstruction only if neg + residual << |lmin| + grid-stable.",
+  "producer_sha256": "9184b4344ccf81785b735f1419f8105b86a5555daf80661432164145d5c0b44b"
+}

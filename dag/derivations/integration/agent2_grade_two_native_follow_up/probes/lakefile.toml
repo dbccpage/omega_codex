@@ -88,5 +88,5 @@ roots = ["ClassOperations"]
 
 [[lean_lib]]
 name = "AlignmentProbeSource"
-srcDir = "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4"
+srcDir = "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4"
 roots = ["RelationalRsiNoGo", "RsiImpossible", "ReviewCountermodels"]

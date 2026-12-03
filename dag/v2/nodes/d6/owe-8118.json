@@ -9,7 +9,7 @@
     {
       "content_sha256": "2be06d451b4da3e6ef6eb8d74e38787e6f85a6617190ce1ca0b37bee83588a71",
       "kind": "local_disk",
-      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/README.md",
+      "path": "atlas/archive/005_local_green_global_red_lggr/050_lggr_v_local_green_global_red/README.md",
       "role": "document_reference"
     }
   ],
@@ -32,7 +32,7 @@
     "LGGR",
     "LGGR-PV"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Preserved byte-locked archive package for Paper V (050_lggr_v_local_green_global_red), containing 56 files and 18 source claims retained as unverified historical source records.",
   "statement_sha256": "108624a298d17ee6805d871a16a4c0e3693ec91e0664260e3c9740c63dc97f03",

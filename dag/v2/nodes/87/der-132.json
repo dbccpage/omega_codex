@@ -92,21 +92,21 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "18dab511e451a1ac475f68555f1c8b2824b8339641ec292d303bbb490b7455f7",
+      "content_sha256": "96ffb0ed5fc51b6b7d6e01e1ac9258883cd36ee8e1699585146fdfaa54d5f70e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/der_132_natural_section_fidelity.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "fc44d5bc54e5eca6a2dd49e6c7ade270a00f557403198ad244e5d3f4af32c541",
+      "content_sha256": "394b2eec15187c7f90ea622864983f3e1945759c75b8d5f5256abd393a75d15b",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Network_Fidelity.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Network_Fidelity.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "323c8857b460ccdf32df739bf1a31e1b1fb123af7fabb378fa7c6f3a463e44e5",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/network_fidelity.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/network_fidelity.json",
       "role": "document_reference"
     }
   ],
@@ -150,7 +150,7 @@
     "N17",
     "N18"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/NaturalSectionHolonomy.lean (core-only reconstruction of 19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/natural_sections/lean/NaturalSections.lean, NaturalSections/Represent.lean, NaturalSections/HopFixture.lean, HopFixture3.lean, HopFixture4.lean; layer structural obstruction, no physical reading): over an arbitrary declared heterogeneous family of presentation observers, walks of declared arrows taken forwards or backwards transport admissible pairs, the reverse walk undoes transport both ways (transport_reverse_transport, reverse_transport_transport), and a natural section is carried to itself along every walk (transport_of_natural). For a forest given as data, with no tree, acyclicity or spanning property required or encoded, a natural section exists iff some choice of pairs satisfies the generator condition for every declared arrow (section_iff_generators); when the roots are constant along arrows (a sufficient condition kept for a choice-free derivation, not shown needed), iff some choice of pairs at the roots is fixed by every closed walk at its root (section_iff_loops_fixed). The one-object family is the trivial-forest case (section_iff_fixed_pair, section_iff_one_object_loops, one_object_holonomy_recovered), the fixed-pair criterion that DER-15 states over its own carriers; no bridge theorem to LocalGlobalObstruction is stated. Pointwise re-presentation does not change whether a natural section exists (section_iff_represent, obstruction_survives_represent). Fixtures: hard-core particles on four sites, one generic family with a flip map (flipFamily): any flip map that fixes a pair gives a natural constant section (flipFamily_const_natural), the chain has one for every flip map (chainFlip_const_natural), the square has none when the flip map moves every pair (squareFlip_no_natural_section), the star has none when the flip map moves every pair, with no involution hypothesis (starFlip_no_natural_section, star_nonInvolutive_no_section for a 3-cycle flip map); at two labels chain yes, square and star no (adjacency_separation_two_labels, square2_obstruction_survives); at three labels the hole picture gives a square whose closed walk is an even 3-cycle fixing no index and no natural section (even_loop_no_fixed_pair, square3_no_section) and a star with a natural section by the generator criterion (star3_has_section, star3_holonomy_form); at four labels the square-plus-edge closed walk moves the pair (0,1) yet the constant pair (2,3) is natural (loop_moves_pair_yet_section). Negative fixtures: the identity flip map gives the square a section (squareFlip_section_without_free); parity of the holonomy and triviality of the holonomy are each not the criterion (even_loop_no_fixed_pair, loop_moves_pair_yet_section). Minima: none claimed. Admissions without a catalog key, named in the module: supplied invertible per-arrow maps (PresIso data), declared arrows and forest, DecidableEq on Fin n through eqObs, declared hop and flip rules, Nat site labels, carriers Bool, Fin 3, Fin 4. Differences from the source: base imported from FamilyClosureNaturality; walks are one inductive type; the two-label and four-label fixtures share one generic family; the star and square non-existence statements are generic in the flip map. OPEN/OWED: the Python census, the holonomy criterion without the constant-roots hypothesis (holds classically, uses Classical.choice), derivation of the forest without a choice; OWE-08 is mentioned in the module text only.",
   "statement_sha256": "fe8b29451cefd2858f5b1cf774061da9adabb6b1ebf61c9ae7d37d8656ad0e02",

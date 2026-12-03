@@ -13,7 +13,7 @@
     "ComputationDescent.lean": {
       "file": "U1/ComputationDescent.lean",
       "original_sha256": "77782439536de13d827f349b9be6ce0de17d10434644a4328ef8f6b74abc50e7",
-      "flat_sha256": "77782439536de13d827f349b9be6ce0de17d10434644a4328ef8f6b74abc50e7",
+      "flat_sha256": "3667f6b2b8db6e090fd1dcbbc6f1e43f7ae73d5404a378f5710f0b5b279c737a",
       "baseline_file": "ComputationDescent.lean"
     },
     "EncounterAlignment.lean": {
@@ -34,7 +34,7 @@
       "flat_sha256": "92de048e6f677cb7191ff57eadd8729f524d5e2f14da6b087ea1b4a9219f6bc7"
     },
     "Eschaton.lean": {
-      "file": "U1/Eschaton.lean",
+      "file": "U1/RelationFoundations.lean",
       "original_sha256": "a65d2d77f92f72e5e7ab74c3e97a7a558adb5b49cb62f8266d393fd200813a72",
       "flat_sha256": "5686529e62ffb929cc44d5b2759117260cd410de79c46f92dd29bb7169347665",
       "baseline_file": "Eschaton.lean"
@@ -134,10 +134,11 @@
       "flat_sha256": "8b2d54bbdd3765a5648fcfbbde968ab62f6934d07fbd5d5b6b805cd09b77b881"
     },
     "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Basic.lean": {
-      "file": "DerivationBasic.lean",
+      "file": "U1/DerivationBasic.lean",
       "original_sha256": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/atlas/archive/030_genesis/lean4/Derivation/Basic.lean",
-      "flat_sha256": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed"
+      "flat_sha256": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+      "baseline_file": "DerivationBasic.lean"
     },
     "spine/sources/atlas/archive/030_genesis/lean4/Derivation/Bridge.lean": {
       "file": "Bridge.lean",
@@ -200,10 +201,11 @@
       "flat_sha256": "d96898debebf2b2662045d2196031cc841fd77a14a923a5f123ba8888005423d"
     },
     "spine/sources/atlas/archive/030_genesis/lean4/Derivation/DiffInterface.lean": {
-      "file": "DiffInterface.lean",
+      "file": "U1/DiffInterface.lean",
       "original_sha256": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/atlas/archive/030_genesis/lean4/Derivation/DiffInterface.lean",
-      "flat_sha256": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469"
+      "flat_sha256": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+      "baseline_file": "DiffInterface.lean"
     },
     "spine/sources/atlas/archive/030_genesis/lean4/Derivation/EndogenousFidelityGenerator.lean": {
       "file": "EndogenousFidelityGenerator.lean",
@@ -293,7 +295,7 @@
       "file": "ObsDescent.lean",
       "original_sha256": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/atlas/archive/030_genesis/lean4/Derivation/ObsDescent.lean",
-      "flat_sha256": "bc2e2567b5ae8af7518cfcaeb90faf8c8546b93158fff3f938fa2308126ad5cb"
+      "flat_sha256": "a827d172eee624df48248734d006e343c697ed0298dd90cb0a4711d78725d447"
     },
     "spine/sources/atlas/archive/030_genesis/lean4/Derivation/PresentationDescent.lean": {
       "file": "PresentationDescent.lean",
@@ -314,10 +316,11 @@
       "flat_sha256": "31f84bfd00b64646724b9b6a97f3116169fd4f233359b314038ad4f7139dffa7"
     },
     "spine/sources/atlas/archive/030_genesis/lean4/Derivation/PrimDiff.lean": {
-      "file": "PrimDiff.lean",
+      "file": "U1/PrimDiff.lean",
       "original_sha256": "f46c3bc439b7361bf19586e322bf95452b7e316844ae05815f27fcf42552dbea",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/atlas/archive/030_genesis/lean4/Derivation/PrimDiff.lean",
-      "flat_sha256": "1c98825a99267f4b79ca654bf3dbd4914dc91b7910c5e21bc921c9b44a1b669c"
+      "flat_sha256": "1c98825a99267f4b79ca654bf3dbd4914dc91b7910c5e21bc921c9b44a1b669c",
+      "baseline_file": "PrimDiff.lean"
     },
     "spine/sources/atlas/archive/030_genesis/lean4/Derivation/PrimitiveCats.lean": {
       "file": "PrimitiveCats.lean",
@@ -332,10 +335,11 @@
       "flat_sha256": "71c4254c613b270f2239ad11d0c6ac48d26a5776e200097bbc4b09da6103c8a3"
     },
     "spine/sources/atlas/archive/030_genesis/lean4/Derivation/PrimitiveCore.lean": {
-      "file": "PrimitiveCore.lean",
+      "file": "U1/PrimitiveCore.lean",
       "original_sha256": "013507abbe2be33b5e3049a086d8566a3c0ec615645bcbeec260db08421fcc56",
       "upstream": "https://github.com/dbccpage/omega_codex/blob/b22e001fd996014edbd541f32450516130f83bb3/atlas/archive/030_genesis/lean4/Derivation/PrimitiveCore.lean",
-      "flat_sha256": "d06bb3e09c39bdd04e7bb80be64a6d33391bf9e4854756b2ac16650a18c00300"
+      "flat_sha256": "d06bb3e09c39bdd04e7bb80be64a6d33391bf9e4854756b2ac16650a18c00300",
+      "baseline_file": "PrimitiveCore.lean"
     },
     "spine/sources/atlas/archive/030_genesis/lean4/Derivation/PrimitivePassage.lean": {
       "file": "PrimitivePassage.lean",
@@ -3410,7 +3414,7 @@
       "origin": "Combines the original Gaussian-rational Q4 state factor, positive-denominator descent, weighted density channel and explicit rectangular Gram.",
       "flat_sha256": "ce816a5fde7ea78329a0295a78d5730424c13d3e77ea47e4ce179cef18844d42"
     },
-    "U1/GenesisPrototype.lean": {
+    "U1/FourStartingPoints.lean": {
       "flat_sha256": "8492280733a4787c6a57fb7bb42655760663128e03c447b4367e1f0b1cb42ef2",
       "origin": "Four-root Genesis prototype with scoped historical aliases"
     },
@@ -3425,6 +3429,58 @@
     "U1/FixedCueResponse.lean": {
       "flat_sha256": "592b92c949cf0eb4d102bc6f6edaa984e88acf284268595621f676ecdecf5b7a",
       "origin": "U1 fixed-cue choice and servo control"
+    },
+    "U1/ContextReadings.lean": {
+      "flat_sha256": "e7038b86ebe649a9ee523846d69c290ed22c693cc390188a7e447eebfaab29bf",
+      "origin": "U1 compilation of finite Genesis contexts and a returned separating context"
+    },
+    "U1/PassageReadings.lean": {
+      "flat_sha256": "0b10c9179410396108f2e35c3bb8c18d29380dcb3677a88a78062eb8346a583b",
+      "origin": "U1 local reading before and after the archived singleton repair"
+    },
+    "U1/ColumnInstallation.lean": {
+      "flat_sha256": "722a9cdba11aba0f2e3d53365593a084556dd5c1155c6a3833c6a97c1d1e9e5e",
+      "origin": "U1 realization of a supplied bounded column table by passage replay"
+    },
+    "U1/RosterPreparation.lean": {
+      "flat_sha256": "3c54a7dcd18bd691e04f0831cb33d58760c377ed79aaaff0007fd1b31005b143",
+      "origin": "U1 event preparation of a finite roster and its directed demands"
+    },
+    "U1/ContextProgram.lean": {
+      "flat_sha256": "9f8e417be3570a075201ad35458c5a16cfb81cd0e24566c60c739907a89dcbde",
+      "origin": "U1 program from Genesis regimes to local warrants and the servo countermodel"
+    },
+    "LegacyImports/Eschaton.lean": {
+      "flat_sha256": "89682fff3d67c3c81759f07009bc2f241e73feddfe7ecae642b9644ee0be14ea",
+      "origin": "Published import for U1/RelationFoundations.lean"
+    },
+    "LegacyImports/GenesisPrototype.lean": {
+      "flat_sha256": "ef65f54002eaf7c40a52fb730da75fb6e13929eb33e214954f3504ec6665cbd8",
+      "origin": "Published import for U1/FourStartingPoints.lean"
+    },
+    "LegacyImports/GenesisReadings.lean": {
+      "flat_sha256": "6793b8767444ed191f814490981dc6e7d92f16eede0023efe2464bdce0330c42",
+      "origin": "Published import for U1/ContextReadings.lean"
+    },
+    "LegacyImports/GenesisPassage.lean": {
+      "flat_sha256": "4cc8c0309125764de3536d68b49ba157392b417426078f960df8c73d855010d8",
+      "origin": "Published import for U1/PassageReadings.lean"
+    },
+    "LegacyImports/GenesisRealization.lean": {
+      "flat_sha256": "36249160c3a011d85f1a8e153e41422a969028783a4e201ce9bc0aa1d1a664f3",
+      "origin": "Published import for U1/ColumnInstallation.lean"
+    },
+    "LegacyImports/GenesisRoster.lean": {
+      "flat_sha256": "7cedc5f9858b273d763ee9cb0fc35bc77667991a9772befc4ef475e14234c56b",
+      "origin": "Published import for U1/RosterPreparation.lean"
+    },
+    "LegacyImports/U1Genesis.lean": {
+      "flat_sha256": "471c55d2c3efc44d846a7f0dd50b5a45bc4b6395ce58e9925179dade57c6fcd6",
+      "origin": "Published import for U1/ContextProgram.lean"
+    },
+    "U1/UnaryDescent.lean": {
+      "origin": "Four declarations used by U1 from the frozen Derivation/ObsDescent.lean",
+      "flat_sha256": "ad17a7449bcfc053fea1f9d1e5f412b02e910ba0ce21596e6a5a8d9a480018e3"
     }
   },
   "reading_order": [
@@ -3455,7 +3511,7 @@
         "U1/ReciprocalHandoff.lean"
       ],
       "cited_lean_files": [
-        "PrimDiff.lean",
+        "U1/PrimDiff.lean",
         "MarkBytePositions.lean"
       ]
     },
@@ -3534,11 +3590,11 @@
         "T-reading"
       ],
       "active_comparisons": [
-        "U1/Eschaton.lean"
+        "U1/RelationFoundations.lean"
       ],
       "cited_lean_files": [
         "Bridge.lean",
-        "PrimDiff.lean",
+        "U1/PrimDiff.lean",
         "ReportCollision.lean",
         "FirstThings.lean",
         "MarkBytePositions.lean"
@@ -3628,7 +3684,7 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "PrimDiff.lean",
+        "U1/PrimDiff.lean",
         "PrimitiveWitness.lean"
       ]
     },
@@ -3679,7 +3735,7 @@
         "U1/PartialObservation.lean"
       ],
       "cited_lean_files": [
-        "DiffInterface.lean",
+        "U1/DiffInterface.lean",
         "ObsDescent.lean",
         "ScalarQuotientDescent.lean",
         "FactorDomains.lean"
@@ -3793,7 +3849,7 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "DerivationBasic.lean",
+        "U1/DerivationBasic.lean",
         "Bridge.lean",
         "SituatedInquiry.lean",
         "PointedOccurrence.lean",
@@ -3811,7 +3867,7 @@
       ],
       "active_comparisons": [],
       "cited_lean_files": [
-        "DerivationBasic.lean",
+        "U1/DerivationBasic.lean",
         "Minimality.lean",
         "ResponsePrices.lean"
       ]
@@ -3864,7 +3920,7 @@
         "U1/EncounterCollision.lean"
       ],
       "cited_lean_files": [
-        "PrimDiff.lean",
+        "U1/PrimDiff.lean",
         "ReportCollision.lean",
         "SuccessionDuration.lean"
       ]
@@ -5063,7 +5119,7 @@
       "U1/EncounterAlignment.lean",
       "U1/EncounterCollision.lean",
       "EncounterPerformance.lean",
-      "U1/Eschaton.lean",
+      "U1/RelationFoundations.lean",
       "U1/PartialObservation.lean",
       "U1/ReciprocalHandoff.lean"
     ],
@@ -5071,16 +5127,26 @@
       "PresentationNaturality.lean"
     ],
     "u1": [
+      "U1/ColumnInstallation.lean",
       "U1/ComputationDescent.lean",
       "U1/ContactHandoff.lean",
+      "U1/ContextProgram.lean",
+      "U1/ContextReadings.lean",
+      "U1/DerivationBasic.lean",
+      "U1/DiffInterface.lean",
       "U1/EncounterAlignment.lean",
       "U1/EncounterCollision.lean",
-      "U1/Eschaton.lean",
       "U1/FixedCueResponse.lean",
-      "U1/GenesisPrototype.lean",
+      "U1/FourStartingPoints.lean",
       "U1/LocalContactWarrant.lean",
       "U1/PartialObservation.lean",
-      "U1/ReciprocalHandoff.lean"
+      "U1/PassageReadings.lean",
+      "U1/PrimDiff.lean",
+      "U1/PrimitiveCore.lean",
+      "U1/ReciprocalHandoff.lean",
+      "U1/RelationFoundations.lean",
+      "U1/RosterPreparation.lean",
+      "U1/UnaryDescent.lean"
     ]
   },
   "local_imports": {
@@ -5160,7 +5226,7 @@
       "AffineResidualNull.lean"
     ],
     "Apartness.lean": [
-      "PrimitiveCore.lean"
+      "U1/PrimitiveCore.lean"
     ],
     "Attachment.lean": [
       "HigherStructure.lean"
@@ -5249,9 +5315,9 @@
       "WeightProfile.lean"
     ],
     "Bridge.lean": [
-      "DerivationBasic.lean",
       "Erasure.lean",
-      "PrimDiff.lean"
+      "U1/DerivationBasic.lean",
+      "U1/PrimDiff.lean"
     ],
     "CapacityBound.lean": [
       "Pigeonhole.lean",
@@ -5397,10 +5463,10 @@
       "ComponentControl.lean"
     ],
     "Compression.lean": [
-      "PrimitiveCore.lean"
+      "U1/PrimitiveCore.lean"
     ],
     "U1/ComputationDescent.lean": [
-      "U1/Eschaton.lean"
+      "U1/RelationFoundations.lean"
     ],
     "ConcatenatedIncidenceBounds.lean": [
       "ConcatenatedResidualPieces.lean",
@@ -5446,8 +5512,8 @@
       "Apartness.lean",
       "ObsDescent.lean",
       "PrimitiveCats.lean",
-      "PrimitiveCore.lean",
-      "PrimitivePassage.lean"
+      "PrimitivePassage.lean",
+      "U1/PrimitiveCore.lean"
     ],
     "ContactKernel.lean": [
       "ContactBridge.lean",
@@ -5473,7 +5539,7 @@
       "SamplingStrategy.lean"
     ],
     "CountTransport.lean": [
-      "DerivationBasic.lean"
+      "U1/DerivationBasic.lean"
     ],
     "CountableConcatenationLength.lean": [
       "CountablePathConcatenation.lean",
@@ -5505,7 +5571,7 @@
       "TagDelay.lean"
     ],
     "Counting.lean": [
-      "DerivationBasic.lean"
+      "U1/DerivationBasic.lean"
     ],
     "CountingFailure.lean": [
       "CountingCost.lean"
@@ -5601,7 +5667,7 @@
       "WalkHolonomy.lean"
     ],
     "U1/EncounterCollision.lean": [
-      "PrimDiff.lean"
+      "U1/PrimDiff.lean"
     ],
     "EncounterTestimony.lean": [
       "ResidueRefinement.lean"
@@ -5613,16 +5679,16 @@
       "Model.lean"
     ],
     "Erasure.lean": [
-      "DerivationBasic.lean"
+      "U1/DerivationBasic.lean"
     ],
-    "U1/Eschaton.lean": [
-      "DerivationBasic.lean",
-      "DiffInterface.lean",
-      "PrimDiff.lean",
-      "PrimitiveCore.lean"
+    "U1/RelationFoundations.lean": [
+      "U1/DerivationBasic.lean",
+      "U1/DiffInterface.lean",
+      "U1/PrimDiff.lean",
+      "U1/PrimitiveCore.lean"
     ],
     "Ext.lean": [
-      "DerivationBasic.lean"
+      "U1/DerivationBasic.lean"
     ],
     "ExternalWitness.lean": [
       "PointedInitiality.lean"
@@ -5766,17 +5832,17 @@
     ],
     "Ignition.lean": [
       "Compression.lean",
-      "DerivationBasic.lean",
       "Inertia.lean",
       "LocalReuse.lean",
       "Mention.lean",
       "Minimality.lean",
       "PresentationRelativity.lean",
       "Progress.lean",
-      "Rounds.lean"
+      "Rounds.lean",
+      "U1/DerivationBasic.lean"
     ],
     "Inertia.lean": [
-      "DerivationBasic.lean"
+      "U1/DerivationBasic.lean"
     ],
     "Initiality.lean": [
       "Constitution.lean",
@@ -5802,7 +5868,7 @@
     ],
     "InterpreterBoundary.lean": [
       "Constitution.lean",
-      "PrimitiveCore.lean"
+      "U1/PrimitiveCore.lean"
     ],
     "InterpreterLimits.lean": [
       "ControllerCategory.lean",
@@ -5915,7 +5981,7 @@
       "Purification.lean"
     ],
     "Mention.lean": [
-      "DerivationBasic.lean"
+      "U1/DerivationBasic.lean"
     ],
     "MetricInducedReggeHolonomy.lean": [
       "CayleyMengerSchlafli.lean",
@@ -5928,8 +5994,8 @@
       "ZeroEquivalence.lean"
     ],
     "Minimality.lean": [
-      "DerivationBasic.lean",
-      "Inertia.lean"
+      "Inertia.lean",
+      "U1/DerivationBasic.lean"
     ],
     "MinimalityF.lean": [
       "Mention.lean",
@@ -5969,7 +6035,7 @@
     ],
     "NineReadings.lean": [
       "ApartnessSchemaPrices.lean",
-      "PrimDiff.lean"
+      "U1/PrimDiff.lean"
     ],
     "NoCloningStorage.lean": [
       "GaussianIntQuantumReadout.lean"
@@ -5991,7 +6057,7 @@
     ],
     "ObsDescent.lean": [
       "Compression.lean",
-      "DiffInterface.lean"
+      "U1/UnaryDescent.lean"
     ],
     "ObsDescentBridge.lean": [
       "ObsDescent.lean",
@@ -6005,7 +6071,7 @@
       "Observation.lean"
     ],
     "ObserverInventory.lean": [
-      "PrimDiff.lean"
+      "U1/PrimDiff.lean"
     ],
     "ObserverPairs.lean": [
       "Observation.lean"
@@ -6215,25 +6281,25 @@
       "VisitCardinality.lean"
     ],
     "PrimitiveCats.lean": [
-      "PrimDiff.lean"
+      "U1/PrimDiff.lean"
     ],
     "PrimitiveContact.lean": [
       "ContactBridge.lean",
       "PrimitiveCats.lean",
-      "PrimitiveCore.lean"
+      "U1/PrimitiveCore.lean"
     ],
-    "PrimitiveCore.lean": [
-      "PrimDiff.lean"
+    "U1/PrimitiveCore.lean": [
+      "U1/PrimDiff.lean"
     ],
     "PrimitivePassage.lean": [
-      "PrimDiff.lean",
-      "PrimitiveCore.lean"
+      "U1/PrimDiff.lean",
+      "U1/PrimitiveCore.lean"
     ],
     "PrimitiveVocabulary.lean": [
       "DifferenceVocabulary.lean",
       "EncounterPerformance.lean",
-      "U1/EncounterAlignment.lean",
-      "U1/Eschaton.lean"
+      "LegacyImports/Eschaton.lean",
+      "U1/EncounterAlignment.lean"
     ],
     "PrimitiveWitness.lean": [
       "ZeroEquivalence.lean"
@@ -6273,8 +6339,8 @@
       "ZeroEquivalence.lean"
     ],
     "Progress.lean": [
-      "DerivationBasic.lean",
-      "Inertia.lean"
+      "Inertia.lean",
+      "U1/DerivationBasic.lean"
     ],
     "Purification.lean": [
       "SpectralEntropy.lean"
@@ -6306,8 +6372,8 @@
       "QuadraticCancellationEq.lean"
     ],
     "Quot.lean": [
-      "DerivationBasic.lean",
-      "Inertia.lean"
+      "Inertia.lean",
+      "U1/DerivationBasic.lean"
     ],
     "QuotientRetention.lean": [
       "PresentationDescent.lean"
@@ -6359,14 +6425,14 @@
       "LinearReflection.lean"
     ],
     "Refusal.lean": [
-      "DerivationBasic.lean",
       "Inertia.lean",
-      "PrimDiff.lean"
+      "U1/DerivationBasic.lean",
+      "U1/PrimDiff.lean"
     ],
     "RefusalFrontier.lean": [
       "Bridge.lean",
-      "PrimDiff.lean",
-      "Refusal.lean"
+      "Refusal.lean",
+      "U1/PrimDiff.lean"
     ],
     "ReggeRenormalizationGate.lean": [
       "BoxSubdivision.lean",
@@ -6377,7 +6443,7 @@
       "ReportDescent.lean"
     ],
     "RegimeAndColon.lean": [
-      "DerivationBasic.lean"
+      "U1/DerivationBasic.lean"
     ],
     "RegularContours.lean": [
       "SmoothContours.lean"
@@ -6502,7 +6568,7 @@
       "RungSuccessionAndReachability.lean"
     ],
     "RungRegimesAndSectorWeights.lean": [
-      "DerivationBasic.lean"
+      "U1/DerivationBasic.lean"
     ],
     "RungRoundCounts.lean": [
       "RungIso.lean"
@@ -6666,7 +6732,7 @@
       "TensorSchmidt.lean"
     ],
     "ThreePointMapInvalidation.lean": [
-      "DiffInterface.lean"
+      "U1/DiffInterface.lean"
     ],
     "TimeIncidenceReparametrization.lean": [
       "CountableImageIncidence.lean"
@@ -6833,6 +6899,54 @@
     "U1/FixedCueResponse.lean": [
       "CorrectionOrigins.lean",
       "U1/ContactHandoff.lean"
+    ],
+    "U1/ContextReadings.lean": [
+      "EncounterPerformance.lean",
+      "Ignition.lean",
+      "PrimitivePassage.lean",
+      "U1/FourStartingPoints.lean",
+      "U1/UnaryDescent.lean"
+    ],
+    "U1/PassageReadings.lean": [
+      "TraceAlgebra.lean",
+      "U1/ContextReadings.lean"
+    ],
+    "U1/ColumnInstallation.lean": [
+      "U1/PassageReadings.lean"
+    ],
+    "U1/RosterPreparation.lean": [
+      "U1/ColumnInstallation.lean"
+    ],
+    "U1/ContextProgram.lean": [
+      "PrimitiveVocabulary.lean",
+      "ReaderCorpusReuse.lean",
+      "U1/EncounterAlignment.lean",
+      "U1/FixedCueResponse.lean",
+      "U1/RosterPreparation.lean"
+    ],
+    "LegacyImports/Eschaton.lean": [
+      "U1/RelationFoundations.lean"
+    ],
+    "LegacyImports/GenesisPrototype.lean": [
+      "U1/FourStartingPoints.lean"
+    ],
+    "LegacyImports/GenesisReadings.lean": [
+      "U1/ContextReadings.lean"
+    ],
+    "LegacyImports/GenesisPassage.lean": [
+      "U1/PassageReadings.lean"
+    ],
+    "LegacyImports/GenesisRealization.lean": [
+      "U1/ColumnInstallation.lean"
+    ],
+    "LegacyImports/GenesisRoster.lean": [
+      "U1/RosterPreparation.lean"
+    ],
+    "LegacyImports/U1Genesis.lean": [
+      "U1/ContextProgram.lean"
+    ],
+    "U1/UnaryDescent.lean": [
+      "U1/DiffInterface.lean"
     ]
   },
   "host_imports": {
@@ -7283,11 +7397,11 @@
     ]
   },
   "coverage": {
-    "current_files": 566,
+    "current_files": 579,
     "direct_graph_citations": 96,
-    "current_closure_of_citations": 460,
-    "distinct_development_roots": 141,
-    "reachable_files": 566,
+    "current_closure_of_citations": 461,
+    "distinct_development_roots": 155,
+    "reachable_files": 579,
     "unreached_files": []
   },
   "source_walk": {
@@ -7388,7 +7502,7 @@
       "Derivation.Basic": {
         "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean",
         "source_sha256": "bcd7c7f9bbc6a0786fcdc504a6d8efce2dc1bafe0eaac44767dd2ef16a80c019",
-        "file": "DerivationBasic.lean",
+        "file": "U1/DerivationBasic.lean",
         "disposition": "retained flat interface"
       },
       "Derivation.BoundaryCancellation": {
@@ -7550,7 +7664,7 @@
       "Derivation.PrimDiff": {
         "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean",
         "source_sha256": "a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b",
-        "file": "PrimDiff.lean",
+        "file": "U1/PrimDiff.lean",
         "disposition": "retained flat interface"
       },
       "Derivation.PrimitiveCats": {
@@ -7562,7 +7676,7 @@
       "Derivation.PrimitiveCore": {
         "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCore.lean",
         "source_sha256": "63e2d3b6263930769263504385604f8861c34f2684f171026d3b7491769d88ff",
-        "file": "PrimitiveCore.lean",
+        "file": "U1/PrimitiveCore.lean",
         "disposition": "retained flat interface"
       },
       "Derivation.PrimitivePassage": {
@@ -8127,7 +8241,7 @@
         "sha256": "c006afaadffca307f16ead4877f0ecbab2a9b225eddbe4ec73636ab74f51823b"
       },
       "PrimDiff": {
-        "file": "fm/lean/PrimDiff.lean",
+        "file": "fm/lean/U1/PrimDiff.lean",
         "sha256": "1c98825a99267f4b79ca654bf3dbd4914dc91b7910c5e21bc921c9b44a1b669c"
       },
       "PrimitiveCats": {
@@ -8135,7 +8249,7 @@
         "sha256": "a15476948a8443731346062887b8496e29ed618dc284bf199f0f8978658f168c"
       },
       "PrimitiveCore": {
-        "file": "fm/lean/PrimitiveCore.lean",
+        "file": "fm/lean/U1/PrimitiveCore.lean",
         "sha256": "d06bb3e09c39bdd04e7bb80be64a6d33391bf9e4854756b2ac16650a18c00300"
       },
       "PrimitivePassage": {
@@ -8364,11 +8478,11 @@
       "Bool.not_false": "Init.SimpLemmas",
       "PrimDiff.D2": "PrimDiff",
       "Iff.rfl": "Init.Core",
-      "Eschaton.DiffObs": "Eschaton",
+      "Eschaton.DiffObs": "RelationFoundations",
       "Equivalence": "Init.Core",
-      "Eschaton.DiffObs.delta": "Eschaton",
-      "Eschaton.DiffObs.Zero": "Eschaton",
-      "Eschaton.zeroRel_equivalence": "Eschaton",
+      "Eschaton.DiffObs.delta": "RelationFoundations",
+      "Eschaton.DiffObs.Zero": "RelationFoundations",
+      "Eschaton.zeroRel_equivalence": "RelationFoundations",
       "PrimitivePassage.PState": "PrimitivePassage",
       "Membership.mem": "Init.Prelude",
       "List": "Init.Prelude",
@@ -10913,12 +11027,12 @@
       },
       "classified": {
         "status": "classical existence",
-        "file": "PrimitiveCore.lean",
+        "file": "U1/PrimitiveCore.lean",
         "declaration": "PrimitiveCore.located_classical"
       },
       "classifier": {
         "status": "computational construction",
-        "file": "PrimitiveCore.lean",
+        "file": "U1/PrimitiveCore.lean",
         "declaration": "PrimitiveCore.classifierOfDecidable"
       },
       "inv": {
@@ -11190,17 +11304,26 @@
   },
   "declaration_view": {
     "file": "spine_declarations.json.gz",
-    "sha256": "71e5bd01b12e9dafbf0aa7e49ef6dbdeaa18cfacfee94852402591a49c25a362",
-    "uncompressed_sha256": "4fd308c158e076082e25dc1512cfc1c7b97ae9aee2a1a873620b86494e08cd67",
-    "compressed_bytes": 734776,
-    "uncompressed_bytes": 9605805,
+    "sha256": "c774fe7911ff2b5e18c2c4f67b2a607d1c0002cd7104937a91b55b38ebbc0040",
+    "uncompressed_sha256": "d4512a0a1b713d1aac60e8707686037e709c34321181de9cdedeba47c139e695",
+    "compressed_bytes": 715172,
+    "uncompressed_bytes": 9605912,
     "modules": 55,
     "declarations": 5637,
     "named_endpoints": 7353,
     "type_renderings_length_capped": 217,
     "source_exporter": "../export_spine_declarations.py",
-    "source_exporter_sha256": "8fc393de9e3d0df3c5dd4ac79ba98aae6f2651496bc1cc19bcf6100fed5061cf",
+    "source_exporter_sha256": "1ffb3f4b71b62531ac12c5a1b9274b144d7ef0e9e959b17e46255caf13a8102e",
     "reproduce": "python fm/export_spine_declarations.py after the scoped build in checkpoint_verification.json",
     "coverage": "All kernel constants owned by the 36 migrated entry modules, four shared source modules, twelve repair and control modules, the witnessed comparison bridge, and the two application modules. Generated and private declarations are included. An external reference resolves to an owner and name; declarations outside the selected modules are not recursively catalogued."
+  },
+  "u1_import_aliases": {
+    "Eschaton": "RelationFoundations",
+    "GenesisPassage": "PassageReadings",
+    "GenesisPrototype": "FourStartingPoints",
+    "GenesisReadings": "ContextReadings",
+    "GenesisRealization": "ColumnInstallation",
+    "GenesisRoster": "RosterPreparation",
+    "U1Genesis": "ContextProgram"
   }
 }

@@ -29,6 +29,71 @@ class CosmosAuditTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, error):
                         check_lake_roots(package, self.manifest)
 
+    def test_foundation_imports_resolve_beside_the_entry_point(self):
+        entry = PACKAGE / "U1/RelationFoundations.lean"
+        imports = [line.split()[1] for line in entry.read_text(encoding="utf-8").splitlines()
+                   if line.startswith("import ")]
+        self.assertCountEqual(imports, ["PrimDiff", "PrimitiveCore", "DerivationBasic", "DiffInterface"])
+        config = (PACKAGE / "lakefile.toml").read_text(encoding="utf-8")
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp)
+            misplaced = config.replace('  "PrimDiff", "PrimitiveCore",', '  "PrimitiveCore",')
+            misplaced = misplaced.replace('  "AttestationControls",', '  "AttestationControls", "PrimDiff",')
+            (package / "lakefile.toml").write_text(misplaced, encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "U1 foundation|U1 package roots"):
+                check_lake_roots(package, self.manifest)
+
+    def test_standalone_targets_build_their_published_imports(self):
+        aliases = self.manifest["u1_import_aliases"]
+        sources = {name: f"fm/lean/U1/{name}.lean" for name in aliases}
+        prototype = {sources["GenesisPrototype"]}
+        foundations = scoped_sources(PACKAGE, ["GenesisFoundations"])
+        prototype_sources = scoped_sources(PACKAGE, ["GenesisPrototype"])
+        for name in ("ComputationDescent", "EncounterAlignment", "EncounterCollision",
+                     "PartialObservation", "ReciprocalHandoff"):
+            self.assertIn(f"fm/lean/U1/{name}.lean", foundations)
+        self.assertEqual(foundations.intersection(sources.values()), set(sources.values()) - prototype)
+        self.assertEqual(prototype_sources.intersection(sources.values()), prototype)
+        self.assertIn("fm/lean/U1/FourStartingPoints.lean", prototype_sources)
+        self.assertEqual(scoped_sources(PACKAGE, ["LegacyU1Imports"]), foundations | prototype_sources)
+
+        config = (PACKAGE / "lakefile.toml").read_text(encoding="utf-8")
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp)
+            for old, new in [('defaultFacets = ["extraDep"]', 'defaultFacets = ["leanArts"]'),
+                             ('needs = ["GenesisFoundations", "GenesisPrototype"]', 'needs = ["GenesisFoundations"]')]:
+                with self.subTest(old=old):
+                    (package / "lakefile.toml").write_text(config.replace(old, new), encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, "must build both published libraries"):
+                        check_lake_roots(package, self.manifest)
+
+    def test_u0_inventory_requires_its_registered_sources(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "fm" / "lean"
+            study = package / "U0" / "Study.lean"
+            study.parent.mkdir(parents=True)
+            lakefile = repo / "lakefile.toml"
+            config = '[[lean_lib]]\nname = "U0Studies"\nsrcDir = "fm/lean/U0"\nroots = ["Study"]\n'
+            lakefile.write_text(config)
+            with self.assertRaisesRegex(ValueError, "Study.lean"):
+                check_nested_sources(package)
+            study.touch()
+            check_nested_sources(package)
+            for extra, error in (
+                ('globs = []\n', "U0Studies cannot build its public import Study"),
+                ('[[lean_lib]]\nname = "Shadow"\nroots = ["Study"]\n', "Multiple Lake registrations for Study"),
+                ('[[lean_lib]]\nname = "U0Studies"\nroots = []\n', "Multiple Lake libraries named U0Studies"),
+            ):
+                with self.subTest(extra=extra):
+                    lakefile.write_text(config + extra)
+                    with self.assertRaisesRegex(ValueError, error):
+                        check_nested_sources(package)
+            lakefile.write_text(config)
+            study.with_name("Unregistered.lean").touch()
+            with self.assertRaisesRegex(ValueError, "Unregistered.lean"):
+                check_nested_sources(package)
+
     def test_only_registered_mub_modules_may_be_nested(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
@@ -49,6 +114,20 @@ class CosmosAuditTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, "Unexpected nested source"):
                         check_nested_sources(package)
                     path.unlink()
+
+    def test_isolated_mub_sources_must_match_their_own_lake_roots(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp) / "fm/lean"
+            isolated = package / "MUBN6Full"
+            isolated.mkdir(parents=True)
+            (isolated / "lakefile.toml").write_text('[[lean_lib]]\nname = "Example"\n')
+            with self.assertRaisesRegex(ValueError, "Example.lean"):
+                check_nested_sources(package)
+            (isolated / "Example.lean").touch()
+            check_nested_sources(package)
+            (isolated / "Extra.lean").touch()
+            with self.assertRaisesRegex(ValueError, "Extra.lean"):
+                check_nested_sources(package)
 
     def test_flat_mub_pairing_matches_its_published_import(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -168,6 +247,8 @@ class CosmosAuditTests(unittest.TestCase):
         cases = [
             ([dict(row, current_path="fm/lean/mub/CubeFibers.lean") if row is core else row for row in rows],
              "Unexpected case for current MUB source"),
+            (rows + [dict(historical, original_path="other/Historical.lean", current_path="fm/lean/math/Example.lean")],
+             "Unexpected case for current Math source"),
             (rows + [dict(historical, current_path="history/Other.lean")], "Duplicate MUB original_path"),
             (rows + [dict(historical, original_path="other/Historical.lean")], "Duplicate MUB current_path"),
             (rows + [dict(historical, original_path="other/Historical.lean",
@@ -195,17 +276,17 @@ class CosmosAuditTests(unittest.TestCase):
     def test_checkpoint_imports_resolve_from_the_registered_math_root(self):
         with tempfile.TemporaryDirectory() as tmp:
             package = Path(tmp) / "fm" / "lean"
-            proof = package / "math" / "Computation" / "Example.lean"
+            proof = package / "Math" / "Computation" / "Example.lean"
             proof.parent.mkdir(parents=True)
             proof.write_text("import LocalInput\n")
             (package / "Checkpoint.lean").write_text("import Computation.Example\n")
             (package / "LocalInput.lean").touch()
             config = ('[[lean_lib]]\nname = "Core"\nroots = ["Checkpoint", "LocalInput"]\n'
-                      '[[lean_lib]]\nname = "Math"\nsrcDir = "math"\nroots = ["Computation.Example"]\n')
+                      '[[lean_lib]]\nname = "Math"\nsrcDir = "Math"\nroots = ["Computation.Example"]\n')
             lakefile = package / "lakefile.toml"
             lakefile.write_text(config)
             self.assertEqual(scoped_sources(package, ["+Checkpoint"]), {
-                "fm/lean/Checkpoint.lean", "fm/lean/math/Computation/Example.lean", "fm/lean/LocalInput.lean"
+                "fm/lean/Checkpoint.lean", "fm/lean/Math/Computation/Example.lean", "fm/lean/LocalInput.lean"
             })
             lakefile.write_text(config + '[[lean_lib]]\nname = "Other"\nroots = ["Computation.Example"]\n')
             with self.assertRaisesRegex(ValueError, "Multiple Lake registrations for Computation.Example"):
@@ -214,7 +295,7 @@ class CosmosAuditTests(unittest.TestCase):
     def test_genesis_math_has_a_separate_package_boundary(self):
         with tempfile.TemporaryDirectory() as tmp:
             package = Path(tmp) / "fm" / "lean"
-            math = package / "math"
+            math = package / "Math"
             math.mkdir(parents=True)
             (math / "Example.lean").touch()
             (math / "lakefile.lean").touch()

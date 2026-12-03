@@ -6,12 +6,12 @@ The identifiers below refer to the [synthesis](paper.md). **Replayed** names a p
 
 | Claim | Origin of the result | Contribution of this working edition |
 | --- | --- | --- |
-| MUB-01, MUB-02 | Noah Erlwein / Invariant Systems supplied the isolated wall and attaining witness. Erlwein’s December paper supplies the corrected center certificate, sharp continuous-family extrema and equality rays. | Omega reproduces the isolated calculation and reviews the ten author jobs. The separate comparison crate includes declared derivative Rust ports. The center jet, its kernel dimension and the cubic/quartic locus ranks now have an independent Rust census. The positive Gram correction still needs that reconstruction. [Port provenance](0_mub_invariant_systems/PROVENANCE.md) · [December verification](../product_paper_ripper/one_equator_three_axes/1_README.md) |
+| MUB-01, MUB-02 | Noah Erlwein / Invariant Systems supplied the isolated wall and attaining witness. Erlwein’s December paper supplies the corrected center certificate, sharp continuous-family extrema and equality rays. | Omega reproduces the isolated calculation and reviews the ten author jobs. The separate comparison crate includes declared derivative Rust ports. The center jet, its kernel dimension and the cubic/quartic locus ranks now have an independent Rust census. The native center replay also checks the positive Gram correction. [Port provenance](1_mub_omega_extension/PROVENANCE.md) · [December verification](../product_paper_ripper/one_equator_three_axes/1_README.md) |
 | MUB-03, MUB-06 | Manvir Jaswal and, independently, Mateo Cárdenes Wuttig and Joseph Tindall supply the triplet classifications. The latter authors supply the exceptional-matrix corner invariant. | The paper dissections check the specified survivor and seed indices and recompute the corner invariant. [Evidence](../product_paper_ripper/mub6_classification/1_README.md) |
 | MUB-04 | Erlwein supplies the floor used as input. The probability identity, calibration implication and rational threshold appear together in this Omega synthesis. | Exact Rust and Lean checks cover the conditional margin. [Arithmetic](../../code/rust/math/mub/agreement.rs) |
 | MUB-05 | Jaswal credits Jeremy H. Carroll for the all-permutations two-circulant proof and identifies the earlier identity-permutation argument. | Omega links the preserved proof to its existing Lean pairing and derives the odd-dilation consequence. [Jaswal, p. 58](https://zenodo.org/records/23991331/files/jaswal-mub6-triplets.pdf#page=58) |
 | MUB-07 | Erlwein supplies the quaternionic quartet, its original Lean file and the subsequent fixed-pair and extension results. | The local quartet source preserves his v1.3 bytes. Omega supplies an independent Rust entry-by-entry replay. [Native verifier](../../code/rust/math/mub/quaternionic_quartet.rs) |
-| MUB-08 | Invariant Systems supplies the dimension-ten baseline. The upgrade pack names Jeremy H. Carroll as author of the 460-digit extension and Clifford census correction. | The ledger retains the extension’s numerical scope. [Package credit](0_mub_invariant_systems/mub_d10_wall/share/mub6_wall_upgrade_20260724/CITATION.md) |
+| MUB-08 | Invariant Systems supplies the dimension-ten baseline. The upgrade pack names Jeremy H. Carroll as author of the 460-digit extension and Clifford census correction. | The ledger retains the extension’s numerical scope. [Package credit](1_mub_omega_extension/mub_d10_wall/share/mub6_wall_upgrade_20260724/CITATION.md) |
 | MUB-09, MUB-10 | Carroll’s MUB archive, TFQM and Anomalon supply the local research program. Omega’s source-bound six-seed theorem is separately identified as DER-16572. OpenAI supplies its own Fourier theorem, cardinality paper and Lean family bound. | The system survey traces these sources, verifies the Diţă receipt’s 17 source hashes, and distinguishes the externally supplied family bound in the local bridge. [System inventory](system_inventory.md) |
 | MUB-12 | The native Omega campaign supplies this four-basis ensemble and the certificate that a positive defect is not a nonexistence proof. | The math module recomputes the potential in the same cyclotomic arithmetic and rejects a repeated basis, an altered entry, and a nonexistence reading. [Frame potential](../../code/rust/math/mub/frame_potential.rs) |
 | MUB-11 | OpenAI supplies the general two-cube-value identity for Hadamard row ratios on its stated terms. | Omega supplies the sixth-root histogram lemma and executable 462-multiset census as a specialization. [Lean source](../../fm/lean/MUB/CubeFibers.lean) |
@@ -30,7 +30,7 @@ This register attributes individual results and replays. Authorship of a future 
 
 obstructs: Extending the lower bound to all mixed preparations.
 
-**Lean / Rust / Receipt Pointers** [Native June replay](../../code/rust/sciences/physics/quantum_physics/mub/INVARIANT_SYSTEMS.md) · [Identical-tree December full replay](../product_paper_ripper/one_equator_three_axes/evidence/full-replay.txt). The native wall pass did not count the 72 equality rays.
+**Lean / Rust / Receipt Pointers** [Native June replay](../../code/rust/sciences/physics/quantum_physics/mub/INVARIANT_SYSTEMS.md) · [Identical-tree December full replay](../product_paper_ripper/one_equator_three_axes/evidence/full-replay.txt). The December replay checks the 72-ray orbit and the equality-ideal ranks against the published matrix. The Lean count uses the stated evaluation and degree-propagation hypotheses. [Wall certificate](../../code/rust/math/mub/isolated_wall.rs) · [Equality locus](../../code/rust/math/mub/isolated_locus.rs) · [Lean count](../../fm/lean/MUB/IsolatedLocus.lean)
 
 ## MUB-02 · Family extrema and the center
 
@@ -42,7 +42,7 @@ obstructs: Extending the lower bound to all mixed preparations.
 
 **Counterexamples / Excluded Scope** An exact value at a stationary state allows another state with a lower score. Endpoint witnesses alone also allow a lower intermediate floor. Adding 1009 × 1033 to the first eigenbasis coordinate preserves both modular reports, so the ranks alone cannot identify the exact witness.
 
-**Lean / Rust / Receipt Pointers** [Center integer replay](../product_paper_ripper/one_equator_three_axes/evidence/center-integer.json) · [Review of all 14 numbered results](../product_paper_ripper/one_equator_three_axes/2_dag.json) · [Independent jet and locus census](../../code/rust/math/mub/center_locus.rs) · [Kernel count](../../fm/lean/MUB/CenterLocus.lean). The native indirect-attainment path checks the June witness. The new census recomputes rank 132 on the 132-by-1,048 jet, kernel dimension 916, 36 rays, cubic rank 36 and quartic rank 90 at primes 1009 and 1033. Dropping a clock class or a ray changes the census. The independent [deposited coefficient replay](../../code/rust/math/mub/check_center_witness.py) supplies the exact radicand and six coordinate pairs against which the Rust checker rejects that edit. The positive Gram correction and the family endpoint certificates remain Erlwein's.
+**Lean / Rust / Receipt Pointers** [Center integer replay](../product_paper_ripper/one_equator_three_axes/evidence/center-integer.json) · [Review of all 14 numbered results](../product_paper_ripper/one_equator_three_axes/2_dag.json) · [Independent jet and locus census](../../code/rust/math/mub/center_locus.rs) · [Kernel count](../../fm/lean/MUB/CenterLocus.lean). The native indirect-attainment path checks the June witness. The new census recomputes rank 132 on the 132-by-1,048 jet, kernel dimension 916, 36 rays, cubic rank 36 and quartic rank 90 at primes 1009 and 1033. Dropping a clock class or a ray changes the census. The independent [deposited coefficient replay](../../code/rust/math/mub/check_center_witness.py) supplies the exact radicand and six coordinate pairs against which the Rust checker rejects that edit. The native replay checks Erlwein’s six Gram blocks, exact stationarity at all 36 rays, conditioning on the image and family endpoint certificates. A residual in a left-null direction can be arbitrarily small and still have no preimage. The jet-kernel dimension and the target’s vanishing jets supply the required image membership. [Center replay](../../code/rust/math/mub/t1_center_gram.rs) · [Family bounds](../../code/rust/math/mub/family_bounds.rs)
 
 ## MUB-03 · Exhaustiveness over all complex triples
 
@@ -102,11 +102,11 @@ obstructs: Identifying Fourier from a single zero or ruling out Tao from a singl
 
 **Holds On (Terms)** Use the right-Hilbert inner product, the published multiplication order and the specified quartet. The unrestricted-third exclusion takes its first two rays from the isolated set.
 
-**Discharges / Extends** The 816 surviving isolated-pair candidates partition into 624 quadratic and 192 cubic exclusions. Generic circle-pair exclusion and the 96 specified phase pairs are separate results.
+**Discharges / Extends** The 816 surviving isolated-pair candidates partition into 624 quadratic and 192 cubic exclusions. The 96 discrete phase checks are supplemented on the four equal-sign components of $v=iu$ by five contiguous closed intervals covering $[-1/200000,1/200000]$ in the Cayley parameter.
 
 **Counterexamples / Excluded Scope** Testing 24 phases on a circle cannot bound a function between them without further information. Whether unclassified rays supply a triple or fifth basis remains open.
 
-**Lean / Rust / Receipt Pointers** [Native quaternionic quartet](../../code/rust/math/mub/quaternionic_quartet.rs) · [Deposited Lean proof, compiled in MUB](../../fm/lean/MUB/QuaternionicMUB6.lean) · [Quartet axiom report](../product_paper_ripper/one_equator_three_axes/evidence/quartet-lean.txt) · [Full replay including pairs and circles](../product_paper_ripper/one_equator_three_axes/evidence/full-replay.txt). The archived Gram identities concern the explicit quartet. The other exclusions use separate computation.
+**Lean / Rust / Receipt Pointers** [Native quaternionic quartet](../../code/rust/math/mub/quaternionic_quartet.rs) · [Deposited Lean proof, compiled in MUB](../../fm/lean/MUB/QuaternionicMUB6.lean) · [Quartet axiom report](../product_paper_ripper/one_equator_three_axes/evidence/quartet-lean.txt) · [Full replay including pairs and circles](../product_paper_ripper/one_equator_three_axes/evidence/full-replay.txt). The archived Gram identities concern the explicit quartet. Rust bounds the cubic on each closed interval. Lean checks the rational contradiction given the Gram, normalization, physical-trace and cubic estimates. [Interval replay](../../code/rust/math/mub/quaternionic_obstructions/circles.rs) · [Lean hypotheses](../../fm/lean/MUB/QuaternionicObstructions.lean)
 
 ## MUB-08 · Omega controls and dimension ten
 
@@ -144,7 +144,7 @@ obstructs: Identifying Fourier from a single zero or ruling out Tao from a singl
 
 **Counterexamples / Excluded Scope** Dropping the neighborhood constraint and taking both matrices to be the identity makes every squared overlap of a standard-flat vector equal to 1/6. This example concerns arbitrary replacement columns. Global conclusions over arbitrary MUB triples require the separate classification and coverage premises.
 
-**Lean / Rust / Receipt Pointers** The seventeen source digests match the Lean receipt. `six_seed_neighborhood_gap`, `six_seed_no_common_vector` and `six_seed_centers` depend on `propext` and `Quot.sound`. Two historical Rust input files have changed since their recorded interval replays. [Lean theorem](../../fm/lean/math/DitaTorus.lean) · [Lean receipt](../../dag/derivations/integration/dita_torus_replay/DitaTorus.relocated.json) · [Recorded Rust runs](../../dag/derivations/integration/dita_torus_replay/replay.omega-mub.json) · [Source mapping](../../dag/derivations/integration/dita_torus_replay/current_sources.json)
+**Lean / Rust / Receipt Pointers** The seventeen source digests match the Lean receipt. `six_seed_neighborhood_gap`, `six_seed_no_common_vector` and `six_seed_centers` depend on `propext` and `Quot.sound`. Two historical Rust input files have changed since their recorded interval replays. [Lean theorem](../../fm/lean/Math/DitaTorus.lean) · [Lean receipt](../../dag/derivations/integration/dita_torus_replay/DitaTorus.relocated.json) · [Recorded Rust runs](../../dag/derivations/integration/dita_torus_replay/replay.omega-mub.json) · [Source mapping](../../dag/derivations/integration/dita_torus_replay/current_sources.json)
 
 ## MUB-11 · Sixth-root cube fibers
 
@@ -169,3 +169,39 @@ obstructs: Identifying Fourier from a single zero or ruling out Tao from a singl
 **Counterexamples / Excluded Scope** Replacing Tao's basis by a second Fourier basis gives total 50 and is rejected. Adding 1 to the first identity coordinate gives total 315 and destroys orthonormality. Reading the defect 9 as a proof that no quartet exists is rejected.
 
 **Lean / Rust / Receipt Pointers** `ideal_order_two_potential`, `ensemble_defect`, and `candidate_exceeds_welch_bound` depend on no axioms. The Rust census evaluates the ensemble and the three failing controls. The native campaign file remains in place. [Lean counts](../../fm/lean/MUB/FramePotential.lean) · [Rust census](../../code/rust/math/mub/frame_potential.rs) · [Native campaign](../../code/rust/sciences/physics/quantum_physics/mub/native/mub6_frame_potential.rs)
+
+## MUB-13 · Product-state ceilings and conditioning
+
+**Statement** For aligned product settings with a complete smaller-factor chain, every pure product state has score at most $(d-a)/(d-1)$. When a large-factor state is unbiased to every used large-factor basis it attains the ceiling with any small-factor ray. At the conditioned six-dimensional triple there are exactly six attaining product rays.
+
+**Holds On (Terms)** Use the centered-projector score, $d=ab$, and $a+1$ matched settings. At the indirect triple use its specific conditional qutrit bases.
+
+**Discharges / Extends** The complete-chain collision identity gives the inequality. Equality on every occupied branch gives the indirect count.
+
+**Counterexamples / Excluded Scope** The entangled isolated witness exceeds the dimension-six product ceiling of $4/5$. This obstructs using a product optimum as an upper bound for all pure states.
+
+**Lean / Rust / Receipt Pointers** [Direct proof](1_mub_omega_extension/public-export/docs/PRODUCT_CEILING_LAW.md) · [Conditioned proof](1_mub_omega_extension/public-export/docs/UNALIGNED_CEILING_NOTE.md) · [Native guide](../../code/rust/sciences/physics/quantum_physics/mub/INVARIANT_SYSTEMS.md)
+
+## MUB-14 · The Weyl board cap
+
+**Statement** The twelve full lines of the six-dimensional Weyl board admit exactly 24 maximal almost-disjoint triples. A family of four such lines is impossible.
+
+**Holds On (Terms)** Lines are order-six cyclic subgroups of the phase space. Compatible lines intersect only at the identity. The optimization counts such lines with fixed phase space and equivalence.
+
+**Discharges / Extends** Each line identifies one cell of the three-by-four CRT board. The row and column projections of any compatible family are injective.
+
+**Counterexamples / Excluded Scope** The nine disjoint classes of the three-qubit board use another phase space. Arbitrary six-dimensional bases need an argument placing them on the Weyl board before the cap applies.
+
+**Lean / Rust / Receipt Pointers** [Finite theorem and dependencies](1_mub_omega_extension/public-export/lean/README.md) · [Board construction](1_mub_omega_extension/public-export/docs/ICHING_GO_BOARDS.md)
+
+## MUB-15 · The twelve-to-twenty-four dimensional lift
+
+**Statement** Every lifted code-sector vector satisfies $23(1-f_{24})=11(1-f_{12})$ in the induced rooms. The unrestricted wall scores satisfy $23(1-W_{24})\le11(1-W_{12})$.
+
+**Holds On (Terms)** Use the specified Pauli code, the four matched settings, the Clifford equivalence to the smaller room and the normalized residual score. Each unrestricted supremum ranges over pure rays in its own room.
+
+**Discharges / Extends** A halved, doubled-multiplicity probability profile gives the sector identity. Taking the supremum over a class containing that sector gives the inequality.
+
+**Counterexamples / Excluded Scope** A better state outside the sector would make the global inequality strict. Equality of the two measured deficiencies to about 50 digits leaves that possibility open.
+
+**Lean / Rust / Receipt Pointers** [Lift construction and mixed exact/numerical checks](1_mub_omega_extension/public-export/python/mub6_lift_law_lemma.py) · [Evidence packet](1_mub_omega_extension/public-export/evidence/lift-law-lemma-2026-06-12.json)

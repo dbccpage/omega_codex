@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/ProjectionObstruction/CAQD/Core.lean",
+      "file": "fm/lean/Math/ProjectionObstruction/CAQD/Core.lean",
       "kind": "lean_decl",
       "module": "ProjectionObstruction.CAQD.Core",
       "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_caqd_core_verification.json",
@@ -86,7 +86,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In an abstract OperatorSpace (natural-number scaled norms, integer trace pairing), the NormZero conjunction gives op_norm 0 = 0 and trace_norm 0 = 0 (op_norm_zero_of_normZero, trace_norm_zero_of_normZero). Not established here: the cumulative observable error bound B_O(K) = ||O||_infinity * sum ||R_k||_1. Its nearest Lean form is duhamel_observable_bound in ProjectionObstruction.CAQD.Duhamel (TFQ-0610), which bounds the defined sum stepPairing; identifying that sum with the error of an actual trajectory is not stated in Lean.",
   "statement_sha256": "4d15c745a2af7ecce6b24aec6ca5569b0b851ddb3d61fbe03d7e2c835c86fd82",

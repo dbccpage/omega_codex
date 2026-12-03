@@ -663,3 +663,8 @@ lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean text eol=lf
 /experiments/computation/docs/deepseek.md -text
 /experiments/computation/docs/fugu.md -text
 /experiments/computation/docs/gemini_carbon_high.md -text
+
+# Provider prompt and answer records retain the bytes used for the run receipts.
+/atlas/archive/000_genesis/000_u0_eschaton/prompt_*.md -text -whitespace
+# Preserve the archived checker receipt with its original CRLF bytes.
+/atlas/archive/000_genesis/000_u0_eschaton/genesis/refutation_queue_receipt.json -text whitespace=trailing-space,space-before-tab,cr-at-eol

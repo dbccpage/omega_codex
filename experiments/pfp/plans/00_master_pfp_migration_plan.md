@@ -2,8 +2,8 @@
 
 **AuthorityEffect:** None.  
 **GenesisEffect:** None.  
-**Status:** `PROPOSED` (awaiting human review — no execution started).  
-**Terms (`holds_on`):** Read-only source provenance pinned below; zero legacy files bulk-copied; zero mutations to `dag/derivation_dag.json`, root `lean4/`, or root `code/rust/` without explicit human author consent.
+**Status:** The bulk-import ban in this plan was superseded on 2026-12-03 by an explicit deposit of `proposal_fidelity_protocol_pfp` at `d8260ceb4013fd299fda11d4f4e5e809a658fde1`. See [`../IMPORT.md`](../IMPORT.md). Decisions D-01 through D-05 were not taken by that deposit. The six-pillar reconstruction recorded below is the earlier omega_codex work, and it is still in this tree where its paths did not collide.  
+**Terms (`holds_on`):** Read-only source provenance pinned below; zero mutations to `dag/derivation_dag.json`, root `lean4/`, or root `code/rust/` without explicit human author consent.
 
 ---
 
@@ -12,6 +12,8 @@
 This master plan governs the staged reconstruction and migration of the **Proposal Fidelity Protocol (`proposal_fidelity_protocol_pfp`)** estate and its aligned **Anomalon (`omega_engine_*`)** and **Omega Codex (`education/9_omega_engine_documentation/`)** specifications into [`experiments/pfp/`](../README.md).
 
 Rather than importing ~27,000+ historical files wholesale, every pillar is reconstructed from first principles into a clean, minimal, tri-language (`Lean 4.33.0` + zero-float `Python 3.12` + zero-dependency offline `Rust`) core bound by shared `parity_vectors.json` fixtures, explicit `terms` (`holds_on`), and claim-disciplined papers/ledgers.
+
+That bulk-import limit was later lifted. The deposit recorded in [`../IMPORT.md`](../IMPORT.md) placed the whole tracked source tree in this directory. The reconstruction rules below still apply to new work that claims to be a reconstructed core.
 
 ---
 

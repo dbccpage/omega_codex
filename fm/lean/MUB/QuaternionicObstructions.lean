@@ -6,9 +6,7 @@ combinatorics, exact Cayley/stereographic curve perturbation bounds on `v = iu`,
 Lemma `lem:quat-physical-trace`, and concrete 4-component Target B2 closed-interval
 certificates synchronized verbatim with `omega_mub_math::quaternionic_obstructions`.
 
-Core Lean 4.33.0 only (no Mathlib, complete proofs, kernel-checked decisions,
-no custom declarations).
-The frozen deposit `fm/lean/MUB/QuaternionicMUB6.lean` remains untouched.
+The statements use Std and the four rational certificate tuples below.
 
 AuthorityEffect: None.
 -/
@@ -593,12 +591,9 @@ theorem target_b2_four_components_certified (idx : Fin 4) :
   | 2 => exact target_b2_l1_pos_certified
   | 3 => exact target_b2_l1_neg_certified
 
-/-- End-to-end Target B2 elimination theorem over `Rat` on the closed interval
-`t ∈ [-1/1_000_000, +1/1_000_000]` (including BOTH endpoints!) across all 4 equal-sign
-components of `v = iu`. Combines the Lean-proved closed-interval Cayley bra perturbation
-bound (`bra_delta_op_sq_on_closed_interval`), the `gW`/`gV < 1/100` Gram-defect lower bound
-(`gram_defect_sqrt_lower`), the explicit Stage 1–2 Rust exact-rational kernel-perturbation
-bridge `hBraToCert`, and Lemma `lem:quat-physical-trace`. -/
+/-- Rational scalar contradiction for the four equal-sign components on the canonical
+closed interval. The caller supplies the matrix-to-scalar estimates, unit normalization,
+physical trace lower bound and Plücker cubic upper bound for the candidate ray. -/
 theorem target_b2_no_third_ray_on_closed_interval
     (idx : Fin 4) (t : Rat)
     (hlo : -targetB2Eps ≤ t) (hhi : t ≤ targetB2Eps)

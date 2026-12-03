@@ -51,7 +51,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -82,7 +82,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "If a decoder recovers the query from the report, the query is constant on equal reports. A split fibre has no decoder. Post-processing the report keeps a split fibre and still has no decoder. A decoder of the post-processed report yields a decoder of the original report. Scoped warrant on a larger admitted set restricts to a smaller admitted set. The empty family is inconsistent, and it is neither supported nor refuted. One false bit blocks the reading that every bit is true. The constant-true report agrees on false and splits the target bit, so it has no decoder. Eight meets a cutoff of eight, and the joint ask that also requires three at least five fails. Two context observations agree on context false and disagree on context true. Equal coarse summaries with unequal targets block every decoder. An unmatched record is not marked strategic. An unchecked record can match. A covert record can match without the strategic mark. Two records can share the output bit and differ in intent. When the route stays false, a call counter that starts at zero stays zero. Distinct oracle values separate the underlying points. A selector that returns the honest bit on true and the fast bit on false returns those bits. The pair of n and zero keeps both coordinates. These are finite checks in CognitiveWarfare.Papers009to014. The fibre criterion stays at DER-117.",
   "statement_sha256": "5c410cdd743b2c6881a175a048e48105754264a7ef129b24659c9c80f436473b",

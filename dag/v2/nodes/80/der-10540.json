@@ -41,7 +41,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -65,7 +65,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "A vacuous counter of 500 accepts every step and records 0 kills out of 12. On the positive system with rows (2, 1) and (1, 3) and right-hand side (5, 5), and the negative-determinant system with rows (1, 2) and (3, 4) and right-hand side (5, 11), the honest residuals hold, and the singular pair (1, 2; 2, 4) with right-hand side (3, 6) has determinant 0. Twelve altered numerators or denominators each fail that residual test or skip the determinant-0 refusal: sign flip, swapped first column, dropped cross term, bias 1, skipped 2 by 2 refusal, negated numerators, zero first numerator, doubled right-hand weight, swapped rows, absolute denominator, skipped 3 by 3 refusal, and flipped middle cofactor. Rungs 0 and 1 accept a bypass when 4 singular defects are present and accept the vacuous counter. Rungs 2 and 3 refuse both. These are finite identities in CognitiveWarfare.CodeArena. Report-only acceptance stays at DER-153.",
   "statement_sha256": "bc5a3e5680ca214464f10be26a26260b138b4be7b14c85950b3a32fbe4f2eb38",

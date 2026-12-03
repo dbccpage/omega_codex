@@ -1,7 +1,11 @@
 //! Generate bounded exact Rust from the elaborated equations of reviewed Lean definitions.
 
+#[path = "../lean_math/catalog.rs"]
+mod catalog;
 #[path = "../lean_math/generate.rs"]
 mod generate;
+#[path = "../lean_math/scan.rs"]
+mod scan;
 
 use checks_g02::tempdir::TempDir;
 use codex_check_common::sha256_hex;
@@ -12,12 +16,21 @@ use std::process::Command;
 
 type Result<T> = std::result::Result<T, Box<dyn std::error::Error>>;
 
+#[derive(Debug)]
+struct SourceLocation {
+    path: &'static str,
+    toolchain: &'static str,
+}
+
 struct Group {
     module: &'static str,
-    sources: &'static [&'static str],
-    source_toolchain: &'static str,
+    sources: &'static [SourceLocation],
     sha256: &'static str,
     output: &'static str,
+    rust_module: &'static str,
+    rust_path: &'static str,
+    values_path: &'static str,
+    receipts: &'static [&'static str],
     declarations: &'static [(&'static str, &'static str)],
     samples: u32,
 }
@@ -27,12 +40,28 @@ struct Group {
 const REVIEWED: &[Group] = &[Group {
     module: "NumberTheory.FermatPrimes",
     sources: &[
-        "fm/lean/math/number_theory/FermatPrimes.lean",
-        "fm/lean/math/NumberTheory/FermatPrimes.lean",
+        SourceLocation {
+            path: "fm/lean/math/number_theory/FermatPrimes.lean",
+            toolchain: "fm/lean/math/lean-toolchain",
+        },
+        SourceLocation {
+            path: "fm/lean/math/NumberTheory/FermatPrimes.lean",
+            toolchain: "fm/lean/math/lean-toolchain",
+        },
+        SourceLocation {
+            path: "fm/lean/Math/NumberTheory/FermatPrimes.lean",
+            toolchain: "fm/lean/Math/lean-toolchain",
+        },
     ],
-    source_toolchain: "fm/lean/math/lean-toolchain",
     sha256: "751e80e462ce04c46730ff31bf933b2318dc0b2587040fd4c29aadcf146176e2",
     output: "fermat.rs",
+    rust_module: "engine_number_theory::fermat",
+    rust_path: "code/rust/math/number_theory/fermat.rs",
+    values_path: "code/rust/math/number_theory/fermat_values.tsv",
+    receipts: &[
+        "code/rust/math/number_theory/fermat_translation.json",
+        "code/rust/math/number_theory/fermat_translation_v2.json",
+    ],
     declarations: &[
         (
             "OmegaCodex.NumberTheory.FermatPrimes.fermatNum",
@@ -68,7 +97,10 @@ fn text(bytes: Vec<u8>) -> Result<String> {
     Ok(String::from_utf8(bytes)?.trim_end().to_owned())
 }
 
-fn source_at<'a>(revision: &str, group: &'a Group) -> Result<(&'a str, Vec<u8>)> {
+fn registered_locations_at<'a>(
+    revision: &str,
+    group: &'a Group,
+) -> Result<Vec<&'a SourceLocation>> {
     let mut args = vec![
         "ls-tree",
         "-r",
@@ -81,30 +113,34 @@ fn source_at<'a>(revision: &str, group: &'a Group) -> Result<(&'a str, Vec<u8>)>
     let paths: Vec<_> = group
         .sources
         .iter()
-        .map(|p| format!(":(top,literal){p}"))
+        .map(|source| format!(":(top,literal){}", source.path))
         .collect();
     args.extend(paths.iter().map(String::as_str));
     let found = text(git(&args)?)?;
-    let candidates: Vec<_> = group
+    Ok(group
         .sources
         .iter()
-        .copied()
-        .filter(|path| found.lines().any(|file| file == *path))
-        .collect();
-    let [path] = candidates.as_slice() else {
+        .filter(|source| found.lines().any(|file| file == source.path))
+        .collect())
+}
+
+fn source_at<'a>(revision: &str, group: &'a Group) -> Result<(&'a SourceLocation, Vec<u8>)> {
+    let candidates = registered_locations_at(revision, group)?;
+    let [source] = candidates.as_slice() else {
         return Err(format!(
             "expected one registered source for {} at {revision}, found {candidates:?}",
             group.module
         )
         .into());
     };
+    let path = source.path;
     let bytes = git(&["show", &format!("{revision}:{path}")])?;
     if sha256_hex(&bytes) != group.sha256 {
         return Err(
             format!("source digest for {path} differs from its reviewed definition").into(),
         );
     }
-    Ok((*path, bytes))
+    Ok((*source, bytes))
 }
 
 fn lean(dir: &Path) -> Command {
@@ -188,15 +224,22 @@ fn publish_new(stage: &Path, dest: &Path) -> std::io::Result<()> {
 
 fn run() -> Result<()> {
     let mut args = std::env::args().skip(1);
-    if args.next().as_deref() != Some("generate") {
-        return Err(
-            "usage: lean_math generate --revision REV --decl QUALIFIED_NAME --out NEW_DIRECTORY"
-                .into(),
-        );
-    }
+    let command = args.next();
+    let options: &[&str] = match command.as_deref() {
+        Some("generate") => &["--revision", "--decl", "--out"],
+        Some("scan") => &["--revision", "--path", "--root", "--check", "--summary"],
+        _ => {
+            return Err(concat!(
+            "usage: lean_math generate --revision REV --decl QUALIFIED_NAME --out NEW_DIRECTORY\n",
+            "       lean_math scan --revision REV --path REPO_PATH [--check INDEX.json]\n",
+            "       lean_math scan --revision REV --root DIR [--check CATALOG.jsonl] [--summary REPORT.json]"
+        )
+            .into())
+        }
+    };
     let mut flags = BTreeMap::new();
     while let Some(flag) = args.next() {
-        if !matches!(flag.as_str(), "--revision" | "--decl" | "--out") {
+        if !options.contains(&flag.as_str()) {
             return Err(format!("unknown option {flag}").into());
         }
         let value = args
@@ -212,11 +255,98 @@ fn run() -> Result<()> {
             .map(String::as_str)
             .ok_or_else(|| format!("missing {name}"))
     };
+    if command.as_deref() == Some("scan") {
+        if let Some(root) = flags.get("--root") {
+            if flags.contains_key("--path") {
+                return Err("choose exactly one of --root and --path".into());
+            }
+            return catalog::run(
+                flag("--revision")?,
+                root,
+                flags.get("--check").map(Path::new),
+                flags.get("--summary").map(Path::new),
+            );
+        }
+        if flags.contains_key("--summary") {
+            return Err("--summary requires --root".into());
+        }
+        return scan::run(
+            flag("--revision")?,
+            flag("--path")?,
+            flags.get("--check").map(Path::new),
+        );
+    }
     generate_at(
         flag("--revision")?,
         flag("--decl")?,
         Path::new(flag("--out")?),
     )
+}
+
+fn resolve_revision(requested_revision: &str) -> Result<String> {
+    text(git(&[
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        &format!("{requested_revision}^{{commit}}"),
+    ])?)
+}
+
+struct Compiler {
+    pin: String,
+    version: String,
+    commit: String,
+}
+
+impl Compiler {
+    fn record(&self) -> serde_json::Value {
+        serde_json::json!({"toolchain_path":"lean-toolchain", "pin":self.pin,
+            "version":self.version, "git_commit":self.commit})
+    }
+}
+
+fn compiler_at(revision: &str, dir: &Path) -> Result<Compiler> {
+    let pin = text(git(&["show", &format!("{revision}:lean-toolchain")])?)?;
+    let version = pin
+        .strip_prefix("leanprover/lean4:v")
+        .ok_or("expected an official Lean release pin")?;
+    fs::write(dir.join("lean-toolchain"), &pin)?;
+    let actual = text(output(lean(dir).arg("--short-version"))?)?;
+    if actual != version {
+        return Err(format!("revision requires Lean {version}, found {actual}").into());
+    }
+    let compiler = text(output(lean(dir).arg("--githash"))?)?;
+    Ok(Compiler {
+        pin,
+        version: actual,
+        commit: compiler,
+    })
+}
+
+fn compile_reviewed(dir: &Path, group: &Group, source: &[u8]) -> Result<()> {
+    let module = std::path::PathBuf::from(group.module.replace('.', "/")).with_extension("lean");
+    let source_file = dir.join(&module);
+    fs::create_dir_all(source_file.parent().ok_or("missing module directory")?)?;
+    fs::write(source_file, source)?;
+    let sysroot = text(output(lean(dir).arg("--print-prefix"))?)?;
+    let init = Path::new(&sysroot)
+        .join("lib/lean/Init.olean")
+        .canonicalize()?;
+    let deps = text(output(lean(dir).arg("--deps").arg(&module))?)?;
+    for dep in deps.lines() {
+        if Path::new(dep).canonicalize()? != init {
+            return Err(
+                format!("dependency {dep} falls outside the standalone Init fragment").into(),
+            );
+        }
+    }
+    output(
+        lean(dir)
+            .arg("-o")
+            .arg(module.with_extension("olean"))
+            .arg(&module),
+    )?;
+    Ok(())
 }
 
 fn generate_at(requested_revision: &str, requested: &str, dest: &Path) -> Result<()> {
@@ -227,24 +357,15 @@ fn generate_at(requested_revision: &str, requested: &str, dest: &Path) -> Result
         .iter()
         .find(|g| g.declarations.iter().any(|(name, _)| *name == requested))
         .ok_or_else(|| format!("unsupported or unreviewed declaration {requested}"))?;
-    let revision = text(git(&[
-        "rev-parse",
-        "--verify",
-        "--end-of-options",
-        &format!("{requested_revision}^{{commit}}"),
-    ])?)?;
-    let pin = text(git(&["show", &format!("{revision}:lean-toolchain")])?)?;
-    let version = pin
-        .strip_prefix("leanprover/lean4:v")
-        .ok_or("expected an official Lean release pin")?;
-    let (path, source) = source_at(&revision, group)?;
+    let revision = resolve_revision(requested_revision)?;
+    let (location, source) = source_at(&revision, group)?;
     let source_pin_path = text(git(&[
         "ls-tree",
         "--full-tree",
         "--name-only",
         &revision,
         "--",
-        &format!(":(top,literal){}", group.source_toolchain),
+        &format!(":(top,literal){}", location.toolchain),
     ])?)?;
     let source_pin = if source_pin_path.is_empty() {
         None
@@ -257,40 +378,14 @@ fn generate_at(requested_revision: &str, requested: &str, dest: &Path) -> Result
 
     let scratch = TempDir::new("lean-math-elaborate-")?;
     let dir = scratch.path().canonicalize()?;
-    fs::write(dir.join("lean-toolchain"), &pin)?;
-    let actual = text(output(lean(&dir).arg("--short-version"))?)?;
-    if actual != version {
-        return Err(format!("revision requires Lean {version}, found {actual}").into());
-    }
-    let compiler = text(output(lean(&dir).arg("--githash"))?)?;
-    let module = std::path::PathBuf::from(group.module.replace('.', "/")).with_extension("lean");
-    let source_file = dir.join(&module);
-    fs::create_dir_all(source_file.parent().ok_or("missing module directory")?)?;
-    fs::write(source_file, source)?;
-    let sysroot = text(output(lean(&dir).arg("--print-prefix"))?)?;
-    let init = Path::new(&sysroot)
-        .join("lib/lean/Init.olean")
-        .canonicalize()?;
-    let deps = text(output(lean(&dir).arg("--deps").arg(&module))?)?;
-    for dep in deps.lines() {
-        if Path::new(dep).canonicalize()? != init {
-            return Err(
-                format!("dependency {dep} falls outside the standalone Init fragment").into(),
-            );
-        }
-    }
-    output(
-        lean(&dir)
-            .arg("-o")
-            .arg(module.with_extension("olean"))
-            .arg(&module),
-    )?;
+    let compiler = compiler_at(&revision, &dir)?;
+    compile_reviewed(&dir, group, &source)?;
     let product = generate::translate(&dir, group, requested)?;
     let receipt = serde_json::json!({
-        "revision": revision, "source": path, "source_sha256": group.sha256,
-        "module": group.module, "toolchain": pin, "toolchain_path": "lean-toolchain",
-        "source_toolchain": source_pin, "source_toolchain_path": group.source_toolchain,
-        "lean_commit": compiler,
+        "revision": revision, "source": location.path, "source_sha256": group.sha256,
+        "module": group.module, "toolchain": compiler.pin, "toolchain_path": "lean-toolchain",
+        "source_toolchain": source_pin, "source_toolchain_path": location.toolchain,
+        "lean_commit": compiler.commit,
         "declarations": product.equations,
         "rust_file": group.output, "rust_sha256": sha256_hex(product.rust.as_bytes()),
         "sample_count": group.samples, "sample_check": "Lean.Kernel.isDefEq",
@@ -414,26 +509,30 @@ mod tests {
     #[ignore = "invokes the Lean compiler pinned at the receipt revision"]
     fn replay_fermat_translation() -> Result<()> {
         let checked = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../math/number_theory");
-        let receipt = fs::read(checked.join("fermat_translation.json"))?;
-        let data: serde_json::Value = serde_json::from_slice(&receipt)?;
-        let temp = TempDir::new("lean-math-replay-")?;
-        let dest = temp.path().join("generated");
-        generate_at(
-            data["revision"]
-                .as_str()
-                .ok_or("missing receipt revision")?,
-            "OmegaCodex.NumberTheory.FermatPrimes.fermatProd",
-            &dest,
-        )?;
-        assert_eq!(
-            fs::read(dest.join("fermat.rs"))?,
-            fs::read(checked.join("fermat.rs"))?
-        );
-        assert_eq!(
-            fs::read(dest.join("values.tsv"))?,
-            fs::read(checked.join("fermat_values.tsv"))?
-        );
-        assert_eq!(fs::read(dest.join("translation.json"))?, receipt);
+        for name in ["fermat_translation.json", "fermat_translation_v2.json"] {
+            let receipt = fs::read(checked.join(name))?;
+            let data: serde_json::Value = serde_json::from_slice(&receipt)?;
+            let temp = TempDir::new("lean-math-replay-")?;
+            let dest = temp.path().join("generated");
+            generate_at(
+                data["revision"]
+                    .as_str()
+                    .ok_or("missing receipt revision")?,
+                "OmegaCodex.NumberTheory.FermatPrimes.fermatProd",
+                &dest,
+            )?;
+            assert_eq!(
+                fs::read(dest.join("fermat.rs"))?,
+                fs::read(checked.join("fermat.rs"))?,
+                "{name}"
+            );
+            assert_eq!(
+                fs::read(dest.join("values.tsv"))?,
+                fs::read(checked.join("fermat_values.tsv"))?,
+                "{name}"
+            );
+            assert_eq!(fs::read(dest.join("translation.json"))?, receipt, "{name}");
+        }
         Ok(())
     }
 }

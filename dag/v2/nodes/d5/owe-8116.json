@@ -9,7 +9,7 @@
     {
       "content_sha256": "155085af828d7677955ff1dc71dee2eea0f71d50ed84f7ec81b057ed708661f2",
       "kind": "local_disk",
-      "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/README.md",
+      "path": "atlas/archive/005_local_green_global_red_lggr/030_lggr_iii_epk_gtla_overlay/README.md",
       "role": "document_reference"
     }
   ],
@@ -32,7 +32,7 @@
     "LGGR",
     "LGGR-PIII"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Preserved byte-locked archive package for Paper III (030_lggr_iii_epk_gtla_overlay), containing 53 files and 33 source claims retained as unverified historical source records.",
   "statement_sha256": "3137eca3aef00f866a2b5a183990c5c77279ff2da55a989f2382cf56b0ab310e",

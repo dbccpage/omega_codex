@@ -35,7 +35,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "On six Bool signs, the xor of the four triple products is false, because each sign occurs twice. If the first three products are false, the fourth product is false. The pattern of three false products and one true product therefore matches at most 3 of the 4 products. The all-plus assignment matches exactly 3. This is a Bool count in CognitiveWarfare.Paper003Bell. It does not state an operator eigenvalue. The Mermin table optima stay at DER-164.",
   "statement_sha256": "98a8963102fdc1142227f9074360ce041061a4a01b973d8601104878039030ac",

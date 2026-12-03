@@ -6,7 +6,7 @@ AuthorityEffect None
 
 Ask whether the third bit from the end of an input is one. Both `010` and `000` answer no. Append the same zero to each. Now `0100` answers yes and `0000` answers no. A machine that stored only its last answer has already lost something it will need.
 
-For any fixed positive integer $k$, a deterministic machine reading a Boolean word once from left to right needs **exactly $2^k$ states** to say whether the $k$th bit from the end is one. A short word answers no. On the same streams, deciding whether any bit is one needs **exactly two states**. These are classical finite-automaton statements. The local proof extends the repository's third-from-last example to every positive distance and gives both minima in the same comparison class. [Central proof and example](../../../../fm/lean/math/Computation/SeparatedWordsStateBound.lean) · [Local proof](../../lean4/SuffixMemory.lean)
+For any fixed positive integer $k$, a deterministic machine reading a Boolean word once from left to right needs **exactly $2^k$ states** to say whether the $k$th bit from the end is one. A short word answers no. On the same streams, deciding whether any bit is one needs **exactly two states**. These are classical finite-automaton statements. The local proof extends the repository's third-from-last example to every positive distance and gives both minima in the same comparison class. [Central proof and example](../../../../fm/lean/Math/Computation/SeparatedWordsStateBound.lean) · [Local proof](../../lean4/SuffixMemory.lean)
 
 ## Holds On (Terms)
 

@@ -1,0 +1,131 @@
+# Current authorized claim-state overlay (generated target for Ω4 compiler)
+# Historical cycle docs are immutable; this file is the live supersession surface.
+# AuthorityEffect: None
+
+schema_version: 1
+packet_id: OMEGA-RESEARCH-INTEGRITY-1
+updated: "2026-09-06"
+experiment_inventory:
+  scripts: 48
+  result_json: 48
+  note: "Prior state '38 experiments' was updated to 48 with exp_c044-c053."
+
+claims:
+  - id: CLAIM-RH
+    status: OPEN
+    authority: none
+    note: Never claimed from finite data
+
+  - id: SL-02a-origin
+    status: REFUTED_AS_STATED_IN_C2
+    refuted_by: CX_ORIGIN_JET_C2
+    supersedes: []
+    blocked_dependents: [SL-02b-origin-proof-via-composition]
+
+  - id: SL-02b-origin
+    status: OPEN
+    blocked_reason: BLOCKED_ON_SL02A_REPLACEMENT
+    c35_proof_artifact: VOID
+    note: Not REFUTED; Phi non-injective
+
+  - id: A_N_SLICE
+    status: DEFINED
+    role: A3_B2_B3_support_slice
+
+  - id: A_N_SQUARE
+    status: DEFINED
+    role: gram_sl02_subclass
+    not: sole_controlling_A_N
+
+  - id: A_N_SQUARE_TO_SLICE_BRIDGE
+    status: REFUTED_REAL_EVEN_SQUARE_DENSITY
+    note: "The declared real-even-square equality/density route fails; general autocorrelation is a different carrier."
+
+  - id: EC-C2-GENERATOR-REVIEW
+    status: PROOF_CANDIDATE
+    evidence: proof/sl02_origin_density.md
+    note: "Section 9: full even-cardinal C2 generator density and its C2 square image only; no full-slice or weighted-completion density."
+
+  - id: PATH_B_GRAM_LADDERS
+    status: EXPERIMENTAL_REPLAY_ONLY
+    certificate_status: NOT_CERTIFIED
+    m4_premise: sampled_not_supremum
+    invalid_when: DEF-C025-C026-C030-M4-BELOW-TRUE
+
+  - id: C001_RESULT
+    status: INVALID_IMPLEMENTATION_SUPPORT_TRUNCATION
+    raw_may_replay: true
+    mathematical_object: wrong
+    assessment_id: ASSESS-C001-SUPPORT
+
+  - id: C005_RECIPE_A
+    status: CREDIBLE_EXPERIMENTAL
+    note: First trustworthy numerical baseline after support repair
+
+  - id: A3_L2_N5
+    status: NOT_AUTHORIZED
+    stop: true
+
+  - id: A3_L2_N5_0
+    status: DEFERRED
+    note: Spec freeze stopped until integrity kernel lands
+
+  - id: OMEGA_RESEARCH_INTEGRITY_1
+    status: SPECIFICATION_COMPLETE
+    stages_complete: [omega0, omega1, omega2, omega3]
+    omega4: stub_only
+    omega5: stopped
+    spawn_next_packet: false
+
+  - id: CP-04b
+    status: PROOF_CANDIDATE
+    title: The g-side topology induced by an H^s requirement on F
+    packet: RH-CONTINUUM-PRICE
+    g_side_space: "Weighted Fourier L4 norm only; no Besov equivalence established"
+
+  - id: CP-04c
+    status: OPEN
+    title: H^s density of even cardinal cubic splines on 1/2 < s < 5/2
+    packet: EC-DENSITY-C2
+    verdict: DENSITY_NOT_ESTABLISHED
+    s_range: "1/2 < s < 5/2"
+
+  - id: CP-06
+    status: REFUTED_REAL_EVEN_SQUARE_DENSITY
+    title: Square to slice -- import Krein / Boas-Kac, pay the regularity gap
+    packet: RH-SQUARE-TO-SLICE
+    bridge_status: REAL_EVEN_FACTOR_CLAIM_REFUTED
+    hypotheses_checked_against_playpen_conventions: false
+    regularity_gap_stated: true
+    evidence: proof/a_n_controlling_definition.md
+    nonclaim: "General autocorrelation factors are a different class; RH and continuum infima remain open."
+
+  - id: CP-09
+    status: OPEN
+    verdict: INFIMUM_NOT_ESTABLISHED
+    note: "No uniform cancellation-tail estimate; critical-line positivity needs RH; raw Gram normalization does not determine I_N."
+
+  - id: RH-CERT-LADDER
+    status: NOT_CERTIFIED
+    note: "Validated matrix/eigensign enclosures were not computed by the historical campaign."
+
+  - id: RH-TERMINAL-VERDICT
+    status: OPEN_NO_PROVED_TERMINAL_OUTCOME
+    note: "The former zero-infimum barrier is withdrawn. A separate exact real-even-square density obstruction does not finish the whole work program."
+
+retractions:
+  - from: SL-02a-origin_PROOF_CANDIDATE
+    to: REFUTED_AS_STATED_IN_C2
+    cycle: 40
+  - from: controlling_A_N_equals_square
+    to: dual_slice_and_square
+    cycle: 40
+  - from: M4_then_G_exact_bound
+    to: path_b_replay_schema_only
+    cycle: 40
+
+blocked_dependencies:
+  - claim: B1_full_via_origin_density
+    blocked_by: [SL-02a-origin, SL-02b-origin, A_N_SQUARE_TO_SLICE_BRIDGE]
+  - claim: A3_L2_inequality
+    blocked_by: [OMEGA_RESEARCH_INTEGRITY_incomplete, RH_STOP_derivation]

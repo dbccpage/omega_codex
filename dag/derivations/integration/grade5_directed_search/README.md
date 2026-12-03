@@ -1,6 +1,6 @@
 # Directed search for the five Grade 5 programs
 
-[Five-OWE campaign results and restart instructions](campaign_evidence/README.md)
+[Reviewed ranks 20–28 and exact checker](final_targets.md) · [Five-OWE campaign results and restart instructions](campaign_evidence/README.md)
 
 Start with the six mathematical entries below. Each produces a small artifact another contributor can challenge. A week is a review date. A task can advance as soon as its required evidence exists. The five OWE entries stay open while the teams test these proposals.
 

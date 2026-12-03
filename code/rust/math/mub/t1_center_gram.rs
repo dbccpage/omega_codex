@@ -1,7 +1,7 @@
 //! Full zero-float native Rust replay of Noah Erlwein's `T1-center-proof.zip`
 //! (Feature F06 — Target B1: `T_1` positive dyadic Gram recovery).
 //!
-//! Independently verifies every stage of the center-triple sharp-face proof without
+//! Replays the following center-triple certificates without
 //! Python, NumPy, or any floating-point arithmetic:
 //! 1. Manifest integrity (`MANIFEST.json` SHA-256 + all 18 member sizes and SHA-256s).
 //! 2. Exact `BigInt` Hermitian Bareiss leading principal minors on all 6 dyadic Gram blocks
@@ -12,7 +12,9 @@
 //!    matching every exact numerator and denominator of `center-integer.json` (`||W||_2 <= 2`,
 //!    `||R||_2 <= 4`, `||W A_low R - I||_2 <= 226037569/8589934592 < 1/2`,
 //!    `sigma_916(A_low) >= 8363897023/68719476736 > 1/16`).
-//! 4. Exact 140-bit `BigInt` interval regeneration of all 18 `T_1` measurement vectors, 36
+//! 4. Exact normalization, attainment and gradient at all 36 rays, with modular rank 132
+//!    on their jets. The 916-dimensional kernel therefore contains the target.
+//! 5. Exact 140-bit `BigInt` interval regeneration of all 18 `T_1` measurement vectors, 36
 //!    orbit rays / 12 clock-class representatives, and `F_mean_agreement` cross-checked
 //!    entry-for-entry against `analytic/face-data-70.json`, followed by the zero-float
 //!    `BigInt`/`BigRational` coefficient bridge (`12x12` exact `GaussianRat` normal-equation
@@ -31,6 +33,7 @@ use num_rational::BigRational;
 use num_traits::{One, Signed, ToPrimitive, Zero};
 use serde::Serialize;
 
+use crate::center_locus::{certify_center_locus, witness_delta, witness_state, CenterReport, L1};
 use crate::archive_io::{
     ceil_sqrt_bigint, ceil_sqrt_u128, div_ceil_bigint, div_floor_bigint, parse_json,
     parse_npy_i64_2d, rounddiv_bigint, sha256_hex, JsonValue, ZipBytesArchive,
@@ -178,6 +181,8 @@ pub struct BridgeReport {
     pub regenerated_enclosures_matched_reference: bool,
     pub measurement_vectors_checked: usize,
     pub orbit_rays_checked: usize,
+    /// Unnormalized orbit vectors satisfying the exact norm and all six gradient equations.
+    pub stationary_rays_checked: usize,
     pub clock_classes_checked: usize,
     pub f_exact: String,
     pub f_mean_agreement_70: String,
@@ -202,6 +207,7 @@ pub struct T1CenterGramReport {
     pub manifest: ManifestReport,
     pub positive_blocks: PositiveBlocksReport,
     pub conditioning: ConditioningReport,
+    pub center_locus: CenterReport,
     pub bridge: BridgeReport,
     pub accepted: bool,
 }
@@ -1043,42 +1049,6 @@ fn c_mul_iv(
     )
 }
 
-#[derive(Clone, Debug)]
-struct T1Ext {
-    p: Cyc24,
-    q: Cyc24,
-}
-
-impl T1Ext {
-    fn base(p: Cyc24) -> Self {
-        Self {
-            p,
-            q: Cyc24::zero(),
-        }
-    }
-
-    fn add(&self, other: &Self) -> Self {
-        Self {
-            p: self.p.add(&other.p),
-            q: self.q.add(&other.q),
-        }
-    }
-
-    fn mul_cyc(&self, factor: &Cyc24) -> Self {
-        Self {
-            p: self.p.mul(factor),
-            q: self.q.mul(factor),
-        }
-    }
-
-    fn conj(&self) -> Self {
-        Self {
-            p: self.p.conj(),
-            q: self.q.conj(),
-        }
-    }
-}
-
 fn surd_cyc24(a: i64, b: i64, c: i64, d: i64, den: i64) -> Cyc24 {
     let s2 = Cyc24::sqrt2();
     let s3 = Cyc24::sqrt3();
@@ -1088,14 +1058,6 @@ fn surd_cyc24(a: i64, b: i64, c: i64, d: i64, den: i64) -> Cyc24 {
         .add(&s3.mul_rat(&ri(c)))
         .add(&s6.mul_rat(&ri(d)))
         .mul_rat(&rq(1, den))
-}
-
-fn cyc8(coeffs: [(i64, i64); 8]) -> Cyc24 {
-    let mut value = Cyc24::zero();
-    for (idx, (num, den)) in coeffs.into_iter().enumerate() {
-        value.a[idx] = rq(num, den);
-    }
-    value
 }
 
 fn build_t1_bases() -> [[[Cyc24; 6]; 6]; 3] {
@@ -1154,6 +1116,36 @@ fn build_t1_bases() -> [[[Cyc24; 6]; 6]; 3] {
     [b0, b1, b2]
 }
 
+/// For N = z*z and o = b*z, check sum |o|² o b = 3 F N z in the exact field.
+/// Taking its inner product with z gives sum |o|⁴ = 3 F N². Together these
+/// equations put the homogeneous (3,3) target in the value-and-first-jet kernel.
+fn check_target_jet(
+    z: &[L1; 6],
+    bases: &[[[Cyc24; 6]; 6]; 3],
+    delta: &Cyc24,
+    norm_sq: &Cyc24,
+    target: &Cyc24,
+) -> Result<(), String> {
+    let zero = || L1::base(Cyc24::zero());
+    let measured_norm = z.iter().fold(zero(), |sum, x| sum.add(&x.conj().mul(x, delta)));
+    if measured_norm != L1::base(norm_sq.clone()) || norm_sq == &Cyc24::zero() {
+        return Err("exact orbit norm differs from the normalization".into());
+    }
+    let mut gradient: [L1; 6] = std::array::from_fn(|_| zero());
+    for column in bases.iter().flatten() {
+        let overlap = z.iter().zip(column).fold(zero(), |sum, (x, b)| sum.add(&x.mul_cyc(&b.conj())));
+        let weight = overlap.conj().mul(&overlap, delta).mul(&overlap, delta);
+        for (entry, b) in gradient.iter_mut().zip(column) {
+            *entry = entry.add(&weight.mul_cyc(b));
+        }
+    }
+    let factor = target.mul(norm_sq).mul_rat(&ri(3));
+    if gradient.iter().zip(z).any(|(g, x)| g != &x.mul_cyc(&factor)) {
+        return Err("target value or first derivative differs at the orbit ray".into());
+    }
+    Ok(())
+}
+
 struct RegeneratedFaceData {
     measurement_vectors: Vec<Vec<Vec<[BigInt; 2]>>>, // [3][6][6][2]
     rays: Vec<Vec<[BigInt; 2]>>,                    // [36][6][2]
@@ -1193,48 +1185,24 @@ fn regenerate_face_data_70() -> Result<RegeneratedFaceData, String> {
         (re, im)
     };
 
-    let delta_cyc = surd_cyc24(24_797, 0, -3_558, 0, 128_018);
+    let delta_cyc = witness_delta();
     if delta_cyc != delta_cyc.conj() {
         return Err("DELTA is not real".to_string());
     }
     let delta_iv = embed_cyc(&delta_cyc).0;
     let rad = delta_iv.sqrt()?;
 
-    let embed_ext = |x: &T1Ext| -> (DyadicInterval, DyadicInterval) {
+    let embed_ext = |x: &L1| -> (DyadicInterval, DyadicInterval) {
         let a = embed_cyc(&x.p);
         let b = embed_cyc(&x.q);
         (a.0.add(&b.0.mul(&rad)), a.1.add(&b.1.mul(&rad)))
     };
 
-    // Exact unnormalized witness z = LAM00 * W0 + LAM01 * W1.
-    let w0 = [
-        cyc8([(0, 1), (1, 3), (0, 1), (-2, 3), (1, 1), (-2, 3), (0, 1), (1, 3)]),
-        cyc8([(-1, 1), (1, 3), (0, 1), (1, 3), (0, 1), (1, 3), (0, 1), (-2, 3)]),
-        cyc8([(0, 1), (4, 3), (0, 1), (-2, 3), (0, 1), (-2, 3), (0, 1), (-2, 3)]),
-        cyc8([(0, 1), (0, 1), (0, 1), (0, 1), (-1, 1), (0, 1), (0, 1), (0, 1)]),
-        cyc8([(1, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1)]),
-        cyc8([(0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1)]),
-    ];
-    let w1 = [
-        cyc8([(1, 5), (2, 5), (0, 1), (-1, 5), (-1, 5), (-1, 5), (0, 1), (-1, 5)]),
-        cyc8([(0, 1), (-1, 5), (0, 1), (2, 5), (1, 5), (2, 5), (0, 1), (-1, 5)]),
-        cyc8([(-1, 5), (-1, 5), (0, 1), (-1, 5), (0, 1), (-1, 5), (0, 1), (2, 5)]),
-        cyc8([(1, 5), (2, 5), (0, 1), (-1, 5), (-1, 5), (-1, 5), (0, 1), (-1, 5)]),
-        cyc8([(0, 1), (-1, 5), (0, 1), (2, 5), (1, 5), (2, 5), (0, 1), (-1, 5)]),
-        cyc8([(1, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1)]),
-    ];
+    // Use the identical characteristic-zero witness that supplies the modular jet minors.
+    let z = witness_state(0);
     let lam00 = surd_cyc24(3_192, -633, -326, 87, 50_600);
-    let e2 = surd_cyc24(-46, 94, -92, 89, 5_060);
-    let qb = surd_cyc24(276, -267, 46, -94, 2_530);
-    let z2_over_4 = Cyc24::zeta24(2).mul_rat(&rq(1, 4));
-    let lam01 = T1Ext {
-        p: e2.add(&z2_over_4.mul(&qb)),
-        q: z2_over_4,
-    };
-    let z: [T1Ext; 6] = std::array::from_fn(|i| {
-        T1Ext::base(lam00.mul(&w0[i])).add(&lam01.mul_cyc(&w1[i]))
-    });
-
+    let f_cyc = surd_cyc24(861, 0, -38, 0, 4_554);
+    let bases_cyc = build_t1_bases();
     let norm = embed_cyc(&lam00).0.sqrt()?;
     if !norm.lo.is_positive() {
         return Err("norm lower bound is not strictly positive".to_string());
@@ -1245,7 +1213,7 @@ fn regenerate_face_data_70() -> Result<RegeneratedFaceData, String> {
         for e in 0..2usize {
             for k in 0..2usize {
                 for b in 0..3usize {
-                    let mut out: [T1Ext; 6] = std::array::from_fn(|_| T1Ext::base(Cyc24::zero()));
+                    let mut out: [L1; 6] = std::array::from_fn(|_| L1::base(Cyc24::zero()));
                     for (i, u) in z.iter().enumerate() {
                         let s = i / 3;
                         let r = i % 3;
@@ -1255,6 +1223,7 @@ fn regenerate_face_data_70() -> Result<RegeneratedFaceData, String> {
                         let src = if k != 0 { u.conj() } else { u.clone() };
                         out[3 * (s ^ e) + (r + a) % 3] = src.mul_cyc(&phase);
                     }
+                    check_target_jet(&out, &bases_cyc, &delta_cyc, &lam00, &f_cyc)?;
                     let mut vec_pairs = Vec::with_capacity(6);
                     for entry in &out {
                         let iv = embed_ext(entry);
@@ -1276,7 +1245,6 @@ fn regenerate_face_data_70() -> Result<RegeneratedFaceData, String> {
         }
     }
 
-    let bases_cyc = build_t1_bases();
     let mut measurement_vectors = Vec::with_capacity(3);
     for basis in &bases_cyc {
         let mut cols = Vec::with_capacity(6);
@@ -1291,7 +1259,6 @@ fn regenerate_face_data_70() -> Result<RegeneratedFaceData, String> {
         measurement_vectors.push(cols);
     }
 
-    let f_cyc = surd_cyc24(861, 0, -38, 0, 4_554);
     let f_mean_agreement = embed_cyc(&f_cyc).0.center_70()?;
     let sum_collision_3f = embed_cyc(&f_cyc.mul_rat(&ri(3))).0.center_70()?;
     let minus_f = embed_cyc(&f_cyc.neg()).0.center_70()?;
@@ -2044,6 +2011,7 @@ pub fn verify_enclosures_and_bridge(
         regenerated_enclosures_matched_reference: regenerated_matched,
         measurement_vectors_checked: 18,
         orbit_rays_checked: regen.rays.len(),
+        stationary_rays_checked: regen.rays.len(),
         clock_classes_checked: regen.rep_indices.len(),
         f_exact: "(861-38*sqrt(3))/4554".to_string(),
         f_mean_agreement_70: regen.f_mean_agreement.to_string(),
@@ -2082,6 +2050,10 @@ pub fn certify_t1_center_gram(
     let cond_npz_bytes = archive.read_member("face/condition.npz")?;
     let face_70_bytes = archive.read_member("analytic/face-data-70.json")?;
 
+    let center_locus = certify_center_locus(Default::default())?;
+    if !center_locus.accepted {
+        return Err("center witness, 132 independent jets, or cubic locus failed".into());
+    }
     let positive_blocks = verify_positive_blocks(&face_npz_bytes, options)?;
     let conditioning = verify_conditioning(&cond_npz_bytes, options)?;
     let bridge = verify_enclosures_and_bridge(&face_70_bytes, &face_npz_bytes, &cond_npz_bytes, options)?;
@@ -2093,6 +2065,7 @@ pub fn certify_t1_center_gram(
         authority_effect: "None",
         manifest,
         positive_blocks,
+        center_locus,
         conditioning,
         bridge,
         accepted,
@@ -2184,6 +2157,8 @@ mod tests {
         assert!(report.bridge.regenerated_enclosures_matched_reference);
         assert_eq!(report.bridge.measurement_vectors_checked, 18);
         assert_eq!(report.bridge.orbit_rays_checked, 36);
+        assert_eq!(report.bridge.stationary_rays_checked, 36);
+        assert_eq!(report.center_locus.kernel_dimension, Some(916));
         assert_eq!(report.bridge.clock_classes_checked, 12);
         assert_eq!(report.bridge.f_mean_agreement_70, "206145210359009824065");
         assert_eq!(report.bridge.total_reduced_parameters, 2836);
@@ -2193,6 +2168,15 @@ mod tests {
         assert!(report.bridge.map_error_lt_one_32nd);
         assert!(report.bridge.correction_lt_one_thousandth);
         assert!(report.bridge.margin_gt_61_over_64000);
+    }
+
+    #[test]
+    fn exact_jet_rejects_a_changed_floor() {
+        let err = check_target_jet(
+            &witness_state(0), &build_t1_bases(), &witness_delta(),
+            &surd_cyc24(3_192, -633, -326, 87, 50_600), &Cyc24::zero(),
+        ).unwrap_err();
+        assert!(err.contains("first derivative"));
     }
 
     #[test]

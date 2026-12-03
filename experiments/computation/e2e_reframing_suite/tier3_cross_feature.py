@@ -62,7 +62,7 @@ from .e2e_oracles import (
 
 
 def _cf_01(ctx: E2EContext) -> dict[str, Any]:
-    ssc = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedSumCount.lean")
+    ssc = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedSumCount.lean")
     before = sha256_file(ssc)
     require_eq(before, PINNED_SIGNED_SUM_COUNT_SHA256, "Pre-build SignedSumCount SHA-256")
     lake_bin = str(ctx.tool("lake"))
@@ -75,7 +75,7 @@ def _cf_01(ctx: E2EContext) -> dict[str, Any]:
     require_eq(bld.returncode, 0, f"lake build Computation.SignedTensorCrossing: {bld.stderr}")
     after = sha256_file(ssc)
     require_eq(after, PINNED_SIGNED_SUM_COUNT_SHA256, "Post-build SignedSumCount SHA-256")
-    gd = run_cmd(ctx, ["git", "diff", "--", "fm/lean/math/Computation/SignedSumCount.lean"])
+    gd = run_cmd(ctx, ["git", "diff", "--", "fm/lean/Math/Computation/SignedSumCount.lean"])
     require_eq(gd.stdout.strip(), "", "Empty git diff on SignedSumCount.lean")
     return {"sha256": after}
 
@@ -83,7 +83,7 @@ def _cf_01(ctx: E2EContext) -> dict[str, Any]:
 def _cf_02(ctx: E2EContext) -> dict[str, Any]:
     lv = run_cmd(ctx, [str(ctx.tool("lean")), "--version"], cache_key="lean_version")
     require("4.33.0" in lv.stdout, "Lean 4.33.0 version")
-    p1 = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean")
+    p1 = ctx.repo_root.joinpath("fm", "lean", "Math", "Computation", "SignedTensorCrossing.lean")
     p2 = ctx.repo_root.joinpath(
         "experiments",
         "computation",

@@ -1,0 +1,90 @@
+{
+  "id": "EXP-C004-ZERO-SIDE-BSPLINE-MIN",
+  "cycle": 4,
+  "type": "bridge_audit",
+  "N": 5,
+  "M": 2,
+  "hypothesis": "For B-spline min-eigen F_b, T(F_b) should match 2*sum phi(gamma) if explicit formula + RH-on-known-zeros hold; residual diagnoses model",
+  "method": "rebuild F_b from eigh(G); spectral W_infty; arith up to N=5; first 60 Odlyzko ordinates; phi via F-grid and |hat g|^2",
+  "result": {
+    "b": [
+      0.46085467549234205,
+      0.6979516576288938,
+      0.5481573238495756
+    ],
+    "lambda_min_G": -0.17880535887698973,
+    "hatF0": 0.6688906613451904,
+    "hatF1": 0.6688906613451903,
+    "arith": 0.6348647337534998,
+    "W_infty": -0.8802988791661209,
+    "T": -0.17738229022924001,
+    "K": 60,
+    "zero_sum_2sum_phi_Fgrid": -0.021076699906837252,
+    "zero_sum_2sum_abs_hatg2": 1.761457639986688e-05,
+    "residual_T_minus_Fgrid": -0.15630559032240277,
+    "residual_T_minus_hatg2": -0.17739990480563989,
+    "partial_sums": [
+      {
+        "K": 5,
+        "sum": -0.015604356220429674,
+        "residual_T_minus_sum": -0.16177793400881035
+      },
+      {
+        "K": 10,
+        "sum": -0.018470556874877062,
+        "residual_T_minus_sum": -0.15891173335436296
+      },
+      {
+        "K": 20,
+        "sum": -0.027459024964425063,
+        "residual_T_minus_sum": -0.14992326526481495
+      },
+      {
+        "K": 30,
+        "sum": -0.0178488663598592,
+        "residual_T_minus_sum": -0.15953342386938082
+      },
+      {
+        "K": 40,
+        "sum": -0.014708253726043735,
+        "residual_T_minus_sum": -0.16267403650319628
+      },
+      {
+        "K": 50,
+        "sum": -0.019988517745403063,
+        "residual_T_minus_sum": -0.15739377248383696
+      },
+      {
+        "K": 60,
+        "sum": -0.021076699906837255,
+        "residual_T_minus_sum": -0.15630559032240277
+      }
+    ],
+    "phi_min_Fgrid_t0_200": -0.070285185694338,
+    "phi_min_hatg2_t0_200": 1.650936042191255e-23,
+    "phi_at_0": 0.6158957561451479,
+    "neg_frac_Fgrid": 0.4873781554611347,
+    "phi_at_first5_gammas_Fgrid": [
+      -0.022586925034307266,
+      0.01391183749083013,
+      0.009724695192227122,
+      -0.014005991837435335,
+      0.005154206078470513
+    ],
+    "phi_at_first5_gammas_hatg2": [
+      8.70215734511845e-06,
+      2.4614523452254183e-09,
+      1.338269272908875e-11,
+      8.882238030095246e-08,
+      7.94914055653305e-09
+    ],
+    "defect_class": "F_grid_phi_vs_hatg2_mismatch",
+    "verdict": "model_or_quadrature_defect"
+  },
+  "exactness": "float64_known_ordinates_mpmath_W_infty",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Not RH falsification. Large residual or phi defect => model/quadrature issue. Consistent T<0 with phi>=0 and small residual would escalate finite obstruction under explicit-formula consistency still short of continuum RH false.",
+  "producer_sha256": "e6ec5160fece227784186dd619bcdc7f1266b3ddeb2629ba53e35b47740cdbfe"
+}

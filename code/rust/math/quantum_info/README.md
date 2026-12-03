@@ -1,1 +1,1 @@
-Name match for `fm/lean/math/quantum_info`. Not a Cargo package.
+Name match for `fm/lean/Math/QuantumInfo`. Not a Cargo package.

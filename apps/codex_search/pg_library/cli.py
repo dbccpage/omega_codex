@@ -1,4 +1,4 @@
-"""CLI entrypoint for PostgreSQL 19 Pattern-2 `omega_library` management."""
+"""CLI entrypoint for PostgreSQL 19 Pattern-2 `omega_library_old` management."""
 
 from __future__ import annotations
 
@@ -45,7 +45,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--postgres-uri", default=None, help="PostgreSQL URI (defaults to LOCAL_POSTGRES_URI)")
     sub = parser.add_subparsers(dest="cmd", required=True)
 
-    sub.add_parser("init-schema", help="Apply omega_library schema and Pattern-2 search functions")
+    sub.add_parser("init-schema", help="Apply omega_library_old schema and Pattern-2 search functions")
 
     p_ing = sub.add_parser("ingest-dir", help="Scan, quarantine HTML/invalid PDFs, chunk, and insert into PG")
     p_ing.add_argument("--dir", required=True, help="Directory to scan recursively")
@@ -92,11 +92,11 @@ def build_parser() -> argparse.ArgumentParser:
     )
     p_src.add_argument("--model", default=None, help="Embedding model identifier (defaults to persisted embedding_config)")
 
-    sub.add_parser("stats", help="Print omega_library document/chunk/index counts and sizes")
+    sub.add_parser("stats", help="Print omega_library_old document/chunk/index counts and sizes")
 
     p_oai = sub.add_parser(
         "import-openai-stores",
-        help="Resumably export and SHA-deduplicate OpenAI Vector Store files into PG19 omega_library",
+        help="Resumably export and SHA-deduplicate OpenAI Vector Store files into PG19 omega_library_old",
     )
     p_oai.add_argument("--stores", nargs="+", default=list(DEFAULT_OPENAI_STORE_IDS))
     p_oai.add_argument("--workers", type=int, default=12)
@@ -119,7 +119,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.cmd == "init-schema":
         apply_library_schema(uri)
-        out = {"status": "OK", "schema": "omega_library"}
+        out = {"status": "OK", "schema": "omega_library_old"}
     elif args.cmd == "ingest-dir":
         out = ingest_directory(
             uri,
@@ -171,7 +171,7 @@ def main(argv: list[str] | None = None) -> int:
                 search_model = resolve_embedding_model_name(search_provider, args.model)
                 if cfg is not None and search_model != cfg["model_name"]:
                     raise ValueError(
-                        f"Configured omega_library model is {cfg['model_name']!r}, cannot query with {search_model!r}"
+                        f"Configured omega_library_old model is {cfg['model_name']!r}, cannot query with {search_model!r}"
                     )
             expected_model = search_model
             api_key = (

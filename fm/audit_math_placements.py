@@ -11,16 +11,17 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import tempfile
 from typing import NamedTuple
 
-MATH = Path(__file__).resolve().parent / "lean" / "math"
+MATH = Path(__file__).resolve().parent / "lean" / "Math"
 # Bound Git's pack windows and delta cache when inspecting the math source index.
 INDEX_GIT = ["git", "-c", "core.packedGitWindowSize=8m", "-c", "core.packedGitLimit=24m",
              "-c", "core.deltaBaseCacheLimit=16m"]
 # lean/ComparatorChallenges at openai/math@3344da59991ed94f9ba711217b29c1d760badfa6
 COMPARATOR_TREE = "8e9a9d7f21bd11f470f7f97f9cc5ba04330db163"
-# OpenAI solution blobs and local translations are documented in placement/README.md.
-SOLUTION_OWNERS_SHA256 = "20b782571d67444ebf165282d991074e47e98b512ffa9b090392159a7aee57f1"
+# OpenAI solution blobs and local translations are documented in Placement/README.md.
+SOLUTION_OWNERS_SHA256 = "32b9532bb6ee67cab2fabd0e3bcc9e0e1cde97b7fc7545cfdc17df1997025d38"
 
 
 class Placement(NamedTuple):
@@ -159,7 +160,7 @@ def reviewed_solutions(path):
     if hashlib.sha256(raw).hexdigest() != SOLUTION_OWNERS_SHA256:
         raise ValueError("Solution owner evidence differs from its reviewed digest")
     rows = csv.DictReader(raw.decode("utf-8").splitlines(), delimiter="\t")
-    return {r["upstream_module"]: (r["local_source"], r["local_git_blob"], r["local_lf_blob"]) for r in rows}
+    return {r["upstream_module"]: (r["local_source"], r["upstream_git_blob"], r["local_lf_blob"]) for r in rows}
 
 
 def source_bytes(math, path, indexed_oid, read_blob):
@@ -185,21 +186,25 @@ def check_copies(path, lf, by_content, description):
         raise ValueError(f"{path}: duplicate {description} at {sorted(copies)}")
 
 
-def challenge_digest(source, expected, original_dirs):
-    lf = source.replace(b"\r\n", b"\n")
-    if git_id(lf) == expected:
-        return
-    # Two local comparator inputs translated imports along with the solution tree.
-    def original_import(match):
-        module = match[1].decode()
-        directory, _, stem = module.replace(".", "/").rpartition("/")
-        if directory not in original_dirs:
-            return match[0]
-        return ("import OAI." + original_dirs[directory].replace("/", ".") + "." + stem).encode()
+def matches_upstream(lf, expected, original_dirs):
+    imports = re.compile(rb"^import ([\w.'\x80-\xff]+)$", re.MULTILINE)
 
-    original = re.sub(rb"^import ([\w.]+)$", original_import, lf, flags=re.MULTILINE)
-    if git_id(original) != expected:
-        raise ValueError("source differs from the pinned comparator")
+    def local_module(module):
+        return module.decode().rpartition(".")[0].replace(".", "/") in original_dirs
+
+    # A published OAI import refers to a different location in this package.
+    if b"import OAI." in lf:
+        for module in imports.findall(lf):
+            if module.startswith(b"OAI.") and local_module(module[4:]):
+                return False
+    if git_id(lf) == expected:
+        return True
+
+    def original_import(match):
+        return b"import OAI." + match[1] if local_module(match[1]) else match[0]
+
+    original = imports.sub(original_import, lf)
+    return git_id(original) == expected
 
 
 def audit(math):
@@ -208,20 +213,23 @@ def audit(math):
 
 
 def audit_placements(math, read_blob):
-    catalog = comparator_catalog(math / "placement/openai_comparators.json.gz")
-    owners = reviewed_solutions(math / "placement/solution_owners.tsv")
+    sources, by_content = source_index(math, read_blob)
+    return placements(math, sources, lambda p: source_bytes(math, p, sources[p], read_blob),
+                      lambda p, lf, role: check_copies(p, lf, by_content, role), strict_inventory=True)
+
+
+def placements(math, sources, read_source, check_copy, strict_inventory):
+    catalog = comparator_catalog(math / "Placement/openai_comparators.json.gz")
+    owners = reviewed_solutions(math / "Placement/solution_owners.tsv")
     if owners.keys() != {module for module, _, _ in catalog.values()}:
         raise ValueError("Reviewed solution owners differ from the comparator configurations")
     decisions = {}
-    for row in tsv(math / "placement/decisions.tsv"):
+    for row in tsv(math / "Placement/decisions.tsv"):
         name = row["file"]
         if name in decisions or Path(name).name != name or not name.endswith(".lean"):
             raise ValueError(f"Invalid or repeated placement decision: {name}")
         decisions[name] = row
-    dirs = {r["old_path"]: r["new_path"] for r in tsv(math / "directory_moves.tsv")
-            if r["kind"] == "directory"}
-    original_dirs = {new: old for old, new in dirs.items()}
-    sources, by_content = source_index(math, read_blob)
+    original_dirs = {r["old_path"] for r in tsv(math / "directory_moves.tsv") if r["kind"] == "directory"}
     top_dirs = {p.split("/", 1)[0] for p in sources if "/" in p}
     expected_root = {"lakefile.lean"}
     expected_challenges = set()
@@ -238,12 +246,11 @@ def audit_placements(math, read_blob):
             if state not in {"place", "queue"} or owner:
                 raise ValueError(f"{name}: comparator requires place or queue")
             module, upstream_oid, theorems = catalog[name]
-            upstream_dir, _, stem = module.removeprefix("OAI.").replace(".", "/").rpartition("/")
-            if not module.startswith("OAI.") or upstream_dir not in dirs:
+            owner, _, stem = module.removeprefix("OAI.").replace(".", "/").rpartition("/")
+            if not module.startswith("OAI.") or owner not in original_dirs:
                 raise ValueError(f"{name}: solution directory has no intake mapping for {module}")
-            owner = dirs[upstream_dir]
             evidence = f"{owner}/{stem}.lean"
-            reviewed_path, _, lf_oid = owners[module]
+            reviewed_path, upstream_solution_oid, lf_oid = owners[module]
             if evidence != reviewed_path:
                 raise ValueError(f"{module}: expected reviewed solution {reviewed_path}, got {evidence}")
             indexed_oid = sources.get(evidence)
@@ -251,10 +258,12 @@ def audit_placements(math, read_blob):
                 raise ValueError(f"{name}: missing local solution module {evidence}")
             solution_key = (evidence, lf_oid)
             if solution_key not in checked_solutions:
-                lf = source_bytes(math, evidence, indexed_oid, read_blob).replace(b"\r\n", b"\n")
+                lf = read_source(evidence).replace(b"\r\n", b"\n")
                 if git_id(lf) != lf_oid:
                     raise ValueError(f"{evidence}: solution source differs from the reviewed translation")
-                check_copies(evidence, lf, by_content, "solution source")
+                if not matches_upstream(lf, upstream_solution_oid, original_dirs):
+                    raise ValueError(f"{evidence}: solution source differs from its pinned upstream blob")
+                check_copy(evidence, lf, "solution source")
                 checked_solutions.add(solution_key)
             required = "ComparatorChallenges/" + name
             path = required if state == "place" else name
@@ -273,31 +282,76 @@ def audit_placements(math, read_blob):
             expected_root.add(name)
         if not sources.get(path):
             raise ValueError(f"{name}: expected a regular source at {path}")
-        raw = source_bytes(math, path, sources[path], read_blob)
-        if name in catalog:
-            try:
-                challenge_digest(raw, upstream_oid, original_dirs)
-            except ValueError as error:
-                raise ValueError(f"{path}: {error}") from error
+        raw = read_source(path)
+        lf = raw.replace(b"\r\n", b"\n")
+        if name in catalog and not matches_upstream(lf, upstream_oid, original_dirs):
+            raise ValueError(f"{path}: source differs from the pinned comparator")
         if anchor and anchor not in raw.decode("utf-8-sig"):
             raise ValueError(f"{path}: placement evidence absent: {anchor}")
-        lf = raw.replace(b"\r\n", b"\n")
-        check_copies(path, lf, by_content, "source")
+        check_copy(path, lf, "source")
         results.append(Placement(state, path, required, owner, topic, evidence, ", ".join(theorems)))
     for actual, expected, location in [
         ({p for p in sources if "/" not in p}, expected_root, "math root"),
         ({p for p in sources if p.startswith("ComparatorChallenges/")}, expected_challenges, "comparator directory"),
     ]:
-        if actual != expected:
+        if strict_inventory and actual != expected:
             raise ValueError(f"Unexpected {location} inventory: {sorted(actual ^ expected)}")
     return results
+
+
+def catalog_owners(revision):
+    """Project source-bound decisions at a commit. Additional paths have no reviewed owner."""
+    base = "fm/lean/Math"
+    repo = Path(subprocess.check_output(["git", "rev-parse", "--show-toplevel"]).decode().strip())
+    revision = subprocess.check_output(["git", "rev-parse", "--verify", "--end-of-options",
+                                        revision + "^{commit}"], cwd=repo).decode().strip()
+    tree = subprocess.check_output([*INDEX_GIT, "ls-tree", "-rz", f"{revision}:{base}"], cwd=repo)
+    sources = {}
+    evidence = {}
+    for entry in tree.split(b"\0"):
+        if not entry:
+            continue
+        meta, raw_path = entry.split(b"\t", 1)
+        mode, kind, oid = meta.split()
+        path = raw_path.decode()
+        if path.endswith(".lean"):
+            sources[path] = oid.decode() if mode in {b"100644", b"100755"} else None
+        if path.startswith("Placement/") or path == "directory_moves.tsv":
+            if mode in {b"100644", b"100755"}:
+                evidence[path] = oid.decode()
+    owners = {}
+    with tempfile.TemporaryDirectory() as tmp, indexed_blobs(repo) as read:
+        math = Path(tmp)
+        (math / "Placement").mkdir()
+        for name in ("directory_moves.tsv", "Placement/openai_comparators.json.gz",
+                     "Placement/solution_owners.tsv", "Placement/decisions.tsv"):
+            (math / name).write_bytes(read(evidence[name]))
+        # Catalog identities are per path, including every repeated blob. The
+        # workspace placement gate separately enforces the no-copy migration policy.
+        rows = placements(math, sources, lambda p: read(sources[p]), lambda *_: None, False)
+        for row in rows:
+            anchor = row.solution_module_or_source_anchor
+            state = "candidate" if row.decision == "review" else "confirmed"
+            owners[base + "/" + row.current_source] = {
+                "decision": row.decision, "status": state, "home": row.subject_home_or_candidate,
+                "evidence": anchor, "related_topic": row.related_topic, "required_path": row.required_path or None,
+            }
+            if row.decision in {"place", "queue"}:
+                owners[base + "/" + anchor] = {"decision": "solution", "status": "confirmed",
+                    "home": row.subject_home_or_candidate, "required_path": anchor,
+                    "evidence": "Placement/solution_owners.tsv"}
+    return owners
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--list", action="store_true", help="print every placement and pending decision")
     parser.add_argument("--find", metavar="TEXT", help="find a filename, subject, owner or source anchor")
+    parser.add_argument("--catalog-owners", metavar="REVISION", help="emit source-bound catalog owners at a Git revision")
     args = parser.parse_args()
+    if args.catalog_owners:
+        print(json.dumps(catalog_owners(args.catalog_owners), sort_keys=True))
+        return
     rows = audit(MATH)
     if args.list or args.find:
         matched = [r for r in rows if not args.find or args.find.casefold() in "\t".join(r).casefold()]

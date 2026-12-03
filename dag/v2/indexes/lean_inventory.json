@@ -8619,7 +8619,7 @@
       "propext"
     ],
     "module": "Reasoning.RegimeControls",
-    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/RegimeControls.replay-2026-11-24.json",
+    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/RegimeControls.json",
     "scoped_project": true,
     "source": "lean4/Reasoning/RegimeControls.lean",
     "theorems_checked": 8
@@ -8630,7 +8630,7 @@
       "propext"
     ],
     "module": "Reasoning.OperationalCensus",
-    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/OperationalCensus.replay-2026-11-24.json",
+    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/OperationalCensus.json",
     "scoped_project": true,
     "source": "lean4/Reasoning/OperationalCensus.lean",
     "theorems_checked": 1
@@ -8718,7 +8718,7 @@
       "propext"
     ],
     "module": "Reasoning.ArchivedGradeOne",
-    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ArchivedGradeOne.replay-2026-11-24.json",
+    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/ArchivedGradeOne.json",
     "scoped_project": true,
     "source": "lean4/Reasoning/ArchivedGradeOne.lean",
     "theorems_checked": 7
@@ -8927,7 +8927,7 @@
       "propext"
     ],
     "module": "Reasoning.ExactRationalReplays",
-    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ExactRationalReplays.replay-2026-11-24.json",
+    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/ExactRationalReplays.json",
     "scoped_project": true,
     "source": "lean4/Reasoning/ExactRationalReplays.lean",
     "theorems_checked": 8
@@ -8938,7 +8938,7 @@
       "propext"
     ],
     "module": "Reasoning.OrderedPolynomialControls",
-    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/OrderedPolynomialControls.replay-2026-11-24.json",
+    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/OrderedPolynomialControls.json",
     "scoped_project": true,
     "source": "lean4/Reasoning/OrderedPolynomialControls.lean",
     "theorems_checked": 17
@@ -8949,7 +8949,7 @@
       "propext"
     ],
     "module": "Reasoning.PhaseAndAmplitude",
-    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/PhaseAndAmplitude.replay-2026-11-24.json",
+    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/PhaseAndAmplitude.json",
     "scoped_project": true,
     "source": "lean4/Reasoning/PhaseAndAmplitude.lean",
     "theorems_checked": 5
@@ -8960,7 +8960,7 @@
       "propext"
     ],
     "module": "Reasoning.DiagonalResidualCounterexample",
-    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/DiagonalResidualCounterexample.replay-2026-11-24.json",
+    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/DiagonalResidualCounterexample.json",
     "scoped_project": true,
     "source": "lean4/Reasoning/DiagonalResidualCounterexample.lean",
     "theorems_checked": 12
@@ -9514,7 +9514,7 @@
       "propext"
     ],
     "module": "Reasoning.GradeTwo.Agent2ProbeOwners",
-    "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
+    "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.archive-004.json",
     "scoped_project": true,
     "source": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
     "theorems_checked": 18

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "program_step": "RH-TERMINAL-VERDICT",
+  "packet": "RH-BRIDGE-THEOREM",
+  "claim_type": "CONDITIONAL",
+  "outcome": "REDUCES_TO_STRICTLY_WEAKER_OPEN_PROBLEM",
+  "verdict_summary": {
+    "selected_outcome": "REDUCES_TO_STRICTLY_WEAKER_OPEN_PROBLEM",
+    "outcome_description": "The finite-to-continuum bridge reduces to a triad of precisely stated open problems strictly weaker than RH: (1) decaying-margin certificate convergence, (2) slice-class simple-root approximation, and (3) controlled-derivative Slepian extremal bounds.",
+    "barrier_audit_findings": {
+      "decaying_margins_compatible": "A limiting spectral gap of zero rules out a uniform margin eta > 0 across all dimensions, but does not rule out decaying margins like diag(1, 1/2, ..., 1/M). An infinite family of finite certificates with diminishing margins remains logically compatible with a zero limiting gap.",
+      "unbounded_derivative_growth_cp09": "The candidate zero-infimum proof dropped a K-dependent constant C_m(K) in the tail estimate. L^2 normalization does not bound derivative norms, and zero cancellation forces rapid oscillations. Without controlling this growth, I_N = 0 is not proved, and CP-09 remains OPEN.",
+      "even_root_obstruction_cp06": "Boas-Kac does not guarantee an even root. Functions like F = f*f - f'*f' have simple zeros at +-i, preventing an entire holomorphic square root hat(g). The square-to-slice bridge remains OPEN.",
+      "explicit_rh_conditionality": "The zero-side Weil form W_N(F) = 2 sum_{gamma > 0} phi(gamma) >= 0 assumes all non-trivial zeros satisfy beta = 1/2, making non-negativity representations conditional on RH itself."
+    },
+    "reduced_open_problems": [
+      {
+        "id": "ROP-1",
+        "title": "Decaying-Margin Finite Certificate Convergence",
+        "description": "Does there exist a sequence of certified positive lower bounds eta_M > 0 with eta_M -> 0 yielding continuum positivity?"
+      },
+      {
+        "id": "ROP-2",
+        "title": "Approximation of Simple-Root Slice Functions",
+        "description": "Can positive-type slice functions with simple non-real roots be approximated in H^s by linear combinations of squares?"
+      },
+      {
+        "id": "ROP-3",
+        "title": "Controlled-Derivative Slepian Extremal Bound",
+        "description": "Determine whether the Sobolev-derivative-constrained infimum I_{N,m,C} is strictly positive."
+      }
+    ],
+    "referee_status_of_bets": {
+      "bet_claude_002": "UNSETTLED (I_N = 0 unproved; barrier theorem downgraded to Outcome 3 reduction)",
+      "bet_house_002": "UNSETTLED (Uniform gap eta_5 > 0 not proved, but decaying margins remain compatible)"
+    },
+    "claim_rh_disposition": "CLAIM-RH maintains its permanent row as OPEN in rh_claim_ledger.md under AuthorityEffect: None. Zero unwarranted promotions to proven or disproven are made.",
+    "defense_file": "proof/terminal_verdict_defense.md"
+  },
+  "admissible_outcomes": [
+    "BRIDGE_CLOSES_WITH_NAMED_IMPORTS",
+    "ROUTE_BARRIER_PROVED",
+    "REDUCES_TO_STRICTLY_WEAKER_OPEN_PROBLEM"
+  ],
+  "is_valid_outcome": true,
+  "producer_sha256": "f70fc0454fe82db13cd9b0646389dffeda352a4bb11b7a594f53687aa97cae2a"
+}

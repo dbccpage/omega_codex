@@ -33,7 +33,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -57,7 +57,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "The values 5 and -1 differ by 6. That gap is above tolerance 5 and not above tolerance 6, and -1 is at most 5. The pair agrees on a shared false answer and differs when the second answer is true. With growth 2 and initial bound 1, margin 14 on horizon 100 has last tick 6, margin 13 has last tick 5, horizon 5 has last tick 5, and margin 1 has no tick. Zero growth on horizon 0 has last tick 0. The durations 2 and 1 sum to 3, and 2 and 4 sum to 6. Then 1 + 2 * 3 = 7 and 1 + 2 * 6 = 13, with 7 and 13 below 14, while 13 is not below 13. These are finite identities in CognitiveWarfare.GuardedQuery. The depth-2 query fixture stays at DER-152.",
   "statement_sha256": "50f413d1a375cac10cca8ecba454d041d98927419403a1ba7e743a0c0cbf6a6e",

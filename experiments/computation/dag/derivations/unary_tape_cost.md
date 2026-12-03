@@ -1,6 +1,6 @@
 # What does it cost to write the padding?
 
-AuthorityEffect None. Anthropic, PBC supplies the ETH machines, factor programs and recursion analyzed here. The exact binary-tape minimum below uses Omega Codex’s own transition function. [External step machine](https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/PiecesCounted/PadThen.lean#L34) · [Binary tape and clock](../../../../fm/lean/math/Computation/BinaryTMClock.lean)
+AuthorityEffect None. Anthropic, PBC supplies the ETH machines, factor programs and recursion analyzed here. The exact binary-tape minimum below uses Omega Codex’s own transition function. [External step machine](https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/PiecesCounted/PadThen.lean#L34) · [Binary tape and clock](../../../../fm/lean/Math/Computation/BinaryTMClock.lean)
 
 **Statement**
 
@@ -8,7 +8,7 @@ On a blank Omega binary tape, the least number of transitions needed to halt wit
 
 **Holds On (Terms)**
 
-The tape starts blank. A write changes the scanned cell and leaves the head there. A move crosses one cell and keeps all tape symbols. The final halt costs zero further transitions. The output reader omits blanks and counts both false and true symbols. Assign weight two to each off-head marked cell and weight one to a marked head. Each transition raises the total weight by at most one. A tape with $N$ marks has weight at least $2N-1$. For $N>0$ the writer uses $N$ writes and $N-1$ moves. For zero it halts immediately. DER-191 takes the cost-model laws as a supplied term. The atlas also reports that its registered Rust paths are missing at the indexed revision. The Rust witness here exercises this particular tape. [Machine instructions](../../../../fm/lean/math/Computation/TuringRewriting.lean) · [Declared cost model](../../../../dag/derivations/29_computation/der_191_poly_time_classes.md)
+The tape starts blank. A write changes the scanned cell and leaves the head there. A move crosses one cell and keeps all tape symbols. The final halt costs zero further transitions. The output reader omits blanks and counts both false and true symbols. Assign weight two to each off-head marked cell and weight one to a marked head. Each transition raises the total weight by at most one. A tape with $N$ marks has weight at least $2N-1$. For $N>0$ the writer uses $N$ writes and $N-1$ moves. For zero it halts immediately. DER-191 takes the cost-model laws as a supplied term. The atlas also reports that its registered Rust paths are missing at the indexed revision. The Rust witness here exercises this particular tape. [Machine instructions](../../../../fm/lean/Math/Computation/TuringRewriting.lean) · [Declared cost model](../../../../dag/derivations/29_computation/der_191_poly_time_classes.md)
 
 **Discharges / Extends**
 

@@ -31,7 +31,7 @@ use num_rational::BigRational;
 use num_traits::{One, Signed, ToPrimitive, Zero};
 use serde::Serialize;
 
-use crate::archive_io::{ceil_sqrt_bigint, parse_json, rounddiv_bigint, sha256_hex};
+use crate::archive_io::{ceil_sqrt_bigint, parse_json, rounddiv_bigint, sha256_hex, JsonValue};
 
 use super::pluecker_kernel::{
     build_pluecker_q_raw_s, certify_cubic_with_l_s, certify_kernel_with_proposals_s,
@@ -451,6 +451,38 @@ fn mod241_in_rowspace(vec: &[u64], rref: &[Vec<u64>], pivots: &[usize]) -> bool 
     true
 }
 
+/// Compare each mathematical result with the matching pair of labels and phases.
+fn compare_circle_case(case: &CircleMod241Case, row: &JsonValue) -> Result<(), String> {
+    let integers = |values: &JsonValue| -> Result<Vec<i64>, String> {
+        values.as_array()?.iter().map(JsonValue::as_i64).collect()
+    };
+    let labels = row.get("labels")?.as_array()?;
+    let cubic = row.get("cubic")?;
+    let cubic_fields = if let JsonValue::Null = cubic {
+        (None, None, None)
+    } else {
+        (
+            Some(cubic.get("rank")?.as_usize()?),
+            Some(cubic.get("needed")?.as_usize()?),
+            Some(cubic.get("trace_power_in_span_mod_prime")?.as_bool()?),
+        )
+    };
+    if labels.len() != 2
+        || integers(&labels[0])? != [0, i64::from(case.l), i64::from(case.s)]
+        || integers(&labels[1])? != [1, i64::from(case.l), i64::from(case.t)]
+        || integers(row.get("phase_exponents")?)? != [case.u_exp as i64, case.v_exp as i64]
+        || row.get("linear_rank")?.as_usize()? != case.linear_rank
+        || row.get("variables")?.as_usize()? != case.variables
+        || row.get("quadratic_rank")?.as_usize()? != case.quadratic_rank
+        || row.get("needed")?.as_usize()? != case.quadratic_needed
+        || row.get("trace_squared_in_span_mod_prime")?.as_bool()? != case.trace_squared_in_span
+        || cubic_fields != (case.cubic_rank, case.cubic_needed, case.trace_cubed_in_span)
+    {
+        return Err(format!("mod-241 result differs for circle case {case:?}"));
+    }
+    Ok(())
+}
+
 /// Run the exact mod-241 Plücker specialization across all 8 circle pairs x 4 phase pairs.
 pub fn verify_circles_mod241(
     archived_receipt_path: Option<&Path>,
@@ -690,21 +722,17 @@ pub fn verify_circles_mod241(
             .map_err(|err| format!("failed to read {}: {err}", path.display()))?;
         let rec = parse_json(&bytes)?;
         let arch_cases = rec.get("cases")?.as_array()?;
-        if arch_cases.len() != cases.len() {
-            return Err("archived circle-pair-receipt case count mismatch".to_string());
+        if rec.get("status")?.as_str()? != "PASS"
+            || rec.get("prime")?.as_u64()? != P241
+            || rec.get("zeta24")?.as_u64()? != ZETA24_MOD241
+            || rec.get("grid_points")?.as_usize()? != cases.len()
+            || rec.get("certified_points")?.as_usize()? != certified_points
+            || arch_cases.len() != cases.len()
+        {
+            return Err("mod-241 circle receipt header mismatch".into());
         }
-        for (mine, arch) in cases.iter().zip(arch_cases.iter()) {
-            let lr = arch.get("linear_rank")?.as_usize()?;
-            let vars = arch.get("variables")?.as_usize()?;
-            let qr = arch.get("quadratic_rank")?.as_usize()?;
-            let qn = arch.get("needed")?.as_usize()?;
-            if mine.linear_rank != lr
-                || mine.variables != vars
-                || mine.quadratic_rank != qr
-                || mine.quadratic_needed != qn
-            {
-                return Err("mod-241 case mismatch vs circle-pair-receipt.json".to_string());
-            }
+        for (mine, archived) in cases.iter().zip(arch_cases) {
+            compare_circle_case(mine, archived)?;
         }
         matches_archived_receipt = true;
     }
@@ -1304,6 +1332,8 @@ pub fn certify_v_eq_iu_component(
         ));
     }
 
+    // The analytic perturbation uses the exact bra and measurement operator norms.
+    verify_exact_gram_identities()?;
     let one = BigRational::one();
     let two = BigRational::from_integer(BigInt::from(2));
     let three = BigRational::from_integer(BigInt::from(3));
@@ -1689,6 +1719,16 @@ mod tests {
         assert_eq!(rep.generic_full_rank_count, 8);
         assert_eq!(rep.opposite_sign_v_eq_iu_count, 4);
         assert_eq!(rep.equal_sign_v_eq_iu_count, 4);
+        let receipt = std::fs::read(circle_pairs_dir().join("circle-pair-receipt.json")).unwrap();
+        let archived = parse_json(&receipt).unwrap();
+        let rows = archived.get("cases").unwrap().as_array().unwrap();
+        let mut wrong_case = rep.cases[1].clone();
+        wrong_case.s = -wrong_case.s;
+        assert!(compare_circle_case(&wrong_case, &rows[1]).is_err());
+        let mut wrong_trace = rep.cases[1].clone();
+        wrong_trace.trace_cubed_in_span = Some(false);
+        assert!(compare_circle_case(&wrong_trace, &rows[1]).is_err());
+
         // Negative check inside mod-241: the 4 equal-sign (0, 6) cases are NOT quadratic full rank!
         let eq_cases: Vec<_> = rep
             .cases

@@ -33,13 +33,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
+      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ab62783cfae2d1d6be7be80645b91a507766137f28e2b7294fc30213f89e87ae",
+      "content_sha256": "a5212f48b436e9469fe534b9de8048ae1e6bb2788ae4cb54e4de916f7a442a2b",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16202_erasing_reach.md",
       "role": "document_reference"
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "N12"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "For the fixed zero-deletion rule in arbitrary word contexts, every reachable pair has a checked certificate of bit length at most (encoded instance length+2)^2. The Rust census checks words of length 0 through 4 with letters in {0,1}: every target reached by deleting zeros has a checked certificate of at most that bit length, and the deletion count plus the target length equals the source length; that census does not decide the claim for every word or every alphabet.",
   "statement_sha256": "ed754bf9f68ea26a07895b7e523a92dc0b3e437ac512c6102c7b5b881e6a4c22",
