@@ -6,7 +6,7 @@ status: active
 maturity: draft
 claim_status: verified
 authority_effect: "None"
-canonical_source: omega_engine_education/documentation/014_normal_forms/contracts_normal_forms/
+canonical_source: normal_forms/
 last_verified: 2026-10-08
 ---
 
@@ -14,7 +14,7 @@ last_verified: 2026-10-08
 
 **AuthorityEffect:** None.
 
-These six YAML files are copies of education normal-form contracts. The canonical copies are under [`../../../014_normal_forms/contracts_normal_forms/`](../../../014_normal_forms/contracts_normal_forms/).
+These six YAML files are copies of education normal-form contracts. The canonical copies are under [`../../../../normal_forms/`](../../../../normal_forms/).
 
 The pinned `dbccpage/H3V7N5QF` tree does not contain these files. They do not change a manuscript, a Lean theorem, or a Python result in that tree.
 

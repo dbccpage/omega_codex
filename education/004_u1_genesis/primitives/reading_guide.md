@@ -204,7 +204,7 @@ spatial scaling. A supplied result flag cannot merge those proof obligations.
 
 ## Execute one finite presentation without losing its contract
 
-The [normal-form standards](../../../pfp/infrastructure/yaml/normal_forms/normal_forms_schema.sql) take the existing
+The [normal-form standards](../../../normal_forms/normal_forms_schema.sql) take the existing
 AutoP contract through actual PTIR and SQL. Under A→B, explain why projecting
 R(A,B,C) into (A,B),(A,C) and naturally joining recovers every legal relation,
 not merely the current instance. Replay its recorded FD-closure applications.

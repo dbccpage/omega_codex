@@ -24,7 +24,7 @@ an explicit binding to the checker, original problem, result and toolchain.
 
 Extend that existing lowering path after selecting a concrete profile. Do not
 infer parser support, soundness, actual engine execution or proof checking from
-an EBNF production alone. The [normal-form standard](../../../014_normal_forms/contracts_nf_standards/standard.yaml)
+an EBNF production alone. The [normal-form standard](../../../../normal_forms/_golden_nfs/standard.yaml)
 already distinguishes reconstruction targets and decision subjects; use its
 IDs and version semantics instead of assigning new meanings to APNF or IRNF.
 
@@ -61,7 +61,7 @@ The first complete milestone is: one versioned contract through AutoP/PTIR,
 SQL storage and queries, an actual native certificate check, independent replay,
 and rejection of altered data or an incompatible reconstruction claim. The selected milestone is now delivered by the
 [native/SQL presentation](/atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/sql_normal_form_presentation.md) and its
-[normal form standards](../../../014_normal_forms/contracts_nf_standards/normal_forms_schema.sql). Eight native and
+[normal form standards](../../../../normal_forms/normal_forms_schema.sql). Eight native and
 twenty-two actual compiler/SQLite checks pass. It admits immutable text sets,
 FDs and binary splits, separately reporting BCNF, lossless join and dependency
 loss. It does not certify arbitrary future component edits or every normal form.

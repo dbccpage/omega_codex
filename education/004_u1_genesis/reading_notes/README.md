@@ -13,8 +13,8 @@ authority_effect: "None"
 source_pin: "dbccpage/H3V7N5QF@5d9488324ce976817987bd83a28d901371cfc073"
 source_paths:
   - education/004_u1_genesis/reading_notes/README.md
-  - atlas/finite_obstruction_calculus/genesis_ongoing
-  - atlas/finite_obstruction_calculus/genesis_ongoing/research
+  - atlas/archive/040_genesis_ongoing
+  - atlas/archive/040_genesis_ongoing/research
 aliases:
   - 005_genesis_ongoing
 last_verified: 2026-10-11
@@ -29,7 +29,7 @@ This directory is the education reading of [`dbccpage/H3V7N5QF`](https://github.
 - [`genesis_ongoing.md`](genesis_ongoing.md) — the 25 manuscripts, the base ledger rows, the H1–H3 climbing map, and comprehensive synthesis of the research working notes (`research/notes.md`, `research/reading_the_seed.md`, `research/*/reading_the_seed.md`, `research/identification_only.py`).
 - [`levels/`](levels/) — 22 sourced level pages enriched with direct research crosswalks and algebraic rationale.
 - [`curriculum/`](curriculum/) — three lessons whose notebooks call `code/xry`.
-- [`code/check_h3_pin.py`](code/check_h3_pin.py) — recomputes Git blob ids and compares them with the pin.
+- [`code/check_h3_pin.py`](code/check_h3_pin.py) — compares the teaching mirror with the full pin and reports its differences. Pass `--root /path/to/H3V7N5QF` to verify a clean checkout of the frozen edition.
 - [`normal_forms/`](normal_forms/) — education copies of normal-form contracts. Those YAML files are not in the H3 tree.
 
 ## Research Working Notes Crosswalk (`research/`)

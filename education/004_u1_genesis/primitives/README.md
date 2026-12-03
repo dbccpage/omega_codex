@@ -19,7 +19,7 @@ related:
 - ../../001_pregenesis/README.md
 - ../../002_sn/README.md
 - ../../003_mssn/README.md
-- ../../004_oepfp/README.md
+- ../../9_omega_engine_documentation/004_oepfp/README.md
 - ../reading_notes/README.md
 - ./primitives/README.md
 - ./normal_forms/README.md
@@ -110,8 +110,8 @@ The canonical documentation architecture comprises:
 0. **[`../../002_sn`](../../002_sn):** The symbolic presentation ($S(n)$) and survivor series ($s_n$) carrier history strand.
 1. **[`../../003_mssn`](../../003_mssn):** The Minimal Symbol System (MSS-0 to MSS-100) normative specifications, stage verifiers, and schematics.
 2. **`genesis_primitives/`:** The Genesis foundational primitives, seed configurations, and primordial carrier specifications.
-3. **[`../../004_oepfp`](../../004_oepfp):** The proposer-host evaluation protocol, Proposal Fidelity Protocol (PFP), and runtime execution gates.
-4. **[`../../005_genesis_ongoing`](../../005_genesis_ongoing):** Active research trajectories, post-closure ascent extensions, and open frontiers.
+3. **[`../../9_omega_engine_documentation/004_oepfp`](../../9_omega_engine_documentation/004_oepfp):** The proposer-host evaluation protocol, Proposal Fidelity Protocol (PFP), and runtime execution gates.
+4. **[`../reading_notes`](../reading_notes):** Active research trajectories, post-closure ascent extensions, and open frontiers.
 5. **[`../../8_witnessed_difference_programme`](../../8_witnessed_difference_programme):** The Witnessed Difference Programme (WDP) curriculum, monographs, and finite measurement foundations.
 
 ## Layout and naming

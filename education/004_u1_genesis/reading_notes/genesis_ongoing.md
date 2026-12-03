@@ -12,12 +12,12 @@ claim_status: verified
 authority_effect: "None"
 source_pin: "dbccpage/H3V7N5QF@5d9488324ce976817987bd83a28d901371cfc073"
 source_paths:
-  - atlas/finite_obstruction_calculus/genesis_ongoing
-  - atlas/finite_obstruction_calculus/genesis_ongoing/paper/paper.md
-  - atlas/finite_obstruction_calculus/genesis_ongoing/paper/claim_ledger.md
-  - atlas/finite_obstruction_calculus/genesis_ongoing/research/notes.md
-  - atlas/finite_obstruction_calculus/genesis_ongoing/research/reading_the_seed.md
-  - atlas/finite_obstruction_calculus/genesis_ongoing/research/identification_only.py
+  - atlas/archive/040_genesis_ongoing
+  - atlas/archive/040_genesis_ongoing/paper/paper.md
+  - atlas/archive/040_genesis_ongoing/paper/claim_ledger.md
+  - atlas/archive/040_genesis_ongoing/research/notes.md
+  - atlas/archive/040_genesis_ongoing/research/reading_the_seed.md
+  - atlas/archive/040_genesis_ongoing/research/identification_only.py
 last_verified: 2026-10-08
 ---
 
@@ -27,7 +27,7 @@ last_verified: 2026-10-08
 
 **Pin:** [`dbccpage/H3V7N5QF`](https://github.com/dbccpage/H3V7N5QF) `origin/main` at `5d9488324ce976817987bd83a28d901371cfc073` (2026-09-25, merge of pull request 54).
 
-The package [`genesis_ongoing`](/atlas/archive/040_genesis_ongoing) is a byte copy of that commit. Every file matches the Git blob. The checker is [`code/check_h3_pin.py`](code/check_h3_pin.py), against [`code/h3_origin_main_5d948832.lstree`](code/h3_origin_main_5d948832.lstree).
+The links below open the teaching mirror, which contains later edits. The three notebooks use 15 code and manuscript files whose bytes match the frozen edition. To check all 1,896 recorded blobs, run the checker with `--root` pointing to a clean checkout of the pinned H3 commit. [Teaching mirror](/atlas/archive/040_genesis_ongoing) · [Checker](code/check_h3_pin.py) · [Frozen blob list](code/h3_origin_main_5d948832.lstree).
 
 ## The 25 manuscripts and research notes
 
@@ -178,8 +178,8 @@ These 22 SVG files live in this documentation tree. They are schematics for the 
 
 ## Neighbouring education trees
 
-- [`../../001_genesis/README.md`](../../001_genesis/README.md)
-- [`../../002_s_n/README.md`](../../002_s_n/README.md)
-- [`../../003_minimal_symbol_system_n_mssn/README.md`](../../003_minimal_symbol_system_n_mssn/README.md)
-- [`../../030_the_symbol_game_proposal_fidelity_protocol_pfp/README.md`](../../030_the_symbol_game_proposal_fidelity_protocol_pfp/README.md)
+- [`../primitives/README.md`](../primitives/README.md)
+- [`../../002_sn/README.md`](../../002_sn/README.md)
+- [`../../003_mssn/README.md`](../../003_mssn/README.md)
+- [`../../9_omega_engine_documentation/004_oepfp/README.md`](../../9_omega_engine_documentation/004_oepfp/README.md)
 - [`../../8_witnessed_difference_programme/README.md`](../../8_witnessed_difference_programme/README.md)

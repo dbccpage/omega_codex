@@ -60,7 +60,7 @@ they are not fresh QM test results. The five included Lean toolchain files all
 declare Lean 4.35.0, which is not a claim that those packages were rebuilt here.
 
 Upstream reproduction commands still use the upstream folder layout.
-The [Genesis grammar checker](004_u1_genesis/primitives/code/check_genesis.py) uses the same in-repository recognizer as the Pre-Genesis strand. The [three Genesis Ongoing notebooks](004_u1_genesis/reading_notes/curriculum/README.md) read the selected XRY examples from the numbered archive. The [whole-edition checker](004_u1_genesis/reading_notes/code/check_h3_pin.py) belongs to its recorded upstream layout. The teaching copy of the ongoing project contains later edits.
+The [Genesis grammar checker](004_u1_genesis/primitives/code/check_genesis.py) uses the same in-repository recognizer as the Pre-Genesis strand. The [three Genesis Ongoing notebooks](004_u1_genesis/reading_notes/curriculum/README.md) read the selected XRY examples from the numbered archive. The [whole-edition checker](004_u1_genesis/reading_notes/code/check_h3_pin.py) compares the teaching mirror with the frozen H3 edition. For an exact match, point it at a clean checkout of the recorded H3 commit with `--root`.
 
 For historical replay, use a separate, complete upstream checkout at the exact
 source commit above, follow its

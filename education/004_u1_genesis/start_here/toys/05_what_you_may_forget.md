@@ -66,6 +66,6 @@ The "minimum" of step 6, stated as the Lean file states it: the **task** is to m
 ## Where this lives
 - [docs/zero_equivalence.md](../../../../dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md)
 - [lean4/ZeroEquivalence.lean](../../../../lean4/ZeroEquivalence.lean)
-- [Rust zero-equivalence models](../../../../code/rust/checks/checks_g10/src/zero_equivalence_models.rs) (independent finite check of the four cases)
+- [Rust zero-equivalence models](../../../../code/rust/checks/checks_g10/zero_equivalence_models.rs) (independent finite check of the four cases)
 - [lean4/MinimalSeparation.lean](../../../../lean4/MinimalSeparation.lean)
 - [dag/derivation_dag.json](../../../../dag/derivation_dag.json) (DER-05 to DER-08, DER-24)

@@ -8,9 +8,9 @@
 - [`Genesis Grammar Specification`](../grammar/genesis.ebnf)
 - [`001_genesis Strand Reference`](../README.md)
 - [`Genesis Source Account & Reading Guide`](../reading_guide.md)
-- [`Pre-Genesis Wire Rewriting Strategies`](../../../000_pre_genesis/rewriting/rewriting_strategies_pregen_wire.md)
-- [`S(n) Wire Rewriting Strategies`](../../../002_s_n/rewriting/rewriting_strategies_sn_wire.md)
-- [`MSS-N Wire Rewriting Strategies`](../../../003_minimal_symbol_system_n_mssn/rewriting/rewriting_strategies_mssn_wire.md)
+- [`Pre-Genesis Wire Rewriting Strategies`](../../../001_pregenesis/rewriting/rewriting_strategies_pregen_wire.md)
+- [`S(n) Wire Rewriting Strategies`](../../../002_sn/rewriting/rewriting_strategies_sn_wire.md)
+- [`MSS-N Wire Rewriting Strategies`](../../../003_mssn/rewriting/rewriting_strategies_mssn_wire.md)
 
 ---
 

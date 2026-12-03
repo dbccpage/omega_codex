@@ -89,5 +89,5 @@ The square with a supplied mask of editable edges is [DER-342](../../../../atlas
 - [lean4/WitnessedDifference/DiscreteGaussBonnet.lean](../../../../lean4/WitnessedDifference/DiscreteGaussBonnet.lean)
 - [docs/wdp_relative_holonomy_bridge.md](../../../../dag/derivations/06_wdp/notes/wdp_relative_holonomy_bridge.md)
 - [docs/wdp_relative_phase_witness.md](../../../../dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md)
-- [Archived Local Green, Global Red papers](../../../../atlas/archive/040_lggr/README.md)
+- [Archived Local Green, Global Red papers](../../../../atlas/archive/005_local_green_global_red_lggr/README.md)
 - [dag/derivation_dag.json](../../../../dag/derivation_dag.json) (DER-15, DER-121, DER-155, DER-192, DER-195)

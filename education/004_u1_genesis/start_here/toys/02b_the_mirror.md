@@ -39,7 +39,7 @@ The project builds two small models, with the same two presentations in each. In
 | If an interface can decode, it must give equal answers whenever it gives equal observations. | PROVED | `decoding_requires_fiber_constancy`, same file |
 | With an extra observation (needs decidable equality on its values), decoding works exactly when the extra differs between the models. | PROVED | `extra_observation_completion`, `decodes_iff_fiber_constant`, same file |
 | A constant extra observation fails. Supplying the target answer itself works, as an oracle. | PROVED | `constant_extra_fails`, `target_bit_extra_suffices`, same file |
-| For the four yes/no extras, two separate the models. The finite enumeration agrees. | ARGUED | [Rust enumeration](../../../../code/rust/checks/checks_g10/src/mirror_models.rs) |
+| For the four yes/no extras, two separate the models. The finite enumeration agrees. | ARGUED | [Rust enumeration](../../../../code/rust/checks/checks_g10/mirror_models.rs) |
 | Decidable equality on observations, and the extra channel handed over as data, are taken on purpose. | ADMITTED | `dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md` |
 | What permitted interaction could supply the extra observation, and what would count as "obtained internally". | OWED | stated as the next discussion in `dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md`; no OWE id read |
 
@@ -76,7 +76,7 @@ Read the current [DER-04 entry](../../../../atlas/atlas_claim_ledger.md#der-04) 
 
 - [Mirror non-identification](../../../../dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md)
 - [MirrorNonIdentification.lean](../../../../lean4/MirrorNonIdentification.lean)
-- [Finite Rust enumeration](../../../../code/rust/checks/checks_g10/src/mirror_models.rs)
+- [Finite Rust enumeration](../../../../code/rust/checks/checks_g10/mirror_models.rs)
 - [Receipt](../../../../dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json)
 - [Derivation graph (DER-04)](../../../../dag/derivation_dag.json)
 - Previous page: [Two things, no names](02_two_things_no_names.md)

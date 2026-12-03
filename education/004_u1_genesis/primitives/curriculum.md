@@ -8,8 +8,8 @@ minutes). Genesis here means the external `19L57G1` study, pinned at
 in that repository, not in this one; this strand teaches what the sealed study
 established and labels everything else.
 
-**Prerequisite:** [`000_pre_genesis`](../../000_pre_genesis/curriculum.md).
-**Next strand:** [`002_s_n`](../../002_s_n/README.md).
+**Prerequisite:** [`000_pre_genesis`](../../001_pregenesis/curriculum/README.md).
+**Next strand:** [`002_s_n`](../../002_sn/README.md).
 **Main reading:** [`reading_guide.md`](reading_guide.md), [`levels/README.md`](levels/README.md),
 [`genesis.md`](genesis.md) sections up to "Axiom Census". Line references to
 19L57G1 are to `paper/paper.md` and `lean4/Derivation/*.lean` at the sealed tag.
