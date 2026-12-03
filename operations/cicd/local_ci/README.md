@@ -30,8 +30,8 @@ also watch their own Lean sources and current receipts.
 S4 runs a real Lean netlist comparison and synthetic host/firmware-state tests;
 the separate firmware gate links the actual Arm binary. Neither flashes a
 device. The S4 setup installs the Arm target and fills the pinned Cargo cache
-once. The gates read the S3 and S4 Lean receipts and the source-bound firmware bundle
-from the [MUB math workspace edition](../receipts/mub_math_workspace/).
+once. The gates read the [S3 and S4 Lean receipts](../receipts/mub_lean_layout/).
+S4 also checks the [firmware bundle and its build inputs](../receipts/mub_math_workspace/firmware/).
 Other execution of mutation suites, receipt replays, and Rust check suites is opt-in.
 
 ```powershell
