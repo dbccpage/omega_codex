@@ -25,10 +25,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Off-image retraction for S_n: old_image_base', nonDescent_iff_off_image (PFP-57) Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), PFP-57. A check exists (education/002_sn/lean4/SnOffImage.lean (outside lean4/; no node)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "339062b5831efd756252ec29b8c1631d097b506398c2cbbe5effe17a411d7eee",
+  "statement_sha256": "6bdea7d22aacd33f9b93e204e34bdaf0a1424d1ff9ecc4d1ecacabcf2bf582f7",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -37,7 +37,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "symmetric-group-old-image-retraction-and-off-image-refusal",
       "role": "primary",
-      "statement_sha256": "339062b5831efd756252ec29b8c1631d097b506398c2cbbe5effe17a411d7eee",
+      "statement_sha256": "6bdea7d22aacd33f9b93e204e34bdaf0a1424d1ff9ecc4d1ecacabcf2bf582f7",
       "system": "MSC2020"
     },
     {
@@ -46,7 +46,7 @@
       "label": "Formal languages and automata",
       "review_slug": "symmetric-group-old-image-retraction-and-off-image-refusal",
       "role": "secondary",
-      "statement_sha256": "339062b5831efd756252ec29b8c1631d097b506398c2cbbe5effe17a411d7eee",
+      "statement_sha256": "6bdea7d22aacd33f9b93e204e34bdaf0a1424d1ff9ecc4d1ecacabcf2bf582f7",
       "system": "MSC2020"
     },
     {
@@ -55,13 +55,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "symmetric-group-old-image-retraction-and-off-image-refusal",
       "role": "secondary",
-      "statement_sha256": "339062b5831efd756252ec29b8c1631d097b506398c2cbbe5effe17a411d7eee",
+      "statement_sha256": "6bdea7d22aacd33f9b93e204e34bdaf0a1424d1ff9ecc4d1ecacabcf2bf582f7",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The named S_n declarations characterize the old image and refusal of descent outside it on the supplied retraction.",
-    "reviewed_statement_sha256": "339062b5831efd756252ec29b8c1631d097b506398c2cbbe5effe17a411d7eee",
+    "reviewed_statement_sha256": "6bdea7d22aacd33f9b93e204e34bdaf0a1424d1ff9ecc4d1ecacabcf2bf582f7",
     "slug": "symmetric-group-old-image-retraction-and-off-image-refusal",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

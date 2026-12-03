@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -38,7 +38,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "OWED: for every odd prime p and every function c on Z/p, if the shift-invariant kernel z^(c(y - x)) keeps mass in Z[zeta_p] (characteristic zero), then c(d) = a d^2 + b d + e with a not 0 mod p. DER-11500 carries the forward direction in Lean and checks the converse by census at p = 3, 5, 7 only. The converse is a known theorem on planar functions over prime fields (Gluck 1990; Ronyai and Szonyi 1989; Hiramine 1989; Theorem 2.2 of Minami and Nakagawa 2008), cited and not checked here. Reading mass keeping as 'all counts equal' needs Phi_p to be the minimal polynomial of zeta_p, which fails in a finite field (F_11, z = 3). Owed: a Lean statement, or a record of why the cited theorem is enough for the dynamics milestone. Reconstruction: The polynomial of shift histogram counts equals the prime cyclotomic polynomial. Each nonzero difference is a permutation. The cited prime-field classification then gives exactly the nondegenerate quadratics. The written import route satisfies this obligation.",
   "statement_sha256": "11f49d6be35955f0676e924909b8fa3a3963c7eb81f8bcd5e2277c6471391134",

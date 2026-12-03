@@ -124,7 +124,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "583b3a135c8930c25ff11e281b60de32dcca4ce976a2983e6e6e289ccacd42c8",
+      "content_sha256": "2531a7c78be0bef3bb52695fb4e8bf836db00b0e8da859f1087fc96b1f61516e",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/02_glossary.md",
       "role": "document_reference"
@@ -191,7 +191,7 @@
     "OQ-07",
     "RT-11"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean/OmegaCodex/Core.lean: on a declared repeat-free sector list, a cost that is disjoint-support additive, nonnegatively homogeneous, and sign-symmetric equals the counting cost with weights read off single cuts (counting_cost_forced, cost_head, decompose), and weights are equal along any cost-preserving relabeling (weight_equal_along_relabeling); a probe within the declared weights never reads more than the counting cost on a sector list (sector_bound, pairingOn_le_costOn) and on two sectors (pairing_le_countCost); the two-sector counting account with stagings (1, 0), (0, 1) and probes (1, 1), (1, -1) has correlators (1, 1, 1, -1), readout sum 4, basis defect +4, nonnegative normalized tables with both marginals 1/2 (pr_correlators, pr_account_reaches_four, basis_defect_four, prob4_nonneg, prob4_normalized, prob4_marginal_left, prob4_marginal_right), and its comparison changes the total cost pair-dependently (comparison_changes_total); (1, 0) is independent of (1, -1) for every rational multiple while the reverse fails at a = -1, b = 1, (1, 0) is read at full cost by the family (1, s) and (1, -1) by one probe only (e1_independent_of_fminus, fminus_not_independent_of_e1, e1_certificate_family, fminus_certificate_unique); nonnegative pairs are self-dual and split with zero pairing (nonneg_pairs_self_dual, nonneg_pair_splits); an additive, sign-respecting, cost-preserving map of the two-sector counting account sends the two unit stagings to one of the eight signed permutation pairs (signed_permutation_of_counting_invariant, counting_symmetries_are_signed_permutations); the counting cost doubles under the double map and the counting capacity scales by 4 (countCost_double, countCapacity_doubling); the third-order sum of iabs vanishes on nonnegative values (iabs_third_order_sum_zero). Declared: the sector list, the three cost laws, the probe bound, the readout prescription prob4.",
   "statement_sha256": "4084daf7958c45f0240becb522152fd194540dd351c571435e6fb1d76f287e6a",

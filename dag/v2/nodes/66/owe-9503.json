@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -33,7 +33,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-11512. OWED (milestone 5.4): for K(y, x) = z^(alpha(x)(x - y)^2) on Z/p with z of exact order p, show that the distinct rows pair to zero iff alpha is constant mod p and not divisible by p, at every odd prime. DER-11506 settles the row-indexed coefficient alpha(y) in Lean; the destination-indexed census gives p - 1 of p^p at p = 3, 5, 7 in Rust only (code/rust/src/checks/checks_g07/tests/test_site_cost.rs). The row pair is then a sum of z^(alpha(x)(y' - y)(2x - y - y')), not a single quadratic Gauss sum, so the route of DER-11506 does not apply directly.",
   "statement_sha256": "04e5894db95f10bae519f8f6ccc8d74d5b1a3899668bcc8eefca1350fb8ac3e1",

@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
+      "content_sha256": "f268d0728f047c0f89df997e8d53bbca2221f6bfe0f899af0143c2a56df3a00d",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Synthetic async defect notes and vacuous async corollaries are not restated as a transport law. The choice-bearing archive variant is not ported; the report-grounded part remains at DER-154, and the remainder stays owed.",
   "statement_sha256": "14b49d0957ab6a695060cc3b2bed1f7cd958b829dced684d99cc957158be34c0",
