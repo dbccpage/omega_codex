@@ -21,7 +21,8 @@ from apps.codex_search.pg_library.ingest import (
     embed_texts_with_provider,
     normalize_pg_uri,
 )
-from apps.codex_search.pg_library.unified_search import PINNED_MODEL
+
+PINNED_MODEL = "BAAI/bge-small-en-v1.5"
 
 ROOT = Path(__file__).resolve().parents[3]
 SCHEMA_PATH = Path(__file__).with_name("omega_library_v2.sql")
