@@ -68,6 +68,23 @@ def compare_generators(left, right):
     return "all digits agree", (first[state], len(first) - first[state])
 
 
+def fixture_spin(sites, occupied):
+    """Identify doubled spin from the rank-18 symmetric amplitudes, before the geometric join."""
+    states = range(1 << sites)
+    amplitudes = [int(w.bit_count() == occupied) for w in states]
+    bits = [1 << i for i in range(sites)]
+    raised = [sum(amplitudes[w ^ bit] for bit in bits if w & bit) for w in states]
+    transformed = []
+    for w in states:
+        weight = 2 * w.bit_count() - sites
+        lower_raise = sum(raised[w ^ bit] for bit in bits if not w & bit)
+        transformed.append(4 * lower_raise + weight * (weight + 2) * amplitudes[w])
+    labels = [d for d in range(sites + 1)
+              if all(q == d*(d+2)*a for q, a in zip(transformed, amplitudes))]
+    require(any(amplitudes) and len(labels) == 1, "fixture has no unique spin")
+    return labels[0]
+
+
 def crossing(geom, event, labels, spin, edges, *, reverse=False):
     """Single transverse cut in a binary side model with independent event labels."""
     require(
@@ -195,7 +212,9 @@ def discrete_controls():
         compare_generators(chain, chain) == ("all digits agree", (64, 1)),
         "repeated pair",
     )
-    geom, labels = {"A": (-1, 1), "B": (-1, 1)}, {"A": 6, "B": 1}
+    geom = {"A": (-1, 1), "B": (-1, 1)}
+    labels = {"A": fixture_spin(6, 3), "B": fixture_spin(1, 1)}
+    require(labels == {"A": 6, "B": 1}, "rank-18 fixture spin")
     for e, spin in labels.items():
         for mid in (-1, 1):
             require(
