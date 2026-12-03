@@ -1,7 +1,7 @@
 //! 5-input NAND circuit counting bounds and exact truth-table DAG enumeration (`HYP-A-M3`).
 //!
 //! Task: verify exact counting bounds on well-formed `n`-input `s`-gate 2-input NAND circuits
-//! matching `fm/lean/math/Computation/CircuitCounting.lean` and
+//! matching `fm/lean/Math/Computation/CircuitCounting.lean` and
 //! `lean4/OmegaCodex/WitnessedPackageComposition.lean`, and enumerate the exact set `F_{5, s}`
 //! of 5-input Boolean truth tables realizable with at most `s <= 4` 2-input NAND gates.
 //!
@@ -182,9 +182,9 @@ fn enumerate_nand_realizable_up_to_4(n: usize) -> ([usize; 5], HashSet<u32>) {
 #[test]
 fn circuit_counting_lean_anchors_present_and_clean() {
     let root = workspace_root();
-    let cc_path = root.join("fm/lean/math/Computation/CircuitCounting.lean");
+    let cc_path = root.join("fm/lean/Math/Computation/CircuitCounting.lean");
     let wpc_path = root.join("lean4/OmegaCodex/WitnessedPackageComposition.lean");
-    let cc_src = std::fs::read_to_string(&cc_path).expect("read fm/lean/math/Computation/CircuitCounting.lean");
+    let cc_src = std::fs::read_to_string(&cc_path).expect("read fm/lean/Math/Computation/CircuitCounting.lean");
     let wpc_src = std::fs::read_to_string(&wpc_path)
         .expect("read lean4/OmegaCodex/WitnessedPackageComposition.lean");
 
@@ -192,7 +192,7 @@ fn circuit_counting_lean_anchors_present_and_clean() {
     let wpc_code = strip_lean_comments(&wpc_src);
 
     for (label, code) in [
-        ("fm/lean/math/Computation/CircuitCounting.lean", &cc_code),
+        ("fm/lean/Math/Computation/CircuitCounting.lean", &cc_code),
         ("lean4/OmegaCodex/WitnessedPackageComposition.lean", &wpc_code),
     ] {
         assert!(!contains_lean_anchor(code, "sorry"), "{label} contains sorry");
@@ -211,7 +211,7 @@ fn circuit_counting_lean_anchors_present_and_clean() {
     ] {
         assert!(
             contains_lean_anchor(&cc_code, anchor),
-            "fm/lean/math/Computation/CircuitCounting.lean missing `{anchor}`"
+            "fm/lean/Math/Computation/CircuitCounting.lean missing `{anchor}`"
         );
     }
 
