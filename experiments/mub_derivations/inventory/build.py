@@ -334,7 +334,11 @@ def lean_map(revision):
         "CenterLocus.lean": "new module; the Rust census supplies the rank hypotheses",
         "FramePotential.lean": "new module; the Rust census supplies the ensemble potential",
     }
-    certificate_roles = {
+    module_roles = {
+        "DimensionTenStabilizer.lean": "dimension-10 antiunitary Clifford stabilizer identities over Z[i, omega_5] and rational fixed-locus half-dimension",
+        "ExceptionalCorners.lean": "exceptional 800-corner R-invariant F6 vs Tao separation over Z[omega_6]",
+        "OpenAIFiniteBridge.lean": "finite OpenAI Entry 266/179 bridges, constructive N(6)>=3 over Z[zeta_6], Tao countermodel, and Terms wrappers",
+        "TwoCirculant.lean": "moved and extended with odd-dilation and Jaswal Appendix A.2 algebraic bridges",
         "CenterGramBridge.lean": "center Gram margin from supplied conditioning and preimage bounds",
         "IsolatedLocus.lean": "equality count from supplied rank, evaluation and orbit bounds",
         "IsolatedWall.lean": "isolated wall, exact witness arithmetic and mixed-state control",
@@ -349,10 +353,10 @@ def lean_map(revision):
         current = file.relative_to(ROOT).as_posix()
         if file.name in relocated:
             rows.append(("lean4/MUB/" + file.name, current, digest, "active Omega MUB library",
-                         "moved; original module name retained"))
+                         module_roles.get(file.name, "moved; original module name retained")))
         else:
             original = "fm/lean/mub/MUB/" + file.name if file.name in first_edition else current
-            note = first_edition.get(file.name) or certificate_roles.get(file.name, "registered MUB library module")
+            note = first_edition.get(file.name) or module_roles.get(file.name, "registered MUB library module")
             rows.append((original, current, digest, "active Omega MUB library", note))
     oracle = form / "Tests" / "CubeFibersOracle.lean"
     current = oracle.relative_to(ROOT).as_posix()

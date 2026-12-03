@@ -2148,7 +2148,7 @@ mod tests {
     fn whole_domain_search_and_replay() {
         let eps = default_eps_cert();
         let cert_path = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .join("../../../../fm/lean/MUBN6Full/certs/dita_torus_global_cover.json");
+            .join("../../../../fm/lean/MUB/MUBN6Full/certs/dita_torus_global_cover.json");
 
         // Verify the emitted certificate on disk if present; otherwise generate fresh.
         if cert_path.exists() {

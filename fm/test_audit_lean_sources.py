@@ -167,16 +167,62 @@ class CosmosAuditTests(unittest.TestCase):
     def test_isolated_mub_sources_must_match_their_own_lake_roots(self):
         with tempfile.TemporaryDirectory() as tmp:
             package = Path(tmp) / "fm/lean"
-            isolated = package / "MUBN6Full"
+            isolated = package / "MUB" / "MUBN6Full"
             isolated.mkdir(parents=True)
             (isolated / "lakefile.toml").write_text('[[lean_lib]]\nname = "Example"\n')
             with self.assertRaisesRegex(ValueError, "Example.lean"):
                 check_nested_sources(package)
             (isolated / "Example.lean").touch()
             check_nested_sources(package)
-            (isolated / "Extra.lean").touch()
+            extra = isolated / "Extra.lean"
+            extra.touch()
             with self.assertRaisesRegex(ValueError, "Extra.lean"):
                 check_nested_sources(package)
+            extra.unlink()
+            stray = package / "MUBN6Full" / "Example.lean"
+            stray.parent.mkdir(parents=True)
+            stray.touch()
+            with self.assertRaisesRegex(ValueError, "MUBN6Full/Example.lean"):
+                check_nested_sources(package)
+
+    def test_isolated_root_must_be_buildable_in_its_own_library(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp) / "fm/lean"
+            isolated = package / "MUB/MUBN6Full"
+            isolated.mkdir(parents=True)
+            (isolated / "Example.lean").touch()
+            manifest = isolated / "lakefile.toml"
+            manifest.write_text('[[lean_lib]]\nname = "Example"\nglobs = []\n')
+            with self.assertRaisesRegex(ValueError, "cannot build its declared root Example"):
+                check_nested_sources(package)
+            manifest.write_text('[[lean_lib]]\nname = "Example"\n')
+            check_nested_sources(package)
+            manifest.write_text('srcDir = "Sources"\n[[lean_lib]]\nname = "Example"\n')
+            with self.assertRaisesRegex(ValueError, "Unexpected nested sources"):
+                check_nested_sources(package)
+            (isolated / "Sources").mkdir()
+            (isolated / "Example.lean").rename(isolated / "Sources/Example.lean")
+            check_nested_sources(package)
+
+    def test_core_library_globs_cannot_claim_a_nested_mathlib_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            package = root / "fm/lean"
+            isolated = package / "MUB/MUBN6Full"
+            isolated.mkdir(parents=True)
+            (isolated / "Smoke.lean").touch()
+            (isolated / "lakefile.toml").write_text('[[lean_lib]]\nname = "Smoke"\n')
+            for manifest, directory in [(root / "lakefile.toml", "fm/lean"), (package / "lakefile.toml", ".")]:
+                with self.subTest(manifest=manifest):
+                    library = f'[[lean_lib]]\nname = "Shadow"\nsrcDir = "{directory}"\nroots = []\n'
+                    manifest.write_text(library + 'globs = ["MUB.*"]\n')
+                    with self.assertRaisesRegex(ValueError, r"Shadow claims isolated source .* as MUB\.MUBN6Full\.Smoke"):
+                        check_nested_sources(package)
+                    # The same wildcard under a different source directory owns a different file.
+                    manifest.write_text(library.replace(f'srcDir = "{directory}"', 'srcDir = "Elsewhere"')
+                                        + 'globs = ["MUB.*"]\n')
+                    check_nested_sources(package)
+                    manifest.unlink()
 
     def test_flat_mub_pairing_matches_its_published_import(self):
         with tempfile.TemporaryDirectory() as tmp:
