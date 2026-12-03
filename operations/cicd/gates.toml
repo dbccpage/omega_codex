@@ -40,7 +40,7 @@ why = "rust_build compiles libraries and binaries, not integration tests. This c
 id = "lean_build"
 disposition = "REQUIRED"
 run = ["lake", "build"]
-paths = ["lean4/**", "fm/lean/Math/DitaTorus.lean", "fm/lean/Math/BornObserver/**", "fm/lean/Math/CompositionalAssurance/**", "fm/lean/Math/Computation/**", "fm/lean/Math/DitaTorus/**", "fm/lean/Math/FiniteToContinuum/**", "fm/lean/Math/NumberTheory/**", "fm/lean/Math/ProjectionObstruction/CAQD/**", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
+paths = ["lean4/**", "fm/lean/Math/DitaTorus.lean", "fm/lean/Math/BornObserver/**", "fm/lean/Math/CompositionalAssurance/**", "fm/lean/Math/Computation/**", "fm/lean/Math/DitaTorus/**", "fm/lean/Math/FiniteToContinuum/**", "fm/lean/Math/NumberTheory/**", "fm/lean/Math/PhaseKernels/**", "fm/lean/Math/ProjectionObstruction/CAQD/**", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
 timeout = 3600
 why = "Every default Lean target builds with the pinned toolchain (lean-toolchain); incremental via .lake."
 
@@ -104,7 +104,7 @@ why = "Execute the finite language, independent set oracle, 50,176 C5 lowering/v
 id = "autop_s3"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s2", "--test", "s3_conformance", "--", "--include-ignored", "--test-threads=1"]
-paths = ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/AutoP/AutoPFinite/**", "lean4/AutoP/AutoPFiniteCensus.lean", "lean4/AutoP/AutoPFiniteCore.lean", "lean4/WitnessedDifference/**", "lean4/PricedObservation.lean", "dag/derivations/integration/omega_products_2026-11-13/s3/**", "dag/derivations/integration/omega_products_2026-11-13/s4/**", "operations/cicd/receipts/math_placements/compositional_assurance/s3_lean_receipt.json"]
+paths = ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/AutoP/AutoPFinite/**", "lean4/AutoP/AutoPFiniteCensus.lean", "lean4/AutoP/AutoPFiniteCore.lean", "lean4/WitnessedDifference/**", "lean4/PricedObservation.lean", "dag/derivations/integration/omega_products_2026-11-13/s3/**", "dag/derivations/integration/omega_products_2026-11-13/s4/**", "operations/cicd/receipts/phase_kernels_math/s3_lean_receipt.json"]
 timeout = 1200
 why = "Build the selected Lean core, execute it against parsed/normalized Rust programs, audit current theorem statements/axioms and source-bound receipt, and reject semantic definition mutants. Explicitly enables the Lean test; does not depend on another gate's cache or order."
 
@@ -112,7 +112,7 @@ why = "Build the selected Lean core, execute it against parsed/normalized Rust p
 id = "atpu_s4"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_atpu_c5", "--", "--include-ignored", "--test-threads=1"]
-paths = ["code/rust/atpu/atpu_c5/**", "code/rust/atpu/atpu_c5_protocol/**", "code/rust/atpu/atpu_c5_firmware/**", "code/rust/autop/autop_s1/**", "code/rust/autop/autop_s2/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/Atpu/**", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv", "dag/derivations/integration/omega_products_2026-11-13/s4/**", "operations/cicd/receipts/math_placements/compositional_assurance/s4_circuit_lean_receipt.json", "operations/cicd/receipts/mub_math_workspace/firmware/**"]
+paths = ["code/rust/atpu/atpu_c5/**", "code/rust/atpu/atpu_c5_protocol/**", "code/rust/atpu/atpu_c5_firmware/**", "code/rust/autop/autop_s1/**", "code/rust/autop/autop_s2/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/Atpu/**", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv", "dag/derivations/integration/omega_products_2026-11-13/s4/**", "operations/cicd/receipts/phase_kernels_math/s4_circuit_lean_receipt.json", "operations/cicd/receipts/mub_math_workspace/firmware/**"]
 timeout = 1200
 why = "Run the bounded protocol, synthetic GPIO host/evidence tests, distributed firmware source/image consistency, actual Lean circuit census, generated netlist proof, axiom/source audit and semantic wiring mutants. No device is opened or physically tested."
 

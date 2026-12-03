@@ -21,7 +21,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -51,7 +51,7 @@
   "research_map_refs": [
     "N26"
   ],
-  "revision": 8,
+  "revision": 9,
   "schema_version": "2.0.0",
   "statement": "Three statements of the Omega Engine synthesis of 2026-11-16 (document 02, sections 3 and 4) are written by hand there and are carried here only on fixtures. Setting: a finite directed multigraph, an integer edge load, repair by a vertex potential, cost the sum of absolute residuals with unit weights. (a) Counting rule: the least cost is the largest value y.w over the edge labellings y with entries in {-1, 0, 1} that are conserved at every vertex and whose zero edges contain no cycle, and no such labelling can be left out. DER-11030 carries the counts on five graphs and the case of sign lists; Rust agrees on ten graphs and on small loads. (b) Cycle-disjointness criterion: the balanced residual has least cost for every load exactly when every edge lies on at most one cycle. DER-11020 carries one graph on each side. (c) Spanning-forest lemma: some least-cost potential has zero residual on a spanning forest, so an integer load has an integer least-cost potential. Owed: state each in Lean or Rust for every finite graph and register it, or record why it is not needed. Finite checks on 771 simple graphs and 236 multigraphs exist outside this repository. Reconstruction: The proof characterizes each vertex of the circulation polytope, establishes the cactus criterion for the balanced projection, and establishes existence of an integral spanning-forest minimizer. Rust implements the structural criterion and the minimum for arbitrary finite directed multigraphs.",
   "statement_sha256": "2c3e8b811bf7a70e69a89f5fb0c639a075a8243fa32750ebbb85e90f1117e5a3",

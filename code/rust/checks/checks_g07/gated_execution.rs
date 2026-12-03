@@ -201,7 +201,7 @@ pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
     }
 }
 
-const CURRENT_RECEIPT_EDITION: u8 = 19;
+const CURRENT_RECEIPT_EDITION: u8 = 20;
 
 fn new_current_receipt_path(check: &str, root: &Path) -> PathBuf {
     root.join(RECEIPT_DIR).join("current").join(format!("v{CURRENT_RECEIPT_EDITION}")).join(format!("{}.json", stem(check)))
@@ -299,9 +299,9 @@ pub fn lean_import_closure_files(root: &Path, module: &str) -> Vec<String> {
 
 fn current_f2_manifest(check: &str) -> Option<String> {
     let (edition, family) = match check {
-        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => (14, "f2_fundamental_calculus"),
-        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs" => (14, "f2_dyadic_schedules"),
-        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => (15, "f2_score_bounds"),
+        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => (15, "f2_fundamental_calculus"),
+        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs" => (15, "f2_dyadic_schedules"),
+        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => (16, "f2_score_bounds"),
         _ => return None,
     };
     Some(format!("dag/v2/receipts/f2_replay_sources/v{edition}/{family}.json"))

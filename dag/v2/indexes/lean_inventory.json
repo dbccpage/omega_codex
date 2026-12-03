@@ -5825,7 +5825,7 @@
     ],
     "module": "PhaseKernels.CayleyStep",
     "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/cayley_step/evidence/lean.json",
-    "source": "lean4/PhaseKernels/CayleyStep.lean",
+    "source": "fm/lean/Math/PhaseKernels/CayleyStep.lean",
     "theorems_checked": 41
   },
   {
@@ -6245,7 +6245,7 @@
     ],
     "module": "PhaseKernels.QiMatrixCayley",
     "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/qi_matrix_cayley/evidence/lean.json",
-    "source": "lean4/PhaseKernels/QiMatrixCayley.lean",
+    "source": "fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
     "theorems_checked": 56
   },
   {
