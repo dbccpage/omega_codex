@@ -27,7 +27,7 @@
       ]
     },
     {
-      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -36,7 +36,7 @@
       "kind": "local_disk",
       "role": "document_reference",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md",
-      "content_sha256": "74eb7bddaf76c5459fa036dede40a50d443243c0eda3dcf5d2d1fdbf293cdfeb"
+      "content_sha256": "94b39207019fe1712e0ee15c58992c4c823cfd31fc8f196edb9734fd28dac8b4"
     }
   ],
   "bucket": "DERIVED",
@@ -61,7 +61,7 @@
     "N01",
     "N24"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Seven binary stacks suffice to prepare c times (length(x)+1) to the power d in unary credits while keeping the input and witness. Induction on the fixed exponent supplies a polynomial instruction bound and covers zero coefficient and zero exponent.",
   "statement_sha256": "d42a111dc6782138edbc2a8c6c355baa713b3e39872709053fcb58a095cbd79c",

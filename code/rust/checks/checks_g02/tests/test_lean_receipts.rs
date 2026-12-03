@@ -22,7 +22,7 @@ use checks_g02::lean_checker::{
     theorem_full_names, verify_receipt, ModuleConfig,
 };
 use checks_g02::tempdir::{copy_tree, TempDir};
-use codex_check_common::{read_json, repo_path, repo_root, sha256_hex};
+use codex_check_common::{read_json, recorded_lean_path, recorded_path, repo_path, repo_root, sha256_hex};
 use serde_json::{json, Value};
 use std::collections::{BTreeMap, BTreeSet};
 use std::path::Path;
@@ -45,6 +45,30 @@ fn closure_value(root: &Path, module: &str) -> Value {
 // ---------------------------------------------------------------------------------------
 // ReceiptTests
 // ---------------------------------------------------------------------------------------
+
+#[test]
+fn retired_lean_copy_cannot_supply_a_relocated_receipt() {
+    let scratch = TempDir::new("omega-relocated-lean-").unwrap();
+    let root = scratch.path();
+    let recorded = "lean4/Computation/SignedSumCount.lean";
+    let canonical = root.join("fm/lean/math/Computation/SignedSumCount.lean");
+    let retired = root.join(recorded);
+    std::fs::create_dir_all(retired.parent().unwrap()).unwrap();
+    std::fs::create_dir_all(canonical.parent().unwrap()).unwrap();
+    std::fs::write(&retired, b"-- original\n").unwrap();
+    std::fs::write(&canonical, b"-- changed\n").unwrap();
+    std::fs::write(root.join("lean4/ReceiptConsumer.lean"), b"import Computation.SignedSumCount\n").unwrap();
+
+    assert_eq!(recorded_path(root, &retired), canonical);
+    assert_eq!(recorded_lean_path(root, &recorded.replace('/', "\\")), canonical);
+    let closure = import_closure(root, "ReceiptConsumer");
+    assert_eq!(closure.get(recorded), Some(&sha256_hex(b"-- changed\n")));
+
+    std::fs::remove_file(&canonical).unwrap();
+    assert_eq!(recorded_path(root, recorded), canonical);
+    assert_eq!(recorded_lean_path(root, recorded), canonical);
+    assert!(!import_closure(root, "ReceiptConsumer").contains_key(recorded));
+}
 
 #[test]
 fn test_platform_text_and_dependency_order_do_not_change_contract() {
@@ -147,11 +171,21 @@ fn test_every_receipt_records_its_current_closure() {
     }
 }
 
+fn copy_lean_sources(root: &Path) {
+    copy_tree(&repo_path("lean4"), &root.join("lean4")).unwrap();
+    for name in ["Computation", "FiniteToContinuum", "BornObserver", "NumberTheory", "DitaTorus"] {
+        let rel = format!("fm/lean/math/{name}");
+        copy_tree(&repo_path(&rel), &root.join(&rel)).unwrap();
+    }
+    let entry = "fm/lean/math/DitaTorus.lean";
+    std::fs::copy(repo_path(entry), root.join(entry)).unwrap();
+}
+
 /// A fixture root with a copy of lean4/ in which TorsorAndOperations (imported by
 /// ProfilePreorderAndGenerator, not by BinaryCoding) has a trailing comment added.
 fn root_with_transitive_edit() -> TempDir {
     let tmp = TempDir::new("omega-closure-").unwrap();
-    copy_tree(&repo_path("lean4"), &tmp.path().join("lean4")).unwrap();
+    copy_lean_sources(tmp.path());
     let target = tmp.path().join("lean4/TorsorAndOperations.lean");
     let mut bytes = std::fs::read(&target).unwrap();
     bytes.extend_from_slice(b"\n-- transitive edit that still compiles\n");
@@ -192,6 +226,15 @@ mod with_dag_validator {
     #[test]
     fn test_unedited_repository_validates() {
         validate(&J::parse(&dag_text()).unwrap(), &Source::repo()).unwrap();
+    }
+
+    #[test]
+    fn retired_agda_document_cannot_supply_owe_350() {
+        let src = Source::repo()
+            .with_override("agda/README.md", b"retired location")
+            .with_missing("fm/agda/README.md");
+        let error = validate(&J::parse(&dag_text()).unwrap(), &src).unwrap_err();
+        assert_eq!(error, "Node OWE-350 references missing doc_ref: fm/agda/README.md");
     }
 
     #[test]
@@ -338,9 +381,13 @@ mod with_dag_validator {
     #[test]
     fn test_checker_and_validator_read_the_same_closure() {
         let root = repo_root();
+        let physical_sources = |paths: Vec<String>| {
+            paths.iter().map(|path| recorded_lean_path(&root, path)).collect::<BTreeSet<_>>()
+        };
         for config in modules().unwrap() {
-            let ours: Vec<String> = import_closure(&root, &config.module).into_keys().collect();
-            assert_eq!(ours, lean_import_closure_files(&root, &config.module), "{}", config.module);
+            let checked = import_closure(&root, &config.module).into_keys().collect();
+            let validated = lean_import_closure_files(&root, &config.module);
+            assert_eq!(physical_sources(checked), physical_sources(validated), "{}", config.module);
         }
     }
 }
@@ -509,7 +556,7 @@ fn make_temp_workspace() -> TempDir {
     for name in ["lean-toolchain", "lakefile.toml", "lake-manifest.json"] {
         std::fs::copy(repo_path(name), tmp.path().join(name)).unwrap();
     }
-    copy_tree(&repo_path("lean4"), &tmp.path().join("lean4")).unwrap();
+    copy_lean_sources(tmp.path());
     tmp
 }
 
@@ -532,7 +579,7 @@ fn run_mutation_cases(test: &str) {
         let expected = reviewed(&config);
         let reviewed_count = expected["theorems_checked"].as_i64().unwrap();
         let original = original_source(module);
-        let path = root.join(module_source_rel(module));
+        let path = recorded_lean_path(root, &module_source_rel(module));
         for variant in case["variants"].as_array().unwrap() {
             let context = format!("{module} {}", variant["label"].as_str().unwrap());
             std::fs::write(&path, mutated_source(&original, variant, &context)).unwrap();

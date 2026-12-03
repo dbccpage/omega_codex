@@ -99,7 +99,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -123,7 +123,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "The source replays bell_neg_mass_next20/replay_next20.py and papers_009_011/replay_papers_009_011.py, with its test test_papers_009_011.py, are ported to Rust in code/rust/src/cognitive_warfare: src/archived_lean.rs, src/papers_009_011.rs with its seven submodules, and the bins replay_bell_neg_mass_next20 and replay_papers_009_011; the bin replay_observer_context was changed to share src/archived_lean.rs. On 2026-11-17 the crate test code/rust/src/cognitive_warfare/tests/papers_009_011.rs passed its 23 tests and both bins exited 0. The Bell bin elaborates the archived BellNegMass.lean with Lean 4.35.0, and its fresh receipt equalled dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json. The papers bin's fresh Lean axiom output equalled the three committed axiom receipts, and its four suites equalled their committed JSON receipts. With no Python here, the source's Python-to-Rust cross-checks are replaced by these comparisons with committed receipts. The crate test is this node's Rust check; the two bins are not test files and are not Rust checks here. The DAG validator records a discharge only through a DERIVED node with Lean theorems, and no such node checks the port: the registered Lean of papers 009 to 014 at DER-10525 states other results, and the archived Lean that the papers bin replays is not registered in lean4/: it is elaborated with Lean 4.35.0, and two SituatedInquiry theorems use Classical.choice. So the node stays open.",
   "statement_sha256": "a134087287f89e5132a4929fe46235ce4becf71c01a2913cf9462aff8ef86f4c",

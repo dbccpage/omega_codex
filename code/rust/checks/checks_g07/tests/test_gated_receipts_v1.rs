@@ -68,6 +68,37 @@ fn status(root: &Path) -> Value {
     ge::classify(RS, &[node()], root)
 }
 
+#[test]
+fn rewriting_receipt_pairs_its_recorded_python_suite_with_the_current_rust_target() {
+    let root = codex_check_common::repo_root();
+    let check = "code/rust/checks/checks_g10/tests/test_rewriting_mutations.rs";
+    let receipt = root.join(ge::RECEIPT_DIR).join("test_rewriting_mutations.json");
+    let data: Value = serde_json::from_slice(&std::fs::read(receipt).unwrap()).unwrap();
+    assert_eq!(data["schema"], ge::RECEIPT_SCHEMA_V1);
+    assert_eq!(data["nodes"], json!(["DER-182"]));
+    let recorded = data["check"].as_str().unwrap();
+    assert_eq!(ge::python_suite_of(check, &root).as_deref(), Some(recorded));
+}
+
+#[test]
+fn current_check_layout_rejects_an_ambiguous_or_retired_only_target() {
+    let tmp = fixture();
+    let root = &tmp.0;
+    let current = "code/rust/checks/checks_fx/tests/test_fx_mutations.rs";
+    write(root, current, "");
+    assert_eq!(ge::python_suite_of(current, root), None);
+    std::fs::remove_file(root.join(RS)).unwrap();
+    assert_eq!(ge::python_suite_of(current, root).as_deref(), Some(PY));
+
+    let duplicate = "code/rust/checks/checks_fy/tests/test_fx_mutations.rs";
+    write(root, duplicate, "");
+    assert_eq!(ge::python_suite_of(current, root), None);
+    std::fs::remove_file(root.join(duplicate)).unwrap();
+    std::fs::remove_file(root.join(current)).unwrap();
+    write(root, RS, "");
+    assert_eq!(ge::python_suite_of(RS, root), None);
+}
+
 fn edit_receipt(root: &Path, f: impl FnOnce(&mut Value)) {
     let rel = format!("{}/test_fx_mutations.json", ge::RECEIPT_DIR);
     let mut r: Value = serde_json::from_str(&std::fs::read_to_string(root.join(&rel)).unwrap()).unwrap();

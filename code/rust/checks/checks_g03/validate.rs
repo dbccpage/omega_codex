@@ -572,8 +572,15 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
             }
         }
         for doc_rel in str_list(artifacts.g("doc_refs")).unwrap_or_default() {
-            if !memo.is_file(&doc_rel) {
-                return Err(format!("Node {nid} references missing doc_ref: {doc_rel}"));
+            // The preserved v1 OWE-350 cites the Agda directory before its move.
+            // Its v2 document locators name the current paths. This is an existence check.
+            let current = match (nid, doc_rel.as_str()) {
+                ("OWE-350", "agda/README.md") => "fm/agda/README.md",
+                ("OWE-350", "agda/ObserverIdentity.agda") => "fm/agda/ObserverIdentity.agda",
+                (_, path) => path,
+            };
+            if !memo.is_file(current) {
+                return Err(format!("Node {nid} references missing doc_ref: {current}"));
             }
         }
         // rust_modules: the Rust sources that carry the node's computation. Optional; when

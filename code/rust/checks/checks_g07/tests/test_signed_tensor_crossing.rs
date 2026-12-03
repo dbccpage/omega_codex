@@ -1428,7 +1428,7 @@ open Lean Elab Command
     ) {
         let root = repo_root();
         assert_eq!(
-            sha256_file("lean4/Computation/SignedSumCount.lean").expect("SignedSumCount sha256"),
+            sha256_file("fm/lean/math/Computation/SignedSumCount.lean").expect("SignedSumCount sha256"),
             PINNED_SIGNED_SUM_COUNT_SHA256
         );
         let before_hashes: Vec<String> = custody_rels
@@ -1597,15 +1597,15 @@ fn test_fi16_live_axiom_and_bypass_census_on_m2_lean_modules() {
 
     lean_gate_parity::verify_module_gate(
         &root,
-        "lean4/Computation/SignedTensorCrossing.lean",
+        "fm/lean/math/Computation/SignedTensorCrossing.lean",
         "Computation/SignedTensorCrossing.olean",
         "Computation.SignedTensorCrossing",
         259,
         1_882,
         &[
-            "lean4/Computation/SignedTensorCrossing.lean",
-            "lean4/Computation/SignedSumCount.lean",
-            "lean4/Computation/CountDerivLowerBounds.lean",
+            "fm/lean/math/Computation/SignedTensorCrossing.lean",
+            "fm/lean/math/Computation/SignedSumCount.lean",
+            "fm/lean/math/Computation/CountDerivLowerBounds.lean",
             "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
         ],
     );

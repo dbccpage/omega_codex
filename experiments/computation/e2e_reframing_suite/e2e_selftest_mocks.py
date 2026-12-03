@@ -523,7 +523,7 @@ if src_b != 0 or src_s != 0:
 
 loaded_mod_text = None
 for mod_name, rel_p in (
-    ("Computation.SignedTensorCrossing", ("lean4", "Computation", "SignedTensorCrossing.lean")),
+    ("Computation.SignedTensorCrossing", ("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean")),
     ("FromU0ToComputation.SignedTensorReframing", ("FromU0ToComputation", "SignedTensorReframing.lean")),
 ):
     if re.search(rf"\\bimport\\s+{{re.escape(mod_name)}}\\b", src_clean):
@@ -589,9 +589,9 @@ if len(args) >= 2 and args[0] == "build":
         sys.stderr.write(f"unknown package or target {{target}} not in lakefile.toml\\n")
         raise SystemExit(1)
     if target == "Computation.SignedTensorCrossing":
-        lf = Path.cwd().joinpath("lean4", "Computation", "SignedTensorCrossing.lean")
+        lf = Path.cwd().joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean")
     elif target == "Computation.SignedSumCount":
-        lf = Path.cwd().joinpath("lean4", "Computation", "SignedSumCount.lean")
+        lf = Path.cwd().joinpath("fm", "lean", "math", "Computation", "SignedSumCount.lean")
     elif target == "FromU0ToComputation.SignedTensorReframing":
         lf = Path.cwd().joinpath("FromU0ToComputation", "SignedTensorReframing.lean")
     else:
@@ -654,7 +654,7 @@ if args and args[0] == "test":
         raise SystemExit(0)
     if pkg == "checks_g09" and tname == "test_signed_tensor_crossing_mutations":
         mut_rs = rust_dir.joinpath("checks", "checks_g09", "tests", "test_signed_tensor_crossing_mutations.rs")
-        lean_f = repo_root.joinpath("lean4", "Computation", "SignedTensorCrossing.lean")
+        lean_f = repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean")
         if not mut_rs.is_file() or not lean_f.is_file():
             raise SystemExit(1)
         rs_txt = mut_rs.read_text(encoding="utf-8")
@@ -700,8 +700,8 @@ def _stage_mock_pass_repo(
         "atlas/external_lean_sources.md",
         "experiments/computation/witnessed_difference_erasure/paper_change_log.md",
         "experiments/computation/witnessed_difference_erasure/paper_claim_ledger.md",
-        "lean4/Computation/SignedSumCount.lean",
-        "lean4/Computation/StandardTapeClasses.lean",
+        "fm/lean/math/Computation/SignedSumCount.lean",
+        "fm/lean/math/Computation/StandardTapeClasses.lean",
         "lean4/OmegaCodex/WitnessedPackageComposition.lean",
         "dag/v2/nodes/dd/der-193.json",
         "dag/v2/nodes/a4/owe-51.json",
@@ -891,7 +891,7 @@ def _stage_mock_pass_repo(
         f"theorem anchor_thm_{i:02d} : ({i} : Nat) + 1 = {i + 1} := rfl"
         for i in range(1, 12)
     )
-    mock_repo.joinpath("lean4", "Computation", "SignedTensorCrossing.lean").write_text(
+    mock_repo.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean").write_text(
         "import Computation.SignedSumCount\n"
         "import Computation.CountDerivLowerBounds\n"
         "import WitnessedDifference.ConstructiveRationalHost\n"
@@ -1248,7 +1248,7 @@ def _stage_mock_pass_repo(
         "- **Holds On (Terms)** `S0_lean_core_host`.\n"
         "- **Discharges / Extends** Extends `DER-193` (`SignedSumCount`) and `DER-44992` (`BoundaryProjectionBridge`).\n"
         "- **Counterexamples / Excluded Scope** countermodel: Entrywise absolute values `|R| + |C|` fail on all 448 off-diagonal parity-zero inputs starting at `(000,000,001,001)`, and `Ladder2x2` (`272` vs `10,306` ops) loses due to diagonal rank `1 -> 29` inflation. obstructs: Replacing signed pieces by nonnegative pieces below rank sum `64` or claiming every-instance speedup without `ResourceCert`; `OWE-51` stays open.\n"
-        "- **Lean / Rust / Receipt Pointers** [SignedTensorCrossing.lean](../../../lean4/Computation/SignedTensorCrossing.lean) and [receipt](../../../experiments/computation/docs/evidence/signed_tensor_reframing_receipt.json).\n",
+        "- **Lean / Rust / Receipt Pointers** [SignedTensorCrossing.lean](../../../fm/lean/math/Computation/SignedTensorCrossing.lean) and [receipt](../../../experiments/computation/docs/evidence/signed_tensor_reframing_receipt.json).\n",
         encoding="utf-8",
         newline="\n",
     )
@@ -1555,7 +1555,7 @@ def _stage_mock_alt_compliant_repo(
         "- **Holds On (Terms)** `S0_lean_core_host`.\n"
         "- **Discharges / Extends** Extends `DER-193` and `DER-44992`.\n"
         "- **Counterexamples / Excluded Scope** Recorded below as standalone bullet items.\n"
-        "- **Lean / Rust / Receipt Pointers** [SignedTensorCrossing.lean](../../../lean4/Computation/SignedTensorCrossing.lean).\n\n"
+        "- **Lean / Rust / Receipt Pointers** [SignedTensorCrossing.lean](../../../fm/lean/math/Computation/SignedTensorCrossing.lean).\n\n"
         "- countermodel: Entrywise `|R| + |C|` fails on 448 inputs and `Ladder2x2` loses.\n"
         "- obstructs: Nonnegative decompositions below rank sum `64` and `OWE-51` collapse.\n",
         encoding="utf-8",
@@ -1585,7 +1585,7 @@ def _stage_mock_alt_compliant_repo(
         f"def anchor_thm_{i:02d} : ({i} : Nat) + 1 = {i + 1} := rfl"
         for i in range(9, 12)
     )
-    alt_repo.joinpath("lean4", "Computation", "SignedTensorCrossing.lean").write_text(
+    alt_repo.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean").write_text(
         "import Computation.SignedSumCount\n"
         "import Computation.CountDerivLowerBounds\n"
         "import WitnessedDifference.ConstructiveRationalHost\n"
@@ -1727,7 +1727,7 @@ def run_hermetic_selftest(
     require(oe["boolean_ideal_all_zero_on_cube"], "Oracle E Boolean ideal")
 
     manifests_info = verify_frozen_sources_manifests(real_repo_root)
-    ssc_sha = sha256_file(real_repo_root.joinpath("lean4", "Computation", "SignedSumCount.lean"))
+    ssc_sha = sha256_file(real_repo_root.joinpath("fm", "lean", "math", "Computation", "SignedSumCount.lean"))
 
     # 3. Allocate unique child run directory inside validated scratch parent (NEVER rmtree caller parent!)
     parent_dir = (
@@ -1892,7 +1892,7 @@ def run_hermetic_selftest(
         kill_ledger: dict[str, list[str]] = {}
 
         # 1. M_FI01: Tamper SignedSumCount.lean
-        ssc_mock = mock_repo.joinpath("lean4", "Computation", "SignedSumCount.lean")
+        ssc_mock = mock_repo.joinpath("fm", "lean", "math", "Computation", "SignedSumCount.lean")
         orig_ssc = ssc_mock.read_bytes()
         try:
             ssc_mock.write_bytes(orig_ssc + b"-- tampered\n")
@@ -2087,7 +2087,7 @@ def run_hermetic_selftest(
             card_mock.write_bytes(orig_card)
 
         # 16. M_FI16: Inject Classical.choice / noncomputable into SignedTensorCrossing.lean
-        stc_mock = mock_repo.joinpath("lean4", "Computation", "SignedTensorCrossing.lean")
+        stc_mock = mock_repo.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean")
         orig_stc = stc_mock.read_bytes()
         try:
             stc_mock.write_text(

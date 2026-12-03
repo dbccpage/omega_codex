@@ -67,7 +67,7 @@ fn spotcheck_tier1() -> Result<String, String> {
         },
         Tier1Target {
             id: "omega_StandardTapeClasses",
-            challenge_rel: "lean4/Computation/StandardTapeClasses.lean",
+            challenge_rel: "fm/lean/math/Computation/StandardTapeClasses.lean",
             config_rel: None,
             is_external_math: false,
             recommended_track: "Omega_Core_DER_16233_baseline",

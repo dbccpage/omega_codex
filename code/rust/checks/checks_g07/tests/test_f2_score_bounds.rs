@@ -111,7 +111,7 @@ const MUTANTS: &[Mutation] = &[
     ),
 ];
 
-const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v4/f2_score_bounds.json";
+const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v5/f2_score_bounds.json";
 const ORACLE_SOURCE: &str = "lean4/DerivationSources/N09Information/F2ScoreBounds/OracleSuffix.lean";
 
 fn oracle_source(root: &std::path::Path) -> Result<String, String> {
@@ -238,6 +238,7 @@ fn source_custody_and_anchors() {
         "lean-toolchain",
         "dag/derivation_layout.tsv",
         "code/rust/math/directory_moves.tsv",
+        "dag/derivations/lean_receipt_relocations.json",
         ORACLE_SOURCE,
         "code/rust/checks/checks_g09/tests/support/current_custody.rs",
     ]

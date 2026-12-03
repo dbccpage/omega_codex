@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "3e80ff7005d7bd6dc4ed83ebcbb39d74b739ccaa98d756d730f5fe55191b513e",
+      "content_sha256": "08cc62ce4c39b9d7ec9e3bf00df0a4e026e612bebda10fdfe1bf1032770aeeb1",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/repair.md",
       "role": "document_reference"
@@ -33,7 +33,7 @@
     "N27",
     "N28"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "OWED: the relation between the least shift sum (min over g of the shift sum of DER-97) and Phi_1 for integer tables that are not antisymmetric. Known from DER-11300: at each shift g the shift sum is the loop sum plus the unit-weight objective on the complete graph K_n at g for e(x,y) plus the same objective at g for -e(y,x) (shiftSum_doubled); at every g it is at least the loop sum plus the two-way sum over x < y of |e(x,y) + e(y,x)| (shiftSum_ge_twoWay); and the least shift sum is not the loop sum plus the two least objectives: for the table e(0,1) = e(1,0) = 1 on two terms the least shift sum is 2 while the loop sum and both least objectives are 0 (swapState_least_gap). Owed: a closed form, or a checked two-sided bound, for the least shift sum on that class, stated against Phi_1 on a declared complex. Reconstruction: DER-16206 checks the following result. The least integer shift sum lies between the loop cost plus the pair disagreement and that same lower bound plus twice the oriented complete-graph objective at any comparison potential.",
   "statement_sha256": "6bc9928ec982e4c038cfa64ed5cdbc0e64e47bff7031c952158caf3c3e62dcbc",

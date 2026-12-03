@@ -81,7 +81,7 @@ impl Harness {
 
     /// The source text with newlines normalised to `\n`.
     pub fn original(&self) -> String {
-        let path = repo_root().join(self.source);
+        let path = codex_check_common::repo_path(self.source);
         let text = std::fs::read_to_string(&path).unwrap_or_else(|e| panic!("{}: {e}", path.display()));
         normalize_newlines(&text)
     }

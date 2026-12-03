@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Real envelopes, complex operator ceilings, Gram and Clifford embeddings, continuum shadows, and the all-size smoothed comparison in the paper 003 archive are not finite theorems of CognitiveWarfare.Paper003Bell. They stay owed because they use analysis or an operator calculus rather than a finite Bool or Nat carrier. The checked fixtures are DER-10517, DER-10518, DER-10519, and DER-10520. CHSH repair stays at DER-200. Contextual fraction, the five-setting table, and the three-setting chain stay at DER-201. The Mermin table optima stay at DER-164. The fibre minimum stays at DER-153.",
   "statement_sha256": "c46351733861da348a12ed5929e84af5e67814bd2360652e356257099f0d1f31",

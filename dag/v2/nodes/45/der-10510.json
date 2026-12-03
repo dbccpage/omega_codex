@@ -36,7 +36,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The Nat envelope starts at a supplied initial value and steps by L times the previous value plus the residual. If the error starts at most at that initial value and each next error is at most L times the current error plus the residual, the error stays under the envelope. For L = 1 and a constant residual eta the envelope equals the initial value plus k times eta. Initial 2, residual 3, and step 4 equal 14, inside tolerance 14; step 5 equals 17 and sits outside 14. If c is at most nu, nu times t is at most the defect, the removed amount is at most c times t, and the defect is at most the remaining amount plus the removed amount, then (nu - c) times t is at most the remaining amount. The fixture (5 - 2) * 4 is 12. Real Lipschitz and integral envelopes stay at OWE-8003.",
   "statement_sha256": "bb557f49161be1e6ae371731626105d9007d7a53e742e8aada2a9cbc66996461",

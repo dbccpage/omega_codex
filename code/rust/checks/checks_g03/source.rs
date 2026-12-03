@@ -11,8 +11,8 @@ use std::time::SystemTime;
 #[derive(Clone, Debug)]
 pub struct Source {
     root: PathBuf,
-    /// repo-relative path -> replacement bytes, or `None` for "this file does not exist".
-    overrides: HashMap<String, Option<Vec<u8>>>,
+    /// Resolved source path to replacement bytes, or `None` for a missing file.
+    overrides: HashMap<PathBuf, Option<Vec<u8>>>,
 }
 
 type HashCache = Mutex<HashMap<PathBuf, (u64, Option<SystemTime>, String)>>;
@@ -31,30 +31,32 @@ impl Source {
         Source::dir(codex_check_common::repo_root())
     }
     pub fn with_override(mut self, rel: &str, bytes: impl Into<Vec<u8>>) -> Source {
-        self.overrides.insert(rel.to_string(), Some(bytes.into()));
+        self.overrides.insert(self.path(rel), Some(bytes.into()));
         self
     }
     pub fn with_missing(mut self, rel: &str) -> Source {
-        self.overrides.insert(rel.to_string(), None);
+        self.overrides.insert(self.path(rel), None);
         self
     }
     pub fn root(&self) -> &Path {
         &self.root
     }
     pub fn path(&self, rel: &str) -> PathBuf {
-        self.root.join(rel)
+        codex_check_common::recorded_lean_path(&self.root, rel)
     }
     pub fn is_file(&self, rel: &str) -> bool {
-        match self.overrides.get(rel) {
+        let path = self.path(rel);
+        match self.overrides.get(&path) {
             Some(o) => o.is_some(),
-            None => self.path(rel).is_file(),
+            None => path.is_file(),
         }
     }
     pub fn read(&self, rel: &str) -> Result<Vec<u8>, String> {
-        match self.overrides.get(rel) {
+        let path = self.path(rel);
+        match self.overrides.get(&path) {
             Some(Some(b)) => Ok(b.clone()),
             Some(None) => Err(format!("{rel}: no such file")),
-            None => std::fs::read(self.path(rel)).map_err(|e| format!("{rel}: {e}")),
+            None => std::fs::read(path).map_err(|e| format!("{rel}: {e}")),
         }
     }
     pub fn read_text(&self, rel: &str) -> Result<String, String> {
@@ -62,10 +64,10 @@ impl Source {
     }
     /// SHA-256 of the file's bytes. Files on disk are cached by length and modification time.
     pub fn sha256(&self, rel: &str) -> Result<String, String> {
-        if self.overrides.contains_key(rel) {
+        let path = self.path(rel);
+        if self.overrides.contains_key(&path) {
             return Ok(sha256_hex(&self.read(rel)?));
         }
-        let path = self.path(rel);
         let meta = std::fs::metadata(&path).map_err(|e| format!("{rel}: {e}"))?;
         let stamp = (meta.len(), meta.modified().ok());
         if let Some((len, modified, sha)) = hash_cache().lock().unwrap().get(&path) {
@@ -91,10 +93,10 @@ impl Source {
     /// are cached by length and modification time.
     pub fn lean_imports(&self, rel: &str) -> Vec<String> {
         let parse = |s: &Source| crate::textscan::lean_imported_names(&s.read_text(rel).unwrap_or_default());
-        if self.overrides.contains_key(rel) {
+        let path = self.path(rel);
+        if self.overrides.contains_key(&path) {
             return parse(self);
         }
-        let path = self.path(rel);
         let Ok(meta) = std::fs::metadata(&path) else { return Vec::new() };
         let stamp = (meta.len(), meta.modified().ok());
         if let Some((len, modified, names)) = import_cache().lock().unwrap().get(&path) {

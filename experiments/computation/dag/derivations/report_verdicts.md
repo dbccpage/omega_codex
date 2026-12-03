@@ -8,7 +8,7 @@ Suppose four proposals produce two reports. The first report occurs once on a va
 
 ## Holds On (Terms)
 
-Supply proposals, a report function \(r\), a Boolean validity predicate \(v\), and a policy from reports to the three verdicts in Omega Codex’s `Terminal.AuthorizationTerminal`. Authorization is sound when every authorized proposal is valid. Rejection is sound when every rejected proposal is invalid. A policy is closed when it always issues a verdict other than unresolved. For label \(y\), write \(V_y=\{v(x):r(x)=y\}\). A strongest policy can be computed from two exact presence bits saying whether true and false occur in \(V_y\). Exhaustion supplies those bits for the finite fixtures. Computing them for an arbitrary program remains a separate task. [Source definitions](../../../../lean4/Computation/AuthorizationBoundary.lean) · [Local Lean extension](../../lean/ComputationReview/ReportVerdicts.lean)
+Supply proposals, a report function \(r\), a Boolean validity predicate \(v\), and a policy from reports to the three verdicts in Omega Codex’s `Terminal.AuthorizationTerminal`. Authorization is sound when every authorized proposal is valid. Rejection is sound when every rejected proposal is invalid. A policy is closed when it always issues a verdict other than unresolved. For label \(y\), write \(V_y=\{v(x):r(x)=y\}\). A strongest policy can be computed from two exact presence bits saying whether true and false occur in \(V_y\). Exhaustion supplies those bits for the finite fixtures. Computing them for an arbitrary program remains a separate task. [Source definitions](../../../../fm/lean/math/Computation/AuthorizationBoundary.lean) · [Local Lean extension](../../lean/ComputationReview/ReportVerdicts.lean)
 
 ## Discharges / Extends
 
@@ -27,7 +27,7 @@ Omega Codex DER-189 reconstructs five TFQM modules at revision `fdf9bbd6e793378f
 * Lines 164–516 analyze authorized, rejected and unresolved; the acceptance bit decides exactly given acceptance soundness and completeness. A class-relative no-decider result requires a supplied class, the no-decider premise, and membership of the acceptance bit. Eleven countermodels test omitted hypotheses across three statements.
 * Lines 518–627 use two site labels. Relabeling cannot affect authorization in this model because its definition reads only the report and validity fields. The four finite configurations demonstrate that fact.
 * Lines 629–709 give different validity and terminal policies over the same XOR primitive. Both extensions use only the carrier type. Deriving a policy from the mark would require another construction.
-* Lines 711–790 show that a decision descends to the residual quotient exactly when validity is constant on its zero-equivalence classes. The constructive direction uses `Quotient.lift` with the constancy proof. The collapsed Boolean example violates constancy. [Omega source](../../../../lean4/Computation/AuthorizationBoundary.lean) · [Receipt and declaration index](report_verdicts.json)
+* Lines 711–790 show that a decision descends to the residual quotient exactly when validity is constant on its zero-equivalence classes. The constructive direction uses `Quotient.lift` with the constancy proof. The collapsed Boolean example violates constancy. [Omega source](../../../../fm/lean/math/Computation/AuthorizationBoundary.lean) · [Receipt and declaration index](report_verdicts.json)
 
 ## Counterexamples / Excluded Scope
 

@@ -45,7 +45,7 @@
       ]
     },
     {
-      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -72,7 +72,7 @@
     "N01",
     "N24"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "A push or pop on an indexed stack shifts only the preceding stacks and costs at most five times the packed length plus four transitions. Finite controls are numbered explicitly. A t-instruction run on input length n and k auxiliary stacks compiles within t times (5 times (n+k+1+t) plus 4) transitions and preserves binary input and output.",
   "statement_sha256": "641392aaf5d914076431171a1562907234f2082c325c92e216f54ca0a64ed473",

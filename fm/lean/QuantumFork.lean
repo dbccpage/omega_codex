@@ -1,6 +1,6 @@
 import UnnamedStructure
 import DropOneImports
-import ShadowPhaseBlindDescent
+import WitnessedDifference.ShadowPhaseBlindDescent
 
 namespace Unnamed.QuantumFork
 

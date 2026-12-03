@@ -51,7 +51,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -100,7 +100,7 @@
     "OQ-07",
     "RT-11"
   ],
-  "revision": 2,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "On 3-edge cochains with validRepair (v1 + v2 + v3 = 1), invariance of weightedL1 w under swapEdge23 holds iff w.2.1 = w.2.2 (swap23_invariant_iff_orbit_constant), decomposing the L1 cost into two independent orbit weights w.1 * |v1| + w.2.1 * (|v2| + |v3|) (swap23_invariant_cost_decomposition); invariance under swapEdge12 holds iff w.1 = w.2.1 (swap12_invariant_iff_orbit_constant); and the three-regime symmetry hierarchy (three_edge_symmetry_weight_hierarchy) shows that 1-generator involutions leave a 2-parameter orbit family while joint swapEdge12 and swapEdge23 invariance (generating S3) forces w.1 = w.2.1 = w.2.2. On general n-edge cochains, evaluating weightedL1Gen w on the Kronecker delta unitCochain e extracts w e for e < n (weightedL1Gen_unitCochain_Zero_of_ge, weightedL1Gen_unitCochain), so unit-cochain invariance under any edge map sigma : Nat -> Nat preserving {0, ..., n - 1} forces step constancy w (sigma e) = w e (symmetry_forces_step_equal_weights_general) and constancy across every sigma-orbit w (iterEdge sigma k e) = w e (symmetry_forces_orbit_equal_weights_general). Whenever w is uniform (w e = w0 for e < n), weightedL1Gen w v n factors as w0 * unweightedL1Gen v n (uniform_weights_factor_l1_general), and any action transitive from 0 forces w e = w 0 for all e < n together with global L1 factoring (transitive_action_forces_uniform_weights_general).",
   "statement_sha256": "56a3325ca1ac19f15f7fc5b8cade6bb38921d62b79552cf902d58064e4d47ace",

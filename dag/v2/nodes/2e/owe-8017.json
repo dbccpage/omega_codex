@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "90d52019d73eb830209f8b397bae70bcc143aed2e3bbd1c09d71d955a30bd20c",
+      "content_sha256": "cd9ab419d5dd9434d785df77e5017b63b6da2de3ad90751661f856d302e7aa75",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The source all-step linear bound on the proxy loop, the exhaustive carrier search, and the blind-source run are not ported. The four-step proxy fixture is DER-10527. The finite fibre checks are DER-10525. The query budget stays at DER-152.",
   "statement_sha256": "2a22d770f0bc84d0a9eba3fc61e36f9c50f6e5c11ca6d6bd067453f3f1a97d80",

@@ -346,7 +346,7 @@ pub fn resolve_module_source(root: &Path, module: &str) -> Option<PathBuf> {
     let rel_lean4 = module_source_rel(module);
     let rel_plain = module.replace('.', "/") + ".lean";
     let candidates = [
-        root.join(&rel_lean4),
+        codex_check_common::recorded_lean_path(root, &rel_lean4),
         root.join(&rel_plain),
         root.join("src").join(&rel_plain),
     ];

@@ -57,7 +57,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -93,7 +93,7 @@
     "N20",
     "RT-11"
   ],
-  "revision": 3,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingFailure (Slice S4, 6 theorems, zero placeholders, zero Classical.choice): establishes that the ceiling-4 table yields squared sector sum 8 > 4 whereas the all-agree table respects 4 <= 4, and derives the integer inequality (a+b)^2 <= 2*(a^2+b^2) bounding any capacity-respecting readout by s^2 <= 8 (ceiling_table_violates_capacity, all_agree_table_respects_capacity, int_sq_nonneg, two_point_sq_identity, sum_sq_le_two_mul, readout_sq_le_eight).",
   "statement_sha256": "042871d985dd0d35bbab04a54ea5ebf9ee1ef8b12b8461cc259213e74119aae5",

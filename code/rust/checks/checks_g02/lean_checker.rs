@@ -12,7 +12,7 @@
 
 use crate::pyjson::J;
 use crate::tempdir::TempDir;
-use codex_check_common::sha256_hex;
+use codex_check_common::{recorded_lean_path, sha256_hex};
 use serde_json::Value;
 use std::collections::{BTreeMap, BTreeSet};
 use std::path::Path;
@@ -102,7 +102,7 @@ pub fn module_config(module: &str) -> Result<ModuleConfig, String> {
     modules()?.into_iter().find(|m| m.module == module).ok_or_else(|| format!("unknown module {module}"))
 }
 
-/// Locate the Lean source in the current repository.
+/// Source identity used by reviewed receipts. Resolve it with recorded_lean_path before reading.
 pub fn module_source_rel(module: &str) -> String {
     module_source_under(&codex_check_common::repo_root(), module)
 }
@@ -112,7 +112,7 @@ fn module_source_under(root: &Path, module: &str) -> String {
         || module.starts_with("DitaTorus.") || module.starts_with("MUB.");
     if central {
         let path = format!("fm/lean/mub/{}.lean", module.replace('.', "/"));
-        if root.join(&path).is_file() {
+        if recorded_lean_path(root, &path).is_file() {
             return path;
         }
     }
@@ -226,7 +226,7 @@ pub fn import_closure(root: &Path, module: &str) -> BTreeMap<String, String> {
     let mut out = BTreeMap::new();
     while let Some(m) = stack.pop() {
         let rel = module_source_under(root, &m);
-        let path = root.join(&rel);
+        let path = recorded_lean_path(root, &rel);
         if !path.is_file() {
             continue;
         }
@@ -651,7 +651,7 @@ fn verify_scoped_sources(root: &Path, config: &ModuleConfig, closure: &BTreeMap<
         return Err(format!("Incomplete scoped Lake source paths for {}", config.module));
     }
     for (module, resolved) in modules.iter().zip(paths) {
-        let expected = root.join(module_source_under(root, module));
+        let expected = recorded_lean_path(root, &module_source_under(root, module));
         let canonical = |p: &Path| p.canonicalize().map_err(|e| format!("{}: {e}", p.display()));
         if canonical(&root.join(&resolved))? != canonical(&expected)? {
             return Err(format!("Scoped Lake source path mismatch for {module}: {} vs {}", resolved.display(), expected.display()));
@@ -681,11 +681,13 @@ pub fn environment_census(root: &Path, config: &ModuleConfig) -> Result<Census, 
         if let Some(parent) = olean.parent() {
             std::fs::create_dir_all(parent).map_err(|e| format!("{}: {e}", parent.display()))?;
         }
-        let src = root.join(module_source_under(root, module));
+        let src = recorded_lean_path(root, &module_source_under(root, module));
+        let directory = src.ancestors().nth(module.split('.').count())
+            .ok_or_else(|| format!("Invalid source path for {module}: {}", src.display()))?;
         let (ok, out, err) = run(
             root,
             "lean",
-            &["--root=lean4", "-o", &olean.to_string_lossy(), &src.to_string_lossy()],
+            &[&format!("--root={}", directory.display()), "-o", &olean.to_string_lossy(), &src.to_string_lossy()],
         )?;
         if !ok {
             return Err(out + &err);
@@ -730,7 +732,7 @@ impl Receipt {
 pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
     let module = config.module.as_str();
     let source_rel = module_source_under(root, module);
-    let source_path = root.join(&source_rel);
+    let source_path = recorded_lean_path(root, &source_rel);
     let read_source = || std::fs::read(&source_path).map_err(|e| format!("{}: {e}", source_path.display()));
     // Snapshot the module and its whole import closure before the build, so a source changed
     // during the build or the census cannot be certified with the hashes of other bytes.
@@ -828,11 +830,11 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
         // Lake resolves these namespaces from the pinned toolchain unless a
         // repository source supplies the module. Always hash a local source.
         if matches!(name.split('.').next(), Some("Init" | "Std" | "Lean"))
-            && !root.join(&rel).is_file()
+            && !recorded_lean_path(root, &rel).is_file()
         {
             continue;
         }
-        let bytes = std::fs::read(root.join(&rel)).map_err(|e| format!("{rel}: {e}"))?;
+        let bytes = std::fs::read(recorded_lean_path(root, &rel)).map_err(|e| format!("{rel}: {e}"))?;
         direct.push((rel, J::Str(sha256_hex(&bytes))));
     }
     let closure = closure_before.iter().map(|(k, v)| (k.clone(), J::str(v))).collect();

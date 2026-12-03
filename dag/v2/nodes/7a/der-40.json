@@ -64,7 +64,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -114,7 +114,7 @@
     "N16",
     "N19"
   ],
-  "revision": 2,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/ContextReflection.lean, systems with an equivalence relation and a context action form a category with extensional arrows (hom_ext, identity_left, identity_right, composition_associative); the closure reflection is congruent and the unit preserves the closure (reflection_congruent, closure_preserved); for arbitrary carriers the reflection is initial among arrows from S into congruent systems (reflection_initial) and is functorial and natural (reflection_identity, reflection_composition, unit_natural); a profile-reflecting arrow into a congruent system forces S to be congruent already, so a noncongruent system has no reflecting completion (reflecting_unit_requires_congruence, no_reflecting_completion), with an explicit 3-state countermodel (countermodel_noncongruent, countermodel_has_no_reflecting_initial_object).",
   "statement_sha256": "74a53b32e2b93d3a19adcd158805fd1f5e5adb60b9712cec69cda148964c3ad0",

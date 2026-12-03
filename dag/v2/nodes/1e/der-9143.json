@@ -29,7 +29,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "14d028169d28947797a4eaec4fa96053cd65d89745bd78c544f778a1d7a140a2",
+      "content_sha256": "e73631746a4bd3900fb5e680520645b7e9f50442b7d3b1e03231a6d94d94f5dd",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md",
       "role": "document_reference"
@@ -78,7 +78,7 @@
     "N00",
     "N03"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "A free partner covering one orbit gives a carrier covered by two distinct ends. That propositional pair suffices for a unique unordered occurrence, and with decidable equality it gives existence of a free partner structure. A symmetric irreflexive relation with a covering edge is exactly inequality. The raw inscription alone does not decide which supplied carriers admit the floor. Given either a propositional two-point carrier or a supplied U0, the literal inscription denotes the corresponding unique exchange class under the stated rule. Rust checks 289 maps and 66,067 relations on carriers of sizes zero through four, as well as four spelling refusals. The license to supply the floor remains owed.",
   "statement_sha256": "91451a281555b05dd6b7bbe51c462d1fec24f387f735541322859d5cc7789112",

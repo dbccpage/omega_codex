@@ -57,7 +57,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "379d42e1fc603f797816fd34793e97fbd501ca09520befa685272e0c3411ce0a",
+      "content_sha256": "23e2fed0d21931530fa718fde3b2ee696fa2cdc953cb601f4b1450429063806a",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -93,7 +93,7 @@
     "N20",
     "RT-11"
   ],
-  "revision": 3,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingFailure (Slice S2, 6 theorems, zero placeholders, zero Classical.choice): exhibits an explicit two-setting integer table over declared denominator 4 with nonnegative entries, normalised totals, and even marginals that reaches four-probe total 16/4 = 4, alongside the +4 two-sector counting capacity defect (tbl_nonneg, tbl_normalised, marginal_first, marginal_second, readout_reaches_four, counting_defect_two_sector).",
   "statement_sha256": "7a2f593eded9009eb23ef470cdad172cf4a0aa3c0ab4854ac92ef410ee460a76",

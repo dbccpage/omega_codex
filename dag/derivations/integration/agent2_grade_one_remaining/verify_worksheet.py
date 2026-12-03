@@ -24,6 +24,18 @@ def main():
     def blob(path):
         return subprocess.check_output(["git", "-C", str(root), "show", f"{revision}:{path}"])
 
+    @cache
+    def relocations():
+        path = "dag/derivations/lean_receipt_relocations.json"
+        entries = subprocess.check_output(
+            ["git", "-C", str(root), "ls-tree", "--name-only", revision, "--", path]
+        )
+        return json.loads(blob(path)) if entries else {}
+
+    @cache
+    def source_blob(path):
+        return blob(relocations().get(path, path))
+
     def require(ok, message):
         if not ok:
             raise SystemExit(message)
@@ -70,9 +82,9 @@ def main():
         received = {**receipt["direct_imports"], **receipt["import_closure"],
                     receipt["source"]: receipt["source_sha256"]}
         for path, sha in received.items():
-            require(hashlib.sha256(blob(path)).hexdigest() == sha, f"Stale source {path}")
+            require(hashlib.sha256(source_blob(path)).hexdigest() == sha, f"Stale source {path}")
         if "scoped_lakefile_sha256" in receipt:
-            project = str(Path(artifacts["receipt_json"]).parent / "lakefile.toml")
+            project = Path(artifacts["receipt_json"]).parent.joinpath("lakefile.toml").as_posix()
             require(hashlib.sha256(blob(project)).hexdigest() == receipt["scoped_lakefile_sha256"],
                     f"Stale scoped project for {target}")
         used_modules.add(module)

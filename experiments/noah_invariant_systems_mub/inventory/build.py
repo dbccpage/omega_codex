@@ -268,15 +268,16 @@ def lean_map(revision):
             original = ROOT / path
             if path in intake:
                 intake.remove(path)
-                candidate = form / Path(path).relative_to("lean4")
+                destination = ROOT / "fm/lean/math" if path in signed else form
+                candidate = destination / Path(path).relative_to("lean4")
                 current = candidate.relative_to(ROOT).as_posix()
                 if not candidate.is_file() or hashlib.sha256(candidate.read_bytes()).hexdigest() != digest:
                     raise ValueError(f"Relocated MUB source missing or changed: {current}")
                 if path in signed:
-                    status = "registered at central path; historical receipt path retained; " + status
+                    status = "registered under fm/lean/math; " + status
                 else:
                     status = "historical package path retained; " + status
-            if not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest:
+            if path not in signed and (not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest):
                 raise ValueError(f"MUB source missing or changed: {path}")
             rows.append((path, current, digest, role, status))
     if intake:

@@ -1,0 +1,67 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/DiagonalResidualCounterexample.lean",
+  "source_sha256": "1bff6082a250902c5fbde1038c60e63c0965f7677570390929e5bbaa2af86982",
+  "direct_imports": {
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/ConstructiveOrderedField.lean": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "square_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diagonal_symmetric": [
+      "propext"
+    ],
+    "diagonal_nonnegative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "partial_contraction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bounded_on_square_summable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_kernel": [
+      "propext"
+    ],
+    "basis_energy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unit_basis_energy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "height_ge_one": [
+      "propext"
+    ],
+    "positive_scale_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reciprocal_weights": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "d0e86fc4b2a7db99c0ed657da888c9fd0c4dd5c0958f2d364327d8306b439c08"
+}

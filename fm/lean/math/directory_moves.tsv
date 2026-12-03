@@ -3207,82 +3207,82 @@ directory	Topology/Pontryagin	topology/pontryagin
 directory	Topology/Sheaves	topology/sheaves	
 directory	Topology/TorusCompression	topology/torus_compression	
 lakefile			src_dir_missing	ComparatorChallenges/HodgeConjectureCMAbelianVarieties
-file	lean4/NumberTheory/FermatPrimes.lean	fm/lean/math/number_theory/FermatPrimes.lean	
-file	lean4/BornObserver/DiagonalRetraction.lean	fm/lean/math/born_observer/DiagonalRetraction.lean	
+file	lean4/NumberTheory/FermatPrimes.lean	fm/lean/math/NumberTheory/FermatPrimes.lean	root Lake source
+file	lean4/BornObserver/DiagonalRetraction.lean	fm/lean/math/BornObserver/DiagonalRetraction.lean	root Lake source
 file	lean4/FQCD/StrongCouplingAreaLaw.lean	fm/lean/math/fqcd/StrongCouplingAreaLaw.lean	
-file	lean4/FiniteToContinuum/DyadicTower.lean	fm/lean/math/finite_to_continuum/DyadicTower.lean	
-file	lean4/FiniteToContinuum/DyadicDualThreads.lean	fm/lean/math/finite_to_continuum/DyadicDualThreads.lean	
-file	lean4/FiniteToContinuum/DyadicCharacterStabilization.lean	fm/lean/math/finite_to_continuum/DyadicCharacterStabilization.lean	
-file	lean4/FiniteToContinuum/CyclotomicCharts.lean	fm/lean/math/finite_to_continuum/CyclotomicCharts.lean	
-file	lean4/Computation/AuthorizationBoundary.lean	fm/lean/math/computation/AuthorizationBoundary.lean	
-file	lean4/Computation/AuthorizationMachines.lean	fm/lean/math/computation/AuthorizationMachines.lean	
-file	lean4/Computation/BinaryCoding.lean	fm/lean/math/computation/BinaryCoding.lean	
-file	lean4/Computation/BinaryStackTape.lean	fm/lean/math/computation/BinaryStackTape.lean	
-file	lean4/Computation/BinaryTMClock.lean	fm/lean/math/computation/BinaryTMClock.lean	
-file	lean4/Computation/BooleFromDifference.lean	fm/lean/math/computation/BooleFromDifference.lean	
-file	lean4/Computation/BoundaryProjectionBridge.lean	fm/lean/math/computation/BoundaryProjectionBridge.lean	
-file	lean4/Computation/CanonicalStartWord.lean	fm/lean/math/computation/CanonicalStartWord.lean	
-file	lean4/Computation/CertificateVerifier.lean	fm/lean/math/computation/CertificateVerifier.lean	
-file	lean4/Computation/CheckSearchCost.lean	fm/lean/math/computation/CheckSearchCost.lean	
-file	lean4/Computation/CircuitCounting.lean	fm/lean/math/computation/CircuitCounting.lean	
-file	lean4/Computation/CleanProjection.lean	fm/lean/math/computation/CleanProjection.lean	
-file	lean4/Computation/CostModelIndependence.lean	fm/lean/math/computation/CostModelIndependence.lean	
-file	lean4/Computation/CountDerivLowerBounds.lean	fm/lean/math/computation/CountDerivLowerBounds.lean	
-file	lean4/Computation/DiagonalHalting.lean	fm/lean/math/computation/DiagonalHalting.lean	
-file	lean4/Computation/DifferencePatchAlgebra.lean	fm/lean/math/computation/DifferencePatchAlgebra.lean	
-file	lean4/Computation/ErasingReach.lean	fm/lean/math/computation/ErasingReach.lean	
-file	lean4/Computation/ErasureCountingAndBarriers.lean	fm/lean/math/computation/ErasureCountingAndBarriers.lean	
-file	lean4/Computation/ExplicitExpanderFamily.lean	fm/lean/math/computation/ExplicitExpanderFamily.lean	
-file	lean4/Computation/FanoRetractionAndMatchgates.lean	fm/lean/math/computation/FanoRetractionAndMatchgates.lean	
-file	lean4/Computation/FaultToleranceRecurrences.lean	fm/lean/math/computation/FaultToleranceRecurrences.lean	
-file	lean4/Computation/FiniteRelabelingCongruence.lean	fm/lean/math/computation/FiniteRelabelingCongruence.lean	
-file	lean4/Computation/FiniteRelabelingWords.lean	fm/lean/math/computation/FiniteRelabelingWords.lean	
-file	lean4/Computation/KleeneArithmetic.lean	fm/lean/math/computation/KleeneArithmetic.lean	
-file	lean4/Computation/KleeneDeciders.lean	fm/lean/math/computation/KleeneDeciders.lean	
-file	lean4/Computation/LinearMachineCompiler.lean	fm/lean/math/computation/LinearMachineCompiler.lean	
-file	lean4/Computation/LocalReplacementObstructions.lean	fm/lean/math/computation/LocalReplacementObstructions.lean	
-file	lean4/Computation/LocalTableau.lean	fm/lean/math/computation/LocalTableau.lean	
-file	lean4/Computation/ModularDigons.lean	fm/lean/math/computation/ModularDigons.lean	
-file	lean4/Computation/OracleTapeBGS.lean	fm/lean/math/computation/OracleTapeBGS.lean	
-file	lean4/Computation/ParsimoniousPatchAlgebra.lean	fm/lean/math/computation/ParsimoniousPatchAlgebra.lean	
-file	lean4/Computation/PeelCandidateBounds.lean	fm/lean/math/computation/PeelCandidateBounds.lean	
-file	lean4/Computation/PeelOneForm.lean	fm/lean/math/computation/PeelOneForm.lean	
-file	lean4/Computation/PhiOneDichotomyFixtures.lean	fm/lean/math/computation/PhiOneDichotomyFixtures.lean	
-file	lean4/Computation/PolyTimeClasses.lean	fm/lean/math/computation/PolyTimeClasses.lean	
-file	lean4/Computation/PresentationTransportBoundary.lean	fm/lean/math/computation/PresentationTransportBoundary.lean	
-file	lean4/Computation/R7DisjointInterchange.lean	fm/lean/math/computation/R7DisjointInterchange.lean	
-file	lean4/Computation/R7NativeBoundary.lean	fm/lean/math/computation/R7NativeBoundary.lean	
-file	lean4/Computation/RationalCircuitError.lean	fm/lean/math/computation/RationalCircuitError.lean	
-file	lean4/Computation/ReachCertificate.lean	fm/lean/math/computation/ReachCertificate.lean	
-file	lean4/Computation/ReplacementCostAndReversalBarrier.lean	fm/lean/math/computation/ReplacementCostAndReversalBarrier.lean	
-file	lean4/Computation/Rewriting.lean	fm/lean/math/computation/Rewriting.lean	
-file	lean4/Computation/SATGraphGadgets.lean	fm/lean/math/computation/SATGraphGadgets.lean	
-file	lean4/Computation/SeparatedWordsStateBound.lean	fm/lean/math/computation/SeparatedWordsStateBound.lean	
-file	lean4/Computation/ShortcutsAndQuantitativeErasure.lean	fm/lean/math/computation/ShortcutsAndQuantitativeErasure.lean	
-file	lean4/Computation/SignCancellation.lean	fm/lean/math/computation/SignCancellation.lean	
-file	lean4/Computation/SignedSumCount.lean	fm/lean/math/computation/SignedSumCount.lean	
-file	lean4/Computation/SignedTensorCrossing.lean	fm/lean/math/computation/SignedTensorCrossing.lean	
-file	lean4/Computation/SortingNetworkObstructions.lean	fm/lean/math/computation/SortingNetworkObstructions.lean	
-file	lean4/Computation/SourceCoding.lean	fm/lean/math/computation/SourceCoding.lean	
-file	lean4/Computation/SparseCountingCompiler.lean	fm/lean/math/computation/SparseCountingCompiler.lean	
-file	lean4/Computation/StackCounting.lean	fm/lean/math/computation/StackCounting.lean	
-file	lean4/Computation/StackMachineSimulation.lean	fm/lean/math/computation/StackMachineSimulation.lean	
-file	lean4/Computation/StackRoutines.lean	fm/lean/math/computation/StackRoutines.lean	
-file	lean4/Computation/StackSubroutine.lean	fm/lean/math/computation/StackSubroutine.lean	
-file	lean4/Computation/StackTransfers.lean	fm/lean/math/computation/StackTransfers.lean	
-file	lean4/Computation/StandardTapeClasses.lean	fm/lean/math/computation/StandardTapeClasses.lean	
-file	lean4/Computation/TMClassCorrespondence.lean	fm/lean/math/computation/TMClassCorrespondence.lean	
-file	lean4/Computation/TMProjection.lean	fm/lean/math/computation/TMProjection.lean	
-file	lean4/Computation/TMSequencing.lean	fm/lean/math/computation/TMSequencing.lean	
-file	lean4/Computation/TagColouring.lean	fm/lean/math/computation/TagColouring.lean	
-file	lean4/Computation/TapePairMap.lean	fm/lean/math/computation/TapePairMap.lean	
-file	lean4/Computation/TapeWitnessGuard.lean	fm/lean/math/computation/TapeWitnessGuard.lean	
-file	lean4/Computation/TerminalTrack.lean	fm/lean/math/computation/TerminalTrack.lean	
-file	lean4/Computation/TuringRewriting.lean	fm/lean/math/computation/TuringRewriting.lean	
-file	lean4/Computation/UnaryWitnessBudget.lean	fm/lean/math/computation/UnaryWitnessBudget.lean	
-file	lean4/Computation/WitnessedDifferenceErasure.lean	fm/lean/math/computation/WitnessedDifferenceErasure.lean	
-file	lean4/Computation/WitnessedOccurrenceCost.lean	fm/lean/math/computation/WitnessedOccurrenceCost.lean	
-file	lean4/Computation/WordRewriting.lean	fm/lean/math/computation/WordRewriting.lean	
+file	lean4/FiniteToContinuum/DyadicTower.lean	fm/lean/math/FiniteToContinuum/DyadicTower.lean	root Lake source
+file	lean4/FiniteToContinuum/DyadicDualThreads.lean	fm/lean/math/FiniteToContinuum/DyadicDualThreads.lean	root Lake source
+file	lean4/FiniteToContinuum/DyadicCharacterStabilization.lean	fm/lean/math/FiniteToContinuum/DyadicCharacterStabilization.lean	root Lake source
+file	lean4/FiniteToContinuum/CyclotomicCharts.lean	fm/lean/math/FiniteToContinuum/CyclotomicCharts.lean	root Lake source
+file	lean4/Computation/AuthorizationBoundary.lean	fm/lean/math/Computation/AuthorizationBoundary.lean	root Lake source
+file	lean4/Computation/AuthorizationMachines.lean	fm/lean/math/Computation/AuthorizationMachines.lean	root Lake source
+file	lean4/Computation/BinaryCoding.lean	fm/lean/math/Computation/BinaryCoding.lean	root Lake source
+file	lean4/Computation/BinaryStackTape.lean	fm/lean/math/Computation/BinaryStackTape.lean	root Lake source
+file	lean4/Computation/BinaryTMClock.lean	fm/lean/math/Computation/BinaryTMClock.lean	root Lake source
+file	lean4/Computation/BooleFromDifference.lean	fm/lean/math/Computation/BooleFromDifference.lean	root Lake source
+file	lean4/Computation/BoundaryProjectionBridge.lean	fm/lean/math/Computation/BoundaryProjectionBridge.lean	root Lake source
+file	lean4/Computation/CanonicalStartWord.lean	fm/lean/math/Computation/CanonicalStartWord.lean	root Lake source
+file	lean4/Computation/CertificateVerifier.lean	fm/lean/math/Computation/CertificateVerifier.lean	root Lake source
+file	lean4/Computation/CheckSearchCost.lean	fm/lean/math/Computation/CheckSearchCost.lean	root Lake source
+file	lean4/Computation/CircuitCounting.lean	fm/lean/math/Computation/CircuitCounting.lean	root Lake source
+file	lean4/Computation/CleanProjection.lean	fm/lean/math/Computation/CleanProjection.lean	root Lake source
+file	lean4/Computation/CostModelIndependence.lean	fm/lean/math/Computation/CostModelIndependence.lean	root Lake source
+file	lean4/Computation/CountDerivLowerBounds.lean	fm/lean/math/Computation/CountDerivLowerBounds.lean	root Lake source
+file	lean4/Computation/DiagonalHalting.lean	fm/lean/math/Computation/DiagonalHalting.lean	root Lake source
+file	lean4/Computation/DifferencePatchAlgebra.lean	fm/lean/math/Computation/DifferencePatchAlgebra.lean	root Lake source
+file	lean4/Computation/ErasingReach.lean	fm/lean/math/Computation/ErasingReach.lean	root Lake source
+file	lean4/Computation/ErasureCountingAndBarriers.lean	fm/lean/math/Computation/ErasureCountingAndBarriers.lean	root Lake source
+file	lean4/Computation/ExplicitExpanderFamily.lean	fm/lean/math/Computation/ExplicitExpanderFamily.lean	root Lake source
+file	lean4/Computation/FanoRetractionAndMatchgates.lean	fm/lean/math/Computation/FanoRetractionAndMatchgates.lean	root Lake source
+file	lean4/Computation/FaultToleranceRecurrences.lean	fm/lean/math/Computation/FaultToleranceRecurrences.lean	root Lake source
+file	lean4/Computation/FiniteRelabelingCongruence.lean	fm/lean/math/Computation/FiniteRelabelingCongruence.lean	root Lake source
+file	lean4/Computation/FiniteRelabelingWords.lean	fm/lean/math/Computation/FiniteRelabelingWords.lean	root Lake source
+file	lean4/Computation/KleeneArithmetic.lean	fm/lean/math/Computation/KleeneArithmetic.lean	root Lake source
+file	lean4/Computation/KleeneDeciders.lean	fm/lean/math/Computation/KleeneDeciders.lean	root Lake source
+file	lean4/Computation/LinearMachineCompiler.lean	fm/lean/math/Computation/LinearMachineCompiler.lean	root Lake source
+file	lean4/Computation/LocalReplacementObstructions.lean	fm/lean/math/Computation/LocalReplacementObstructions.lean	root Lake source
+file	lean4/Computation/LocalTableau.lean	fm/lean/math/Computation/LocalTableau.lean	root Lake source
+file	lean4/Computation/ModularDigons.lean	fm/lean/math/Computation/ModularDigons.lean	root Lake source
+file	lean4/Computation/OracleTapeBGS.lean	fm/lean/math/Computation/OracleTapeBGS.lean	root Lake source
+file	lean4/Computation/ParsimoniousPatchAlgebra.lean	fm/lean/math/Computation/ParsimoniousPatchAlgebra.lean	root Lake source
+file	lean4/Computation/PeelCandidateBounds.lean	fm/lean/math/Computation/PeelCandidateBounds.lean	root Lake source
+file	lean4/Computation/PeelOneForm.lean	fm/lean/math/Computation/PeelOneForm.lean	root Lake source
+file	lean4/Computation/PhiOneDichotomyFixtures.lean	fm/lean/math/Computation/PhiOneDichotomyFixtures.lean	root Lake source
+file	lean4/Computation/PolyTimeClasses.lean	fm/lean/math/Computation/PolyTimeClasses.lean	root Lake source
+file	lean4/Computation/PresentationTransportBoundary.lean	fm/lean/math/Computation/PresentationTransportBoundary.lean	root Lake source
+file	lean4/Computation/R7DisjointInterchange.lean	fm/lean/math/Computation/R7DisjointInterchange.lean	root Lake source
+file	lean4/Computation/R7NativeBoundary.lean	fm/lean/math/Computation/R7NativeBoundary.lean	root Lake source
+file	lean4/Computation/RationalCircuitError.lean	fm/lean/math/Computation/RationalCircuitError.lean	root Lake source
+file	lean4/Computation/ReachCertificate.lean	fm/lean/math/Computation/ReachCertificate.lean	root Lake source
+file	lean4/Computation/ReplacementCostAndReversalBarrier.lean	fm/lean/math/Computation/ReplacementCostAndReversalBarrier.lean	root Lake source
+file	lean4/Computation/Rewriting.lean	fm/lean/math/Computation/Rewriting.lean	root Lake source
+file	lean4/Computation/SATGraphGadgets.lean	fm/lean/math/Computation/SATGraphGadgets.lean	root Lake source
+file	lean4/Computation/SeparatedWordsStateBound.lean	fm/lean/math/Computation/SeparatedWordsStateBound.lean	root Lake source
+file	lean4/Computation/ShortcutsAndQuantitativeErasure.lean	fm/lean/math/Computation/ShortcutsAndQuantitativeErasure.lean	root Lake source
+file	lean4/Computation/SignCancellation.lean	fm/lean/math/Computation/SignCancellation.lean	root Lake source
+file	lean4/Computation/SignedSumCount.lean	fm/lean/math/Computation/SignedSumCount.lean	root Lake source
+file	lean4/Computation/SignedTensorCrossing.lean	fm/lean/math/Computation/SignedTensorCrossing.lean	root Lake source
+file	lean4/Computation/SortingNetworkObstructions.lean	fm/lean/math/Computation/SortingNetworkObstructions.lean	root Lake source
+file	lean4/Computation/SourceCoding.lean	fm/lean/math/Computation/SourceCoding.lean	root Lake source
+file	lean4/Computation/SparseCountingCompiler.lean	fm/lean/math/Computation/SparseCountingCompiler.lean	root Lake source
+file	lean4/Computation/StackCounting.lean	fm/lean/math/Computation/StackCounting.lean	root Lake source
+file	lean4/Computation/StackMachineSimulation.lean	fm/lean/math/Computation/StackMachineSimulation.lean	root Lake source
+file	lean4/Computation/StackRoutines.lean	fm/lean/math/Computation/StackRoutines.lean	root Lake source
+file	lean4/Computation/StackSubroutine.lean	fm/lean/math/Computation/StackSubroutine.lean	root Lake source
+file	lean4/Computation/StackTransfers.lean	fm/lean/math/Computation/StackTransfers.lean	root Lake source
+file	lean4/Computation/StandardTapeClasses.lean	fm/lean/math/Computation/StandardTapeClasses.lean	root Lake source
+file	lean4/Computation/TMClassCorrespondence.lean	fm/lean/math/Computation/TMClassCorrespondence.lean	root Lake source
+file	lean4/Computation/TMProjection.lean	fm/lean/math/Computation/TMProjection.lean	root Lake source
+file	lean4/Computation/TMSequencing.lean	fm/lean/math/Computation/TMSequencing.lean	root Lake source
+file	lean4/Computation/TagColouring.lean	fm/lean/math/Computation/TagColouring.lean	root Lake source
+file	lean4/Computation/TapePairMap.lean	fm/lean/math/Computation/TapePairMap.lean	root Lake source
+file	lean4/Computation/TapeWitnessGuard.lean	fm/lean/math/Computation/TapeWitnessGuard.lean	root Lake source
+file	lean4/Computation/TerminalTrack.lean	fm/lean/math/Computation/TerminalTrack.lean	root Lake source
+file	lean4/Computation/TuringRewriting.lean	fm/lean/math/Computation/TuringRewriting.lean	root Lake source
+file	lean4/Computation/UnaryWitnessBudget.lean	fm/lean/math/Computation/UnaryWitnessBudget.lean	root Lake source
+file	lean4/Computation/WitnessedDifferenceErasure.lean	fm/lean/math/Computation/WitnessedDifferenceErasure.lean	root Lake source
+file	lean4/Computation/WitnessedOccurrenceCost.lean	fm/lean/math/Computation/WitnessedOccurrenceCost.lean	root Lake source
+file	lean4/Computation/WordRewriting.lean	fm/lean/math/Computation/WordRewriting.lean	root Lake source
 file	lean4/ProjectionObstruction/CAQD/AxiomAudit.lean	fm/lean/math/projection_obstruction/caqd/AxiomAudit.lean	
 file	lean4/ProjectionObstruction/CAQD/Core.lean	fm/lean/math/projection_obstruction/caqd/Core.lean	
 file	lean4/ProjectionObstruction/CAQD/Duhamel.lean	fm/lean/math/projection_obstruction/caqd/Duhamel.lean	
@@ -3344,7 +3344,7 @@ file	lean4/TensorSchmidt.lean	fm/lean/math/tensor/TensorSchmidt.lean
 file	lean4/TensorTomography.lean	fm/lean/math/tensor/TensorTomography.lean	
 
 # Imports in moved lean4 files that do not name a moved file
-import_unchanged	born_observer/DiagonalRetraction.lean	WitnessedDifference.ShadowPhaseBlindDescent	outside the move
+import_unchanged	BornObserver/DiagonalRetraction.lean	WitnessedDifference.ShadowPhaseBlindDescent	outside the move
 import_unchanged	fqcd/StrongCouplingAreaLaw.lean	Mathlib.Analysis.SpecialFunctions.Log.Basic	outside the move
 import_unchanged	fqcd/StrongCouplingAreaLaw.lean	Mathlib.Analysis.SpecialFunctions.Exp	outside the move
 import_unchanged	fqcd/StrongCouplingAreaLaw.lean	Mathlib.Data.Rat.Defs	outside the move
@@ -3354,32 +3354,32 @@ import_unchanged	fqcd/StrongCouplingAreaLaw.lean	Mathlib.Tactic.NormNum	outside 
 import_unchanged	fqcd/StrongCouplingAreaLaw.lean	Mathlib.LinearAlgebra.Matrix.Notation	outside the move
 import_unchanged	fqcd/StrongCouplingAreaLaw.lean	Mathlib.Tactic.FinCases	outside the move
 import_unchanged	fqcd/StrongCouplingAreaLaw.lean	FermionSignWilsonDiracGamma5	outside the move
-import_unchanged	finite_to_continuum/DyadicTower.lean	Init.Grind	outside the move
-import_unchanged	finite_to_continuum/DyadicDualThreads.lean	WitnessedDifference.DyadicPresentation	outside the move
-import_unchanged	finite_to_continuum/DyadicCharacterStabilization.lean	FiniteToContinuum.CharacterOrthogonality	outside the move
-import_unchanged	finite_to_continuum/CyclotomicCharts.lean	Init.Grind	outside the move
-import_unchanged	finite_to_continuum/CyclotomicCharts.lean	OmegaCodex.Presentation	outside the move
-import_unchanged	finite_to_continuum/CyclotomicCharts.lean	WitnessedDifference.FiniteHermitianization	outside the move
-import_unchanged	finite_to_continuum/CyclotomicCharts.lean	WitnessedDifference.UniversalImageDescent	outside the move
-import_unchanged	finite_to_continuum/CyclotomicCharts.lean	WitnessedDifference.FaithfulRepresentation	outside the move
-import_unchanged	computation/AuthorizationBoundary.lean	ZeroEquivalence	outside the move
-import_unchanged	computation/BinaryCoding.lean	ProfilePreorderAndGenerator	outside the move
-import_unchanged	computation/BooleFromDifference.lean	PrimitiveDifference	outside the move
-import_unchanged	computation/BoundaryProjectionBridge.lean	ZeroEquivalence	outside the move
-import_unchanged	computation/BoundaryProjectionBridge.lean	BookedPhase.Kernel	outside the move
-import_unchanged	computation/DiagonalHalting.lean	WitnessedDifference.DiagonalFlip	outside the move
-import_unchanged	computation/FanoRetractionAndMatchgates.lean	LGGR.PrimitiveDifference	outside the move
-import_unchanged	computation/FiniteRelabelingWords.lean	WitnessedDifference.PresentationIdentity	outside the move
-import_unchanged	computation/PeelCandidateBounds.lean	LocalStrategyCapacity	outside the move
-import_unchanged	computation/PhiOneDichotomyFixtures.lean	WitnessedDifference.FiniteHermitianization	outside the move
-import_unchanged	computation/PresentationTransportBoundary.lean	WitnessedDifference.WitnessedUnivalencePrice	outside the move
-import_unchanged	computation/R7NativeBoundary.lean	WitnessedDifference.ReachCheckerAsReach	outside the move
-import_unchanged	computation/RationalCircuitError.lean	PhaseKernels.QiMatrixCayley	outside the move
-import_unchanged	computation/RationalCircuitError.lean	WitnessedDifference.F2.DyadicSchedules	outside the move
-import_unchanged	computation/SeparatedWordsStateBound.lean	WitnessedDifference.BehavioralQuotient	outside the move
-import_unchanged	computation/SeparatedWordsStateBound.lean	WitnessedDifference.ObserverResolution	outside the move
-import_unchanged	computation/SignedTensorCrossing.lean	WitnessedDifference.ConstructiveRationalHost	outside the move
-import_unchanged	computation/TagColouring.lean	WitnessedDifference.SignedGraphBalance	outside the move
+import_unchanged	FiniteToContinuum/DyadicTower.lean	Init.Grind	outside the move
+import_unchanged	FiniteToContinuum/DyadicDualThreads.lean	WitnessedDifference.DyadicPresentation	outside the move
+import_unchanged	FiniteToContinuum/DyadicCharacterStabilization.lean	FiniteToContinuum.CharacterOrthogonality	outside the move
+import_unchanged	FiniteToContinuum/CyclotomicCharts.lean	Init.Grind	outside the move
+import_unchanged	FiniteToContinuum/CyclotomicCharts.lean	OmegaCodex.Presentation	outside the move
+import_unchanged	FiniteToContinuum/CyclotomicCharts.lean	WitnessedDifference.FiniteHermitianization	outside the move
+import_unchanged	FiniteToContinuum/CyclotomicCharts.lean	WitnessedDifference.UniversalImageDescent	outside the move
+import_unchanged	FiniteToContinuum/CyclotomicCharts.lean	WitnessedDifference.FaithfulRepresentation	outside the move
+import_unchanged	Computation/AuthorizationBoundary.lean	ZeroEquivalence	outside the move
+import_unchanged	Computation/BinaryCoding.lean	ProfilePreorderAndGenerator	outside the move
+import_unchanged	Computation/BooleFromDifference.lean	PrimitiveDifference	outside the move
+import_unchanged	Computation/BoundaryProjectionBridge.lean	ZeroEquivalence	outside the move
+import_unchanged	Computation/BoundaryProjectionBridge.lean	BookedPhase.Kernel	outside the move
+import_unchanged	Computation/DiagonalHalting.lean	WitnessedDifference.DiagonalFlip	outside the move
+import_unchanged	Computation/FanoRetractionAndMatchgates.lean	LGGR.PrimitiveDifference	outside the move
+import_unchanged	Computation/FiniteRelabelingWords.lean	WitnessedDifference.PresentationIdentity	outside the move
+import_unchanged	Computation/PeelCandidateBounds.lean	LocalStrategyCapacity	outside the move
+import_unchanged	Computation/PhiOneDichotomyFixtures.lean	WitnessedDifference.FiniteHermitianization	outside the move
+import_unchanged	Computation/PresentationTransportBoundary.lean	WitnessedDifference.WitnessedUnivalencePrice	outside the move
+import_unchanged	Computation/R7NativeBoundary.lean	WitnessedDifference.ReachCheckerAsReach	outside the move
+import_unchanged	Computation/RationalCircuitError.lean	PhaseKernels.QiMatrixCayley	outside the move
+import_unchanged	Computation/RationalCircuitError.lean	WitnessedDifference.F2.DyadicSchedules	outside the move
+import_unchanged	Computation/SeparatedWordsStateBound.lean	WitnessedDifference.BehavioralQuotient	outside the move
+import_unchanged	Computation/SeparatedWordsStateBound.lean	WitnessedDifference.ObserverResolution	outside the move
+import_unchanged	Computation/SignedTensorCrossing.lean	WitnessedDifference.ConstructiveRationalHost	outside the move
+import_unchanged	Computation/TagColouring.lean	WitnessedDifference.SignedGraphBalance	outside the move
 import_unchanged	projection_obstruction/curvature/GroupPlaquetteHolonomy.lean	WitnessedDifference.ChordSquareRepairPrice	outside the move
 import_unchanged	projection_obstruction/dual_witness/CombinatorialCertificates.lean	WitnessedDifference.EmpiricalRepair	outside the move
 import_unchanged	projection_obstruction/dual_witness/LinearCertificates.lean	WitnessedDifference.EmpiricalRepair	outside the move
