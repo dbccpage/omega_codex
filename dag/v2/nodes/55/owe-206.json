@@ -45,7 +45,7 @@
     "N03",
     "N05"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16100 on the stated terms. For each data-valued inductive family in any well-formed extension, its case eliminator defines a constructor tag. At a fixed index two distinct values are equivalent to two inhabited distinct tags or two distinct values in one tag fibre. The external proof schema and the constructive uniform theorem cover empty, indexed and dependent constructor arguments. Historical obligation: OWED: DER-14101 checks OneClosed closure, the four choice-free entry readings, the DNE price of the image-subtype reading, and the three dropped side conditions. DER-14200 internalizes that closure inside the reflected universe U F. Still open: an external metatheoretic or parametricity statement quantifying over arbitrary user-declared multi-constructor inductive types added to an open Lean 4 environment. Two-ness stays borrowed from the host (OWE-01, OWE-02, OWE-203) on rung 1 of the spine.",
   "statement_sha256": "ce0cfa374a321d24f928ebf4132c01216e4504add73b89f631badb7cb1a6b279",
