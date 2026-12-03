@@ -3,6 +3,7 @@
 import contextlib
 import io
 import json
+import os
 import re
 import sys
 import tempfile
@@ -177,17 +178,20 @@ class LiveManuscript(unittest.TestCase):
         ]
         by_path = {row["path"]: row["class"] for row in register_rows}
         expected_paths: list[str] = []
+        rel_to_full: dict[str, str] = {}
         for row in support_rows:
-            relative = row["path"].removeprefix("experiments/computation/")
+            full_path = row["path"]
+            relative = os.path.relpath(full_path, "experiments/computation/papers").replace("\\", "/")
             if relative not in expected_paths:
                 expected_paths.append(relative)
+                rel_to_full[relative] = full_path
         for relative in expected_paths:
-            self.assertIn(f"]({relative}). `{by_path['experiments/computation/' + relative]}`.", chapter)
+            self.assertIn(f"]({relative}). `{by_path[rel_to_full[relative]]}`.", chapter)
         links = re.findall(r"\]\(([^)]+)\)", chapter)
         witnesses = {
-            "monograph_support.jsonl",
-            "monograph_disposition.jsonl",
-            "code/monograph_support.py",
+            "../monograph_support.jsonl",
+            "../monograph_disposition.jsonl",
+            "../code/monograph_support.py",
         }
         self.assertEqual(set(links) - witnesses, set(expected_paths))
         classes = {row["class"] for row in register_rows}
@@ -251,8 +255,8 @@ class LiveManuscript(unittest.TestCase):
         self.assertNotIn("P = NP", paper)
         self.assertNotIn("P ≠ NP", paper)
         checker = Path(live.__file__).read_text(encoding="utf-8")
-        self.assertNotIn("papers/paper.md", checker)
-        self.assertNotIn("witnessed_difference_erasure/paper.md", checker)
+        self.assertNotIn("from_u0_to_computation_paper.md", checker)
+        self.assertNotIn("witnessed_difference_erasure_paper.md", checker)
         for name in (live.PAPER, live.LEDGER):
             raw = (live.REPO / name).read_bytes()
             self.assertFalse(raw.startswith(b"\xef\xbb\xbf"))

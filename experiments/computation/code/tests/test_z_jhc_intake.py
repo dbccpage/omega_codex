@@ -146,7 +146,7 @@ class ZjhcIntake(unittest.TestCase):
         self.assertFalse((ROOT / "experiments/z_jhc/pfp_classical_computation/packet.yaml").is_file())
         rules = (ROOT / ".gitattributes").read_text(encoding="utf-8")
         for name in ESSAYS:
-            self.assertIn(f"/experiments/computation/docs/{name} -text\n", rules)
+            self.assertIn(f"/experiments/computation/papers/{name} -text\n", rules)
             self.assertNotIn(f"/experiments/z_jhc/{name} -text", rules)
 
 

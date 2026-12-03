@@ -586,11 +586,25 @@ def mask_inline_code_spans(line: str) -> str:
 # ---------------------------------------------------------------------------
 
 
+MOVED_MANIFEST_SOURCES = {
+    "computation_proofs.md": "computation_proofs_frozen.md",
+    "from_first_mark_to_quantum_computing.md": "from_first_mark_to_quantum_computing_frozen.md",
+    "p_vs_np_and_eth_from_genesis.md": "p_vs_np_and_eth_from_genesis_frozen.md",
+    "perplexity_p_np_2026_11_23_receipt.md": "perplexity_p_np_2026_11_23_receipt.md",
+    "pequalnp_and_external_lean_2026_11_24_receipt.md": "pequalnp_and_external_lean_2026_11_24_receipt.md",
+    "u0_to_a_bit.md": "u0_to_a_bit.md",
+}
+
+
 def current_manifest_path(recorded: str) -> str:
     """Translate the stored source prefix before applying normal path confinement."""
     prefix = "experiments/computation/from_u0_to_computation/sources/"
     if recorded.startswith(prefix):
-        return "experiments/computation/docs/" + recorded[len(prefix):]
+        tail = recorded[len(prefix):]
+        moved = MOVED_MANIFEST_SOURCES.get(tail)
+        if moved is not None:
+            return "experiments/computation/papers/" + moved
+        return "experiments/computation/docs/" + tail
     return recorded
 
 
@@ -602,7 +616,7 @@ def check_manifests_and_pinned_artifacts(
     sources_dir = pkg_dir.parent.joinpath("docs")
 
     is_real_monograph_checkout = (
-        sources_dir.joinpath("computation_proofs.md").is_file()
+        pkg_dir.joinpath("computation_proofs_frozen.md").is_file()
         or repo_resolved.joinpath(".git").exists()
         or repo_resolved.joinpath("lean4").is_dir()
         or pkg_dir.parent.joinpath("lean4", "FromU0ToComputation.lean").is_file()
@@ -1017,17 +1031,17 @@ def check_claim_bijection(
 ) -> None:
     repo_resolved = repo_root.resolve()
     pkg_dir = repo_resolved.joinpath("experiments", "computation", "papers")
-    paper_path = pkg_dir.joinpath("paper.md")
-    ledger_path = pkg_dir.joinpath("paper_claim_ledger.md")
-    prel = "experiments/computation/papers/paper.md"
-    lrel = "experiments/computation/papers/paper_claim_ledger.md"
+    paper_path = pkg_dir.joinpath("from_u0_to_computation_paper.md")
+    ledger_path = pkg_dir.joinpath("from_u0_to_computation_paper_claim_ledger.md")
+    prel = "experiments/computation/papers/from_u0_to_computation_paper.md"
+    lrel = "experiments/computation/papers/from_u0_to_computation_paper_claim_ledger.md"
 
     if not paper_path.is_file():
-        violations.append(CheckViolation("claim_bijection", prel, 0, "Missing paper.md"))
+        violations.append(CheckViolation("claim_bijection", prel, 0, "Missing from_u0_to_computation_paper.md"))
         return
     if not ledger_path.is_file():
         violations.append(
-            CheckViolation("claim_bijection", lrel, 0, "Missing paper_claim_ledger.md")
+            CheckViolation("claim_bijection", lrel, 0, "Missing from_u0_to_computation_paper_claim_ledger.md")
         )
         return
 
@@ -1177,7 +1191,7 @@ def check_claim_bijection(
     ledger_set = set(ledger_ids)
     paper_ids = set(_U0C_ANY_ID_RE.findall(paper_nf_text))
 
-    epath = pkg_dir.joinpath("paper_change_log.md")
+    epath = pkg_dir.joinpath("from_u0_to_computation_paper_change_log.md")
     if epath.is_file():
         erel = rel_posix_of(epath, repo_resolved)
         enf = "\n".join(
@@ -1861,10 +1875,10 @@ def check_five_field_cards(
                 )
 
     paper_path = repo_resolved.joinpath(
-        "experiments", "computation", "papers", "paper.md"
+        "experiments", "computation", "papers", "from_u0_to_computation_paper.md"
     )
     if paper_path.is_file():
-        prel = "experiments/computation/papers/paper.md"
+        prel = "experiments/computation/papers/from_u0_to_computation_paper.md"
         plines = paper_path.read_text(encoding="utf-8").splitlines()
         for h_lno, h_title, body_lns in _split_markdown_sections(plines, _CARD_H1_TO_H6_RE):
             if _PAPER_U0C_CARD_HEAD_RE.match(h_title):
@@ -2543,7 +2557,15 @@ def check_monograph_tree(repo_root: Path, *, fixture: bool = False) -> dict[str,
 
     # Discover Tier A, Tier B, Companion, Tier C, and External Radar Markdown files
     anchor_cache: dict[Path, tuple[set[str], list[tuple[int, str]]]] = {}
-    tier_a_files: list[Path] = sorted(pkg_dir.glob("*.md"))
+    tier_a_files: list[Path] = []
+    for tname in (
+        "from_u0_to_computation_paper.md",
+        "from_u0_to_computation_paper_claim_ledger.md",
+        "from_u0_to_computation_paper_change_log.md",
+    ):
+        tp = pkg_dir.joinpath(tname)
+        if tp.is_file():
+            tier_a_files.append(tp)
     ev_dir = pkg_dir.parent.joinpath("docs", "evidence")
     if ev_dir.is_dir():
         tier_a_files.extend(sorted(ev_dir.glob("*.md")))
@@ -2557,8 +2579,15 @@ def check_monograph_tree(repo_root: Path, *, fixture: bool = False) -> dict[str,
 
     companion_files: list[Path] = []
     wde_dir = repo_resolved.joinpath("experiments", "computation", "witnessed_difference_erasure")
-    for wname in ("README.md", "paper.md", "paper_claim_ledger.md", "paper_change_log.md"):
-        wp = wde_dir.joinpath(wname)
+    wde_readme = wde_dir.joinpath("README.md")
+    if wde_readme.is_file():
+        companion_files.append(wde_readme)
+    for wname in (
+        "witnessed_difference_erasure_paper.md",
+        "witnessed_difference_erasure_paper_claim_ledger.md",
+        "witnessed_difference_erasure_paper_change_log.md",
+    ):
+        wp = pkg_dir.joinpath(wname)
         if wp.is_file():
             companion_files.append(wp)
     chalmers_paper = repo_resolved.joinpath("experiments", "chalmers", "paper.md")
@@ -2570,11 +2599,13 @@ def check_monograph_tree(repo_root: Path, *, fixture: bool = False) -> dict[str,
     for cname in (
         "COMPUTATION_REVIEW.md",
         "COMPUTATION_EVIDENCE_INDEX.md",
-        "p_vs_np_and_eth_from_genesis.md",
     ):
         cp = comp_root.joinpath(cname)
         if cp.is_file():
             tier_c_files.append(cp)
+    pvsnp_p = pkg_dir.joinpath("p_vs_np_and_eth_from_genesis.md")
+    if pvsnp_p.is_file():
+        tier_c_files.append(pvsnp_p)
 
     # (d) + (f) Markdown checks across tiers
     for md_p in tier_a_files + tier_b_files:
@@ -2771,16 +2802,16 @@ def build_minimal_valid_stage(stage_root: Path) -> None:
         "## 2. Secondary Section\n\n"
         "Claim `U0C-02` records open target `OWE-51`.\n"
     )
-    _write_lf(pkg.joinpath("paper.md"), paper_md)
+    _write_lf(pkg.joinpath("from_u0_to_computation_paper.md"), paper_md)
 
     ledger_md = (
         "# Claim Ledger\n\n"
         "| Claim ID | Section | Claim Summary | Status | DAG Node | Formal / Executable Witness | Axioms / Checks |\n"
         "|---|---|---|---|---|---|---|\n"
         "| `U0C-01` | §1 | Crossing identity `2X = R + C` | `DERIVED` | `DER-193` | `lean4/Mod.lean` | `[propext, Quot.sound]` |\n"
-        "| `U0C-02` | §2 | Open complexity question | `OPEN` | `OWE-51` | `paper.md` §2 | `OPEN_PROOF_OBLIGATION` |\n"
+        "| `U0C-02` | §2 | Open complexity question | `OPEN` | `OWE-51` | `from_u0_to_computation_paper.md` §2 | `OPEN_PROOF_OBLIGATION` |\n"
     )
-    _write_lf(pkg.joinpath("paper_claim_ledger.md"), ledger_md)
+    _write_lf(pkg.joinpath("from_u0_to_computation_paper_claim_ledger.md"), ledger_md)
 
     # Uses '**Field:**' colon-inside-bold style to verify omega_memory.py check-card parity (D02iv)
     der_card = (
@@ -2791,7 +2822,7 @@ def build_minimal_valid_stage(stage_root: Path) -> None:
         "- **Counterexamples / Excluded Scope:** countermodel: At `(0, 0, 1, 1)`, `|R| + |C| = 2 != 0 = 2X`. "
         "obstructs: Replacing signed pieces by nonnegative entrywise magnitudes.\n"
         "- **Lean / Rust / Receipt Pointers:** "
-        "[`paper.md`](../../../experiments/computation/papers/paper.md#1-core-crossing-slice).\n"
+        "[`from_u0_to_computation_paper.md`](../../../experiments/computation/papers/from_u0_to_computation_paper.md#1-core-crossing-slice).\n"
     )
     _write_lf(
         stage_root.joinpath("dag", "derivations", "29_computation", "der_signed_tensor_crossing_note.md"),
@@ -2914,23 +2945,23 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             ),
         )
 
-        # 9. Orphan U0C-99 and single-digit U0C-9 in paper.md (D01f)
+        # 9. Orphan U0C-99 and single-digit U0C-9 in from_u0_to_computation_paper.md (D01f)
         run_tamper_case(
             "tamper_orphan_single_digit_u0c",
             {"claim_bijection"},
             lambda st: _write_lf(
-                st.joinpath(pkg_rel, "paper.md"),
-                st.joinpath(pkg_rel, "paper.md").read_text(encoding="utf-8") + "\nOrphan `U0C-9`.\n",
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md"),
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md").read_text(encoding="utf-8") + "\nOrphan `U0C-9`.\n",
             ),
         )
 
-        # 10. Missing U0C-03 in paper.md
+        # 10. Missing U0C-03 in from_u0_to_computation_paper.md
         run_tamper_case(
             "tamper_missing_u0c_in_paper",
             {"claim_bijection"},
             lambda st: _write_lf(
-                st.joinpath(pkg_rel, "paper_claim_ledger.md"),
-                st.joinpath(pkg_rel, "paper_claim_ledger.md").read_text(encoding="utf-8")
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper_claim_ledger.md"),
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper_claim_ledger.md").read_text(encoding="utf-8")
                 + "| `U0C-03` | §2 | Extra row | `DERIVED` | `DER-01` | `lean4/Mod.lean` | `[]` |\n",
             ),
         )
@@ -2940,8 +2971,8 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_backtick_tbd_ledger_pointer",
             {"claim_bijection"},
             lambda st: _write_lf(
-                st.joinpath(pkg_rel, "paper_claim_ledger.md"),
-                st.joinpath(pkg_rel, "paper_claim_ledger.md")
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper_claim_ledger.md"),
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper_claim_ledger.md")
                 .read_text(encoding="utf-8")
                 .replace("`lean4/Mod.lean`", "`TBD`"),
             ),
@@ -2952,8 +2983,8 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_multibacktick_label_broken_link",
             {"markdown_link"},
             lambda st: _write_lf(
-                st.joinpath(pkg_rel, "paper.md"),
-                st.joinpath(pkg_rel, "paper.md").read_text(encoding="utf-8")
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md"),
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md").read_text(encoding="utf-8")
                 + "\nSee [``a`b``](does_not_exist.md).\n",
             ),
         )
@@ -2963,8 +2994,8 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_missing_heading_anchor_and_line_span",
             {"markdown_link"},
             lambda st: _write_lf(
-                st.joinpath(pkg_rel, "paper.md"),
-                st.joinpath(pkg_rel, "paper.md").read_text(encoding="utf-8")
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md"),
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md").read_text(encoding="utf-8")
                 + "\nSee [bad](#missing-slug) and [`X[0]`](../lean4/Mod.lean#L99-L100).\n",
             ),
         )
@@ -2973,13 +3004,13 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
         def _mut_symlink_dotdot_escape(st: Path) -> None:
             outside_sub = root_scratch.joinpath("outside_dir", "sub")
             outside_sub.mkdir(parents=True, exist_ok=True)
-            _write_lf(root_scratch.joinpath("outside_dir", "paper.md"), "# Outside\n")
+            _write_lf(root_scratch.joinpath("outside_dir", "from_u0_to_computation_paper.md"), "# Outside\n")
             sym = st.joinpath(pkg_rel, "escape_sub")
             sym.symlink_to(outside_sub)
             _write_lf(
-                st.joinpath(pkg_rel, "paper.md"),
-                st.joinpath(pkg_rel, "paper.md").read_text(encoding="utf-8")
-                + "\n[sneaky](escape_sub/../paper.md)\n",
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md"),
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md").read_text(encoding="utf-8")
+                + "\n[sneaky](escape_sub/../from_u0_to_computation_paper.md)\n",
             )
 
         run_tamper_case("tamper_symlink_dotdot_escape", {"markdown_link"}, _mut_symlink_dotdot_escape)
@@ -2988,9 +3019,9 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_nonexistent_parent_dotdot",
             {"markdown_link"},
             lambda st: _write_lf(
-                st.joinpath(pkg_rel, "paper.md"),
-                st.joinpath(pkg_rel, "paper.md").read_text(encoding="utf-8")
-                + "\n[broken](nonexistent_subdir_xyz/../paper.md)\n",
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md"),
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md").read_text(encoding="utf-8")
+                + "\n[broken](nonexistent_subdir_xyz/../from_u0_to_computation_paper.md)\n",
             ),
         )
 
@@ -2998,9 +3029,9 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_absolute_filesystem_link",
             {"markdown_link"},
             lambda st: _write_lf(
-                st.joinpath(pkg_rel, "paper.md"),
-                st.joinpath(pkg_rel, "paper.md").read_text(encoding="utf-8")
-                + f"\n[abs]({st.joinpath(pkg_rel, 'paper.md').as_posix()})\n",
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md"),
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md").read_text(encoding="utf-8")
+                + f"\n[abs]({st.joinpath(pkg_rel, 'from_u0_to_computation_paper.md').as_posix()})\n",
             ),
         )
 
@@ -3009,8 +3040,8 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_image_and_multiline_ref_pr611_link",
             {"pr611_link"},
             lambda st: _write_lf(
-                st.joinpath(pkg_rel, "paper.md"),
-                st.joinpath(pkg_rel, "paper.md").read_text(encoding="utf-8")
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md"),
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md").read_text(encoding="utf-8")
                 + "\n![img](../derivations/other.md)\n\n[r]:\n  ../computation_dag.json\n",
             ),
         )
@@ -3050,8 +3081,8 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_lower_bound_states_verb",
             {"lower_bound_triple"},
             lambda st: _write_lf(
-                st.joinpath(pkg_rel, "paper.md"),
-                st.joinpath(pkg_rel, "paper.md").read_text(encoding="utf-8")
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md"),
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md").read_text(encoding="utf-8")
                 + "\n\nComputation over circuits states a lower bound of 64.\n",
             ),
         )
@@ -3059,8 +3090,8 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_lower_bound_unrelated_does_not",
             {"lower_bound_triple"},
             lambda st: _write_lf(
-                st.joinpath(pkg_rel, "paper.md"),
-                st.joinpath(pkg_rel, "paper.md").read_text(encoding="utf-8")
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md"),
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md").read_text(encoding="utf-8")
                 + "\n\nWhile R alone does not work, there is an exponential lower bound of 64.\n",
             ),
         )
@@ -3070,8 +3101,8 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_backticked_pseudometric_eq",
             {"pseudometric_overclaim"},
             lambda st: _write_lf(
-                st.joinpath(pkg_rel, "paper.md"),
-                st.joinpath(pkg_rel, "paper.md").read_text(encoding="utf-8")
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md"),
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md").read_text(encoding="utf-8")
                 + "\n\nBecause `d(i, j) = 0` implies `i = j`, the parties merge.\n",
             ),
         )
@@ -3079,7 +3110,7 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_lorentzian_and_spectral_oracle",
             {"pseudometric_overclaim"},
             lambda st: _write_lf(
-                st.joinpath("experiments", "computation", "p_vs_np_and_eth_from_genesis.md"),
+                st.joinpath("experiments", "computation", "papers", "p_vs_np_and_eth_from_genesis.md"),
                 "Party pseudometrics induce Lorentzian spacetime. "
                 "The spectral points become an executable cost oracle.\n",
             ),
@@ -3090,8 +3121,8 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             bad_term = "".join(("ad", "mission"))
             bad_hype = "".join(("pro", "ves"))
             _write_lf(
-                st.joinpath(pkg_rel, "paper.md"),
-                st.joinpath(pkg_rel, "paper.md").read_text(encoding="utf-8")
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md"),
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md").read_text(encoding="utf-8")
                 + f"\n\nThis {bad_term} {bad_hype} the result.\n",
             )
 
@@ -3104,8 +3135,8 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             rs_tok = "".join(("grid_", "patterns.rs"))
             det_tok = "det(M) = -" + "".join(("19", "20"))
             _write_lf(
-                st.joinpath(pkg_rel, "paper.md"),
-                st.joinpath(pkg_rel, "paper.md").read_text(encoding="utf-8")
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md"),
+                st.joinpath(pkg_rel, "from_u0_to_computation_paper.md").read_text(encoding="utf-8")
                 + f"\n\n```text\n{rs_tok} and {det_tok}\n```\n",
             )
             bad_py = (

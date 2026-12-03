@@ -497,8 +497,8 @@ class TestCLIReceiptDeterminismAndMonographGate(unittest.TestCase):
             m5_stage = sdir.joinpath("post_m5_stage")
             _MONO_MOD.build_minimal_valid_stage(m5_stage)
             pkg = m5_stage.joinpath("experiments", "computation", "papers")
-            p_path = pkg.joinpath("paper.md")
-            l_path = pkg.joinpath("paper_claim_ledger.md")
+            p_path = pkg.joinpath("from_u0_to_computation_paper.md")
+            l_path = pkg.joinpath("from_u0_to_computation_paper_claim_ledger.md")
             p_path.write_text(
                 p_path.read_text(encoding="utf-8")
                 + "\n## 3. Signed Tensor Reframing\n\nClaim `U0C-03` adds dual certificates.\n",
