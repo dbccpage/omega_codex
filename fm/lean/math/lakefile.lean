@@ -101,6 +101,9 @@ require mathlib from git
 
 @[default_target] lean_lib OAI
 
+-- Imported problem statements have their own non-default target.
+lean_lib ComparatorChallenges where globs := #[`ComparatorChallenges.+]
+
 lean_lib algebra where globs := #[`algebra.+]
 lean_lib algebraic_geometry where globs := #[`algebraic_geometry.+]
 lean_lib algebraic_topology where globs := #[`algebraic_topology.+]

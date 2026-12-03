@@ -53,6 +53,14 @@ timeout = 1200
 why = "Build the reciprocal checkpoint and six bridge replays on the pinned package toolchain."
 
 [[gate]]
+id = "math_placements"
+disposition = "REQUIRED"
+run = ["python", "fm/audit_math_placements.py"]
+paths = ["fm/lean/math/**", "fm/audit_math_placements.py"]
+timeout = 120
+why = "Check the math root inventory, pinned comparator pairings, reviewed placements and duplicate source files."
+
+[[gate]]
 id = "cosmos_source_audit"
 disposition = "REQUIRED"
 run = ["python", "fm/audit_lean_sources.py"]

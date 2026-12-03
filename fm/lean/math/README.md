@@ -4,6 +4,10 @@ The local Genesis collection at `_genesis_lean_files/external/math` supplied 189
 
 Use the [directory map](directory_moves.tsv) to find the snake_case directory for a Genesis path. The 35 corresponding directories added under `code/rust/math` contain README files for locating future Rust work. The source collection has its own Lake package. Its default target is the `OAI.lean` aggregate. The parent FM checkpoint has a separate source census.
 
+## Finding a file by subject
+
+The [placement register](placement/README.md) covers the 453 original root sources and pairs comparator challenges with their implementation modules. From the repository root, run `python fm/audit_math_placements.py --find mub` to see how related sources have different owners, or use `--list` for the full inventory.
+
 ## Omega Codex libraries
 
 The root Lake project builds [DitaTorus](DitaTorus.lean), [Computation](Computation), [BornObserver](BornObserver), [NumberTheory](NumberTheory) and [FiniteToContinuum](FiniteToContinuum) directly from this directory with Lean 4.33.0. Their module names and proof bytes match revision `1d25e0c54c2da69c8f863c061ef705e0c9bd62cc`. Run `lake build DitaTorus Computation BornObserver NumberTheory FiniteToContinuum` at the repository root. The [receipt path map](../../../dag/derivations/lean_receipt_relocations.json) maps earlier receipt paths to these sources. Historical records retain the paths and hashes they reviewed. Seven scoped replays use the current [grade-one Lake configuration and receipts](../../../dag/derivations/integration/agent2_grade_one_remaining/math_layout).
