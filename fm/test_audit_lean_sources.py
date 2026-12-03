@@ -45,7 +45,7 @@ class CosmosAuditTests(unittest.TestCase):
 
     def test_standalone_targets_build_their_published_imports(self):
         aliases = self.manifest["u1_import_aliases"]
-        sources = {name: f"fm/lean/LegacyImports/{name}.lean" for name in aliases}
+        sources = {name: f"fm/lean/U1/{name}.lean" for name in aliases}
         prototype = {sources["GenesisPrototype"]}
         foundations = scoped_sources(PACKAGE, ["GenesisFoundations"])
         prototype_sources = scoped_sources(PACKAGE, ["GenesisPrototype"])
