@@ -47,17 +47,17 @@ roots = [
   "PrimDiff", "PrimitiveCore", "DerivationBasic", "DiffInterface", "RelationFoundations",
   "ComputationDescent", "EncounterAlignment", "EncounterCollision", "PartialObservation", "ReciprocalHandoff",
   "ContextReadings", "PassageReadings", "ColumnInstallation", "RosterPreparation", "ContextProgram",
-  "FourStartingPoints",
+  "FourStartingPoints", "UnaryDescent",
 ]
 
 [[lean_lib]]
 name = "GenesisFoundations"
-srcDir = "LegacyImports"
+srcDir = "U1"
 roots = ["Eschaton", "GenesisReadings", "GenesisPassage", "GenesisRealization", "GenesisRoster", "U1Genesis"]
 
 [[lean_lib]]
 name = "GenesisPrototype"
-srcDir = "LegacyImports"
+srcDir = "U1"
 roots = ["GenesisPrototype"]
 
 [[lean_lib]]

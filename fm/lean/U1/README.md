@@ -2,7 +2,7 @@
 
 U1 is the home of **Genesis** and **Genesis Ongoing**. We are building a cosmology from the distinctions the parties can make and testing how far its terms carry into mathematics and physics. The separate U0 program is where Jeremy is exploring possible starting terms and qualia.
 
-Start with [RelationFoundations](RelationFoundations.lean). The four sources it imports are [PrimDiff](PrimDiff.lean), [PrimitiveCore](PrimitiveCore.lean), [DerivationBasic](DerivationBasic.lean), and [DiffInterface](DiffInterface.lean). In a client, use `import RelationFoundations` for those foundations and `import ContextProgram` for the compiled two-party program. The earlier public import names forward through [LegacyImports](../LegacyImports). To review the endpoint and contact proofs alongside U0’s marks and attributed decisions, start with the [joint reading and build guide](../U0/README.md#review-u0-with-u1-genesis).
+Start with [RelationFoundations](RelationFoundations.lean). The four sources it imports are [PrimDiff](PrimDiff.lean), [PrimitiveCore](PrimitiveCore.lean), [DerivationBasic](DerivationBasic.lean), and [DiffInterface](DiffInterface.lean). In a client, use `import RelationFoundations` for those foundations and `import ContextProgram` for the compiled two-party program. The seven earlier public imports also live in this folder. For example, [Eschaton](Eschaton.lean) forwards to the relation foundations and [U1Genesis](U1Genesis.lean) forwards to the compiled program. To review the endpoint and contact proofs alongside U0’s marks and attributed decisions, start with the [joint reading and build guide](../U0/README.md#review-u0-with-u1-genesis).
 
 ## Run the joined Genesis program
 
@@ -21,6 +21,8 @@ Give the program two registered entries, a unary form, and one instance of that 
 The regime, event program, interpreter rules and access to a reading are supplied terms. A retained `assertWit` event records a formal demand. To say that a person answered on this occasion takes further terms. In the checked example a human and a responsive servo produce exactly the same two grip records. Running both records through the program even gives the same repaired reading. [Work queue](WORK_QUEUE.md#joined-genesis-program) · [Replay inputs and kernel reports](program_verification.json) · [Independent review](program_review.json)
 
 Run `python fm/lean/U1/replay.py` from the repository root with the package toolchain. For the new entry point alone, run `lake -d fm/lean build +ContextProgram`.
+
+The [source review plan](WORK_QUEUE.md#upstream-review-register) records what U1 uses from the frozen derivation, which proofs are still candidates, and the order for reviewing the [558 upstream Lean files](source_inventory.yaml).
 
 ## Earlier modules
 

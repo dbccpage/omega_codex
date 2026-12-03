@@ -12,6 +12,8 @@ The [Genesis archive](archive/000_genesis/README.md) holds the Genesis monograph
 
 The [cognitive warfare and limits of knowing archive](archive/004_cognitive_warfare_and_limits_of_knowing/README.md) holds the paper library and its source editions. The [Local Green, Global Red archive](archive/005_local_green_global_red_lggr/) contains volumes I through VIII.
 
+The [quantum mechanics and gravity archive](archive/006_quantum_mechanics_and_gravity/README.md) and the [computation and information archive](archive/007_computation_and_information/README.md) are the next numbered bands. Each README names the records that remain in their current folders.
+
 The integrated [TFQM book](atlas.md#tfqm-edition), [ledger](atlas_claim_ledger.md#tfqm-edition), and [change log](atlas_change_log.md#tfqm-edition) keep the landed text. The archive copies under `archive/tfqm/` are removed.
 
 Run the transfer verifier from the Omega Codex root to check the landing and all 105 Born-readout claim links.

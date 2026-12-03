@@ -1,0 +1,463 @@
+{
+ "base": "0388be04fdda79a53673e90995f4dc5d4e607997",
+ "catalog": {
+  "notes": [],
+  "sha256": "73f7247401801aac1bca9e9f48cb323a6b84e1c4665e84f8eb4ecbb579d47156",
+  "source": "base:0388be04fdda"
+ },
+ "changed_files": [
+  "code/rust/sciences/physics/quantum_physics/verification/campaigns/stinespring.rs",
+  "governance/rust/math_ownership/README.md",
+  "governance/rust/math_ownership/stinespring_dot_successor.json"
+ ],
+ "created_utc": "2026-12-03T19:01:06+00:00",
+ "dirty_watched_files": [],
+ "gates": [
+  {
+   "command": [
+    "cargo",
+    "build",
+    "--offline",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "--workspace"
+   ],
+   "disposition": "REQUIRED",
+   "id": "rust_build",
+   "returncode": 0,
+   "seconds": 1188.6,
+   "status": "PASS",
+   "tail": [
+    "47 |     pub const fn records(&self) -> u64 { self.records }",
+    "   |                  ^^^^^^^",
+    "",
+    "warning: `omega_intelligence` (lib) generated 4 warnings",
+    "    Finished `dev` profile [unoptimized] target(s) in 19m 41s"
+   ],
+   "triggered_by": [
+    "code/rust/sciences/physics/quantum_physics/verification/campaigns/stinespring.rs"
+   ]
+  },
+  {
+   "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/solvers/zed/Cargo.toml",
+    "-p",
+    "omega_zed_solver"
+   ],
+   "disposition": "REQUIRED",
+   "id": "zed_adapter_tests",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "cargo",
+    "run",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "experiments/computation/sat_solver/zed_witnessed_pairs/Cargo.toml"
+   ],
+   "disposition": "REQUIRED",
+   "id": "zed_witnessed_pairs_replay",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "checks_g07",
+    "-p",
+    "checks_g09",
+    "--test",
+    "test_check_discrete_fisher",
+    "--test",
+    "test_discrete_fisher_mutations",
+    "--no-run"
+   ],
+   "disposition": "REQUIRED",
+   "id": "rust_fisher_check_tests_build",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "lake",
+    "build"
+   ],
+   "disposition": "REQUIRED",
+   "id": "lean_build",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "lake",
+    "build",
+    "U0Studies"
+   ],
+   "disposition": "REQUIRED",
+   "id": "u0_lean_build",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "lake",
+    "-d",
+    "fm/lean",
+    "build",
+    "CosmosCheckpoint",
+    "SpineReplays"
+   ],
+   "disposition": "REQUIRED",
+   "id": "cosmos_lean_build",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "python",
+    "fm/audit_math_placements.py"
+   ],
+   "disposition": "REQUIRED",
+   "id": "math_placements",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "python",
+    "fm/audit_lean_licenses.py"
+   ],
+   "disposition": "REQUIRED",
+   "id": "lean_licenses",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "python",
+    "fm/audit_lean_sources.py"
+   ],
+   "disposition": "REQUIRED",
+   "id": "cosmos_source_audit",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "omega_autop_s1",
+    "--",
+    "--include-ignored"
+   ],
+   "disposition": "REQUIRED",
+   "id": "autop_s1",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "omega_autop_s2"
+   ],
+   "disposition": "REQUIRED",
+   "id": "autop_s2",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "omega_autop_s2",
+    "--test",
+    "s3_conformance",
+    "--",
+    "--include-ignored",
+    "--test-threads=1"
+   ],
+   "disposition": "REQUIRED",
+   "id": "autop_s3",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "omega_atpu_c5",
+    "--",
+    "--include-ignored",
+    "--test-threads=1"
+   ],
+   "disposition": "REQUIRED",
+   "id": "atpu_s4",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "cargo",
+    "build",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "omega_atpu_c5_firmware",
+    "--features",
+    "device",
+    "--target",
+    "thumbv8m.main-none-eabihf",
+    "--release"
+   ],
+   "disposition": "REQUIRED",
+   "id": "atpu_s4_firmware",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "cargo",
+    "run",
+    "--offline",
+    "--quiet",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "checks_g07",
+    "--bin",
+    "select_checks"
+   ],
+   "disposition": "ADVISORY",
+   "id": "suggest_checks",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "SKIPPED_BY_REQUEST",
+   "tail": [],
+   "triggered_by": [
+    "(every run)"
+   ]
+  },
+  {
+   "command": [
+    "lake",
+    "-d",
+    "lean4/LGGR",
+    "build"
+   ],
+   "disposition": "REQUIRED",
+   "id": "lggr_lean",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "lggr_derivations"
+   ],
+   "disposition": "REQUIRED",
+   "id": "lggr_rust",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "inquiry-boundary",
+    "--test",
+    "witness_independence"
+   ],
+   "disposition": "REQUIRED",
+   "id": "cw_witness_independence",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "inquiry-boundary",
+    "--test",
+    "identity_across_presentations"
+   ],
+   "disposition": "REQUIRED",
+   "id": "cw_identity_across_presentations",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/src/ravera_dfm/Cargo.toml"
+   ],
+   "disposition": "REQUIRED",
+   "id": "tfqm_ravera_dfm",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  },
+  {
+   "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--manifest-path",
+    "code/rust/Cargo.toml",
+    "-p",
+    "inquiry-boundary",
+    "--test",
+    "unit_catalogue",
+    "--test",
+    "observer_edition_fixtures",
+    "--test",
+    "m19_report_memory_notes",
+    "--test",
+    "m20_query_intervention_notes",
+    "--test",
+    "m21_deficiency_recovery_notes",
+    "--test",
+    "m22_gluing_cycle_repair_notes",
+    "--test",
+    "m23_programme_protocols",
+    "--test",
+    "m30_replay_observer_context",
+    "--test",
+    "m31_replay_institution",
+    "--test",
+    "m32_replay_deception_correction",
+    "--test",
+    "m33_replay_situated_practice",
+    "--test",
+    "m34_replay_finite_cover",
+    "--test",
+    "m35_archive_owed_census"
+   ],
+   "disposition": "REQUIRED",
+   "id": "cw_migration_sources",
+   "returncode": null,
+   "seconds": 0.0,
+   "status": "NOT_TRIGGERED",
+   "tail": [],
+   "triggered_by": []
+  }
+ ],
+ "head": "6848656af171566d862af99864b3cca892e533af",
+ "host": {
+  "os": "Windows",
+  "python": "3.14.2"
+ },
+ "repository": "omega_codex",
+ "schema": "local-gate.receipt.v1",
+ "tool_version": "0.1.0",
+ "verdict": "PASS"
+}
