@@ -201,7 +201,7 @@ pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
     }
 }
 
-const CURRENT_RECEIPT_EDITION: u8 = 8;
+const CURRENT_RECEIPT_EDITION: u8 = 9;
 
 fn new_current_receipt_path(check: &str, root: &Path) -> PathBuf {
     root.join(RECEIPT_DIR).join("current").join(format!("v{CURRENT_RECEIPT_EDITION}")).join(format!("{}.json", stem(check)))
@@ -304,7 +304,7 @@ fn current_f2_manifest(check: &str) -> Option<String> {
         "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => "f2_score_bounds",
         _ => return None,
     };
-    Some(format!("dag/v2/receipts/f2_replay_sources/v4/{family}.json"))
+    Some(format!("dag/v2/receipts/f2_replay_sources/v5/{family}.json"))
 }
 
 fn safe_relative_path(path: &str) -> bool {
@@ -341,12 +341,14 @@ pub fn bound_files(check: &str, owner_nodes: &[Value], root: &Path) -> Result<Ve
                 .ok_or_else(|| format!("{manifest}: input path must be a safe repository-relative path"))?;
             let digest = input["sha256"].as_str().filter(|digest| digest.len() == 64 && digest.bytes().all(|b| b.is_ascii_hexdigit() && !b.is_ascii_uppercase()))
                 .ok_or_else(|| format!("{manifest}: input {path} must declare a lowercase SHA-256"))?;
-            let current = current_lean_source(path);
-            let actual = sha256_path(&root.join(current)).ok_or_else(|| format!("{manifest}: cannot read declared input {path}"))?;
+            if current_lean_source(path) != path {
+                return Err(format!("{manifest}: input {path} must name the current Lean source"));
+            }
+            let actual = sha256_path(&root.join(path)).ok_or_else(|| format!("{manifest}: cannot read declared input {path}"))?;
             if actual != digest {
                 return Err(format!("{manifest}: declared input bytes differ for {path}"));
             }
-            if !declared.insert(current.to_string()) {
+            if !declared.insert(path.to_string()) {
                 return Err(format!("{manifest}: duplicate input {path}"));
             }
         }
@@ -1588,6 +1590,26 @@ mod tests {
     }
 
     #[test]
+    fn current_f2_manifest_requires_the_canonical_lean_path_even_for_matching_copies() {
+        let tmp = current_fixture();
+        let manifest = current_f2_manifest(F2_CHECK).unwrap();
+        let original = std::fs::read_to_string(tmp.0.join(&manifest)).unwrap();
+        let mut value: Value = serde_json::from_str(&original).unwrap();
+        let old = "lean4/Computation/BinaryCoding.lean";
+        let current = current_lean_source(old);
+        assert_ne!(old, current);
+        fixture_write(&tmp.0, old, "theorem attached : True := trivial");
+        fixture_write(&tmp.0, current, "theorem attached : True := trivial");
+        let digest = sha256_path(&tmp.0.join(current)).unwrap();
+        value["inputs"] = json!([{"path": old, "sha256": digest}]);
+        fixture_write(&tmp.0, &manifest, &value.to_string());
+        assert!(bound_files(F2_CHECK, &[], &tmp.0).unwrap_err().contains("current Lean source"));
+        value["inputs"][0]["path"] = json!(current);
+        fixture_write(&tmp.0, &manifest, &value.to_string());
+        assert!(bound_files(F2_CHECK, &[], &tmp.0).unwrap().iter().any(|p| p == current));
+    }
+
+    #[test]
     fn current_manifest_rejects_missing_malformed_escaping_duplicate_and_changed_inputs() {
         for replacement in [
             "not JSON".to_string(),
@@ -1674,14 +1696,19 @@ mod tests {
         let seventh = format!("{RECEIPT_DIR}/current/v7/{}.json", stem(F2_CHECK));
         fixture_write(&tmp.0, &seventh, "v7 receipt bytes");
         assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&seventh));
+        let eighth = format!("{RECEIPT_DIR}/current/v8/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &eighth, "v8 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&eighth));
         let fresh = new_current_receipt_path(F2_CHECK, &tmp.0);
-        assert_eq!(fresh, tmp.0.join(format!("{RECEIPT_DIR}/current/v8/{}.json", stem(F2_CHECK))));
+        assert_eq!(fresh, tmp.0.join(format!("{RECEIPT_DIR}/current/v9/{}.json", stem(F2_CHECK))));
         assert_ne!(fresh, tmp.0.join(&third));
         assert_ne!(fresh, tmp.0.join(&original));
         assert_ne!(fresh, tmp.0.join(&prior));
         std::fs::create_dir_all(fresh.parent().unwrap()).unwrap();
         std::fs::write(&fresh, "fresh replay receipt bytes").unwrap();
         assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), fresh);
+        assert_eq!(std::fs::read_to_string(tmp.0.join(eighth)).unwrap(), "v8 receipt bytes");
+        assert_eq!(std::fs::read_to_string(tmp.0.join(seventh)).unwrap(), "v7 receipt bytes");
         assert_eq!(std::fs::read_to_string(tmp.0.join(sixth)).unwrap(), "v6 receipt bytes");
         assert_eq!(std::fs::read_to_string(tmp.0.join(fifth)).unwrap(), "v5 receipt bytes");
         assert_eq!(std::fs::read_to_string(tmp.0.join(fourth)).unwrap(), "v4 receipt bytes");
