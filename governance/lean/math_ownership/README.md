@@ -31,9 +31,13 @@ column records 967 matching historical passes, five standalone passes and
 Run the audit from a checkout containing these tools and the pinned input
 bytes under `lean4` and `fm/lean`. If those sources have moved, copy this
 audit directory to the same path in a worktree at the input revision.
-The standalone `fm/lean/math` tree can stay outside the checkout. The audit
-uses Git tree metadata to match copies there. Python 3.11 or later and the
-Lean version pinned by the input revision are sufficient.
+The standalone math tree can stay outside the checkout. The audit uses Git
+tree metadata to match copies there. At the pinned input it reads
+`fm/lean/math`. In a revision containing `fm/lean/Math` it renders proposed
+destinations with the directory spellings from that revision. A proposed
+destination still needs a matching blob before it counts as a reusable source.
+Python 3.11 or later and the Lean version pinned by the input revision are
+sufficient. [Current math package](../../../fm/lean/Math/)
 
 ```sh
 python3 -B governance/lean/math_ownership/audit.py \

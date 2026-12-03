@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from audit import (FORMER_MUB_SOURCE_MAP, MUB_SOURCE_MAP, REVIEW_COLUMNS, REVIEW_INPUT,
-                   check_review_evidence, load_reviews, mub_evidence, review)
+                   check_review_evidence, load_reviews, math_review_destinations, mub_evidence, review)
 from compare_moves import read_checkpoint
 
 
@@ -36,6 +36,22 @@ class ReviewLedgerTests(unittest.TestCase):
         self.subject.write_text(self.header + self.row, encoding="utf-8")
         with self.assertRaisesRegex(ValueError, "multiple review decisions for lean4/A.lean"):
             load_reviews(self.root)
+
+    def test_math_destinations_follow_the_selected_tree_and_preserve_the_frozen_review(self):
+        old = "fm/lean/math/projection_obstruction/caqd/Core.lean"
+        result = {"lean4/Core.lean": {"canonical_path": old},
+                  "lean4/Planned.lean": {"canonical_path": "fm/lean/math/mub/Tfqm/Planned.lean"}}
+        with patch("audit.git", return_value=b"fm\0fm/lean\0"):
+            self.assertEqual(math_review_destinations("prior", result), result)
+        current = b"fm/lean/Math\0fm/lean/Math/ProjectionObstruction\0fm/lean/Math/ProjectionObstruction/CAQD\0"
+        with patch("audit.git", return_value=current):
+            moved = math_review_destinations("current", result)
+            self.assertEqual(moved["lean4/Core.lean"]["canonical_path"], "fm/lean/Math/ProjectionObstruction/CAQD/Core.lean")
+            self.assertEqual(moved["lean4/Planned.lean"]["canonical_path"], "fm/lean/Math/MUB/Tfqm/Planned.lean")
+        self.assertEqual(result["lean4/Core.lean"]["canonical_path"], old)
+        with patch("audit.git", return_value=current + b"fm/lean/Math/ProjectionObstruction/Caqd\0"):
+            with self.assertRaisesRegex(ValueError, "Ambiguous math directory spellings"):
+                math_review_destinations("ambiguous", result)
 
     def test_refuses_damaged_subject_rows(self):
         cases = [("path\treason\n", "unexpected review columns"),
