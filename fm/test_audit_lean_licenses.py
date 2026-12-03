@@ -74,7 +74,7 @@ class LicenseSourceCustodyTests(unittest.TestCase):
                     audit.verify()
 
     def test_second_author_line_is_evidence(self):
-        source = "math/algebraic_geometry/abelian_moduli/hilbert_construction/projective/ResolutionBasic.lean"
+        source = "Math/AlgebraicGeometry/AbelianModuli/HilbertConstruction/Projective/ResolutionBasic.lean"
         row, = (row for row in audit.rows("source_notices.tsv")
                 if row["source_relative_to_fm_lean"] == source)
         lines = [
@@ -106,7 +106,7 @@ class LicenseSourceCustodyTests(unittest.TestCase):
     def test_existing_provider_swap(self):
         self.check_table_edits(
             "source_notices.tsv",
-            (b"google\tmath/ZetaBounds.lean\t", b"oai\tmath/ZetaBounds.lean\t"),
+            (b"google\tMath/ZetaBounds.lean\t", b"oai\tMath/ZetaBounds.lean\t"),
             (b"oai\tTwoSidedCorrection.lean\t", b"google\tTwoSidedCorrection.lean\t"),
         )
 

@@ -1,8 +1,8 @@
 # Lean FRO and Kim Morrison
 
-The local lattice modules credit Kim Morrison’s Hex implementations and Lean FRO, LLC. Their Apache license includes a project-specific copyright notice. [Bit arithmetic bridge](../../math/optimization/linear_programming/lattice/BitArithmeticBridge.lean)
+The local lattice modules credit Kim Morrison’s Hex implementations and Lean FRO, LLC. Their Apache license includes a project-specific copyright notice. [Bit arithmetic bridge](../../Math/Optimization/LinearProgramming/Lattice/BitArithmeticBridge.lean)
 
-The [HexBareiss patch](../../math/patches/HexBareiss-lean4341.patch) targets [leanprover/hex-bareiss at fea7d537c145](https://github.com/leanprover/hex-bareiss/tree/fea7d537c14531b3a699530f5c7776f69f0ed9a9). [Apache License 2.0](LICENSE)
+The [HexBareiss patch](../../Math/Patches/HexBareiss-lean4341.patch) targets [leanprover/hex-bareiss at fea7d537c145](https://github.com/leanprover/hex-bareiss/tree/fea7d537c14531b3a699530f5c7776f69f0ed9a9). [Apache License 2.0](LICENSE)
 
 [leanprover/hex-lll-theory at 761108380d7b](https://github.com/leanprover/hex-lll-theory/tree/761108380d7bdae23181785d52703b4883388da1) · [Apache License 2.0](LICENSE)
 
