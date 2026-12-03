@@ -1,5 +1,5 @@
-import SourceCoding
-import CircuitCounting
+import Computation.SourceCoding
+import Computation.CircuitCounting
 
 /-! McMillan's block counting argument with every power of two cleared.
 The height H is measured in bits. Each word occupies 2^(H-length) possible completions. -/

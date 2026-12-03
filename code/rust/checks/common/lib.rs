@@ -114,9 +114,9 @@ pub fn lean_module_source(module: &str) -> String {
     format!("{archive}/{directory}/{suffix}")
 }
 
-/// A path relative to the repository root.
+/// A checkout path for a repository-relative input, including relocated Lean receipts.
 pub fn repo_path(rel: &str) -> PathBuf {
-    repo_root().join(rel)
+    recorded_lean_path(&repo_root(), rel)
 }
 
 /// Read and parse a JSON file relative to the repository root.
@@ -124,6 +124,22 @@ pub fn read_json(rel: &str) -> Result<Value, String> {
     let p = repo_path(rel);
     let text = std::fs::read_to_string(&p).map_err(|e| format!("{}: {e}", p.display()))?;
     serde_json::from_str(&text).map_err(|e| format!("{}: {e}", p.display()))
+}
+
+/// Resolve the historical identity of a Lean input to its source in this checkout.
+pub fn recorded_lean_path(root: &Path, relative: &str) -> PathBuf {
+    use std::collections::HashMap;
+    use std::sync::OnceLock;
+
+    static MOVES: OnceLock<HashMap<&str, &str>> = OnceLock::new();
+    let direct = root.join(relative);
+    if !relative.ends_with(".lean") || direct.is_file() {
+        return direct;
+    }
+    let moves = MOVES.get_or_init(|| serde_json::from_str(include_str!(
+        "../../../../dag/derivations/lean_receipt_relocations.json"
+    )).expect("valid Lean receipt relocation map"));
+    moves.get(relative).map_or(direct, |target| root.join(target))
 }
 
 /// Locate the current bytes of a repository-relative input named in an older receipt.
@@ -143,6 +159,10 @@ pub fn recorded_path(root: &Path, relative: impl AsRef<Path>) -> PathBuf {
                 return root.join(new).join(suffix);
             }
         }
+    }
+    if key.ends_with(".lean") {
+        let source = recorded_lean_path(root, &key);
+        if source.is_file() { return source; }
     }
     if direct.exists() {
         return direct;

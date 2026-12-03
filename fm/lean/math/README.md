@@ -1,8 +1,12 @@
 # Genesis math source collection
 
-The local Genesis collection at `_genesis_lean_files/external/math` supplied 189,342 Lean files. Their original upstream revisions were not recorded at intake. The first Omega Codex import is commit `3e6152d11c3f3c06f2865aa267ba3e9db6918575`, with Git tree `9e026c4f2a024b43d06ec04f7a73668bd2b5d85f` at this directory. That tree includes the 135 additional Omega Codex files, bringing the count to 189,477, including the Lake configuration. Existing callers can still read the 135 files at their original paths under `lean4/`.
+The local Genesis collection at `_genesis_lean_files/external/math` supplied 189,342 Lean files. Their original upstream revisions were not recorded at intake. The first Omega Codex import is commit `3e6152d11c3f3c06f2865aa267ba3e9db6918575`, with Git tree `9e026c4f2a024b43d06ec04f7a73668bd2b5d85f` at this directory. That tree includes the 135 additional Omega Codex files, bringing the count to 189,477, including the Lake configuration.
 
 Use the [directory map](directory_moves.tsv) to find the snake_case directory for a Genesis path. The 35 corresponding directories added under `code/rust/math` contain README files for locating future Rust work. The source collection has its own Lake package. Its default target is the `OAI.lean` aggregate. The parent FM checkpoint has a separate source census.
+
+## Omega Codex libraries
+
+The root Lake project builds [DitaTorus](DitaTorus.lean), [Computation](Computation), [BornObserver](BornObserver), [NumberTheory](NumberTheory) and [FiniteToContinuum](FiniteToContinuum) directly from this directory with Lean 4.33.0. Their module names and proof bytes match revision `1d25e0c54c2da69c8f863c061ef705e0c9bd62cc`. Run `lake build DitaTorus Computation BornObserver NumberTheory FiniteToContinuum` at the repository root. The [receipt path map](../../../dag/derivations/lean_receipt_relocations.json) maps earlier receipt paths to these sources. Historical records retain the paths and hashes they reviewed. Seven scoped replays use the current [grade-one Lake configuration and receipts](../../../dag/derivations/integration/agent2_grade_one_remaining/math_layout).
 
 ## Package provenance and checks
 

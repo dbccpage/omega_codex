@@ -3,9 +3,12 @@
 The [twelve-slice warrant-to-quantum derivation](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum.md) follows the local verdict through its acceptance law, binary channels and rational matrix readouts. The [bridge comparison](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum_bridges.json) records the checked instances under their original edge IDs.
 
 The [dependency spine](SPINE.md) explains the alternative roots, proved
-consequences, counterexamples, and open application bridges. All 562 FM-facing
-Lean files are immediate children of this folder. Four historical wrappers import shared implementations at the repository paths required by their receipts. The acceptance-law module also imports the maintained weighted-list implementation from its owning package. Import the flat PascalCase filename without its extension, for
-example `import FixedReader`. The original declaration namespaces are
+consequences, counterexamples, and open application bridges. The FM checkpoint indexes 562 Lean files. It builds 11 modules directly
+from `math/` and resolves their four namespaced checkpoint dependencies under
+`PhaseKernels/` and `WitnessedDifference/`. The remaining 547 modules are
+flat, including the four historical wrappers. Import a shared math module by
+its qualified name, for example `import Computation.CircuitCounting`.
+The original declaration namespaces are
 preserved.
 
 Run this command from the repository root.
@@ -17,7 +20,7 @@ lake -d fm/lean build CosmosCheckpoint SpineReplays
 The declared roots of these two libraries reach 82 flat modules and 2 shared implementations (84 source files)
 on Lean 4.33.0. Use `lake -d fm/lean build +ModuleName` for one module. The
 [verification receipt](checkpoint_verification.json) records the larger scoped
-build covering 221 source paths and links its inputs to the [Lake transcript](verification/source_walk_build.log.gz).
+build covering 250 source paths and links its inputs to the [Lake transcript](verification/source_walk_build.log.gz).
 The [Lean axiom output](verification/checkpoint_axioms.txt) lists the dependencies
 of all 195 checkpoint theorems. Some of the wider graph requires an external
 Mathlib host. The [OWE-05 partner-name slice](../../dag/derivations/owe_05_occurrence_license/partner_name_warrant.md)
@@ -37,7 +40,7 @@ tests whether a copied name tag can pass the local reader. The [warrant-to-quant
 
 The parties still supply the encounter, the binding from person to delivered correction, and what counts for them as recognizing one another. The 24 original bridge IDs retain their recorded dispositions. [Reciprocal terms](../../dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/B_RECIPROCAL.md) · [Spine v2](../../dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/backbone_v2.json)
 
-The [source map](flat_sources.json) links each node and bridge to its flat
+The [source map](flat_sources.json) links each node and bridge to its source
 files and gives the imports, current hashes, and source revisions. Start at a
 node’s `cited_lean_files` and follow `local_imports` to its supporting
 definitions. Every retained file is reachable from a citation, an active

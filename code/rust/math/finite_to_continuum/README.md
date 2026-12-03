@@ -1,1 +1,1 @@
-Name match for `fm/lean/math/finite_to_continuum`. Not a Cargo package.
+Name match for `fm/lean/math/FiniteToContinuum`. Not a Cargo package.

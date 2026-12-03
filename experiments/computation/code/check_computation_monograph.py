@@ -755,13 +755,13 @@ def check_manifests_and_pinned_artifacts(
                         )
 
     # Pinned core & WDE artifacts
-    ssc_path = repo_resolved.joinpath("lean4", "Computation", "SignedSumCount.lean")
+    ssc_path = repo_resolved.joinpath("fm", "lean", "math", "Computation", "SignedSumCount.lean")
     if (
-        repo_resolved.joinpath("lean4", "Computation").is_dir()
+        repo_resolved.joinpath("fm", "lean", "math", "Computation").is_dir()
         or repo_resolved.joinpath(".git").exists()
         or ssc_path.exists()
     ):
-        ssc_rel = "lean4/Computation/SignedSumCount.lean"
+        ssc_rel = "fm/lean/math/Computation/SignedSumCount.lean"
         if not ssc_path.is_file():
             violations.append(
                 CheckViolation("pinned_artifact", ssc_rel, 0, "Missing pinned SignedSumCount.lean")
@@ -2867,7 +2867,7 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_pinned_signed_sum_count",
             {"pinned_artifact"},
             lambda st: _write_lf(
-                st.joinpath("lean4", "Computation", "SignedSumCount.lean"), "-- altered\n"
+                st.joinpath("fm", "lean", "math", "Computation", "SignedSumCount.lean"), "-- altered\n"
             ),
         )
 

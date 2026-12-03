@@ -279,7 +279,7 @@ pub fn lean_import_closure_files(root: &Path, module: &str) -> Vec<String> {
     let mut out = Vec::new();
     while let Some(m) = stack.pop() {
         let rel = format!("lean4/{}.lean", m.replace('.', "/"));
-        let path = root.join(&rel);
+        let path = codex_check_common::recorded_lean_path(root, &rel);
         if !path.is_file() {
             continue;
         }
@@ -654,7 +654,7 @@ pub fn is_iso_time(s: &str) -> bool {
 fn digests(files: &[String], root: &Path) -> Result<BTreeMap<String, String>, String> {
     files
         .iter()
-        .map(|rel| sha256_path(&root.join(rel)).map(|d| (rel.clone(), d)).ok_or(format!("cannot read bound file {rel}")))
+        .map(|rel| sha256_path(&codex_check_common::recorded_lean_path(root, rel)).map(|d| (rel.clone(), d)).ok_or(format!("cannot read bound file {rel}")))
         .collect()
 }
 

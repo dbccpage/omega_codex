@@ -364,8 +364,8 @@ def build_receipt(repo_root: Path = REPO_ROOT) -> dict[str, Any]:
     cp_paths = sorted(cp_root.glob("*/evidence/lean.json"))
     cp_summary = summarize_core_group(cp_paths, repo_root)
 
-    lean_comp_dir = repo_root.joinpath("lean4", "Computation")
-    lean_comp_files = sorted(rel_posix(p, repo_root) for p in lean_comp_dir.glob("*.lean"))
+    lean_comp_dir = repo_root.joinpath("fm", "lean", "math", "Computation")
+    lean_comp_files = sorted("lean4/Computation/" + p.name for p in lean_comp_dir.glob("*.lean"))
 
     sources_in_29 = {m["source"] for m in r29_summary["modules"]}
     sources_in_08 = {m["source"] for m in comp_08_modules}

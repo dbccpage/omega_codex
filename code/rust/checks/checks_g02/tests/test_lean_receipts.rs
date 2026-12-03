@@ -22,7 +22,7 @@ use checks_g02::lean_checker::{
     theorem_full_names, verify_receipt, ModuleConfig,
 };
 use checks_g02::tempdir::{copy_tree, TempDir};
-use codex_check_common::{read_json, repo_path, repo_root, sha256_hex};
+use codex_check_common::{read_json, recorded_lean_path, repo_path, repo_root, sha256_hex};
 use serde_json::{json, Value};
 use std::collections::{BTreeMap, BTreeSet};
 use std::path::Path;
@@ -147,11 +147,21 @@ fn test_every_receipt_records_its_current_closure() {
     }
 }
 
+fn copy_lean_sources(root: &Path) {
+    copy_tree(&repo_path("lean4"), &root.join("lean4")).unwrap();
+    for name in ["Computation", "FiniteToContinuum", "BornObserver", "NumberTheory", "DitaTorus"] {
+        let rel = format!("fm/lean/math/{name}");
+        copy_tree(&repo_path(&rel), &root.join(&rel)).unwrap();
+    }
+    let entry = "fm/lean/math/DitaTorus.lean";
+    std::fs::copy(repo_path(entry), root.join(entry)).unwrap();
+}
+
 /// A fixture root with a copy of lean4/ in which TorsorAndOperations (imported by
 /// ProfilePreorderAndGenerator, not by BinaryCoding) has a trailing comment added.
 fn root_with_transitive_edit() -> TempDir {
     let tmp = TempDir::new("omega-closure-").unwrap();
-    copy_tree(&repo_path("lean4"), &tmp.path().join("lean4")).unwrap();
+    copy_lean_sources(tmp.path());
     let target = tmp.path().join("lean4/TorsorAndOperations.lean");
     let mut bytes = std::fs::read(&target).unwrap();
     bytes.extend_from_slice(b"\n-- transitive edit that still compiles\n");
@@ -338,9 +348,13 @@ mod with_dag_validator {
     #[test]
     fn test_checker_and_validator_read_the_same_closure() {
         let root = repo_root();
+        let physical_sources = |paths: Vec<String>| {
+            paths.iter().map(|path| recorded_lean_path(&root, path)).collect::<BTreeSet<_>>()
+        };
         for config in modules().unwrap() {
-            let ours: Vec<String> = import_closure(&root, &config.module).into_keys().collect();
-            assert_eq!(ours, lean_import_closure_files(&root, &config.module), "{}", config.module);
+            let checked = import_closure(&root, &config.module).into_keys().collect();
+            let validated = lean_import_closure_files(&root, &config.module);
+            assert_eq!(physical_sources(checked), physical_sources(validated), "{}", config.module);
         }
     }
 }
@@ -509,7 +523,7 @@ fn make_temp_workspace() -> TempDir {
     for name in ["lean-toolchain", "lakefile.toml", "lake-manifest.json"] {
         std::fs::copy(repo_path(name), tmp.path().join(name)).unwrap();
     }
-    copy_tree(&repo_path("lean4"), &tmp.path().join("lean4")).unwrap();
+    copy_lean_sources(tmp.path());
     tmp
 }
 
@@ -532,7 +546,7 @@ fn run_mutation_cases(test: &str) {
         let expected = reviewed(&config);
         let reviewed_count = expected["theorems_checked"].as_i64().unwrap();
         let original = original_source(module);
-        let path = root.join(module_source_rel(module));
+        let path = recorded_lean_path(root, &module_source_rel(module));
         for variant in case["variants"].as_array().unwrap() {
             let context = format!("{module} {}", variant["label"].as_str().unwrap());
             std::fs::write(&path, mutated_source(&original, variant, &context)).unwrap();

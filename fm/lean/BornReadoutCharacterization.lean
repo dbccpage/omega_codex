@@ -1,4 +1,4 @@
-import DiagonalRetraction
+import BornObserver.DiagonalRetraction
 import InnerSeparability
 import UnitCalibration
 import InnerSeparabilityCountermodel

@@ -132,7 +132,7 @@ lean_lib measure_theory where
   roots := #[`measure_theory, `MeasureTheory]
   globs := #[`measure_theory.+, .one `MeasureTheory]
 lean_lib model_theory where globs := #[`model_theory.+]
-lean_lib number_theory where globs := #[`number_theory.+]
+lean_lib number_theory where globs := #[`number_theory.+, .one `NumberTheory.FermatPrimes]
 lean_lib optimization where globs := #[`optimization.+]
 lean_lib order where globs := #[`order.+]
 lean_lib physlib where globs := #[`physlib.+]
@@ -145,9 +145,55 @@ lean_lib set_theory where globs := #[`set_theory.+]
 lean_lib three_flat where globs := #[`three_flat.+]
 lean_lib topology where globs := #[`topology.+]
 
-lean_lib born_observer where globs := #[`born_observer.+]
-lean_lib computation where globs := #[`computation.+]
-lean_lib finite_to_continuum where globs := #[`finite_to_continuum.+]
+-- Core modules shared with the root Lake project. The imports below resolve from
+-- its remaining Lean source tree until their owning libraries move into FM.
+lean_lib OmegaCodexMathImports where
+  srcDir := "../../../lean4"
+  leanOptions := #[⟨`autoImplicit, true⟩]
+  roots := #[`BookedPhase.Kernel, `LGGR.PrimitiveDifference, `LocalStrategyCapacity,
+    `MirrorNonIdentification, `OmegaCodex.Presentation, `PhaseKernels.CayleyStep,
+    `PhaseKernels.QiMatrixCayley, `PrimitiveDifference, `ProfilePreorderAndGenerator,
+    `Research.UnnamedStructure.C2.UnnamedStructure, `Research.UnnamedStructure.C4.ContextualModels,
+    `Research.UnnamedStructure.C4.LocalDifference, `TorsorAndOperations,
+    `WitnessedDifference.ActivationScore, `WitnessedDifference.AdditiveTensorCompletion,
+    `WitnessedDifference.AmplitudeBridge, `WitnessedDifference.ApartnessSchemaPrices,
+    `WitnessedDifference.Beginning, `WitnessedDifference.BehavioralQuotient,
+    `WitnessedDifference.BridgeObligationReductions, `WitnessedDifference.ChshRepairFloor,
+    `WitnessedDifference.ClassicalCorner, `WitnessedDifference.ComponentHolonomy,
+    `WitnessedDifference.ConstructiveOrderedField, `WitnessedDifference.ConstructiveRationalHost,
+    `WitnessedDifference.ContextParityCertificates, `WitnessedDifference.Core,
+    `WitnessedDifference.DaggerObserverPairing, `WitnessedDifference.Descent,
+    `WitnessedDifference.DiagonalFlip, `WitnessedDifference.DyadicPresentation,
+    `WitnessedDifference.DyadicThreadTopologyPrices, `WitnessedDifference.EmpiricalModel,
+    `WitnessedDifference.EmpiricalRepair, `WitnessedDifference.F2.DyadicSchedules,
+    `WitnessedDifference.F2.FundamentalCalculus, `WitnessedDifference.F2.IntervalDomain,
+    `WitnessedDifference.FaithfulRepresentation, `WitnessedDifference.FamilyClosureNaturality,
+    `WitnessedDifference.FiniteDistinction, `WitnessedDifference.FiniteHermitianization,
+    `WitnessedDifference.LocalCalculus, `WitnessedDifference.LocalToGlobalConfluence,
+    `WitnessedDifference.LocatedCellPrices, `WitnessedDifference.NaturalSectionHolonomy,
+    `WitnessedDifference.NineReadings, `WitnessedDifference.ObserverResolution,
+    `WitnessedDifference.PointedInitiality, `WitnessedDifference.PointingExtraction,
+    `WitnessedDifference.PointingFloor, `WitnessedDifference.PresentationIdentity,
+    `WitnessedDifference.ProbeAndLiftSelection, `WitnessedDifference.ReachCheckerAsReach,
+    `WitnessedDifference.RungDemandAndClassCount, `WitnessedDifference.RungIso,
+    `WitnessedDifference.ShadowPhaseBlindDescent, `WitnessedDifference.SignedGraphBalance,
+    `WitnessedDifference.TraceAndGluing, `WitnessedDifference.TwoNessFloor,
+    `WitnessedDifference.UnaryCheckConverse, `WitnessedDifference.UniversalImageDescent,
+    `WitnessedDifference.WdpBatch10, `WitnessedDifference.WdpBatch11, `WitnessedDifference.WdpBatch9,
+    `WitnessedDifference.WitnessedIdentityGroupoid, `WitnessedDifference.WitnessedUnivalencePrice,
+    `ZeroEquivalence]
+
+lean_lib DitaTorus where
+  leanOptions := #[⟨`autoImplicit, true⟩]
+lean_lib born_observer where
+  leanOptions := #[⟨`autoImplicit, true⟩]
+  globs := #[`BornObserver.+]
+lean_lib computation where
+  leanOptions := #[⟨`autoImplicit, true⟩]
+  globs := #[`Computation.+]
+lean_lib finite_to_continuum where
+  leanOptions := #[⟨`autoImplicit, true⟩]
+  globs := #[`FiniteToContinuum.+]
 lean_lib fqcd where globs := #[`fqcd.+]
 lean_lib projection_obstruction where globs := #[`projection_obstruction.+]
 lean_lib tensor where globs := #[`tensor.+]
