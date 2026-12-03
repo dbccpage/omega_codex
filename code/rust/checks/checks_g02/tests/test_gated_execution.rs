@@ -318,8 +318,8 @@ mod gated_execution {
     #[test]
     fn relocated_rust_target_requires_its_original_command_commit_and_current_bytes() {
         let mut fx = Fixture::new();
-        let old = "code/rust/checks/fake/tests/test_fake_mutations.rs";
-        let new = "code/rust/src/checks/fake/tests/test_fake_mutations.rs";
+        let old = "code/rust/src/checks/fake/tests/test_fake_mutations.rs";
+        let new = "code/rust/checks/fake/tests/test_fake_mutations.rs";
         let root = fx.root().to_path_buf();
         std::fs::create_dir_all(root.join(old).parent().unwrap()).unwrap();
         std::fs::create_dir_all(root.join(new).parent().unwrap()).unwrap();
