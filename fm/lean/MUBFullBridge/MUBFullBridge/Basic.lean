@@ -10,7 +10,9 @@ and the core `MUB.*` modules elaborate together cleanly with standard Lean axiom
 namespace MUBFullBridge
 
 theorem isolated_match_floor_a_lt_one :
-    MUB.IsolatedWall.matchFloor.a < 1 := by decide
+    MUB.IsolatedWall.matchFloor.a < 1 := by
+  change ((24 : Rat) / 120) < 1
+  decide +kernel
 
 theorem quaternion_normSq_nonneg (q : Quaternion ℝ) :
     0 ≤ Quaternion.normSq q := by
