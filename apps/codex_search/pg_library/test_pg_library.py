@@ -1,4 +1,4 @@
-"""Tests for PostgreSQL 19 Pattern-2 (`halfvec` + binary HNSW + GIN FTS) `omega_library`."""
+"""Tests for PostgreSQL 19 Pattern-2 (`halfvec` + binary HNSW + GIN FTS) `omega_library_old`."""
 
 from __future__ import annotations
 
@@ -286,7 +286,7 @@ class PgLibraryUnitTests(unittest.TestCase):
             patch.object(pg_cli, "get_embedding_config", return_value={"provider": "nvidia", "model_name": pg_lib.DEFAULT_NVIDIA_MODEL}),
             patch.object(pg_cli, "embed_texts_with_provider", mock_embed),
         ):
-            with self.assertRaisesRegex(ValueError, "Configured omega_library model"):
+            with self.assertRaisesRegex(ValueError, "Configured omega_library_old model"):
                 pg_cli.main(["--postgres-uri", "postgresql://u:p@localhost/db", "search", "q", "--provider", "openai"])
             mock_embed.assert_not_called()
 
@@ -435,13 +435,13 @@ class PgLibraryUnitTests(unittest.TestCase):
             def execute(self, query: str, params: object = None) -> _FakeResult:
                 del params
                 q = " ".join(query.split())
-                if "SELECT provider, model_name, generation FROM omega_library.embedding_config" in q:
+                if "SELECT provider, model_name, generation FROM omega_library_old.embedding_config" in q:
                     return _FakeResult(one=("openai", "text-embedding-3-small", 1))
-                if "SELECT model_name, generation FROM omega_library.embedding_config" in q:
+                if "SELECT model_name, generation FROM omega_library_old.embedding_config" in q:
                     return _FakeResult(one=("text-embedding-3-small", 1))
                 if "SELECT DISTINCT COALESCE" in q:
                     return _FakeResult(many=[])
-                if "INSERT INTO omega_library.embedding_config" in q:
+                if "INSERT INTO omega_library_old.embedding_config" in q:
                     return _FakeResult(one=(1,))
                 if "SELECT DISTINCT ON (embedding_text_sha256)" in q:
                     idx = pending_state["idx"]
@@ -580,7 +580,7 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                 with psycopg.connect(test_uri, autocommit=True) as conn:
                     conn.execute(
                         """
-                        INSERT INTO omega_library.documents (
+                        INSERT INTO omega_library_old.documents (
                             doc_sha256, corpus, section, source_dir, rel_path, orig_ext, title,
                             byte_size, word_count, chunk_count, status, quarantine_reason
                         ) VALUES (%s, 'literature', 'unit_test', %s, 'recovered.md', '.md', 'recovered', %s, 0, 0, 'quarantined_empty', 'stale')
@@ -599,7 +599,7 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                 self.assertEqual(ing2["indexed_docs"], 1)
                 with psycopg.connect(test_uri, autocommit=True) as conn:
                     sup_row = conn.execute(
-                        "SELECT status, chunk_count FROM omega_library.documents WHERE doc_sha256 = %s",
+                        "SELECT status, chunk_count FROM omega_library_old.documents WHERE doc_sha256 = %s",
                         (sup_sha,),
                     ).fetchone()
                     self.assertEqual(sup_row, ("indexed", 1))
@@ -662,7 +662,7 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                         for r in conn.execute(
                             """
                             EXPLAIN SELECT chunk_id
-                              FROM omega_library.chunks
+                              FROM omega_library_old.chunks
                              WHERE embedding IS NOT NULL
                              ORDER BY binary_quantize(embedding)::bit(384) <~> binary_quantize(%s::halfvec(384))
                              LIMIT 5
@@ -799,8 +799,8 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                         ud_row = conn.execute(
                             """
                             SELECT o.filename, o.openai_bytes, d.rel_path, d.orig_ext
-                              FROM omega_library.openai_file_imports o
-                              JOIN omega_library.documents d ON d.doc_sha256 = o.doc_sha256
+                              FROM omega_library_old.openai_file_imports o
+                              JOIN omega_library_old.documents d ON d.doc_sha256 = o.doc_sha256
                              WHERE o.openai_file_id = 'file-user-data'
                             """
                         ).fetchone()
@@ -808,7 +808,7 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                         me_row = conn.execute(
                             """
                             SELECT import_status, error_detail, doc_sha256
-                              FROM omega_library.openai_file_imports
+                              FROM omega_library_old.openai_file_imports
                              WHERE openai_file_id = 'file-meta-err'
                             """
                         ).fetchone()
@@ -880,8 +880,8 @@ class PgLibraryIntegrationTests(unittest.TestCase):
 
                 # P2-5 regression: concurrent reset during running backfill_embeddings aborts stale worker
                 with psycopg.connect(test_uri, autocommit=True) as conn:
-                    conn.execute("UPDATE omega_library.chunks SET embedding = NULL, embedding_model = NULL")
-                    conn.execute("DELETE FROM omega_library.embedding_config")
+                    conn.execute("UPDATE omega_library_old.chunks SET embedding = NULL, embedding_model = NULL")
+                    conn.execute("DELETE FROM omega_library_old.embedding_config")
 
                 reset_triggered = {"done": False}
 
@@ -912,7 +912,7 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                 self.assertEqual(cfg_final["generation"], 2)  # type: ignore[index]
                 with psycopg.connect(test_uri, autocommit=True) as conn:
                     stored_models = conn.execute(
-                        "SELECT DISTINCT embedding_model FROM omega_library.chunks WHERE embedding IS NOT NULL"
+                        "SELECT DISTINCT embedding_model FROM omega_library_old.chunks WHERE embedding IS NOT NULL"
                     ).fetchall()
                     self.assertEqual(stored_models, [("text-embedding-3-small",)])
 
@@ -924,7 +924,7 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                 with psycopg.connect(test_uri, autocommit=True) as conn:
                     conn.execute(
                         """
-                        INSERT INTO omega_library.documents (
+                        INSERT INTO omega_library_old.documents (
                             doc_sha256, corpus, section, source_dir, rel_path, orig_ext,
                             title, byte_size, word_count, chunk_count, status
                         ) VALUES (%s, 'literature', 'legacy_split', 'legacy', 'legacy_oversized.md', '.md',
@@ -934,7 +934,7 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                     )
                     conn.execute(
                         """
-                        INSERT INTO omega_library.chunks (
+                        INSERT INTO omega_library_old.chunks (
                             chunk_id, doc_sha256, corpus, section, chunk_ordinal, total_chunks,
                             word_count, embedding_text_sha256, text
                         ) VALUES
@@ -988,14 +988,14 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                     split_rows = conn.execute(
                         """
                         SELECT chunk_id, chunk_ordinal, total_chunks, embedding_model, embedding IS NOT NULL, text
-                          FROM omega_library.chunks
+                          FROM omega_library_old.chunks
                          WHERE doc_sha256 = %s
                          ORDER BY chunk_ordinal ASC, chunk_id ASC
                         """,
                         (legacy_doc_sha,),
                     ).fetchall()
                     doc_chunk_count = conn.execute(
-                        "SELECT chunk_count FROM omega_library.documents WHERE doc_sha256 = %s",
+                        "SELECT chunk_count FROM omega_library_old.documents WHERE doc_sha256 = %s",
                         (legacy_doc_sha,),
                     ).fetchone()
                 total_n = len(split_rows)

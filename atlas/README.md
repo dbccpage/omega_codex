@@ -12,6 +12,8 @@ The [Genesis archive](archive/000_genesis/README.md) holds the Genesis monograph
 
 The [cognitive warfare and limits of knowing archive](archive/004_cognitive_warfare_and_limits_of_knowing/README.md) holds the paper library and its source editions. The [Local Green, Global Red archive](archive/005_local_green_global_red_lggr/) contains volumes I through VIII.
 
+The [quantum mechanics and gravity archive](archive/006_quantum_mechanics_and_gravity/README.md) holds general relativity, the records on quantum waves computed exactly from classical action, and the Majorana problem records. The [computation and information archive](archive/007_computation_and_information/README.md) names the computation records that remain in their current folders.
+
 The integrated [TFQM book](atlas.md#tfqm-edition), [ledger](atlas_claim_ledger.md#tfqm-edition), and [change log](atlas_change_log.md#tfqm-edition) keep the landed text. The archive copies under `archive/tfqm/` are removed.
 
 Run the transfer verifier from the Omega Codex root to check the landing and all 105 Born-readout claim links.
@@ -58,7 +60,7 @@ The remaining folders in this repository (`everett_mw`, `finite_quantum_mechanic
 
 ## Classical action and quantum waves, 2026-11-12
 
-[`classical_action_waves`](archive/classical_action_waves) is not a copied source. It holds a draft paper written here, [what classical action gives exactly](archive/classical_action_waves/classical_action_waves.md), a draft [note to the authors](archive/classical_action_waves/note_to_the_authors.md) of the paper it studies, our own version of the same paper, [quantum waves from classical action](archive/classical_action_waves/quantum_waves_from_classical_action.md), which ends with where it advances the studied paper and where it does not, and a [companion page](archive/classical_action_waves/references.md) that links every claim to its record, its Lean statement and its code. The paper and the note name no file; the companion names them all. These pages are outside the import manifest and change no status.
+[`classical_action_waves`](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action) is not a copied source. It holds a draft paper written here, [what classical action gives exactly](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/classical_action_waves.md), a draft [note to the authors](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/note_to_the_authors.md) of the paper it studies, our own version of the same paper, [quantum waves from classical action](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/quantum_waves_from_classical_action.md), which ends with where it advances the studied paper and where it does not, and a [companion page](archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/references.md) that links every claim to its record, its Lean statement and its code. The paper and the note name no file; the companion names them all. These pages are outside the import manifest and change no status.
 
 ## Finite dynamics and action, 2026-11-16
 

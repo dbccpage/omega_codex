@@ -1,0 +1,43 @@
+{
+  "schema_version": "omega_codex.receipt_binding_updates/1",
+  "authority_effect": "None",
+  "source_revision": "e06570ff917258c3258042492222e93753fce352",
+  "updates": [
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v16/test_f2_fundamental_calculus.json",
+      "current_receipt_sha256": "6ef94589f013a7095505c2818807ea17ee051236ac12615f625a16e9ea98c52e",
+      "execution_revision": "e06570ff917258c3258042492222e93753fce352",
+      "node_id": "DER-9702",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_fundamental_calculus.json",
+      "previous_receipt_sha256": "154711fc0a6175ebcf97902050e09905065a066ba852f7c4bb3c3b33518f133a",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v15/test_f2_fundamental_calculus.json",
+      "superseded_receipt_sha256": "e76ef14cb24b316cfa488082b3f79228ef9e1d5aae26840984fe453e2b0cc063",
+      "reason": "Gated replay after integrating the CAQD and MUB root Lake configuration and updating the recorder edition."
+    },
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v16/test_f2_dyadic_schedules.json",
+      "current_receipt_sha256": "d0b6cc19eb028543d5d3acc34247099b3698969927fc118b70dd8c009a5e9d01",
+      "execution_revision": "e06570ff917258c3258042492222e93753fce352",
+      "node_id": "DER-9703",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_dyadic_schedules.json",
+      "previous_receipt_sha256": "8e40ada276c5532aeb7391161b5aba9eebb65e2fd54d50a52057d20ca2e23e50",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v15/test_f2_dyadic_schedules.json",
+      "superseded_receipt_sha256": "fc5a0a1ac6ebcb4b7bae94ad629f239526b59ada7c85655f823750ad80d27c59",
+      "reason": "Gated replay after integrating the CAQD and MUB root Lake configuration and updating the recorder edition."
+    },
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v16/test_f2_score_bounds.json",
+      "current_receipt_sha256": "fe198a9956d68b4c7cca24a4abcaff344e2c39df1418dc4e92f09a014af21e58",
+      "execution_revision": "e06570ff917258c3258042492222e93753fce352",
+      "node_id": "DER-9705",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_score_bounds.json",
+      "previous_receipt_sha256": "cafd4ca4822666f196bf32c37173052abe8a89bbcb0cb3edb5e5e071615e2b67",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v15/test_f2_score_bounds.json",
+      "superseded_receipt_sha256": "2b85b82f9d37ed0a26ed45c7f7a7b6131be24cd9f571489ce28ccc31fcc13f56",
+      "reason": "Gated replay after integrating the CAQD and MUB root Lake configuration and updating the recorder edition."
+    }
+  ]
+}

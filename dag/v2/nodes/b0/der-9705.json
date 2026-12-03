@@ -121,11 +121,11 @@
       ]
     },
     {
-      "bound_sha256": "62eaab95ee7efc5e7c44af271af3483533e523e68a041ec687ce717ece2a0819",
+      "bound_sha256": "a6f3398aab1cb5047e3448de6cf6dfc00351df725122c8d8d35601146c2ac41a",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v14/test_f2_score_bounds.json",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v17/test_f2_score_bounds.json",
       "role": "rust_check",
       "target": "test:test_f2_score_bounds"
     },
@@ -166,7 +166,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 13,
+  "revision": 16,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/F2/ScoreBounds.lean (imports DyadicSchedules (DER-9703) and MinimumPolynomial (DER-9133)). Bounds on the unit interval are closed under constants, the coordinate, negation, addition, subtraction, scaling, multiplication and one minus (boundedBy_nonneg, boundedBy_mono, boundedBy_const, boundedBy_zero, boundedBy_one, unitPoint_mag_le_one, boundedBy_val, boundedBy_neg, boundedBy_add, boundedBy_sub, boundedBy_scale, boundedBy_mul, boundedBy_one_sub, boundedBy_one_sub_unit, unit_step_mag_le_one). LinearControl is closed under the same operations, with explicit moduli, multiplication taking visible bounds (const_remainder, const_control, val_remainder, val_control, control_congr, control_mono_modulus, remainder_add, remainder_neg, remainder_scale, one_sub_increment, one_sub_remainder, control_add, control_neg, control_sub, control_scale, one_sub_control, lipConst_nonneg, increment_bound_of_control, linear_three_sub, remainder_mul, productModulus_value, control_mul, addModulus_value, scaleModulus_value, lipschitzModulus_value). For the score S = C(1 - D) the slope is C'(1 - D) - C D', the score is controlled with explicit moduli, an interior maximum forces the balance, and dyadic sums of the slope meet error bounds and converge to the score increment (scoreSlope_eq_mul, score_remainder, scoreModulus_value, score_control, scoreUnitDefectModulus_value, score_control_unit_defect, score_controlled_unit_deriv, unit_interior_max_deriv_zero, score_controlled_interior_balance, score_dyadic_error_bound, score_oriented_dyadic_error_bound, score_dyadic_converges, score_ftc_accumulation). Horner polynomials extend the DER-9133 derivative, have computed coefficient bounds for value, slope and remainder and inherit the score controls (horner_extends, horner_unit_deriv_from_der9133, polyUnitBound_nonneg, hornerCurve_bounded, polyDerivUnitBound_nonneg, hornerSlope_bounded, polyRemLip_nonneg, polyRemLip_const, polyRemLip_affine, polyRemLip_quadratic, polyRemLip_cubic, horner_cons_remainder, hornerModulus_value, horner_linear_control, polyScoreLip_nonneg, hornerScoreModulus_eq, horner_score_control, horner_score_dyadic_error_bound, polyScoreUnitDefectLip_nonneg, hornerScoreUnitDefectModulus_eq, horner_score_unit_defect_control, horner_score_unit_defect_dyadic_error_bound, horner_score_unit_defect_oriented_dyadic_error_bound, hornerCurve_nonneg_of_coeffs). Rational quadratic, balanced and cubic pairs with both slope terms active have explicit constants, error bounds and convergence; the balanced score has its unit maximum at the midpoint (sq_nonneg_field, poly3_eval, quadDef_nonneg, quadDef_le_one, quadScore_both_terms_active, quadScore_lip_constants, quadScore_dyadic_error_bound, quadScore_dyadic_converges, balancedDef_nonneg, balancedDef_le_one, diff_of_squares, balancedCap_ring_id, balancedDef_ring_id, balancedCap_factored_val, one_sub_balancedDef_factored_val, balanced_quad_step_val, balancedScore_factored, balancedScore_le_midpoint, balancedScore_unit_maximum, balancedScore_both_terms_active, balancedScore_interior_balance, balancedScore_dyadic_error_bound, balancedScore_dyadic_converges, cubicDef_nonneg, cubicDef_le_one, cubicScore_both_terms_active, cubicScore_lip_constants, cubicScore_dyadic_error_bound, cubicScore_dyadic_converges). No compactness or continuous-maximum theorem is assumed and OWE-204 stays owed.",
   "statement_sha256": "a8316f3187481901373d39f66480d0dc85bbe085c106a38ca84fe995b87f022b",

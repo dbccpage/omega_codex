@@ -1,0 +1,11 @@
+Bet ID: BET-C
+Subject: Predictions for Band C: Square to Slice (Steps 18–25)
+
+Predicates & Clauses:
+Clause 1: CP-06 formulation: Precise definition of A_N^slice vs A_N^square in proof/a_n_controlling_definition.md with dual-class naming preserved.
+Clause 2: Krein / Boas-Kac factorization import: The classical theorem is imported with full hypothesis audit against estate conventions (F real even, \hat{F} >= 0, supp F \subset [-L, L] ==> g real even, g \in L^2, supp g \subset [-L/2, L/2]).
+Clause 3: Exact residue identification: Boas-Kac delivers an L^2 factor (yielding F \in C_0) whereas classical Gram formulation sought C^2 splines; this residue is explicitly stated.
+Clause 4: Regularity gap identity: The residue is proved to be identical to the Band B regularity gap (C^2 point-evaluation barrier vs H^s weak continuity).
+Clause 5: Bridge resolution: The bridge closes in H^s for 1/2 < s < 5/2 via Band B's EC-DENSITY-HS, establishing that A_N^square is dense in A_N^slice in H^s, while failing in C^2.
+Clause 6: A3-2 restatement: Lemma A3-2 is restated on the slice class A_N^slice, delineating what Gram positivity proves on support width 2 log N.
+Clause 7: rh_program.py & Test Suite: Derivation script experiments/c049_boas_kac_bridge.py executes under packet RH-SQUARE-TO-SLICE via rh_execute.py, emitting exp_c049_boas_kac_bridge_result.json with hypotheses_checked_against_playpen_conventions: true and regularity_gap_stated: true, CP-06 turns to DONE in rh_program.py, and all pytest tests pass 100%.

@@ -1,0 +1,599 @@
+# RH theorem graph — finite obstruction / Weil track
+# AuthorityEffect: None
+
+nodes:
+  - id: W01_weil_positivity
+    title: "Weil: RH iff T(F)>=0 for all positive-type F"
+    status: CLASSICAL
+    kind: iff_criterion
+
+  - id: W02_explicit_formula
+    title: "Guinand-Weil explicit formula"
+    status: CLASSICAL
+    kind: identity
+
+  - id: W03_finite_WN
+    title: "Finite functional W_N on supp in [-log N, log N]"
+    status: DEFINED
+    kind: definition
+    cycle: 1
+
+  - id: W04_restriction
+    title: "RH => W_N >= 0 for all N"
+    status: PROOF_CANDIDATE
+    kind: implication
+    depends: [W01_weil_positivity, W03_finite_WN]
+
+  - id: W05_non_sufficiency
+    title: "W_N>=0 for one N does not imply RH"
+    status: PROOF_CANDIDATE
+    kind: meta
+
+  - id: W06_yoshida_small_support
+    title: "Unconditional positivity for sufficiently small support"
+    status: CLASSICAL
+    kind: theorem
+
+  - id: B01_bridge_skeleton
+    title: "Bridge B1+B2+B3 => RH (refined C27: reduces to full finite positivity on A_N)"
+    status: PARTIAL
+    kind: bridge
+    cycle: 27
+
+  - id: BDG01_COMPACT_SUPPORT
+    title: "Compact-support A: B2+B3 tautological via support exhaustion"
+    status: PROOF_CANDIDATE
+    kind: lemma
+    cycle: 27
+    depends: [B01_bridge_skeleton, W03_finite_WN]
+
+  - id: SL01_T_CONTINUITY
+    title: "|T(F)| <= C(L)||F||_C2; C(L)=8sinh(L/2)+2S(L)+(2L/pi)I_Psi"
+    status: PROOF_CANDIDATE
+    kind: lemma
+    cycle: 28
+    depends: [B01_bridge_skeleton, W01_weil_positivity]
+
+  - id: SL02_SPLINE_DENSITY
+    title: "Margin-only density in G_N^0 refuted in C2 by the second derivative at zero"
+    status: REFUTED_AS_STATED_IN_C2
+    kind: lemma
+    cycle: 29
+    depends: [SL01_T_CONTINUITY, D03_recipe_A_bspline]
+
+  - id: SL02_GAP_G0
+    title: "Margin mode psi_k(0)=0 (c_k>=2h) — repaired by origin mode C30"
+    status: SUPERSEDED
+    kind: obstruction
+    cycle: 29
+    claim_ledger_id: SL-02a-full (margin)
+    superseded_by: ORIGIN_MODE_BASIS
+    depends: [D03_recipe_A_bspline]
+
+  - id: ORIGIN_MODE_BASIS
+    title: "Origin generator B3(x/h); psi(0)=2/3; G5 REPLAY_OK_CONDITIONAL T0=200 nt=5e5"
+    status: EXPERIMENTAL
+    kind: numerical_replay
+    certificate_status: NOT_CERTIFIED
+    cycle: 30
+    depends: [D03_recipe_A_bspline, SIMP01_M4, SL02_GAP_G0]
+
+  - id: REPLAY_G16_ORIGIN_SAMPLED_M4
+    title: "Origin G16 REPLAY_OK_CONDITIONAL; lmin~7.29e-8; nt*~1.00e5; lower~6.03e-8 at 5e5"
+    status: EXPERIMENTAL
+    kind: numerical_replay
+    certificate_status: NOT_CERTIFIED
+    cycle: 31
+    depends: [ORIGIN_MODE_BASIS, SIMP01_M4, POLE01_EXACT, F01_EXACT]
+    historical_alias: CERT_G16_ORIGIN
+
+  - id: REPLAY_G32_ORIGIN_SAMPLED_M4
+    title: "Origin G32 REPLAY_OK_CONDITIONAL; lmin~1.48e-7; nt*~8.77e4; lower~1.45e-7 at 5e5"
+    status: EXPERIMENTAL
+    kind: numerical_replay
+    certificate_status: NOT_CERTIFIED
+    cycle: 32
+    depends: [ORIGIN_MODE_BASIS, SIMP01_M4, POLE01_EXACT, F01_EXACT]
+    historical_alias: CERT_G32_ORIGIN
+
+  - id: REPLAY_G64_ORIGIN_SAMPLED_M4
+    title: "Origin G64 REPLAY_OK_CONDITIONAL; lmin~2.12e-8; nt*~1.64e5; lower~2.00e-8 at 5e5"
+    status: EXPERIMENTAL
+    kind: numerical_replay
+    certificate_status: NOT_CERTIFIED
+    cycle: 33
+    depends: [ORIGIN_MODE_BASIS, SIMP01_M4, POLE01_EXACT, F01_EXACT]
+    historical_alias: CERT_G64_ORIGIN
+
+  - id: SL03A_P_L_CLOSED
+    title: "P_L = {F in V_L : phi>=0} is C2-closed (Bochner); ambient cone (not bridge A_N)"
+    status: PROOF_CANDIDATE
+    kind: lemma
+    cycle: 34
+    depends: [B01_bridge_skeleton, SL01_T_CONTINUITY]
+
+  - id: SL03C_C2_SQUARE_CLOSED
+    title: "A_L^{square,C2} closed in V_L — FALSE / not used (regularity drop)"
+    status: FALSE
+    kind: obstruction
+    cycle: 34
+    claim_ledger_id: SL-03c
+    refuted_by: DEF-SQUARE-VS-SLICE
+    depends: [SL03A_P_L_CLOSED]
+
+  - id: CX_ORIGIN_JET_C2
+    title: "Origin-jet ratio set R_N closed/discrete; blocks C2 density of origin Recipe A union"
+    status: ESTABLISHED
+    kind: counterexample
+    cycle: 40
+    repaired_cycle: 40
+    display_alias: CX-ORIGIN-JET-C2
+    depends: [ORIGIN_MODE_BASIS]
+    note: "Does not depend on the density claim it refutes. Quantifier repair: union membership does not force h->0; use closed discrete R_N."
+
+  - id: SL02_ORIGIN_DENSITY
+    title: "Origin S^{g,ori} dense in full G_N in C2 — REFUTED (origin-jet lock)"
+    status: REFUTED_AS_STATED_IN_C2
+    kind: lemma
+    cycle: 35
+    refuted_cycle: 40
+    depends: [ORIGIN_MODE_BASIS, SL02_SPLINE_DENSITY]
+    refuted_by: CX_ORIGIN_JET_C2
+    counterexample_ledger_id: CX_ORIGIN_JET_C2
+    claim_ledger_id: SL-02a-origin
+
+  - id: SL02B_ORIGIN_DENSITY
+    title: "Origin squares dense in A_N^square in C2 — OPEN/UNPROVED/BLOCKED_ON_SL02A_REPLACEMENT"
+    status: OPEN
+    kind: lemma
+    cycle: 35
+    blocked_cycle: 40
+    depends: [SL02_C_PHI_CONTINUITY]
+    blocked_by: [SL02_ORIGIN_DENSITY]
+    note: "Not REFUTED. C35 proof void; Phi non-injective may erase jet lock; need square-level CX or new density proof under new ID."
+
+  - id: SL02_C_PHI_CONTINUITY
+    title: "Phi(g)=g*g continuous G_N -> V_L (SL-02-C)"
+    status: PROOF_CANDIDATE
+    kind: lemma
+    cycle: 29
+    depends: [B01_bridge_skeleton]
+
+  - id: EC_DENSITY_C2
+    title: "EvenCardinalCubic density in the declared C2 generator class"
+    status: PROOF_CANDIDATE
+    kind: analytic_proof_candidate
+    cycle: 40
+    depends: [EC_EVEN_CARDINAL_NEST]
+    note: "New proof ID EC-C2-GENERATOR-REVIEW in proof/sl02_origin_density.md section 9; does not repair sparse-origin density or prove full-slice density."
+
+  - id: A_N_SLICE
+    title: "Support-slice A_N^{slice} = {F in A : supp F subset [-log N, log N]} (A3-1/A3-2/B2-B3)"
+    status: DEFINED
+    kind: definition
+    cycle: 39
+    depends: [B01_bridge_skeleton, W03_finite_WN]
+    note: "Class used by exact Weil positivity on support width; not identical to A_N^square"
+
+  - id: BDG_CLASS_SQUARE
+    title: "Square subclass A_N^square = {g*g : g in G_N} for Gram/SL-02 track — NOT sole controlling A_N"
+    status: DEFINED
+    kind: definition
+    cycle: 35
+    role: square_subclass
+    supersedes: SL03A_P_L_AS_BRIDGE_A_N
+    depends: [B01_bridge_skeleton]
+    note: "C040b: demoted from 'controlling A_N'. Dual with A_N_SLICE."
+
+  - id: A_N_SQUARE_TO_SLICE_BRIDGE
+    title: "Fixed-support real-even-square density in the full slice is refuted by simple nonreal Fourier zeros"
+    status: REFUTED_REAL_EVEN_SQUARE_DENSITY
+    kind: analytic_counterexample
+    cycle: 40
+    depends: [BDG_CLASS_SQUARE, A_N_SLICE, SL01_T_CONTINUITY]
+    note: "See proof/a_n_controlling_definition.md. This blocks only the declared real-even-square approximation route, not all positivity methods or RH."
+
+  - id: SL03A_P_L_AS_BRIDGE_A_N
+    title: "C34 provisional bridge A_N := P_log N — SUPERSEDED as bridge label (ambient cone only)"
+    status: SUPERSEDED
+    kind: definition
+    cycle: 34
+    superseded_by: [BDG_CLASS_SQUARE, A_N_SLICE]
+    depends: [SL03A_P_L_CLOSED]
+
+  - id: KR_B1A_RECIPE_A
+    title: "Sparse Recipe A certs do not imply B1a-forall-M (non-nested; lmin decay)"
+    status: PROOF_CANDIDATE
+    kind: obstruction
+    cycle: 36
+    depends: [SL02_ORIGIN_DENSITY, ORIGIN_MODE_BASIS]
+
+  - id: EXP_C036_M_SCAN
+    title: "N=5 origin: lmin 1e-4->5e-10 for M=0..12; kappa->1e8; all float >0"
+    status: EXPERIMENTAL
+    kind: experiment
+    cycle: 36
+    depends: [KR_B1A_RECIPE_A]
+
+  - id: ND_LOBE_NEST_FAIL
+    title: "Even-lobe dyadic V_j not nested (res~1.9%); NESTED_DYADIC_FAIL"
+    status: FALSE
+    kind: obstruction
+    cycle: 37
+    claim_ledger_id: ND-nest-lobe
+    refuted_by: EXP_C037_NESTED_DYADIC
+    superseded_by: EC_EVEN_CARDINAL_NEST
+    depends: [KR_B1A_RECIPE_A]
+
+  - id: EXP_C037_NESTED_DYADIC
+    title: "N=5 dyadic j=0..2 float lmin 4.8e-7->5.6e-12; inclusion fail"
+    status: EXPERIMENTAL
+    kind: experiment
+    cycle: 37
+    depends: [ND_LOBE_NEST_FAIL]
+
+  - id: EC_EVEN_CARDINAL_NEST
+    title: "EvenCardinalCubic S_h^even nested (res~1e-16); EVEN_SPLINE_NESTED_OK"
+    status: PROOF_CANDIDATE
+    kind: lemma
+    cycle: 38
+    depends: [ND_LOBE_NEST_FAIL]
+
+  - id: EXP_C038_EVEN_CARDINAL
+    title: "N=5 even cardinal j=0..2: nest OK; lmin collapse; pullback exact"
+    status: EXPERIMENTAL
+    kind: experiment
+    cycle: 38
+    depends: [EC_EVEN_CARDINAL_NEST]
+
+  - id: A3_T_EQ_WN
+    title: "T=W_N on A_N^{slice}; B1@N = Weil on support width 2 log N (slice, not square alone)"
+    status: PROOF_CANDIDATE
+    kind: lemma
+    cycle: 39
+    depends: [W01_weil_positivity, W03_finite_WN, A_N_SLICE]
+
+  - id: KR_A3_METHOD
+    title: "Exact Yoshida threshold and method-exclusion import not established"
+    status: OPEN_CITATION_AND_SCOPE
+    kind: obstruction
+    cycle: 39
+    depends: [A3_T_EQ_WN, KR_B1A_RECIPE_A]
+
+  - id: A3_L2_N5_DERIVATION
+    title: "A3-L2-N5 inequality / coercivity attack — NOT AUTHORIZED (withdrawn as free research)"
+    status: NOT_AUTHORIZED
+    kind: meta
+    cycle: 40
+    claim_ledger_id: A3-L2
+    superseded_by: A3_L2_N5_0_FREEZE
+    depends: [A3_T_EQ_WN, KR_A3_METHOD]
+
+  - id: A3_L2_N5_0_FREEZE
+    title: "A3-L2-N5-0 PROBLEM FREEZE ONLY; no inequality; spawn_next_packet false"
+    status: OPERATOR_PACKET
+    kind: specification_freeze
+    cycle: 40
+    depends: [A3_T_EQ_WN]
+    spawn_next_packet: false
+    note: "Human review required before any inequality packet"
+
+  - id: LOOP_STOP_C040
+    title: "RH_STOP active; agent may not select/pivot/spawn packets; resume needs human triple handshake"
+    status: ACTIVE_HALT
+    kind: governance
+    cycle: 40
+    note: "Governance halt, not math AuthorityEffect. No automated consumer in this PR; charter fail-closed only."
+
+  - id: A01_archimedean_term
+    title: "W_infty = (1/2pi) int phi Psi"
+    status: DEFINED
+    kind: formula
+    cycle: 2
+
+  - id: SUPP01_convolution_support
+    title: "supp(g*g) subset [-2L,2L]; Recipe A/B"
+    status: DEFINED
+    kind: lemma
+    cycle: 4
+
+  - id: D03_recipe_A_bspline
+    title: "Recipe A even C2 B-spline model (valid W_N assembly)"
+    status: EXPERIMENTAL
+    kind: model
+    cycle: 5
+    depends: [SUPP01_convolution_support, A01_archimedean_term]
+
+  - id: E001_N5_M2
+    title: "EXP-C001 residual H positive"
+    status: EXPERIMENTAL
+    cycle: 1
+
+  - id: E002_N5_M2_FULL
+    title: "EXP-C002 hat full G negative — RETRACTED"
+    status: INVALID
+    kind: experiment
+    cycle: 2
+    counterexample_ledger_id: FIN-NEG-001
+    refuted_by: E004_ZERO_SIDE
+    superseded_by: E004_ZERO_SIDE
+
+  - id: E003_N5_M2_BSPLINE
+    title: "EXP-C003 B-spline full G negative — RETRACTED"
+    status: INVALID
+    kind: experiment
+    cycle: 3
+    counterexample_ledger_id: FIN-NEG-002
+    refuted_by: E004_ZERO_SIDE
+    superseded_by: E004_ZERO_SIDE
+
+  - id: E004_ZERO_SIDE
+    title: "EXP-C004 support law; corrected T matches zeros"
+    status: EXPERIMENTAL
+    cycle: 4
+
+  - id: E005_RECIPE_A_W5
+    title: "EXP-C005 Recipe A G_5 PSD lambda_min>0; zero-side OK"
+    status: EXPERIMENTAL
+    kind: experiment
+    cycle: 5
+    depends: [D03_recipe_A_bspline]
+
+  - id: E011_RECIPE_A_W32_M3
+    title: "EXP-C011 Recipe A G_32 M=3 PSD lambda_min~+2.5e-7"
+    status: EXPERIMENTAL
+    kind: experiment
+    cycle: 11
+    depends: [D03_recipe_A_bspline]
+
+  - id: E012_RECIPE_A_W32_M5
+    title: "EXP-C012 Recipe A G_32 M=5 float lambda_min~-2.5e-7 residual-floor (not obstruction)"
+    status: SUPERSEDED
+    kind: experiment
+    cycle: 12
+    counterexample_ledger_id: FIN-NEG-003
+    claim_ledger_id: CLAIM-E012
+    refuted_by: E013_RESOLVE_G32_M5
+    superseded_by: E013_RESOLVE_G32_M5
+    depends: [D03_recipe_A_bspline, E011_RECIPE_A_W32_M3]
+
+  - id: E013_RESOLVE_G32_M5
+    title: "EXP-C013 G_32 M=5 ultra lambda_min~+9e-9; C12 neg CLEARED residual-floor noise"
+    status: EXPERIMENTAL
+    kind: experiment
+    cycle: 13
+    depends: [E012_RECIPE_A_W32_M5]
+
+  - id: E014_RECIPE_A_W64_M3
+    title: "EXP-C014 Recipe A G_64 M=3 float lambda_min~-6.1e-7 residual-floor (not obstruction)"
+    status: SUPERSEDED
+    kind: experiment
+    cycle: 14
+    counterexample_ledger_id: FIN-NEG-004
+    claim_ledger_id: CLAIM-E014
+    refuted_by: E015_RESOLVE_G64_M3
+    superseded_by: E015_RESOLVE_G64_M3
+    depends: [D03_recipe_A_bspline]
+
+  - id: E015_RESOLVE_G64_M3
+    title: "EXP-C015 G_64 M=3 ultra lambda_min~-1.3e-7 residual-floor CLEARED (ratio~1.24)"
+    status: EXPERIMENTAL
+    kind: experiment
+    cycle: 15
+    depends: [E014_RECIPE_A_W64_M3]
+
+  - id: MAJ64_ASSEMBLY
+    title: "MAJ-N64 assembly majorant; ultra ET >> tau; nx~1e6 nt~1e7 for ET<=tau"
+    status: EXPERIMENTAL
+    kind: majorant
+    cycle: 16
+    depends: [E015_RESOLVE_G64_M3, A01_archimedean_term, D03_recipe_A_bspline]
+
+  - id: POLE01_EXACT
+    title: "Closed-form hatg(0)=hatg(1) via 2h cosh(c/2) sinhc^4(h/4); float eval (not validated exact arith)"
+    status: PROOF_CANDIDATE
+    kind: lemma
+    cycle: 17
+    evaluation: float_closed_form
+    depends: [D03_recipe_A_bspline]
+
+  - id: F01_EXACT
+    title: "Closed-form F via B3 autocorr C(v)+even lobes; float eval; rel err~2e-14 (not exact arith cert)"
+    status: PROOF_CANDIDATE
+    kind: lemma
+    cycle: 18
+    evaluation: float_closed_form
+    depends: [D03_recipe_A_bspline]
+
+  - id: REPLAY_G5_APRIORI_CONDITIONAL
+    title: "G_5 numerical PSD margin (conditional majorants) at nt=5e5 under declared M2; lower~1.21e-4"
+    status: EXPERIMENTAL
+    kind: numerical_replay
+    certificate_status: NOT_CERTIFIED
+    cycle: 19
+    depends: [POLE01_EXACT, F01_EXACT, E005_RECIPE_A_W5]
+    historical_alias: CERT_G5_APRIORI
+
+  - id: M2_LIPSCHITZ
+    title: "Lipschitz M2~13.58; G5 conditional margin survives at nt=5e5 (lower~1.19e-4)"
+    status: EXPERIMENTAL
+    kind: majorant
+    cycle: 20
+    depends: [REPLAY_G5_APRIORI_CONDITIONAL]
+
+  - id: REPLAY_G16_ATTEMPT
+    title: "G_16 exact poles+F float lmin~1.88e-7; nt_star~3.4e7 exceeds 2e6"
+    status: EXPERIMENTAL
+    kind: numerical_replay
+    certificate_status: NOT_CERTIFIED
+    cycle: 21
+    depends: [POLE01_EXACT, F01_EXACT]
+    historical_alias: CERT_G16_ATTEMPT
+
+  - id: TW01_POL_WEYL
+    title: "Pol. Gram ||E||_2 <= ((3d-1)/2) E_T; c*=5.5 for d=4 (was 12)"
+    status: PROOF_CANDIDATE
+    kind: lemma
+    cycle: 22
+    depends: [REPLAY_G16_ATTEMPT]
+
+  - id: REPLAY_G16_TIGHT_WEYL
+    title: "Under c*=5.5, G16 trap nt_star~2.11e7 (still 10.5x over 2e6)"
+    status: SUPERSEDED
+    kind: numerical_replay
+    certificate_status: NOT_CERTIFIED
+    cycle: 22
+    claim_ledger_id: TW-02
+    superseded_by: SIMP01_M4
+    depends: [TW01_POL_WEYL, REPLAY_G16_ATTEMPT]
+    historical_alias: CERT_G16_TIGHT_WEYL
+
+  - id: SIMP01_M4
+    title: "Simpson W_infty + declared sampled M4~1.27e3; G16 nt_star~8.27e4; Path B NOT_CERTIFIED"
+    status: EXPERIMENTAL
+    kind: numerical_replay
+    certificate_status: NOT_CERTIFIED
+    cycle: 23
+    depends: [TW01_POL_WEYL, REPLAY_G16_ATTEMPT]
+
+  - id: REPLAY_G16_SIMPSON_SAMPLED_M4
+    title: "Simpson-assembled G16 SIMPSON_REPLAY_WITH_SAMPLED_M4 at nt=5e5 (lower~1.78e-7)"
+    status: EXPERIMENTAL
+    kind: numerical_replay
+    certificate_status: NOT_CERTIFIED
+    cycle: 24
+    depends: [SIMP01_M4, POLE01_EXACT, F01_EXACT]
+    historical_alias: CERT_G16_SIMPSON
+
+  - id: REPLAY_G32_SIMPSON_SAMPLED_M4
+    title: "G32 M=3 Simpson SIMPSON_REPLAY_WITH_SAMPLED_M4; lmin~1.50e-7; nt*~8.64e4"
+    status: EXPERIMENTAL
+    kind: numerical_replay
+    certificate_status: NOT_CERTIFIED
+    cycle: 25
+    depends: [SIMP01_M4, POLE01_EXACT, F01_EXACT]
+    historical_alias: CERT_G32_SIMPSON
+
+  - id: REPLAY_G64_SIMPSON_SAMPLED_M4
+    title: "G64 M=3 Simpson SIMPSON_REPLAY_WITH_SAMPLED_M4; lmin~2.83e-8; nt*~1.50e5; C14/15 cleared"
+    status: EXPERIMENTAL
+    kind: numerical_replay
+    certificate_status: NOT_CERTIFIED
+    cycle: 26
+    depends: [SIMP01_M4, POLE01_EXACT, F01_EXACT]
+    historical_alias: CERT_G64_SIMPSON
+
+  - id: LI01_li_coefficients
+    title: "Li criterion"
+    status: DEFERRED
+
+  - id: DEAD_001_FFT_F_ARITH
+    title: "FFT-F + arith to e^L as W_N — DEAD_ROUTE"
+    status: DEAD_ROUTE
+    kind: dead_route
+    cycle: 4
+    counterexample_ledger_id: DEAD-001
+    superseded_by: D03_recipe_A_bspline
+
+  - id: DEAD_002_MESH_GRAM_GAP
+    title: "Mesh Gram gap / M-ladder as B1 proof — DEAD_ROUTE"
+    status: DEAD_ROUTE
+    kind: dead_route
+    cycle: 36
+    counterexample_ledger_id: DEAD-002
+    refuted_by: KR_B1A_RECIPE_A
+    superseded_by: A3_T_EQ_WN
+
+  - id: CP_01_TAIL
+    title: "Cycles 36-38 record no archimedean tail; 10/16 Gram rows below floor at T0=200"
+    status: FINITE_COMPUTATION
+    kind: experiment
+    cycle: 41
+    claim_ledger_id: CP-01-TAIL
+    superseded_by: CP_01_PAID
+
+  - id: CP_01_PAID
+    title: "Tail computed on [200,2643]: 16/16 rows above floor, lambda_min shift <= 0.43%"
+    status: FINITE_COMPUTATION
+    kind: experiment
+    cycle: 43
+    claim_ledger_id: CP-01-PAID
+    supersedes: CP_01_TAIL
+
+  - id: CP_SL01_HS
+    title: "|T(F)| <= C_s(L)||F||_{H^s} for every s>1/2"
+    status: PROOF_CANDIDATE
+    kind: lemma
+    cycle: 42
+    claim_ledger_id: CP-SL01-HS
+
+  - id: CLAIM_RH
+    title: "Classical Riemann Hypothesis"
+    status: OPEN
+    kind: conjecture
+    claim_ledger_id: CLAIM-RH
+    note: "Never claimed from finite data"
+
+edges:
+  - {from: W02_explicit_formula, to: W01_weil_positivity, rel: enables}
+  - {from: W01_weil_positivity, to: W04_restriction, rel: implies}
+  - {from: W03_finite_WN, to: W04_restriction, rel: defines_domain}
+  - {from: A01_archimedean_term, to: W03_finite_WN, rel: completes}
+  - {from: SUPP01_convolution_support, to: W03_finite_WN, rel: constrains_discrete}
+  - {from: SUPP01_convolution_support, to: D03_recipe_A_bspline, rel: enables}
+  - {from: A01_archimedean_term, to: D03_recipe_A_bspline, rel: enables}
+  - {from: D03_recipe_A_bspline, to: E005_RECIPE_A_W5, rel: instantiates}
+  - {from: D03_recipe_A_bspline, to: E011_RECIPE_A_W32_M3, rel: instantiates}
+  - {from: D03_recipe_A_bspline, to: E014_RECIPE_A_W64_M3, rel: instantiates}
+  - {from: D03_recipe_A_bspline, to: POLE01_EXACT, rel: enables}
+  - {from: D03_recipe_A_bspline, to: F01_EXACT, rel: enables}
+  - {from: E011_RECIPE_A_W32_M3, to: E012_RECIPE_A_W32_M5, rel: densifies}
+  - {from: E012_RECIPE_A_W32_M5, to: E013_RESOLVE_G32_M5, rel: clears}
+  - {from: E014_RECIPE_A_W64_M3, to: E015_RESOLVE_G64_M3, rel: clears}
+  - {from: E015_RESOLVE_G64_M3, to: MAJ64_ASSEMBLY, rel: budgets}
+  - {from: POLE01_EXACT, to: MAJ64_ASSEMBLY, rel: tightens}
+  - {from: F01_EXACT, to: MAJ64_ASSEMBLY, rel: tightens}
+  - {from: POLE01_EXACT, to: REPLAY_G5_APRIORI_CONDITIONAL, rel: enables}
+  - {from: F01_EXACT, to: REPLAY_G5_APRIORI_CONDITIONAL, rel: enables}
+  - {from: REPLAY_G16_ATTEMPT, to: TW01_POL_WEYL, rel: motivates}
+  - {from: TW01_POL_WEYL, to: REPLAY_G16_TIGHT_WEYL, rel: tightens}
+  - {from: TW01_POL_WEYL, to: SIMP01_M4, rel: enables}
+  - {from: REPLAY_G16_ATTEMPT, to: SIMP01_M4, rel: budgets}
+  - {from: SIMP01_M4, to: REPLAY_G16_SIMPSON_SAMPLED_M4, rel: assembles}
+  - {from: POLE01_EXACT, to: REPLAY_G16_SIMPSON_SAMPLED_M4, rel: enables}
+  - {from: F01_EXACT, to: REPLAY_G16_SIMPSON_SAMPLED_M4, rel: enables}
+  - {from: SIMP01_M4, to: REPLAY_G32_SIMPSON_SAMPLED_M4, rel: scales}
+  - {from: REPLAY_G16_SIMPSON_SAMPLED_M4, to: REPLAY_G32_SIMPSON_SAMPLED_M4, rel: ladder}
+  - {from: REPLAY_G32_SIMPSON_SAMPLED_M4, to: REPLAY_G64_SIMPSON_SAMPLED_M4, rel: ladder}
+  - {from: SIMP01_M4, to: REPLAY_G64_SIMPSON_SAMPLED_M4, rel: scales}
+  - {from: W03_finite_WN, to: BDG01_COMPACT_SUPPORT, rel: enables}
+  - {from: BDG01_COMPACT_SUPPORT, to: B01_bridge_skeleton, rel: reduces}
+  - {from: B01_bridge_skeleton, to: SL01_T_CONTINUITY, rel: requires}
+  - {from: REPLAY_G64_SIMPSON_SAMPLED_M4, to: B01_bridge_skeleton, rel: motivates}
+  - {from: SL01_T_CONTINUITY, to: SL02_SPLINE_DENSITY, rel: enables}
+  - {from: D03_recipe_A_bspline, to: SL02_GAP_G0, rel: exposes}
+  - {from: SL02_GAP_G0, to: SL02_SPLINE_DENSITY, rel: restricts}
+  - {from: SL02_GAP_G0, to: ORIGIN_MODE_BASIS, rel: repairs}
+  - {from: ORIGIN_MODE_BASIS, to: SL02_SPLINE_DENSITY, rel: reopens_value_at_0_only}
+  - {from: ORIGIN_MODE_BASIS, to: CX_ORIGIN_JET_C2, rel: exposes}
+  - {from: CX_ORIGIN_JET_C2, to: SL02_ORIGIN_DENSITY, rel: refutes_in_C2}
+  - {from: SL02_ORIGIN_DENSITY, to: SL02B_ORIGIN_DENSITY, rel: voids_c35_proof}
+  - {from: SL02_C_PHI_CONTINUITY, to: SL02B_ORIGIN_DENSITY, rel: enables_if_generators_dense}
+  - {from: B01_bridge_skeleton, to: A_N_SLICE, rel: defines}
+  - {from: B01_bridge_skeleton, to: BDG_CLASS_SQUARE, rel: defines_subclass}
+  - {from: BDG_CLASS_SQUARE, to: A_N_SQUARE_TO_SLICE_BRIDGE, rel: needs}
+  - {from: A_N_SLICE, to: A_N_SQUARE_TO_SLICE_BRIDGE, rel: needs}
+  - {from: A_N_SLICE, to: A3_T_EQ_WN, rel: hosts}
+  - {from: A_N_SQUARE_TO_SLICE_BRIDGE, to: B01_bridge_skeleton, rel: required_for_gram_to_weil}
+  - {from: EC_EVEN_CARDINAL_NEST, to: EC_DENSITY_C2, rel: motivates_new_id}
+  - {from: A3_T_EQ_WN, to: A3_L2_N5_0_FREEZE, rel: freezes}
+  - {from: A3_L2_N5_DERIVATION, to: A3_L2_N5_0_FREEZE, rel: withdrawn_in_favor_of}
+  - {from: LOOP_STOP_C040, to: A3_L2_N5_DERIVATION, rel: blocks}
+  - {from: ORIGIN_MODE_BASIS, to: REPLAY_G16_ORIGIN_SAMPLED_M4, rel: scales}
+  - {from: REPLAY_G16_SIMPSON_SAMPLED_M4, to: REPLAY_G16_ORIGIN_SAMPLED_M4, rel: compares}
+  - {from: E005_RECIPE_A_W5, to: REPLAY_G5_APRIORI_CONDITIONAL, rel: witnesses}
+  - {from: REPLAY_G5_APRIORI_CONDITIONAL, to: M2_LIPSCHITZ, rel: rigorizes}
+  - {from: POLE01_EXACT, to: REPLAY_G16_ATTEMPT, rel: enables}
+  - {from: F01_EXACT, to: REPLAY_G16_ATTEMPT, rel: enables}
+  - {from: SUPP01_convolution_support, to: E002_N5_M2_FULL, rel: invalidates_as_WN}
+  - {from: SUPP01_convolution_support, to: E003_N5_M2_BSPLINE, rel: invalidates_as_WN}

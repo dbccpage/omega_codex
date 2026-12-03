@@ -1,0 +1,379 @@
+{
+  "id": "EXP-C042-HS-CONTINUITY-CONSTANTS",
+  "cycle": 42,
+  "packet": "RH-CONTINUUM-PRICE",
+  "type": "constant_evaluation_elementary_inequality",
+  "authority_effect": "None",
+  "claim_id": "CP-SL01-HS",
+  "claim": "|T(F)| <= C_s(L) ||F||_{H^s} for every s > 1/2, with C_s(L) = (8 sinh(L/2) + 2 S(L)) kappa_s + J_s/pi. Elementary: Cauchy-Schwarz against the estate's own Lemma-3 Psi majorant.",
+  "claim_type": "PROOF_CANDIDATE",
+  "why_not_stronger": "Written out, not mechanized, and the numerical integrals here are float Simpson, not interval enclosures. The inequality is elementary but its constants are EXPERIMENTAL until re-evaluated with validated arithmetic under RH-PATH-A-ARITH.",
+  "consequence_recorded_not_claimed": "Point evaluation of F'' is bounded on H^s only for s > 5/2. On the window 1/2 < s < 5/2 the continuity of T survives while the origin-jet functional |s''(0)| does not, so the mechanism of CX_ORIGIN_JET_C2 does not transfer to an H^s formulation. This does NOT prove H^s density and does NOT revive SL-02a, whose C^2 refutation stands as stated.",
+  "how_to_read_the_ratio": "ratio_Hs_over_C2 compares constants attached to DIFFERENT norms and is NOT a like-for-like improvement. ||.||_{H^s} and ||.||_{C^2(L)} are not comparable without a further embedding constant: on support [-L,L], ||F||_{H^1} <= sqrt(4 pi L) ||F||_{C^2}, which at L=log 5 is about 4.5, so C_1(L) re-expressed against ||F||_{C^2} lands within a few percent of SL-01's own C(L). The ratio column is bookkeeping, not a win. The whole content of this note is that T is continuous against a strictly WEAKER norm, not that any constant got smaller.",
+  "constants_by_s": [
+    {
+      "s": 0.51,
+      "J_s": 32935.54187824634,
+      "kappa_s": 1.6024896243211133
+    },
+    {
+      "s": 0.6,
+      "J_s": 2739.5578971141217,
+      "kappa_s": 0.535553119404135
+    },
+    {
+      "s": 0.75,
+      "J_s": 45.39751901930878,
+      "kappa_s": 0.36446534470317676
+    },
+    {
+      "s": 1.0,
+      "J_s": 9.216584595842475,
+      "kappa_s": 0.28209479177387814
+    },
+    {
+      "s": 1.25,
+      "J_s": 7.806874914378458,
+      "kappa_s": 0.2463706422779697
+    },
+    {
+      "s": 1.5,
+      "J_s": 7.03553178643203,
+      "kappa_s": 0.22507907903927651
+    },
+    {
+      "s": 2.0,
+      "J_s": 6.155950957450472,
+      "kappa_s": 0.19947114020071632
+    },
+    {
+      "s": 2.4,
+      "J_s": 5.723618932963418,
+      "kappa_s": 0.18644548390462412
+    }
+  ],
+  "rows": [
+    {
+      "N": 5,
+      "L": 1.6094379124341003,
+      "S_L": 1.4709867626118103,
+      "pole_plus_arith_factor": 10.097391053222946,
+      "s": 0.51,
+      "C_L_C2": 25.474746416479405,
+      "C_s_L_Hs": 10499.889551061566,
+      "ratio_Hs_over_C2": 412.1685601655007
+    },
+    {
+      "N": 5,
+      "L": 1.6094379124341003,
+      "S_L": 1.4709867626118103,
+      "pole_plus_arith_factor": 10.097391053222946,
+      "s": 0.6,
+      "C_L_C2": 25.474746416479405,
+      "C_s_L_Hs": 877.4360517006979,
+      "ratio_Hs_over_C2": 34.443367457157166
+    },
+    {
+      "N": 5,
+      "L": 1.6094379124341003,
+      "S_L": 1.4709867626118103,
+      "pole_plus_arith_factor": 10.097391053222946,
+      "s": 0.75,
+      "C_L_C2": 25.474746416479405,
+      "C_s_L_Hs": 18.130628222878325,
+      "ratio_Hs_over_C2": 0.7117098606779367
+    },
+    {
+      "N": 5,
+      "L": 1.6094379124341003,
+      "S_L": 1.4709867626118103,
+      "pole_plus_arith_factor": 10.097391053222946,
+      "s": 1.0,
+      "C_L_C2": 25.474746416479405,
+      "C_s_L_Hs": 5.782151420324244,
+      "ratio_Hs_over_C2": 0.22697581855353885
+    },
+    {
+      "N": 5,
+      "L": 1.6094379124341003,
+      "S_L": 1.4709867626118103,
+      "pole_plus_arith_factor": 10.097391053222946,
+      "s": 1.25,
+      "C_L_C2": 25.474746416479405,
+      "C_s_L_Hs": 4.972706184561259,
+      "ratio_Hs_over_C2": 0.1952014007623038
+    },
+    {
+      "N": 5,
+      "L": 1.6094379124341003,
+      "S_L": 1.4709867626118103,
+      "pole_plus_arith_factor": 10.097391053222946,
+      "s": 1.5,
+      "C_L_C2": 25.474746416479405,
+      "C_s_L_Hs": 4.512190801140472,
+      "ratio_Hs_over_C2": 0.1771240713203556
+    },
+    {
+      "N": 5,
+      "L": 1.6094379124341003,
+      "S_L": 1.4709867626118103,
+      "pole_plus_arith_factor": 10.097391053222946,
+      "s": 2.0,
+      "C_L_C2": 25.474746416479405,
+      "C_s_L_Hs": 3.97363815505795,
+      "ratio_Hs_over_C2": 0.15598342335166232
+    },
+    {
+      "N": 5,
+      "L": 1.6094379124341003,
+      "S_L": 1.4709867626118103,
+      "pole_plus_arith_factor": 10.097391053222946,
+      "s": 2.4,
+      "C_L_C2": 25.474746416479405,
+      "C_s_L_Hs": 3.7044974522033494,
+      "ratio_Hs_over_C2": 0.1454184230782741
+    },
+    {
+      "N": 16,
+      "L": 2.772588722239781,
+      "S_L": 4.971884398070193,
+      "pole_plus_arith_factor": 24.943768796140386,
+      "s": 0.51,
+      "C_L_C2": 51.43443471661528,
+      "C_s_L_Hs": 10523.680717353343,
+      "ratio_Hs_over_C2": 204.60379851231832
+    },
+    {
+      "N": 16,
+      "L": 2.772588722239781,
+      "S_L": 4.971884398070193,
+      "pole_plus_arith_factor": 24.943768796140386,
+      "s": 0.6,
+      "C_L_C2": 51.43443471661528,
+      "C_s_L_Hs": 885.3870756127695,
+      "ratio_Hs_over_C2": 17.21389727506339
+    },
+    {
+      "N": 16,
+      "L": 2.772588722239781,
+      "S_L": 4.971884398070193,
+      "pole_plus_arith_factor": 24.943768796140386,
+      "s": 0.75,
+      "C_L_C2": 51.43443471661528,
+      "C_s_L_Hs": 23.5416184045443,
+      "ratio_Hs_over_C2": 0.45770150939249
+    },
+    {
+      "N": 16,
+      "L": 2.772588722239781,
+      "S_L": 4.971884398070193,
+      "pole_plus_arith_factor": 24.943768796140386,
+      "s": 1.0,
+      "C_L_C2": 51.43443471661528,
+      "C_s_L_Hs": 9.970237258308877,
+      "ratio_Hs_over_C2": 0.19384362466976063
+    },
+    {
+      "N": 16,
+      "L": 2.772588722239781,
+      "S_L": 4.971884398070193,
+      "pole_plus_arith_factor": 24.943768796140386,
+      "s": 1.25,
+      "C_L_C2": 51.43443471661528,
+      "C_s_L_Hs": 8.630417804585184,
+      "ratio_Hs_over_C2": 0.1677945495490637
+    },
+    {
+      "N": 16,
+      "L": 2.772588722239781,
+      "S_L": 4.971884398070193,
+      "pole_plus_arith_factor": 24.943768796140386,
+      "s": 1.5,
+      "C_L_C2": 51.43443471661528,
+      "C_s_L_Hs": 7.853799830585542,
+      "ratio_Hs_over_C2": 0.15269536593251343
+    },
+    {
+      "N": 16,
+      "L": 2.772588722239781,
+      "S_L": 4.971884398070193,
+      "pole_plus_arith_factor": 24.943768796140386,
+      "s": 2.0,
+      "C_L_C2": 51.43443471661528,
+      "C_s_L_Hs": 6.935062051288228,
+      "ratio_Hs_over_C2": 0.13483305667687137
+    },
+    {
+      "N": 16,
+      "L": 2.772588722239781,
+      "S_L": 4.971884398070193,
+      "pole_plus_arith_factor": 24.943768796140386,
+      "s": 2.4,
+      "C_L_C2": 51.43443471661528,
+      "C_s_L_Hs": 6.4725375347124325,
+      "ratio_Hs_over_C2": 0.12584054963126787
+    },
+    {
+      "N": 32,
+      "L": 3.4657359027997265,
+      "S_L": 9.059524061790563,
+      "pole_plus_arith_factor": 40.0393583403641,
+      "s": 0.51,
+      "C_L_C2": 73.15269074095772,
+      "C_s_L_Hs": 10547.871242970972,
+      "ratio_Hs_over_C2": 144.18979173742528
+    },
+    {
+      "N": 32,
+      "L": 3.4657359027997265,
+      "S_L": 9.059524061790563,
+      "pole_plus_arith_factor": 40.0393583403641,
+      "s": 0.6,
+      "C_L_C2": 73.15269074095772,
+      "C_s_L_Hs": 893.4715656824229,
+      "ratio_Hs_over_C2": 12.21378949472017
+    },
+    {
+      "N": 32,
+      "L": 3.4657359027997265,
+      "S_L": 9.059524061790563,
+      "pole_plus_arith_factor": 40.0393583403641,
+      "s": 0.75,
+      "C_L_C2": 73.15269074095772,
+      "C_s_L_Hs": 29.04343765127747,
+      "ratio_Hs_over_C2": 0.39702487163628325
+    },
+    {
+      "N": 32,
+      "L": 3.4657359027997265,
+      "S_L": 9.059524061790563,
+      "pole_plus_arith_factor": 40.0393583403641,
+      "s": 1.0,
+      "C_L_C2": 73.15269074095772,
+      "C_s_L_Hs": 14.2286244474906,
+      "ratio_Hs_over_C2": 0.19450582478060624
+    },
+    {
+      "N": 32,
+      "L": 3.4657359027997265,
+      "S_L": 9.059524061790563,
+      "pole_plus_arith_factor": 40.0393583403641,
+      "s": 1.25,
+      "C_L_C2": 73.15269074095772,
+      "C_s_L_Hs": 12.349527896160184,
+      "ratio_Hs_over_C2": 0.16881850511680171
+    },
+    {
+      "N": 32,
+      "L": 3.4657359027997265,
+      "S_L": 9.059524061790563,
+      "pole_plus_arith_factor": 40.0393583403641,
+      "s": 1.5,
+      "C_L_C2": 73.15269074095772,
+      "C_s_L_Hs": 11.251501222754348,
+      "ratio_Hs_over_C2": 0.15380843970042382
+    },
+    {
+      "N": 32,
+      "L": 3.4657359027997265,
+      "S_L": 9.059524061790563,
+      "pole_plus_arith_factor": 40.0393583403641,
+      "s": 2.0,
+      "C_L_C2": 73.15269074095772,
+      "C_s_L_Hs": 9.946196509676545,
+      "ratio_Hs_over_C2": 0.1359648757814965
+    },
+    {
+      "N": 32,
+      "L": 3.4657359027997265,
+      "S_L": 9.059524061790563,
+      "pole_plus_arith_factor": 40.0393583403641,
+      "s": 2.4,
+      "C_L_C2": 73.15269074095772,
+      "C_s_L_Hs": 9.287042032110808,
+      "ratio_Hs_over_C2": 0.12695420958604675
+    },
+    {
+      "N": 64,
+      "L": 4.1588830833596715,
+      "S_L": 13.248839540250133,
+      "pole_plus_arith_factor": 57.99767908050026,
+      "s": 0.51,
+      "C_L_C2": 97.7336779612126,
+      "C_s_L_Hs": 10576.649265627271,
+      "ratio_Hs_over_C2": 108.21908564440609
+    },
+    {
+      "N": 64,
+      "L": 4.1588830833596715,
+      "S_L": 13.248839540250133,
+      "pole_plus_arith_factor": 57.99767908050026,
+      "s": 0.6,
+      "C_L_C2": 97.7336779612126,
+      "C_s_L_Hs": 903.0892003740629,
+      "ratio_Hs_over_C2": 9.24030712046333
+    },
+    {
+      "N": 64,
+      "L": 4.1588830833596715,
+      "S_L": 13.248839540250133,
+      "pole_plus_arith_factor": 57.99767908050026,
+      "s": 0.75,
+      "C_L_C2": 97.7336779612126,
+      "C_s_L_Hs": 35.588623210121405,
+      "ratio_Hs_over_C2": 0.36413878974497815
+    },
+    {
+      "N": 64,
+      "L": 4.1588830833596715,
+      "S_L": 13.248839540250133,
+      "pole_plus_arith_factor": 57.99767908050026,
+      "s": 1.0,
+      "C_L_C2": 97.7336779612126,
+      "C_s_L_Hs": 19.294573197287825,
+      "ratio_Hs_over_C2": 0.19741990273757248
+    },
+    {
+      "N": 64,
+      "L": 4.1588830833596715,
+      "S_L": 13.248839540250133,
+      "pole_plus_arith_factor": 57.99767908050026,
+      "s": 1.25,
+      "C_L_C2": 97.7336779612126,
+      "C_s_L_Hs": 16.773930911141314,
+      "ratio_Hs_over_C2": 0.1716289743827952
+    },
+    {
+      "N": 64,
+      "L": 4.1588830833596715,
+      "S_L": 13.248839540250133,
+      "pole_plus_arith_factor": 57.99767908050026,
+      "s": 1.5,
+      "C_L_C2": 97.7336779612126,
+      "C_s_L_Hs": 15.293543516036134,
+      "ratio_Hs_over_C2": 0.15648181706725145
+    },
+    {
+      "N": 64,
+      "L": 4.1588830833596715,
+      "S_L": 13.248839540250133,
+      "pole_plus_arith_factor": 57.99767908050026,
+      "s": 2.0,
+      "C_L_C2": 97.7336779612126,
+      "C_s_L_Hs": 13.528363223801678,
+      "ratio_Hs_over_C2": 0.138420690861247
+    },
+    {
+      "N": 64,
+      "L": 4.1588830833596715,
+      "S_L": 13.248839540250133,
+      "pole_plus_arith_factor": 57.99767908050026,
+      "s": 2.4,
+      "C_L_C2": 97.7336779612126,
+      "C_s_L_Hs": 12.635289832619941,
+      "ratio_Hs_over_C2": 0.12928286437388029
+    }
+  ],
+  "fence": "Continuity of T is not positivity of T and is not RH. Changing the topology changes which density theorems are available; it proves none of them.",
+  "producer_sha256": "ad5db2ee195c3d68218f1fb0eeee1eccbdd09553513cdb4f19ac770e781791f2"
+}

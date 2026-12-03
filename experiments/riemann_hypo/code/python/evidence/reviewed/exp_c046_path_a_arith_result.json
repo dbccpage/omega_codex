@@ -1,0 +1,208 @@
+{
+  "id": "EXP-C046-PATH-A-ARITH-REVIEWED",
+  "historical_result": "experiments/exp_c046_path_a_arith_result.json",
+  "reviewed_status": "NOT_CERTIFIED",
+  "claim_type": "INTERVAL_DIAGNOSTICS_WITH_OPEN_OBLIGATIONS",
+  "authority_effect": "None",
+  "certificate_authority": false,
+  "packet": "RH-PATH-A-ARITH",
+  "N": 16,
+  "M": 3,
+  "d": 4,
+  "pole_formula_intervals": [
+    {
+      "b": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "lower": 0.32730095221157857,
+      "upper": 0.3273009522115787
+    },
+    {
+      "b": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "lower": 0.3433984641638713,
+      "upper": 0.34339846416387143
+    },
+    {
+      "b": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "lower": 0.3668149824125448,
+      "upper": 0.3668149824125449
+    },
+    {
+      "b": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "lower": 0.3984719237732981,
+      "upper": 0.3984719237732982
+    },
+    {
+      "b": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "lower": 1.3412056260672878,
+      "upper": 1.3412056260672882
+    },
+    {
+      "b": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "lower": 1.3871062463286936,
+      "upper": 1.387106246328694
+    },
+    {
+      "b": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "lower": 1.4480477269400516,
+      "upper": 1.448047726940052
+    },
+    {
+      "b": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "lower": 1.4200407540048225,
+      "upper": 1.420040754004823
+    },
+    {
+      "b": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "lower": 1.4816937361390865,
+      "upper": 1.481693736139087
+    },
+    {
+      "b": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "lower": 1.5299187697928867,
+      "upper": 1.529918769792887
+    }
+  ],
+  "float_log_diagnostics": [
+    {
+      "n": 2,
+      "float_log_error_upper": 2.3190468138463002e-17
+    },
+    {
+      "n": 3,
+      "float_log_error_upper": 9.071297235001537e-17
+    },
+    {
+      "n": 4,
+      "float_log_error_upper": 4.6380936276926003e-17
+    },
+    {
+      "n": 5,
+      "float_log_error_upper": 9.280081691085907e-17
+    },
+    {
+      "n": 6,
+      "float_log_error_upper": 4.3499798250963495e-17
+    },
+    {
+      "n": 7,
+      "float_log_error_upper": 7.323586207904918e-17
+    },
+    {
+      "n": 8,
+      "float_log_error_upper": 1.8059370687790487e-16
+    },
+    {
+      "n": 9,
+      "float_log_error_upper": 1.8142594470003075e-16
+    },
+    {
+      "n": 10,
+      "float_log_error_upper": 2.1707562233822513e-16
+    },
+    {
+      "n": 11,
+      "float_log_error_upper": 1.2535842114231639e-16
+    },
+    {
+      "n": 12,
+      "float_log_error_upper": 4.433203607308957e-17
+    },
+    {
+      "n": 13,
+      "float_log_error_upper": 2.558097509721265e-18
+    },
+    {
+      "n": 14,
+      "float_log_error_upper": 2.0744863268002804e-16
+    },
+    {
+      "n": 15,
+      "float_log_error_upper": 2.0878445608438895e-18
+    },
+    {
+      "n": 16,
+      "float_log_error_upper": 9.276187255385201e-17
+    }
+  ],
+  "stages": [
+    {
+      "stage": "poles",
+      "validated": false,
+      "missing": "No error bound compares the actual float pole implementation with the enclosed formula."
+    },
+    {
+      "stage": "F",
+      "validated": false,
+      "missing": "No interval evaluation of F(log n), spline knots, arithmetic coefficients, and finite sum is performed."
+    },
+    {
+      "stage": "arch",
+      "validated": false,
+      "missing": "No interval finite quadrature sum or arithmetic error on its samples and accumulation is performed."
+    },
+    {
+      "stage": "assembly",
+      "validated": false,
+      "missing": "No new matrix is assembled and no arithmetic assembly error is bounded."
+    },
+    {
+      "stage": "eigensign",
+      "validated": false,
+      "missing": "No certified eigensolver residual or exact-matrix lower bound is computed."
+    }
+  ],
+  "stages_covered": 5,
+  "all_stages_validated": false,
+  "lambda_min_numerical": null,
+  "certified_lambda_min_lower_bound": null,
+  "withdrawal": "The historical hard-coded eigenvalue and interval-width thresholds did not validate the five claimed stages. Neither the displayed intervals nor source-hash checks close these gaps."
+}

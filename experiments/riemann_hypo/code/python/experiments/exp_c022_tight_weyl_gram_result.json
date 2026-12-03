@@ -1,0 +1,134 @@
+{
+  "id": "EXP-C022-TIGHT-WEYL-GRAM",
+  "cycle": 22,
+  "type": "proof_bound_and_reschedule",
+  "N": 16,
+  "M": 3,
+  "d": 4,
+  "hypothesis": "Polarization structure gives |E_diag|<=E_T, |E_off|<=(3/2)E_T; row-sum => ||E||_2 <= ((3d-1)/2) E_T with c<3d=12",
+  "method": "Lemma: Gram from Q via pol.; entrywise; max-row-sum / Frobenius / d*delta; recompute nt* for C21 (M2,T0,lmin)",
+  "result": {
+    "bounds": {
+      "c_old_crude_3d": 12.0,
+      "c_entry_d_times_1p5": 6.0,
+      "c_frobenius": 5.5677643628300215,
+      "c_row_sum": 5.5,
+      "c_star": 5.5,
+      "c_star_closed_form": "(3d-1)/2",
+      "ratio_c_star_over_old": 0.4583333333333333
+    },
+    "C21_inputs": {
+      "lambda_min": 1.881e-07,
+      "tau": 9.405e-08,
+      "M2": 32.03,
+      "T0": 200.0,
+      "R_T0": 1.79e-09
+    },
+    "nt_star_old_c12": 33525091,
+    "nt_star_entry_c6": 22125086,
+    "nt_star_F": 21214970,
+    "nt_star_new_cstar": 21070281,
+    "ratio_nt_new_over_old": 0.6284928801535542,
+    "ratio_nt_theory_sqrt_c": 0.67700320038633,
+    "over_2e6_factor_new": 10.5351405,
+    "lower_at_2e6_old": -2.0224311308933637e-05,
+    "lower_at_2e6_new": -9.167588516594584e-06,
+    "replay_positive_under_declared_m4_at_2e6_new": false,
+    "practical_table": {
+      "500000": {
+        "n_t": 500000,
+        "E_W": 2.7189698411911515e-05,
+        "eps_old_12": 0.0003262763809429382,
+        "eps_new_cstar": 0.00014954334126551333,
+        "lower_old": -0.00032608828094293817,
+        "lower_new": -0.00014935524126551331,
+        "cert_old": false,
+        "cert_new": false
+      },
+      "1000000": {
+        "n_t": 1000000,
+        "E_W": 6.798767102977879e-06,
+        "eps_old_12": 8.158520523573455e-05,
+        "eps_new_cstar": 3.739321906637833e-05,
+        "lower_old": -8.139710523573455e-05,
+        "lower_new": -3.720511906637833e-05,
+        "cert_old": false,
+        "cert_new": false
+      },
+      "2000000": {
+        "n_t": 2000000,
+        "E_W": 1.7010342757444698e-06,
+        "eps_old_12": 2.0412411308933636e-05,
+        "eps_new_cstar": 9.355688516594584e-06,
+        "lower_old": -2.0224311308933637e-05,
+        "lower_new": -9.167588516594584e-06,
+        "cert_old": false,
+        "cert_new": false
+      },
+      "5000000": {
+        "n_t": 5000000,
+        "E_W": 2.736690841191151e-07,
+        "eps_old_12": 3.2840290094293812e-06,
+        "eps_new_cstar": 1.5051799626551331e-06,
+        "lower_old": -3.0959290094293813e-06,
+        "lower_new": -1.3170799626551332e-06,
+        "cert_old": false,
+        "cert_new": false
+      },
+      "10000000": {
+        "n_t": 10000000,
+        "E_W": 6.975977102977878e-08,
+        "eps_old_12": 8.371172523573453e-07,
+        "eps_new_cstar": 3.836787406637833e-07,
+        "lower_old": -6.490172523573454e-07,
+        "lower_new": -1.955787406637833e-07,
+        "cert_old": false,
+        "cert_new": false
+      },
+      "20000000": {
+        "n_t": 20000000,
+        "E_W": 1.8782442757444695e-08,
+        "eps_old_12": 2.2538931308933633e-07,
+        "eps_new_cstar": 1.0330343516594582e-07,
+        "lower_old": -3.7289313089336334e-08,
+        "lower_new": 8.479656483405417e-08,
+        "cert_old": false,
+        "cert_new": true
+      },
+      "21070281": {
+        "n_t": 21070281,
+        "E_W": 1.7099998630167406e-08,
+        "eps_old_12": 2.0519998356200888e-07,
+        "eps_new_cstar": 9.404999246592074e-08,
+        "lower_old": -1.709998356200888e-08,
+        "lower_new": 9.405000753407926e-08,
+        "cert_old": false,
+        "cert_new": true
+      },
+      "33525091": {
+        "n_t": 33525091,
+        "E_W": 7.837499988092402e-09,
+        "eps_old_12": 9.404999985710882e-08,
+        "eps_new_cstar": 4.3106249934508216e-08,
+        "lower_old": 9.405000014289117e-08,
+        "lower_new": 1.4499375006549177e-07,
+        "cert_old": true,
+        "cert_new": true
+      }
+    },
+    "G5_informational": {
+      "d": 3,
+      "c_old": 9.0,
+      "c_row": 4.0,
+      "c_F": 4.06201920231798,
+      "note": "would replace 9 E_W by 4 E_W on G5 stack"
+    },
+    "verdict": "TIGHT_WEYL_C_5.5_NT_STAR_21070281_STILL_OVER_2E6_BY_10.54X"
+  },
+  "exactness": "proved_under_E_T_bound_on_polarization_W; C21_M2_declared",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Finite Gram enclosure only. c*=5.5 < 12 is proved structure; nt* still >> 2e6 at residual-floor lmin. Not RH.",
+  "producer_sha256": "d2cbe6b6717bb811c3dd695f91adbd21827228354b5ab0cce7ac43eaee06ac3d"
+}

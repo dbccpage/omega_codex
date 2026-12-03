@@ -2158,7 +2158,7 @@ mod tests {
     #[test]
     fn missing_external_q_certificate_fails_closed() {
         let ev_dir = repo_root()
-            .join("experiments/mub_derivations/0_mub_invariant_systems/public-export/evidence");
+            .join("experiments/mub_derivations/1_mub_omega_extension/public-export/evidence");
         let result = verify_t0_psd_certificate_dir(&ev_dir, true);
         assert!(matches!(
             result,
@@ -2172,7 +2172,7 @@ mod tests {
     #[test]
     fn deposited_attainment_script_matches_recorded_sha256() {
         let script = repo_root().join(
-            "experiments/mub_derivations/0_mub_invariant_systems/public-export/python/mub6_d6_wall_attainment_exact.py",
+            "experiments/mub_derivations/1_mub_omega_extension/public-export/python/mub6_d6_wall_attainment_exact.py",
         );
         let raw = std::fs::read(&script).expect("read deposited attainment script");
         // The frozen repository deposit preserves CRLF line endings (25,090 B);

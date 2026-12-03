@@ -1588,5 +1588,11 @@
   "fm/lean/math/tensor/TensorTomography.lean": "fm/lean/Math/Tensor/TensorTomography.lean",
   "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean",
   "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean",
-  "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/RsiImpossible.lean": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/RsiImpossible.lean"
+  "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/RsiImpossible.lean": "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/RsiImpossible.lean",
+  "lean4/ProjectionObstruction/CAQD/Core.lean": "fm/lean/Math/ProjectionObstruction/CAQD/Core.lean",
+  "lean4/ProjectionObstruction/CAQD/Duhamel.lean": "fm/lean/Math/ProjectionObstruction/CAQD/Duhamel.lean",
+  "lean4/ProjectionObstruction/CAQD/LocalDecomposition.lean": "fm/lean/Math/ProjectionObstruction/CAQD/LocalDecomposition.lean",
+  "lean4/ProjectionObstruction/CAQD/ErrorBound.lean": "fm/lean/Math/ProjectionObstruction/CAQD/ErrorBound.lean",
+  "lean4/ProjectionObstruction/CAQD/ShortTimeRate.lean": "fm/lean/Math/ProjectionObstruction/CAQD/ShortTimeRate.lean",
+  "lean4/ProjectionObstruction/CAQD/AxiomAudit.lean": "fm/lean/Math/ProjectionObstruction/CAQD/AxiomAudit.lean"
 }

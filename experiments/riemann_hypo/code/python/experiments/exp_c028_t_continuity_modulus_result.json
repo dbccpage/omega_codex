@@ -1,0 +1,102 @@
+{
+  "id": "EXP-C028-T-CONTINUITY-MODULUS",
+  "cycle": 28,
+  "type": "bridge_audit",
+  "hypothesis": "Explicit C(L) bounds |T(F)| on V_L; Psi majorant holds numerically",
+  "method": "Proof note SL-01; grid check Psi; bump T approx vs C(L)",
+  "result": {
+    "psi_majorant_check": {
+      "t_max": 50.0,
+      "n": 20000,
+      "max_abs_Psi": 5.3721834192256654,
+      "worst_ratio": 0.8026393674457091,
+      "worst_t": 0.0,
+      "majorant_ok": true
+    },
+    "C_L_samples": {
+      "L=1.609438": {
+        "L": 1.6094379124341003,
+        "S_L": 1.4709867626118103,
+        "I_psi": 15.00815479355255,
+        "poles": 7.155417527999326,
+        "arith": 2.9419735252236205,
+        "arch": 15.37735536325646,
+        "C_L": 25.474746416479405
+      },
+      "L=2.772589": {
+        "L": 2.772588722239781,
+        "S_L": 4.971884398070193,
+        "I_psi": 15.00815479355255,
+        "poles": 15.0,
+        "arith": 9.943768796140386,
+        "arch": 26.490665920474893,
+        "C_L": 51.43443471661528
+      },
+      "L=4.158883": {
+        "L": 4.1588830833596715,
+        "S_L": 13.248839540250133,
+        "I_psi": 15.00815479355255,
+        "poles": 31.499999999999993,
+        "arith": 26.497679080500266,
+        "arch": 39.73599888071234,
+        "C_L": 97.7336779612126
+      },
+      "L=1.000000": {
+        "L": 1.0,
+        "S_L": 0.49012907173427356,
+        "I_psi": 15.00815479355255,
+        "poles": 4.168762443949979,
+        "arith": 0.9802581434685471,
+        "arch": 9.55448808832885,
+        "C_L": 14.703508675747376
+      },
+      "L=2.000000": {
+        "L": 2.0,
+        "S_L": 2.9262341821764086,
+        "I_psi": 15.00815479355255,
+        "poles": 9.401609549150411,
+        "arith": 5.852468364352817,
+        "arch": 19.1089761766577,
+        "C_L": 34.36305409016093
+      },
+      "L=4.000000": {
+        "L": 4.0,
+        "S_L": 12.191645917578075,
+        "I_psi": 15.00815479355255,
+        "poles": 29.01488326277615,
+        "arith": 24.38329183515615,
+        "arch": 38.2179523533154,
+        "C_L": 91.61612745124769
+      }
+    },
+    "I_psi_closed": 15.00815479355255,
+    "bump_witness_log5": {
+      "L": 1.6094379124341003,
+      "norms": {
+        "F_inf": 17.379823500472927,
+        "Fp_inf": 18.544594696305403,
+        "Fpp_inf": 40.257623726812206,
+        "C2": 76.18204192359053
+      },
+      "T_approx": {
+        "hat0": 26.50788568031563,
+        "hat1": 26.507885680315628,
+        "arith": 12.77156881343838,
+        "W_infty": -40.26109255189034,
+        "T": -0.016890004697458494,
+        "Tcut": 200.0
+      },
+      "ratio_absT_over_C2": 0.00022170585443743974,
+      "C_L": 25.474746416479405,
+      "ratio_over_C_L": 8.702966098772234e-06,
+      "bound_holds_numerically": true
+    },
+    "verdict": "SL01_PROOF_CANDIDATE_PSI_MAJORANT_OK"
+  },
+  "exactness": "analytic_estimates_plus_float_psi_check",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Continuity modulus only. Not RH. Not positivity.",
+  "producer_sha256": "c8512a3d8d1b7bacef11e03ee56dac8e64b8968fb7f9cbd1bf2eb10d9cb70763"
+}

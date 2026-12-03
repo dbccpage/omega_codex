@@ -205,12 +205,28 @@ fn test_every_receipt_records_its_current_closure() {
 
 fn copy_lean_sources(root: &Path) {
     copy_tree(&repo_path("lean4"), &root.join("lean4")).unwrap();
-    for name in ["Computation", "FiniteToContinuum", "BornObserver", "NumberTheory", "DitaTorus"] {
+    for name in [
+        "Computation", "FiniteToContinuum", "BornObserver", "NumberTheory", "DitaTorus",
+        "ProjectionObstruction/CAQD",
+    ] {
         let rel = format!("fm/lean/Math/{name}");
         copy_tree(&repo_path(&rel), &root.join(&rel)).unwrap();
     }
     let entry = "fm/lean/Math/DitaTorus.lean";
     std::fs::copy(repo_path(entry), root.join(entry)).unwrap();
+}
+
+#[test]
+fn scratch_caqd_module_keeps_its_reviewed_import_closure() {
+    let scratch = TempDir::new("omega-caqd-closure-").unwrap();
+    copy_lean_sources(scratch.path());
+    let audit = "ProjectionObstruction/CAQD/AxiomAudit.lean";
+    let canonical = scratch.path().join("fm/lean/Math").join(audit);
+    assert!(canonical.is_file());
+    assert_eq!(recorded_lean_path(scratch.path(), &format!("lean4/{audit}")), canonical);
+    let module = "ProjectionObstruction.CAQD.ShortTimeRate";
+    let receipt = reviewed(&module_config(module).unwrap());
+    assert_eq!(closure_value(scratch.path(), module), receipt["import_closure"]);
 }
 
 /// A fixture root with a copy of lean4/ in which TorsorAndOperations (imported by

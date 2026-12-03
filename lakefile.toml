@@ -786,8 +786,8 @@ name = "AdmissionReplay"
 srcDir = "lean4"
 
 [[lean_lib]]
-name = "ProjectionObstruction"
-srcDir = "lean4"
+name = "ProjectionObstructionCAQDMath"
+srcDir = "fm/lean/Math"
 roots = [
   "ProjectionObstruction.CAQD.Core",
   "ProjectionObstruction.CAQD.Duhamel",
@@ -795,36 +795,23 @@ roots = [
   "ProjectionObstruction.CAQD.ErrorBound",
   "ProjectionObstruction.CAQD.ShortTimeRate",
   "ProjectionObstruction.CAQD.AxiomAudit",
-  "ProjectionObstruction.HigherCell.Core",
-  "ProjectionObstruction.HigherCell.Theorem41Idempotence",
-  "ProjectionObstruction.HigherCell.Theorem42Isolation",
-  "ProjectionObstruction.HigherCell.AxiomAudit",
-  "ProjectionObstruction.DualWitness.DiscreteLinearSystem",
-  "ProjectionObstruction.DualWitness.WeakDuality",
-  "ProjectionObstruction.DualWitness.ZeroGap",
-  "ProjectionObstruction.Curvature.CurvedDerivation",
-  "ProjectionObstruction.Curvature.ReggeBianchi",
-  "ProjectionObstruction.Curvature.SU2Curvature",
-  "ProjectionObstruction.OperatorNorm.SchattenOrthogonal",
-  "ProjectionObstruction.Presheaf.StrictCompletion",
-  "ProjectionObstruction.Presheaf.PrimeTriadRouter",
-  "ProjectionObstruction.Presheaf.SheafContextuality",
-  "ProjectionObstruction.Factorization.AuthorizationBoundary",
-  "ProjectionObstruction.Factorization.ProjectionFactor",
-  "ProjectionObstruction.Factorization.EvalAuthFactor",
-  "ProjectionObstruction.Factorization.ShortTimeJets",
-  "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
-  "ProjectionObstruction.GaugeRigidity.CycleQuotient",
+]
+
+# Enumerate disjoint module families so the umbrella imports CAQD from Math.
+# Curvature and DualWitness include the LGGR/PFP/CW integration waves.
+[[lean_lib]]
+name = "ProjectionObstruction"
+srcDir = "lean4"
+roots = []
+globs = [
   "ProjectionObstruction",
-  # LGGR/PFP/CW integration wave A (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
-  "ProjectionObstruction.DualWitness.GeneralCertificate",
-  "ProjectionObstruction.Curvature.CurvatureCochain",
-  # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
-  "ProjectionObstruction.DualWitness.CertificateCountermodels",
-  # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
-  "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy",
-  "ProjectionObstruction.DualWitness.LinearCertificates",
-  "ProjectionObstruction.DualWitness.CombinatorialCertificates"
+  "ProjectionObstruction.Curvature.+",
+  "ProjectionObstruction.DualWitness.+",
+  "ProjectionObstruction.Factorization.+",
+  "ProjectionObstruction.GaugeRigidity.+",
+  "ProjectionObstruction.HigherCell.+",
+  "ProjectionObstruction.OperatorNorm.+",
+  "ProjectionObstruction.Presheaf.+",
 ]
 
 
@@ -1007,7 +994,7 @@ roots = ["Tfqm.SzollosiLaurentPairing"]
 [[lean_lib]]
 name = "MUB"
 srcDir = "fm/lean"
-roots = ["MUB.AgreementMargin", "MUB.CenterLocus", "MUB.CubeFibers", "MUB.FramePotential", "MUB.TwoCirculant", "MUB.QuaternionicMUB6", "MUB.IsolatedWall", "MUB.CenterGramBridge", "MUB.IsolatedLocus", "MUB.QuaternionicObstructions"]
+roots = ["MUB.AgreementMargin", "MUB.CenterLocus", "MUB.CubeFibers", "MUB.FramePotential", "MUB.TwoCirculant", "MUB.QuaternionicMUB6", "MUB.IsolatedWall", "MUB.CenterGramBridge", "MUB.IsolatedLocus", "MUB.QuaternionicObstructions", "MUB.ExceptionalCorners", "MUB.OpenAIFiniteBridge", "MUB.DimensionTenStabilizer"]
 
 # Track N2 (HYP-N2-M0 / HYP-N2-M1): Fermat numbers, Goldbach coprimality, Euler-Lucas congruence; core only.
 [[lean_lib]]

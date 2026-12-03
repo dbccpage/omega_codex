@@ -1,12 +1,12 @@
 # U0 — Metatheory Genesis
 
-New U0 Lean proofs belong directly in this directory. Register each module in the repository’s [`U0Studies` target](../../../lakefile.toml). The [running explanation](../../../experiments/u0/U0_CURRENT.md) follows the research in prose.
+New U0 Lean proofs belong directly in this directory. Register each module in the repository’s [`U0Studies` target](../../../lakefile.toml). The [running explanation](../../../atlas/archive/000_genesis/000_u0_eschaton/U0_CURRENT.md) follows the research in prose.
 
 ## Review U0 with U1 (Genesis)
 
 Start with a pair of marks, one in each direction. Could both marks use the same name? Try the one-name and two-name examples in [U0Beginning.lean](U0Beginning.lean). Both accept the same positive mark. Then compare the terms in these two proofs.
 
-| U0 · [`distinctIfNoSelfMark`](U0Beginning.lean) | U1 · [`ne_of_local_refusal`](../U1/GenesisPrototype.lean) |
+| U0 · [`distinctIfNoSelfMark`](U0Beginning.lean) | U1 · [`ne_of_local_refusal`](../U1/FourStartingPoints.lean) |
 | --- | --- |
 | Given marks in both directions and a rule excluding self-marks at every name, the two names differ. | One mark from `a` to `b` and a refusal at `(a, a)` already force `a ≠ b`. If the names were equal, the accepted mark would be precisely the one refused. |
 
@@ -21,11 +21,17 @@ lake build U0Studies
 lake -d fm/lean build GenesisFoundations GenesisPrototype U1ContactChecks
 ```
 
+## Adding or replacing Liv’s question
+
+“I wasn’t following either cue. I was waiting for Tom to let me in.” Keep Liv’s words on her sheet. Tom can offer to hold the beat and leave the turn open, or decline the retake. Either can say the comparison misses the point. If Liv accepts the question “Did you experience an opening to come in?”, ask her privately before playback. Record her yes or no under her name. A pass stays blank. Separately, record whether the audience laughed. These are the two answers the proof compares. Whether either performer wants another take is a further question.
+
+If Liv **adds** her question, a reader must be able to recover both answers. Two takes can both get a laugh while Liv answers yes on one and no on the other. Across the four possible answered takes, every adequate report must distinguish all four. Storing the pair suffices. If she **replaces** the laughter question, her answer alone suffices. A laughing and a silent audience can then get the same report. The earlier take can stay in the archive even when the new task has no use for its laughter field. The model takes Liv’s accepted wording and attributed answer as inputs. [QuestionRevision proofs in the retake module](ConcernRetake.lean) · [Earlier definition of adequacy](Participation.lean)
+
 ## U0 rehearsal examples
 
-[U0Beginning.lean](U0Beginning.lean) gives small models of denial on an occasion, reciprocal marks and wetness. [Participation.lean](Participation.lean) tests how a participant’s question changes what a rehearsal can establish. [Try the rehearsal](../../../experiments/u0/participation/README.md).
+[U0Beginning.lean](U0Beginning.lean) gives small models of denial on an occasion, reciprocal marks and wetness. [Participation.lean](Participation.lean) tests how a participant’s question changes what a rehearsal can establish. [Try the rehearsal](../../../atlas/archive/000_genesis/000_u0_eschaton/participation/README.md).
 
-[KeepEndorsement.lean](KeepEndorsement.lean) records each person’s dated endorsement for one take and use. Either can retract their own entry. Two different histories give the same joint answer and different answers about Tom. [Work through the example](../../../experiments/u0/participation/README.md#if-liv-withdraws-her-keep-tomorrow)
+[KeepEndorsement.lean](KeepEndorsement.lean) records each person’s dated endorsement for one take and use. Either can retract their own entry. Two different histories give the same joint answer and different answers about Tom. [Work through the example](../../../atlas/archive/000_genesis/000_u0_eschaton/participation/README.md#if-liv-withdraws-her-keep-tomorrow)
 
 ## Did “Who?” follow the lean or the beat?
 
@@ -35,4 +41,4 @@ Take the frame of each cue and add its agreed response delay. Suppose the lean p
 
 Kernel dependencies for `possible_overlap` and `touching_windows` on Lean 4.33.0 are `propext`, `Classical.choice`, and `Quot.sound`.
 
-The [one-retake proof](ConcernRetake.lean) imports `Participation`. After building `U0Studies`, run `lake env lean fm/lean/U0/ConcernRetake.lean` from the repository root. It checks when Liv’s choice of pause changes which offered trial separates two timing predictions. [Try the two retakes](../../../experiments/u0/participation/README.md#4-which-pause-did-liv-mean)
+The [one-retake proof](ConcernRetake.lean) imports `Participation`. After building `U0Studies`, run `lake env lean fm/lean/U0/ConcernRetake.lean` from the repository root. It checks when Liv’s choice of pause changes which offered trial separates two timing predictions. [Try the two retakes](../../../atlas/archive/000_genesis/000_u0_eschaton/participation/README.md#4-which-pause-did-liv-mean)

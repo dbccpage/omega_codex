@@ -1,0 +1,76 @@
+{
+  "id": "LEAN-REPLAY-RH-ELEMENTARY",
+  "authority_effect": "None",
+  "packet": "RH-LEAN-ELEMENTARY",
+  "lake_build_exit_code": 0,
+  "sorry_count": 0,
+  "true_stub_count": 0,
+  "policy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "theorems": [
+    {
+      "name": "Coda.RH.ElementaryTier.a3_1_tail_vanishes",
+      "packet_id": "A3-1",
+      "description": "Compact support implies prime-sum truncation tail vanishes identically",
+      "axioms": [],
+      "axioms_within_policy": true
+    },
+    {
+      "name": "Coda.RH.ElementaryTier.a3_poles_identity",
+      "packet_id": "A3-poles",
+      "description": "Pole contribution identity hatF(0) + hatF(1) = 2 hatg(0)^2",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "axioms_within_policy": true
+    },
+    {
+      "name": "Coda.RH.ElementaryTier.a3_poles_nonneg",
+      "packet_id": "A3-poles",
+      "description": "Pole contribution non-negativity 2 hatg(0)^2 >= 0",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "axioms_within_policy": true
+    },
+    {
+      "name": "Coda.RH.ElementaryTier.tw_01_row_sum_algebra",
+      "packet_id": "TW-01",
+      "description": "Tight Weyl row-sum bound algebraic identity 2 E_T + k * 3 E_T = (3k + 2) E_T",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "axioms_within_policy": true
+    },
+    {
+      "name": "Coda.RH.ElementaryTier.tw_01_c_star_d4",
+      "packet_id": "TW-01",
+      "description": "TW-01 c* amplification factor at d=4: 3*4 - 1 = 11 (c* = 11/2 = 5.5)",
+      "axioms": [],
+      "axioms_within_policy": true
+    },
+    {
+      "name": "Coda.RH.ElementaryTier.simp_01_nonneg",
+      "packet_id": "SIMP-01",
+      "description": "Composite Simpson quadrature remainder bound non-negativity",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "axioms_within_policy": true
+    },
+    {
+      "name": "Coda.RH.ElementaryTier.bdg_01_strict_positivity",
+      "packet_id": "BDG-01",
+      "description": "Scalar arithmetic fragment: Nat multiplication positivity (Nat.mul_pos). Matrix quadratic forms and eigenvalue theory remain unmechanized in Lean.",
+      "axioms": [],
+      "axioms_within_policy": true
+    }
+  ]
+}

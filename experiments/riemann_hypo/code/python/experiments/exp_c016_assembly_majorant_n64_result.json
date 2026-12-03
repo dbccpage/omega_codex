@@ -1,0 +1,148 @@
+{
+  "id": "EXP-C016-ASSEMBLY-MAJORANT-N64",
+  "cycle": 16,
+  "type": "a_priori_assembly_majorant",
+  "N": 64,
+  "M": 3,
+  "recipe": "A",
+  "hypothesis": "A priori E_poles+E_arith+E_W_infty majorant at N=64 M=3 either indicates (under declared majorants) ultra lambda_min sign or forces n_t/n_x schedule",
+  "method": "Exact sinc4 phi; trap (T) poles/arith; W_infty split T0 trap + t^{-8} tail (R8); M2 envelope 1.25*measured; Weyl eps=d*3*E_T; compare to |lmin_ultra|/2",
+  "result": {
+    "geometry": {
+      "L_g": 2.0794415416798357,
+      "L_F": 4.1588830833596715,
+      "h": 0.29706307738283366,
+      "centers": [
+        0.5941261547656673,
+        0.891189232148501,
+        1.1882523095313346,
+        1.4853153869141682
+      ],
+      "B1": 2.0,
+      "t_star": 6.73257685748183,
+      "d": 4,
+      "n_x_ultra": 5000,
+      "n_g_ultra": 5001,
+      "T_ultra": 800.0,
+      "n_t_ultra": 12000,
+      "Delta_x_ultra": 0.0008317766166719343
+    },
+    "lmin_ultra": -1.281921975030579e-07,
+    "target_half_abs_lmin": 6.409609875152896e-08,
+    "Sigma_Lam": 13.335482937820126,
+    "K_tail": 5960296.895801124,
+    "T0_split": 150.0,
+    "M2_measured_max": 73.34397227274765,
+    "M2_declared": 91.67996534093456,
+    "M2_full_measured_max": 50.34636382962643,
+    "M2_full_declared": 62.93295478703304,
+    "R8_table": {
+      "120": 5.242112737663454e-09,
+      "150": 1.1347476439420077e-09,
+      "200": 1.5756200577843908e-10,
+      "250": 3.4034034850651294e-11,
+      "400": 1.3456167515730687e-12,
+      "800": 1.1408440101578765e-14
+    },
+    "R_T0": 1.1347476439420077e-09,
+    "E_spatial_ultra": {
+      "E_pole": 3.401095500358871e-05,
+      "E01": 0.0007543894356945581,
+      "E_arith": 0.0010306654835780464,
+      "E01_plus_Earith": 0.0017850549192726045,
+      "spatial_below_target": false
+    },
+    "budget_split_at_ultra_grids": {
+      "n_x": 5000,
+      "n_t": 12000,
+      "E01": 0.0007543894356945581,
+      "E_arith": 0.0010306654835780464,
+      "E_W_split": 0.05699734358202647,
+      "E_T_split": 0.05878239850129907,
+      "delta_entry": 0.1763471955038972,
+      "eps_weyl": 0.7053887820155889
+    },
+    "budget_full_trap_at_ultra": {
+      "E_W_full_trap": 5.935461237176336,
+      "R_ultra": 1.1408440101578765e-14,
+      "E_T_full": 5.93724629209562,
+      "eps_weyl": 71.24695550514744
+    },
+    "schedules_split_fixed_nx_ultra": {
+      "12000": {
+        "n_x": 5000,
+        "n_t": 12000,
+        "E01": 0.0007543894356945581,
+        "E_arith": 0.0010306654835780464,
+        "E_W_split": 0.05699734358202647,
+        "E_T_split": 0.05878239850129907,
+        "delta_entry": 0.1763471955038972,
+        "eps_weyl": 0.7053887820155889
+      },
+      "50000": {
+        "n_x": 5000,
+        "n_t": 50000,
+        "E01": 0.0007543894356945581,
+        "E_arith": 0.0010306654835780464,
+        "E_W_split": 0.003283048059710904,
+        "E_T_split": 0.0050681029789835085,
+        "delta_entry": 0.015204308936950526,
+        "eps_weyl": 0.0608172357478021
+      },
+      "100000": {
+        "n_x": 5000,
+        "n_t": 100000,
+        "E01": 0.0007543894356945581,
+        "E_arith": 0.0010306654835780464,
+        "E_W_split": 0.000820762865988459,
+        "E_T_split": 0.0026058177852610635,
+        "delta_entry": 0.00781745335578319,
+        "eps_weyl": 0.03126981342313276
+      },
+      "200000": {
+        "n_x": 5000,
+        "n_t": 200000,
+        "E01": 0.0007543894356945581,
+        "E_arith": 0.0010306654835780464,
+        "E_W_split": 0.0002051915675578477,
+        "E_T_split": 0.001990246486830452,
+        "delta_entry": 0.005970739460491356,
+        "eps_weyl": 0.023882957841965424
+      },
+      "500000": {
+        "n_x": 5000,
+        "n_t": 500000,
+        "E01": 0.0007543894356945581,
+        "E_arith": 0.0010306654835780464,
+        "E_W_split": 3.283160399727653e-05,
+        "E_T_split": 0.001817886523269881,
+        "delta_entry": 0.0054536595698096435,
+        "eps_weyl": 0.021814638279238574
+      },
+      "1000000": {
+        "n_x": 5000,
+        "n_t": 1000000,
+        "E01": 0.0007543894356945581,
+        "E_arith": 0.0010306654835780464,
+        "E_W_split": 8.208752060052089e-06,
+        "E_T_split": 0.0017932636713326566,
+        "delta_entry": 0.0053797910139979695,
+        "eps_weyl": 0.021519164055991878
+      }
+    },
+    "n_t_for_E_T_split_lt_target": 20000000,
+    "n_t_for_eps_weyl_lt_target": 50000000,
+    "n_x_need_spatial_quarter_target": 2190139,
+    "certified_sign_by_split_budget": false,
+    "certified_sign_by_full_budget": false,
+    "certified_weyl_by_split_budget": false,
+    "verdict": "INCONCLUSIVE_FORCES_LARGER_NT_NX",
+    "mangoldt_term_count": 27
+  },
+  "exactness": "a_priori_trap_declared_M2_envelopes_exact_sinc4_phi_analytic_t8_tail_float_evaluated",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Finite assembly budget only. Certifying lambda_min sign is NOT RH. M2 envelopes are 1.25x measured numerical maxima (declared majorants).",
+  "producer_sha256": "6ff431409d9b07f2ba80a57386dae69f8ff56e0819e791fe83323e5d6582b6e3"
+}

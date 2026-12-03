@@ -1,0 +1,55 @@
+# Operator-frozen authority locus for OMEGA-RESEARCH-INTEGRITY-1.
+# AuthorityEffect: None
+# Callers MUST NOT supply allowlists in-process; the gate loads THIS file only.
+# Human operators edit this file (or rh_stop / rh_night_state); agents may not
+# mint authorization by constructing OperatorAuthoritySnapshot or passing
+# allowlists to AuthorityGate (gate accepts only a package-root Path).
+#
+# Evidence class: CANDIDATE_INTERNAL_DIAGNOSTIC
+#   This allowlist and the co-landed authority_gate are fixture-local diagnostics
+#   for the integrity packet in the same candidate. They are NOT independent
+#   external authorization of RH derivation or theorem progress.
+
+schema_version: 1
+packet_id: OMEGA-RESEARCH-INTEGRITY-1
+authority_effect: None
+evidence_class: CANDIDATE_INTERNAL_DIAGNOSTIC
+
+# Claim ceiling for enforcement (honest until all legacy entrypoints are routed).
+enforcement_ceiling: ENFORCED_SPOE_WITH_LEGACY_ROUTING
+# SPOE runner is enforced; direct `python experiments/exp_*.py` is routed
+# through rh_execute.py SPOE gate.
+
+derivation:
+  # While rh_stop (or RH_STOP) exists under the package root, derivation is BLOCKED
+  # regardless of any packet id or active flag claimed by a caller.
+  # Retained as the mechanism. The stop file was removed by the operator on
+  # 2026-09-05, so this check now passes; it still blocks if a halt is re-armed.
+  require_stop_file_absent: true
+  # Active flag is read only from rh_night_state.md (not caller kwargs).
+  require_active_yes_in_night_state: true
+  # Authorized by the human operator on 2026-09-05. Listing a packet authorizes
+  # EXECUTION of that work. It does not authorize any claim, and the M4 fence,
+  # the SL-02a refutation and the KR-A3 method kill all still bind.
+  authorized_packet_ids:
+    - OMEGA-RESEARCH-INTEGRITY-1     # tranche A: claim graph, contract, receipts, gate, regressions
+    - RH-PATH-A-M4                   # true enclosure of ||f^(4)||_inf
+    - RH-PATH-A-ARITH                # validated arithmetic: poles, F, arch, assembly, eigensign
+    - RH-CERT-LADDER                 # re-issue G16/G32/G64 as certificates, not replays
+    - RH-LEAN-ELEMENTARY             # mechanize A3-1, A3-poles, TW-01, SIMP-01, BDG-01
+    - RH-SQUARE-TO-SLICE             # close or refute A_N-square-to-slice
+    - EC-DENSITY-C2                  # replacement for the refuted SL-02a; NEW id, not a repair
+    - RH-ANALYTIC-WN                 # the A3-pivot: analytic W_N on the slice class
+    - RH-BARRIER-G1-G7               # confront the seven obstructions; barrier proofs count
+    - RH-CONTINUUM-PRICE             # price the analytic passage; see the continuum work order
+    - RH-BRIDGE-THEOREM              # the finite->continuum bridge as one statement
+
+integrity:
+  # Integrity hygiene packets allowed while derivation stop is present.
+  authorized_packet_ids:
+    - OMEGA-RESEARCH-INTEGRITY-1
+
+notes:
+  - Callers cannot authorize themselves; only this file + rh_stop + rh_night_state.
+  - Authorized derivation entrypoint: rh_execute.py (SPOE).
+  - Gate + this YAML co-land as candidate-internal diagnostic evidence only.

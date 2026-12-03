@@ -1,0 +1,46 @@
+{
+  "id": "EXP-C047-G-SIDE-TOPOLOGY",
+  "cycle": 47,
+  "type": "g_side_topology_derivation",
+  "claim_id": "CP-04b",
+  "packet": "RH-CONTINUUM-PRICE",
+  "authority_effect": "None",
+  "claim_type": "PROOF_CANDIDATE",
+  "g_side_norm_named": true,
+  "g_side_space": "L^4-weighted Fourier space or Besov B_{2,4}^{s/2}",
+  "g_side_norm_definition": "||g||_{g,s} = ( int_R (1+t^2)^s |hat(g)(t)|^4 dt )^{1/4}",
+  "F_norm_relation": "||F||_{H^s} = (1 / sqrt(2 pi)) ||g||_{g,s}^2",
+  "lipschitz_bound": "||Phi(g_1) - Phi(g_2)||_{H^s} <= (1 / sqrt(2 pi)) (||g_1||_{g,s} + ||g_2||_{g,s}) ||g_1 - g_2||_{g,s}",
+  "sobolev_embedding_relationship": "Because supp(g) is compact, H^{s/2}(R) embeds into B_{2,4}^{s/2}(R). For s < 5/2, point evaluation of g''(0) is unbounded on B_{2,4}^{s/2}(R).",
+  "numerical_identity_checks": [
+    {
+      "s": 0.75,
+      "int_F_sq": 10.058908884687636,
+      "int_g_4": 10.058908884687636,
+      "abs_diff": 0.0,
+      "rel_diff": 0.0
+    },
+    {
+      "s": 1.0,
+      "int_F_sq": 12.36971472559644,
+      "int_g_4": 12.369714725596438,
+      "abs_diff": 1.7763568394002505e-15,
+      "rel_diff": 1.436053198320302e-16
+    },
+    {
+      "s": 1.5,
+      "int_F_sq": 20.24892897897068,
+      "int_g_4": 20.24892897897068,
+      "abs_diff": 0.0,
+      "rel_diff": 0.0
+    },
+    {
+      "s": 2.0,
+      "int_F_sq": 37.109144176789414,
+      "int_g_4": 37.10914417678941,
+      "abs_diff": 7.105427357601002e-15,
+      "rel_diff": 1.9147375977603977e-16
+    }
+  ],
+  "producer_sha256": "465883ed683c5f487256a1e06a6941c03b690c30261956c875ad45d624edc9fb"
+}

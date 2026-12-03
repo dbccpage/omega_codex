@@ -29,6 +29,44 @@ class CosmosAuditTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, error):
                         check_lake_roots(package, self.manifest)
 
+    def test_foundation_imports_resolve_beside_the_entry_point(self):
+        entry = PACKAGE / "U1/RelationFoundations.lean"
+        imports = [line.split()[1] for line in entry.read_text(encoding="utf-8").splitlines()
+                   if line.startswith("import ")]
+        self.assertCountEqual(imports, ["PrimDiff", "PrimitiveCore", "DerivationBasic", "DiffInterface"])
+        config = (PACKAGE / "lakefile.toml").read_text(encoding="utf-8")
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp)
+            misplaced = config.replace('  "PrimDiff", "PrimitiveCore",', '  "PrimitiveCore",')
+            misplaced = misplaced.replace('  "AttestationControls",', '  "AttestationControls", "PrimDiff",')
+            (package / "lakefile.toml").write_text(misplaced, encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "U1 foundation|U1 package roots"):
+                check_lake_roots(package, self.manifest)
+
+    def test_standalone_targets_build_their_published_imports(self):
+        aliases = self.manifest["u1_import_aliases"]
+        sources = {name: f"fm/lean/U1/{name}.lean" for name in aliases}
+        prototype = {sources["GenesisPrototype"]}
+        foundations = scoped_sources(PACKAGE, ["GenesisFoundations"])
+        prototype_sources = scoped_sources(PACKAGE, ["GenesisPrototype"])
+        for name in ("ComputationDescent", "EncounterAlignment", "EncounterCollision",
+                     "PartialObservation", "ReciprocalHandoff"):
+            self.assertIn(f"fm/lean/U1/{name}.lean", foundations)
+        self.assertEqual(foundations.intersection(sources.values()), set(sources.values()) - prototype)
+        self.assertEqual(prototype_sources.intersection(sources.values()), prototype)
+        self.assertIn("fm/lean/U1/FourStartingPoints.lean", prototype_sources)
+        self.assertEqual(scoped_sources(PACKAGE, ["LegacyU1Imports"]), foundations | prototype_sources)
+
+        config = (PACKAGE / "lakefile.toml").read_text(encoding="utf-8")
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp)
+            for old, new in [('defaultFacets = ["extraDep"]', 'defaultFacets = ["leanArts"]'),
+                             ('needs = ["GenesisFoundations", "GenesisPrototype"]', 'needs = ["GenesisFoundations"]')]:
+                with self.subTest(old=old):
+                    (package / "lakefile.toml").write_text(config.replace(old, new), encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, "must build both published libraries"):
+                        check_lake_roots(package, self.manifest)
+
     def test_u0_inventory_requires_its_registered_sources(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
@@ -76,6 +114,20 @@ class CosmosAuditTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, "Unexpected nested source"):
                         check_nested_sources(package)
                     path.unlink()
+
+    def test_isolated_mub_sources_must_match_their_own_lake_roots(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp) / "fm/lean"
+            isolated = package / "MUBN6Full"
+            isolated.mkdir(parents=True)
+            (isolated / "lakefile.toml").write_text('[[lean_lib]]\nname = "Example"\n')
+            with self.assertRaisesRegex(ValueError, "Example.lean"):
+                check_nested_sources(package)
+            (isolated / "Example.lean").touch()
+            check_nested_sources(package)
+            (isolated / "Extra.lean").touch()
+            with self.assertRaisesRegex(ValueError, "Extra.lean"):
+                check_nested_sources(package)
 
     def test_flat_mub_pairing_matches_its_published_import(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -201,6 +253,8 @@ class CosmosAuditTests(unittest.TestCase):
             (rows + [dict(historical, original_path="other/Historical.lean")], "Duplicate MUB current_path"),
             (rows + [dict(historical, original_path="other/Historical.lean",
                           current_path=historical["current_path"].replace("experiments/", "Experiments/", 1))],
+             "Duplicate MUB current_path"),
+            ([dict(row, sha256="0" * 64) if row is historical else row for row in rows],
              "Duplicate MUB current_path"),
             ([row for row in rows if row is not dita], "Missing shared Dita source registrations"),
             (swapped, "Shared Dita source registration differs"),

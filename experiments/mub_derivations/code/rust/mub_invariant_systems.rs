@@ -1,0 +1,1 @@
+../../../../code/rust/sciences/physics/quantum_physics/mub/bin/mub_invariant_systems.rs

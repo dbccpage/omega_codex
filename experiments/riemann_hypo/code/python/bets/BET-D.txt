@@ -1,0 +1,11 @@
+Bet ID: BET-D
+Subject: Predictions for Band D: The Infimum (Steps 26–37, Campaign Hinge)
+
+Predicates & Clauses:
+Clause 1: Explicit Normalization: I_N is normalized over ||g||_{L^2} = 1 (or F(0)=1) in proof/b1a_forall_m_obstruction.md, defining I_N = inf { W_N(F) : F \in A_N^square, ||g||_{L^2}=1 }.
+Clause 2: Paley-Wiener & Zero-Side Structure: \phi(t) = |\hat{g}(1/2 + it)|^2 is proved entire of exponential type log N, non-negative on R, yielding W_N(F) = 2 \sum_{\gamma > 0} \phi(\gamma).
+Clause 3: Beurling-Selberg Extremal Formulation: The infimum problem is formally cast as a Beurling-Selberg type extremal problem for non-negative band-limited functions against the zeta zero set {\gamma}.
+Clause 4: Resolution vs Zero Spacing Tension: Analytical proof that while bandwidth is bounded by log N, zero density grows as (log T)/(2\pi) \to \infty, preventing rigid lower spectral gap bounds.
+Clause 5: Decisive Hinge Verdict (I_N = 0): Construction of a normalized sequence in A_N^square with W_N \to 0, proving I_5 = 0 (validating BET-CLAUDE-002 on I_5=0 and refuting BET-HOUSE-002 on \eta_5 > 0).
+Clause 6: Consequences for G4 and G5: G4 (\lambda_{min} \to 0) and G5 (\kappa \to \infty) are established as structural mathematical CONSEQUENCES of I_N = 0 rather than instrument/discretization artifacts.
+Clause 7: rh_program.py & Test Suite: Derivation script experiments/c050_infimum_extremal.py executes under packet RH-ANALYTIC-WN via rh_execute.py, emitting exp_c050_infimum_extremal_result.json with infimum_verdict: "ZERO" and g4_g5_status_after: "CONSEQUENCES", CP-09 evaluates to DONE in rh_program.py, and all pytest tests pass 100%.
