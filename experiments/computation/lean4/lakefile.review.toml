@@ -1,5 +1,7 @@
 name = "computation_review"
 version = "0.1.0"
+buildDir = ".lake/review-build"
+manifestFile = "lake-manifest.review.json"
 defaultTargets = ["ComputationReview"]
 
 [[lean_lib]]
@@ -80,7 +82,7 @@ roots = [
 
 [[lean_lib]]
 name = "ComputationReview"
-srcDir = "ComputationReview"
+srcDir = "."
 roots = [
   "RelativeNandComparison",
   "SatDecoderComparison",

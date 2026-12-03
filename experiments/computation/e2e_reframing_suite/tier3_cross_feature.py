@@ -87,7 +87,6 @@ def _cf_02(ctx: E2EContext) -> dict[str, Any]:
     p2 = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
         "lean4",
         "FromU0ToComputation",
         "SignedTensorReframing.lean",
@@ -185,7 +184,7 @@ def _cf_07(ctx: E2EContext) -> dict[str, Any]:
     require_eq(payload["nonneg_rank_sum_lower_bound"], 64, "Nonnegative rank sum >= 64")
     certs = extract_certificates_summary(payload)
     prose = markdown_prose_preserving_lines(
-        ctx.repo_root.joinpath("experiments", "computation", "from_u0_to_computation", "paper.md").read_text(
+        ctx.repo_root.joinpath("experiments", "computation", "papers", "paper.md").read_text(
             encoding="utf-8"
         )
     )
@@ -258,7 +257,7 @@ def _cf_12(ctx: E2EContext) -> dict[str, Any]:
     require_eq(lad1["unsplit_min_ops"], oc["unsplit"]["min_ops"], "Ladder2x2 unsplit 272")
     require_eq(lad1["branch_arith_ops"], oc["branch_arith_ops"], "Ladder2x2 branch ops 10304")
     prose = markdown_prose_preserving_lines(
-        ctx.repo_root.joinpath("experiments", "computation", "from_u0_to_computation", "paper.md").read_text(
+        ctx.repo_root.joinpath("experiments", "computation", "papers", "paper.md").read_text(
             encoding="utf-8"
         )
     )
@@ -304,7 +303,7 @@ def _cf_15(ctx: E2EContext) -> dict[str, Any]:
     ps = extract_pseudometric_summary(payload)
     require(ps["zero_nonsep_found"], "Constructive u != v, d=0 witness")
     u0_lean_dir = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "lean4"
+        "experiments", "computation", "lean4"
     )
     pr = run_lean_collect_axioms_probe(
         ctx,
@@ -315,7 +314,7 @@ def _cf_15(ctx: E2EContext) -> dict[str, Any]:
     )
     require_eq(pr["bad_declarations"], [], "Zero Classical.choice in SignedTensorReframing")
     prose = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "paper.md"
+        "experiments", "computation", "papers", "paper.md"
     ).read_text(encoding="utf-8")
     require_eq(check_pseudometric_separation_fence(prose), [], "Pseudometric separation fence")
     return {"zero_choice": True, "zero_nonsep_found": True}
@@ -373,7 +372,7 @@ def _cf_18(ctx: E2EContext) -> dict[str, Any]:
     require(db["dedup_00"]["cnf_nodup"] is True, "dedup_00.cnf_nodup is True")
     require_eq(db["dedup_00"]["signed_sum"], od["dedup_00"]["signed_sum"], "[[0,0]] deduplicated S=0")
     ledger_p = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "paper_claim_ledger.md"
+        "experiments", "computation", "papers", "paper_claim_ledger.md"
     )
     require(ledger_p.is_file(), f"Missing {ledger_p}")
     require_eq(validate_markdown_relative_links(ctx.repo_root, ledger_p), [], "Ledger relative links")
@@ -396,7 +395,6 @@ def _cf_19(ctx: E2EContext) -> dict[str, Any]:
     u0_lean = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
         "lean4",
         "FromU0ToComputation",
         "SignedTensorReframing.lean",
@@ -408,7 +406,7 @@ def _cf_19(ctx: E2EContext) -> dict[str, Any]:
 def _cf_20(ctx: E2EContext) -> dict[str, Any]:
     ch_path = ctx.repo_root.joinpath("experiments", "chalmers", "paper.md")
     u0_path = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "paper.md"
+        "experiments", "computation", "papers", "paper.md"
     )
     require_eq(validate_markdown_relative_links(ctx.repo_root, ch_path), [], "Chalmers links")
     require_eq(validate_markdown_relative_links(ctx.repo_root, u0_path), [], "U0 links")
@@ -472,12 +470,12 @@ def _cf_22(ctx: E2EContext) -> dict[str, Any]:
 def _cf_23(ctx: E2EContext) -> dict[str, Any]:
     man_res = verify_frozen_sources_manifests(ctx.repo_root)
     code_dir = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "code"
+        "experiments", "computation", "code"
     )
     for script, args, ckey in (
         (code_dir.joinpath("signed_tensor_reframing_replay.py"), ["--check"], "replay_cli_check"),
         (code_dir.joinpath("check_computation_monograph.py"), [], "check_computation_monograph_live"),
-        (code_dir.parents[1].joinpath("code", "tests", "test_computation_road.py"), ["--check"], "road_check_std"),
+        (code_dir.joinpath("tests", "test_computation_road.py"), ["--check"], "road_check_std"),
     ):
         r = run_cmd(ctx, [*python_cmd_prefix(), str(script), *args], cache_key=ckey)
         require_eq(r.returncode, 0, f"{script.name} failed: {r.stderr}")
@@ -497,10 +495,10 @@ def _cf_24(ctx: E2EContext) -> dict[str, Any]:
         ctx, ctx.repo_root.joinpath(*rel_card.split("/")), rel_card
     )
     ledger_txt = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "paper_claim_ledger.md"
+        "experiments", "computation", "papers", "paper_claim_ledger.md"
     ).read_text(encoding="utf-8")
     paper_txt = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "paper.md"
+        "experiments", "computation", "papers", "paper.md"
     ).read_text(encoding="utf-8")
     for m_id in ("U0C-01", "U0C-29", "U0C-40", "U0C-41"):
         require(m_id in ledger_txt and m_id in paper_txt, f"Claim {m_id} tied between ledger and paper")
@@ -509,7 +507,7 @@ def _cf_24(ctx: E2EContext) -> dict[str, Any]:
 
 def _cf_25(ctx: E2EContext) -> dict[str, Any]:
     paper_txt = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "paper.md"
+        "experiments", "computation", "papers", "paper.md"
     ).read_text(encoding="utf-8")
     prose = markdown_prose_preserving_lines(paper_txt)
     require(
@@ -519,7 +517,6 @@ def _cf_25(ctx: E2EContext) -> dict[str, Any]:
     gate_py = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
         "code",
         "check_computation_monograph.py",
     )
@@ -557,7 +554,6 @@ def _cf_28(ctx: E2EContext) -> dict[str, Any]:
         ctx.repo_root.joinpath(
             "experiments",
             "computation",
-            "from_u0_to_computation",
             "code",
             "signed_tensor_reframing_replay.py",
         )

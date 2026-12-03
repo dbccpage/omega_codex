@@ -308,7 +308,7 @@ def _t1_fi02_05(ctx: E2EContext) -> dict[str, Any]:
 
 def _read_u0_paper(ctx: E2EContext) -> str:
     p = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "paper.md"
+        "experiments", "computation", "papers", "paper.md"
     )
     require(p.exists(), f"Missing {p}")
     return p.read_text(encoding="utf-8")
@@ -364,7 +364,7 @@ def _t1_fi03_04(ctx: E2EContext) -> dict[str, Any]:
         "paper.md must compare octonion 11/12 and partition/Heisenberg/Meixner 1/sqrt(2) crossing trade-offs",
     )
     ledger = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "paper_claim_ledger.md"
+        "experiments", "computation", "papers", "paper_claim_ledger.md"
     ).read_text(encoding="utf-8")
     require("U0C-41" in ledger or "SignedTensorCrossing" in ledger, "New U0C-* claim bound in ledger")
     return {"has_11_12": has_11_12, "has_sqrt2": has_sqrt2}
@@ -416,7 +416,6 @@ def _t1_fi04_02(ctx: E2EContext) -> dict[str, Any]:
     script = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
         "code",
         "signed_tensor_reframing_replay.py",
     )
@@ -434,7 +433,6 @@ def _t1_fi04_03(ctx: E2EContext) -> dict[str, Any]:
         ctx.repo_root.joinpath(
             "experiments",
             "computation",
-            "from_u0_to_computation",
             "code",
             "signed_tensor_reframing_replay.py",
         )
@@ -746,7 +744,7 @@ def _t1_fi08_03(ctx: E2EContext) -> dict[str, Any]:
 
 def _t1_fi08_04(ctx: E2EContext) -> dict[str, Any]:
     tests_dir = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "code", "tests"
+        "experiments", "computation", "code", "tests"
     )
     new_test = tests_dir.joinpath("test_signed_tensor_reframing.py")
     require(new_test.is_file(), f"Missing {new_test}")
@@ -760,7 +758,7 @@ def _t1_fi08_04(ctx: E2EContext) -> dict[str, Any]:
             "-s",
             str(tests_dir),
             "-p",
-            "test_*.py",
+            "test_signed_tensor_reframing.py",
         ],
         cache_key="unittest_discover_u0",
     )
@@ -980,7 +978,7 @@ def _t1_fi11_04(ctx: E2EContext) -> dict[str, Any]:
 
 def _t1_fi11_05(ctx: E2EContext) -> dict[str, Any]:
     u0_lean_dir = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "lean4"
+        "experiments", "computation", "lean4"
     )
     ltoml = u0_lean_dir.joinpath("lakefile.toml").read_text(encoding="utf-8")
     require(
@@ -1024,7 +1022,7 @@ def _t1_fi12_02(ctx: E2EContext) -> dict[str, Any]:
     require("flat" in low and "contracting" in low, "paper.md must state flat-vs-contracting split")
     require("vp" in low and "vnp" in low, "paper.md must discuss VP vs VNP")
     ledger = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "paper_claim_ledger.md"
+        "experiments", "computation", "papers", "paper_claim_ledger.md"
     ).read_text(encoding="utf-8")
     require("OWE-51" in ledger and "OPEN" in ledger, "OWE-51 must remain OPEN in ledger")
     return {"owe51_open": True}
@@ -1052,7 +1050,7 @@ def _t1_fi12_04(ctx: E2EContext) -> dict[str, Any]:
     ).lower()
     require(
         "lorentzian" in u0_prose and ("backreaction" in u0_prose or "matter" in u0_prose),
-        "from_u0_to_computation/paper.md must enforce non-Lorentzian / non-backreaction boundary",
+        "papers/paper.md must enforce non-Lorentzian / non-backreaction boundary",
     )
     require(
         ("matter" in ch_prose or "geometry" in ch_prose),
@@ -1102,7 +1100,6 @@ def _t1_fi13_02(ctx: E2EContext) -> dict[str, Any]:
     u0_lean_p = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
         "lean4",
         "FromU0ToComputation",
         "SignedTensorReframing.lean",
@@ -1167,7 +1164,6 @@ def _t1_fi14_01(ctx: E2EContext) -> dict[str, Any]:
     u0_lean = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
         "lean4",
         "FromU0ToComputation",
         "SignedTensorReframing.lean",
@@ -1247,7 +1243,7 @@ def _t1_fi14_05(ctx: E2EContext) -> dict[str, Any]:
     u0_low = _read_u0_paper(ctx).lower()
     require(
         ("matter" in ch_low and "geometry" in ch_low) and ("matter" in u0_low and "geometry" in u0_low),
-        "Both chalmers/paper.md and from_u0_to_computation/paper.md must keep shared matter-geometry dynamics separate",
+        "Both chalmers/paper.md and papers/paper.md must keep shared matter-geometry dynamics separate",
     )
     return {"matter_geometry_separated": True}
 
@@ -1306,7 +1302,6 @@ def _t1_fi15_03(ctx: E2EContext) -> dict[str, Any]:
     gate_py = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
         "code",
         "check_computation_monograph.py",
     )
@@ -1324,12 +1319,12 @@ def _t1_fi15_03(ctx: E2EContext) -> dict[str, Any]:
 
 def _t1_fi15_04(ctx: E2EContext) -> dict[str, Any]:
     code_dir = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "code"
+        "experiments", "computation", "code"
     )
-    shared = code_dir.parents[1].joinpath("code")
+    shared = code_dir
     road_py = shared.joinpath("tests", "test_computation_road.py")
     census_py = shared.joinpath("dag_computation_census.py")
-    census_json = code_dir.parents[1].joinpath("docs", "evidence", "dag_computation_census.json")
+    census_json = code_dir.parent.joinpath("docs", "evidence", "dag_computation_census.json")
 
     base_py = python_cmd_prefix()[0]
     r_std = run_cmd(ctx, [base_py, "-B", str(road_py), "--check"], cache_key="road_check_std")
@@ -1359,7 +1354,6 @@ def _t1_fi16_01(ctx: E2EContext) -> dict[str, Any]:
     p_u0 = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
         "lean4",
         "FromU0ToComputation",
         "SignedTensorReframing.lean",
@@ -1390,7 +1384,7 @@ def _t1_fi16_02(ctx: E2EContext) -> dict[str, Any]:
 
 def _t1_fi16_03(ctx: E2EContext) -> dict[str, Any]:
     u0_lean_dir = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "lean4"
+        "experiments", "computation", "lean4"
     )
     probe = run_lean_collect_axioms_probe(
         ctx,

@@ -240,6 +240,10 @@ def choose_path(
     repo: Path,
     cache: dict[str, str],
 ) -> str:
+    # Pinned links name the source at its cited revision; the register names its working copy.
+    host = host.replace("experiments/computation/from_u0_to_computation/lean4/",
+                        "experiments/computation/lean4/")
+    host = host.replace("experiments/computation/lean/ComputationReview/", "experiments/computation/lean4/")
     if host in register_paths:
         return host
     for entry in entries:

@@ -4,7 +4,7 @@ AuthorityEffect None
 
 ## Statement
 
-A zero of a well-formed Boolean polynomial and a satisfying assignment of its compiled formula encode one another. The two explicit inverse maps close the gap identified on DER-193. Two further changes of representation have different outcomes. The third differences of a cubic can preserve its highest-degree behavior while losing the number of zeros. An unreferenced phase experiment can preserve every output probability while losing the sign of the sum. [Lean](../../lean/ComputationReview/PhaseCount.lean) · [Rust](../../rust/src/phase_count.rs) · [Receipt](phase_count.json)
+A zero of a well-formed Boolean polynomial and a satisfying assignment of its compiled formula encode one another. The two explicit inverse maps close the gap identified on DER-193. Two further changes of representation have different outcomes. The third differences of a cubic can preserve its highest-degree behavior while losing the number of zeros. An unreferenced phase experiment can preserve every output probability while losing the sign of the sum. [Lean](../../lean4/PhaseCount.lean) · [Rust](../../code/src/phase_count.rs) · [Receipt](phase_count.json)
 
 ## Holds On (Terms)
 

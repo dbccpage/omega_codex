@@ -21,6 +21,12 @@ class ComputationRoot(type(Path())):
             text = text[2:]
         if text == "computation_dag.json" or text == "derivations" or text.startswith("derivations/"):
             return Path(self, "dag", relative)
+        if relative.parts[:2] == ("lean", "external"):
+            return Path(self, "lean4", "External" + relative.name)
+        if relative.parts[:2] == ("lean", "ComputationReview"):
+            return Path(self, "lean4", *relative.parts[2:])
+        if relative.parts[:1] == ("rust",):
+            return Path(self, "code", *relative.parts[1:])
         return Path(self, relative)
 
 

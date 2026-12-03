@@ -59,4 +59,4 @@ The Lean file imports Std and uses Lean's implicit Init. The Rust tests use the 
 python -B experiments/computation/code/review_corpus.py replay
 ```
 
-[Local Lean](../../lean/ComputationReview/TensorPlacement.lean) · [Local Rust](../../rust/src/tensor_placement.rs) · [Replay and receipt validation](../../code/claims/tensor_placement.py) · [Receipt](tensor_placement.json)
+[Local Lean](../../lean4/TensorPlacement.lean) · [Local Rust](../../code/src/tensor_placement.rs) · [Replay and receipt validation](../../code/claims/tensor_placement.py) · [Receipt](tensor_placement.json)

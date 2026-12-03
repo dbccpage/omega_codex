@@ -53,7 +53,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b50bb065d4c18c8503634db3bab11d568baf19a631ab8bda237d2b2acc9387dd",
+      "content_sha256": "bf828ed1106958fc5725f5f519023a619080e53437d52b9056c35e1df2bf3987",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
@@ -83,7 +83,7 @@
     "N01",
     "N21"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/CostModelIndependence.lean (core-only Lean 4.33.0, 23 public theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): constructs a finite-AST adaptive bounded-query oracle algebra OProg satisfying the CostModel size law, static per-program query budget, and exact query locality (evalWithLog_size_law, queries_le_budget, evalWithLog_agree) and instantiating CostModel, PairLen, Projection, and PairTransport over tpair for every oracle O. For every O, searchLang O lies in NP (oModel O) tpair (searchLang_in_NP). Using total coding/decoding (decode_encodeOProg) and constructive pigeonhole choice (firstUnqueried_some), stage diagonalization constructs a single computable oracle diagOracle (diagOracle_eq_stage) such that no OProg decides searchLang diagOracle (no_oprog_decides_diag, searchLang_not_in_P_diag, diag_not_PEqualsNP). Paired with fnModel_PEqualsNP (DER-191), PEqualsNP is independent of the four abstract PolyTimeClasses structures (pequalsnp_independent_of_costmodel_laws). Scope: bounded-query-per-program oracle algebra, not full unbounded-loop oracle Turing machines on StandardTapeClasses; OWE-51 stays open.",
   "statement_sha256": "fe8233360c3f8b79092da73db243da5f89f339ef1692dbb5b2deb158941665d2",

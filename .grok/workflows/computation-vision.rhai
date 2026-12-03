@@ -213,13 +213,13 @@ let stations = [
     #{
         id: "u0-mark",
         title: "U0 and the first mark",
-        roots: "lean4/WitnessedDifference; lean4/Research/UnnamedStructure; experiments/computation/docs/u0_to_a_bit.md; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation.lean",
+        roots: "lean4/WitnessedDifference; lean4/Research/UnnamedStructure; experiments/computation/docs/u0_to_a_bit.md; experiments/computation/lean4/FromU0ToComputation.lean",
         ask: "Propose how a supplied U0 occurrence becomes a mark the parties can hand over. Stay inside the witnessed-difference and unnamed-structure sources.",
     },
     #{
         id: "bit-to-machine",
         title: "From a bit to a classical machine",
-        roots: "experiments/computation/from_u0_to_computation/paper.md; experiments/computation/docs/what_is_a_classical_computation.md; fm/lean/math/Computation/KleeneArithmetic.lean; fm/lean/math/Computation/KleeneDeciders.lean; fm/lean/math/Computation/BooleFromDifference.lean; fm/lean/math/Computation/BinaryCoding.lean; experiments/computation/code/claims/foundation.py; experiments/computation/code/claims/kleene_interpreter.py",
+        roots: "experiments/computation/papers/paper.md; experiments/computation/docs/what_is_a_classical_computation.md; fm/lean/math/Computation/KleeneArithmetic.lean; fm/lean/math/Computation/KleeneDeciders.lean; fm/lean/math/Computation/BooleFromDifference.lean; fm/lean/math/Computation/BinaryCoding.lean; experiments/computation/code/claims/foundation.py; experiments/computation/code/claims/kleene_interpreter.py",
         ask: "Propose the steps from a bit and a witnessed difference to a classical machine. Kleene, Boolean difference, and binary coding are the Lean anchors.",
     },
     #{
@@ -237,7 +237,7 @@ let stations = [
     #{
         id: "complexity-scope",
         title: "Complexity scope",
-        roots: "experiments/computation/p_vs_np_and_eth_from_genesis.md; fm/lean/math/Computation/PolyTimeClasses.lean; fm/lean/math/Computation/SATGraphGadgets.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean; experiments/computation/code/claims/query_and_sat.py; experiments/computation/code/claims/eth_statements.py",
+        roots: "experiments/computation/p_vs_np_and_eth_from_genesis.md; fm/lean/math/Computation/PolyTimeClasses.lean; fm/lean/math/Computation/SATGraphGadgets.lean; experiments/computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean; experiments/computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean; experiments/computation/code/claims/query_and_sat.py; experiments/computation/code/claims/eth_statements.py",
         ask: "Propose only scoped complexity statements. P versus NP and ETH stay open unless a Lean theorem you open already settles that exact statement. Do not upgrade a prose hope into a theorem.",
     },
     #{
@@ -249,7 +249,7 @@ let stations = [
     #{
         id: "quantum-bridge",
         title: "Quantum bridge",
-        roots: "experiments/computation/from_first_mark_to_quantum_computing.md; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean; experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean; fm/lean/math/Computation/FanoRetractionAndMatchgates.lean; fm/lean/math/Computation/SignedTensorCrossing.lean; experiments/computation/code/claims/quantum_package.py; experiments/computation/code/exact_qi_circuit_replay.py",
+        roots: "experiments/computation/from_first_mark_to_quantum_computing.md; experiments/computation/lean4/FromU0ToComputation/CyclotomicQFT.lean; experiments/computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean; experiments/computation/lean4/FromU0ToComputation/SignedTensorReframing.lean; experiments/computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean; fm/lean/math/Computation/FanoRetractionAndMatchgates.lean; fm/lean/math/Computation/SignedTensorCrossing.lean; experiments/computation/code/claims/quantum_package.py; experiments/computation/code/exact_qi_circuit_replay.py",
         ask: "Propose the bridge from classical computation to a finite quantum circuit, including the cyclotomic Fourier transform, reversible basis, matchgates, and signed tensors. Cite axiom lists you read. Do not call a choice-free file a physics derivation.",
     },
     #{
@@ -526,7 +526,7 @@ let draft_prompt = house_rules();
 draft_prompt += focus_line(focus);
 draft_prompt += "Write one monograph draft and one research program. ";
 draft_prompt += "The vision runs from primitive U0 through classical computation and quantum computation to the obligations beyond that bridge. ";
-draft_prompt += "Integrate experiments/computation, lean4/Computation, and experiments/computation/from_u0_to_computation. Do not invent a second program. ";
+draft_prompt += "Integrate experiments/computation, lean4/Computation, and experiments/computation/papers. Do not invent a second program. ";
 draft_prompt += "Every positive sentence must come from an accepted proposal. Put dropped proposals only in a rejected appendix. ";
 draft_prompt += "Separate proved, obstructed, open, and prose. Python checks stay operational. ";
 draft_prompt += "The research program is an ordered list of obligations a later harsh review can test. ";

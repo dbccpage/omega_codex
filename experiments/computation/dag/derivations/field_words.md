@@ -4,7 +4,7 @@ AuthorityEffect None. Anthropic, PBC's formalization of Lemma 13 in the ETH pape
 
 **Statement**
 
-Write two bits as $a_0+a_1X$. Add coefficients modulo two. For each pair of bits $g_0,g_1$, multiply polynomials and replace $X^2$ by $g_0+g_1X$. Every nonzero word has a multiplicative inverse **if and only if** $g_0=g_1=1$. In that case, knowing the values of $f(t)=at+b$ at $0$ and $X$ recovers both $a$ and $b$. [Lean classification and recovery](../../lean/ComputationReview/QuadraticWords.lean)
+Write two bits as $a_0+a_1X$. Add coefficients modulo two. For each pair of bits $g_0,g_1$, multiply polynomials and replace $X^2$ by $g_0+g_1X$. Every nonzero word has a multiplicative inverse **if and only if** $g_0=g_1=1$. In that case, knowing the values of $f(t)=at+b$ at $0$ and $X$ recovers both $a$ and $b$. [Lean classification and recovery](../../lean4/QuadraticWords.lean)
 
 **Holds On (Terms)**
 
@@ -18,10 +18,10 @@ The reviewed variable-bound proof goes on to select checks using a potential fun
 
 **Counterexamples / Excluded Scope**
 
-Take $g_0=g_1=0$. The input word $X$ is still nonzero, yet $X^2=0$. For every offset, slopes $0$ and $X$ give the same observations at $0$ and $X$. Among the sixteen slope-offset pairs, eight reports occur twice. With $X^2=1+X$, all sixteen reports occur once. Polynomial irreducibility concerns factorization in this coefficient ring. CMP-019 separately asks which prediction task and comparison class could support a claim of computational irreducibility. [Rust report census](../../rust/src/quadratic_words.rs) · [Computational irreducibility](cmp-019.md)
+Take $g_0=g_1=0$. The input word $X$ is still nonzero, yet $X^2=0$. For every offset, slopes $0$ and $X$ give the same observations at $0$ and $X$. Among the sixteen slope-offset pairs, eight reports occur twice. With $X^2=1+X$, all sixteen reports occur once. Polynomial irreducibility concerns factorization in this coefficient ring. CMP-019 separately asks which prediction task and comparison class could support a claim of computational irreducibility. [Rust report census](../../code/src/quadratic_words.rs) · [Computational irreducibility](cmp-019.md)
 
 **Lean / Rust / Receipt Pointers**
 
-Lean 4.33.0 reports an empty axiom list for each of the four public local theorems. The local Lean proof uses two Boolean coefficients and checks the inverse classification, square, explicit reconstruction, and collision. The Rust witness compares shift-and-reduce multiplication with carryless multiplication followed by polynomial division. For all 126 monic binary polynomials of degree one through six, the two multiplication algorithms agreed on 299,592 products. The witness also compares the inverse test with an independent proper-factor search. [Lean](../../lean/ComputationReview/QuadraticWords.lean) · [Rust](../../rust/src/quadratic_words.rs) · [Local replay](native_replay.json)
+Lean 4.33.0 reports an empty axiom list for each of the four public local theorems. The local Lean proof uses two Boolean coefficients and checks the inverse classification, square, explicit reconstruction, and collision. The Rust witness compares shift-and-reduce multiplication with carryless multiplication followed by polynomial division. For all 126 monic binary polynomials of degree one through six, the two multiplication algorithms agreed on 299,592 products. The witness also compares the inverse test with an independent proper-factor search. [Lean](../../lean4/QuadraticWords.lean) · [Rust](../../code/src/quadratic_words.rs) · [Local replay](native_replay.json)
 
 The 44 upstream variable-bound modules occupy 7,181 pinned source lines and contain 322 explicit imports. The ETH Solution transitively imports 42. The aggregate modules for the listed field family and the printed theorem are separate entry points. Each file's ledger entry gives its exact source object, reviewed range and role in the construction. [Source readings](../../source_inventory.jsonl) · [External import graph](external_package_imports.jsonl)

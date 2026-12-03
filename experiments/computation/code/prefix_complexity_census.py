@@ -15,8 +15,8 @@ from pathlib import Path
 import sys
 from typing import Any, Sequence
 
-PACKAGE_DIR = Path(__file__).resolve().parents[1].joinpath("from_u0_to_computation")
-DEFAULT_OUTPUT_PATH = PACKAGE_DIR.parent.joinpath("docs", "evidence", "ait_receipt.json")
+PACKAGE_DIR = Path(__file__).resolve().parents[1]
+DEFAULT_OUTPUT_PATH = PACKAGE_DIR.joinpath("docs", "evidence", "ait_receipt.json")
 
 
 def frac_record(q: Fraction) -> dict[str, Any]:

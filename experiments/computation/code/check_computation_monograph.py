@@ -36,12 +36,7 @@ from urllib.parse import unquote
 sys.dont_write_bytecode = True
 
 CODE_DIR = Path(__file__).resolve().parent
-if CODE_DIR.parent.name == "from_u0_to_computation":
-    PACKAGE_DIR = CODE_DIR.parent
-    DEFAULT_REPO_ROOT = CODE_DIR.parents[3]
-else:
-    PACKAGE_DIR = CODE_DIR.parent.joinpath("from_u0_to_computation")
-    DEFAULT_REPO_ROOT = CODE_DIR.parents[2]
+DEFAULT_REPO_ROOT = CODE_DIR.parents[2]
 
 PINNED_SHA256_MANIFEST = "55b3c32a64a69922b4e1e68cc3982928c3c4e68e06d779126bfc3ae8116af0e9"
 PINNED_ADDENDUM_MANIFEST = "dfa9f5f05f99b24d351012a0156dc35cf8270e49e4162f48b9ef52ab70f327a4"
@@ -130,6 +125,9 @@ RELOCATED_WORKERS = (
     "multiway_causal_check.py",
     "prefix_complexity_census.py",
     "toffoli_and_ski_check.py",
+    "signed_tensor_reframing_replay.py",
+    "check_computation_monograph.py",
+    "tests/test_signed_tensor_reframing.py",
     "tests/__init__.py",
     "tests/test_computation_road.py",
     "tests/test_computation_road_suite.py",
@@ -600,16 +598,15 @@ def check_manifests_and_pinned_artifacts(
     repo_root: Path, violations: list[CheckViolation], counts: dict[str, int], *, fixture: bool = False
 ) -> None:
     repo_resolved = repo_root.resolve()
-    pkg_dir = repo_resolved.joinpath("experiments", "computation", "from_u0_to_computation")
+    pkg_dir = repo_resolved.joinpath("experiments", "computation", "papers")
     sources_dir = pkg_dir.parent.joinpath("docs")
 
     is_real_monograph_checkout = (
         sources_dir.joinpath("computation_proofs.md").is_file()
         or repo_resolved.joinpath(".git").exists()
         or repo_resolved.joinpath("lean4").is_dir()
-        or pkg_dir.joinpath("lean4", "FromU0ToComputation.lean").is_file()
-        or pkg_dir.joinpath("code", "check_computation_monograph.py").is_file()
-        or pkg_dir.joinpath("code", "test_computation_road.py").is_file()
+        or pkg_dir.parent.joinpath("lean4", "FromU0ToComputation.lean").is_file()
+        or pkg_dir.parent.joinpath("code", "test_computation_road.py").is_file()
     )
 
     manifest_specs = (
@@ -865,16 +862,8 @@ def check_live_receipt_parity(
     repo_root: Path, violations: list[CheckViolation], counts: dict[str, int]
 ) -> None:
     repo_resolved = repo_root.resolve()
-    pkg_dir = repo_resolved.joinpath("experiments", "computation", "from_u0_to_computation")
-    replay_candidates = (
-        pkg_dir.joinpath("code", "signed_tensor_reframing_replay.py"),
-        repo_resolved.joinpath("experiments", "computation", "code", "signed_tensor_reframing_replay.py"),
-    )
-    replay_py = None
-    for candidate in replay_candidates:
-        if candidate.is_file() and "def build_receipt" in candidate.read_text(encoding="utf-8"):
-            replay_py = candidate
-            break
+    pkg_dir = repo_resolved.joinpath("experiments", "computation", "papers")
+    replay_py = pkg_dir.parent.joinpath("code", "signed_tensor_reframing_replay.py")
     receipt_json = pkg_dir.parent.joinpath("docs", "evidence", "signed_tensor_reframing_receipt.json")
     rrel = "experiments/computation/docs/evidence/signed_tensor_reframing_receipt.json"
 
@@ -889,7 +878,7 @@ def check_live_receipt_parity(
         )
         return
 
-    if replay_py is None:
+    if not replay_py.is_file():
         violations.append(
             CheckViolation(
                 "receipt_parity",
@@ -1027,11 +1016,11 @@ def check_claim_bijection(
     repo_root: Path, violations: list[CheckViolation], counts: dict[str, int], *, fixture: bool = False
 ) -> None:
     repo_resolved = repo_root.resolve()
-    pkg_dir = repo_resolved.joinpath("experiments", "computation", "from_u0_to_computation")
+    pkg_dir = repo_resolved.joinpath("experiments", "computation", "papers")
     paper_path = pkg_dir.joinpath("paper.md")
     ledger_path = pkg_dir.joinpath("paper_claim_ledger.md")
-    prel = "experiments/computation/from_u0_to_computation/paper.md"
-    lrel = "experiments/computation/from_u0_to_computation/paper_claim_ledger.md"
+    prel = "experiments/computation/papers/paper.md"
+    lrel = "experiments/computation/papers/paper_claim_ledger.md"
 
     if not paper_path.is_file():
         violations.append(CheckViolation("claim_bijection", prel, 0, "Missing paper.md"))
@@ -1188,23 +1177,22 @@ def check_claim_bijection(
     ledger_set = set(ledger_ids)
     paper_ids = set(_U0C_ANY_ID_RE.findall(paper_nf_text))
 
-    for extra_doc in ("paper_change_log.md", "README.md"):
-        epath = pkg_dir.joinpath(extra_doc)
-        if epath.is_file():
-            erel = rel_posix_of(epath, repo_resolved)
-            enf = "\n".join(
-                blank_fenced_code_keep_lines(epath.read_text(encoding="utf-8").splitlines())
-            )
-            for mentioned in sorted(set(_U0C_ANY_ID_RE.findall(enf))):
-                if mentioned not in ledger_set:
-                    violations.append(
-                        CheckViolation(
-                            "claim_bijection",
-                            erel,
-                            1,
-                            f"Dangling Claim ID {mentioned} absent from paper_claim_ledger.md",
-                        )
+    epath = pkg_dir.joinpath("paper_change_log.md")
+    if epath.is_file():
+        erel = rel_posix_of(epath, repo_resolved)
+        enf = "\n".join(
+            blank_fenced_code_keep_lines(epath.read_text(encoding="utf-8").splitlines())
+        )
+        for mentioned in sorted(set(_U0C_ANY_ID_RE.findall(enf))):
+            if mentioned not in ledger_set:
+                violations.append(
+                    CheckViolation(
+                        "claim_bijection",
+                        erel,
+                        1,
+                        f"Dangling Claim ID {mentioned} absent from paper_claim_ledger.md",
                     )
+                )
 
     for orphan in sorted(paper_ids - ledger_set):
         violations.append(
@@ -1873,10 +1861,10 @@ def check_five_field_cards(
                 )
 
     paper_path = repo_resolved.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "paper.md"
+        "experiments", "computation", "papers", "paper.md"
     )
     if paper_path.is_file():
-        prel = "experiments/computation/from_u0_to_computation/paper.md"
+        prel = "experiments/computation/papers/paper.md"
         plines = paper_path.read_text(encoding="utf-8").splitlines()
         for h_lno, h_title, body_lns in _split_markdown_sections(plines, _CARD_H1_TO_H6_RE):
             if _PAPER_U0C_CARD_HEAD_RE.match(h_title):
@@ -2527,12 +2515,12 @@ def check_monograph_tree(repo_root: Path, *, fixture: bool = False) -> dict[str,
         "python_files_checked": 0,
     }
 
-    pkg_dir = repo_resolved.joinpath("experiments", "computation", "from_u0_to_computation")
+    pkg_dir = repo_resolved.joinpath("experiments", "computation", "papers")
     if not pkg_dir.is_dir():
         violations.append(
             CheckViolation(
                 "manifest_sha256",
-                "experiments/computation/from_u0_to_computation",
+                "experiments/computation/papers",
                 0,
                 "Missing computation monograph directory",
             )
@@ -2658,12 +2646,7 @@ def check_monograph_tree(repo_root: Path, *, fixture: bool = False) -> dict[str,
     check_five_field_cards(repo_resolved, violations, counts, fixture=fixture)
 
     # (f) Python AST + raw hygiene/terms scan
-    code_dir = pkg_dir.joinpath("code")
     py_targets: list[Path] = []
-    if code_dir.is_dir():
-        py_targets.extend(
-            sorted(p for p in code_dir.rglob("*.py") if "__pycache__" not in p.parts)
-        )
     for name in RELOCATED_WORKERS:
         worker = pkg_dir.parent.joinpath("code", name)
         if worker.is_file():
@@ -2704,12 +2687,12 @@ def _write_lf(path: Path, content: str) -> None:
 
 
 def build_minimal_valid_stage(stage_root: Path) -> None:
-    pkg = stage_root.joinpath("experiments", "computation", "from_u0_to_computation")
+    pkg = stage_root.joinpath("experiments", "computation", "papers")
     _write_lf(stage_root.joinpath("dag", "derivation_dag.json"), '{"nodes":[{"id":"DER-193"}]}\n')
     src_dir = pkg.parent.joinpath("docs")
     ev_dir = pkg.parent.joinpath("docs", "evidence")
-    code_dir = pkg.joinpath("code")
-    lean_dir = pkg.joinpath("lean4")
+    code_dir = pkg.parent.joinpath("code")
+    lean_dir = pkg.parent.joinpath("lean4")
 
     s1_bytes = b"# Frozen Source 1\nExact preserved bytes.\n"
     s2_bytes = b"# Frozen Addendum Source\nPreserved addendum.\n"
@@ -2754,7 +2737,7 @@ def build_minimal_valid_stage(stage_root: Path) -> None:
     _write_lf(lean_dir.joinpath("Mod.lean"), "-- line 1\n-- line 2\ndef xVal : Nat := 1\n")
 
     for name in RELOCATED_WORKERS:
-        _write_lf(code_dir.parent.parent.joinpath("code", name), "# Fixture worker\n".rstrip() + chr(10))
+        _write_lf(code_dir.joinpath(name), "# Fixture worker\n".rstrip() + chr(10))
 
     worker_src = CODE_DIR.joinpath("signed_tensor_reframing_replay.py")
     code_dir.mkdir(parents=True, exist_ok=True)
@@ -2769,7 +2752,7 @@ def build_minimal_valid_stage(stage_root: Path) -> None:
     paper_md = (
         "# Synthetic Computation Monograph\n\n"
         "## 1. Core Crossing Slice\n\n"
-        "Claim `U0C-01` checks [`Mod.lean`](lean4/Mod.lean#L1-L3), "
+        "Claim `U0C-01` checks [`Mod.lean`](../lean4/Mod.lean#L1-L3), "
         "[angle](<../docs/evidence/doc_(1).md>), [parens](../docs/evidence/doc_(1).md), and `#1-core-crossing-slice` "
         "via [self anchor](#1-core-crossing-slice), while ignoring `[fake](does_not_exist.md)` in code.\n\n"
         "For the task of decomposing 3-bit crossings over the comparison class of entrywise nonnegative "
@@ -2783,7 +2766,7 @@ def build_minimal_valid_stage(stage_root: Path) -> None:
         "**Counterexamples / Excluded Scope** countermodel: Replacing `R` and `C` with `|R| + |C|` "
         "gives `2 != 0` at `(0, 0, 1, 1)`. obstructs: Dropping sign cancellation in directional "
         "rank-8 decompositions.\n\n"
-        "**Lean / Rust / Receipt Pointers** [`Mod.lean`](lean4/Mod.lean#L1-L3) and "
+        "**Lean / Rust / Receipt Pointers** [`Mod.lean`](../lean4/Mod.lean#L1-L3) and "
         "[`signed_tensor_reframing_receipt.json`](../docs/evidence/signed_tensor_reframing_receipt.json).\n\n"
         "## 2. Secondary Section\n\n"
         "Claim `U0C-02` records open target `OWE-51`.\n"
@@ -2808,7 +2791,7 @@ def build_minimal_valid_stage(stage_root: Path) -> None:
         "- **Counterexamples / Excluded Scope:** countermodel: At `(0, 0, 1, 1)`, `|R| + |C| = 2 != 0 = 2X`. "
         "obstructs: Replacing signed pieces by nonnegative entrywise magnitudes.\n"
         "- **Lean / Rust / Receipt Pointers:** "
-        "[`paper.md`](../../../experiments/computation/from_u0_to_computation/paper.md#1-core-crossing-slice).\n"
+        "[`paper.md`](../../../experiments/computation/papers/paper.md#1-core-crossing-slice).\n"
     )
     _write_lf(
         stage_root.joinpath("dag", "derivations", "29_computation", "der_signed_tensor_crossing_note.md"),
@@ -2846,7 +2829,7 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
                 }
             )
 
-        pkg_rel = Path("experiments").joinpath("computation", "from_u0_to_computation")
+        pkg_rel = Path("experiments").joinpath("computation", "papers")
 
         # 1. Tamper manifest source bytes
         run_tamper_case(
@@ -2857,7 +2840,7 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
 
         # 2. Tamper manifest reseal attack via .git OR production schema / subtree marker (C01 & C02)
         def _mut_reseal_subtree(st: Path) -> None:
-            _write_lf(st.joinpath(pkg_rel, "lean4", "FromU0ToComputation.lean"), "import Mod\n")
+            _write_lf(st.joinpath(pkg_rel.parent, "lean4", "FromU0ToComputation.lean"), "import Mod\n")
             s_path = st.joinpath(pkg_rel.parent, "docs", "source_one.md")
             new_b = b"# Resealed\n"
             s_path.write_bytes(new_b)
@@ -2909,7 +2892,7 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_deleted_replay_worker",
             {"receipt_parity"},
             lambda st: st.joinpath(
-                pkg_rel, "code", "signed_tensor_reframing_replay.py"
+                pkg_rel.parent, "code", "signed_tensor_reframing_replay.py"
             ).unlink(),
         )
 
@@ -2982,7 +2965,7 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             lambda st: _write_lf(
                 st.joinpath(pkg_rel, "paper.md"),
                 st.joinpath(pkg_rel, "paper.md").read_text(encoding="utf-8")
-                + "\nSee [bad](#missing-slug) and [`X[0]`](lean4/Mod.lean#L99-L100).\n",
+                + "\nSee [bad](#missing-slug) and [`X[0]`](../lean4/Mod.lean#L99-L100).\n",
             ),
         )
 
@@ -3132,7 +3115,7 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
                 "c = __import__('tempfile')\n"
                 "d = importlib.import_module('math')\n"
             )
-            _write_lf(st.joinpath(pkg_rel, "code", "bad_mod.py"), bad_py)
+            _write_lf(st.joinpath(pkg_rel.parent, "code", "ca_shortcut_and_hierarchy.py"), bad_py)
 
         run_tamper_case(
             "tamper_pr611_fenced_and_python_ast",

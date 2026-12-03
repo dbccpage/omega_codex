@@ -10,7 +10,7 @@ This file is the live manuscript for the local computation research map. Chapter
 
 ## 1. How to read
 
-`CMP-G06`. This file is the only live manuscript. [From U0 to Computation](from_u0_to_computation/paper.md) and [Witnessed-Difference Erasure](witnessed_difference_erasure/paper.md) are historical editions. Their claim rows stay on those files. Citing a companion does not discharge a node on this map.
+`CMP-G06`. This file is the only live manuscript. [From U0 to Computation](papers/paper.md) and [Witnessed-Difference Erasure](witnessed_difference_erasure/paper.md) are historical editions. Their claim rows stay on those files. Citing a companion does not discharge a node on this map.
 
 [monograph_disposition.jsonl](monograph_disposition.jsonl) records those three roles and one row for each tracked file under `experiments/computation` and `experiments/z_jhc`. [code/monograph_disposition.py](code/monograph_disposition.py) is the witness for that register. The row count is the tracked-file count at the revision under check. It is not a permanent census.
 
@@ -114,7 +114,7 @@ The source [WitnessedOccurrenceCost.lean](../../fm/lean/math/Computation/Witness
 
 `CMP-022`. The card asks which later answers are recoverable from a retained boundary record and which require joint data, and what rule combines histories in each fiber. On a finite list of complex integer weights, the card states that the coherent weight differs from the separately summed weight by twice the sum of pairwise real cross terms. The two one-site marginals agree for the plus and minus Bell states. A joint Hadamard followed by parity distinguishes them. No function of those marginals alone returns that parity in both cases. The work remaining asks which history equivalences preserve the next permitted operation and its readout, and which scalar laws, preparations, and detector terms can be constructed along the path from U0.
 
-The source [BoundaryProjectionBridge.lean](from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean) states `swap2_schedule_vs_history_class_counts`. On `swap2Sys`, the start word is `[false, true, false, true]` and the end word is `[true, false, true, false]`. The schedules `swap2Path02` and `swap2Path20` carry labels `[0, 2]` and `[2, 0]`. They are distinct schedules, and they are one `HistoryClass`. The descended length of that class is 2. Pushing weight 1 forward yields 2 on the schedules and 1 on the class. The same source states `signed_and_gi_cancellation_break_support`. On the carrier `[false, true]`, with both marks sent to one boundary point, the integer weights 1 and -1 sum to 0, and the support pushforward of those nonzero marks is true. The same split holds for the stated Gaussian-integer weights, the pair `GI.one` with `GI.negOne` and the pair `GI.imag` with its negative. The source text of the schedule theorem applies `Quotient.sound`. The file header states that the module's axioms lie among `propext` and `Quot.sound`. This edition did not re-elaborate the file. These two counts are not a normalized amplitude, a gate composition, or a Born readout.
+The source [BoundaryProjectionBridge.lean](lean4/FromU0ToComputation/BoundaryProjectionBridge.lean) states `swap2_schedule_vs_history_class_counts`. On `swap2Sys`, the start word is `[false, true, false, true]` and the end word is `[true, false, true, false]`. The schedules `swap2Path02` and `swap2Path20` carry labels `[0, 2]` and `[2, 0]`. They are distinct schedules, and they are one `HistoryClass`. The descended length of that class is 2. Pushing weight 1 forward yields 2 on the schedules and 1 on the class. The same source states `signed_and_gi_cancellation_break_support`. On the carrier `[false, true]`, with both marks sent to one boundary point, the integer weights 1 and -1 sum to 0, and the support pushforward of those nonzero marks is true. The same split holds for the stated Gaussian-integer weights, the pair `GI.one` with `GI.negOne` and the pair `GI.imag` with its negative. The source text of the schedule theorem applies `Quotient.sound`. The file header states that the module's axioms lie among `propext` and `Quot.sound`. This edition did not re-elaborate the file. These two counts are not a normalized amplitude, a gate composition, or a Born readout.
 
 ## 7. Qubits as further terms
 
@@ -122,7 +122,7 @@ The source [BoundaryProjectionBridge.lean](from_u0_to_computation/lean4/FromU0To
 
 `CMP-G22`. One exact ensemble in dimension six, the identity basis, the Fourier basis, its quadratic chirp, and Tao's matrix, has order-2 frame potential 45. The ideal value for four mutually unbiased bases is 36, so the defect on this ensemble is 9. The same total lies above the Welch lower bound 192/7. The defect does not establish that no quartet exists. Replacing Tao's basis by a second Fourier basis, altering one identity entry, or reading the defect as a nonexistence proof is rejected. This calculation does not discharge CMP-023, CMP-024, or CMP-025, and it does not answer what a quantum computation is. [Frame potential](../../code/rust/math/mub/frame_potential.rs) · [Lean counts](../../fm/lean/MUB/FramePotential.lean) · [MUB ledger](../noah_invariant_systems_mub/paper_claim_ledger.md)
 
-`CMP-023`. The card compares the two-bit phase-oracle circuit with its three-bit ancilla realization, given a basis, a reversible oracle, phase operations, and a specified final readout. For each of the 16 two-bit truth tables, the card states that the two ancilla amplitudes at each output are the phase amplitude and its negative, and that summing their squared weights doubles both numerator and denominator. The eight off-promise tables each have zero-output squared weight 4 out of 16. The one-query classifier requires its promise and a supplied oracle. The work remaining asks where phase and tensor composition enter the path from the witnessed relation, and which preparation and measurement implement the squared-weight rule. The companion [From U0 to Computation](from_u0_to_computation/paper.md) records finite Deutsch–Jozsa cases on the two-bit promise and one Grover step for four targets. Citing that record does not discharge this node.
+`CMP-023`. The card compares the two-bit phase-oracle circuit with its three-bit ancilla realization, given a basis, a reversible oracle, phase operations, and a specified final readout. For each of the 16 two-bit truth tables, the card states that the two ancilla amplitudes at each output are the phase amplitude and its negative, and that summing their squared weights doubles both numerator and denominator. The eight off-promise tables each have zero-output squared weight 4 out of 16. The one-query classifier requires its promise and a supplied oracle. The work remaining asks where phase and tensor composition enter the path from the witnessed relation, and which preparation and measurement implement the squared-weight rule. The companion [From U0 to Computation](papers/paper.md) records finite Deutsch–Jozsa cases on the two-bit promise and one Grover step for four targets. Citing that record does not discharge this node.
 
 `CMP-024`. The card compares an exact all-width Fourier circuit over a cyclotomic ring with the resources needed to generate and approximate it in a fixed gate basis. It states that the unnormalized circuit equals the DFT entrywise for `n ≥ 1`, and that for `n ≥ 2` omitting the final swaps changes entry `(1, 1)`. The all-width algebraic gate count prices indexed phases at unit cost. The work remaining asks for the fixed gate basis, the approximation procedure, the generator running time, and any cost beyond the Fourier circuit. That uniform compilation stays open. A finite circuit receipt is not that compilation.
 
@@ -201,8 +201,8 @@ The register classes, and the rule for this edition, are these.
 
 These trees stay appendices. A chapter may cite a witness in them. It does not absorb the tree.
 
-- Lean witnesses under [lean](lean), [from_u0_to_computation/lean4](from_u0_to_computation/lean4), and [docs/pfp_classical_computation/lean4](docs/pfp_classical_computation/lean4), together with the repository host [lean4/Computation](../../fm/lean/math/Computation). That host stays cited and is not copied.
-- Rust witnesses under [rust](rust).
+- Lean witnesses under [lean](lean4), [lean4](lean4), and [docs/pfp_classical_computation/lean4](docs/pfp_classical_computation/lean4), together with the repository host [lean4/Computation](../../fm/lean/math/Computation). That host stays cited and is not copied.
+- Rust witnesses under [rust](code).
 - Python checks under [code](code).
 - Cogentic comparison files under [sources/google_cogentic](sources/google_cogentic) and [sources/google_integer_factorization](sources/google_integer_factorization).
 - PFP yaml and evidence under [docs/pfp_classical_computation](docs/pfp_classical_computation).
@@ -251,15 +251,15 @@ The path column names these files, and no other register path.
 
 - [computation_vision_verification.md](computation_vision_verification.md). `FROZEN_EVIDENCE`.
 - [dag/derivations/tape_classes.md](dag/derivations/tape_classes.md). `FROZEN_EVIDENCE`.
-- [lean/ComputationReview/CircuitLengths.lean](lean/ComputationReview/CircuitLengths.lean). `CHECK`.
-- [from_u0_to_computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean](from_u0_to_computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean). `CHECK`.
+- [lean4/CircuitLengths.lean](lean4/CircuitLengths.lean). `CHECK`.
+- [lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean](lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean). `CHECK`.
 - [witnessed_difference_erasure/paper.md](witnessed_difference_erasure/paper.md). `HISTORICAL_MANUSCRIPT`.
-- [from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean](from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean). `CHECK`.
-- [from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean](from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean). `CHECK`.
-- [from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean](from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean). `CHECK`.
-- [from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean](from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean). `CHECK`.
-- [from_u0_to_computation/paper.md](from_u0_to_computation/paper.md). `HISTORICAL_MANUSCRIPT`.
-- [from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean](from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean). `CHECK`.
+- [lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean](lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean). `CHECK`.
+- [lean4/FromU0ToComputation/QuantumCircuitBridge.lean](lean4/FromU0ToComputation/QuantumCircuitBridge.lean). `CHECK`.
+- [lean4/FromU0ToComputation/CyclotomicQFT.lean](lean4/FromU0ToComputation/CyclotomicQFT.lean). `CHECK`.
+- [lean4/FromU0ToComputation/SignedTensorReframing.lean](lean4/FromU0ToComputation/SignedTensorReframing.lean). `CHECK`.
+- [papers/paper.md](papers/paper.md). `HISTORICAL_MANUSCRIPT`.
+- [lean4/FromU0ToComputation/BoundaryProjectionBridge.lean](lean4/FromU0ToComputation/BoundaryProjectionBridge.lean). `CHECK`.
 
 A register row whose path is absent from that column stays outside the map. Both historical manuscripts are in the column. That join does not paste either manuscript into this chapter and does not discharge a node. This file is in the register and is absent from the column.
 
@@ -269,7 +269,7 @@ Chapter 15 records one declaration the first verification table omitted. This ch
 
 ## 15. One declaration the audit already recorded
 
-`CMP-G20`. Chapter 6 quotes `swap2_schedule_vs_history_class_counts` from [BoundaryProjectionBridge.lean](from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean). The first declaration table omitted that name. A later section of [computation_vision_verification.md](computation_vision_verification.md) records it as item 24 on ledger `p32`. The stored mark on `p32` is obstructed. Citing the row does not discharge a node. `CMP-018` through `CMP-022` stay open. `OWE-51` stays open.
+`CMP-G20`. Chapter 6 quotes `swap2_schedule_vs_history_class_counts` from [BoundaryProjectionBridge.lean](lean4/FromU0ToComputation/BoundaryProjectionBridge.lean). The first declaration table omitted that name. A later section of [computation_vision_verification.md](computation_vision_verification.md) records it as item 24 on ledger `p32`. The stored mark on `p32` is obstructed. Citing the row does not discharge a node. `CMP-018` through `CMP-022` stay open. `OWE-51` stays open.
 
 The row's terms are `HOST`, `RULES`, and `COST`, the graph terms on [cmp-020.md](dag/derivations/cmp-020.md). Chapter 6 records that the two schedules are distinct and one history class, and that the pushed counts differ. This chapter does not restate that source as a new theorem.
 
@@ -279,7 +279,7 @@ Chapter 16 records one more declaration that same audit already stored. This cha
 
 ## 16. One more declaration the audit already recorded
 
-`CMP-G21`. Chapter 15 recorded `swap2_schedule_vs_history_class_counts`. The same From-U0 audit records `fibre_descent_vs_fibre_aggregation` in [BoundaryProjectionBridge.lean](from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean). A later section of [computation_vision_verification.md](computation_vision_verification.md) records it as item 25 on ledger `p33`. The stored mark on `p33` is obstructed. Citing the row does not discharge a node. `CMP-018` through `CMP-022` stay open. `OWE-51` stays open.
+`CMP-G21`. Chapter 15 recorded `swap2_schedule_vs_history_class_counts`. The same From-U0 audit records `fibre_descent_vs_fibre_aggregation` in [BoundaryProjectionBridge.lean](lean4/FromU0ToComputation/BoundaryProjectionBridge.lean). A later section of [computation_vision_verification.md](computation_vision_verification.md) records it as item 25 on ledger `p33`. The stored mark on `p33` is obstructed. Citing the row does not discharge a node. `CMP-018` through `CMP-022` stay open. `OWE-51` stays open.
 
 The row's terms are `HOST` and `ALGEBRA`, the graph terms on [cmp-022.md](dag/derivations/cmp-022.md). The source states that descent requires equal weights on a fibre, and that a fibre-constant weight pushes forward as the boundary value added once for each matching entry in the supplied carrier list. Repeated entries count separately. On the carrier `[false, true]`, with both points sent to one boundary point, the weights 1 and 2 do not descend, and the pushed total is 3. This chapter does not restate that source as a new theorem.
 
@@ -320,7 +320,7 @@ Those review totals are the numbers stored in the graph. This edition did not re
 
 `obstructs:` treating a `requires_review_of` edge, a `provides_comparison` edge, a source-file hash, or a full reading mark as a proof of the target node. The graph's own edge notes say a prerequisite carries no proof or authority transfer, and a comparison does not become part of the target definition.
 
-`CMP-G04`. Companion manuscripts are separate ledgers. [From U0 to Computation](from_u0_to_computation/paper.md) and [Witnessed-Difference Erasure](witnessed_difference_erasure/paper.md) keep their own claim rows. This index does not import their rows as discharges of `CMP-000` through `CMP-031`. Citing them here does not move a node out of `OWED`. `OWE-51` stays open in those manuscripts.
+`CMP-G04`. Companion manuscripts are separate ledgers. [From U0 to Computation](papers/paper.md) and [Witnessed-Difference Erasure](witnessed_difference_erasure/paper.md) keep their own claim rows. This index does not import their rows as discharges of `CMP-000` through `CMP-031`. Citing them here does not move a node out of `OWED`. `OWE-51` stays open in those manuscripts.
 
 Card prose was not rewritten. Relative links inside [dag/derivations](dag/derivations) that step up to `code/`, `rust/`, or the repository root are one directory short of those targets. A link to `../computation_dag.json` still reaches the graph.
 

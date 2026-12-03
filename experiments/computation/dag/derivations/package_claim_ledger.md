@@ -4,7 +4,7 @@ AuthorityEffect None
 
 ## Statement
 
-The archived Omega Codex ledger assigns evidence and a status to forty rows, U0C-01 through U0C-40. The rows cover several versions of the package. For example, U0C-24 calls general-width recursive QFT circuit synthesis open, while U0C-39 names the actual general-width generator and its proof. Both rows belong to the same frozen file. [Original ledger](../../from_u0_to_computation/paper_claim_ledger.md) · [QFT proof and execution](qft_encoding.md)
+The archived Omega Codex ledger assigns evidence and a status to forty rows, U0C-01 through U0C-40. The rows cover several versions of the package. For example, U0C-24 calls general-width recursive QFT circuit synthesis open, while U0C-39 names the actual general-width generator and its proof. Both rows belong to the same frozen file. [Original ledger](../../papers/paper_claim_ledger.md) · [QFT proof and execution](qft_encoding.md)
 
 ## Holds On (Terms)
 
@@ -33,6 +33,6 @@ The inventory binds `SRC-b96926fefaf1f333`, lines 1–46, SHA-256 `fb3a5f2e315f7
 
 ## Lean / Rust / Receipt Pointers
 
-Row 40 has a direct counterpart to Jeremy H. Carroll's Ising example. In the package, the Bell vectors with plus and minus relative sign have identical unnormalized one-qubit marginals on both sides. After applying a Hadamard to each qubit, the joint even/odd squared-weight reports are respectively (8, 0) and (0, 8). Each total is eight on the package's scale. The theorem `bell_marginal_collision_nonfactorization` rules out a reader of the joint answer from those two marginals. Its named axiom report is `propext` and `Quot.sound`. The manuscript and the five-spin Lean/Rust reconstruction use different state families and measurements. [Source theorem](../../from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean) · [Axiom report](quantum_package_evidence.json) · [Carroll's five-spin example and finite Rust check](stack_projection.md#exact-check-on-the-ising-cycle)
+Row 40 has a direct counterpart to Jeremy H. Carroll's Ising example. In the package, the Bell vectors with plus and minus relative sign have identical unnormalized one-qubit marginals on both sides. After applying a Hadamard to each qubit, the joint even/odd squared-weight reports are respectively (8, 0) and (0, 8). Each total is eight on the package's scale. The theorem `bell_marginal_collision_nonfactorization` rules out a reader of the joint answer from those two marginals. Its named axiom report is `propext` and `Quot.sound`. The manuscript and the five-spin Lean/Rust reconstruction use different state families and measurements. [Source theorem](../../lean4/FromU0ToComputation/BoundaryProjectionBridge.lean) · [Axiom report](quantum_package_evidence.json) · [Carroll's five-spin example and finite Rust check](stack_projection.md#exact-check-on-the-ising-cycle)
 
 This reading reconciles all forty rows as a source document. The executable and formal coverage of each cited result is limited to its linked receipt or the source's own reported status.

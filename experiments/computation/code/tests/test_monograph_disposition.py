@@ -45,8 +45,8 @@ class MonographDisposition(unittest.TestCase):
         self.assertEqual(
             sorted((row["path"], row["class"]) for row in papers),
             [
-                (disposition.HISTORICAL[0], "HISTORICAL_MANUSCRIPT"),
                 (disposition.LIVE, "LIVE_MANUSCRIPT"),
+                (disposition.HISTORICAL[0], "HISTORICAL_MANUSCRIPT"),
                 (disposition.HISTORICAL[1], "HISTORICAL_MANUSCRIPT"),
             ],
         )

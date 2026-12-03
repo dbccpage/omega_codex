@@ -96,7 +96,7 @@ def _rw_01(ctx: E2EContext) -> dict[str, Any]:
     require_eq(ct.returncode, 0, "Step 4 Rust test")
 
     script = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "code", "signed_tensor_reframing_replay.py"
+        "experiments", "computation", "code", "signed_tensor_reframing_replay.py"
     )
     chk = run_cmd(ctx, [*python_cmd_prefix(), str(script), "--check"], cache_key="replay_cli_check")
     require_eq(chk.returncode, 0, "Step 5 --check byte parity")
@@ -162,7 +162,7 @@ def _rw_03(ctx: E2EContext) -> dict[str, Any]:
 
     # Step 4: Build monograph Lean bridge FromU0ToComputation.SignedTensorReframing
     u0_lean_dir = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "lean4"
+        "experiments", "computation", "lean4"
     )
     lake_bin = str(ctx.tool("lake"))
     bld = run_cmd(
@@ -179,7 +179,7 @@ def _rw_03(ctx: E2EContext) -> dict[str, Any]:
         "experiments", "computation", "p_vs_np_and_eth_from_genesis.md"
     ).read_text(encoding="utf-8")
     u0_txt = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "paper.md"
+        "experiments", "computation", "papers", "paper.md"
     ).read_text(encoding="utf-8")
     comb = eth_txt + "\n" + u0_txt
     require("10000" in comb.replace(",", "").replace("\\,", "") or "10^8" in comb, "Step 5 disclaimers")
@@ -195,7 +195,7 @@ def _rw_04(ctx: E2EContext) -> dict[str, Any]:
     # Step 2: Build both Lean targets sequentially behind single-build lock
     lake_bin = str(ctx.tool("lake"))
     u0_lean_dir = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "lean4"
+        "experiments", "computation", "lean4"
     )
     b1 = run_cmd(
         ctx,
@@ -277,7 +277,7 @@ def _rw_05(ctx: E2EContext) -> dict[str, Any]:
 
     # Step 3: Inspect monograph VP != VNP section
     paper_txt = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "paper.md"
+        "experiments", "computation", "papers", "paper.md"
     ).read_text(encoding="utf-8")
     prose = markdown_prose_preserving_lines(paper_txt)
     low = prose.lower()
@@ -300,7 +300,7 @@ def _rw_06(ctx: E2EContext) -> dict[str, Any]:
         "experiments", "computation", "code", "review_bridges_check.py"
     )
     sr_py = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "code", "signed_tensor_reframing_replay.py"
+        "experiments", "computation", "code", "signed_tensor_reframing_replay.py"
     )
     for sp, ck in (
         (mw_py, "multiway_check"),
@@ -314,7 +314,7 @@ def _rw_06(ctx: E2EContext) -> dict[str, Any]:
     od = oracle_d_der193_summary()
     require_eq(od["pr602_triangle_erased"]["models"], 26, "PR #602 component deduction 26")
     u0_low = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "paper.md"
+        "experiments", "computation", "papers", "paper.md"
     ).read_text(encoding="utf-8").lower()
     for word in ("discovery", "projection", "reconstruction"):
         require(word in u0_low, f"Triad stage {word!r}")
@@ -335,12 +335,12 @@ def _rw_07(ctx: E2EContext) -> dict[str, Any]:
         require(p.exists() and p.stat().st_size > 1000, f"Step 1 {name} present")
 
     code_dir = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "code"
+        "experiments", "computation", "code"
     )
     # Step 2: Run unittest discover
     ut = run_cmd(
         ctx,
-        [*python_cmd_prefix(), "-m", "unittest", "discover", "-s", str(code_dir.joinpath("tests")), "-p", "test_*.py"],
+        [*python_cmd_prefix(), "-m", "unittest", "discover", "-s", str(code_dir.joinpath("tests")), "-p", "test_signed_tensor_reframing.py"],
         cache_key="unittest_discover_u0",
     )
     require_eq(ut.returncode, 0, "Step 2 unittest discover")
@@ -357,7 +357,7 @@ def _rw_07(ctx: E2EContext) -> dict[str, Any]:
     # Step 4: Run test_computation_road.py --check
     rd = run_cmd(
         ctx,
-        [*python_cmd_prefix(), str(code_dir.parents[1].joinpath("code", "tests", "test_computation_road.py")), "--check"],
+        [*python_cmd_prefix(), str(code_dir.joinpath("tests", "test_computation_road.py")), "--check"],
         cache_key="road_check_std",
     )
     require_eq(rd.returncode, 0, "Step 4 test_computation_road.py --check")
@@ -389,7 +389,7 @@ def _rw_08(ctx: E2EContext) -> dict[str, Any]:
 
     # Step 3: Verify polynomial grouping (t+1)^k beats ungrouped 2^(t*k)
     prose = markdown_prose_preserving_lines(
-        ctx.repo_root.joinpath("experiments", "computation", "from_u0_to_computation", "paper.md").read_text(
+        ctx.repo_root.joinpath("experiments", "computation", "papers", "paper.md").read_text(
             encoding="utf-8"
         )
     )
@@ -402,12 +402,12 @@ def _rw_09(ctx: E2EContext) -> dict[str, Any]:
     scratch_root = _stage_u0_mini_tree_in_scratch(ctx, "rw09_tamper_suite")
     try:
         code_dir = scratch_root.joinpath(
-            "experiments", "computation", "from_u0_to_computation", "code"
+            "experiments", "computation", "code"
         )
         replay_py = code_dir.joinpath("signed_tensor_reframing_replay.py")
         gate_py = code_dir.joinpath("check_computation_monograph.py")
-        rec_path = code_dir.parents[1].joinpath("docs", "evidence", "signed_tensor_reframing_receipt.json")
-        paper_path = code_dir.parent.joinpath("paper.md")
+        rec_path = code_dir.parent.joinpath("docs", "evidence", "signed_tensor_reframing_receipt.json")
+        paper_path = code_dir.parent.joinpath("papers", "paper.md")
         require(
             replay_py.is_file() and gate_py.is_file() and rec_path.is_file() and paper_path.is_file(),
             "All staged scripts, receipt, and paper.md must exist before tamper checks",
@@ -442,7 +442,7 @@ def _rw_09(ctx: E2EContext) -> dict[str, Any]:
         shutil.rmtree(scratch_root, ignore_errors=True)
 
     live_replay = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "code", "signed_tensor_reframing_replay.py"
+        "experiments", "computation", "code", "signed_tensor_reframing_replay.py"
     )
     ok = run_cmd(ctx, [*python_cmd_prefix(), str(live_replay), "--check"], cache_key="replay_cli_check")
     require_eq(ok.returncode, 0, "Live receipt untouched and valid")
@@ -483,7 +483,7 @@ def _rw_10(ctx: E2EContext) -> dict[str, Any]:
     # Step 2: Execute replay --check and monograph gate under python3 -B -O
     base_py = python_cmd_prefix()[0]
     code_dir = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "code"
+        "experiments", "computation", "code"
     )
     r1 = run_cmd(
         ctx,

@@ -124,10 +124,11 @@ def _scan_lean_file(path: Path) -> dict[str, Any]:
     }
 
 
-def _scan_dir_summary(dir_path: Path, label: str = "Lean directory") -> dict[str, Any]:
+def _scan_dir_summary(dir_path: Path, label: str = "Lean directory", files: list[Path] | None = None) -> dict[str, Any]:
     if not dir_path.is_dir():
         raise FileNotFoundError(f"Missing required {label}: {dir_path}")
-    files = sorted(dir_path.rglob("*.lean"))
+    if files is None:
+        files = sorted(dir_path.rglob("*.lean"))
     if not files:
         raise FileNotFoundError(f"Empty {label} (no *.lean files found): {dir_path}")
     totals: dict[str, Any] = {
@@ -192,7 +193,7 @@ def build_receipt(
     u0_dir: Path | None = None,
 ) -> dict[str, Any]:
     std_path = std_path or REPO_ROOT.joinpath("fm", "lean", "math", "Computation", "StandardTapeClasses.lean")
-    u0_dir = u0_dir or COMP_DIR.joinpath("from_u0_to_computation", "lean4", "FromU0ToComputation")
+    u0_dir = u0_dir or COMP_DIR.joinpath("lean4", "FromU0ToComputation")
     u0_project_dir = u0_dir.parent
     ts_root = _resolve_threesum_root(threesum_root)
     if not std_path.is_file():
@@ -204,7 +205,10 @@ def build_receipt(
 
     baseline_standard_tape = _scan_lean_file(std_path)
     baseline_u0_summary = _scan_dir_summary(u0_dir, label="FromU0ToComputation submodules dir")
-    baseline_u0_project_summary = _scan_dir_summary(u0_project_dir, label="FromU0ToComputation project dir")
+    baseline_u0_project_summary = _scan_dir_summary(
+        u0_project_dir, label="FromU0ToComputation project dir",
+        files=[u0_project_dir / "FromU0ToComputation.lean", *sorted(u0_dir.rglob("*.lean"))],
+    )
 
     spec_defs = [
         {

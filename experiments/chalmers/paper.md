@@ -7,7 +7,7 @@
 
 ---
 
-For the computation/readout leg of `CS-01` (`DER-16579`), the signed crossing gives a finite example. Two nonzero contributions disappear in the scalar after they are added. Recovering their separate values requires a finer record. The shared matter–geometry dynamics of SD-08D require additional terms. [Worked crossing](../computation/from_u0_to_computation/paper.md#49-signed-tensor-reframing)
+For the computation/readout leg of `CS-01` (`DER-16579`), the signed crossing gives a finite example. Two nonzero contributions disappear in the scalar after they are added. Recovering their separate values requires a finer record. The shared matter–geometry dynamics of SD-08D require additional terms. [Worked crossing](../computation/papers/paper.md#49-signed-tensor-reframing)
 
 ## Abstract
 

@@ -8,7 +8,7 @@ Suppose four proposals produce two reports. The first report occurs once on a va
 
 ## Holds On (Terms)
 
-Supply proposals, a report function \(r\), a Boolean validity predicate \(v\), and a policy from reports to the three verdicts in Omega Codex’s `Terminal.AuthorizationTerminal`. Authorization is sound when every authorized proposal is valid. Rejection is sound when every rejected proposal is invalid. A policy is closed when it always issues a verdict other than unresolved. For label \(y\), write \(V_y=\{v(x):r(x)=y\}\). A strongest policy can be computed from two exact presence bits saying whether true and false occur in \(V_y\). Exhaustion supplies those bits for the finite fixtures. Computing them for an arbitrary program remains a separate task. [Source definitions](../../../../fm/lean/math/Computation/AuthorizationBoundary.lean) · [Local Lean extension](../../lean/ComputationReview/ReportVerdicts.lean)
+Supply proposals, a report function \(r\), a Boolean validity predicate \(v\), and a policy from reports to the three verdicts in Omega Codex’s `Terminal.AuthorizationTerminal`. Authorization is sound when every authorized proposal is valid. Rejection is sound when every rejected proposal is invalid. A policy is closed when it always issues a verdict other than unresolved. For label \(y\), write \(V_y=\{v(x):r(x)=y\}\). A strongest policy can be computed from two exact presence bits saying whether true and false occur in \(V_y\). Exhaustion supplies those bits for the finite fixtures. Computing them for an arbitrary program remains a separate task. [Source definitions](../../../../fm/lean/math/Computation/AuthorizationBoundary.lean) · [Local Lean extension](../../lean4/ReportVerdicts.lean)
 
 ## Discharges / Extends
 
@@ -19,7 +19,7 @@ Supply proposals, a report function \(r\), a Boolean validity predicate \(v\), a
 | Both | Leave unresolved | Leave unresolved |
 | Neither | All three verdicts | There is no proposal at that label |
 
-The local proof uses the original source’s acceptance and rejection predicates. A policy is sound on both sides exactly when, at each label, authorizing rules out any invalid proposal and rejecting rules out any valid proposal. On each attained label a sound policy can abstain or give precisely the strongest verdict. We choose unresolved as a default for an unattained label. All three choices there satisfy the same soundness contract. [Five checked lemmas](../../lean/ComputationReview/ReportVerdicts.lean) · [Rust enumeration](../../rust/src/report_verdicts.rs)
+The local proof uses the original source’s acceptance and rejection predicates. A policy is sound on both sides exactly when, at each label, authorizing rules out any invalid proposal and rejecting rules out any valid proposal. On each attained label a sound policy can abstain or give precisely the strongest verdict. We choose unresolved as a default for an unattained label. All three choices there satisfy the same soundness contract. [Five checked lemmas](../../lean4/ReportVerdicts.lean) · [Rust enumeration](../../code/src/report_verdicts.rs)
 
 Omega Codex DER-189 reconstructs five TFQM modules at revision `fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d`. The full 790-line source makes five distinctions.
 

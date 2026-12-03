@@ -15,7 +15,7 @@ new DAG route. This manuscript has not received a fresh complete proof audit.
 
 </div>
 
-For a degree-three Boolean phase, the local bridge passes a parsimonious width-three formula and its bit length to a supplied counting procedure. The external time estimate also requires an implementation and a machine-cost argument. OWE-51 remains open. [Compiler, scaling and time terms](from_u0_to_computation/paper.md#49-signed-tensor-reframing)
+For a degree-three Boolean phase, the local bridge passes a parsimonious width-three formula and its bit length to a supplied counting procedure. The external time estimate also requires an implementation and a machine-cost argument. OWE-51 remains open. [Compiler, scaling and time terms](papers/paper.md#49-signed-tensor-reframing)
 
 ## Introduction
 
