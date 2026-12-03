@@ -214,7 +214,8 @@ def mub_evidence(revision: str, digests: dict[str, str]) -> dict:
     matches = {}
     for row in csv.DictReader(io.StringIO(data.decode("utf-8")), delimiter="\t"):
         path = row["original_path"]
-        if path in digests and digests[path] == row["sha256"]:
+        digest = row["sha256"]
+        if path in digests and digests[path] == digest and digests.get(row["current_path"]) == digest:
             matches[path] = {**row, "evidence": reference}
     return matches
 
@@ -342,7 +343,7 @@ def review(path: str, digest: str, peers: list[str], decisions: dict, mub: dict,
             evidence = decision["evidence"]
             if evidence in (FORMER_MUB_SOURCE_MAP, MUB_SOURCE_MAP) and not map_row:
                 return {"status": "stale", "disposition": "review_required",
-                        "reason": "The MUB source map no longer binds the reviewed source digest"}
+                        "reason": "The MUB source map no longer binds both paths to the reviewed digest"}
             if map_row:
                 if evidence == FORMER_MUB_SOURCE_MAP:
                     evidence = map_row["evidence"]

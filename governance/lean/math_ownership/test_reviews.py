@@ -91,8 +91,8 @@ class ReviewLedgerTests(unittest.TestCase):
             with self.subTest(reference=reference):
                 data = (header + f"{path}\t{target}\t{digest}\tTFQM source\thistorical package path retained\n").encode()
                 with patch("audit.pinned_blobs", return_value=[(reference, data)]):
-                    matches = mub_evidence("snapshot", {path: digest})
-                    self.assertFalse(mub_evidence("snapshot", {path: "b" * 64}))
+                    matches = mub_evidence("snapshot", {path: digest, target: digest})
+                    self.assertFalse(mub_evidence("snapshot", {path: "b" * 64, target: digest}))
                 result = review(path, digest, [target], {path: decision}, matches)
                 self.assertEqual((result["status"], result["canonical_path"], result["evidence"]),
                                  ("reviewed", target, reference))
@@ -103,6 +103,23 @@ class ReviewLedgerTests(unittest.TestCase):
                 self.assertEqual(review(path, digest, [target], {path: wrong}, matches)["status"], "stale")
         self.assertEqual(decision["canonical_path"], old)
         self.assertEqual(decision["evidence"], FORMER_MUB_SOURCE_MAP)
+
+    def test_historical_mub_review_requires_its_indexed_copy(self):
+        path = "lean4/Tfqm/CompositionTensorMub.lean"
+        digest = "a" * 64
+        decision = {"sha256": digest, "disposition": "preserve_historical", "canonical_path": path,
+                    "reason": "The index records a byte-identical copy", "evidence": FORMER_MUB_SOURCE_MAP}
+        for reference, target in [(FORMER_MUB_SOURCE_MAP, "fm/lean/mub/Tfqm/CompositionTensorMub.lean"),
+                                  (MUB_SOURCE_MAP, "fm/lean/MUB/CompositionTensorMub.lean")]:
+            data = ("original_path\tcurrent_path\tsha256\trole\tdisposition\n"
+                    f"{path}\t{target}\t{digest}\tTFQM source\thistorical package path retained\n").encode()
+            cases = [({target: digest}, "reviewed"), ({}, "stale"), ({target: "b" * 64}, "stale")]
+            with patch("audit.pinned_blobs", return_value=[(reference, data)]):
+                for copies, expected in cases:
+                    with self.subTest(reference=reference, copies=copies):
+                        matches = mub_evidence("snapshot", {path: digest, **copies})
+                        result = review(path, digest, [], {path: decision}, matches)
+                        self.assertEqual(result["status"], expected)
 
     def test_rejects_ambiguous_or_missing_mub_source_maps(self):
         for maps in ([], [(FORMER_MUB_SOURCE_MAP, b""), (MUB_SOURCE_MAP, b"")]):
