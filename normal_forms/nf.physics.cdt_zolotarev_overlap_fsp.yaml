@@ -1,12 +1,14 @@
 schema_version: smplx.nf.contract.v0
+schema_ref: ./_golden_nfs/normal_form_contract_schema.yaml
 contract_kind: form_contract
 identity:
-  id: nf.physics.cdt_zolotarev_overlap
-  name: 4D CDT Rational Zolotarev & Lanczos Overlap Dirac Operator Normal Form
+  id: nf.physics.cdt_zolotarev_overlap_fsp
+  name: Zolotarev overlap diagnostics (FSP)
   short_name: CDT-ZOLOTAREV-NF
   version: v0
   theory_status: proposed
   contract_status: active
+  status: active
   verification_status: executable
   family: physics
 classification:
@@ -27,7 +29,7 @@ purpose:
     multi-shift CG non-convergence, cubic scaling bottlenecks in dynamical Monte Carlo sampling, and un-deflated
     spectral gap collapse divergence
   preserves_invariant: Ginsparg-Wilson residual tolerance ||{D, gamma_5} - a D gamma_5 D||_inf <= 1e-8,
-    sub-cubic operational complexity O(N_iter * nnz(D_w)), multi-shift simultaneous convergence across
+    work estimate O(N_iter * nnz(D_w)) for a fixed number of shifts, multi-shift simultaneous convergence across
     all rational poles, and formal classification of gapless geometries under ZolotarevSpectralStiffeningObstruction
   protected_skeleton:
   - simplicial_wilson_hamiltonian
@@ -53,7 +55,7 @@ declarations_required:
 validation_criteria:
 - gw_tolerance_satisfied: '||D_rat gamma_5 + gamma_5 D_rat - a D_rat gamma_5 D_rat||_inf <= 1e-8'
 - multishift_cg_converged: all shifted linear systems achieve relative residual <= 1e-10
-- subcubic_complexity_certified: multishift solve time and flop count scale as O(N_iter * nnz(D_w))
+- subcubic_complexity_certified: record the iteration count, number of shifts and nonzero entries; a subcubic bound requires total work to be o(N^3) across the declared matrix family
 - gapped_regular_complex: spectral gap lambda_min(H_w) >= 0.05 routing to SubcubicZolotarevCertified
 - gapless_stiffening_complex: closing spectral gap lambda_min(H_w) < 1e-4 causing stiffening and routing
     to ZolotarevSpectralStiffeningObstruction
@@ -69,20 +71,6 @@ terminal_route_map:
   ZolotarevSpectralStiffeningObstruction: Escalate
   ZolotarevToleranceBreach: Escalate
   LanczosDivergenceDefect: Escalate
-normalization:
-  kind: operational_contract
-  claim_scope: Operational evidence contract; no canonical representative, idempotence, or equivalence
-    completeness is established by its route predicates.
-  evidence: ../docs/normal_form_audit.md
-  withdrawal: The former verified label was unsupported as certification of normalization laws. Executable
-    means local diagnostic code exists, not that its physical assumptions or exactness are proved.
-  legacy_claim_boundary: Named physics identities and tolerance-based routes below are model declarations
-    or numerical diagnostics, not certified normal-form laws or general physical theorems.
-route_predicates:
-  gapped_subcubic_certified: SubcubicZolotarevCertified
-  gapless_stiffening_obstruction: ZolotarevSpectralStiffeningObstruction
-  tolerance_breach: ZolotarevToleranceBreach
-  lanczos_defect: LanczosDivergenceDefect
 certification:
   certificate_required: false
   certificate_kind: null
@@ -93,3 +81,41 @@ certification:
 authorization:
   authorized_by: null
   certified_implies_authorized: false
+authority_effect: None
+extensions:
+  normalization:
+    kind: operational_contract
+    claim_scope: Operational evidence contract; no canonical representative, idempotence, or equivalence
+      completeness is established by its route predicates.
+    evidence: ../atlas/archive/quantum_like_files/fsp/docs/normal_form_audit.md
+    withdrawal: The former verified label was unsupported as certification of normalization laws. Executable
+      means local diagnostic code exists, not that its physical assumptions or exactness are proved.
+    legacy_claim_boundary: Named physics identities and tolerance-based routes below are model declarations
+      or numerical diagnostics, not certified normal-form laws or general physical theorems.
+  route_predicates:
+    gapped_subcubic_certified: SubcubicZolotarevCertified
+    gapless_stiffening_obstruction: ZolotarevSpectralStiffeningObstruction
+    tolerance_breach: ZolotarevToleranceBreach
+    lanczos_defect: LanczosDivergenceDefect
+definition:
+  formal_statement: Check a finite rational overlap approximation using its solver residuals, spectral
+    gap and measured work.
+  quadrilateral:
+    qualifies_as_true_normal_form: false
+    anomaly_exclusion: un-isolated fermion doublers, broken Ginsparg-Wilson relation exceeding 1e-8
+      tolerance, multi-shift CG non-convergence, cubic scaling bottlenecks in dynamical Monte Carlo
+      sampling, and un-deflated spectral gap collapse divergence
+    lossless_join:
+      status: protected_invariant_only
+      reconstruction_target: protected_invariant
+      statement: The supplied coefficients and shifted solves produce an approximate operator on the
+        declared matrix. The residual bounds the tested defect.
+    dependency_preservation:
+      status: scoped_to_declared_inputs
+      statement: Convergence, gap, deflation and work estimates use the same matrix and solver record.
+        A residual alone gives no asymptotic complexity estimate.
+    syntactic_decision:
+      status: instance_evidence_required
+      decision_subject: instance_constraint_check
+      statement: Check shifted residuals and the Ginsparg–Wilson tolerance. A subcubic work claim also
+        needs iteration and sparsity bounds as dimension grows.
