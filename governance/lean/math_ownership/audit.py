@@ -23,7 +23,10 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
 MATH = "fm/lean/math/"
 DAG_INDEX = "dag/v2/indexes/lean_inventory.json"
-MUB_SOURCE_MAP = "fm/lean/mub/source_map.tsv"
+MUB_HOME = "fm/lean/MUB/"
+FORMER_MUB_HOME = "fm/lean/mub/"
+MUB_SOURCE_MAP = MUB_HOME + "source_map.tsv"
+FORMER_MUB_SOURCE_MAP = FORMER_MUB_HOME + "source_map.tsv"
 LAKE_FILES = ("lakefile.toml", "fm/lean/lakefile.toml")
 TFQM_MANIFESTS = (
     "lean4/Tfqm/Imported/import_manifest.json",
@@ -203,6 +206,20 @@ def pinned_receipts(revision: str, paths: set[str]):
         yield path, json.loads(data)
 
 
+def mub_evidence(revision: str, digests: dict[str, str]) -> dict:
+    maps = list(pinned_blobs(revision, {MUB_SOURCE_MAP, FORMER_MUB_SOURCE_MAP}, allow_missing=True))
+    if len(maps) != 1:
+        raise ValueError(f"Expected one MUB source map at {revision}, found {len(maps)}")
+    reference, data = maps[0]
+    matches = {}
+    for row in csv.DictReader(io.StringIO(data.decode("utf-8")), delimiter="\t"):
+        path = row["original_path"]
+        digest = row["sha256"]
+        if path in digests and digests[path] == digest and digests.get(row["current_path"]) == digest:
+            matches[path] = {**row, "evidence": reference}
+    return matches
+
+
 def evidence_by_path(revision: str, digests: dict[str, str], toolchains: dict[str, str]):
     index = defaultdict(list)
     receipt_paths = set()
@@ -236,12 +253,7 @@ def evidence_by_path(revision: str, digests: dict[str, str], toolchains: dict[st
                 for dep, sha in chain(closure.items(), direct.items()))
                 and any(entry["receipt"] == receipt_path for entry in index[path])):
             recorded[path].append(receipt_path)
-    mub = {}
-    for row in csv.DictReader(io.StringIO(pinned(revision, MUB_SOURCE_MAP)), delimiter="\t"):
-        path = row["original_path"]
-        if path in digests and digests[path] == row["sha256"]:
-            mub[path] = row
-    return index, recorded, mub
+    return index, recorded, mub_evidence(revision, digests)
 
 
 def repo_path(value: str) -> bool:
@@ -277,7 +289,7 @@ def load_reviews(directory: Path, input_paths: set[str] | None = None) -> dict[s
                 if disposition == "relocate_math":
                     correct_home = dest.startswith(MATH)
                 elif disposition == "reuse_existing_math_source":
-                    correct_home = dest.startswith((MATH, "fm/lean/mub/"))
+                    correct_home = dest.startswith((MATH, MUB_HOME, FORMER_MUB_HOME))
                 elif disposition == "retain_shared_implementation":
                     correct_home = dest == path or dest.startswith("fm/lean/")
                 else:
@@ -323,29 +335,41 @@ def check_review_evidence(revision: str, decisions: dict):
 
 def review(path: str, digest: str, peers: list[str], decisions: dict, mub: dict,
            fixture: dict | None = None) -> dict:
+    map_row = mub.get(path)
     if path in decisions:
         decision = decisions[path]
         if decision["sha256"] == digest:
             destination = decision["canonical_path"]
+            evidence = decision["evidence"]
+            if evidence in (FORMER_MUB_SOURCE_MAP, MUB_SOURCE_MAP) and not map_row:
+                return {"status": "stale", "disposition": "review_required",
+                        "reason": "The MUB source map no longer binds both paths to the reviewed digest"}
+            if map_row:
+                if evidence == FORMER_MUB_SOURCE_MAP:
+                    evidence = map_row["evidence"]
+                if (decision["disposition"] == "reuse_existing_math_source"
+                        and destination == FORMER_MUB_HOME + path.removeprefix("lean4/")
+                        and map_row["evidence"] == MUB_SOURCE_MAP
+                        and map_row["current_path"].startswith(MUB_HOME)):
+                    destination = map_row["current_path"]
             if (decision["disposition"] in ("reuse_existing_math_source", "retain_shared_implementation")
                     and destination != path and destination not in peers):
                 return {"status": "stale", "disposition": "review_required",
                         "reason": "The reviewed destination no longer has the same bytes"}
-            return {"status": "reviewed", **{key: decision[key] for key in (
-                "disposition", "canonical_path", "reason", "evidence",
-            )}}
+            return {"status": "reviewed", "disposition": decision["disposition"],
+                    "canonical_path": destination, "reason": decision["reason"], "evidence": evidence}
         return {"status": "stale", "disposition": "review_required",
                 "reason": "The source digest differs from the reviewed revision"}
-    if row := mub.get(path):
-        disposition = row["disposition"]
-        if disposition.startswith("registered at central path") and row["current_path"] in peers:
+    if map_row:
+        disposition = map_row["disposition"]
+        if disposition.startswith("registered at central path") and map_row["current_path"] in peers:
             return {"status": "reviewed", "disposition": "reuse_existing_math_source",
-                    "canonical_path": row["current_path"], "evidence": MUB_SOURCE_MAP,
+                    "canonical_path": map_row["current_path"], "evidence": map_row["evidence"],
                     "reason": disposition}
-        if row["role"] in ("challenge", "solution", "historical or evidence", "contract support"):
+        if map_row["role"] in ("challenge", "solution", "historical or evidence", "contract support"):
             if disposition.startswith("historical"):
                 return {"status": "reviewed", "disposition": "preserve_historical",
-                        "canonical_path": path, "evidence": MUB_SOURCE_MAP, "reason": disposition}
+                        "canonical_path": path, "evidence": map_row["evidence"], "reason": disposition}
     if fixture:
         role = fixture["role"]
         if role == "challenge":

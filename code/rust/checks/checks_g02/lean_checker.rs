@@ -104,17 +104,18 @@ pub fn module_config(module: &str) -> Result<ModuleConfig, String> {
 
 /// Source identity used by reviewed receipts. Resolve it with recorded_lean_path before reading.
 pub fn module_source_rel(module: &str) -> String {
-    module_source_under(&codex_check_common::repo_root(), module)
-}
-
-fn module_source_under(root: &Path, module: &str) -> String {
-    let central = matches!(module, "DitaTorus" | "Tfqm.SzollosiLaurentPairing")
-        || module.starts_with("DitaTorus.") || module.starts_with("MUB.");
-    if central {
-        let path = format!("fm/lean/mub/{}.lean", module.replace('.', "/"));
-        if recorded_lean_path(root, &path).is_file() {
-            return path;
+    // The reviewed Diţă receipts still name the lowercase paths in the relocation map.
+    if module == "DitaTorus" || module.starts_with("DitaTorus.") {
+        let recorded = format!("fm/lean/mub/{}.lean", module.replace('.', "/"));
+        if codex_check_common::current_lean_source(&recorded) != recorded {
+            return recorded;
         }
+    }
+    // Only these flat MUB sources are public roots in the Lake library. The pairing
+    // import still resolves through its published Tfqm module under lean4.
+    if matches!(module, "MUB.AgreementMargin" | "MUB.CenterLocus" | "MUB.CubeFibers"
+        | "MUB.FramePotential" | "MUB.QuaternionicMUB6" | "MUB.TwoCirculant") {
+        return format!("fm/lean/{}.lean", module.replace('.', "/"));
     }
     codex_check_common::lean_module_source(module)
 }
@@ -225,7 +226,7 @@ pub fn import_closure(root: &Path, module: &str) -> BTreeMap<String, String> {
     let mut stack = vec![module.to_string()];
     let mut out = BTreeMap::new();
     while let Some(m) = stack.pop() {
-        let rel = module_source_under(root, &m);
+        let rel = module_source_rel(&m);
         let path = recorded_lean_path(root, &rel);
         if !path.is_file() {
             continue;
@@ -638,7 +639,7 @@ fn verify_scoped_sources(root: &Path, config: &ModuleConfig, closure: &BTreeMap<
     };
     let imports = query(&[format!("+{}:transImports", config.module)])?;
     let mut modules: Vec<String> = serde_json::from_str(&imports).map_err(|e| format!("Invalid Lake import list: {e}"))?;
-    let imported_files: BTreeSet<_> = modules.iter().map(|m| module_source_under(root, m)).collect();
+    let imported_files: BTreeSet<_> = modules.iter().map(|m| module_source_rel(m)).collect();
     if imported_files.len() != closure.len() || !imported_files.iter().all(|p| closure.contains_key(p)) {
         return Err(format!("Scoped Lake import closure differs from the receipt sources for {}", config.module));
     }
@@ -651,7 +652,7 @@ fn verify_scoped_sources(root: &Path, config: &ModuleConfig, closure: &BTreeMap<
         return Err(format!("Incomplete scoped Lake source paths for {}", config.module));
     }
     for (module, resolved) in modules.iter().zip(paths) {
-        let expected = recorded_lean_path(root, &module_source_under(root, module));
+        let expected = recorded_lean_path(root, &module_source_rel(module));
         let canonical = |p: &Path| p.canonicalize().map_err(|e| format!("{}: {e}", p.display()));
         if canonical(&root.join(&resolved))? != canonical(&expected)? {
             return Err(format!("Scoped Lake source path mismatch for {module}: {} vs {}", resolved.display(), expected.display()));
@@ -681,7 +682,7 @@ pub fn environment_census(root: &Path, config: &ModuleConfig) -> Result<Census, 
         if let Some(parent) = olean.parent() {
             std::fs::create_dir_all(parent).map_err(|e| format!("{}: {e}", parent.display()))?;
         }
-        let src = recorded_lean_path(root, &module_source_under(root, module));
+        let src = recorded_lean_path(root, &module_source_rel(module));
         let directory = src.ancestors().nth(module.split('.').count())
             .ok_or_else(|| format!("Invalid source path for {module}: {}", src.display()))?;
         let (ok, out, err) = run(
@@ -731,7 +732,7 @@ impl Receipt {
 /// the repository, or a copy of `lean4/` with the three Lake files.
 pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
     let module = config.module.as_str();
-    let source_rel = module_source_under(root, module);
+    let source_rel = module_source_rel(module);
     let source_path = recorded_lean_path(root, &source_rel);
     let read_source = || std::fs::read(&source_path).map_err(|e| format!("{}: {e}", source_path.display()));
     // Snapshot the module and its whole import closure before the build, so a source changed
@@ -826,7 +827,7 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
     }
     let mut direct = Vec::new();
     for name in &config.imports {
-        let rel = module_source_under(root, name);
+        let rel = module_source_rel(name);
         // Lake resolves these namespaces from the pinned toolchain unless a
         // repository source supplies the module. Always hash a local source.
         if matches!(name.split('.').next(), Some("Init" | "Std" | "Lean"))
