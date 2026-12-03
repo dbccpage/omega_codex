@@ -3,6 +3,16 @@
 -- An unfinished embedding is a row in embed_job, not a null vector.
 -- GIN and HNSW are built after the bulk load. See library_v2.build_gin and build_hnsw.
 
+-- Refuse to initialize over a catalog that still uses the previous schema names.
+DO $layout$
+BEGIN
+    IF to_regclass('omega_library.documents') IS NOT NULL
+       OR to_regnamespace('omega_library_v2') IS NOT NULL THEN
+        RAISE EXCEPTION 'Previous library schema layout detected. Run migrate_library_names.psql before initializing.';
+    END IF;
+END
+$layout$;
+
 CREATE EXTENSION IF NOT EXISTS vector;
 CREATE SCHEMA IF NOT EXISTS omega_library;
 
