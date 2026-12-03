@@ -15,10 +15,11 @@ The [system inventory](system_inventory.md) traces the pre-import code and exist
 
 ## Archive provenance
 
-The `mub6/` directory preserves all 220 tracked files from the [atlas archive at revision `a79376865a`](https://github.com/dbccpage/omega_codex/tree/a79376865a1162fbfd836536051e930d7ac974e0/atlas/archive/quantum_like_files/mub6). The original atlas path also serves the Rust fixtures. Both copies have Git tree ID `2a745c855be57a1df732da5345c52181f55e5cd8` at integration.
+The `mub6/` directory preserves all 220 tracked files originally copied from the [atlas archive at revision `a79376865a`](https://github.com/dbccpage/omega_codex/tree/a79376865a1162fbfd836536051e930d7ac974e0/atlas/archive/quantum_like_files/mub6) with integration Git tree ID `2a745c855be57a1df732da5345c52181f55e5cd8`. Commit `4717a10d8b` relocated the live copy out of `atlas/archive/quantum_like_files/mub6`, and commit `7977af1f59` patched one script (`mub6/research/szollosi_vectors/scripts/analyse.py`, replacing `eval` with `ast.literal_eval`), producing Git tree ID `ee36f5008c21b1f50eb3fc2d7a56aa3de1791e47`, which `experiments/mub_derivations/mub6/` preserves byte-for-byte.
 
-To compare the files in a checkout, run this from the repository root. An empty diff and exit status zero mean the two directories match.
+To verify `experiments/mub_derivations/mub6/` against Git tree `ee36f5008c21b1f50eb3fc2d7a56aa3de1791e47` from the repository root (empty diff and exit status zero confirm byte parity with the recorded tree):
 
 ```sh
-git diff --no-index --exit-code -- atlas/archive/quantum_like_files/mub6 experiments/noah_invariant_systems_mub/mub6
+git diff --exit-code ee36f5008c21b1f50eb3fc2d7a56aa3de1791e47 "$(git write-tree --prefix=experiments/mub_derivations/mub6)"
+git diff --exit-code -- experiments/mub_derivations/mub6
 ```

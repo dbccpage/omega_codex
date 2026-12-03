@@ -40,7 +40,7 @@ python -B experiments/product_paper_ripper/mub6_classification/8_checks.py --sel
 
 The atlas starting packet used a budget of 3,000 estimated tokens and the explicitly selected SQLite edition `6d86fff8b6aa9d15ca2b96e3e053e176bd86f3c8`. OWE-3527 and OWE-4822 are open recovered-source intakes sharing `recovered_claim_intake_2026_11_16`. A depth-two walk reaches the intake source OWE-3000. Their cards and the two original DAG entries were consulted at that edition. The quaternionic keyword search returned complex-basis intake cards. The quaternionic witness here comes from Erlwein's actual deposit. No atlas claim disposition changed. [Atlas operations](../../apps/codex_search/atlas/README.md) · [Pinned DAG at the first card](https://github.com/dbccpage/omega_codex/blob/6d86fff8b6aa9d15ca2b96e3e053e176bd86f3c8/dag/derivation_dag.json#L66627) · [Second card](https://github.com/dbccpage/omega_codex/blob/6d86fff8b6aa9d15ca2b96e3e053e176bd86f3c8/dag/derivation_dag.json#L99891)
 
-## What it will take to recover every December job
+## December job recovery plan as of 1 December
 
 All ten jobs passed with Erlwein's verifier on the same December source tree. The middle column describes work already performed. The last column defines the outstanding **independent Rust/Lean recovery**. These rows can be used to decide whether a future native implementation has reached parity. [Full author replay](../product_paper_ripper/one_equator_three_axes/evidence/full-replay.txt) · [Author's job-to-theorem map](https://github.com/dbccpage/omega_codex/blob/a59dcac023119dac02f14177618e533d7f21563c/experiments/noah_invariant_systems_mub/2_mub_invariant_systems_20261201/One_equator_three_axes_sources/checker-guide.tex)
 
@@ -121,3 +121,7 @@ python -m unittest experiments.computation.code.tests.test_live_manuscript
 | Live computation manuscript | The checker reported 48 claim ids. `CMP-000` through `CMP-031` stay open. `CMP-G16` was the MUB row in that branch-local run. In the combined manuscript the node table keeps that ID and the frame-potential row is `CMP-G22`. The five live-manuscript tests passed. |
 
 The computation monograph records this ensemble only after ledger row MUB-12. The row does not discharge `CMP-023`, `CMP-024`, or `CMP-025`. The corpus pin stays `c5735d7fd1d9e916c67e27203b0d4b987fafcd92`. The derivation graph was not regenerated.
+
+## 3 December 2026 · Center, family and quaternionic certificate replay
+
+The [Rust verifier guide](../../code/rust/math/mub/README.md) gives the inputs and commands for the native recovery of the December jobs. The isolated wall and equality ideal use the published v1.3 matrix. The center calculation checks exact first jets at 36 rays and the 916-dimensional image of the coefficient map. The family minimum uses the hydrated 184,784,045-byte kit. The quaternionic calculation extends the discrete phase checks on four equal-sign components to five closed intervals. The [formal library](../../fm/lean/MUB/README.md) records the terms of the four new Lean modules. Global classification, other exceptional phases and unclassified quaternionic rays retain their separate obligations.

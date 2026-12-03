@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Phase A terms adapted from experiments/noah_invariant_systems_mub/1_mub_omega_extension.
+// Phase A terms adapted from experiments/mub_derivations/1_mub_omega_extension.
 // The projective Newton equations are evaluated using shared Rust arithmetic.
 
 use std::collections::BTreeMap;

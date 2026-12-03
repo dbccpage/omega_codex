@@ -9,7 +9,26 @@ from unittest.mock import patch
 from audit import (DAG_INDEX, FORMER_MUB_SOURCE_MAP, MUB_SOURCE_MAP, RECEIPT_RELOCATIONS,
                    REVIEW_COLUMNS, REVIEW_INPUT, check_review_evidence, evidence_by_path,
                    load_reviews, math_review_destinations, mub_evidence, review)
+from caqd import replay
 from compare_moves import read_checkpoint
+
+
+class CaqdReplayTests(unittest.TestCase):
+    def test_frozen_receipt_cannot_omit_a_helper_outside_the_audit_fixture(self):
+        prior = replay.HISTORY / "po_caqd_error_bound_verification.json"
+        shortened = json.loads(prior.read_bytes())
+        del shortened["dependencies"]["sumEdgeRates_le"]
+        shortened["theorems_checked"] = len(shortened["dependencies"])
+        read_bytes = Path.read_bytes
+
+        def read_receipt(path):
+            if path == prior:
+                return json.dumps(shortened).encode("utf-8")
+            return read_bytes(path)
+
+        with patch.object(Path, "read_bytes", read_receipt):
+            with self.assertRaisesRegex(ValueError, "Historical receipt differs"):
+                replay.reviewed_sources()
 
 
 class ReviewLedgerTests(unittest.TestCase):
