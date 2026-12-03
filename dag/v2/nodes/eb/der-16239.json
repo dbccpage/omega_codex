@@ -24,7 +24,7 @@
       ]
     },
     {
-      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
+      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -49,7 +49,7 @@
     "N01",
     "N24"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "The guard returns the verifier output on pair(x,y) when length(y) is at most c times (length(x)+1) to the power d and the empty word otherwise. It is polynomial on all inputs whenever the verifier is. The pair map and guard instantiate PairTransport alongside the checked length and projection laws.",
   "statement_sha256": "e6060a567e35e101268d845a3bc96fc4de37bcf152ed091415aa69976d6edff5",

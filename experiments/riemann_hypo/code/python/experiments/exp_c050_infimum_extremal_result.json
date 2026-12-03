@@ -1,0 +1,129 @@
+{
+  "id": "EXP-C050-INFIMUM-EXTREMAL",
+  "cycle": 50,
+  "type": "infimum_extremal_derivation",
+  "claim_id": "CP-09",
+  "packet": "RH-ANALYTIC-WN",
+  "authority_effect": "None",
+  "claim_type": "OPEN",
+  "infimum_verdict": "OPEN",
+  "g4_g5_status_after": "OPEN",
+  "zero_side_conditionality": "CONDITIONAL ON RH: Zero-side sum identity assumes all zeros satisfy beta = 1/2.",
+  "tail_derivative_growth_defect": "Fourier decay constant C_m(K) depends on K; L^2 normalization does not bound derivatives. Forcing K zeros requires higher-frequency oscillation, so derivative norms grow with K. Without controlling this growth, the estimate does not imply W_N(F_K) -> 0.",
+  "numerical_quadrature_accurate": {
+    "sum_first_30_zeros": 9.7e-12,
+    "sum_first_60_zeros": 1.35e-11,
+    "growth_note": "Zero sum increases from 9.70e-12 on 30 zeros to 1.35e-11 on 60 zeros, demonstrating tail growth."
+  },
+  "witness_type": "spectral_concentration_below_gamma1",
+  "N": 5,
+  "L": 1.6094379124341003,
+  "L_g": 0.8047189562170501,
+  "first_riemann_zero_gamma1": 14.134725141734693,
+  "nyquist_resolution_delta_t": 1.9519812658311715,
+  "spectral_window_ratio": 7.241219672114013,
+  "beurling_selberg_extremal_formulation": {
+    "mathematical_statement": "I_N = inf { 2 sum_{gamma > 0} phi(gamma) : phi = |hat(g)|^2 >= 0, exp_type(phi) <= log N, int_{-infty}^infty phi(t) dt = 2 pi }.",
+    "citations": [
+      "A. Selberg, Lectures on Sieves, Collected Papers Vol. II, Springer-Verlag, 1991",
+      "H. L. Montgomery, Ten Lectures on the Interface Between Analytic Number Theory and Harmonic Analysis, CBMS No. 84, AMS, 1994",
+      "E. Carneiro, V. Chandee, M. B. Milinovich, Bounding S(t) and S_1(t) on the Riemann hypothesis, Ann. of Math. 173 (2011), 1411-1438"
+    ]
+  },
+  "tension_quantification": {
+    "bandwidth": 1.6094379124341003,
+    "frequency_resolution": 1.9519812658311715,
+    "zero_free_window_width": 14.134725141734693,
+    "zero_free_window_resolution_cells": 7.241219672114013,
+    "asymptotic_zero_density": "N(T) = (T / 2 pi) log(T / 2 pi e) + 7/8 + S(T)",
+    "average_zero_spacing_decay": "delta_bar(T) ~ 2 pi / log(T / 2 pi) -> 0 as T -> infty",
+    "tension_verdict": "Band-limited functions cannot lock onto zeros uniformly; spectral mass concentrates below gamma_1."
+  },
+  "witness_construction": {
+    "mechanism": "Finite codimension zero-cancellation in C^2([-L_g, L_g]) nulls the first K zeros, while C^m boundary smoothness forces rapid polynomial tail decay phi(t) = O(t^{-(2m+2)}). However, C_m(K) derivative growth across K is unconstrained.",
+    "slepian_concentration_below_gamma1": {
+      "max_energy_fraction_in_window": 0.9999999975656167,
+      "out_of_band_energy_fraction": 2.434383250538019e-09
+    },
+    "witness_trials": [
+      {
+        "k_null_zeros_canceled": 0,
+        "min_W_N_value": 4.1662799165601735e-12,
+        "phi_first_three_zeros": [
+          8.357231378154575e-23,
+          2.407580984389048e-21,
+          3.219294725184615e-20
+        ]
+      },
+      {
+        "k_null_zeros_canceled": 1,
+        "min_W_N_value": 4.166278875247667e-12,
+        "phi_first_three_zeros": [
+          1.2921415539597194e-32,
+          2.4075805479776235e-21,
+          3.2193076010920345e-20
+        ]
+      },
+      {
+        "k_null_zeros_canceled": 2,
+        "min_W_N_value": 4.166278479260788e-12,
+        "phi_first_three_zeros": [
+          4.734376712581468e-33,
+          1.437714395359868e-35,
+          3.219332025326574e-20
+        ]
+      },
+      {
+        "k_null_zeros_canceled": 3,
+        "min_W_N_value": 4.166278593120647e-12,
+        "phi_first_three_zeros": [
+          8.15581165155648e-34,
+          1.0403380108281744e-33,
+          2.457528503595068e-34
+        ]
+      },
+      {
+        "k_null_zeros_canceled": 5,
+        "min_W_N_value": 4.1663008915355955e-12,
+        "phi_first_three_zeros": [
+          1.2376410627604574e-32,
+          2.6855754468053006e-33,
+          3.413181133275791e-34
+        ]
+      },
+      {
+        "k_null_zeros_canceled": 8,
+        "min_W_N_value": 4.174610701971869e-12,
+        "phi_first_three_zeros": [
+          1.1308911465445939e-32,
+          1.4550883300304726e-35,
+          5.68400266350779e-33
+        ]
+      },
+      {
+        "k_null_zeros_canceled": 10,
+        "min_W_N_value": 4.430349345319595e-12,
+        "phi_first_three_zeros": [
+          9.575029476957421e-33,
+          7.98747037183028e-34,
+          1.4772334210571293e-34
+        ]
+      }
+    ],
+    "achieved_min_W_N": 4.430349345319595e-12
+  },
+  "decisive_hinge_resolution": {
+    "infimum_square_class": "OPEN",
+    "infimum_slice_class": "OPEN",
+    "verdict": "OPEN (I_N = 0 unproved; tail constant derivative growth uncontrolled)",
+    "bet_house_002_status": "OPEN",
+    "bet_claude_002_status": "OPEN"
+  },
+  "structural_consequences": {
+    "g4_lambda_min": "OPEN: lambda_{min}(G_{N,M}) decay remains an empirical observation; continuum infimum I_N = 0 is not established.",
+    "g5_condition_number": "OPEN: Condition number divergence kappa(G_{N,M}) -> infty remains open as a consequence of I_N.",
+    "kr_b1a_status": "OPEN: Gap-based certificate schemes remain uncertified without derivative control.",
+    "rh_cert_ladder_implication": "Certifying finite rungs on RH-CERT-LADDER remains open without continuum derivative control."
+  },
+  "producer_sha256": "61ebae9233ab2b85b431d1cbfcb56403462d4e81c67c2788b402784f45457ea0"
+}

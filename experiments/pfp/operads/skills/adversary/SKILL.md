@@ -1,6 +1,6 @@
 ---
 name: adversary
-description: "Coordinate non-paper swarms through one 22-role Panel, with host tools, bounded repair, and source-bound learning."
+description: "Repository Single Point of Entry (SPOE) for swarms (save for the paper swarm). Run the mandatory 22-role Panel through one tested coordinator; every model contribution uses PFP. Use actual host tools, bounded repair and source-bound learning."
 operad_source_colours: ["State", "Proof", "Paper", "Code", "Contract"]
 operad_target_colour: "Receipt"
 operad_arity: 5

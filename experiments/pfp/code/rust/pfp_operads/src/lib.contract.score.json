@@ -1,0 +1,1199 @@
+{
+  "schema_version": "pfp.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/pfp_operads/src/lib.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "code/rust/pfp_operads/src/lib.rs",
+      "language": "Rust",
+      "sha256": "ce3363ffac6243cc53d9ca6d306d70b66d58ac9a04a65631a780b1c52385102c"
+    },
+    "contract_urn": "urn:pfp-operads:lib:v1",
+    "symbols": [
+      "datum",
+      "envelope",
+      "exact",
+      "families",
+      "graph",
+      "grounding",
+      "host",
+      "judge",
+      "laws",
+      "learning",
+      "ledger",
+      "loading",
+      "mining",
+      "patch",
+      "perm",
+      "repair",
+      "running",
+      "term",
+      "turns",
+      "workshop",
+      "Refusal",
+      "Refusal::new",
+      "canon_values"
+    ],
+    "owned_invariants": [
+      "Every refusal carries a stable code and a sentence; Display prints code, colon, message.",
+      "Vocabularies are read from core_operad_canon; a type the canon lacks is refused as CANON_TYPE_MISSING, never defaulted."
+    ],
+    "boundaries": [
+      "AuthorityEffect None: the crate checks and records and admits nothing outside its own ledger. Its only writes are a ledger line and a new run folder for a repair."
+    ]
+  },
+  "score": {
+    "schema_version": "2.0.0",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "code/rust/pfp_operads/src/lib.rs",
+      "language": "Rust",
+      "sha256": "ce3363ffac6243cc53d9ca6d306d70b66d58ac9a04a65631a780b1c52385102c"
+    },
+    "profile": "Non-Numeric",
+    "level": "L4",
+    "level_basis": "Typed refusals on every failure path, closed requests, vocabularies from the canon, exact integers, no unwrap or direct indexing.",
+    "gates": {
+      "G1": "C",
+      "G2": "C",
+      "G3": "C",
+      "G4": "C",
+      "G5": "A"
+    },
+    "basis": {
+      "G1": "Module header declares AuthorityEffect None and the contract URN; public items match this contract and code/rust/pfp_operads/README.md. Not B: no requirement-to-symbol trace beyond the README and docs/plans/operads_redesign.md.",
+      "G2": "No arithmetic. Canon lookups return the canon's own slices unchanged.",
+      "G3": "The one failure (a missing canon type) is a typed refusal; no panic path.",
+      "G4": "3 unit tests in the file plus the integration tests that depend on it. Mutation campaign R = 6/6. clippy -D warnings and rustfmt pass. Not B: mutants are hand-written one-line edits, not a generated campaign, and there are no generator-driven property tests.",
+      "G5": "Measured worst cyclomatic 2, cognitive complexity is not measured for Rust, nesting 1; ceiling A+, recorded A."
+    },
+    "composite_grade": "C",
+    "score_token": "L4C",
+    "is_complete": true,
+    "grade_ceiling": "A",
+    "evaluation_timestamp": "2026-11-14T15:01:56Z",
+    "evidence": [
+      {
+        "path": "governance/evidence/pfp-operads-v10-test.run.json",
+        "sha256": "2ac3c78c0d43c1d8afccff41082ba5766a3c997b4958118d8411ec48197bb9e4",
+        "note": "597 tests: pfp_operads and core_operad_canon, locked build."
+      },
+      {
+        "path": "governance/evidence/pfp-operads-v10-clippy.run.json",
+        "sha256": "bca267d7753f15b816eccc1004bdc6ce881b1819f40ee74e5c1c57e840c95cdb",
+        "note": "clippy with -D warnings on both crates, all targets."
+      },
+      {
+        "path": "governance/evidence/pfp-operads-v10-fmt.run.json",
+        "sha256": "f6d1c8480e66c3f0cfb6f83e0bb819d7a7d861989fc9164bee66d15943552e9b",
+        "note": "rustfmt --check on both crates."
+      },
+      {
+        "path": "governance/evidence/pfp-operads-v10-metrics.run.json",
+        "sha256": "896842a84d07003d020cd4e1e29115b2a6a075310f83be82779b4ac28bfdc7f3",
+        "note": "The run that measured Gate 5 structure."
+      },
+      {
+        "path": "governance/evidence/pfp-operads-v10-metrics.json",
+        "sha256": "f0123515ac77c4cf93d96d509948e04b751df51b9f0d39da5f53a058f3164656",
+        "note": "Measured Gate 5 structure of every source this change touches."
+      }
+    ],
+    "mutation_accounting": {
+      "killed": 6,
+      "survived": 0,
+      "demonstrably_equivalent": 0,
+      "invalid": 0,
+      "inconclusive": 0,
+      "unrun": 0,
+      "conservative_ratio": 1.0,
+      "report": {
+        "path": "governance/evidence/m-pfp-operads-lib.mutation.json",
+        "sha256": "810ac035b66eb010992e74ac0f70a192f0f77b0a8957b5514e6cd05ddf2ee59a",
+        "note": "lexical campaign of one-line mutants, crate tests as oracle; 6 mutants"
+      }
+    }
+  },
+  "history": [
+    {
+      "recorded_at": "2026-11-14T09:20:00.027008Z",
+      "contract": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "275dc50601f2dfc63b23fa18865407b8e3ad718215dd4da7ffeb2987b6c5ffb3"
+        },
+        "contract_urn": "urn:pfp-operads:lib:v1",
+        "symbols": [
+          "host",
+          "laws",
+          "ledger",
+          "term",
+          "Refusal",
+          "Refusal::new",
+          "canon_values"
+        ],
+        "owned_invariants": [
+          "Every refusal carries a stable code and a sentence; Display prints code, colon, message.",
+          "Vocabularies are read from core_operad_canon; a type the canon lacks is refused as CANON_TYPE_MISSING, never defaulted."
+        ],
+        "boundaries": [
+          "AuthorityEffect None: the crate checks and records and admits nothing outside its own ledger."
+        ]
+      },
+      "score": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "275dc50601f2dfc63b23fa18865407b8e3ad718215dd4da7ffeb2987b6c5ffb3"
+        },
+        "profile": "Non-Numeric",
+        "level": "L4",
+        "level_basis": "Typed refusals on every failure path, closed vocabularies from the canon, checked arithmetic, no unwrap or direct indexing.",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "A"
+        },
+        "basis": {
+          "G1": "Module header declares AuthorityEffect None and the contract URN; public items match this contract and code/rust/pfp_operads/README.md. Not B: no requirement-to-symbol trace beyond the README and docs/plans/operads_redesign.md.",
+          "G2": "No arithmetic. Canon lookups return the canon's own slices unchanged.",
+          "G3": "The one failure (a missing canon type) is a typed refusal; no panic path.",
+          "G4": "3 unit tests in the file plus the 39 integration tests that depend on it. clippy -D warnings and rustfmt pass. Lexical mutation campaign R = 6/6. Not B: mutants are hand-written one-line edits, not a generated campaign, and there are no generator-driven property tests.",
+          "G5": "lizard: worst cyclomatic 2, nesting 1; ceiling A+. Cognitive complexity is not measured for Rust; complexipy was stubbed for the metrics run because it only reads .py files."
+        },
+        "composite_grade": "C",
+        "score_token": "L4C",
+        "is_complete": true,
+        "grade_ceiling": "A",
+        "evaluation_timestamp": "2026-11-14T08:36:12Z",
+        "evidence": [
+          {
+            "path": "governance/evidence/pfp-operads-test.run.json",
+            "sha256": "a98628c622710b3433ac689084a9393ca7f394d014d35a58ad140c96a0ac3523",
+            "note": ""
+          },
+          {
+            "path": "governance/evidence/pfp-operads-clippy.run.json",
+            "sha256": "b73240025baeebf5e429e6c5cbefadab2e5d0efe4179bb490bcf8f2b7d821666",
+            "note": ""
+          },
+          {
+            "path": "governance/evidence/pfp-operads-fmt.run.json",
+            "sha256": "51fd4d11c9b69b408b5a92411dfd070c9a2830397b43c963872a75b4c20d6739",
+            "note": ""
+          },
+          {
+            "path": "governance/evidence/pfp-operads-metrics.run.json",
+            "sha256": "59cf7a252170a119e7410df970e38fa653699d5a3ca9af18cc5d4e73bb688c8e",
+            "note": ""
+          },
+          {
+            "path": "governance/evidence/pfp-operads-metrics.json",
+            "sha256": "b28e4ee0fe0b90ebe32e55eeac9cabb6abf278d16e8744c2a8c3e16a7190419d",
+            "note": ""
+          }
+        ],
+        "mutation_accounting": {
+          "killed": 6,
+          "survived": 0,
+          "demonstrably_equivalent": 0,
+          "invalid": 0,
+          "inconclusive": 0,
+          "unrun": 0,
+          "conservative_ratio": 1.0,
+          "report": {
+            "path": "governance/evidence/m-pfp-operads-lib.mutation.json",
+            "sha256": "631bd1d081002ea9264cb2eb75fce90c394f9007f3c50a8590f5b4138e87bb73",
+            "note": "lexical campaign, 6 one-line mutants, crate tests as oracle"
+          }
+        }
+      }
+    },
+    {
+      "recorded_at": "2026-11-14T09:54:58.154644Z",
+      "contract": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "456c6f0454259c0f0c079eb27f1a94f9ebe2544dbd784cbaa7a2192143b740fc"
+        },
+        "contract_urn": "urn:pfp-operads:lib:v1",
+        "symbols": [
+          "envelope",
+          "host",
+          "judge",
+          "laws",
+          "ledger",
+          "term",
+          "Refusal",
+          "Refusal::new",
+          "canon_values"
+        ],
+        "owned_invariants": [
+          "Every refusal carries a stable code and a sentence; Display prints code, colon, message.",
+          "Vocabularies are read from core_operad_canon; a type the canon lacks is refused as CANON_TYPE_MISSING, never defaulted."
+        ],
+        "boundaries": [
+          "AuthorityEffect None: the crate checks and records and admits nothing outside its own ledger."
+        ]
+      },
+      "score": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "456c6f0454259c0f0c079eb27f1a94f9ebe2544dbd784cbaa7a2192143b740fc"
+        },
+        "profile": "Non-Numeric",
+        "level": "L4",
+        "level_basis": "Typed refusals on every failure path, closed requests, vocabularies from the canon, exact integers, no unwrap or direct indexing.",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "A"
+        },
+        "basis": {
+          "G1": "Module header declares AuthorityEffect None and the contract URN; public items match this contract and code/rust/pfp_operads/README.md. Not B: no requirement-to-symbol trace beyond the README and docs/plans/operads_redesign.md.",
+          "G2": "No arithmetic. Canon lookups return the canon's own slices unchanged.",
+          "G3": "The one failure (a missing canon type) is a typed refusal; no panic path.",
+          "G4": "3 unit tests in the file plus the integration tests that depend on it. Mutation campaign R = 6/6. clippy -D warnings and rustfmt pass. Not B: mutants are hand-written one-line edits, not a generated campaign, and there are no generator-driven property tests.",
+          "G5": "Measured worst cyclomatic 2, cognitive complexity is not measured for Rust, nesting 1; ceiling A+, recorded A."
+        },
+        "composite_grade": "C",
+        "score_token": "L4C",
+        "is_complete": true,
+        "grade_ceiling": "A",
+        "evaluation_timestamp": "2026-11-14T09:19:59Z",
+        "evidence": [
+          {
+            "path": "governance/evidence/pfp-operads-v2-test.run.json",
+            "sha256": "765ccc06ec162d9c03b1768aee8936e0a3f773bf454f0220e02c2af0d3ee8e32",
+            "note": "73 tests: pfp_operads and core_operad_canon, locked build."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v2-clippy.run.json",
+            "sha256": "032b6806d16575ff802401b5b192ded1a5cb995579237dac31b3c188e249e910",
+            "note": "clippy with -D warnings on both crates, all targets."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v2-fmt.run.json",
+            "sha256": "6b1b5edcb7930b736d58cfa254a61e735940f9bd67ab01818c7b927fd186608c",
+            "note": "rustfmt --check on both crates."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v2-metrics.run.json",
+            "sha256": "6d4fa19db7517c42c27a749136736ea17ad009a615fe2dca3f9eba5ed7173d67",
+            "note": "The run that measured Gate 5 structure."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v2-metrics.json",
+            "sha256": "9b625cca33d29cb7f52e956c11372a8dc6d20a99e53f359a84e92db405df975b",
+            "note": "Measured Gate 5 structure of every source this change touches."
+          }
+        ],
+        "mutation_accounting": {
+          "killed": 6,
+          "survived": 0,
+          "demonstrably_equivalent": 0,
+          "invalid": 0,
+          "inconclusive": 0,
+          "unrun": 0,
+          "conservative_ratio": 1.0,
+          "report": {
+            "path": "governance/evidence/m-pfp-operads-lib.mutation.json",
+            "sha256": "3e8999e77c5f33a73de908dc98abafb7b0532e2b4cee2405dbe48442f9f64040",
+            "note": "lexical campaign of one-line mutants, crate tests as oracle; 6 mutants"
+          }
+        }
+      }
+    },
+    {
+      "recorded_at": "2026-11-14T10:19:39.018810Z",
+      "contract": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "e18fe2ae1230158713ae97e3cb84be011a1b9a8a37984be62b7d44a927d43213"
+        },
+        "contract_urn": "urn:pfp-operads:lib:v1",
+        "symbols": [
+          "envelope",
+          "grounding",
+          "host",
+          "judge",
+          "laws",
+          "ledger",
+          "mining",
+          "term",
+          "Refusal",
+          "Refusal::new",
+          "canon_values"
+        ],
+        "owned_invariants": [
+          "Every refusal carries a stable code and a sentence; Display prints code, colon, message.",
+          "Vocabularies are read from core_operad_canon; a type the canon lacks is refused as CANON_TYPE_MISSING, never defaulted."
+        ],
+        "boundaries": [
+          "AuthorityEffect None: the crate checks and records and admits nothing outside its own ledger."
+        ]
+      },
+      "score": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "e18fe2ae1230158713ae97e3cb84be011a1b9a8a37984be62b7d44a927d43213"
+        },
+        "profile": "Non-Numeric",
+        "level": "L4",
+        "level_basis": "Typed refusals on every failure path, closed requests, vocabularies from the canon, exact integers, no unwrap or direct indexing.",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "A"
+        },
+        "basis": {
+          "G1": "Module header declares AuthorityEffect None and the contract URN; public items match this contract and code/rust/pfp_operads/README.md. Not B: no requirement-to-symbol trace beyond the README and docs/plans/operads_redesign.md.",
+          "G2": "No arithmetic. Canon lookups return the canon's own slices unchanged.",
+          "G3": "The one failure (a missing canon type) is a typed refusal; no panic path.",
+          "G4": "3 unit tests in the file plus the integration tests that depend on it. Mutation campaign R = 6/6. clippy -D warnings and rustfmt pass. Not B: mutants are hand-written one-line edits, not a generated campaign, and there are no generator-driven property tests.",
+          "G5": "Measured worst cyclomatic 2, cognitive complexity is not measured for Rust, nesting 1; ceiling A+, recorded A."
+        },
+        "composite_grade": "C",
+        "score_token": "L4C",
+        "is_complete": true,
+        "grade_ceiling": "A",
+        "evaluation_timestamp": "2026-11-14T09:54:56Z",
+        "evidence": [
+          {
+            "path": "governance/evidence/pfp-operads-v3-test.run.json",
+            "sha256": "c91d7f0096a4bf4a60282222ae369bd98ba0bdb61a3477a259542e8defdcba79",
+            "note": "97 tests: pfp_operads and core_operad_canon, locked build."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v3-clippy.run.json",
+            "sha256": "2cb3d6973959966fc68a232c795137b2af538e8091188265c42e03c33e1f998f",
+            "note": "clippy with -D warnings on both crates, all targets."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v3-fmt.run.json",
+            "sha256": "662a91eb9c31ff5b5b2ef2e0da47bbec7d20de292ae6c62bc1ee09392bd8f384",
+            "note": "rustfmt --check on both crates."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v3-metrics.run.json",
+            "sha256": "61402cc961ac77c8ef2baa0c99685bb989cdc3a37a254d3c1d14d2f30c9d330d",
+            "note": "The run that measured Gate 5 structure."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v3-metrics.json",
+            "sha256": "71d6ba047df075a29edc4ceaaac890216ed0356e8290120ac8f0418d7bc976be",
+            "note": "Measured Gate 5 structure of every source this change touches."
+          }
+        ],
+        "mutation_accounting": {
+          "killed": 6,
+          "survived": 0,
+          "demonstrably_equivalent": 0,
+          "invalid": 0,
+          "inconclusive": 0,
+          "unrun": 0,
+          "conservative_ratio": 1.0,
+          "report": {
+            "path": "governance/evidence/m-pfp-operads-lib.mutation.json",
+            "sha256": "b191c3b575b0d8f8b9d21345a58e15b74ac5da3d92f3739743116418b3048fdb",
+            "note": "lexical campaign of one-line mutants, crate tests as oracle; 6 mutants"
+          }
+        }
+      }
+    },
+    {
+      "recorded_at": "2026-11-14T10:39:32.992994Z",
+      "contract": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "8041ff567ee905ea8672818d7d4830e915e8f411d22b9b42bc44dc449fcd8e27"
+        },
+        "contract_urn": "urn:pfp-operads:lib:v1",
+        "symbols": [
+          "envelope",
+          "grounding",
+          "host",
+          "judge",
+          "laws",
+          "learning",
+          "ledger",
+          "mining",
+          "term",
+          "Refusal",
+          "Refusal::new",
+          "canon_values"
+        ],
+        "owned_invariants": [
+          "Every refusal carries a stable code and a sentence; Display prints code, colon, message.",
+          "Vocabularies are read from core_operad_canon; a type the canon lacks is refused as CANON_TYPE_MISSING, never defaulted."
+        ],
+        "boundaries": [
+          "AuthorityEffect None: the crate checks and records and admits nothing outside its own ledger."
+        ]
+      },
+      "score": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "8041ff567ee905ea8672818d7d4830e915e8f411d22b9b42bc44dc449fcd8e27"
+        },
+        "profile": "Non-Numeric",
+        "level": "L4",
+        "level_basis": "Typed refusals on every failure path, closed requests, vocabularies from the canon, exact integers, no unwrap or direct indexing.",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "A"
+        },
+        "basis": {
+          "G1": "Module header declares AuthorityEffect None and the contract URN; public items match this contract and code/rust/pfp_operads/README.md. Not B: no requirement-to-symbol trace beyond the README and docs/plans/operads_redesign.md.",
+          "G2": "No arithmetic. Canon lookups return the canon's own slices unchanged.",
+          "G3": "The one failure (a missing canon type) is a typed refusal; no panic path.",
+          "G4": "3 unit tests in the file plus the integration tests that depend on it. Mutation campaign R = 6/6. clippy -D warnings and rustfmt pass. Not B: mutants are hand-written one-line edits, not a generated campaign, and there are no generator-driven property tests.",
+          "G5": "Measured worst cyclomatic 2, cognitive complexity is not measured for Rust, nesting 1; ceiling A+, recorded A."
+        },
+        "composite_grade": "C",
+        "score_token": "L4C",
+        "is_complete": true,
+        "grade_ceiling": "A",
+        "evaluation_timestamp": "2026-11-14T10:19:38Z",
+        "evidence": [
+          {
+            "path": "governance/evidence/pfp-operads-v4-test.run.json",
+            "sha256": "e2335bf167572ce371f769568750355a94ea28413587512a269245897cf0a44b",
+            "note": "106 tests: pfp_operads and core_operad_canon, locked build."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v4-clippy.run.json",
+            "sha256": "50e8407fcca0920444a54b335c9b3bc7d511a28f7f59c9cc5f815f333e798bf8",
+            "note": "clippy with -D warnings on both crates, all targets."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v4-fmt.run.json",
+            "sha256": "98c566bcff32e22301ec7729f9091905ea96c5379103c2f7926988d74098dc10",
+            "note": "rustfmt --check on both crates."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v4-metrics.run.json",
+            "sha256": "30e6dfd7118ba3803b13a0cccc337eaf306ee526196ec05528758e1c91976c52",
+            "note": "The run that measured Gate 5 structure."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v4-metrics.json",
+            "sha256": "afaa67dcbd70b24057f91e560fb879f19a245d886517a285e46b26b6fc5842f1",
+            "note": "Measured Gate 5 structure of every source this change touches."
+          }
+        ],
+        "mutation_accounting": {
+          "killed": 6,
+          "survived": 0,
+          "demonstrably_equivalent": 0,
+          "invalid": 0,
+          "inconclusive": 0,
+          "unrun": 0,
+          "conservative_ratio": 1.0,
+          "report": {
+            "path": "governance/evidence/m-pfp-operads-lib.mutation.json",
+            "sha256": "986d5f2644ac14aab82bb9caee21b4999722f02bf5d7969416fed034c39d2d8a",
+            "note": "lexical campaign of one-line mutants, crate tests as oracle; 6 mutants"
+          }
+        }
+      }
+    },
+    {
+      "recorded_at": "2026-11-14T11:17:43.531447Z",
+      "contract": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "e7094b481aca4ba22c11ee2f6a5647a5664880e80bc9cc901cfc60b21765745c"
+        },
+        "contract_urn": "urn:pfp-operads:lib:v1",
+        "symbols": [
+          "envelope",
+          "grounding",
+          "host",
+          "judge",
+          "laws",
+          "learning",
+          "ledger",
+          "mining",
+          "running",
+          "term",
+          "Refusal",
+          "Refusal::new",
+          "canon_values"
+        ],
+        "owned_invariants": [
+          "Every refusal carries a stable code and a sentence; Display prints code, colon, message.",
+          "Vocabularies are read from core_operad_canon; a type the canon lacks is refused as CANON_TYPE_MISSING, never defaulted."
+        ],
+        "boundaries": [
+          "AuthorityEffect None: the crate checks and records and admits nothing outside its own ledger."
+        ]
+      },
+      "score": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "e7094b481aca4ba22c11ee2f6a5647a5664880e80bc9cc901cfc60b21765745c"
+        },
+        "profile": "Non-Numeric",
+        "level": "L4",
+        "level_basis": "Typed refusals on every failure path, closed requests, vocabularies from the canon, exact integers, no unwrap or direct indexing.",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "A"
+        },
+        "basis": {
+          "G1": "Module header declares AuthorityEffect None and the contract URN; public items match this contract and code/rust/pfp_operads/README.md. Not B: no requirement-to-symbol trace beyond the README and docs/plans/operads_redesign.md.",
+          "G2": "No arithmetic. Canon lookups return the canon's own slices unchanged.",
+          "G3": "The one failure (a missing canon type) is a typed refusal; no panic path.",
+          "G4": "3 unit tests in the file plus the integration tests that depend on it. Mutation campaign R = 6/6. clippy -D warnings and rustfmt pass. Not B: mutants are hand-written one-line edits, not a generated campaign, and there are no generator-driven property tests.",
+          "G5": "Measured worst cyclomatic 2, cognitive complexity is not measured for Rust, nesting 1; ceiling A+, recorded A."
+        },
+        "composite_grade": "C",
+        "score_token": "L4C",
+        "is_complete": true,
+        "grade_ceiling": "A",
+        "evaluation_timestamp": "2026-11-14T10:39:32Z",
+        "evidence": [
+          {
+            "path": "governance/evidence/pfp-operads-v5-test.run.json",
+            "sha256": "d24976ad71618d7ae906357de3cbca2484addbf3d257209698d0301595f30ee9",
+            "note": "117 tests: pfp_operads and core_operad_canon, locked build."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v5-clippy.run.json",
+            "sha256": "f424c6bab08e8e49af0145fba5a8b82d78da36288c141de01049f03745a9607b",
+            "note": "clippy with -D warnings on both crates, all targets."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v5-fmt.run.json",
+            "sha256": "ba4662166f75a022bcc7eca23ee0cc87df06d2f826f2d5dbee77651753ca28ea",
+            "note": "rustfmt --check on both crates."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v5-metrics.run.json",
+            "sha256": "c64f925ce96ad6ab9b0e7f64dde29e2167847314a98eebd23403c4c73c70389b",
+            "note": "The run that measured Gate 5 structure."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v5-metrics.json",
+            "sha256": "21b436e07296cecdf333b73efb72baefe1c8f180e3f8b055cd903799bc8e1f92",
+            "note": "Measured Gate 5 structure of every source this change touches."
+          }
+        ],
+        "mutation_accounting": {
+          "killed": 6,
+          "survived": 0,
+          "demonstrably_equivalent": 0,
+          "invalid": 0,
+          "inconclusive": 0,
+          "unrun": 0,
+          "conservative_ratio": 1.0,
+          "report": {
+            "path": "governance/evidence/m-pfp-operads-lib.mutation.json",
+            "sha256": "cb88a099f96f50b71d2c67efa4ebc50dff5a9b1b6d519c12cb4fb8c9934b27bc",
+            "note": "lexical campaign of one-line mutants, crate tests as oracle; 6 mutants"
+          }
+        }
+      }
+    },
+    {
+      "recorded_at": "2026-11-14T12:02:22.139007Z",
+      "contract": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "99a755c5f4f56c85360b98b920333dce194c71aa9e5cc5a509ed7cc57f893a02"
+        },
+        "contract_urn": "urn:pfp-operads:lib:v1",
+        "symbols": [
+          "envelope",
+          "grounding",
+          "host",
+          "judge",
+          "laws",
+          "learning",
+          "ledger",
+          "loading",
+          "mining",
+          "running",
+          "term",
+          "turns",
+          "Refusal",
+          "Refusal::new",
+          "canon_values"
+        ],
+        "owned_invariants": [
+          "Every refusal carries a stable code and a sentence; Display prints code, colon, message.",
+          "Vocabularies are read from core_operad_canon; a type the canon lacks is refused as CANON_TYPE_MISSING, never defaulted."
+        ],
+        "boundaries": [
+          "AuthorityEffect None: the crate checks and records and admits nothing outside its own ledger."
+        ]
+      },
+      "score": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "99a755c5f4f56c85360b98b920333dce194c71aa9e5cc5a509ed7cc57f893a02"
+        },
+        "profile": "Non-Numeric",
+        "level": "L4",
+        "level_basis": "Typed refusals on every failure path, closed requests, vocabularies from the canon, exact integers, no unwrap or direct indexing.",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "A"
+        },
+        "basis": {
+          "G1": "Module header declares AuthorityEffect None and the contract URN; public items match this contract and code/rust/pfp_operads/README.md. Not B: no requirement-to-symbol trace beyond the README and docs/plans/operads_redesign.md.",
+          "G2": "No arithmetic. Canon lookups return the canon's own slices unchanged.",
+          "G3": "The one failure (a missing canon type) is a typed refusal; no panic path.",
+          "G4": "3 unit tests in the file plus the integration tests that depend on it. Mutation campaign R = 6/6. clippy -D warnings and rustfmt pass. Not B: mutants are hand-written one-line edits, not a generated campaign, and there are no generator-driven property tests.",
+          "G5": "Measured worst cyclomatic 2, cognitive complexity is not measured for Rust, nesting 1; ceiling A+, recorded A."
+        },
+        "composite_grade": "C",
+        "score_token": "L4C",
+        "is_complete": true,
+        "grade_ceiling": "A",
+        "evaluation_timestamp": "2026-11-14T11:17:42Z",
+        "evidence": [
+          {
+            "path": "governance/evidence/pfp-operads-v6-test.run.json",
+            "sha256": "0015073cbbd4f3cb71a51765a6ccd8e96f1ce21307d35dc85a893ccf1a61dbc1",
+            "note": "143 tests: pfp_operads and core_operad_canon, locked build."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v6-clippy.run.json",
+            "sha256": "aec4e9e626e30e4c8b04b8e691152730e9fdbb1e9629cfb80f3c4025103af479",
+            "note": "clippy with -D warnings on both crates, all targets."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v6-fmt.run.json",
+            "sha256": "22353a3ef8d432002b2b4f873ced27261b5407a14b0c8309850e2644b6b2665e",
+            "note": "rustfmt --check on both crates."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v6-metrics.run.json",
+            "sha256": "273342cfbdbee0e1cf5add613769ef5b3b0619f76d17ed8ddece27c29aa2f63d",
+            "note": "The run that measured Gate 5 structure."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v6-metrics.json",
+            "sha256": "4f688b29cf8d50a27c6a468c7882cf8bfbc736317214f74fc958e01364fe4dd8",
+            "note": "Measured Gate 5 structure of every source this change touches."
+          }
+        ],
+        "mutation_accounting": {
+          "killed": 6,
+          "survived": 0,
+          "demonstrably_equivalent": 0,
+          "invalid": 0,
+          "inconclusive": 0,
+          "unrun": 0,
+          "conservative_ratio": 1.0,
+          "report": {
+            "path": "governance/evidence/m-pfp-operads-lib.mutation.json",
+            "sha256": "2e58b9db90313d027c19d41bbcf578c427f62227bdb7de1d9a1920f7cd63e12b",
+            "note": "lexical campaign of one-line mutants, crate tests as oracle; 6 mutants"
+          }
+        }
+      }
+    },
+    {
+      "recorded_at": "2026-11-14T12:55:55.272891Z",
+      "contract": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "a2f4ccb11c84579314c86703cb324a40cc7b77d25e26613b900b90579821c99d"
+        },
+        "contract_urn": "urn:pfp-operads:lib:v1",
+        "symbols": [
+          "envelope",
+          "grounding",
+          "host",
+          "judge",
+          "laws",
+          "learning",
+          "ledger",
+          "loading",
+          "mining",
+          "patch",
+          "repair",
+          "running",
+          "term",
+          "turns",
+          "workshop",
+          "Refusal",
+          "Refusal::new",
+          "canon_values"
+        ],
+        "owned_invariants": [
+          "Every refusal carries a stable code and a sentence; Display prints code, colon, message.",
+          "Vocabularies are read from core_operad_canon; a type the canon lacks is refused as CANON_TYPE_MISSING, never defaulted."
+        ],
+        "boundaries": [
+          "AuthorityEffect None: the crate checks and records and admits nothing outside its own ledger. Its only writes are a ledger line and a new run folder for a repair."
+        ]
+      },
+      "score": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "a2f4ccb11c84579314c86703cb324a40cc7b77d25e26613b900b90579821c99d"
+        },
+        "profile": "Non-Numeric",
+        "level": "L4",
+        "level_basis": "Typed refusals on every failure path, closed requests, vocabularies from the canon, exact integers, no unwrap or direct indexing.",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "A"
+        },
+        "basis": {
+          "G1": "Module header declares AuthorityEffect None and the contract URN; public items match this contract and code/rust/pfp_operads/README.md. Not B: no requirement-to-symbol trace beyond the README and docs/plans/operads_redesign.md.",
+          "G2": "No arithmetic. Canon lookups return the canon's own slices unchanged.",
+          "G3": "The one failure (a missing canon type) is a typed refusal; no panic path.",
+          "G4": "3 unit tests in the file plus the integration tests that depend on it. Mutation campaign R = 6/6. clippy -D warnings and rustfmt pass. Not B: mutants are hand-written one-line edits, not a generated campaign, and there are no generator-driven property tests.",
+          "G5": "Measured worst cyclomatic 2, cognitive complexity is not measured for Rust, nesting 1; ceiling A+, recorded A."
+        },
+        "composite_grade": "C",
+        "score_token": "L4C",
+        "is_complete": true,
+        "grade_ceiling": "A",
+        "evaluation_timestamp": "2026-11-14T12:02:21Z",
+        "evidence": [
+          {
+            "path": "governance/evidence/pfp-operads-v7-test.run.json",
+            "sha256": "9b7778a188f186ec10f4e986bf1a4e4b3e3458c9f51b257b6a11602be9610931",
+            "note": "207 tests: pfp_operads and core_operad_canon, locked build."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v7-clippy.run.json",
+            "sha256": "057448407c0033d3fda7a7cd83d4d797bc94e8b3357614105306a6fc87721e96",
+            "note": "clippy with -D warnings on both crates, all targets."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v7-fmt.run.json",
+            "sha256": "2cd5a739ad1076b1545ad6c1b8d6457d3b2a762894a68ed2a22fc6054b9226a6",
+            "note": "rustfmt --check on both crates."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v7-metrics.run.json",
+            "sha256": "ba5ee46c693f69310d6324c43ea86730991805ba640c610e4b72939092c1e590",
+            "note": "The run that measured Gate 5 structure."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v7-metrics.json",
+            "sha256": "c413c3096f439bebae18fa810948a064789b07da627848f3289df544344be4c3",
+            "note": "Measured Gate 5 structure of every source this change touches."
+          }
+        ],
+        "mutation_accounting": {
+          "killed": 6,
+          "survived": 0,
+          "demonstrably_equivalent": 0,
+          "invalid": 0,
+          "inconclusive": 0,
+          "unrun": 0,
+          "conservative_ratio": 1.0,
+          "report": {
+            "path": "governance/evidence/m-pfp-operads-lib.mutation.json",
+            "sha256": "e78d69c55938ca71651dd1592da44555f1f3f64b94e80e918b1d5c1abe1b27ae",
+            "note": "lexical campaign of one-line mutants, crate tests as oracle; 6 mutants"
+          }
+        }
+      }
+    },
+    {
+      "recorded_at": "2026-11-14T12:56:06.015811Z",
+      "contract": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "4cb21ca72814dbe34bb3b40b91054567e5579482fbdba13392ff58fe43a7eb79"
+        },
+        "contract_urn": "urn:pfp-operads:lib:v1",
+        "symbols": [
+          "datum",
+          "envelope",
+          "exact",
+          "families",
+          "grounding",
+          "host",
+          "judge",
+          "laws",
+          "learning",
+          "ledger",
+          "loading",
+          "mining",
+          "patch",
+          "repair",
+          "running",
+          "term",
+          "turns",
+          "workshop",
+          "Refusal",
+          "Refusal::new",
+          "canon_values"
+        ],
+        "owned_invariants": [
+          "Every refusal carries a stable code and a sentence; Display prints code, colon, message.",
+          "Vocabularies are read from core_operad_canon; a type the canon lacks is refused as CANON_TYPE_MISSING, never defaulted."
+        ],
+        "boundaries": [
+          "AuthorityEffect None: the crate checks and records and admits nothing outside its own ledger. Its only writes are a ledger line and a new run folder for a repair."
+        ]
+      },
+      "score": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "4cb21ca72814dbe34bb3b40b91054567e5579482fbdba13392ff58fe43a7eb79"
+        },
+        "profile": "Non-Numeric",
+        "level": "L4",
+        "level_basis": "Typed refusals on every failure path, closed requests, vocabularies from the canon, exact integers, no unwrap or direct indexing.",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "A"
+        },
+        "basis": {
+          "G1": "Module header declares AuthorityEffect None and the contract URN; public items match this contract and code/rust/pfp_operads/README.md. Not B: no requirement-to-symbol trace beyond the README and docs/plans/operads_redesign.md.",
+          "G2": "No arithmetic. Canon lookups return the canon's own slices unchanged.",
+          "G3": "The one failure (a missing canon type) is a typed refusal; no panic path.",
+          "G4": "3 unit tests in the file plus the integration tests that depend on it. Mutation campaign R = 6/6. clippy -D warnings and rustfmt pass. Not B: mutants are hand-written one-line edits, not a generated campaign, and there are no generator-driven property tests.",
+          "G5": "Measured worst cyclomatic 2, cognitive complexity is not measured for Rust, nesting 1; ceiling A+, recorded A."
+        },
+        "composite_grade": "C",
+        "score_token": "L4C",
+        "is_complete": true,
+        "grade_ceiling": "A",
+        "evaluation_timestamp": "2026-11-14T12:55:53Z",
+        "evidence": [
+          {
+            "path": "governance/evidence/pfp-operads-v8-test.run.json",
+            "sha256": "39e3d54df0f53e66efe9e7c79ccb58d2c64b227e5ae057ba2db430c2248a81ef",
+            "note": "329 tests: pfp_operads and core_operad_canon, locked build."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v8-clippy.run.json",
+            "sha256": "36f330c8dd7d904983f941e99b4eaed4ea0a5926c65e1506bee3a976a63b199f",
+            "note": "clippy with -D warnings on both crates, all targets."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v8-fmt.run.json",
+            "sha256": "304f9442ff6202fbcc60ee643fa68b521ca2229ef90cb498605391f139d1c684",
+            "note": "rustfmt --check on both crates."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v8-metrics.run.json",
+            "sha256": "5c9ed7ff128e413a3a694a13976441d3ab914d3ac77dcd1a8d1645c9805ec339",
+            "note": "The run that measured Gate 5 structure."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v8-metrics.json",
+            "sha256": "132913181d26af963eec9d6f7ed2a20ca7531a5b5347a857a7562e352ef2ee4d",
+            "note": "Measured Gate 5 structure of every source this change touches."
+          }
+        ],
+        "mutation_accounting": {
+          "killed": 6,
+          "survived": 0,
+          "demonstrably_equivalent": 0,
+          "invalid": 0,
+          "inconclusive": 0,
+          "unrun": 0,
+          "conservative_ratio": 1.0,
+          "report": {
+            "path": "governance/evidence/m-pfp-operads-lib.mutation.json",
+            "sha256": "092d2166ce5e22e183e4aff5543f44caca93e3564bba2cb10d23163d07f070e3",
+            "note": "lexical campaign of one-line mutants, crate tests as oracle; 6 mutants"
+          }
+        }
+      }
+    },
+    {
+      "recorded_at": "2026-11-14T13:51:29.695253Z",
+      "contract": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "4cb21ca72814dbe34bb3b40b91054567e5579482fbdba13392ff58fe43a7eb79"
+        },
+        "contract_urn": "urn:pfp-operads:lib:v1",
+        "symbols": [
+          "datum",
+          "envelope",
+          "exact",
+          "families",
+          "grounding",
+          "host",
+          "judge",
+          "laws",
+          "learning",
+          "ledger",
+          "loading",
+          "mining",
+          "patch",
+          "repair",
+          "running",
+          "term",
+          "turns",
+          "workshop",
+          "Refusal",
+          "Refusal::new",
+          "canon_values"
+        ],
+        "owned_invariants": [
+          "Every refusal carries a stable code and a sentence; Display prints code, colon, message.",
+          "Vocabularies are read from core_operad_canon; a type the canon lacks is refused as CANON_TYPE_MISSING, never defaulted."
+        ],
+        "boundaries": [
+          "AuthorityEffect None: the crate checks and records and admits nothing outside its own ledger. Its only writes are a ledger line and a new run folder for a repair."
+        ]
+      },
+      "score": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "4cb21ca72814dbe34bb3b40b91054567e5579482fbdba13392ff58fe43a7eb79"
+        },
+        "profile": "Non-Numeric",
+        "level": "L4",
+        "level_basis": "Typed refusals on every failure path, closed requests, vocabularies from the canon, exact integers, no unwrap or direct indexing.",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "A"
+        },
+        "basis": {
+          "G1": "Module header declares AuthorityEffect None and the contract URN; public items match this contract and code/rust/pfp_operads/README.md. Not B: no requirement-to-symbol trace beyond the README and docs/plans/operads_redesign.md.",
+          "G2": "No arithmetic. Canon lookups return the canon's own slices unchanged.",
+          "G3": "The one failure (a missing canon type) is a typed refusal; no panic path.",
+          "G4": "3 unit tests in the file plus the integration tests that depend on it. Mutation campaign R = 6/6. clippy -D warnings and rustfmt pass. Not B: mutants are hand-written one-line edits, not a generated campaign, and there are no generator-driven property tests.",
+          "G5": "Measured worst cyclomatic 2, cognitive complexity is not measured for Rust, nesting 1; ceiling A+, recorded A."
+        },
+        "composite_grade": "C",
+        "score_token": "L4C",
+        "is_complete": true,
+        "grade_ceiling": "A",
+        "evaluation_timestamp": "2026-11-14T12:56:03Z",
+        "evidence": [
+          {
+            "path": "governance/evidence/pfp-operads-v8-test.run.json",
+            "sha256": "39e3d54df0f53e66efe9e7c79ccb58d2c64b227e5ae057ba2db430c2248a81ef",
+            "note": "329 tests: pfp_operads and core_operad_canon, locked build."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v8-clippy.run.json",
+            "sha256": "36f330c8dd7d904983f941e99b4eaed4ea0a5926c65e1506bee3a976a63b199f",
+            "note": "clippy with -D warnings on both crates, all targets."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v8-fmt.run.json",
+            "sha256": "304f9442ff6202fbcc60ee643fa68b521ca2229ef90cb498605391f139d1c684",
+            "note": "rustfmt --check on both crates."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v8-metrics.run.json",
+            "sha256": "5c9ed7ff128e413a3a694a13976441d3ab914d3ac77dcd1a8d1645c9805ec339",
+            "note": "The run that measured Gate 5 structure."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v8-metrics.json",
+            "sha256": "132913181d26af963eec9d6f7ed2a20ca7531a5b5347a857a7562e352ef2ee4d",
+            "note": "Measured Gate 5 structure of every source this change touches."
+          }
+        ],
+        "mutation_accounting": {
+          "killed": 6,
+          "survived": 0,
+          "demonstrably_equivalent": 0,
+          "invalid": 0,
+          "inconclusive": 0,
+          "unrun": 0,
+          "conservative_ratio": 1.0,
+          "report": {
+            "path": "governance/evidence/m-pfp-operads-lib.mutation.json",
+            "sha256": "092d2166ce5e22e183e4aff5543f44caca93e3564bba2cb10d23163d07f070e3",
+            "note": "lexical campaign of one-line mutants, crate tests as oracle; 6 mutants"
+          }
+        }
+      }
+    },
+    {
+      "recorded_at": "2026-11-14T15:01:59.669507Z",
+      "contract": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "16c50519f5ede36e5c125c485418791648ddc9b5f919a8a3fc2c9fc98ae430c4"
+        },
+        "contract_urn": "urn:pfp-operads:lib:v1",
+        "symbols": [
+          "datum",
+          "envelope",
+          "exact",
+          "families",
+          "grounding",
+          "host",
+          "judge",
+          "laws",
+          "learning",
+          "ledger",
+          "loading",
+          "mining",
+          "patch",
+          "perm",
+          "repair",
+          "running",
+          "term",
+          "turns",
+          "workshop",
+          "Refusal",
+          "Refusal::new",
+          "canon_values"
+        ],
+        "owned_invariants": [
+          "Every refusal carries a stable code and a sentence; Display prints code, colon, message.",
+          "Vocabularies are read from core_operad_canon; a type the canon lacks is refused as CANON_TYPE_MISSING, never defaulted."
+        ],
+        "boundaries": [
+          "AuthorityEffect None: the crate checks and records and admits nothing outside its own ledger. Its only writes are a ledger line and a new run folder for a repair."
+        ]
+      },
+      "score": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/pfp_operads/src/lib.rs",
+          "language": "Rust",
+          "sha256": "16c50519f5ede36e5c125c485418791648ddc9b5f919a8a3fc2c9fc98ae430c4"
+        },
+        "profile": "Non-Numeric",
+        "level": "L4",
+        "level_basis": "Typed refusals on every failure path, closed requests, vocabularies from the canon, exact integers, no unwrap or direct indexing.",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "A"
+        },
+        "basis": {
+          "G1": "Module header declares AuthorityEffect None and the contract URN; public items match this contract and code/rust/pfp_operads/README.md. Not B: no requirement-to-symbol trace beyond the README and docs/plans/operads_redesign.md.",
+          "G2": "No arithmetic. Canon lookups return the canon's own slices unchanged.",
+          "G3": "The one failure (a missing canon type) is a typed refusal; no panic path.",
+          "G4": "3 unit tests in the file plus the integration tests that depend on it. Mutation campaign R = 6/6. clippy -D warnings and rustfmt pass. Not B: mutants are hand-written one-line edits, not a generated campaign, and there are no generator-driven property tests.",
+          "G5": "Measured worst cyclomatic 2, cognitive complexity is not measured for Rust, nesting 1; ceiling A+, recorded A."
+        },
+        "composite_grade": "C",
+        "score_token": "L4C",
+        "is_complete": true,
+        "grade_ceiling": "A",
+        "evaluation_timestamp": "2026-11-14T13:51:27Z",
+        "evidence": [
+          {
+            "path": "governance/evidence/pfp-operads-v9-test.run.json",
+            "sha256": "75c065d96b64633778adc9bbc5a54eb150b58536223e4c3443f62215ad84017e",
+            "note": "427 tests: pfp_operads and core_operad_canon, locked build."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v9-clippy.run.json",
+            "sha256": "b095a186f720f679235b2f243d030a0c7412ecd11d687d13c61ad6cac778d72e",
+            "note": "clippy with -D warnings on both crates, all targets."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v9-fmt.run.json",
+            "sha256": "17a3ba5175b2bb9bccc425d89628829ccaadff38dc36f614734ea800455c7625",
+            "note": "rustfmt --check on both crates."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v9-metrics.run.json",
+            "sha256": "785da0a0586cbf62c7a8439e2a626fa5ba0df80942665c0838e344cc4f460f41",
+            "note": "The run that measured Gate 5 structure."
+          },
+          {
+            "path": "governance/evidence/pfp-operads-v9-metrics.json",
+            "sha256": "e9c47748ca0777f0a16723ed4f2e9ddb5b44c2f4480bd78d2102e6cf92daa227",
+            "note": "Measured Gate 5 structure of every source this change touches."
+          }
+        ],
+        "mutation_accounting": {
+          "killed": 6,
+          "survived": 0,
+          "demonstrably_equivalent": 0,
+          "invalid": 0,
+          "inconclusive": 0,
+          "unrun": 0,
+          "conservative_ratio": 1.0,
+          "report": {
+            "path": "governance/evidence/m-pfp-operads-lib.mutation.json",
+            "sha256": "c62df8e68d25ec6dff963bc84bdec17f2a2a9362c7cd8cd6646e76e0d7a5725f",
+            "note": "lexical campaign of one-line mutants, crate tests as oracle; 6 mutants"
+          }
+        }
+      }
+    }
+  ]
+}

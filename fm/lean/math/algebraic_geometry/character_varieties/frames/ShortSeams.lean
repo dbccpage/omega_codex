@@ -1,2 +1,0 @@
-import algebraic_geometry.character_varieties.frames.PositiveCoordinates
-import algebraic_geometry.character_varieties.frames.MirrorSeams

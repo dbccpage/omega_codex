@@ -1,0 +1,89 @@
+{
+  "id": "EXP-C020-M2-RIGOROUS-MAJORANT",
+  "cycle": 20,
+  "type": "majorant_rigorization",
+  "N": 5,
+  "M": 2,
+  "hypothesis": "Analytic and Lipschitz-grid M2 majorants replace 1.25*float-max; check G5 cert at nt=5e5",
+  "method": "phi deriv bounds from sinc^4 envelopes (1.1x dense z-max); Psi envelopes 1.5x dense t-max; product rule M2/M3; Lipschitz: max|f''|<=max_grid+(delta/2)M3",
+  "result": {
+    "geometry": {
+      "h": 0.13411982603617503,
+      "centers": [
+        0.26823965207235007,
+        0.4023594781085251,
+        0.5364793041447001
+      ],
+      "B1": 2.0,
+      "T0": 120.0,
+      "t_star": 14.912038429430684
+    },
+    "sinc4_envelopes": {
+      "max_Sp_raw": 0.7290258777711838,
+      "max_Spp_raw": 1.3333333333333333,
+      "max_Sppp_raw": 2.1046074113352136,
+      "Sp_b_1p1": 0.8019284655483022,
+      "Spp_b_1p1": 1.4666666666666668,
+      "Sppp_b_1p1": 2.315068152468735
+    },
+    "phi_bounds": {
+      "hat_bound": 0.5364793041447001,
+      "phi_bound": 0.28781004377558167,
+      "dhat_bound": 0.3166604271223744,
+      "d2hat_bound": 0.18889782720021261,
+      "d3hat_bound": 0.11381433826634386,
+      "dphi_bound": 0.3397635311855499,
+      "d2phi_bound": 0.4032272019922809,
+      "d3phi_bound": 0.4810168738518822
+    },
+    "Psi_envelopes": {
+      "M_Psi": 8.058275128838499,
+      "M_dPsi": 7.935605277828017,
+      "M_d2Psi": 48.49015918807708,
+      "M_d3Psi": 10102.28929129165
+    },
+    "M2_candidates": {
+      "analytic_product": 22.597729114269992,
+      "lipschitz_grid": 13.583843516694316,
+      "c19_declared": 12.511846839099928,
+      "measured_c19": 10.009477471279942
+    },
+    "M2_analytic": 22.597729114269992,
+    "M3_analytic": 2970.4416083487054,
+    "lipschitz_grid": {
+      "n_grid": 50000,
+      "delta": 0.0024,
+      "max_fpp_sample": 10.01931358667587,
+      "lip_remainder": 3.564529930018446,
+      "M2_lipschitz": 13.583843516694316,
+      "worst_dir": [
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    "M2_rig_primary": 13.583843516694316,
+    "M2_rig_status": "Lipschitz certificate under declared Psi(1.5x) and sinc4(1.1x) envelopes; not a fully closed-form digamma identity",
+    "lmin": 0.00014683251261551032,
+    "target_eps": 7.341625630775516e-05,
+    "at_nt_5e5": {
+      "eps": 2.7985307838275037e-05,
+      "lower": 0.00011884720477723528,
+      "upper": 0.00017481782045378536,
+      "numerical_positivity_conditional_on_declared_m4": true,
+      "eps_lt_target": true
+    },
+    "nt_star_eps_lt_target": 287394,
+    "nt_pos": 199171,
+    "nt_star_under_analytic_M2": 370680,
+    "ratio_M2_rig_over_c19": 1.0856785326243257,
+    "ratio_M2_analytic_over_c19": 1.8061065968016292,
+    "verdict": "M2_RIG_CERTIFIES_AT_N_T_5E5"
+  },
+  "exactness": "declared_sinc4_psi_envelopes_lipschitz_grid_certificate",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "M2_lipschitz is rigorous relative to declared envelopes, not pure closed form. Finite G5 cert still not RH.",
+  "producer_sha256": "f75d0c06d74926dbd193e04a8f74eed5b7b3b9a95eaa5280e22024ab1470a7cc"
+}

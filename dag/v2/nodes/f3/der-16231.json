@@ -26,7 +26,7 @@
       ]
     },
     {
-      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
+      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -53,7 +53,7 @@
     "N01",
     "N24"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "State relabelling and a finite graph of subroutine entries preserve stack traces. A transfer between routines costs one jump. Stack clearing and push and pop instructions have exact traces.",
   "statement_sha256": "3aa245d4eafedb7d64fc7e29b86d116f99a3a8fa8e8fdc814c16e09fc0bdc69b",

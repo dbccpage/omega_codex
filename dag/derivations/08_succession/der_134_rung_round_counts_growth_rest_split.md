@@ -37,7 +37,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Two different placements of one form give the same ending and the same total number of rest rounds. A physical clock, an enacted history, and realizability of arbitrary gap vectors remain separate questions.
 
-- **Lean / Rust / Receipt Pointers** [Duration proof](../../../lean4/OmegaCodexEschaton/SuccessionDuration.lean) · [Compiler receipt](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/succession_duration.json) · [Lesson and research map](../../../education/4_genesis_primitives/omega_codex_eschaton/Succession_and_Duration.md). The new result has a scoped Lean receipt.
+- **Lean / Rust / Receipt Pointers** [Duration proof](../../../lean4/OmegaCodexEschaton/SuccessionDuration.lean) · [Compiler receipt](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/verification/succession_duration.json) · [Lesson and research map](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/Succession_and_Duration.md). The new result has a scoped Lean receipt.
 
 countermodel: Starting at genesis, datum–form–datum and datum–datum–form reach two data with the same single unary form. Their (closed gaps, tail) outputs are ([0,1],0) and ([0,0],1).
 

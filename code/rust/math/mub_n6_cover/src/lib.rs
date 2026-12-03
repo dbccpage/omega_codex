@@ -7,7 +7,6 @@
 #![deny(clippy::float_arithmetic)]
 
 pub mod cover_tree;
-pub mod dita_torus_global;
 pub mod hadamard;
 pub mod interval;
 
@@ -47,3 +46,4 @@ mod source_audit_tests {
         assert!(scanned >= 4, "expected at least 4 .rs files in src/");
     }
 }
+pub mod dita_torus_global;

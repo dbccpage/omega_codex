@@ -1,0 +1,161 @@
+{
+  "historical_archive": {
+    "path": "evidence/historical/pr204_7086_results.tar",
+    "sha256": "90d354008179e4bf25d073cd79d926c1b5166c3406e760f927c164dfb1e09bcf",
+    "entry_prefix": "coda_all_universe/1_the_tower/riemann_hypothesis/"
+  },
+  "current_snapshot": {
+    "commit": "098348df03830192c91e6c88a0ccc98448e642c9",
+    "receipts": {
+      "experiments/exp_c001_finite_wn_result.json": "d71f1af82e0ac19fca077ba27891a225f9ee4efa0678eed292ed3aa50de40555",
+      "experiments/exp_c002_full_wn_result.json": "be5e0d19b53c94c04d115083e08d3ad3ac7a2541fc4a89a728b9754b64147905",
+      "experiments/exp_c003_bspline_full_wn_result.json": "f32d348a264da21052e8dbafe3b64c7029e8e577b35025c0a0475fac357c95ac",
+      "experiments/exp_c004_zero_side_audit_result.json": "84246675ad0500cdec947ec67bdaf0283740bfe296d7128dc14d9b3e2045b2d5",
+      "experiments/exp_c005_recipe_a_wn_result.json": "ff967c4371f7b0971efd54bb29553fa9666f508bc2bdc9ddeb3b2bd8bcd1128c",
+      "experiments/exp_c006_recipe_a_n16_result.json": "52a444912fb62dcb5aa41e30a11e66748f92f031c1ab223039c754d29aafb494",
+      "experiments/exp_c007_lambda_min_enclosure_g5_result.json": "9ebce3107bc5b3c6b4309a1bb83e07aca851f0482ab22dd0bc3b6c1fa674591a",
+      "experiments/exp_c008_cphi_analytic_bound_result.json": "d0210842f02a3274485e82dacb115f2540525e6bb20ec459e4481847c02f6565",
+      "experiments/exp_c009_a_priori_trap_bounds_result.json": "9f9618a249830d6a9ffb6995d057250a12f5724bbd3c378f9dfe8e443da31dff",
+      "experiments/exp_c010_sharp_winfty_quad_result.json": "f54c589b827941fa17facca62d8881d99dd4405cfaf13a7869d128cdd4d376c1",
+      "experiments/exp_c011_recipe_a_n32_result.json": "88309a9eff5091fddc164014ae78dfae693813fe8cacc7334bb3180dac7a34c8",
+      "experiments/exp_c012_recipe_a_n32_m5_result.json": "db5a1d894d4879fad3f64bd2e93ec4d3deef64b07dad7e6fda1008646899088b",
+      "experiments/exp_c013_resolve_g32_m5_sign_result.json": "64bc5a07b1325df56462c18f2860849994a0c24c5e1bd55ad132f1e9bbb61828",
+      "experiments/exp_c014_recipe_a_n64_result.json": "754f771f5b42f25a0d837a6870c0ee4379ed5d9b4fb7304d656839b8b176b497",
+      "experiments/exp_c015_resolve_g64_m3_sign_result.json": "24de7ad39ccca6e33f5f6762f2f658bae5bc82275604ea50bc9e2e1596f03020",
+      "experiments/exp_c016_assembly_majorant_n64_result.json": "ea46a5f82f1cd6460feaa905a62cb6c602a5019584511c21deb571d54e8da9fd",
+      "experiments/exp_c017_exact_poles_bspline_result.json": "3366f0e087dda9d6b1d9595f1891b441ab572ce4438d92ce4d25a654f3d83f42",
+      "experiments/exp_c018_exact_f_bspline_result.json": "358e71b4d40d47750db6b0f63592627ce4a90aee4722c478b5aff03ab4f9bed7",
+      "experiments/exp_c019_g5_exact_apriori_cert_result.json": "81b2d815e3af93ca85d21093d0c99a88dd1c534992db9c4b765d95a8dc6d4909",
+      "experiments/exp_c020_m2_rigorous_majorant_result.json": "aaf8140b4b0bc46be9c8d2029d345e886c00a60ce043111c219cb69817c703f1",
+      "experiments/exp_c021_g16_exact_apriori_cert_result.json": "4f1fa8d93b5c1581dbdbea2ad99917979f3414bd1be658d1715fe8aef17e454e",
+      "experiments/exp_c022_tight_weyl_gram_result.json": "7f5068f1dd86c82916b716f2b81d72a56886ebef822edf3aadb841bf06cb4b22",
+      "experiments/exp_c023_simpson_m4_winfty_result.json": "24a7b1cfb93a4e37058dd90ef748c1866b7dcf788da6cc8f1792b0c91ee620ec",
+      "experiments/exp_c024_simpson_g16_assembly_result.json": "3ea114bbfe5234fcd0da57351707836d6a155602a7ffd0344ad4bf8837645458",
+      "experiments/exp_c025_simpson_g32_cert_result.json": "ddc3ea4137821aa703c7b43ea6027764ff4bb20ee91942357befc2663dbbee88",
+      "experiments/exp_c026_simpson_g64_cert_result.json": "dcfd3355851441134ecb41b3840d7e568a1a2ddff95b3910aec724efc26d1d00",
+      "experiments/exp_c028_t_continuity_modulus_result.json": "16aae11ed94c7d1537f72e8693614753f802f2ce6208ccb35906b1246c6e0280",
+      "experiments/exp_c029_spline_density_witness_result.json": "ea2f157b7d862e22fe3914a5f8c97c5cfcbd82be51322874ef475e696ea31b4a",
+      "experiments/exp_c030_origin_mode_g5_cert_result.json": "2f999a94b43738f921e3ea244455be802f1969b26d55675c7c0bbbf380313be6",
+      "experiments/exp_c031_origin_g16_cert_result.json": "add68dc5d2b60b570f35fa1afeb6853169f71190f55f0607bec90ad8ebb1b083",
+      "experiments/exp_c032_origin_g32_cert_result.json": "388f14fdb6ad1ca690e2218bcc4f538edad26f18426c0e2554bc829a7c7f4324",
+      "experiments/exp_c033_origin_g64_cert_result.json": "7f6de2975e4b120fe4f9ccb90dfcb3b6e22dfae5a58820ce9fac3aba37dab773",
+      "experiments/exp_c036_b1a_m_scan_n5_result.json": "4a8d863e4b8f52a9e06d6cb12d01c4af853d014f7e0c48ead54a87feec224654",
+      "experiments/exp_c037_nested_dyadic_g5_result.json": "2ada66dc6b9cd07dc972d0b00cf611e150f6a49beb6ff050fbaf9038c3b48252",
+      "experiments/exp_c038_even_cardinal_nested_g5_result.json": "3b2c9e837208d4cede6c1c750234bb8780be186d2929529ee0c47ab6cd0a638d",
+      "experiments/exp_c041_continuum_price_tail_audit_result.json": "756701ef3283406299939e195b145c6740dadd7089c51e6af3deab4abfa01eb5",
+      "experiments/exp_c042_hs_continuity_constants_result.json": "642f72b9f6a90b0ef1dc256652645c58c5247c81251aa6f57ca0bd3d16f9efc9",
+      "experiments/exp_c043_retail_36_38_at_T0_2643_result.json": "bc4591d5300077f4eb2a38ebec9705bc5ff38a98884ad8198b3fe9c9c63dbaf1",
+      "experiments/exp_c044_yoshida_threshold_result.json": "c8929755cdb907e0adf82b9d3e8435d873583e8d241a526deecdb71007ae443e",
+      "experiments/exp_c045_m4_enclosure_result.json": "e65194b10a6aa0abff96cfe65e2270a0283910ba850525661fe7729b9eb555b4",
+      "experiments/exp_c046_path_a_arith_result.json": "f42fb7a5f89f0877a9017f6e0302ec2a9c86d0a6172d61ac007f88be59d60604",
+      "experiments/exp_c047_g_side_topology_result.json": "7db93d12a9b4d3c8ff4084bcfe0956d6d2e6a6124d43913e96a83d14ac33c5a4",
+      "experiments/exp_c048_hs_density_result.json": "ac4e0f479d0f1630d1b1e0ef651f28fcdd7138b6103520477bb9c956e521dc44",
+      "experiments/exp_c049_boas_kac_bridge_result.json": "63876e6d9c07cff36b813afe5700451d9230ee377f25447ee60e5926350dc81f",
+      "experiments/exp_c050_infimum_extremal_result.json": "23d3eb4c88a5a3eae3e547a4642304a30e8af334f8eec504605cc0a95119b727",
+      "experiments/exp_c051_cert_ladder_result.json": "f4d002212774f7d471e96f81a26c1c08f676648486f54f2d0c329c75e924266e",
+      "experiments/exp_c052_bridge_statement_result.json": "526e4a63c2e0e9b22155e204cb2dff076bdfd92a5d96b35a96da709db4db80ff",
+      "experiments/exp_c053_terminal_verdict_result.json": "b8339755db804fda14bd4db1fe2e88fcb6fd0e7cfe532d35ef8d1a1b628f0a66"
+    }
+  },
+  "schema_version": 1,
+  "authority_effect": "None",
+  "evidence_class": "REVIEW_ASSESSMENT_NOT_EXECUTION_RECEIPT",
+  "reviewed_commit": "7086b91d3e24322252e9842b5468eb361cabed84",
+  "scope": "Negative review constraints on the named PR204 claims; these do not discharge any existing acceptance predicate. Historical receipt bytes are preserved. Hash association does not prove execution or mathematical validity.",
+  "historical_receipts": {
+    "experiments/exp_c001_finite_wn_result.json": "796a451e001c10b2c259425c4d043e3b49fad9567977b3cac6573f88ca8cdc51",
+    "experiments/exp_c002_full_wn_result.json": "44a170306c495caaef81c0837870dbe245730897cb70a6973a8c7834564f3224",
+    "experiments/exp_c003_bspline_full_wn_result.json": "d6a4d61ecc800e350635b9a2ab04577a793fa29a94ccaf86f2a369f63c498353",
+    "experiments/exp_c004_zero_side_audit_result.json": "b74664897b46164d4a7c4326652383cbf883ca9da878ee34eff855ae0fc5d630",
+    "experiments/exp_c005_recipe_a_wn_result.json": "5aec506d99bf77989b5f82c46e5b7357e63ac3d1ef3443e66a11de58a959bfb4",
+    "experiments/exp_c006_recipe_a_n16_result.json": "4f3867d34cc12950f548a6158eb7239c7b62a66438ea0bd8763f3546f374c14d",
+    "experiments/exp_c007_lambda_min_enclosure_g5_result.json": "e04201b6f92e083bcb63212166ee51509aa45855df7469ab4da5d922f8978073",
+    "experiments/exp_c008_cphi_analytic_bound_result.json": "7ec0d771148f63b7c7697ce4c62863d31bebb7a2c87e8427c855826a7b8c39fe",
+    "experiments/exp_c009_a_priori_trap_bounds_result.json": "6b4f30532bb1782cb2ef72f09d4a7b90fa43bc85f504355241059babd4c61b80",
+    "experiments/exp_c010_sharp_winfty_quad_result.json": "c9db53bba506bdad6fffd26e0e42cd166681b8be04d15a5dbedea495fb9bc02f",
+    "experiments/exp_c011_recipe_a_n32_result.json": "bc12ad735cec1182c629084a72eb3f725e920fcf8461762304ef222d3f7347f4",
+    "experiments/exp_c012_recipe_a_n32_m5_result.json": "1a4ed6f16b79333cde59bc1b30fc70f63742fda739eb7e800ea32faef3308731",
+    "experiments/exp_c013_resolve_g32_m5_sign_result.json": "c081f38e3929d115f3d6d9175db5c567b3f13e3367c53036df23bf1295b6bb07",
+    "experiments/exp_c014_recipe_a_n64_result.json": "eadc7b5d186429960bfe61d890ce7493b7e3db93e5906feded7bcc436fe15ac0",
+    "experiments/exp_c015_resolve_g64_m3_sign_result.json": "c91b725f24c19938c4a86ec99559ff45c0cc181ddc42ec8cdcdcff127515b17a",
+    "experiments/exp_c016_assembly_majorant_n64_result.json": "4149bee44c906927abbc18464e61f71bc229d28c100c5768a7093a3a02ae289c",
+    "experiments/exp_c017_exact_poles_bspline_result.json": "ab65cc1bc63877d169a53d4e892ef639b750f8e6ddcfe63290244ce6e4d76a00",
+    "experiments/exp_c018_exact_f_bspline_result.json": "55cac52f7c37deaa73a30aeeff525430b888656114ea9ee99c837cf16ccb528b",
+    "experiments/exp_c019_g5_exact_apriori_cert_result.json": "56f033811ae5a7c434a420bc83c3383b0305d6ab27a244837e30e21f593898c8",
+    "experiments/exp_c020_m2_rigorous_majorant_result.json": "2727b84696cd1eda140de41136485d5d1ae6440a824628f3a1fefa18674d4529",
+    "experiments/exp_c021_g16_exact_apriori_cert_result.json": "bae0ada8ab24a3ef069d80c9f07665920dd2dd05592e966037199aa90b7d898c",
+    "experiments/exp_c022_tight_weyl_gram_result.json": "4366360375b422d73de5dbe5fde069aaaa5d727876aff57ff70e70b341994c3f",
+    "experiments/exp_c023_simpson_m4_winfty_result.json": "98f3399963a617f4b098664a1572dcc2457ccf0a9a80dc6ead73782e702e9d51",
+    "experiments/exp_c024_simpson_g16_assembly_result.json": "92b52f1f8d9f089dfa41d8b2133efa8277a84bd495839a3ca2e9d25389b25a08",
+    "experiments/exp_c025_simpson_g32_cert_result.json": "19d366679d4b13aa2c816c7cb4a1d08be7682c0b120113f5656b57700c0f1278",
+    "experiments/exp_c026_simpson_g64_cert_result.json": "33ada2ba655373a9e4ee08fe6727b9d0a8ed255ccadb3bdf8c4fcb2cf689e860",
+    "experiments/exp_c028_t_continuity_modulus_result.json": "71763a2b6e57b05e00b23585683a6007bfb0e4b4d1ecc57dac88fe45e483ff17",
+    "experiments/exp_c029_spline_density_witness_result.json": "34c3823e223ddbd43c55dc243fd69c8a5b33e4fd94417b046c2c7d5e4a9efed2",
+    "experiments/exp_c030_origin_mode_g5_cert_result.json": "82c4861e29e4d4ed203ff515e487337ead297ebf9ece9b94f91604c50a70c2c5",
+    "experiments/exp_c031_origin_g16_cert_result.json": "7e026eec38179be7fb00372f31b07c71c329d5be6be6b4d1a0c9c0527522ec59",
+    "experiments/exp_c032_origin_g32_cert_result.json": "049aa24d98e5d7c5df65dbb110ee6c65087759c3042c5423223c25a4d7c862a4",
+    "experiments/exp_c033_origin_g64_cert_result.json": "beedc6bb7010fad89495cb4d1a3a4902f5042d84b44115986009d895e0242620",
+    "experiments/exp_c036_b1a_m_scan_n5_result.json": "52caf526147551b1a2d77953c41e23742cb07e8d505462a2e8d697746e1bdde5",
+    "experiments/exp_c037_nested_dyadic_g5_result.json": "e9be93d1dbe29d4d634aca3608767930ed0e63a3d8ce14fc2ac42f7dfbe7fb38",
+    "experiments/exp_c038_even_cardinal_nested_g5_result.json": "860fb0dc36a11b48aa7e6dbdad1e865d0e5442a5fed9668b8ee685527e966e81",
+    "experiments/exp_c041_continuum_price_tail_audit_result.json": "e22844aa74ab422b5a8860caed1b78cabc4833c945cbc6c73d071bfa04ef3cae",
+    "experiments/exp_c042_hs_continuity_constants_result.json": "51c120e8ca0275d479f4d666b3563d54c4ccdda353e1ae82d37d8f209502a14b",
+    "experiments/exp_c043_retail_36_38_at_T0_2643_result.json": "35186a98fd669a5c01a3c6e960214494533ec70e7adb5396c656a8d3db6f0123",
+    "experiments/exp_c044_yoshida_threshold_result.json": "d9b0020c324eed633485811475289fade0ed46329a56d8de493833244d3f121b",
+    "experiments/exp_c045_m4_enclosure_result.json": "c2dd04e499e9e190fa8535fc1b504e17bbac15335e696bfcb657215964b0815a",
+    "experiments/exp_c046_path_a_arith_result.json": "7c0a93c64dc06f4a97d9f9eeafdd5756de23e0882af26fe6c4a66d9c3bc8c5b2",
+    "experiments/exp_c047_g_side_topology_result.json": "cdb3c69d2e061e8b5e935e21484103655cfb2b3a79131f35c35d14dab197b504",
+    "experiments/exp_c048_hs_density_result.json": "0ef65d06a599ede79aa6a2ef04b08240e66b930429a3183a32cb2eaee8fd9a6b",
+    "experiments/exp_c049_boas_kac_bridge_result.json": "5027c31a948ada904b5463de3db2ec755d169930be949e6eda80dfc5f68282bc",
+    "experiments/exp_c050_infimum_extremal_result.json": "51f5ea2c4f887c4e33eafe48f3ca33b429bb33ec1499a4ee12c0df56cd5e49bc",
+    "experiments/exp_c051_cert_ladder_result.json": "2268a59a63e1909579d8ca4e4a8288ad29e81c6e8c5ea92c40c281bcd979bf23",
+    "experiments/exp_c052_bridge_statement_result.json": "f3a6774beae09fca5f07c8ea21d74558b624822c795c36ebf66ea7a668805045",
+    "experiments/exp_c053_terminal_verdict_result.json": "33d453f36402ed84d2619a279bb777bef201b283b23e4bceb8dc389f84b9a47f"
+  },
+  "steps": {
+    "CP-04a": {
+      "status": "SUPPORTED_AT_DECLARED_SCOPE",
+      "reason": "The old normalization is withdrawn. Corrected C042 intervals and the analytic majorant argument support only the declared continuity proof candidate, not positivity, density, or a matrix certificate."
+    },
+    "CP-08": {
+      "status": "INCOMPLETE",
+      "reason": "The numeric comparison does not verify that the cited theorem supplies the claimed positivity-island threshold under local conventions."
+    },
+    "CP-02": {
+      "status": "INCOMPLETE",
+      "reason": "The interval M4 expression remains conditional on the derivative majorants and their applicability to every assembled direction."
+    },
+    "CP-03": {
+      "status": "INCOMPLETE",
+      "reason": "C046 supplied an eigenvalue without assembling the matrix and checked log(n), not F(log(n)); validated-stage flags do not discharge those computations."
+    },
+    "CP-04b": {
+      "status": "SUPPORTED_AT_DECLARED_SCOPE",
+      "reason": "The weighted Fourier L4 norm identifies the norm of self-convolution. No Besov identification, regularity upgrade, or density theorem follows."
+    },
+    "CP-04c": {
+      "status": "INCOMPLETE",
+      "reason": "Unbounded origin-jet evaluation does not prove density in the actual induced norm with support and symmetry preserved."
+    },
+    "CP-06": {
+      "status": "REFUTED",
+      "reason": "A positive-type compactly supported real-even function need not be a real-even convolution square. Simple nonreal Fourier zeros also obstruct fixed-support H^s square density."
+    },
+    "CP-09": {
+      "status": "INCOMPLETE",
+      "reason": "Cancellation lacks a K-uniform derivative/tail estimate; critical-line positivity assumes RH; raw Gram eigenvalues are not L2-normalized infima."
+    },
+    "RH-CERT-LADDER": {
+      "status": "INCOMPLETE",
+      "reason": "The ladder does not compute validated matrix/eigensign enclosures; historical float margins and conditional budgets remain not certified."
+    },
+    "RH-LEAN-ELEMENTARY": {
+      "status": "INCOMPLETE",
+      "reason": "Lean proves algebraic implications on supplied scalars, not the five advertised support/Fourier/Simpson/Gram object-level statements."
+    },
+    "RH-TERMINAL-VERDICT": {
+      "status": "INCOMPLETE",
+      "reason": "The zero-infimum route barrier is not proved. The corrected square-family counterexample does not decide the continuum infimum or RH."
+    }
+  }
+}

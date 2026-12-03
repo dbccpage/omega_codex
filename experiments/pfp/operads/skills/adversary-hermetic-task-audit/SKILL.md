@@ -1,6 +1,6 @@
 ---
 name: adversary-hermetic-task-audit
-description: "Audit Adversary runs for hermetic task execution, no cross-task evidence borrowing, and input schema enforcement."
+description: "Audit Adversary runs and teamwork packages for hermetic task execution, zero evidence borrowing across tasks, and strict input schema enforcement."
 operad_source_colours: ["Code", "Audit"]
 operad_target_colour: "Receipt"
 operad_arity: 2

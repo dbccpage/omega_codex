@@ -54,6 +54,38 @@ def sha256(raw: bytes) -> str:
     return hashlib.sha256(raw).hexdigest()
 
 
+def _f2_manifest_paths(declaration: str) -> dict[str, str]:
+    """Resolve the two match-arm forms used by committed Rust recorders."""
+    match = re.fullmatch(
+        r'\s*let\s+(family|\(edition,\s*family\))\s*=\s*match\s+check\s*\{(.*?)'
+        r'_\s*=>\s*return None,\s*\};\s*Some\(format!\("([^"\\]+)"\)\)\s*',
+        declaration, re.DOTALL,
+    )
+    if match is None:
+        raise ValueError("Unsupported F2 manifest declaration")
+    binding, arms, template = match.groups()
+    versioned = binding != "family"
+    path_format = r"dag/v2/receipts/f2_replay_sources/(?:v(?:[0-9]+|\{edition\})/)?\{family\}\.json"
+    if not re.fullmatch(path_format, template) or versioned != ("{edition}" in template):
+        raise ValueError("Unsupported F2 manifest path template")
+    family = r'"(?P<family>[a-z0-9_]+)"'
+    value = r'\(\s*(?P<edition>[0-9]+),\s*' + family + r'\s*\)' if versioned else family
+    arm = re.compile(r'\s*"(?P<check>[^"\\]+)"\s*=>\s*' + value + r',\s*')
+    paths = {}
+    arms = arms.strip()
+    position = 0
+    while position < len(arms):
+        row = arm.match(arms, position)
+        if row is None or row["check"] in paths:
+            raise ValueError("Unsupported or repeated F2 manifest match arm")
+        path = template.replace("{family}", row["family"])
+        if versioned:
+            path = path.replace("{edition}", row["edition"])
+        paths[row["check"]] = path
+        position = row.end()
+    return paths
+
+
 class GitDagProjection:
     """Read one fixed Git tree without staged files, JSONL files or blob-body caches."""
 
@@ -336,19 +368,15 @@ class GitDagProjection:
                 if declaration is None:
                     self._f2_specs = ({}, set())
                 else:
-                    families = dict(re.findall(r'"([^"\\]+)"\s*=>\s*"([^"\\]+)"', declaration[1]))
-                    template = re.search(r'Some\(format!\("([^"\\]+)"\)\)', declaration[1])
+                    paths = _f2_manifest_paths(declaration[1])
                     body = re.search(r"pub fn bound_files\(.*?(?=pub fn expected_command)", source, re.DOTALL)
                     wiring = re.findall(r"for file in\s*\[(.*?)\]\s*\{", body[0], re.DOTALL) if body else []
-                    if not families or template is None or template[1].count("{family}") != 1 or len(wiring) != 1:
+                    if len(wiring) != 1:
                         raise ValueError("Cannot read the current F2 binding declaration from the recorder")
                     fixed_paths = set(re.findall(r'"([^"\\]+)"', wiring[0]))
                     if recorder not in fixed_paths:
                         raise ValueError("Current F2 recorder declaration does not bind itself")
-                    self._f2_specs = (
-                        {target: template[1].replace("{family}", family) for target, family in families.items()},
-                        fixed_paths,
-                    )
+                    self._f2_specs = (paths, fixed_paths)
         return self._f2_specs[0].get(check)
 
     @staticmethod

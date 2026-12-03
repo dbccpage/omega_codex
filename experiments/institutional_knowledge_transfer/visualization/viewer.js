@@ -175,9 +175,14 @@
     let href;
     if (/^https?:\/\//i.test(p)) href=p;
     else {
-      const archive = "atlas/archive/100_cognitive_warfare/";
-      const former = "atlas/sources/cognitive_warfare/";
-      const path = p.startsWith(former) ? archive + p.slice(former.length) : p;
+      const archive = "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/";
+      const moves = [
+        ["atlas/sources/cognitive_warfare/", archive],
+        ["atlas/archive/100_cognitive_warfare/", archive],
+        ["atlas/archive/100_lggr/", "atlas/archive/005_local_green_global_red_lggr/"]
+      ];
+      const move = moves.find(([prefix]) => p.startsWith(prefix));
+      const path = move ? move[1] + p.slice(move[0].length) : p;
       const owed = archive + "lean4_owed_OWE-8032/";
       const location = path.startsWith(owed) ? "dag/derivations/cw_migration/source/lean4_owed_OWE-8032/" + path.slice(owed.length) : path;
       href="../../../"+location.split("/").map(encodeURIComponent).join("/");

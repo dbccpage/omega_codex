@@ -1,0 +1,66 @@
+{
+  "id": "EXP-C049-BOAS-KAC-BRIDGE-REVIEWED",
+  "historical_result": "experiments/exp_c049_boas_kac_bridge_result.json",
+  "reviewed_status": "REAL_EVEN_FACTOR_CLAIM_REFUTED",
+  "claim_type": "EXPLICIT_COUNTEREXAMPLE_ARGUMENT_WITH_NUMERICAL_CHECK",
+  "authority_effect": "None",
+  "certificate_authority": false,
+  "packet": "RH-SQUARE-TO-SLICE",
+  "bridge_status": "OPEN",
+  "counterexample": {
+    "eps": "1/16",
+    "u": "1/2",
+    "F_support_half_width": 1.0,
+    "construction": "b=box_eps*box_eps*box_eps*box_eps; q=b(. - u/2)+2*b(. + u/2); F=q*tilde(q)",
+    "transform": "F_hat(z)=sinc(eps*z)^8*(5+4*cos(u*z))",
+    "simple_zero": "z=(pi+i*log(2))/u",
+    "exact_argument": "The second factor vanishes simply there; sinc(eps*z) has only real zeros. A compactly supported even-square factor would give an entire square with only even-multiplicity zeros, a contradiction.",
+    "numerical_zero_residual": 3.6739403974420594e-16,
+    "numerical_derivative_magnitude": 1.232573067347692,
+    "numerical_checks_are_not_the_proof": true
+  },
+  "retained_special_case_checks": [
+    {
+      "t": 0.1,
+      "hat_F": 1.993342215875837,
+      "hat_g_squared": 1.9933422158758372,
+      "abs_err": 2.220446049250313e-16
+    },
+    {
+      "t": 0.5,
+      "hat_F": 1.8387907765274412,
+      "hat_g_squared": 1.8387907765274412,
+      "abs_err": 0.0
+    },
+    {
+      "t": 1.0,
+      "hat_F": 1.4161468365471424,
+      "hat_g_squared": 1.4161468365471428,
+      "abs_err": 4.440892098500626e-16
+    },
+    {
+      "t": 2.0,
+      "hat_F": 0.413410905215903,
+      "hat_g_squared": 0.41341090521590307,
+      "abs_err": 5.551115123125783e-17
+    },
+    {
+      "t": 5.0,
+      "hat_F": 0.0735628611630581,
+      "hat_g_squared": 0.07356286116305812,
+      "abs_err": 1.3877787807814457e-17
+    },
+    {
+      "t": 10.0,
+      "hat_F": 0.00591917938186608,
+      "hat_g_squared": 0.00591917938186608,
+      "abs_err": 0.0
+    }
+  ],
+  "withdrawal": "Positive type and evenness of F do not imply an entire real-even square root. A general autocorrelation factor can be non-even or complex; its transfer into this estate's even-generator class is not supplied.",
+  "remaining_obligations": [
+    "Specify the target factor class",
+    "prove a support-preserving approximation in the actual class and norm",
+    "do not infer density from special factorizable fixtures"
+  ]
+}

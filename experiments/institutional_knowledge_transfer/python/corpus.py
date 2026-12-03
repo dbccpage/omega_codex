@@ -6,7 +6,7 @@ import re
 
 OUT = Path(__file__).resolve().parents[1]
 ROOT = OUT.parents[1]
-ARCHIVE = ROOT / "atlas/archive/100_cognitive_warfare"
+ARCHIVE = ROOT / "atlas/archive/004_cognitive_warfare_and_limits_of_knowing"
 APP = OUT / "audit/applications"
 BOUND = OUT / "audit/protocol/Bound.md"
 

@@ -1,0 +1,269 @@
+# OMEGA-RESEARCH-INTEGRITY-1 — complete remediation ledger
+# AuthorityEffect: None
+# Sources: RHYPO review_20260807_000 (Parts 1 + Cycles 2–40), PR #1980, operator D rewrite
+# Immutable historical statements are NOT rewritten; this ledger is the current assessment overlay.
+
+schema_version: 1
+packet_id: OMEGA-RESEARCH-INTEGRITY-1
+updated: "2026-09-06"
+
+defects:
+  - id: DEF-PR204-PANEL-SEARCH
+    cycles: [C010, C016, C017, C018, C019, C020, C021, C022, C023, C025, C031, C032, C033]
+    class: exhausted_search_reported_as_success
+    status: ACCEPTED_IMPLEMENTATION_REPAIRED_HISTORICAL_OUTPUTS_NOT_REVALIDATED
+    summary: >
+      Bounded panel searches could report infeasible ceilings as found; rounded
+      even midpoints could stall. Checked finite-grid scheduling now returns
+      only a feasible result or names EXHAUSTED/INFEASIBLE. These repairs do not
+      validate the analytic error budgets or retroactively replay old outputs.
+    permanent_fixture: tests/test_panel_search.py
+
+  - id: DEF-PR204-ZERO-COUNT
+    cycles: [C006, C011]
+    class: requested_population_differs_from_computed
+    status: ACCEPTED_IMPLEMENTATION_REPAIRED
+    summary: >
+      zero_side formerly accepted counts beyond its 40/50 stored zeros or negative
+      slicing counts while reporting the requested count. Exact integer bounds
+      are now enforced; the respective historical defaults are unchanged.
+    permanent_fixture: tests/test_panel_search.py
+
+  - id: DEF-C001-SUPPORT-TRUNC
+    cycles: [C001]
+    class: carrier_corruption
+    status: ACCEPTED_INVALID
+    summary: >
+      Convolution F=g*g sampled only on [-L,L] while supp g subset [-L,L] implies
+      supp F subset [-2L,2L]. Pole terms from truncated grid wrong; green replay of wrong object.
+    omega_invariant: support_transport_law
+    permanent_fixture: test_support_transport_and_product_identity
+    ledger_tag: INVALID_IMPLEMENTATION_SUPPORT_TRUNCATION
+
+  - id: DEF-C002-C003-INHERIT
+    cycles: [C002, C003]
+    class: carrier_corruption
+    status: ACCEPTED_INVALID
+    summary: >
+      Inherit C001 truncation / broken convolution window; C003 also breaks phi>=0 invariant
+      for intended F=g*g.
+    omega_invariant: support_transport_law
+    permanent_fixture: test_support_transport_and_product_identity
+    depends_on: [DEF-C001-SUPPORT-TRUNC]
+
+  - id: DEF-C004-COMMUTING-REP
+    cycles: [C004]
+    class: diagnostic_success
+    status: ACCEPTED_GOOD
+    summary: >
+      Dual representation (F-grid vs |hat g|^2) catches C003 defect; replay agreement weaker
+      than commuting-representation agreement.
+    omega_invariant: required_commuting_identities
+    permanent_fixture: test_commuting_representation_required
+
+  - id: DEF-C005-TRUST-BASELINE
+    cycles: [C005]
+    class: model_repair
+    status: ACCEPTED_CREDIBLE_EXPERIMENTAL
+    summary: Recipe A with L_g=log N / 2; first meaningful finite model after support repair.
+    omega_invariant: carrier_definition_hash
+    permanent_fixture: null
+
+  - id: DEF-C006-SOURCE-RESULT-FORK
+    cycles: [C006]
+    class: provenance
+    status: ACCEPTED_PROVENANCE_BROKEN
+    summary: >
+      Source parameters (ng,T,nt) differ from stored result; residual-floor refusal good;
+      artifact pair broken.
+    omega_invariant: producer_hash_binding
+    permanent_fixture: test_raw_receipt_immutable_and_bound
+
+  - id: DEF-C007-ALGORITHM-FORK
+    cycles: [C007]
+    class: provenance
+    status: ACCEPTED_PROVENANCE_BROKEN
+    summary: >
+      Attached source and JSON implement different algorithms; C008 depends on JSON keys
+      source does not emit. Sequential replay of C002–C010 corpus impossible as shipped.
+    omega_invariant: producer_hash_binding
+    permanent_fixture: test_downstream_requires_matching_producer_hash
+
+  - id: DEF-C018-SEMANTIC-MISMATCH
+    cycles: [C018]
+    class: provenance
+    status: ACCEPTED_PROVENANCE_BROKEN
+    summary: Analytic F formula appears sound; receipt patched independently of source chain.
+    omega_invariant: producer_hash_binding
+    permanent_fixture: test_raw_receipt_immutable_and_bound
+
+  - id: DEF-C021-BOUNDED-SEARCH-SENTINEL
+    cycles: [C021]
+    class: search_sum_type
+    status: ACCEPTED_ALGORITHM_BUG
+    summary: >
+      Bounded-search / sentinel bug: search ceiling masqueraded as found solution;
+      source/result disagreement.
+    omega_invariant: typed_search_terminals
+    permanent_fixture: test_search_ceiling_is_not_found
+
+  - id: DEF-C025-C026-C030-M4-BELOW-TRUE
+    cycles: [C025, C026, C030, C031, C032, C033]
+    class: invalid_numerical_promotion
+    status: ACCEPTED_PREMISE_FALSE
+    summary: >
+      Sampled M4_declared (1.25 * FD max) can be strictly below |f^(4)| at endpoints;
+      Path-B margins conditional on false supremum premise.
+    omega_invariant: majorant_must_dominate
+    permanent_fixture: test_m4_sampled_is_not_supremum
+    related_tests: [test_path_b_no_false_certificate_keys]
+
+  - id: DEF-C029-WRONG-TOPOLOGY
+    cycles: [C029]
+    class: topology_substitution
+    status: ACCEPTED_INVALID_CLAIM_SUPPORT
+    summary: >
+      Density experiment performed in wrong topology; positive test target not a valid C2
+      density witness for the claimed obligation.
+    omega_invariant: topology_matches_obligation
+    permanent_fixture: test_topology_obligation_mismatch_refused
+
+  - id: DEF-C030-C035-ORIGIN-JET
+    cycles: [C030, C035, C040]
+    class: model_inclusion
+    status: ACCEPTED_REFUTED_AS_STATED
+    summary: >
+      Origin Recipe A span not C2-dense in full G_N; jet lock s''(0)=-(3/h^2)s(0);
+      CX_ORIGIN_JET_C2 with fixture g_star(0)=1, g_star''(0)=0.
+    omega_invariant: density_requires_topology_and_jet
+    permanent_fixture: test_origin_jet_blocks_c2_density_claim
+    claim_id: SL-02a-origin
+
+  - id: DEF-C037-CARRIER-MISMATCH
+    cycles: [C037]
+    class: carrier_substitution
+    status: ACCEPTED_INVALID_EXPERIMENT_DESIGN
+    summary: >
+      Nesting tested on one basis family while Gram assembled on another (carrier mismatch).
+    omega_invariant: carrier_id_stable_across_test_and_eval
+    permanent_fixture: test_carrier_id_must_match_test_and_eval
+
+  - id: DEF-WEIL-LINEAR-AS-QUADRATIC
+    cycles: [foundational_note]
+    class: operator_type_error
+    status: ACCEPTED_INVALID_PROMOTION
+    summary: >
+      Linearly parameterized F_c incorrectly promoted to quadratic Gram form.
+    omega_invariant: operator_type_quadratic_requires_bilinear_structure
+    permanent_fixture: test_linear_object_not_quadratic_form
+
+  - id: DEF-SL01-C009-C020-DIGAMMA-BOUNDS
+    cycles: [C009, C020, SL-01]
+    class: unvalidated_majorant
+    status: ACCEPTED_NEEDS_REPAIR_OR_DOWNGRADE
+    summary: >
+      Digamma derivative / asymptotic envelopes partially sampled with safety factors;
+      misnamed rigorous a priori in places.
+    omega_invariant: majorant_validation_declared
+    permanent_fixture: test_unvalidated_majorant_not_certificate
+
+  - id: DEF-SQUARE-VS-SLICE
+    cycles: [C034, C035, C039, C040]
+    class: class_identity
+    status: ACCEPTED_OPEN_BRIDGE
+    summary: >
+      A_N^square vs A_N^slice dual naming required; Gram positivity not exact Weil on
+      support width without square-to-slice bridge.
+    omega_invariant: class_id_explicit
+    permanent_fixture: test_square_not_silently_slice
+    open_id: A_N_SQUARE_TO_SLICE_BRIDGE
+
+  - id: DEF-FORMULA-VS-EVAL-EXACT
+    cycles: [C017, C018, C040]
+    class: terminology
+    status: ACCEPTED_GOVERNANCE
+    summary: Closed-form poles/F are formula-exact + float evaluation, not exact arithmetic certs.
+    omega_invariant: evaluation_exactness_declared
+    permanent_fixture: test_path_b_no_false_certificate_keys
+
+  - id: DEF-EIG-WITHOUT-NORMALIZATION
+    cycles: [multiple]
+    class: normalization
+    status: ACCEPTED_GOVERNANCE
+    summary: >
+      Raw coefficient-matrix eigenvalues must not be promoted as basis-invariant without
+      declared mass/norm form (generalized eigenproblem).
+    omega_invariant: normalization_declared_for_eigenclaims
+    permanent_fixture: test_eigenvalue_requires_normalization
+
+  - id: DEF-TERMINOLOGY-MIGRATION
+    cycles: [PR1975, C040]
+    class: adjective_drift
+    status: ACCEPTED_PARTIAL_REPAIR
+    summary: >
+      Substring CERT->REPLAY migrations corrupted titles; live spine still drifts vs ledger.
+    omega_invariant: ledger_authoritative_summaries
+    permanent_fixture: test_path_b_no_false_certificate_keys
+
+  - id: DEF-HISTORICAL-OVERLAY
+    cycles: [all]
+    class: authority_hygiene
+    status: ACCEPTED_REQUIREMENT
+    summary: >
+      Immutable past statements need generated current-state overlay (retractions,
+      supersessions, blocked deps) — not manual rewrite of history.
+    omega_invariant: claim_state_overlay
+    permanent_fixture: test_claim_graph_has_current_overlay
+
+  - id: DEF-RH-STOP-SOCIAL
+    cycles: [C040]
+    class: authority
+    status: ACCEPTED_REQUIREMENT
+    summary: RH_STOP was prose-only; must fail closed before derivation execution.
+    omega_invariant: executable_authority
+    permanent_fixture: test_authority_gate_blocks_derivation_under_stop
+
+  - id: DEF-INVENTORY-DRIFT
+    cycles: [state]
+    class: inventory
+    status: ACCEPTED_FIXED_IN_STATE
+    summary: Night state said 36 experiments; on-disk scripts/results are 35/35.
+    omega_invariant: inventory_integrity
+    permanent_fixture: test_experiment_inventory_35
+
+  - id: DEF-LEGACY-ENTRYPOINTS-ROUTED
+    cycles: [C040, state]
+    class: authority
+    status: ACCEPTED_FIXED_IN_STATE
+    summary: >
+      Legacy direct experiment entrypoints (python experiments/exp_*.py) are routed
+      through rh_execute.py by source guards. The prior label-only test did not
+      establish this; current STOP/Active probes execute every inventoried entrypoint.
+      Cooperative execution routing is not a sandbox against arbitrary Python.
+    omega_invariant: executable_authority
+    permanent_fixture: test_legacy_entrypoints_are_routed_through_the_gate
+
+  - id: DEF-PR204-UNSUPPORTED-CAMPAIGN-PROMOTIONS
+    cycles: [C044, C045, C046, C047, C048, C049, C050, C051, C052, C053]
+    class: mathematical_payload_not_established_by_flags
+    status: ACCEPTED_WITHDRAWN_AND_SCOPED
+    summary: >
+      Historical flags promoted an uncomputed matrix, unproved tail uniformity,
+      and a false real-even factorization to completed work. Raw outputs are
+      retained; hash-bound assessments and separate reviewed replays supersede
+      their mathematical reading. No whole-program terminal is established.
+    omega_invariant: review_assessments_veto_unsupported_completion
+    permanent_fixture: test_every_assessment_is_consumed_without_replacing_original_requirements
+
+# Omega failure classes extracted (reusable)
+omega_failure_classes:
+  - false_semantic_replay
+  - provenance_corruption
+  - topology_substitution
+  - carrier_substitution
+  - normalization_dependence
+  - invalid_numerical_promotion
+  - stale_theorem_authority
+  - uncontrolled_autonomous_continuation
+  - search_ceiling_as_found
+  - operator_type_confusion

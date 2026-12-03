@@ -5,8 +5,6 @@
 //!
 //! Zero floating-point operations (binary32/binary64) anywhere in this module.
 
-use std::collections::BTreeSet;
-
 use num_bigint::BigInt;
 use num_integer::Integer;
 use num_rational::BigRational;
@@ -145,6 +143,7 @@ fn parse_canonical_rat(num_str: &str, den_str: &str, field: &str) -> Result<BigR
 
 /// Exact rational number serialized as integer strings `(num, den)` with `den > 0`.
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct ExactRat {
     pub num: String,
     pub den: String,
@@ -189,6 +188,7 @@ impl ExactRat {
 
 /// Exact rational closed interval `[lo, hi]` serialized as integer strings.
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct RatInterval {
     pub lo_num: String,
     pub lo_den: String,
@@ -235,6 +235,7 @@ impl RatInterval {
 
 /// Exact `k`-dimensional closed rational box.
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct RatBox {
     pub bounds: Vec<RatInterval>,
 }
@@ -304,7 +305,7 @@ impl WitnessTag {
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
-#[serde(tag = "kind")]
+#[serde(tag = "kind", deny_unknown_fields)]
 pub enum CertWitness {
     Bipartite6Clique {
         label_count: usize,
@@ -329,6 +330,7 @@ pub enum CertWitness {
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub enum CoverNode {
     Leaf {
         box_bounds: Vec<RatInterval>,
@@ -379,6 +381,7 @@ impl CoverNode {
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct ExactCoverTreeV1 {
     pub schema: String,
     pub dimension: usize,
@@ -390,12 +393,22 @@ pub struct ExactCoverTreeV1 {
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub enum CoverReceiptScope {
+    PartitionAndSuppliedWitnessData,
+}
+
+/// Records the partition and checks on the supplied witness data. The margins
+/// are declarations. Ray-cover completeness and residual bounds require a
+/// separate replay against the leaf's parameter box.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct CoverReceipt {
+    pub scope: CoverReceiptScope,
     pub schema: String,
     pub dimension: usize,
     pub leaf_count: usize,
     pub total_volume: ExactRat,
-    pub observed_min_margin: ExactRat,
+    pub minimum_declared_leaf_margin: ExactRat,
     pub sha256_manifest: String,
 }
 
@@ -531,7 +544,10 @@ fn hash_node(hasher: &mut Sha256, node: &CoverNode, dimension: usize) -> Result<
     }
 }
 
-/// Verify all fail-closed invariants of an [`ExactCoverTreeV1`] certificate.
+/// Check the exact partition, declared margins, manifest, and witness payloads.
+/// Clique checks apply to the supplied labels. Residual summaries are text.
+/// A geometric exclusion additionally requires evidence linking each payload
+/// and margin to the entire corresponding leaf.
 pub fn verify_cover_tree(cert: &ExactCoverTreeV1) -> Result<CoverReceipt, CoverError> {
     if cert.schema != SCHEMA_EXACT_COVER_TREE_V1 {
         return Err(CoverError::InvalidSchema(cert.schema.clone()));
@@ -561,7 +577,7 @@ pub fn verify_cover_tree(cert: &ExactCoverTreeV1) -> Result<CoverReceipt, CoverE
     }
 
     let mut leaves: Vec<Vec<(BigRational, BigRational)>> = Vec::new();
-    let mut observed_min_margin: Option<BigRational> = None;
+    let mut minimum_declared_leaf_margin: Option<BigRational> = None;
 
     verify_node(
         &cert.tree,
@@ -569,7 +585,7 @@ pub fn verify_cover_tree(cert: &ExactCoverTreeV1) -> Result<CoverReceipt, CoverE
         cert.dimension,
         &declared_min_margin,
         &mut leaves,
-        &mut observed_min_margin,
+        &mut minimum_declared_leaf_margin,
     )?;
 
     if leaves.is_empty() {
@@ -604,13 +620,14 @@ pub fn verify_cover_tree(cert: &ExactCoverTreeV1) -> Result<CoverReceipt, CoverE
         });
     }
 
-    let min_m = observed_min_margin.expect("non-empty tree must yield min margin");
+    let min_m = minimum_declared_leaf_margin.expect("non-empty tree must yield min margin");
     Ok(CoverReceipt {
+        scope: CoverReceiptScope::PartitionAndSuppliedWitnessData,
         schema: cert.schema.clone(),
         dimension: cert.dimension,
         leaf_count: leaves.len(),
         total_volume: ExactRat::from_big_rational(&actual_vol),
-        observed_min_margin: ExactRat::from_big_rational(&min_m),
+        minimum_declared_leaf_margin: ExactRat::from_big_rational(&min_m),
         sha256_manifest: computed_sha,
     })
 }
@@ -621,7 +638,7 @@ fn verify_node(
     dimension: usize,
     declared_min_margin: &BigRational,
     leaves: &mut Vec<Vec<(BigRational, BigRational)>>,
-    observed_min_margin: &mut Option<BigRational>,
+    minimum_declared_leaf_margin: &mut Option<BigRational>,
 ) -> Result<(), CoverError> {
     match node {
         CoverNode::Leaf {
@@ -660,9 +677,9 @@ fn verify_node(
 
             verify_leaf_witness(*tag, witness, &actual_box, &m)?;
 
-            match observed_min_margin {
+            match minimum_declared_leaf_margin {
                 Some(cur) if &m < cur => *cur = m,
-                None => *observed_min_margin = Some(m),
+                None => *minimum_declared_leaf_margin = Some(m),
                 _ => {}
             }
             leaves.push(actual_box);
@@ -706,7 +723,7 @@ fn verify_node(
                 dimension,
                 declared_min_margin,
                 leaves,
-                observed_min_margin,
+                minimum_declared_leaf_margin,
             )?;
             verify_node(
                 right,
@@ -714,7 +731,7 @@ fn verify_node(
                 dimension,
                 declared_min_margin,
                 leaves,
-                observed_min_margin,
+                minimum_declared_leaf_margin,
             )?;
             Ok(())
         }
@@ -1055,125 +1072,65 @@ pub fn verify_third_basis_6_clique_exclusion(
             }
         }
     }
-    let cliques = enumerate_6_cliques(m, &ortho_adj);
-    if !cliques.is_empty() {
+    if any_six_clique(&(0..m).collect::<Vec<_>>(), &ortho_adj, &mut Vec::new(), &mut |_| true) {
         return Err(CoverError::ThirdBasis6CliqueFound);
     }
     Ok(())
 }
 
-pub fn enumerate_6_cliques(m: usize, adj: &[Vec<bool>]) -> Vec<[usize; 6]> {
-    let mut out = Vec::new();
-    if m < 6 {
-        return out;
+/// Visit complete cliques in increasing vertex order and stop at the first match.
+/// Each recursive candidate is adjacent to every vertex already chosen.
+fn any_six_clique(
+    candidates: &[usize],
+    adjacent: &[Vec<bool>],
+    chosen: &mut Vec<usize>,
+    accept: &mut impl FnMut(&[usize]) -> bool,
+) -> bool {
+    let needed = 6 - chosen.len();
+    if needed == 0 {
+        return accept(chosen);
     }
-    let eligible: Vec<bool> = (0..m)
-        .map(|u| adj[u].iter().filter(|&&e| e).count() >= 5)
-        .collect();
-    let mut cur = [0usize; 6];
-    for v0 in 0..m {
-        if !eligible[v0] {
-            continue;
+    for (i, &vertex) in candidates.iter().enumerate() {
+        if candidates.len() - i < needed {
+            break;
         }
-        cur[0] = v0;
-        let cands1: Vec<usize> = ((v0 + 1)..m)
-            .filter(|&v| eligible[v] && adj[v0][v])
-            .collect();
-        if cands1.len() < 5 {
-            continue;
-        }
-        for (i1, &v1) in cands1.iter().enumerate() {
-            cur[1] = v1;
-            let cands2: Vec<usize> = cands1[(i1 + 1)..]
-                .iter()
-                .copied()
-                .filter(|&v| adj[v1][v])
-                .collect();
-            if cands2.len() < 4 {
-                continue;
-            }
-            for (i2, &v2) in cands2.iter().enumerate() {
-                cur[2] = v2;
-                let cands3: Vec<usize> = cands2[(i2 + 1)..]
-                    .iter()
-                    .copied()
-                    .filter(|&v| adj[v2][v])
-                    .collect();
-                if cands3.len() < 3 {
-                    continue;
-                }
-                for (i3, &v3) in cands3.iter().enumerate() {
-                    cur[3] = v3;
-                    let cands4: Vec<usize> = cands3[(i3 + 1)..]
-                        .iter()
-                        .copied()
-                        .filter(|&v| adj[v3][v])
-                        .collect();
-                    if cands4.len() < 2 {
-                        continue;
-                    }
-                    for (i4, &v4) in cands4.iter().enumerate() {
-                        cur[4] = v4;
-                        for &v5 in &cands4[(i4 + 1)..] {
-                            if adj[v4][v5] {
-                                cur[5] = v5;
-                                out.push(cur);
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    }
-    out
-}
-
-pub fn has_bipartite_6_clique(m: usize, ortho_adj: &[Vec<bool>], unb_adj: &[Vec<bool>]) -> bool {
-    if m < 12 {
-        return false;
-    }
-    // Filter vertices that can participate in a 6-clique with >= 6 unbiased cross-neighbors.
-    let active: Vec<bool> = (0..m)
-        .map(|u| {
-            ortho_adj[u].iter().filter(|&&e| e).count() >= 5
-                && unb_adj[u].iter().filter(|&&e| e).count() >= 6
-        })
-        .collect();
-    let mut masked_ortho = vec![vec![false; m]; m];
-    for i in 0..m {
-        if !active[i] {
-            continue;
-        }
-        for j in (i + 1)..m {
-            if active[j] && ortho_adj[i][j] {
-                masked_ortho[i][j] = true;
-                masked_ortho[j][i] = true;
-            }
-        }
-    }
-    let cliques = enumerate_6_cliques(m, &masked_ortho);
-    if cliques.len() < 2 {
-        return false;
-    }
-    let mut clique_sets: Vec<BTreeSet<usize>> = Vec::with_capacity(cliques.len());
-    for c in &cliques {
-        clique_sets.push(c.iter().copied().collect());
-    }
-    for i in 0..cliques.len() {
-        for j in (i + 1)..cliques.len() {
-            // Disjointness + all 36 cross edges in unb_adj
-            if cliques[i].iter().any(|u| clique_sets[j].contains(u)) {
-                continue;
-            }
-            if cliques[i]
-                .iter()
-                .all(|&u| cliques[j].iter().all(|&v| unb_adj[u][v]))
-            {
-                return true;
-            }
+        let next: Vec<_> = candidates[i + 1..].iter().copied()
+            .filter(|&other| adjacent[vertex][other]).collect();
+        chosen.push(vertex);
+        let found = any_six_clique(&next, adjacent, chosen, accept);
+        chosen.pop();
+        if found {
+            return true;
         }
     }
     false
+}
+
+// The search collects candidate cliques. Certificate replay uses the
+// short-circuiting traversal directly so dense graphs need no collection.
+pub(crate) fn enumerate_6_cliques(m: usize, adjacent: &[Vec<bool>]) -> Vec<[usize; 6]> {
+    let mut cliques = Vec::new();
+    any_six_clique(&(0..m).collect::<Vec<_>>(), adjacent, &mut Vec::new(), &mut |chosen| {
+        cliques.push(chosen.try_into().expect("complete six-clique"));
+        false
+    });
+    cliques
+}
+
+fn has_bipartite_6_clique(m: usize, ortho_adj: &[Vec<bool>], unb_adj: &[Vec<bool>]) -> bool {
+    if m < 12 {
+        return false;
+    }
+    let candidates: Vec<_> = (0..m).filter(|&u| {
+        ortho_adj[u].iter().filter(|&&edge| edge).count() >= 5
+            && unb_adj[u].iter().filter(|&&edge| edge).count() >= 6
+    }).collect();
+    any_six_clique(&candidates, ortho_adj, &mut Vec::new(), &mut |first| {
+        // The unbiased adjacency has no self-loops, so these neighbors are disjoint from first.
+        let partners: Vec<_> = candidates.iter().copied()
+            .filter(|&v| first.iter().all(|&u| unb_adj[u][v])).collect();
+        any_six_clique(&partners, ortho_adj, &mut Vec::new(), &mut |_| true)
+    })
 }
 
 fn box_volume(bounds: &[(BigRational, BigRational)]) -> BigRational {
@@ -1282,13 +1239,35 @@ mod tests {
         let cert = build_valid_2d_cover();
         let receipt = verify_cover_tree(&cert).unwrap();
         assert_eq!(receipt.leaf_count, 2);
+        assert_eq!(serde_json::to_value(&receipt).unwrap()["scope"], "PartitionAndSuppliedWitnessData");
         assert_eq!(receipt.total_volume, ExactRat::from_i64(1, 1).unwrap());
-        assert_eq!(receipt.observed_min_margin, ExactRat::from_i64(1, 500).unwrap());
+        assert_eq!(receipt.minimum_declared_leaf_margin, ExactRat::from_i64(1, 500).unwrap());
 
         let json = cert.to_json_pretty().unwrap();
         let parsed = ExactCoverTreeV1::from_json(&json).unwrap();
         let receipt2 = verify_cover_tree(&parsed).unwrap();
         assert_eq!(receipt, receipt2);
+    }
+
+    #[test]
+    fn documented_partition_roundtrips_through_the_verifier() {
+        let (_, example) = include_str!("../DESIGN.md").split_once("```json\n").unwrap();
+        let (json, _) = example.split_once("\n```").unwrap();
+        let cert = ExactCoverTreeV1::from_json(json).unwrap();
+        assert_eq!(verify_cover_tree(&cert).unwrap().leaf_count, 1);
+    }
+
+    #[test]
+    fn extra_witness_fields_cannot_disappear_before_manifest_verification() {
+        let mut json = serde_json::to_value(build_valid_2d_cover()).unwrap();
+        json["tree"]["Split"]["right"]["Leaf"]["witness"]["verified_margin"] = true.into();
+        assert!(ExactCoverTreeV1::from_json(&json.to_string()).is_err());
+    }
+
+    #[test]
+    fn dense_label_graph_finds_a_pair_without_collecting_all_cliques() {
+        let graph: Vec<Vec<_>> = (0..48).map(|u| (0..48).map(|v| u != v).collect()).collect();
+        assert!(has_bipartite_6_clique(graph.len(), &graph, &graph));
     }
 
     #[test]
@@ -1879,7 +1858,6 @@ mod tests {
             Err(CoverError::NonCanonicalRational { .. })
         ));
     }
-
     #[test]
     fn triangle_exterior_replay_positive_and_forged_negative_controls() {
         // Forged TriangleExterior overlapping Omega_FT:

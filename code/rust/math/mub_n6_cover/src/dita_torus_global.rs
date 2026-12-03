@@ -1998,7 +1998,7 @@ pub fn verify_dita_torus_tile_slice(
         quartet_clique_count,
         max_labels_per_leaf,
         total_labels,
-        observed_min_margin: receipt.observed_min_margin.clone(),
+        observed_min_margin: receipt.minimum_declared_leaf_margin.clone(),
         sha256_manifest: receipt.sha256_manifest.clone(),
         cover_receipt: receipt,
     })

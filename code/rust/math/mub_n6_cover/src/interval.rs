@@ -85,7 +85,7 @@ pub fn parse_decimal_rational(raw: &str) -> Result<BigRational, String> {
             .map_err(|e| format!("invalid exponent {e_raw:?}: {e}"))?,
         None => 0,
     };
-    if exp.abs() > 10_000 {
+    if exp.unsigned_abs() > 10_000 {
         return Err(format!("decimal exponent {exp} exceeds 10000 budget"));
     }
 
@@ -123,7 +123,7 @@ pub fn parse_decimal_rational(raw: &str) -> Result<BigRational, String> {
     let net_exp = exp
         .checked_sub(frac_len)
         .ok_or_else(|| "exponent underflow".to_string())?;
-    if net_exp.abs() > 10_000 {
+    if net_exp.unsigned_abs() > 10_000 {
         return Err(format!("net decimal exponent {net_exp} exceeds 10000 budget"));
     }
 
@@ -1048,7 +1048,12 @@ impl ScaleR {
 
     #[inline]
     pub fn exact_mid(self) -> Self {
-        let k = self.lo.add_val(self.hi).floor_div_2();
+        // For like signs the width fits, even when the endpoint sum overflows.
+        let k = if self.lo.neg == self.hi.neg {
+            self.lo.add_val(self.hi.sub_val(self.lo).floor_div_2())
+        } else {
+            self.lo.add_val(self.hi).floor_div_2()
+        };
         Self { lo: k, hi: k }
     }
 
@@ -1877,6 +1882,28 @@ mod tests {
 
     fn rat(n: i64, d: i64) -> BigRational {
         BigRational::new(BigInt::from(n), BigInt::from(d))
+    }
+
+    #[test]
+    fn midpoint_handles_full_width_and_rounds_down_to_the_grid() {
+        let max = I256::from_u256(U256::MAX);
+        let one = I256::from_u256(U256::ONE);
+        let near_max = max.sub_val(one);
+        for (lo, hi, expected) in [
+            (near_max, max, near_max),
+            (max.neg_val(), near_max.neg_val(), max.neg_val()),
+            (max.neg_val(), max, I256::ZERO),
+            (max, max, max),
+        ] {
+            assert_eq!(ScaleR::from_raw(lo, hi).exact_mid(), ScaleR::from_raw(expected, expected));
+        }
+    }
+
+    #[test]
+    fn decimal_exponent_outside_budget_returns_an_error() {
+        for input in ["1e-2147483648", "1e2147483647", "0.1e-10000"] {
+            assert!(parse_decimal_rational(input).is_err(), "{input}");
+        }
     }
 
     #[test]

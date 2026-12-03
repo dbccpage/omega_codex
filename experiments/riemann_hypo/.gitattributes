@@ -1,0 +1,4 @@
+# Keep imported source and evidence bytes independent of checkout line endings.
+code/python/** -text -whitespace
+lean4/** -text -whitespace
+docs/** -text -whitespace

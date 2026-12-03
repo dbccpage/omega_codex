@@ -109,7 +109,7 @@ def main():
         for p in dict.fromkeys(canonical.values()):
             build(p)
         # SourceAudit also imports two standalone archived, core-only modules.
-        archive_root = ROOT / "atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction"
+        archive_root = ROOT / "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/120_institutions_shared_warrant_and_suppression_of_correction"
         for p in [archive_root / "lean/InstitutionalCorrection.lean",
                   archive_root / "editions/0.2/lean4/SuppressionEdition.lean"]:
             run([args.lean, "-R", p.parent, "-o", lib / (p.stem + ".olean"), p], env=env)

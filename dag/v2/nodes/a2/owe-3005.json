@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "fd685c7f9b1bb51145fb3cefffb2c250ef45ef5e3ceec4059bc38de554c6de51",
+      "content_sha256": "9c6785196d06b9cacb8f11c52bfb304095ea2200a79931b4a33e827ebc240ac1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16304. Recovered claim (high value): d = 3 over Z[omega]: 4 mutually unbiased bases (12 stabilizer states) with |<u|v>|^2 = 1/3 across bases. Overlaps are exact: |sum_j omega^delta_j|^2 = a^2 - ab + b^2 with a = c0 - c2, b = c1 - c2. The discrete Wigner function (phase-point operators) is nonnegative on stabilizer states and on lines, Born = 3 sum W_rho W_E, it is Fourier covariant, and the magic state (1,1,-1) has W(0,0) = -1/9 and negativity 4/9. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_python-0.map.json as qm_python-0/qutrit-mubs-and-wigner; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7d4cf1f5694d9962ee381ff5a32ba5fdeec07d4e6526d53aeaacf50841b2a72c",

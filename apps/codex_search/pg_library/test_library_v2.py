@@ -1,4 +1,4 @@
-"""Line windows for omega_library_v2. No database."""
+"""Line windows for omega_library. No database."""
 
 import unittest
 

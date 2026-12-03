@@ -218,11 +218,9 @@ impl ComplexMatrix6 {
     /// Maximum deviation of `|H_{jk}|^2 - 1` across all 36 entries (outward enclosure of `max | |H_{jk}|^2 - 1 |`).
     pub fn unit_modulus_defect(&self) -> ScaleR {
         let mut max_dev = ScaleR::ZERO;
-        for j in 0..6 {
-            for k in 0..6 {
-                let dev = (self.entries[j][k].norm_sq() - ScaleR::ONE).abs();
-                max_dev = ScaleR::from_raw(max_dev.lo.max(dev.lo), max_dev.hi.max(dev.hi));
-            }
+        for entry in self.entries.iter().flatten() {
+            let dev = (entry.norm_sq() - ScaleR::ONE).abs();
+            max_dev = ScaleR::from_raw(max_dev.lo.max(dev.lo), max_dev.hi.max(dev.hi));
         }
         max_dev
     }
@@ -504,22 +502,31 @@ impl EisensteinMatrix6 {
 
     /// Exact `BigInt` version of `corner_r_invariant` (zero overflow risk for arbitrary inputs).
     pub fn corner_r_invariant_bigint(&self, rows: [usize; 3], cols: [usize; 3]) -> BigInt {
-        let e: [[Eisenstein; 3]; 3] = std::array::from_fn(|a| {
-            std::array::from_fn(|b| self.entries[rows[a]][cols[b]])
-        });
-        let mut s = Eisenstein::ZERO;
-        let mut t = Eisenstein::ZERO;
-        let mut r = Eisenstein::ZERO;
-        for ((&e0, &e1), &e2) in e[0].iter().zip(e[1].iter()).zip(e[2].iter()) {
-            s = s.sub(e1.mul(e0.conj()));
-            t = t.sub(e2.mul(e0.conj()));
-            r = r.sub(e2.mul(e1.conj()));
-        }
-        let x = BigInt::from(s.norm_sq());
-        let y = BigInt::from(t.norm_sq());
-        let z = BigInt::from(r.norm_sq());
+        // Each pair (a, b) denotes a + b*w, where w^2 = -1 - w.
+        let gram = |i: usize, j: usize| {
+            let mut a = BigInt::from(0);
+            let mut b = BigInt::from(0);
+            for &col in &cols {
+                let u = self.entries[rows[i]][col];
+                let v = self.entries[rows[j]][col];
+                let (ua, ub) = (BigInt::from(u.a), BigInt::from(u.b));
+                let (va, vb) = (BigInt::from(v.a), BigInt::from(v.b));
+                // Subtract u * conj(v), promoting before the first product.
+                a -= &ua * (&va - &vb) + &ub * &vb;
+                b -= &ub * &va - &ua * &vb;
+            }
+            (a, b)
+        };
+        let norm_sq = |(a, b): &(BigInt, BigInt)| a * a - a * b + b * b;
+        let s = gram(1, 0);
+        let t = gram(2, 0);
+        let r = gram(2, 1);
+        let (x, y, z) = (norm_sq(&s), norm_sq(&t), norm_sq(&r));
         let p = &x + &y + &z;
-        let j = BigInt::from(s.mul(r).mul(t.conj()).two_re());
+        let sr_a = &s.0 * &r.0 - &s.1 * &r.1;
+        let sr_b = &s.0 * &r.1 + &s.1 * (&r.0 - &r.1);
+        // Twice the real inner product of s*r with t.
+        let j = sr_a * (2 * &t.0 - &t.1) + sr_b * (2 * &t.1 - &t.0);
         let g = BigInt::from(27) - BigInt::from(3) * &p + &j;
         let eta = BigInt::from(9) - &p + &j;
         let chi = &x * &y + &x * &z + &y * &z - &x * &y * &z
@@ -658,6 +665,19 @@ mod tests {
                 assert!(iv_r.contains_rational(&exact_r));
             }
         }
+    }
+
+    #[test]
+    fn bigint_corner_promotes_before_gram_products() {
+        let mut matrix = EisensteinMatrix6 { entries: [[Eisenstein::ZERO; 6]; 6] };
+        let q = Eisenstein::new(i128::MIN, i128::MAX);
+        matrix.entries[0][0] = q;
+        matrix.entries[1][0] = q;
+        // Only s is nonzero. Substituting p = |s|^2 in R gives -p^2 (p-9)^2.
+        let (a, b) = (BigInt::from(q.a), BigInt::from(q.b));
+        let p = (&a * &a - &a * &b + &b * &b).pow(2);
+        let expected = -p.pow(2) * (&p - BigInt::from(9)).pow(2);
+        assert_eq!(matrix.corner_r_invariant_bigint([0, 1, 2], [0, 1, 2]), expected);
     }
 
     #[test]

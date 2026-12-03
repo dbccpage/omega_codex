@@ -40,9 +40,17 @@ why = "rust_build compiles libraries and binaries, not integration tests. This c
 id = "lean_build"
 disposition = "REQUIRED"
 run = ["lake", "build"]
-paths = ["lean4/**", "fm/lean/math/DitaTorus.lean", "fm/lean/math/BornObserver/**", "fm/lean/math/Computation/**", "fm/lean/math/DitaTorus/**", "fm/lean/math/FiniteToContinuum/**", "fm/lean/math/NumberTheory/**", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
+paths = ["lean4/**", "fm/lean/Math/DitaTorus.lean", "fm/lean/Math/BornObserver/**", "fm/lean/Math/Computation/**", "fm/lean/Math/DitaTorus/**", "fm/lean/Math/FiniteToContinuum/**", "fm/lean/Math/NumberTheory/**", "fm/lean/Math/ProjectionObstruction/CAQD/**", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
 timeout = 3600
 why = "Every default Lean target builds with the pinned toolchain (lean-toolchain); incremental via .lake."
+
+[[gate]]
+id = "u0_lean_build"
+disposition = "REQUIRED"
+run = ["lake", "build", "U0Studies"]
+paths = ["fm/lean/U0/**", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
+timeout = 120
+why = "Compile the five scoped U0 modules and their executable controls."
 
 [[gate]]
 id = "cosmos_lean_build"
@@ -56,7 +64,7 @@ why = "Build the reciprocal checkpoint and six bridge replays on the pinned pack
 id = "math_placements"
 disposition = "REQUIRED"
 run = ["python", "fm/audit_math_placements.py"]
-paths = ["fm/lean/math/**", "fm/audit_math_placements.py"]
+paths = ["fm/lean/Math/**", "fm/audit_math_placements.py"]
 timeout = 120
 why = "Check the math root inventory, pinned comparator pairings, reviewed placements and duplicate source files."
 
@@ -96,7 +104,7 @@ why = "Execute the finite language, independent set oracle, 50,176 C5 lowering/v
 id = "autop_s3"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s2", "--test", "s3_conformance", "--", "--include-ignored", "--test-threads=1"]
-paths = ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/AutoP/AutoPFinite/**", "lean4/AutoP/AutoPFiniteCensus.lean", "lean4/AutoP/AutoPFiniteCore.lean", "lean4/WitnessedDifference/**", "lean4/PricedObservation.lean", "dag/derivations/integration/omega_products_2026-11-13/s3/**", "dag/derivations/integration/omega_products_2026-11-13/s4/**", "operations/cicd/receipts/mub_lean_layout/s3_lean_receipt.json"]
+paths = ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/AutoP/AutoPFinite/**", "lean4/AutoP/AutoPFiniteCensus.lean", "lean4/AutoP/AutoPFiniteCore.lean", "lean4/WitnessedDifference/**", "lean4/PricedObservation.lean", "dag/derivations/integration/omega_products_2026-11-13/s3/**", "dag/derivations/integration/omega_products_2026-11-13/s4/**", "operations/cicd/receipts/caqd_math_placement/v3/s3_lean_receipt.json"]
 timeout = 1200
 why = "Build the selected Lean core, execute it against parsed/normalized Rust programs, audit current theorem statements/axioms and source-bound receipt, and reject semantic definition mutants. Explicitly enables the Lean test; does not depend on another gate's cache or order."
 
@@ -104,7 +112,7 @@ why = "Build the selected Lean core, execute it against parsed/normalized Rust p
 id = "atpu_s4"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_atpu_c5", "--", "--include-ignored", "--test-threads=1"]
-paths = ["code/rust/atpu/atpu_c5/**", "code/rust/atpu/atpu_c5_protocol/**", "code/rust/atpu/atpu_c5_firmware/**", "code/rust/autop/autop_s1/**", "code/rust/autop/autop_s2/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/Atpu/**", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv", "dag/derivations/integration/omega_products_2026-11-13/s4/**", "operations/cicd/receipts/mub_lean_layout/s4_circuit_lean_receipt.json", "operations/cicd/receipts/mub_math_workspace/firmware/**"]
+paths = ["code/rust/atpu/atpu_c5/**", "code/rust/atpu/atpu_c5_protocol/**", "code/rust/atpu/atpu_c5_firmware/**", "code/rust/autop/autop_s1/**", "code/rust/autop/autop_s2/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/Atpu/**", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv", "dag/derivations/integration/omega_products_2026-11-13/s4/**", "operations/cicd/receipts/caqd_math_placement/v3/s4_circuit_lean_receipt.json", "operations/cicd/receipts/mub_math_workspace/firmware/**"]
 timeout = 1200
 why = "Run the bounded protocol, synthetic GPIO host/evidence tests, distributed firmware source/image consistency, actual Lean circuit census, generated netlist proof, axiom/source audit and semantic wiring mutants. No device is opened or physically tested."
 
@@ -135,7 +143,7 @@ why = "Build the imported LGGR Lean package (its own Lake package, pinned v4.33.
 id = "lggr_rust"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "lggr_derivations"]
-paths = ["code/rust/src/lggr/**", "code/rust/tests/lggr/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "dag/derivations/lggr/**", "atlas/archive/100_lggr/**", "atlas/archive/120_lggr_retired_code/**", "lean4/LGGR/**", "operations/cicd/gates.toml"]
+paths = ["code/rust/lggr/**", "code/rust/tests/lggr/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "dag/derivations/lggr/**", "atlas/archive/005_local_green_global_red_lggr/**", "atlas/archive/120_lggr_retired_code/**", "lean4/LGGR/**", "operations/cicd/gates.toml"]
 timeout = 1200
 why = "Execute the imported LGGR checks as a member of the shared Rust workspace: 93 exact Rust tests, DAG/ledger agreement, 941-file archive byte preservation and Volume I review receipts, plus the path-map test. The Lean axiom and statement census is described in lean4/LGGR/README.md."
 

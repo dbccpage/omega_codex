@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/ProjectionObstruction/CAQD/LocalDecomposition.lean",
+      "file": "fm/lean/Math/ProjectionObstruction/CAQD/LocalDecomposition.lean",
       "kind": "lean_decl",
       "module": "ProjectionObstruction.CAQD.LocalDecomposition",
       "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_caqd_local_decomposition_verification.json",
@@ -85,7 +85,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Local edge-sum decomposition of trajectory residuals and non-negative certificate margins in Certified Adaptive Quantum Dynamics. Constructively formalized in Lean 4.33.0 module ProjectionObstruction.CAQD.LocalDecomposition across 3 checked declaration(s).",
   "statement_sha256": "cbd365994b65ab1b0347d3c646197c5c30dee785af8bf5f0378779a50b13012a",

@@ -3,7 +3,7 @@
 
 use std::fs::{self, File};
 use std::io::{self, Read};
-use std::path::{Component, Path};
+use std::path::{Component, Path, PathBuf};
 
 use engine_number_theory::rational::rq;
 use serde::Serialize;
@@ -32,6 +32,7 @@ const SOURCE_REVISION: &str = "f9b51a1a06efa1282602730abdc34a83fe64ab8a";
 const EXPORT: &str = "public-export";
 const D10_BASELINE: &str = "public-export/evidence/d10-wall-closed-form-hunt-2026-06-11.json";
 const D10_PHASE: &str = "mub_d10_wall/evidence/d10_phase_a_460_20260620.json";
+const D10_FINDINGS: &str = "mub_d10_wall/d10_findings_for_noah.md";
 const D10_CENSUS: &str = "mub_d10_wall/evidence/d10_clifford_census_20260728.json";
 const QUADRANT: &str = "cover_certificates/mub6_quadrant_cell_vector_cover_20260728.json";
 const TRANSPORT: &str = "public-export/evidence/transport-closure-exact-2026-06-12.json";
@@ -66,7 +67,7 @@ const EXTENSION_FILES: &[(&str, &str)] = &[
         "17e1e796656ca180a83eca02b6e1ed6aba44c487d64b58aea803ccefe0411a9a",
     ),
     (
-        "mub_d10_wall/d10_findings_for_noah.md",
+        D10_FINDINGS,
         "dd8cf711e9d40b0f764199a7ef0280c710b2d1cc7a46881c43b580a99f8e2c09",
     ),
 ];
@@ -138,6 +139,22 @@ fn check_digest(path: &Path, expected: &str) -> Result<(), ReplayError> {
     Err(ReplayError::Digest(path.display().to_string()))
 }
 
+// Current checkouts store the repeated inputs in the July packet. Older
+// standalone roots expose the original paths only.
+fn extension_path(root: &Path, relative: &str) -> PathBuf {
+    let member = match relative {
+        D10_PHASE => "evidence/d10_phase_a_460_20260620.json",
+        D10_FINDINGS => "FINDINGS.md",
+        _ => return root.join(relative),
+    };
+    let packet = root.join("mub_d10_wall/share/mub6_wall_upgrade_20260724/d10_extension");
+    if packet.is_dir() {
+        packet.join(member)
+    } else {
+        root.join(relative)
+    }
+}
+
 /// Verify the bytes of the published export and the extension's inputs.
 pub fn check_invariant_systems_inputs(root: &Path) -> Result<InputManifestReplay, ReplayError> {
     let export = root.join(EXPORT);
@@ -163,7 +180,7 @@ pub fn check_invariant_systems_inputs(root: &Path) -> Result<InputManifestReplay
         published_files += 1;
     }
     for &(path, digest) in EXTENSION_FILES {
-        check_digest(&root.join(path), digest)?;
+        check_digest(&extension_path(root, path), digest)?;
     }
     Ok(InputManifestReplay {
         source_revision: SOURCE_REVISION,
@@ -173,7 +190,7 @@ pub fn check_invariant_systems_inputs(root: &Path) -> Result<InputManifestReplay
 }
 
 fn read_json(root: &Path, relative: &str) -> Result<Value, ReplayError> {
-    let path = root.join(relative);
+    let path = extension_path(root, relative);
     let file = File::open(&path).map_err(|error| read_error(&path, error))?;
     serde_json::from_reader(file)
         .map_err(|error| ReplayError::Check(format!("{relative}: {error}")))

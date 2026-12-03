@@ -1,0 +1,125 @@
+{
+  "id": "EXP-C023-SIMPSON-M4-WINFTY",
+  "cycle": 23,
+  "type": "quadrature_order_upgrade",
+  "N": 16,
+  "M": 3,
+  "d": 4,
+  "hypothesis": "Simpson O(nt^{-4})+M4 under c*=5.5 tests a positive conditional margin under declared M4 for G16 at practical n_t",
+  "method": "M4=1.25*max|f^(4)| FD measure; Simpson remainder T0 h^4 M4/180; R8; c*=(3d-1)/2",
+  "result": {
+    "T0": 200.0,
+    "h": 0.19804205158855578,
+    "M2_samp_max": 24.35532,
+    "M2_declared": 30.44415,
+    "M4_samp_max": 1012.902,
+    "M4_declared": 1266.127,
+    "R_T0": 1.7947297220700322e-09,
+    "c_star": 5.5,
+    "lambda_min": 1.881e-07,
+    "tau": 9.405e-08,
+    "nt_star_simp_cstar": 82718,
+    "nt_pos_simp": 68574,
+    "nt_star_trap_cstar": 20545223,
+    "ratio_simp_over_trap": 0.004026142719404895,
+    "ratio_simp_over_c22": 0.003925813803812108,
+    "replay_positive_under_declared_m4_at_5e5_simp": true,
+    "replay_positive_under_declared_m4_at_2e6_simp": true,
+    "lower_at_2e6_simp": 1.7822874023816183e-07,
+    "lower_at_5e5_simp": 1.7816593617264815e-07,
+    "lower_at_1e5_simp": 1.3882251404944622e-07,
+    "lower_at_nt_star": 9.405702285416222e-08,
+    "E_W_at_nt_star": 1.7098723117425052e-08,
+    "R_share_at_nt_star": 0.10496279223569917,
+    "practical_table": {
+      "10000": {
+        "n_t": 10000,
+        "E_W_simp": 7.164992651002862e-05,
+        "E_W_trap": 0.06460449460447806,
+        "eps_simp": 0.0003940745958051574,
+        "lower_simp": -0.0003938864958051574,
+        "cert_simp": false,
+        "lower_trap": -0.35532453222462934
+      },
+      "20000": {
+        "n_t": 20000,
+        "E_W_simp": 4.479802965991229e-06,
+        "E_W_trap": 0.016151124997166807,
+        "eps_simp": 2.4638916312951758e-05,
+        "lower_simp": -2.445081631295176e-05,
+        "cert_simp": false,
+        "lower_trap": -0.08883099938441744
+      },
+      "50000": {
+        "n_t": 50000,
+        "E_W_simp": 1.1643174057056055e-07,
+        "E_W_trap": 0.0025841815071196562,
+        "eps_simp": 6.40374573138083e-07,
+        "lower_simp": -4.52274573138083e-07,
+        "cert_simp": false,
+        "lower_trap": -0.01421281018915811
+      },
+      "68574": {
+        "n_t": 68574,
+        "E_W_simp": 3.4196365680669725e-08,
+        "E_W_trap": 0.0013738658309801067,
+        "eps_simp": 1.8808001124368348e-07,
+        "lower_simp": 1.9988756316518315e-11,
+        "cert_simp": true,
+        "lower_trap": -0.007556073970390586
+      },
+      "82718": {
+        "n_t": 82718,
+        "E_W_simp": 1.7098723117425052e-08,
+        "E_W_trap": 0.0009441989133477973,
+        "eps_simp": 9.404297714583778e-08,
+        "lower_simp": 9.405702285416222e-08,
+        "cert_simp": true,
+        "lower_trap": -0.005192905923412885
+      },
+      "100000": {
+        "n_t": 100000,
+        "E_W_simp": 8.95954290010069e-09,
+        "E_W_trap": 0.0006460467228272056,
+        "eps_simp": 4.927748595055379e-08,
+        "lower_simp": 1.3882251404944622e-07,
+        "cert_simp": true,
+        "lower_trap": -0.003553068875549631
+      },
+      "500000": {
+        "n_t": 500000,
+        "E_W_simp": 1.8061934231548812e-09,
+        "E_W_trap": 2.584359185362141e-05,
+        "eps_simp": 9.934063827351847e-09,
+        "lower_simp": 1.7816593617264815e-07,
+        "cert_simp": true,
+        "lower_trap": -0.00014195165519491774
+      },
+      "2000000": {
+        "n_t": 2000000,
+        "E_W_simp": 1.7947745021523949e-09,
+        "E_W_trap": 1.6169070499657787e-06,
+        "eps_simp": 9.871259761838171e-09,
+        "lower_simp": 1.7822874023816183e-07,
+        "cert_simp": true,
+        "lower_trap": -8.704888774811782e-06
+      },
+      "20545224": {
+        "n_t": 20545224,
+        "E_W_simp": 1.7947297260912847e-09,
+        "E_W_trap": 1.7099998476485957e-08,
+        "eps_simp": 9.871013493502065e-09,
+        "lower_simp": 1.7822898650649794e-07,
+        "cert_simp": true,
+        "lower_trap": 9.405000837932723e-08
+      }
+    },
+    "verdict": "SIMPSON_CERT_AT_N_T_5E5"
+  },
+  "exactness": "declared_M4_1p25x_fd_R8",
+  "certificate_status": "NOT_CERTIFIED",
+  "legacy_id_semantics": "historical_name_only",
+  "authority": "None",
+  "notes": "Finite G16 only. Not RH. Simpson classical. M4 float FD+1.25.",
+  "producer_sha256": "b8db827915d793cedd12bb724d8ffeca3cfd3f8a490703ce2a428a6e3883ed69"
+}

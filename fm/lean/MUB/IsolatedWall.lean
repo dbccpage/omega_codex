@@ -6,7 +6,7 @@ density-operator counterexample `rho = (I_2 / 2) tensor (e e^*)` for the
 canonical isolated MUB triple `T_0 = {Z_2 tensor Z_3, X_2 tensor Q_0, Y_2 tensor Q_1}`
 in dimension `d = 6`.
 
-Core Lean 4.33.0 only (zero Mathlib, zero `sorry`, zero custom declarations).
+Lean 4.33.0 with Std.
 -/
 namespace MUB.IsolatedWall
 

@@ -33,7 +33,7 @@
     "verification": {
       "lake_target": "EschatonPassageAttachment",
       "toolchain": "leanprover/lean4:v4.33.0",
-      "receipt": "education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json",
+      "receipt": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/passage_attachment.json",
       "reported_declarations": 10,
       "axioms_in_report": [
         "Quot.sound",
@@ -47,7 +47,7 @@
         "sha256": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae"
       },
       {
-        "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json",
+        "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/passage_attachment.json",
         "sha256": "704a2a490f34aea32055929294f26aa2135b66442023d19505d0466039963f58"
       }
     ],
@@ -57,8 +57,8 @@
       "OmegaCodexEschaton.PassageAttachment.two_internal_repairs"
     ]
   },
-  "current_contract": "b8a88824e40d076d8d9a0cfb9cae10f8606ee36cce396cc7b851935723f40998",
-  "current_scoring": "a0a90ad111b7ef232993054584ee848af97a48a5468b5984cd52779e3704a678",
+  "current_contract": "a24fc7ec71eb9c8065c480a146025ed3fc33582cf4668b89eca4ef443bd9f381",
+  "current_scoring": "010af2f2436c49505396360c7dccec5966bac17b832b58117a0a3f1d557ddc62",
   "contract_history": [
     {
       "sha256": "b8a88824e40d076d8d9a0cfb9cae10f8606ee36cce396cc7b851935723f40998",
@@ -121,6 +121,69 @@
       "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/OmegaCodexEschaton/PassageAttachment.lean\",\n    \"sha256\": \"0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:OmegaCodexEschaton:PassageAttachment\",\n  \"purpose\": \"Measure the change in graph stores along a passage and distinguish repair from attachment.\",\n  \"symbols\": [\n    \"OmegaCodexEschaton.PassageAttachment.PassageTrace\",\n    \"OmegaCodexEschaton.PassageAttachment.PassageTrace.idle\",\n    \"OmegaCodexEschaton.PassageAttachment.PassageTrace.respond\",\n    \"OmegaCodexEschaton.PassageAttachment.PassageTrace.attach\",\n    \"OmegaCodexEschaton.PassageAttachment.graph_growth_exact\",\n    \"OmegaCodexEschaton.PassageAttachment.stores_fixed_of_zero\",\n    \"OmegaCodexEschaton.PassageAttachment.stores_fixed_iff\",\n    \"OmegaCodexEschaton.PassageAttachment.passage_gates\",\n    \"OmegaCodexEschaton.PassageAttachment.two_internal_repairs\",\n    \"OmegaCodexEschaton.PassageAttachment.represented_stages\"\n  ],\n  \"owned_invariants\": [\n    \"Each of the four graph stores grows in length by k. They are all fixed exactly at k = 0. Both repairs at the example clear its obstruction while keeping those stores fixed.\"\n  ],\n  \"boundaries\": [\n    \"The count k indexes the supplied PassageTrace. The two alternatives that repair an obstruction are exhibited at blindPair.\"\n  ],\n  \"verification\": {\n    \"lake_target\": \"EschatonPassageAttachment\",\n    \"toolchain\": \"leanprover/lean4:v4.33.0\",\n    \"receipt\": \"education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json\",\n    \"reported_declarations\": 10,\n    \"axioms_in_report\": [\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"recorded_lakefile_revision\": \"3c6ae91a088ceac01da4fb58bf5018c20cbadc7f\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/OmegaCodexEschaton/PassageAttachment.lean\",\n      \"sha256\": \"0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae\"\n    },\n    {\n      \"path\": \"education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json\",\n      \"sha256\": \"704a2a490f34aea32055929294f26aa2135b66442023d19505d0466039963f58\"\n    }\n  ],\n  \"invariant_symbols\": [\n    \"OmegaCodexEschaton.PassageAttachment.graph_growth_exact\",\n    \"OmegaCodexEschaton.PassageAttachment.stores_fixed_iff\",\n    \"OmegaCodexEschaton.PassageAttachment.two_internal_repairs\"\n  ]\n}\n",
       "original_paths": [
         "governance/lean4/OmegaCodexEschaton/PassageAttachment.contract.score.yaml#contract"
+      ]
+    },
+    {
+      "sha256": "a24fc7ec71eb9c8065c480a146025ed3fc33582cf4668b89eca4ef443bd9f381",
+      "bytes": 2462,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+          "sha256": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:OmegaCodexEschaton:PassageAttachment",
+        "purpose": "Measure the change in graph stores along a passage and distinguish repair from attachment.",
+        "symbols": [
+          "OmegaCodexEschaton.PassageAttachment.PassageTrace",
+          "OmegaCodexEschaton.PassageAttachment.PassageTrace.idle",
+          "OmegaCodexEschaton.PassageAttachment.PassageTrace.respond",
+          "OmegaCodexEschaton.PassageAttachment.PassageTrace.attach",
+          "OmegaCodexEschaton.PassageAttachment.graph_growth_exact",
+          "OmegaCodexEschaton.PassageAttachment.stores_fixed_of_zero",
+          "OmegaCodexEschaton.PassageAttachment.stores_fixed_iff",
+          "OmegaCodexEschaton.PassageAttachment.passage_gates",
+          "OmegaCodexEschaton.PassageAttachment.two_internal_repairs",
+          "OmegaCodexEschaton.PassageAttachment.represented_stages"
+        ],
+        "owned_invariants": [
+          "Each of the four graph stores grows in length by k. They are all fixed exactly at k = 0. Both repairs at the example clear its obstruction while keeping those stores fixed."
+        ],
+        "boundaries": [
+          "The count k indexes the supplied PassageTrace. The two alternatives that repair an obstruction are exhibited at blindPair."
+        ],
+        "verification": {
+          "lake_target": "EschatonPassageAttachment",
+          "toolchain": "leanprover/lean4:v4.33.0",
+          "receipt": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/passage_attachment.json",
+          "reported_declarations": 10,
+          "axioms_in_report": [
+            "Quot.sound",
+            "propext"
+          ],
+          "recorded_lakefile_revision": "3c6ae91a088ceac01da4fb58bf5018c20cbadc7f"
+        },
+        "evidence": [
+          {
+            "path": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+            "sha256": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae"
+          },
+          {
+            "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/passage_attachment.json",
+            "sha256": "704a2a490f34aea32055929294f26aa2135b66442023d19505d0466039963f58"
+          }
+        ],
+        "invariant_symbols": [
+          "OmegaCodexEschaton.PassageAttachment.graph_growth_exact",
+          "OmegaCodexEschaton.PassageAttachment.stores_fixed_iff",
+          "OmegaCodexEschaton.PassageAttachment.two_internal_repairs"
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/OmegaCodexEschaton/PassageAttachment.lean\",\n    \"sha256\": \"0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:OmegaCodexEschaton:PassageAttachment\",\n  \"purpose\": \"Measure the change in graph stores along a passage and distinguish repair from attachment.\",\n  \"symbols\": [\n    \"OmegaCodexEschaton.PassageAttachment.PassageTrace\",\n    \"OmegaCodexEschaton.PassageAttachment.PassageTrace.idle\",\n    \"OmegaCodexEschaton.PassageAttachment.PassageTrace.respond\",\n    \"OmegaCodexEschaton.PassageAttachment.PassageTrace.attach\",\n    \"OmegaCodexEschaton.PassageAttachment.graph_growth_exact\",\n    \"OmegaCodexEschaton.PassageAttachment.stores_fixed_of_zero\",\n    \"OmegaCodexEschaton.PassageAttachment.stores_fixed_iff\",\n    \"OmegaCodexEschaton.PassageAttachment.passage_gates\",\n    \"OmegaCodexEschaton.PassageAttachment.two_internal_repairs\",\n    \"OmegaCodexEschaton.PassageAttachment.represented_stages\"\n  ],\n  \"owned_invariants\": [\n    \"Each of the four graph stores grows in length by k. They are all fixed exactly at k = 0. Both repairs at the example clear its obstruction while keeping those stores fixed.\"\n  ],\n  \"boundaries\": [\n    \"The count k indexes the supplied PassageTrace. The two alternatives that repair an obstruction are exhibited at blindPair.\"\n  ],\n  \"verification\": {\n    \"lake_target\": \"EschatonPassageAttachment\",\n    \"toolchain\": \"leanprover/lean4:v4.33.0\",\n    \"receipt\": \"education/004_u1_genesis/primitives/omega_codex_eschaton/verification/passage_attachment.json\",\n    \"reported_declarations\": 10,\n    \"axioms_in_report\": [\n      \"Quot.sound\",\n      \"propext\"\n    ],\n    \"recorded_lakefile_revision\": \"3c6ae91a088ceac01da4fb58bf5018c20cbadc7f\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/OmegaCodexEschaton/PassageAttachment.lean\",\n      \"sha256\": \"0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae\"\n    },\n    {\n      \"path\": \"education/004_u1_genesis/primitives/omega_codex_eschaton/verification/passage_attachment.json\",\n      \"sha256\": \"704a2a490f34aea32055929294f26aa2135b66442023d19505d0466039963f58\"\n    }\n  ],\n  \"invariant_symbols\": [\n    \"OmegaCodexEschaton.PassageAttachment.graph_growth_exact\",\n    \"OmegaCodexEschaton.PassageAttachment.stores_fixed_iff\",\n    \"OmegaCodexEschaton.PassageAttachment.two_internal_repairs\"\n  ]\n}\n",
+      "original_paths": [
+        "governance/lean4/OmegaCodexEschaton/PassageAttachment.contract.score.yaml#u1-education-relocation"
       ]
     }
   ],
@@ -186,6 +249,69 @@
       "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/OmegaCodexEschaton/PassageAttachment.lean\",\n    \"sha256\": \"0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"C\",\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": \"C\",\n  \"score_token\": \"L3C\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-29T01:35:11+00:00\",\n  \"rubric\": {\n    \"repository\": \"dbccpage/anomalon\",\n    \"revision\": \"4532a8de494b0dacfd39342045ce8ad9b0998682\",\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n  },\n  \"assessment_basis\": {\n    \"level\": \"Bounded research result. Measure the change in graph stores along a passage and distinguish repair from attachment.\",\n    \"G1\": \"The contract names the source, reported declarations, scope and compiler receipt.\",\n    \"G2\": \"Each of the four graph stores grows in length by k. They are all fixed exactly at k = 0. Both repairs at the example clear its obstruction while keeping those stores fixed.\",\n    \"G3\": \"The recorded kernel dependency reports stay within the project trust set.\",\n    \"G4\": \"The recorded build and compiler query succeeded for these source digests. The stored output contains the dependency reports for the listed declarations.\",\n    \"G5\": \"The module has 5 direct imports and 10 reported declarations. Review covered the proof and adapter structure at this module boundary.\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/OmegaCodexEschaton/PassageAttachment.lean\",\n      \"sha256\": \"0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae\"\n    },\n    {\n      \"path\": \"education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json\",\n      \"sha256\": \"704a2a490f34aea32055929294f26aa2135b66442023d19505d0466039963f58\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"1843aef46803a3670f82fc2e924005045b40ace2dd69ee429d5047af38b736e0\"\n    },\n    {\n      \"path\": \"code/rust/governance/score.rs\",\n      \"sha256\": \"58316cc028da1b08fa3c84e9bd894481c2b5866725ba5e9e3e01187e4928d8a6\"\n    }\n  ]\n}\n",
       "original_paths": [
         "governance/lean4/OmegaCodexEschaton/PassageAttachment.contract.score.yaml#scoring"
+      ]
+    },
+    {
+      "sha256": "010af2f2436c49505396360c7dccec5966bac17b832b58117a0a3f1d557ddc62",
+      "bytes": 2278,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+          "sha256": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "C"
+        },
+        "composite_grade": "C",
+        "score_token": "L3C",
+        "is_complete": true,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-29T01:35:11+00:00",
+        "rubric": {
+          "repository": "dbccpage/anomalon",
+          "revision": "4532a8de494b0dacfd39342045ce8ad9b0998682",
+          "path": "SCORING.md",
+          "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+        },
+        "assessment_basis": {
+          "level": "Bounded research result. Measure the change in graph stores along a passage and distinguish repair from attachment.",
+          "G1": "The contract names the source, reported declarations, scope and compiler receipt.",
+          "G2": "Each of the four graph stores grows in length by k. They are all fixed exactly at k = 0. Both repairs at the example clear its obstruction while keeping those stores fixed.",
+          "G3": "The recorded kernel dependency reports stay within the project trust set.",
+          "G4": "The recorded build and compiler query succeeded for these source digests. The stored output contains the dependency reports for the listed declarations.",
+          "G5": "The module has 5 direct imports and 10 reported declarations. Review covered the proof and adapter structure at this module boundary."
+        },
+        "evidence": [
+          {
+            "path": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+            "sha256": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae"
+          },
+          {
+            "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/passage_attachment.json",
+            "sha256": "704a2a490f34aea32055929294f26aa2135b66442023d19505d0466039963f58"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "1843aef46803a3670f82fc2e924005045b40ace2dd69ee429d5047af38b736e0"
+          },
+          {
+            "path": "code/rust/governance/score.rs",
+            "sha256": "58316cc028da1b08fa3c84e9bd894481c2b5866725ba5e9e3e01187e4928d8a6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/OmegaCodexEschaton/PassageAttachment.lean\",\n    \"sha256\": \"0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"C\",\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": \"C\",\n  \"score_token\": \"L3C\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-29T01:35:11+00:00\",\n  \"rubric\": {\n    \"repository\": \"dbccpage/anomalon\",\n    \"revision\": \"4532a8de494b0dacfd39342045ce8ad9b0998682\",\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n  },\n  \"assessment_basis\": {\n    \"level\": \"Bounded research result. Measure the change in graph stores along a passage and distinguish repair from attachment.\",\n    \"G1\": \"The contract names the source, reported declarations, scope and compiler receipt.\",\n    \"G2\": \"Each of the four graph stores grows in length by k. They are all fixed exactly at k = 0. Both repairs at the example clear its obstruction while keeping those stores fixed.\",\n    \"G3\": \"The recorded kernel dependency reports stay within the project trust set.\",\n    \"G4\": \"The recorded build and compiler query succeeded for these source digests. The stored output contains the dependency reports for the listed declarations.\",\n    \"G5\": \"The module has 5 direct imports and 10 reported declarations. Review covered the proof and adapter structure at this module boundary.\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/OmegaCodexEschaton/PassageAttachment.lean\",\n      \"sha256\": \"0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae\"\n    },\n    {\n      \"path\": \"education/004_u1_genesis/primitives/omega_codex_eschaton/verification/passage_attachment.json\",\n      \"sha256\": \"704a2a490f34aea32055929294f26aa2135b66442023d19505d0466039963f58\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"1843aef46803a3670f82fc2e924005045b40ace2dd69ee429d5047af38b736e0\"\n    },\n    {\n      \"path\": \"code/rust/governance/score.rs\",\n      \"sha256\": \"58316cc028da1b08fa3c84e9bd894481c2b5866725ba5e9e3e01187e4928d8a6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "governance/lean4/OmegaCodexEschaton/PassageAttachment.contract.score.yaml#u1-education-relocation"
       ]
     }
   ]

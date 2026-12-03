@@ -44,7 +44,7 @@ Theorem 5 (`second_end_erasure_instantiates_core_obstruction_schema`, `[]`) bind
 
 ## 4. Mainline Omega Codex DAG Alignment (`origin/main` @ `04dd962fe`)
 
-- **Discharged:** [`../../../dag/terms_ledger.md`](../../../dag/terms_ledger.md) marks `OWE-54` and `OWE-62` `DISCHARGED_PROOF_OBLIGATION` in [`../../../lean4/Computation/StandardTapeClasses.lean`](../../../fm/lean/math/Computation/StandardTapeClasses.lean) (`p_iff`, `np_iff`); [`../../../lean4/Computation/PolyTimeClasses.lean`](../../../fm/lean/math/Computation/PolyTimeClasses.lean) keeps an older header comment.
+- **Discharged:** [`../../../dag/terms_ledger.md`](../../../dag/terms_ledger.md) marks `OWE-54` and `OWE-62` `DISCHARGED_PROOF_OBLIGATION` in [`../../../lean4/Computation/StandardTapeClasses.lean`](../../../fm/lean/Math/Computation/StandardTapeClasses.lean) (`p_iff`, `np_iff`); [`../../../lean4/Computation/PolyTimeClasses.lean`](../../../fm/lean/Math/Computation/PolyTimeClasses.lean) keeps an older header comment.
 - **Open:** `OWE-51` (`p_versus_np_open_question`) remains `OPEN`. `bqModel` separates strictly bounded-query AST programs and does not narrow `StandardP` vs `StandardNP`.
 
 ---
@@ -54,4 +54,4 @@ Theorem 5 (`second_end_erasure_instantiates_core_obstruction_schema`, `[]`) bind
 1. **Supports:** Axiom-free (`[]`) `PEqualsNP` second-end erasure equivalence (`DeclaredCalculus`); constructive (`0 Classical.choice`) separation of `fnModel` vs `bqModel` on `L_diag` under identical `BitWord`, `tpair`, and output-length run charge; axiom-free Fano Target 1 vs Target 2 separation on `SharedFirstEndOcc` bound to `LocalGlobalObstructionSchema`.
 2. **Does not support:** `OWE-51` (`StandardP` vs `StandardNP` on clocked Turing machines), unbounded-loop oracle separation, or circuit/time lower bounds on asymmetric deciders from Target 2.
 3. **Narrowest claim:** In `DeclaredCalculus`, `PEqualsNP` matches polynomial decidability of bounded second-end erasure (`[]`), and fixing output-length run charge plus `tpair` leaves `PEqualsNP` sensitive to the declared program grammar (`fnModel` vs `BoundedQueryProg`) while `OWE-51` stays open.
-4. **Next test needed:** Extend the separation from `BoundedQueryProg` to polynomial-query oracle tape machines over [`StandardTapeClasses.lean`](../../../fm/lean/math/Computation/StandardTapeClasses.lean).
+4. **Next test needed:** Extend the separation from `BoundedQueryProg` to polynomial-query oracle tape machines over [`StandardTapeClasses.lean`](../../../fm/lean/Math/Computation/StandardTapeClasses.lean).

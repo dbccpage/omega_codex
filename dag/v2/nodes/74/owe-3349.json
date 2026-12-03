@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "content_sha256": "2b1d65cf60defeb997e35e9e2f57ce88669ec3435f8013cae7a1699e9ce96850",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16440. Recovered claim (medium value): Coordinatewise weighted L1: an additive, single-axis homogeneous 3-edge gauge equals x0 nu(e0)+x1 nu(e1)+x2 nu(e2); edge transitivity collapses to w*(x0+x1+x2) (gs003_coordinate_l1_weighted_sum_and_orbit_collapse) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 21. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f595d603d223fe9c389e52aec5e5baf53a0f718eb310d7ea4075cd21e2a14b8f",

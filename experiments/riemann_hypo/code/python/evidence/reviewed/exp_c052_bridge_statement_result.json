@@ -1,0 +1,40 @@
+{
+  "id": "EXP-C052-BRIDGE-STATEMENT-REVIEWED",
+  "historical_result": "experiments/exp_c052_bridge_statement_result.json",
+  "reviewed_status": "CONDITIONAL_TEMPLATE_WITH_OPEN_PREMISES",
+  "claim_type": "CONDITIONAL_STATEMENT",
+  "authority_effect": "None",
+  "certificate_authority": false,
+  "packet": "RH-BRIDGE-THEOREM",
+  "single_statement": "If positive approximants converge to every target F in one norm and T is continuous in that norm, then T(F) is nonnegative. Any further RH implication requires a separately verified test-class equivalence.",
+  "obligations": [
+    {
+      "id": "FINITE_POSITIVITY",
+      "status": "OPEN",
+      "content": "Positivity on every member of the declared approximating family, at every required scale; three finite rungs do not establish this."
+    },
+    {
+      "id": "TARGET_CLASS_AND_DENSITY",
+      "status": "OPEN",
+      "content": "Support-preserving density in the controlling positive-type class. The real-even square factorization used historically is false."
+    },
+    {
+      "id": "CONTINUITY",
+      "status": "CONDITIONAL",
+      "content": "A finite continuity bound in one explicitly normalized Hs norm, on the specified class."
+    },
+    {
+      "id": "EXPLICIT_FORMULA",
+      "status": "OPEN_IMPORT_AUDIT",
+      "content": "Exact admissibility and convergence hypotheses for identifying the arithmetic functional with the zero-side formula; do not assume every zero is on the critical line."
+    },
+    {
+      "id": "WEIL_CRITERION",
+      "status": "OPEN_IMPORT_AUDIT",
+      "content": "Verify the precise theorem and controlling test class before using its equivalence with RH."
+    }
+  ],
+  "all_premises_discharged": false,
+  "continuum_infimum_status": "OPEN",
+  "limitation": "No zero-infimum, density, real-even factorization, or uniform-gap impossibility is a premise established by this experiment."
+}

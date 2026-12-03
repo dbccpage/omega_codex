@@ -6,7 +6,7 @@ AuthorityEffect None
 
 Write one bit for each value: 1 if the value reaches the cut, 0 otherwise. At cuts 1 and 3, the two pairs (2,1) and (1,1) give identical reports, respectively (1,1) and (0,0) for both pairs. Only the first original pair is out of order. Reading at cut 2 separates them. This is a computation instance of Jeremy H. Carroll’s question about which predictions factor through a retained report. [Carroll’s paper and its computation connections](projection_obstruction.md)
 
-For a finite alphabet of size \(q\), a *fixed* list of cuts detects the order of every pair exactly if and only if it contains each cut from 1 through \(q-1\). The minimum list length is \(\max(q-1,0)\). A different question has a different answer. To certify that a comparator network sorts **every** natural input, it suffices to prove that it sorts **every** Boolean input. The cut that explains a failure can depend on the failed input. [Local proof](../../lean4/SortingThresholds.lean) · [Omega Codex’s zero-one theorem](../../../../fm/lean/math/Computation/SortingNetworkObstructions.lean)
+For a finite alphabet of size \(q\), a *fixed* list of cuts detects the order of every pair exactly if and only if it contains each cut from 1 through \(q-1\). The minimum list length is \(\max(q-1,0)\). A different question has a different answer. To certify that a comparator network sorts **every** natural input, it suffices to prove that it sorts **every** Boolean input. The cut that explains a failure can depend on the failed input. [Local proof](../../lean4/SortingThresholds.lean) · [Omega Codex’s zero-one theorem](../../../../fm/lean/Math/Computation/SortingNetworkObstructions.lean)
 
 ## Holds On (Terms)
 

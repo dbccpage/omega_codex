@@ -1,0 +1,134 @@
+{
+  "04fe9b49989234943217f66f6bce4161f8a283e0": {
+    "cargo": {
+      "files_by_workspace_scope": {
+        "main_workspace": 4687,
+        "main_workspace+standalone_workspace": 28,
+        "standalone_workspace": 29,
+        "unrouted": 58
+      },
+      "main_workspace": {
+        "packages": 94,
+        "targets": 1332,
+        "workspaces": 1
+      },
+      "standalone_workspace": {
+        "packages": 13,
+        "targets": 32,
+        "workspaces": 12
+      },
+      "static_route_issues": 133
+    },
+    "current_paths": 4802,
+    "dispositions": {
+      "carried_open": 1490,
+      "justified_exception": 0,
+      "pending_evidence": 0,
+      "resolved_by_receipt": 3,
+      "revalidated_open": 26
+    },
+    "file_identities": {
+      "outside_historical_cohort": 74,
+      "registered_move_edited": 7,
+      "registered_move_same_blob": 953,
+      "same_path_edited": 89,
+      "same_path_same_blob": 3679
+    },
+    "finding_source_relations": {
+      "registered_move_edited": 8,
+      "registered_move_same_blob": 319,
+      "same_path_edited": 21,
+      "same_path_same_blob": 1171
+    },
+    "historical_files": 4728,
+    "historical_open_findings": 1519,
+    "historical_source_revision": "7476249951e35f05f5bc57f286dc2e1bf52335ae",
+    "ledger_revision": "04fe9b49989234943217f66f6bce4161f8a283e0",
+    "ledger_sha256": "20cee57b6136b55d7c22987b17a0d3e6583e0d7daf79570080bb952f30725a70",
+    "open_in_historical_cohort": 1516,
+    "reports": {
+      "files": {
+        "rows": 4802,
+        "sha256": "8b91538f27b8479601c06caa59cd1519e4c9cae3d5cdc734f61929a074cec947"
+      },
+      "findings": {
+        "rows": 1519,
+        "sha256": "210e7b910bbed5a90495b8543e40355cf1c26f4370a26440e63bbfe44ac93b9c"
+      }
+    },
+    "same_path_comparison": {
+      "current_only": 1033,
+      "historical_only": 959,
+      "same_path_edited": 90,
+      "same_path_same_blob": 3679
+    },
+    "schema": "omega.rust-math-ownership.cohort/v1",
+    "target_revision": "04fe9b49989234943217f66f6bce4161f8a283e0"
+  },
+  "365a377bea69e144fc0ebacd21646d61a21b590b": {
+    "cargo": {
+      "files_by_workspace_scope": {
+        "main_workspace": 4687,
+        "main_workspace+standalone_workspace": 28,
+        "standalone_workspace": 33,
+        "unrouted": 58
+      },
+      "main_workspace": {
+        "packages": 94,
+        "targets": 1332,
+        "workspaces": 1
+      },
+      "standalone_workspace": {
+        "packages": 14,
+        "targets": 33,
+        "workspaces": 13
+      },
+      "static_route_issues": 133
+    },
+    "current_paths": 4806,
+    "dispositions": {
+      "carried_open": 1490,
+      "justified_exception": 0,
+      "pending_evidence": 0,
+      "resolved_by_receipt": 3,
+      "revalidated_open": 26
+    },
+    "file_identities": {
+      "outside_historical_cohort": 78,
+      "registered_move_edited": 7,
+      "registered_move_same_blob": 953,
+      "same_path_edited": 89,
+      "same_path_same_blob": 3679
+    },
+    "finding_source_relations": {
+      "registered_move_edited": 8,
+      "registered_move_same_blob": 319,
+      "same_path_edited": 21,
+      "same_path_same_blob": 1171
+    },
+    "historical_files": 4728,
+    "historical_open_findings": 1519,
+    "historical_source_revision": "7476249951e35f05f5bc57f286dc2e1bf52335ae",
+    "ledger_revision": "04fe9b49989234943217f66f6bce4161f8a283e0",
+    "ledger_sha256": "20cee57b6136b55d7c22987b17a0d3e6583e0d7daf79570080bb952f30725a70",
+    "open_in_historical_cohort": 1516,
+    "reports": {
+      "files": {
+        "rows": 4806,
+        "sha256": "edcab467656a22394df390ebf32846ee646626a9c7b45c972f7396d127173bbd"
+      },
+      "findings": {
+        "rows": 1519,
+        "sha256": "645bfaeba25e6f035294ace613932eddb71bc3985f5dbe0eb9a44f14801440f0"
+      }
+    },
+    "same_path_comparison": {
+      "current_only": 1037,
+      "historical_only": 959,
+      "same_path_edited": 90,
+      "same_path_same_blob": 3679
+    },
+    "schema": "omega.rust-math-ownership.cohort/v1",
+    "target_revision": "365a377bea69e144fc0ebacd21646d61a21b590b"
+  }
+}

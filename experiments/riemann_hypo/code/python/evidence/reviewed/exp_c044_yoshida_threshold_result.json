@@ -1,0 +1,16 @@
+{
+  "id": "EXP-C044-YOSHIDA-THRESHOLD-REVIEWED",
+  "historical_result": "experiments/exp_c044_yoshida_threshold_result.json",
+  "reviewed_status": "NUMERICAL_COMPARISON_ONLY",
+  "claim_type": "FINITE_COMPUTATION",
+  "authority_effect": "None",
+  "certificate_authority": false,
+  "packet": "RH-BARRIER-G1-G7",
+  "candidate_threshold_symbolic": "log(3)",
+  "candidate_threshold_numeric": 1.0986122886681098,
+  "log5_numeric": 1.6094379124341003,
+  "log3_less_than_log5": true,
+  "literature_threshold_status": "OPEN_NOT_VERIFIED",
+  "positivity_island_disposition": "OPEN",
+  "limitation": "The logarithm comparison neither identifies the cited theorem's hypotheses nor proves the positivity-island claim."
+}

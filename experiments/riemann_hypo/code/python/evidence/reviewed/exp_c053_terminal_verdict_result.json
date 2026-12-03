@@ -1,0 +1,23 @@
+{
+  "id": "EXP-C053-TERMINAL-VERDICT-REVIEWED",
+  "historical_result": "experiments/exp_c053_terminal_verdict_result.json",
+  "reviewed_status": "NO_PROVED_TERMINAL_OUTCOME",
+  "claim_type": "OPEN_STATUS_ASSESSMENT",
+  "authority_effect": "None",
+  "certificate_authority": false,
+  "packet": "RH-BRIDGE-THEOREM",
+  "outcome": "OPEN_NO_PROVED_TERMINAL_OUTCOME",
+  "is_valid_outcome": false,
+  "historical_outcome_withdrawn": "ROUTE_BARRIER_PROVED",
+  "continuum_infimum_status": "OPEN",
+  "uniform_gap_status": "OPEN",
+  "continuum_bridge_status": "OPEN",
+  "rh_status": "OPEN",
+  "bet_dispositions": "Not resolved by these computations.",
+  "reasons": [
+    "Finite truncated-zero diagnostics supply no uniform bound on the omitted zero tail.",
+    "The purported certificate ladder never computed its claimed new matrices or validated eigensolver errors.",
+    "The historical real-even factorization premise is false; special-case checks do not establish density.",
+    "Even a zero infimum would not by itself refute nonnegative continuum positivity or every finite-to-continuum method."
+  ]
+}
