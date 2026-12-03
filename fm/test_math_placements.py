@@ -100,6 +100,20 @@ class PlacementTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "expected a regular source"):
             placements.audit(self.math)
 
+    def test_a_single_unstaged_comparator_move_is_not_a_copy(self):
+        decisions = self.math / "placement/decisions.tsv"
+        placed = decisions.read_bytes()
+        queued = self.math / self.challenge.name
+        self.challenge.rename(queued)
+        decisions.write_bytes(placed.replace(b"\tplace\t", b"\tqueue\t"))
+        row, = placements.audit(self.math)
+        self.assertEqual(row.current_source, "Example.lean")
+        self.git("add", "-A")
+        queued.rename(self.challenge)
+        decisions.write_bytes(placed)
+        row, = placements.audit(self.math)
+        self.assertEqual(row.current_source, "ComparatorChallenges/Example.lean")
+
     def test_extra_copy_with_other_line_endings(self):
         (self.math / "analysis/Elsewhere.lean").write_bytes(
             self.challenge.read_bytes().replace(b"\r\n", b"\n"))

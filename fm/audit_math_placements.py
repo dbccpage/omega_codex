@@ -32,6 +32,12 @@ class Placement(NamedTuple):
     comparator_theorems: str
 
 
+class SourceCopies(NamedTuple):
+    indexed_by_eol: dict
+    working_by_lf: dict
+    changed_paths: set
+
+
 def git_id(data, kind="blob"):
     digest = hashlib.sha1(f"{kind} {len(data)}\0".encode())
     digest.update(data)
@@ -94,7 +100,7 @@ def source_index(math):
         return data.decode().split("\0")[:-1]
 
     tracked = {}
-    copies = defaultdict(set)
+    indexed_by_eol = defaultdict(set)
     mixed = defaultdict(list)
     row_format = "%(objectmode) %(objectname) %(stage) %(eolinfo:index)%x09%(path)"
     for row in git_paths("--format=" + row_format):
@@ -105,19 +111,20 @@ def source_index(math):
         tracked[path] = oid if mode in {"100644", "100755"} else None
         if tracked[path] is not None:
             if eol in {"lf", "none"}:
-                copies["lf", oid].add(path)
+                indexed_by_eol["lf", oid].add(path)
             elif eol == "crlf":
-                copies["crlf", oid].add(path)
+                indexed_by_eol["crlf", oid].add(path)
             else:
                 # Mixed and binary-classified data need the actual bytes (a lone CR is content).
                 mixed[oid].append(path)
-    index_mixed_blobs(math, mixed, copies)
+    index_mixed_blobs(math, mixed, indexed_by_eol)
     local = set(git_paths("--modified", "--others", "--exclude-standard"))
     # Git's modified list omits skip-worktree and assume-unchanged files, even when present and edited.
     for row in git_paths("-v"):
         flag, name = row.split(" ", 1)
         if (flag == "S" or flag.islower()) and os.path.lexists(math / name):
             local.add(name)
+    working_by_lf = defaultdict(set)
     for name in local:
         path = math / name
         if path.is_symlink():
@@ -125,10 +132,10 @@ def source_index(math):
         elif path.is_file():
             raw = path.read_bytes()
             tracked[name] = git_id(raw)
-            copies["lf", git_id(raw.replace(b"\r\n", b"\n"))].add(name)
+            working_by_lf[git_id(raw.replace(b"\r\n", b"\n"))].add(name)
         else:
             tracked.pop(name, None)
-    return tracked, copies
+    return tracked, SourceCopies(indexed_by_eol, working_by_lf, local)
 
 
 def tsv(path):
@@ -155,8 +162,14 @@ def source_bytes(math, path, indexed_oid):
 
 def check_copies(path, lf, by_content, description):
     # Only uniformly CRLF index entries use the encoded key. Every other key is normalized.
-    copies = by_content["lf", git_id(lf)] | by_content["crlf", git_id(lf.replace(b"\n", b"\r\n"))]
-    copies.discard(path)
+    lf_oid = git_id(lf)
+    crlf_oid = git_id(lf.replace(b"\n", b"\r\n"))
+    indexed = by_content.indexed_by_eol["lf", lf_oid] | by_content.indexed_by_eol["crlf", crlf_oid]
+    current = (indexed - by_content.changed_paths) | by_content.working_by_lf[lf_oid]
+    copies = current - {path}
+    # A move can put the sole indexed copy and the sole working copy at different paths.
+    if len(indexed) > 1:
+        copies.update(indexed - {path})
     if copies:
         raise ValueError(f"{path}: duplicate {description} at {sorted(copies)}")
 
