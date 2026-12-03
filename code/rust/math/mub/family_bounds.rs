@@ -9,7 +9,7 @@
 //!    moving-tip concavity, degree-8 `[112, 112, 112]` tip exterior lift, 24-cap Newton
 //!    contraction, 24-cap moving Hessian audit, exact `Q(s, r, i)` single unitary orbit,
 //!    and 37-digit tip height strictly below the isolated `T_0` wall `(24 - sqrt(6))/120`).
-//! 3. `kits/family-minimum.zip` (184.78 MB hydrated archive, streaming `FileExt::read_exact_at`
+//! 3. `kits/family-minimum.zip` (184.78 MB hydrated archive, streaming cross-platform positioned-read
 //!    replay of all 8 stages: fixed `alpha = 1` + tight bracket, marked-root chart,
 //!    infinitesimal 12x12 joint minimum, inner closed disk `|alpha|^2 <= 49/64` [190 Gram
 //!    cards + 117 proved cells], centered local caps with uniform integer weights, 16
@@ -269,8 +269,8 @@ pub fn verify_family_maximum_bytes(
     })
 }
 
-/// Verify hydrated `kits/family-minimum.zip` on disk using lock-free streaming `pread`
-/// (checks LFS pointer, pinned SHA-256, and all 8 proof stages F1-F8).
+/// Verify hydrated `kits/family-minimum.zip` on disk using cross-platform positioned reads
+/// (`pread` on Unix, `seek_read` on Windows; checks LFS pointer, pinned SHA-256, and stages F1-F8).
 pub fn verify_family_minimum_archive(
     path: &Path,
 ) -> Result<FamilyMinimumReport, FamilyBoundsError> {
@@ -605,6 +605,18 @@ mod tests {
         assert!(err_gap.contains("energy gap"), "unexpected err: {err_gap}");
     }
 
+    #[cfg(target_os = "linux")]
+    fn read_process_vm_hwm() -> Option<String> {
+        std::fs::read_to_string("/proc/self/status")
+            .ok()
+            .and_then(|s| s.lines().find(|l| l.starts_with("VmHWM:")).map(str::to_string))
+    }
+
+    #[cfg(not(target_os = "linux"))]
+    fn read_process_vm_hwm() -> Option<String> {
+        None
+    }
+
     #[test]
     fn verify_family_minimum_archive_full_replay_and_negative_controls() {
         let path = kits_dir().join("family-minimum.zip");
@@ -635,10 +647,7 @@ mod tests {
         assert!(disk_lo > e_hi);
         assert!(outer_lo > e_hi);
         assert!(near_lo > e_hi);
-        let vm_hwm = std::fs::read_to_string("/proc/self/status")
-            .ok()
-            .and_then(|s| s.lines().find(|l| l.starts_with("VmHWM:")).map(str::to_string))
-            .unwrap_or_else(|| "VmHWM: unavailable".to_string());
+        let vm_hwm = read_process_vm_hwm().unwrap_or_else(|| "VmHWM: unavailable".to_string());
         eprintln!("[family-minimum] PASS in {elapsed_ms} ms ({vm_hwm}): {report:?}");
 
         // Targeted negative controls executing the exact real verifier stages on real archive data!
