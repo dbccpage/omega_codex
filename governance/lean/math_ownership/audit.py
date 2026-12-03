@@ -29,6 +29,7 @@ TFQM_MANIFESTS = (
     "lean4/Tfqm/Imported/import_manifest_programmes.json",
 )
 STANDALONE_RECEIPT = "standalone_elaboration.json"
+REVIEW_COLUMNS = ("path", "sha256", "disposition", "canonical_path", "reason", "evidence")
 
 
 def git(*args: str) -> bytes:
@@ -230,6 +231,23 @@ def evidence_by_path(revision: str, digests: dict[str, str], toolchains: dict[st
     return index, recorded, mub
 
 
+def load_reviews(directory: Path) -> dict[str, dict[str, str]]:
+    decisions = {}
+    for ledger in [directory / "reviews.tsv", *sorted((directory / "reviews").glob("*.tsv"))]:
+        with ledger.open(encoding="utf-8", newline="") as stream:
+            reader = csv.DictReader(stream, delimiter="\t")
+            if tuple(reader.fieldnames or ()) != REVIEW_COLUMNS:
+                raise ValueError(f"{ledger}: unexpected review columns")
+            for row in reader:
+                if None in row or not all(row.values()):
+                    raise ValueError(f"{ledger}:{reader.line_num}: incomplete or extra review field")
+                path = row["path"]
+                if path in decisions:
+                    raise ValueError(f"{ledger}:{reader.line_num}: multiple review decisions for {path}")
+                decisions[path] = row
+    return decisions
+
+
 def review(path: str, digest: str, peers: list[str], decisions: dict, mub: dict,
            fixture: dict | None = None) -> dict:
     if path in decisions:
@@ -359,12 +377,7 @@ def write_catalog(revision: str, lean: str, out: Path) -> dict:
     provenance, provenance_counts = tfqm_provenance(revision, digests)
     fixtures, fixture_counts = tfqm_fixtures(revision, digests)
     performed = standalone_passes(revision, actual, digests, scanned)
-    with (HERE / "reviews.tsv").open(encoding="utf-8", newline="") as stream:
-        decisions = {}
-        for row in csv.DictReader(stream, delimiter="\t"):
-            if row["path"] in decisions:
-                raise ValueError(f"Multiple review decisions for {row['path']}")
-            decisions[row["path"]] = row
+    decisions = load_reviews(HERE)
 
     dispositions = Counter()
     review_states = Counter()

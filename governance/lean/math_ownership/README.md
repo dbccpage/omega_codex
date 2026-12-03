@@ -8,11 +8,11 @@ toolchain pin, the stock parser result, and a separate elaboration status.
 It also includes current Lake routes, possible importers, DAG index
 references and byte-identical paths.
 
-The latest checkpoint has **754 reviewed paths out of 3,702**, with
-2,948 pending. It adds decisions for 53 computation and 12 finite-to-continuum
-modules. Of the 48 original files with an exact copy under `fm/lean/math`,
-47 have ownership decisions. The outstanding one is the FQCD area-law module.
-[Latest counts and catalogue digest](checkpoints/computation-finite-to-continuum-summary.json) · [Previous checkpoint with 689 decisions](checkpoints/summary.json)
+The 754-path checkpoint covered 53 computation and 12 finite-to-continuum
+modules and reached 47 of the 48 original files with an exact copy under
+`fm/lean/math`. The subject ledgers extend that checkpoint using the same
+input revision and record the decision on the FQCD file below.
+[Subject ledgers](reviews) · [754-path checkpoint](checkpoints/computation-finite-to-continuum-summary.json) · [689-path checkpoint](checkpoints/summary.json)
 
 ## Run
 
@@ -58,7 +58,7 @@ moving it. DAG index links identify existing records for review.
 Reviewed dispositions bind to source digests. The audit carries forward
 matching Diţă and historical-source decisions and verifies byte equality
 before recommending reuse. A changed reviewed digest is marked stale.
-[Reviewed decisions](reviews.tsv) · [MUB source map](../../../fm/lean/mub/source_map.tsv)
+[Original review ledger](reviews.tsv) · [Subject review ledgers](reviews) · [MUB source map](../../../fm/lean/mub/source_map.tsv)
 
 `check_duplicate` rows need a review of declaration identity, target
 ownership and consumers. `review_required` rows need a decision from the
@@ -164,11 +164,16 @@ The ledger assigns these declarations to math and keeps the `NonForcingPack`
 test with the caller. The probe covers those two proofs only.
 [Reviewed decisions](reviews.tsv) · [Finite Hilbert source bindings](../../../dag/derivations/integration/tfqm/finite_hilbert.json)
 
-The remaining exact-copy case, `FQCD/StrongCouplingAreaLaw.lean`, contains
-real bounds on geometric sums, gauge-theory hypotheses and Wilson–Dirac
-matrix constructions across 2,864 lines. The extraction boundaries and
-imports still need review.
-[FQCD source](../../../lean4/FQCD/StrongCouplingAreaLaw.lean)
+`FQCD/StrongCouplingAreaLaw.lean` has a byte-identical math copy. The block
+from `animalGeometricSum` through `geometric_sum_bound` gives a reusable real
+bound. For `0 ≤ z ≤ 1/5` and a natural `A0 ≥ 1`, it bounds
+`z ^ A0 / (1 - z)` by `(1/4) ^ A0`. The proposed home for that block is
+`fm/lean/math/fqcd/GeometricSum.lean`. The subsequent lattice specialization
+and the Wilson–Dirac interface belong with FQCD. In particular, the Abelian
+area-law theorem uses the supplied `cluster_expansion_bound`. The original
+Lean 4.35.0 receipt lists `propext`, `Classical.choice` and `Quot.sound`
+for the area-law theorem. Rechecking the extraction is a subsequent step.
+[FQCD decision](reviews/fqcd.tsv) · [Original replay](../../../dag/derivations/evidence/lean_receipts/campaign_tfq-1052_lean_replay.json)
 
 ## Compare the checkpoint with file moves
 
@@ -236,3 +241,36 @@ All 103 moves now have an ownership decision. For the earlier 38, the
 historical proposed paths differ from the registered destinations.
 The other 3,599 baseline sources still match at their original paths.
 [Lake configuration at the compared revision](https://github.com/dbccpage/omega_codex/blob/ce5a7ec0b081cc89b55a7c600d788efd843e4e15/lakefile.toml)
+
+## Subject reviews
+
+Each TSV row binds an original path and SHA-256 to an ownership decision,
+its proposed owner and the evidence used to identify its current role.
+The audit reads the original ledger and every `reviews/*.tsv` file. It
+rejects duplicate paths across ledgers and damaged rows. A changed source
+makes its decision stale. For `extract_math`, read the reason for the
+specific declarations and the caller that keeps the remainder. Proposed
+owners need their public imports, package routes and replay consumers
+checked at relocation time.
+
+The original odd-characteristic MUB package and its central reference copy
+have identical bytes. Its saved Lean 4.35.0 replay assumes a supplied
+nontrivial unitary additive character on a finite field of odd
+characteristic. On those terms `mub_family` gives the unnormalised pairing
+identity across its `q + 1` indexed bases. The receipt lists `propext`,
+`Classical.choice` and `Quot.sound`. The construction of the complex
+character remains open in that file. The independent qubit result
+`mub2_three_bases_orthogonality_and_unbiasedness` uses explicit
+Gaussian-integer vectors in `WitnessedDifference.GaussianIntQuantumReadout`.
+The ledger identifies their extraction from the project-specific readout.
+[Odd-characteristic replay](../../../dag/derivations/integration/ready_intake_50/odd_characteristic/campaign_mub-prime-power-construction-odd_lean_replay.json) · [MUB source map](../../../fm/lean/mub/source_map.tsv) · [Qubit decision](reviews/witnessed-difference.tsv)
+
+Each of the 22 `ProjectionObstruction` sources already has a corresponding
+FM math source. Their declaration and proof bodies agree line for line,
+with differences confined to case and underscores in the imports. Twenty
+math decisions point to the existing destinations. Two files contain
+axiom-print queries. Those queries stay verification fixtures. Package-level
+import resolution and elaboration are still required before unifying the
+routes. The stricter `reuse_existing_math_source` decision requires exact
+bytes.
+[Projection decisions](reviews/projection-obstruction.tsv)
