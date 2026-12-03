@@ -256,7 +256,7 @@ def _connect(uri: str, autocommit: bool = False) -> Any:
 
 
 def apply_library_schema(uri: str, schema_path: Path | None = None) -> None:
-    """Create the `omega_library` schema, tables, GIN/btree indexes, and search function."""
+    """Create the `omega_library_old` schema, tables, GIN/btree indexes, and search function."""
     sql_path = Path(schema_path).resolve() if schema_path else DEFAULT_SCHEMA_PATH
     sql_text = sql_path.read_text(encoding="utf-8")
     with _connect(uri, autocommit=True) as conn:
@@ -284,7 +284,7 @@ def build_binary_hnsw_index(
             conn.execute(
                 f"""
                 CREATE INDEX IF NOT EXISTS idx_lib_chunks_bq_hnsw
-                    ON omega_library.chunks
+                    ON omega_library_old.chunks
                     USING hnsw ((binary_quantize(embedding)::bit(384)) bit_hamming_ops)
                     WITH (m = {int(m)}, ef_construction = {int(ef_construction)})
                  WHERE embedding IS NOT NULL
@@ -292,11 +292,11 @@ def build_binary_hnsw_index(
             )
         idx_bytes = int(
             conn.execute(
-                "SELECT COALESCE(pg_relation_size('omega_library.idx_lib_chunks_bq_hnsw'), 0)"
+                "SELECT COALESCE(pg_relation_size('omega_library_old.idx_lib_chunks_bq_hnsw'), 0)"
             ).fetchone()[0]
         )
     return {
-        "index": "omega_library.idx_lib_chunks_bq_hnsw",
+        "index": "omega_library_old.idx_lib_chunks_bq_hnsw",
         "elapsed_sec": round(time.perf_counter() - t0, 2),
         "index_bytes": idx_bytes,
         "index_mb": round(idx_bytes / (1024 * 1024), 2),
@@ -316,7 +316,7 @@ def _flush_ingest_batch(
             if doc_rows:
                 cur.executemany(
                     """
-                    INSERT INTO omega_library.documents (
+                    INSERT INTO omega_library_old.documents (
                         doc_sha256, corpus, section, source_dir, rel_path, orig_ext, title,
                         byte_size, word_count, chunk_count, status, quarantine_reason
                     ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
@@ -333,7 +333,7 @@ def _flush_ingest_batch(
                         status = EXCLUDED.status,
                         quarantine_reason = EXCLUDED.quarantine_reason,
                         ingested_at = NOW()
-                    WHERE omega_library.documents.status <> 'indexed'
+                    WHERE omega_library_old.documents.status <> 'indexed'
                     """,
                     doc_rows,
                 )
@@ -341,7 +341,7 @@ def _flush_ingest_batch(
                 for start in range(0, len(chunk_rows), 500):
                     cur.executemany(
                         """
-                        INSERT INTO omega_library.chunks (
+                        INSERT INTO omega_library_old.chunks (
                             chunk_id, doc_sha256, corpus, section, chunk_ordinal, total_chunks,
                             word_count, embedding_text_sha256, text
                         ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
@@ -376,7 +376,7 @@ def ingest_directory(
     with _connect(uri, autocommit=True) as conn:
         indexed_shas = {
             str(r[0])
-            for r in conn.execute("SELECT doc_sha256 FROM omega_library.documents WHERE status = 'indexed'").fetchall()
+            for r in conn.execute("SELECT doc_sha256 FROM omega_library_old.documents WHERE status = 'indexed'").fetchall()
         }
 
         scanned = 0
@@ -597,12 +597,12 @@ def _iter_api_batches(
 
 
 def get_embedding_config(uri: str) -> dict[str, Any] | None:
-    """Fetch the persisted `omega_library.embedding_config` row, if configured."""
+    """Fetch the persisted `omega_library_old.embedding_config` row, if configured."""
     with _connect(uri, autocommit=True) as conn:
         row = conn.execute(
             """
             SELECT provider, model_name, dimensions, generation, updated_at::text
-              FROM omega_library.embedding_config
+              FROM omega_library_old.embedding_config
              WHERE singleton_id = 1
             """
         ).fetchone()
@@ -757,7 +757,7 @@ def backfill_embeddings(
     build_hnsw: bool = False,
     reset_embeddings: bool = False,
 ) -> dict[str, Any]:
-    """Compute and store missing 384-d `halfvec` embeddings on `omega_library.chunks`."""
+    """Compute and store missing 384-d `halfvec` embeddings on `omega_library_old.chunks`."""
     target_model = resolve_embedding_model_name(provider, model_name)
     t0 = time.perf_counter()
     embedded_unique = 0
@@ -769,14 +769,14 @@ def backfill_embeddings(
             conn.execute("SET LOCAL statement_timeout = '0'")
             conn.execute("SELECT pg_advisory_xact_lock(%s)", (_EMBEDDING_CONFIG_LOCK_KEY,))
             cfg_row = conn.execute(
-                "SELECT provider, model_name, generation FROM omega_library.embedding_config WHERE singleton_id = 1 FOR UPDATE"
+                "SELECT provider, model_name, generation FROM omega_library_old.embedding_config WHERE singleton_id = 1 FOR UPDATE"
             ).fetchone()
             chunk_models = [
                 str(r[0])
                 for r in conn.execute(
                     """
                     SELECT DISTINCT COALESCE(NULLIF(BTRIM(embedding_model), ''), '<unspecified>')
-                      FROM omega_library.chunks
+                      FROM omega_library_old.chunks
                      WHERE embedding IS NOT NULL
                      ORDER BY 1
                     """
@@ -788,25 +788,25 @@ def backfill_embeddings(
             if (cfg_mismatch or mismatched) and not reset_embeddings:
                 existing_desc = str(cfg_row[1]) if cfg_row is not None else ", ".join(mismatched)
                 raise ValueError(
-                    f"Existing omega_library embeddings use model {existing_desc!r} (stored chunk models: {chunk_models!r}), "
+                    f"Existing omega_library_old embeddings use model {existing_desc!r} (stored chunk models: {chunk_models!r}), "
                     f"cannot backfill with {target_model!r} without reset_embeddings=True (--reset-embeddings)"
                 )
 
             if reset_embeddings:
                 conn.execute(
-                    "UPDATE omega_library.chunks SET embedding = NULL, embedding_model = NULL WHERE embedding IS NOT NULL"
+                    "UPDATE omega_library_old.chunks SET embedding = NULL, embedding_model = NULL WHERE embedding IS NOT NULL"
                 )
-                conn.execute("DROP INDEX IF EXISTS omega_library.idx_lib_chunks_bq_hnsw")
+                conn.execute("DROP INDEX IF EXISTS omega_library_old.idx_lib_chunks_bq_hnsw")
                 gen_row = conn.execute(
                     """
-                    INSERT INTO omega_library.embedding_config (
+                    INSERT INTO omega_library_old.embedding_config (
                         singleton_id, provider, model_name, dimensions, generation, updated_at
                     ) VALUES (1, %s, %s, 384, 1, NOW())
                     ON CONFLICT (singleton_id) DO UPDATE SET
                         provider = EXCLUDED.provider,
                         model_name = EXCLUDED.model_name,
                         dimensions = EXCLUDED.dimensions,
-                        generation = omega_library.embedding_config.generation + 1,
+                        generation = omega_library_old.embedding_config.generation + 1,
                         updated_at = NOW()
                     RETURNING generation
                     """,
@@ -815,7 +815,7 @@ def backfill_embeddings(
             else:
                 gen_row = conn.execute(
                     """
-                    INSERT INTO omega_library.embedding_config (
+                    INSERT INTO omega_library_old.embedding_config (
                         singleton_id, provider, model_name, dimensions, generation, updated_at
                     ) VALUES (1, %s, %s, 384, 1, NOW())
                     ON CONFLICT (singleton_id) DO UPDATE SET
@@ -837,7 +837,7 @@ def backfill_embeddings(
             pending_rows = conn.execute(
                 """
                 SELECT DISTINCT ON (embedding_text_sha256) embedding_text_sha256, text
-                  FROM omega_library.chunks
+                  FROM omega_library_old.chunks
                  WHERE embedding IS NULL
                  ORDER BY embedding_text_sha256
                  LIMIT %s
@@ -865,7 +865,7 @@ def backfill_embeddings(
                         rows_to_split = conn.execute(
                             """
                             SELECT chunk_id, doc_sha256, corpus, section, chunk_ordinal, total_chunks, text
-                              FROM omega_library.chunks
+                              FROM omega_library_old.chunks
                              WHERE embedding IS NULL
                                AND embedding_text_sha256 = ANY(%s)
                             """,
@@ -880,11 +880,11 @@ def backfill_embeddings(
                             )
                             if len(sub_windows) <= 1:
                                 continue
-                            conn.execute("DELETE FROM omega_library.chunks WHERE chunk_id = %s", (old_cid,))
+                            conn.execute("DELETE FROM omega_library_old.chunks WHERE chunk_id = %s", (old_cid,))
                             for sub_idx, sub_txt in enumerate(sub_windows):
                                 conn.execute(
                                     """
-                                    INSERT INTO omega_library.chunks (
+                                    INSERT INTO omega_library_old.chunks (
                                         chunk_id, doc_sha256, corpus, section, chunk_ordinal, total_chunks,
                                         word_count, embedding_text_sha256, text
                                     ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
@@ -912,10 +912,10 @@ def backfill_embeddings(
                                         chunk_id,
                                         ROW_NUMBER() OVER (ORDER BY chunk_ordinal ASC, chunk_id ASC) - 1 AS new_ord,
                                         COUNT(*) OVER () AS new_total
-                                      FROM omega_library.chunks
+                                      FROM omega_library_old.chunks
                                      WHERE doc_sha256 = %s
                                 )
-                                UPDATE omega_library.chunks c
+                                UPDATE omega_library_old.chunks c
                                    SET chunk_ordinal = r.new_ord,
                                        total_chunks = r.new_total
                                   FROM ranked r
@@ -925,10 +925,10 @@ def backfill_embeddings(
                             )
                             conn.execute(
                                 """
-                                UPDATE omega_library.documents
+                                UPDATE omega_library_old.documents
                                    SET chunk_count = (
                                        SELECT COUNT(*)
-                                         FROM omega_library.chunks
+                                         FROM omega_library_old.chunks
                                         WHERE doc_sha256 = %s
                                    )
                                  WHERE doc_sha256 = %s
@@ -960,25 +960,25 @@ def backfill_embeddings(
                 conn.execute("SET LOCAL statement_timeout = '0'")
                 conn.execute("SELECT pg_advisory_xact_lock(%s)", (_EMBEDDING_CONFIG_LOCK_KEY,))
                 cur_cfg = conn.execute(
-                    "SELECT model_name, generation FROM omega_library.embedding_config WHERE singleton_id = 1 FOR UPDATE"
+                    "SELECT model_name, generation FROM omega_library_old.embedding_config WHERE singleton_id = 1 FOR UPDATE"
                 ).fetchone()
                 if cur_cfg is None or str(cur_cfg[0]) != target_model or int(cur_cfg[1]) != expected_generation:
                     raise RuntimeError(
-                        f"omega_library.embedding_config changed during backfill "
+                        f"omega_library_old.embedding_config changed during backfill "
                         f"(expected model={target_model!r}, generation={expected_generation}; found={cur_cfg!r}); "
                         f"aborting stale batch write"
                     )
                 with conn.cursor() as cur:
                     cur.executemany(
                         """
-                        UPDATE omega_library.chunks
+                        UPDATE omega_library_old.chunks
                            SET embedding = %s::halfvec(384),
                                embedding_model = %s
                          WHERE embedding_text_sha256 = %s
                            AND embedding IS NULL
                            AND EXISTS (
                                SELECT 1
-                                 FROM omega_library.embedding_config cfg
+                                 FROM omega_library_old.embedding_config cfg
                                 WHERE cfg.singleton_id = 1
                                   AND cfg.model_name = %s
                                   AND cfg.generation = %s
@@ -1043,7 +1043,7 @@ def search_chunks(
             """
             SELECT chunk_id, doc_sha256, corpus, section, rel_path, title,
                    chunk_ordinal, word_count, rrf_score, cosine_dist, text_preview
-              FROM omega_library.hybrid_search_chunks(
+              FROM omega_library_old.hybrid_search_chunks(
                   %s, %s::halfvec(384), %s, %s, %s, %s, 60, %s
               )
             """,
@@ -1073,32 +1073,32 @@ def get_library_stats(uri: str) -> dict[str, Any]:
         doc_breakdown = conn.execute(
             """
             SELECT section, status, COUNT(*), COALESCE(SUM(word_count), 0), COALESCE(SUM(chunk_count), 0)
-              FROM omega_library.documents
+              FROM omega_library_old.documents
              GROUP BY section, status
              ORDER BY section, status
             """
         ).fetchall()
         chunk_totals = conn.execute(
-            "SELECT COUNT(*), COUNT(embedding), COUNT(DISTINCT embedding_text_sha256) FROM omega_library.chunks"
+            "SELECT COUNT(*), COUNT(embedding), COUNT(DISTINCT embedding_text_sha256) FROM omega_library_old.chunks"
         ).fetchone()
         rel_sizes = conn.execute(
             """
             SELECT c.relname, c.relkind, pg_size_pretty(pg_total_relation_size(c.oid)), pg_total_relation_size(c.oid)
               FROM pg_class c
               JOIN pg_namespace n ON n.oid = c.relnamespace
-             WHERE n.nspname = 'omega_library' AND c.relkind IN ('r', 'i')
+             WHERE n.nspname = 'omega_library_old' AND c.relkind IN ('r', 'i')
              ORDER BY pg_total_relation_size(c.oid) DESC
             """
         ).fetchall()
         db_bytes = int(conn.execute("SELECT pg_database_size(current_database())").fetchone()[0])
         has_oai_table = bool(
-            conn.execute("SELECT to_regclass('omega_library.openai_file_imports') IS NOT NULL").fetchone()[0]
+            conn.execute("SELECT to_regclass('omega_library_old.openai_file_imports') IS NOT NULL").fetchone()[0]
         )
         oai_rows = (
             conn.execute(
                 """
                 SELECT vector_store_id, vector_store_name, import_status, COUNT(*), COALESCE(SUM(page_count), 0)
-                  FROM omega_library.openai_file_imports
+                  FROM omega_library_old.openai_file_imports
                  GROUP BY vector_store_id, vector_store_name, import_status
                  ORDER BY vector_store_id, import_status
                 """

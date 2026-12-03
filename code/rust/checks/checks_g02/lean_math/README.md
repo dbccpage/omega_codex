@@ -1,5 +1,56 @@
 # Checked Lean definitions in Rust
 
+## Index declarations at a Git revision
+
+Build the CLI from the repository root. Run it from any directory in the same
+checkout and give it a repository-relative path. The following commands save
+the canonical Fermat index and check that a second scan produces identical bytes.
+
+```sh
+cargo build --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin lean_math
+cli="${CARGO_TARGET_DIR:-code/rust/target}/debug/lean_math"
+rev=30f151150780ac0669f06fff0af41d65627da3ae
+src=fm/lean/Math/NumberTheory/FermatPrimes.lean
+"$cli" scan --revision "$rev" --path "$src" > fermat-index.json
+"$cli" scan --revision "$rev" --path "$src" --check fermat-index.json
+python3 code/rust/checks/checks_g02/lean_math/test_scan.py "$cli"
+```
+
+The CLI resolves the commit once and reads the file from its Git tree. The
+`lean_math.declaration_index.v1` JSON document covers one source blob. Every
+declaration row shares its enclosing source and compiler records. These give
+the commit, repository path, Git blob ID, SHA-256, ordered explicit import
+names, implicit `Init` flag, nearest package toolchain pin, root compiler pin,
+observed Lean version and compiler Git commit. Each row gives a qualified
+source name, parser kind, explicit keyword and enclosing section modifiers,
+one-based lines and a half-open UTF-8 byte span in the original blob.
+
+The stock Lean parser indexes named source commands, including named instances
+and declarations inside `mutual`. In `command₁ in command₂`, it examines both
+commands in source order and carries the first command’s scope into the second.
+A `partial` result carries the parser error
+count, up to five sample diagnostics, and positions for unindexed commands.
+Zero rows can accompany a partial parse. A complete syntax scan can still
+contain declarations that require elaboration or have no Rust translation.
+For an unreviewed blob, the scanner reads the import commands without loading
+the named modules or elaborating the source.
+`--check` exits unsuccessfully if any byte of the saved index differs.
+
+If multiple registered paths coexist, the index records `ambiguous_paths`.
+For a unique, completely parsed source with the reviewed digest, the CLI
+runs the generator's compiler, equation exporter, Rust renderer and kernel
+sample checks before marking a symbol `supported`. It probes the remaining
+ordinary definitions in that module with the same equation exporter. Rows
+record `unsupported` with a reason for a rejected definition, modifier or
+declaration kind. A `proof` row identifies theorem syntax. Its elaboration and
+axioms require a separate check. A definition awaiting a reviewed mapping
+has status `unreviewed`. At the revision above the index
+contains 86 theorems, 16 definitions and one named instance. Two definitions
+have checked Rust mappings. The exporter rejects 13 definitions and accepts
+the equations for `fact`, which has no registered mapping.
+
+## Generate checked Rust
+
 `lean_math generate` reads a reviewed math source from a Git commit and compiles
 those bytes in a fresh module directory using the root `lean-toolchain` and
 only `Init`. The translation receipt records both the compiler actually used

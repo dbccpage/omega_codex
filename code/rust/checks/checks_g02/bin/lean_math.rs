@@ -2,6 +2,8 @@
 
 #[path = "../lean_math/generate.rs"]
 mod generate;
+#[path = "../lean_math/scan.rs"]
+mod scan;
 
 use checks_g02::tempdir::TempDir;
 use codex_check_common::sha256_hex;
@@ -82,7 +84,10 @@ fn text(bytes: Vec<u8>) -> Result<String> {
     Ok(String::from_utf8(bytes)?.trim_end().to_owned())
 }
 
-fn source_at<'a>(revision: &str, group: &'a Group) -> Result<(&'a SourceLocation, Vec<u8>)> {
+fn registered_locations_at<'a>(
+    revision: &str,
+    group: &'a Group,
+) -> Result<Vec<&'a SourceLocation>> {
     let mut args = vec![
         "ls-tree",
         "-r",
@@ -99,11 +104,15 @@ fn source_at<'a>(revision: &str, group: &'a Group) -> Result<(&'a SourceLocation
         .collect();
     args.extend(paths.iter().map(String::as_str));
     let found = text(git(&args)?)?;
-    let candidates: Vec<_> = group
+    Ok(group
         .sources
         .iter()
         .filter(|source| found.lines().any(|file| file == source.path))
-        .collect();
+        .collect())
+}
+
+fn source_at<'a>(revision: &str, group: &'a Group) -> Result<(&'a SourceLocation, Vec<u8>)> {
+    let candidates = registered_locations_at(revision, group)?;
     let [source] = candidates.as_slice() else {
         return Err(format!(
             "expected one registered source for {} at {revision}, found {candidates:?}",
@@ -202,15 +211,21 @@ fn publish_new(stage: &Path, dest: &Path) -> std::io::Result<()> {
 
 fn run() -> Result<()> {
     let mut args = std::env::args().skip(1);
-    if args.next().as_deref() != Some("generate") {
-        return Err(
-            "usage: lean_math generate --revision REV --decl QUALIFIED_NAME --out NEW_DIRECTORY"
-                .into(),
-        );
-    }
+    let command = args.next();
+    let options: &[&str] = match command.as_deref() {
+        Some("generate") => &["--revision", "--decl", "--out"],
+        Some("scan") => &["--revision", "--path", "--check"],
+        _ => {
+            return Err(concat!(
+            "usage: lean_math generate --revision REV --decl QUALIFIED_NAME --out NEW_DIRECTORY\n",
+            "       lean_math scan --revision REV --path REPO_PATH [--check INDEX.json]"
+        )
+            .into())
+        }
+    };
     let mut flags = BTreeMap::new();
     while let Some(flag) = args.next() {
-        if !matches!(flag.as_str(), "--revision" | "--decl" | "--out") {
+        if !options.contains(&flag.as_str()) {
             return Err(format!("unknown option {flag}").into());
         }
         let value = args
@@ -226,11 +241,77 @@ fn run() -> Result<()> {
             .map(String::as_str)
             .ok_or_else(|| format!("missing {name}"))
     };
+    if command.as_deref() == Some("scan") {
+        return scan::run(
+            flag("--revision")?,
+            flag("--path")?,
+            flags.get("--check").map(Path::new),
+        );
+    }
     generate_at(
         flag("--revision")?,
         flag("--decl")?,
         Path::new(flag("--out")?),
     )
+}
+
+fn resolve_revision(requested_revision: &str) -> Result<String> {
+    text(git(&[
+        "rev-parse",
+        "--verify",
+        "--end-of-options",
+        &format!("{requested_revision}^{{commit}}"),
+    ])?)
+}
+
+struct Compiler {
+    pin: String,
+    version: String,
+    commit: String,
+}
+
+fn compiler_at(revision: &str, dir: &Path) -> Result<Compiler> {
+    let pin = text(git(&["show", &format!("{revision}:lean-toolchain")])?)?;
+    let version = pin
+        .strip_prefix("leanprover/lean4:v")
+        .ok_or("expected an official Lean release pin")?;
+    fs::write(dir.join("lean-toolchain"), &pin)?;
+    let actual = text(output(lean(dir).arg("--short-version"))?)?;
+    if actual != version {
+        return Err(format!("revision requires Lean {version}, found {actual}").into());
+    }
+    let compiler = text(output(lean(dir).arg("--githash"))?)?;
+    Ok(Compiler {
+        pin,
+        version: actual,
+        commit: compiler,
+    })
+}
+
+fn compile_reviewed(dir: &Path, group: &Group, source: &[u8]) -> Result<()> {
+    let module = std::path::PathBuf::from(group.module.replace('.', "/")).with_extension("lean");
+    let source_file = dir.join(&module);
+    fs::create_dir_all(source_file.parent().ok_or("missing module directory")?)?;
+    fs::write(source_file, source)?;
+    let sysroot = text(output(lean(dir).arg("--print-prefix"))?)?;
+    let init = Path::new(&sysroot)
+        .join("lib/lean/Init.olean")
+        .canonicalize()?;
+    let deps = text(output(lean(dir).arg("--deps").arg(&module))?)?;
+    for dep in deps.lines() {
+        if Path::new(dep).canonicalize()? != init {
+            return Err(
+                format!("dependency {dep} falls outside the standalone Init fragment").into(),
+            );
+        }
+    }
+    output(
+        lean(dir)
+            .arg("-o")
+            .arg(module.with_extension("olean"))
+            .arg(&module),
+    )?;
+    Ok(())
 }
 
 fn generate_at(requested_revision: &str, requested: &str, dest: &Path) -> Result<()> {
@@ -241,16 +322,7 @@ fn generate_at(requested_revision: &str, requested: &str, dest: &Path) -> Result
         .iter()
         .find(|g| g.declarations.iter().any(|(name, _)| *name == requested))
         .ok_or_else(|| format!("unsupported or unreviewed declaration {requested}"))?;
-    let revision = text(git(&[
-        "rev-parse",
-        "--verify",
-        "--end-of-options",
-        &format!("{requested_revision}^{{commit}}"),
-    ])?)?;
-    let pin = text(git(&["show", &format!("{revision}:lean-toolchain")])?)?;
-    let version = pin
-        .strip_prefix("leanprover/lean4:v")
-        .ok_or("expected an official Lean release pin")?;
+    let revision = resolve_revision(requested_revision)?;
     let (location, source) = source_at(&revision, group)?;
     let source_pin_path = text(git(&[
         "ls-tree",
@@ -271,40 +343,14 @@ fn generate_at(requested_revision: &str, requested: &str, dest: &Path) -> Result
 
     let scratch = TempDir::new("lean-math-elaborate-")?;
     let dir = scratch.path().canonicalize()?;
-    fs::write(dir.join("lean-toolchain"), &pin)?;
-    let actual = text(output(lean(&dir).arg("--short-version"))?)?;
-    if actual != version {
-        return Err(format!("revision requires Lean {version}, found {actual}").into());
-    }
-    let compiler = text(output(lean(&dir).arg("--githash"))?)?;
-    let module = std::path::PathBuf::from(group.module.replace('.', "/")).with_extension("lean");
-    let source_file = dir.join(&module);
-    fs::create_dir_all(source_file.parent().ok_or("missing module directory")?)?;
-    fs::write(source_file, source)?;
-    let sysroot = text(output(lean(&dir).arg("--print-prefix"))?)?;
-    let init = Path::new(&sysroot)
-        .join("lib/lean/Init.olean")
-        .canonicalize()?;
-    let deps = text(output(lean(&dir).arg("--deps").arg(&module))?)?;
-    for dep in deps.lines() {
-        if Path::new(dep).canonicalize()? != init {
-            return Err(
-                format!("dependency {dep} falls outside the standalone Init fragment").into(),
-            );
-        }
-    }
-    output(
-        lean(&dir)
-            .arg("-o")
-            .arg(module.with_extension("olean"))
-            .arg(&module),
-    )?;
+    let compiler = compiler_at(&revision, &dir)?;
+    compile_reviewed(&dir, group, &source)?;
     let product = generate::translate(&dir, group, requested)?;
     let receipt = serde_json::json!({
         "revision": revision, "source": location.path, "source_sha256": group.sha256,
-        "module": group.module, "toolchain": pin, "toolchain_path": "lean-toolchain",
+        "module": group.module, "toolchain": compiler.pin, "toolchain_path": "lean-toolchain",
         "source_toolchain": source_pin, "source_toolchain_path": location.toolchain,
-        "lean_commit": compiler,
+        "lean_commit": compiler.commit,
         "declarations": product.equations,
         "rust_file": group.output, "rust_sha256": sha256_hex(product.rust.as_bytes()),
         "sample_count": group.samples, "sample_check": "Lean.Kernel.isDefEq",

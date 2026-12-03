@@ -1,4 +1,4 @@
-import GenesisPrototype
+import FourStartingPoints
 import Ignition
 import ObsDescent
 import PrimitivePassage
