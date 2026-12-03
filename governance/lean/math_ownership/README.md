@@ -8,11 +8,11 @@ toolchain pin, the stock parser result, and a separate elaboration status.
 It also includes current Lake routes, possible importers, DAG index
 references and byte-identical paths.
 
-The latest checkpoint has **689 reviewed paths out of 3,702**, with
-3,013 pending. Of the 48 files with exact copies under `fm/lean/math`,
-47 have ownership decisions. The outstanding one is the FQCD area-law
-module.
-[Checkpoint counts and catalogue digest](checkpoints/summary.json)
+The latest checkpoint has **754 reviewed paths out of 3,702**, with
+2,948 pending. It adds decisions for 53 computation and 12 finite-to-continuum
+modules. Of the 48 original files with an exact copy under `fm/lean/math`,
+47 have ownership decisions. The outstanding one is the FQCD area-law module.
+[Latest counts and catalogue digest](checkpoints/computation-finite-to-continuum-summary.json) · [Previous checkpoint with 689 decisions](checkpoints/summary.json)
 
 ## Run
 
@@ -26,7 +26,7 @@ Lean version pinned by the input revision are sufficient.
 ```sh
 python3 -B governance/lean/math_ownership/audit.py \
   --revision 37ca8550acf142eed9ef6b0f68d6805dc4382019 \
-  --out ../omega-math-ownership-slice-2-report
+  --out ../omega-math-ownership-slice-2-computation-report
 ```
 
 Use `--lean /path/to/lean` to select an installed compiler. The run writes
@@ -180,16 +180,17 @@ copies. The review status in each row belongs to the original checkpoint.
 
 ```sh
 python3 -B governance/lean/math_ownership/compare_moves.py \
-  --checkpoint ../omega-math-ownership-slice-2-report \
-  --target 83d637b6cc0268af58fe5efe0b4fdd2f242f7ea4
+  --checkpoint ../omega-math-ownership-slice-2-computation-report \
+  --target ce5a7ec0b081cc89b55a7c600d788efd843e4e15
 ```
 
-At `1d25e0c54c2d` on `main`, all 3,702 original paths and blobs matched.
+At the earlier 689-decision checkpoint, all 3,702 original paths and blobs
+matched `1d25e0c54c2d` on `main`.
 PR #808 at `83d637b6cc02` moved 103 of them. Each old path has a registered
 destination with exactly one copy of its original blob in the target's Lean
 tree. The other 3,599 still match at their original paths. The 38 previously
 reviewed sources have new destinations. The other 65 comprise 53 computation
-and 12 finite-to-continuum sources whose ownership review remains open.
+and 12 finite-to-continuum sources that were pending at that checkpoint.
 [Verified move map](checkpoints/pr808-moves-83d637b6.json) · [Migration PR](https://github.com/dbccpage/omega_codex/pull/808)
 
 The 17 Diţă sources appear under `fm/lean/math` as `DitaTorus.lean` and
@@ -198,3 +199,40 @@ under `fm/lean/mub`. The consolidation plan calls for `fm/lean/math/mub`.
 Its folder taxonomy needs to account for the Diţă library's import path
 and preserve one physical home for each module.
 [MUB source map at the compared revision](https://github.com/dbccpage/omega_codex/blob/83d637b6cc0268af58fe5efe0b4fdd2f242f7ea4/fm/lean/mub/source_map.tsv)
+
+## Computation and finite-to-continuum review
+
+All 65 paths pending in the original #808 move comparison now have a
+digest-bound decision in the ledger. Each row names the mathematical
+construction and cites a proof receipt or the derivation that uses it.
+The proposed homes follow the existing module names under
+`fm/lean/math/Computation` and `fm/lean/math/FiniteToContinuum`.
+[Reviewed decisions](reviews.tsv) · [Original move comparison](checkpoints/pr808-moves-83d637b6.json)
+
+Two files illustrate how consumers determined ownership. `ModularDigons`
+uses `FaceZp` and `unsatFaces` from `PhiOneDichotomyFixtures`, and
+`WitnessedDifference.FibreRadius` uses its rational residual. Those definitions
+belong to the math library alongside their finite examples. In
+`R7DisjointInterchange`, `disjoint_native` proves that either order of two
+disjoint swaps is accepted in arbitrary word contexts. The three execution
+counts in that file belong to the fixed checker on three specific tapes.
+[Modular digon consumer](https://github.com/dbccpage/omega_codex/blob/37ca8550acf142eed9ef6b0f68d6805dc4382019/lean4/Computation/ModularDigons.lean) · [Residual consumer](https://github.com/dbccpage/omega_codex/blob/37ca8550acf142eed9ef6b0f68d6805dc4382019/lean4/WitnessedDifference/FibreRadius.lean) · [Disjoint swap derivation](../../../dag/derivations/owe_350_r7_presentation_paths/disjoint_interchange.md)
+
+The pinned inventory matches proof receipts for 52 of the 65 files.
+For example, `ReachCertificate.check_sound` proves that an accepted
+certificate gives a reachable target under the supplied rules. Its receipt
+lists `propext` and `Quot.sound`. For a cyclic character with a value
+different from one, `CharacterOrthogonality.nontrivial_sum_zero` proves
+that its finite sum vanishes over the supplied scalars with no zero divisors.
+Its receipt lists `Quot.sound`. The other 13 files have source and ownership
+evidence and retain the inventory’s `not_run` elaboration status.
+[Rewrite checker receipt](../../../dag/derivations/08_spine/evidence/lean_receipts/computation_reach_certificate_verification.json) · [Character receipt](../../../dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_character_orthogonality_verification.json)
+
+At #808 revision `ce5a7ec0b081`, each of the 65 proposed paths is both
+the unique location of its original Git blob and a named root of its
+owning Lake library. The original `FiniteToContinuum` target omitted
+`Owe10FiniteTerms` from its roots. The compared revision registers it.
+All 103 moves now have an ownership decision. For the earlier 38, the
+historical proposed paths differ from the registered destinations.
+The other 3,599 baseline sources still match at their original paths.
+[Lake configuration at the compared revision](https://github.com/dbccpage/omega_codex/blob/ce5a7ec0b081cc89b55a7c600d788efd843e4e15/lakefile.toml)
