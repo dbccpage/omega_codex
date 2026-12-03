@@ -1,0 +1,43 @@
+{
+  "schema_version": "omega_codex.receipt_binding_updates/1",
+  "authority_effect": "None",
+  "source_revision": "6115a9a3c7ae6298416b96768d70f84c70ade206",
+  "updates": [
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v14/test_f2_fundamental_calculus.json",
+      "current_receipt_sha256": "c10aa55c24e970e436bb750e3516f18f27163c62a507a0faeb3147f51f36df22",
+      "execution_revision": "6115a9a3c7ae6298416b96768d70f84c70ade206",
+      "node_id": "DER-9702",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_fundamental_calculus.json",
+      "previous_receipt_sha256": "154711fc0a6175ebcf97902050e09905065a066ba852f7c4bb3c3b33518f133a",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v13/test_f2_fundamental_calculus.json",
+      "superseded_receipt_sha256": "8df163eb05c6ab9bb1a35ec0d3ba35b18bba5ceef2bb40a812c68e7557610743",
+      "reason": "Replay with the U0 study registration and its current evidence recorder."
+    },
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v14/test_f2_dyadic_schedules.json",
+      "current_receipt_sha256": "7a85ad09d29836ba9f78ef5038b4d628229d4d3d59611eb9ce351e637fd4672c",
+      "execution_revision": "6115a9a3c7ae6298416b96768d70f84c70ade206",
+      "node_id": "DER-9703",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_dyadic_schedules.json",
+      "previous_receipt_sha256": "8e40ada276c5532aeb7391161b5aba9eebb65e2fd54d50a52057d20ca2e23e50",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v13/test_f2_dyadic_schedules.json",
+      "superseded_receipt_sha256": "86c1df6ec8042c1b5e26c0d1191b6a42c3ca1c8efbfe2e603388f35e00a4f1f5",
+      "reason": "Replay with the U0 study registration and its current evidence recorder."
+    },
+    {
+      "artifact_index": 1,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v14/test_f2_score_bounds.json",
+      "current_receipt_sha256": "62eaab95ee7efc5e7c44af271af3483533e523e68a041ec687ce717ece2a0819",
+      "execution_revision": "6115a9a3c7ae6298416b96768d70f84c70ade206",
+      "node_id": "DER-9705",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_score_bounds.json",
+      "previous_receipt_sha256": "cafd4ca4822666f196bf32c37173052abe8a89bbcb0cb3edb5e5e071615e2b67",
+      "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v13/test_f2_score_bounds.json",
+      "superseded_receipt_sha256": "a90ad7a781f5bb1922f6fe346823c579576517bd7cdcc0a5550329e555e2976d",
+      "reason": "Replay with the U0 study registration and its current evidence recorder."
+    }
+  ]
+}
