@@ -67,7 +67,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** `DER-44977`, `DER-44978`, and `DER-44979` feed this derivation (upgrading `DER-44978`'s repeated-port Boolean-support realization to explicit finite-carrier strict 3-uniform linearity and exact `×1` parsimony via `ag23TenPatch` from `DER-44979`), and feeds `DER-44986`, `DER-44990`, and `DER-44991`. It motivates a bridge to `OWE-51` without settling it.
 - **Counterexamples / Excluded Scope** countermodel: Any relation failing global pole-flip symmetry (`R (!b) ≠ R b`) has no linear parsimonious realization (`arbitrary_arity_linear_parsimonious`); standard Tseitin NAE splitting fails `×1` parsimony (multiplicity 2 when both halves are already mixed), which is why the 3-clause deterministic self-dual gate `relOr3` (`detGate_iff`) is required. obstructs: Exact `×1` finite strictly linear realization characterizes expressible boundary signatures for all arities `k` without claiming minimum patch size or resolving `OWE-51`.
-- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/math/Computation/ParsimoniousPatchAlgebra.lean) · [Lean receipt](evidence/lean_receipts/computation_parsimonious_patch_algebra_verification.json) · [Working paper](../../../experiments/computation/witnessed_difference_erasure/paper.md)
+- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/ParsimoniousPatchAlgebra.lean) · [Lean receipt](evidence/lean_receipts/computation_parsimonious_patch_algebra_verification.json) · [Working paper](../../../experiments/computation/witnessed_difference_erasure/paper.md)
 
 ## §1. Formal Content
 
