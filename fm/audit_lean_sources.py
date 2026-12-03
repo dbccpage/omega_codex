@@ -92,6 +92,28 @@ def lake_sources(package: Path, libs: list[dict]) -> dict[str, Path]:
     return owners
 
 
+def lake_glob_matches(glob: str, module: str) -> bool:
+    """Lake 4.33 Glob.ofString? reads the wildcard immediately after the name."""
+    wildcard = re.search(r"\.([*+])", glob)
+    if wildcard is None:
+        return module == glob
+    prefix = glob[:wildcard.start()]
+    return module.startswith(prefix + ".") or (wildcard[1] == "*" and module == prefix)
+
+
+def lake_builds_module(lib: dict, module: str) -> bool:
+    """LeanLibConfig.isBuildableModule on the public dotted module names."""
+    roots = lib.get("roots", [lib["name"]])
+    ancestors = [root for root in roots if module == root or module.startswith(root + ".")]
+    if "globs" not in lib:
+        return bool(ancestors)  # Lake defaults to an exact glob for each root.
+    globs = lib["globs"]
+    if isinstance(globs, str):
+        globs = [globs]
+    candidates = {module, *ancestors}
+    return any(lake_glob_matches(glob, name) for glob in globs for name in candidates)
+
+
 def scoped_sources(package: Path, targets: list[str]) -> set[str]:
     """Follow the selected libraries and their actual imports through every local source root."""
     repository = package.parents[1].resolve()
@@ -709,21 +731,37 @@ def check_nested_sources(package: Path) -> None:
     registered = set()
     repository_lake = package.parents[1] / "lakefile.toml"
     config = tomllib.loads(repository_lake.read_text(encoding="utf-8")) if repository_lake.is_file() else {}
+    root_src_dir = repository_lake.parent / config.get("srcDir", ".")
     libs = config.get("lean_lib", [])
     mub_libs = [lib for lib in libs if lib["name"] == "MUB"]
-    mub_roots = set(lake_sources(repository_lake.parent, mub_libs).values())
-    for source in mub_roots:
+    pairing_libs = [lib for lib in libs if lib["name"] == "MUBPairingSource"]
+    for declarations in (mub_libs, pairing_libs):
+        if len(declarations) > 1:
+            raise ValueError(f"Multiple Lake libraries named {declarations[0]['name']}")
+    mub_sources = lake_sources(root_src_dir, mub_libs)
+    public_owners = dict.fromkeys(mub_sources, "MUB")
+    for name, source in mub_sources.items():
         if not source.is_relative_to(package / "MUB"):
             raise ValueError(f"Lake MUB source outside its package: {source}")
-        registered.add(source.relative_to(package))
-    pairing_libs = [lib for lib in libs if lib["name"] == "MUBPairingSource"]
+        relative = source.relative_to(package)
+        expected = module_name(relative.as_posix())
+        if name != expected:
+            raise ValueError(f"Expected public MUB import {expected} for {relative}, found {name}")
+        registered.add(relative)
     flat = package / "MUB/SzollosiLaurentPairing.lean"
     if pairing_libs or flat.is_file():
         pairing = "Tfqm.SzollosiLaurentPairing"
         source = repository_lake.parent / "lean4/Tfqm/SzollosiLaurentPairing.lean"
-        if (lake_sources(repository_lake.parent, pairing_libs) != {pairing: source}
+        if (lake_sources(root_src_dir, pairing_libs) != {pairing: source}
                 or not source.is_file() or not flat.is_file() or source.read_bytes() != flat.read_bytes()):
             raise ValueError(f"Published pairing import differs from the flat MUB source: {pairing}")
+        public_owners[pairing] = "MUBPairingSource"
+    for module, expected_owner in public_owners.items():
+        owners = [lib["name"] for lib in libs if lake_builds_module(lib, module)]
+        if expected_owner not in owners:
+            raise ValueError(f"Lake library {expected_owner} cannot build its public import {module}")
+        if len(owners) > 1:
+            raise ValueError(f"Multiple Lake registrations for {module}: {', '.join(owners)}")
     config_file = package / "lakefile.toml"
     if config_file.is_file():
         libs = tomllib.loads(config_file.read_text())["lean_lib"]
@@ -735,6 +773,7 @@ def check_nested_sources(package: Path) -> None:
     mapping = package / "MUB" / "source_map.tsv"
     if mapping.is_file():
         mapped, active = check_mub_source_map(package, mapping)
+        mub_roots = set(mub_sources.values())
         if active != mub_roots:
             raise ValueError(f"Active MUB sources differ from their Lake roots: {sorted(active ^ mub_roots)}")
         registered.update(mapped)

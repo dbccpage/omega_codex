@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit_lean_sources import PACKAGE, check_lake_roots, check_mub_source_map, check_nested_sources, check_research_spine, check_review_inputs, check_source_walk, scoped_sources, verify_upstream
+from audit_lean_sources import PACKAGE, check_lake_roots, check_mub_source_map, check_nested_sources, check_research_spine, check_review_inputs, check_source_walk, lake_builds_module, scoped_sources, verify_upstream
 
 
 class CosmosAuditTests(unittest.TestCase):
@@ -54,9 +54,81 @@ class CosmosAuditTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Published pairing import differs"):
                 check_nested_sources(package)
             published.write_bytes(flat.read_bytes())
+            manifest = repo / "lakefile.toml"
+            pairing = manifest.read_text()
+            for claim in ('roots = ["Tfqm.SzollosiLaurentPairing"]', 'roots = ["Tfqm"]', 'globs = "Tfqm.+"'):
+                with self.subTest(claim=claim):
+                    manifest.write_text(pairing + '[[lean_lib]]\nname = "Shadow"\n' + claim + '\n')
+                    with self.assertRaisesRegex(ValueError, r"Multiple Lake registrations for Tfqm\.SzollosiLaurentPairing"):
+                        check_nested_sources(package)
+            manifest.write_text(pairing + 'globs = []\n')
+            with self.assertRaisesRegex(ValueError, "MUBPairingSource cannot build its public import"):
+                check_nested_sources(package)
             (repo / "lakefile.toml").write_text("")
             with self.assertRaisesRegex(ValueError, "Published pairing import differs"):
                 check_nested_sources(package)
+
+    def test_mub_public_import_requires_its_namespace_even_at_the_same_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "fm/lean"
+            source = package / "MUB/CubeFibers.lean"
+            source.parent.mkdir(parents=True)
+            source.touch()
+            (repo / "lakefile.toml").write_text(
+                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean/MUB"\nroots = ["CubeFibers"]\n'
+            )
+            with self.assertRaisesRegex(ValueError, r"Expected public MUB import MUB\.CubeFibers"):
+                check_nested_sources(package)
+
+    def test_only_public_mub_imports_require_unique_root_library_owners(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "fm/lean"
+            source = package / "MUB/CubeFibers.lean"
+            source.parent.mkdir(parents=True)
+            source.touch()
+            manifest = repo / "lakefile.toml"
+            public = '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean"\nroots = ["MUB.CubeFibers"]\n'
+            unrelated = '[[lean_lib]]\nname = "A"\nroots = ["Other.Module"]\n[[lean_lib]]\nname = "Other.Module"\n'
+            manifest.write_text(public + unrelated)
+            check_nested_sources(package)
+            shadow = '[[lean_lib]]\nname = "Shadow"\nroots = ["MUB"]\n'
+            manifest.write_text(public + shadow + 'globs = ["Elsewhere"]\n')
+            check_nested_sources(package)
+            manifest.write_text(public + shadow)
+            with self.assertRaisesRegex(ValueError, r"Multiple Lake registrations for MUB\.CubeFibers"):
+                check_nested_sources(package)
+            manifest.write_text(public + unrelated + '[[lean_lib]]\nname = "MUB.CubeFibers"\nsrcDir = "lean4"\n')
+            with self.assertRaisesRegex(ValueError, r"Multiple Lake registrations for MUB\.CubeFibers"):
+                check_nested_sources(package)
+            manifest.write_text(public + '[[lean_lib]]\nname = "MUB"\nroots = []\n')
+            with self.assertRaisesRegex(ValueError, "Multiple Lake libraries named MUB"):
+                check_nested_sources(package)
+            manifest.write_text(public + 'globs = []\n' + shadow)
+            with self.assertRaisesRegex(ValueError, r"MUB cannot build its public import MUB\.CubeFibers"):
+                check_nested_sources(package)
+            manifest.write_text('srcDir = "elsewhere"\n' + public)
+            with self.assertRaisesRegex(ValueError, "Lake MUB source outside its package"):
+                check_nested_sources(package)
+
+    def test_buildable_lake_globs_match_modules_and_governed_roots(self):
+        module = "MUB.CubeFibers"
+        cases = [
+            (["OnlyOther"], [module], True),
+            (["OnlyOther"], module, True),
+            (["OnlyOther"], "MUB.+", True),
+            (["OnlyOther"], module + ".*", True),
+            (["OnlyOther"], module + ".+", False),
+            (["OnlyOther"], "MUB.Cube.*", False),
+            (["OnlyOther"], "MUB.CubeFibersExtra", False),
+            (["MUB"], "MUB", True),
+            (["MUB"], "Elsewhere", False),
+            (["MUB"], [], False),
+        ]
+        for roots, globs, expected in cases:
+            with self.subTest(roots=roots, globs=globs):
+                self.assertEqual(lake_builds_module({"name": "Shadow", "roots": roots, "globs": globs}, module), expected)
 
     def test_mapped_public_mub_source_needs_its_lake_root(self):
         load_config = tomllib.loads
